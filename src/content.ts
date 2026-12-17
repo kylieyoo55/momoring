@@ -98,7 +98,7 @@ export const LANGS: Record<TL, Lang> = {
   },
   tr: {
     tint: '#FFE2E6', code: 'tr', country: 'Türkiye', flag: '🇹🇷', sub: 'Turkish · Türkçe', mascot: { en: 'Flamingo', ko: '플라밍고' }, tts: 'tr-TR',
-    exams: [{ label: 'TYS', color: 'yellow' }, { label: 'TÖMER', color: 'coral' }],
+    exams: [{ label: 'FLEX', color: 'coral' }, { label: 'TYS', color: 'yellow' }], // FLEX: Korean jobs & credentials · TYS: international certificate (Yunus Emre)
     hello: 'Merhaba', chapterTitle: 'Kafede Sipariş', done: 'Tamamlandı!',
     stepSub: ['Kelimeler', 'Tekrar', 'Diyalog', 'Cümle', 'Telaffuz', 'Sınav'],
     words: [W('kahve', 'kah-veh', 'coffee', '커피'), W('çay', 'chai', 'tea', '차'), W('su', 'soo', 'water', '물'), W('ekmek', 'ek-mek', 'bread', '빵'), W('elma', 'el-mah', 'apple', '사과'), W('lütfen', 'lüt-fen', 'please', '주세요 / 부탁해요', phrase)],
