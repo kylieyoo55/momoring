@@ -1,6 +1,7 @@
 // Chapter 1 sample curriculum ("Ordering at a Café") for every target language,
 // with meanings for both native languages (English / Korean).
 import { EN_GENERAL, EN_TOEIC_LR, EN_TOEIC_SW } from './courses/en';
+import { JA_GENERAL, JA_JLPT } from './courses/ja';
 import { TR_FLEX, TR_GENERAL, TR_TYS } from './courses/tr';
 import { ZH_EXAM, ZH_SPEAK } from './courses/zh';
 import { ImgKey } from './images';
@@ -157,6 +158,7 @@ export function courseFor(tl: TL, track: Track, exam: string | null): { id: stri
     if (track === 'speak') return { id: 'en.speak', units: EN_GENERAL };
     return exam === 'TOEIC S&W' ? { id: 'en.toeic_sw', units: EN_TOEIC_SW } : { id: 'en.toeic_lr', units: EN_TOEIC_LR };
   }
+  if (tl === 'ja') return track === 'exam' ? { id: 'ja.jlpt', units: JA_JLPT } : { id: 'ja.speak', units: JA_GENERAL };
   if (tl === 'tr') {
     if (track === 'speak') return { id: 'tr.speak', units: TR_GENERAL };
     return exam === 'TYS' ? { id: 'tr.tys', units: TR_TYS } : { id: 'tr.flex', units: TR_FLEX };
