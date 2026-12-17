@@ -1,0 +1,301 @@
+import { Ionicons } from '@expo/vector-icons';
+import * as Speech from 'expo-speech';
+import { LinearGradient } from 'expo-linear-gradient';
+import React, { useEffect, useRef } from 'react';
+import { Animated, Easing, Image, ImageStyle, Platform, Pressable, StyleProp, StyleSheet, Text, View, ViewStyle } from 'react-native';
+import { useSafeAreaInsets } from 'react-native-safe-area-context';
+import { IMG, ImgKey } from './images';
+import { C, R, examChip, shadow } from './theme';
+
+/* ---------- voice: always pick a voice that really speaks the target language ---------- */
+type Toast = (msg: string) => void;
+let toastFn: Toast = () => {};
+export const setToast = (fn: Toast) => { toastFn = fn; };
+const LANG_NAME: Record<string, string> = { zh: 'Chinese', ja: 'Japanese', tr: 'Turkish', id: 'Indonesian', en: 'English' };
+const warned: Record<string, boolean> = {};
+
+function webVoice(lang: string): SpeechSynthesisVoice | null {
+  const ss = typeof window !== 'undefined' ? window.speechSynthesis : undefined;
+  if (!ss) return null;
+  const want = lang.toLowerCase();
+  const base = want.slice(0, 2);
+  const vs = ss.getVoices().filter((v) => v.lang.toLowerCase().replace('_', '-').startsWith(base));
+  if (!vs.length) return null;
+  const score = (v: SpeechSynthesisVoice) =>
+    (v.lang.toLowerCase().replace('_', '-') === want ? 4 : 0) + (/natural|online|neural|google/i.test(v.name) ? 2 : 0) + (v.localService ? 0 : 1);
+  return vs.sort((a, b) => score(b) - score(a))[0];
+}
+
+let nativeVoices: { identifier: string; language: string }[] | null = null;
+
+export const say = (text: string, lang: string) => {
+  const base = lang.slice(0, 2);
+  if (Platform.OS === 'web') {
+    const ss = window.speechSynthesis;
+    if (!ss) return;
+    const go = () => {
+      const v = webVoice(lang);
+      if (!v && !warned[base]) {
+        warned[base] = true;
+        toastFn(`No ${LANG_NAME[base] ?? lang} voice is installed in this browser, so audio may sound wrong. Try Edge or Chrome, or add the language voice in your device settings.`);
+      }
+      ss.cancel();
+      const u = new SpeechSynthesisUtterance(text);
+      u.lang = v?.lang ?? lang;
+      if (v) u.voice = v;
+      u.rate = 0.85;
+      ss.speak(u);
+    };
+    if (ss.getVoices().length) go();
+    else { ss.onvoiceschanged = () => { ss.onvoiceschanged = null; go(); }; setTimeout(() => ss.getVoices().length || go(), 600); }
+    return;
+  }
+  const speak = () => {
+    const v = nativeVoices?.find((x) => x.language.toLowerCase().replace('_', '-') === lang.toLowerCase()) ?? nativeVoices?.find((x) => x.language.toLowerCase().startsWith(base));
+    Speech.stop();
+    Speech.speak(text, { language: lang, voice: v?.identifier, rate: 0.85 });
+  };
+  if (nativeVoices) speak();
+  else Speech.getAvailableVoicesAsync().then((vs) => { nativeVoices = vs; }).catch(() => { nativeVoices = []; }).finally(speak);
+};
+
+/** Small banner for one-off notices (e.g. a missing voice). */
+export function ToastHost() {
+  const [msg, setMsg] = React.useState('');
+  const ins = useSafeAreaInsets();
+  useEffect(() => {
+    setToast((m) => { setMsg(m); setTimeout(() => setMsg(''), 6000); });
+    return () => setToast(() => {});
+  }, []);
+  if (!msg) return null;
+  return (
+    <Pressable onPress={() => setMsg('')} style={{ position: 'absolute', left: 14, right: 14, top: ins.top + 10, zIndex: 99, backgroundColor: '#2A211F', borderRadius: 14, padding: 12 }}>
+      <Text style={{ color: '#fff', fontSize: 13.5, lineHeight: 19 }}>{msg}</Text>
+    </Pressable>
+  );
+}
+
+/* ---------- layout ---------- */
+export function Screen({ children, style, top = true }: { children: React.ReactNode; style?: StyleProp<ViewStyle>; top?: boolean }) {
+  const ins = useSafeAreaInsets();
+  return (
+    <LinearGradient colors={[C.bgTop, C.bg, C.bgBottom]} style={[{ flex: 1, paddingTop: top ? ins.top : 0 }, style]}>
+      {children}
+    </LinearGradient>
+  );
+}
+
+export function Card({ children, style }: { children: React.ReactNode; style?: StyleProp<ViewStyle> }) {
+  return <View style={[st.card, style]}>{children}</View>;
+}
+
+/* ---------- images ---------- */
+export function Img({ k, width, style, radius = 0 }: { k: ImgKey; width: number | `${number}%`; style?: StyleProp<ImageStyle>; radius?: number }) {
+  const size = typeof width === 'number' ? { width, height: width / IMG[k].ar } : { width, aspectRatio: IMG[k].ar };
+  return <Image source={IMG[k].src} style={[size, { borderRadius: radius }, style]} resizeMode="cover" />;
+}
+
+/** Mascot with the gentle looping "idle" bob used across the showcase. */
+export function Mascot({ k, width, style, radius = 0, bob = true }: { k: ImgKey; width: number | `${number}%`; style?: StyleProp<ViewStyle>; radius?: number; bob?: boolean }) {
+  const v = useRef(new Animated.Value(0)).current;
+  useEffect(() => {
+    if (!bob) return;
+    const loop = Animated.loop(
+      Animated.sequence([
+        Animated.timing(v, { toValue: 1, duration: 1400, easing: Easing.inOut(Easing.sin), useNativeDriver: true }),
+        Animated.timing(v, { toValue: 0, duration: 1400, easing: Easing.inOut(Easing.sin), useNativeDriver: true }),
+      ]),
+    );
+    loop.start();
+    return () => loop.stop();
+  }, [bob, v]);
+  const translateY = v.interpolate({ inputRange: [0, 1], outputRange: [0, -5] });
+  const scale = v.interpolate({ inputRange: [0, 1], outputRange: [1, 1.015] });
+  return (
+    <Animated.View style={[{ transform: [{ translateY }, { scale }] }, style]}>
+      <Img k={k} width={width} radius={radius} />
+    </Animated.View>
+  );
+}
+
+/* ---------- buttons ---------- */
+function usePress() {
+  const sc = useRef(new Animated.Value(1)).current;
+  const to = (x: number) => Animated.spring(sc, { toValue: x, useNativeDriver: true, speed: 40, bounciness: 6 }).start();
+  return { sc, onPressIn: () => to(0.97), onPressOut: () => to(1) };
+}
+
+export function CTA({ label, onPress, disabled, arrow = true, icon, style }: { label: string; onPress: () => void; disabled?: boolean; arrow?: boolean; icon?: keyof typeof Ionicons.glyphMap; style?: StyleProp<ViewStyle> }) {
+  const p = usePress();
+  return (
+    <Animated.View style={[{ transform: [{ scale: p.sc }], opacity: disabled ? 0.5 : 1 }, style]}>
+      <Pressable onPress={disabled ? undefined : onPress} onPressIn={p.onPressIn} onPressOut={p.onPressOut}>
+        <LinearGradient colors={[C.ctaFrom, C.ctaTo]} start={{ x: 0, y: 0.5 }} end={{ x: 1, y: 0.5 }} style={st.cta}>
+          <Text style={st.ctaTxt}>{label}</Text>
+          {icon ? <Ionicons name={icon} size={18} color="#fff" style={{ marginLeft: 8 }} /> : arrow ? <Ionicons name="arrow-forward" size={19} color="#fff" style={{ marginLeft: 8 }} /> : null}
+        </LinearGradient>
+      </Pressable>
+    </Animated.View>
+  );
+}
+
+/** Flat salmon "Continue →" used on the onboarding screens. */
+export function FlatCTA({ label, onPress, disabled }: { label: string; onPress: () => void; disabled?: boolean }) {
+  const p = usePress();
+  return (
+    <Animated.View style={{ transform: [{ scale: p.sc }], opacity: disabled ? 0.5 : 1 }}>
+      <Pressable onPress={disabled ? undefined : onPress} onPressIn={p.onPressIn} onPressOut={p.onPressOut} style={st.flat}>
+        <Text style={st.ctaTxt}>{label}</Text>
+        <Ionicons name="arrow-forward" size={19} color="#fff" style={{ marginLeft: 8 }} />
+      </Pressable>
+    </Animated.View>
+  );
+}
+
+export function Tap({ children, onPress, style }: { children: React.ReactNode; onPress?: () => void; style?: StyleProp<ViewStyle> }) {
+  const p = usePress();
+  return (
+    <Animated.View style={[{ transform: [{ scale: p.sc }] }, style]}>
+      <Pressable onPress={onPress} onPressIn={p.onPressIn} onPressOut={p.onPressOut}>
+        {children}
+      </Pressable>
+    </Animated.View>
+  );
+}
+
+export function RoundIcon({ name, onPress, size = 40, color = C.text, bg = '#fff' }: { name: keyof typeof Ionicons.glyphMap; onPress?: () => void; size?: number; color?: string; bg?: string }) {
+  return (
+    <Pressable onPress={onPress} style={[{ width: size, height: size, borderRadius: size / 2, backgroundColor: bg, alignItems: 'center', justifyContent: 'center' }, shadow]}>
+      <Ionicons name={name} size={size * 0.5} color={color} />
+    </Pressable>
+  );
+}
+
+/* ---------- small pieces ---------- */
+export function Progress({ value, height = 8, track = C.track, style }: { value: number; height?: number; track?: string; style?: StyleProp<ViewStyle> }) {
+  const w = useRef(new Animated.Value(value)).current;
+  useEffect(() => {
+    Animated.timing(w, { toValue: value, duration: 450, easing: Easing.out(Easing.cubic), useNativeDriver: false }).start();
+  }, [value, w]);
+  return (
+    <View style={[{ height, borderRadius: height, backgroundColor: track, overflow: 'hidden' }, style]}>
+      <Animated.View style={{ height, width: w.interpolate({ inputRange: [0, 1], outputRange: ['0%', '100%'] }) }}>
+        <LinearGradient colors={['#FF9A6E', '#F2645F']} start={{ x: 0, y: 0 }} end={{ x: 1, y: 0 }} style={{ flex: 1, borderRadius: height }} />
+      </Animated.View>
+    </View>
+  );
+}
+
+export function ExamChip({ label, color, active, onPress }: { label: string; color: string; active?: boolean; onPress?: () => void }) {
+  const c = examChip[color] ?? examChip.coral;
+  return (
+    <Pressable onPress={onPress} style={{ backgroundColor: c.bg, borderRadius: 8, paddingHorizontal: 9, paddingVertical: 4, marginRight: 6, marginTop: 6, borderWidth: 1.5, borderColor: active ? c.fg : 'transparent' }}>
+      <Text style={{ color: c.fg, fontSize: 12.5, fontWeight: '600' }}>{label}</Text>
+    </Pressable>
+  );
+}
+
+export function Hearts({ n, label }: { n: number; label?: string }) {
+  return (
+    <View style={{ flexDirection: 'row', alignItems: 'center' }}>
+      <Ionicons name="heart" size={17} color={C.heart} />
+      <Text style={{ marginLeft: 4, fontSize: 14.5, color: label ? C.text : C.heart, fontWeight: label ? '500' : '700' }}>{label ? `${n} ${label}` : n}</Text>
+    </View>
+  );
+}
+
+/** Numbered answer row (idle / correct / wrong). */
+export function Option({ n, title, sub, state = 'idle', onPress, right, tag }: { n: number; title: string; sub?: string; state?: 'idle' | 'correct' | 'wrong' | 'dim'; onPress?: () => void; right?: React.ReactNode; tag?: string }) {
+  const correct = state === 'correct';
+  const wrong = state === 'wrong';
+  return (
+    <Tap onPress={onPress} style={{ marginBottom: 10 }}>
+      <View style={[st.opt, correct && { backgroundColor: C.greenBg, borderColor: C.greenLine }, wrong && { backgroundColor: '#FFF1EF', borderColor: '#F3A9A0' }, state === 'dim' && { opacity: 0.6 }]}>
+        <View style={[st.num, correct && { backgroundColor: C.green, borderColor: C.green }]}>
+          <Text style={{ color: correct ? '#fff' : C.sub, fontWeight: '600', fontSize: 13 }}>{n}</Text>
+        </View>
+        <View style={{ flex: 1 }}>
+          <Text style={{ fontSize: 17, fontWeight: '600', color: C.text }}>{title}</Text>
+          {sub ? <Text style={{ fontSize: 12.5, color: C.sub, marginTop: 2 }}>{sub}</Text> : null}
+        </View>
+        {tag && correct ? <Text style={{ color: C.green, fontWeight: '600', fontSize: 13.5, marginRight: 8 }}>{tag}</Text> : null}
+        {correct ? <Ionicons name="checkmark-circle" size={22} color={C.green} /> : wrong ? <Ionicons name="close-circle" size={22} color={C.coral} /> : right}
+      </View>
+    </Tap>
+  );
+}
+
+/** Word block used by the sentence builder. */
+export function Block({ text, onPress, used, filled, big }: { text: string; onPress?: () => void; used?: boolean; filled?: boolean; big?: boolean }) {
+  return (
+    <Tap onPress={used ? undefined : onPress} style={{ marginRight: 8, marginBottom: 8 }}>
+      <View style={[st.block, big && { minWidth: 44, paddingVertical: 9 }, filled && { backgroundColor: '#FCDCD5', borderColor: '#F6AFA3' }, used && { backgroundColor: '#F4EEEC', borderColor: '#F4EEEC' }]}>
+        <Text style={{ fontSize: big ? 20 : 17, color: used ? 'transparent' : filled ? C.coralText : C.text, fontWeight: '500' }}>{text}</Text>
+      </View>
+    </Tap>
+  );
+}
+
+/** Pink waveform bars; they pulse while `active`. */
+export function Wave({ active, flip }: { active?: boolean; flip?: boolean }) {
+  const hs = [4, 6, 9, 5, 14, 22, 12, 30, 18, 26, 10, 16, 8, 6, 4];
+  const bars = flip ? [...hs].reverse() : hs;
+  const v = useRef(new Animated.Value(0)).current;
+  useEffect(() => {
+    if (!active) { v.setValue(0); return; }
+    const l = Animated.loop(Animated.sequence([
+      Animated.timing(v, { toValue: 1, duration: 300, useNativeDriver: true }),
+      Animated.timing(v, { toValue: 0, duration: 300, useNativeDriver: true }),
+    ]));
+    l.start();
+    return () => l.stop();
+  }, [active, v]);
+  return (
+    <View style={{ flexDirection: 'row', alignItems: 'center', height: 40 }}>
+      {bars.map((h, i) => (
+        <Animated.View key={i} style={{ width: 2.5, marginHorizontal: 1.6, height: h, borderRadius: 2, backgroundColor: i % 3 === 0 ? '#F7B1A8' : '#F38A86',
+          transform: [{ scaleY: v.interpolate({ inputRange: [0, 1], outputRange: [1, i % 2 ? 1.6 : 0.6] }) }] }} />
+      ))}
+    </View>
+  );
+}
+
+/** Big coral round button with an expanding ring (Tap to listen / Tap to speak). */
+export function BigRound({ icon, onPress, active, size = 74 }: { icon: keyof typeof Ionicons.glyphMap; onPress: () => void; active?: boolean; size?: number }) {
+  const ring = useRef(new Animated.Value(0)).current;
+  useEffect(() => {
+    const l = Animated.loop(Animated.timing(ring, { toValue: 1, duration: active ? 900 : 1800, useNativeDriver: true }));
+    l.start();
+    return () => l.stop();
+  }, [active, ring]);
+  return (
+    <Pressable onPress={onPress} style={{ width: size + 24, height: size + 24, alignItems: 'center', justifyContent: 'center' }}>
+      <Animated.View style={{ position: 'absolute', width: size, height: size, borderRadius: size, backgroundColor: '#F7867D',
+        opacity: ring.interpolate({ inputRange: [0, 1], outputRange: [0.35, 0] }), transform: [{ scale: ring.interpolate({ inputRange: [0, 1], outputRange: [1, 1.45] }) }] }} />
+      <LinearGradient colors={['#FF9C7A', '#F0535A']} style={[{ width: size, height: size, borderRadius: size, alignItems: 'center', justifyContent: 'center' }, shadow, { shadowOpacity: 0.3 }]}>
+        <Ionicons name={icon} size={size * 0.46} color="#fff" style={icon === 'play' ? { marginLeft: 4 } : undefined} />
+      </LinearGradient>
+    </Pressable>
+  );
+}
+
+export function SpeakerBtn({ onPress, size = 30 }: { onPress: () => void; size?: number }) {
+  return (
+    <Pressable onPress={onPress} hitSlop={8} style={{ width: size, height: size, borderRadius: size, backgroundColor: '#FFEBDD', alignItems: 'center', justifyContent: 'center' }}>
+      <Ionicons name="volume-high" size={size * 0.55} color={C.orange} />
+    </Pressable>
+  );
+}
+
+export const st = StyleSheet.create({
+  card: { backgroundColor: C.card, borderRadius: R.card, ...shadow },
+  cta: { height: 56, borderRadius: R.btn, flexDirection: 'row', alignItems: 'center', justifyContent: 'center' },
+  flat: { height: 54, borderRadius: 14, backgroundColor: C.salmon, flexDirection: 'row', alignItems: 'center', justifyContent: 'center' },
+  ctaTxt: { color: '#fff', fontSize: 18, fontWeight: '600' },
+  opt: { flexDirection: 'row', alignItems: 'center', backgroundColor: '#fff', borderRadius: 14, borderWidth: 1.5, borderColor: C.line, paddingVertical: 12, paddingHorizontal: 14 },
+  num: { width: 26, height: 26, borderRadius: 13, borderWidth: 1, borderColor: C.line, backgroundColor: '#F7F2F0', alignItems: 'center', justifyContent: 'center', marginRight: 12 },
+  block: { backgroundColor: '#fff', borderWidth: 1.5, borderColor: '#E8DDD9', borderRadius: 10, paddingHorizontal: 12, paddingVertical: 7, alignItems: 'center',
+    shadowColor: '#000', shadowOpacity: 0.05, shadowRadius: 3, shadowOffset: { width: 0, height: 2 }, elevation: 1 },
+  h1: { fontSize: 26, fontWeight: '800', color: C.text, textAlign: 'center' },
+  h1sub: { fontSize: 15, color: C.sub, textAlign: 'center', marginTop: 6 },
+});

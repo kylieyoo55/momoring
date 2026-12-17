@@ -1,0 +1,53 @@
+// UI labels follow the mockups (English headings) and the small helper line
+// under each heading is written in the learner's own language.
+import { G, NL } from './content';
+
+export const S = {
+  speakTitle: { en: 'Which language do you speak?', ko: '어떤 언어를 사용하세요?' },
+  speakSub: { en: 'We will explain everything in this language', ko: '이 언어로 설명해 드릴게요' },
+  nameLabel: { en: 'What should we call you?', ko: '이름을 알려 주세요' },
+  namePh: { en: 'Your name', ko: '이름' },
+  chooseLangSub: { en: 'Which language do you want to master?', ko: '어떤 언어를 마스터하고 싶으세요?' },
+  goalSub: { en: 'Customize your learning path', ko: '나만의 학습 경로를 정해요' },
+  speakLocals: { en: '(Real-life conversation)', ko: '(현지인과 대화)' },
+  examPrep: { en: '', ko: ' (시험 프렙 반)' },
+  knowSub: { en: 'Tell us your current proficiency', ko: '현재 실력을 알려 주세요' },
+  beginner: { en: 'A1 · Beginner', ko: 'A1 · 왕초보' },
+  elementary: { en: 'A2 · Elementary', ko: 'A2 · 초급' },
+  intermediate: { en: 'B1-B2 · Intermediate', ko: 'B1-B2 · 중급' },
+  advanced: { en: 'C1+ · Advanced', ko: 'C1+ · 고급' },
+  levelTest: { en: 'Find my level', ko: '레벨 테스트 받기' },
+  basics: { en: 'Start at Chapter 1', ko: '기초부터 시작하기' },
+  tapListenHint: { en: 'Play the audio, then pick what you heard.', ko: '다음 녹음을 듣고 알맞은 답을 고르세요.' },
+  tapSpeakHint: { en: 'Tap the button and read it aloud', ko: '말하기 버튼을 누르고 따라 읽어보세요' },
+  translate: { en: 'Translate:', ko: '번역하세요:' },
+  completeOrder: { en: 'Complete the sentence to order coffee:', ko: '커피를 주문하는 문장을 완성하세요:' },
+  whatOrder: { en: 'What does the customer order?', ko: '손님은 무엇을 주문했나요?' },
+  tapLines: { en: 'Tap each line to hear it', ko: '대사를 눌러 들어보세요' },
+  newWord: { en: 'New word', ko: '새 단어' },
+  amazing: { en: 'Amazing job today!', ko: '오늘 정말 잘했어요!' },
+  wordsLearned: { en: 'New words learned', ko: '새로 배운 단어' },
+  wrong: { en: 'Not quite —', ko: '아쉬워요 — 정답:' },
+  outOfLives: { en: 'Out of lives! Try this step again.', ko: '하트를 모두 썼어요! 이 단계를 다시 해 보세요.' },
+  failedTest: { en: 'You need fewer than 4 mistakes to pass. Try again!', ko: '틀린 문제가 4개 미만이어야 통과해요. 다시 도전!' },
+  speakDemo: { en: 'Demo scoring — real speech scoring needs the app build', ko: '데모 채점 — 실제 음성 인식은 앱 빌드에서 동작해요' },
+  listening: { en: 'Listening…', ko: '듣고 있어요…' },
+  reviewSub: { en: 'Words you missed come back here', ko: '틀린 단어가 여기에 모여요' },
+  reviewEmpty: { en: 'No mistakes yet — great job! Words you get wrong will show up here.', ko: '아직 틀린 단어가 없어요! 틀린 단어는 여기에 모여요.' },
+  allWords: { en: 'All learned words', ko: '배운 단어 전체' },
+  startReview: { en: 'Start review', ko: '복습 시작하기' },
+  tryoutSub: { en: 'Timed mock exams for your track', ko: '내 시험 트랙 모의고사' },
+  mockDesc: { en: '10 questions · listening, words, sentences', ko: '10문항 · 듣기, 어휘, 문장' },
+  locked: { en: 'Unlocks with more chapters', ko: '챕터를 더 배우면 열려요' },
+  iSpeak: { en: 'I speak', ko: '사용 언어' },
+  learning: { en: 'Learning', ko: '학습 언어' },
+  switchLang: { en: 'Switch language', ko: '언어 바꾸기' },
+  reset: { en: 'Reset onboarding', ko: '처음부터 다시 설정' },
+  levelResult: { en: 'Your starting level', ko: '나의 시작 레벨' },
+  levelStart: { en: 'We will start you at Chapter 1.', ko: 'Chapter 1부터 시작해요.' },
+  sunday: { en: 'Back in 12 days', ko: '12일 연속 목표' },
+  flashHint: { en: 'Tap the speaker to hear it', ko: '스피커를 눌러 들어보세요' },
+};
+
+export type SKey = keyof typeof S;
+export const tr = (k: SKey, nl: NL): string => (S[k] as G)[nl];

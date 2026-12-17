@@ -1,0 +1,519 @@
+import { Ionicons } from '@expo/vector-icons';
+import { LinearGradient } from 'expo-linear-gradient';
+import React, { useEffect, useMemo, useState } from 'react';
+import { Pressable, ScrollView, Text, View } from 'react-native';
+import { useSafeAreaInsets } from 'react-native-safe-area-context';
+import { G, LANGS, Lang, NL, STEP_KEYS } from '../content';
+import { tr } from '../i18n';
+import { IMG, ImgKey } from '../images';
+import { useNav } from '../nav';
+import { useStore } from '../store';
+import { C, shadow } from '../theme';
+import { BigRound, Block, CTA, Card, Hearts, Img, Mascot, Option, Progress, RoundIcon, SpeakerBtn, Wave, say } from '../ui';
+import { pickOthers, shuffle } from './Onboarding';
+
+type Ex =
+  | { k: 'flash'; w: number }
+  | { k: 'word'; w: number; opts: number[] }
+  | { k: 'listen'; a: number; opts: number[] }
+  | { k: 'dialogue'; opts: number[] }
+  | { k: 'fill' }
+  | { k: 'build'; b: number }
+  | { k: 'speak'; sp: number };
+
+const wordQ = (w: number): Ex => ({ k: 'word', w, opts: shuffle([w, ...pickOthers(w, 3)]) });
+const listenQ = (a: number): Ex => ({ k: 'listen', a, opts: [0, 1, 2, 3] });
+
+function buildItems(step: number, mode: 'lesson' | 'review' | 'mock', missed: number[]): Ex[] {
+  if (mode === 'review') return (missed.length ? missed : [0, 1, 2, 3]).map(wordQ);
+  if (mode === 'mock') return [listenQ(0), wordQ(1), wordQ(3), { k: 'build', b: 0 }, listenQ(2), wordQ(4), { k: 'fill' }, listenQ(3), wordQ(5), { k: 'build', b: 1 }];
+  switch (step) {
+    case 0: return [{ k: 'flash', w: 0 }, { k: 'flash', w: 1 }, { k: 'flash', w: 2 }, wordQ(0), wordQ(1), wordQ(2), { k: 'flash', w: 3 }, { k: 'flash', w: 4 }, { k: 'flash', w: 5 }, wordQ(3), wordQ(4), wordQ(5)];
+    case 1: return [listenQ(0), listenQ(2), ...shuffle([0, 1, 2, 3, 4, 5]).slice(0, 4).map(wordQ)];
+    case 2: return [{ k: 'dialogue', opts: [0, 1, 2, 3] }, { k: 'fill' }];
+    case 3: return [{ k: 'build', b: 0 }, { k: 'build', b: 1 }];
+    case 4: return [{ k: 'speak', sp: 0 }, { k: 'speak', sp: 1 }];
+    default: return shuffle([listenQ(1), wordQ(0), wordQ(2), wordQ(5), { k: 'build', b: 0 }, { k: 'fill' }, listenQ(3), { k: 'build', b: 1 }]);
+  }
+}
+
+const XP: Record<Ex['k'], number> = { flash: 0, word: 10, listen: 10, dialogue: 10, fill: 15, build: 15, speak: 15 };
+
+/* ---------- shared chrome ---------- */
+type Chrome = { label: string; progress: number; lives: number; onClose: () => void };
+
+/** eng01 style: X · "Step 1/6" · progress · ♥5 */
+function TopBar({ label, progress, lives, onClose }: Chrome) {
+  return (
+    <View style={{ paddingHorizontal: 18, paddingTop: 6 }}>
+      <Text style={{ textAlign: 'center', color: C.sub, fontSize: 14 }}>{label}</Text>
+      <View style={{ flexDirection: 'row', alignItems: 'center', marginTop: 8 }}>
+        <RoundIcon name="close" size={34} onPress={onClose} />
+        <Progress value={progress} style={{ flex: 1, marginHorizontal: 12 }} />
+        <Hearts n={lives} />
+      </View>
+    </View>
+  );
+}
+
+/** chi01 style: mascot on top, white card "Step 2/6 · LISTENING QUIZ ♥ 5 lives" overlapping it. */
+function MascotHeader({ img, label, progress, lives, onClose, coral }: Chrome & { img: ImgKey; coral?: boolean }) {
+  return (
+    <View>
+      {coral ? <LinearGradient colors={['#F9937A', '#FA9C7D']} style={{ position: 'absolute', left: 0, right: 0, top: -200, height: 200 + 250 / IMG[img].ar + 30 }} /> : null}
+      <View style={{ position: 'absolute', left: 16, top: 4, zIndex: 3 }}><RoundIcon name="close" size={34} onPress={onClose} /></View>
+      <View style={{ alignItems: 'center' }}>
+        <Mascot k={img} width={250} />
+      </View>
+      <View style={{ marginHorizontal: 18, marginTop: -14, backgroundColor: '#fff', borderRadius: 16, paddingHorizontal: 16, paddingVertical: 12, ...shadow }}>
+        <View style={{ flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' }}>
+          <Text style={{ fontSize: 14.5, fontWeight: '600', color: C.text }}>{label}</Text>
+          <Hearts n={lives} label="lives" />
+        </View>
+        <Progress value={progress} style={{ marginTop: 9 }} />
+      </View>
+    </View>
+  );
+}
+
+function Feedback({ ok, xp, answer }: { ok: boolean | null; xp: number; answer?: string }) {
+  const { s } = useStore();
+  if (ok === null) return null;
+  return ok ? (
+    <View style={{ flexDirection: 'row', alignItems: 'center', justifyContent: 'center', backgroundColor: C.greenBg, borderWidth: 1, borderColor: '#BFE8CD', borderRadius: 12, paddingVertical: 10, marginBottom: 10 }}>
+      <Ionicons name="checkmark-circle" size={20} color={C.green} />
+      <Text style={{ color: C.green, fontWeight: '600', fontSize: 15.5, marginLeft: 6 }}>Correct! +{xp} XP</Text>
+    </View>
+  ) : (
+    <View style={{ backgroundColor: '#FFF0EE', borderWidth: 1, borderColor: '#F6C2BA', borderRadius: 12, paddingVertical: 10, paddingHorizontal: 12, marginBottom: 10 }}>
+      <Text style={{ color: C.coralText, fontWeight: '600', fontSize: 14.5, textAlign: 'center' }}>{tr('wrong', s.nl ?? 'en')} {answer}</Text>
+    </View>
+  );
+}
+
+/* ---------- the player ---------- */
+export function LessonScreen({ step, mode = 'lesson' }: { step: number; mode?: 'lesson' | 'review' | 'mock' }) {
+  const { s, set } = useStore();
+  const nav = useNav();
+  const ins = useSafeAreaInsets();
+  const nl: NL = s.nl ?? 'en';
+  const L = LANGS[s.tl ?? 'zh'];
+  const [seed, setSeed] = useState(0);
+  const items = useMemo(() => buildItems(step, mode, s.missed[L.code] ?? []), [step, mode, seed]); // eslint-disable-line react-hooks/exhaustive-deps
+  const [i, setI] = useState(0);
+  const [lives, setLives] = useState(5);
+  const [ok, setOk] = useState<boolean | null>(null);
+  const [answer, setAnswer] = useState('');
+  const [tally, setTally] = useState({ xp: 0, right: 0, total: 0 });
+  const [missedNow, setMissedNow] = useState<number[]>([]);
+  const [failed, setFailed] = useState<'' | 'lives' | 'test'>('');
+
+  const ex = items[i];
+  const stepLabel = mode === 'mock' ? `Mock Test · ${i + 1}/${items.length}` : mode === 'review' ? `Review · ${i + 1}/${items.length}` : `Step ${step + 1}/6 · ${STEP_KEYS[step]}`;
+  const chrome: Chrome = { label: stepLabel, progress: (i + (ok !== null || ex?.k === 'flash' ? 1 : 0)) / items.length, lives, onClose: nav.back };
+
+  const report = (correct: boolean, correctText: string, word?: number) => {
+    setOk(correct);
+    setAnswer(correctText);
+    setTally((t) => ({ xp: t.xp + (correct ? XP[ex.k] : 0), right: t.right + (correct ? 1 : 0), total: t.total + 1 }));
+    if (!correct) {
+      setLives((l) => l - 1);
+      if (word !== undefined) setMissedNow((m) => (m.includes(word) ? m : [...m, word]));
+    } else if (mode === 'review' && word !== undefined) {
+      const cur = s.missed[L.code] ?? [];
+      set({ missed: { ...s.missed, [L.code]: cur.filter((x) => x !== word) } });
+    }
+  };
+
+  const restart = () => { setSeed(seed + 1); setI(0); setLives(5); setOk(null); setTally({ xp: 0, right: 0, total: 0 }); setFailed(''); };
+
+  const next = () => {
+    if (ok === false && lives <= 0) { setFailed('lives'); return; }
+    if (i + 1 < items.length) { setI(i + 1); setOk(null); return; }
+    const acc = tally.total ? Math.round((tally.right / tally.total) * 100) : 100;
+    if (mode === 'lesson' && step === 5 && acc < 85) { setFailed('test'); return; }
+    // save results
+    const week = [...s.weekXp];
+    const d = (new Date().getDay() + 6) % 7;
+    week[d] += tally.xp;
+    const missed = { ...s.missed };
+    if (missedNow.length) missed[L.code] = Array.from(new Set([...(missed[L.code] ?? []), ...missedNow]));
+    const progress = { ...s.progress };
+    if (mode === 'lesson') progress[L.code] = Math.max(progress[L.code] ?? 0, step + 1);
+    set({ xp: s.xp + tally.xp, weekXp: week, missed, progress });
+    nav.reset({ name: 'complete', xp: tally.xp, acc, step, mode });
+  };
+
+  if (failed) {
+    return (
+      <View style={{ flex: 1, backgroundColor: C.bg, paddingTop: ins.top + 30, paddingHorizontal: 22, alignItems: 'center' }}>
+        <Mascot k={L.img.peek} width={240} />
+        <Card style={{ padding: 20, marginTop: 10, alignSelf: 'stretch' }}>
+          <Text style={{ fontSize: 17, fontWeight: '700', color: C.text, textAlign: 'center' }}>{tr(failed === 'lives' ? 'outOfLives' : 'failedTest', nl)}</Text>
+        </Card>
+        <View style={{ flex: 1 }} />
+        <CTA label="Try again" icon="refresh" onPress={restart} style={{ alignSelf: 'stretch', marginBottom: ins.bottom + 16 }} />
+      </View>
+    );
+  }
+
+  const footer = (cta: React.ReactNode) => (
+    <View style={{ paddingHorizontal: 18, paddingTop: 8, paddingBottom: Math.max(ins.bottom, 14) }}>
+      <Feedback ok={ok} xp={ex ? XP[ex.k] : 0} answer={answer} />
+      {cta}
+    </View>
+  );
+  const p = { L, nl, chrome, ok, report, next, footer };
+
+  return (
+    <View style={{ flex: 1, backgroundColor: C.bg, paddingTop: ins.top, overflow: 'hidden' }} key={`${seed}-${i}`}>
+      {ex.k === 'flash' && <Flash {...p} w={ex.w} />}
+      {ex.k === 'word' && <WordQuiz {...p} w={ex.w} opts={ex.opts} />}
+      {ex.k === 'listen' && <Listen {...p} a={ex.a} opts={ex.opts} />}
+      {ex.k === 'dialogue' && <Dialogue {...p} opts={ex.opts} />}
+      {ex.k === 'fill' && <FillBlank {...p} />}
+      {ex.k === 'build' && <Builder {...p} b={ex.b} />}
+      {ex.k === 'speak' && <SpeakEx {...p} sp={ex.sp} />}
+    </View>
+  );
+}
+
+type P = {
+  L: Lang; nl: NL; chrome: Chrome; ok: boolean | null;
+  report: (correct: boolean, correctText: string, word?: number) => void;
+  next: () => void; footer: (cta: React.ReactNode) => React.ReactNode;
+};
+
+const Body = ({ children }: { children: React.ReactNode }) => (
+  <ScrollView style={{ flex: 1 }} contentContainerStyle={{ paddingBottom: 12 }} showsVerticalScrollIndicator={false}>{children}</ScrollView>
+);
+
+function Tag({ text, soft }: { text: string; soft?: boolean }) {
+  return (
+    <View style={{ backgroundColor: soft ? '#FDEBDD' : '#F6776B', borderRadius: 8, paddingHorizontal: 9, paddingVertical: 3 }}>
+      <Text style={{ color: soft ? '#D9772E' : '#fff', fontSize: 11.5, fontWeight: '700' }}>{text}</Text>
+    </View>
+  );
+}
+
+/* 1 · flashcard intro */
+function Flash({ L, nl, chrome, w, next, footer }: P & { w: number }) {
+  const W = L.words[w];
+  useEffect(() => { say(W.t, L.tts); }, [W.t, L.tts]);
+  return (
+    <>
+      <TopBar {...chrome} />
+      <Body>
+        <View style={{ alignItems: 'center', marginTop: 10 }}><Mascot k={L.img.peek} width={230} /></View>
+        <Card style={{ marginHorizontal: 18, marginTop: -6, padding: 20 }}>
+          <View style={{ flexDirection: 'row', justifyContent: 'space-between' }}><Tag text={tr('newWord', nl).toUpperCase()} /><Tag soft text={`0${w + 1}`} /></View>
+          <View style={{ flexDirection: 'row', alignItems: 'center', marginTop: 12 }}>
+            <Text style={{ fontSize: 40, fontWeight: '800', color: C.text, flexShrink: 1 }}>{W.t}</Text>
+            <Pressable onPress={() => say(W.t, L.tts)} style={{ marginLeft: 10 }}><Ionicons name="volume-medium" size={28} color={C.sub} /></Pressable>
+          </View>
+          {W.r ? <Text style={{ fontSize: 16, color: C.sub, marginTop: 4 }}>/{W.r}/</Text> : null}
+          <Text style={{ fontSize: 22, fontWeight: '600', color: C.coralText, marginTop: 14 }}>{W.m[nl]} <Text style={{ fontSize: 15, color: C.sub, fontWeight: '400' }}>({W.pos[nl]})</Text></Text>
+          <Text style={{ fontSize: 12.5, color: C.muted, marginTop: 10 }}>{tr('flashHint', nl)}</Text>
+        </Card>
+      </Body>
+      {footer(<CTA label="Continue" onPress={next} />)}
+    </>
+  );
+}
+
+/* translate the word */
+function WordQuiz({ L, nl, chrome, w, opts, ok, report, next, footer }: P & { w: number; opts: number[] }) {
+  const W = L.words[w];
+  const [picked, setPicked] = useState<number | null>(null);
+  return (
+    <>
+      <TopBar {...chrome} />
+      <Body>
+        <View style={{ alignItems: 'center', marginTop: 10 }}><Mascot k={L.img.peek} width={210} /></View>
+        <Card style={{ marginHorizontal: 18, marginTop: -6, padding: 18 }}>
+          <View style={{ flexDirection: 'row', justifyContent: 'space-between' }}><Tag text="TRANSLATE THE WORD" /><Tag soft text={L.stepSub ? `${L.stepSub[0]}` : `0${w + 1}`} /></View>
+          <View style={{ flexDirection: 'row', alignItems: 'center', marginTop: 10 }}>
+            <Text style={{ fontSize: 36, fontWeight: '800', color: C.text, flexShrink: 1 }}>{W.t}{W.r && L.code !== 'en' && L.code !== 'tr' && L.code !== 'id' ? ` (${W.r})` : ''}</Text>
+            <Pressable onPress={() => say(W.t, L.tts)} style={{ marginLeft: 10 }}><Ionicons name="volume-medium" size={26} color={C.sub} /></Pressable>
+          </View>
+          <Text style={{ fontSize: 15, color: C.sub, marginTop: 4 }}>{W.r ? `/${W.r}/` : ''}{ok !== null ? ` · ${W.m[nl]} (${W.pos[nl]})` : ''}</Text>
+        </Card>
+        <View style={{ paddingHorizontal: 18, marginTop: 16 }}>
+          {opts.map((o, k) => (
+            <Option key={o} n={k + 1} title={L.words[o].m[nl]}
+              state={picked === null ? 'idle' : o === w ? 'correct' : picked === o ? 'wrong' : 'dim'}
+              onPress={() => { if (picked !== null) return; setPicked(o); report(o === w, W.m[nl], w); }} />
+          ))}
+        </View>
+      </Body>
+      {footer(<CTA label="Continue" disabled={ok === null} onPress={next} />)}
+    </>
+  );
+}
+
+/* listening quiz */
+function Listen({ L, nl, chrome, a, opts, ok, report, next, footer }: P & { a: number; opts: number[] }) {
+  const [picked, setPicked] = useState<number | null>(null);
+  const [playing, setPlaying] = useState(false);
+  const play = () => { say(L.listen[a].t, L.tts); setPlaying(true); setTimeout(() => setPlaying(false), 2200); };
+  return (
+    <>
+      <Body>
+        <MascotHeader {...chrome} img={L.img.listen} />
+        <View style={{ alignItems: 'center', marginTop: 8 }}>
+          <View style={{ flexDirection: 'row', alignItems: 'center' }}>
+            <Wave active={playing} /><BigRound icon="play" onPress={play} active={playing} /><Wave active={playing} flip />
+          </View>
+          <Text style={{ color: C.coralText, fontWeight: '600', fontSize: 15, letterSpacing: 0.5 }}>TAP TO LISTEN</Text>
+          <Text style={{ color: C.text, fontSize: 15.5, marginTop: 8 }}>Listen and choose the correct answer:</Text>
+        </View>
+        <Card style={{ marginHorizontal: 18, marginTop: 10, padding: 12, flexDirection: 'row', alignItems: 'center' }}>
+          <Ionicons name="play-circle" size={26} color={C.coral} />
+          <Text style={{ marginLeft: 10, fontSize: 15, color: C.text, flex: 1 }}>{tr('tapListenHint', nl)}</Text>
+        </Card>
+        <View style={{ paddingHorizontal: 18, marginTop: 12 }}>
+          {opts.map((o, k) => {
+            const ph = L.listen[o];
+            return (
+              <Option key={o} n={k + 1} title={ph.t} sub={`${ph.r ? ph.r + ' · ' : ''}${ph.m[nl]}`}
+                state={picked === null ? 'idle' : o === a ? 'correct' : picked === o ? 'wrong' : 'dim'}
+                right={<SpeakerBtn onPress={() => say(ph.t, L.tts)} />}
+                onPress={() => { if (picked !== null) return; setPicked(o); report(o === a, L.listen[a].t); }} />
+            );
+          })}
+        </View>
+      </Body>
+      {footer(<CTA label="Continue" disabled={ok === null} onPress={next} />)}
+    </>
+  );
+}
+
+/* café scene with speech bubble (shared by dialogue + fill) */
+function Scene({ L, nl }: { L: Lang; nl: NL }) {
+  return (
+    <View style={{ marginHorizontal: 18, marginTop: 12, borderRadius: 20, overflow: 'hidden', ...shadow }}>
+      {L.img.cafe ? <Img k={L.img.cafe} width="100%" /> : (
+        <LinearGradient colors={['#FBE1D3', '#F6C9B5']} style={{ alignItems: 'flex-end', paddingTop: 40 }}>
+          <Img k={L.img.listen} width="78%" />
+        </LinearGradient>
+      )}
+      <View style={{ position: 'absolute', left: '4%', top: '10%', backgroundColor: '#fff', borderRadius: 14, paddingHorizontal: 12, paddingVertical: 8, minWidth: '38%', maxWidth: '70%', ...shadow }}>
+        <Text style={{ fontSize: 19, fontWeight: '700', color: C.text }}>{L.bubble.t}</Text>
+        <Text style={{ fontSize: 12.5, color: C.sub }}>({L.bubble.m[nl]})</Text>
+      </View>
+    </View>
+  );
+}
+
+/* situation dialogue */
+function Dialogue({ L, nl, chrome, opts, ok, report, next, footer }: P & { opts: number[] }) {
+  const [picked, setPicked] = useState<number | null>(null);
+  return (
+    <>
+      <TopBar {...chrome} />
+      <Body>
+        <Scene L={L} nl={nl} />
+        <Text style={{ marginHorizontal: 18, marginTop: 14, color: C.sub, fontSize: 13 }}>{tr('tapLines', nl)}</Text>
+        <View style={{ paddingHorizontal: 18, marginTop: 8 }}>
+          {L.dialogue.map((d, k) => (
+            <Pressable key={k} onPress={() => say(d.t, L.tts)} style={{ alignSelf: d.who === 'you' ? 'flex-end' : 'flex-start', maxWidth: '86%', marginBottom: 8 }}>
+              <View style={{ backgroundColor: d.who === 'you' ? '#FDE2DC' : '#fff', borderRadius: 16, padding: 11, borderWidth: 1, borderColor: d.who === 'you' ? '#F7C1B7' : C.line, flexDirection: 'row', alignItems: 'center' }}>
+                <Ionicons name="play-circle" size={22} color={C.coral} style={{ marginRight: 8 }} />
+                <View style={{ flexShrink: 1 }}>
+                  <Text style={{ fontSize: 16, fontWeight: '600', color: C.text }}>{d.t}</Text>
+                  <Text style={{ fontSize: 12, color: C.sub, marginTop: 1 }}>{d.r ? `${d.r} · ` : ''}{d.m[nl]}</Text>
+                </View>
+              </View>
+            </Pressable>
+          ))}
+        </View>
+        <Text style={{ marginHorizontal: 18, marginTop: 8, marginBottom: 10, fontSize: 16, fontWeight: '600', color: C.text }}>{tr('whatOrder', nl)}</Text>
+        <View style={{ paddingHorizontal: 18 }}>
+          {opts.map((o, k) => (
+            <Option key={o} n={k + 1} title={L.words[o].m[nl]} sub={L.words[o].t}
+              state={picked === null ? 'idle' : o === 0 ? 'correct' : picked === o ? 'wrong' : 'dim'}
+              onPress={() => { if (picked !== null) return; setPicked(o); report(o === 0, L.words[0].m[nl]); }} />
+          ))}
+        </View>
+      </Body>
+      {footer(<CTA label="Continue" disabled={ok === null} onPress={next} />)}
+    </>
+  );
+}
+
+/* complete the sentence (blanks) */
+function FillBlank({ L, nl, chrome, ok, report, next, footer }: P) {
+  const f = L.fill;
+  const chips = useMemo(() => shuffle([...f.ans, ...f.distract]), [f]);
+  const [sel, setSel] = useState<string[]>([]);
+  const nBlank = f.tpl.filter((x) => x === null).length;
+  const full = sel.length === nBlank;
+  const sentence = (vals: string[]) => { let b = 0; return f.tpl.map((x) => (x === null ? vals[b++] ?? '' : x)).join(L.code === 'zh' || L.code === 'ja' ? '' : ' ').replace(' ,', ',').replace(' .', '.'); };
+  const check = () => report(sel.every((v, k) => v === f.ans[k]), sentence(f.ans));
+  let b = 0;
+  return (
+    <>
+      <TopBar {...chrome} />
+      <Body>
+        <Scene L={L} nl={nl} />
+        <Text style={{ marginHorizontal: 18, marginTop: 16, fontSize: 16.5, fontWeight: '600', color: C.text }}>{tr('completeOrder', nl)}</Text>
+        <View style={{ flexDirection: 'row', flexWrap: 'wrap', paddingHorizontal: 18, marginTop: 12 }}>
+          {chips.map((c, k) => <Block key={k} text={c} big used={sel.includes(c)} onPress={() => ok === null && !full && setSel([...sel, c])} />)}
+        </View>
+        <View style={{ flexDirection: 'row', flexWrap: 'wrap', alignItems: 'flex-end', paddingHorizontal: 18, marginTop: 6 }}>
+          {f.tpl.map((x, k) => {
+            if (x !== null) return <Text key={k} style={{ fontSize: 18, color: C.text, marginRight: 6, marginBottom: 6 }}>{x}</Text>;
+            const idx = b++;
+            const v = sel[idx];
+            return (
+              <Pressable key={k} onPress={() => ok === null && v && setSel(sel.filter((_, j) => j !== idx))}
+                style={{ minWidth: 92, borderBottomWidth: 2, borderBottomColor: '#D9CBC6', marginRight: 8, marginBottom: 6, paddingBottom: 3, alignItems: 'center' }}>
+                <Text style={{ fontSize: 18, color: C.coralText, fontWeight: '600' }}>{v ?? ' '}</Text>
+              </Pressable>
+            );
+          })}
+          <Text style={{ fontSize: 24, color: C.text, fontWeight: '700', marginBottom: 4, marginLeft: 'auto' }}>?</Text>
+        </View>
+        <View style={{ flexDirection: 'row', justifyContent: 'center', marginTop: 16 }}>
+          <RoundIcon name="volume-high" size={52} onPress={() => say(sentence(f.ans), L.tts)} />
+          <View style={{ width: 18 }} />
+          <RoundIcon name="mic" size={52} onPress={() => say(sentence(sel.length ? sel : f.ans), L.tts)} />
+        </View>
+      </Body>
+      {footer(<CTA label="Check / Continue" arrow={false} disabled={!full} onPress={ok === null ? check : next} />)}
+    </>
+  );
+}
+
+/* sentence builder */
+function Builder({ L, nl, chrome, b, ok, report, next, footer }: P & { b: number }) {
+  const B = L.builds[b];
+  const pool = useMemo(() => shuffle([...B.answer, ...B.extras].map((t, id) => ({ t, id }))), [B]);
+  const [sel, setSel] = useState<number[]>([]);
+  const join = (ts: string[]) => ts.join(L.code === 'zh' || L.code === 'ja' ? '' : ' ');
+  const check = () => report(join(sel.map((id) => pool.find((x) => x.id === id)!.t)) === join(B.answer), join(B.answer));
+  return (
+    <>
+      <Body>
+        <MascotHeader {...chrome} img={L.img.peek} />
+        <Text style={{ textAlign: 'center', marginTop: 14, fontSize: 15.5, color: C.text }}>{tr('translate', nl)}</Text>
+        <Text style={{ textAlign: 'center', marginTop: 4, fontSize: 22, fontWeight: '800', color: C.text, paddingHorizontal: 18 }}>"{(B.prompt as G)[nl]}"</Text>
+        <Card style={{ marginHorizontal: 18, marginTop: 12, padding: 12, minHeight: 74, flexDirection: 'row', flexWrap: 'wrap', alignContent: 'flex-start' }}>
+          {sel.map((id) => <Block key={id} text={pool.find((x) => x.id === id)!.t} onPress={() => ok === null && setSel(sel.filter((x) => x !== id))} />)}
+        </Card>
+        <View style={{ flexDirection: 'row', flexWrap: 'wrap', paddingHorizontal: 18, marginTop: 16 }}>
+          {pool.map((x) => <Block key={x.id} text={x.t} filled={sel.includes(x.id)} onPress={() => ok === null && !sel.includes(x.id) && setSel([...sel, x.id])} />)}
+        </View>
+      </Body>
+      {footer(<CTA label="Check / Continue" arrow={false} disabled={!sel.length} onPress={ok === null ? check : next} />)}
+    </>
+  );
+}
+
+/* listen & speak (AI pronunciation) */
+function SpeakEx({ L, nl, chrome, sp, ok, report, next, footer }: P & { sp: number }) {
+  const S = L.speaks[sp];
+  const full = S.tokens.join(S.sep);
+  const [rec, setRec] = useState(false);
+  const [score, setScore] = useState<number | null>(null);
+  const tap = () => {
+    if (rec) return;
+    setRec(true);
+    setTimeout(() => {
+      // Demo scoring. Swap in real speech recognition (e.g. expo-speech-recognition in a dev build).
+      const sc = 86 + Math.floor(Math.random() * 13);
+      setRec(false); setScore(sc); report(true, full);
+    }, 2400);
+  };
+  return (
+    <>
+      <Body>
+        <MascotHeader {...chrome} img={L.img.speak} coral />
+        <Text style={{ textAlign: 'center', marginTop: 14, fontSize: 15.5, color: C.text }}>Listen first, then speak:</Text>
+        <Card style={{ marginHorizontal: 18, marginTop: 10, padding: 12, flexDirection: 'row', alignItems: 'center' }}>
+          <Pressable onPress={() => say(full, L.tts)}><Ionicons name="play-circle" size={34} color={C.coral} /></Pressable>
+          <View style={{ marginLeft: 10, flex: 1 }}>
+            <Text style={{ fontSize: 17, fontWeight: '700', color: C.text }}>{full}</Text>
+            <Text style={{ fontSize: 12.5, color: C.sub, marginTop: 2 }}>{S.r ? `${S.r} · ` : ''}{S.m[nl]}</Text>
+          </View>
+        </Card>
+        <Card style={{ marginHorizontal: 18, marginTop: 12, paddingVertical: 12, alignItems: 'center' }}>
+          <View style={{ flexDirection: 'row', alignItems: 'center' }}>
+            <Wave active={rec} /><BigRound icon="mic" onPress={tap} active={rec} /><Wave active={rec} flip />
+          </View>
+          <Text style={{ color: C.coralText, fontWeight: '600', fontSize: 15 }}>{rec ? tr('listening', nl) : 'TAP TO SPEAK'}</Text>
+        </Card>
+        <Text style={{ textAlign: 'center', marginTop: 10, fontSize: 13, color: C.sub }}>🔔 {tr('tapSpeakHint', nl)}</Text>
+        {score !== null ? (
+          <Card style={{ marginHorizontal: 18, marginTop: 12, padding: 14 }}>
+            <View style={{ flexDirection: 'row', justifyContent: 'space-between' }}>
+              <Text style={{ fontSize: 16, fontWeight: '600', color: C.text }}>✨ Pronunciation: {score}%</Text>
+              <Text style={{ fontSize: 16, fontWeight: '600', color: C.green }}>{score >= 95 ? 'Excellent!' : score >= 90 ? 'Great!' : 'Good!'}</Text>
+            </View>
+            <View style={{ flexDirection: 'row', flexWrap: 'wrap', marginTop: 10 }}>
+              {S.tokens.map((t, k) => (
+                <View key={k} style={{ backgroundColor: score < 90 && k === S.tokens.length - 1 ? '#FFEBD6' : '#FDF0EA', borderRadius: 8, paddingHorizontal: 9, paddingVertical: 5, marginRight: 6, marginBottom: 6 }}>
+                  <Text style={{ fontSize: 15.5, color: C.text }}>{t}</Text>
+                </View>
+              ))}
+            </View>
+            <Text style={{ fontSize: 11, color: C.muted, marginTop: 4 }}>{tr('speakDemo', nl)}</Text>
+          </Card>
+        ) : null}
+      </Body>
+      {footer(<CTA label="Next Step" disabled={ok === null} onPress={next} />)}
+    </>
+  );
+}
+
+/* ---------- Lesson complete ---------- */
+export function CompleteScreen({ xp, acc, step, mode }: { xp: number; acc: number; step: number; mode: 'lesson' | 'review' | 'mock' }) {
+  const { s } = useStore();
+  const nav = useNav();
+  const ins = useSafeAreaInsets();
+  const nl = s.nl ?? 'en';
+  const L = LANGS[s.tl ?? 'zh'];
+  const words = step === 0 ? L.words : L.words.slice(0, 3);
+  const stats: { v: string; l: string; i: keyof typeof Ionicons.glyphMap; c: string }[] = [
+    { v: `+${xp}`, l: 'XP earned', i: 'flash', c: C.orange },
+    { v: `${acc}%`, l: 'Accuracy', i: 'disc', c: '#F0546A' },
+    { v: `${s.streak}`, l: 'Day streak', i: 'flame', c: '#F0546A' },
+  ];
+  return (
+    <View style={{ flex: 1, backgroundColor: C.bg }}>
+      <ScrollView contentContainerStyle={{ paddingBottom: 12 }}>
+        <LinearGradient colors={['#FDB07E', '#F7836F']} style={{ paddingTop: ins.top, borderBottomLeftRadius: 30, borderBottomRightRadius: 30, paddingBottom: 54 }}>
+          <View style={{ alignItems: 'center' }}><Mascot k={L.img.done} width="100%" /></View>
+          <Text style={{ color: '#fff', fontSize: 31, fontWeight: '800', textAlign: 'center', marginTop: -26, paddingHorizontal: 12 }}>
+            {mode === 'mock' ? 'Mock test done!' : 'Lesson complete!'}{L.done ? ` ${L.done}` : ''}
+          </Text>
+          <Text style={{ color: '#fff', fontSize: 16, textAlign: 'center', marginTop: 4 }}>{tr('amazing', nl)}</Text>
+        </LinearGradient>
+        <View style={{ flexDirection: 'row', paddingHorizontal: 14, marginTop: -40 }}>
+          {stats.map((x) => (
+            <Card key={x.l} style={{ flex: 1, marginHorizontal: 4, padding: 12 }}>
+              <Ionicons name={x.i} size={20} color={x.c} />
+              <Text style={{ fontSize: 24, fontWeight: '800', color: C.text, marginTop: 4 }}>{x.v}</Text>
+              <Text style={{ fontSize: 12, color: C.sub }}>{x.l}</Text>
+            </Card>
+          ))}
+        </View>
+        <Card style={{ marginHorizontal: 18, marginTop: 14, padding: 16 }}>
+          <Text style={{ fontSize: 15, fontWeight: '600', color: C.text, marginBottom: 6 }}>{tr('wordsLearned', nl)}</Text>
+          {words.map((w) => (
+            <View key={w.t} style={{ flexDirection: 'row', alignItems: 'center', paddingVertical: 7 }}>
+              <View style={{ flex: 1 }}>
+                <Text style={{ fontSize: 19, fontWeight: '700', color: C.text }}>{w.t}</Text>
+                <Text style={{ fontSize: 13, color: C.sub }}>{w.m[nl]}</Text>
+              </View>
+              <SpeakerBtn onPress={() => say(w.t, L.tts)} size={32} />
+            </View>
+          ))}
+        </Card>
+      </ScrollView>
+      <View style={{ paddingHorizontal: 18, paddingBottom: Math.max(ins.bottom, 14), paddingTop: 8 }}>
+        <CTA label="Continue" arrow={false} onPress={() => nav.reset(mode === 'lesson' ? { name: 'path' } : { name: 'tabs', tab: mode === 'mock' ? 'tryout' : 'review' })} />
+      </View>
+    </View>
+  );
+}
