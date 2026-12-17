@@ -2,7 +2,7 @@ import { Ionicons } from '@expo/vector-icons';
 import { LinearGradient } from 'expo-linear-gradient';
 import React, { useEffect, useRef, useState } from 'react';
 import Svg, { Path } from 'react-native-svg';
-import { Animated, Pressable, ScrollView, Text, View } from 'react-native';
+import { Animated, Platform, Pressable, ScrollView, Text, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { LANGS, Lang, Note, PATH_IMG, STEP_NAMES, Unit, targetsFor } from '../content';
 import { isOpen, useCourse } from '../course';
@@ -287,16 +287,58 @@ function PathMap({ done, sub, onOpen }: { done: number; sub: string[] | null; on
 /* ---------- course lessons (e.g. Chinese General / HSK 1) ---------- */
 const lessonLabel = (unit: Unit | null) => (unit ? unit.label : 'Chapter 1');
 
+const CARD = 158; // lesson card width + its side margins
+
 function LessonPicker({ units, u, ck }: { units: Unit[]; u: number; ck: string }) {
   const { s, set } = useStore();
   const nav = useNav();
   const nl = s.nl ?? 'en';
   const prefix = ck + '.';
   const [ask, setAsk] = useState<number | null>(null); // locked lesson waiting for a skip test
+  // Scrolling: swipe on phones; on a computer also the mouse wheel and the ◀ ▶ buttons.
+  const ref = useRef<React.ComponentRef<typeof ScrollView>>(null);
+  const [scrollX, setScrollX] = useState(0);
+  const [view, setView] = useState(0);
+  const [content, setContent] = useState(0);
+  const scrollTo = (to: number) => ref.current?.scrollTo({ x: Math.max(0, Math.min(to, content - view)), animated: true });
+  useEffect(() => { // show the current lesson when the list opens
+    if (view) ref.current?.scrollTo({ x: Math.max(0, u * CARD - view / 2 + CARD / 2), animated: false });
+  }, [view, u]);
+  useEffect(() => {
+    if (Platform.OS !== 'web') return;
+    const node = (ref.current as unknown as { getScrollableNode?: () => HTMLElement } | null)?.getScrollableNode?.();
+    if (!node) return;
+    const onWheel = (e: WheelEvent) => {
+      if (Math.abs(e.deltaY) <= Math.abs(e.deltaX)) return; // already a sideways scroll (trackpad)
+      const max = node.scrollWidth - node.clientWidth;
+      if ((e.deltaY < 0 && node.scrollLeft <= 0) || (e.deltaY > 0 && node.scrollLeft >= max)) return; // at an end: let the page scroll
+      node.scrollLeft += e.deltaY;
+      e.preventDefault();
+    };
+    node.addEventListener('wheel', onWheel, { passive: false });
+    return () => node.removeEventListener('wheel', onWheel);
+  }, []);
+  const arrow = (dir: -1 | 1) => (
+    <Pressable onPress={() => scrollTo(scrollX + dir * view * 0.8)} style={{ position: 'absolute', top: 0, bottom: 0, [dir < 0 ? 'left' : 'right']: 2, justifyContent: 'center' }}>
+      <View style={{ width: 30, height: 30, borderRadius: 15, backgroundColor: '#fff', alignItems: 'center', justifyContent: 'center', ...shadow }}>
+        <Ionicons name={dir < 0 ? 'chevron-back' : 'chevron-forward'} size={18} color={C.coralText} />
+      </View>
+    </Pressable>
+  );
   return (
     <View style={{ marginTop: 16 }}>
-      <Text style={{ marginHorizontal: 18, fontSize: 15, fontWeight: '700', color: C.text }}>{tr('lessons', nl)}</Text>
-      <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={{ paddingHorizontal: 14, paddingVertical: 10 }}>
+      <Text style={{ marginHorizontal: 18, fontSize: 15, fontWeight: '700', color: C.text }}>{tr('lessons', nl)} <Text style={{ fontWeight: '400', color: C.sub }}>· {units.length}</Text></Text>
+      <View>
+      <ScrollView
+        ref={ref}
+        horizontal
+        showsHorizontalScrollIndicator={false}
+        scrollEventThrottle={32}
+        onScroll={(e) => setScrollX(e.nativeEvent.contentOffset.x)}
+        onLayout={(e) => setView(e.nativeEvent.layout.width)}
+        onContentSizeChange={(w) => setContent(w)}
+        contentContainerStyle={{ paddingHorizontal: 14, paddingVertical: 10 }}
+      >
         {units.map((x, i) => {
           const on = i === u;
           const finished = (s.progress[prefix + x.id] ?? 0) >= 6;
@@ -316,6 +358,9 @@ function LessonPicker({ units, u, ck }: { units: Unit[]; u: number; ck: string }
           );
         })}
       </ScrollView>
+      {scrollX > 4 ? arrow(-1) : null}
+      {scrollX < content - view - 4 ? arrow(1) : null}
+      </View>
       {ask !== null ? (
         <Card style={{ marginHorizontal: 16, padding: 16 }}>
           <View style={{ flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' }}>
