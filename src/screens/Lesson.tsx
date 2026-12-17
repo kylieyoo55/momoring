@@ -3,29 +3,47 @@ import { LinearGradient } from 'expo-linear-gradient';
 import React, { useEffect, useMemo, useState } from 'react';
 import { Pressable, ScrollView, Text, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
-import { G, Lang, NL, STEP_KEYS } from '../content';
+import { G, Lang, NL, STEP_KEYS, Unit } from '../content';
 import { useCourse } from '../course';
 import { tr } from '../i18n';
 import { IMG, ImgKey } from '../images';
-import { useNav } from '../nav';
+import { Mode, useNav } from '../nav';
 import { useStore } from '../store';
 import { C, shadow } from '../theme';
 import { BigRound, Block, CTA, Card, Hearts, Img, Mascot, Option, Progress, RoundIcon, SpeakerBtn, Wave, say } from '../ui';
 import { pickOthers, shuffle } from './Onboarding';
 
-type Ex =
+type Ex = (
   | { k: 'flash'; w: number }
   | { k: 'word'; w: number; opts: number[] }
   | { k: 'listen'; a: number; opts: number[] }
   | { k: 'dialogue'; opts: number[] }
   | { k: 'fill' }
   | { k: 'build'; b: number }
-  | { k: 'speak'; sp: number };
+  | { k: 'speak'; sp: number }
+) & { u?: number }; // u: the course lesson the question comes from (skip test only)
 
 const wordQ = (w: number): Ex => ({ k: 'word', w, opts: shuffle([w, ...pickOthers(w, 3)]) });
 const listenQ = (a: number): Ex => ({ k: 'listen', a, opts: [0, 1, 2, 3] });
 
-function buildItems(step: number, mode: 'lesson' | 'review' | 'mock', missed: number[]): Ex[] {
+export const SKIP_QUESTIONS = 20;
+export const SKIP_LIVES = 5; // the 5th wrong answer fails the skip test
+
+/** The skip test: SKIP_QUESTIONS random questions from every written lesson before `target`. */
+function skipItems(units: Unit[], target: number): Ex[] {
+  const pool: Ex[] = [];
+  units.slice(0, target).forEach((x, u) => {
+    if (x.soon) return;
+    x.words.forEach((_, w) => pool.push({ ...wordQ(w), u }));
+    x.listen.forEach((_, a) => pool.push({ k: 'listen', a, opts: shuffle([0, 1, 2, 3]), u }));
+    x.builds.forEach((_, b) => pool.push({ k: 'build', b, u }));
+    pool.push({ k: 'fill', u });
+  });
+  return shuffle(pool).slice(0, SKIP_QUESTIONS);
+}
+
+function buildItems(step: number, mode: Mode, missed: number[], units: Unit[] | null, target: number): Ex[] {
+  if (mode === 'skip') return skipItems(units ?? [], target);
   if (mode === 'review') return (missed.length ? missed : [0, 1, 2, 3]).map(wordQ);
   if (mode === 'mock') return [listenQ(0), wordQ(1), wordQ(3), { k: 'build', b: 0 }, listenQ(2), wordQ(4), { k: 'fill' }, listenQ(3), wordQ(5), { k: 'build', b: 1 }];
   switch (step) {
@@ -93,24 +111,26 @@ function Feedback({ ok, xp, answer }: { ok: boolean | null; xp: number; answer?:
 }
 
 /* ---------- the player ---------- */
-export function LessonScreen({ step, mode = 'lesson' }: { step: number; mode?: 'lesson' | 'review' | 'mock' }) {
+export function LessonScreen({ step, mode = 'lesson', target = 0 }: { step: number; mode?: Mode; target?: number }) {
   const { s, set } = useStore();
   const nav = useNav();
   const ins = useSafeAreaInsets();
   const nl: NL = s.nl ?? 'en';
-  const { L, key } = useCourse();
+  const { L: cur, base, units, ck, key } = useCourse();
   const [seed, setSeed] = useState(0);
-  const items = useMemo(() => buildItems(step, mode, s.missed[key] ?? []), [step, mode, seed]); // eslint-disable-line react-hooks/exhaustive-deps
+  const items = useMemo(() => buildItems(step, mode, s.missed[key] ?? [], units, target), [step, mode, seed]); // eslint-disable-line react-hooks/exhaustive-deps
   const [i, setI] = useState(0);
-  const [lives, setLives] = useState(5);
+  const [lives, setLives] = useState(mode === 'skip' ? SKIP_LIVES : 5);
   const [ok, setOk] = useState<boolean | null>(null);
   const [answer, setAnswer] = useState('');
   const [tally, setTally] = useState({ xp: 0, right: 0, total: 0 });
   const [missedNow, setMissedNow] = useState<number[]>([]);
-  const [failed, setFailed] = useState<'' | 'lives' | 'test'>('');
+  const [failed, setFailed] = useState<'' | 'lives' | 'test' | 'skip'>('');
 
   const ex = items[i];
-  const stepLabel = mode === 'mock' ? `Mock Test · ${i + 1}/${items.length}` : mode === 'review' ? `Review · ${i + 1}/${items.length}` : `Step ${step + 1}/6 · ${STEP_KEYS[step]}`;
+  // A skip-test question shows the content of the lesson it was drawn from.
+  const L: Lang = useMemo(() => (ex?.u !== undefined && units ? { ...base, ...units[ex.u] } : cur), [ex, units, base, cur]);
+  const stepLabel = mode === 'skip' ? `Skip Test · ${i + 1}/${items.length}` : mode === 'mock' ? `Mock Test · ${i + 1}/${items.length}` : mode === 'review' ? `Review · ${i + 1}/${items.length}` : `Step ${step + 1}/6 · ${STEP_KEYS[step]}`;
   const chrome: Chrome = { label: stepLabel, progress: (i + (ok !== null || ex?.k === 'flash' ? 1 : 0)) / items.length, lives, onClose: nav.back };
 
   const report = (correct: boolean, correctText: string, word?: number) => {
@@ -119,20 +139,28 @@ export function LessonScreen({ step, mode = 'lesson' }: { step: number; mode?: '
     setTally((t) => ({ xp: t.xp + (correct ? XP[ex.k] : 0), right: t.right + (correct ? 1 : 0), total: t.total + 1 }));
     if (!correct) {
       setLives((l) => l - 1);
-      if (word !== undefined) setMissedNow((m) => (m.includes(word) ? m : [...m, word]));
+      if (word !== undefined && mode !== 'skip') setMissedNow((m) => (m.includes(word) ? m : [...m, word]));
     } else if (mode === 'review' && word !== undefined) {
       const cur = s.missed[key] ?? [];
       set({ missed: { ...s.missed, [key]: cur.filter((x) => x !== word) } });
     }
   };
 
-  const restart = () => { setSeed(seed + 1); setI(0); setLives(5); setOk(null); setTally({ xp: 0, right: 0, total: 0 }); setFailed(''); };
+  const restart = () => { setSeed(seed + 1); setI(0); setLives(mode === 'skip' ? SKIP_LIVES : 5); setOk(null); setTally({ xp: 0, right: 0, total: 0 }); setMissedNow([]); setFailed(''); };
 
   const next = () => {
-    if (ok === false && lives <= 0) { setFailed('lives'); return; }
+    if (ok === false && lives <= 0) { setFailed(mode === 'skip' ? 'skip' : 'lives'); return; }
     if (i + 1 < items.length) { setI(i + 1); setOk(null); return; }
     const acc = tally.total ? Math.round((tally.right / tally.total) * 100) : 100;
     if (mode === 'lesson' && step === 5 && acc < 85) { setFailed('test'); return; }
+    if (mode === 'skip') {
+      // passed: open the lesson and move there
+      const week = [...s.weekXp];
+      week[(new Date().getDay() + 6) % 7] += tally.xp;
+      set({ xp: s.xp + tally.xp, weekXp: week, unlocked: { ...s.unlocked, [ck]: Math.max(s.unlocked?.[ck] ?? 0, target) }, unit: { ...s.unit, [ck]: target } });
+      nav.reset({ name: 'complete', xp: tally.xp, acc, step, mode });
+      return;
+    }
     // save results
     const week = [...s.weekXp];
     const d = (new Date().getDay() + 6) % 7;
@@ -150,7 +178,7 @@ export function LessonScreen({ step, mode = 'lesson' }: { step: number; mode?: '
       <View style={{ flex: 1, backgroundColor: C.bg, paddingTop: ins.top + 30, paddingHorizontal: 22, alignItems: 'center' }}>
         <Mascot k={L.img.peek} width={240} />
         <Card style={{ padding: 20, marginTop: 10, alignSelf: 'stretch' }}>
-          <Text style={{ fontSize: 17, fontWeight: '700', color: C.text, textAlign: 'center' }}>{tr(failed === 'lives' ? 'outOfLives' : 'failedTest', nl)}</Text>
+          <Text style={{ fontSize: 17, fontWeight: '700', color: C.text, textAlign: 'center' }}>{tr(failed === 'skip' ? 'skipFailed' : failed === 'lives' ? 'outOfLives' : 'failedTest', nl)}</Text>
         </Card>
         <View style={{ flex: 1 }} />
         <CTA label="Try again" icon="refresh" onPress={restart} style={{ alignSelf: 'stretch', marginBottom: ins.bottom + 16 }} />
@@ -468,7 +496,7 @@ function SpeakEx({ L, nl, chrome, sp, ok, report, next, footer }: P & { sp: numb
 }
 
 /* ---------- Lesson complete ---------- */
-export function CompleteScreen({ xp, acc, step, mode }: { xp: number; acc: number; step: number; mode: 'lesson' | 'review' | 'mock' }) {
+export function CompleteScreen({ xp, acc, step, mode }: { xp: number; acc: number; step: number; mode: Mode }) {
   const { s } = useStore();
   const nav = useNav();
   const ins = useSafeAreaInsets();
@@ -486,9 +514,9 @@ export function CompleteScreen({ xp, acc, step, mode }: { xp: number; acc: numbe
         <LinearGradient colors={['#FDB07E', '#F7836F']} style={{ paddingTop: ins.top, borderBottomLeftRadius: 30, borderBottomRightRadius: 30, paddingBottom: 54 }}>
           <View style={{ alignItems: 'center' }}><Mascot k={L.img.done} width="100%" /></View>
           <Text style={{ color: '#fff', fontSize: 31, fontWeight: '800', textAlign: 'center', marginTop: -26, paddingHorizontal: 12 }}>
-            {mode === 'mock' ? 'Mock test done!' : 'Lesson complete!'}{L.done ? ` ${L.done}` : ''}
+            {mode === 'skip' ? 'Test passed!' : mode === 'mock' ? 'Mock test done!' : 'Lesson complete!'}{L.done ? ` ${L.done}` : ''}
           </Text>
-          <Text style={{ color: '#fff', fontSize: 16, textAlign: 'center', marginTop: 4 }}>{tr('amazing', nl)}</Text>
+          <Text style={{ color: '#fff', fontSize: 16, textAlign: 'center', marginTop: 4 }}>{tr(mode === 'skip' ? 'skipPassed' : 'amazing', nl)}</Text>
         </LinearGradient>
         <View style={{ flexDirection: 'row', paddingHorizontal: 14, marginTop: -40 }}>
           {stats.map((x) => (
@@ -513,7 +541,7 @@ export function CompleteScreen({ xp, acc, step, mode }: { xp: number; acc: numbe
         </Card>
       </ScrollView>
       <View style={{ paddingHorizontal: 18, paddingBottom: Math.max(ins.bottom, 14), paddingTop: 8 }}>
-        <CTA label="Continue" arrow={false} onPress={() => nav.reset(mode === 'lesson' ? { name: 'path' } : { name: 'tabs', tab: mode === 'mock' ? 'tryout' : 'review' })} />
+        <CTA label="Continue" arrow={false} onPress={() => nav.reset(mode === 'lesson' ? { name: 'path' } : mode === 'skip' ? { name: 'tabs' } : { name: 'tabs', tab: mode === 'mock' ? 'tryout' : 'review' })} />
       </View>
     </View>
   );

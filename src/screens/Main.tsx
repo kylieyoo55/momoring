@@ -5,7 +5,7 @@ import Svg, { Path } from 'react-native-svg';
 import { Animated, Pressable, ScrollView, Text, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { LANGS, Lang, Note, PATH_IMG, STEP_NAMES, Unit, targetsFor } from '../content';
-import { useCourse } from '../course';
+import { isOpen, useCourse } from '../course';
 import { signOut, useAuth } from '../lib/auth';
 import { supabase } from '../lib/supabase';
 import { tr } from '../i18n';
@@ -288,8 +288,10 @@ const lessonLabel = (unit: Unit | null) => (unit ? unit.label : 'Chapter 1');
 
 function LessonPicker({ units, u, ck }: { units: Unit[]; u: number; ck: string }) {
   const { s, set } = useStore();
+  const nav = useNav();
   const nl = s.nl ?? 'en';
   const prefix = ck + '.';
+  const [ask, setAsk] = useState<number | null>(null); // locked lesson waiting for a skip test
   return (
     <View style={{ marginTop: 16 }}>
       <Text style={{ marginHorizontal: 18, fontSize: 15, fontWeight: '700', color: C.text }}>{tr('lessons', nl)}</Text>
@@ -297,13 +299,14 @@ function LessonPicker({ units, u, ck }: { units: Unit[]; u: number; ck: string }
         {units.map((x, i) => {
           const on = i === u;
           const finished = (s.progress[prefix + x.id] ?? 0) >= 6;
+          const locked = !isOpen(units, i, ck, s);
           return (
-            <Tap key={i} onPress={() => set({ unit: { ...s.unit, [ck]: i } })} style={{ marginHorizontal: 4 }}>
-              <View style={{ width: 150, padding: 12, borderRadius: 16, backgroundColor: on ? C.coral : '#fff', borderWidth: 1, borderColor: on ? C.coral : C.line, opacity: x.soon && !on ? 0.6 : 1, ...shadow }}>
+            <Tap key={i} onPress={() => (locked ? setAsk(i) : (setAsk(null), set({ unit: { ...s.unit, [ck]: i } })))} style={{ marginHorizontal: 4 }}>
+              <View style={{ width: 150, padding: 12, borderRadius: 16, backgroundColor: on ? C.coral : '#fff', borderWidth: 1, borderColor: on ? C.coral : ask === i ? C.coralText : C.line, opacity: (x.soon || locked) && !on ? 0.6 : 1, ...shadow }}>
                 <View style={{ flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' }}>
                   <Text style={{ fontSize: 12, fontWeight: '700', color: on ? '#fff' : C.coralText }}>{lessonLabel(x)}{x.week ? ` · W${x.week}` : ''}</Text>
                   {finished ? <Ionicons name="checkmark-circle" size={16} color={on ? '#fff' : C.green} /> : null}
-                  {x.soon ? <Ionicons name="time-outline" size={15} color={on ? '#fff' : C.muted} /> : null}
+                  {locked ? <Ionicons name="lock-closed" size={14} color={C.muted} /> : x.soon ? <Ionicons name="time-outline" size={15} color={on ? '#fff' : C.muted} /> : null}
                 </View>
                 <Text numberOfLines={1} style={{ fontSize: 17, fontWeight: '800', color: on ? '#fff' : C.text, marginTop: 4 }}>{x.chapterTitle}</Text>
                 <Text numberOfLines={2} style={{ fontSize: 12, color: on ? '#FFEDE8' : C.sub, marginTop: 2 }}>{x.title[nl]}</Text>
@@ -312,6 +315,16 @@ function LessonPicker({ units, u, ck }: { units: Unit[]; u: number; ck: string }
           );
         })}
       </ScrollView>
+      {ask !== null ? (
+        <Card style={{ marginHorizontal: 16, padding: 16 }}>
+          <View style={{ flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' }}>
+            <Text style={{ fontSize: 16, fontWeight: '700', color: C.text }}>🔒 {tr('skipTitle', nl)} · {lessonLabel(units[ask])}</Text>
+            <RoundIcon name="close" size={28} onPress={() => setAsk(null)} />
+          </View>
+          <Text style={{ fontSize: 14, color: C.sub, marginTop: 6, lineHeight: 20 }}>{tr('skipBody', nl)}</Text>
+          <CTA label={tr('skipStart', nl)} style={{ marginTop: 12 }} onPress={() => { const t = ask; setAsk(null); nav.push({ name: 'lesson', step: 5, mode: 'skip', target: t }); }} />
+        </Card>
+      ) : null}
     </View>
   );
 }

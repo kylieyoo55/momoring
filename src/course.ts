@@ -1,5 +1,5 @@
-import { LANGS, Lang, Track, courseFor } from './content';
-import { useStore } from './store';
+import { LANGS, Lang, Track, Unit, courseFor } from './content';
+import { State, useStore } from './store';
 
 /**
  * The lesson the learner is on: the language's content with the picked unit merged in.
@@ -18,4 +18,14 @@ export function useCourse() {
   const L: Lang = unit && !unit.soon ? { ...base, ...unit } : base;
   const key = `${ck}.${unit ? unit.id : 0}`;
   return { L, base, units, unit, u, ck, key, done: s.progress[key] ?? 0, missed: s.missed[key] ?? [] };
+}
+
+/**
+ * Lessons open in order: the first one, the one after a finished lesson, any lesson already started or picked,
+ * and everything up to a lesson opened by passing a skip test.
+ */
+export function isOpen(units: Unit[], i: number, ck: string, s: State) {
+  if (i === 0 || i <= (s.unlocked?.[ck] ?? 0) || i <= (s.unit[ck] ?? 0)) return true;
+  if ((s.progress[`${ck}.${units[i].id}`] ?? 0) > 0) return true;
+  return (s.progress[`${ck}.${units[i - 1].id}`] ?? 0) >= 6;
 }

@@ -1,4 +1,4 @@
-// Chinese courses: Basics 1–5 (shared, see zh-basics.ts), then weeks 1–3 (6 lessons each).
+// Chinese courses: Basics 1–8 (shared, see zh-basics.ts), then weeks 1–3 (6 lessons each).
 //  - ZH_SPEAK: "General Chinese Beginning" (Speak with Locals goal)
 //  - ZH_EXAM:  "HSK 1 Beginning" (Exam Prep · HSK goal)
 // Each unit feeds the same 6-step lesson loop as the café chapter:
@@ -534,7 +534,7 @@ const EXAM: Lesson[] = [
   },
 ];
 
-const basics = ZH_BASICS.map((l, i): Unit => ({ ...l, id: `basics${i + 1}`, label: `Basics ${i + 1}` }));
+const basics = ZH_BASICS.map(({ id, ...l }, i): Unit => ({ ...l, id: id ?? `basics${i + 1}`, label: `Basics ${i + 1}` }));
 const lessons = (prefix: string, ls: Lesson[]) => ls.map((l, i): Unit => ({ ...l, id: `${prefix}${i + 1}`, label: `Lesson ${i + 1}` }));
 
 export const ZH_SPEAK: Unit[] = [...basics, ...lessons('ge_l', SPEAK)];

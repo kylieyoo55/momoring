@@ -1,6 +1,7 @@
 // Chapter 1 sample curriculum ("Ordering at a Café") for every target language,
 // with meanings for both native languages (English / Korean).
 import { EN_GENERAL, EN_TOEIC_LR, EN_TOEIC_SW } from './courses/en';
+import { TR_FLEX, TR_GENERAL, TR_TYS } from './courses/tr';
 import { ZH_EXAM, ZH_SPEAK } from './courses/zh';
 import { ImgKey } from './images';
 
@@ -84,7 +85,7 @@ export const LANGS: Record<TL, Lang> = {
   },
   ja: {
     tint: '#FFF0DC', code: 'ja', country: 'Japan', flag: '🇯🇵', sub: 'Japanese · 日本語', mascot: { en: 'White Shiba Inu', ko: '시바견' }, tts: 'ja-JP',
-    exams: [{ label: 'JLPT', color: 'coral' }, { label: 'JFT-Basic', color: 'yellow' }, { label: 'BJT', color: 'purple' }],
+    exams: [{ label: 'JLPT', color: 'coral' }],
     hello: 'こんにちは', chapterTitle: 'カフェで注文', done: '学習完了！',
     stepSub: ['単語', '復習', '会話', '文型', '発音', 'テスト'],
     words: [W('コーヒー', 'kōhī', 'coffee', '커피'), W('お茶', 'ocha', 'tea', '차'), W('水', 'mizu', 'water', '물'), W('パン', 'pan', 'bread', '빵'), W('りんご', 'ringo', 'apple', '사과'), W('ください', 'kudasai', 'please give me', '주세요', phrase)],
@@ -155,6 +156,10 @@ export function courseFor(tl: TL, track: Track, exam: string | null): { id: stri
   if (tl === 'en') {
     if (track === 'speak') return { id: 'en.speak', units: EN_GENERAL };
     return exam === 'TOEIC S&W' ? { id: 'en.toeic_sw', units: EN_TOEIC_SW } : { id: 'en.toeic_lr', units: EN_TOEIC_LR };
+  }
+  if (tl === 'tr') {
+    if (track === 'speak') return { id: 'tr.speak', units: TR_GENERAL };
+    return exam === 'TYS' ? { id: 'tr.tys', units: TR_TYS } : { id: 'tr.flex', units: TR_FLEX };
   }
   return null;
 }

@@ -1,5 +1,6 @@
-// Chinese basics shared by both tracks (General & HSK 1): pinyin, tones, tone sandhi, strokes and 20 basic characters.
-// Source: "중국어 공통 기초: 병음·성조 발음 집중 & 기본 한자".
+// Chinese basics shared by both tracks (General & HSK 1): pinyin, tones, tone sandhi, tone drills, strokes and 20 basic characters.
+// Sources: "중국어 공통 기초: 병음·성조 발음 집중 & 기본 한자", "중국어 비기너 성조 집중 트레이닝 풀세트".
+// A lesson may set its own progress id: the tone drills were added later, before the characters lesson.
 // The sentence builder here builds pinyin from syllables, so each unit sets buildQ / fillQ.
 import type { Build, Fill, G, Phrase, Speak, Unit, Word } from '../content';
 
@@ -22,7 +23,7 @@ const N = (t: string, en: string, ko: string) => ({ t, m: g(en, ko) });
 const buildPinyin = g('Build the pinyin:', '병음을 완성하세요:');
 const buildSound = g('Build how it is really pronounced:', '실제 발음을 만들어 보세요:');
 
-export const ZH_BASICS: Lesson[] = [
+export const ZH_BASICS: (Lesson & { id?: string })[] = [
   /* ---------- 1. initials ---------- */
   {
     title: g('Initials: breath & tongue position', '성모: 바람 세기와 혀 위치'),
@@ -234,8 +235,228 @@ export const ZH_BASICS: Lesson[] = [
       },
     ],
   },
-  /* ---------- 5. strokes & 20 characters ---------- */
+  /* ---------- 5. tone minimal pairs ---------- */
   {
+    id: 'basics6',
+    title: g('Same pinyin, different tone: minimal pairs', '같은 병음, 다른 성조: 최소 대립쌍'),
+    chapterTitle: '四声对比 · 성조 대립쌍',
+    words: [
+      W('糖', 'táng', 'sugar, candy (2nd tone)', '설탕, 사탕 (2성)'), W('汤', 'tāng', 'soup (1st tone)', '국, 수프 (1성)'),
+      W('躺', 'tǎng', 'to lie down (3rd tone)', '눕다 (3성)', pos.verb), W('烫', 'tàng', 'scalding hot (4th tone)', '뜨겁다 (4성)', pos.adj),
+      W('买', 'mǎi', 'to buy (3rd tone)', '사다 (3성)', pos.verb), W('卖', 'mài', 'to sell (4th tone)', '팔다 (4성)', pos.verb),
+    ],
+    listen: [
+      P('书', 'shū', 'book — high and flat', '책 — 높고 평평하게'), P('熟', 'shú', 'familiar, ripe — rising', '익숙하다 — 빠르게 상승'),
+      P('数', 'shǔ', 'to count — low and deep', '세다 — 낮고 깊게'), P('树', 'shù', 'tree — strong fall', '나무 — 강하게 하강'),
+    ],
+    buildQ: buildPinyin,
+    builds: [
+      build('眼镜 (glasses) · 3rd + 4th tone', '眼镜 (안경) · 3성 + 4성', ['yǎn', 'jìng'], ['yán', 'jīng']),
+      build('水饺 (boiled dumplings) · written 3rd + 3rd', '水饺 (물만두) · 표기는 3성 + 3성', ['shuǐ', 'jiǎo'], ['shuì', 'jiào']),
+    ],
+    fillQ: g('Fill in the tone marks (buy vs. sell):', '성조 부호를 채우세요 (사다 vs 팔다):'),
+    fill: fill(['m', null, ' 买 (buy) · m', null, ' 卖 (sell)'], ['ǎi', 'ài'], ['āi', 'ái']),
+    bubble: P('我想买糖！', 'Wǒ xiǎng mǎi táng!', 'I want to buy candy!', '사탕 사고 싶어요!'),
+    dialogue: [
+      A('你想买什么？汤吗？', 'Nǐ xiǎng mǎi shénme? Tāng ma?', 'What do you want to buy? Soup?', '뭐 사고 싶어요? 국이요?'),
+      B('不买汤，我想买糖！', 'Bù mǎi tāng, wǒ xiǎng mǎi táng!', 'Not soup — I want to buy candy!', '국 말고요, 사탕 사고 싶어요!'),
+      A('好！小心，这个汤很烫。', 'Hǎo! Xiǎoxīn, zhège tāng hěn tàng.', 'OK! Careful, this soup is very hot.', '좋아요! 조심해요, 이 국 아주 뜨거워요.'),
+      B('谢谢！', 'Xièxie!', 'Thanks!', '고마워요!'),
+    ],
+    q: g('What does B want to buy?', 'B는 무엇을 사고 싶어요?'),
+    speaks: [
+      speak(['汤、', '糖、', '躺、', '烫'], 'tāng · táng · tǎng · tàng', 'soup · candy · lie down · hot', '국 · 사탕 · 눕다 · 뜨겁다'),
+      speak(['八、', '拔、', '把、', '爸'], 'bā · bá · bǎ · bà', 'eight · pull · hold · dad', '여덟 · 뽑다 · 잡다 · 아빠'),
+    ],
+    notes: [
+      {
+        h: g('8 sets: keep your mouth the same, change only the pitch', '8세트: 입 모양은 그대로, 높낮이만 바꾸기'),
+        items: [
+          N('bā 八 · bá 拔 · bǎ 把 · bà 爸', 'eight · to pull · to hold · dad', '여덟 · 뽑다 · ~를/잡다 · 아빠'),
+          N('tāng 汤 · táng 糖 · tǎng 躺 · tàng 烫', 'soup · candy · to lie down · scalding hot', '국 · 설탕/사탕 · 눕다 · 뜨겁다'),
+          N('shī 诗 · shí 十 · shǐ 使 · shì 是', 'poem · ten · to make (sb do) · to be', '시 · 열 · 시키다 · ~이다'),
+          N('fū 夫 · fú 福 · fǔ 斧 · fù 付', 'husband · luck · axe · to pay', '남편 · 복 · 도끼 · 지불하다'),
+          N('wū 屋 · wú 无 · wǔ 五 · wù 物', 'house · without · five · thing', '집 · 없다 · 다섯 · 물건'),
+          N('yū 淤 · yú 鱼 · yǔ 雨 · yù 玉', 'silted up · fish · rain · jade', '막히다 · 물고기 · 비 · 옥'),
+          N('shū 书 · shú 熟 · shǔ 数 · shù 树', 'book · familiar · to count · tree', '책 · 익숙하다 · 세다 · 나무'),
+          N('yī 一 · yí 姨 · yǐ 椅 · yì 易', 'one · aunt · chair · easy', '하나 · 이모 · 의자 · 쉽다'),
+        ],
+      },
+      {
+        h: g('The pairs beginners mix up most', '가장 헷갈리는 성조 쌍'),
+        items: [
+          N('2nd vs 3rd · fáng 房 / fǎng 访 · má 麻 / mǎ 马', '2nd just rises; 3rd dips low first · room / visit · hemp / horse', '2성은 바로 올리고, 3성은 눌렀다 올리기 · 방/방문하다 · 삼/말'),
+          N('2nd vs 3rd · yí 移 / yǐ 椅 · niú 牛 / niǔ 扭', 'to move / chair · cow / to twist', '옮기다/의자 · 소/비틀다'),
+          N('1st vs 4th · gāo 高 / gào 告 · dōng 东 / dòng 动', '1st stays high; 4th drops hard · tall / to tell · east / to move', '1성은 높게 유지, 4성은 뚝 떨어뜨리기 · 높다/알리다 · 동쪽/움직이다'),
+          N('1st vs 4th · chē 车 / chè 撤 · sān 三 / sàn 散', 'car / to withdraw · three / to scatter', '차/철수하다 · 셋/흩어지다'),
+          N('3rd vs 4th · mǎi 买 / mài 卖', 'to buy / to sell', '사다/팔다'),
+          N('睡觉 shuìjiào (4+4) / 水饺 shuǐjiǎo → [shuíjiǎo]', 'to sleep / boiled dumplings', '잠자다 / 물만두'),
+          N('眼睛 yǎnjing (3+neutral) / 眼镜 yǎnjìng (3+4)', 'eyes / glasses', '눈 / 안경'),
+        ],
+      },
+      {
+        h: g('Quick check', '실전 체크 퀴즈'),
+        items: [
+          N('我吃了十个糖。', '"ten" and "candy"? → shí (2nd) + táng (2nd)', '"열"과 "사탕"의 성조는? → shí(2성) + táng(2성)'),
+          N('五 · 雨', '"five" and "rain"? → wǔ (3rd) + yǔ (3rd)', '"다섯"과 "비"의 성조는? → wǔ(3성) + yǔ(3성)'),
+        ],
+      },
+    ],
+  },
+  /* ---------- 6. 16 two-syllable tone patterns ---------- */
+  {
+    id: 'basics7',
+    title: g('Two-syllable rhythm: all 16 tone patterns', '2음절 성조 조합 16가지 리듬'),
+    chapterTitle: '双音节声调 · 2음절 리듬',
+    words: [
+      W('米饭', 'mǐfàn', 'cooked rice (3+4)', '밥 (3+4)'), W('咖啡', 'kāfēi', 'coffee (1+1)', '커피 (1+1)'),
+      W('牛奶', 'niúnǎi', 'milk (2+3)', '우유 (2+3)'), W('手机', 'shǒujī', 'mobile phone (3+1)', '휴대폰 (3+1)'),
+      W('电脑', 'diànnǎo', 'computer (4+3)', '컴퓨터 (4+3)'), W('苹果', 'píngguǒ', 'apple (2+3)', '사과 (2+3)'),
+    ],
+    listen: [
+      P('飞机', 'fēijī', 'airplane · 1 + 1', '비행기 · 1+1'), P('学习', 'xuéxí', 'to study · 2 + 2', '공부하다 · 2+2'),
+      P('可以', 'kěyǐ → [kéyǐ]', 'can, may · 3 + 3 → 2 + 3', '가능하다 · 3+3 → 2+3'), P('现在', 'xiànzài', 'now · 4 + 4', '지금 · 4+4'),
+    ],
+    buildQ: buildPinyin,
+    builds: [
+      build('银行 (bank) · 2nd + 2nd tone', '银行 (은행) · 2성 + 2성', ['yín', 'háng'], ['yǐn', 'hàng']),
+      build('面包 (bread) · 4th + 1st tone', '面包 (빵) · 4성 + 1성', ['miàn', 'bāo'], ['mián', 'bào']),
+    ],
+    fillQ: g('Fill in the tone marks · 老师 (3 + 1):', '성조 부호를 채우세요 · 老师 (3+1):'),
+    fill: fill(['l', null, 'osh', null, ' 老师'], ['ǎ', 'ī'], ['á', 'ì']),
+    bubble: P('你想吃什么？', 'Nǐ xiǎng chī shénme?', 'What would you like to eat?', '뭐 먹고 싶어요?'),
+    dialogue: [
+      A('你想吃什么？', 'Nǐ xiǎng chī shénme?', 'What would you like to eat?', '뭐 먹고 싶어요?'),
+      B('我想吃米饭。', 'Wǒ xiǎng chī mǐfàn.', "I'd like some rice.", '밥 먹고 싶어요.'),
+      A('喝什么？咖啡还是牛奶？', 'Hē shénme? Kāfēi háishi niúnǎi?', 'And to drink? Coffee or milk?', '마실 건요? 커피 아니면 우유?'),
+      B('牛奶，谢谢！', 'Niúnǎi, xièxie!', 'Milk, thanks!', '우유요, 고마워요!'),
+    ],
+    q: g('What does B want to eat?', 'B는 무엇을 먹고 싶어요?'),
+    speaks: [
+      speak(['飞机、', '中国、', '喝水、', '工作'], 'fēijī · Zhōngguó · hē shuǐ · gōngzuò', '1st tone + 1 · 2 · 3 · 4', '1성 + 1·2·3·4성'),
+      speak(['面包、', '问题、', '电脑、', '再见'], 'miànbāo · wèntí · diànnǎo · zàijiàn', '4th tone + 1 · 2 · 3 · 4', '4성 + 1·2·3·4성'),
+    ],
+    notes: [
+      {
+        h: g('1st + □', '1성 + □'),
+        items: [
+          N('1+1 飞机 fēijī · 今天 jīntiān · 咖啡 kāfēi', 'airplane · today · coffee', '비행기 · 오늘 · 커피'),
+          N('1+2 中国 Zhōngguó · 当然 dāngrán', 'China · of course', '중국 · 물론'),
+          N('1+3 喝水 hē shuǐ · 开始 kāishǐ', 'drink water · to start', '물을 마시다 · 시작하다'),
+          N('1+4 工作 gōngzuò · 医院 yīyuàn', 'to work · hospital', '일하다 · 병원'),
+        ],
+      },
+      {
+        h: g('2nd + □', '2성 + □'),
+        items: [
+          N('2+1 明天 míngtiān · 时间 shíjiān', 'tomorrow · time', '내일 · 시간'),
+          N('2+2 学习 xuéxí · 银行 yínháng', 'to study · bank', '공부하다 · 은행'),
+          N('2+3 牛奶 niúnǎi · 苹果 píngguǒ', 'milk · apple', '우유 · 사과'),
+          N('2+4 原谅 yuánliàng · 实践 shíjiàn', 'to forgive · practice', '용서하다 · 실천'),
+        ],
+      },
+      {
+        h: g('3rd + □ (the first 3rd tone stays low: a "half 3rd")', '3성 + □ (앞의 3성은 반3성으로 낮게만 깔기)'),
+        items: [
+          N('3+1 老师 lǎoshī · 手机 shǒujī', 'teacher · mobile phone', '선생님 · 휴대폰'),
+          N('3+2 美国 Měiguó · 旅行 lǚxíng', 'the USA · to travel', '미국 · 여행하다'),
+          N('3+3 可以 kěyǐ → [kéyǐ] · 手表 shǒubiǎo → [shóubiǎo]', 'can · wristwatch (said 2 + 3)', '가능하다 · 손목시계 (2+3으로 발음)'),
+          N('3+4 米饭 mǐfàn · 以后 yǐhòu', 'cooked rice · after', '밥 · 이후'),
+        ],
+      },
+      {
+        h: g('4th + □', '4성 + □'),
+        items: [
+          N('4+1 面包 miànbāo · 电车 diànchē', 'bread · tram', '빵 · 전차'),
+          N('4+2 问题 wèntí · 大学 dàxué', 'question · university', '문제 · 대학교'),
+          N('4+3 电脑 diànnǎo · 代码 dàimǎ', 'computer · code', '컴퓨터 · 코드'),
+          N('4+4 现在 xiànzài · 电话 diànhuà · 再见 zàijiàn', 'now · telephone · goodbye', '지금 · 전화 · 안녕히 가세요'),
+        ],
+      },
+    ],
+  },
+  /* ---------- 7. tone drills, neutral tone & shadowing ---------- */
+  {
+    id: 'basics8',
+    title: g('Tone drills: sandhi, neutral tone & shadowing', '성조 실전 드릴: 변조·경성·쉐도잉'),
+    chapterTitle: '声调实战 · 성조 실전',
+    words: [
+      W('水饺', 'shuǐjiǎo', 'boiled dumplings', '물만두'), W('东西', 'dōngxi', 'thing, stuff (neutral tone)', '물건 (경성)'),
+      W('厉害', 'lìhai', 'amazing, awesome (neutral tone)', '대단하다 (경성)', pos.adj), W('一样', 'yíyàng', 'the same', '같다', pos.adj),
+      W('有意思', 'yǒu yìsi', 'interesting', '재미있다', pos.phrase), W('一起', 'yìqǐ', 'together', '같이'),
+    ],
+    listen: [
+      P('我很好', 'wǒ hěn hǎo → [wó hén hǎo]', "I'm fine · 3 + 3 + 3", '나 잘 지내 · 3성 연속'),
+      P('我想买', 'wǒ xiǎng mǎi → [wó xiáng mǎi]', 'I want to buy · 3 + 3 + 3', '나 사고 싶어 · 3성 연속'),
+      P('不要', 'bú yào', "don't want · 不 + 4th tone", '원하지 않다 · 不 + 4성'),
+      P('一个', 'yí gè', 'one (of something) · 一 + 4th tone', '한 개 · 一 + 4성'),
+    ],
+    buildQ: buildSound,
+    builds: [
+      build('我很好 (I\'m fine) · 3 + 3 + 3', '我很好 (나 잘 지내) · 3성 + 3성 + 3성', ['wó', 'hén', 'hǎo'], ['wǒ', 'hěn']),
+      build('一年 (one year) · 一 + 2nd tone', '一年 (1년) · 一 + 2성', ['yì', 'nián'], ['yí', 'yī']),
+    ],
+    fillQ: g('How is 不 pronounced here?', '여기서 不는 어떻게 읽어요?'),
+    fill: fill(['不忙 → ', null, ' máng · 不去 → ', null, ' qù'], ['bù', 'bú'], ['bū', 'bǔ']),
+    bubble: P('明天一起去吃水饺吧！', 'Míngtiān yìqǐ qù chī shuǐjiǎo ba!', "Let's go eat dumplings together tomorrow!", '내일 같이 물만두 먹으러 가자!'),
+    dialogue: [
+      A('明天我们一起去吃水饺吧！', 'Míngtiān wǒmen yìqǐ qù chī shuǐjiǎo ba!', "Let's go eat dumplings together tomorrow!", '내일 우리 같이 물만두 먹으러 가자!'),
+      B('好啊！那家的水饺很厉害。', 'Hǎo a! Nà jiā de shuǐjiǎo hěn lìhai.', "Sure! That place's dumplings are amazing.", '좋아! 그 집 물만두 정말 대단해.'),
+      A('我们吃一样的？', 'Wǒmen chī yíyàng de?', 'Shall we have the same thing?', '우리 같은 거 먹을까?'),
+      B('一样！明天见！', 'Yíyàng! Míngtiān jiàn!', 'The same! See you tomorrow!', '같은 걸로! 내일 봐!'),
+    ],
+    q: g('What will they eat tomorrow?', '두 사람은 내일 무엇을 먹을까요?'),
+    speaks: [
+      speak(['你好，', '我想买', '一杯', '咖啡。'], 'Nǐ hǎo, wǒ xiǎng mǎi yì bēi kāfēi. [Ní hǎo, wó xiáng mǎi…]', "Hello, I'd like to buy a cup of coffee.", '안녕하세요, 커피 한 잔 사고 싶어요.'),
+      speak(['老师，', '今天的课', '很有意思！'], 'Lǎoshī, jīntiān de kè hěn yǒu yìsi! [hén yǒu yìsi]', "Teacher, today's class was really interesting!", '선생님, 오늘 수업 정말 재미있어요!'),
+    ],
+    notes: [
+      {
+        h: g('Rule 1 · three or more 3rd tones in a row', '규칙 1 · 3성이 3개 이상 이어질 때'),
+        items: [
+          N('我很好 wǒ hěn hǎo → [wó hén hǎo] or [wǒ hén hǎo]', 'Said 2+2+3, or half-3rd + 2 + 3', '2+2+3 또는 반3성+2+3으로 발음'),
+          N('我想买 wǒ xiǎng mǎi → [wó xiáng mǎi]', 'Only the last 3rd tone stays a full 3rd', '마지막 3성만 온전한 3성'),
+        ],
+      },
+      {
+        h: g('Rule 2 · 不 bù', '규칙 2 · 不 bù'),
+        items: [
+          N('不吃 bù chī · 不忙 bù máng · 不好 bù hǎo', 'Before 1st, 2nd or 3rd tones it stays bù (4th)', '뒤에 1·2·3성이 오면 그대로 bù(4성)'),
+          N('不是 bú shì · 不要 bú yào · 不去 bú qù', 'Before a 4th tone it becomes bú (2nd)', '뒤에 4성이 오면 bú(2성)'),
+        ],
+      },
+      {
+        h: g('Rule 3 · 一 yī', '규칙 3 · 一 yī'),
+        items: [
+          N('一、二、三 yī, èr, sān · 第一 dì-yī', 'On its own, counting or in order: yī (1st)', '단독·숫자·순서일 때는 yī(1성)'),
+          N('一天 yì tiān · 一年 yì nián · 一本 yì běn', 'Before 1st, 2nd or 3rd tones: yì (4th)', '뒤에 1·2·3성이 오면 yì(4성)'),
+          N('一个 yí gè · 一样 yíyàng · 一次 yí cì', 'Before a 4th tone: yí (2nd)', '뒤에 4성이 오면 yí(2성)'),
+        ],
+      },
+      {
+        h: g('The neutral tone: drop the weight and length', '경성: 힘과 길이를 빼고 가볍게'),
+        items: [
+          N('妈妈 māma · 爸爸 bàba · 哥哥 gēge · 弟弟 dìdi', 'Family words', '가족 호칭'),
+          N('东西 dōngxi (thing) / dōngxī (east and west)', 'The neutral tone changes the meaning', '경성이면 "물건", 1+1성이면 "동서"'),
+          N('厉害 lìhai (amazing) / 利害 lìhài (interests)', 'Neutral vs 4+4', '경성이면 "대단하다", 4+4성이면 "이해관계"'),
+          N('吗 ma · 呢 ne · 吧 ba · 了 le', 'Sentence particles are always light', '어기조사는 늘 가볍게: ~니? · ~는? · ~하자 · ~했다'),
+        ],
+      },
+      {
+        h: g('Shadowing: exaggerate the tones, 5 times each', '쉐도잉: 성조를 과장해서 5번씩'),
+        items: [
+          N('你好，我想买一杯咖啡。', '[Ní hǎo], [wó xiáng mǎi], yì bēi (yì before 1st), kāfēi (1+1)', '[Ní hǎo], [wó xiáng mǎi], yì bēi (변조), kāfēi (1+1)'),
+          N('这个不是我的，是他的。', 'bú shì (2+4), wǒ de (half-3rd + neutral), tā de (1 + neutral)', 'bú shì (2+4), wǒ de (반3+경성), tā de (1+경성)'),
+          N('明天我们一起去吃水饺吧！', 'Míngtiān (2+1), yìqǐ (4+3), [shuíjiǎo] (2+3)', 'Míngtiān (2+1), yìqǐ (4+3), [shuíjiǎo] (2+3)'),
+          N('请问，这个苹果怎么卖？', 'Qǐngwèn (half-3rd + 4), píngguǒ (2+3), a clear 4th on mài', 'Qǐngwèn (반3+4), píngguǒ (2+3), mài는 확실한 4성'),
+          N('老师，今天的课很有意思！', 'Lǎoshī (half-3rd + 1), jīntiān (1+1), [hén yǒu yìsi]', 'Lǎoshī (반3+1), jīntiān (1+1), [hén yǒu yìsi]'),
+        ],
+      },
+    ],
+  },
+  /* ---------- 8. strokes & 20 characters ---------- */
+  {
+    id: 'basics5', // kept from when this was the 5th lesson, so saved progress still matches
     title: g('Strokes & 20 basic characters', '기본 획순과 기초 한자 20자'),
     chapterTitle: '汉字 · 한자',
     words: [

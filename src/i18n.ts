@@ -50,6 +50,11 @@ export const S = {
   levelGeneral: { en: "You will study the General course (Speak with Locals).", ko: "일반 회화 코스로 공부해요." },
   lessonNotes: { en: "Lesson notes", ko: "레슨 노트" },
   lessons: { en: "Lessons", ko: "레슨" },
+  skipTitle: { en: 'Skip ahead?', ko: '건너뛰시겠어요?' },
+  skipBody: { en: '20 random questions from all the earlier lessons. Pass with 4 or fewer wrong answers to open this lesson.', ko: '앞의 모든 레슨에서 무작위 20문제가 나와요. 4개 이하로 틀리면 통과하고 이 레슨이 열려요.' },
+  skipStart: { en: 'Take the test', ko: '테스트 보기' },
+  skipFailed: { en: '5 wrong answers — the lesson stays locked. Study the earlier lessons and try again!', ko: '5문제를 틀려서 레슨이 열리지 않았어요. 앞 레슨을 복습하고 다시 도전하세요!' },
+  skipPassed: { en: 'Test passed! The lesson is open.', ko: '테스트 통과! 레슨이 열렸어요.' },
   flashHint: { en: 'Tap the speaker to hear it', ko: '스피커를 눌러 들어보세요' },
 };
 
