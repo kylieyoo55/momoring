@@ -42,7 +42,7 @@ export type Lang = {
 export type Note = { h: G; items: { t: string; m: G }[] };
 /** One lesson of a course. It replaces the café content of its language while it is open. */
 export type Unit = Pick<Lang, "words" | "listen" | "builds" | "fill" | "bubble" | "dialogue" | "speaks" | "chapterTitle"> & {
-  title: G; week?: number; bonus?: boolean; q: G; notes: Note[];
+  title: G; week?: number; q: G; notes: Note[];
 };
 export type Track = "speak" | "exam";
 

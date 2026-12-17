@@ -6,6 +6,8 @@ import { Animated, Pressable, ScrollView, Text, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { LANGS, Lang, Note, PATH_IMG, STEP_NAMES, Unit, targetsFor } from '../content';
 import { useCourse } from '../course';
+import { signOut, useAuth } from '../lib/auth';
+import { supabase } from '../lib/supabase';
 import { tr } from '../i18n';
 import { Tab, useNav } from '../nav';
 import { todayIdx, useStore } from '../store';
@@ -272,7 +274,7 @@ function PathMap({ done, sub, onOpen }: { done: number; sub: string[] | null; on
 }
 
 /* ---------- course lessons (e.g. Chinese General / HSK 1) ---------- */
-const lessonLabel = (unit: Unit | null, u: number) => (unit ? (unit.bonus ? 'Bonus' : `Lesson ${u + 1}`) : 'Chapter 1');
+const lessonLabel = (unit: Unit | null, u: number) => (unit ? `Lesson ${u + 1}` : 'Chapter 1');
 
 function LessonPicker({ units, u, ck }: { units: Unit[]; u: number; ck: string }) {
   const { s, set } = useStore();
@@ -416,18 +418,28 @@ export function TryoutScreen() {
 }
 
 /* ---------- Profile tab ---------- */
-export function ProfileScreen() {
-  const { s, set, reset } = useStore();
-  const nav = useNav();
-  const nl = s.nl ?? 'en';
-  const { L, unit, u, done } = useCourse();
-  const Row = ({ label, value, onPress }: { label: string; value: string; onPress?: () => void }) => (
+function Row({ label, value, onPress }: { label: string; value: string; onPress?: () => void }) {
+  return (
     <Pressable onPress={onPress} style={{ flexDirection: 'row', alignItems: 'center', paddingVertical: 14, borderBottomWidth: 1, borderBottomColor: C.lineSoft }}>
       <Text style={{ flex: 1, fontSize: 15, color: C.text }}>{label}</Text>
       <Text style={{ fontSize: 15, color: C.sub, marginRight: 4 }}>{value}</Text>
       {onPress ? <Ionicons name="chevron-forward" size={18} color={C.muted} /> : null}
     </Pressable>
   );
+}
+
+export function ProfileScreen() {
+  const { s, set, reset } = useStore();
+  const nav = useNav();
+  const nl = s.nl ?? 'en';
+  const { L, unit, u, done } = useCourse();
+  const auth = useAuth();
+  const email = auth.session?.user.email;
+  const [learners, setLearners] = useState<number | null>(null);
+  useEffect(() => {
+    if (!auth.isAdmin || !supabase) return;
+    supabase.rpc('momoring_admin_stats').then(({ data }) => setLearners((data as { learners: number } | null)?.learners ?? null));
+  }, [auth.isAdmin]);
   return (
     <Screen>
       <ScrollView contentContainerStyle={{ padding: 20, paddingBottom: 30 }}>
@@ -461,6 +473,13 @@ export function ProfileScreen() {
             </Tap>
           ))}
         </View>
+        {auth.session ? (
+          <Card style={{ marginTop: 16, paddingHorizontal: 16 }}>
+            <Row label={nl === 'ko' ? '계정' : 'Account'} value={email ?? ''} />
+            {auth.isAdmin ? <Row label="🛡️ Admin" value={learners === null ? '…' : `${learners} ${nl === 'ko' ? '명 학습자' : 'learners'}`} /> : null}
+            <Row label={nl === 'ko' ? '로그아웃' : 'Sign out'} value="" onPress={() => { signOut(); nav.reset({ name: 'tabs', tab: 'learn' }); }} />
+          </Card>
+        ) : null}
         <Pressable onPress={() => { reset(); nav.reset({ name: 'native' }); }} style={{ alignItems: 'center', marginTop: 16 }}>
           <Text style={{ color: C.coralText, fontWeight: '600' }}>{tr('reset', nl)}</Text>
         </Pressable>

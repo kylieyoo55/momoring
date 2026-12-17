@@ -1,0 +1,84 @@
+import { Ionicons } from '@expo/vector-icons';
+import React, { useState } from 'react';
+import { ActivityIndicator, KeyboardAvoidingView, Platform, Pressable, ScrollView, Text, TextInput, View } from 'react-native';
+import Svg, { Path } from 'react-native-svg';
+import { signInWithApple, signInWithEmail, signInWithGoogle, signUpWithEmail } from '../lib/auth';
+import { C } from '../theme';
+import { CTA, Card, Mascot, Screen } from '../ui';
+
+/** The official multicolour Google "G". */
+function GoogleLogo({ size = 20 }: { size?: number }) {
+  return (
+    <Svg width={size} height={size} viewBox="0 0 48 48">
+      <Path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z" />
+      <Path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z" />
+      <Path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z" />
+      <Path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z" />
+    </Svg>
+  );
+}
+
+function SocialButton({ label, onPress, dark, icon }: { label: string; onPress: () => void; dark?: boolean; icon: React.ReactNode }) {
+  return (
+    <Pressable onPress={onPress} style={({ pressed }) => ({
+      flexDirection: 'row', alignItems: 'center', justifyContent: 'center', height: 52, borderRadius: 14, marginBottom: 12,
+      backgroundColor: dark ? '#000' : '#fff', borderWidth: dark ? 0 : 1, borderColor: '#DADCE0', opacity: pressed ? 0.8 : 1,
+    })}>
+      {icon}
+      <Text style={{ marginLeft: 10, fontSize: 16, fontWeight: '600', color: dark ? '#fff' : '#3C4043' }}>{label}</Text>
+    </Pressable>
+  );
+}
+
+export function LoginScreen() {
+  const [mode, setMode] = useState<'in' | 'up'>('in');
+  const [email, setEmail] = useState('');
+  const [password, setPassword] = useState('');
+  const [busy, setBusy] = useState(false);
+  const [msg, setMsg] = useState<{ text: string; ok?: boolean } | null>(null);
+
+  const run = async (fn: () => Promise<unknown>) => {
+    setBusy(true); setMsg(null);
+    try { await fn(); } catch (e) { setMsg({ text: (e as Error).message }); } finally { setBusy(false); }
+  };
+  const submit = () => run(async () => {
+    if (!email.includes('@') || password.length < 6) throw new Error('Enter your email and a password of at least 6 characters.');
+    if (mode === 'in') await signInWithEmail(email.trim(), password);
+    else if (await signUpWithEmail(email.trim(), password)) setMsg({ text: 'Check your inbox to confirm your email, then sign in.', ok: true });
+  });
+
+  const input = { height: 50, borderRadius: 12, borderWidth: 1, borderColor: C.line, backgroundColor: '#fff', paddingHorizontal: 14, fontSize: 16, color: C.text, marginBottom: 10 } as const;
+
+  return (
+    <Screen>
+      <KeyboardAvoidingView style={{ flex: 1 }} behavior={Platform.OS === 'ios' ? 'padding' : undefined}>
+        <ScrollView contentContainerStyle={{ padding: 22, paddingBottom: 40 }} keyboardShouldPersistTaps="handled">
+          <View style={{ alignItems: 'center', marginTop: 10 }}><Mascot k="wave_zh" width={170} /></View>
+          <Text style={{ fontSize: 30, fontWeight: '800', color: C.text, textAlign: 'center', marginTop: 6 }}>Momoring</Text>
+          <Text style={{ fontSize: 15, color: C.sub, textAlign: 'center', marginTop: 4, marginBottom: 22 }}>Sign in to save your progress · 로그인하고 학습을 저장하세요</Text>
+
+          <SocialButton label="Continue with Google" icon={<GoogleLogo />} onPress={() => run(signInWithGoogle)} />
+          <SocialButton dark label="Continue with Apple" icon={<Ionicons name="logo-apple" size={22} color="#fff" />} onPress={() => run(signInWithApple)} />
+
+          <View style={{ flexDirection: 'row', alignItems: 'center', marginVertical: 14 }}>
+            <View style={{ flex: 1, height: 1, backgroundColor: C.line }} />
+            <Text style={{ marginHorizontal: 10, color: C.muted, fontSize: 13 }}>or with email</Text>
+            <View style={{ flex: 1, height: 1, backgroundColor: C.line }} />
+          </View>
+
+          <Card style={{ padding: 16 }}>
+            <TextInput style={input} placeholder="Email" placeholderTextColor={C.muted} autoCapitalize="none" autoComplete="email" keyboardType="email-address" value={email} onChangeText={setEmail} />
+            <TextInput style={input} placeholder="Password" placeholderTextColor={C.muted} secureTextEntry autoComplete={mode === 'in' ? 'current-password' : 'new-password'} value={password} onChangeText={setPassword} onSubmitEditing={submit} />
+            <CTA label={mode === 'in' ? 'Sign in' : 'Create account'} arrow={false} disabled={busy} onPress={submit} style={{ marginTop: 4 }} />
+            <Pressable onPress={() => { setMode(mode === 'in' ? 'up' : 'in'); setMsg(null); }} style={{ marginTop: 12, alignItems: 'center' }}>
+              <Text style={{ color: C.coralText, fontSize: 14, fontWeight: '600' }}>{mode === 'in' ? 'New here? Create an account' : 'Already have an account? Sign in'}</Text>
+            </Pressable>
+          </Card>
+
+          {busy ? <ActivityIndicator color={C.coral} style={{ marginTop: 14 }} /> : null}
+          {msg ? <Text style={{ marginTop: 14, textAlign: 'center', color: msg.ok ? C.green : C.coralText, fontSize: 14 }}>{msg.text}</Text> : null}
+        </ScrollView>
+      </KeyboardAvoidingView>
+    </Screen>
+  );
+}

@@ -1,7 +1,8 @@
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import React, { createContext, useContext, useEffect, useRef, useState } from 'react';
 import { NL, TL } from './content';
-import { ensureUser, supabase } from './lib/supabase';
+import { useAuth } from './lib/auth';
+import { supabase } from './lib/supabase';
 
 export type Level = 'A1' | 'A2' | 'B1' | 'C1';
 export type State = {
@@ -34,42 +35,49 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
   const [ready, setReady] = useState(false);
 
   const userId = useRef<string | null>(null);
+  const local = useRef<State | null>(null);
+  const { session } = useAuth();
+  const uid = session?.user.id ?? null;
 
   useEffect(() => {
-    (async () => {
-      let local: State | null = null;
-      try {
-        const raw = await AsyncStorage.getItem(KEY);
-        if (raw) local = { ...initial, ...JSON.parse(raw) };
-      } catch {}
-      if (local) setS(local);
-      setReady(true);
+    AsyncStorage.getItem(KEY)
+      .then((raw) => { if (raw) { local.current = { ...initial, ...JSON.parse(raw) }; setS(local.current!); } })
+      .catch(() => {})
+      .finally(() => setReady(true));
+  }, []);
 
-      // Cloud sync with the jalakorea Supabase project. The cloud copy wins when it exists.
+  // Cloud sync with the jalakorea Supabase project for the signed-in user. The cloud copy wins when it exists.
+  useEffect(() => {
+    if (!ready) return;
+    if (!uid) {
+      if (userId.current) { userId.current = null; setS(initial); } // signed out: clear this device
+      return;
+    }
+    if (!supabase || userId.current === uid) return;
+    const sb = supabase;
+    (async () => {
       try {
-        const uid = await ensureUser();
-        if (!supabase || !uid) return;
-        const { data, error } = await supabase
-          .from('momoring_progress').select('state').eq('user_id', uid).maybeSingle();
+        const { data, error } = await sb.from('momoring_progress').select('state').eq('user_id', uid).maybeSingle();
         if (error) throw error;
         if (data?.state && Object.keys(data.state).length) setS({ ...initial, ...(data.state as Partial<State>) });
-        else await supabase.from('momoring_progress').upsert({ user_id: uid, state: local ?? initial });
+        else await sb.from('momoring_progress').upsert({ user_id: uid, state: local.current ?? initial });
         userId.current = uid;
       } catch (e) {
         console.warn('[supabase] sync failed:', (e as Error).message);
       }
     })();
-  }, []);
+  }, [uid, ready]);
 
   useEffect(() => {
     if (!ready) return;
+    local.current = s;
     AsyncStorage.setItem(KEY, JSON.stringify(s)).catch(() => {});
-    const uid = userId.current;
+    const id = userId.current;
     const sb = supabase;
-    if (!sb || !uid) return;
+    if (!sb || !id) return;
     const t = setTimeout(() => {
       sb.from('momoring_progress')
-        .upsert({ user_id: uid, state: s, updated_at: new Date().toISOString() })
+        .upsert({ user_id: id, state: s, updated_at: new Date().toISOString() })
         .then(({ error }) => { if (error) console.warn('[supabase] save failed:', error.message); });
     }, 1000);
     return () => clearTimeout(t);

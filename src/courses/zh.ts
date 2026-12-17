@@ -1,4 +1,4 @@
-// Chinese courses, weeks 1–3.
+// Chinese courses, weeks 1–3 (6 lessons each).
 //  - ZH_SPEAK: "General Chinese Beginning" (Speak with Locals goal)
 //  - ZH_EXAM:  "HSK 1 Beginning" (Exam Prep · HSK goal)
 // Each unit feeds the same 6-step lesson loop as the café chapter:
@@ -20,55 +20,6 @@ const build = (en: string, ko: string, answer: string[], extras: string[]): Buil
 const fill = (tpl: (string | null)[], ans: string[], distract: string[]): Fill => ({ tpl, ans, distract });
 const speak = (tokens: string[], r: string, en: string, ko: string): Speak => ({ tokens, r, m: g(en, ko), sep: '' });
 const N = (t: string, en: string, ko: string) => ({ t, m: g(en, ko) });
-
-/* ---------- shared bonus: karaoke ---------- */
-const KARAOKE: Unit = {
-  title: g('Bonus · Karaoke: Tone & Rhythm', '보너스 · 노래방: 성조와 리듬'),
-  chapterTitle: '一起唱吧！',
-  bonus: true,
-  words: [
-    W('心', 'xīn', 'heart', '마음'), W('你', 'nǐ', 'you', '너, 당신', pos.pron), W('我', 'wǒ', 'I, me', '나', pos.pron),
-    W('有', 'yǒu', 'to have', '있다, 가지다', pos.verb), W('多', 'duō', 'many, much', '많다', pos.adj), W('问', 'wèn', 'to ask', '묻다', pos.verb),
-  ],
-  listen: [
-    P('你好', 'nǐ hǎo → ní hǎo', 'hello', '안녕하세요'),
-    P('我有', 'wǒ yǒu → wó yǒu', 'I have', '나는 가지고 있어요'),
-    P('很好', 'hěn hǎo → hén hǎo', 'very good', '아주 좋아요'),
-    P('你的心', 'nǐ de xīn', 'your heart', '너의 마음'),
-  ],
-  builds: [
-    build("Let's sing together!", '같이 노래해요!', ['我们', '一起', '唱', '吧', '！'], ['你', '心']),
-    build('The moon represents my heart.', '달빛이 내 마음을 대신해요.', ['月亮', '代表', '我的', '心', '。'], ['你', '有']),
-  ],
-  fill: fill(['月亮', null, '我的', null, '。'], ['代表', '心'], ['有', '问']),
-  bubble: P('一起唱吧！', 'Yìqǐ chàng ba!', "Let's sing together!", '같이 노래해요!'),
-  dialogue: [
-    A('你会唱中文歌吗？', 'Nǐ huì chàng Zhōngwén gē ma?', 'Can you sing Chinese songs?', '중국 노래 부를 수 있어요?'),
-    B('我会唱一点儿！', 'Wǒ huì chàng yìdiǎnr!', 'I can sing a little!', '조금 부를 수 있어요!'),
-    A('我们一起唱《月亮代表我的心》吧！', 'Wǒmen yìqǐ chàng "Yuèliang dàibiǎo wǒ de xīn" ba!', "Let's sing 'The Moon Represents My Heart' together!", "같이 '월량대표아적심'을 불러요!"),
-    B('好！', 'Hǎo!', 'OK!', '좋아요!'),
-  ],
-  q: g("Which word means 'heart' (in the song title)?", "노래 제목에서 '마음'은 어느 단어예요?"),
-  speaks: [
-    speak(['你好，', '我', '很好！'], 'Nǐ hǎo, wǒ hěn hǎo! (ní hǎo, wǒ hén hǎo)', "Hi, I'm very well!", '안녕, 나는 아주 잘 지내!'),
-    speak(['月亮', '代表', '我的心。'], 'Yuèliang dàibiǎo wǒ de xīn.', 'The moon represents my heart.', '달빛이 내 마음을 대신해요.'),
-  ],
-  notes: [
-    {
-      h: g('Practice steps', '연습 순서'),
-      items: [
-        N('🎵 月亮代表我的心', 'Recommended track: The Moon Represents My Heart. Slow tempo, clear words, good for beginners.', '추천 곡: 월량대표아적심. 느리고 발음이 또렷해서 초보자에게 좋아요.'),
-        N('1 · Listen & follow pinyin (1x)', 'Focus on smooth vowel changes and the rhythm.', '모음이 부드럽게 이어지는 것과 리듬에 집중하세요.'),
-        N('2 · 你 我 的 问 有 多 心', 'Spot the HSK 1 words you know in the lyrics.', '가사에서 아는 HSK 1 단어를 찾아보세요.'),
-        N('3 · Sing-along / shadowing (2x)', 'Read the chorus aloud first, then sing along. Keep it smooth; do not stress every syllable.', '후렴을 먼저 소리 내어 읽고 따라 부르세요. 음절마다 힘주지 말고 자연스럽게.'),
-      ],
-    },
-    {
-      h: g('Tone rule', '성조 규칙'),
-      items: [N('3 + 3 → 2 + 3', 'Two 3rd tones in a row: the first one becomes a 2nd tone. nǐ hǎo sounds like ní hǎo.', '3성이 두 번 이어지면 앞의 것은 2성으로 읽어요. nǐ hǎo → ní hǎo')],
-    },
-  ],
-};
 
 /* ---------- General Chinese (Speak with Locals) ---------- */
 export const ZH_SPEAK: Unit[] = [
@@ -304,7 +255,6 @@ export const ZH_SPEAK: Unit[] = [
       ],
     }],
   },
-  KARAOKE,
 ];
 
 /* ---------- HSK 1 (Exam Prep) ---------- */
@@ -581,5 +531,4 @@ export const ZH_EXAM: Unit[] = [
       ],
     }],
   },
-  KARAOKE,
 ];

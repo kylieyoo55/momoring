@@ -2,7 +2,9 @@ import { StatusBar } from 'expo-status-bar';
 import React, { useEffect, useMemo, useState } from 'react';
 import { ActivityIndicator, BackHandler, View } from 'react-native';
 import { SafeAreaProvider } from 'react-native-safe-area-context';
+import { AuthProvider, useAuth } from './src/lib/auth';
 import { Nav, NavCtx, Route } from './src/nav';
+import { LoginScreen } from './src/screens/Login';
 import { CompleteScreen, LessonScreen } from './src/screens/Lesson';
 import { HomeScreen, PathScreen, ProfileScreen, ReviewScreen, TryoutScreen } from './src/screens/Main';
 import { GoalScreen, LanguageScreen, LevelScreen, LevelTestScreen, NativeScreen } from './src/screens/Onboarding';
@@ -12,6 +14,7 @@ import { ToastHost } from './src/ui';
 
 function Router() {
   const { s, ready } = useStore();
+  const auth = useAuth();
   const [stack, setStack] = useState<Route[]>([]);
 
   useEffect(() => {
@@ -38,7 +41,8 @@ function Router() {
   }, [stack, nav]);
 
   const r = nav.route;
-  if (!ready || !r) return <View style={{ flex: 1, backgroundColor: C.bg, alignItems: 'center', justifyContent: 'center' }}><ActivityIndicator color={C.coral} /></View>;
+  if (auth.ready && auth.enabled && !auth.session) return <View style={{ flex: 1 }}><LoginScreen /><ToastHost /></View>;
+  if (!ready || !auth.ready || !r) return <View style={{ flex: 1, backgroundColor: C.bg, alignItems: 'center', justifyContent: 'center' }}><ActivityIndicator color={C.coral} /></View>;
 
   let screen: React.ReactNode = null;
   switch (r.name) {
@@ -60,10 +64,12 @@ function Router() {
 export default function App() {
   return (
     <SafeAreaProvider>
-      <StoreProvider>
-        <StatusBar style="dark" />
-        <Router />
-      </StoreProvider>
+      <AuthProvider>
+        <StoreProvider>
+          <StatusBar style="dark" />
+          <Router />
+        </StoreProvider>
+      </AuthProvider>
     </SafeAreaProvider>
   );
 }
