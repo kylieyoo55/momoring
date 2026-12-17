@@ -4,6 +4,7 @@ import React, { useEffect, useMemo, useState } from 'react';
 import { Pressable, ScrollView, Text, View, useWindowDimensions } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { lessonBuilds } from '../builds';
+import { pinyin } from '../pinyin';
 import { Build, G, Lang, NL, STEP_KEYS, Unit } from '../content';
 import { useCourse } from '../course';
 import { tr } from '../i18n';
@@ -140,7 +141,8 @@ export function LessonScreen({ step, mode = 'lesson', target = 0 }: { step: numb
   const report = (correct: boolean, correctText: string, word?: number) => {
     playSfx(correct ? 'correct' : 'wrong', s.sound);
     setOk(correct);
-    setAnswer(correctText);
+    const py = cur.code === 'zh' ? pinyin(correctText) : '';
+    setAnswer(py ? `${correctText}\n${py}` : correctText);
     setTally((t) => ({ xp: t.xp + (correct ? XP[ex.k] : 0), right: t.right + (correct ? 1 : 0), total: t.total + 1 }));
     if (!correct) {
       setLives((l) => l - 1);
@@ -335,6 +337,7 @@ function Scene({ L, nl }: { L: Lang; nl: NL }) {
       )}
       <View style={{ position: 'absolute', left: '4%', top: '10%', backgroundColor: '#fff', borderRadius: 14, paddingHorizontal: 12, paddingVertical: 8, minWidth: '38%', maxWidth: '70%', ...shadow }}>
         <Text style={{ fontSize: 19, fontWeight: '700', color: C.text }}>{L.bubble.t}</Text>
+        {L.code === 'zh' && L.bubble.r ? <Text style={{ fontSize: 12.5, color: C.coralText }}>{L.bubble.r}</Text> : null}
         <Text style={{ fontSize: 12.5, color: C.sub }}>({L.bubble.m[nl]})</Text>
       </View>
     </View>
@@ -366,7 +369,7 @@ function Dialogue({ L, nl, chrome, opts, ok, report, next, footer }: P & { opts:
         <Text style={{ marginHorizontal: 18, marginTop: 8, marginBottom: 10, fontSize: 16, fontWeight: '600', color: C.text }}>{L.q ? L.q[nl] : tr('whatOrder', nl)}</Text>
         <View style={{ paddingHorizontal: 18 }}>
           {opts.map((o, k) => (
-            <Option key={o} n={k + 1} title={L.words[o].m[nl]} sub={L.words[o].t}
+            <Option key={o} n={k + 1} title={L.words[o].m[nl]} sub={L.code === 'zh' && L.words[o].r ? `${L.words[o].t} · ${L.words[o].r}` : L.words[o].t}
               state={picked === null ? 'idle' : o === 0 ? 'correct' : picked === o ? 'wrong' : 'dim'}
               onPress={() => { if (picked !== null) return; setPicked(o); report(o === 0, L.words[0].m[nl]); }} />
           ))}
@@ -417,7 +420,13 @@ function FillBlank({ L, nl, chrome, ok, report, next, footer }: P) {
               {row.map((pc, k) => {
                 if ('text' in pc) {
                   const t = pc.text;
-                  return <Text key={k} style={{ fontSize: 22, color: C.text, fontWeight: '600', marginLeft: /^\s/.test(t) ? 8 : 0, marginRight: /\s$/.test(t) ? 8 : 0 }}>{t.trim()}</Text>;
+                  const py = L.code === 'zh' && !/[a-zA-Zāáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜü]/.test(t) ? pinyin(t) : '';
+                  return (
+                    <View key={k} style={{ marginLeft: /^\s/.test(t) ? 8 : 0, marginRight: /\s$/.test(t) ? 8 : 0, alignItems: 'center' }}>
+                      {py ? <Text style={{ fontSize: 11.5, color: C.sub }}>{py}</Text> : null}
+                      <Text style={{ fontSize: 22, color: C.text, fontWeight: '600' }}>{t.trim()}</Text>
+                    </View>
+                  );
                 }
                 const v = sel[pc.blank];
                 const active = ok === null && pc.blank === nextBlank;
@@ -436,7 +445,7 @@ function FillBlank({ L, nl, chrome, ok, report, next, footer }: P) {
           {chips.map((c, k) => {
             // a chip can be used as many times as it appears among the chips
             const left = chips.filter((x) => x === c).length - sel.filter((x) => x === c).length;
-            return <Block key={k} text={c} big used={left <= 0} onPress={() => ok === null && !full && left > 0 && setSel([...sel, c])} />;
+            return <Block key={k} text={c} sub={L.code === 'zh' ? pinyin(c) : undefined} big used={left <= 0} onPress={() => ok === null && !full && left > 0 && setSel([...sel, c])} />;
           })}
         </View>
       </Body>
@@ -451,6 +460,7 @@ function Builder({ L, nl, chrome, b, B: given, ok, report, next, footer }: P & {
   const pool = useMemo(() => shuffle([...B.answer, ...B.extras].map((t, id) => ({ t, id }))), [B]);
   const [sel, setSel] = useState<number[]>([]);
   const join = (ts: string[]) => ts.join(L.code === 'zh' || L.code === 'ja' ? '' : ' ');
+  const zh = L.code === 'zh';
   const check = () => report(join(sel.map((id) => pool.find((x) => x.id === id)!.t)) === join(B.answer), join(B.answer));
   return (
     <>
@@ -459,10 +469,10 @@ function Builder({ L, nl, chrome, b, B: given, ok, report, next, footer }: P & {
         <Text style={{ textAlign: 'center', marginTop: 14, fontSize: 15.5, color: C.text }}>{L.buildQ && !B.auto ? L.buildQ[nl] : tr('translate', nl)}</Text>
         <Text style={{ textAlign: 'center', marginTop: 4, fontSize: 22, fontWeight: '800', color: C.text, paddingHorizontal: 18 }}>"{(B.prompt as G)[nl]}"</Text>
         <Card style={{ marginHorizontal: 18, marginTop: 12, padding: 12, minHeight: 74, flexDirection: 'row', flexWrap: 'wrap', alignContent: 'flex-start' }}>
-          {sel.map((id) => <Block key={id} text={pool.find((x) => x.id === id)!.t} onPress={() => ok === null && setSel(sel.filter((x) => x !== id))} />)}
+          {sel.map((id) => <Block key={id} text={pool.find((x) => x.id === id)!.t} sub={zh ? pinyin(pool.find((x) => x.id === id)!.t) : undefined} onPress={() => ok === null && setSel(sel.filter((x) => x !== id))} />)}
         </Card>
         <View style={{ flexDirection: 'row', flexWrap: 'wrap', paddingHorizontal: 18, marginTop: 16 }}>
-          {pool.map((x) => <Block key={x.id} text={x.t} filled={sel.includes(x.id)} onPress={() => ok === null && !sel.includes(x.id) && setSel([...sel, x.id])} />)}
+          {pool.map((x) => <Block key={x.id} text={x.t} sub={zh ? pinyin(x.t) : undefined} filled={sel.includes(x.id)} onPress={() => ok === null && !sel.includes(x.id) && setSel([...sel, x.id])} />)}
         </View>
       </Body>
       {footer(<CTA label="Check / Continue" arrow={false} disabled={!sel.length} onPress={ok === null ? check : next} />)}
@@ -565,7 +575,7 @@ export function CompleteScreen({ xp, acc, step, mode }: { xp: number; acc: numbe
             <View key={w.t} style={{ flexDirection: 'row', alignItems: 'center', paddingVertical: 6 }}>
               <View style={{ flex: 1 }}>
                 <Text style={{ fontSize: 18, fontWeight: '700', color: C.text }}>{w.t}</Text>
-                <Text style={{ fontSize: 13, color: C.sub }}>{w.m[nl]}</Text>
+                <Text style={{ fontSize: 13, color: C.sub }}>{L.code === 'zh' && w.r ? `${w.r} · ` : ''}{w.m[nl]}</Text>
               </View>
               <SpeakerBtn onPress={() => say(w.t, L.tts)} size={32} />
             </View>

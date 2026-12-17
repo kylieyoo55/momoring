@@ -251,11 +251,13 @@ export function Option({ n, title, sub, state = 'idle', onPress, right, tag }: {
 }
 
 /** Word block used by the sentence builder. */
-export function Block({ text, onPress, used, filled, big }: { text: string; onPress?: () => void; used?: boolean; filled?: boolean; big?: boolean }) {
+/** A word block. `sub` is a small reading (pinyin) shown above the text. */
+export function Block({ text, sub, onPress, used, filled, big }: { text: string; sub?: string; onPress?: () => void; used?: boolean; filled?: boolean; big?: boolean }) {
   return (
     <Tap onPress={used ? undefined : onPress} style={{ marginRight: 8, marginBottom: 8 }}>
       <View style={[st.block, big && { minWidth: 44, paddingVertical: 9 }, filled && { backgroundColor: '#FCDCD5', borderColor: '#F6AFA3' }, used && { backgroundColor: '#F4EEEC', borderColor: '#F4EEEC' }]}>
-        <Text style={{ fontSize: big ? 20 : 17, color: used ? 'transparent' : filled ? C.coralText : C.text, fontWeight: '500' }}>{text}</Text>
+        {sub ? <Text style={{ fontSize: 11.5, color: used ? 'transparent' : C.sub, textAlign: 'center', marginBottom: 1 }}>{sub}</Text> : null}
+        <Text style={{ fontSize: big ? 20 : 17, color: used ? 'transparent' : filled ? C.coralText : C.text, fontWeight: '500', textAlign: 'center' }}>{text}</Text>
       </View>
     </Tap>
   );

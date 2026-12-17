@@ -29,7 +29,7 @@ function syllables(py: string): number {
 }
 
 /** Chinese: group the characters by the word spacing of the pinyin. Null when they don't line up. */
-function splitZh(t: string, r: string): string[] | null {
+export function splitZh(t: string, r: string): string[] | null {
   const words = r.split(/[\s,，.。!！?？;；:：…"“”]+/).filter(Boolean);
   const chars = [...t];
   const out: string[] = [];
