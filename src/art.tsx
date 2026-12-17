@@ -2,14 +2,40 @@
 import { Ionicons } from '@expo/vector-icons';
 import { LinearGradient } from 'expo-linear-gradient';
 import React from 'react';
-import { Image, Text, View } from 'react-native';
+import { Image, StyleSheet, Text, View } from 'react-native';
+import Svg, { Circle, G, Path, Rect } from 'react-native-svg';
 import { Lang, NL } from './content';
 import { IMG, ImgKey } from './images';
 import { C } from './theme';
 import { Mascot } from './ui';
 
 export function Flag({ k, h = 14 }: { k: ImgKey; h?: number }) {
+  if (k === 'flag_kr') return <KoreaFlag h={h} />;
   return <Image source={IMG[k].src} style={{ height: h, width: h * IMG[k].ar, borderRadius: 2 }} />;
+}
+
+/** Taegukgi drawn to the official proportions (3:2), so it stays sharp at every size. */
+const BARS = ['M-6-25H6', 'M-6-22H6', 'M-6-19H6', 'M-6 19H6', 'M-6 22H6', 'M-6 25H6'].join('');
+function KoreaFlag({ h }: { h: number }) {
+  return (
+    <View style={{ height: h, width: h * 1.5, borderRadius: 2, overflow: 'hidden', borderWidth: StyleSheet.hairlineWidth, borderColor: '#D5D5D5' }}>
+      <Svg width="100%" height="100%" viewBox="-36 -24 72 48">
+        <Rect x={-36} y={-24} width={72} height={48} fill="#fff" />
+        {/* ☰ top-left, ☷ bottom-right, taegeuk */}
+        <G transform="rotate(-56.3099325)">
+          <Path d={BARS} stroke="#000" strokeWidth={2} />
+          <Path d="M0 17v10" stroke="#fff" strokeWidth={1} />
+          <Circle r={12} fill="#CD2E3A" />
+          <Path d="M0-12A6 6 0 0 0 0 0A6 6 0 0 1 0 12A12 12 0 0 1 0-12Z" fill="#0047A0" />
+        </G>
+        {/* ☵ bottom-left, ☲ top-right */}
+        <G transform="rotate(-123.6900675)">
+          <Path d={BARS} stroke="#000" strokeWidth={2} />
+          <Path d="M0-23.5v3M0 17v3.5M0 23.5v3" stroke="#fff" strokeWidth={1} />
+        </G>
+      </Svg>
+    </View>
+  );
 }
 
 export function Bubble({ text, style, big }: { text: string; style: object; big?: boolean }) {
