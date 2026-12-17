@@ -327,8 +327,10 @@ function Scene({ L, nl }: { L: Lang; nl: NL }) {
   return (
     <View style={{ marginHorizontal: 18, marginTop: 12, borderRadius: 20, overflow: 'hidden', ...shadow }}>
       {L.img.cafe ? <Img k={L.img.cafe} width="100%" /> : (
-        <LinearGradient colors={['#FBE1D3', '#F6C9B5']} style={{ alignItems: 'flex-end', paddingTop: 40 }}>
-          <Img k={L.img.listen} width="78%" />
+        <LinearGradient colors={['#FBE1D3', '#F6C9B5']} style={{ height: 190, alignItems: 'flex-end', justifyContent: 'flex-end', paddingRight: '6%' }}>
+          {/* the cut-out picture ends at its waist: sit it on the bottom edge and fade that edge out */}
+          <Img k={L.img.listen} width={Math.round(170 * IMG[L.img.listen].ar)} />
+          <LinearGradient colors={['rgba(246,201,181,0)', '#F6C9B5']} style={{ position: 'absolute', left: 0, right: 0, bottom: 0, height: 46 }} />
         </LinearGradient>
       )}
       <View style={{ position: 'absolute', left: '4%', top: '10%', backgroundColor: '#fff', borderRadius: 14, paddingHorizontal: 12, paddingVertical: 8, minWidth: '38%', maxWidth: '70%', ...shadow }}>
@@ -384,34 +386,58 @@ function FillBlank({ L, nl, chrome, ok, report, next, footer }: P) {
   const full = sel.length === nBlank;
   const sentence = (vals: string[]) => { let b = 0; return f.tpl.map((x) => (x === null ? vals[b++] ?? '' : x)).join(L.code === 'zh' || L.code === 'ja' ? '' : ' ').replace(' ,', ',').replace(' .', '.'); };
   const check = () => report(sel.every((v, k) => v === f.ans[k]), sentence(f.ans));
-  let b = 0;
+
+  // Lay the template out as rows (" · " starts a new one). A blank sits right against the letters
+  // next to it, so "[zh]ī 知" reads as one word; spaces in the template become gaps.
+  type Piece = { text: string } | { blank: number };
+  const rows: Piece[][] = [[]];
+  let nb = 0;
+  for (const x of f.tpl) {
+    if (x === null) { rows[rows.length - 1].push({ blank: nb++ }); continue; }
+    x.split(/\s*·\s*/).forEach((part, k) => {
+      if (k > 0) rows.push([]);
+      if (part) rows[rows.length - 1].push({ text: part });
+    });
+  }
+  const live = rows.filter((r) => r.length);
+  const nextBlank = sel.length; // the blank the next chip goes into
   return (
     <>
       <TopBar {...chrome} />
       <Body>
         <Scene L={L} nl={nl} />
-        <Text style={{ marginHorizontal: 18, marginTop: 16, fontSize: 16.5, fontWeight: '600', color: C.text }}>{L.fillQ ? L.fillQ[nl] : tr('completeOrder', nl)}</Text>
-        <View style={{ flexDirection: 'row', flexWrap: 'wrap', paddingHorizontal: 18, marginTop: 12 }}>
-          {chips.map((c, k) => <Block key={k} text={c} big used={sel.includes(c)} onPress={() => ok === null && !full && setSel([...sel, c])} />)}
+        <Text style={{ marginHorizontal: 18, marginTop: 16, fontSize: 16.5, fontWeight: '700', color: C.text }}>{L.fillQ ? L.fillQ[nl] : tr('completeOrder', nl)}</Text>
+        <Pressable onPress={() => say(sentence(f.ans), L.tts)} style={{ flexDirection: 'row', alignItems: 'center', marginHorizontal: 18, marginTop: 6 }}>
+          <Ionicons name="volume-high" size={18} color={C.coral} />
+          <Text style={{ marginLeft: 6, fontSize: 14, color: C.sub }}>{nl === 'ko' ? '소리를 듣고 빈칸에 알맞은 조각을 골라요' : 'Listen, then tap the piece that fits each blank'}</Text>
+        </Pressable>
+        <View style={{ paddingHorizontal: 18, marginTop: 12 }}>
+          {live.map((row, r) => (
+            <Card key={r} style={{ flexDirection: 'row', flexWrap: 'wrap', alignItems: 'center', paddingVertical: 12, paddingHorizontal: 14, marginBottom: 8 }}>
+              {row.map((pc, k) => {
+                if ('text' in pc) {
+                  const t = pc.text;
+                  return <Text key={k} style={{ fontSize: 22, color: C.text, fontWeight: '600', marginLeft: /^\s/.test(t) ? 8 : 0, marginRight: /\s$/.test(t) ? 8 : 0 }}>{t.trim()}</Text>;
+                }
+                const v = sel[pc.blank];
+                const active = ok === null && pc.blank === nextBlank;
+                return (
+                  <Pressable key={k} onPress={() => ok === null && v && setSel(sel.slice(0, pc.blank))}
+                    style={{ minWidth: 48, height: 40, paddingHorizontal: 8, marginHorizontal: 2, borderRadius: 10, alignItems: 'center', justifyContent: 'center',
+                      borderWidth: 2, borderStyle: v ? 'solid' : 'dashed', borderColor: v ? '#F7C1B7' : active ? C.coral : '#D9CBC6', backgroundColor: v ? '#FDE2DC' : active ? '#FFF5F2' : '#fff' }}>
+                    <Text style={{ fontSize: 20, color: v ? C.coralText : C.muted, fontWeight: '700' }}>{v ?? '?'}</Text>
+                  </Pressable>
+                );
+              })}
+            </Card>
+          ))}
         </View>
-        <View style={{ flexDirection: 'row', flexWrap: 'wrap', alignItems: 'flex-end', paddingHorizontal: 18, marginTop: 6 }}>
-          {f.tpl.map((x, k) => {
-            if (x !== null) return <Text key={k} style={{ fontSize: 18, color: C.text, marginRight: 6, marginBottom: 6 }}>{x}</Text>;
-            const idx = b++;
-            const v = sel[idx];
-            return (
-              <Pressable key={k} onPress={() => ok === null && v && setSel(sel.filter((_, j) => j !== idx))}
-                style={{ minWidth: 92, borderBottomWidth: 2, borderBottomColor: '#D9CBC6', marginRight: 8, marginBottom: 6, paddingBottom: 3, alignItems: 'center' }}>
-                <Text style={{ fontSize: 18, color: C.coralText, fontWeight: '600' }}>{v ?? ' '}</Text>
-              </Pressable>
-            );
+        <View style={{ flexDirection: 'row', flexWrap: 'wrap', paddingHorizontal: 18, marginTop: 6 }}>
+          {chips.map((c, k) => {
+            // a chip can be used as many times as it appears among the chips
+            const left = chips.filter((x) => x === c).length - sel.filter((x) => x === c).length;
+            return <Block key={k} text={c} big used={left <= 0} onPress={() => ok === null && !full && left > 0 && setSel([...sel, c])} />;
           })}
-          <Text style={{ fontSize: 24, color: C.text, fontWeight: '700', marginBottom: 4, marginLeft: 'auto' }}>?</Text>
-        </View>
-        <View style={{ flexDirection: 'row', justifyContent: 'center', marginTop: 16 }}>
-          <RoundIcon name="volume-high" size={52} onPress={() => say(sentence(f.ans), L.tts)} />
-          <View style={{ width: 18 }} />
-          <RoundIcon name="mic" size={52} onPress={() => say(sentence(sel.length ? sel : f.ans), L.tts)} />
         </View>
       </Body>
       {footer(<CTA label="Check / Continue" arrow={false} disabled={!full} onPress={ok === null ? check : next} />)}
