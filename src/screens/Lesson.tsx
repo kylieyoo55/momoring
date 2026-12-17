@@ -3,7 +3,8 @@ import { LinearGradient } from 'expo-linear-gradient';
 import React, { useEffect, useMemo, useState } from 'react';
 import { Pressable, ScrollView, Text, View, useWindowDimensions } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
-import { G, Lang, NL, STEP_KEYS, Unit } from '../content';
+import { lessonBuilds } from '../builds';
+import { Build, G, Lang, NL, STEP_KEYS, Unit } from '../content';
 import { useCourse } from '../course';
 import { tr } from '../i18n';
 import { IMG, ImgKey } from '../images';
@@ -20,7 +21,7 @@ type Ex = (
   | { k: 'listen'; a: number; opts: number[] }
   | { k: 'dialogue'; opts: number[] }
   | { k: 'fill' }
-  | { k: 'build'; b: number }
+  | { k: 'build'; b: number; B?: Build }
   | { k: 'speak'; sp: number }
 ) & { u?: number }; // u: the course lesson the question comes from (skip test only)
 
@@ -43,7 +44,7 @@ function skipItems(units: Unit[], target: number): Ex[] {
   return shuffle(pool).slice(0, SKIP_QUESTIONS);
 }
 
-function buildItems(step: number, mode: Mode, missed: number[], units: Unit[] | null, target: number): Ex[] {
+function buildItems(step: number, mode: Mode, missed: number[], units: Unit[] | null, target: number, L: Lang, u: number): Ex[] {
   if (mode === 'skip') return skipItems(units ?? [], target);
   if (mode === 'review') return (missed.length ? missed : [0, 1, 2, 3]).map(wordQ);
   if (mode === 'mock') return [listenQ(0), wordQ(1), wordQ(3), { k: 'build', b: 0 }, listenQ(2), wordQ(4), { k: 'fill' }, listenQ(3), wordQ(5), { k: 'build', b: 1 }];
@@ -51,7 +52,7 @@ function buildItems(step: number, mode: Mode, missed: number[], units: Unit[] | 
     case 0: return [{ k: 'flash', w: 0 }, { k: 'flash', w: 1 }, { k: 'flash', w: 2 }, wordQ(0), wordQ(1), wordQ(2), { k: 'flash', w: 3 }, { k: 'flash', w: 4 }, { k: 'flash', w: 5 }, wordQ(3), wordQ(4), wordQ(5)];
     case 1: return [listenQ(0), listenQ(2), ...shuffle([0, 1, 2, 3, 4, 5]).slice(0, 4).map(wordQ)];
     case 2: return [{ k: 'dialogue', opts: [0, 1, 2, 3] }, { k: 'fill' }];
-    case 3: return [{ k: 'build', b: 0 }, { k: 'build', b: 1 }];
+    case 3: return lessonBuilds(L, (units ?? []).slice(0, u)).map((B, b) => ({ k: 'build', b, B }));
     case 4: return [{ k: 'speak', sp: 0 }, { k: 'speak', sp: 1 }];
     default: return shuffle([listenQ(1), wordQ(0), wordQ(2), wordQ(5), { k: 'build', b: 0 }, { k: 'fill' }, listenQ(3), { k: 'build', b: 1 }]);
   }
@@ -117,9 +118,9 @@ export function LessonScreen({ step, mode = 'lesson', target = 0 }: { step: numb
   const nav = useNav();
   const ins = useSafeAreaInsets();
   const nl: NL = s.nl ?? 'en';
-  const { L: cur, base, units, ck, key } = useCourse();
+  const { L: cur, base, units, u: unitIdx, ck, key } = useCourse();
   const [seed, setSeed] = useState(0);
-  const items = useMemo(() => buildItems(step, mode, s.missed[key] ?? [], units, target), [step, mode, seed]); // eslint-disable-line react-hooks/exhaustive-deps
+  const items = useMemo(() => buildItems(step, mode, s.missed[key] ?? [], units, target, cur, unitIdx), [step, mode, seed]); // eslint-disable-line react-hooks/exhaustive-deps
   const [i, setI] = useState(0);
   const [lives, setLives] = useState(mode === 'skip' ? SKIP_LIVES : 5);
   const [ok, setOk] = useState<boolean | null>(null);
@@ -205,7 +206,7 @@ export function LessonScreen({ step, mode = 'lesson', target = 0 }: { step: numb
       {ex.k === 'listen' && <Listen {...p} a={ex.a} opts={ex.opts} />}
       {ex.k === 'dialogue' && <Dialogue {...p} opts={ex.opts} />}
       {ex.k === 'fill' && <FillBlank {...p} />}
-      {ex.k === 'build' && <Builder {...p} b={ex.b} />}
+      {ex.k === 'build' && <Builder {...p} b={ex.b} B={ex.B} />}
       {ex.k === 'speak' && <SpeakEx {...p} sp={ex.sp} />}
     </View>
   );
@@ -419,8 +420,8 @@ function FillBlank({ L, nl, chrome, ok, report, next, footer }: P) {
 }
 
 /* sentence builder */
-function Builder({ L, nl, chrome, b, ok, report, next, footer }: P & { b: number }) {
-  const B = L.builds[b];
+function Builder({ L, nl, chrome, b, B: given, ok, report, next, footer }: P & { b: number; B?: Build }) {
+  const B = given ?? L.builds[b];
   const pool = useMemo(() => shuffle([...B.answer, ...B.extras].map((t, id) => ({ t, id }))), [B]);
   const [sel, setSel] = useState<number[]>([]);
   const join = (ts: string[]) => ts.join(L.code === 'zh' || L.code === 'ja' ? '' : ' ');
@@ -429,7 +430,7 @@ function Builder({ L, nl, chrome, b, ok, report, next, footer }: P & { b: number
     <>
       <Body>
         <MascotHeader {...chrome} img={L.img.peek} />
-        <Text style={{ textAlign: 'center', marginTop: 14, fontSize: 15.5, color: C.text }}>{L.buildQ ? L.buildQ[nl] : tr('translate', nl)}</Text>
+        <Text style={{ textAlign: 'center', marginTop: 14, fontSize: 15.5, color: C.text }}>{L.buildQ && !B.auto ? L.buildQ[nl] : tr('translate', nl)}</Text>
         <Text style={{ textAlign: 'center', marginTop: 4, fontSize: 22, fontWeight: '800', color: C.text, paddingHorizontal: 18 }}>"{(B.prompt as G)[nl]}"</Text>
         <Card style={{ marginHorizontal: 18, marginTop: 12, padding: 12, minHeight: 74, flexDirection: 'row', flexWrap: 'wrap', alignContent: 'flex-start' }}>
           {sel.map((id) => <Block key={id} text={pool.find((x) => x.id === id)!.t} onPress={() => ok === null && setSel(sel.filter((x) => x !== id))} />)}

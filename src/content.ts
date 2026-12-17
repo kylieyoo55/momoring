@@ -12,7 +12,7 @@ export type G = Record<NL, string>;
 
 export type Word = { t: string; r: string; m: G; pos: G };
 export type Phrase = { t: string; r: string; m: G };
-export type Build = { prompt: G; answer: string[]; extras: string[] };
+export type Build = { prompt: G; answer: string[]; extras: string[]; auto?: boolean }; // auto: made from another sentence, see builds.ts
 export type Fill = { tpl: (string | null)[]; ans: string[]; distract: string[] };
 export type Speak = { tokens: string[]; r: string; m: G; sep: string };
 
