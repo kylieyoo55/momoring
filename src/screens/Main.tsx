@@ -118,7 +118,7 @@ export function HomeScreen() {
         {/* today's lesson */}
         <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={{ paddingHorizontal: 16, paddingVertical: 16 }}>
           <Card style={{ width: 300, padding: 18, marginRight: 12 }}>
-            <Text style={{ fontSize: 14, fontWeight: '600', color: C.text }}>Today's Lesson • {lessonLabel(unit, u)}</Text>
+            <Text style={{ fontSize: 14, fontWeight: '600', color: C.text }}>Today's Lesson • {lessonLabel(unit)}</Text>
             <View style={{ alignSelf: 'flex-start', marginTop: 6, backgroundColor: isExam ? '#EDE5FB' : C.coralSoft, borderRadius: 8, paddingHorizontal: 8, paddingVertical: 3 }}>
               <Text style={{ fontSize: 12, fontWeight: '700', color: isExam ? '#7A55D4' : C.coralText }}>{isExam ? `Exam Prep · ${exam}` : 'Speak with Locals'}</Text>
             </View>
@@ -132,7 +132,7 @@ export function HomeScreen() {
           </Card>
           {nextUnit ? (
             <Card style={{ width: 300, padding: 18 }}>
-              <Text style={{ fontSize: 14, fontWeight: '600', color: C.coralText }}>Next • {lessonLabel(nextUnit, u + 1)}</Text>
+              <Text style={{ fontSize: 14, fontWeight: '600', color: C.coralText }}>Next • {lessonLabel(nextUnit)}</Text>
               <Text style={{ fontSize: 24, fontWeight: '800', color: C.text, marginTop: 8 }}>{nextUnit.chapterTitle}</Text>
               <Text style={{ fontSize: 15, color: C.sub, marginTop: 6 }}>{nextUnit.title[nl]}</Text>
             </Card>
@@ -214,7 +214,7 @@ export function PathScreen() {
             <Mascot k={L.img.wave} width={128} style={{ position: 'absolute', left: -2, bottom: -14 }} />
           </View>
           <View style={{ flex: 1, paddingRight: 14, paddingTop: 14 }}>
-            <Text style={{ color: C.coralText, fontSize: 14.5 }}>{lessonLabel(unit, u)}{unit?.week ? ` · Week ${unit.week}` : ''}</Text>
+            <Text style={{ color: C.coralText, fontSize: 14.5 }}>{lessonLabel(unit)}{unit?.week ? ` · Week ${unit.week}` : ''}</Text>
             <Text style={{ fontSize: 20, fontWeight: '700', color: C.text, marginTop: 2 }}>{L.chapterTitle}</Text>
             {unit ? <Text style={{ fontSize: 13, color: C.sub }}>{unit.title[nl]}</Text> : L.code !== 'en' ? <Text style={{ fontSize: 13, color: C.sub }}>{nl === 'ko' ? '카페에서 주문하기' : 'Ordering at a Café!'}</Text> : null}
             <View style={{ flexDirection: 'row', alignItems: 'center', marginTop: 8 }}>
@@ -225,8 +225,18 @@ export function PathScreen() {
         </Card>
 
         {units ? <LessonPicker units={units} u={u} ck={ck} /> : null}
-        <PathMap key={u} done={done} sub={L.stepSub} onOpen={(i) => nav.push({ name: 'lesson', step: i })} />
-        {L.notes?.length ? <Notes notes={L.notes} /> : null}
+        {unit?.soon ? (
+          <Card style={{ marginHorizontal: 16, marginTop: 14, padding: 22, alignItems: 'center' }}>
+            <Ionicons name="construct-outline" size={30} color={C.coral} />
+            <Text style={{ fontSize: 17, fontWeight: '700', color: C.text, marginTop: 8 }}>{nl === 'ko' ? '준비 중인 레슨이에요' : 'This lesson is coming soon'}</Text>
+            <Text style={{ fontSize: 13.5, color: C.sub, marginTop: 4, textAlign: 'center' }}>{unit.title[nl]}</Text>
+          </Card>
+        ) : (
+          <>
+            <PathMap key={u} done={done} sub={L.stepSub} onOpen={(i) => nav.push({ name: 'lesson', step: i })} />
+            {L.notes?.length ? <Notes notes={L.notes} /> : null}
+          </>
+        )}
       </ScrollView>
       <TabBar tab="learn" />
     </View>
@@ -274,7 +284,7 @@ function PathMap({ done, sub, onOpen }: { done: number; sub: string[] | null; on
 }
 
 /* ---------- course lessons (e.g. Chinese General / HSK 1) ---------- */
-const lessonLabel = (unit: Unit | null, u: number) => (unit ? `Lesson ${u + 1}` : 'Chapter 1');
+const lessonLabel = (unit: Unit | null) => (unit ? unit.label : 'Chapter 1');
 
 function LessonPicker({ units, u, ck }: { units: Unit[]; u: number; ck: string }) {
   const { s, set } = useStore();
@@ -286,13 +296,14 @@ function LessonPicker({ units, u, ck }: { units: Unit[]; u: number; ck: string }
       <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={{ paddingHorizontal: 14, paddingVertical: 10 }}>
         {units.map((x, i) => {
           const on = i === u;
-          const finished = (s.progress[prefix + i] ?? 0) >= 6;
+          const finished = (s.progress[prefix + x.id] ?? 0) >= 6;
           return (
             <Tap key={i} onPress={() => set({ unit: { ...s.unit, [ck]: i } })} style={{ marginHorizontal: 4 }}>
-              <View style={{ width: 150, padding: 12, borderRadius: 16, backgroundColor: on ? C.coral : '#fff', borderWidth: 1, borderColor: on ? C.coral : C.line, ...shadow }}>
+              <View style={{ width: 150, padding: 12, borderRadius: 16, backgroundColor: on ? C.coral : '#fff', borderWidth: 1, borderColor: on ? C.coral : C.line, opacity: x.soon && !on ? 0.6 : 1, ...shadow }}>
                 <View style={{ flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' }}>
-                  <Text style={{ fontSize: 12, fontWeight: '700', color: on ? '#fff' : C.coralText }}>{lessonLabel(x, i)}{x.week ? ` · W${x.week}` : ''}</Text>
+                  <Text style={{ fontSize: 12, fontWeight: '700', color: on ? '#fff' : C.coralText }}>{lessonLabel(x)}{x.week ? ` · W${x.week}` : ''}</Text>
                   {finished ? <Ionicons name="checkmark-circle" size={16} color={on ? '#fff' : C.green} /> : null}
+                  {x.soon ? <Ionicons name="time-outline" size={15} color={on ? '#fff' : C.muted} /> : null}
                 </View>
                 <Text numberOfLines={1} style={{ fontSize: 17, fontWeight: '800', color: on ? '#fff' : C.text, marginTop: 4 }}>{x.chapterTitle}</Text>
                 <Text numberOfLines={2} style={{ fontSize: 12, color: on ? '#FFEDE8' : C.sub, marginTop: 2 }}>{x.title[nl]}</Text>
@@ -432,7 +443,7 @@ export function ProfileScreen() {
   const { s, set, reset } = useStore();
   const nav = useNav();
   const nl = s.nl ?? 'en';
-  const { L, unit, u, done } = useCourse();
+  const { L, unit, done } = useCourse();
   const auth = useAuth();
   const email = auth.session?.user.email;
   const [learners, setLearners] = useState<number | null>(null);
@@ -449,7 +460,7 @@ export function ProfileScreen() {
           <View style={{ flexDirection: 'row', alignItems: 'center', marginTop: 4 }}><Flag k={L.img.flag} h={14} /><Text style={{ color: C.sub, marginLeft: 6 }}>{L.country} · {L.mascot[nl]} · {s.level ?? 'A1'}</Text></View>
         </View>
         <View style={{ flexDirection: 'row', marginTop: 18 }}>
-          {[{ v: `${s.streak}`, l: 'Day streak', i: 'flame' }, { v: `${s.xp}`, l: 'Total XP', i: 'flash' }, { v: `${done}/6`, l: lessonLabel(unit, u), i: 'map' }].map((x, i) => (
+          {[{ v: `${s.streak}`, l: 'Day streak', i: 'flame' }, { v: `${s.xp}`, l: 'Total XP', i: 'flash' }, { v: `${done}/6`, l: lessonLabel(unit), i: 'map' }].map((x, i) => (
             <Card key={i} style={{ flex: 1, marginHorizontal: 4, padding: 12 }}>
               <Ionicons name={x.i as keyof typeof Ionicons.glyphMap} size={18} color={C.coral} />
               <Text style={{ fontSize: 22, fontWeight: '800', color: C.text, marginTop: 4 }}>{x.v}</Text>

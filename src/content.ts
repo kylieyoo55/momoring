@@ -1,5 +1,6 @@
 // Chapter 1 sample curriculum ("Ordering at a Café") for every target language,
 // with meanings for both native languages (English / Korean).
+import { EN_GENERAL, EN_TOEIC_LR, EN_TOEIC_SW } from './courses/en';
 import { ZH_EXAM, ZH_SPEAK } from './courses/zh';
 import { ImgKey } from './images';
 
@@ -37,12 +38,17 @@ export type Lang = {
   /* set when a course unit (lesson) is merged in, see unitsFor() */
   q?: G; // dialogue question; its answer is words[0]
   notes?: Note[];
+  buildQ?: G; // heading over the sentence builder (default "Translate:")
+  fillQ?: G; // heading over the fill-in (default: the café order line)
 };
 
 export type Note = { h: G; items: { t: string; m: G }[] };
 /** One lesson of a course. It replaces the café content of its language while it is open. */
-export type Unit = Pick<Lang, "words" | "listen" | "builds" | "fill" | "bubble" | "dialogue" | "speaks" | "chapterTitle"> & {
+export type Unit = Pick<Lang, 'words' | 'listen' | 'builds' | 'fill' | 'bubble' | 'dialogue' | 'speaks' | 'chapterTitle' | 'buildQ' | 'fillQ'> & {
+  id: string; // stable key for progress ("basics1", "ge_w1_l1")
+  label: string; // "Basics 1", "Lesson 3"
   title: G; week?: number; q: G; notes: Note[];
+  soon?: boolean; // listed in the course, content not written yet
 };
 export type Track = "speak" | "exam";
 
@@ -143,8 +149,12 @@ export const STEP_NAMES = ['New Words', 'Review & Practice', 'Situation Dialogue
 export const STEP_KEYS = ['NEW WORDS', 'LISTENING QUIZ', 'SITUATION DIALOGUE', 'SENTENCE BUILDER', 'LISTEN & SPEAK', 'FINAL TEST'];
 export const PATH_IMG: ImgKey[] = ['node_1', 'node_2', 'node_3', 'node_4', 'node_5', 'node_6'];
 
-/** Lessons for a language and goal, or null when the language only has the café chapter. */
-export function unitsFor(tl: TL, track: Track): Unit[] | null {
-  if (tl === "zh") return track === "exam" ? ZH_EXAM : ZH_SPEAK;
+/** The course for a language and goal: its id (used in progress keys) and lessons, or null for café-only languages. */
+export function courseFor(tl: TL, track: Track, exam: string | null): { id: string; units: Unit[] } | null {
+  if (tl === 'zh') return track === 'exam' ? { id: 'zh.exam', units: ZH_EXAM } : { id: 'zh.speak', units: ZH_SPEAK };
+  if (tl === 'en') {
+    if (track === 'speak') return { id: 'en.speak', units: EN_GENERAL };
+    return exam === 'TOEIC S&W' ? { id: 'en.toeic_sw', units: EN_TOEIC_SW } : { id: 'en.toeic_lr', units: EN_TOEIC_LR };
+  }
   return null;
 }

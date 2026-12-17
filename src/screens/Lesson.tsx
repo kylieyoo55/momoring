@@ -357,7 +357,7 @@ function FillBlank({ L, nl, chrome, ok, report, next, footer }: P) {
       <TopBar {...chrome} />
       <Body>
         <Scene L={L} nl={nl} />
-        <Text style={{ marginHorizontal: 18, marginTop: 16, fontSize: 16.5, fontWeight: '600', color: C.text }}>{tr('completeOrder', nl)}</Text>
+        <Text style={{ marginHorizontal: 18, marginTop: 16, fontSize: 16.5, fontWeight: '600', color: C.text }}>{L.fillQ ? L.fillQ[nl] : tr('completeOrder', nl)}</Text>
         <View style={{ flexDirection: 'row', flexWrap: 'wrap', paddingHorizontal: 18, marginTop: 12 }}>
           {chips.map((c, k) => <Block key={k} text={c} big used={sel.includes(c)} onPress={() => ok === null && !full && setSel([...sel, c])} />)}
         </View>
@@ -397,7 +397,7 @@ function Builder({ L, nl, chrome, b, ok, report, next, footer }: P & { b: number
     <>
       <Body>
         <MascotHeader {...chrome} img={L.img.peek} />
-        <Text style={{ textAlign: 'center', marginTop: 14, fontSize: 15.5, color: C.text }}>{tr('translate', nl)}</Text>
+        <Text style={{ textAlign: 'center', marginTop: 14, fontSize: 15.5, color: C.text }}>{L.buildQ ? L.buildQ[nl] : tr('translate', nl)}</Text>
         <Text style={{ textAlign: 'center', marginTop: 4, fontSize: 22, fontWeight: '800', color: C.text, paddingHorizontal: 18 }}>"{(B.prompt as G)[nl]}"</Text>
         <Card style={{ marginHorizontal: 18, marginTop: 12, padding: 12, minHeight: 74, flexDirection: 'row', flexWrap: 'wrap', alignContent: 'flex-start' }}>
           {sel.map((id) => <Block key={id} text={pool.find((x) => x.id === id)!.t} onPress={() => ok === null && setSel(sel.filter((x) => x !== id))} />)}

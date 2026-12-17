@@ -1,10 +1,11 @@
-// Chinese courses, weeks 1–3 (6 lessons each).
+// Chinese courses: Basics 1–5 (shared, see zh-basics.ts), then weeks 1–3 (6 lessons each).
 //  - ZH_SPEAK: "General Chinese Beginning" (Speak with Locals goal)
 //  - ZH_EXAM:  "HSK 1 Beginning" (Exam Prep · HSK goal)
 // Each unit feeds the same 6-step lesson loop as the café chapter:
 // words[0..5] (the dialogue question's answer is always words[0]), 4 listening lines,
 // 2 sentence builds, 1 fill-in, 1 dialogue and 2 speaking lines.
 import type { Build, Fill, G, Phrase, Speak, Unit, Word } from '../content';
+import { type Lesson, ZH_BASICS } from './zh-basics';
 
 const g = (en: string, ko: string): G => ({ en, ko });
 const pos = {
@@ -22,7 +23,7 @@ const speak = (tokens: string[], r: string, en: string, ko: string): Speak => ({
 const N = (t: string, en: string, ko: string) => ({ t, m: g(en, ko) });
 
 /* ---------- General Chinese (Speak with Locals) ---------- */
-export const ZH_SPEAK: Unit[] = [
+const SPEAK: Lesson[] = [
   {
     week: 1,
     title: g('First Hello & Everyday Courtesy', '첫인사와 기본 예절'),
@@ -258,7 +259,7 @@ export const ZH_SPEAK: Unit[] = [
 ];
 
 /* ---------- HSK 1 (Exam Prep) ---------- */
-export const ZH_EXAM: Unit[] = [
+const EXAM: Lesson[] = [
   {
     week: 1,
     title: g('你好 · Pinyin & Greetings', '你好 · 병음과 인사'),
@@ -532,3 +533,9 @@ export const ZH_EXAM: Unit[] = [
     }],
   },
 ];
+
+const basics = ZH_BASICS.map((l, i): Unit => ({ ...l, id: `basics${i + 1}`, label: `Basics ${i + 1}` }));
+const lessons = (prefix: string, ls: Lesson[]) => ls.map((l, i): Unit => ({ ...l, id: `${prefix}${i + 1}`, label: `Lesson ${i + 1}` }));
+
+export const ZH_SPEAK: Unit[] = [...basics, ...lessons('ge_l', SPEAK)];
+export const ZH_EXAM: Unit[] = [...basics, ...lessons('hsk_l', EXAM)];
