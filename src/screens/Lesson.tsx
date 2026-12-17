@@ -1,7 +1,7 @@
 import { Ionicons } from '@expo/vector-icons';
 import { LinearGradient } from 'expo-linear-gradient';
 import React, { useEffect, useMemo, useState } from 'react';
-import { Pressable, ScrollView, Text, TextStyle, View, useWindowDimensions } from 'react-native';
+import { Pressable, ScrollView, Text, View, useWindowDimensions } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { G, Lang, NL, STEP_KEYS, Unit } from '../content';
 import { useCourse } from '../course';
@@ -500,9 +500,6 @@ function SpeakEx({ L, nl, chrome, sp, ok, report, next, footer }: P & { sp: numb
 }
 
 /* ---------- Lesson complete ---------- */
-/** White headline text with a soft shadow, readable over the full-screen celebration art. */
-export const celebrate: TextStyle = { color: '#fff', textAlign: 'center', textShadowColor: 'rgba(160,60,40,0.55)', textShadowOffset: { width: 0, height: 1 }, textShadowRadius: 6 };
-
 export function CompleteScreen({ xp, acc, step, mode }: { xp: number; acc: number; step: number; mode: Mode }) {
   const { s } = useStore();
   const nav = useNav();
@@ -519,35 +516,36 @@ export function CompleteScreen({ xp, acc, step, mode }: { xp: number; acc: numbe
   ];
   return (
     <View style={{ flex: 1, backgroundColor: C.bg }}>
-      <FullMascot k={L.img.done} />
-      <ScrollView contentContainerStyle={{ paddingBottom: 12 }}>
-        <View style={{ height: Math.max(260, height * 0.5) - 40 }} />
-        <Text style={[celebrate, { fontSize: 31, fontWeight: '800', paddingHorizontal: 12 }]}>
-          {mode === 'skip' ? 'Test passed!' : mode === 'mock' ? 'Mock test done!' : 'Lesson complete!'}{L.done ? ` ${L.done}` : ''}
-        </Text>
-        <Text style={[celebrate, { fontSize: 16, marginTop: 4, marginBottom: 18 }]}>{tr(mode === 'skip' ? 'skipPassed' : 'amazing', nl)}</Text>
-        <View style={{ flexDirection: 'row', paddingHorizontal: 14 }}>
-          {stats.map((x) => (
-            <Card key={x.l} style={{ flex: 1, marginHorizontal: 4, padding: 12 }}>
-              <Ionicons name={x.i} size={20} color={x.c} />
-              <Text style={{ fontSize: 24, fontWeight: '800', color: C.text, marginTop: 4 }}>{x.v}</Text>
-              <Text style={{ fontSize: 12, color: C.sub }}>{x.l}</Text>
-            </Card>
-          ))}
-        </View>
-        <Card style={{ marginHorizontal: 18, marginTop: 14, padding: 16 }}>
-          <Text style={{ fontSize: 15, fontWeight: '600', color: C.text, marginBottom: 6 }}>{tr('wordsLearned', nl)}</Text>
+      <FullMascot k={L.img.done} maxH={height * 0.36} />
+      <Text style={{ fontSize: 25, fontWeight: '800', color: C.coralText, textAlign: 'center', marginTop: -22, paddingHorizontal: 12 }}>
+        {mode === 'skip' ? 'Test passed!' : mode === 'mock' ? 'Mock test done!' : 'Lesson complete!'}{L.done ? ` ${L.done}` : ''}
+      </Text>
+      <Text style={{ fontSize: 15, color: C.sub, textAlign: 'center', marginTop: 2, marginBottom: 12 }}>{tr(mode === 'skip' ? 'skipPassed' : 'amazing', nl)}</Text>
+      <View style={{ flexDirection: 'row', paddingHorizontal: 14 }}>
+        {stats.map((x) => (
+          <Card key={x.l} style={{ flex: 1, marginHorizontal: 4, paddingVertical: 10, paddingHorizontal: 12 }}>
+            <Ionicons name={x.i} size={18} color={x.c} />
+            <Text style={{ fontSize: 21, fontWeight: '800', color: C.text, marginTop: 2 }}>{x.v}</Text>
+            <Text style={{ fontSize: 12, color: C.sub }}>{x.l}</Text>
+          </Card>
+        ))}
+      </View>
+      {/* shrinks to fit the screen; the word list scrolls inside it when long */}
+      <Card style={{ marginHorizontal: 18, marginTop: 12, paddingHorizontal: 16, paddingTop: 14, paddingBottom: 6, flexShrink: 1, minHeight: 0 }}>
+        <Text style={{ fontSize: 15, fontWeight: '600', color: C.text, marginBottom: 4 }}>{tr('wordsLearned', nl)}</Text>
+        <ScrollView style={{ flexGrow: 0 }}>
           {words.map((w) => (
-            <View key={w.t} style={{ flexDirection: 'row', alignItems: 'center', paddingVertical: 7 }}>
+            <View key={w.t} style={{ flexDirection: 'row', alignItems: 'center', paddingVertical: 6 }}>
               <View style={{ flex: 1 }}>
-                <Text style={{ fontSize: 19, fontWeight: '700', color: C.text }}>{w.t}</Text>
+                <Text style={{ fontSize: 18, fontWeight: '700', color: C.text }}>{w.t}</Text>
                 <Text style={{ fontSize: 13, color: C.sub }}>{w.m[nl]}</Text>
               </View>
               <SpeakerBtn onPress={() => say(w.t, L.tts)} size={32} />
             </View>
           ))}
-        </Card>
-      </ScrollView>
+        </ScrollView>
+      </Card>
+      <View style={{ flex: 1 }} />
       <View style={{ paddingHorizontal: 18, paddingBottom: Math.max(ins.bottom, 14), paddingTop: 8 }}>
         <CTA label="Continue" arrow={false} onPress={() => nav.reset(mode === 'lesson' ? { name: 'path' } : mode === 'skip' ? { name: 'tabs' } : { name: 'tabs', tab: mode === 'mock' ? 'tryout' : 'review' })} />
       </View>

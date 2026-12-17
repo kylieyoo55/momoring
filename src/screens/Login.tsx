@@ -1,10 +1,13 @@
 import { Ionicons } from '@expo/vector-icons';
 import React, { useState } from 'react';
-import { ActivityIndicator, KeyboardAvoidingView, Platform, Pressable, ScrollView, Text, TextInput, View } from 'react-native';
+import { ActivityIndicator, KeyboardAvoidingView, Platform, Pressable, ScrollView, Text, TextInput, View, useWindowDimensions } from 'react-native';
+import { LinearGradient } from 'expo-linear-gradient';
+import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import Svg, { Path } from 'react-native-svg';
 import { signInWithApple, signInWithEmail, signInWithGoogle, signUpWithEmail } from '../lib/auth';
 import { C } from '../theme';
-import { CTA, Card, Mascot, Screen } from '../ui';
+import { CutePanda } from '../components/CutePanda';
+import { CTA, Card, Screen } from '../ui';
 
 /** The official multicolour Google "G". */
 function GoogleLogo({ size = 20 }: { size?: number }) {
@@ -36,6 +39,10 @@ export function LoginScreen() {
   const [password, setPassword] = useState('');
   const [busy, setBusy] = useState(false);
   const [msg, setMsg] = useState<{ text: string; ok?: boolean } | null>(null);
+  const [heroW, setHeroW] = useState(0);
+  const { height } = useWindowDimensions();
+  const ins = useSafeAreaInsets();
+  const heroH = Math.round(Math.max(340, Math.min(height * 0.56, 620)));
 
   const run = async (fn: () => Promise<unknown>) => {
     setBusy(true); setMsg(null);
@@ -50,11 +57,18 @@ export function LoginScreen() {
   const input = { height: 50, borderRadius: 12, borderWidth: 1, borderColor: C.line, backgroundColor: '#fff', paddingHorizontal: 14, fontSize: 16, color: C.text, marginBottom: 10 } as const;
 
   return (
-    <Screen>
+    <Screen top={false}>
       <KeyboardAvoidingView style={{ flex: 1 }} behavior={Platform.OS === 'ios' ? 'padding' : undefined}>
-        <ScrollView contentContainerStyle={{ padding: 22, paddingBottom: 40 }} keyboardShouldPersistTaps="handled">
-          <View style={{ alignItems: 'center', marginTop: 10 }}><Mascot k="wave_zh" width={170} /></View>
-          <Text style={{ fontSize: 30, fontWeight: '800', color: C.text, textAlign: 'center', marginTop: 6 }}>Momoring</Text>
+        <ScrollView contentContainerStyle={{ paddingBottom: 40 }} keyboardShouldPersistTaps="handled">
+          <View onLayout={(e) => setHeroW(e.nativeEvent.layout.width)} style={{ height: heroH + ins.top, overflow: 'hidden' }}>
+          {/* soft theme pink, light enough to be easy on the eyes */}
+          <LinearGradient colors={[C.coralSoft, '#FCE9E6', C.bg]} locations={[0, 0.6, 1]} style={{ position: 'absolute', left: 0, right: 0, top: 0, bottom: 0 }} />
+            <View style={{ position: 'absolute', left: 0, right: 0, bottom: 0, height: heroH - 10 }}>
+              {heroW > 0 ? <CutePanda k="wave_zh" w={heroW} h={heroH - 10} /> : null}
+            </View>
+          </View>
+          <View style={{ marginTop: -34, borderTopLeftRadius: 32, borderTopRightRadius: 32, backgroundColor: C.bg, paddingHorizontal: 22, paddingTop: 18 }}>
+          <Text style={{ fontSize: 30, fontWeight: '800', color: C.text, textAlign: 'center' }}>Momoring</Text>
           <Text style={{ fontSize: 15, color: C.sub, textAlign: 'center', marginTop: 4, marginBottom: 22 }}>Sign in to save your progress · 로그인하고 학습을 저장하세요</Text>
 
           <SocialButton label="Continue with Google" icon={<GoogleLogo />} onPress={() => run(signInWithGoogle)} />
@@ -77,6 +91,7 @@ export function LoginScreen() {
 
           {busy ? <ActivityIndicator color={C.coral} style={{ marginTop: 14 }} /> : null}
           {msg ? <Text style={{ marginTop: 14, textAlign: 'center', color: msg.ok ? C.green : C.coralText, fontSize: 14 }}>{msg.text}</Text> : null}
+          </View>
         </ScrollView>
       </KeyboardAvoidingView>
     </Screen>

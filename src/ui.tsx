@@ -119,30 +119,26 @@ export function Mascot({ k, width, style, radius = 0, bob = true }: { k: ImgKey;
 }
 
 /**
- * A celebration scene that fills the whole screen behind the content (no card or box),
- * fading into the page colour at the bottom so text and buttons on top stay readable.
+ * The whole celebration picture across the top of the screen (no card or box), never cropped
+ * except to respect maxH, fading into the page colour at the bottom.
  */
-export function FullMascot({ k, fadeFrom = 0.42 }: { k: ImgKey; fadeFrom?: number }) {
+export function FullMascot({ k, maxH }: { k: ImgKey; maxH?: number }) {
   const [v] = useState(() => new Animated.Value(0));
   useEffect(() => {
     const loop = Animated.loop(
       Animated.sequence([
-        Animated.timing(v, { toValue: 1, duration: 1600, easing: Easing.inOut(Easing.sin), useNativeDriver: true }),
-        Animated.timing(v, { toValue: 0, duration: 1600, easing: Easing.inOut(Easing.sin), useNativeDriver: true }),
+        Animated.timing(v, { toValue: 1, duration: 1500, easing: Easing.inOut(Easing.sin), useNativeDriver: Platform.OS !== 'web' }),
+        Animated.timing(v, { toValue: 0, duration: 1500, easing: Easing.inOut(Easing.sin), useNativeDriver: Platform.OS !== 'web' }),
       ]),
     );
     loop.start();
     return () => loop.stop();
   }, [v]);
-  const scale = v.interpolate({ inputRange: [0, 1], outputRange: [1.02, 1.05] });
+  const scale = v.interpolate({ inputRange: [0, 1], outputRange: [1, 1.03] });
   return (
-    <View style={[StyleSheet.absoluteFill, { overflow: 'hidden', backgroundColor: '#F7836F' }]} pointerEvents="none">
-      <Animated.Image source={IMG[k].src} resizeMode="cover" style={[StyleSheet.absoluteFill, { width: '100%', height: '100%', transform: [{ scale }] }]} />
-      <LinearGradient
-        colors={['rgba(0,0,0,0)', 'rgba(253,241,235,0)', C.bg]}
-        locations={[0, fadeFrom, Math.min(1, fadeFrom + 0.3)]}
-        style={StyleSheet.absoluteFill}
-      />
+    <View style={{ width: '100%', aspectRatio: IMG[k].ar, maxHeight: maxH, overflow: 'hidden', backgroundColor: C.bg }} pointerEvents="none">
+      <Animated.Image source={IMG[k].src} resizeMode="cover" style={{ width: '100%', height: '100%', transform: [{ scale }] }} />
+      <LinearGradient colors={['rgba(253,241,235,0)', C.bg]} locations={[0.66, 1]} style={StyleSheet.absoluteFill} />
     </View>
   );
 }

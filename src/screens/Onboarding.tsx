@@ -1,6 +1,6 @@
 import { Ionicons } from '@expo/vector-icons';
 import React, { useMemo, useState } from 'react';
-import { Image, ScrollView, StyleSheet, Text, TextInput, View } from 'react-native';
+import { Image, ScrollView, StyleSheet, Text, TextInput, View, useWindowDimensions } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { LANGS, LANG_ORDER, NL, targetsFor } from '../content';
 import { ExamArt, Flag, SpeakArt, Stage, Bubble } from '../art';
@@ -224,22 +224,21 @@ export function LevelTestScreen() {
   const [i, setI] = useState(0);
   const [picked, setPicked] = useState<number | null>(null);
   const [score, setScore] = useState(0);
+  const { height } = useWindowDimensions();
   const done = i >= qs.length;
   if (done) {
     const lv: Level = score >= 5 ? 'A2' : 'A1';
     return (
       <View style={{ flex: 1, backgroundColor: C.bg }}>
-        <FullMascot k={L.img.done} fadeFrom={0.38} />
-        <View style={{ flex: 1, justifyContent: 'flex-end' }}>
-          <Text style={{ color: '#fff', fontSize: 30, fontWeight: '800', textAlign: 'center', textShadowColor: 'rgba(160,60,40,0.55)', textShadowOffset: { width: 0, height: 1 }, textShadowRadius: 6 }}>{tr('levelResult', nl)}</Text>
-          <Text style={{ color: '#fff', fontSize: 16, textAlign: 'center', marginTop: 4, marginBottom: 18, textShadowColor: 'rgba(160,60,40,0.55)', textShadowOffset: { width: 0, height: 1 }, textShadowRadius: 6 }}>{score} / {qs.length}</Text>
-        </View>
+        <FullMascot k={L.img.done} maxH={height * 0.42} />
+        <Text style={{ fontSize: 28, fontWeight: '800', color: C.coralText, textAlign: 'center', marginTop: -24 }}>{tr('levelResult', nl)}</Text>
+        <Text style={{ fontSize: 16, color: C.sub, textAlign: 'center', marginTop: 4, marginBottom: 16 }}>{score} / {qs.length}</Text>
         <Card style={{ marginHorizontal: 22, padding: 20, alignItems: 'center' }}>
           <Text style={{ fontSize: 38, fontWeight: '800', color: C.coralText }}>{lv}</Text>
           <Text style={{ fontSize: 15, color: C.sub, marginTop: 6, textAlign: 'center' }}>{tr('levelStart', nl)}</Text>
           <Text style={{ fontSize: 13.5, color: C.sub, marginTop: 4, textAlign: 'center' }}>{tr('levelGeneral', nl)}</Text>
         </Card>
-        <View style={{ height: 24 }} />
+        <View style={{ flex: 1 }} />
         <Footer><FlatCTA label="Continue" onPress={() => { set({ level: lv, onboarded: true, goal: 'speak', exam: null }); nav.reset({ name: 'tabs', tab: 'learn' }); }} /></Footer>
       </View>
     );
