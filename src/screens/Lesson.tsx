@@ -1,7 +1,7 @@
 import { Ionicons } from '@expo/vector-icons';
 import { LinearGradient } from 'expo-linear-gradient';
 import React, { useEffect, useMemo, useState } from 'react';
-import { Pressable, ScrollView, Text, View } from 'react-native';
+import { Pressable, ScrollView, Text, TextStyle, View, useWindowDimensions } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { G, Lang, NL, STEP_KEYS, Unit } from '../content';
 import { useCourse } from '../course';
@@ -11,7 +11,7 @@ import { Mode, useNav } from '../nav';
 import { playSfx, preloadSfx } from '../sfx';
 import { useStore } from '../store';
 import { C, shadow } from '../theme';
-import { BigRound, Block, CTA, Card, Hearts, Img, Mascot, Option, Progress, RoundIcon, SpeakerBtn, Wave, say } from '../ui';
+import { BigRound, Block, CTA, Card, FullMascot, Hearts, Img, Mascot, Option, Progress, RoundIcon, SpeakerBtn, Wave, say } from '../ui';
 import { pickOthers, shuffle } from './Onboarding';
 
 type Ex = (
@@ -500,10 +500,14 @@ function SpeakEx({ L, nl, chrome, sp, ok, report, next, footer }: P & { sp: numb
 }
 
 /* ---------- Lesson complete ---------- */
+/** White headline text with a soft shadow, readable over the full-screen celebration art. */
+export const celebrate: TextStyle = { color: '#fff', textAlign: 'center', textShadowColor: 'rgba(160,60,40,0.55)', textShadowOffset: { width: 0, height: 1 }, textShadowRadius: 6 };
+
 export function CompleteScreen({ xp, acc, step, mode }: { xp: number; acc: number; step: number; mode: Mode }) {
   const { s } = useStore();
   const nav = useNav();
   const ins = useSafeAreaInsets();
+  const { height } = useWindowDimensions();
   const nl = s.nl ?? 'en';
   const { L } = useCourse();
   useEffect(() => { playSfx(acc === 100 ? 'perfect' : 'complete', s.sound); }, []); // eslint-disable-line react-hooks/exhaustive-deps
@@ -515,15 +519,14 @@ export function CompleteScreen({ xp, acc, step, mode }: { xp: number; acc: numbe
   ];
   return (
     <View style={{ flex: 1, backgroundColor: C.bg }}>
+      <FullMascot k={L.img.done} />
       <ScrollView contentContainerStyle={{ paddingBottom: 12 }}>
-        <LinearGradient colors={['#FDB07E', '#F7836F']} style={{ paddingTop: ins.top, borderBottomLeftRadius: 30, borderBottomRightRadius: 30, paddingBottom: 54 }}>
-          <View style={{ alignItems: 'center' }}><Mascot k={L.img.done} width="100%" /></View>
-          <Text style={{ color: '#fff', fontSize: 31, fontWeight: '800', textAlign: 'center', marginTop: -26, paddingHorizontal: 12 }}>
-            {mode === 'skip' ? 'Test passed!' : mode === 'mock' ? 'Mock test done!' : 'Lesson complete!'}{L.done ? ` ${L.done}` : ''}
-          </Text>
-          <Text style={{ color: '#fff', fontSize: 16, textAlign: 'center', marginTop: 4 }}>{tr(mode === 'skip' ? 'skipPassed' : 'amazing', nl)}</Text>
-        </LinearGradient>
-        <View style={{ flexDirection: 'row', paddingHorizontal: 14, marginTop: -40 }}>
+        <View style={{ height: Math.max(260, height * 0.5) - 40 }} />
+        <Text style={[celebrate, { fontSize: 31, fontWeight: '800', paddingHorizontal: 12 }]}>
+          {mode === 'skip' ? 'Test passed!' : mode === 'mock' ? 'Mock test done!' : 'Lesson complete!'}{L.done ? ` ${L.done}` : ''}
+        </Text>
+        <Text style={[celebrate, { fontSize: 16, marginTop: 4, marginBottom: 18 }]}>{tr(mode === 'skip' ? 'skipPassed' : 'amazing', nl)}</Text>
+        <View style={{ flexDirection: 'row', paddingHorizontal: 14 }}>
           {stats.map((x) => (
             <Card key={x.l} style={{ flex: 1, marginHorizontal: 4, padding: 12 }}>
               <Ionicons name={x.i} size={20} color={x.c} />

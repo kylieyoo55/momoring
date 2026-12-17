@@ -1,7 +1,7 @@
 import { Ionicons } from '@expo/vector-icons';
 import * as Speech from 'expo-speech';
 import { LinearGradient } from 'expo-linear-gradient';
-import React, { useEffect, useRef } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import { Animated, Easing, Image, ImageStyle, Platform, Pressable, StyleProp, StyleSheet, Text, View, ViewStyle } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { IMG, ImgKey } from './images';
@@ -115,6 +115,35 @@ export function Mascot({ k, width, style, radius = 0, bob = true }: { k: ImgKey;
     <Animated.View style={[{ transform: [{ translateY }, { scale }] }, style]}>
       <Img k={k} width={width} radius={radius} />
     </Animated.View>
+  );
+}
+
+/**
+ * A celebration scene that fills the whole screen behind the content (no card or box),
+ * fading into the page colour at the bottom so text and buttons on top stay readable.
+ */
+export function FullMascot({ k, fadeFrom = 0.42 }: { k: ImgKey; fadeFrom?: number }) {
+  const [v] = useState(() => new Animated.Value(0));
+  useEffect(() => {
+    const loop = Animated.loop(
+      Animated.sequence([
+        Animated.timing(v, { toValue: 1, duration: 1600, easing: Easing.inOut(Easing.sin), useNativeDriver: true }),
+        Animated.timing(v, { toValue: 0, duration: 1600, easing: Easing.inOut(Easing.sin), useNativeDriver: true }),
+      ]),
+    );
+    loop.start();
+    return () => loop.stop();
+  }, [v]);
+  const scale = v.interpolate({ inputRange: [0, 1], outputRange: [1.02, 1.05] });
+  return (
+    <View style={[StyleSheet.absoluteFill, { overflow: 'hidden', backgroundColor: '#F7836F' }]} pointerEvents="none">
+      <Animated.Image source={IMG[k].src} resizeMode="cover" style={[StyleSheet.absoluteFill, { width: '100%', height: '100%', transform: [{ scale }] }]} />
+      <LinearGradient
+        colors={['rgba(0,0,0,0)', 'rgba(253,241,235,0)', C.bg]}
+        locations={[0, fadeFrom, Math.min(1, fadeFrom + 0.3)]}
+        style={StyleSheet.absoluteFill}
+      />
+    </View>
   );
 }
 

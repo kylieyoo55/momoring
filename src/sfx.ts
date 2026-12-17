@@ -17,7 +17,9 @@ function player(k: Sfx): AudioPlayer {
   if (!ready) {
     ready = true;
     // Play even with the iPhone silent switch on, and don't stop the learner's music.
-    setAudioModeAsync({ playsInSilentMode: true, interruptionMode: 'mixWithOthers' }).catch(() => {});
+    setAudioModeAsync({ playsInSilentMode: true, interruptionMode: 'mixWithOthers' }).catch((e) => {
+      if (__DEV__) console.warn('[sfx] audio mode:', (e as Error).message);
+    });
   }
   return (players[k] ??= createAudioPlayer(FILES[k]));
 }
@@ -27,13 +29,20 @@ export function playSfx(k: Sfx, on: boolean) {
   if (!on) return;
   try {
     const p = player(k);
-    p.seekTo(0).then(() => p.play(), () => p.play());
-  } catch {
+    // Rewind and play in the same tick: waiting for seekTo first loses the tap that browsers
+    // (iOS Safari above all) require before audio may play, and a seek on a player that is
+    // still loading may never settle.
+    p.seekTo(0).catch(() => {});
+    p.play();
+  } catch (e) {
     // Sound is a nice-to-have: never let it break a lesson.
+    if (__DEV__) console.warn('[sfx] play failed:', (e as Error).message);
   }
 }
 
 /** Loads the files ahead of time so the first answer isn't silent. */
 export function preloadSfx() {
-  (Object.keys(FILES) as Sfx[]).forEach((k) => { try { player(k); } catch { /* ignore */ } });
+  (Object.keys(FILES) as Sfx[]).forEach((k) => {
+    try { player(k); } catch (e) { if (__DEV__) console.warn('[sfx] load failed:', k, (e as Error).message); }
+  });
 }
