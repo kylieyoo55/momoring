@@ -46,6 +46,10 @@ export const S = {
   levelResult: { en: 'Your starting level', ko: '나의 시작 레벨' },
   levelStart: { en: 'We will start you at Chapter 1.', ko: 'Chapter 1부터 시작해요.' },
   sunday: { en: 'Back in 12 days', ko: '12일 연속 목표' },
+  testGeneral: { en: "The level test places you in the General course (Speak with Locals). Exam Prep starts from the basics.", ko: "레벨 테스트를 보면 일반 회화 코스로 배정돼요. 시험 대비 코스는 기초부터 시작해요." },
+  levelGeneral: { en: "You will study the General course (Speak with Locals).", ko: "일반 회화 코스로 공부해요." },
+  lessonNotes: { en: "Lesson notes", ko: "레슨 노트" },
+  lessons: { en: "Lessons", ko: "레슨" },
   flashHint: { en: 'Tap the speaker to hear it', ko: '스피커를 눌러 들어보세요' },
 };
 

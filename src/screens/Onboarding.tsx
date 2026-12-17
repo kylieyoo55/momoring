@@ -204,6 +204,9 @@ export function LevelScreen() {
           <Tile on={entry === 'test'} onPress={() => setEntry('test')} img="icon_leveltest" title="Take Quick Level Test" sub={tr('levelTest', nl)} />
           <Tile on={entry === 'basics'} onPress={() => setEntry('basics')} img="icon_basics" title="Start from Basics" sub={tr('basics', nl)} />
         </View>
+        {entry === 'test' ? (
+          <Text style={{ marginHorizontal: 22, marginTop: 4, fontSize: 13, color: C.sub, textAlign: 'center' }}>{tr('testGeneral', nl)}</Text>
+        ) : null}
       </ScrollView>
       <Footer>
         <FlatCTA label="Continue" disabled={!lv && !entry} onPress={finish} />
@@ -235,9 +238,10 @@ export function LevelTestScreen() {
         <Card style={{ marginHorizontal: 22, marginTop: -36, padding: 20, alignItems: 'center' }}>
           <Text style={{ fontSize: 38, fontWeight: '800', color: C.coralText }}>{lv}</Text>
           <Text style={{ fontSize: 15, color: C.sub, marginTop: 6, textAlign: 'center' }}>{tr('levelStart', nl)}</Text>
+          <Text style={{ fontSize: 13.5, color: C.sub, marginTop: 4, textAlign: 'center' }}>{tr('levelGeneral', nl)}</Text>
         </Card>
         <View style={{ flex: 1 }} />
-        <Footer><FlatCTA label="Continue" onPress={() => { set({ level: lv, onboarded: true }); nav.reset({ name: 'tabs', tab: 'learn' }); }} /></Footer>
+        <Footer><FlatCTA label="Continue" onPress={() => { set({ level: lv, onboarded: true, goal: 'speak', exam: null }); nav.reset({ name: 'tabs', tab: 'learn' }); }} /></Footer>
       </View>
     );
   }

@@ -3,7 +3,8 @@ import { LinearGradient } from 'expo-linear-gradient';
 import React, { useEffect, useMemo, useState } from 'react';
 import { Pressable, ScrollView, Text, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
-import { G, LANGS, Lang, NL, STEP_KEYS } from '../content';
+import { G, Lang, NL, STEP_KEYS } from '../content';
+import { useCourse } from '../course';
 import { tr } from '../i18n';
 import { IMG, ImgKey } from '../images';
 import { useNav } from '../nav';
@@ -97,9 +98,9 @@ export function LessonScreen({ step, mode = 'lesson' }: { step: number; mode?: '
   const nav = useNav();
   const ins = useSafeAreaInsets();
   const nl: NL = s.nl ?? 'en';
-  const L = LANGS[s.tl ?? 'zh'];
+  const { L, key } = useCourse();
   const [seed, setSeed] = useState(0);
-  const items = useMemo(() => buildItems(step, mode, s.missed[L.code] ?? []), [step, mode, seed]); // eslint-disable-line react-hooks/exhaustive-deps
+  const items = useMemo(() => buildItems(step, mode, s.missed[key] ?? []), [step, mode, seed]); // eslint-disable-line react-hooks/exhaustive-deps
   const [i, setI] = useState(0);
   const [lives, setLives] = useState(5);
   const [ok, setOk] = useState<boolean | null>(null);
@@ -120,8 +121,8 @@ export function LessonScreen({ step, mode = 'lesson' }: { step: number; mode?: '
       setLives((l) => l - 1);
       if (word !== undefined) setMissedNow((m) => (m.includes(word) ? m : [...m, word]));
     } else if (mode === 'review' && word !== undefined) {
-      const cur = s.missed[L.code] ?? [];
-      set({ missed: { ...s.missed, [L.code]: cur.filter((x) => x !== word) } });
+      const cur = s.missed[key] ?? [];
+      set({ missed: { ...s.missed, [key]: cur.filter((x) => x !== word) } });
     }
   };
 
@@ -137,9 +138,9 @@ export function LessonScreen({ step, mode = 'lesson' }: { step: number; mode?: '
     const d = (new Date().getDay() + 6) % 7;
     week[d] += tally.xp;
     const missed = { ...s.missed };
-    if (missedNow.length) missed[L.code] = Array.from(new Set([...(missed[L.code] ?? []), ...missedNow]));
+    if (missedNow.length) missed[key] = Array.from(new Set([...(missed[key] ?? []), ...missedNow]));
     const progress = { ...s.progress };
-    if (mode === 'lesson') progress[L.code] = Math.max(progress[L.code] ?? 0, step + 1);
+    if (mode === 'lesson') progress[key] = Math.max(progress[key] ?? 0, step + 1);
     set({ xp: s.xp + tally.xp, weekXp: week, missed, progress });
     nav.reset({ name: 'complete', xp: tally.xp, acc, step, mode });
   };
@@ -327,7 +328,7 @@ function Dialogue({ L, nl, chrome, opts, ok, report, next, footer }: P & { opts:
             </Pressable>
           ))}
         </View>
-        <Text style={{ marginHorizontal: 18, marginTop: 8, marginBottom: 10, fontSize: 16, fontWeight: '600', color: C.text }}>{tr('whatOrder', nl)}</Text>
+        <Text style={{ marginHorizontal: 18, marginTop: 8, marginBottom: 10, fontSize: 16, fontWeight: '600', color: C.text }}>{L.q ? L.q[nl] : tr('whatOrder', nl)}</Text>
         <View style={{ paddingHorizontal: 18 }}>
           {opts.map((o, k) => (
             <Option key={o} n={k + 1} title={L.words[o].m[nl]} sub={L.words[o].t}
@@ -472,7 +473,7 @@ export function CompleteScreen({ xp, acc, step, mode }: { xp: number; acc: numbe
   const nav = useNav();
   const ins = useSafeAreaInsets();
   const nl = s.nl ?? 'en';
-  const L = LANGS[s.tl ?? 'zh'];
+  const { L } = useCourse();
   const words = step === 0 ? L.words : L.words.slice(0, 3);
   const stats: { v: string; l: string; i: keyof typeof Ionicons.glyphMap; c: string }[] = [
     { v: `+${xp}`, l: 'XP earned', i: 'flash', c: C.orange },

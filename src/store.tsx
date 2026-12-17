@@ -15,13 +15,14 @@ export type State = {
   xp: number;
   weekXp: number[]; // Mon..Sun
   streak: number;
-  progress: Partial<Record<TL, number>>; // steps finished in chapter 1 (0-6)
-  missed: Partial<Record<TL, number[]>>; // word indexes to review (SRS queue)
+  progress: Record<string, number>; // steps finished (0-6) per lesson key, see useCourse()
+  missed: Record<string, number[]>; // word indexes to review (SRS queue) per lesson key
+  unit: Record<string, number>; // lesson picked per course ("zh.speak" -> 2)
 };
 
 const initial: State = {
   nl: null, name: '', tl: null, goal: null, exam: null, level: null, onboarded: false,
-  xp: 0, weekXp: [60, 90, 40, 120, 160, 70, 0], streak: 3, progress: {}, missed: {},
+  xp: 0, weekXp: [60, 90, 40, 120, 160, 70, 0], streak: 3, progress: {}, missed: {}, unit: {},
 };
 
 type Ctx = { s: State; set: (p: Partial<State>) => void; reset: () => void; ready: boolean };

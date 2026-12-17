@@ -1,5 +1,6 @@
 // Chapter 1 sample curriculum ("Ordering at a Café") for every target language,
 // with meanings for both native languages (English / Korean).
+import { ZH_EXAM, ZH_SPEAK } from './courses/zh';
 import { ImgKey } from './images';
 
 export type NL = 'en' | 'ko'; // language the learner speaks
@@ -33,7 +34,17 @@ export type Lang = {
   speaks: Speak[];
   img: { card: ImgKey; chapter: ImgKey; listen: ImgKey; peek: ImgKey; speak: ImgKey; home: ImgKey; done: ImgKey; wave: ImgKey; flag: ImgKey; cafe?: ImgKey };
   tint: string; // soft background behind the mascot
+  /* set when a course unit (lesson) is merged in, see unitsFor() */
+  q?: G; // dialogue question; its answer is words[0]
+  notes?: Note[];
 };
+
+export type Note = { h: G; items: { t: string; m: G }[] };
+/** One lesson of a course. It replaces the café content of its language while it is open. */
+export type Unit = Pick<Lang, "words" | "listen" | "builds" | "fill" | "bubble" | "dialogue" | "speaks" | "chapterTitle"> & {
+  title: G; week?: number; bonus?: boolean; q: G; notes: Note[];
+};
+export type Track = "speak" | "exam";
 
 const noun: G = { en: 'noun', ko: '명사' };
 const phrase: G = { en: 'phrase', ko: '표현' };
@@ -131,3 +142,9 @@ export const targetsFor = (nl: NL): TL[] => LANG_ORDER.filter((c) => !(nl === 'e
 export const STEP_NAMES = ['New Words', 'Review & Practice', 'Situation Dialogue', 'Sentence Builder', 'AI Speaking', 'Final Test'];
 export const STEP_KEYS = ['NEW WORDS', 'LISTENING QUIZ', 'SITUATION DIALOGUE', 'SENTENCE BUILDER', 'LISTEN & SPEAK', 'FINAL TEST'];
 export const PATH_IMG: ImgKey[] = ['node_1', 'node_2', 'node_3', 'node_4', 'node_5', 'node_6'];
+
+/** Lessons for a language and goal, or null when the language only has the café chapter. */
+export function unitsFor(tl: TL, track: Track): Unit[] | null {
+  if (tl === "zh") return track === "exam" ? ZH_EXAM : ZH_SPEAK;
+  return null;
+}
