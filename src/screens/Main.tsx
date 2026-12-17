@@ -10,6 +10,7 @@ import { signOut, useAuth } from '../lib/auth';
 import { supabase } from '../lib/supabase';
 import { tr } from '../i18n';
 import { Tab, useNav } from '../nav';
+import { playSfx } from '../sfx';
 import { todayIdx, useStore } from '../store';
 import { C, shadow } from '../theme';
 import { ExamArt, Flag, Stage } from '../art';
@@ -484,6 +485,7 @@ export function ProfileScreen() {
         <Card style={{ marginTop: 16, paddingHorizontal: 16 }}>
           <Row label={tr('iSpeak', nl)} value={nl === 'ko' ? '한국어' : 'English'} onPress={() => set({ nl: nl === 'ko' ? 'en' : 'ko', tl: nl === 'ko' && s.tl === 'en' ? 'zh' : s.tl })} />
           <Row label={tr('learning', nl)} value={L.country} />
+          <Row label={nl === 'ko' ? '효과음' : 'Sound effects'} value={s.sound ? (nl === 'ko' ? '켜짐' : 'On') : (nl === 'ko' ? '꺼짐' : 'Off')} onPress={() => { const on = !s.sound; set({ sound: on }); playSfx('correct', on); }} />
           <Row label="Goal" value={s.goal === 'exam' ? `Exam Prep · ${s.exam ?? L.exams[0].label}` : 'Speak with Locals'} onPress={() => nav.push({ name: 'goal' })} />
         </Card>
         <Text style={{ fontSize: 16, fontWeight: '700', color: C.text, marginTop: 20, marginBottom: 10 }}>{tr('switchLang', nl)}</Text>

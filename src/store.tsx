@@ -20,11 +20,12 @@ export type State = {
   missed: Record<string, number[]>; // word indexes to review (SRS queue) per lesson key
   unit: Record<string, number>; // lesson picked per course ("zh.speak" -> 2)
   unlocked: Record<string, number>; // furthest lesson opened per course by passing a skip test
+  sound: boolean; // sound effects on answers and results
 };
 
 const initial: State = {
   nl: null, name: '', tl: null, goal: null, exam: null, level: null, onboarded: false,
-  xp: 0, weekXp: [60, 90, 40, 120, 160, 70, 0], streak: 3, progress: {}, missed: {}, unit: {}, unlocked: {},
+  xp: 0, weekXp: [60, 90, 40, 120, 160, 70, 0], streak: 3, progress: {}, missed: {}, unit: {}, unlocked: {}, sound: true,
 };
 
 type Ctx = { s: State; set: (p: Partial<State>) => void; reset: () => void; ready: boolean };

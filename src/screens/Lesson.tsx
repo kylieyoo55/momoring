@@ -8,6 +8,7 @@ import { useCourse } from '../course';
 import { tr } from '../i18n';
 import { IMG, ImgKey } from '../images';
 import { Mode, useNav } from '../nav';
+import { playSfx, preloadSfx } from '../sfx';
 import { useStore } from '../store';
 import { C, shadow } from '../theme';
 import { BigRound, Block, CTA, Card, Hearts, Img, Mascot, Option, Progress, RoundIcon, SpeakerBtn, Wave, say } from '../ui';
@@ -133,7 +134,10 @@ export function LessonScreen({ step, mode = 'lesson', target = 0 }: { step: numb
   const stepLabel = mode === 'skip' ? `Skip Test · ${i + 1}/${items.length}` : mode === 'mock' ? `Mock Test · ${i + 1}/${items.length}` : mode === 'review' ? `Review · ${i + 1}/${items.length}` : `Step ${step + 1}/6 · ${STEP_KEYS[step]}`;
   const chrome: Chrome = { label: stepLabel, progress: (i + (ok !== null || ex?.k === 'flash' ? 1 : 0)) / items.length, lives, onClose: nav.back };
 
+  useEffect(() => { if (s.sound) preloadSfx(); }, [s.sound]);
+
   const report = (correct: boolean, correctText: string, word?: number) => {
+    playSfx(correct ? 'correct' : 'wrong', s.sound);
     setOk(correct);
     setAnswer(correctText);
     setTally((t) => ({ xp: t.xp + (correct ? XP[ex.k] : 0), right: t.right + (correct ? 1 : 0), total: t.total + 1 }));
@@ -149,10 +153,10 @@ export function LessonScreen({ step, mode = 'lesson', target = 0 }: { step: numb
   const restart = () => { setSeed(seed + 1); setI(0); setLives(mode === 'skip' ? SKIP_LIVES : 5); setOk(null); setTally({ xp: 0, right: 0, total: 0 }); setMissedNow([]); setFailed(''); };
 
   const next = () => {
-    if (ok === false && lives <= 0) { setFailed(mode === 'skip' ? 'skip' : 'lives'); return; }
+    if (ok === false && lives <= 0) { playSfx('fail', s.sound); setFailed(mode === 'skip' ? 'skip' : 'lives'); return; }
     if (i + 1 < items.length) { setI(i + 1); setOk(null); return; }
     const acc = tally.total ? Math.round((tally.right / tally.total) * 100) : 100;
-    if (mode === 'lesson' && step === 5 && acc < 85) { setFailed('test'); return; }
+    if (mode === 'lesson' && step === 5 && acc < 85) { playSfx('fail', s.sound); setFailed('test'); return; }
     if (mode === 'skip') {
       // passed: open the lesson and move there
       const week = [...s.weekXp];
@@ -502,6 +506,7 @@ export function CompleteScreen({ xp, acc, step, mode }: { xp: number; acc: numbe
   const ins = useSafeAreaInsets();
   const nl = s.nl ?? 'en';
   const { L } = useCourse();
+  useEffect(() => { playSfx(acc === 100 ? 'perfect' : 'complete', s.sound); }, []); // eslint-disable-line react-hooks/exhaustive-deps
   const words = step === 0 ? L.words : L.words.slice(0, 3);
   const stats: { v: string; l: string; i: keyof typeof Ionicons.glyphMap; c: string }[] = [
     { v: `+${xp}`, l: 'XP earned', i: 'flash', c: C.orange },
