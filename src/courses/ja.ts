@@ -1,10 +1,11 @@
-// Japanese courses: Basics 1–3 (kana & pronunciation, shared), then months 1–6 with two lessons a month.
+// Japanese courses: Hiragana 1–11 and Katakana 1–10 (letters, see ja-kana.ts), Basics 1–3 (kana & pronunciation, shared), then months 1–6 with two lessons a month.
 //  - JA_GENERAL: "General Japanese 6-Month Workbook" + the 100-question conversation & travel bank (Speak with Locals)
 //  - JA_JLPT:    "JLPT N5–N4 6-Month Exam Prep Workbook" + the 100-question JLPT exam bank
 // Basics come from the kana & pronunciation workbook and its 100-question bank.
 // Each lesson feeds the 6-step lesson loop: words[0..5] (the dialogue question's answer is always words[0]),
 // 4 listening lines, 2 sentence builds, 1 fill-in, 1 dialogue, 2 speaking lines; rules and drills go in the notes.
 import type { Build, Fill, G, Phrase, Speak, Unit, Word } from '../content';
+import { JA_KANA } from './ja-kana';
 
 type Lesson = Omit<Unit, 'id' | 'label'>;
 const g = (en: string, ko: string): G => ({ en, ko });
@@ -1458,7 +1459,9 @@ const JLPT: Lesson[] = [
 ];
 
 const basics = BASICS.map((l, i): Unit => ({ ...l, id: `basics${i + 1}`, label: `Basics ${i + 1}` }));
+// Letters come first (hiragana, then katakana), so a true beginner never meets a word they can't read.
 const number = (prefix: string, ls: Lesson[]): Unit[] => [
+  ...JA_KANA,
   ...basics,
   ...ls.map((l, i): Unit => {
     const m = Math.floor(i / 2) + 1, n = (i % 2) + 1;

@@ -42,11 +42,12 @@ export type Lang = {
   notes?: Note[];
   buildQ?: G; // heading over the sentence builder (default "Translate:")
   fillQ?: G; // heading over the fill-in (default: the café order line)
+  kana?: boolean; // a letters lesson (Japanese kana): quizzes hide the reading until answered
 };
 
 export type Note = { h: G; items: { t: string; m: G }[] };
 /** One lesson of a course. It replaces the café content of its language while it is open. */
-export type Unit = Pick<Lang, 'words' | 'listen' | 'builds' | 'fill' | 'bubble' | 'dialogue' | 'speaks' | 'chapterTitle' | 'buildQ' | 'fillQ'> & {
+export type Unit = Pick<Lang, 'words' | 'listen' | 'builds' | 'fill' | 'bubble' | 'dialogue' | 'speaks' | 'chapterTitle' | 'buildQ' | 'fillQ' | 'kana'> & {
   id: string; // stable key for progress ("basics1", "ge_w1_l1")
   label: string; // "Basics 1", "Lesson 3"
   title: G; week?: number; q: G; notes: Note[];

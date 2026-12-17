@@ -261,18 +261,20 @@ function Flash({ L, nl, chrome, w, next, footer }: P & { w: number }) {
 function WordQuiz({ L, nl, chrome, w, opts, ok, report, next, footer }: P & { w: number; opts: number[] }) {
   const W = L.words[w];
   const [picked, setPicked] = useState<number | null>(null);
+  // In a letters lesson the reading is the answer, so it shows only once the learner has picked.
+  const showR = !!W.r && (!L.kana || ok !== null);
   return (
     <>
       <TopBar {...chrome} />
       <Body>
         <View style={{ alignItems: 'center', marginTop: 10 }}><Mascot k={L.img.peek} width={210} /></View>
         <Card style={{ marginHorizontal: 18, marginTop: -6, padding: 18 }}>
-          <View style={{ flexDirection: 'row', justifyContent: 'space-between' }}><Tag text="TRANSLATE THE WORD" /><Tag soft text={L.stepSub ? `${L.stepSub[0]}` : `0${w + 1}`} /></View>
+          <View style={{ flexDirection: 'row', justifyContent: 'space-between' }}><Tag text={L.kana ? 'READ THE LETTER' : 'TRANSLATE THE WORD'} /><Tag soft text={L.stepSub ? `${L.stepSub[0]}` : `0${w + 1}`} /></View>
           <View style={{ flexDirection: 'row', alignItems: 'center', marginTop: 10 }}>
-            <Text style={{ fontSize: 36, fontWeight: '800', color: C.text, flexShrink: 1 }}>{W.t}{W.r && L.code !== 'en' && L.code !== 'tr' && L.code !== 'id' ? ` (${W.r})` : ''}</Text>
-            <Pressable onPress={() => say(W.t, L.tts)} style={{ marginLeft: 10 }}><Ionicons name="volume-medium" size={26} color={C.sub} /></Pressable>
+            <Text style={{ fontSize: L.kana ? 52 : 36, fontWeight: '800', color: C.text, flexShrink: 1 }}>{W.t}{showR && !L.kana && L.code !== 'en' && L.code !== 'tr' && L.code !== 'id' ? ` (${W.r})` : ''}</Text>
+            {L.kana && ok === null ? null : <Pressable onPress={() => say(W.t, L.tts)} style={{ marginLeft: 10 }}><Ionicons name="volume-medium" size={26} color={C.sub} /></Pressable>}
           </View>
-          <Text style={{ fontSize: 15, color: C.sub, marginTop: 4 }}>{W.r ? `/${W.r}/` : ''}{ok !== null ? ` · ${W.m[nl]} (${W.pos[nl]})` : ''}</Text>
+          <Text style={{ fontSize: 15, color: C.sub, marginTop: 4 }}>{showR ? `/${W.r}/` : ''}{ok !== null ? ` · ${W.m[nl]} (${W.pos[nl]})` : ''}</Text>
         </Card>
         <View style={{ paddingHorizontal: 18, marginTop: 16 }}>
           {opts.map((o, k) => (
@@ -311,7 +313,7 @@ function Listen({ L, nl, chrome, a, opts, ok, report, next, footer }: P & { a: n
           {opts.map((o, k) => {
             const ph = L.listen[o];
             return (
-              <Option key={o} n={k + 1} title={ph.t} sub={`${ph.r ? ph.r + ' · ' : ''}${ph.m[nl]}`}
+              <Option key={o} n={k + 1} title={ph.t} sub={L.kana && picked === null ? undefined : `${ph.r ? ph.r + ' · ' : ''}${ph.m[nl]}`}
                 state={picked === null ? 'idle' : o === a ? 'correct' : picked === o ? 'wrong' : 'dim'}
                 right={<SpeakerBtn onPress={() => say(ph.t, L.tts)} />}
                 onPress={() => { if (picked !== null) return; setPicked(o); report(o === a, L.listen[a].t); }} />
@@ -369,7 +371,9 @@ function Dialogue({ L, nl, chrome, opts, ok, report, next, footer }: P & { opts:
         <Text style={{ marginHorizontal: 18, marginTop: 8, marginBottom: 10, fontSize: 16, fontWeight: '600', color: C.text }}>{L.q ? L.q[nl] : tr('whatOrder', nl)}</Text>
         <View style={{ paddingHorizontal: 18 }}>
           {opts.map((o, k) => (
-            <Option key={o} n={k + 1} title={L.words[o].m[nl]} sub={L.code === 'zh' && L.words[o].r ? `${L.words[o].t} · ${L.words[o].r}` : L.words[o].t}
+            <Option key={o} n={k + 1}
+              title={L.kana ? L.words[o].t : L.words[o].m[nl]}
+              sub={L.kana ? (picked === null ? undefined : L.words[o].m[nl]) : L.code === 'zh' && L.words[o].r ? `${L.words[o].t} · ${L.words[o].r}` : L.words[o].t}
               state={picked === null ? 'idle' : o === 0 ? 'correct' : picked === o ? 'wrong' : 'dim'}
               onPress={() => { if (picked !== null) return; setPicked(o); report(o === 0, L.words[0].m[nl]); }} />
           ))}

@@ -5,6 +5,7 @@ import React, { useEffect, useRef, useState } from 'react';
 import { Animated, Easing, Image, ImageStyle, Platform, Pressable, StyleProp, StyleSheet, Text, View, ViewStyle } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { IMG, ImgKey } from './images';
+import { initAudio } from './sfx';
 import { C, R, examChip, shadow } from './theme';
 
 /* ---------- voice: always pick a voice that really speaks the target language ---------- */
@@ -26,37 +27,93 @@ function webVoice(lang: string): SpeechSynthesisVoice | null {
   return vs.sort((a, b) => score(b) - score(a))[0];
 }
 
-let nativeVoices: { identifier: string; language: string }[] | null = null;
+const warnMissing = (lang: string) => {
+  const base = lang.slice(0, 2);
+  if (warned[base]) return;
+  warned[base] = true;
+  const name = LANG_NAME[base] ?? lang;
+  toastFn(Platform.OS === 'web'
+    ? `No ${name} voice is installed in this browser, so some audio may not play. Try Chrome, Edge or Safari, or add the ${name} voice in your phone's settings.`
+    : Platform.OS === 'ios'
+      ? `Your iPhone has no ${name} voice yet. Add one in Settings › Accessibility › Spoken Content › Voices › ${name}.`
+      : `Your phone has no ${name} voice yet. Add one in Settings › Text-to-speech › Speech Services by Google › Install voice data › ${name}.`);
+};
+
+/* web: phones (iOS Safari, Android Chrome) are much stricter than desktop browsers */
+let webUtter: SpeechSynthesisUtterance | null = null; // keep a reference: Chrome drops speech whose utterance was garbage-collected
+if (Platform.OS === 'web' && typeof window !== 'undefined' && window.speechSynthesis) {
+  const ss = window.speechSynthesis;
+  ss.getVoices(); // starts loading the voice list early, so it's ready by the first word
+  ss.addEventListener?.('voiceschanged', () => ss.getVoices());
+  // iOS Safari only allows speech that starts inside a tap. Speaking an empty line on the first tap
+  // unlocks it, so later words (like the one read out when a flashcard opens) play too.
+  const unlock = () => {
+    window.removeEventListener('pointerdown', unlock, true);
+    window.removeEventListener('touchend', unlock, true);
+    try { const u = new SpeechSynthesisUtterance(' '); u.volume = 0; ss.speak(u); } catch { /* ignore */ }
+  };
+  window.addEventListener('pointerdown', unlock, true);
+  window.addEventListener('touchend', unlock, true);
+}
+
+function sayWeb(text: string, lang: string) {
+  const ss = window.speechSynthesis;
+  if (!ss) return;
+  // Speak right away, without waiting for the voice list: waiting moves the call out of the tap,
+  // which phones then block. With no voice picked, the browser chooses one by u.lang.
+  const v = ss.getVoices().length ? webVoice(lang) : null;
+  if (ss.getVoices().length && !v) warnMissing(lang);
+  const u = new SpeechSynthesisUtterance(text);
+  u.lang = v?.lang ?? lang;
+  if (v) u.voice = v;
+  u.rate = 0.85;
+  u.onerror = (e) => {
+    if (e.error === 'language-unavailable' || e.error === 'voice-unavailable' || e.error === 'synthesis-unavailable') warnMissing(lang);
+  };
+  webUtter = u;
+  ss.resume(); // Safari and Chrome on phones sometimes get stuck "paused" and stay silent
+  if (ss.speaking || ss.pending) {
+    // Android Chrome drops a line spoken in the same moment as cancel(): give it a beat.
+    ss.cancel();
+    setTimeout(() => { if (webUtter === u) ss.speak(u); }, 80);
+  } else {
+    ss.speak(u);
+  }
+}
+
+/* native (iOS / Android app) */
+let nativeVoices: Speech.Voice[] | null = null;
+let nativeSeq = 0;
+
+function sayNative(text: string, lang: string) {
+  initAudio(); // let speech play with the silent switch on, from the very first word
+  const want = lang.toLowerCase();
+  const base = want.slice(0, 2);
+  const seq = ++nativeSeq;
+  const go = () => {
+    if (seq !== nativeSeq) return; // a newer word was asked for meanwhile
+    const same = (nativeVoices ?? []).filter((x) => x.language.toLowerCase().replace('_', '-').startsWith(base));
+    if (nativeVoices && nativeVoices.length && !same.length) warnMissing(lang);
+    // Android: let the speech engine pick its own voice for the language. The first voice in the list
+    // is often a network-only or not-downloaded one, which stays silent.
+    // iOS: prefer an Enhanced voice of the exact locale, else let iOS choose by language.
+    const exact = same.filter((x) => x.language.toLowerCase().replace('_', '-') === want);
+    const voice = Platform.OS === 'ios' ? (exact.find((x) => x.quality === Speech.VoiceQuality.Enhanced) ?? exact[0])?.identifier : undefined;
+    Speech.speak(text, { language: lang, voice, rate: 0.85, onError: () => warnMissing(lang) });
+  };
+  const start = () => Speech.isSpeakingAsync().then((busy) => {
+    if (!busy) return go();
+    // Speaking right after stop() can swallow the new line (iOS): wait for the stop to settle.
+    Speech.stop().finally(() => setTimeout(go, 60));
+  }).catch(go);
+  if (nativeVoices) start();
+  else Speech.getAvailableVoicesAsync().then((vs) => { nativeVoices = vs; }).catch(() => { nativeVoices = []; }).finally(start);
+}
 
 export const say = (text: string, lang: string) => {
-  const base = lang.slice(0, 2);
-  if (Platform.OS === 'web') {
-    const ss = window.speechSynthesis;
-    if (!ss) return;
-    const go = () => {
-      const v = webVoice(lang);
-      if (!v && !warned[base]) {
-        warned[base] = true;
-        toastFn(`No ${LANG_NAME[base] ?? lang} voice is installed in this browser, so audio may sound wrong. Try Edge or Chrome, or add the language voice in your device settings.`);
-      }
-      ss.cancel();
-      const u = new SpeechSynthesisUtterance(text);
-      u.lang = v?.lang ?? lang;
-      if (v) u.voice = v;
-      u.rate = 0.85;
-      ss.speak(u);
-    };
-    if (ss.getVoices().length) go();
-    else { ss.onvoiceschanged = () => { ss.onvoiceschanged = null; go(); }; setTimeout(() => ss.getVoices().length || go(), 600); }
-    return;
-  }
-  const speak = () => {
-    const v = nativeVoices?.find((x) => x.language.toLowerCase().replace('_', '-') === lang.toLowerCase()) ?? nativeVoices?.find((x) => x.language.toLowerCase().startsWith(base));
-    Speech.stop();
-    Speech.speak(text, { language: lang, voice: v?.identifier, rate: 0.85 });
-  };
-  if (nativeVoices) speak();
-  else Speech.getAvailableVoicesAsync().then((vs) => { nativeVoices = vs; }).catch(() => { nativeVoices = []; }).finally(speak);
+  if (!text.trim()) return;
+  if (Platform.OS === 'web') sayWeb(text, lang);
+  else sayNative(text, lang);
 };
 
 /** Small banner for one-off notices (e.g. a missing voice). */

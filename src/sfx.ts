@@ -13,14 +13,21 @@ export type Sfx = keyof typeof FILES;
 const players: Partial<Record<Sfx, AudioPlayer>> = {};
 let ready = false;
 
+/**
+ * Play sound even with the iPhone silent switch on, and don't stop the learner's music.
+ * Speech (expo-speech) shares this audio session, so it must run before the first word is spoken too:
+ * otherwise words read before the first sound effect are muted by the silent switch.
+ */
+export function initAudio() {
+  if (ready) return;
+  ready = true;
+  setAudioModeAsync({ playsInSilentMode: true, interruptionMode: 'mixWithOthers' }).catch((e) => {
+    if (__DEV__) console.warn('[sfx] audio mode:', (e as Error).message);
+  });
+}
+
 function player(k: Sfx): AudioPlayer {
-  if (!ready) {
-    ready = true;
-    // Play even with the iPhone silent switch on, and don't stop the learner's music.
-    setAudioModeAsync({ playsInSilentMode: true, interruptionMode: 'mixWithOthers' }).catch((e) => {
-      if (__DEV__) console.warn('[sfx] audio mode:', (e as Error).message);
-    });
-  }
+  initAudio();
   return (players[k] ??= createAudioPlayer(FILES[k]));
 }
 
