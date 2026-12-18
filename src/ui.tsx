@@ -6,7 +6,7 @@ import { Animated, Easing, Image, ImageStyle, Platform, Pressable, StyleProp, St
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { IMG, ImgKey } from './images';
 import { initAudio, playSfx } from './sfx';
-import { playIdClip, stopIdClip } from './idAudio';
+import { playClip, stopIdClip } from './idAudio';
 import { useStore } from './store';
 import { C, R, examChip, shadow } from './theme';
 
@@ -115,7 +115,7 @@ function sayNative(text: string, lang: string) {
 export const say = (text: string, lang: string) => {
   if (!text.trim()) return;
   // Indonesian has recorded clips (see src/idAudio.ts); anything without one uses the phone voice.
-  if (lang === 'id-ID' && playIdClip(text, () => Platform.OS === 'web' ? sayWeb(text, lang) : sayNative(text, lang))) return;
+  if (playClip(lang, text, () => Platform.OS === 'web' ? sayWeb(text, lang) : sayNative(text, lang))) return;
   if (Platform.OS === 'web') sayWeb(text, lang);
   else sayNative(text, lang);
 };

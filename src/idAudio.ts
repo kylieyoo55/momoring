@@ -4,12 +4,18 @@ import { Platform } from 'react-native';
 import { Asset } from 'expo-asset';
 import { type AudioPlayer, createAudioPlayer } from 'expo-audio';
 import { ID_CLIPS } from './idClips';
+import { JA_CLIPS } from './jaClips';
 import { initAudio } from './sfx';
 
 const norm = (s: string) => s.normalize('NFC').toLowerCase().replace(/[^\p{L}\p{N}]+/gu, '');
 
-const byText = new Map<string, number>();
-for (const [text, mod] of Object.entries(ID_CLIPS)) byText.set(norm(text), mod);
+const toMap = (clips: Record<string, number>) => {
+  const m = new Map<string, number>();
+  for (const [text, mod] of Object.entries(clips)) m.set(norm(text), mod);
+  return m;
+};
+/* Recorded clips per language. A language with no clips falls back to the phone voice. */
+const LOOKUP: Record<string, Map<string, number>> = { 'id-ID': toMap(ID_CLIPS), 'ja-JP': toMap(JA_CLIPS) };
 
 /* Native (iOS/Android app): one player per clip. */
 const players = new Map<number, AudioPlayer>();
@@ -40,8 +46,8 @@ export function stopIdClip() {
   for (const p of players.values()) p.pause();
 }
 
-export function playIdClip(text: string, onFail: () => void): boolean {
-  const mod = byText.get(norm(text));
+export function playClip(lang: string, text: string, onFail: () => void): boolean {
+  const mod = LOOKUP[lang]?.get(norm(text));
   if (mod === undefined) return false;
   initAudio();
   if (Platform.OS === 'web') {
