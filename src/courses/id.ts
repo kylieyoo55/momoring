@@ -572,7 +572,140 @@ const SPECS: Spec[] = [
   },
 ];
 
-function unitOf(sp: Spec, n: number): Unit {
+/* ================= Alphabet (before the 36 lessons) ================= */
+// Six short chapters on how Indonesian letters sound and how they are used in words.
+const ALPHA: Spec[] = [
+  {
+    en: 'Vowels: a i u e o', ko: '모음: a i u e o', ch: 'Vokal',
+    words: [['aku', 'I', '나'], ['ibu', 'mother', '엄마'], ['ini', 'this', '이것'], ['ular', 'snake', '뱀'], ['enak', 'tasty', '맛있는'], ['oke', 'okay', '좋아요']],
+    s: [
+      ['Aku suka ini.', 'I like this.', '저는 이게 좋아요.'],
+      ['Ibu saya guru.', 'My mother is a teacher.', '우리 엄마는 선생님이에요.'],
+      ['Ini enak sekali.', 'This is very tasty.', '이거 정말 맛있어요.'],
+      ['Oke, saya mau ini.', 'Okay, I want this.', '좋아요, 이걸로 할게요.'],
+      ['Aku mau makan.', 'I want to eat.', '저는 먹고 싶어요.'],
+      ['Ular itu di sana.', 'That snake is over there.', '그 뱀은 저기 있어요.'],
+      ['Aku tidak tahu.', 'I do not know.', '저는 몰라요.'],
+      ['Terima kasih, enak!', 'Thank you, it is tasty!', '고마워요, 맛있어요!'],
+    ],
+    blanks: [1],
+    tips: [
+      ['a', 'Says "ah" as in father: aku', 'a는 "아" 소리: aku'],
+      ['i', 'Says "ee" as in see: ini', 'i는 "이" 소리: ini'],
+      ['u', 'Says "oo" as in food: ular', 'u는 "우" 소리: ular'],
+      ['e', 'Two sounds: "uh" in enak, and a closed "eh" in teh', 'e는 두 가지: enak의 "어", teh의 입을 좁힌 "에"'],
+      ['o', 'Says "oh" as in go: oke', 'o는 "오" 소리: oke'],
+    ],
+  },
+  {
+    en: 'Consonants: b d f g h', ko: '자음: b d f g h', ch: 'Konsonan 1',
+    words: [['buku', 'book', '책'], ['dua', 'two', '둘'], ['bapak', 'father', '아버지'], ['gula', 'sugar', '설탕'], ['hari', 'day', '날'], ['bagus', 'good', '좋은']],
+    s: [
+      ['Ini buku saya.', 'This is my book.', '이것은 제 책이에요.'],
+      ['Dua gula, ya.', 'Two sugars, please.', '설탕 두 개요.'],
+      ['Bapak saya dari Bandung.', 'My father is from Bandung.', '우리 아빠는 반둥에서 오셨어요.'],
+      ['Hari ini bagus.', 'Today is good.', '오늘 좋아요.'],
+      ['Saya baca buku ini.', 'I read this book.', '저는 이 책을 읽어요.'],
+      ['Buku ini untuk Anda.', 'This book is for you.', '이 책은 당신을 위한 거예요.'],
+      ['Bagus sekali!', 'Very good!', '아주 좋아요!'],
+      ['Hari ini saya belajar.', 'Today I study.', '오늘 저는 공부해요.'],
+    ],
+    blanks: [1],
+    tips: [
+      ['b', 'Like b in book: buku', 'b는 한국어 "ㅂ"에 가까워요: buku'],
+      ['d', 'Like d in dua; tongue touches the teeth ridge', 'd는 혀끝을 윗잇몸에: dua'],
+      ['f', 'Like f in fun; mostly in borrowed words: foto', 'f는 입술을 살짝 물고: foto (외래어)'],
+      ['g', 'Always hard, as in go: gula', 'g는 항상 단단한 "그" 소리: gula'],
+      ['h', 'Always pronounced, never silent: hari', 'h는 빼지 않고 소리 내요: hari'],
+    ],
+  },
+  {
+    en: 'Consonants: k l m n p r s t', ko: '자음: k l m n p r s t', ch: 'Konsonan 2',
+    words: [['kamar', 'room', '방'], ['lima', 'five', '다섯'], ['mana', 'where', '어디'], ['rumah', 'house', '집'], ['satu', 'one', '하나'], ['tidur', 'to sleep', '자다']],
+    s: [
+      ['Rumah saya besar.', 'My house is big.', '우리 집은 커요.'],
+      ['Lima orang di rumah.', 'Five people are at home.', '집에 다섯 명이 있어요.'],
+      ['Mana kamar mandi?', 'Where is the bathroom?', '화장실은 어디예요?'],
+      ['Satu, dua, tiga.', 'One, two, three.', '하나, 둘, 셋.'],
+      ['Kamar saya di atas.', 'My room is upstairs.', '제 방은 위층에 있어요.'],
+      ['Kamar ini bersih.', 'This room is clean.', '이 방은 깨끗해요.'],
+      ['Saya tidur di kamar.', 'I sleep in the room.', '저는 방에서 자요.'],
+      ['Mana kunci kamar?', 'Where is the room key?', '방 열쇠 어디 있어요?'],
+    ],
+    blanks: [1],
+    tips: [
+      ['k', 'At the end of a word it is a soft stop, like kopi', 'k는 단어 끝에서 소리를 살짝 끊어요: kopi'],
+      ['l / m / n', 'Like l, m, n in Korean: lima, mana, nasi', 'l, m, n은 한국어와 비슷해요: lima, mana, nasi'],
+      ['p', 'Without a puff of air, like pagi', 'p는 바람을 빼지 않고: pagi'],
+      ['r', 'Lightly rolled, like a quick tap: rumah', 'r은 혀를 가볍게 한 번 굴려요: rumah'],
+      ['s / t', 's as in satu; t without a puff: tidur', 's는 "스": satu, t는 바람을 빼지 않고: tidur'],
+    ],
+  },
+  {
+    en: 'Special sounds: c, ng, ny, kh', ko: '특별한 소리: c, ng, ny, kh', ch: 'Bunyi Khusus',
+    words: [['cantik', 'pretty', '예쁜'], ['nyanyi', 'to sing', '노래하다'], ['sayang', 'dear', '사랑하는'], ['bunga', 'flower', '꽃'], ['khusus', 'special', '특별한'], ['cinta', 'love', '사랑']],
+    s: [
+      ['Cantik sekali bunganya.', 'The flower is very pretty.', '꽃이 정말 예뻐요.'],
+      ['Saya suka nyanyi.', 'I like singing.', '저는 노래하는 것을 좋아해요.'],
+      ['Sayang, kamu di mana?', 'Dear, where are you?', '여보, 어디 있어요?'],
+      ['Ini bunga untuk ibu.', 'This flower is for mother.', '이 꽃은 엄마를 위한 거예요.'],
+      ['Kamu cantik sekali.', 'You are very pretty.', '당신은 정말 예뻐요.'],
+      ['Makanan ini khusus.', 'This food is special.', '이 음식은 특별해요.'],
+      ['Saya cinta Indonesia.', 'I love Indonesia.', '저는 인도네시아를 사랑해요.'],
+      ['Dia nyanyi dengan baik.', 'He sings well.', '그는 노래를 잘 불러요.'],
+    ],
+    blanks: [1],
+    tips: [
+      ['c', 'Always "ch" as in church: cinta', 'c는 항상 "츠/치" 소리: cinta'],
+      ['ng', 'Like ng in sing: bunga', 'ng는 영어 sing의 ng: bunga'],
+      ['ny', 'Like 뉴 in Korean: nyanyi', 'ny는 한국어 "뉴": nyanyi'],
+      ['kh', 'A rough "kh" sound, from the back of the throat: khusus', 'kh는 목 안쪽에서 나는 거친 소리: khusus'],
+    ],
+  },
+  {
+    en: 'Foreign letters: j v w x z', ko: '외래어 글자: j v w x z', ch: 'Huruf Serapan',
+    words: [['jam', 'hour, clock', '시간, 시계'], ['video', 'video', '영상'], ['taksi', 'taxi', '택시'], ['wifi', 'wifi', '와이파이'], ['kamera', 'camera', '카메라'], ['zebra', 'zebra', '얼룩말']],
+    s: [
+      ['Jam berapa sekarang?', 'What time is it now?', '지금 몇 시예요?'],
+      ['Saya nonton video.', 'I watch a video.', '저는 영상을 봐요.'],
+      ['Naik taksi, ya.', "Let's take a taxi.", '택시 타요.'],
+      ['Wifi di sini kuat.', 'The wifi here is strong.', '여기 와이파이 잘 돼요.'],
+      ['Jam tiga sore.', 'It is three in the afternoon.', '오후 3시예요.'],
+      ['Foto ini bagus.', 'This photo is good.', '이 사진 좋아요.'],
+      ['Kamera saya baru.', 'My camera is new.', '제 카메라는 새 거예요.'],
+      ['Lihat zebra itu!', 'Look at that zebra!', '저 얼룩말 봐요!'],
+    ],
+    blanks: [1],
+    tips: [
+      ['j', 'Like j in jet: jam (not "zam")', 'j는 "ㅈ"에 가까워요: jam'],
+      ['v / w', 'v is like the English v; w is like 우: wifi', 'v는 영어 v, w는 "우" 소리: wifi'],
+      ['x / q / y', 'Used mostly in names and borrowed words', 'x, q, y는 주로 외래어와 이름에 써요'],
+      ['z', 'Like z in zoo: zebra', 'z는 영어 z: zebra'],
+    ],
+  },
+  {
+    en: 'Reading words and stress', ko: '단어 읽기와 강세', ch: 'Cara Membaca',
+    words: [['sekolah', 'school', '학교'], ['selamat', 'congratulations, safe', '축하합니다, 안전한'], ['kantor', 'office', '사무실'], ['malam', 'night', '밤'], ['siang', 'daytime, noon', '낮'], ['makan', 'to eat', '먹다']],
+    s: [
+      ['Sekolah saya dekat.', 'My school is near.', '우리 학교는 가까워요.'],
+      ['Selamat pagi!', 'Good morning!', '좋은 아침이에요!'],
+      ['Kantor ada di sana.', 'The office is over there.', '사무실은 저쪽에 있어요.'],
+      ['Selamat malam.', 'Good night.', '안녕히 주무세요.'],
+      ['Saya pergi ke sekolah.', 'I go to school.', '저는 학교에 가요.'],
+      ['Sekolah mulai jam tujuh.', 'School starts at seven.', '학교는 7시에 시작해요.'],
+      ['Makan siang di kantor.', 'Lunch at the office.', '사무실에서 점심 먹어요.'],
+      ['Selamat belajar!', 'Good luck with your studies!', '공부 잘하세요!'],
+    ],
+    blanks: [1],
+    tips: [
+      ['Read every letter', 'Indonesian is spelled the way it is said: no silent letters', '철자를 그대로 읽어요: 묵음이 거의 없어요'],
+      ['Stress', 'Usually on the second-to-last syllable: se-KO-lah', '강세는 보통 끝에서 둘째 음절: se-KO-lah'],
+      ['Syllables', 'Split a word into syllables first, then say each one', '먼저 음절로 나누고, 하나씩 소리 내요'],
+    ],
+  },
+];
+
+function unitOf(sp: Spec, n: number, idPrefix = 'id_l', label = 'Lesson'): Unit {
   const [s0, s1, s2, s3, ...conv] = sp.s;
   const solo = sp.words.filter(([t]) => !t.includes(' ')).map(([t]) => t);
   const decoys = (answer: string[]) => solo.filter((t) => !answer.includes(t)).slice(0, 2);
@@ -595,8 +728,8 @@ function unitOf(sp: Spec, n: number): Unit {
   };
   const speak = (row: Row): Speak => ({ tokens: tok(row[0]), r: '', m: g(row[1], row[2]), sep: ' ' });
   return {
-    id: `id_l${String(n).padStart(2, '0')}`,
-    label: `Lesson ${n}`,
+    id: `${idPrefix}${String(n).padStart(2, '0')}`,
+    label: `${label} ${n}`,
     title: g(sp.en, sp.ko),
     chapterTitle: sp.ch,
     words: sp.words.map(toWord),
@@ -613,4 +746,7 @@ function unitOf(sp: Spec, n: number): Unit {
   };
 }
 
-export const ID_GENERAL: Unit[] = SPECS.map((sp, i) => unitOf(sp, i + 1));
+export const ID_GENERAL: Unit[] = [
+  ...ALPHA.map((sp, i) => unitOf(sp, i + 1, 'id_a', 'Alphabet')),
+  ...SPECS.map((sp, i) => unitOf(sp, i + 1)),
+];
