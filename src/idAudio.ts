@@ -33,7 +33,8 @@ if (Platform.OS === 'web' && typeof window !== 'undefined' && typeof Audio !== '
   window.addEventListener('touchend', unlock, true);
 }
 
-export function playIdClip(text: string): boolean {
+// onFail runs when the browser refuses to play, so the caller can fall back to the phone voice.
+export function playIdClip(text: string, onFail: () => void): boolean {
   const mod = byText.get(norm(text));
   if (mod === undefined) return false;
   initAudio();
@@ -42,7 +43,7 @@ export function playIdClip(text: string): boolean {
     webEl.pause();
     webEl.src = Asset.fromModule(mod).uri;
     webEl.currentTime = 0;
-    webEl.play().catch(() => {});
+    webEl.play().catch(onFail);
     return true;
   }
   let p = players.get(mod);

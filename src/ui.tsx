@@ -114,7 +114,7 @@ function sayNative(text: string, lang: string) {
 export const say = (text: string, lang: string) => {
   if (!text.trim()) return;
   // Indonesian has recorded clips (see src/idAudio.ts); anything without one uses the phone voice.
-  if (lang === 'id-ID' && playIdClip(text)) return;
+  if (lang === 'id-ID' && playIdClip(text, () => Platform.OS === 'web' ? sayWeb(text, lang) : sayNative(text, lang))) return;
   if (Platform.OS === 'web') sayWeb(text, lang);
   else sayNative(text, lang);
 };
