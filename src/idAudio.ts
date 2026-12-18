@@ -1,5 +1,7 @@
 // Plays the recorded Indonesian clip for a line of text, if one exists. Returns false when there is none,
 // so the caller can fall back to the phone's voice.
+import { Platform } from 'react-native';
+import { Asset } from 'expo-asset';
 import { type AudioPlayer, createAudioPlayer } from 'expo-audio';
 import { ID_CLIPS } from './idClips';
 import { initAudio } from './sfx';
@@ -9,12 +11,40 @@ const norm = (s: string) => s.normalize('NFC').toLowerCase().replace(/[^\p{L}\p{
 const byText = new Map<string, number>();
 for (const [text, mod] of Object.entries(ID_CLIPS)) byText.set(norm(text), mod);
 
+/* Native (iOS/Android app): one player per clip. */
 const players = new Map<number, AudioPlayer>();
+
+/* Web (Safari, Chrome on a phone): iOS only lets an <audio> element play after a tap, and a
+   new element is blocked again. So one shared element is unlocked on the first tap, then reused
+   for every clip, including clips that start when a card opens. */
+const SILENT_WAV = 'data:audio/wav;base64,UklGRiQAAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YQAAAAA=';
+let webEl: HTMLAudioElement | null = null;
+if (Platform.OS === 'web' && typeof window !== 'undefined' && typeof Audio !== 'undefined') {
+  webEl = new Audio();
+  webEl.preload = 'auto';
+  const unlock = () => {
+    window.removeEventListener('pointerdown', unlock, true);
+    window.removeEventListener('touchend', unlock, true);
+    if (!webEl) return;
+    webEl.src = SILENT_WAV;
+    webEl.play().catch(() => {});
+  };
+  window.addEventListener('pointerdown', unlock, true);
+  window.addEventListener('touchend', unlock, true);
+}
 
 export function playIdClip(text: string): boolean {
   const mod = byText.get(norm(text));
   if (mod === undefined) return false;
   initAudio();
+  if (Platform.OS === 'web') {
+    if (!webEl) return false;
+    webEl.pause();
+    webEl.src = Asset.fromModule(mod).uri;
+    webEl.currentTime = 0;
+    webEl.play().catch(() => {});
+    return true;
+  }
   let p = players.get(mod);
   if (!p) {
     p = createAudioPlayer(mod);
