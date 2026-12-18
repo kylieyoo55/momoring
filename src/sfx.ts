@@ -2,7 +2,7 @@
 import { type AudioPlayer, createAudioPlayer, setAudioModeAsync } from 'expo-audio';
 
 const FILES = {
-  click: require('../assets/sfx/click-soft.wav'),
+  click: require('../assets/sfx/click-quiet.wav'),
   correct: require('../assets/sfx/correct.wav'),
   wrong: require('../assets/sfx/wrong.wav'),
   complete: require('../assets/sfx/complete.wav'),
