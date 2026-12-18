@@ -2,6 +2,8 @@
 // with meanings for both native languages (English / Korean).
 import { EN_GENERAL, EN_TOEIC_LR, EN_TOEIC_SW } from './courses/en';
 import { ID_GENERAL } from './courses/id';
+import { ID_OPI } from './courses/id-opi';
+import { ID_UKBI } from './courses/id-ukbi';
 import { JA_GENERAL, JA_JLPT } from './courses/ja';
 import { TR_FLEX, TR_GENERAL, TR_TYS } from './courses/tr';
 import { ZH_EXAM, ZH_SPEAK } from './courses/zh';
@@ -165,6 +167,9 @@ export function courseFor(tl: TL, track: Track, exam: string | null): { id: stri
     if (track === 'speak') return { id: 'tr.speak', units: TR_GENERAL };
     return exam === 'TYS' ? { id: 'tr.tys', units: TR_TYS } : { id: 'tr.flex', units: TR_FLEX };
   }
-  if (tl === 'id') return track === 'speak' ? { id: 'id.general', units: ID_GENERAL } : null;
+  if (tl === 'id') {
+    if (track === 'speak') return { id: 'id.general', units: ID_GENERAL };
+    return exam === 'OPI' ? { id: 'id.opi', units: ID_OPI } : { id: 'id.ukbi', units: ID_UKBI };
+  }
   return null;
 }

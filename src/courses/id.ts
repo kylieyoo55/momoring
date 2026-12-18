@@ -6,7 +6,7 @@
 import type { Build, Fill, G, Phrase, Speak, Unit, Word } from '../content';
 
 type Row = [t: string, en: string, ko: string];
-type Spec = {
+export type Spec = {
   en: string; ko: string; ch: string;
   words: Row[]; // words[0] must appear in the conversation (sentences 5–8)
   s: Row[]; // 8 sentences
@@ -705,7 +705,7 @@ const ALPHA: Spec[] = [
   },
 ];
 
-function unitOf(sp: Spec, n: number, idPrefix = 'id_l', label = 'Lesson'): Unit {
+export function unitOf(sp: Spec, n: number, idPrefix = 'id_l', label = 'Lesson'): Unit {
   const [s0, s1, s2, s3, ...conv] = sp.s;
   const solo = sp.words.filter(([t]) => !t.includes(' ')).map(([t]) => t);
   const decoys = (answer: string[]) => solo.filter((t) => !answer.includes(t)).slice(0, 2);
