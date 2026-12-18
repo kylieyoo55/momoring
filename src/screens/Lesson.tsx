@@ -121,8 +121,11 @@ export function LessonScreen({ step, mode = 'lesson', target = 0 }: { step: numb
   const nl: NL = s.nl ?? 'en';
   const { L: cur, base, units, u: unitIdx, ck, key } = useCourse();
   const [seed, setSeed] = useState(0);
-  const items = useMemo(() => buildItems(step, mode, s.missed[key] ?? [], units, target, cur, unitIdx), [step, mode, seed]); // eslint-disable-line react-hooks/exhaustive-deps
-  const [i, setI] = useState(0);
+  // Resume: an unfinished lesson step picks up at the saved question, in the same question order.
+  const saved = mode === 'lesson' && s.resume && s.resume.key === key && s.resume.step === step ? s.resume : null;
+  const items = useMemo(() => (saved ? (saved.items as Ex[]) : buildItems(step, mode, s.missed[key] ?? [], units, target, cur, unitIdx)), [step, mode, seed]); // eslint-disable-line react-hooks/exhaustive-deps
+  const [i, setI] = useState(saved?.i ?? 0);
+  const [askLeave, setAskLeave] = useState(false);
   const [lives, setLives] = useState(mode === 'skip' ? SKIP_LIVES : 5);
   const [ok, setOk] = useState<boolean | null>(null);
   const [answer, setAnswer] = useState('');
@@ -134,7 +137,7 @@ export function LessonScreen({ step, mode = 'lesson', target = 0 }: { step: numb
   // A skip-test question shows the content of the lesson it was drawn from.
   const L: Lang = useMemo(() => (ex?.u !== undefined && units ? { ...base, ...units[ex.u] } : cur), [ex, units, base, cur]);
   const stepLabel = mode === 'skip' ? `Skip Test · ${i + 1}/${items.length}` : mode === 'mock' ? `Mock Test · ${i + 1}/${items.length}` : mode === 'review' ? `Review · ${i + 1}/${items.length}` : `Step ${step + 1}/6 · ${STEP_KEYS[step]}`;
-  const chrome: Chrome = { label: stepLabel, progress: (i + (ok !== null || ex?.k === 'flash' ? 1 : 0)) / items.length, lives, onClose: nav.back };
+  const chrome: Chrome = { label: stepLabel, progress: (i + (ok !== null || ex?.k === 'flash' ? 1 : 0)) / items.length, lives, onClose: () => setAskLeave(true) };
 
   useEffect(() => { if (s.sound) preloadSfx(); }, [s.sound]);
 
@@ -151,6 +154,14 @@ export function LessonScreen({ step, mode = 'lesson', target = 0 }: { step: numb
       const cur = s.missed[key] ?? [];
       set({ missed: { ...s.missed, [key]: cur.filter((x) => x !== word) } });
     }
+  };
+
+  // Leaving: keep the place in an unfinished lesson step so it resumes here next time.
+  const leave = () => {
+    if (mode === 'lesson' && !failed && i < items.length) {
+      set({ resume: i > 0 ? { key, step, i, items } : null });
+    }
+    nav.back();
   };
 
   const restart = () => { setSeed(seed + 1); setI(0); setLives(mode === 'skip' ? SKIP_LIVES : 5); setOk(null); setTally({ xp: 0, right: 0, total: 0 }); setMissedNow([]); setFailed(''); };
@@ -176,7 +187,7 @@ export function LessonScreen({ step, mode = 'lesson', target = 0 }: { step: numb
     if (missedNow.length) missed[key] = Array.from(new Set([...(missed[key] ?? []), ...missedNow]));
     const progress = { ...s.progress };
     if (mode === 'lesson') progress[key] = Math.max(progress[key] ?? 0, step + 1);
-    set({ xp: s.xp + tally.xp, weekXp: week, missed, progress });
+    set({ xp: s.xp + tally.xp, weekXp: week, missed, progress, resume: mode === 'lesson' ? null : s.resume });
     nav.reset({ name: 'complete', xp: tally.xp, acc, step, mode });
   };
 
@@ -210,6 +221,20 @@ export function LessonScreen({ step, mode = 'lesson', target = 0 }: { step: numb
       {ex.k === 'fill' && <FillBlank {...p} />}
       {ex.k === 'build' && <Builder {...p} b={ex.b} B={ex.B} />}
       {ex.k === 'speak' && <SpeakEx {...p} sp={ex.sp} />}
+      {askLeave ? (
+        <View style={{ position: 'absolute', left: 0, right: 0, top: 0, bottom: 0, backgroundColor: 'rgba(30,20,20,0.45)', justifyContent: 'center', padding: 24 }}>
+          <Card style={{ padding: 22, alignSelf: 'stretch' }}>
+            <Text style={{ fontSize: 18, fontWeight: '800', color: C.text, textAlign: 'center' }}>{nl === 'ko' ? '정말 나갈까요?' : 'Leave now?'}</Text>
+            <Text style={{ fontSize: 14, color: C.sub, textAlign: 'center', marginTop: 8, lineHeight: 20 }}>
+              {mode === 'lesson' ? (nl === 'ko' ? '지금 공부한 곳은 저장되어서 다음에 여기부터 이어서 할 수 있어요.' : 'Your place is saved, so you can continue from here next time.') : (nl === 'ko' ? '이 테스트는 저장되지 않아요.' : 'This test will not be saved.')}
+            </Text>
+          </Card>
+          <CTA label={nl === 'ko' ? '계속 공부하기' : 'Keep studying'} arrow={false} onPress={() => setAskLeave(false)} style={{ marginTop: 14 }} />
+          <Pressable onPress={leave} style={{ alignItems: 'center', paddingVertical: 16 }}>
+            <Text style={{ fontSize: 16, fontWeight: '700', color: C.sub }}>{nl === 'ko' ? '나가기' : 'Leave'}</Text>
+          </Pressable>
+        </View>
+      ) : null}
     </View>
   );
 }

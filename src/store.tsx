@@ -4,6 +4,9 @@ import { NL, TL } from './content';
 import { useAuth } from './lib/auth';
 import { supabase } from './lib/supabase';
 
+// Where an unfinished lesson step stopped: the same question order, resumed at question i.
+export type Resume = { key: string; step: number; i: number; items: unknown[] };
+
 export type Level = 'A1' | 'A2' | 'B1' | 'C1';
 export type State = {
   nl: NL | null;
@@ -21,11 +24,12 @@ export type State = {
   unit: Record<string, number>; // lesson picked per course ("zh.speak" -> 2)
   unlocked: Record<string, number>; // furthest lesson opened per course by passing a skip test
   sound: boolean; // sound effects on answers and results
+  resume: Resume | null; // lesson step left unfinished, see LessonScreen
 };
 
 const initial: State = {
   nl: null, name: '', tl: null, goal: null, exam: null, level: null, onboarded: false,
-  xp: 0, weekXp: [60, 90, 40, 120, 160, 70, 0], streak: 3, progress: {}, missed: {}, unit: {}, unlocked: {}, sound: true,
+  xp: 0, weekXp: [60, 90, 40, 120, 160, 70, 0], streak: 3, progress: {}, missed: {}, unit: {}, unlocked: {}, sound: true, resume: null,
 };
 
 type Ctx = { s: State; set: (p: Partial<State>) => void; reset: () => void; ready: boolean };
