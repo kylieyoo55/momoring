@@ -1,5 +1,6 @@
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import React, { createContext, useContext, useEffect, useRef, useState } from 'react';
+import { AppState, Platform } from 'react-native';
 import { NL, TL } from './content';
 import { useAuth } from './lib/auth';
 import { supabase } from './lib/supabase';
@@ -74,20 +75,39 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
     })();
   }, [uid, ready]);
 
+  // Progress waiting to be saved to the cloud. It is flushed right away when the app leaves the screen,
+  // so the last answer is not lost if the app is closed within the 1-second save delay.
+  const pending = useRef<{ id: string; state: State } | null>(null);
+  const flush = () => {
+    const p = pending.current;
+    const sb = supabase;
+    if (!p || !sb) return;
+    pending.current = null;
+    sb.from('momoring_progress')
+      .upsert({ user_id: p.id, state: p.state, updated_at: new Date().toISOString() })
+      .then(({ error }) => { if (error) console.warn('[supabase] save failed:', error.message); });
+  };
+
   useEffect(() => {
     if (!ready) return;
     local.current = s;
     AsyncStorage.setItem(KEY, JSON.stringify(s)).catch(() => {});
     const id = userId.current;
-    const sb = supabase;
-    if (!sb || !id) return;
-    const t = setTimeout(() => {
-      sb.from('momoring_progress')
-        .upsert({ user_id: id, state: s, updated_at: new Date().toISOString() })
-        .then(({ error }) => { if (error) console.warn('[supabase] save failed:', error.message); });
-    }, 1000);
+    if (!supabase || !id) return;
+    pending.current = { id, state: s };
+    const t = setTimeout(flush, 1000);
     return () => clearTimeout(t);
   }, [s, ready]);
+
+  useEffect(() => {
+    const sub = AppState.addEventListener('change', (st) => { if (st !== 'active') flush(); });
+    const onHide = () => flush();
+    if (Platform.OS === 'web' && typeof window !== 'undefined') window.addEventListener('pagehide', onHide);
+    return () => {
+      sub.remove();
+      if (Platform.OS === 'web' && typeof window !== 'undefined') window.removeEventListener('pagehide', onHide);
+    };
+  }, []);
 
   const set = (p: Partial<State>) => setS((prev) => ({ ...prev, ...p }));
   const reset = () => setS(initial);
