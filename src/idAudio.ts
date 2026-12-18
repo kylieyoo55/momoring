@@ -52,12 +52,17 @@ export function playIdClip(text: string, onFail: () => void): boolean {
     webEl.play().catch(onFail);
     return true;
   }
-  let p = players.get(mod);
-  if (!p) {
-    p = createAudioPlayer(mod);
-    players.set(mod, p);
+  try {
+    let p = players.get(mod);
+    if (!p) {
+      p = createAudioPlayer(mod);
+      players.set(mod, p);
+    }
+    p.seekTo(0).catch(() => {});
+    p.play();
+    return true;
+  } catch {
+    // The native player failed: let the caller fall back to the phone voice.
+    return false;
   }
-  p.seekTo(0);
-  p.play();
-  return true;
 }
