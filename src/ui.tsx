@@ -6,6 +6,7 @@ import { Animated, Easing, Image, ImageStyle, Platform, Pressable, StyleProp, St
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { IMG, ImgKey } from './images';
 import { initAudio } from './sfx';
+import { playIdClip } from './idAudio';
 import { C, R, examChip, shadow } from './theme';
 
 /* ---------- voice: always pick a voice that really speaks the target language ---------- */
@@ -112,6 +113,8 @@ function sayNative(text: string, lang: string) {
 
 export const say = (text: string, lang: string) => {
   if (!text.trim()) return;
+  // Indonesian has recorded clips (see src/idAudio.ts); anything without one uses the phone voice.
+  if (lang === 'id-ID' && playIdClip(text)) return;
   if (Platform.OS === 'web') sayWeb(text, lang);
   else sayNative(text, lang);
 };
