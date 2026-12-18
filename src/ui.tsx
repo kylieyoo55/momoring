@@ -171,15 +171,15 @@ export function Mascot({ k, width, style, radius = 0, bob = true }: { k: ImgKey;
     if (!bob) return;
     const loop = Animated.loop(
       Animated.sequence([
-        Animated.timing(v, { toValue: 1, duration: 1400, easing: Easing.inOut(Easing.sin), useNativeDriver: true }),
-        Animated.timing(v, { toValue: 0, duration: 1400, easing: Easing.inOut(Easing.sin), useNativeDriver: true }),
+        Animated.timing(v, { toValue: 1, duration: 2600, easing: Easing.inOut(Easing.sin), useNativeDriver: true }),
+        Animated.timing(v, { toValue: 0, duration: 2600, easing: Easing.inOut(Easing.sin), useNativeDriver: true }),
       ]),
     );
     loop.start();
     return () => loop.stop();
   }, [bob, v]);
-  const translateY = v.interpolate({ inputRange: [0, 1], outputRange: [0, -5] });
-  const scale = v.interpolate({ inputRange: [0, 1], outputRange: [1, 1.015] });
+  const translateY = v.interpolate({ inputRange: [0, 1], outputRange: [0, -2] });
+  const scale = v.interpolate({ inputRange: [0, 1], outputRange: [1, 1.006] });
   return (
     <Animated.View style={[{ transform: [{ translateY }, { scale }] }, style]}>
       <Img k={k} width={width} radius={radius} />
