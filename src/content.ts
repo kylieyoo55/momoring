@@ -116,7 +116,7 @@ export const LANGS: Record<TL, Lang> = {
   },
   id: {
     tint: '#E4F1DE', code: 'id', country: 'Indonesia', flag: '🇮🇩', sub: 'Indonesian · Bahasa', mascot: { en: 'Baby Komodo Dragon', ko: '코모도 드래곤' }, tts: 'id-ID',
-    exams: [{ label: 'UKBI', color: 'purple' }, { label: 'BIPA / TIBA', color: 'blue' }],
+    exams: [{ label: 'UKBI', color: 'purple' }, { label: 'OPI', color: 'blue' }],
     hello: 'Halo', chapterTitle: 'Memesan di Kafe', done: 'Selesai!',
     stepSub: ['Kosakata', 'Ulasan & Latihan', 'Dialog Situasi', 'Susun Kalimat', 'Berbicara', 'Tes Akhir'],
     words: [W('kopi', 'ko-pi', 'coffee', '커피'), W('teh', 'teh', 'tea', '차'), W('air', 'a-ir', 'water', '물'), W('roti', 'ro-ti', 'bread', '빵'), W('apel', 'a-pel', 'apple', '사과'), W('tolong', 'to-long', 'please', '주세요 / 부탁해요', phrase)],
