@@ -275,7 +275,7 @@ function PathMap({ done, sub, onOpen }: { done: number; sub: string[] | null; on
             </Pulse>
             <Text style={{ fontSize: 14, fontWeight: '600', color: C.text, textAlign: 'center', marginTop: 2 }}>{name}</Text>
             {sub ? <Text style={{ fontSize: 12, color: C.sub }}>({sub[i]})</Text> : null}
-            {current ? <View style={{ marginTop: 3, backgroundColor: C.coral, borderRadius: 10, paddingHorizontal: 10, paddingVertical: 2 }}><Text style={{ color: '#fff', fontSize: 11, fontWeight: '700' }}>START</Text></View> : null}
+
             </View>
           </Tap>
         );
