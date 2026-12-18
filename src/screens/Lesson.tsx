@@ -59,6 +59,8 @@ function buildItems(step: number, mode: Mode, missed: number[], units: Unit[] | 
   }
 }
 
+/** Lesson test (step 6): share of correct answers needed to pass. */
+const PASS_PERCENT = 70;
 const XP: Record<Ex['k'], number> = { flash: 0, word: 10, listen: 10, dialogue: 10, fill: 15, build: 15, speak: 15 };
 
 /* ---------- shared chrome ---------- */
@@ -164,13 +166,13 @@ export function LessonScreen({ step, mode = 'lesson', target = 0 }: { step: numb
     nav.back();
   };
 
-  const restart = () => { setSeed(seed + 1); setI(0); setLives(mode === 'skip' ? SKIP_LIVES : 5); setOk(null); setTally({ xp: 0, right: 0, total: 0 }); setMissedNow([]); setFailed(''); };
+  const restart = () => { set({ resume: null }); setSeed(seed + 1); setI(0); setLives(mode === 'skip' ? SKIP_LIVES : 5); setOk(null); setTally({ xp: 0, right: 0, total: 0 }); setMissedNow([]); setFailed(''); };
 
   const next = () => {
     if (ok === false && lives <= 0) { playSfx('fail', s.sound); setFailed(mode === 'skip' ? 'skip' : 'lives'); return; }
     if (i + 1 < items.length) { setI(i + 1); setOk(null); return; }
     const acc = tally.total ? Math.round((tally.right / tally.total) * 100) : 100;
-    if (mode === 'lesson' && step === 5 && acc < 85) { playSfx('fail', s.sound); setFailed('test'); return; }
+    if (mode === 'lesson' && step === 5 && acc < PASS_PERCENT) { playSfx('fail', s.sound); setFailed('test'); return; }
     if (mode === 'skip') {
       // passed: open the lesson and move there
       const week = [...s.weekXp];

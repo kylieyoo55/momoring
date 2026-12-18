@@ -29,7 +29,7 @@ export const S = {
   wordsLearned: { en: 'New words learned', ko: '새로 배운 단어' },
   wrong: { en: 'Not quite —', ko: '아쉬워요 — 정답:' },
   outOfLives: { en: 'Out of lives! Try this step again.', ko: '하트를 모두 썼어요! 이 단계를 다시 해 보세요.' },
-  failedTest: { en: 'You need fewer than 4 mistakes to pass. Try again!', ko: '틀린 문제가 4개 미만이어야 통과해요. 다시 도전!' },
+  failedTest: { en: 'You need at least 70% correct to pass. Try again!', ko: '70% 이상 맞혀야 통과해요. 다시 도전!' },
   speakDemo: { en: 'Demo scoring — real speech scoring needs the app build', ko: '데모 채점 — 실제 음성 인식은 앱 빌드에서 동작해요' },
   listening: { en: 'Listening…', ko: '듣고 있어요…' },
   reviewSub: { en: 'Words you missed come back here', ko: '틀린 단어가 여기에 모여요' },
