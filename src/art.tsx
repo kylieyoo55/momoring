@@ -63,12 +63,10 @@ export function Stage({ height, pop, children, tint }: { height: number; pop: nu
 
 /** "Speak with Locals": waving mascot with greetings in the target and native language. */
 export function SpeakArt({ L, nl, height = 170, pop = 46 }: { L: Lang; nl: NL; height?: number; pop?: number }) {
-  const mine = nl === 'ko' ? '안녕하세요!' : 'Hello!';
   return (
     <Stage height={height} pop={pop}>
       <Mascot k={L.img.wave} width={(height + pop) * IMG[L.img.wave].ar * 0.98} />
       <Bubble text={`${L.hello}!`} big style={{ right: 10, top: 6 }} />
-      {L.code !== 'en' || nl !== 'en' ? <Bubble text={mine} style={{ left: 10, top: pop + 30 }} /> : null}
       <Deco name="heart" color="#F45B69" size={26} style={{ left: 24, top: 8 }} />
       <Deco name="heart" color="#F7838D" size={16} style={{ left: 18, bottom: 26 }} />
       <Deco name="musical-note" color="#F3A23A" size={24} style={{ right: 90, top: 4 }} />
