@@ -5,8 +5,9 @@ import React, { useEffect, useRef, useState } from 'react';
 import { Animated, Easing, Image, ImageStyle, Platform, Pressable, StyleProp, StyleSheet, Text, View, ViewStyle } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { IMG, ImgKey } from './images';
-import { initAudio } from './sfx';
-import { playIdClip } from './idAudio';
+import { initAudio, playSfx } from './sfx';
+import { playIdClip, stopIdClip } from './idAudio';
+import { useStore } from './store';
 import { C, R, examChip, shadow } from './theme';
 
 /* ---------- voice: always pick a voice that really speaks the target language ---------- */
@@ -119,6 +120,14 @@ export const say = (text: string, lang: string) => {
   else sayNative(text, lang);
 };
 
+/** Stops any speech or recorded clip still playing, e.g. when the screen changes. */
+export function stopAllSpeech() {
+  nativeSeq++; // cancel a native speech that is waiting to start
+  stopIdClip();
+  if (Platform.OS === 'web') window.speechSynthesis?.cancel();
+  else Speech.stop().catch(() => {});
+}
+
 /** Small banner for one-off notices (e.g. a missing voice). */
 export function ToastHost() {
   const [msg, setMsg] = React.useState('');
@@ -210,11 +219,18 @@ function usePress() {
   return { sc, onPressIn: () => to(0.97), onPressOut: () => to(1) };
 }
 
+/** Wraps a button's handler with the click sound (follows the sound setting). */
+function useClick(onPress?: () => void) {
+  const { s } = useStore();
+  return () => { playSfx('click', s.sound); onPress?.(); };
+}
+
 export function CTA({ label, onPress, disabled, arrow = true, icon, style }: { label: string; onPress: () => void; disabled?: boolean; arrow?: boolean; icon?: keyof typeof Ionicons.glyphMap; style?: StyleProp<ViewStyle> }) {
   const p = usePress();
+  const click = useClick(onPress);
   return (
     <Animated.View style={[{ transform: [{ scale: p.sc }], opacity: disabled ? 0.5 : 1 }, style]}>
-      <Pressable onPress={disabled ? undefined : onPress} onPressIn={p.onPressIn} onPressOut={p.onPressOut}>
+      <Pressable onPress={disabled ? undefined : click} onPressIn={p.onPressIn} onPressOut={p.onPressOut}>
         <LinearGradient colors={[C.ctaFrom, C.ctaTo]} start={{ x: 0, y: 0.5 }} end={{ x: 1, y: 0.5 }} style={st.cta}>
           <Text style={st.ctaTxt}>{label}</Text>
           {icon ? <Ionicons name={icon} size={18} color="#fff" style={{ marginLeft: 8 }} /> : arrow ? <Ionicons name="arrow-forward" size={19} color="#fff" style={{ marginLeft: 8 }} /> : null}
@@ -227,9 +243,10 @@ export function CTA({ label, onPress, disabled, arrow = true, icon, style }: { l
 /** Flat salmon "Continue →" used on the onboarding screens. */
 export function FlatCTA({ label, onPress, disabled }: { label: string; onPress: () => void; disabled?: boolean }) {
   const p = usePress();
+  const click = useClick(onPress);
   return (
     <Animated.View style={{ transform: [{ scale: p.sc }], opacity: disabled ? 0.5 : 1 }}>
-      <Pressable onPress={disabled ? undefined : onPress} onPressIn={p.onPressIn} onPressOut={p.onPressOut} style={st.flat}>
+      <Pressable onPress={disabled ? undefined : click} onPressIn={p.onPressIn} onPressOut={p.onPressOut} style={st.flat}>
         <Text style={st.ctaTxt}>{label}</Text>
         <Ionicons name="arrow-forward" size={19} color="#fff" style={{ marginLeft: 8 }} />
       </Pressable>
@@ -239,9 +256,10 @@ export function FlatCTA({ label, onPress, disabled }: { label: string; onPress: 
 
 export function Tap({ children, onPress, style }: { children: React.ReactNode; onPress?: () => void; style?: StyleProp<ViewStyle> }) {
   const p = usePress();
+  const click = useClick(onPress);
   return (
     <Animated.View style={[{ transform: [{ scale: p.sc }] }, style]}>
-      <Pressable onPress={onPress} onPressIn={p.onPressIn} onPressOut={p.onPressOut}>
+      <Pressable onPress={click} onPressIn={p.onPressIn} onPressOut={p.onPressOut}>
         {children}
       </Pressable>
     </Animated.View>
@@ -350,13 +368,14 @@ export function Wave({ active, flip }: { active?: boolean; flip?: boolean }) {
 /** Big coral round button with an expanding ring (Tap to listen / Tap to speak). */
 export function BigRound({ icon, onPress, active, size = 74 }: { icon: keyof typeof Ionicons.glyphMap; onPress: () => void; active?: boolean; size?: number }) {
   const ring = useRef(new Animated.Value(0)).current;
+  const click = useClick(onPress);
   useEffect(() => {
     const l = Animated.loop(Animated.timing(ring, { toValue: 1, duration: active ? 900 : 1800, useNativeDriver: true }));
     l.start();
     return () => l.stop();
   }, [active, ring]);
   return (
-    <Pressable onPress={onPress} style={{ width: size + 24, height: size + 24, alignItems: 'center', justifyContent: 'center' }}>
+    <Pressable onPress={click} style={{ width: size + 24, height: size + 24, alignItems: 'center', justifyContent: 'center' }}>
       <Animated.View style={{ position: 'absolute', width: size, height: size, borderRadius: size, backgroundColor: '#F7867D',
         opacity: ring.interpolate({ inputRange: [0, 1], outputRange: [0.35, 0] }), transform: [{ scale: ring.interpolate({ inputRange: [0, 1], outputRange: [1, 1.45] }) }] }} />
       <LinearGradient colors={['#FF9C7A', '#F0535A']} style={[{ width: size, height: size, borderRadius: size, alignItems: 'center', justifyContent: 'center' }, shadow, { shadowOpacity: 0.3 }]}>

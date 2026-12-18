@@ -1,5 +1,5 @@
 import { StatusBar } from 'expo-status-bar';
-import React, { useEffect, useMemo, useState } from 'react';
+import React, { useEffect, useLayoutEffect, useMemo, useState } from 'react';
 import { ActivityIndicator, BackHandler, Platform, View, useWindowDimensions } from 'react-native';
 import { SafeAreaProvider } from 'react-native-safe-area-context';
 import { AuthProvider, useAuth } from './src/lib/auth';
@@ -10,7 +10,7 @@ import { HomeScreen, PathScreen, ProfileScreen, ReviewScreen, TryoutScreen } fro
 import { GoalScreen, LanguageScreen, LevelScreen, LevelTestScreen, NativeScreen } from './src/screens/Onboarding';
 import { StoreProvider, useStore } from './src/store';
 import { C } from './src/theme';
-import { ToastHost } from './src/ui';
+import { stopAllSpeech, ToastHost } from './src/ui';
 
 function Router() {
   const { s, ready } = useStore();
@@ -41,6 +41,8 @@ function Router() {
   }, [stack, nav]);
 
   const r = nav.route;
+  // Changing screen silences the previous screen's audio. Layout effect runs before the new screen's effects, so its first word still plays.
+  useLayoutEffect(() => { stopAllSpeech(); }, [r]);
   if (auth.ready && auth.enabled && !auth.session) return <View style={{ flex: 1 }}><LoginScreen /><ToastHost /></View>;
   if (!ready || !auth.ready || !r) return <View style={{ flex: 1, backgroundColor: C.bg, alignItems: 'center', justifyContent: 'center' }}><ActivityIndicator color={C.coral} /></View>;
 

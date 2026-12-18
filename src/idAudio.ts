@@ -34,6 +34,12 @@ if (Platform.OS === 'web' && typeof window !== 'undefined' && typeof Audio !== '
 }
 
 // onFail runs when the browser refuses to play, so the caller can fall back to the phone voice.
+/** Stops whatever clip is playing. */
+export function stopIdClip() {
+  if (webEl) webEl.pause();
+  for (const p of players.values()) p.pause();
+}
+
 export function playIdClip(text: string, onFail: () => void): boolean {
   const mod = byText.get(norm(text));
   if (mod === undefined) return false;
