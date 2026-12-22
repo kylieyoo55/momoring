@@ -124,7 +124,8 @@ function MatchPairs({ q, nl, locked, onAnswer }: QProps) {
       if (m.length === pairs.length) onAnswer(miss <= 1, '');
     } else { setMiss(miss + 1); setBad(i); setTimeout(() => setBad(null), 500); }
   };
-  const cell = (on: boolean, done: boolean, wrong: boolean): object => ({ backgroundColor: done ? C.greenBg : wrong ? '#FFF1EF' : on ? '#FCDCD5' : '#fff', borderWidth: 1.5, borderColor: done ? C.greenLine : on ? '#F6AFA3' : C.line, borderRadius: 14, padding: 10, marginBottom: 10, minHeight: 64, justifyContent: 'center', opacity: done ? 0.6 : 1 });
+  // Every card gets the same fixed size so both columns line up evenly.
+  const cell = (on: boolean, done: boolean, wrong: boolean): object => ({ backgroundColor: done ? C.greenBg : wrong ? '#FFF1EF' : on ? '#FCDCD5' : '#fff', borderWidth: 1.5, borderColor: done ? C.greenLine : on ? '#F6AFA3' : C.line, borderRadius: 14, paddingHorizontal: 8, marginBottom: 10, height: 84, alignItems: 'center', justifyContent: 'center', opacity: done ? 0.6 : 1 });
   return (
     <>
       <Text style={{ fontSize: 15, color: C.text, marginBottom: 12, textAlign: 'center' }}>{ko(nl) ? '짝을 맞춰 보세요' : 'Match the pairs'}</Text>
@@ -139,7 +140,7 @@ function MatchPairs({ q, nl, locked, onAnswer }: QProps) {
         <View style={{ flex: 1, marginLeft: 6 }}>
           {right.map((i) => (
             <Tap key={i} onPress={matched.includes(i) ? undefined : () => pickRight(i)}>
-              <View style={cell(false, matched.includes(i), bad === i)}><Text style={{ textAlign: 'center', fontSize: 15, color: C.text, fontWeight: '600' }}>{pairs[i].meaning[nl]}</Text></View>
+              <View style={cell(false, matched.includes(i), bad === i)}><Text style={{ textAlign: 'center', fontSize: 16, lineHeight: 21, color: C.text, fontWeight: '600' }}>{pairs[i].meaning[nl]}</Text></View>
             </Tap>
           ))}
         </View>
