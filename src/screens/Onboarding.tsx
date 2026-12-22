@@ -162,54 +162,53 @@ export function GoalScreen() {
 }
 
 /* ---------- 3. How much do you know? ---------- */
-const LEVELS: { lv: Level; title: string; k: 'beginner' | 'elementary' | 'intermediate' | 'advanced'; img: ImgKey }[] = [
-  { lv: 'A1', title: 'Beginner', k: 'beginner', img: 'icon_beginner' },
-  { lv: 'A2', title: 'Elementary', k: 'elementary', img: 'icon_elementary' },
-  { lv: 'B1', title: 'Intermediate', k: 'intermediate', img: 'icon_intermediate' },
-  { lv: 'C1', title: 'Advanced', k: 'advanced', img: 'icon_advanced' },
-];
+function Choice({ on, onPress, img, title, sub }: { on: boolean; onPress: () => void; img: ImgKey; title: string; sub: string }) {
+  return (
+    <Tap onPress={onPress} style={{ marginBottom: 14 }}>
+      <View style={[st.card, sel(on), { flexDirection: 'row', alignItems: 'center', padding: 14 }]}>
+        <Image source={IMG[img].src} style={{ height: 56, width: 56 * IMG[img].ar, marginRight: 14 }} />
+        <View style={{ flex: 1 }}>
+          <Text style={{ fontSize: 17, fontWeight: '700', color: C.text }}>{title}</Text>
+          <Text style={{ fontSize: 13, color: C.sub, marginTop: 3, lineHeight: 18 }}>{sub}</Text>
+        </View>
+      </View>
+    </Tap>
+  );
+}
 
+/* Two choices only. "처음이에요" starts at week 1 right away; anything else goes to the adaptive test,
+   which places the learner in the right band and sets the start week automatically. */
 export function LevelScreen() {
   const { s, set } = useStore();
   const nav = useNav();
   const nl = s.nl ?? 'en';
-  const [lv, setLv] = useState<Level | null>(s.level);
+  const ko = nl === 'ko';
   const L = LANGS[s.tl ?? 'zh'];
-  const [entry, setEntry] = useState<'test' | 'basics' | null>(null);
-  const Tile = ({ on, onPress, img, title, sub }: { on: boolean; onPress: () => void; img: ImgKey; title: string; sub: string }) => (
-    <Tap onPress={onPress} style={{ width: '48%', marginBottom: 12 }}>
-      <View style={[st.card, sel(on), { alignItems: 'center', paddingVertical: 12, paddingHorizontal: 6 }]}>
-        <Image source={IMG[img].src} style={{ height: 52, width: 52 * IMG[img].ar }} />
-        <Text style={{ fontSize: 15.5, fontWeight: '600', color: C.text, marginTop: 6, textAlign: 'center' }}>{title}</Text>
-        <Text style={{ fontSize: 11.5, color: C.sub, marginTop: 2, textAlign: 'center' }}>{sub}</Text>
-      </View>
-    </Tap>
-  );
+  const [entry, setEntry] = useState<'new' | 'know' | null>(null);
   const finish = () => {
-    set({ level: lv ?? 'A1' });
-    if (entry === 'test') nav.push({ name: 'levelTest' });
-    else { set({ level: lv ?? 'A1', onboarded: true }); nav.reset({ name: 'tabs', tab: 'learn' }); }
+    if (entry === 'know') { nav.push({ name: 'levelTest' }); return; }
+    const band = 0;
+    set({ level: BAND_TO_LEVEL[band], placementBand: band, placementLabel: bandLabel(L.code, band, nl), startWeek: START_WEEK[band], calib: [], calibAsked: false, onboarded: true });
+    nav.reset({ name: 'tabs', tab: 'learn' });
   };
   return (
     <Screen>
       <ScrollView contentContainerStyle={{ paddingBottom: 12 }}>
-        <Header title="How much do you know?" sub={tr('knowSub', nl)} onBack={nav.back} />
+        <Header title={ko ? '지금 실력이 어느 정도예요?' : 'How much do you know?'} sub={ko ? '둘 중 하나를 고르세요' : 'Pick one of the two'} onBack={nav.back} />
         <View style={{ alignItems: 'center', marginBottom: -16, zIndex: 3 }}>
-          <Mascot k={L.img.peek} width={190 * IMG[L.img.peek].ar} />
+          <Mascot k={L.img.peek} width={170 * IMG[L.img.peek].ar} />
         </View>
-        <View style={{ flexDirection: 'row', flexWrap: 'wrap', justifyContent: 'space-between', paddingHorizontal: 22 }}>
-          {LEVELS.map((l) => (
-            <Tile key={l.lv} on={lv === l.lv} onPress={() => setLv(l.lv)} img={l.img} title={l.title} sub={tr(l.k, nl)} />
-          ))}
-          <Tile on={entry === 'test'} onPress={() => setEntry('test')} img="icon_leveltest" title="Take Quick Level Test" sub={tr('levelTest', nl)} />
-          <Tile on={entry === 'basics'} onPress={() => setEntry('basics')} img="icon_basics" title="Start from Basics" sub={tr('basics', nl)} />
+        <View style={{ paddingHorizontal: 22, paddingTop: 12 }}>
+          <Choice on={entry === 'new'} onPress={() => setEntry('new')} img="icon_beginner"
+            title={ko ? '처음이에요' : 'I am new'}
+            sub={ko ? '1주차 발음부터 바로 시작해요' : 'Start at week 1 with sounds'} />
+          <Choice on={entry === 'know'} onPress={() => setEntry('know')} img="icon_leveltest"
+            title={ko ? '조금 알아요 / 시험 준비 중이에요' : 'I know some / I am preparing for an exam'}
+            sub={ko ? '짧은 레벨 테스트(5~8문제, 말하기 없음)로 맞는 단계를 찾아 드려요' : 'A short test (5–8 questions, no speaking) finds your level'} />
         </View>
-        {entry === 'test' ? (
-          <Text style={{ marginHorizontal: 22, marginTop: 4, fontSize: 13, color: C.sub, textAlign: 'center' }}>{tr('testGeneral', nl)}</Text>
-        ) : null}
       </ScrollView>
       <Footer>
-        <FlatCTA label="Continue" disabled={!lv && !entry} onPress={finish} />
+        <FlatCTA label="Continue" disabled={!entry} onPress={finish} />
       </Footer>
     </Screen>
   );
