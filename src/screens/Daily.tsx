@@ -11,7 +11,8 @@ import { G, LANGS, NL } from '../content';
 import { BAND_WEEKS, MissionChoice, MissionLine, PDay, PMission, Pack, Quiz, TOTAL_WEEKS, Tok, bandOfWeek, courseState, daysOfWeek, itemsForWeeks, packOf, weekTheme } from '../daily';
 import { useNav } from '../nav';
 import { bandLabel } from '../placement';
-import { useCourseProgress, useStore } from '../store';
+import { nextStreak, todayStr, useCourseProgress, useStore } from '../store';
+import { playSfx } from '../sfx';
 import { C, shadow } from '../theme';
 import { BigRound, Block, CTA, Card, Mascot, Option, Progress, RoundIcon, Screen, SpeakerBtn, Tap, say } from '../ui';
 import { shuffle } from './Onboarding';
@@ -499,9 +500,11 @@ export function DailyDayScreen({ id }: { id: string }) {
     const week = [...s.weekXp]; week[(new Date().getDay() + 6) % 7] += gained;
     const review = Array.from(new Set([...cp.wordsMissed.filter((w) => !fixed.includes(w)), ...missed]));
     const calib = cp.placementBand !== null && cp.calib.length < 3 ? [...cp.calib, acc] : cp.calib;
-    set({ xp: s.xp + gained, weekXp: week });
+    const today = todayStr();
+    set({ xp: s.xp + gained, weekXp: week, streak: nextStreak(s.streak, s.lastStudy, today), lastStudy: today });
     setCp({ dayDone: done, wordsMissed: review, calib });
     setReward({ bonus, perfect, weekDone });
+    playSfx(perfect || weekDone ? 'perfect' : 'complete', s.sound);
     setEnd(true);
   };
   const onAnswer = (q: Quiz) => (ok: boolean, answer: string) => {
@@ -534,6 +537,12 @@ export function DailyDayScreen({ id }: { id: string }) {
                 <Text style={{ fontSize: 12, color: C.sub }}>{x.l}</Text>
               </Card>
             ))}
+          </View>
+          <View style={{ alignItems: 'center', marginTop: 14 }}>
+            <View style={{ flexDirection: 'row', alignItems: 'center', backgroundColor: '#fff', borderRadius: 18, paddingHorizontal: 14, paddingVertical: 7 }}>
+              <Ionicons name="flame" size={18} color={C.orange} />
+              <Text style={{ marginLeft: 6, fontWeight: '800', color: '#9A5A2B' }}>{ko(nl) ? `${s.streak}일 연속 학습 중` : `${s.streak}-day streak`}</Text>
+            </View>
           </View>
           {reward.perfect || reward.weekDone ? (
             <View style={{ marginHorizontal: 18, marginTop: 14, gap: 8 }}>

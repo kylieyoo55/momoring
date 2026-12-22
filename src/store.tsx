@@ -20,7 +20,8 @@ export type State = {
   onboarded: boolean;
   xp: number;
   weekXp: number[]; // Mon..Sun
-  streak: number;
+  streak: number; // consecutive days with a finished daily-course day
+  lastStudy: string | null; // local date of the last finished day, "YYYY-MM-DD"
   progress: Record<string, number>; // steps finished (0-6) per lesson key, see useCourse()
   missed: Record<string, number[]>; // word indexes to review (SRS queue) per lesson key
   unit: Record<string, number>; // lesson picked per course ("zh.speak" -> 2)
@@ -51,9 +52,20 @@ export const isPlaced = (s: State, tl: TL | null = s.tl) => s.course[courseKey(t
 
 const initial: State = {
   nl: null, name: '', tl: null, goal: null, exam: null, level: null, onboarded: false,
-  xp: 0, weekXp: [60, 90, 40, 120, 160, 70, 0], streak: 3, progress: {}, missed: {}, unit: {}, unlocked: {}, sound: true, resume: null,
+  xp: 0, weekXp: [60, 90, 40, 120, 160, 70, 0], streak: 0, lastStudy: null, progress: {}, missed: {}, unit: {}, unlocked: {}, sound: true, resume: null,
   course: {},
 };
+
+const ymd = (d: Date) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+/** Today's local date, "YYYY-MM-DD". */
+export const todayStr = () => ymd(new Date());
+/** The streak after finishing something today: same day keeps it, yesterday adds one, otherwise it restarts at 1. */
+export function nextStreak(streak: number, last: string | null, today: string): number {
+  if (last === today) return Math.max(1, streak);
+  const y = new Date(`${today}T00:00:00`);
+  y.setDate(y.getDate() - 1);
+  return last === ymd(y) ? streak + 1 : 1;
+}
 
 /** Saves from before per-course progress kept one set of fields for the language. Move them once. */
 function normalize(raw: Record<string, unknown>): State {
