@@ -208,6 +208,13 @@ export function HomeScreen() {
           );
         })()}
 
+        {/* the older lesson path stays reachable for languages with the daily course */}
+        {hasDaily ? (
+          <Pressable onPress={() => nav.push({ name: 'path' })} style={{ marginHorizontal: 16, marginTop: 14, alignItems: 'center' }}>
+            <Text style={{ color: C.sub, fontWeight: '600', fontSize: 13.5 }}>{nl === 'ko' ? '기존 강의 보기 (기초 · 시험 강의)' : 'Open the existing lessons (basics · exam units)'}</Text>
+          </Pressable>
+        ) : null}
+
         {/* switch course: conversation <-> exam prep */}
         <Tap onPress={() => set(isExam ? { goal: 'speak' } : { goal: 'exam', exam })} style={{ marginHorizontal: 16, marginTop: 26 }}>
           <Card style={{ flexDirection: 'row', alignItems: 'center', paddingRight: 14, paddingVertical: 12 }}>
