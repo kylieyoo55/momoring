@@ -6,6 +6,8 @@ import { Animated, Platform, Pressable, ScrollView, Text, View } from 'react-nat
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { LANGS, Lang, Note, PATH_IMG, STEP_NAMES, Unit, targetsFor } from '../content';
 import { isOpen, useCourse } from '../course';
+import { courseState, daysOfWeek, packOf } from '../daily';
+import { START_WEEK, bandLabel } from '../placement';
 import { signOut, useAuth } from '../lib/auth';
 import { supabase } from '../lib/supabase';
 import { tr } from '../i18n';
@@ -145,6 +147,59 @@ export function HomeScreen() {
             </Card>
           )}
         </ScrollView>
+
+        {/* daily course (104 weeks, src/daily.ts) + 3-day placement check */}
+        {(() => {
+          const pk = packOf(s.tl);
+          const ko = nl === 'ko';
+          const band = s.placementBand ?? 0;
+          const avg = s.calib.length >= 3 ? s.calib.slice(0, 3).reduce((a, b) => a + b, 0) / 3 : null;
+          const up = avg !== null && avg >= 90 && band < 5, down = avg !== null && avg < 60 && band > 0;
+          const check = s.placementBand !== null && (up || down) && !s.calibAsked ? (
+            <Card style={{ marginHorizontal: 16, marginBottom: 10, padding: 16 }}>
+              <Text style={{ fontSize: 15.5, fontWeight: '700', color: C.text }}>
+                {ko ? (up ? `첫 3일 평균 ${Math.round(avg!)}%! 한 단계 앞으로 갈까요?` : `첫 3일 평균 ${Math.round(avg!)}%. 한 단계 쉬운 곳에서 할까요?`) : up ? `First 3 days: ${Math.round(avg!)}%. Move up a level?` : `First 3 days: ${Math.round(avg!)}%. Step down a level?`}
+              </Text>
+              <Text style={{ fontSize: 13, color: C.sub, marginTop: 4 }}>{bandLabel(L.code, band, nl)} → {bandLabel(L.code, up ? band + 1 : band - 1, nl)}</Text>
+              <View style={{ flexDirection: 'row', marginTop: 12 }}>
+                <Pressable onPress={() => { const nb = up ? band + 1 : band - 1; set({ placementBand: nb, placementLabel: bandLabel(L.code, nb, nl), startWeek: START_WEEK[nb], calibAsked: true }); }} style={{ backgroundColor: C.coral, borderRadius: 12, paddingHorizontal: 16, paddingVertical: 9, marginRight: 8 }}>
+                  <Text style={{ color: '#fff', fontWeight: '700' }}>{ko ? '네, 바꿀래요' : 'Yes, change'}</Text>
+                </Pressable>
+                <Pressable onPress={() => set({ calibAsked: true })} style={{ borderRadius: 12, paddingHorizontal: 16, paddingVertical: 9, borderWidth: 1.5, borderColor: C.line }}>
+                  <Text style={{ color: C.text, fontWeight: '600' }}>{ko ? '그대로 할래요' : 'Keep it'}</Text>
+                </Pressable>
+              </View>
+            </Card>
+          ) : null;
+          if (!pk) return check;
+          const cs = courseState(pk, s.dayDone[pk.lang] ?? [], s.startWeek, s.skipTo[pk.lang] ?? 1);
+          const nx = cs.next;
+          const wd = nx ? daysOfWeek(pk, nx.week).filter((d) => cs.doneSet.has(d.id)).length : 7;
+          const last = Math.max(...pk.weeks);
+          return (
+            <>
+              {check}
+              <Card style={{ marginHorizontal: 16, padding: 18 }}>
+                <View style={{ flexDirection: 'row', alignItems: 'center' }}>
+                  <View style={{ flex: 1 }}>
+                    <Text style={{ fontSize: 13.5, fontWeight: '700', color: C.coralText }}>{ko ? '데일리 코스 · 2년 104주' : 'Daily course · 104 weeks'}</Text>
+                    <Text style={{ fontSize: 22, fontWeight: '800', color: C.text, marginTop: 4 }}>{nx ? (ko ? `${nx.week}주차 ${nx.day}일` : `Week ${nx.week} · Day ${nx.day}`) : ko ? '다음 단원 준비 중' : 'Next unit coming soon'}</Text>
+                    <Text style={{ fontSize: 15, color: C.sub, marginTop: 2 }} numberOfLines={1}>{nx ? nx.theme[nl] : ko ? `지금은 ${last}주차까지 있어요 · 열린 단원 복습` : `Weeks 1–${last} so far · review open units`}</Text>
+                  </View>
+                  {s.placementLabel ? <View style={{ backgroundColor: C.coralSoft, borderRadius: 10, paddingHorizontal: 9, paddingVertical: 4 }}><Text style={{ color: C.coralText, fontWeight: '700', fontSize: 12 }}>{s.placementLabel}</Text></View> : null}
+                </View>
+                <View style={{ flexDirection: 'row', alignItems: 'center', marginTop: 10, marginBottom: 14 }}>
+                  <Progress value={wd / 7} style={{ flex: 1 }} />
+                  <Text style={{ marginLeft: 8, color: C.sub, fontSize: 12.5 }}>{wd}/7</Text>
+                </View>
+                <CTA label={ko ? '오늘 공부 시작' : "Start today's study"} icon="play" onPress={() => nav.push(nx ? { name: 'day', id: nx.id } : { name: 'daily' })} />
+                <Pressable onPress={() => nav.push({ name: 'daily' })} style={{ alignItems: 'center', marginTop: 10 }}>
+                  <Text style={{ color: C.coralText, fontWeight: '700', fontSize: 13.5 }}>{ko ? '전체 코스 보기 (104주)' : 'See the whole course (104 weeks)'}</Text>
+                </Pressable>
+              </Card>
+            </>
+          );
+        })()}
 
         {/* switch course: conversation <-> exam prep */}
         <Tap onPress={() => set(isExam ? { goal: 'speak' } : { goal: 'exam', exam })} style={{ marginHorizontal: 16, marginTop: 26 }}>

@@ -58,7 +58,7 @@ if (Platform.OS === 'web' && typeof window !== 'undefined' && window.speechSynth
   window.addEventListener('touchend', unlock, true);
 }
 
-function sayWeb(text: string, lang: string) {
+function sayWeb(text: string, lang: string, rate = 0.85) {
   const ss = window.speechSynthesis;
   if (!ss) return;
   // Speak right away, without waiting for the voice list: waiting moves the call out of the tap,
@@ -68,7 +68,7 @@ function sayWeb(text: string, lang: string) {
   const u = new SpeechSynthesisUtterance(text);
   u.lang = v?.lang ?? lang;
   if (v) u.voice = v;
-  u.rate = 0.85;
+  u.rate = rate;
   u.onerror = (e) => {
     if (e.error === 'language-unavailable' || e.error === 'voice-unavailable' || e.error === 'synthesis-unavailable') warnMissing(lang);
   };
@@ -87,7 +87,7 @@ function sayWeb(text: string, lang: string) {
 let nativeVoices: Speech.Voice[] | null = null;
 let nativeSeq = 0;
 
-function sayNative(text: string, lang: string) {
+function sayNative(text: string, lang: string, rate = 0.85) {
   initAudio(); // let speech play with the silent switch on, from the very first word
   const want = lang.toLowerCase();
   const base = want.slice(0, 2);
@@ -101,7 +101,7 @@ function sayNative(text: string, lang: string) {
     // iOS: prefer an Enhanced voice of the exact locale, else let iOS choose by language.
     const exact = same.filter((x) => x.language.toLowerCase().replace('_', '-') === want);
     const voice = Platform.OS === 'ios' ? (exact.find((x) => x.quality === Speech.VoiceQuality.Enhanced) ?? exact[0])?.identifier : undefined;
-    Speech.speak(text, { language: lang, voice, rate: 0.85, onError: () => warnMissing(lang) });
+    Speech.speak(text, { language: lang, voice, rate, onError: () => warnMissing(lang) });
   };
   const start = () => Speech.isSpeakingAsync().then((busy) => {
     if (!busy) return go();
@@ -112,12 +112,13 @@ function sayNative(text: string, lang: string) {
   else Speech.getAvailableVoicesAsync().then((vs) => { nativeVoices = vs; }).catch(() => { nativeVoices = []; }).finally(start);
 }
 
-export const say = (text: string, lang: string) => {
+/** `rate` below the normal 0.85 is the "slower" button: it always uses the phone voice, recorded clips have one speed. */
+export const say = (text: string, lang: string, rate = 0.85) => {
   if (!text.trim()) return;
   // Indonesian has recorded clips (see src/idAudio.ts); anything without one uses the phone voice.
-  if (playClip(lang, text, () => Platform.OS === 'web' ? sayWeb(text, lang) : sayNative(text, lang))) return;
-  if (Platform.OS === 'web') sayWeb(text, lang);
-  else sayNative(text, lang);
+  if (rate === 0.85 && playClip(lang, text, () => Platform.OS === 'web' ? sayWeb(text, lang) : sayNative(text, lang))) return;
+  if (Platform.OS === 'web') sayWeb(text, lang, rate);
+  else sayNative(text, lang, rate);
 };
 
 /** Stops any speech or recorded clip still playing, e.g. when the screen changes. */

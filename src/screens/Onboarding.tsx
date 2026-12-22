@@ -1,6 +1,6 @@
 import { Ionicons } from '@expo/vector-icons';
-import React, { useMemo, useState } from 'react';
-import { Image, ScrollView, StyleSheet, Text, TextInput, View, useWindowDimensions } from 'react-native';
+import React, { useEffect, useMemo, useState } from 'react';
+import { Image, Pressable, ScrollView, StyleSheet, Text, TextInput, View, useWindowDimensions } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { LANGS, LANG_ORDER, NL, targetsFor } from '../content';
 import { ExamArt, Flag, SpeakArt, Stage, Bubble } from '../art';
@@ -9,7 +9,8 @@ import { IMG, ImgKey } from '../images';
 import { useNav } from '../nav';
 import { Level, useStore } from '../store';
 import { C } from '../theme';
-import { Card, ExamChip, FlatCTA, FullMascot, Img, Mascot, Option, Progress, RoundIcon, Screen, Tap, say, st } from '../ui';
+import { Answer, START_WEEK, bandLabel, nextStep, sessionBank } from '../placement';
+import { BigRound, Card, ExamChip, FlatCTA, FullMascot, Img, Mascot, Option, Progress, RoundIcon, Screen, Tap, say, st } from '../ui';
 
 function Footer({ children }: { children: React.ReactNode }) {
   const ins = useSafeAreaInsets();
@@ -214,55 +215,95 @@ export function LevelScreen() {
   );
 }
 
-/* ---------- 3b. Quick level test ---------- */
+/* ---------- 3b. Placement test: adaptive, listening + reading, no speaking ---------- */
+// Starts at band 2, two right in a band moves up, a miss moves down (see src/placement.ts).
+// Items mix hand-written anchors with items generated from the daily-course content, so a retake differs.
+const BAND_TO_LEVEL: Level[] = ['A1', 'A1', 'A2', 'B1', 'B1', 'C1'];
+
 export function LevelTestScreen() {
   const { s, set } = useStore();
   const nav = useNav();
   const nl = s.nl ?? 'en';
+  const ko = nl === 'ko';
   const L = LANGS[s.tl ?? 'zh'];
-  const qs = useMemo(() => [0, 2, 4, 3, 1].map((w) => ({ w, opts: shuffle([w, ...pickOthers(w, 3)]) })), []);
-  const [i, setI] = useState(0);
-  const [picked, setPicked] = useState<number | null>(null);
-  const [score, setScore] = useState(0);
   const { height } = useWindowDimensions();
-  const done = i >= qs.length;
-  if (done) {
-    const lv: Level = score >= 5 ? 'A2' : 'A1';
+  const bank = useMemo(() => sessionBank(L.code), [L.code]);
+  const sizes = [0, ...bank.map((b) => b.length)];
+  const [hist, setHist] = useState<Answer[]>([]);
+  const [showText, setShowText] = useState(false);
+  const step = nextStep(hist, 15, sizes);
+  const item = !step.done ? bank[step.band - 1][step.idx] : null;
+  const opts = useMemo(() => (item ? shuffle(item.opts.map((g, i) => ({ g, k: `${i}`, ok: i === 0 }))) : []), [item]);
+  useEffect(() => {
+    if (item?.listen) say(item.t, L.tts);
+  }, [item, L.tts]);
+
+  if (step.done) {
+    const band = step.band;
+    const week = START_WEEK[band];
+    const label = bandLabel(L.code, band, nl);
     return (
       <View style={{ flex: 1, backgroundColor: C.bg }}>
         <FullMascot k={L.img.done} maxH={height * 0.42} />
         <Text style={{ fontSize: 28, fontWeight: '800', color: C.coralText, textAlign: 'center', marginTop: -24 }}>{tr('levelResult', nl)}</Text>
-        <Text style={{ fontSize: 16, color: C.sub, textAlign: 'center', marginTop: 4, marginBottom: 16 }}>{score} / {qs.length}</Text>
+        <Text style={{ fontSize: 15, color: C.sub, textAlign: 'center', marginTop: 4, marginBottom: 16 }}>{ko ? `${hist.length}문제 중 ${hist.filter((h) => h.ok).length}개 정답` : `${hist.filter((h) => h.ok).length} of ${hist.length} correct`}</Text>
         <Card style={{ marginHorizontal: 22, padding: 20, alignItems: 'center' }}>
-          <Text style={{ fontSize: 38, fontWeight: '800', color: C.coralText }}>{lv}</Text>
-          <Text style={{ fontSize: 15, color: C.sub, marginTop: 6, textAlign: 'center' }}>{tr('levelStart', nl)}</Text>
-          <Text style={{ fontSize: 13.5, color: C.sub, marginTop: 4, textAlign: 'center' }}>{tr('levelGeneral', nl)}</Text>
+          <Text style={{ fontSize: 32, fontWeight: '800', color: C.coralText }}>{label}</Text>
+          <Text style={{ fontSize: 16, color: C.text, marginTop: 8, fontWeight: '600' }}>{ko ? `데일리 코스 ${week}주차부터 (전체 104주)` : `Daily course: week ${week} of 104`}</Text>
+          <Text style={{ fontSize: 13, color: C.sub, marginTop: 6, textAlign: 'center', lineHeight: 19 }}>
+            {week > 1
+              ? ko ? '앞 단원은 자유 복습으로 열어 둬요. 첫 3일 결과를 보고 다시 조정해 드릴게요.' : 'Earlier units stay open for review. We will adjust after your first 3 days.'
+              : ko ? '발음과 기초부터 차근차근 시작해요.' : 'We will start with sounds and basics.'}
+          </Text>
         </Card>
         <View style={{ flex: 1 }} />
-        <Footer><FlatCTA label="Continue" onPress={() => { set({ level: lv, onboarded: true, goal: 'speak', exam: null }); nav.reset({ name: 'tabs', tab: 'learn' }); }} /></Footer>
+        <Footer><FlatCTA label="Continue" onPress={() => { set({ level: BAND_TO_LEVEL[band], placementBand: band, placementLabel: label, startWeek: week, calib: [], calibAsked: false, onboarded: true }); nav.reset({ name: 'tabs', tab: 'learn' }); }} /></Footer>
       </View>
     );
   }
-  const q = qs[i];
-  const W = L.words[q.w];
+
+  const answer = (ok: boolean) => { setShowText(false); setHist([...hist, { band: step.band, idx: step.idx, ok }]); };
+  const roman = L.code === 'zh' || L.code === 'ja';
   return (
     <Screen>
       <View style={{ paddingHorizontal: 22, paddingTop: 16 }}>
-        <Text style={{ textAlign: 'center', color: C.sub, fontSize: 14 }}>Quick Level Test · {i + 1}/{qs.length}</Text>
-        <Progress value={(i + 1) / qs.length} style={{ marginTop: 10 }} />
+        <View style={{ flexDirection: 'row', alignItems: 'center' }}>
+          <RoundIcon name="close" size={34} onPress={nav.back} />
+          <Progress value={Math.min(1, (hist.length + 1) / 15)} style={{ flex: 1, marginLeft: 12 }} />
+        </View>
+        <Text style={{ textAlign: 'center', color: C.sub, fontSize: 13, marginTop: 10 }}>{ko ? '레벨 테스트 · 맞힐수록 어려워져요 (말하기 없음)' : 'Level test · gets harder as you go (no speaking)'}</Text>
       </View>
       <ScrollView contentContainerStyle={{ padding: 22 }}>
-        <Card style={{ padding: 20, marginBottom: 16 }}>
-          <Text style={{ fontSize: 34, fontWeight: '800', color: C.text }} onPress={() => say(W.t, L.tts)}>{W.t}</Text>
-          {W.r ? <Text style={{ color: C.sub, marginTop: 4 }}>/{W.r}/</Text> : null}
+        <Text style={{ fontSize: 15, color: C.text, marginBottom: 10, textAlign: 'center' }}>{item!.listen ? (ko ? '듣고 뜻을 고르세요' : 'Listen and choose the meaning') : ko ? '뜻을 고르세요' : 'Choose the meaning'}</Text>
+        <Card style={{ padding: 20, marginBottom: 16, alignItems: 'center' }}>
+          {item!.listen ? (
+            <>
+              <BigRound icon="volume-high" onPress={() => say(item!.t, L.tts)} size={64} />
+              {showText ? (
+                <>
+                  <Text style={{ fontSize: 22, fontWeight: '700', color: C.text, textAlign: 'center', marginTop: 6 }}>{item!.t}</Text>
+                  {roman ? <Text style={{ color: C.sub, marginTop: 4, textAlign: 'center' }}>{item!.r}</Text> : null}
+                </>
+              ) : (
+                <Pressable onPress={() => setShowText(true)} style={{ marginTop: 6 }}>
+                  <Text style={{ color: C.coralText, fontWeight: '600' }}>{ko ? '글자 보기' : 'Show text'}</Text>
+                </Pressable>
+              )}
+            </>
+          ) : (
+            <>
+              <Text style={{ fontSize: 24, fontWeight: '700', color: C.text, textAlign: 'center' }} onPress={() => say(item!.t, L.tts)}>{item!.t}</Text>
+              {roman ? <Text style={{ color: C.sub, marginTop: 6, textAlign: 'center' }}>{item!.r}</Text> : null}
+            </>
+          )}
         </Card>
-        {q.opts.map((o, k) => (
-          <Option key={o} n={k + 1} title={L.words[o].m[nl]}
-            state={picked === null ? 'idle' : o === q.w ? 'correct' : picked === o ? 'wrong' : 'dim'}
-            onPress={() => { if (picked !== null) return; setPicked(o); if (o === q.w) setScore(score + 1); }} />
+        {opts.map((o, k) => (
+          <Option key={`${hist.length}-${o.k}`} n={k + 1} title={o.g[nl]} onPress={() => answer(o.ok)} />
         ))}
+        <Pressable onPress={() => answer(false)} style={{ alignItems: 'center', paddingVertical: 12 }}>
+          <Text style={{ color: C.sub, fontWeight: '600' }}>{ko ? '모르겠어요' : "I don't know"}</Text>
+        </Pressable>
       </ScrollView>
-      <Footer><FlatCTA label="Continue" disabled={picked === null} onPress={() => { setPicked(null); setI(i + 1); }} /></Footer>
     </Screen>
   );
 }

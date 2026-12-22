@@ -26,11 +26,21 @@ export type State = {
   unlocked: Record<string, number>; // furthest lesson opened per course by passing a skip test
   sound: boolean; // sound effects on answers and results
   resume: Resume | null; // lesson step left unfinished, see LessonScreen
+  /* placement test + daily course (src/placement.ts, src/daily.ts) */
+  placementBand: number | null; // 0 = from scratch … 5
+  placementLabel: string | null; // 'HSK 2급', 'JLPT N4' …
+  startWeek: number; // week of the 104-week daily course to start at
+  calib: number[]; // accuracy of the first 3 daily lessons after placement
+  calibAsked: boolean;
+  dayDone: Partial<Record<TL, string[]>>; // finished daily-course days ("zh-w1d3")
+  skipTo: Partial<Record<TL, number>>; // weeks opened by a daily-course skip test
+  wordsMissed: Partial<Record<TL, string[]>>; // daily-course word ids to review
 };
 
 const initial: State = {
   nl: null, name: '', tl: null, goal: null, exam: null, level: null, onboarded: false,
   xp: 0, weekXp: [60, 90, 40, 120, 160, 70, 0], streak: 3, progress: {}, missed: {}, unit: {}, unlocked: {}, sound: true, resume: null,
+  placementBand: null, placementLabel: null, startWeek: 1, calib: [], calibAsked: false, dayDone: {}, skipTo: {}, wordsMissed: {},
 };
 
 type Ctx = { s: State; set: (p: Partial<State>) => void; reset: () => void; ready: boolean };

@@ -5,6 +5,7 @@ import { SafeAreaProvider } from 'react-native-safe-area-context';
 import { AuthProvider, useAuth } from './src/lib/auth';
 import { Nav, NavCtx, Route } from './src/nav';
 import { LoginScreen } from './src/screens/Login';
+import { DailyCourseScreen, DailyDayScreen, DailySkipScreen } from './src/screens/Daily';
 import { CompleteScreen, LessonScreen } from './src/screens/Lesson';
 import { HomeScreen, PathScreen, ProfileScreen, ReviewScreen, TryoutScreen } from './src/screens/Main';
 import { GoalScreen, LanguageScreen, LevelScreen, LevelTestScreen, NativeScreen } from './src/screens/Onboarding';
@@ -29,7 +30,7 @@ function Router() {
       const top = st[0];
       return top && top.name !== 'tabs' && top.name !== 'native' ? [{ name: 'tabs', tab: 'learn' }] : st;
     }),
-    reset: (r) => setStack(r.name === 'path' ? [{ name: 'tabs', tab: 'learn' }, r] : [r]),
+    reset: (r) => setStack(r.name === 'path' || r.name === 'daily' ? [{ name: 'tabs', tab: 'learn' }, r] : [r]),
   }), [stack]);
 
   useEffect(() => {
@@ -54,6 +55,9 @@ function Router() {
     case 'level': screen = <LevelScreen />; break;
     case 'levelTest': screen = <LevelTestScreen />; break;
     case 'path': screen = <PathScreen />; break;
+    case 'daily': screen = <DailyCourseScreen />; break;
+    case 'day': screen = <DailyDayScreen key={r.id} id={r.id} />; break;
+    case 'dailySkip': screen = <DailySkipScreen key={r.week} week={r.week} />; break;
     case 'lesson': screen = <LessonScreen key={`${r.step}-${r.mode}-${r.target}`} step={r.step} mode={r.mode} target={r.target} />; break;
     case 'complete': screen = <CompleteScreen xp={r.xp} acc={r.acc} step={r.step} mode={r.mode} />; break;
     case 'tabs':
