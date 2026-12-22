@@ -9,7 +9,7 @@ import { IMG, ImgKey } from '../images';
 import { useNav } from '../nav';
 import { Level, useCourseProgress, useStore } from '../store';
 import { C } from '../theme';
-import { Answer, START_WEEK, bandLabel, nextStep, sessionBank } from '../placement';
+import { Answer, BAND_LABEL, START_WEEK, bandLabel, nextStep, sessionBank } from '../placement';
 import { BigRound, Card, ExamChip, FlatCTA, FullMascot, Img, Mascot, Option, Progress, RoundIcon, Screen, Tap, say, st } from '../ui';
 
 function Footer({ children }: { children: React.ReactNode }) {
@@ -197,7 +197,7 @@ export function LevelScreen() {
   return (
     <Screen>
       <ScrollView contentContainerStyle={{ paddingBottom: 12 }}>
-        <Header title={ko ? '지금 실력이 어느 정도예요?' : 'How much do you know?'} sub={speak ? (ko ? '회화 기준으로 하나를 고르세요' : 'Pick one for conversation') : (ko ? '하나를 고르세요' : 'Pick one')} onBack={nav.back} />
+        <Header title={ko ? '지금 실력이 어느 정도예요?' : 'How much do you know?'} sub={speak ? (ko ? '회화 기준으로 하나를 고르세요' : 'Pick one for conversation') : (ko ? '시험 기준으로 하나를 고르세요' : 'Pick one for the exam')} onBack={nav.back} />
         <View style={{ alignItems: 'center', marginBottom: -16, zIndex: 3 }}>
           <Mascot k={L.img.peek} width={170 * IMG[L.img.peek].ar} />
         </View>
@@ -205,11 +205,12 @@ export function LevelScreen() {
           <Choice on={entry === 'new'} onPress={() => setEntry('new')} img="icon_beginner"
             title={ko ? '처음이에요' : 'I am new'}
             sub={speak ? (ko ? '인사와 기본 표현부터 시작해요' : 'Start with greetings and basic phrases') : (ko ? '1주차 발음부터 바로 시작해요' : 'Start at week 1 with sounds')} />
+          {/* exam goal: named by the exam's own levels (HSK 1급 … for Chinese); conversation goal: plain wording */}
           <Choice on={entry === 'some'} onPress={() => setEntry('some')} img="icon_leveltest"
-            title={speak ? (ko ? '간단한 대화는 해요' : 'I can have simple chats') : (ko ? '조금 알아요' : 'I know a little')}
-            sub={ko ? '짧은 테스트(5~8문제)로 맞는 단계를 찾아 드려요' : 'A short test (5–8 questions) finds your level'} />
+            title={speak ? (ko ? '간단한 대화는 해요' : 'I can have simple chats') : ko ? `${BAND_LABEL[L.code][1]}~${BAND_LABEL[L.code][2]} 정도 알아요` : `I know ${BAND_LABEL[L.code][1]}–${BAND_LABEL[L.code][2]}`}
+            sub={speak ? (ko ? '짧은 테스트(5~8문제)로 맞는 단계를 찾아 드려요' : 'A short test (5–8 questions) finds your level') : ko ? '짧은 테스트(5~8문제)로 맞는 급수를 찾아 드려요' : 'A short test (5–8 questions) finds your level'} />
           <Choice on={entry === 'many'} onPress={() => setEntry('many')} img="icon_advanced"
-            title={speak ? (ko ? '일상 대화는 자연스러워요' : 'I can hold everyday conversations') : (ko ? '꽤 알아요' : 'I know quite a lot')}
+            title={speak ? (ko ? '일상 대화는 자연스러워요' : 'I can hold everyday conversations') : ko ? `${BAND_LABEL[L.code][3]} 이상 알아요` : `I know ${BAND_LABEL[L.code][3]} or higher`}
             sub={ko ? '같은 테스트로 더 높은 단계부터 시작할 수 있어요' : 'The same test can place you at a higher level'} />
         </View>
       </ScrollView>
