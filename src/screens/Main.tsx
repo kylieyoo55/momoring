@@ -13,7 +13,7 @@ import { supabase } from '../lib/supabase';
 import { tr } from '../i18n';
 import { Tab, useNav } from '../nav';
 import { playSfx } from '../sfx';
-import { todayIdx, useCourseProgress, useStore } from '../store';
+import { isPlaced, todayIdx, useCourseProgress, useStore } from '../store';
 import { C, shadow } from '../theme';
 import { ExamArt, Flag, Stage } from '../art';
 import { IMG } from '../images';
@@ -598,7 +598,7 @@ export function ProfileScreen() {
         <Text style={{ fontSize: 16, fontWeight: '700', color: C.text, marginTop: 20, marginBottom: 10 }}>{tr('switchLang', nl)}</Text>
         <View style={{ flexDirection: 'row', flexWrap: 'wrap', justifyContent: 'space-between' }}>
           {targetsFor(nl).map((c) => (
-            <Tap key={c} onPress={() => set({ tl: c, exam: null })} style={{ width: '31%', marginBottom: 10 }}>
+            <Tap key={c} onPress={() => { set({ tl: c, exam: null }); if (!isPlaced(s, c)) nav.push({ name: 'goal' }); }} style={{ width: '31%', marginBottom: 10 }}>
               <View style={[st.card, { marginTop: 34, borderWidth: 2.5, borderColor: s.tl === c ? C.coral : 'transparent' }]}>
                 <Stage height={62} pop={34} tint={LANGS[c].tint}><Mascot k={LANGS[c].img.peek} width={90 * IMG[LANGS[c].img.peek].ar} /></Stage>
                 <View style={{ flexDirection: 'row', justifyContent: 'center', alignItems: 'center', paddingVertical: 6 }}><Flag k={LANGS[c].img.flag} h={11} /><Text style={{ fontSize: 13, fontWeight: '600', color: C.text, marginLeft: 5 }}>{LANGS[c].country}</Text></View>

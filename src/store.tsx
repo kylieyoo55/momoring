@@ -46,6 +46,8 @@ export const emptyCourse: CourseProgress = {
 };
 export const trackOf = (goal: State['goal']): CourseTrack => (goal === 'exam' ? 'exam' : 'speak');
 export const courseKey = (tl: TL, goal: State['goal']) => `${tl}.${trackOf(goal)}`;
+/** True when the course of `tl` (default: the current language) and the current goal has a level set. */
+export const isPlaced = (s: State, tl: TL | null = s.tl) => s.course[courseKey(tl ?? 'zh', s.goal)]?.placementBand != null;
 
 const initial: State = {
   nl: null, name: '', tl: null, goal: null, exam: null, level: null, onboarded: false,

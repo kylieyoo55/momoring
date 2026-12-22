@@ -9,7 +9,7 @@ import { DailyCourseScreen, DailyDayScreen, DailySkipScreen } from './src/screen
 import { CompleteScreen, LessonScreen } from './src/screens/Lesson';
 import { HomeScreen, PathScreen, ProfileScreen, ReviewScreen, TryoutScreen } from './src/screens/Main';
 import { GoalScreen, LanguageScreen, LevelScreen, LevelTestScreen, NativeScreen } from './src/screens/Onboarding';
-import { StoreProvider, useStore } from './src/store';
+import { StoreProvider, isPlaced, useStore } from './src/store';
 import { C } from './src/theme';
 import { stopAllSpeech, ToastHost } from './src/ui';
 
@@ -21,6 +21,10 @@ function Router() {
   useEffect(() => {
     if (ready && !stack.length) setStack([s.onboarded ? { name: 'tabs', tab: 'learn' } : { name: 'native' }]);
   }, [ready]); // eslint-disable-line react-hooks/exhaustive-deps
+
+  // A signed-in account can arrive with a language that has no level yet. Until one is set, the home tabs show the
+  // language step (→ goal → level), so such a course never opens without a level test.
+  const needsLevel = ready && s.onboarded && !isPlaced(s);
 
   const nav: Nav = useMemo(() => ({
     route: stack[stack.length - 1],
@@ -61,6 +65,7 @@ function Router() {
     case 'lesson': screen = <LessonScreen key={`${r.step}-${r.mode}-${r.target}`} step={r.step} mode={r.mode} target={r.target} />; break;
     case 'complete': screen = <CompleteScreen xp={r.xp} acc={r.acc} step={r.step} mode={r.mode} />; break;
     case 'tabs':
+      if (needsLevel) { screen = <LanguageScreen />; break; }
       screen = r.tab === 'review' ? <ReviewScreen /> : r.tab === 'tryout' ? <TryoutScreen /> : r.tab === 'profile' ? <ProfileScreen /> : <HomeScreen />;
       break;
   }
