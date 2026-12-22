@@ -11,7 +11,7 @@ import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
-const SOURCES = { zh: ['content/zh_month1.json'] };
+const SOURCES = { zh: ['content/zh_month1.json', 'content/zh_week5.json'] };
 const OUT = join(ROOT, 'src', 'packs');
 
 /** Characters that read a pinyin string, split greedily into syllables (kāfēi -> 咖啡-like 咖+非). */

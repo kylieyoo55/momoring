@@ -181,7 +181,7 @@ export function HomeScreen() {
           return (
             <>
               {check}
-              <Card style={{ marginHorizontal: 16, padding: 18 }}>
+              <Card style={{ marginHorizontal: 16, marginTop: 18, padding: 18 }}>
                 <View style={{ flexDirection: 'row', alignItems: 'center' }}>
                   <View style={{ flex: 1 }}>
                     <Text style={{ fontSize: 13.5, fontWeight: '700', color: C.coralText }}>{ko ? `${track === 'exam' ? '시험 준비' : '일상 회화'} 데일리 코스 · 2년 104주` : `${track === 'exam' ? 'Exam prep' : 'Conversation'} daily course · 104 weeks`}</Text>
@@ -210,7 +210,7 @@ export function HomeScreen() {
 
         {/* the older lesson path stays reachable for languages with the daily course */}
         {hasDaily ? (
-          <Pressable onPress={() => nav.push({ name: 'path' })} style={{ marginHorizontal: 16, marginTop: 14, alignItems: 'center' }}>
+          <Pressable onPress={() => nav.push({ name: 'path' })} style={{ marginHorizontal: 16, marginTop: 18, alignItems: 'center' }}>
             <Text style={{ color: C.sub, fontWeight: '600', fontSize: 13.5 }}>{nl === 'ko' ? '기존 강의 보기 (기초 · 시험 강의)' : 'Open the existing lessons (basics · exam units)'}</Text>
           </Pressable>
         ) : null}

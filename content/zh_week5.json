@@ -1,0 +1,383 @@
+{
+  "meta": {
+    "app": "Momoring",
+    "language": "zh",
+    "scope": "week 5 (month 2, first week)",
+    "version": "2026-12-22",
+    "nativeLanguages": ["ko", "en"],
+    "tracks": ["exam", "conversation"],
+    "rules": {
+      "romanizationUnderEveryChineseItem": true,
+      "maxShadowingSentencesPerDay": 10,
+      "speechRecognition": false,
+      "minutesPerDay": 120,
+      "answerChecking": "on-device (option index, block order)"
+    }
+  },
+  "words": {
+    "zh-w5d1-1": { "id": "zh-w5d1-1", "hanzi": "今天", "pinyin": "jīntiān", "meaning": { "ko": "오늘", "en": "today" }, "pos": "time", "image": "", "hsk": 1, "week": 5, "day": 1 },
+    "zh-w5d1-2": { "id": "zh-w5d1-2", "hanzi": "明天", "pinyin": "míngtiān", "meaning": { "ko": "내일", "en": "tomorrow" }, "pos": "time", "image": "", "hsk": 1, "week": 5, "day": 1 },
+    "zh-w5d1-3": { "id": "zh-w5d1-3", "hanzi": "昨天", "pinyin": "zuótiān", "meaning": { "ko": "어제", "en": "yesterday" }, "pos": "time", "image": "", "hsk": 1, "week": 5, "day": 1 },
+    "zh-w5d1-4": { "id": "zh-w5d1-4", "hanzi": "天气", "pinyin": "tiānqì", "meaning": { "ko": "날씨", "en": "weather" }, "pos": "noun", "image": "", "hsk": 1, "week": 5, "day": 1 },
+    "zh-w5d2-1": { "id": "zh-w5d2-1", "hanzi": "早上", "pinyin": "zǎoshang", "meaning": { "ko": "아침", "en": "morning" }, "pos": "time", "image": "", "hsk": 1, "week": 5, "day": 2 },
+    "zh-w5d2-2": { "id": "zh-w5d2-2", "hanzi": "晚上", "pinyin": "wǎnshang", "meaning": { "ko": "저녁", "en": "evening" }, "pos": "time", "image": "", "hsk": 1, "week": 5, "day": 2 },
+    "zh-w5d2-3": { "id": "zh-w5d2-3", "hanzi": "现在", "pinyin": "xiànzài", "meaning": { "ko": "지금", "en": "now" }, "pos": "time", "image": "", "hsk": 1, "week": 5, "day": 2 },
+    "zh-w5d2-4": { "id": "zh-w5d2-4", "hanzi": "几点", "pinyin": "jǐ diǎn", "meaning": { "ko": "몇 시", "en": "what time" }, "pos": "question", "image": "", "hsk": 1, "week": 5, "day": 2 },
+    "zh-w5d3-1": { "id": "zh-w5d3-1", "hanzi": "上午", "pinyin": "shàngwǔ", "meaning": { "ko": "오전", "en": "morning (a.m.)" }, "pos": "time", "image": "", "hsk": 1, "week": 5, "day": 3 },
+    "zh-w5d3-2": { "id": "zh-w5d3-2", "hanzi": "下午", "pinyin": "xiàwǔ", "meaning": { "ko": "오후", "en": "afternoon" }, "pos": "time", "image": "", "hsk": 1, "week": 5, "day": 3 },
+    "zh-w5d3-3": { "id": "zh-w5d3-3", "hanzi": "中午", "pinyin": "zhōngwǔ", "meaning": { "ko": "정오", "en": "noon" }, "pos": "time", "image": "", "hsk": 1, "week": 5, "day": 3 },
+    "zh-w5d3-4": { "id": "zh-w5d3-4", "hanzi": "点", "pinyin": "diǎn", "meaning": { "ko": "시(정각)", "en": "o'clock" }, "pos": "measure", "image": "", "hsk": 1, "week": 5, "day": 3 },
+    "zh-w5d4-1": { "id": "zh-w5d4-1", "hanzi": "起床", "pinyin": "qǐchuáng", "meaning": { "ko": "일어나다", "en": "get up" }, "pos": "verb", "image": "", "hsk": 1, "week": 5, "day": 4 },
+    "zh-w5d4-2": { "id": "zh-w5d4-2", "hanzi": "睡觉", "pinyin": "shuìjiào", "meaning": { "ko": "자다", "en": "sleep" }, "pos": "verb", "image": "", "hsk": 1, "week": 5, "day": 4 },
+    "zh-w5d4-3": { "id": "zh-w5d4-3", "hanzi": "吃饭", "pinyin": "chīfàn", "meaning": { "ko": "밥 먹다", "en": "eat a meal" }, "pos": "verb", "image": "", "hsk": 1, "week": 5, "day": 4 },
+    "zh-w5d4-4": { "id": "zh-w5d4-4", "hanzi": "工作", "pinyin": "gōngzuò", "meaning": { "ko": "일하다", "en": "work" }, "pos": "verb", "image": "", "hsk": 1, "week": 5, "day": 4 },
+    "zh-w5d5-1": { "id": "zh-w5d5-1", "hanzi": "学习", "pinyin": "xuéxí", "meaning": { "ko": "공부하다", "en": "study" }, "pos": "verb", "image": "", "hsk": 1, "week": 5, "day": 5 },
+    "zh-w5d5-2": { "id": "zh-w5d5-2", "hanzi": "休息", "pinyin": "xiūxi", "meaning": { "ko": "쉬다", "en": "rest" }, "pos": "verb", "image": "", "hsk": 1, "week": 5, "day": 5 },
+    "zh-w5d5-3": { "id": "zh-w5d5-3", "hanzi": "回家", "pinyin": "huíjiā", "meaning": { "ko": "집에 가다", "en": "go home" }, "pos": "verb", "image": "", "hsk": 1, "week": 5, "day": 5 },
+    "zh-w5d5-4": { "id": "zh-w5d5-4", "hanzi": "忙", "pinyin": "máng", "meaning": { "ko": "바쁘다", "en": "busy" }, "pos": "adj", "image": "", "hsk": 1, "week": 5, "day": 5 },
+    "zh-w5d6-1": { "id": "zh-w5d6-1", "hanzi": "喝", "pinyin": "hē", "meaning": { "ko": "마시다", "en": "drink" }, "pos": "verb", "image": "", "hsk": 1, "week": 5, "day": 6 },
+    "zh-w5d6-2": { "id": "zh-w5d6-2", "hanzi": "水", "pinyin": "shuǐ", "meaning": { "ko": "물", "en": "water" }, "pos": "noun", "image": "", "hsk": 1, "week": 5, "day": 6 },
+    "zh-w5d6-3": { "id": "zh-w5d6-3", "hanzi": "分钟", "pinyin": "fēnzhōng", "meaning": { "ko": "분(시간 단위)", "en": "minute" }, "pos": "measure", "image": "", "hsk": 1, "week": 5, "day": 6 },
+    "zh-w5d6-4": { "id": "zh-w5d6-4", "hanzi": "时间", "pinyin": "shíjiān", "meaning": { "ko": "시간", "en": "time" }, "pos": "noun", "image": "", "hsk": 1, "week": 5, "day": 6 }
+  },
+  "sentences": {
+    "zh-s5d1-1": { "id": "zh-s5d1-1", "tokens": [{ "t": "今天", "p": "jīntiān" }, { "t": "天气", "p": "tiānqì" }, { "t": "很", "p": "hěn" }, { "t": "好", "p": "hǎo" }, { "t": "。", "p": "" }], "hanzi": "今天天气很好。", "pinyin": "Jīntiān tiānqì hěn hǎo.", "meaning": { "ko": "오늘 날씨가 좋아요.", "en": "The weather is nice today." }, "week": 5, "day": 1 },
+    "zh-s5d1-2": { "id": "zh-s5d1-2", "tokens": [{ "t": "明天", "p": "míngtiān" }, { "t": "我", "p": "wǒ" }, { "t": "很", "p": "hěn" }, { "t": "忙", "p": "máng" }, { "t": "。", "p": "" }], "hanzi": "明天我很忙。", "pinyin": "Míngtiān wǒ hěn máng.", "meaning": { "ko": "내일 나는 바빠요.", "en": "I am busy tomorrow." }, "week": 5, "day": 1 },
+    "zh-s5d1-3": { "id": "zh-s5d1-3", "tokens": [{ "t": "昨天", "p": "zuótiān" }, { "t": "我", "p": "wǒ" }, { "t": "很", "p": "hěn" }, { "t": "累", "p": "lèi" }, { "t": "。", "p": "" }], "hanzi": "昨天我很累。", "pinyin": "Zuótiān wǒ hěn lèi.", "meaning": { "ko": "어제 나는 피곤했어요.", "en": "I was tired yesterday." }, "week": 5, "day": 1 },
+    "zh-s5d2-1": { "id": "zh-s5d2-1", "tokens": [{ "t": "早上", "p": "zǎoshang" }, { "t": "七", "p": "qī" }, { "t": "点", "p": "diǎn" }, { "t": "起床", "p": "qǐchuáng" }, { "t": "。", "p": "" }], "hanzi": "早上七点起床。", "pinyin": "Zǎoshang qī diǎn qǐchuáng.", "meaning": { "ko": "아침 7시에 일어나요.", "en": "I get up at seven in the morning." }, "week": 5, "day": 2 },
+    "zh-s5d2-2": { "id": "zh-s5d2-2", "tokens": [{ "t": "晚上", "p": "wǎnshang" }, { "t": "我", "p": "wǒ" }, { "t": "吃饭", "p": "chīfàn" }, { "t": "。", "p": "" }], "hanzi": "晚上我吃饭。", "pinyin": "Wǎnshang wǒ chīfàn.", "meaning": { "ko": "저녁에 밥을 먹어요.", "en": "I eat dinner in the evening." }, "week": 5, "day": 2 },
+    "zh-s5d2-3": { "id": "zh-s5d2-3", "tokens": [{ "t": "现在", "p": "xiànzài" }, { "t": "几点", "p": "jǐ diǎn" }, { "t": "？", "p": "" }], "hanzi": "现在几点？", "pinyin": "Xiànzài jǐ diǎn?", "meaning": { "ko": "지금 몇 시예요?", "en": "What time is it now?" }, "week": 5, "day": 2 },
+    "zh-s5d3-1": { "id": "zh-s5d3-1", "tokens": [{ "t": "上午", "p": "shàngwǔ" }, { "t": "我", "p": "wǒ" }, { "t": "工作", "p": "gōngzuò" }, { "t": "。", "p": "" }], "hanzi": "上午我工作。", "pinyin": "Shàngwǔ wǒ gōngzuò.", "meaning": { "ko": "오전에 일해요.", "en": "I work in the morning." }, "week": 5, "day": 3 },
+    "zh-s5d3-2": { "id": "zh-s5d3-2", "tokens": [{ "t": "下午", "p": "xiàwǔ" }, { "t": "我", "p": "wǒ" }, { "t": "休息", "p": "xiūxi" }, { "t": "。", "p": "" }], "hanzi": "下午我休息。", "pinyin": "Xiàwǔ wǒ xiūxi.", "meaning": { "ko": "오후에 쉬어요.", "en": "I rest in the afternoon." }, "week": 5, "day": 3 },
+    "zh-s5d3-3": { "id": "zh-s5d3-3", "tokens": [{ "t": "中午", "p": "zhōngwǔ" }, { "t": "十二", "p": "shí'èr" }, { "t": "点", "p": "diǎn" }, { "t": "吃饭", "p": "chīfàn" }, { "t": "。", "p": "" }], "hanzi": "中午十二点吃饭。", "pinyin": "Zhōngwǔ shí'èr diǎn chīfàn.", "meaning": { "ko": "정오 12시에 밥을 먹어요.", "en": "I eat lunch at twelve noon." }, "week": 5, "day": 3 },
+    "zh-s5d4-1": { "id": "zh-s5d4-1", "tokens": [{ "t": "我", "p": "wǒ" }, { "t": "每天", "p": "měitiān" }, { "t": "晚上", "p": "wǎnshang" }, { "t": "十一", "p": "shíyī" }, { "t": "点", "p": "diǎn" }, { "t": "睡觉", "p": "shuìjiào" }, { "t": "。", "p": "" }], "hanzi": "我每天晚上十一点睡觉。", "pinyin": "Wǒ měitiān wǎnshang shíyī diǎn shuìjiào.", "meaning": { "ko": "나는 매일 밤 11시에 자요.", "en": "I go to sleep at eleven every night." }, "week": 5, "day": 4 },
+    "zh-s5d4-2": { "id": "zh-s5d4-2", "tokens": [{ "t": "我们", "p": "wǒmen" }, { "t": "学习", "p": "xuéxí" }, { "t": "汉语", "p": "Hànyǔ" }, { "t": "。", "p": "" }], "hanzi": "我们学习汉语。", "pinyin": "Wǒmen xuéxí Hànyǔ.", "meaning": { "ko": "우리는 중국어를 공부해요.", "en": "We study Chinese." }, "week": 5, "day": 4 },
+    "zh-s5d4-3": { "id": "zh-s5d4-3", "tokens": [{ "t": "你", "p": "nǐ" }, { "t": "起床", "p": "qǐchuáng" }, { "t": "了", "p": "le" }, { "t": "吗", "p": "ma" }, { "t": "？", "p": "" }], "hanzi": "你起床了吗？", "pinyin": "Nǐ qǐchuáng le ma?", "meaning": { "ko": "일어났어요?", "en": "Did you get up?" }, "week": 5, "day": 4 },
+    "zh-s5d5-1": { "id": "zh-s5d5-1", "tokens": [{ "t": "你", "p": "nǐ" }, { "t": "什么时候", "p": "shénme shíhou" }, { "t": "回家", "p": "huíjiā" }, { "t": "？", "p": "" }], "hanzi": "你什么时候回家？", "pinyin": "Nǐ shénme shíhou huíjiā?", "meaning": { "ko": "언제 집에 가요?", "en": "When are you going home?" }, "week": 5, "day": 5 },
+    "zh-s5d5-2": { "id": "zh-s5d5-2", "tokens": [{ "t": "今天", "p": "jīntiān" }, { "t": "我", "p": "wǒ" }, { "t": "很", "p": "hěn" }, { "t": "忙", "p": "máng" }, { "t": "，", "p": "" }, { "t": "不", "p": "bù" }, { "t": "回家", "p": "huíjiā" }, { "t": "。", "p": "" }], "hanzi": "今天我很忙，不回家。", "pinyin": "Jīntiān wǒ hěn máng, bù huíjiā.", "meaning": { "ko": "오늘은 바빠서 집에 안 가요.", "en": "I'm busy today, so I won't go home." }, "week": 5, "day": 5 },
+    "zh-s5d5-3": { "id": "zh-s5d5-3", "tokens": [{ "t": "周末", "p": "zhōumò" }, { "t": "我", "p": "wǒ" }, { "t": "休息", "p": "xiūxi" }, { "t": "。", "p": "" }], "hanzi": "周末我休息。", "pinyin": "Zhōumò wǒ xiūxi.", "meaning": { "ko": "주말에는 쉬어요.", "en": "I rest on weekends." }, "week": 5, "day": 5 },
+    "zh-s5d6-1": { "id": "zh-s5d6-1", "tokens": [{ "t": "我", "p": "wǒ" }, { "t": "喝", "p": "hē" }, { "t": "一杯", "p": "yì bēi" }, { "t": "水", "p": "shuǐ" }, { "t": "。", "p": "" }], "hanzi": "我喝一杯水。", "pinyin": "Wǒ hē yì bēi shuǐ.", "meaning": { "ko": "물 한 잔을 마셔요.", "en": "I drink a glass of water." }, "week": 5, "day": 6 },
+    "zh-s5d6-2": { "id": "zh-s5d6-2", "tokens": [{ "t": "请", "p": "qǐng" }, { "t": "等", "p": "děng" }, { "t": "一分钟", "p": "yì fēnzhōng" }, { "t": "。", "p": "" }], "hanzi": "请等一分钟。", "pinyin": "Qǐng děng yì fēnzhōng.", "meaning": { "ko": "1분만 기다려 주세요.", "en": "Please wait one minute." }, "week": 5, "day": 6 },
+    "zh-s5d6-3": { "id": "zh-s5d6-3", "tokens": [{ "t": "我", "p": "wǒ" }, { "t": "现在", "p": "xiànzài" }, { "t": "很", "p": "hěn" }, { "t": "忙", "p": "máng" }, { "t": "。", "p": "" }], "hanzi": "我现在很忙。", "pinyin": "Wǒ xiànzài hěn máng.", "meaning": { "ko": "저는 지금 바빠요.", "en": "I am busy now." }, "week": 5, "day": 6 }
+  },
+  "grammar": {
+    "zh-g5-0": {
+      "week": 5,
+      "text": { "ko": "시간을 말할 때는 때를 먼저 말해요: 上午/下午/中午 + 시각. 예: 下午三点 (오후 3시)", "en": "Say the time part first: 上午 / 下午 / 中午 + the hour. e.g. 下午三点 (3 p.m.)" },
+      "examples": ["zh-s5d3-2", "zh-s5d3-3"]
+    }
+  },
+  "missions": {
+    "zh-m5": {
+      "id": "zh-m5",
+      "title": { "ko": "주말 아침: 친구와 약속 잡기", "en": "Weekend morning: make plans with a friend" },
+      "steps": [
+        { "speaker": "朋友", "tokens": [{ "t": "今天", "p": "jīntiān" }, { "t": "几点", "p": "jǐ diǎn" }, { "t": "见面", "p": "jiànmiàn" }, { "t": "？", "p": "" }], "hanzi": "今天几点见面？", "pinyin": "Jīntiān jǐ diǎn jiànmiàn?", "meaning": { "ko": "오늘 몇 시에 만날까?", "en": "What time shall we meet today?" } },
+        { "choose": [
+          { "tokens": [{ "t": "下午", "p": "xiàwǔ" }, { "t": "三点", "p": "sān diǎn" }, { "t": "。", "p": "" }], "hanzi": "下午三点。", "pinyin": "Xiàwǔ sān diǎn.", "meaning": { "ko": "오후 3시요.", "en": "At three in the afternoon." }, "correct": true },
+          { "tokens": [{ "t": "早上", "p": "zǎoshang" }, { "t": "七点", "p": "qī diǎn" }, { "t": "。", "p": "" }], "hanzi": "早上七点。", "pinyin": "Zǎoshang qī diǎn.", "meaning": { "ko": "아침 7시요.", "en": "At seven in the morning." }, "correct": false },
+          { "tokens": [{ "t": "我", "p": "wǒ" }, { "t": "很", "p": "hěn" }, { "t": "忙", "p": "máng" }, { "t": "，", "p": "" }, { "t": "不", "p": "bù" }, { "t": "见面", "p": "jiànmiàn" }, { "t": "。", "p": "" }], "hanzi": "我很忙，不见面。", "pinyin": "Wǒ hěn máng, bù jiànmiàn.", "meaning": { "ko": "나는 바빠서 만나지 못해요.", "en": "I'm busy, so I can't meet." }, "correct": false }
+        ] },
+        { "speaker": "我", "tokens": [{ "t": "好", "p": "hǎo" }, { "t": "的", "p": "de" }, { "t": "！", "p": "" }], "hanzi": "好的！", "pinyin": "Hǎo de!", "meaning": { "ko": "좋아!", "en": "OK!" } }
+      ]
+    }
+  },
+  "days": [
+    {
+      "week": 5, "day": 1, "id": "zh-w5d1",
+      "theme": { "ko": "오늘·내일·어제와 날씨", "en": "Today, tomorrow, yesterday and weather" },
+      "newWords": ["zh-w5d1-1", "zh-w5d1-2", "zh-w5d1-3", "zh-w5d1-4"],
+      "sentences": ["zh-s5d1-1", "zh-s5d1-2", "zh-s5d1-3"],
+      "quizzes": [
+        { "id": "zh-q0601", "type": "choose_meaning", "prompt": { "word": "zh-w5d1-1" }, "audio": "今天", "options": [{ "meaning": { "ko": "오늘", "en": "today" } }, { "meaning": { "ko": "내일", "en": "tomorrow" } }, { "meaning": { "ko": "어제", "en": "yesterday" } }, { "meaning": { "ko": "날씨", "en": "weather" } }], "answer": 0, "xp": 10 },
+        { "id": "zh-q0602", "type": "choose_meaning", "prompt": { "word": "zh-w5d1-2" }, "audio": "明天", "options": [{ "meaning": { "ko": "어제", "en": "yesterday" } }, { "meaning": { "ko": "내일", "en": "tomorrow" } }, { "meaning": { "ko": "오늘", "en": "today" } }, { "meaning": { "ko": "날씨", "en": "weather" } }], "answer": 1, "xp": 10 },
+        { "id": "zh-q0603", "type": "choose_meaning", "prompt": { "word": "zh-w5d1-3" }, "audio": "昨天", "options": [{ "meaning": { "ko": "내일", "en": "tomorrow" } }, { "meaning": { "ko": "오늘", "en": "today" } }, { "meaning": { "ko": "어제", "en": "yesterday" } }, { "meaning": { "ko": "날씨", "en": "weather" } }], "answer": 2, "xp": 10 },
+        { "id": "zh-q0604", "type": "choose_meaning", "prompt": { "word": "zh-w5d1-4" }, "audio": "天气", "options": [{ "meaning": { "ko": "날씨", "en": "weather" } }, { "meaning": { "ko": "오늘", "en": "today" } }, { "meaning": { "ko": "내일", "en": "tomorrow" } }, { "meaning": { "ko": "어제", "en": "yesterday" } }], "answer": 0, "xp": 10 },
+        { "id": "zh-q0605", "type": "choose_word", "prompt": { "meaning": { "ko": "오늘", "en": "today" } }, "options": [{ "word": "zh-w5d1-2", "hanzi": "明天", "pinyin": "míngtiān" }, { "word": "zh-w5d1-1", "hanzi": "今天", "pinyin": "jīntiān" }, { "word": "zh-w5d1-3", "hanzi": "昨天", "pinyin": "zuótiān" }, { "word": "zh-w5d1-4", "hanzi": "天气", "pinyin": "tiānqì" }], "answer": 1, "xp": 10 },
+        { "id": "zh-q0606", "type": "choose_word", "prompt": { "meaning": { "ko": "날씨", "en": "weather" } }, "options": [{ "word": "zh-w5d1-3", "hanzi": "昨天", "pinyin": "zuótiān" }, { "word": "zh-w5d1-1", "hanzi": "今天", "pinyin": "jīntiān" }, { "word": "zh-w5d1-4", "hanzi": "天气", "pinyin": "tiānqì" }, { "word": "zh-w5d1-2", "hanzi": "明天", "pinyin": "míngtiān" }], "answer": 2, "xp": 10 },
+        { "id": "zh-q0607", "type": "pick_tone", "audio": "天", "show": { "hanzi": "天" }, "syllable": "tiān", "options": [1, 2, 3, 4, 5], "answer": 1, "xp": 10 },
+        { "id": "zh-q0608", "type": "pick_tone", "audio": "气", "show": { "hanzi": "气" }, "syllable": "qì", "options": [1, 2, 3, 4, 5], "answer": 4, "xp": 10 },
+        { "id": "zh-q0609", "type": "pinyin_dictation", "audio": "明天", "blocks": ["míng", "zuó", "tiān"], "answer": ["míng", "tiān"], "reveal": { "hanzi": "明天", "pinyin": "míngtiān" }, "xp": 10 },
+        { "id": "zh-q0610", "type": "pinyin_dictation", "audio": "昨天", "blocks": ["zuó", "jīn", "tiān"], "answer": ["zuó", "tiān"], "reveal": { "hanzi": "昨天", "pinyin": "zuótiān" }, "xp": 10 },
+        { "id": "zh-q0611", "type": "order_sentence", "prompt": { "meaning": { "ko": "오늘 날씨가 좋아요.", "en": "The weather is nice today." } }, "blocks": [{ "t": "好", "p": "hǎo" }, { "t": "很", "p": "hěn" }, { "t": "天气", "p": "tiānqì" }, { "t": "今天", "p": "jīntiān" }], "answer": ["今天", "天气", "很", "好"], "sentence": "zh-s5d1-1", "xp": 15 },
+        { "id": "zh-q0612", "type": "order_sentence", "prompt": { "meaning": { "ko": "내일 나는 바빠요.", "en": "I am busy tomorrow." } }, "blocks": [{ "t": "忙", "p": "máng" }, { "t": "我", "p": "wǒ" }, { "t": "明天", "p": "míngtiān" }, { "t": "很", "p": "hěn" }], "answer": ["明天", "我", "很", "忙"], "sentence": "zh-s5d1-2", "xp": 15 },
+        { "id": "zh-q0613", "type": "fill_blank", "tokens": [{ "t": "＿＿", "p": "＿＿" }, { "t": "我", "p": "wǒ" }, { "t": "很", "p": "hěn" }, { "t": "累", "p": "lèi" }, { "t": "。", "p": "" }], "meaning": { "ko": "어제 나는 피곤했어요.", "en": "I was tired yesterday." }, "options": [{ "word": "zh-w5d1-1", "hanzi": "今天", "pinyin": "jīntiān" }, { "word": "zh-w5d1-3", "hanzi": "昨天", "pinyin": "zuótiān" }, { "word": "zh-w5d1-2", "hanzi": "明天", "pinyin": "míngtiān" }, { "word": "zh-w5d1-4", "hanzi": "天气", "pinyin": "tiānqì" }], "answer": 1, "sentence": "zh-s5d1-3", "xp": 15 },
+        { "id": "zh-q0614", "type": "listen_true_false", "audio": "今天天气很好。", "sentence": "zh-s5d1-1", "statement": { "ko": "오늘 날씨가 좋아요.", "en": "The weather is nice today." }, "answer": true, "xp": 10 }
+      ],
+      "shadowing": { "fixed": ["zh-s5d1-1", "zh-s5d1-2", "zh-s5d1-3"], "redoSlots": 3, "maxPerDay": 10, "steps": ["listen", "repeat_x3", "record_and_compare", "self_rate"], "selfRate": [{ "ko": "똑같다", "en": "Same" }, { "ko": "조금 다르다", "en": "A bit off" }, { "ko": "다시 할래", "en": "Again tomorrow" }] },
+      "tracks": {
+        "exam": { "blocks": [
+          { "block": "review", "minutes": 15, "srsWords": ["zh-w4d6-1", "zh-w4d6-2", "zh-w4d6-3", "zh-w4d6-4"] },
+          { "block": "new_words", "minutes": 20, "words": ["zh-w5d1-1", "zh-w5d1-2", "zh-w5d1-3", "zh-w5d1-4"], "quizzes": ["zh-q0601", "zh-q0602", "zh-q0603", "zh-q0604", "zh-q0605", "zh-q0606"] },
+          { "block": "listening", "minutes": 25, "quizzes": ["zh-q0607", "zh-q0608", "zh-q0609", "zh-q0610", "zh-q0614"] },
+          { "block": "reading", "minutes": 20, "quizzes": ["zh-q0611", "zh-q0612"] },
+          { "block": "writing", "minutes": 10, "quizzes": ["zh-q0613"] },
+          { "block": "shadowing", "minutes": 10 },
+          { "block": "wrap_up", "minutes": 5 }
+        ] },
+        "conversation": { "blocks": [
+          { "block": "review", "minutes": 15, "srsWords": ["zh-w4d6-1", "zh-w4d6-2", "zh-w4d6-3", "zh-w4d6-4"] },
+          { "block": "new_expressions", "minutes": 20, "words": ["zh-w5d1-1", "zh-w5d1-2", "zh-w5d1-3", "zh-w5d1-4"], "sentences": ["zh-s5d1-1", "zh-s5d1-2", "zh-s5d1-3"] },
+          { "block": "pattern", "minutes": 10 },
+          { "block": "listening", "minutes": 30, "quizzes": ["zh-q0607", "zh-q0608", "zh-q0609", "zh-q0610", "zh-q0614"] },
+          { "block": "reading", "minutes": 15, "quizzes": ["zh-q0611", "zh-q0612"] },
+          { "block": "build", "minutes": 10, "quizzes": ["zh-q0613"] },
+          { "block": "shadowing", "minutes": 10 },
+          { "block": "mission", "minutes": 10, "quizzes": [] }
+        ] }
+      }
+    },
+    {
+      "week": 5, "day": 2, "id": "zh-w5d2",
+      "theme": { "ko": "아침부터 저녁까지 시간 말하기", "en": "Telling the time from morning to evening" },
+      "newWords": ["zh-w5d2-1", "zh-w5d2-2", "zh-w5d2-3", "zh-w5d2-4"],
+      "sentences": ["zh-s5d2-1", "zh-s5d2-2", "zh-s5d2-3"],
+      "quizzes": [
+        { "id": "zh-q0621", "type": "choose_meaning", "prompt": { "word": "zh-w5d2-1" }, "audio": "早上", "options": [{ "meaning": { "ko": "저녁", "en": "evening" } }, { "meaning": { "ko": "아침", "en": "morning" } }, { "meaning": { "ko": "지금", "en": "now" } }, { "meaning": { "ko": "몇 시", "en": "what time" } }], "answer": 1, "xp": 10 },
+        { "id": "zh-q0622", "type": "choose_meaning", "prompt": { "word": "zh-w5d2-2" }, "audio": "晚上", "options": [{ "meaning": { "ko": "아침", "en": "morning" } }, { "meaning": { "ko": "저녁", "en": "evening" } }, { "meaning": { "ko": "지금", "en": "now" } }, { "meaning": { "ko": "몇 시", "en": "what time" } }], "answer": 1, "xp": 10 },
+        { "id": "zh-q0623", "type": "choose_meaning", "prompt": { "word": "zh-w5d2-3" }, "audio": "现在", "options": [{ "meaning": { "ko": "몇 시", "en": "what time" } }, { "meaning": { "ko": "지금", "en": "now" } }, { "meaning": { "ko": "아침", "en": "morning" } }, { "meaning": { "ko": "저녁", "en": "evening" } }], "answer": 1, "xp": 10 },
+        { "id": "zh-q0624", "type": "choose_meaning", "prompt": { "word": "zh-w5d2-4" }, "audio": "几点", "options": [{ "meaning": { "ko": "지금", "en": "now" } }, { "meaning": { "ko": "몇 시", "en": "what time" } }, { "meaning": { "ko": "저녁", "en": "evening" } }, { "meaning": { "ko": "아침", "en": "morning" } }], "answer": 1, "xp": 10 },
+        { "id": "zh-q0625", "type": "choose_word", "prompt": { "meaning": { "ko": "지금", "en": "now" } }, "options": [{ "word": "zh-w5d2-3", "hanzi": "现在", "pinyin": "xiànzài" }, { "word": "zh-w5d2-1", "hanzi": "早上", "pinyin": "zǎoshang" }, { "word": "zh-w5d2-4", "hanzi": "几点", "pinyin": "jǐ diǎn" }, { "word": "zh-w5d2-2", "hanzi": "晚上", "pinyin": "wǎnshang" }], "answer": 0, "xp": 10 },
+        { "id": "zh-q0626", "type": "choose_word", "prompt": { "meaning": { "ko": "저녁", "en": "evening" } }, "options": [{ "word": "zh-w5d2-1", "hanzi": "早上", "pinyin": "zǎoshang" }, { "word": "zh-w5d2-4", "hanzi": "几点", "pinyin": "jǐ diǎn" }, { "word": "zh-w5d2-2", "hanzi": "晚上", "pinyin": "wǎnshang" }, { "word": "zh-w5d2-3", "hanzi": "现在", "pinyin": "xiànzài" }], "answer": 2, "xp": 10 },
+        { "id": "zh-q0627", "type": "pick_tone", "audio": "晚", "show": { "hanzi": "晚" }, "syllable": "wǎn", "options": [1, 2, 3, 4, 5], "answer": 3, "xp": 10 },
+        { "id": "zh-q0628", "type": "pick_tone", "audio": "点", "show": { "hanzi": "点" }, "syllable": "diǎn", "options": [1, 2, 3, 4, 5], "answer": 3, "xp": 10 },
+        { "id": "zh-q0629", "type": "pinyin_dictation", "audio": "早上", "blocks": ["zǎo", "shang", "xiàn"], "answer": ["zǎo", "shang"], "reveal": { "hanzi": "早上", "pinyin": "zǎoshang" }, "xp": 10 },
+        { "id": "zh-q0630", "type": "pinyin_dictation", "audio": "现在", "blocks": ["xiàn", "zài", "wǎn"], "answer": ["xiàn", "zài"], "reveal": { "hanzi": "现在", "pinyin": "xiànzài" }, "xp": 10 },
+        { "id": "zh-q0631", "type": "order_sentence", "prompt": { "meaning": { "ko": "저녁에 밥을 먹어요.", "en": "I eat dinner in the evening." } }, "blocks": [{ "t": "吃饭", "p": "chīfàn" }, { "t": "晚上", "p": "wǎnshang" }, { "t": "我", "p": "wǒ" }], "answer": ["晚上", "我", "吃饭"], "sentence": "zh-s5d2-2", "xp": 15 },
+        { "id": "zh-q0632", "type": "order_sentence", "prompt": { "meaning": { "ko": "지금 몇 시예요?", "en": "What time is it now?" } }, "blocks": [{ "t": "几点", "p": "jǐ diǎn" }, { "t": "现在", "p": "xiànzài" }], "answer": ["现在", "几点"], "sentence": "zh-s5d2-3", "xp": 15 },
+        { "id": "zh-q0633", "type": "fill_blank", "tokens": [{ "t": "＿＿", "p": "＿＿" }, { "t": "七", "p": "qī" }, { "t": "点", "p": "diǎn" }, { "t": "起床", "p": "qǐchuáng" }, { "t": "。", "p": "" }], "meaning": { "ko": "아침 7시에 일어나요.", "en": "I get up at seven in the morning." }, "options": [{ "word": "zh-w5d2-1", "hanzi": "早上", "pinyin": "zǎoshang" }, { "word": "zh-w5d2-2", "hanzi": "晚上", "pinyin": "wǎnshang" }, { "word": "zh-w5d2-3", "hanzi": "现在", "pinyin": "xiànzài" }, { "word": "zh-w5d2-4", "hanzi": "几点", "pinyin": "jǐ diǎn" }], "answer": 0, "sentence": "zh-s5d2-1", "xp": 15 },
+        { "id": "zh-q0634", "type": "listen_true_false", "audio": "晚上我吃饭。", "sentence": "zh-s5d2-2", "statement": { "ko": "아침에 밥을 먹어요.", "en": "I eat breakfast." }, "answer": false, "xp": 10 }
+      ],
+      "shadowing": { "fixed": ["zh-s5d1-1", "zh-s5d1-2", "zh-s5d1-3", "zh-s5d2-1", "zh-s5d2-2", "zh-s5d2-3"], "redoSlots": 3, "maxPerDay": 10, "steps": ["listen", "repeat_x3", "record_and_compare", "self_rate"], "selfRate": [{ "ko": "똑같다", "en": "Same" }, { "ko": "조금 다르다", "en": "A bit off" }, { "ko": "다시 할래", "en": "Again tomorrow" }] },
+      "tracks": {
+        "exam": { "blocks": [
+          { "block": "review", "minutes": 15, "srsWords": ["zh-w5d1-1", "zh-w5d1-2", "zh-w5d1-3", "zh-w5d1-4"] },
+          { "block": "new_words", "minutes": 20, "words": ["zh-w5d2-1", "zh-w5d2-2", "zh-w5d2-3", "zh-w5d2-4"], "quizzes": ["zh-q0621", "zh-q0622", "zh-q0623", "zh-q0624", "zh-q0625", "zh-q0626"] },
+          { "block": "listening", "minutes": 25, "quizzes": ["zh-q0627", "zh-q0628", "zh-q0629", "zh-q0630", "zh-q0634"] },
+          { "block": "reading", "minutes": 20, "quizzes": ["zh-q0631", "zh-q0632"] },
+          { "block": "writing", "minutes": 10, "quizzes": ["zh-q0633"] },
+          { "block": "shadowing", "minutes": 10 },
+          { "block": "wrap_up", "minutes": 5 }
+        ] },
+        "conversation": { "blocks": [
+          { "block": "review", "minutes": 15, "srsWords": ["zh-w5d1-1", "zh-w5d1-2", "zh-w5d1-3", "zh-w5d1-4"] },
+          { "block": "new_expressions", "minutes": 20, "words": ["zh-w5d2-1", "zh-w5d2-2", "zh-w5d2-3", "zh-w5d2-4"], "sentences": ["zh-s5d2-1", "zh-s5d2-2", "zh-s5d2-3"] },
+          { "block": "pattern", "minutes": 10 },
+          { "block": "listening", "minutes": 30, "quizzes": ["zh-q0627", "zh-q0628", "zh-q0629", "zh-q0630", "zh-q0634"] },
+          { "block": "reading", "minutes": 15, "quizzes": ["zh-q0631", "zh-q0632"] },
+          { "block": "build", "minutes": 10, "quizzes": ["zh-q0633"] },
+          { "block": "shadowing", "minutes": 10 },
+          { "block": "mission", "minutes": 10, "quizzes": [] }
+        ] }
+      }
+    },
+    {
+      "week": 5, "day": 3, "id": "zh-w5d3",
+      "theme": { "ko": "오전·오후·정오", "en": "Morning, afternoon and noon" },
+      "newWords": ["zh-w5d3-1", "zh-w5d3-2", "zh-w5d3-3", "zh-w5d3-4"],
+      "sentences": ["zh-s5d3-1", "zh-s5d3-2", "zh-s5d3-3"],
+      "quizzes": [
+        { "id": "zh-q0641", "type": "choose_meaning", "prompt": { "word": "zh-w5d3-1" }, "audio": "上午", "options": [{ "meaning": { "ko": "오후", "en": "afternoon" } }, { "meaning": { "ko": "오전", "en": "morning (a.m.)" } }, { "meaning": { "ko": "정오", "en": "noon" } }, { "meaning": { "ko": "시(정각)", "en": "o'clock" } }], "answer": 1, "xp": 10 },
+        { "id": "zh-q0642", "type": "choose_meaning", "prompt": { "word": "zh-w5d3-2" }, "audio": "下午", "options": [{ "meaning": { "ko": "정오", "en": "noon" } }, { "meaning": { "ko": "오전", "en": "morning (a.m.)" } }, { "meaning": { "ko": "오후", "en": "afternoon" } }, { "meaning": { "ko": "시(정각)", "en": "o'clock" } }], "answer": 2, "xp": 10 },
+        { "id": "zh-q0643", "type": "choose_meaning", "prompt": { "word": "zh-w5d3-3" }, "audio": "中午", "options": [{ "meaning": { "ko": "시(정각)", "en": "o'clock" } }, { "meaning": { "ko": "정오", "en": "noon" } }, { "meaning": { "ko": "오전", "en": "morning (a.m.)" } }, { "meaning": { "ko": "오후", "en": "afternoon" } }], "answer": 1, "xp": 10 },
+        { "id": "zh-q0644", "type": "choose_meaning", "prompt": { "word": "zh-w5d3-4" }, "audio": "点", "options": [{ "meaning": { "ko": "오후", "en": "afternoon" } }, { "meaning": { "ko": "정오", "en": "noon" } }, { "meaning": { "ko": "오전", "en": "morning (a.m.)" } }, { "meaning": { "ko": "시(정각)", "en": "o'clock" } }], "answer": 3, "xp": 10 },
+        { "id": "zh-q0645", "type": "choose_word", "prompt": { "meaning": { "ko": "오전", "en": "morning (a.m.)" } }, "options": [{ "word": "zh-w5d3-2", "hanzi": "下午", "pinyin": "xiàwǔ" }, { "word": "zh-w5d3-1", "hanzi": "上午", "pinyin": "shàngwǔ" }, { "word": "zh-w5d3-4", "hanzi": "点", "pinyin": "diǎn" }, { "word": "zh-w5d3-3", "hanzi": "中午", "pinyin": "zhōngwǔ" }], "answer": 1, "xp": 10 },
+        { "id": "zh-q0646", "type": "choose_word", "prompt": { "meaning": { "ko": "시(정각)", "en": "o'clock" } }, "options": [{ "word": "zh-w5d3-3", "hanzi": "中午", "pinyin": "zhōngwǔ" }, { "word": "zh-w5d3-2", "hanzi": "下午", "pinyin": "xiàwǔ" }, { "word": "zh-w5d3-4", "hanzi": "点", "pinyin": "diǎn" }, { "word": "zh-w5d3-1", "hanzi": "上午", "pinyin": "shàngwǔ" }], "answer": 2, "xp": 10 },
+        { "id": "zh-q0647", "type": "pick_tone", "audio": "午", "show": { "hanzi": "午" }, "syllable": "wǔ", "options": [1, 2, 3, 4, 5], "answer": 3, "xp": 10 },
+        { "id": "zh-q0648", "type": "pick_tone", "audio": "下", "show": { "hanzi": "下" }, "syllable": "xià", "options": [1, 2, 3, 4, 5], "answer": 4, "xp": 10 },
+        { "id": "zh-q0649", "type": "pinyin_dictation", "audio": "下午", "blocks": ["xià", "wǔ", "shàng"], "answer": ["xià", "wǔ"], "reveal": { "hanzi": "下午", "pinyin": "xiàwǔ" }, "xp": 10 },
+        { "id": "zh-q0650", "type": "pinyin_dictation", "audio": "中午", "blocks": ["zhōng", "wǔ", "shàng"], "answer": ["zhōng", "wǔ"], "reveal": { "hanzi": "中午", "pinyin": "zhōngwǔ" }, "xp": 10 },
+        { "id": "zh-q0651", "type": "order_sentence", "prompt": { "meaning": { "ko": "오전에 일해요.", "en": "I work in the morning." } }, "blocks": [{ "t": "工作", "p": "gōngzuò" }, { "t": "上午", "p": "shàngwǔ" }, { "t": "我", "p": "wǒ" }], "answer": ["上午", "我", "工作"], "sentence": "zh-s5d3-1", "xp": 15 },
+        { "id": "zh-q0652", "type": "order_sentence", "prompt": { "meaning": { "ko": "오후에 쉬어요.", "en": "I rest in the afternoon." } }, "blocks": [{ "t": "我", "p": "wǒ" }, { "t": "休息", "p": "xiūxi" }, { "t": "下午", "p": "xiàwǔ" }], "answer": ["下午", "我", "休息"], "sentence": "zh-s5d3-2", "xp": 15 },
+        { "id": "zh-q0653", "type": "fill_blank", "tokens": [{ "t": "＿＿", "p": "＿＿" }, { "t": "十二", "p": "shí'èr" }, { "t": "点", "p": "diǎn" }, { "t": "吃饭", "p": "chīfàn" }, { "t": "。", "p": "" }], "meaning": { "ko": "정오 12시에 밥을 먹어요.", "en": "I eat lunch at twelve noon." }, "options": [{ "word": "zh-w5d3-2", "hanzi": "下午", "pinyin": "xiàwǔ" }, { "word": "zh-w5d3-3", "hanzi": "中午", "pinyin": "zhōngwǔ" }, { "word": "zh-w5d3-1", "hanzi": "上午", "pinyin": "shàngwǔ" }, { "word": "zh-w5d3-4", "hanzi": "点", "pinyin": "diǎn" }], "answer": 1, "sentence": "zh-s5d3-3", "xp": 15 },
+        { "id": "zh-q0654", "type": "listen_true_false", "audio": "下午我休息。", "sentence": "zh-s5d3-2", "statement": { "ko": "오후에 일해요.", "en": "I work in the afternoon." }, "answer": false, "xp": 10 }
+      ],
+      "shadowing": { "fixed": ["zh-s5d1-1", "zh-s5d1-2", "zh-s5d1-3", "zh-s5d2-1", "zh-s5d2-2", "zh-s5d2-3", "zh-s5d3-1", "zh-s5d3-2", "zh-s5d3-3"], "redoSlots": 3, "maxPerDay": 10, "steps": ["listen", "repeat_x3", "record_and_compare", "self_rate"], "selfRate": [{ "ko": "똑같다", "en": "Same" }, { "ko": "조금 다르다", "en": "A bit off" }, { "ko": "다시 할래", "en": "Again tomorrow" }] },
+      "tracks": {
+        "exam": { "blocks": [
+          { "block": "review", "minutes": 15, "srsWords": ["zh-w5d1-1", "zh-w5d1-2", "zh-w5d2-1", "zh-w5d2-2"] },
+          { "block": "new_words", "minutes": 20, "words": ["zh-w5d3-1", "zh-w5d3-2", "zh-w5d3-3", "zh-w5d3-4"], "quizzes": ["zh-q0641", "zh-q0642", "zh-q0643", "zh-q0644", "zh-q0645", "zh-q0646"] },
+          { "block": "listening", "minutes": 25, "quizzes": ["zh-q0647", "zh-q0648", "zh-q0649", "zh-q0650", "zh-q0654"] },
+          { "block": "reading", "minutes": 20, "quizzes": ["zh-q0651", "zh-q0652"] },
+          { "block": "writing", "minutes": 10, "quizzes": ["zh-q0653"] },
+          { "block": "shadowing", "minutes": 10 },
+          { "block": "wrap_up", "minutes": 5 }
+        ] },
+        "conversation": { "blocks": [
+          { "block": "review", "minutes": 15, "srsWords": ["zh-w5d1-1", "zh-w5d1-2", "zh-w5d2-1", "zh-w5d2-2"] },
+          { "block": "new_expressions", "minutes": 20, "words": ["zh-w5d3-1", "zh-w5d3-2", "zh-w5d3-3", "zh-w5d3-4"], "sentences": ["zh-s5d3-1", "zh-s5d3-2", "zh-s5d3-3"] },
+          { "block": "pattern", "minutes": 10 },
+          { "block": "listening", "minutes": 30, "quizzes": ["zh-q0647", "zh-q0648", "zh-q0649", "zh-q0650", "zh-q0654"] },
+          { "block": "reading", "minutes": 15, "quizzes": ["zh-q0651", "zh-q0652"] },
+          { "block": "build", "minutes": 10, "quizzes": ["zh-q0653"] },
+          { "block": "shadowing", "minutes": 10 },
+          { "block": "mission", "minutes": 10, "quizzes": [] }
+        ] }
+      }
+    },
+    {
+      "week": 5, "day": 4, "id": "zh-w5d4",
+      "theme": { "ko": "하루 일과", "en": "A daily routine" },
+      "newWords": ["zh-w5d4-1", "zh-w5d4-2", "zh-w5d4-3", "zh-w5d4-4"],
+      "sentences": ["zh-s5d4-1", "zh-s5d4-2", "zh-s5d4-3"],
+      "quizzes": [
+        { "id": "zh-q0661", "type": "choose_meaning", "prompt": { "word": "zh-w5d4-1" }, "audio": "起床", "options": [{ "meaning": { "ko": "자다", "en": "sleep" } }, { "meaning": { "ko": "일어나다", "en": "get up" } }, { "meaning": { "ko": "일하다", "en": "work" } }, { "meaning": { "ko": "밥 먹다", "en": "eat a meal" } }], "answer": 1, "xp": 10 },
+        { "id": "zh-q0662", "type": "choose_meaning", "prompt": { "word": "zh-w5d4-2" }, "audio": "睡觉", "options": [{ "meaning": { "ko": "일하다", "en": "work" } }, { "meaning": { "ko": "자다", "en": "sleep" } }, { "meaning": { "ko": "밥 먹다", "en": "eat a meal" } }, { "meaning": { "ko": "일어나다", "en": "get up" } }], "answer": 1, "xp": 10 },
+        { "id": "zh-q0663", "type": "choose_meaning", "prompt": { "word": "zh-w5d4-3" }, "audio": "吃饭", "options": [{ "meaning": { "ko": "밥 먹다", "en": "eat a meal" } }, { "meaning": { "ko": "자다", "en": "sleep" } }, { "meaning": { "ko": "일어나다", "en": "get up" } }, { "meaning": { "ko": "일하다", "en": "work" } }], "answer": 0, "xp": 10 },
+        { "id": "zh-q0664", "type": "choose_meaning", "prompt": { "word": "zh-w5d4-4" }, "audio": "工作", "options": [{ "meaning": { "ko": "일어나다", "en": "get up" } }, { "meaning": { "ko": "밥 먹다", "en": "eat a meal" } }, { "meaning": { "ko": "자다", "en": "sleep" } }, { "meaning": { "ko": "일하다", "en": "work" } }], "answer": 3, "xp": 10 },
+        { "id": "zh-q0665", "type": "choose_word", "prompt": { "meaning": { "ko": "자다", "en": "sleep" } }, "options": [{ "word": "zh-w5d4-1", "hanzi": "起床", "pinyin": "qǐchuáng" }, { "word": "zh-w5d4-4", "hanzi": "工作", "pinyin": "gōngzuò" }, { "word": "zh-w5d4-2", "hanzi": "睡觉", "pinyin": "shuìjiào" }, { "word": "zh-w5d4-3", "hanzi": "吃饭", "pinyin": "chīfàn" }], "answer": 2, "xp": 10 },
+        { "id": "zh-q0666", "type": "choose_word", "prompt": { "meaning": { "ko": "밥 먹다", "en": "eat a meal" } }, "options": [{ "word": "zh-w5d4-3", "hanzi": "吃饭", "pinyin": "chīfàn" }, { "word": "zh-w5d4-2", "hanzi": "睡觉", "pinyin": "shuìjiào" }, { "word": "zh-w5d4-4", "hanzi": "工作", "pinyin": "gōngzuò" }, { "word": "zh-w5d4-1", "hanzi": "起床", "pinyin": "qǐchuáng" }], "answer": 0, "xp": 10 },
+        { "id": "zh-q0667", "type": "pick_tone", "audio": "睡", "show": { "hanzi": "睡" }, "syllable": "shuì", "options": [1, 2, 3, 4, 5], "answer": 4, "xp": 10 },
+        { "id": "zh-q0668", "type": "pick_tone", "audio": "饭", "show": { "hanzi": "饭" }, "syllable": "fàn", "options": [1, 2, 3, 4, 5], "answer": 4, "xp": 10 },
+        { "id": "zh-q0669", "type": "pinyin_dictation", "audio": "起床", "blocks": ["qǐ", "chuáng", "shuì"], "answer": ["qǐ", "chuáng"], "reveal": { "hanzi": "起床", "pinyin": "qǐchuáng" }, "xp": 10 },
+        { "id": "zh-q0670", "type": "pinyin_dictation", "audio": "睡觉", "blocks": ["shuì", "jiào", "chī"], "answer": ["shuì", "jiào"], "reveal": { "hanzi": "睡觉", "pinyin": "shuìjiào" }, "xp": 10 },
+        { "id": "zh-q0671", "type": "order_sentence", "prompt": { "meaning": { "ko": "우리는 중국어를 공부해요.", "en": "We study Chinese." } }, "blocks": [{ "t": "汉语", "p": "Hànyǔ" }, { "t": "学习", "p": "xuéxí" }, { "t": "我们", "p": "wǒmen" }], "answer": ["我们", "学习", "汉语"], "sentence": "zh-s5d4-2", "xp": 15 },
+        { "id": "zh-q0672", "type": "order_sentence", "prompt": { "meaning": { "ko": "일어났어요?", "en": "Did you get up?" } }, "blocks": [{ "t": "吗", "p": "ma" }, { "t": "起床", "p": "qǐchuáng" }, { "t": "你", "p": "nǐ" }, { "t": "了", "p": "le" }], "answer": ["你", "起床", "了", "吗"], "sentence": "zh-s5d4-3", "xp": 15 },
+        { "id": "zh-q0673", "type": "fill_blank", "tokens": [{ "t": "我", "p": "wǒ" }, { "t": "每天", "p": "měitiān" }, { "t": "晚上", "p": "wǎnshang" }, { "t": "十一", "p": "shíyī" }, { "t": "点", "p": "diǎn" }, { "t": "＿＿", "p": "＿＿" }, { "t": "。", "p": "" }], "meaning": { "ko": "나는 매일 밤 11시에 자요.", "en": "I go to sleep at eleven every night." }, "options": [{ "word": "zh-w5d4-2", "hanzi": "睡觉", "pinyin": "shuìjiào" }, { "word": "zh-w5d4-1", "hanzi": "起床", "pinyin": "qǐchuáng" }, { "word": "zh-w5d4-3", "hanzi": "吃饭", "pinyin": "chīfàn" }, { "word": "zh-w5d4-4", "hanzi": "工作", "pinyin": "gōngzuò" }], "answer": 0, "sentence": "zh-s5d4-1", "xp": 15 },
+        { "id": "zh-q0674", "type": "listen_true_false", "audio": "我们学习汉语。", "sentence": "zh-s5d4-2", "statement": { "ko": "우리는 중국어를 공부해요.", "en": "We study Chinese." }, "answer": true, "xp": 10 }
+      ],
+      "shadowing": { "fixed": ["zh-s5d1-2", "zh-s5d1-3", "zh-s5d2-1", "zh-s5d2-2", "zh-s5d2-3", "zh-s5d3-1", "zh-s5d3-2", "zh-s5d3-3", "zh-s5d4-1", "zh-s5d4-2"], "redoSlots": 3, "maxPerDay": 10, "steps": ["listen", "repeat_x3", "record_and_compare", "self_rate"], "selfRate": [{ "ko": "똑같다", "en": "Same" }, { "ko": "조금 다르다", "en": "A bit off" }, { "ko": "다시 할래", "en": "Again tomorrow" }] },
+      "tracks": {
+        "exam": { "blocks": [
+          { "block": "review", "minutes": 15, "srsWords": ["zh-w5d1-3", "zh-w5d1-4", "zh-w5d2-3", "zh-w5d2-4"] },
+          { "block": "new_words", "minutes": 20, "words": ["zh-w5d4-1", "zh-w5d4-2", "zh-w5d4-3", "zh-w5d4-4"], "quizzes": ["zh-q0661", "zh-q0662", "zh-q0663", "zh-q0664", "zh-q0665", "zh-q0666"] },
+          { "block": "listening", "minutes": 25, "quizzes": ["zh-q0667", "zh-q0668", "zh-q0669", "zh-q0670", "zh-q0674"] },
+          { "block": "reading", "minutes": 20, "quizzes": ["zh-q0671", "zh-q0672"] },
+          { "block": "writing", "minutes": 10, "quizzes": ["zh-q0673"] },
+          { "block": "shadowing", "minutes": 10 },
+          { "block": "wrap_up", "minutes": 5 }
+        ] },
+        "conversation": { "blocks": [
+          { "block": "review", "minutes": 15, "srsWords": ["zh-w5d1-3", "zh-w5d1-4", "zh-w5d2-3", "zh-w5d2-4"] },
+          { "block": "new_expressions", "minutes": 20, "words": ["zh-w5d4-1", "zh-w5d4-2", "zh-w5d4-3", "zh-w5d4-4"], "sentences": ["zh-s5d4-1", "zh-s5d4-2", "zh-s5d4-3"] },
+          { "block": "pattern", "minutes": 10 },
+          { "block": "listening", "minutes": 30, "quizzes": ["zh-q0667", "zh-q0668", "zh-q0669", "zh-q0670", "zh-q0674"] },
+          { "block": "reading", "minutes": 15, "quizzes": ["zh-q0671", "zh-q0672"] },
+          { "block": "build", "minutes": 10, "quizzes": ["zh-q0673"] },
+          { "block": "shadowing", "minutes": 10 },
+          { "block": "mission", "minutes": 10, "quizzes": [] }
+        ] }
+      }
+    },
+    {
+      "week": 5, "day": 5, "id": "zh-w5d5",
+      "theme": { "ko": "공부·휴식·바쁨", "en": "Study, rest and being busy" },
+      "newWords": ["zh-w5d5-1", "zh-w5d5-2", "zh-w5d5-3", "zh-w5d5-4"],
+      "sentences": ["zh-s5d5-1", "zh-s5d5-2", "zh-s5d5-3"],
+      "quizzes": [
+        { "id": "zh-q0681", "type": "choose_meaning", "prompt": { "word": "zh-w5d5-1" }, "audio": "学习", "options": [{ "meaning": { "ko": "쉬다", "en": "rest" } }, { "meaning": { "ko": "공부하다", "en": "study" } }, { "meaning": { "ko": "집에 가다", "en": "go home" } }, { "meaning": { "ko": "바쁘다", "en": "busy" } }], "answer": 1, "xp": 10 },
+        { "id": "zh-q0682", "type": "choose_meaning", "prompt": { "word": "zh-w5d5-2" }, "audio": "休息", "options": [{ "meaning": { "ko": "공부하다", "en": "study" } }, { "meaning": { "ko": "바쁘다", "en": "busy" } }, { "meaning": { "ko": "쉬다", "en": "rest" } }, { "meaning": { "ko": "집에 가다", "en": "go home" } }], "answer": 2, "xp": 10 },
+        { "id": "zh-q0683", "type": "choose_meaning", "prompt": { "word": "zh-w5d5-3" }, "audio": "回家", "options": [{ "meaning": { "ko": "집에 가다", "en": "go home" } }, { "meaning": { "ko": "쉬다", "en": "rest" } }, { "meaning": { "ko": "바쁘다", "en": "busy" } }, { "meaning": { "ko": "공부하다", "en": "study" } }], "answer": 0, "xp": 10 },
+        { "id": "zh-q0684", "type": "choose_meaning", "prompt": { "word": "zh-w5d5-4" }, "audio": "忙", "options": [{ "meaning": { "ko": "쉬다", "en": "rest" } }, { "meaning": { "ko": "바쁘다", "en": "busy" } }, { "meaning": { "ko": "집에 가다", "en": "go home" } }, { "meaning": { "ko": "공부하다", "en": "study" } }], "answer": 1, "xp": 10 },
+        { "id": "zh-q0685", "type": "choose_word", "prompt": { "meaning": { "ko": "쉬다", "en": "rest" } }, "options": [{ "word": "zh-w5d5-1", "hanzi": "学习", "pinyin": "xuéxí" }, { "word": "zh-w5d5-3", "hanzi": "回家", "pinyin": "huíjiā" }, { "word": "zh-w5d5-2", "hanzi": "休息", "pinyin": "xiūxi" }, { "word": "zh-w5d5-4", "hanzi": "忙", "pinyin": "máng" }], "answer": 2, "xp": 10 },
+        { "id": "zh-q0686", "type": "choose_word", "prompt": { "meaning": { "ko": "바쁘다", "en": "busy" } }, "options": [{ "word": "zh-w5d5-2", "hanzi": "休息", "pinyin": "xiūxi" }, { "word": "zh-w5d5-4", "hanzi": "忙", "pinyin": "máng" }, { "word": "zh-w5d5-1", "hanzi": "学习", "pinyin": "xuéxí" }, { "word": "zh-w5d5-3", "hanzi": "回家", "pinyin": "huíjiā" }], "answer": 1, "xp": 10 },
+        { "id": "zh-q0687", "type": "pick_tone", "audio": "忙", "show": { "hanzi": "忙" }, "syllable": "máng", "options": [1, 2, 3, 4, 5], "answer": 2, "xp": 10 },
+        { "id": "zh-q0688", "type": "pick_tone", "audio": "家", "show": { "hanzi": "家" }, "syllable": "jiā", "options": [1, 2, 3, 4, 5], "answer": 1, "xp": 10 },
+        { "id": "zh-q0689", "type": "pinyin_dictation", "audio": "回家", "blocks": ["huí", "jiā", "xué"], "answer": ["huí", "jiā"], "reveal": { "hanzi": "回家", "pinyin": "huíjiā" }, "xp": 10 },
+        { "id": "zh-q0690", "type": "pinyin_dictation", "audio": "学习", "blocks": ["xué", "xí", "xiū"], "answer": ["xué", "xí"], "reveal": { "hanzi": "学习", "pinyin": "xuéxí" }, "xp": 10 },
+        { "id": "zh-q0691", "type": "order_sentence", "prompt": { "meaning": { "ko": "주말에는 쉬어요.", "en": "I rest on weekends." } }, "blocks": [{ "t": "休息", "p": "xiūxi" }, { "t": "周末", "p": "zhōumò" }, { "t": "我", "p": "wǒ" }], "answer": ["周末", "我", "休息"], "sentence": "zh-s5d5-3", "xp": 15 },
+        { "id": "zh-q0692", "type": "order_sentence", "prompt": { "meaning": { "ko": "언제 집에 가요?", "en": "When are you going home?" } }, "blocks": [{ "t": "回家", "p": "huíjiā" }, { "t": "你", "p": "nǐ" }, { "t": "什么时候", "p": "shénme shíhou" }], "answer": ["你", "什么时候", "回家"], "sentence": "zh-s5d5-1", "xp": 15 },
+        { "id": "zh-q0693", "type": "fill_blank", "tokens": [{ "t": "今天", "p": "jīntiān" }, { "t": "我", "p": "wǒ" }, { "t": "很", "p": "hěn" }, { "t": "＿＿", "p": "＿＿" }, { "t": "，", "p": "" }, { "t": "不", "p": "bù" }, { "t": "回家", "p": "huíjiā" }, { "t": "。", "p": "" }], "meaning": { "ko": "오늘은 바빠서 집에 안 가요.", "en": "I'm busy today, so I won't go home." }, "options": [{ "word": "zh-w5d5-4", "hanzi": "忙", "pinyin": "máng" }, { "word": "zh-w5d5-2", "hanzi": "休息", "pinyin": "xiūxi" }, { "word": "zh-w5d5-1", "hanzi": "学习", "pinyin": "xuéxí" }, { "word": "zh-w5d5-3", "hanzi": "回家", "pinyin": "huíjiā" }], "answer": 0, "sentence": "zh-s5d5-2", "xp": 15 },
+        { "id": "zh-q0694", "type": "listen_true_false", "audio": "周末我休息。", "sentence": "zh-s5d5-3", "statement": { "ko": "주말에는 공부해요.", "en": "I study on weekends." }, "answer": false, "xp": 10 }
+      ],
+      "shadowing": { "fixed": ["zh-s5d1-3", "zh-s5d2-1", "zh-s5d2-2", "zh-s5d2-3", "zh-s5d3-1", "zh-s5d3-2", "zh-s5d3-3", "zh-s5d4-1", "zh-s5d4-2", "zh-s5d4-3"], "redoSlots": 3, "maxPerDay": 10, "steps": ["listen", "repeat_x3", "record_and_compare", "self_rate"], "selfRate": [{ "ko": "똑같다", "en": "Same" }, { "ko": "조금 다르다", "en": "A bit off" }, { "ko": "다시 할래", "en": "Again tomorrow" }] },
+      "tracks": {
+        "exam": { "blocks": [
+          { "block": "review", "minutes": 15, "srsWords": ["zh-w5d3-1", "zh-w5d3-2", "zh-w5d3-3", "zh-w5d4-1"] },
+          { "block": "new_words", "minutes": 20, "words": ["zh-w5d5-1", "zh-w5d5-2", "zh-w5d5-3", "zh-w5d5-4"], "quizzes": ["zh-q0681", "zh-q0682", "zh-q0683", "zh-q0684", "zh-q0685", "zh-q0686"] },
+          { "block": "listening", "minutes": 25, "quizzes": ["zh-q0687", "zh-q0688", "zh-q0689", "zh-q0690", "zh-q0694"] },
+          { "block": "reading", "minutes": 20, "quizzes": ["zh-q0691", "zh-q0692"] },
+          { "block": "writing", "minutes": 10, "quizzes": ["zh-q0693"] },
+          { "block": "shadowing", "minutes": 10 },
+          { "block": "wrap_up", "minutes": 5 }
+        ] },
+        "conversation": { "blocks": [
+          { "block": "review", "minutes": 15, "srsWords": ["zh-w5d3-1", "zh-w5d3-2", "zh-w5d3-3", "zh-w5d4-1"] },
+          { "block": "new_expressions", "minutes": 20, "words": ["zh-w5d5-1", "zh-w5d5-2", "zh-w5d5-3", "zh-w5d5-4"], "sentences": ["zh-s5d5-1", "zh-s5d5-2", "zh-s5d5-3"] },
+          { "block": "pattern", "minutes": 10 },
+          { "block": "listening", "minutes": 30, "quizzes": ["zh-q0687", "zh-q0688", "zh-q0689", "zh-q0690", "zh-q0694"] },
+          { "block": "reading", "minutes": 15, "quizzes": ["zh-q0691", "zh-q0692"] },
+          { "block": "build", "minutes": 10, "quizzes": ["zh-q0693"] },
+          { "block": "shadowing", "minutes": 10 },
+          { "block": "mission", "minutes": 10, "quizzes": [] }
+        ] }
+      }
+    },
+    {
+      "week": 5, "day": 6, "id": "zh-w5d6",
+      "theme": { "ko": "마실 것과 시간 단위", "en": "Drinks and time units" },
+      "newWords": ["zh-w5d6-1", "zh-w5d6-2", "zh-w5d6-3", "zh-w5d6-4"],
+      "sentences": ["zh-s5d6-1", "zh-s5d6-2", "zh-s5d6-3"],
+      "quizzes": [
+        { "id": "zh-q0701", "type": "choose_meaning", "prompt": { "word": "zh-w5d6-1" }, "audio": "喝", "options": [{ "meaning": { "ko": "마시다", "en": "drink" } }, { "meaning": { "ko": "물", "en": "water" } }, { "meaning": { "ko": "분(시간 단위)", "en": "minute" } }, { "meaning": { "ko": "시간", "en": "time" } }], "answer": 0, "xp": 10 },
+        { "id": "zh-q0702", "type": "choose_meaning", "prompt": { "word": "zh-w5d6-2" }, "audio": "水", "options": [{ "meaning": { "ko": "시간", "en": "time" } }, { "meaning": { "ko": "마시다", "en": "drink" } }, { "meaning": { "ko": "물", "en": "water" } }, { "meaning": { "ko": "분(시간 단위)", "en": "minute" } }], "answer": 2, "xp": 10 },
+        { "id": "zh-q0703", "type": "choose_meaning", "prompt": { "word": "zh-w5d6-3" }, "audio": "分钟", "options": [{ "meaning": { "ko": "물", "en": "water" } }, { "meaning": { "ko": "분(시간 단위)", "en": "minute" } }, { "meaning": { "ko": "시간", "en": "time" } }, { "meaning": { "ko": "마시다", "en": "drink" } }], "answer": 1, "xp": 10 },
+        { "id": "zh-q0704", "type": "choose_meaning", "prompt": { "word": "zh-w5d6-4" }, "audio": "时间", "options": [{ "meaning": { "ko": "시간", "en": "time" } }, { "meaning": { "ko": "분(시간 단위)", "en": "minute" } }, { "meaning": { "ko": "마시다", "en": "drink" } }, { "meaning": { "ko": "물", "en": "water" } }], "answer": 0, "xp": 10 },
+        { "id": "zh-q0705", "type": "choose_word", "prompt": { "meaning": { "ko": "물", "en": "water" } }, "options": [{ "word": "zh-w5d6-1", "hanzi": "喝", "pinyin": "hē" }, { "word": "zh-w5d6-3", "hanzi": "分钟", "pinyin": "fēnzhōng" }, { "word": "zh-w5d6-2", "hanzi": "水", "pinyin": "shuǐ" }, { "word": "zh-w5d6-4", "hanzi": "时间", "pinyin": "shíjiān" }], "answer": 2, "xp": 10 },
+        { "id": "zh-q0706", "type": "choose_word", "prompt": { "meaning": { "ko": "시간", "en": "time" } }, "options": [{ "word": "zh-w5d6-3", "hanzi": "分钟", "pinyin": "fēnzhōng" }, { "word": "zh-w5d6-1", "hanzi": "喝", "pinyin": "hē" }, { "word": "zh-w5d6-2", "hanzi": "水", "pinyin": "shuǐ" }, { "word": "zh-w5d6-4", "hanzi": "时间", "pinyin": "shíjiān" }], "answer": 3, "xp": 10 },
+        { "id": "zh-q0707", "type": "pick_tone", "audio": "喝", "show": { "hanzi": "喝" }, "syllable": "hē", "options": [1, 2, 3, 4, 5], "answer": 1, "xp": 10 },
+        { "id": "zh-q0708", "type": "pick_tone", "audio": "间", "show": { "hanzi": "间" }, "syllable": "jiān", "options": [1, 2, 3, 4, 5], "answer": 1, "xp": 10 },
+        { "id": "zh-q0709", "type": "pinyin_dictation", "audio": "时间", "blocks": ["shí", "jiān", "fēn"], "answer": ["shí", "jiān"], "reveal": { "hanzi": "时间", "pinyin": "shíjiān" }, "xp": 10 },
+        { "id": "zh-q0710", "type": "pinyin_dictation", "audio": "分钟", "blocks": ["fēn", "zhōng", "hē"], "answer": ["fēn", "zhōng"], "reveal": { "hanzi": "分钟", "pinyin": "fēnzhōng" }, "xp": 10 },
+        { "id": "zh-q0711", "type": "order_sentence", "prompt": { "meaning": { "ko": "물 한 잔을 마셔요.", "en": "I drink a glass of water." } }, "blocks": [{ "t": "水", "p": "shuǐ" }, { "t": "一杯", "p": "yì bēi" }, { "t": "喝", "p": "hē" }, { "t": "我", "p": "wǒ" }], "answer": ["我", "喝", "一杯", "水"], "sentence": "zh-s5d6-1", "xp": 15 },
+        { "id": "zh-q0712", "type": "order_sentence", "prompt": { "meaning": { "ko": "1분만 기다려 주세요.", "en": "Please wait one minute." } }, "blocks": [{ "t": "一分钟", "p": "yì fēnzhōng" }, { "t": "等", "p": "děng" }, { "t": "请", "p": "qǐng" }], "answer": ["请", "等", "一分钟"], "sentence": "zh-s5d6-2", "xp": 15 },
+        { "id": "zh-q0713", "type": "fill_blank", "tokens": [{ "t": "我", "p": "wǒ" }, { "t": "＿＿", "p": "＿＿" }, { "t": "很", "p": "hěn" }, { "t": "忙", "p": "máng" }, { "t": "。", "p": "" }], "meaning": { "ko": "저는 지금 바빠요.", "en": "I am busy now." }, "options": [{ "word": "zh-w5d2-3", "hanzi": "现在", "pinyin": "xiànzài" }, { "word": "zh-w5d3-1", "hanzi": "上午", "pinyin": "shàngwǔ" }, { "word": "zh-w5d6-1", "hanzi": "喝", "pinyin": "hē" }, { "word": "zh-w5d6-2", "hanzi": "水", "pinyin": "shuǐ" }], "answer": 0, "sentence": "zh-s5d6-3", "xp": 15 },
+        { "id": "zh-q0714", "type": "listen_true_false", "audio": "请等一分钟。", "sentence": "zh-s5d6-2", "statement": { "ko": "1시간만 기다려 주세요.", "en": "Please wait one hour." }, "answer": false, "xp": 10 }
+      ],
+      "shadowing": { "fixed": ["zh-s5d6-1", "zh-s5d6-2", "zh-s5d6-3", "zh-s5d4-1", "zh-s5d4-2", "zh-s5d4-3", "zh-s5d5-1", "zh-s5d5-2", "zh-s5d5-3"], "redoSlots": 3, "maxPerDay": 10, "steps": ["listen", "repeat_x3", "record_and_compare", "self_rate"], "selfRate": [{ "ko": "똑같다", "en": "Same" }, { "ko": "조금 다르다", "en": "A bit off" }, { "ko": "다시 할래", "en": "Again tomorrow" }] },
+      "tracks": {
+        "exam": { "blocks": [
+          { "block": "review", "minutes": 15, "srsWords": ["zh-w5d4-2", "zh-w5d4-3", "zh-w5d5-1", "zh-w5d5-2"] },
+          { "block": "new_words", "minutes": 20, "words": ["zh-w5d6-1", "zh-w5d6-2", "zh-w5d6-3", "zh-w5d6-4"], "quizzes": ["zh-q0701", "zh-q0702", "zh-q0703", "zh-q0704", "zh-q0705", "zh-q0706"] },
+          { "block": "listening", "minutes": 25, "quizzes": ["zh-q0707", "zh-q0708", "zh-q0709", "zh-q0710", "zh-q0714"] },
+          { "block": "reading", "minutes": 20, "quizzes": ["zh-q0711", "zh-q0712"] },
+          { "block": "writing", "minutes": 10, "quizzes": ["zh-q0713"] },
+          { "block": "shadowing", "minutes": 10 },
+          { "block": "wrap_up", "minutes": 5 }
+        ] },
+        "conversation": { "blocks": [
+          { "block": "review", "minutes": 15, "srsWords": ["zh-w5d4-2", "zh-w5d4-3", "zh-w5d5-1", "zh-w5d5-2"] },
+          { "block": "new_expressions", "minutes": 20, "words": ["zh-w5d6-1", "zh-w5d6-2", "zh-w5d6-3", "zh-w5d6-4"], "sentences": ["zh-s5d6-1", "zh-s5d6-2", "zh-s5d6-3"] },
+          { "block": "pattern", "minutes": 10 },
+          { "block": "listening", "minutes": 30, "quizzes": ["zh-q0707", "zh-q0708", "zh-q0709", "zh-q0710", "zh-q0714"] },
+          { "block": "reading", "minutes": 15, "quizzes": ["zh-q0711", "zh-q0712"] },
+          { "block": "build", "minutes": 10, "quizzes": ["zh-q0713"] },
+          { "block": "shadowing", "minutes": 10 },
+          { "block": "mission", "minutes": 10, "quizzes": [] }
+        ] }
+      }
+    },
+    {
+      "week": 5, "day": 7, "id": "zh-w5d7",
+      "theme": { "ko": "주간 모의고사와 주말 대화", "en": "Weekly mock test and a weekend chat" },
+      "newWords": [],
+      "sentences": [],
+      "quizzes": [
+        { "id": "zh-q0721", "type": "choose_meaning", "prompt": { "word": "zh-w5d1-2" }, "audio": "明天", "options": [{ "meaning": { "ko": "오늘", "en": "today" } }, { "meaning": { "ko": "내일", "en": "tomorrow" } }, { "meaning": { "ko": "저녁", "en": "evening" } }, { "meaning": { "ko": "물", "en": "water" } }], "answer": 1, "xp": 10 },
+        { "id": "zh-q0722", "type": "choose_meaning", "prompt": { "word": "zh-w5d2-1" }, "audio": "早上", "options": [{ "meaning": { "ko": "아침", "en": "morning" } }, { "meaning": { "ko": "오후", "en": "afternoon" } }, { "meaning": { "ko": "바쁘다", "en": "busy" } }, { "meaning": { "ko": "쉬다", "en": "rest" } }], "answer": 0, "xp": 10 },
+        { "id": "zh-q0723", "type": "choose_word", "prompt": { "meaning": { "ko": "오후", "en": "afternoon" } }, "options": [{ "word": "zh-w5d3-1", "hanzi": "上午", "pinyin": "shàngwǔ" }, { "word": "zh-w5d3-2", "hanzi": "下午", "pinyin": "xiàwǔ" }, { "word": "zh-w5d4-2", "hanzi": "睡觉", "pinyin": "shuìjiào" }, { "word": "zh-w5d6-2", "hanzi": "水", "pinyin": "shuǐ" }], "answer": 1, "xp": 10 },
+        { "id": "zh-q0724", "type": "choose_word", "prompt": { "meaning": { "ko": "밥 먹다", "en": "eat a meal" } }, "options": [{ "word": "zh-w5d4-4", "hanzi": "工作", "pinyin": "gōngzuò" }, { "word": "zh-w5d4-3", "hanzi": "吃饭", "pinyin": "chīfàn" }, { "word": "zh-w5d5-2", "hanzi": "休息", "pinyin": "xiūxi" }, { "word": "zh-w5d6-1", "hanzi": "喝", "pinyin": "hē" }], "answer": 1, "xp": 10 },
+        { "id": "zh-q0725", "type": "listen_true_false", "audio": "明天我很忙。", "sentence": "zh-s5d1-2", "statement": { "ko": "내일 나는 바빠요.", "en": "I am busy tomorrow." }, "answer": true, "xp": 10 },
+        { "id": "zh-q0726", "type": "listen_true_false", "audio": "我喝一杯水。", "sentence": "zh-s5d6-1", "statement": { "ko": "나는 차를 마셔요.", "en": "I drink tea." }, "answer": false, "xp": 10 },
+        { "id": "zh-q0727", "type": "fill_blank", "tokens": [{ "t": "你", "p": "nǐ" }, { "t": "＿＿", "p": "＿＿" }, { "t": "了", "p": "le" }, { "t": "吗", "p": "ma" }, { "t": "？", "p": "" }], "meaning": { "ko": "일어났어요?", "en": "Did you get up?" }, "options": [{ "word": "zh-w5d4-1", "hanzi": "起床", "pinyin": "qǐchuáng" }, { "word": "zh-w5d4-2", "hanzi": "睡觉", "pinyin": "shuìjiào" }, { "word": "zh-w5d4-4", "hanzi": "工作", "pinyin": "gōngzuò" }, { "word": "zh-w5d5-2", "hanzi": "休息", "pinyin": "xiūxi" }], "answer": 0, "sentence": "zh-s5d4-3", "xp": 15 },
+        { "id": "zh-q0728", "type": "fill_blank", "tokens": [{ "t": "＿＿", "p": "＿＿" }, { "t": "几点", "p": "jǐ diǎn" }, { "t": "？", "p": "" }], "meaning": { "ko": "지금 몇 시예요?", "en": "What time is it now?" }, "options": [{ "word": "zh-w5d2-3", "hanzi": "现在", "pinyin": "xiànzài" }, { "word": "zh-w5d2-2", "hanzi": "晚上", "pinyin": "wǎnshang" }, { "word": "zh-w5d1-1", "hanzi": "今天", "pinyin": "jīntiān" }, { "word": "zh-w5d3-4", "hanzi": "点", "pinyin": "diǎn" }], "answer": 0, "sentence": "zh-s5d2-3", "xp": 15 },
+        { "id": "zh-q0729", "type": "order_sentence", "prompt": { "meaning": { "ko": "정오 12시에 밥을 먹어요.", "en": "I eat lunch at twelve noon." } }, "blocks": [{ "t": "吃饭", "p": "chīfàn" }, { "t": "十二", "p": "shí'èr" }, { "t": "中午", "p": "zhōngwǔ" }, { "t": "点", "p": "diǎn" }], "answer": ["中午", "十二", "点", "吃饭"], "sentence": "zh-s5d3-3", "xp": 15 },
+        { "id": "zh-q0730", "type": "choose_meaning", "prompt": { "word": "zh-w5d5-3" }, "audio": "回家", "options": [{ "meaning": { "ko": "바쁘다", "en": "busy" } }, { "meaning": { "ko": "집에 가다", "en": "go home" } }, { "meaning": { "ko": "쉬다", "en": "rest" } }, { "meaning": { "ko": "공부하다", "en": "study" } }], "answer": 1, "xp": 10 }
+      ],
+      "shadowing": { "fixed": ["zh-s5d4-1", "zh-s5d4-2", "zh-s5d4-3", "zh-s5d5-1", "zh-s5d5-2", "zh-s5d5-3", "zh-s5d6-1", "zh-s5d6-2", "zh-s5d6-3"], "redoSlots": 3, "maxPerDay": 10, "steps": ["listen", "repeat_x3", "record_and_compare", "self_rate"], "selfRate": [{ "ko": "똑같다", "en": "Same" }, { "ko": "조금 다르다", "en": "A bit off" }, { "ko": "다시 할래", "en": "Again tomorrow" }] },
+      "tracks": {
+        "exam": { "blocks": [
+          { "block": "mini_mock", "minutes": 60, "quizzes": ["zh-q0721", "zh-q0722", "zh-q0723", "zh-q0724", "zh-q0725", "zh-q0726", "zh-q0727", "zh-q0728", "zh-q0729", "zh-q0730"] },
+          { "block": "mistake_review", "minutes": 30, "srsWords": ["zh-w5d1-1", "zh-w5d2-2", "zh-w5d3-3", "zh-w5d4-1", "zh-w5d5-4", "zh-w5d6-2"] },
+          { "block": "weak_words", "minutes": 20, "srsWords": ["zh-w5d2-4", "zh-w5d3-4", "zh-w5d5-2", "zh-w5d6-3"] },
+          { "block": "shadowing", "minutes": 10 }
+        ] },
+        "conversation": { "blocks": [
+          { "block": "story_mission", "minutes": 60, "mission": "zh-m5", "quizzes": [] },
+          { "block": "review", "minutes": 50, "srsWords": ["zh-w5d1-1", "zh-w5d2-2", "zh-w5d3-3", "zh-w5d4-1", "zh-w5d5-4", "zh-w5d6-2"] },
+          { "block": "shadowing", "minutes": 10 }
+        ] }
+      }
+    }
+  ]
+}
