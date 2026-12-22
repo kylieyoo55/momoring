@@ -1,4 +1,4 @@
-// The 104-week course: content packs built from the curriculum JSON (content/build_packs.py),
+// The 104-week course: content packs built from the curriculum JSON (content/build_packs.mjs),
 // helpers for the learning path, and placement items generated from the same content.
 import { G, TL } from './content';
 import zhPack from './packs/zh.json';
