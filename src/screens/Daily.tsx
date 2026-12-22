@@ -3,8 +3,8 @@
 // reading, tapping and self-rated shadowing (max 10 sentences a day).
 import { Ionicons } from '@expo/vector-icons';
 import { LinearGradient } from 'expo-linear-gradient';
-import React, { useEffect, useMemo, useState } from 'react';
-import { Pressable, ScrollView, Text, View } from 'react-native';
+import React, { useEffect, useMemo, useRef, useState } from 'react';
+import { Animated, Pressable, ScrollView, Text, View } from 'react-native';
 import Svg, { Path } from 'react-native-svg';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { G, LANGS, NL } from '../content';
@@ -601,6 +601,21 @@ export function firstOpenDay(p: Pack, st: ReturnType<typeof courseState>, wk: nu
   return days.find((x) => st.isOpen(x) && !st.doneSet.has(x.id)) ?? days.find((x) => st.isOpen(x)) ?? null;
 }
 
+/** Gently breathes while `on` is true, like the current step on the lesson path. */
+function WeekPulse({ on, children }: { on: boolean; children: React.ReactNode }) {
+  const v = useRef(new Animated.Value(0)).current;
+  useEffect(() => {
+    if (!on) return;
+    const l = Animated.loop(Animated.sequence([
+      Animated.timing(v, { toValue: 1, duration: 800, useNativeDriver: true }),
+      Animated.timing(v, { toValue: 0, duration: 800, useNativeDriver: true }),
+    ]));
+    l.start();
+    return () => l.stop();
+  }, [on, v]);
+  return <Animated.View style={{ transform: [{ scale: v.interpolate({ inputRange: [0, 1], outputRange: [1, 1.1] }) }] }}>{children}</Animated.View>;
+}
+
 export function WeekMap({ p, st, nl, onOpen }: { p: Pack; st: ReturnType<typeof courseState>; nl: NL; onOpen: (week: number) => void }) {
   const [w, setW] = useState(0);
   const have = p.weeks;
@@ -626,14 +641,18 @@ export function WeekMap({ p, st, nl, onOpen }: { p: Pack; st: ReturnType<typeof 
       {w ? weeks.map((wk, i) => {
         const pt = pos(i);
         const done = weekDone(wk), current = wk === currentWeek, open = isOpen(wk), content = hasContent(wk);
-        const bg = done ? C.coral : current ? '#fff' : open && content ? '#FFF6F3' : '#F1EBE9';
-        const border = done || current ? C.coral : '#E6DDDA';
+        // Same look as the lesson path: coral for finished, a breathing node for "you are here", grey for locked.
+        const bg = done || current ? C.coral : open && content ? '#FFF6F3' : '#F1EBE9';
+        const border = done || current ? '#fff' : open && content ? C.coral : '#E6DDDA';
+        const size = current ? WM_NODE + 14 : WM_NODE;
         return (
-          <Pressable key={wk} disabled={!open || !content} onPress={() => onOpen(wk)} style={{ position: 'absolute', top: pt.y - WM_NODE / 2, left: pt.x - 60, width: 120, alignItems: 'center' }}>
-            <View style={{ width: current ? WM_NODE + 8 : WM_NODE, height: current ? WM_NODE + 8 : WM_NODE, borderRadius: WM_NODE / 2, alignItems: 'center', justifyContent: 'center', backgroundColor: bg, borderWidth: current ? 4 : 2, borderColor: border, ...shadow }}>
-              {done ? <Ionicons name="checkmark" size={26} color="#fff" /> : !open || !content ? <Ionicons name={content ? 'lock-closed' : 'time-outline'} size={18} color={C.muted} /> : <Text style={{ fontWeight: '800', fontSize: 18, color: C.coralText }}>{wk}</Text>}
-            </View>
-            <Text style={{ marginTop: 4, fontSize: 12, fontWeight: current ? '800' : '500', color: current ? C.coralText : C.sub }}>{current ? (ko(nl) ? '지금 여기' : 'You are here') : ko(nl) ? `${wk}주` : `Wk ${wk}`}</Text>
+          <Pressable key={wk} disabled={!open || !content} onPress={() => onOpen(wk)} style={{ position: 'absolute', top: pt.y - size / 2, left: pt.x - 60, width: 120, alignItems: 'center' }}>
+            <WeekPulse on={current}>
+              <View style={{ width: size, height: size, borderRadius: size / 2, alignItems: 'center', justifyContent: 'center', backgroundColor: bg, borderWidth: 3, borderColor: border, opacity: !open || !content ? 0.6 : 1, ...shadow }}>
+                {done ? <Ionicons name="checkmark" size={28} color="#fff" /> : !open || !content ? <Ionicons name={content ? 'lock-closed' : 'time-outline'} size={18} color={C.muted} /> : <Text style={{ fontWeight: '800', fontSize: current ? 22 : 18, color: current ? '#fff' : C.coralText }}>{wk}</Text>}
+              </View>
+            </WeekPulse>
+            <Text style={{ marginTop: 6, fontSize: 12, fontWeight: current ? '800' : '500', color: current ? C.coralText : C.sub }}>{current ? (ko(nl) ? '지금 여기' : 'You are here') : ko(nl) ? `${wk}주` : `Wk ${wk}`}</Text>
           </Pressable>
         );
       }) : null}
