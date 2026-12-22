@@ -3,12 +3,12 @@
 // reading, tapping and self-rated shadowing (max 10 sentences a day).
 import { Ionicons } from '@expo/vector-icons';
 import { LinearGradient } from 'expo-linear-gradient';
-import React, { useEffect, useMemo, useRef, useState } from 'react';
+import React, { useEffect, useMemo, useState } from 'react';
 import { Animated, Pressable, ScrollView, Text, View } from 'react-native';
 import Svg, { Path } from 'react-native-svg';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { G, LANGS, NL } from '../content';
-import { BAND_WEEKS, MissionChoice, MissionLine, PDay, PMission, Pack, Quiz, TOTAL_WEEKS, Tok, bandOfWeek, courseState, daysOfWeek, itemsForWeeks, packOf, weekTheme } from '../daily';
+import { BAND_WEEKS, MissionChoice, MissionLine, PDay, PMission, Pack, Quiz, TOTAL_WEEKS, Tok, bandOfWeek, chapterOf, courseState, daysOfWeek, dayTitle, itemsForWeeks, packOf, weekTheme } from '../daily';
 import { useNav } from '../nav';
 import { bandLabel } from '../placement';
 import { nextStreak, todayStr, useCourseProgress, useStore } from '../store';
@@ -528,8 +528,8 @@ export function DailyDayScreen({ id }: { id: string }) {
           <LinearGradient colors={['#FDB07E', '#F7836F']} style={{ paddingTop: ins.top, borderBottomLeftRadius: 30, borderBottomRightRadius: 30, paddingBottom: 54 }}>
             <WeekPulse on><Mascot k={L.img.done} width="100%" /></WeekPulse>
             <Burst />
-            <Text style={{ color: '#fff', fontSize: 29, fontWeight: '800', textAlign: 'center', marginTop: -26 }}>{ko(nl) ? `${d.week}주차 ${d.day}일 완료!` : `Week ${d.week} · Day ${d.day} done!`} {L.done}</Text>
-            <Text style={{ color: '#fff', fontSize: 15, textAlign: 'center', marginTop: 4 }}>{d.theme[nl]}</Text>
+            <Text style={{ color: '#fff', fontSize: 29, fontWeight: '800', textAlign: 'center', marginTop: -26 }}>{ko(nl) ? '완료!' : 'Done!'} {L.done}</Text>
+            <Text style={{ color: '#fff', fontSize: 17, fontWeight: '700', textAlign: 'center', marginTop: 4, paddingHorizontal: 24 }}>{chapterOf(p, d.id)}  {dayTitle(d, nl)}</Text>
           </LinearGradient>
           <View style={{ flexDirection: 'row', paddingHorizontal: 14, marginTop: -40 }}>
             <Card style={{ flex: 1, marginHorizontal: 4, padding: 12, alignItems: 'center' }}>
@@ -570,7 +570,7 @@ export function DailyDayScreen({ id }: { id: string }) {
   return (
     <Screen>
       <View style={{ paddingHorizontal: 18, paddingTop: 6 }}>
-        <Text style={{ textAlign: 'center', color: C.sub, fontSize: 13.5 }}>{ko(nl) ? `${d.week}주차 ${d.day}일` : `Week ${d.week} · Day ${d.day}`} · {BLOCK_NAME[cur.block]?.[nl] ?? cur.block}</Text>
+        <Text style={{ textAlign: 'center', color: C.sub, fontSize: 13.5 }}>{chapterOf(p, d.id)}  {dayTitle(d, nl)} · {BLOCK_NAME[cur.block]?.[nl] ?? cur.block}</Text>
         <View style={{ flexDirection: 'row', alignItems: 'center', marginTop: 8 }}>
           <RoundIcon name="close" size={34} onPress={nav.back} />
           <Progress value={(i + (needsNext ? 1 : 0)) / steps.length} style={{ flex: 1, marginLeft: 12 }} />
@@ -608,7 +608,7 @@ export function firstOpenDay(p: Pack, st: ReturnType<typeof courseState>, wk: nu
 
 /** A number that counts up from 0 to `to`, for the XP on the finish screen. */
 function CountUp({ to, prefix = '', style }: { to: number; prefix?: string; style: object }) {
-  const v = useRef(new Animated.Value(0)).current;
+  const [v] = useState(() => new Animated.Value(0));
   const [shown, setShown] = useState(0);
   useEffect(() => {
     const id = v.addListener(({ value }) => setShown(Math.round(value)));
@@ -622,12 +622,12 @@ function CountUp({ to, prefix = '', style }: { to: number; prefix?: string; styl
 const BURST_COLORS = ['#F7836F', '#FDB07E', '#F3C969', '#7CC4A4', '#8FB8F0', '#E98BB5'];
 /** Confetti: dots fly out from the centre and fade, once, when the finish screen opens. */
 function Burst() {
-  const dots = useRef(Array.from({ length: 22 }, (_, i) => ({
-    angle: (i / 22) * Math.PI * 2 + Math.random() * 0.4,
-    dist: 90 + Math.random() * 90,
+  const [dots] = useState(() => Array.from({ length: 22 }, (_, i) => ({
+    angle: (i / 22) * Math.PI * 2 + (i % 3) * 0.13, // spread evenly, a little uneven
+    dist: 90 + ((i * 37) % 90),
     color: BURST_COLORS[i % BURST_COLORS.length],
     t: new Animated.Value(0),
-  }))).current;
+  })));
   useEffect(() => {
     const anims = dots.map((d, i) => Animated.timing(d.t, { toValue: 1, duration: 900, delay: i * 12, useNativeDriver: true }));
     Animated.parallel(anims).start();
@@ -651,7 +651,7 @@ function Burst() {
 
 /** Gently breathes while `on` is true, like the current step on the lesson path. */
 function WeekPulse({ on, children }: { on: boolean; children: React.ReactNode }) {
-  const v = useRef(new Animated.Value(0)).current;
+  const [v] = useState(() => new Animated.Value(0));
   useEffect(() => {
     if (!on) return;
     const l = Animated.loop(Animated.sequence([

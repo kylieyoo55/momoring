@@ -42,9 +42,11 @@ function main() {
     for (const rel of files) {
       const d = JSON.parse(readFileSync(join(ROOT, rel), 'utf8'));
       for (const k of ['words', 'sentences', 'grammar', 'missions']) Object.assign(pack[k], d[k]);
+      // Each study day gets its own title ("오늘은 비가 와요"), from day_titles_<lang>.json.
+      const titles = JSON.parse(readFileSync(join(ROOT, 'content', `day_titles_${tl}.json`), 'utf8'));
       for (const day of d.days) {
         for (const q of day.quizzes) delete q.note;
-        pack.days.push(day);
+        pack.days.push({ ...day, title: titles[day.id] ?? null });
       }
     }
     pack.weeks = [...new Set(pack.days.map((d) => d.week))].sort((a, b) => a - b);

@@ -13,7 +13,7 @@ export type PMission = { id: string; title: G; steps: (MissionLine | MissionChoi
 export type Quiz = { id: string; type: string; xp: number; answer?: unknown; [k: string]: unknown };
 export type Block = { block: string; minutes: number; quizzes?: string[]; words?: string[]; sentences?: string[]; cards?: number[]; mission?: string | null; maxSentences?: number; srsWords?: string[] };
 export type PDay = {
-  id: string; week: number; day: number; theme: G; newWords: string[]; sentences: string[]; quizzes: Quiz[];
+  id: string; week: number; day: number; theme: G; title?: G | null; newWords: string[]; sentences: string[]; quizzes: Quiz[];
   shadowing: { fixed: string[]; redoSlots: number; maxPerDay: number };
   tracks: { exam: { blocks: Block[] }; conversation: { blocks: Block[] } };
 };
@@ -80,4 +80,13 @@ export function itemsForWeeks(tl: TL, lo: number, hi: number, track: CourseTrack
     if (opts) out.push({ t: w.hanzi, r: w.pinyin, opts });
   });
   return out;
+}
+
+/** Chapter number of a study day: its place in the course (1, 2, 3 …), and its title in the learner's language. */
+export function chapterOf(p: Pack, id: string): number {
+  const ordered = [...p.days].sort((a, b) => a.week - b.week || a.day - b.day);
+  return ordered.findIndex((x) => x.id === id) + 1;
+}
+export function dayTitle(d: PDay, nl: 'ko' | 'en'): string {
+  return d.title?.[nl] ?? d.theme[nl];
 }

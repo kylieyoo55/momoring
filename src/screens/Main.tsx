@@ -7,7 +7,7 @@ import { Animated, Platform, Pressable, ScrollView, Text, View } from 'react-nat
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { LANGS, Lang, Note, PATH_IMG, STEP_NAMES, Unit, targetsFor } from '../content';
 import { isOpen, useCourse } from '../course';
-import { courseState, daysOfWeek, packOf } from '../daily';
+import { chapterOf, courseState, dayTitle, daysOfWeek, packOf } from '../daily';
 import { START_WEEK, bandLabel } from '../placement';
 import { signOut, useAuth } from '../lib/auth';
 import { supabase } from '../lib/supabase';
@@ -186,7 +186,7 @@ export function HomeScreen() {
                 <View style={{ flexDirection: 'row', alignItems: 'center' }}>
                   <View style={{ flex: 1 }}>
                     <Text style={{ fontSize: 13.5, fontWeight: '700', color: C.coralText }}>{ko ? `${track === 'exam' ? '시험 준비' : '일상 회화'} 데일리 코스 · 2년 104주` : `${track === 'exam' ? 'Exam prep' : 'Conversation'} daily course · 104 weeks`}</Text>
-                    <Text style={{ fontSize: 22, fontWeight: '800', color: C.text, marginTop: 4 }}>{nx ? (ko ? `${nx.week}주차 ${nx.day}일` : `Week ${nx.week} · Day ${nx.day}`) : ko ? '다음 단원 준비 중' : 'Next unit coming soon'}</Text>
+                    <Text style={{ fontSize: 22, fontWeight: '800', color: C.text, marginTop: 4 }} numberOfLines={2}>{nx ? `${chapterOf(pk, nx.id)}  ${dayTitle(nx, nl)}` : ko ? '다음 단원 준비 중' : 'Next unit coming soon'}</Text>
                     <Text style={{ fontSize: 15, color: C.sub, marginTop: 2 }} numberOfLines={1}>{nx ? nx.theme[nl] : ko ? `지금은 ${last}주차까지 있어요 · 열린 단원 복습` : `Weeks 1–${last} so far · review open units`}</Text>
                   </View>
                   {cp.placementLabel ? <View style={{ backgroundColor: C.coralSoft, borderRadius: 10, paddingHorizontal: 9, paddingVertical: 4 }}><Text style={{ color: C.coralText, fontWeight: '700', fontSize: 12 }}>{cp.placementLabel}</Text></View> : null}
