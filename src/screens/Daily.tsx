@@ -5,6 +5,7 @@ import { Ionicons } from '@expo/vector-icons';
 import { LinearGradient } from 'expo-linear-gradient';
 import React, { useEffect, useMemo, useState } from 'react';
 import { Pressable, ScrollView, Text, View } from 'react-native';
+import Svg, { Path } from 'react-native-svg';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { G, LANGS, NL } from '../content';
 import { BAND_WEEKS, MissionChoice, MissionLine, PDay, PMission, Pack, Quiz, TOTAL_WEEKS, Tok, bandOfWeek, courseState, daysOfWeek, itemsForWeeks, packOf, weekTheme } from '../daily';
@@ -557,6 +558,51 @@ export function DailyDayScreen({ id }: { id: string }) {
 }
 
 /* ---------- the 104-week map ---------- */
+/* ---------- winding week map: each week is a node on a zigzag road ---------- */
+const WM_ROW = 112; // vertical distance between nodes
+const WM_NODE = 64;
+const WM_SOON = 3; // placeholder weeks shown after the last one with content
+
+function WeekMap({ p, st, nl, onOpen }: { p: Pack; st: ReturnType<typeof courseState>; nl: NL; onOpen: (week: number) => void }) {
+  const [w, setW] = useState(0);
+  const have = p.weeks;
+  const last = Math.min(TOTAL_WEEKS, Math.max(...have, st.openThrough) + WM_SOON);
+  const weeks = Array.from({ length: last }, (_, i) => i + 1);
+  const H = WM_ROW * weeks.length + 40;
+  const pos = (i: number) => ({ x: w * (i % 2 ? 0.72 : 0.28), y: 36 + i * WM_ROW });
+  const weekDone = (wk: number) => daysOfWeek(p, wk).length > 0 && daysOfWeek(p, wk).every((x) => st.doneSet.has(x.id));
+  const hasContent = (wk: number) => have.includes(wk);
+  const isOpen = (wk: number) => wk < st.openThrough || daysOfWeek(p, wk).some((x) => st.isOpen(x));
+  const currentWeek = st.next?.week ?? null;
+  return (
+    <View onLayout={(e) => setW(e.nativeEvent.layout.width)} style={{ marginTop: 18, height: H }}>
+      {w ? (
+        <Svg width={w} height={H} style={{ position: 'absolute', left: 0, top: 0 }}>
+          {weeks.slice(0, -1).map((wk, i) => {
+            const a = pos(i), b = pos(i + 1), mx = (a.x + b.x) / 2;
+            const passed = weekDone(wk);
+            return <Path key={wk} d={`M${a.x} ${a.y} C${mx} ${a.y} ${mx} ${b.y} ${b.x} ${b.y}`} stroke={passed ? '#F3A497' : '#EDCDBB'} strokeWidth={6} strokeDasharray={hasContent(wk + 1) ? undefined : '2 10'} strokeLinecap="round" fill="none" />;
+          })}
+        </Svg>
+      ) : null}
+      {w ? weeks.map((wk, i) => {
+        const pt = pos(i);
+        const done = weekDone(wk), current = wk === currentWeek, open = isOpen(wk), content = hasContent(wk);
+        const bg = done ? C.coral : current ? '#fff' : open && content ? '#FFF6F3' : '#F1EBE9';
+        const border = done || current ? C.coral : '#E6DDDA';
+        return (
+          <Pressable key={wk} disabled={!open || !content} onPress={() => onOpen(wk)} style={{ position: 'absolute', top: pt.y - WM_NODE / 2, left: pt.x - 60, width: 120, alignItems: 'center' }}>
+            <View style={{ width: current ? WM_NODE + 8 : WM_NODE, height: current ? WM_NODE + 8 : WM_NODE, borderRadius: WM_NODE / 2, alignItems: 'center', justifyContent: 'center', backgroundColor: bg, borderWidth: current ? 4 : 2, borderColor: border, ...shadow }}>
+              {done ? <Ionicons name="checkmark" size={26} color="#fff" /> : !open || !content ? <Ionicons name={content ? 'lock-closed' : 'time-outline'} size={18} color={C.muted} /> : <Text style={{ fontWeight: '800', fontSize: 18, color: C.coralText }}>{wk}</Text>}
+            </View>
+            <Text style={{ marginTop: 4, fontSize: 12, fontWeight: current ? '800' : '500', color: current ? C.coralText : C.sub }}>{current ? (ko(nl) ? '지금 여기' : 'You are here') : ko(nl) ? `${wk}주` : `Wk ${wk}`}</Text>
+          </Pressable>
+        );
+      }) : null}
+    </View>
+  );
+}
+
 export function DailyCourseScreen() {
   const { s } = useStore();
   const { cp, tl } = useCourseProgress();
@@ -566,6 +612,13 @@ export function DailyCourseScreen() {
   const p = packOf(tl);
   const st = p ? courseState(p, cp.dayDone, cp.startWeek, cp.skipTo) : null;
   const doneCount = cp.dayDone.length;
+  // Tapping a week node opens its first day that is still open (or the first open day to review).
+  const openWeek = (wk: number) => {
+    if (!p || !st) return;
+    const days = daysOfWeek(p, wk);
+    const pick = days.find((x) => st.isOpen(x) && !st.doneSet.has(x.id)) ?? days.find((x) => st.isOpen(x));
+    if (pick) nav.push({ name: 'day', id: pick.id });
+  };
   const bands = [0, 1, 2, 3, 4, 5].map((b) => ({ b, lo: BAND_WEEKS[b], hi: (BAND_WEEKS[b + 1] ?? TOTAL_WEEKS + 1) - 1 }));
   return (
     <Screen>
@@ -585,6 +638,7 @@ export function DailyCourseScreen() {
             <Progress value={doneCount / (TOTAL_WEEKS * 7)} style={{ marginTop: 8 }} />
           </View>
         </Card>
+        {p && st ? <WeekMap p={p} st={st} nl={nl} onOpen={openWeek} /> : null}
         {!p ? (
           <Card style={{ padding: 16, marginTop: 14 }}>
             <Text style={{ color: C.text, fontSize: 15, fontWeight: '600' }}>{ko(nl) ? `${L.sub.split(' · ')[0]} 코스 콘텐츠는 준비 중이에요.` : 'Course content for this language is coming soon.'}</Text>
