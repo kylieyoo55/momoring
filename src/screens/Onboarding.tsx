@@ -184,6 +184,7 @@ export function LevelScreen() {
   const nl = s.nl ?? 'en';
   const ko = nl === 'ko';
   const L = LANGS[s.tl ?? 'zh'];
+  const speak = s.goal !== 'exam';
   const [entry, setEntry] = useState<'new' | 'some' | 'many' | null>(null);
   const finish = () => {
     if (entry === 'some' || entry === 'many') { nav.push({ name: 'levelTest' }); return; }
@@ -194,19 +195,19 @@ export function LevelScreen() {
   return (
     <Screen>
       <ScrollView contentContainerStyle={{ paddingBottom: 12 }}>
-        <Header title={ko ? '지금 실력이 어느 정도예요?' : 'How much do you know?'} sub={ko ? '하나를 고르세요' : 'Pick one'} onBack={nav.back} />
+        <Header title={ko ? '지금 실력이 어느 정도예요?' : 'How much do you know?'} sub={speak ? (ko ? '회화 기준으로 하나를 고르세요' : 'Pick one for conversation') : (ko ? '하나를 고르세요' : 'Pick one')} onBack={nav.back} />
         <View style={{ alignItems: 'center', marginBottom: -16, zIndex: 3 }}>
           <Mascot k={L.img.peek} width={170 * IMG[L.img.peek].ar} />
         </View>
         <View style={{ paddingHorizontal: 22, paddingTop: 12 }}>
           <Choice on={entry === 'new'} onPress={() => setEntry('new')} img="icon_beginner"
             title={ko ? '처음이에요' : 'I am new'}
-            sub={ko ? '1주차 발음부터 바로 시작해요' : 'Start at week 1 with sounds'} />
+            sub={speak ? (ko ? '인사와 기본 표현부터 시작해요' : 'Start with greetings and basic phrases') : (ko ? '1주차 발음부터 바로 시작해요' : 'Start at week 1 with sounds')} />
           <Choice on={entry === 'some'} onPress={() => setEntry('some')} img="icon_leveltest"
-            title={ko ? '조금 알아요' : 'I know a little'}
+            title={speak ? (ko ? '간단한 대화는 해요' : 'I can have simple chats') : (ko ? '조금 알아요' : 'I know a little')}
             sub={ko ? '짧은 테스트(5~8문제)로 맞는 단계를 찾아 드려요' : 'A short test (5–8 questions) finds your level'} />
           <Choice on={entry === 'many'} onPress={() => setEntry('many')} img="icon_advanced"
-            title={ko ? '꽤 알아요' : 'I know quite a lot'}
+            title={speak ? (ko ? '일상 대화는 자연스러워요' : 'I can hold everyday conversations') : (ko ? '꽤 알아요' : 'I know quite a lot')}
             sub={ko ? '같은 테스트로 더 높은 단계부터 시작할 수 있어요' : 'The same test can place you at a higher level'} />
         </View>
       </ScrollView>
