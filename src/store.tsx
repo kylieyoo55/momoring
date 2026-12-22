@@ -2,6 +2,7 @@ import AsyncStorage from '@react-native-async-storage/async-storage';
 import React, { createContext, useContext, useEffect, useRef, useState } from 'react';
 import { AppState, Platform } from 'react-native';
 import { NL, TL } from './content';
+import type { CourseTrack } from './daily';
 import { useAuth } from './lib/auth';
 import { supabase } from './lib/supabase';
 
@@ -26,22 +27,54 @@ export type State = {
   unlocked: Record<string, number>; // furthest lesson opened per course by passing a skip test
   sound: boolean; // sound effects on answers and results
   resume: Resume | null; // lesson step left unfinished, see LessonScreen
-  /* placement test + daily course (src/placement.ts, src/daily.ts) */
+  course: Record<string, CourseProgress>; // placement, progress and skip tests per "zh.exam" / "zh.speak"
+};
+
+/** Progress of one course (one language and one track). */
+export type CourseProgress = {
   placementBand: number | null; // 0 = from scratch … 5
   placementLabel: string | null; // 'HSK 2급', 'JLPT N4' …
   startWeek: number; // week of the 104-week daily course to start at
   calib: number[]; // accuracy of the first 3 daily lessons after placement
   calibAsked: boolean;
-  dayDone: Partial<Record<TL, string[]>>; // finished daily-course days ("zh-w1d3")
-  skipTo: Partial<Record<TL, number>>; // weeks opened by a daily-course skip test
-  wordsMissed: Partial<Record<TL, string[]>>; // daily-course word ids to review
+  dayDone: string[]; // finished daily-course days ("zh-w1d3")
+  skipTo: number; // week opened by a skip test (1 = none)
+  wordsMissed: string[]; // daily-course word ids to review
 };
+export const emptyCourse: CourseProgress = {
+  placementBand: null, placementLabel: null, startWeek: 1, calib: [], calibAsked: false, dayDone: [], skipTo: 1, wordsMissed: [],
+};
+export const trackOf = (goal: State['goal']): CourseTrack => (goal === 'exam' ? 'exam' : 'speak');
+export const courseKey = (tl: TL, goal: State['goal']) => `${tl}.${trackOf(goal)}`;
 
 const initial: State = {
   nl: null, name: '', tl: null, goal: null, exam: null, level: null, onboarded: false,
   xp: 0, weekXp: [60, 90, 40, 120, 160, 70, 0], streak: 3, progress: {}, missed: {}, unit: {}, unlocked: {}, sound: true, resume: null,
-  placementBand: null, placementLabel: null, startWeek: 1, calib: [], calibAsked: false, dayDone: {}, skipTo: {}, wordsMissed: {},
+  course: {},
 };
+
+/** Saves from before per-course progress kept one set of fields for the language. Move them once. */
+function normalize(raw: Record<string, unknown>): State {
+  const old = raw as {
+    placementBand?: number | null; placementLabel?: string | null; startWeek?: number; calib?: number[]; calibAsked?: boolean;
+    dayDone?: Partial<Record<TL, string[]>>; skipTo?: Partial<Record<TL, number>>; wordsMissed?: Partial<Record<TL, string[]>>;
+  };
+  const state = { ...initial, ...(raw as Partial<State>) } as State & Record<string, unknown>;
+  state.course = { ...((raw.course as Record<string, CourseProgress> | undefined) ?? {}) };
+  if ('placementBand' in raw || 'dayDone' in raw) {
+    const tl = state.tl ?? 'zh';
+    const key = courseKey(tl, state.goal);
+    if (!state.course[key]) {
+      state.course[key] = {
+        placementBand: old.placementBand ?? null, placementLabel: old.placementLabel ?? null, startWeek: old.startWeek ?? 1,
+        calib: old.calib ?? [], calibAsked: old.calibAsked ?? false,
+        dayDone: old.dayDone?.[tl] ?? [], skipTo: old.skipTo?.[tl] ?? 1, wordsMissed: old.wordsMissed?.[tl] ?? [],
+      };
+    }
+    for (const k of ['placementBand', 'placementLabel', 'startWeek', 'calib', 'calibAsked', 'dayDone', 'skipTo', 'wordsMissed']) delete state[k];
+  }
+  return state;
+}
 
 type Ctx = { s: State; set: (p: Partial<State>) => void; reset: () => void; ready: boolean };
 const StoreCtx = createContext<Ctx>({ s: initial, set: () => {}, reset: () => {}, ready: false });
@@ -58,7 +91,7 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
 
   useEffect(() => {
     AsyncStorage.getItem(KEY)
-      .then((raw) => { if (raw) { local.current = { ...initial, ...JSON.parse(raw) }; setS(local.current!); } })
+      .then((raw) => { if (raw) { local.current = normalize(JSON.parse(raw)); setS(local.current!); } })
       .catch(() => {})
       .finally(() => setReady(true));
   }, []);
@@ -76,7 +109,7 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
       try {
         const { data, error } = await sb.from('momoring_progress').select('state').eq('user_id', uid).maybeSingle();
         if (error) throw error;
-        if (data?.state && Object.keys(data.state).length) setS({ ...initial, ...(data.state as Partial<State>) });
+        if (data?.state && Object.keys(data.state).length) setS(normalize(data.state as Record<string, unknown>));
         else await sb.from('momoring_progress').upsert({ user_id: uid, state: local.current ?? initial });
         userId.current = uid;
       } catch (e) {
@@ -125,6 +158,16 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
 }
 
 export const useStore = () => useContext(StoreCtx);
+
+/** Progress of the course the learner is in now (language + goal). `setCp` saves a change to it. */
+export function useCourseProgress() {
+  const { s, set } = useStore();
+  const tl: TL = s.tl ?? 'zh';
+  const key = courseKey(tl, s.goal);
+  const cp: CourseProgress = { ...emptyCourse, ...(s.course[key] ?? {}) };
+  const setCp = (p: Partial<CourseProgress>) => set({ course: { ...s.course, [key]: { ...cp, ...p } } });
+  return { tl, track: trackOf(s.goal), cp, setCp };
+}
 
 /** Mon=0 … Sun=6 */
 export const todayIdx = () => (new Date().getDay() + 6) % 7;

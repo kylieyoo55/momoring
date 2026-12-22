@@ -10,7 +10,7 @@ import { G, LANGS, NL } from '../content';
 import { BAND_WEEKS, MissionChoice, MissionLine, PDay, PMission, Pack, Quiz, TOTAL_WEEKS, Tok, bandOfWeek, courseState, daysOfWeek, itemsForWeeks, packOf, weekTheme } from '../daily';
 import { useNav } from '../nav';
 import { bandLabel } from '../placement';
-import { useStore } from '../store';
+import { useCourseProgress, useStore } from '../store';
 import { C, shadow } from '../theme';
 import { BigRound, Block, CTA, Card, Mascot, Option, Progress, RoundIcon, Screen, SpeakerBtn, Tap, say } from '../ui';
 import { shuffle } from './Onboarding';
@@ -465,15 +465,15 @@ function Shadowing({ p, ids, redo, nl, onDone }: { p: Pack; ids: string[]; redo:
 
 export function DailyDayScreen({ id }: { id: string }) {
   const { s, set } = useStore();
+  const { cp, setCp, tl } = useCourseProgress();
   const nav = useNav();
   const ins = useSafeAreaInsets();
   const nl: NL = s.nl ?? 'en';
-  const tl = s.tl ?? 'zh';
   const L = LANGS[tl];
   const p = packOf(tl)!;
   const d = p.days.find((x) => x.id === id)!;
   const track = s.goal === 'exam' ? 'exam' : 'conversation';
-  const steps = useMemo(() => planDay(p, d, track, s.wordsMissed[tl] ?? []), [id]); // eslint-disable-line react-hooks/exhaustive-deps
+  const steps = useMemo(() => planDay(p, d, track, cp.wordsMissed), [id]); // eslint-disable-line react-hooks/exhaustive-deps
   const [i, setI] = useState(0);
   const [result, setResult] = useState<{ ok: boolean; answer: string } | null>(null);
   const [tally, setTally] = useState({ xp: 0, right: 0, total: 0 });
@@ -486,10 +486,11 @@ export function DailyDayScreen({ id }: { id: string }) {
   const finish = () => {
     const acc = tally.total ? Math.round((tally.right / tally.total) * 100) : 100;
     const week = [...s.weekXp]; week[(new Date().getDay() + 6) % 7] += tally.xp;
-    const done = Array.from(new Set([...(s.dayDone[tl] ?? []), d.id]));
-    const review = Array.from(new Set([...(s.wordsMissed[tl] ?? []).filter((w) => !fixed.includes(w)), ...missed]));
-    const calib = s.placementBand !== null && s.calib.length < 3 ? [...s.calib, acc] : s.calib;
-    set({ xp: s.xp + tally.xp, weekXp: week, dayDone: { ...s.dayDone, [tl]: done }, wordsMissed: { ...s.wordsMissed, [tl]: review }, calib });
+    const done = Array.from(new Set([...cp.dayDone, d.id]));
+    const review = Array.from(new Set([...cp.wordsMissed.filter((w) => !fixed.includes(w)), ...missed]));
+    const calib = cp.placementBand !== null && cp.calib.length < 3 ? [...cp.calib, acc] : cp.calib;
+    set({ xp: s.xp + tally.xp, weekXp: week });
+    setCp({ dayDone: done, wordsMissed: review, calib });
     setEnd(true);
   };
   const onAnswer = (q: Quiz) => (ok: boolean, answer: string) => {
@@ -557,13 +558,13 @@ export function DailyDayScreen({ id }: { id: string }) {
 /* ---------- the 104-week map ---------- */
 export function DailyCourseScreen() {
   const { s } = useStore();
+  const { cp, tl } = useCourseProgress();
   const nav = useNav();
   const nl: NL = s.nl ?? 'en';
-  const tl = s.tl ?? 'zh';
   const L = LANGS[tl];
   const p = packOf(tl);
-  const st = p ? courseState(p, s.dayDone[tl] ?? [], s.startWeek, s.skipTo[tl] ?? 1) : null;
-  const doneCount = (s.dayDone[tl] ?? []).length;
+  const st = p ? courseState(p, cp.dayDone, cp.startWeek, cp.skipTo) : null;
+  const doneCount = cp.dayDone.length;
   const bands = [0, 1, 2, 3, 4, 5].map((b) => ({ b, lo: BAND_WEEKS[b], hi: (BAND_WEEKS[b + 1] ?? TOTAL_WEEKS + 1) - 1 }));
   return (
     <Screen>
@@ -578,7 +579,7 @@ export function DailyCourseScreen() {
         <Card style={{ padding: 16, flexDirection: 'row', alignItems: 'center' }}>
           <Mascot k={L.img.peek} width={78} bob={false} />
           <View style={{ flex: 1, marginLeft: 10 }}>
-            <Text style={{ fontSize: 15, fontWeight: '700', color: C.text }}>{s.placementLabel ? `${ko(nl) ? '내 레벨' : 'My level'}: ${s.placementLabel}` : ko(nl) ? '처음부터 시작' : 'Starting from scratch'}</Text>
+            <Text style={{ fontSize: 15, fontWeight: '700', color: C.text }}>{cp.placementLabel ? `${ko(nl) ? '내 레벨' : 'My level'}: ${cp.placementLabel}` : ko(nl) ? '처음부터 시작' : 'Starting from scratch'}</Text>
             <Text style={{ fontSize: 13, color: C.sub, marginTop: 3 }}>{ko(nl) ? `완료한 날 ${doneCount}일 · 전체 ${TOTAL_WEEKS * 7}일` : `${doneCount} days done of ${TOTAL_WEEKS * 7}`}</Text>
             <Progress value={doneCount / (TOTAL_WEEKS * 7)} style={{ marginTop: 8 }} />
           </View>
@@ -645,14 +646,14 @@ export function DailyCourseScreen() {
 
 /* ---------- skip test: pass 8 of 10 to open everything up to `week` ---------- */
 export function DailySkipScreen({ week }: { week: number }) {
-  const { s, set } = useStore();
+  const { s } = useStore();
+  const { cp, setCp, tl, track } = useCourseProgress();
   const nav = useNav();
   const nl: NL = s.nl ?? 'en';
-  const tl = s.tl ?? 'zh';
   const L = LANGS[tl];
   const p = packOf(tl)!;
-  const from = courseState(p, s.dayDone[tl] ?? [], s.startWeek, s.skipTo[tl] ?? 1).openThrough;
-  const items = useMemo(() => shuffle(itemsForWeeks(tl, Math.min(from, week - 1), week)).slice(0, 10), [week]); // eslint-disable-line react-hooks/exhaustive-deps
+  const from = courseState(p, cp.dayDone, cp.startWeek, cp.skipTo).openThrough;
+  const items = useMemo(() => shuffle(itemsForWeeks(tl, Math.min(from, week - 1), week, track)).slice(0, 10), [week]); // eslint-disable-line react-hooks/exhaustive-deps
   const [i, setI] = useState(0);
   const [right, setRight] = useState(0);
   const [picked, setPicked] = useState<number | null>(null);
@@ -676,7 +677,7 @@ export function DailySkipScreen({ week }: { week: number }) {
           </Text>
         </Card>
         <View style={{ flex: 1 }} />
-        <View style={{ padding: 18 }}><CTA label="Continue" arrow={false} onPress={() => { if (ok) set({ skipTo: { ...s.skipTo, [tl]: week } }); nav.reset({ name: 'daily' }); }} /></View>
+        <View style={{ padding: 18 }}><CTA label="Continue" arrow={false} onPress={() => { if (ok) setCp({ skipTo: week }); nav.reset({ name: 'daily' }); }} /></View>
       </View>
     );
   }

@@ -3,7 +3,7 @@
 // 4 items per band. Items are listening or reading "what does this mean?" questions:
 // no speaking, checked on the device. Chinese and Japanese always show romanization.
 import { G, TL } from './content';
-import { AutoItem, autoItems } from './daily';
+import { AutoItem, CourseTrack, autoItems } from './daily';
 
 type Key = keyof typeof M;
 export type Item = { t: string; r: string; opts: [Key, Key, Key, Key]; listen?: boolean };
@@ -284,11 +284,11 @@ export function nextStep(history: Answer[], maxQ = 15, sizes = [0, 4, 4, 4, 4, 4
  * from the course content of that band, shuffled, so a retake shows different questions.
  * Index = band - 1. Hand items stay in every session (they anchor the level), auto items rotate.
  */
-export function sessionBank(tl: TL, perBand = 8): AutoItem[][] {
+export function sessionBank(tl: TL, perBand = 8, track: CourseTrack = 'exam'): AutoItem[][] {
   const mix = <T,>(a: T[]) => { const b = [...a]; for (let i = b.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [b[i], b[j]] = [b[j], b[i]]; } return b; };
   return BANK[tl].map((hand, i) => {
     const anchors: AutoItem[] = hand.map((it) => ({ t: it.t, r: it.r, listen: it.listen, opts: it.opts.map((k) => M[k]) }));
-    const auto = mix(autoItems(tl, i + 1)).slice(0, Math.max(0, perBand - 2));
+    const auto = mix(autoItems(tl, i + 1, track)).slice(0, Math.max(0, perBand - 2));
     // two anchors + rotating content items, anchors spread through the band
     const pickedAnchors = mix(anchors).slice(0, auto.length ? 2 : anchors.length);
     return mix([...pickedAnchors, ...auto, ...mix(anchors).filter((a) => !pickedAnchors.includes(a))]).slice(0, Math.max(perBand, 4));

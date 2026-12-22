@@ -44,23 +44,25 @@ export function courseState(p: Pack, done: string[], startWeek: number, skipTo: 
 
 /* ---------- placement items made from the course content ---------- */
 export type AutoItem = { t: string; r: string; opts: G[]; listen?: boolean };
+/** The two learning tracks. Each has its own placement, progress and skip tests. */
+export type CourseTrack = 'exam' | 'speak';
 
 const shuffle = <T,>(a: T[]) => { const b = [...a]; for (let i = b.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [b[i], b[j]] = [b[j], b[i]]; } return b; };
 const same = (a: G, b: G) => a.ko === b.ko || a.en === b.en;
 
 /** Items for placement band `band` (1-5): content from weeks [BAND_WEEKS[band-1], BAND_WEEKS[band]). */
-export function autoItems(tl: TL, band: number): AutoItem[] {
+export function autoItems(tl: TL, band: number, track: CourseTrack = 'exam'): AutoItem[] {
   if (band < 1 || band > 5) return [];
-  return itemsForWeeks(tl, BAND_WEEKS[band - 1], BAND_WEEKS[band] ?? TOTAL_WEEKS + 1);
+  return itemsForWeeks(tl, BAND_WEEKS[band - 1], BAND_WEEKS[band] ?? TOTAL_WEEKS + 1, track);
 }
 
-/** "What does it mean?" items from the words and sentences of weeks [lo, hi). */
-export function itemsForWeeks(tl: TL, lo: number, hi: number): AutoItem[] {
+/** "What does it mean?" items of weeks [lo, hi). Exam: words and sentences. Conversation: sentences only. */
+export function itemsForWeeks(tl: TL, lo: number, hi: number, track: CourseTrack = 'exam'): AutoItem[] {
   const p = PACKS[tl];
   if (!p) return [];
   const inBand = (w: number) => w >= lo && w < hi;
   const sents = Object.values(p.sentences).filter((s) => inBand(s.week) && s.tokens.filter((t) => t.p).length >= 3);
-  const words = Object.values(p.words).filter((w) => inBand(w.week));
+  const words = track === 'exam' ? Object.values(p.words).filter((w) => inBand(w.week)) : [];
   const out: AutoItem[] = [];
   const pick = (pool: G[], ans: G) => {
     const others = shuffle(pool.filter((g) => !same(g, ans)));

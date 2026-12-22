@@ -7,7 +7,7 @@ import { ExamArt, Flag, SpeakArt, Stage, Bubble } from '../art';
 import { tr } from '../i18n';
 import { IMG, ImgKey } from '../images';
 import { useNav } from '../nav';
-import { Level, useStore } from '../store';
+import { Level, useCourseProgress, useStore } from '../store';
 import { C } from '../theme';
 import { Answer, START_WEEK, bandLabel, nextStep, sessionBank } from '../placement';
 import { BigRound, Card, ExamChip, FlatCTA, FullMascot, Img, Mascot, Option, Progress, RoundIcon, Screen, Tap, say, st } from '../ui';
@@ -180,6 +180,7 @@ function Choice({ on, onPress, img, title, sub }: { on: boolean; onPress: () => 
    which places the learner in the right band and sets the start week automatically. */
 export function LevelScreen() {
   const { s, set } = useStore();
+  const { setCp } = useCourseProgress();
   const nav = useNav();
   const nl = s.nl ?? 'en';
   const ko = nl === 'ko';
@@ -189,7 +190,8 @@ export function LevelScreen() {
   const finish = () => {
     if (entry === 'some' || entry === 'many') { nav.push({ name: 'levelTest' }); return; }
     const band = 0;
-    set({ level: BAND_TO_LEVEL[band], placementBand: band, placementLabel: bandLabel(L.code, band, nl), startWeek: START_WEEK[band], calib: [], calibAsked: false, onboarded: true });
+    set({ level: BAND_TO_LEVEL[band], onboarded: true });
+    setCp({ placementBand: band, placementLabel: bandLabel(L.code, band, nl), startWeek: START_WEEK[band], calib: [], calibAsked: false });
     nav.reset({ name: 'tabs', tab: 'learn' });
   };
   return (
@@ -225,12 +227,13 @@ const BAND_TO_LEVEL: Level[] = ['A1', 'A1', 'A2', 'B1', 'B1', 'C1'];
 
 export function LevelTestScreen() {
   const { s, set } = useStore();
+  const { setCp, track } = useCourseProgress();
   const nav = useNav();
   const nl = s.nl ?? 'en';
   const ko = nl === 'ko';
   const L = LANGS[s.tl ?? 'zh'];
   const { height } = useWindowDimensions();
-  const bank = useMemo(() => sessionBank(L.code), [L.code]);
+  const bank = useMemo(() => sessionBank(L.code, 8, track), [L.code, track]);
   const sizes = [0, ...bank.map((b) => b.length)];
   const [hist, setHist] = useState<Answer[]>([]);
   const [showText, setShowText] = useState(false);
@@ -260,7 +263,7 @@ export function LevelTestScreen() {
           </Text>
         </Card>
         <View style={{ flex: 1 }} />
-        <Footer><FlatCTA label="Continue" onPress={() => { set({ level: BAND_TO_LEVEL[band], placementBand: band, placementLabel: label, startWeek: week, calib: [], calibAsked: false, onboarded: true }); nav.reset({ name: 'tabs', tab: 'learn' }); }} /></Footer>
+        <Footer><FlatCTA label="Continue" onPress={() => { set({ level: BAND_TO_LEVEL[band], onboarded: true }); setCp({ placementBand: band, placementLabel: label, startWeek: week, calib: [], calibAsked: false }); nav.reset({ name: 'tabs', tab: 'learn' }); }} /></Footer>
       </View>
     );
   }
