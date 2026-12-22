@@ -482,21 +482,31 @@ export function DailyDayScreen({ id }: { id: string }) {
   const [missed, setMissed] = useState<string[]>([]);
   const [fixed, setFixed] = useState<string[]>([]);
   const [end, setEnd] = useState(false);
+  const [combo, setCombo] = useState(0);
+  const [reward, setReward] = useState({ bonus: 0, perfect: false, weekDone: false });
   const cur = steps[i];
 
   const next = () => { setResult(null); if (i + 1 < steps.length) setI(i + 1); else finish(); };
   const finish = () => {
     const acc = tally.total ? Math.round((tally.right / tally.total) * 100) : 100;
-    const week = [...s.weekXp]; week[(new Date().getDay() + 6) % 7] += tally.xp;
     const done = Array.from(new Set([...cp.dayDone, d.id]));
+    // Bonuses: a perfect day, and finishing the whole week (all its days) for the first time.
+    const perfect = tally.total > 0 && tally.right === tally.total;
+    const weekIds = p.days.filter((x) => x.week === d.week).map((x) => x.id);
+    const weekDone = !weekIds.every((x) => cp.dayDone.includes(x)) && weekIds.every((x) => done.includes(x));
+    const bonus = (perfect ? 20 : 0) + (weekDone ? 50 : 0);
+    const gained = tally.xp + bonus;
+    const week = [...s.weekXp]; week[(new Date().getDay() + 6) % 7] += gained;
     const review = Array.from(new Set([...cp.wordsMissed.filter((w) => !fixed.includes(w)), ...missed]));
     const calib = cp.placementBand !== null && cp.calib.length < 3 ? [...cp.calib, acc] : cp.calib;
-    set({ xp: s.xp + tally.xp, weekXp: week });
+    set({ xp: s.xp + gained, weekXp: week });
     setCp({ dayDone: done, wordsMissed: review, calib });
+    setReward({ bonus, perfect, weekDone });
     setEnd(true);
   };
   const onAnswer = (q: Quiz) => (ok: boolean, answer: string) => {
     setResult({ ok, answer });
+    setCombo((c) => (ok ? c + 1 : 0));
     setTally((t) => ({ xp: t.xp + (ok ? q.xp : 0), right: t.right + (ok ? 1 : 0), total: t.total + 1 }));
     const wid = (q.prompt as { word?: string } | undefined)?.word;
     if (wid) (ok ? setFixed : setMissed)((m) => [...m, wid]);
@@ -504,6 +514,11 @@ export function DailyDayScreen({ id }: { id: string }) {
 
   if (end) {
     const acc = tally.total ? Math.round((tally.right / tally.total) * 100) : 100;
+    // The next day in order, if it is already open for this learner.
+    const ordered = [...p.days].sort((a, b) => a.week - b.week || a.day - b.day);
+    const cand = ordered[ordered.findIndex((x) => x.id === d.id) + 1];
+    const after = courseState(p, cp.dayDone, cp.startWeek, cp.skipTo);
+    const nextDay = cand && after.isOpen(cand) ? cand : null;
     return (
       <View style={{ flex: 1, backgroundColor: C.bg }}>
         <ScrollView>
@@ -513,17 +528,24 @@ export function DailyDayScreen({ id }: { id: string }) {
             <Text style={{ color: '#fff', fontSize: 15, textAlign: 'center', marginTop: 4 }}>{d.theme[nl]}</Text>
           </LinearGradient>
           <View style={{ flexDirection: 'row', paddingHorizontal: 14, marginTop: -40 }}>
-            {[{ v: `+${tally.xp}`, l: 'XP' }, { v: `${acc}%`, l: ko(nl) ? '정확도' : 'Accuracy' }, { v: `${d.newWords.length}`, l: ko(nl) ? '새 단어' : 'New words' }].map((x) => (
+            {[{ v: `+${tally.xp + reward.bonus}`, l: 'XP' }, { v: `${acc}%`, l: ko(nl) ? '정확도' : 'Accuracy' }, { v: `${d.newWords.length}`, l: ko(nl) ? '새 단어' : 'New words' }].map((x) => (
               <Card key={x.l} style={{ flex: 1, marginHorizontal: 4, padding: 12, alignItems: 'center' }}>
                 <Text style={{ fontSize: 24, fontWeight: '800', color: C.text }}>{x.v}</Text>
                 <Text style={{ fontSize: 12, color: C.sub }}>{x.l}</Text>
               </Card>
             ))}
           </View>
+          {reward.perfect || reward.weekDone ? (
+            <View style={{ marginHorizontal: 18, marginTop: 14, gap: 8 }}>
+              {reward.perfect ? <Card style={{ padding: 14, flexDirection: 'row', alignItems: 'center' }}><Ionicons name="star" size={22} color={C.orange} /><Text style={{ marginLeft: 10, color: C.text, fontWeight: '700', flex: 1 }}>{ko(nl) ? '퍼펙트! 전부 맞혔어요 · +20 XP' : 'Perfect! Every answer right · +20 XP'}</Text></Card> : null}
+              {reward.weekDone ? <Card style={{ padding: 14, flexDirection: 'row', alignItems: 'center' }}><Ionicons name="trophy" size={22} color={C.coral} /><Text style={{ marginLeft: 10, color: C.text, fontWeight: '700', flex: 1 }}>{ko(nl) ? `${d.week}주차 완주! · +50 XP` : `Week ${d.week} complete! · +50 XP`}</Text></Card> : null}
+            </View>
+          ) : null}
           {missed.length ? <Text style={{ textAlign: 'center', color: C.sub, marginTop: 16, paddingHorizontal: 24 }}>{ko(nl) ? `틀린 단어 ${missed.length}개는 다음 날 복습에 나와요.` : `${missed.length} missed words come back in tomorrow's review.`}</Text> : null}
         </ScrollView>
-        <View style={{ paddingHorizontal: 18, paddingBottom: Math.max(ins.bottom, 14), paddingTop: 8 }}>
-          <CTA label="Continue" arrow={false} onPress={() => nav.reset({ name: 'daily' })} />
+        <View style={{ paddingHorizontal: 18, paddingBottom: Math.max(ins.bottom, 14), paddingTop: 8, gap: 10 }}>
+          {nextDay ? <CTA label={ko(nl) ? `다음 날 (${nextDay.week}주 ${nextDay.day}일) 바로 하기` : `Next day: Week ${nextDay.week} · Day ${nextDay.day}`} arrow={false} onPress={() => nav.reset({ name: 'day', id: nextDay.id })} /> : null}
+          <CTA label={ko(nl) ? '코스 지도로' : 'Back to the map'} arrow={false} onPress={() => nav.reset({ name: 'daily' })} />
         </View>
       </View>
     );
@@ -538,6 +560,7 @@ export function DailyDayScreen({ id }: { id: string }) {
         <View style={{ flexDirection: 'row', alignItems: 'center', marginTop: 8 }}>
           <RoundIcon name="close" size={34} onPress={nav.back} />
           <Progress value={(i + (needsNext ? 1 : 0)) / steps.length} style={{ flex: 1, marginLeft: 12 }} />
+          {combo >= 3 ? <Text style={{ marginLeft: 10, fontWeight: '800', color: C.orange }}>🔥 {combo}</Text> : null}
         </View>
       </View>
       <ScrollView contentContainerStyle={{ padding: 20, paddingBottom: 40 }} key={i}>
@@ -563,7 +586,13 @@ const WM_ROW = 112; // vertical distance between nodes
 const WM_NODE = 64;
 const WM_SOON = 3; // placeholder weeks shown after the last one with content
 
-function WeekMap({ p, st, nl, onOpen }: { p: Pack; st: ReturnType<typeof courseState>; nl: NL; onOpen: (week: number) => void }) {
+/** The day to open for a week: the first open day not yet done, else the first open day to review. */
+export function firstOpenDay(p: Pack, st: ReturnType<typeof courseState>, wk: number): PDay | null {
+  const days = daysOfWeek(p, wk);
+  return days.find((x) => st.isOpen(x) && !st.doneSet.has(x.id)) ?? days.find((x) => st.isOpen(x)) ?? null;
+}
+
+export function WeekMap({ p, st, nl, onOpen }: { p: Pack; st: ReturnType<typeof courseState>; nl: NL; onOpen: (week: number) => void }) {
   const [w, setW] = useState(0);
   const have = p.weeks;
   const last = Math.min(TOTAL_WEEKS, Math.max(...have, st.openThrough) + WM_SOON);
@@ -615,8 +644,7 @@ export function DailyCourseScreen() {
   // Tapping a week node opens its first day that is still open (or the first open day to review).
   const openWeek = (wk: number) => {
     if (!p || !st) return;
-    const days = daysOfWeek(p, wk);
-    const pick = days.find((x) => st.isOpen(x) && !st.doneSet.has(x.id)) ?? days.find((x) => st.isOpen(x));
+    const pick = firstOpenDay(p, st, wk);
     if (pick) nav.push({ name: 'day', id: pick.id });
   };
   const bands = [0, 1, 2, 3, 4, 5].map((b) => ({ b, lo: BAND_WEEKS[b], hi: (BAND_WEEKS[b + 1] ?? TOTAL_WEEKS + 1) - 1 }));

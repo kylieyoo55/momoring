@@ -2,6 +2,7 @@ import { Ionicons } from '@expo/vector-icons';
 import { LinearGradient } from 'expo-linear-gradient';
 import React, { useEffect, useRef, useState } from 'react';
 import Svg, { Path } from 'react-native-svg';
+import { WeekMap, firstOpenDay } from './Daily';
 import { Animated, Platform, Pressable, ScrollView, Text, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { LANGS, Lang, Note, PATH_IMG, STEP_NAMES, Unit, targetsFor } from '../content';
@@ -203,6 +204,11 @@ export function HomeScreen() {
                 <Pressable onPress={() => nav.push({ name: 'daily' })} style={{ alignItems: 'center', marginTop: 10 }}>
                   <Text style={{ color: C.coralText, fontWeight: '700', fontSize: 13.5 }}>{ko ? '전체 코스 보기 (104주)' : 'See the whole course (104 weeks)'}</Text>
                 </Pressable>
+              </Card>
+              {/* the week road, right on home: tap an open week to jump into its next day */}
+              <Card style={{ marginHorizontal: 16, marginTop: 16, paddingTop: 14, paddingBottom: 8 }}>
+                <Text style={{ fontSize: 15, fontWeight: '800', color: C.text, marginLeft: 16 }}>{ko ? '내 학습 지도' : 'My learning road'}</Text>
+                <WeekMap p={pk} st={cs} nl={nl} onOpen={(wk) => { const day = firstOpenDay(pk, cs, wk); if (day) nav.push({ name: 'day', id: day.id }); }} />
               </Card>
             </>
           );
