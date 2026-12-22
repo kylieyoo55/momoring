@@ -184,9 +184,9 @@ export function LevelScreen() {
   const nl = s.nl ?? 'en';
   const ko = nl === 'ko';
   const L = LANGS[s.tl ?? 'zh'];
-  const [entry, setEntry] = useState<'new' | 'know' | null>(null);
+  const [entry, setEntry] = useState<'new' | 'some' | 'many' | null>(null);
   const finish = () => {
-    if (entry === 'know') { nav.push({ name: 'levelTest' }); return; }
+    if (entry === 'some' || entry === 'many') { nav.push({ name: 'levelTest' }); return; }
     const band = 0;
     set({ level: BAND_TO_LEVEL[band], placementBand: band, placementLabel: bandLabel(L.code, band, nl), startWeek: START_WEEK[band], calib: [], calibAsked: false, onboarded: true });
     nav.reset({ name: 'tabs', tab: 'learn' });
@@ -194,7 +194,7 @@ export function LevelScreen() {
   return (
     <Screen>
       <ScrollView contentContainerStyle={{ paddingBottom: 12 }}>
-        <Header title={ko ? '지금 실력이 어느 정도예요?' : 'How much do you know?'} sub={ko ? '둘 중 하나를 고르세요' : 'Pick one of the two'} onBack={nav.back} />
+        <Header title={ko ? '지금 실력이 어느 정도예요?' : 'How much do you know?'} sub={ko ? '하나를 고르세요' : 'Pick one'} onBack={nav.back} />
         <View style={{ alignItems: 'center', marginBottom: -16, zIndex: 3 }}>
           <Mascot k={L.img.peek} width={170 * IMG[L.img.peek].ar} />
         </View>
@@ -202,9 +202,12 @@ export function LevelScreen() {
           <Choice on={entry === 'new'} onPress={() => setEntry('new')} img="icon_beginner"
             title={ko ? '처음이에요' : 'I am new'}
             sub={ko ? '1주차 발음부터 바로 시작해요' : 'Start at week 1 with sounds'} />
-          <Choice on={entry === 'know'} onPress={() => setEntry('know')} img="icon_leveltest"
-            title={ko ? '조금 알아요 / 시험 준비 중이에요' : 'I know some / I am preparing for an exam'}
-            sub={ko ? '짧은 레벨 테스트(5~8문제, 말하기 없음)로 맞는 단계를 찾아 드려요' : 'A short test (5–8 questions, no speaking) finds your level'} />
+          <Choice on={entry === 'some'} onPress={() => setEntry('some')} img="icon_leveltest"
+            title={ko ? '조금 알아요' : 'I know a little'}
+            sub={ko ? '짧은 테스트(5~8문제)로 맞는 단계를 찾아 드려요' : 'A short test (5–8 questions) finds your level'} />
+          <Choice on={entry === 'many'} onPress={() => setEntry('many')} img="icon_advanced"
+            title={ko ? '꽤 알아요' : 'I know quite a lot'}
+            sub={ko ? '같은 테스트로 더 높은 단계부터 시작할 수 있어요' : 'The same test can place you at a higher level'} />
         </View>
       </ScrollView>
       <Footer>
