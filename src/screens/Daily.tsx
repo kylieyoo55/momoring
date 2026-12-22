@@ -526,12 +526,17 @@ export function DailyDayScreen({ id }: { id: string }) {
       <View style={{ flex: 1, backgroundColor: C.bg }}>
         <ScrollView>
           <LinearGradient colors={['#FDB07E', '#F7836F']} style={{ paddingTop: ins.top, borderBottomLeftRadius: 30, borderBottomRightRadius: 30, paddingBottom: 54 }}>
-            <Mascot k={L.img.done} width="100%" />
+            <WeekPulse on><Mascot k={L.img.done} width="100%" /></WeekPulse>
+            <Burst />
             <Text style={{ color: '#fff', fontSize: 29, fontWeight: '800', textAlign: 'center', marginTop: -26 }}>{ko(nl) ? `${d.week}주차 ${d.day}일 완료!` : `Week ${d.week} · Day ${d.day} done!`} {L.done}</Text>
             <Text style={{ color: '#fff', fontSize: 15, textAlign: 'center', marginTop: 4 }}>{d.theme[nl]}</Text>
           </LinearGradient>
           <View style={{ flexDirection: 'row', paddingHorizontal: 14, marginTop: -40 }}>
-            {[{ v: `+${tally.xp + reward.bonus}`, l: 'XP' }, { v: `${acc}%`, l: ko(nl) ? '정확도' : 'Accuracy' }, { v: `${d.newWords.length}`, l: ko(nl) ? '새 단어' : 'New words' }].map((x) => (
+            <Card style={{ flex: 1, marginHorizontal: 4, padding: 12, alignItems: 'center' }}>
+              <CountUp to={tally.xp + reward.bonus} prefix="+" style={{ fontSize: 24, fontWeight: '800', color: C.text }} />
+              <Text style={{ fontSize: 12, color: C.sub }}>XP</Text>
+            </Card>
+            {[{ v: `${acc}%`, l: ko(nl) ? '정확도' : 'Accuracy' }, { v: `${d.newWords.length}`, l: ko(nl) ? '새 단어' : 'New words' }].map((x) => (
               <Card key={x.l} style={{ flex: 1, marginHorizontal: 4, padding: 12, alignItems: 'center' }}>
                 <Text style={{ fontSize: 24, fontWeight: '800', color: C.text }}>{x.v}</Text>
                 <Text style={{ fontSize: 12, color: C.sub }}>{x.l}</Text>
@@ -599,6 +604,49 @@ const WM_SOON = 3; // placeholder weeks shown after the last one with content
 export function firstOpenDay(p: Pack, st: ReturnType<typeof courseState>, wk: number): PDay | null {
   const days = daysOfWeek(p, wk);
   return days.find((x) => st.isOpen(x) && !st.doneSet.has(x.id)) ?? days.find((x) => st.isOpen(x)) ?? null;
+}
+
+/** A number that counts up from 0 to `to`, for the XP on the finish screen. */
+function CountUp({ to, prefix = '', style }: { to: number; prefix?: string; style: object }) {
+  const v = useRef(new Animated.Value(0)).current;
+  const [shown, setShown] = useState(0);
+  useEffect(() => {
+    const id = v.addListener(({ value }) => setShown(Math.round(value)));
+    const run = Animated.timing(v, { toValue: to, duration: 1100, useNativeDriver: false });
+    run.start();
+    return () => { v.removeListener(id); run.stop(); };
+  }, [to, v]);
+  return <Text style={style}>{prefix}{shown}</Text>;
+}
+
+const BURST_COLORS = ['#F7836F', '#FDB07E', '#F3C969', '#7CC4A4', '#8FB8F0', '#E98BB5'];
+/** Confetti: dots fly out from the centre and fade, once, when the finish screen opens. */
+function Burst() {
+  const dots = useRef(Array.from({ length: 22 }, (_, i) => ({
+    angle: (i / 22) * Math.PI * 2 + Math.random() * 0.4,
+    dist: 90 + Math.random() * 90,
+    color: BURST_COLORS[i % BURST_COLORS.length],
+    t: new Animated.Value(0),
+  }))).current;
+  useEffect(() => {
+    const anims = dots.map((d, i) => Animated.timing(d.t, { toValue: 1, duration: 900, delay: i * 12, useNativeDriver: true }));
+    Animated.parallel(anims).start();
+  }, [dots]);
+  return (
+    <View pointerEvents="none" style={{ position: 'absolute', left: 0, right: 0, top: 80, alignItems: 'center' }}>
+      {dots.map((d, i) => (
+        <Animated.View key={i} style={{
+          position: 'absolute', width: 9, height: 9, borderRadius: 5, backgroundColor: d.color,
+          opacity: d.t.interpolate({ inputRange: [0, 0.7, 1], outputRange: [1, 1, 0] }),
+          transform: [
+            { translateX: d.t.interpolate({ inputRange: [0, 1], outputRange: [0, Math.cos(d.angle) * d.dist] }) },
+            { translateY: d.t.interpolate({ inputRange: [0, 1], outputRange: [0, Math.sin(d.angle) * d.dist] }) },
+            { scale: d.t.interpolate({ inputRange: [0, 0.3, 1], outputRange: [0.4, 1.2, 0.6] }) },
+          ],
+        }} />
+      ))}
+    </View>
+  );
 }
 
 /** Gently breathes while `on` is true, like the current step on the lesson path. */
