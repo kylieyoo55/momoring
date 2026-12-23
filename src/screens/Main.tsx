@@ -73,7 +73,18 @@ export function HomeScreen() {
       <ScrollView contentContainerStyle={{ paddingBottom: 24 }} showsVerticalScrollIndicator={false}>
         {/* hero */}
         <LinearGradient colors={[C.headerFrom, C.headerTo]} style={{ paddingTop: ins.top, borderBottomLeftRadius: 28, borderBottomRightRadius: 28, overflow: 'hidden' }}>
-          <Mascot k={L.img.home} width={Math.min(winW, 640)} bob={false} style={{ marginTop: L.img.home === 'zh_home_wide' || L.img.home === 'zh_home_3d' ? -6 : -30 }} />
+          {L.img.home === 'zh_home_3d' ? (
+            // Panda 1.5x and centred. Sized from the header's own width (percentages), so it matches the real
+            // screen width. In the image the face centre is ~49% across and ~52% down, so the picture is
+            // 150% wide and shifted so that point lands in the middle of the box.
+            <View style={{ width: '100%', aspectRatio: IMG.zh_home_3d.ar, overflow: 'hidden', marginTop: -6 }}>
+              <View style={{ position: 'absolute', left: '-23.5%', top: '-24%', width: '150%' }}>
+                <Img k="zh_home_3d" width="100%" />
+              </View>
+            </View>
+          ) : (
+            <Mascot k={L.img.home} width={Math.min(winW, 640)} bob={false} style={{ marginTop: L.img.home === 'zh_home_wide' ? -6 : -30 }} />
+          )}
           <LinearGradient colors={['rgba(243,111,112,0)', 'rgba(243,111,112,0.55)']} style={{ position: 'absolute', left: 0, right: 0, bottom: 0, height: 45 }} />
           <View style={{ position: 'absolute', top: ins.top + 10, left: 16, right: 16, flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' }}>
             <View style={{ flexDirection: 'row', alignItems: 'center', backgroundColor: 'rgba(255,255,255,0.35)', borderRadius: 16, paddingHorizontal: 11, paddingVertical: 5 }}>

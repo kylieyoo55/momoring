@@ -6,6 +6,7 @@
 // 2 sentence builds, 1 fill-in, 1 dialogue and 2 speaking lines.
 import type { Build, Fill, G, Phrase, Speak, Unit, Word } from '../content';
 import { type Lesson, ZH_BASICS } from './zh-basics';
+import { HSK2 } from './zh-hsk2';
 
 const g = (en: string, ko: string): G => ({ en, ko });
 const pos = {
@@ -538,4 +539,5 @@ const basics = ZH_BASICS.map(({ id, ...l }, i): Unit => ({ ...l, id: id ?? `basi
 const lessons = (prefix: string, ls: Lesson[]) => ls.map((l, i): Unit => ({ ...l, id: `${prefix}${i + 1}`, label: `Lesson ${i + 1}` }));
 
 export const ZH_SPEAK: Unit[] = [...basics, ...lessons('ge_l', SPEAK)];
-export const ZH_EXAM: Unit[] = [...basics, ...lessons('hsk_l', EXAM)];
+const hsk2: Unit[] = HSK2.map((l, i): Unit => ({ ...l, id: `hsk2_l${i + 1}`, label: `HSK 2 · Lesson ${i + 1}` }));
+export const ZH_EXAM: Unit[] = [...basics, ...lessons('hsk_l', EXAM), ...hsk2];

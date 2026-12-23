@@ -95,14 +95,37 @@ function Choices({ opts, answer, locked, picked, onPick }: { opts: { title: stri
 function Builder({ blocks, answer, locked, onDone, nl, show }: { blocks: Tok[]; answer: string[]; locked: boolean; onDone: (ok: boolean) => void; nl: NL; show: (t: Tok) => React.ReactNode }) {
   const [order] = useState(() => shuffle(blocks.map((_, i) => i)));
   const [chosen, setChosen] = useState<number[]>([]);
+  // Where the next block goes: a gap index in `chosen` (0 = before the first block). null = at the end.
+  const [at, setAt] = useState<number | null>(null);
+  const insertAt = (i: number) => {
+    const pos = at ?? chosen.length;
+    setChosen([...chosen.slice(0, pos), i, ...chosen.slice(pos)]);
+    setAt(at === null ? null : pos + 1);
+  };
+  const removeAt = (k: number) => { setChosen(chosen.filter((_, x) => x !== k)); setAt(null); };
+  // Thin tap target before each block and at the end; the coral bar shows where the next block will land.
+  const Gap = ({ k }: { k: number }) => {
+    const on = at === k || (at === null && k === chosen.length);
+    return (
+      <Pressable onPress={locked ? undefined : () => setAt(k === chosen.length ? null : k)} hitSlop={6} style={{ width: 10, height: 44, marginBottom: 8, alignItems: 'center', justifyContent: 'center' }}>
+        <View style={{ width: 3, height: 34, borderRadius: 2, backgroundColor: on && !locked ? C.coral : 'transparent' }} />
+      </Pressable>
+    );
+  };
   return (
     <>
-      <View style={{ minHeight: 64, borderBottomWidth: 1.5, borderColor: C.line, flexDirection: 'row', flexWrap: 'wrap', paddingBottom: 6, marginBottom: 14 }}>
-        {chosen.map((i) => <Tap key={i} onPress={locked ? undefined : () => setChosen(chosen.filter((x) => x !== i))} style={{ marginRight: 8, marginBottom: 8 }}><View style={{ backgroundColor: '#FCDCD5', borderRadius: 12, paddingHorizontal: 12, paddingVertical: 6, alignItems: 'center' }}>{show(blocks[i])}</View></Tap>)}
+      <View style={{ minHeight: 64, borderBottomWidth: 1.5, borderColor: C.line, flexDirection: 'row', flexWrap: 'wrap', alignItems: 'flex-start', paddingBottom: 6, marginBottom: 14 }}>
+        {chosen.map((i, k) => (
+          <React.Fragment key={`${i}-${k}`}>
+            <Gap k={k} />
+            <Tap onPress={locked ? undefined : () => removeAt(k)} style={{ marginRight: 2, marginBottom: 8 }}><View style={{ backgroundColor: '#FCDCD5', borderRadius: 12, paddingHorizontal: 12, paddingVertical: 6, alignItems: 'center' }}>{show(blocks[i])}</View></Tap>
+          </React.Fragment>
+        ))}
+        <Gap k={chosen.length} />
       </View>
       <View style={{ flexDirection: 'row', flexWrap: 'wrap', justifyContent: 'center' }}>
         {order.map((i) => (
-          <Tap key={i} onPress={locked || chosen.includes(i) ? undefined : () => setChosen([...chosen, i])} style={{ marginRight: 8, marginBottom: 8 }}>
+          <Tap key={i} onPress={locked || chosen.includes(i) ? undefined : () => insertAt(i)} style={{ marginRight: 8, marginBottom: 8 }}>
             <View style={{ backgroundColor: chosen.includes(i) ? '#F4EEEC' : '#fff', borderWidth: 1.5, borderColor: C.line, borderRadius: 12, paddingHorizontal: 12, paddingVertical: 6, alignItems: 'center', opacity: chosen.includes(i) ? 0.25 : 1 }}>{show(blocks[i])}</View>
           </Tap>
         ))}
@@ -261,7 +284,10 @@ function QuizView(props: QProps) {
       const s = p.sentences[q.sentence as string];
       return (
         <>
-          <Prompt label={ko(nl) ? '순서대로 문장을 만드세요' : 'Put the words in order'}><Text style={{ fontSize: 19, fontWeight: '700', color: C.text, textAlign: 'center' }}>{(q.prompt as { meaning: G }).meaning[nl]}</Text></Prompt>
+          <Prompt label={ko(nl) ? '순서대로 문장을 만드세요' : 'Put the words in order'}>
+            <Text style={{ fontSize: 19, fontWeight: '700', color: C.text, textAlign: 'center' }}>{(q.prompt as { meaning: G }).meaning[nl]}</Text>
+            <View style={{ marginTop: 8 }}><SpeakerBtn onPress={() => say(s.hanzi, TTS)} /></View>
+          </Prompt>
           <Builder blocks={q.blocks as Tok[]} answer={q.answer as string[]} locked={locked} nl={nl} show={(t) => <><Text style={{ fontSize: 19, fontWeight: '700', color: C.text }}>{t.t}</Text><Text style={{ fontSize: 11, color: C.sub }}>{t.p}</Text></>} onDone={(ok) => { say(s.hanzi, TTS); onAnswer(ok, `${s.hanzi} ${s.pinyin}`); }} />
         </>
       );
