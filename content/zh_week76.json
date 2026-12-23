@@ -6383,6 +6383,40 @@
      ],
      "answer": 1,
      "xp": 10
+    },
+    {
+     "id": "zh-w76d6-match",
+     "type": "match_pairs",
+     "pairs": [
+      {
+       "word": "zh-w76d1-1",
+       "hanzi": "天气预报",
+       "pinyin": "tiānqìyùbào",
+       "meaning": {
+        "ko": "일기예보",
+        "en": "weather forecast"
+       }
+      },
+      {
+       "word": "zh-w76d2-1",
+       "hanzi": "刮风",
+       "pinyin": "guāfēng",
+       "meaning": {
+        "ko": "바람이 불다",
+        "en": "be windy"
+       }
+      },
+      {
+       "word": "zh-w76d3-1",
+       "hanzi": "台风",
+       "pinyin": "táifēng",
+       "meaning": {
+        "ko": "태풍",
+        "en": "typhoon"
+       }
+      }
+     ],
+     "xp": 15
     }
    ],
    "shadowing": {
@@ -6430,6 +6464,7 @@
        "block": "mini_mock",
        "minutes": 60,
        "quizzes": [
+        "zh-w76d6-match",
         "zh-q10761",
         "zh-q10762",
         "zh-q10763",
@@ -6476,7 +6511,9 @@
        "block": "story_mission",
        "minutes": 60,
        "mission": "zh-m76",
-       "quizzes": []
+       "quizzes": [
+        "zh-w76d6-match"
+       ]
       },
       {
        "block": "review",

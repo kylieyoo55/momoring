@@ -5772,6 +5772,40 @@
      ],
      "answer": 3,
      "xp": 10
+    },
+    {
+     "id": "zh-w19d6-match",
+     "type": "match_pairs",
+     "pairs": [
+      {
+       "word": "zh-w19d1-1",
+       "hanzi": "公交车",
+       "pinyin": "gōngjiāochē",
+       "meaning": {
+        "ko": "버스",
+        "en": "bus"
+       }
+      },
+      {
+       "word": "zh-w19d2-1",
+       "hanzi": "长",
+       "pinyin": "cháng",
+       "meaning": {
+        "ko": "길다",
+        "en": "long"
+       }
+      },
+      {
+       "word": "zh-w19d3-1",
+       "hanzi": "红",
+       "pinyin": "hóng",
+       "meaning": {
+        "ko": "빨갛다",
+        "en": "red"
+       }
+      }
+     ],
+     "xp": 15
     }
    ],
    "shadowing": {
@@ -5819,6 +5853,7 @@
        "block": "mini_mock",
        "minutes": 60,
        "quizzes": [
+        "zh-w19d6-match",
         "zh-q2721",
         "zh-q2722",
         "zh-q2723",
@@ -5865,7 +5900,9 @@
        "block": "story_mission",
        "minutes": 60,
        "mission": "zh-m19",
-       "quizzes": []
+       "quizzes": [
+        "zh-w19d6-match"
+       ]
       },
       {
        "block": "review",

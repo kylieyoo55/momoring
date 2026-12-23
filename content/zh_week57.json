@@ -6295,6 +6295,40 @@
      ],
      "answer": 3,
      "xp": 10
+    },
+    {
+     "id": "zh-w57d6-match",
+     "type": "match_pairs",
+     "pairs": [
+      {
+       "word": "zh-w57d1-1",
+       "hanzi": "有空",
+       "pinyin": "yǒukòng",
+       "meaning": {
+        "ko": "시간이 있다",
+        "en": "be free"
+       }
+      },
+      {
+       "word": "zh-w57d2-1",
+       "hanzi": "推迟",
+       "pinyin": "tuīchí",
+       "meaning": {
+        "ko": "미루다, 연기하다",
+        "en": "postpone"
+       }
+      },
+      {
+       "word": "zh-w57d3-1",
+       "hanzi": "提醒",
+       "pinyin": "tíxǐng",
+       "meaning": {
+        "ko": "일깨우다, 알려 주다",
+        "en": "remind"
+       }
+      }
+     ],
+     "xp": 15
     }
    ],
    "shadowing": {
@@ -6342,6 +6376,7 @@
        "block": "mini_mock",
        "minutes": 60,
        "quizzes": [
+        "zh-w57d6-match",
         "zh-q8101",
         "zh-q8102",
         "zh-q8103",
@@ -6388,7 +6423,9 @@
        "block": "story_mission",
        "minutes": 60,
        "mission": "zh-m57",
-       "quizzes": []
+       "quizzes": [
+        "zh-w57d6-match"
+       ]
       },
       {
        "block": "review",

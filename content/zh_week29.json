@@ -5706,6 +5706,40 @@
      ],
      "answer": 3,
      "xp": 10
+    },
+    {
+     "id": "zh-w29d6-match",
+     "type": "match_pairs",
+     "pairs": [
+      {
+       "word": "zh-w29d1-1",
+       "hanzi": "预订",
+       "pinyin": "yùdìng",
+       "meaning": {
+        "ko": "예약하다",
+        "en": "book"
+       }
+      },
+      {
+       "word": "zh-w29d2-1",
+       "hanzi": "入住",
+       "pinyin": "rùzhù",
+       "meaning": {
+        "ko": "투숙하다",
+        "en": "check in"
+       }
+      },
+      {
+       "word": "zh-w29d3-1",
+       "hanzi": "安静",
+       "pinyin": "ānjìng",
+       "meaning": {
+        "ko": "조용하다",
+        "en": "quiet"
+       }
+      }
+     ],
+     "xp": 15
     }
    ],
    "shadowing": {
@@ -5753,6 +5787,7 @@
        "block": "mini_mock",
        "minutes": 60,
        "quizzes": [
+        "zh-w29d6-match",
         "zh-q4181",
         "zh-q4182",
         "zh-q4183",
@@ -5799,7 +5834,9 @@
        "block": "story_mission",
        "minutes": 60,
        "mission": "zh-m29",
-       "quizzes": []
+       "quizzes": [
+        "zh-w29d6-match"
+       ]
       },
       {
        "block": "review",

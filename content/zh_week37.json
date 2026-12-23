@@ -5926,6 +5926,40 @@
      ],
      "answer": 1,
      "xp": 10
+    },
+    {
+     "id": "zh-w37d6-match",
+     "type": "match_pairs",
+     "pairs": [
+      {
+       "word": "zh-w37d1-1",
+       "hanzi": "天气",
+       "pinyin": "tiānqì",
+       "meaning": {
+        "ko": "날씨",
+        "en": "weather"
+       }
+      },
+      {
+       "word": "zh-w37d2-1",
+       "hanzi": "季节",
+       "pinyin": "jìjié",
+       "meaning": {
+        "ko": "계절",
+        "en": "season"
+       }
+      },
+      {
+       "word": "zh-w37d3-1",
+       "hanzi": "穿",
+       "pinyin": "chuān",
+       "meaning": {
+        "ko": "입다",
+        "en": "wear"
+       }
+      }
+     ],
+     "xp": 15
     }
    ],
    "shadowing": {
@@ -5973,6 +6007,7 @@
        "block": "mini_mock",
        "minutes": 60,
        "quizzes": [
+        "zh-w37d6-match",
         "zh-q5301",
         "zh-q5302",
         "zh-q5303",
@@ -6019,7 +6054,9 @@
        "block": "story_mission",
        "minutes": 60,
        "mission": "zh-m37",
-       "quizzes": []
+       "quizzes": [
+        "zh-w37d6-match"
+       ]
       },
       {
        "block": "review",

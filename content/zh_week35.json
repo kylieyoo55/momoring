@@ -5776,6 +5776,40 @@
      ],
      "answer": 2,
      "xp": 10
+    },
+    {
+     "id": "zh-w35d6-match",
+     "type": "match_pairs",
+     "pairs": [
+      {
+       "word": "zh-w35d1-1",
+       "hanzi": "画",
+       "pinyin": "huà",
+       "meaning": {
+        "ko": "그림",
+        "en": "painting, drawing"
+       }
+      },
+      {
+       "word": "zh-w35d2-1",
+       "hanzi": "音乐",
+       "pinyin": "yīnyuè",
+       "meaning": {
+        "ko": "음악",
+        "en": "music"
+       }
+      },
+      {
+       "word": "zh-w35d3-1",
+       "hanzi": "钢琴",
+       "pinyin": "gāngqín",
+       "meaning": {
+        "ko": "피아노",
+        "en": "piano"
+       }
+      }
+     ],
+     "xp": 15
     }
    ],
    "shadowing": {
@@ -5823,6 +5857,7 @@
        "block": "mini_mock",
        "minutes": 60,
        "quizzes": [
+        "zh-w35d6-match",
         "zh-q5021",
         "zh-q5022",
         "zh-q5023",
@@ -5869,7 +5904,9 @@
        "block": "story_mission",
        "minutes": 60,
        "mission": "zh-m35",
-       "quizzes": []
+       "quizzes": [
+        "zh-w35d6-match"
+       ]
       },
       {
        "block": "review",

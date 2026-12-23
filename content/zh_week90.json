@@ -6669,6 +6669,40 @@
      ],
      "answer": 1,
      "xp": 10
+    },
+    {
+     "id": "zh-w90d6-match",
+     "type": "match_pairs",
+     "pairs": [
+      {
+       "word": "zh-w90d1-1",
+       "hanzi": "朝代",
+       "pinyin": "cháodài",
+       "meaning": {
+        "ko": "왕조",
+        "en": "dynasty"
+       }
+      },
+      {
+       "word": "zh-w90d2-1",
+       "hanzi": "孔子",
+       "pinyin": "Kǒngzǐ",
+       "meaning": {
+        "ko": "공자",
+        "en": "Confucius"
+       }
+      },
+      {
+       "word": "zh-w90d3-1",
+       "hanzi": "造纸",
+       "pinyin": "zàozhǐ",
+       "meaning": {
+        "ko": "제지(종이 만들기)",
+        "en": "papermaking"
+       }
+      }
+     ],
+     "xp": 15
     }
    ],
    "shadowing": {
@@ -6716,6 +6750,7 @@
        "block": "mini_mock",
        "minutes": 60,
        "quizzes": [
+        "zh-w90d6-match",
         "zh-q12721",
         "zh-q12722",
         "zh-q12723",
@@ -6762,7 +6797,9 @@
        "block": "story_mission",
        "minutes": 60,
        "mission": "zh-m90",
-       "quizzes": []
+       "quizzes": [
+        "zh-w90d6-match"
+       ]
       },
       {
        "block": "review",

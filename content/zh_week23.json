@@ -5567,6 +5567,40 @@
      ],
      "answer": 2,
      "xp": 10
+    },
+    {
+     "id": "zh-w23d6-match",
+     "type": "match_pairs",
+     "pairs": [
+      {
+       "word": "zh-w23d1-1",
+       "hanzi": "钱",
+       "pinyin": "qián",
+       "meaning": {
+        "ko": "돈",
+        "en": "money"
+       }
+      },
+      {
+       "word": "zh-w23d2-1",
+       "hanzi": "结账",
+       "pinyin": "jiézhàng",
+       "meaning": {
+        "ko": "계산하다",
+        "en": "pay the bill"
+       }
+      },
+      {
+       "word": "zh-w23d3-1",
+       "hanzi": "找",
+       "pinyin": "zhǎo",
+       "meaning": {
+        "ko": "거스름돈을 주다",
+        "en": "give change"
+       }
+      }
+     ],
+     "xp": 15
     }
    ],
    "shadowing": {
@@ -5614,6 +5648,7 @@
        "block": "mini_mock",
        "minutes": 60,
        "quizzes": [
+        "zh-w23d6-match",
         "zh-q3281",
         "zh-q3282",
         "zh-q3283",
@@ -5660,7 +5695,9 @@
        "block": "story_mission",
        "minutes": 60,
        "mission": "zh-m23",
-       "quizzes": []
+       "quizzes": [
+        "zh-w23d6-match"
+       ]
       },
       {
        "block": "review",

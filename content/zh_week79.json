@@ -6547,6 +6547,40 @@
      ],
      "answer": 1,
      "xp": 10
+    },
+    {
+     "id": "zh-w79d6-match",
+     "type": "match_pairs",
+     "pairs": [
+      {
+       "word": "zh-w79d1-1",
+       "hanzi": "茶叶",
+       "pinyin": "cháyè",
+       "meaning": {
+        "ko": "찻잎",
+        "en": "tea leaves"
+       }
+      },
+      {
+       "word": "zh-w79d2-1",
+       "hanzi": "书法",
+       "pinyin": "shūfǎ",
+       "meaning": {
+        "ko": "서예",
+        "en": "calligraphy"
+       }
+      },
+      {
+       "word": "zh-w79d3-1",
+       "hanzi": "京剧",
+       "pinyin": "jīngjù",
+       "meaning": {
+        "ko": "경극",
+        "en": "Peking opera"
+       }
+      }
+     ],
+     "xp": 15
     }
    ],
    "shadowing": {
@@ -6594,6 +6628,7 @@
        "block": "mini_mock",
        "minutes": 60,
        "quizzes": [
+        "zh-w79d6-match",
         "zh-q11181",
         "zh-q11182",
         "zh-q11183",
@@ -6640,7 +6675,9 @@
        "block": "story_mission",
        "minutes": 60,
        "mission": "zh-m79",
-       "quizzes": []
+       "quizzes": [
+        "zh-w79d6-match"
+       ]
       },
       {
        "block": "review",

@@ -6551,6 +6551,40 @@
      ],
      "answer": 3,
      "xp": 10
+    },
+    {
+     "id": "zh-w70d6-match",
+     "type": "match_pairs",
+     "pairs": [
+      {
+       "word": "zh-w70d1-1",
+       "hanzi": "账号",
+       "pinyin": "zhànghào",
+       "meaning": {
+        "ko": "계정, 아이디",
+        "en": "account"
+       }
+      },
+      {
+       "word": "zh-w70d2-1",
+       "hanzi": "朋友圈",
+       "pinyin": "péngyouquān",
+       "meaning": {
+        "ko": "모멘트(위챗 피드)",
+        "en": "WeChat Moments"
+       }
+      },
+      {
+       "word": "zh-w70d3-1",
+       "hanzi": "关注",
+       "pinyin": "guānzhù",
+       "meaning": {
+        "ko": "팔로우하다, 관심을 갖다",
+        "en": "follow"
+       }
+      }
+     ],
+     "xp": 15
     }
    ],
    "shadowing": {
@@ -6598,6 +6632,7 @@
        "block": "mini_mock",
        "minutes": 60,
        "quizzes": [
+        "zh-w70d6-match",
         "zh-q9921",
         "zh-q9922",
         "zh-q9923",
@@ -6644,7 +6679,9 @@
        "block": "story_mission",
        "minutes": 60,
        "mission": "zh-m70",
-       "quizzes": []
+       "quizzes": [
+        "zh-w70d6-match"
+       ]
       },
       {
        "block": "review",

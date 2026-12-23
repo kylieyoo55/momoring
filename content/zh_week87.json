@@ -6534,6 +6534,40 @@
      ],
      "answer": 2,
      "xp": 10
+    },
+    {
+     "id": "zh-w87d6-match",
+     "type": "match_pairs",
+     "pairs": [
+      {
+       "word": "zh-w87d1-1",
+       "hanzi": "外卖",
+       "pinyin": "wàimài",
+       "meaning": {
+        "ko": "배달 음식",
+        "en": "takeaway, delivery food"
+       }
+      },
+      {
+       "word": "zh-w87d2-1",
+       "hanzi": "备注",
+       "pinyin": "bèizhù",
+       "meaning": {
+        "ko": "요청사항, 메모",
+        "en": "note, remark"
+       }
+      },
+      {
+       "word": "zh-w87d3-1",
+       "hanzi": "骑手",
+       "pinyin": "qíshǒu",
+       "meaning": {
+        "ko": "배달 기사",
+        "en": "delivery rider"
+       }
+      }
+     ],
+     "xp": 15
     }
    ],
    "shadowing": {
@@ -6581,6 +6615,7 @@
        "block": "mini_mock",
        "minutes": 60,
        "quizzes": [
+        "zh-w87d6-match",
         "zh-q12301",
         "zh-q12302",
         "zh-q12303",
@@ -6627,7 +6662,9 @@
        "block": "story_mission",
        "minutes": 60,
        "mission": "zh-m87",
-       "quizzes": []
+       "quizzes": [
+        "zh-w87d6-match"
+       ]
       },
       {
        "block": "review",

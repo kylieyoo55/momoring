@@ -5933,6 +5933,40 @@
      ],
      "answer": 1,
      "xp": 10
+    },
+    {
+     "id": "zh-w41d6-match",
+     "type": "match_pairs",
+     "pairs": [
+      {
+       "word": "zh-w41d1-1",
+       "hanzi": "搬家",
+       "pinyin": "bānjiā",
+       "meaning": {
+        "ko": "이사하다",
+        "en": "move house"
+       }
+      },
+      {
+       "word": "zh-w41d2-1",
+       "hanzi": "帮",
+       "pinyin": "bāng",
+       "meaning": {
+        "ko": "돕다",
+        "en": "help"
+       }
+      },
+      {
+       "word": "zh-w41d3-1",
+       "hanzi": "邻居",
+       "pinyin": "línjū",
+       "meaning": {
+        "ko": "이웃",
+        "en": "neighbour"
+       }
+      }
+     ],
+     "xp": 15
     }
    ],
    "shadowing": {
@@ -5980,6 +6014,7 @@
        "block": "mini_mock",
        "minutes": 60,
        "quizzes": [
+        "zh-w41d6-match",
         "zh-q5861",
         "zh-q5862",
         "zh-q5863",
@@ -6026,7 +6061,9 @@
        "block": "story_mission",
        "minutes": 60,
        "mission": "zh-m41",
-       "quizzes": []
+       "quizzes": [
+        "zh-w41d6-match"
+       ]
       },
       {
        "block": "review",

@@ -5573,6 +5573,40 @@
      ],
      "answer": 2,
      "xp": 10
+    },
+    {
+     "id": "zh-w2d6-match",
+     "type": "match_pairs",
+     "pairs": [
+      {
+       "word": "zh-w2d1-1",
+       "hanzi": "叫",
+       "pinyin": "jiào",
+       "meaning": {
+        "ko": "~라고 부르다",
+        "en": "to be called"
+       }
+      },
+      {
+       "word": "zh-w2d2-1",
+       "hanzi": "中国",
+       "pinyin": "Zhōngguó",
+       "meaning": {
+        "ko": "중국",
+        "en": "China"
+       }
+      },
+      {
+       "word": "zh-w2d3-1",
+       "hanzi": "学生",
+       "pinyin": "xuéshen",
+       "meaning": {
+        "ko": "학생",
+        "en": "student"
+       }
+      }
+     ],
+     "xp": 15
     }
    ],
    "shadowing": {
@@ -5620,6 +5654,7 @@
        "block": "mini_mock",
        "minutes": 60,
        "quizzes": [
+        "zh-w2d6-match",
         "zh-q0241",
         "zh-q0242",
         "zh-q0243",
@@ -5666,7 +5701,9 @@
        "block": "story_mission",
        "minutes": 60,
        "mission": "zh-m2",
-       "quizzes": []
+       "quizzes": [
+        "zh-w2d6-match"
+       ]
       },
       {
        "block": "review",

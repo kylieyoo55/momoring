@@ -6481,6 +6481,40 @@
      ],
      "answer": 1,
      "xp": 10
+    },
+    {
+     "id": "zh-w73d6-match",
+     "type": "match_pairs",
+     "pairs": [
+      {
+       "word": "zh-w73d1-1",
+       "hanzi": "零花钱",
+       "pinyin": "línghuāqián",
+       "meaning": {
+        "ko": "용돈",
+        "en": "pocket money"
+       }
+      },
+      {
+       "word": "zh-w73d2-1",
+       "hanzi": "预算",
+       "pinyin": "yùsuàn",
+       "meaning": {
+        "ko": "예산",
+        "en": "budget"
+       }
+      },
+      {
+       "word": "zh-w73d3-1",
+       "hanzi": "物价",
+       "pinyin": "wùjià",
+       "meaning": {
+        "ko": "물가",
+        "en": "prices (cost of living)"
+       }
+      }
+     ],
+     "xp": 15
     }
    ],
    "shadowing": {
@@ -6528,6 +6562,7 @@
        "block": "mini_mock",
        "minutes": 60,
        "quizzes": [
+        "zh-w73d6-match",
         "zh-q10341",
         "zh-q10342",
         "zh-q10343",
@@ -6574,7 +6609,9 @@
        "block": "story_mission",
        "minutes": 60,
        "mission": "zh-m73",
-       "quizzes": []
+       "quizzes": [
+        "zh-w73d6-match"
+       ]
       },
       {
        "block": "review",

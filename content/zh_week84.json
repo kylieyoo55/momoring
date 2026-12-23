@@ -6593,6 +6593,40 @@
      ],
      "answer": 3,
      "xp": 10
+    },
+    {
+     "id": "zh-w84d6-match",
+     "type": "match_pairs",
+     "pairs": [
+      {
+       "word": "zh-w84d1-1",
+       "hanzi": "落",
+       "pinyin": "là",
+       "meaning": {
+        "ko": "두고 오다, 빠뜨리다",
+        "en": "leave behind"
+       }
+      },
+      {
+       "word": "zh-w84d2-1",
+       "hanzi": "派出所",
+       "pinyin": "pàichūsuǒ",
+       "meaning": {
+        "ko": "파출소",
+        "en": "police station"
+       }
+      },
+      {
+       "word": "zh-w84d3-1",
+       "hanzi": "身份证",
+       "pinyin": "shēnfènzhèng",
+       "meaning": {
+        "ko": "신분증",
+        "en": "ID card"
+       }
+      }
+     ],
+     "xp": 15
     }
    ],
    "shadowing": {
@@ -6640,6 +6674,7 @@
        "block": "mini_mock",
        "minutes": 60,
        "quizzes": [
+        "zh-w84d6-match",
         "zh-q11881",
         "zh-q11882",
         "zh-q11883",
@@ -6686,7 +6721,9 @@
        "block": "story_mission",
        "minutes": 60,
        "mission": "zh-m84",
-       "quizzes": []
+       "quizzes": [
+        "zh-w84d6-match"
+       ]
       },
       {
        "block": "review",

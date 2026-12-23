@@ -6055,6 +6055,40 @@
      ],
      "answer": 0,
      "xp": 10
+    },
+    {
+     "id": "zh-w54d6-match",
+     "type": "match_pairs",
+     "pairs": [
+      {
+       "word": "zh-w54d1-1",
+       "hanzi": "性格",
+       "pinyin": "xìnggé",
+       "meaning": {
+        "ko": "성격",
+        "en": "personality"
+       }
+      },
+      {
+       "word": "zh-w54d2-1",
+       "hanzi": "友好",
+       "pinyin": "yǒuhǎo",
+       "meaning": {
+        "ko": "우호적이다, 친절하다",
+        "en": "friendly"
+       }
+      },
+      {
+       "word": "zh-w54d3-1",
+       "hanzi": "脾气",
+       "pinyin": "píqi",
+       "meaning": {
+        "ko": "성질, 성미",
+        "en": "temper"
+       }
+      }
+     ],
+     "xp": 15
     }
    ],
    "shadowing": {
@@ -6102,6 +6136,7 @@
        "block": "mini_mock",
        "minutes": 60,
        "quizzes": [
+        "zh-w54d6-match",
         "zh-q7681",
         "zh-q7682",
         "zh-q7683",
@@ -6148,7 +6183,9 @@
        "block": "story_mission",
        "minutes": 60,
        "mission": "zh-m54",
-       "quizzes": []
+       "quizzes": [
+        "zh-w54d6-match"
+       ]
       },
       {
        "block": "review",

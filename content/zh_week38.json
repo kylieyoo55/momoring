@@ -5710,6 +5710,40 @@
      ],
      "answer": 3,
      "xp": 10
+    },
+    {
+     "id": "zh-w38d6-match",
+     "type": "match_pairs",
+     "pairs": [
+      {
+       "word": "zh-w38d1-1",
+       "hanzi": "节日",
+       "pinyin": "jiérì",
+       "meaning": {
+        "ko": "명절, 기념일",
+        "en": "holiday, festival"
+       }
+      },
+      {
+       "word": "zh-w38d2-1",
+       "hanzi": "礼物",
+       "pinyin": "lǐwù",
+       "meaning": {
+        "ko": "선물",
+        "en": "gift"
+       }
+      },
+      {
+       "word": "zh-w38d3-1",
+       "hanzi": "派对",
+       "pinyin": "pàiduì",
+       "meaning": {
+        "ko": "파티",
+        "en": "party"
+       }
+      }
+     ],
+     "xp": 15
     }
    ],
    "shadowing": {
@@ -5757,6 +5791,7 @@
        "block": "mini_mock",
        "minutes": 60,
        "quizzes": [
+        "zh-w38d6-match",
         "zh-q5441",
         "zh-q5442",
         "zh-q5443",
@@ -5803,7 +5838,9 @@
        "block": "story_mission",
        "minutes": 60,
        "mission": "zh-m38",
-       "quizzes": []
+       "quizzes": [
+        "zh-w38d6-match"
+       ]
       },
       {
        "block": "review",

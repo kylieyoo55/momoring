@@ -6022,6 +6022,40 @@
      ],
      "answer": 2,
      "xp": 10
+    },
+    {
+     "id": "zh-w46d6-match",
+     "type": "match_pairs",
+     "pairs": [
+      {
+       "word": "zh-w46d1-1",
+       "hanzi": "蔬菜",
+       "pinyin": "shūcài",
+       "meaning": {
+        "ko": "채소",
+        "en": "vegetables"
+       }
+      },
+      {
+       "word": "zh-w46d2-1",
+       "hanzi": "减肥",
+       "pinyin": "jiǎnféi",
+       "meaning": {
+        "ko": "다이어트하다",
+        "en": "lose weight, diet"
+       }
+      },
+      {
+       "word": "zh-w46d3-1",
+       "hanzi": "压力",
+       "pinyin": "yālì",
+       "meaning": {
+        "ko": "스트레스, 압박",
+        "en": "stress, pressure"
+       }
+      }
+     ],
+     "xp": 15
     }
    ],
    "shadowing": {
@@ -6069,6 +6103,7 @@
        "block": "mini_mock",
        "minutes": 60,
        "quizzes": [
+        "zh-w46d6-match",
         "zh-q6561",
         "zh-q6562",
         "zh-q6563",
@@ -6115,7 +6150,9 @@
        "block": "story_mission",
        "minutes": 60,
        "mission": "zh-m46",
-       "quizzes": []
+       "quizzes": [
+        "zh-w46d6-match"
+       ]
       },
       {
        "block": "review",

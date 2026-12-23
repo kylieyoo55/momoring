@@ -6251,6 +6251,40 @@
      ],
      "answer": 2,
      "xp": 10
+    },
+    {
+     "id": "zh-w56d6-match",
+     "type": "match_pairs",
+     "pairs": [
+      {
+       "word": "zh-w56d1-1",
+       "hanzi": "认为",
+       "pinyin": "rènwéi",
+       "meaning": {
+        "ko": "~라고 생각하다",
+        "en": "think, believe"
+       }
+      },
+      {
+       "word": "zh-w56d2-1",
+       "hanzi": "同意",
+       "pinyin": "tóngyì",
+       "meaning": {
+        "ko": "동의하다",
+        "en": "agree"
+       }
+      },
+      {
+       "word": "zh-w56d3-1",
+       "hanzi": "原因",
+       "pinyin": "yuányīn",
+       "meaning": {
+        "ko": "원인, 이유",
+        "en": "reason, cause"
+       }
+      }
+     ],
+     "xp": 15
     }
    ],
    "shadowing": {
@@ -6298,6 +6332,7 @@
        "block": "mini_mock",
        "minutes": 60,
        "quizzes": [
+        "zh-w56d6-match",
         "zh-q7961",
         "zh-q7962",
         "zh-q7963",
@@ -6344,7 +6379,9 @@
        "block": "story_mission",
        "minutes": 60,
        "mission": "zh-m56",
-       "quizzes": []
+       "quizzes": [
+        "zh-w56d6-match"
+       ]
       },
       {
        "block": "review",

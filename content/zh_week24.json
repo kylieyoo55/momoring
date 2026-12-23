@@ -5682,6 +5682,40 @@
      ],
      "answer": 0,
      "xp": 10
+    },
+    {
+     "id": "zh-w24d6-match",
+     "type": "match_pairs",
+     "pairs": [
+      {
+       "word": "zh-w24d1-1",
+       "hanzi": "做饭",
+       "pinyin": "zuòfàn",
+       "meaning": {
+        "ko": "밥을 짓다",
+        "en": "cook"
+       }
+      },
+      {
+       "word": "zh-w24d2-1",
+       "hanzi": "我家",
+       "pinyin": "wǒjiā",
+       "meaning": {
+        "ko": "우리 집",
+        "en": "our home"
+       }
+      },
+      {
+       "word": "zh-w24d3-1",
+       "hanzi": "大",
+       "pinyin": "dà",
+       "meaning": {
+        "ko": "크다",
+        "en": "big"
+       }
+      }
+     ],
+     "xp": 15
     }
    ],
    "shadowing": {
@@ -5729,6 +5763,7 @@
        "block": "mini_mock",
        "minutes": 60,
        "quizzes": [
+        "zh-w24d6-match",
         "zh-q3421",
         "zh-q3422",
         "zh-q3423",
@@ -5775,7 +5810,9 @@
        "block": "story_mission",
        "minutes": 60,
        "mission": "zh-m24",
-       "quizzes": []
+       "quizzes": [
+        "zh-w24d6-match"
+       ]
       },
       {
        "block": "review",

@@ -6766,6 +6766,40 @@
      ],
      "answer": 0,
      "xp": 10
+    },
+    {
+     "id": "zh-w92d6-match",
+     "type": "match_pairs",
+     "pairs": [
+      {
+       "word": "zh-w92d1-1",
+       "hanzi": "挑战",
+       "pinyin": "tiǎozhàn",
+       "meaning": {
+        "ko": "도전(하다)",
+        "en": "challenge"
+       }
+      },
+      {
+       "word": "zh-w92d2-1",
+       "hanzi": "放弃",
+       "pinyin": "fàngqì",
+       "meaning": {
+        "ko": "포기하다",
+        "en": "give up"
+       }
+      },
+      {
+       "word": "zh-w92d3-1",
+       "hanzi": "拖延",
+       "pinyin": "tuōyán",
+       "meaning": {
+        "ko": "미루다",
+        "en": "procrastinate"
+       }
+      }
+     ],
+     "xp": 15
     }
    ],
    "shadowing": {
@@ -6813,6 +6847,7 @@
        "block": "mini_mock",
        "minutes": 60,
        "quizzes": [
+        "zh-w92d6-match",
         "zh-q13001",
         "zh-q13002",
         "zh-q13003",
@@ -6859,7 +6894,9 @@
        "block": "story_mission",
        "minutes": 60,
        "mission": "zh-m92",
-       "quizzes": []
+       "quizzes": [
+        "zh-w92d6-match"
+       ]
       },
       {
        "block": "review",

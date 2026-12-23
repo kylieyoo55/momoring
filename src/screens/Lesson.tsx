@@ -24,6 +24,7 @@ type Ex = (
   | { k: 'fill' }
   | { k: 'build'; b: number; B?: Build }
   | { k: 'speak'; sp: number }
+  | { k: 'match' }
 ) & { u?: number }; // u: the course lesson the question comes from (skip test only)
 
 const wordQ = (w: number): Ex => ({ k: 'word', w, opts: shuffle([w, ...pickOthers(w, 3)]) });
@@ -49,9 +50,11 @@ function buildItems(step: number, mode: Mode, missed: number[], units: Unit[] | 
   if (mode === 'skip') return skipItems(units ?? [], target);
   if (mode === 'review') return (missed.length ? missed : [0, 1, 2, 3]).map(wordQ);
   if (mode === 'mock') return [listenQ(0), wordQ(1), wordQ(3), { k: 'build', b: 0 }, listenQ(2), wordQ(4), { k: 'fill' }, listenQ(3), wordQ(5), { k: 'build', b: 1 }];
+  const isHsk = (units?.[u]?.id ?? '').startsWith('hsk');
+  const matchStep: Ex[] = isHsk ? [{ k: 'match' }] : [];
   switch (step) {
     case 0: return [{ k: 'flash', w: 0 }, { k: 'flash', w: 1 }, { k: 'flash', w: 2 }, wordQ(0), wordQ(1), wordQ(2), { k: 'flash', w: 3 }, { k: 'flash', w: 4 }, { k: 'flash', w: 5 }, wordQ(3), wordQ(4), wordQ(5)];
-    case 1: return [listenQ(0), listenQ(2), ...shuffle([0, 1, 2, 3, 4, 5]).slice(0, 4).map(wordQ)];
+    case 1: return [listenQ(0), listenQ(2), ...shuffle([0, 1, 2, 3, 4, 5]).slice(0, 4).map(wordQ), ...matchStep];
     case 2: return [{ k: 'dialogue', opts: [0, 1, 2, 3] }, { k: 'fill' }];
     case 3: return lessonBuilds(L, (units ?? []).slice(0, u)).map((B, b) => ({ k: 'build', b, B }));
     case 4: return [{ k: 'speak', sp: 0 }, { k: 'speak', sp: 1 }];
@@ -61,7 +64,7 @@ function buildItems(step: number, mode: Mode, missed: number[], units: Unit[] | 
 
 /** Lesson test (step 6): share of correct answers needed to pass. */
 const PASS_PERCENT = 70;
-const XP: Record<Ex['k'], number> = { flash: 0, word: 10, listen: 10, dialogue: 10, fill: 15, build: 15, speak: 15 };
+const XP: Record<Ex['k'], number> = { flash: 0, word: 10, listen: 10, dialogue: 10, fill: 15, build: 15, speak: 15, match: 15 };
 
 /* ---------- shared chrome ---------- */
 type Chrome = { label: string; progress: number; lives: number; onClose: () => void };
@@ -218,6 +221,7 @@ export function LessonScreen({ step, mode = 'lesson', target = 0 }: { step: numb
     <View style={{ flex: 1, backgroundColor: C.bg, paddingTop: ins.top, overflow: 'hidden' }} key={`${seed}-${i}`}>
       {ex.k === 'flash' && <Flash {...p} w={ex.w} />}
       {ex.k === 'word' && <WordQuiz {...p} w={ex.w} opts={ex.opts} />}
+      {ex.k === 'match' && <MatchLesson {...p} />}
       {ex.k === 'listen' && <Listen {...p} a={ex.a} opts={ex.opts} />}
       {ex.k === 'dialogue' && <Dialogue {...p} opts={ex.opts} />}
       {ex.k === 'fill' && <FillBlank {...p} />}
@@ -313,6 +317,71 @@ function WordQuiz({ L, nl, chrome, w, opts, ok, report, next, footer }: P & { w:
               state={picked === null ? 'idle' : o === w ? 'correct' : picked === o ? 'wrong' : 'dim'}
               onPress={() => { if (picked !== null) return; setPicked(o); report(o === w, W.m[nl], w); }} />
           ))}
+        </View>
+      </Body>
+      {footer(<CTA label="Continue" disabled={ok === null} onPress={next} />)}
+    </>
+  );
+}
+
+/* match the meanings (your language) with the Chinese words (hanzi + pinyin) */
+function MatchLesson({ L, nl, chrome, ok, report, next, footer }: P) {
+  const n = Math.min(6, L.words.length);
+  const [left] = useState(() => shuffle(Array.from({ length: n }, (_, i) => i)));
+  const [right] = useState(() => shuffle(Array.from({ length: n }, (_, i) => i)));
+  const [sel, setSel] = useState<number | null>(null);
+  const [matched, setMatched] = useState<number[]>([]);
+  const [miss, setMiss] = useState(0);
+  const [bad, setBad] = useState<number | null>(null);
+  const pickRight = (w: number) => {
+    if (sel === null || ok !== null || matched.includes(w)) return;
+    if (w === sel) {
+      const m = [...matched, w];
+      setMatched(m);
+      setSel(null);
+      if (m.length === n) report(miss <= 1, L.words.slice(0, n).map((x) => x.t).join(' '));
+    } else {
+      setMiss(miss + 1);
+      setBad(w);
+      setSel(null);
+      setTimeout(() => setBad(null), 500);
+    }
+  };
+  const cell = (done: boolean, on: boolean, wrong: boolean) => ({
+    borderRadius: 14, borderWidth: 1.5, padding: 10, marginBottom: 10, minHeight: 66, justifyContent: 'center' as const,
+    borderColor: done ? C.greenLine : wrong ? '#F6AFA3' : on ? '#F6AFA3' : C.line,
+    backgroundColor: done ? C.greenBg : wrong ? '#FFF1EF' : on ? '#FCDCD5' : '#fff',
+    opacity: done ? 0.6 : 1,
+  });
+  return (
+    <>
+      <TopBar {...chrome} />
+      <Body>
+        <Text style={{ textAlign: 'center', fontSize: 15, color: C.text, marginTop: 14, marginBottom: 12 }}>
+          {nl === 'ko' ? '뜻과 중국어 단어를 짝지어 보세요' : 'Match each meaning with its Chinese word'}
+        </Text>
+        <View style={{ flexDirection: 'row', paddingHorizontal: 18 }}>
+          <View style={{ flex: 1, marginRight: 6 }}>
+            {left.map((w) => {
+              const done = matched.includes(w);
+              return (
+                <Pressable key={`m${w}`} disabled={done || ok !== null} onPress={() => setSel(w)} style={cell(done, sel === w, false)}>
+                  <Text style={{ fontSize: 15, fontWeight: '600', color: C.text, textAlign: 'center' }}>{L.words[w].m[nl]}</Text>
+                </Pressable>
+              );
+            })}
+          </View>
+          <View style={{ flex: 1, marginLeft: 6 }}>
+            {right.map((w) => {
+              const done = matched.includes(w);
+              return (
+                <Pressable key={`c${w}`} disabled={done || ok !== null} onPress={() => pickRight(w)} style={cell(done, false, bad === w)}>
+                  <Text style={{ fontSize: 20, fontWeight: '800', color: C.text, textAlign: 'center' }}>{L.words[w].t}</Text>
+                  <Text style={{ fontSize: 12, color: C.sub, textAlign: 'center', marginTop: 2 }}>{L.words[w].r}</Text>
+                </Pressable>
+              );
+            })}
+          </View>
         </View>
       </Body>
       {footer(<CTA label="Continue" disabled={ok === null} onPress={next} />)}

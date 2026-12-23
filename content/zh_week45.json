@@ -5899,6 +5899,40 @@
      ],
      "answer": 0,
      "xp": 10
+    },
+    {
+     "id": "zh-w45d6-match",
+     "type": "match_pairs",
+     "pairs": [
+      {
+       "word": "zh-w45d1-1",
+       "hanzi": "找",
+       "pinyin": "zhǎo",
+       "meaning": {
+        "ko": "찾다",
+        "en": "look for"
+       }
+      },
+      {
+       "word": "zh-w45d2-1",
+       "hanzi": "经验",
+       "pinyin": "jīngyàn",
+       "meaning": {
+        "ko": "경험",
+        "en": "experience"
+       }
+      },
+      {
+       "word": "zh-w45d3-1",
+       "hanzi": "工资",
+       "pinyin": "gōngzī",
+       "meaning": {
+        "ko": "월급",
+        "en": "salary, wages"
+       }
+      }
+     ],
+     "xp": 15
     }
    ],
    "shadowing": {
@@ -5946,6 +5980,7 @@
        "block": "mini_mock",
        "minutes": 60,
        "quizzes": [
+        "zh-w45d6-match",
         "zh-q6421",
         "zh-q6422",
         "zh-q6423",
@@ -5992,7 +6027,9 @@
        "block": "story_mission",
        "minutes": 60,
        "mission": "zh-m45",
-       "quizzes": []
+       "quizzes": [
+        "zh-w45d6-match"
+       ]
       },
       {
        "block": "review",

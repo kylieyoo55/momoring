@@ -5778,6 +5778,40 @@
      ],
      "answer": 2,
      "xp": 10
+    },
+    {
+     "id": "zh-w7d6-match",
+     "type": "match_pairs",
+     "pairs": [
+      {
+       "word": "zh-w7d1-1",
+       "hanzi": "学校",
+       "pinyin": "xuéxiào",
+       "meaning": {
+        "ko": "학교",
+        "en": "school"
+       }
+      },
+      {
+       "word": "zh-w7d2-1",
+       "hanzi": "上",
+       "pinyin": "shàng",
+       "meaning": {
+        "ko": "위",
+        "en": "on, above"
+       }
+      },
+      {
+       "word": "zh-w7d3-1",
+       "hanzi": "左边",
+       "pinyin": "zuǒbian",
+       "meaning": {
+        "ko": "왼쪽",
+        "en": "left side"
+       }
+      }
+     ],
+     "xp": 15
     }
    ],
    "shadowing": {
@@ -5822,6 +5856,7 @@
        "block": "mini_mock",
        "minutes": 60,
        "quizzes": [
+        "zh-w7d6-match",
         "zh-q1041",
         "zh-q1042",
         "zh-q1043",
@@ -5868,7 +5903,9 @@
        "block": "story_mission",
        "minutes": 60,
        "mission": "zh-m7",
-       "quizzes": []
+       "quizzes": [
+        "zh-w7d6-match"
+       ]
       },
       {
        "block": "review",

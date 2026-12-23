@@ -6000,6 +6000,40 @@
      ],
      "answer": 2,
      "xp": 10
+    },
+    {
+     "id": "zh-w11d6-match",
+     "type": "match_pairs",
+     "pairs": [
+      {
+       "word": "zh-w11d1-1",
+       "hanzi": "米饭",
+       "pinyin": "mǐfàn",
+       "meaning": {
+        "ko": "쌀밥",
+        "en": "cooked rice"
+       }
+      },
+      {
+       "word": "zh-w11d2-1",
+       "hanzi": "点菜",
+       "pinyin": "diǎncài",
+       "meaning": {
+        "ko": "요리를 주문하다",
+        "en": "order dishes"
+       }
+      },
+      {
+       "word": "zh-w11d3-1",
+       "hanzi": "辣",
+       "pinyin": "là",
+       "meaning": {
+        "ko": "맵다",
+        "en": "spicy"
+       }
+      }
+     ],
+     "xp": 15
     }
    ],
    "shadowing": {
@@ -6047,6 +6081,7 @@
        "block": "mini_mock",
        "minutes": 60,
        "quizzes": [
+        "zh-w11d6-match",
         "zh-q1601",
         "zh-q1602",
         "zh-q1603",
@@ -6093,7 +6128,9 @@
        "block": "story_mission",
        "minutes": 60,
        "mission": "zh-m11",
-       "quizzes": []
+       "quizzes": [
+        "zh-w11d6-match"
+       ]
       },
       {
        "block": "review",

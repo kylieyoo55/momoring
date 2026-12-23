@@ -6426,6 +6426,40 @@
      ],
      "answer": 3,
      "xp": 10
+    },
+    {
+     "id": "zh-w69d6-match",
+     "type": "match_pairs",
+     "pairs": [
+      {
+       "word": "zh-w69d1-1",
+       "hanzi": "机票",
+       "pinyin": "jīpiào",
+       "meaning": {
+        "ko": "비행기표",
+        "en": "plane ticket"
+       }
+      },
+      {
+       "word": "zh-w69d2-1",
+       "hanzi": "行李箱",
+       "pinyin": "xínglixiāng",
+       "meaning": {
+        "ko": "캐리어",
+        "en": "suitcase"
+       }
+      },
+      {
+       "word": "zh-w69d3-1",
+       "hanzi": "航班",
+       "pinyin": "hángbān",
+       "meaning": {
+        "ko": "항공편",
+        "en": "flight"
+       }
+      }
+     ],
+     "xp": 15
     }
    ],
    "shadowing": {
@@ -6473,6 +6507,7 @@
        "block": "mini_mock",
        "minutes": 60,
        "quizzes": [
+        "zh-w69d6-match",
         "zh-q9781",
         "zh-q9782",
         "zh-q9783",
@@ -6519,7 +6554,9 @@
        "block": "story_mission",
        "minutes": 60,
        "mission": "zh-m69",
-       "quizzes": []
+       "quizzes": [
+        "zh-w69d6-match"
+       ]
       },
       {
        "block": "review",

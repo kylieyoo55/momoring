@@ -287,13 +287,49 @@ export function LevelTestScreen() {
   const sizes = [0, ...bank.map((b) => b.length)];
   const [hist, setHist] = useState<Answer[]>([]);
   const [showText, setShowText] = useState(false);
+  const [started, setStarted] = useState(false);
   const step = nextStep(hist, 15, sizes);
   const item = !step.done ? bank[step.band - 1][step.idx] : null;
   const opts = useMemo(() => (item ? shuffle(item.opts.map((g, i) => ({ g, k: `${i}`, ok: i === 0 }))) : []), [item]);
   useLayoutEffect(() => { stopAllSpeech(); }, [hist.length]);
   useEffect(() => {
-    if (item?.listen) say(item.t, L.tts);
-  }, [item, L.tts]);
+    if (started && item?.listen) say(item.t, L.tts);
+  }, [item, L.tts, started]);
+
+  if (!started) {
+    // Notice before the test: says what the test does and that it places the learner in the course.
+    const bullets = isExam
+      ? (ko
+        ? ['약 15문제, 듣고 뜻 고르기', '맞힐수록 어려워져요', '결과로 HSK 단계와 시작 단원을 정해 드려요']
+        : ['About 15 questions, listen and choose the meaning', 'Gets harder as you go right', 'Your result sets your HSK level and starting unit'])
+      : (ko
+        ? ['약 15문제, 듣고 뜻 고르기', '맞힐수록 어려워져요', '결과로 회화 코스의 시작 단원을 정해 드려요']
+        : ['About 15 questions, listen and choose the meaning', 'Gets harder as you go right', 'Your result sets where your conversation course starts']);
+    return (
+      <Screen>
+        <View style={{ paddingHorizontal: 22, paddingTop: 16 }}>
+          <RoundIcon name="close" size={34} onPress={nav.back} />
+        </View>
+        <ScrollView contentContainerStyle={{ padding: 22, paddingTop: 12 }}>
+          <View style={{ alignItems: 'center' }}>
+            <TrackBadge exam={isExam} name={s.exam} nl={nl} />
+            <Text style={{ fontSize: 26, fontWeight: '800', color: C.coralText, marginTop: 14, textAlign: 'center' }}>{ko ? '먼저 레벨 테스트를 봐요' : 'First, a short level test'}</Text>
+            <Text style={{ fontSize: 15, color: C.text, marginTop: 10, textAlign: 'center', lineHeight: 22 }}>
+              {isExam
+                ? (ko ? '시험 준비 코스는 이 테스트 결과로 시작 위치를 정해요. HSK 단계 중 지금 실력에 맞는 곳부터 시작합니다.' : 'The exam-prep course starts where this test places you, at the HSK level that fits your skill now.')
+                : (ko ? '회화 코스의 시작 단원을 정하는 테스트예요.' : 'This test sets where your conversation course starts.')}
+            </Text>
+          </View>
+          <Card style={{ padding: 18, marginTop: 20 }}>
+            {bullets.map((b) => (
+              <Text key={b} style={{ fontSize: 15, color: C.text, marginVertical: 5 }}>• {b}</Text>
+            ))}
+          </Card>
+        </ScrollView>
+        <Footer><FlatCTA label={ko ? '테스트 시작' : 'Start test'} onPress={() => setStarted(true)} /></Footer>
+      </Screen>
+    );
+  }
 
   if (step.done) {
     const band = step.band;

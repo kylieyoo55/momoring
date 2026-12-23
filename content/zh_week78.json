@@ -6443,6 +6443,40 @@
      ],
      "answer": 3,
      "xp": 10
+    },
+    {
+     "id": "zh-w78d6-match",
+     "type": "match_pairs",
+     "pairs": [
+      {
+       "word": "zh-w78d1-1",
+       "hanzi": "规定",
+       "pinyin": "guīdìng",
+       "meaning": {
+        "ko": "규정",
+        "en": "rule, regulation"
+       }
+      },
+      {
+       "word": "zh-w78d2-1",
+       "hanzi": "插队",
+       "pinyin": "chāduì",
+       "meaning": {
+        "ko": "새치기하다",
+        "en": "cut in line"
+       }
+      },
+      {
+       "word": "zh-w78d3-1",
+       "hanzi": "公共场所",
+       "pinyin": "gōnggòngchǎngsuǒ",
+       "meaning": {
+        "ko": "공공장소",
+        "en": "public place"
+       }
+      }
+     ],
+     "xp": 15
     }
    ],
    "shadowing": {
@@ -6490,6 +6524,7 @@
        "block": "mini_mock",
        "minutes": 60,
        "quizzes": [
+        "zh-w78d6-match",
         "zh-q11041",
         "zh-q11042",
         "zh-q11043",
@@ -6536,7 +6571,9 @@
        "block": "story_mission",
        "minutes": 60,
        "mission": "zh-m78",
-       "quizzes": []
+       "quizzes": [
+        "zh-w78d6-match"
+       ]
       },
       {
        "block": "review",

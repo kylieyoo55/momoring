@@ -5858,6 +5858,40 @@
      ],
      "answer": 2,
      "xp": 10
+    },
+    {
+     "id": "zh-w10d6-match",
+     "type": "match_pairs",
+     "pairs": [
+      {
+       "word": "zh-w10d1-1",
+       "hanzi": "房间",
+       "pinyin": "fángjiān",
+       "meaning": {
+        "ko": "방",
+        "en": "room"
+       }
+      },
+      {
+       "word": "zh-w10d2-1",
+       "hanzi": "桌子",
+       "pinyin": "zhuōzi",
+       "meaning": {
+        "ko": "책상, 탁자",
+        "en": "table, desk"
+       }
+      },
+      {
+       "word": "zh-w10d3-1",
+       "hanzi": "身体",
+       "pinyin": "shēntǐ",
+       "meaning": {
+        "ko": "몸, 신체",
+        "en": "body, health"
+       }
+      }
+     ],
+     "xp": 15
     }
    ],
    "shadowing": {
@@ -5905,6 +5939,7 @@
        "block": "mini_mock",
        "minutes": 60,
        "quizzes": [
+        "zh-w10d6-match",
         "zh-q1461",
         "zh-q1462",
         "zh-q1463",
@@ -5951,7 +5986,9 @@
        "block": "story_mission",
        "minutes": 60,
        "mission": "zh-m10",
-       "quizzes": []
+       "quizzes": [
+        "zh-w10d6-match"
+       ]
       },
       {
        "block": "review",

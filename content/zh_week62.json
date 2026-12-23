@@ -6372,6 +6372,40 @@
      ],
      "answer": 1,
      "xp": 10
+    },
+    {
+     "id": "zh-w62d6-match",
+     "type": "match_pairs",
+     "pairs": [
+      {
+       "word": "zh-w62d1-1",
+       "hanzi": "专业",
+       "pinyin": "zhuānyè",
+       "meaning": {
+        "ko": "전공",
+        "en": "major, subject"
+       }
+      },
+      {
+       "word": "zh-w62d2-1",
+       "hanzi": "宿舍",
+       "pinyin": "sùshè",
+       "meaning": {
+        "ko": "기숙사",
+        "en": "dormitory"
+       }
+      },
+      {
+       "word": "zh-w62d3-1",
+       "hanzi": "教授",
+       "pinyin": "jiàoshòu",
+       "meaning": {
+        "ko": "교수",
+        "en": "professor"
+       }
+      }
+     ],
+     "xp": 15
     }
    ],
    "shadowing": {
@@ -6419,6 +6453,7 @@
        "block": "mini_mock",
        "minutes": 60,
        "quizzes": [
+        "zh-w62d6-match",
         "zh-q8801",
         "zh-q8802",
         "zh-q8803",
@@ -6465,7 +6500,9 @@
        "block": "story_mission",
        "minutes": 60,
        "mission": "zh-m62",
-       "quizzes": []
+       "quizzes": [
+        "zh-w62d6-match"
+       ]
       },
       {
        "block": "review",

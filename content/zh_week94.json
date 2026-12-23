@@ -6690,6 +6690,40 @@
      ],
      "answer": 0,
      "xp": 10
+    },
+    {
+     "id": "zh-w94d6-match",
+     "type": "match_pairs",
+     "pairs": [
+      {
+       "word": "zh-w94d1-1",
+       "hanzi": "挑",
+       "pinyin": "tiāo",
+       "meaning": {
+        "ko": "고르다",
+        "en": "pick, choose"
+       }
+      },
+      {
+       "word": "zh-w94d2-1",
+       "hanzi": "周年",
+       "pinyin": "zhōunián",
+       "meaning": {
+        "ko": "주년",
+        "en": "anniversary (years)"
+       }
+      },
+      {
+       "word": "zh-w94d3-1",
+       "hanzi": "母亲节",
+       "pinyin": "Mǔqīnjié",
+       "meaning": {
+        "ko": "어머니날",
+        "en": "Mother's Day"
+       }
+      }
+     ],
+     "xp": 15
     }
    ],
    "shadowing": {
@@ -6737,6 +6771,7 @@
        "block": "mini_mock",
        "minutes": 60,
        "quizzes": [
+        "zh-w94d6-match",
         "zh-q13281",
         "zh-q13282",
         "zh-q13283",
@@ -6783,7 +6818,9 @@
        "block": "story_mission",
        "minutes": 60,
        "mission": "zh-m94",
-       "quizzes": []
+       "quizzes": [
+        "zh-w94d6-match"
+       ]
       },
       {
        "block": "review",

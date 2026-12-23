@@ -5806,6 +5806,40 @@
      ],
      "answer": 0,
      "xp": 10
+    },
+    {
+     "id": "zh-w30d6-match",
+     "type": "match_pairs",
+     "pairs": [
+      {
+       "word": "zh-w30d1-1",
+       "hanzi": "票",
+       "pinyin": "piào",
+       "meaning": {
+        "ko": "표",
+        "en": "ticket"
+       }
+      },
+      {
+       "word": "zh-w30d2-1",
+       "hanzi": "出发",
+       "pinyin": "chūfā",
+       "meaning": {
+        "ko": "출발하다",
+        "en": "depart"
+       }
+      },
+      {
+       "word": "zh-w30d3-1",
+       "hanzi": "座位",
+       "pinyin": "zuòwèi",
+       "meaning": {
+        "ko": "좌석",
+        "en": "seat"
+       }
+      }
+     ],
+     "xp": 15
     }
    ],
    "shadowing": {
@@ -5853,6 +5887,7 @@
        "block": "mini_mock",
        "minutes": 60,
        "quizzes": [
+        "zh-w30d6-match",
         "zh-q4321",
         "zh-q4322",
         "zh-q4323",
@@ -5899,7 +5934,9 @@
        "block": "story_mission",
        "minutes": 60,
        "mission": "zh-m30",
-       "quizzes": []
+       "quizzes": [
+        "zh-w30d6-match"
+       ]
       },
       {
        "block": "review",

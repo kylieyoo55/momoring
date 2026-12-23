@@ -5793,6 +5793,40 @@
      ],
      "answer": 0,
      "xp": 10
+    },
+    {
+     "id": "zh-w16d6-match",
+     "type": "match_pairs",
+     "pairs": [
+      {
+       "word": "zh-w16d1-1",
+       "hanzi": "课",
+       "pinyin": "kè",
+       "meaning": {
+        "ko": "수업",
+        "en": "lesson, class"
+       }
+      },
+      {
+       "word": "zh-w16d2-1",
+       "hanzi": "班",
+       "pinyin": "bān",
+       "meaning": {
+        "ko": "반, 학급",
+        "en": "class (group)"
+       }
+      },
+      {
+       "word": "zh-w16d3-1",
+       "hanzi": "考试",
+       "pinyin": "kǎoshì",
+       "meaning": {
+        "ko": "시험",
+        "en": "exam"
+       }
+      }
+     ],
+     "xp": 15
     }
    ],
    "shadowing": {
@@ -5840,6 +5874,7 @@
        "block": "mini_mock",
        "minutes": 60,
        "quizzes": [
+        "zh-w16d6-match",
         "zh-q2301",
         "zh-q2302",
         "zh-q2303",
@@ -5886,7 +5921,9 @@
        "block": "story_mission",
        "minutes": 60,
        "mission": "zh-m16",
-       "quizzes": []
+       "quizzes": [
+        "zh-w16d6-match"
+       ]
       },
       {
        "block": "review",

@@ -5843,6 +5843,40 @@
      ],
      "answer": 3,
      "xp": 10
+    },
+    {
+     "id": "zh-w9d6-match",
+     "type": "match_pairs",
+     "pairs": [
+      {
+       "word": "zh-w9d1-1",
+       "hanzi": "喜欢",
+       "pinyin": "xǐhuan",
+       "meaning": {
+        "ko": "좋아하다",
+        "en": "like"
+       }
+      },
+      {
+       "word": "zh-w9d2-1",
+       "hanzi": "运动",
+       "pinyin": "yùndòng",
+       "meaning": {
+        "ko": "운동, 운동하다",
+        "en": "sport, exercise"
+       }
+      },
+      {
+       "word": "zh-w9d3-1",
+       "hanzi": "电视",
+       "pinyin": "diànshì",
+       "meaning": {
+        "ko": "텔레비전",
+        "en": "TV"
+       }
+      }
+     ],
+     "xp": 15
     }
    ],
    "shadowing": {
@@ -5888,6 +5922,7 @@
        "block": "mini_mock",
        "minutes": 60,
        "quizzes": [
+        "zh-w9d6-match",
         "zh-q1321",
         "zh-q1322",
         "zh-q1323",
@@ -5934,7 +5969,9 @@
        "block": "story_mission",
        "minutes": 60,
        "mission": "zh-m9",
-       "quizzes": []
+       "quizzes": [
+        "zh-w9d6-match"
+       ]
       },
       {
        "block": "review",

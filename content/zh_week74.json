@@ -6429,6 +6429,40 @@
      ],
      "answer": 1,
      "xp": 10
+    },
+    {
+     "id": "zh-w74d6-match",
+     "type": "match_pairs",
+     "pairs": [
+      {
+       "word": "zh-w74d1-1",
+       "hanzi": "湖",
+       "pinyin": "hú",
+       "meaning": {
+        "ko": "호수",
+        "en": "lake"
+       }
+      },
+      {
+       "word": "zh-w74d2-1",
+       "hanzi": "森林",
+       "pinyin": "sēnlín",
+       "meaning": {
+        "ko": "숲",
+        "en": "forest"
+       }
+      },
+      {
+       "word": "zh-w74d3-1",
+       "hanzi": "山顶",
+       "pinyin": "shāndǐng",
+       "meaning": {
+        "ko": "산꼭대기",
+        "en": "mountaintop"
+       }
+      }
+     ],
+     "xp": 15
     }
    ],
    "shadowing": {
@@ -6476,6 +6510,7 @@
        "block": "mini_mock",
        "minutes": 60,
        "quizzes": [
+        "zh-w74d6-match",
         "zh-q10481",
         "zh-q10482",
         "zh-q10483",
@@ -6522,7 +6557,9 @@
        "block": "story_mission",
        "minutes": 60,
        "mission": "zh-m74",
-       "quizzes": []
+       "quizzes": [
+        "zh-w74d6-match"
+       ]
       },
       {
        "block": "review",

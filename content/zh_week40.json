@@ -5739,6 +5739,40 @@
      ],
      "answer": 1,
      "xp": 10
+    },
+    {
+     "id": "zh-w40d6-match",
+     "type": "match_pairs",
+     "pairs": [
+      {
+       "word": "zh-w40d1-1",
+       "hanzi": "银行",
+       "pinyin": "yínháng",
+       "meaning": {
+        "ko": "은행",
+        "en": "bank"
+       }
+      },
+      {
+       "word": "zh-w40d2-1",
+       "hanzi": "能",
+       "pinyin": "néng",
+       "meaning": {
+        "ko": "~할 수 있다",
+        "en": "can"
+       }
+      },
+      {
+       "word": "zh-w40d3-1",
+       "hanzi": "现金",
+       "pinyin": "xiànjīn",
+       "meaning": {
+        "ko": "현금",
+        "en": "cash"
+       }
+      }
+     ],
+     "xp": 15
     }
    ],
    "shadowing": {
@@ -5786,6 +5820,7 @@
        "block": "mini_mock",
        "minutes": 60,
        "quizzes": [
+        "zh-w40d6-match",
         "zh-q5721",
         "zh-q5722",
         "zh-q5723",
@@ -5832,7 +5867,9 @@
        "block": "story_mission",
        "minutes": 60,
        "mission": "zh-m40",
-       "quizzes": []
+       "quizzes": [
+        "zh-w40d6-match"
+       ]
       },
       {
        "block": "review",

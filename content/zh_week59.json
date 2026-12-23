@@ -6121,6 +6121,40 @@
      ],
      "answer": 3,
      "xp": 10
+    },
+    {
+     "id": "zh-w59d6-match",
+     "type": "match_pairs",
+     "pairs": [
+      {
+       "word": "zh-w59d1-1",
+       "hanzi": "开车",
+       "pinyin": "kāichē",
+       "meaning": {
+        "ko": "운전하다",
+        "en": "drive"
+       }
+      },
+      {
+       "word": "zh-w59d2-1",
+       "hanzi": "导航",
+       "pinyin": "dǎoháng",
+       "meaning": {
+        "ko": "내비게이션",
+        "en": "navigation, sat-nav"
+       }
+      },
+      {
+       "word": "zh-w59d3-1",
+       "hanzi": "高速",
+       "pinyin": "gāosù",
+       "meaning": {
+        "ko": "고속도로",
+        "en": "motorway, highway"
+       }
+      }
+     ],
+     "xp": 15
     }
    ],
    "shadowing": {
@@ -6168,6 +6202,7 @@
        "block": "mini_mock",
        "minutes": 60,
        "quizzes": [
+        "zh-w59d6-match",
         "zh-q8381",
         "zh-q8382",
         "zh-q8383",
@@ -6214,7 +6249,9 @@
        "block": "story_mission",
        "minutes": 60,
        "mission": "zh-m59",
-       "quizzes": []
+       "quizzes": [
+        "zh-w59d6-match"
+       ]
       },
       {
        "block": "review",

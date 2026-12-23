@@ -6215,6 +6215,40 @@
      ],
      "answer": 1,
      "xp": 10
+    },
+    {
+     "id": "zh-w64d6-match",
+     "type": "match_pairs",
+     "pairs": [
+      {
+       "word": "zh-w64d1-1",
+       "hanzi": "症状",
+       "pinyin": "zhèngzhuàng",
+       "meaning": {
+        "ko": "증상",
+        "en": "symptom"
+       }
+      },
+      {
+       "word": "zh-w64d2-1",
+       "hanzi": "量",
+       "pinyin": "liáng",
+       "meaning": {
+        "ko": "재다",
+        "en": "measure"
+       }
+      },
+      {
+       "word": "zh-w64d3-1",
+       "hanzi": "过敏",
+       "pinyin": "guòmǐn",
+       "meaning": {
+        "ko": "알레르기가 있다",
+        "en": "be allergic"
+       }
+      }
+     ],
+     "xp": 15
     }
    ],
    "shadowing": {
@@ -6262,6 +6296,7 @@
        "block": "mini_mock",
        "minutes": 60,
        "quizzes": [
+        "zh-w64d6-match",
         "zh-q9081",
         "zh-q9082",
         "zh-q9083",
@@ -6308,7 +6343,9 @@
        "block": "story_mission",
        "minutes": 60,
        "mission": "zh-m64",
-       "quizzes": []
+       "quizzes": [
+        "zh-w64d6-match"
+       ]
       },
       {
        "block": "review",

@@ -6433,6 +6433,40 @@
      ],
      "answer": 1,
      "xp": 10
+    },
+    {
+     "id": "zh-w72d6-match",
+     "type": "match_pairs",
+     "pairs": [
+      {
+       "word": "zh-w72d1-1",
+       "hanzi": "律师",
+       "pinyin": "lǜshī",
+       "meaning": {
+        "ko": "변호사",
+        "en": "lawyer"
+       }
+      },
+      {
+       "word": "zh-w72d2-1",
+       "hanzi": "工程师",
+       "pinyin": "gōngchéngshī",
+       "meaning": {
+        "ko": "엔지니어",
+        "en": "engineer"
+       }
+      },
+      {
+       "word": "zh-w72d3-1",
+       "hanzi": "演员",
+       "pinyin": "yǎnyuán",
+       "meaning": {
+        "ko": "배우",
+        "en": "actor"
+       }
+      }
+     ],
+     "xp": 15
     }
    ],
    "shadowing": {
@@ -6480,6 +6514,7 @@
        "block": "mini_mock",
        "minutes": 60,
        "quizzes": [
+        "zh-w72d6-match",
         "zh-q10201",
         "zh-q10202",
         "zh-q10203",
@@ -6526,7 +6561,9 @@
        "block": "story_mission",
        "minutes": 60,
        "mission": "zh-m72",
-       "quizzes": []
+       "quizzes": [
+        "zh-w72d6-match"
+       ]
       },
       {
        "block": "review",

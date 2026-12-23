@@ -7,6 +7,10 @@
 import type { Build, Fill, G, Phrase, Speak, Unit, Word } from '../content';
 import { type Lesson, ZH_BASICS } from './zh-basics';
 import { HSK2 } from './zh-hsk2';
+import { HSK3A } from './zh-hsk3a';
+import { HSK3B } from './zh-hsk3b';
+import { HSK3C } from './zh-hsk3c';
+import { HSK3D } from './zh-hsk3d';
 
 const g = (en: string, ko: string): G => ({ en, ko });
 const pos = {
@@ -540,4 +544,5 @@ const lessons = (prefix: string, ls: Lesson[]) => ls.map((l, i): Unit => ({ ...l
 
 export const ZH_SPEAK: Unit[] = [...basics, ...lessons('ge_l', SPEAK)];
 const hsk2: Unit[] = HSK2.map((l, i): Unit => ({ ...l, id: `hsk2_l${i + 1}`, label: `HSK 2 · Lesson ${i + 1}` }));
-export const ZH_EXAM: Unit[] = [...basics, ...lessons('hsk_l', EXAM), ...hsk2];
+const hsk3: Unit[] = [...HSK3A, ...HSK3B, ...HSK3C, ...HSK3D].map((l, i): Unit => ({ ...l, id: `hsk3_l${i + 1}`, label: `HSK 3 · Lesson ${i + 1}` }));
+export const ZH_EXAM: Unit[] = [...basics, ...lessons('hsk_l', EXAM), ...hsk2, ...hsk3];

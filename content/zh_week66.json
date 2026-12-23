@@ -6553,6 +6553,40 @@
      ],
      "answer": 1,
      "xp": 10
+    },
+    {
+     "id": "zh-w66d6-match",
+     "type": "match_pairs",
+     "pairs": [
+      {
+       "word": "zh-w66d1-1",
+       "hanzi": "失望",
+       "pinyin": "shīwàng",
+       "meaning": {
+        "ko": "실망하다",
+        "en": "disappointed"
+       }
+      },
+      {
+       "word": "zh-w66d2-1",
+       "hanzi": "吃惊",
+       "pinyin": "chījīng",
+       "meaning": {
+        "ko": "놀라다",
+        "en": "surprised, shocked"
+       }
+      },
+      {
+       "word": "zh-w66d3-1",
+       "hanzi": "无聊",
+       "pinyin": "wúliáo",
+       "meaning": {
+        "ko": "심심하다, 지루하다",
+        "en": "bored, boring"
+       }
+      }
+     ],
+     "xp": 15
     }
    ],
    "shadowing": {
@@ -6600,6 +6634,7 @@
        "block": "mini_mock",
        "minutes": 60,
        "quizzes": [
+        "zh-w66d6-match",
         "zh-q9361",
         "zh-q9362",
         "zh-q9363",
@@ -6646,7 +6681,9 @@
        "block": "story_mission",
        "minutes": 60,
        "mission": "zh-m66",
-       "quizzes": []
+       "quizzes": [
+        "zh-w66d6-match"
+       ]
       },
       {
        "block": "review",

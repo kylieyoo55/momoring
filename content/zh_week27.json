@@ -5919,6 +5919,40 @@
      ],
      "answer": 3,
      "xp": 10
+    },
+    {
+     "id": "zh-w27d6-match",
+     "type": "match_pairs",
+     "pairs": [
+      {
+       "word": "zh-w27d1-1",
+       "hanzi": "电话",
+       "pinyin": "diànhuà",
+       "meaning": {
+        "ko": "전화",
+        "en": "phone call"
+       }
+      },
+      {
+       "word": "zh-w27d2-1",
+       "hanzi": "短信",
+       "pinyin": "duǎnxìn",
+       "meaning": {
+        "ko": "문자 메시지",
+        "en": "text message"
+       }
+      },
+      {
+       "word": "zh-w27d3-1",
+       "hanzi": "约",
+       "pinyin": "yuē",
+       "meaning": {
+        "ko": "약속하다",
+        "en": "make an appointment"
+       }
+      }
+     ],
+     "xp": 15
     }
    ],
    "shadowing": {
@@ -5966,6 +6000,7 @@
        "block": "mini_mock",
        "minutes": 60,
        "quizzes": [
+        "zh-w27d6-match",
         "zh-q3901",
         "zh-q3902",
         "zh-q3903",
@@ -6012,7 +6047,9 @@
        "block": "story_mission",
        "minutes": 60,
        "mission": "zh-m27",
-       "quizzes": []
+       "quizzes": [
+        "zh-w27d6-match"
+       ]
       },
       {
        "block": "review",

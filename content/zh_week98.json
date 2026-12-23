@@ -6551,6 +6551,40 @@
      ],
      "answer": 3,
      "xp": 10
+    },
+    {
+     "id": "zh-w98d6-match",
+     "type": "match_pairs",
+     "pairs": [
+      {
+       "word": "zh-w98d1-1",
+       "hanzi": "安排",
+       "pinyin": "ānpái",
+       "meaning": {
+        "ko": "배정하다, 계획하다",
+        "en": "arrange"
+       }
+      },
+      {
+       "word": "zh-w98d2-1",
+       "hanzi": "推迟",
+       "pinyin": "tuīchí",
+       "meaning": {
+        "ko": "미루다",
+        "en": "postpone"
+       }
+      },
+      {
+       "word": "zh-w98d3-1",
+       "hanzi": "讨论",
+       "pinyin": "tǎolùn",
+       "meaning": {
+        "ko": "토론하다",
+        "en": "discuss"
+       }
+      }
+     ],
+     "xp": 15
     }
    ],
    "shadowing": {
@@ -6598,6 +6632,7 @@
        "block": "mini_mock",
        "minutes": 60,
        "quizzes": [
+        "zh-w98d6-match",
         "zh-q13841",
         "zh-q13842",
         "zh-q13843",
@@ -6644,7 +6679,9 @@
        "block": "story_mission",
        "minutes": 60,
        "mission": "zh-m98",
-       "quizzes": []
+       "quizzes": [
+        "zh-w98d6-match"
+       ]
       },
       {
        "block": "review",

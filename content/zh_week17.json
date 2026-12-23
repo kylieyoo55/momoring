@@ -5910,6 +5910,40 @@
      ],
      "answer": 0,
      "xp": 10
+    },
+    {
+     "id": "zh-w17d6-match",
+     "type": "match_pairs",
+     "pairs": [
+      {
+       "word": "zh-w17d1-1",
+       "hanzi": "同事",
+       "pinyin": "tóngshì",
+       "meaning": {
+        "ko": "동료",
+        "en": "colleague"
+       }
+      },
+      {
+       "word": "zh-w17d2-1",
+       "hanzi": "会议",
+       "pinyin": "huìyì",
+       "meaning": {
+        "ko": "회의",
+        "en": "meeting"
+       }
+      },
+      {
+       "word": "zh-w17d3-1",
+       "hanzi": "电脑",
+       "pinyin": "diànnǎo",
+       "meaning": {
+        "ko": "컴퓨터",
+        "en": "computer"
+       }
+      }
+     ],
+     "xp": 15
     }
    ],
    "shadowing": {
@@ -5957,6 +5991,7 @@
        "block": "mini_mock",
        "minutes": 60,
        "quizzes": [
+        "zh-w17d6-match",
         "zh-q2441",
         "zh-q2442",
         "zh-q2443",
@@ -6003,7 +6038,9 @@
        "block": "story_mission",
        "minutes": 60,
        "mission": "zh-m17",
-       "quizzes": []
+       "quizzes": [
+        "zh-w17d6-match"
+       ]
       },
       {
        "block": "review",

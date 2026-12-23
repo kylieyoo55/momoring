@@ -5953,6 +5953,40 @@
      ],
      "answer": 2,
      "xp": 10
+    },
+    {
+     "id": "zh-w32d6-match",
+     "type": "match_pairs",
+     "pairs": [
+      {
+       "word": "zh-w32d1-1",
+       "hanzi": "地铁",
+       "pinyin": "dìtiě",
+       "meaning": {
+        "ko": "지하철",
+        "en": "subway"
+       }
+      },
+      {
+       "word": "zh-w32d2-1",
+       "hanzi": "换",
+       "pinyin": "huàn",
+       "meaning": {
+        "ko": "갈아타다, 바꾸다",
+        "en": "change (line, etc.)"
+       }
+      },
+      {
+       "word": "zh-w32d3-1",
+       "hanzi": "卡",
+       "pinyin": "kǎ",
+       "meaning": {
+        "ko": "카드",
+        "en": "card"
+       }
+      }
+     ],
+     "xp": 15
     }
    ],
    "shadowing": {
@@ -6000,6 +6034,7 @@
        "block": "mini_mock",
        "minutes": 60,
        "quizzes": [
+        "zh-w32d6-match",
         "zh-q4601",
         "zh-q4602",
         "zh-q4603",
@@ -6046,7 +6081,9 @@
        "block": "story_mission",
        "minutes": 60,
        "mission": "zh-m32",
-       "quizzes": []
+       "quizzes": [
+        "zh-w32d6-match"
+       ]
       },
       {
        "block": "review",

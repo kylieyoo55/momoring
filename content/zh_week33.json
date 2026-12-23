@@ -5924,6 +5924,40 @@
      ],
      "answer": 1,
      "xp": 10
+    },
+    {
+     "id": "zh-w33d6-match",
+     "type": "match_pairs",
+     "pairs": [
+      {
+       "word": "zh-w33d1-1",
+       "hanzi": "照片",
+       "pinyin": "zhàopiàn",
+       "meaning": {
+        "ko": "사진",
+        "en": "photo"
+       }
+      },
+      {
+       "word": "zh-w33d2-1",
+       "hanzi": "记得",
+       "pinyin": "jìde",
+       "meaning": {
+        "ko": "기억하다",
+        "en": "remember"
+       }
+      },
+      {
+       "word": "zh-w33d3-1",
+       "hanzi": "去年",
+       "pinyin": "qùnián",
+       "meaning": {
+        "ko": "작년",
+        "en": "last year"
+       }
+      }
+     ],
+     "xp": 15
     }
    ],
    "shadowing": {
@@ -5971,6 +6005,7 @@
        "block": "mini_mock",
        "minutes": 60,
        "quizzes": [
+        "zh-w33d6-match",
         "zh-q4741",
         "zh-q4742",
         "zh-q4743",
@@ -6017,7 +6052,9 @@
        "block": "story_mission",
        "minutes": 60,
        "mission": "zh-m33",
-       "quizzes": []
+       "quizzes": [
+        "zh-w33d6-match"
+       ]
       },
       {
        "block": "review",

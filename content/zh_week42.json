@@ -5806,6 +5806,40 @@
      ],
      "answer": 3,
      "xp": 10
+    },
+    {
+     "id": "zh-w42d6-match",
+     "type": "match_pairs",
+     "pairs": [
+      {
+       "word": "zh-w42d1-1",
+       "hanzi": "心情",
+       "pinyin": "xīnqíng",
+       "meaning": {
+        "ko": "기분",
+        "en": "mood"
+       }
+      },
+      {
+       "word": "zh-w42d2-1",
+       "hanzi": "因为",
+       "pinyin": "yīnwèi",
+       "meaning": {
+        "ko": "왜냐하면, ~때문에",
+        "en": "because"
+       }
+      },
+      {
+       "word": "zh-w42d3-1",
+       "hanzi": "生气",
+       "pinyin": "shēngqì",
+       "meaning": {
+        "ko": "화내다",
+        "en": "get angry"
+       }
+      }
+     ],
+     "xp": 15
     }
    ],
    "shadowing": {
@@ -5853,6 +5887,7 @@
        "block": "mini_mock",
        "minutes": 60,
        "quizzes": [
+        "zh-w42d6-match",
         "zh-q6001",
         "zh-q6002",
         "zh-q6003",
@@ -5899,7 +5934,9 @@
        "block": "story_mission",
        "minutes": 60,
        "mission": "zh-m42",
-       "quizzes": []
+       "quizzes": [
+        "zh-w42d6-match"
+       ]
       },
       {
        "block": "review",

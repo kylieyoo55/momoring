@@ -6377,6 +6377,40 @@
      ],
      "answer": 0,
      "xp": 10
+    },
+    {
+     "id": "zh-w96d6-match",
+     "type": "match_pairs",
+     "pairs": [
+      {
+       "word": "zh-w96d1-1",
+       "hanzi": "环保",
+       "pinyin": "huánbǎo",
+       "meaning": {
+        "ko": "환경 보호(친환경)",
+        "en": "eco-friendly, environmental protection"
+       }
+      },
+      {
+       "word": "zh-w96d2-1",
+       "hanzi": "减少",
+       "pinyin": "jiǎnshǎo",
+       "meaning": {
+        "ko": "줄이다",
+        "en": "reduce"
+       }
+      },
+      {
+       "word": "zh-w96d3-1",
+       "hanzi": "共享单车",
+       "pinyin": "gòngxiǎngdānchē",
+       "meaning": {
+        "ko": "공유 자전거",
+        "en": "shared bike"
+       }
+      }
+     ],
+     "xp": 15
     }
    ],
    "shadowing": {
@@ -6424,6 +6458,7 @@
        "block": "mini_mock",
        "minutes": 60,
        "quizzes": [
+        "zh-w96d6-match",
         "zh-q13561",
         "zh-q13562",
         "zh-q13563",
@@ -6470,7 +6505,9 @@
        "block": "story_mission",
        "minutes": 60,
        "mission": "zh-m96",
-       "quizzes": []
+       "quizzes": [
+        "zh-w96d6-match"
+       ]
       },
       {
        "block": "review",

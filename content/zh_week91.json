@@ -6758,6 +6758,40 @@
      ],
      "answer": 3,
      "xp": 10
+    },
+    {
+     "id": "zh-w91d6-match",
+     "type": "match_pairs",
+     "pairs": [
+      {
+       "word": "zh-w91d1-1",
+       "hanzi": "烦恼",
+       "pinyin": "fánnǎo",
+       "meaning": {
+        "ko": "고민, 걱정",
+        "en": "worry, trouble"
+       }
+      },
+      {
+       "word": "zh-w91d2-1",
+       "hanzi": "委屈",
+       "pinyin": "wěiqu",
+       "meaning": {
+        "ko": "억울하다, 서럽다",
+        "en": "wronged, hurt"
+       }
+      },
+      {
+       "word": "zh-w91d3-1",
+       "hanzi": "倾听",
+       "pinyin": "qīngtīng",
+       "meaning": {
+        "ko": "귀 기울여 듣다",
+        "en": "listen attentively"
+       }
+      }
+     ],
+     "xp": 15
     }
    ],
    "shadowing": {
@@ -6805,6 +6839,7 @@
        "block": "mini_mock",
        "minutes": 60,
        "quizzes": [
+        "zh-w91d6-match",
         "zh-q12861",
         "zh-q12862",
         "zh-q12863",
@@ -6851,7 +6886,9 @@
        "block": "story_mission",
        "minutes": 60,
        "mission": "zh-m91",
-       "quizzes": []
+       "quizzes": [
+        "zh-w91d6-match"
+       ]
       },
       {
        "block": "review",

@@ -5829,6 +5829,40 @@
      ],
      "answer": 0,
      "xp": 10
+    },
+    {
+     "id": "zh-w13d6-match",
+     "type": "match_pairs",
+     "pairs": [
+      {
+       "word": "zh-w13d1-1",
+       "hanzi": "希望",
+       "pinyin": "xīwàng",
+       "meaning": {
+        "ko": "희망하다, 바라다",
+        "en": "hope, wish"
+       }
+      },
+      {
+       "word": "zh-w13d2-1",
+       "hanzi": "练习",
+       "pinyin": "liànxí",
+       "meaning": {
+        "ko": "연습하다",
+        "en": "practice"
+       }
+      },
+      {
+       "word": "zh-w13d3-1",
+       "hanzi": "容易",
+       "pinyin": "róngyì",
+       "meaning": {
+        "ko": "쉽다",
+        "en": "easy"
+       }
+      }
+     ],
+     "xp": 15
     }
    ],
    "shadowing": {
@@ -5876,6 +5910,7 @@
        "block": "mini_mock",
        "minutes": 60,
        "quizzes": [
+        "zh-w13d6-match",
         "zh-q1881",
         "zh-q1882",
         "zh-q1883",
@@ -5922,7 +5957,9 @@
        "block": "story_mission",
        "minutes": 60,
        "mission": "zh-m13",
-       "quizzes": []
+       "quizzes": [
+        "zh-w13d6-match"
+       ]
       },
       {
        "block": "review",

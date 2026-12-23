@@ -6322,6 +6322,40 @@
      ],
      "answer": 3,
      "xp": 10
+    },
+    {
+     "id": "zh-w68d6-match",
+     "type": "match_pairs",
+     "pairs": [
+      {
+       "word": "zh-w68d1-1",
+       "hanzi": "订座",
+       "pinyin": "dìngzuò",
+       "meaning": {
+        "ko": "자리를 예약하다",
+        "en": "book a table"
+       }
+      },
+      {
+       "word": "zh-w68d2-1",
+       "hanzi": "菜单",
+       "pinyin": "càidān",
+       "meaning": {
+        "ko": "메뉴",
+        "en": "menu"
+       }
+      },
+      {
+       "word": "zh-w68d3-1",
+       "hanzi": "酸",
+       "pinyin": "suān",
+       "meaning": {
+        "ko": "시다",
+        "en": "sour"
+       }
+      }
+     ],
+     "xp": 15
     }
    ],
    "shadowing": {
@@ -6369,6 +6403,7 @@
        "block": "mini_mock",
        "minutes": 60,
        "quizzes": [
+        "zh-w68d6-match",
         "zh-q9641",
         "zh-q9642",
         "zh-q9643",
@@ -6415,7 +6450,9 @@
        "block": "story_mission",
        "minutes": 60,
        "mission": "zh-m68",
-       "quizzes": []
+       "quizzes": [
+        "zh-w68d6-match"
+       ]
       },
       {
        "block": "review",

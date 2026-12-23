@@ -5813,6 +5813,40 @@
      ],
      "answer": 1,
      "xp": 10
+    },
+    {
+     "id": "zh-w44d6-match",
+     "type": "match_pairs",
+     "pairs": [
+      {
+       "word": "zh-w44d1-1",
+       "hanzi": "比",
+       "pinyin": "bǐ",
+       "meaning": {
+        "ko": "~보다",
+        "en": "than (compared with)"
+       }
+      },
+      {
+       "word": "zh-w44d2-1",
+       "hanzi": "差不多",
+       "pinyin": "chàbuduō",
+       "meaning": {
+        "ko": "비슷하다",
+        "en": "about the same"
+       }
+      },
+      {
+       "word": "zh-w44d3-1",
+       "hanzi": "城市",
+       "pinyin": "chéngshì",
+       "meaning": {
+        "ko": "도시",
+        "en": "city"
+       }
+      }
+     ],
+     "xp": 15
     }
    ],
    "shadowing": {
@@ -5860,6 +5894,7 @@
        "block": "mini_mock",
        "minutes": 60,
        "quizzes": [
+        "zh-w44d6-match",
         "zh-q6281",
         "zh-q6282",
         "zh-q6283",
@@ -5906,7 +5941,9 @@
        "block": "story_mission",
        "minutes": 60,
        "mission": "zh-m44",
-       "quizzes": []
+       "quizzes": [
+        "zh-w44d6-match"
+       ]
       },
       {
        "block": "review",

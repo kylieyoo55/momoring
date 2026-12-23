@@ -5716,6 +5716,40 @@
      ],
      "answer": 2,
      "xp": 10
+    },
+    {
+     "id": "zh-w34d6-match",
+     "type": "match_pairs",
+     "pairs": [
+      {
+       "word": "zh-w34d1-1",
+       "hanzi": "做",
+       "pinyin": "zuò",
+       "meaning": {
+        "ko": "만들다",
+        "en": "make, cook"
+       }
+      },
+      {
+       "word": "zh-w34d2-1",
+       "hanzi": "炒",
+       "pinyin": "chǎo",
+       "meaning": {
+        "ko": "볶다",
+        "en": "stir-fry"
+       }
+      },
+      {
+       "word": "zh-w34d3-1",
+       "hanzi": "咸",
+       "pinyin": "xián",
+       "meaning": {
+        "ko": "짜다",
+        "en": "salty"
+       }
+      }
+     ],
+     "xp": 15
     }
    ],
    "shadowing": {
@@ -5763,6 +5797,7 @@
        "block": "mini_mock",
        "minutes": 60,
        "quizzes": [
+        "zh-w34d6-match",
         "zh-q4881",
         "zh-q4882",
         "zh-q4883",
@@ -5809,7 +5844,9 @@
        "block": "story_mission",
        "minutes": 60,
        "mission": "zh-m34",
-       "quizzes": []
+       "quizzes": [
+        "zh-w34d6-match"
+       ]
       },
       {
        "block": "review",

@@ -6425,6 +6425,40 @@
      ],
      "answer": 0,
      "xp": 10
+    },
+    {
+     "id": "zh-w82d6-match",
+     "type": "match_pairs",
+     "pairs": [
+      {
+       "word": "zh-w82d1-1",
+       "hanzi": "电影院",
+       "pinyin": "diànyǐngyuàn",
+       "meaning": {
+        "ko": "영화관",
+        "en": "cinema"
+       }
+      },
+      {
+       "word": "zh-w82d2-1",
+       "hanzi": "爱情片",
+       "pinyin": "àiqíngpiàn",
+       "meaning": {
+        "ko": "로맨스 영화",
+        "en": "romance film"
+       }
+      },
+      {
+       "word": "zh-w82d3-1",
+       "hanzi": "电视剧",
+       "pinyin": "diànshìjù",
+       "meaning": {
+        "ko": "드라마",
+        "en": "TV drama"
+       }
+      }
+     ],
+     "xp": 15
     }
    ],
    "shadowing": {
@@ -6472,6 +6506,7 @@
        "block": "mini_mock",
        "minutes": 60,
        "quizzes": [
+        "zh-w82d6-match",
         "zh-q11601",
         "zh-q11602",
         "zh-q11603",
@@ -6518,7 +6553,9 @@
        "block": "story_mission",
        "minutes": 60,
        "mission": "zh-m82",
-       "quizzes": []
+       "quizzes": [
+        "zh-w82d6-match"
+       ]
       },
       {
        "block": "review",

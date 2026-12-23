@@ -6442,6 +6442,40 @@
      ],
      "answer": 1,
      "xp": 10
+    },
+    {
+     "id": "zh-w77d6-match",
+     "type": "match_pairs",
+     "pairs": [
+      {
+       "word": "zh-w77d1-1",
+       "hanzi": "怀孕",
+       "pinyin": "huáiyùn",
+       "meaning": {
+        "ko": "임신하다",
+        "en": "be pregnant"
+       }
+      },
+      {
+       "word": "zh-w77d2-1",
+       "hanzi": "幼儿园",
+       "pinyin": "yòuéryuán",
+       "meaning": {
+        "ko": "유치원",
+        "en": "kindergarten"
+       }
+      },
+      {
+       "word": "zh-w77d3-1",
+       "hanzi": "听话",
+       "pinyin": "tīnghuà",
+       "meaning": {
+        "ko": "말을 잘 듣다",
+        "en": "obedient"
+       }
+      }
+     ],
+     "xp": 15
     }
    ],
    "shadowing": {
@@ -6489,6 +6523,7 @@
        "block": "mini_mock",
        "minutes": 60,
        "quizzes": [
+        "zh-w77d6-match",
         "zh-q10901",
         "zh-q10902",
         "zh-q10903",
@@ -6535,7 +6570,9 @@
        "block": "story_mission",
        "minutes": 60,
        "mission": "zh-m77",
-       "quizzes": []
+       "quizzes": [
+        "zh-w77d6-match"
+       ]
       },
       {
        "block": "review",

@@ -6425,6 +6425,40 @@
      ],
      "answer": 2,
      "xp": 10
+    },
+    {
+     "id": "zh-w63d6-match",
+     "type": "match_pairs",
+     "pairs": [
+      {
+       "word": "zh-w63d1-1",
+       "hanzi": "留学",
+       "pinyin": "liúxué",
+       "meaning": {
+        "ko": "유학하다",
+        "en": "study abroad"
+       }
+      },
+      {
+       "word": "zh-w63d2-1",
+       "hanzi": "申请",
+       "pinyin": "shēnqǐng",
+       "meaning": {
+        "ko": "신청하다, 지원하다",
+        "en": "apply"
+       }
+      },
+      {
+       "word": "zh-w63d3-1",
+       "hanzi": "学费",
+       "pinyin": "xuéfèi",
+       "meaning": {
+        "ko": "학비",
+        "en": "tuition fees"
+       }
+      }
+     ],
+     "xp": 15
     }
    ],
    "shadowing": {
@@ -6472,6 +6506,7 @@
        "block": "mini_mock",
        "minutes": 60,
        "quizzes": [
+        "zh-w63d6-match",
         "zh-q8941",
         "zh-q8942",
         "zh-q8943",
@@ -6518,7 +6553,9 @@
        "block": "story_mission",
        "minutes": 60,
        "mission": "zh-m63",
-       "quizzes": []
+       "quizzes": [
+        "zh-w63d6-match"
+       ]
       },
       {
        "block": "review",

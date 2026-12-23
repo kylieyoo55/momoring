@@ -165,15 +165,15 @@ function MatchPairs({ q, nl, locked, onAnswer }: QProps) {
       <View style={{ flexDirection: 'row' }}>
         <View style={{ flex: 1, marginRight: 6 }}>
           {pairs.map((x, i) => (
-            <Tap key={i} onPress={matched.includes(i) ? undefined : () => { setSel(i); say(x.hanzi, TTS); }}>
-              <View style={cell(sel === i, matched.includes(i), false)}><Han text={x.hanzi} py={x.pinyin} size={20} /></View>
+            <Tap key={i} onPress={matched.includes(i) ? undefined : () => setSel(i)}>
+              <View style={cell(sel === i, matched.includes(i), false)}><Text style={{ textAlign: 'center', fontSize: 16, lineHeight: 21, color: C.text, fontWeight: '600' }}>{x.meaning[nl]}</Text></View>
             </Tap>
           ))}
         </View>
         <View style={{ flex: 1, marginLeft: 6 }}>
           {right.map((i) => (
-            <Tap key={i} onPress={matched.includes(i) ? undefined : () => pickRight(i)}>
-              <View style={cell(false, matched.includes(i), bad === i)}><Text style={{ textAlign: 'center', fontSize: 16, lineHeight: 21, color: C.text, fontWeight: '600' }}>{pairs[i].meaning[nl]}</Text></View>
+            <Tap key={i} onPress={matched.includes(i) ? undefined : () => { pickRight(i); say(pairs[i].hanzi, TTS); }}>
+              <View style={cell(false, matched.includes(i), bad === i)}><Han text={pairs[i].hanzi} py={pairs[i].pinyin} size={20} /></View>
             </Tap>
           ))}
         </View>

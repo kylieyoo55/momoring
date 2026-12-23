@@ -5982,6 +5982,40 @@
      ],
      "answer": 2,
      "xp": 10
+    },
+    {
+     "id": "zh-w48d6-match",
+     "type": "match_pairs",
+     "pairs": [
+      {
+       "word": "zh-w48d1-1",
+       "hanzi": "一边",
+       "pinyin": "yìbiān",
+       "meaning": {
+        "ko": "~하면서",
+        "en": "while (doing)"
+       }
+      },
+      {
+       "word": "zh-w48d2-1",
+       "hanzi": "先",
+       "pinyin": "xiān",
+       "meaning": {
+        "ko": "먼저",
+        "en": "first"
+       }
+      },
+      {
+       "word": "zh-w48d3-1",
+       "hanzi": "突然",
+       "pinyin": "tūrán",
+       "meaning": {
+        "ko": "갑자기",
+        "en": "suddenly"
+       }
+      }
+     ],
+     "xp": 15
     }
    ],
    "shadowing": {
@@ -6029,6 +6063,7 @@
        "block": "mini_mock",
        "minutes": 60,
        "quizzes": [
+        "zh-w48d6-match",
         "zh-q6841",
         "zh-q6842",
         "zh-q6843",
@@ -6075,7 +6110,9 @@
        "block": "story_mission",
        "minutes": 60,
        "mission": "zh-m48",
-       "quizzes": []
+       "quizzes": [
+        "zh-w48d6-match"
+       ]
       },
       {
        "block": "review",

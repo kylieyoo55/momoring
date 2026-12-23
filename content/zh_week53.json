@@ -5961,6 +5961,40 @@
      ],
      "answer": 2,
      "xp": 10
+    },
+    {
+     "id": "zh-w53d6-match",
+     "type": "match_pairs",
+     "pairs": [
+      {
+       "word": "zh-w53d1-1",
+       "hanzi": "空调",
+       "pinyin": "kōngtiáo",
+       "meaning": {
+        "ko": "에어컨",
+        "en": "air conditioner"
+       }
+      },
+      {
+       "word": "zh-w53d2-1",
+       "hanzi": "灯",
+       "pinyin": "dēng",
+       "meaning": {
+        "ko": "등, 불",
+        "en": "light, lamp"
+       }
+      },
+      {
+       "word": "zh-w53d3-1",
+       "hanzi": "水管",
+       "pinyin": "shuǐguǎn",
+       "meaning": {
+        "ko": "수도관",
+        "en": "water pipe"
+       }
+      }
+     ],
+     "xp": 15
     }
    ],
    "shadowing": {
@@ -6008,6 +6042,7 @@
        "block": "mini_mock",
        "minutes": 60,
        "quizzes": [
+        "zh-w53d6-match",
         "zh-q7541",
         "zh-q7542",
         "zh-q7543",
@@ -6054,7 +6089,9 @@
        "block": "story_mission",
        "minutes": 60,
        "mission": "zh-m53",
-       "quizzes": []
+       "quizzes": [
+        "zh-w53d6-match"
+       ]
       },
       {
        "block": "review",

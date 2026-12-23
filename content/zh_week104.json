@@ -5498,6 +5498,40 @@
      ],
      "answer": 3,
      "xp": 10
+    },
+    {
+     "id": "zh-w104d5-match",
+     "type": "match_pairs",
+     "pairs": [
+      {
+       "word": "zh-w104d1-1",
+       "hanzi": "回顾",
+       "pinyin": "huígù",
+       "meaning": {
+        "ko": "되돌아보다",
+        "en": "look back on"
+       }
+      },
+      {
+       "word": "zh-w104d2-1",
+       "hanzi": "通过",
+       "pinyin": "tōngguò",
+       "meaning": {
+        "ko": "통과하다",
+        "en": "pass"
+       }
+      },
+      {
+       "word": "zh-w104d3-1",
+       "hanzi": "感谢",
+       "pinyin": "gǎnxiè",
+       "meaning": {
+        "ko": "감사하다",
+        "en": "thank"
+       }
+      }
+     ],
+     "xp": 15
     }
    ],
    "shadowing": {
@@ -5545,6 +5579,7 @@
        "block": "mini_mock",
        "minutes": 60,
        "quizzes": [
+        "zh-w104d5-match",
         "zh-q14661",
         "zh-q14662",
         "zh-q14663",
@@ -5591,7 +5626,9 @@
        "block": "story_mission",
        "minutes": 60,
        "mission": "zh-m104",
-       "quizzes": []
+       "quizzes": [
+        "zh-w104d5-match"
+       ]
       },
       {
        "block": "review",

@@ -6126,6 +6126,40 @@
      ],
      "answer": 3,
      "xp": 10
+    },
+    {
+     "id": "zh-w58d6-match",
+     "type": "match_pairs",
+     "pairs": [
+      {
+       "word": "zh-w58d1-1",
+       "hanzi": "出差",
+       "pinyin": "chūchāi",
+       "meaning": {
+        "ko": "출장 가다",
+        "en": "go on a business trip"
+       }
+      },
+      {
+       "word": "zh-w58d2-1",
+       "hanzi": "项目",
+       "pinyin": "xiàngmù",
+       "meaning": {
+        "ko": "프로젝트",
+        "en": "project"
+       }
+      },
+      {
+       "word": "zh-w58d3-1",
+       "hanzi": "团队",
+       "pinyin": "tuánduì",
+       "meaning": {
+        "ko": "팀",
+        "en": "team"
+       }
+      }
+     ],
+     "xp": 15
     }
    ],
    "shadowing": {
@@ -6173,6 +6207,7 @@
        "block": "mini_mock",
        "minutes": 60,
        "quizzes": [
+        "zh-w58d6-match",
         "zh-q8241",
         "zh-q8242",
         "zh-q8243",
@@ -6219,7 +6254,9 @@
        "block": "story_mission",
        "minutes": 60,
        "mission": "zh-m58",
-       "quizzes": []
+       "quizzes": [
+        "zh-w58d6-match"
+       ]
       },
       {
        "block": "review",

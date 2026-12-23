@@ -5784,6 +5784,40 @@
      ],
      "answer": 1,
      "xp": 10
+    },
+    {
+     "id": "zh-w18d6-match",
+     "type": "match_pairs",
+     "pairs": [
+      {
+       "word": "zh-w18d1-1",
+       "hanzi": "狗",
+       "pinyin": "gǒu",
+       "meaning": {
+        "ko": "개",
+        "en": "dog"
+       }
+      },
+      {
+       "word": "zh-w18d2-1",
+       "hanzi": "花",
+       "pinyin": "huā",
+       "meaning": {
+        "ko": "꽃",
+        "en": "flower"
+       }
+      },
+      {
+       "word": "zh-w18d3-1",
+       "hanzi": "山",
+       "pinyin": "shān",
+       "meaning": {
+        "ko": "산",
+        "en": "mountain"
+       }
+      }
+     ],
+     "xp": 15
     }
    ],
    "shadowing": {
@@ -5831,6 +5865,7 @@
        "block": "mini_mock",
        "minutes": 60,
        "quizzes": [
+        "zh-w18d6-match",
         "zh-q2581",
         "zh-q2582",
         "zh-q2583",
@@ -5877,7 +5912,9 @@
        "block": "story_mission",
        "minutes": 60,
        "mission": "zh-m18",
-       "quizzes": []
+       "quizzes": [
+        "zh-w18d6-match"
+       ]
       },
       {
        "block": "review",

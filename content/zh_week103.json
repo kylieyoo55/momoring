@@ -5339,6 +5339,40 @@
      ],
      "answer": 1,
      "xp": 10
+    },
+    {
+     "id": "zh-w103d5-match",
+     "type": "match_pairs",
+     "pairs": [
+      {
+       "word": "zh-w103d1-1",
+       "hanzi": "流量",
+       "pinyin": "liúliàng",
+       "meaning": {
+        "ko": "데이터",
+        "en": "mobile data"
+       }
+      },
+      {
+       "word": "zh-w103d2-1",
+       "hanzi": "支付宝",
+       "pinyin": "zhīfùbǎo",
+       "meaning": {
+        "ko": "알리페이",
+        "en": "Alipay"
+       }
+      },
+      {
+       "word": "zh-w103d3-1",
+       "hanzi": "更新",
+       "pinyin": "gēngxīn",
+       "meaning": {
+        "ko": "업데이트하다",
+        "en": "update"
+       }
+      }
+     ],
+     "xp": 15
     }
    ],
    "shadowing": {
@@ -5386,6 +5420,7 @@
        "block": "mini_mock",
        "minutes": 60,
        "quizzes": [
+        "zh-w103d5-match",
         "zh-q14521",
         "zh-q14522",
         "zh-q14523",
@@ -5432,7 +5467,9 @@
        "block": "story_mission",
        "minutes": 60,
        "mission": "zh-m103",
-       "quizzes": []
+       "quizzes": [
+        "zh-w103d5-match"
+       ]
       },
       {
        "block": "review",

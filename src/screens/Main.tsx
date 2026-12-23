@@ -55,6 +55,7 @@ const Avatar = ({ name }: { name: string }) => (
 
 /* ---------- Learn tab: home dashboard ---------- */
 export function HomeScreen() {
+  const [heroW, setHeroW] = useState(0);
   const { s, set } = useStore();
   const { cp, setCp, track } = useCourseProgress();
   const nav = useNav();
@@ -74,13 +75,9 @@ export function HomeScreen() {
         {/* hero */}
         <LinearGradient colors={[C.headerFrom, C.headerTo]} style={{ paddingTop: ins.top, borderBottomLeftRadius: 28, borderBottomRightRadius: 28, overflow: 'hidden' }}>
           {L.img.home === 'zh_home_3d' ? (
-            // Panda 1.5x and centred. Sized from the header's own width (percentages), so it matches the real
-            // screen width. In the image the face centre is ~49% across and ~52% down, so the picture is
-            // 150% wide and shifted so that point lands in the middle of the box.
-            <View style={{ width: '100%', aspectRatio: IMG.zh_home_3d.ar, overflow: 'hidden', marginTop: -6 }}>
-              <View style={{ position: 'absolute', left: '-23.5%', top: '-24%', width: '150%' }}>
-                <Img k="zh_home_3d" width="100%" />
-              </View>
+            // The panda picture is drawn at the measured width of the header, so the whole picture (panda included) shows.
+            <View onLayout={(e) => setHeroW(e.nativeEvent.layout.width)} style={{ width: '100%', height: heroW ? heroW / IMG.zh_home_3d.ar : undefined, aspectRatio: heroW ? undefined : IMG.zh_home_3d.ar, overflow: 'hidden', marginTop: -6 }}>
+              {heroW > 0 ? <Img k="zh_home_3d" width={heroW} /> : null}
             </View>
           ) : (
             <Mascot k={L.img.home} width={Math.min(winW, 640)} bob={false} style={{ marginTop: L.img.home === 'zh_home_wide' ? -6 : -30 }} />

@@ -5835,6 +5835,40 @@
      ],
      "answer": 2,
      "xp": 10
+    },
+    {
+     "id": "zh-w15d6-match",
+     "type": "match_pairs",
+     "pairs": [
+      {
+       "word": "zh-w15d1-1",
+       "hanzi": "春天",
+       "pinyin": "chūntiān",
+       "meaning": {
+        "ko": "봄",
+        "en": "spring"
+       }
+      },
+      {
+       "word": "zh-w15d2-1",
+       "hanzi": "月",
+       "pinyin": "yuè",
+       "meaning": {
+        "ko": "월, 달",
+        "en": "month"
+       }
+      },
+      {
+       "word": "zh-w15d3-1",
+       "hanzi": "冷",
+       "pinyin": "lěng",
+       "meaning": {
+        "ko": "춥다",
+        "en": "cold"
+       }
+      }
+     ],
+     "xp": 15
     }
    ],
    "shadowing": {
@@ -5882,6 +5916,7 @@
        "block": "mini_mock",
        "minutes": 60,
        "quizzes": [
+        "zh-w15d6-match",
         "zh-q2161",
         "zh-q2162",
         "zh-q2163",
@@ -5928,7 +5963,9 @@
        "block": "story_mission",
        "minutes": 60,
        "mission": "zh-m15",
-       "quizzes": []
+       "quizzes": [
+        "zh-w15d6-match"
+       ]
       },
       {
        "block": "review",

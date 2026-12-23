@@ -6616,6 +6616,40 @@
      ],
      "answer": 3,
      "xp": 10
+    },
+    {
+     "id": "zh-w88d6-match",
+     "type": "match_pairs",
+     "pairs": [
+      {
+       "word": "zh-w88d1-1",
+       "hanzi": "志愿者",
+       "pinyin": "zhìyuànzhě",
+       "meaning": {
+        "ko": "자원봉사자",
+        "en": "volunteer"
+       }
+      },
+      {
+       "word": "zh-w88d2-1",
+       "hanzi": "捐",
+       "pinyin": "juān",
+       "meaning": {
+        "ko": "기부하다",
+        "en": "donate"
+       }
+      },
+      {
+       "word": "zh-w88d3-1",
+       "hanzi": "敬老院",
+       "pinyin": "jìnglǎoyuàn",
+       "meaning": {
+        "ko": "양로원",
+        "en": "care home"
+       }
+      }
+     ],
+     "xp": 15
     }
    ],
    "shadowing": {
@@ -6663,6 +6697,7 @@
        "block": "mini_mock",
        "minutes": 60,
        "quizzes": [
+        "zh-w88d6-match",
         "zh-q12441",
         "zh-q12442",
         "zh-q12443",
@@ -6709,7 +6744,9 @@
        "block": "story_mission",
        "minutes": 60,
        "mission": "zh-m88",
-       "quizzes": []
+       "quizzes": [
+        "zh-w88d6-match"
+       ]
       },
       {
        "block": "review",

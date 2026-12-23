@@ -5679,6 +5679,40 @@
      ],
      "answer": 1,
      "xp": 10
+    },
+    {
+     "id": "zh-w22d6-match",
+     "type": "match_pairs",
+     "pairs": [
+      {
+       "word": "zh-w22d1-1",
+       "hanzi": "医院",
+       "pinyin": "yīyuàn",
+       "meaning": {
+        "ko": "병원",
+        "en": "hospital"
+       }
+      },
+      {
+       "word": "zh-w22d2-1",
+       "hanzi": "疼",
+       "pinyin": "téng",
+       "meaning": {
+        "ko": "아프다",
+        "en": "hurt"
+       }
+      },
+      {
+       "word": "zh-w22d3-1",
+       "hanzi": "感冒",
+       "pinyin": "gǎnmào",
+       "meaning": {
+        "ko": "감기",
+        "en": "cold"
+       }
+      }
+     ],
+     "xp": 15
     }
    ],
    "shadowing": {
@@ -5726,6 +5760,7 @@
        "block": "mini_mock",
        "minutes": 60,
        "quizzes": [
+        "zh-w22d6-match",
         "zh-q3141",
         "zh-q3142",
         "zh-q3143",
@@ -5772,7 +5807,9 @@
        "block": "story_mission",
        "minutes": 60,
        "mission": "zh-m22",
-       "quizzes": []
+       "quizzes": [
+        "zh-w22d6-match"
+       ]
       },
       {
        "block": "review",

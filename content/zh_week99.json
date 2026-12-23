@@ -5232,6 +5232,40 @@
      ],
      "answer": 0,
      "xp": 10
+    },
+    {
+     "id": "zh-w99d5-match",
+     "type": "match_pairs",
+     "pairs": [
+      {
+       "word": "zh-w99d1-1",
+       "hanzi": "现金",
+       "pinyin": "xiànjīn",
+       "meaning": {
+        "ko": "현금",
+        "en": "cash"
+       }
+      },
+      {
+       "word": "zh-w99d2-1",
+       "hanzi": "保修",
+       "pinyin": "bǎoxiū",
+       "meaning": {
+        "ko": "보증 수리",
+        "en": "warranty repair"
+       }
+      },
+      {
+       "word": "zh-w99d3-1",
+       "hanzi": "故障",
+       "pinyin": "gùzhàng",
+       "meaning": {
+        "ko": "고장",
+        "en": "fault, breakdown"
+       }
+      }
+     ],
+     "xp": 15
     }
    ],
    "shadowing": {
@@ -5279,6 +5313,7 @@
        "block": "mini_mock",
        "minutes": 60,
        "quizzes": [
+        "zh-w99d5-match",
         "zh-q13961",
         "zh-q13962",
         "zh-q13963",
@@ -5325,7 +5360,9 @@
        "block": "story_mission",
        "minutes": 60,
        "mission": "zh-m99",
-       "quizzes": []
+       "quizzes": [
+        "zh-w99d5-match"
+       ]
       },
       {
        "block": "review",

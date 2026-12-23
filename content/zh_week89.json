@@ -6559,6 +6559,40 @@
      ],
      "answer": 3,
      "xp": 10
+    },
+    {
+     "id": "zh-w89d6-match",
+     "type": "match_pairs",
+     "pairs": [
+      {
+       "word": "zh-w89d1-1",
+       "hanzi": "首都",
+       "pinyin": "shǒudū",
+       "meaning": {
+        "ko": "수도",
+        "en": "capital"
+       }
+      },
+      {
+       "word": "zh-w89d2-1",
+       "hanzi": "上海",
+       "pinyin": "Shànghǎi",
+       "meaning": {
+        "ko": "상하이",
+        "en": "Shanghai"
+       }
+      },
+      {
+       "word": "zh-w89d3-1",
+       "hanzi": "西安",
+       "pinyin": "Xīān",
+       "meaning": {
+        "ko": "시안",
+        "en": "Xi'an"
+       }
+      }
+     ],
+     "xp": 15
     }
    ],
    "shadowing": {
@@ -6606,6 +6640,7 @@
        "block": "mini_mock",
        "minutes": 60,
        "quizzes": [
+        "zh-w89d6-match",
         "zh-q12581",
         "zh-q12582",
         "zh-q12583",
@@ -6652,7 +6687,9 @@
        "block": "story_mission",
        "minutes": 60,
        "mission": "zh-m89",
-       "quizzes": []
+       "quizzes": [
+        "zh-w89d6-match"
+       ]
       },
       {
        "block": "review",

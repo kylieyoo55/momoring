@@ -6527,6 +6527,40 @@
      ],
      "answer": 2,
      "xp": 10
+    },
+    {
+     "id": "zh-w67d6-match",
+     "type": "match_pairs",
+     "pairs": [
+      {
+       "word": "zh-w67d1-1",
+       "hanzi": "楼上",
+       "pinyin": "lóushàng",
+       "meaning": {
+        "ko": "위층",
+        "en": "upstairs"
+       }
+      },
+      {
+       "word": "zh-w67d2-1",
+       "hanzi": "理发店",
+       "pinyin": "lǐfàdiàn",
+       "meaning": {
+        "ko": "미용실, 이발소",
+        "en": "hair salon"
+       }
+      },
+      {
+       "word": "zh-w67d3-1",
+       "hanzi": "菜市场",
+       "pinyin": "càishìchǎng",
+       "meaning": {
+        "ko": "재래시장",
+        "en": "wet market"
+       }
+      }
+     ],
+     "xp": 15
     }
    ],
    "shadowing": {
@@ -6574,6 +6608,7 @@
        "block": "mini_mock",
        "minutes": 60,
        "quizzes": [
+        "zh-w67d6-match",
         "zh-q9501",
         "zh-q9502",
         "zh-q9503",
@@ -6620,7 +6655,9 @@
        "block": "story_mission",
        "minutes": 60,
        "mission": "zh-m67",
-       "quizzes": []
+       "quizzes": [
+        "zh-w67d6-match"
+       ]
       },
       {
        "block": "review",

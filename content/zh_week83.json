@@ -6553,6 +6553,40 @@
      ],
      "answer": 2,
      "xp": 10
+    },
+    {
+     "id": "zh-w83d6-match",
+     "type": "match_pairs",
+     "pairs": [
+      {
+       "word": "zh-w83d1-1",
+       "hanzi": "前台",
+       "pinyin": "qiántái",
+       "meaning": {
+        "ko": "프런트",
+        "en": "front desk"
+       }
+      },
+      {
+       "word": "zh-w83d2-1",
+       "hanzi": "早餐",
+       "pinyin": "zǎocān",
+       "meaning": {
+        "ko": "조식",
+        "en": "breakfast"
+       }
+      },
+      {
+       "word": "zh-w83d3-1",
+       "hanzi": "枕头",
+       "pinyin": "zhěntou",
+       "meaning": {
+        "ko": "베개",
+        "en": "pillow"
+       }
+      }
+     ],
+     "xp": 15
     }
    ],
    "shadowing": {
@@ -6600,6 +6634,7 @@
        "block": "mini_mock",
        "minutes": 60,
        "quizzes": [
+        "zh-w83d6-match",
         "zh-q11741",
         "zh-q11742",
         "zh-q11743",
@@ -6646,7 +6681,9 @@
        "block": "story_mission",
        "minutes": 60,
        "mission": "zh-m83",
-       "quizzes": []
+       "quizzes": [
+        "zh-w83d6-match"
+       ]
       },
       {
        "block": "review",

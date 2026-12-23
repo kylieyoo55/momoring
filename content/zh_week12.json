@@ -5921,6 +5921,40 @@
      ],
      "answer": 2,
      "xp": 10
+    },
+    {
+     "id": "zh-w12d6-match",
+     "type": "match_pairs",
+     "pairs": [
+      {
+       "word": "zh-w12d1-1",
+       "hanzi": "机场",
+       "pinyin": "jīchǎng",
+       "meaning": {
+        "ko": "공항",
+        "en": "airport"
+       }
+      },
+      {
+       "word": "zh-w12d2-1",
+       "hanzi": "住",
+       "pinyin": "zhù",
+       "meaning": {
+        "ko": "묵다, 살다",
+        "en": "stay, live"
+       }
+      },
+      {
+       "word": "zh-w12d3-1",
+       "hanzi": "出口",
+       "pinyin": "chūkǒu",
+       "meaning": {
+        "ko": "출구",
+        "en": "exit"
+       }
+      }
+     ],
+     "xp": 15
     }
    ],
    "shadowing": {
@@ -5968,6 +6002,7 @@
        "block": "mini_mock",
        "minutes": 60,
        "quizzes": [
+        "zh-w12d6-match",
         "zh-q1741",
         "zh-q1742",
         "zh-q1743",
@@ -6014,7 +6049,9 @@
        "block": "story_mission",
        "minutes": 60,
        "mission": "zh-m12",
-       "quizzes": []
+       "quizzes": [
+        "zh-w12d6-match"
+       ]
       },
       {
        "block": "review",

@@ -5821,6 +5821,40 @@
      ],
      "answer": 1,
      "xp": 10
+    },
+    {
+     "id": "zh-w4d6-match",
+     "type": "match_pairs",
+     "pairs": [
+      {
+       "word": "zh-w4d1-1",
+       "hanzi": "这",
+       "pinyin": "zhè",
+       "meaning": {
+        "ko": "이, 이것",
+        "en": "this"
+       }
+      },
+      {
+       "word": "zh-w4d2-1",
+       "hanzi": "工作",
+       "pinyin": "gōngzuò",
+       "meaning": {
+        "ko": "일, 일하다",
+        "en": "work, to work"
+       }
+      },
+      {
+       "word": "zh-w4d3-1",
+       "hanzi": "日本",
+       "pinyin": "Rìběn",
+       "meaning": {
+        "ko": "일본",
+        "en": "Japan"
+       }
+      }
+     ],
+     "xp": 15
     }
    ],
    "shadowing": {
@@ -5867,6 +5901,7 @@
        "block": "mini_mock",
        "minutes": 60,
        "quizzes": [
+        "zh-w4d6-match",
         "zh-q0521",
         "zh-q0522",
         "zh-q0523",
@@ -5913,7 +5948,9 @@
        "block": "story_mission",
        "minutes": 60,
        "mission": "zh-m4",
-       "quizzes": []
+       "quizzes": [
+        "zh-w4d6-match"
+       ]
       },
       {
        "block": "review",

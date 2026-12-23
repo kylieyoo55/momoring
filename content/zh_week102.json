@@ -5299,6 +5299,40 @@
      ],
      "answer": 3,
      "xp": 10
+    },
+    {
+     "id": "zh-w102d5-match",
+     "type": "match_pairs",
+     "pairs": [
+      {
+       "word": "zh-w102d1-1",
+       "hanzi": "问路",
+       "pinyin": "wènlù",
+       "meaning": {
+        "ko": "길을 묻다",
+        "en": "ask the way"
+       }
+      },
+      {
+       "word": "zh-w102d2-1",
+       "hanzi": "往",
+       "pinyin": "wǎng",
+       "meaning": {
+        "ko": "~쪽으로",
+        "en": "towards"
+       }
+      },
+      {
+       "word": "zh-w102d3-1",
+       "hanzi": "售票处",
+       "pinyin": "shòupiàochù",
+       "meaning": {
+        "ko": "매표소",
+        "en": "ticket office"
+       }
+      }
+     ],
+     "xp": 15
     }
    ],
    "shadowing": {
@@ -5346,6 +5380,7 @@
        "block": "mini_mock",
        "minutes": 60,
        "quizzes": [
+        "zh-w102d5-match",
         "zh-q14381",
         "zh-q14382",
         "zh-q14383",
@@ -5392,7 +5427,9 @@
        "block": "story_mission",
        "minutes": 60,
        "mission": "zh-m102",
-       "quizzes": []
+       "quizzes": [
+        "zh-w102d5-match"
+       ]
       },
       {
        "block": "review",

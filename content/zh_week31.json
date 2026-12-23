@@ -5742,6 +5742,40 @@
      ],
      "answer": 3,
      "xp": 10
+    },
+    {
+     "id": "zh-w31d6-match",
+     "type": "match_pairs",
+     "pairs": [
+      {
+       "word": "zh-w31d1-1",
+       "hanzi": "头",
+       "pinyin": "tóu",
+       "meaning": {
+        "ko": "머리",
+        "en": "head"
+       }
+      },
+      {
+       "word": "zh-w31d2-1",
+       "hanzi": "感冒",
+       "pinyin": "gǎnmào",
+       "meaning": {
+        "ko": "감기",
+        "en": "cold"
+       }
+      },
+      {
+       "word": "zh-w31d3-1",
+       "hanzi": "吃药",
+       "pinyin": "chīyào",
+       "meaning": {
+        "ko": "약을 먹다",
+        "en": "take medicine"
+       }
+      }
+     ],
+     "xp": 15
     }
    ],
    "shadowing": {
@@ -5789,6 +5823,7 @@
        "block": "mini_mock",
        "minutes": 60,
        "quizzes": [
+        "zh-w31d6-match",
         "zh-q4461",
         "zh-q4462",
         "zh-q4463",
@@ -5835,7 +5870,9 @@
        "block": "story_mission",
        "minutes": 60,
        "mission": "zh-m31",
-       "quizzes": []
+       "quizzes": [
+        "zh-w31d6-match"
+       ]
       },
       {
        "block": "review",

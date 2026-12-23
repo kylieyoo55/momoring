@@ -6867,6 +6867,40 @@
      ],
      "answer": 0,
      "xp": 10
+    },
+    {
+     "id": "zh-w100d6-match",
+     "type": "match_pairs",
+     "pairs": [
+      {
+       "word": "zh-w100d1-1",
+       "hanzi": "经历",
+       "pinyin": "jīnglì",
+       "meaning": {
+        "ko": "경험",
+        "en": "experience"
+       }
+      },
+      {
+       "word": "zh-w100d2-1",
+       "hanzi": "适应",
+       "pinyin": "shìyìng",
+       "meaning": {
+        "ko": "적응하다",
+        "en": "adapt"
+       }
+      },
+      {
+       "word": "zh-w100d3-1",
+       "hanzi": "结交",
+       "pinyin": "jiéjiāo",
+       "meaning": {
+        "ko": "사귀다",
+        "en": "make friends with"
+       }
+      }
+     ],
+     "xp": 15
     }
    ],
    "shadowing": {
@@ -6914,6 +6948,7 @@
        "block": "mini_mock",
        "minutes": 60,
        "quizzes": [
+        "zh-w100d6-match",
         "zh-q14121",
         "zh-q14122",
         "zh-q14123",
@@ -6960,7 +6995,9 @@
        "block": "story_mission",
        "minutes": 60,
        "mission": "zh-m100",
-       "quizzes": []
+       "quizzes": [
+        "zh-w100d6-match"
+       ]
       },
       {
        "block": "review",

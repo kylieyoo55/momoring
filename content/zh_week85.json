@@ -6506,6 +6506,40 @@
      ],
      "answer": 0,
      "xp": 10
+    },
+    {
+     "id": "zh-w85d6-match",
+     "type": "match_pairs",
+     "pairs": [
+      {
+       "word": "zh-w85d1-1",
+       "hanzi": "照相",
+       "pinyin": "zhàoxiàng",
+       "meaning": {
+        "ko": "사진을 찍다",
+        "en": "take a photo"
+       }
+      },
+      {
+       "word": "zh-w85d2-1",
+       "hanzi": "镜头",
+       "pinyin": "jìngtóu",
+       "meaning": {
+        "ko": "렌즈, (카메라) 화면",
+        "en": "lens, shot"
+       }
+      },
+      {
+       "word": "zh-w85d3-1",
+       "hanzi": "角度",
+       "pinyin": "jiǎodù",
+       "meaning": {
+        "ko": "각도",
+        "en": "angle"
+       }
+      }
+     ],
+     "xp": 15
     }
    ],
    "shadowing": {
@@ -6553,6 +6587,7 @@
        "block": "mini_mock",
        "minutes": 60,
        "quizzes": [
+        "zh-w85d6-match",
         "zh-q12021",
         "zh-q12022",
         "zh-q12023",
@@ -6599,7 +6634,9 @@
        "block": "story_mission",
        "minutes": 60,
        "mission": "zh-m85",
-       "quizzes": []
+       "quizzes": [
+        "zh-w85d6-match"
+       ]
       },
       {
        "block": "review",

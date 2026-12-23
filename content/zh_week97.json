@@ -5404,6 +5404,40 @@
      ],
      "answer": 1,
      "xp": 10
+    },
+    {
+     "id": "zh-w97d5-match",
+     "type": "match_pairs",
+     "pairs": [
+      {
+       "word": "zh-w97d1-1",
+       "hanzi": "存款",
+       "pinyin": "cúnkuǎn",
+       "meaning": {
+        "ko": "예금",
+        "en": "deposit, savings"
+       }
+      },
+      {
+       "word": "zh-w97d2-1",
+       "hanzi": "除了",
+       "pinyin": "chúle",
+       "meaning": {
+        "ko": "~말고도",
+        "en": "apart from"
+       }
+      },
+      {
+       "word": "zh-w97d3-1",
+       "hanzi": "付款",
+       "pinyin": "fùkuǎn",
+       "meaning": {
+        "ko": "결제하다",
+        "en": "make a payment"
+       }
+      }
+     ],
+     "xp": 15
     }
    ],
    "shadowing": {
@@ -5451,6 +5485,7 @@
        "block": "mini_mock",
        "minutes": 60,
        "quizzes": [
+        "zh-w97d5-match",
         "zh-q13681",
         "zh-q13682",
         "zh-q13683",
@@ -5497,7 +5532,9 @@
        "block": "story_mission",
        "minutes": 60,
        "mission": "zh-m97",
-       "quizzes": []
+       "quizzes": [
+        "zh-w97d5-match"
+       ]
       },
       {
        "block": "review",

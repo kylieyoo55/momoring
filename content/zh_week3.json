@@ -5720,6 +5720,40 @@
      ],
      "answer": 1,
      "xp": 10
+    },
+    {
+     "id": "zh-w3d6-match",
+     "type": "match_pairs",
+     "pairs": [
+      {
+       "word": "zh-w3d1-1",
+       "hanzi": "咖啡",
+       "pinyin": "kāfēi",
+       "meaning": {
+        "ko": "커피",
+        "en": "coffee"
+       }
+      },
+      {
+       "word": "zh-w3d2-1",
+       "hanzi": "要",
+       "pinyin": "yào",
+       "meaning": {
+        "ko": "원하다, 주세요",
+        "en": "to want"
+       }
+      },
+      {
+       "word": "zh-w3d3-1",
+       "hanzi": "想",
+       "pinyin": "xiǎn",
+       "meaning": {
+        "ko": "~하고 싶다",
+        "en": "to want to"
+       }
+      }
+     ],
+     "xp": 15
     }
    ],
    "shadowing": {
@@ -5767,6 +5801,7 @@
        "block": "mini_mock",
        "minutes": 60,
        "quizzes": [
+        "zh-w3d6-match",
         "zh-q0381",
         "zh-q0382",
         "zh-q0383",
@@ -5813,7 +5848,9 @@
        "block": "story_mission",
        "minutes": 60,
        "mission": "zh-m3",
-       "quizzes": []
+       "quizzes": [
+        "zh-w3d6-match"
+       ]
       },
       {
        "block": "review",

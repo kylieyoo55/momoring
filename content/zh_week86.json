@@ -6624,6 +6624,40 @@
      ],
      "answer": 1,
      "xp": 10
+    },
+    {
+     "id": "zh-w86d6-match",
+     "type": "match_pairs",
+     "pairs": [
+      {
+       "word": "zh-w86d1-1",
+       "hanzi": "外国人",
+       "pinyin": "wàiguórén",
+       "meaning": {
+        "ko": "외국인",
+        "en": "foreigner"
+       }
+      },
+      {
+       "word": "zh-w86d2-1",
+       "hanzi": "发音",
+       "pinyin": "fāyīn",
+       "meaning": {
+        "ko": "발음",
+        "en": "pronunciation"
+       }
+      },
+      {
+       "word": "zh-w86d3-1",
+       "hanzi": "单词",
+       "pinyin": "dāncí",
+       "meaning": {
+        "ko": "단어",
+        "en": "word"
+       }
+      }
+     ],
+     "xp": 15
     }
    ],
    "shadowing": {
@@ -6671,6 +6705,7 @@
        "block": "mini_mock",
        "minutes": 60,
        "quizzes": [
+        "zh-w86d6-match",
         "zh-q12161",
         "zh-q12162",
         "zh-q12163",
@@ -6717,7 +6752,9 @@
        "block": "story_mission",
        "minutes": 60,
        "mission": "zh-m86",
-       "quizzes": []
+       "quizzes": [
+        "zh-w86d6-match"
+       ]
       },
       {
        "block": "review",

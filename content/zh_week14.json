@@ -5841,6 +5841,40 @@
      ],
      "answer": 1,
      "xp": 10
+    },
+    {
+     "id": "zh-w14d6-match",
+     "type": "match_pairs",
+     "pairs": [
+      {
+       "word": "zh-w14d1-1",
+       "hanzi": "年",
+       "pinyin": "nián",
+       "meaning": {
+        "ko": "해, 년",
+        "en": "year"
+       }
+      },
+      {
+       "word": "zh-w14d2-1",
+       "hanzi": "爷爷",
+       "pinyin": "yéye",
+       "meaning": {
+        "ko": "할아버지",
+        "en": "grandfather (paternal)"
+       }
+      },
+      {
+       "word": "zh-w14d3-1",
+       "hanzi": "快乐",
+       "pinyin": "kuàilè",
+       "meaning": {
+        "ko": "즐겁다, 기쁘다",
+        "en": "happy"
+       }
+      }
+     ],
+     "xp": 15
     }
    ],
    "shadowing": {
@@ -5888,6 +5922,7 @@
        "block": "mini_mock",
        "minutes": 60,
        "quizzes": [
+        "zh-w14d6-match",
         "zh-q2021",
         "zh-q2022",
         "zh-q2023",
@@ -5934,7 +5969,9 @@
        "block": "story_mission",
        "minutes": 60,
        "mission": "zh-m14",
-       "quizzes": []
+       "quizzes": [
+        "zh-w14d6-match"
+       ]
       },
       {
        "block": "review",

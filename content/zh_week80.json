@@ -6697,6 +6697,40 @@
      ],
      "answer": 0,
      "xp": 10
+    },
+    {
+     "id": "zh-w80d6-match",
+     "type": "match_pairs",
+     "pairs": [
+      {
+       "word": "zh-w80d1-1",
+       "hanzi": "主持",
+       "pinyin": "zhǔchí",
+       "meaning": {
+        "ko": "진행하다, 사회를 보다",
+        "en": "chair, host"
+       }
+      },
+      {
+       "word": "zh-w80d2-1",
+       "hanzi": "演讲",
+       "pinyin": "yǎnjiǎng",
+       "meaning": {
+        "ko": "연설, 발표",
+        "en": "speech, talk"
+       }
+      },
+      {
+       "word": "zh-w80d3-1",
+       "hanzi": "汇报",
+       "pinyin": "huìbào",
+       "meaning": {
+        "ko": "보고하다",
+        "en": "report (to a superior)"
+       }
+      }
+     ],
+     "xp": 15
     }
    ],
    "shadowing": {
@@ -6744,6 +6778,7 @@
        "block": "mini_mock",
        "minutes": 60,
        "quizzes": [
+        "zh-w80d6-match",
         "zh-q11321",
         "zh-q11322",
         "zh-q11323",
@@ -6790,7 +6825,9 @@
        "block": "story_mission",
        "minutes": 60,
        "mission": "zh-m80",
-       "quizzes": []
+       "quizzes": [
+        "zh-w80d6-match"
+       ]
       },
       {
        "block": "review",

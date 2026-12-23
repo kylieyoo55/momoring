@@ -6406,6 +6406,40 @@
      ],
      "answer": 3,
      "xp": 10
+    },
+    {
+     "id": "zh-w65d6-match",
+     "type": "match_pairs",
+     "pairs": [
+      {
+       "word": "zh-w65d1-1",
+       "hanzi": "社会",
+       "pinyin": "shèhuì",
+       "meaning": {
+        "ko": "사회",
+        "en": "society"
+       }
+      },
+      {
+       "word": "zh-w65d2-1",
+       "hanzi": "互联网",
+       "pinyin": "hùliánwǎng",
+       "meaning": {
+        "ko": "인터넷",
+        "en": "the internet"
+       }
+      },
+      {
+       "word": "zh-w65d3-1",
+       "hanzi": "人工智能",
+       "pinyin": "réngōngzhìnéng",
+       "meaning": {
+        "ko": "인공지능",
+        "en": "artificial intelligence"
+       }
+      }
+     ],
+     "xp": 15
     }
    ],
    "shadowing": {
@@ -6453,6 +6487,7 @@
        "block": "mini_mock",
        "minutes": 60,
        "quizzes": [
+        "zh-w65d6-match",
         "zh-q9221",
         "zh-q9222",
         "zh-q9223",
@@ -6499,7 +6534,9 @@
        "block": "story_mission",
        "minutes": 60,
        "mission": "zh-m65",
-       "quizzes": []
+       "quizzes": [
+        "zh-w65d6-match"
+       ]
       },
       {
        "block": "review",

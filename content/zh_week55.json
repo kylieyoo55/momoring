@@ -6289,6 +6289,40 @@
      ],
      "answer": 0,
      "xp": 10
+    },
+    {
+     "id": "zh-w55d6-match",
+     "type": "match_pairs",
+     "pairs": [
+      {
+       "word": "zh-w55d1-1",
+       "hanzi": "网上",
+       "pinyin": "wǎngshàng",
+       "meaning": {
+        "ko": "인터넷에서",
+        "en": "online"
+       }
+      },
+      {
+       "word": "zh-w55d2-1",
+       "hanzi": "快递",
+       "pinyin": "kuàidì",
+       "meaning": {
+        "ko": "택배",
+        "en": "express delivery"
+       }
+      },
+      {
+       "word": "zh-w55d3-1",
+       "hanzi": "优惠",
+       "pinyin": "yōuhuì",
+       "meaning": {
+        "ko": "할인, 혜택",
+        "en": "discount, deal"
+       }
+      }
+     ],
+     "xp": 15
     }
    ],
    "shadowing": {
@@ -6336,6 +6370,7 @@
        "block": "mini_mock",
        "minutes": 60,
        "quizzes": [
+        "zh-w55d6-match",
         "zh-q7821",
         "zh-q7822",
         "zh-q7823",
@@ -6382,7 +6417,9 @@
        "block": "story_mission",
        "minutes": 60,
        "mission": "zh-m55",
-       "quizzes": []
+       "quizzes": [
+        "zh-w55d6-match"
+       ]
       },
       {
        "block": "review",

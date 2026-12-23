@@ -6394,6 +6394,40 @@
      ],
      "answer": 3,
      "xp": 10
+    },
+    {
+     "id": "zh-w60d6-match",
+     "type": "match_pairs",
+     "pairs": [
+      {
+       "word": "zh-w60d1-1",
+       "hanzi": "租",
+       "pinyin": "zū",
+       "meaning": {
+        "ko": "빌리다, 임대하다",
+        "en": "rent"
+       }
+      },
+      {
+       "word": "zh-w60d2-1",
+       "hanzi": "面积",
+       "pinyin": "miànjī",
+       "meaning": {
+        "ko": "면적",
+        "en": "floor area"
+       }
+      },
+      {
+       "word": "zh-w60d3-1",
+       "hanzi": "家具",
+       "pinyin": "jiājù",
+       "meaning": {
+        "ko": "가구",
+        "en": "furniture"
+       }
+      }
+     ],
+     "xp": 15
     }
    ],
    "shadowing": {
@@ -6441,6 +6475,7 @@
        "block": "mini_mock",
        "minutes": 60,
        "quizzes": [
+        "zh-w60d6-match",
         "zh-q8521",
         "zh-q8522",
         "zh-q8523",
@@ -6487,7 +6522,9 @@
        "block": "story_mission",
        "minutes": 60,
        "mission": "zh-m60",
-       "quizzes": []
+       "quizzes": [
+        "zh-w60d6-match"
+       ]
       },
       {
        "block": "review",

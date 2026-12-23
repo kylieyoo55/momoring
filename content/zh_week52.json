@@ -6056,6 +6056,40 @@
      ],
      "answer": 3,
      "xp": 10
+    },
+    {
+     "id": "zh-w52d6-match",
+     "type": "match_pairs",
+     "pairs": [
+      {
+       "word": "zh-w52d1-1",
+       "hanzi": "环境",
+       "pinyin": "huánjìng",
+       "meaning": {
+        "ko": "환경",
+        "en": "environment"
+       }
+      },
+      {
+       "word": "zh-w52d2-1",
+       "hanzi": "垃圾",
+       "pinyin": "lājī",
+       "meaning": {
+        "ko": "쓰레기",
+        "en": "rubbish"
+       }
+      },
+      {
+       "word": "zh-w52d3-1",
+       "hanzi": "节约",
+       "pinyin": "jiéyuē",
+       "meaning": {
+        "ko": "절약하다",
+        "en": "save, economise"
+       }
+      }
+     ],
+     "xp": 15
     }
    ],
    "shadowing": {
@@ -6103,6 +6137,7 @@
        "block": "mini_mock",
        "minutes": 60,
        "quizzes": [
+        "zh-w52d6-match",
         "zh-q7401",
         "zh-q7402",
         "zh-q7403",
@@ -6149,7 +6184,9 @@
        "block": "story_mission",
        "minutes": 60,
        "mission": "zh-m52",
-       "quizzes": []
+       "quizzes": [
+        "zh-w52d6-match"
+       ]
       },
       {
        "block": "review",

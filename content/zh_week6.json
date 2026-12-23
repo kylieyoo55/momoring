@@ -5932,6 +5932,40 @@
      ],
      "answer": 2,
      "xp": 10
+    },
+    {
+     "id": "zh-w6d6-match",
+     "type": "match_pairs",
+     "pairs": [
+      {
+       "word": "zh-w6d1-1",
+       "hanzi": "买",
+       "pinyin": "mǎi",
+       "meaning": {
+        "ko": "사다",
+        "en": "buy"
+       }
+      },
+      {
+       "word": "zh-w6d2-1",
+       "hanzi": "百",
+       "pinyin": "bǎi",
+       "meaning": {
+        "ko": "백 (100)",
+        "en": "hundred"
+       }
+      },
+      {
+       "word": "zh-w6d3-1",
+       "hanzi": "衣服",
+       "pinyin": "yīfu",
+       "meaning": {
+        "ko": "옷",
+        "en": "clothes"
+       }
+      }
+     ],
+     "xp": 15
     }
    ],
    "shadowing": {
@@ -5976,6 +6010,7 @@
        "block": "mini_mock",
        "minutes": 60,
        "quizzes": [
+        "zh-w6d6-match",
         "zh-q0901",
         "zh-q0902",
         "zh-q0903",
@@ -6022,7 +6057,9 @@
        "block": "story_mission",
        "minutes": 60,
        "mission": "zh-m6",
-       "quizzes": []
+       "quizzes": [
+        "zh-w6d6-match"
+       ]
       },
       {
        "block": "review",

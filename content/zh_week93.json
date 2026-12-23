@@ -6762,6 +6762,40 @@
      ],
      "answer": 0,
      "xp": 10
+    },
+    {
+     "id": "zh-w93d6-match",
+     "type": "match_pairs",
+     "pairs": [
+      {
+       "word": "zh-w93d1-1",
+       "hanzi": "退休",
+       "pinyin": "tuìxiū",
+       "meaning": {
+        "ko": "은퇴하다",
+        "en": "retire"
+       }
+      },
+      {
+       "word": "zh-w93d2-1",
+       "hanzi": "体检",
+       "pinyin": "tǐjiǎn",
+       "meaning": {
+        "ko": "건강 검진",
+        "en": "health check-up"
+       }
+      },
+      {
+       "word": "zh-w93d3-1",
+       "hanzi": "听不清",
+       "pinyin": "tīngbuqīng",
+       "meaning": {
+        "ko": "잘 안 들리다",
+        "en": "can't hear clearly"
+       }
+      }
+     ],
+     "xp": 15
     }
    ],
    "shadowing": {
@@ -6809,6 +6843,7 @@
        "block": "mini_mock",
        "minutes": 60,
        "quizzes": [
+        "zh-w93d6-match",
         "zh-q13141",
         "zh-q13142",
         "zh-q13143",
@@ -6855,7 +6890,9 @@
        "block": "story_mission",
        "minutes": 60,
        "mission": "zh-m93",
-       "quizzes": []
+       "quizzes": [
+        "zh-w93d6-match"
+       ]
       },
       {
        "block": "review",

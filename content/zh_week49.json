@@ -6175,6 +6175,40 @@
      ],
      "answer": 0,
      "xp": 10
+    },
+    {
+     "id": "zh-w49d6-match",
+     "type": "match_pairs",
+     "pairs": [
+      {
+       "word": "zh-w49d1-1",
+       "hanzi": "结婚",
+       "pinyin": "jiéhūn",
+       "meaning": {
+        "ko": "결혼하다",
+        "en": "get married"
+       }
+      },
+      {
+       "word": "zh-w49d2-1",
+       "hanzi": "客人",
+       "pinyin": "kèrén",
+       "meaning": {
+        "ko": "손님",
+        "en": "guest"
+       }
+      },
+      {
+       "word": "zh-w49d3-1",
+       "hanzi": "新郎",
+       "pinyin": "xīnláng",
+       "meaning": {
+        "ko": "신랑",
+        "en": "groom"
+       }
+      }
+     ],
+     "xp": 15
     }
    ],
    "shadowing": {
@@ -6222,6 +6256,7 @@
        "block": "mini_mock",
        "minutes": 60,
        "quizzes": [
+        "zh-w49d6-match",
         "zh-q6981",
         "zh-q6982",
         "zh-q6983",
@@ -6268,7 +6303,9 @@
        "block": "story_mission",
        "minutes": 60,
        "mission": "zh-m49",
-       "quizzes": []
+       "quizzes": [
+        "zh-w49d6-match"
+       ]
       },
       {
        "block": "review",

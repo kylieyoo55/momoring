@@ -6474,6 +6474,40 @@
      ],
      "answer": 1,
      "xp": 10
+    },
+    {
+     "id": "zh-w101d6-match",
+     "type": "match_pairs",
+     "pairs": [
+      {
+       "word": "zh-w101d1-1",
+       "hanzi": "比赛",
+       "pinyin": "bǐsài",
+       "meaning": {
+        "ko": "경기",
+        "en": "match, competition"
+       }
+      },
+      {
+       "word": "zh-w101d2-1",
+       "hanzi": "选手",
+       "pinyin": "xuǎnshǒu",
+       "meaning": {
+        "ko": "선수",
+        "en": "athlete"
+       }
+      },
+      {
+       "word": "zh-w101d3-1",
+       "hanzi": "热身",
+       "pinyin": "rèshēn",
+       "meaning": {
+        "ko": "준비 운동, 워밍업",
+        "en": "warm up"
+       }
+      }
+     ],
+     "xp": 15
     }
    ],
    "shadowing": {
@@ -6521,6 +6555,7 @@
        "block": "mini_mock",
        "minutes": 60,
        "quizzes": [
+        "zh-w101d6-match",
         "zh-q14261",
         "zh-q14262",
         "zh-q14263",
@@ -6567,7 +6602,9 @@
        "block": "story_mission",
        "minutes": 60,
        "mission": "zh-m101",
-       "quizzes": []
+       "quizzes": [
+        "zh-w101d6-match"
+       ]
       },
       {
        "block": "review",

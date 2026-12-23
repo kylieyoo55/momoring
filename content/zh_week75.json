@@ -6399,6 +6399,40 @@
      ],
      "answer": 2,
      "xp": 10
+    },
+    {
+     "id": "zh-w75d6-match",
+     "type": "match_pairs",
+     "pairs": [
+      {
+       "word": "zh-w75d1-1",
+       "hanzi": "男朋友",
+       "pinyin": "nánpéngyou",
+       "meaning": {
+        "ko": "남자친구",
+        "en": "boyfriend"
+       }
+      },
+      {
+       "word": "zh-w75d2-1",
+       "hanzi": "表白",
+       "pinyin": "biǎobái",
+       "meaning": {
+        "ko": "고백하다",
+        "en": "confess (feelings)"
+       }
+      },
+      {
+       "word": "zh-w75d3-1",
+       "hanzi": "情人节",
+       "pinyin": "qíngrénjié",
+       "meaning": {
+        "ko": "밸런타인데이",
+        "en": "Valentine's Day"
+       }
+      }
+     ],
+     "xp": 15
     }
    ],
    "shadowing": {
@@ -6446,6 +6480,7 @@
        "block": "mini_mock",
        "minutes": 60,
        "quizzes": [
+        "zh-w75d6-match",
         "zh-q10621",
         "zh-q10622",
         "zh-q10623",
@@ -6492,7 +6527,9 @@
        "block": "story_mission",
        "minutes": 60,
        "mission": "zh-m75",
-       "quizzes": []
+       "quizzes": [
+        "zh-w75d6-match"
+       ]
       },
       {
        "block": "review",

@@ -6017,6 +6017,40 @@
      ],
      "answer": 1,
      "xp": 10
+    },
+    {
+     "id": "zh-w47d6-match",
+     "type": "match_pairs",
+     "pairs": [
+      {
+       "word": "zh-w47d1-1",
+       "hanzi": "打算",
+       "pinyin": "dǎsuàn",
+       "meaning": {
+        "ko": "~할 계획이다",
+        "en": "plan to"
+       }
+      },
+      {
+       "word": "zh-w47d2-1",
+       "hanzi": "安排",
+       "pinyin": "ānpái",
+       "meaning": {
+        "ko": "일정을 짜다, 계획",
+        "en": "arrange, plan"
+       }
+      },
+      {
+       "word": "zh-w47d3-1",
+       "hanzi": "博物馆",
+       "pinyin": "bówùguǎn",
+       "meaning": {
+        "ko": "박물관",
+        "en": "museum"
+       }
+      }
+     ],
+     "xp": 15
     }
    ],
    "shadowing": {
@@ -6064,6 +6098,7 @@
        "block": "mini_mock",
        "minutes": 60,
        "quizzes": [
+        "zh-w47d6-match",
         "zh-q6701",
         "zh-q6702",
         "zh-q6703",
@@ -6110,7 +6145,9 @@
        "block": "story_mission",
        "minutes": 60,
        "mission": "zh-m47",
-       "quizzes": []
+       "quizzes": [
+        "zh-w47d6-match"
+       ]
       },
       {
        "block": "review",

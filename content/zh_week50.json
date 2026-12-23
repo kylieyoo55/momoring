@@ -6169,6 +6169,40 @@
      ],
      "answer": 3,
      "xp": 10
+    },
+    {
+     "id": "zh-w50d6-match",
+     "type": "match_pairs",
+     "pairs": [
+      {
+       "word": "zh-w50d1-1",
+       "hanzi": "水平",
+       "pinyin": "shuǐpíng",
+       "meaning": {
+        "ko": "수준",
+        "en": "level"
+       }
+      },
+      {
+       "word": "zh-w50d2-1",
+       "hanzi": "词典",
+       "pinyin": "cídiǎn",
+       "meaning": {
+        "ko": "사전",
+        "en": "dictionary"
+       }
+      },
+      {
+       "word": "zh-w50d3-1",
+       "hanzi": "故事",
+       "pinyin": "gùshi",
+       "meaning": {
+        "ko": "이야기",
+        "en": "story"
+       }
+      }
+     ],
+     "xp": 15
     }
    ],
    "shadowing": {
@@ -6216,6 +6250,7 @@
        "block": "mini_mock",
        "minutes": 60,
        "quizzes": [
+        "zh-w50d6-match",
         "zh-q7121",
         "zh-q7122",
         "zh-q7123",
@@ -6262,7 +6297,9 @@
        "block": "story_mission",
        "minutes": 60,
        "mission": "zh-m50",
-       "quizzes": []
+       "quizzes": [
+        "zh-w50d6-match"
+       ]
       },
       {
        "block": "review",

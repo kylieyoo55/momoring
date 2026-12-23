@@ -6320,6 +6320,40 @@
      ],
      "answer": 1,
      "xp": 10
+    },
+    {
+     "id": "zh-w61d6-match",
+     "type": "match_pairs",
+     "pairs": [
+      {
+       "word": "zh-w61d1-1",
+       "hanzi": "春节",
+       "pinyin": "Chūnjié",
+       "meaning": {
+        "ko": "설날(춘절)",
+        "en": "Spring Festival"
+       }
+      },
+      {
+       "word": "zh-w61d2-1",
+       "hanzi": "拜年",
+       "pinyin": "bàinián",
+       "meaning": {
+        "ko": "세배하다",
+        "en": "pay a New Year visit"
+       }
+      },
+      {
+       "word": "zh-w61d3-1",
+       "hanzi": "亲戚",
+       "pinyin": "qīnqi",
+       "meaning": {
+        "ko": "친척",
+        "en": "relatives"
+       }
+      }
+     ],
+     "xp": 15
     }
    ],
    "shadowing": {
@@ -6367,6 +6401,7 @@
        "block": "mini_mock",
        "minutes": 60,
        "quizzes": [
+        "zh-w61d6-match",
         "zh-q8661",
         "zh-q8662",
         "zh-q8663",
@@ -6413,7 +6448,9 @@
        "block": "story_mission",
        "minutes": 60,
        "mission": "zh-m61",
-       "quizzes": []
+       "quizzes": [
+        "zh-w61d6-match"
+       ]
       },
       {
        "block": "review",
