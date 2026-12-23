@@ -1,0 +1,5891 @@
+{
+ "meta": {
+  "app": "Momoring",
+  "language": "zh",
+  "scope": "week 26",
+  "version": "2026-12-23",
+  "nativeLanguages": [
+   "ko",
+   "en"
+  ],
+  "tracks": [
+   "exam",
+   "conversation"
+  ],
+  "rules": {
+   "romanizationUnderEveryChineseItem": true,
+   "maxShadowingSentencesPerDay": 10,
+   "speechRecognition": false,
+   "minutesPerDay": 120,
+   "answerChecking": "on-device (option index, block order)"
+  }
+ },
+ "words": {
+  "zh-w26d1-1": {
+   "id": "zh-w26d1-1",
+   "hanzi": "你好",
+   "pinyin": "nǐhǎo",
+   "meaning": {
+    "ko": "안녕하세요",
+    "en": "hello"
+   },
+   "pos": "phrase",
+   "image": "",
+   "hsk": 1,
+   "week": 26,
+   "day": 1
+  },
+  "zh-w26d1-2": {
+   "id": "zh-w26d1-2",
+   "hanzi": "名字",
+   "pinyin": "míngzi",
+   "meaning": {
+    "ko": "이름",
+    "en": "name"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 26,
+   "day": 1
+  },
+  "zh-w26d1-3": {
+   "id": "zh-w26d1-3",
+   "hanzi": "谢谢",
+   "pinyin": "xièxie",
+   "meaning": {
+    "ko": "고마워요",
+    "en": "thank you"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 26,
+   "day": 1
+  },
+  "zh-w26d1-4": {
+   "id": "zh-w26d1-4",
+   "hanzi": "再见",
+   "pinyin": "zàijiàn",
+   "meaning": {
+    "ko": "안녕히 가세요",
+    "en": "goodbye"
+   },
+   "pos": "phrase",
+   "image": "",
+   "hsk": 1,
+   "week": 26,
+   "day": 1
+  },
+  "zh-w26d2-1": {
+   "id": "zh-w26d2-1",
+   "hanzi": "哪儿",
+   "pinyin": "nǎr",
+   "meaning": {
+    "ko": "어디",
+    "en": "where"
+   },
+   "pos": "pron",
+   "image": "",
+   "hsk": 1,
+   "week": 26,
+   "day": 2
+  },
+  "zh-w26d2-2": {
+   "id": "zh-w26d2-2",
+   "hanzi": "学校",
+   "pinyin": "xuéxiào",
+   "meaning": {
+    "ko": "학교",
+    "en": "school"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 26,
+   "day": 2
+  },
+  "zh-w26d2-3": {
+   "id": "zh-w26d2-3",
+   "hanzi": "银行",
+   "pinyin": "yínháng",
+   "meaning": {
+    "ko": "은행",
+    "en": "bank"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 26,
+   "day": 2
+  },
+  "zh-w26d2-4": {
+   "id": "zh-w26d2-4",
+   "hanzi": "去",
+   "pinyin": "qù",
+   "meaning": {
+    "ko": "가다",
+    "en": "go"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 26,
+   "day": 2
+  },
+  "zh-w26d3-1": {
+   "id": "zh-w26d3-1",
+   "hanzi": "吃饭",
+   "pinyin": "chīfàn",
+   "meaning": {
+    "ko": "밥 먹다",
+    "en": "eat a meal"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 26,
+   "day": 3
+  },
+  "zh-w26d3-2": {
+   "id": "zh-w26d3-2",
+   "hanzi": "喝",
+   "pinyin": "hē",
+   "meaning": {
+    "ko": "마시다",
+    "en": "drink"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 26,
+   "day": 3
+  },
+  "zh-w26d3-3": {
+   "id": "zh-w26d3-3",
+   "hanzi": "多少钱",
+   "pinyin": "duōshaoqián",
+   "meaning": {
+    "ko": "얼마예요?",
+    "en": "how much"
+   },
+   "pos": "phrase",
+   "image": "",
+   "hsk": 1,
+   "week": 26,
+   "day": 3
+  },
+  "zh-w26d3-4": {
+   "id": "zh-w26d3-4",
+   "hanzi": "买",
+   "pinyin": "mǎi",
+   "meaning": {
+    "ko": "사다",
+    "en": "buy"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 26,
+   "day": 3
+  },
+  "zh-w26d4-1": {
+   "id": "zh-w26d4-1",
+   "hanzi": "今天",
+   "pinyin": "jīntiān",
+   "meaning": {
+    "ko": "오늘",
+    "en": "today"
+   },
+   "pos": "time",
+   "image": "",
+   "hsk": 1,
+   "week": 26,
+   "day": 4
+  },
+  "zh-w26d4-2": {
+   "id": "zh-w26d4-2",
+   "hanzi": "明天",
+   "pinyin": "míngtiān",
+   "meaning": {
+    "ko": "내일",
+    "en": "tomorrow"
+   },
+   "pos": "time",
+   "image": "",
+   "hsk": 1,
+   "week": 26,
+   "day": 4
+  },
+  "zh-w26d4-3": {
+   "id": "zh-w26d4-3",
+   "hanzi": "时间",
+   "pinyin": "shíjiān",
+   "meaning": {
+    "ko": "시간",
+    "en": "time"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 26,
+   "day": 4
+  },
+  "zh-w26d4-4": {
+   "id": "zh-w26d4-4",
+   "hanzi": "朋友",
+   "pinyin": "péngyou",
+   "meaning": {
+    "ko": "친구",
+    "en": "friend"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 26,
+   "day": 4
+  },
+  "zh-w26d5-1": {
+   "id": "zh-w26d5-1",
+   "hanzi": "喜欢",
+   "pinyin": "xǐhuan",
+   "meaning": {
+    "ko": "좋아하다",
+    "en": "like"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 26,
+   "day": 5
+  },
+  "zh-w26d5-2": {
+   "id": "zh-w26d5-2",
+   "hanzi": "天气",
+   "pinyin": "tiānqì",
+   "meaning": {
+    "ko": "날씨",
+    "en": "weather"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 26,
+   "day": 5
+  },
+  "zh-w26d5-3": {
+   "id": "zh-w26d5-3",
+   "hanzi": "好",
+   "pinyin": "hǎo",
+   "meaning": {
+    "ko": "좋다",
+    "en": "good"
+   },
+   "pos": "adj",
+   "image": "",
+   "hsk": 1,
+   "week": 26,
+   "day": 5
+  },
+  "zh-w26d5-4": {
+   "id": "zh-w26d5-4",
+   "hanzi": "会",
+   "pinyin": "huì",
+   "meaning": {
+    "ko": "할 줄 알다",
+    "en": "can"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 26,
+   "day": 5
+  }
+ },
+ "sentences": {
+  "zh-s26d1-1": {
+   "id": "zh-s26d1-1",
+   "tokens": [
+    {
+     "t": "你",
+     "p": "nǐ"
+    },
+    {
+     "t": "好",
+     "p": "hǎo"
+    },
+    {
+     "t": "！",
+     "p": ""
+    }
+   ],
+   "hanzi": "你好！",
+   "pinyin": "Nǐ hǎo!",
+   "meaning": {
+    "ko": "안녕하세요!",
+    "en": "Hello!"
+   },
+   "week": 26,
+   "day": 1
+  },
+  "zh-s26d1-2": {
+   "id": "zh-s26d1-2",
+   "tokens": [
+    {
+     "t": "你",
+     "p": "nǐ"
+    },
+    {
+     "t": "叫",
+     "p": "jiào"
+    },
+    {
+     "t": "什么",
+     "p": "shénme"
+    },
+    {
+     "t": "名字",
+     "p": "míngzi"
+    },
+    {
+     "t": "？",
+     "p": ""
+    }
+   ],
+   "hanzi": "你叫什么名字？",
+   "pinyin": "Nǐ jiào shénme míngzi?",
+   "meaning": {
+    "ko": "이름이 뭐예요?",
+    "en": "What is your name?"
+   },
+   "week": 26,
+   "day": 1
+  },
+  "zh-s26d1-3": {
+   "id": "zh-s26d1-3",
+   "tokens": [
+    {
+     "t": "谢谢",
+     "p": "xièxie"
+    },
+    {
+     "t": "你",
+     "p": "nǐ"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "谢谢你。",
+   "pinyin": "Xièxie nǐ.",
+   "meaning": {
+    "ko": "고마워요.",
+    "en": "Thank you."
+   },
+   "week": 26,
+   "day": 1
+  },
+  "zh-s26d1-4": {
+   "id": "zh-s26d1-4",
+   "tokens": [
+    {
+     "t": "再见",
+     "p": "zàijiàn"
+    },
+    {
+     "t": "！",
+     "p": ""
+    }
+   ],
+   "hanzi": "再见！",
+   "pinyin": "Zàijiàn!",
+   "meaning": {
+    "ko": "안녕히 가세요!",
+    "en": "Goodbye!"
+   },
+   "week": 26,
+   "day": 1
+  },
+  "zh-s26d2-1": {
+   "id": "zh-s26d2-1",
+   "tokens": [
+    {
+     "t": "你",
+     "p": "nǐ"
+    },
+    {
+     "t": "去",
+     "p": "qù"
+    },
+    {
+     "t": "哪儿",
+     "p": "nǎr"
+    },
+    {
+     "t": "？",
+     "p": ""
+    }
+   ],
+   "hanzi": "你去哪儿？",
+   "pinyin": "Nǐ qù nǎr?",
+   "meaning": {
+    "ko": "어디 가요?",
+    "en": "Where are you going?"
+   },
+   "week": 26,
+   "day": 2
+  },
+  "zh-s26d2-2": {
+   "id": "zh-s26d2-2",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "去",
+     "p": "qù"
+    },
+    {
+     "t": "学校",
+     "p": "xuéxiào"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我去学校。",
+   "pinyin": "Wǒ qù xuéxiào.",
+   "meaning": {
+    "ko": "학교에 가요.",
+    "en": "I am going to school."
+   },
+   "week": 26,
+   "day": 2
+  },
+  "zh-s26d2-3": {
+   "id": "zh-s26d2-3",
+   "tokens": [
+    {
+     "t": "银行",
+     "p": "yínháng"
+    },
+    {
+     "t": "在",
+     "p": "zài"
+    },
+    {
+     "t": "这儿",
+     "p": "zhèr"
+    },
+    {
+     "t": "吗",
+     "p": "ma"
+    },
+    {
+     "t": "？",
+     "p": ""
+    }
+   ],
+   "hanzi": "银行在这儿吗？",
+   "pinyin": "Yínháng zài zhèr ma?",
+   "meaning": {
+    "ko": "은행이 여기 있어요?",
+    "en": "Is the bank here?"
+   },
+   "week": 26,
+   "day": 2
+  },
+  "zh-s26d2-4": {
+   "id": "zh-s26d2-4",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "想",
+     "p": "xiǎng"
+    },
+    {
+     "t": "去",
+     "p": "qù"
+    },
+    {
+     "t": "银行",
+     "p": "yínháng"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我想去银行。",
+   "pinyin": "Wǒ xiǎng qù yínháng.",
+   "meaning": {
+    "ko": "은행에 가고 싶어요.",
+    "en": "I want to go to the bank."
+   },
+   "week": 26,
+   "day": 2
+  },
+  "zh-s26d3-1": {
+   "id": "zh-s26d3-1",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "想",
+     "p": "xiǎng"
+    },
+    {
+     "t": "吃饭",
+     "p": "chīfàn"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我想吃饭。",
+   "pinyin": "Wǒ xiǎng chīfàn.",
+   "meaning": {
+    "ko": "밥을 먹고 싶어요.",
+    "en": "I want to eat."
+   },
+   "week": 26,
+   "day": 3
+  },
+  "zh-s26d3-2": {
+   "id": "zh-s26d3-2",
+   "tokens": [
+    {
+     "t": "你",
+     "p": "nǐ"
+    },
+    {
+     "t": "喝",
+     "p": "hē"
+    },
+    {
+     "t": "什么",
+     "p": "shénme"
+    },
+    {
+     "t": "？",
+     "p": ""
+    }
+   ],
+   "hanzi": "你喝什么？",
+   "pinyin": "Nǐ hē shénme?",
+   "meaning": {
+    "ko": "무엇을 마실래요?",
+    "en": "What will you drink?"
+   },
+   "week": 26,
+   "day": 3
+  },
+  "zh-s26d3-3": {
+   "id": "zh-s26d3-3",
+   "tokens": [
+    {
+     "t": "这",
+     "p": "zhè"
+    },
+    {
+     "t": "个",
+     "p": "gè"
+    },
+    {
+     "t": "多少钱",
+     "p": "duōshaoqián"
+    },
+    {
+     "t": "？",
+     "p": ""
+    }
+   ],
+   "hanzi": "这个多少钱？",
+   "pinyin": "Zhè gè duōshaoqián?",
+   "meaning": {
+    "ko": "이건 얼마예요?",
+    "en": "How much is this?"
+   },
+   "week": 26,
+   "day": 3
+  },
+  "zh-s26d3-4": {
+   "id": "zh-s26d3-4",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "买",
+     "p": "mǎi"
+    },
+    {
+     "t": "这",
+     "p": "zhè"
+    },
+    {
+     "t": "个",
+     "p": "gè"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我买这个。",
+   "pinyin": "Wǒ mǎi zhè gè.",
+   "meaning": {
+    "ko": "이걸 살게요.",
+    "en": "I will buy this."
+   },
+   "week": 26,
+   "day": 3
+  },
+  "zh-s26d4-1": {
+   "id": "zh-s26d4-1",
+   "tokens": [
+    {
+     "t": "今天",
+     "p": "jīntiān"
+    },
+    {
+     "t": "你",
+     "p": "nǐ"
+    },
+    {
+     "t": "有",
+     "p": "yǒu"
+    },
+    {
+     "t": "时间",
+     "p": "shíjiān"
+    },
+    {
+     "t": "吗",
+     "p": "ma"
+    },
+    {
+     "t": "？",
+     "p": ""
+    }
+   ],
+   "hanzi": "今天你有时间吗？",
+   "pinyin": "Jīntiān nǐ yǒu shíjiān ma?",
+   "meaning": {
+    "ko": "오늘 시간 있어요?",
+    "en": "Do you have time today?"
+   },
+   "week": 26,
+   "day": 4
+  },
+  "zh-s26d4-2": {
+   "id": "zh-s26d4-2",
+   "tokens": [
+    {
+     "t": "明天",
+     "p": "míngtiān"
+    },
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "忙",
+     "p": "máng"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "明天我忙。",
+   "pinyin": "Míngtiān wǒ máng.",
+   "meaning": {
+    "ko": "내일 저는 바빠요.",
+    "en": "I am busy tomorrow."
+   },
+   "week": 26,
+   "day": 4
+  },
+  "zh-s26d4-3": {
+   "id": "zh-s26d4-3",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "和",
+     "p": "hé"
+    },
+    {
+     "t": "朋友",
+     "p": "péngyou"
+    },
+    {
+     "t": "一起",
+     "p": "yìqǐ"
+    },
+    {
+     "t": "去",
+     "p": "qù"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我和朋友一起去。",
+   "pinyin": "Wǒ hé péngyou yìqǐ qù.",
+   "meaning": {
+    "ko": "친구와 함께 가요.",
+    "en": "I go with a friend."
+   },
+   "week": 26,
+   "day": 4
+  },
+  "zh-s26d4-4": {
+   "id": "zh-s26d4-4",
+   "tokens": [
+    {
+     "t": "我们",
+     "p": "wǒmen"
+    },
+    {
+     "t": "明天",
+     "p": "míngtiān"
+    },
+    {
+     "t": "见",
+     "p": "jiàn"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我们明天见。",
+   "pinyin": "Wǒmen míngtiān jiàn.",
+   "meaning": {
+    "ko": "우리 내일 봐요.",
+    "en": "Let's meet tomorrow."
+   },
+   "week": 26,
+   "day": 4
+  },
+  "zh-s26d5-1": {
+   "id": "zh-s26d5-1",
+   "tokens": [
+    {
+     "t": "今天",
+     "p": "jīntiān"
+    },
+    {
+     "t": "天气",
+     "p": "tiānqì"
+    },
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "好",
+     "p": "hǎo"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "今天天气很好。",
+   "pinyin": "Jīntiān tiānqì hěn hǎo.",
+   "meaning": {
+    "ko": "오늘 날씨가 좋아요.",
+    "en": "The weather is nice today."
+   },
+   "week": 26,
+   "day": 5
+  },
+  "zh-s26d5-2": {
+   "id": "zh-s26d5-2",
+   "tokens": [
+    {
+     "t": "你",
+     "p": "nǐ"
+    },
+    {
+     "t": "喜欢",
+     "p": "xǐhuan"
+    },
+    {
+     "t": "吗",
+     "p": "ma"
+    },
+    {
+     "t": "？",
+     "p": ""
+    }
+   ],
+   "hanzi": "你喜欢吗？",
+   "pinyin": "Nǐ xǐhuan ma?",
+   "meaning": {
+    "ko": "좋아해요?",
+    "en": "Do you like it?"
+   },
+   "week": 26,
+   "day": 5
+  },
+  "zh-s26d5-3": {
+   "id": "zh-s26d5-3",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "会",
+     "p": "huì"
+    },
+    {
+     "t": "说",
+     "p": "shuō"
+    },
+    {
+     "t": "汉语",
+     "p": "Hànyǔ"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我会说汉语。",
+   "pinyin": "Wǒ huì shuō Hànyǔ.",
+   "meaning": {
+    "ko": "저는 중국어를 할 줄 알아요.",
+    "en": "I can speak Chinese."
+   },
+   "week": 26,
+   "day": 5
+  },
+  "zh-s26d5-4": {
+   "id": "zh-s26d5-4",
+   "tokens": [
+    {
+     "t": "谢谢",
+     "p": "xièxie"
+    },
+    {
+     "t": "你",
+     "p": "nǐ"
+    },
+    {
+     "t": "的",
+     "p": "de"
+    },
+    {
+     "t": "帮忙",
+     "p": "bāngmáng"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "谢谢你的帮忙。",
+   "pinyin": "Xièxie nǐ de bāngmáng.",
+   "meaning": {
+    "ko": "도와줘서 고마워요.",
+    "en": "Thank you for your help."
+   },
+   "week": 26,
+   "day": 5
+  }
+ },
+ "grammar": {
+  "zh-g26-0": {
+   "week": 26,
+   "text": {
+    "ko": "지금까지 배운 문장을 다시 써요. 질문은 吗, 呢, 어디·누구·무엇을 묻는 말로 끝내고, 대답은 짧게 해요.",
+    "en": "Use the sentences you learned so far. Questions use 吗, 呢, or question words; answer briefly."
+   },
+   "examples": [
+    "zh-s26d1-1",
+    "zh-s26d2-1"
+   ]
+  }
+ },
+ "missions": {
+  "zh-m26": {
+   "id": "zh-m26",
+   "title": {
+    "ko": "HSK 1급 마무리 대화",
+    "en": "Wrapping up HSK 1"
+   },
+   "steps": [
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "今天",
+       "p": "jīntiān"
+      },
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "有",
+       "p": "yǒu"
+      },
+      {
+       "t": "时间",
+       "p": "shíjiān"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "今天你有时间吗？",
+     "pinyin": "Jīntiān nǐ yǒu shíjiān ma?",
+     "meaning": {
+      "ko": "오늘 시간 있어요?",
+      "en": "Do you have time today?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "有",
+         "p": "yǒu"
+        },
+        {
+         "t": "时间",
+         "p": "shíjiān"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我有时间。",
+       "pinyin": "Wǒ yǒu shíjiān.",
+       "meaning": {
+        "ko": "네, 시간 있어요.",
+        "en": "Yes, I have time."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "忙",
+         "p": "máng"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我很忙。",
+       "pinyin": "Wǒ hěn máng.",
+       "meaning": {
+        "ko": "저는 바빠요.",
+        "en": "I am busy."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "我们",
+       "p": "wǒmen"
+      },
+      {
+       "t": "去",
+       "p": "qù"
+      },
+      {
+       "t": "哪儿",
+       "p": "nǎr"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "我们去哪儿？",
+     "pinyin": "Wǒmen qù nǎr?",
+     "meaning": {
+      "ko": "우리 어디 갈까요?",
+      "en": "Where shall we go?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "想",
+         "p": "xiǎng"
+        },
+        {
+         "t": "去",
+         "p": "qù"
+        },
+        {
+         "t": "学校",
+         "p": "xuéxiào"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我想去学校。",
+       "pinyin": "Wǒ xiǎng qù xuéxiào.",
+       "meaning": {
+        "ko": "학교에 가고 싶어요.",
+        "en": "I want to go to school."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "喝",
+         "p": "hē"
+        },
+        {
+         "t": "水",
+         "p": "shuǐ"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我不喝水。",
+       "pinyin": "Wǒ bù hē shuǐ.",
+       "meaning": {
+        "ko": "저는 물을 안 마셔요.",
+        "en": "I don't drink water."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "好",
+       "p": "hǎo"
+      },
+      {
+       "t": "！",
+       "p": ""
+      },
+      {
+       "t": "明天",
+       "p": "míngtiān"
+      },
+      {
+       "t": "见",
+       "p": "jiàn"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "hanzi": "好！明天见。",
+     "pinyin": "Hǎo! míngtiān jiàn.",
+     "meaning": {
+      "ko": "좋아요! 내일 봐요.",
+      "en": "OK! See you tomorrow."
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "谢谢",
+         "p": "xièxie"
+        },
+        {
+         "t": "你",
+         "p": "nǐ"
+        },
+        {
+         "t": "。",
+         "p": ""
+        },
+        {
+         "t": "明天",
+         "p": "míngtiān"
+        },
+        {
+         "t": "见",
+         "p": "jiàn"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "谢谢你。明天见。",
+       "pinyin": "Xièxie nǐ. míngtiān jiàn.",
+       "meaning": {
+        "ko": "고마워요. 내일 봐요.",
+        "en": "Thank you. See you tomorrow."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "忙",
+         "p": "máng"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我很忙。",
+       "pinyin": "Wǒ hěn máng.",
+       "meaning": {
+        "ko": "저는 바빠요.",
+        "en": "I am busy."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d26d1": {
+   "id": "zh-d26d1",
+   "title": {
+    "ko": "처음 만나 인사하기",
+    "en": "Greeting for the first time"
+   },
+   "steps": [
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "你好",
+       "p": "nǐhǎo"
+      },
+      {
+       "t": "！",
+       "p": ""
+      },
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "叫",
+       "p": "jiào"
+      },
+      {
+       "t": "什么",
+       "p": "shénme"
+      },
+      {
+       "t": "名字",
+       "p": "míngzi"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "你好！你叫什么名字？",
+     "pinyin": "Nǐhǎo! nǐ jiào shénme míngzi?",
+     "meaning": {
+      "ko": "안녕하세요! 이름이 뭐예요?",
+      "en": "Hello! What is your name?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "叫",
+         "p": "jiào"
+        },
+        {
+         "t": "朋友",
+         "p": "péngyou"
+        },
+        {
+         "t": "。",
+         "p": ""
+        },
+        {
+         "t": "谢谢",
+         "p": "xièxie"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我叫朋友。谢谢。",
+       "pinyin": "Wǒ jiào péngyou. xièxie.",
+       "meaning": {
+        "ko": "저는 친구예요. 고마워요.",
+        "en": "My name is Friend. Thank you."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "累",
+         "p": "lèi"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我很累。",
+       "pinyin": "Wǒ hěn lèi.",
+       "meaning": {
+        "ko": "나 피곤해요.",
+        "en": "I am tired."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "再见",
+       "p": "zàijiàn"
+      },
+      {
+       "t": "，",
+       "p": ""
+      },
+      {
+       "t": "明天",
+       "p": "míngtiān"
+      },
+      {
+       "t": "见",
+       "p": "jiàn"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "hanzi": "再见，明天见。",
+     "pinyin": "Zàijiàn, míngtiān jiàn.",
+     "meaning": {
+      "ko": "잘 가요, 내일 봐요.",
+      "en": "Goodbye, see you tomorrow."
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "好",
+         "p": "hǎo"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "再见",
+         "p": "zàijiàn"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "好的，再见。",
+       "pinyin": "Hǎo de, zàijiàn.",
+       "meaning": {
+        "ko": "네, 안녕히 가세요.",
+        "en": "OK, goodbye."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "喝",
+         "p": "hē"
+        },
+        {
+         "t": "水",
+         "p": "shuǐ"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我不喝水。",
+       "pinyin": "Wǒ bù hē shuǐ.",
+       "meaning": {
+        "ko": "저는 물을 안 마셔요.",
+        "en": "I don't drink water."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d26d2": {
+   "id": "zh-d26d2",
+   "title": {
+    "ko": "장소 묻기",
+    "en": "Asking where a place is"
+   },
+   "steps": [
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "银行",
+       "p": "yínháng"
+      },
+      {
+       "t": "在",
+       "p": "zài"
+      },
+      {
+       "t": "哪儿",
+       "p": "nǎr"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "银行在哪儿？",
+     "pinyin": "Yínháng zài nǎr?",
+     "meaning": {
+      "ko": "은행이 어디예요?",
+      "en": "Where is the bank?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "在",
+         "p": "zài"
+        },
+        {
+         "t": "学校",
+         "p": "xuéxiào"
+        },
+        {
+         "t": "前面",
+         "p": "qiánmiàn"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "在学校前面。",
+       "pinyin": "Zài xuéxiào qiánmiàn.",
+       "meaning": {
+        "ko": "학교 앞에 있어요.",
+        "en": "It is in front of the school."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "累",
+         "p": "lèi"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我很累。",
+       "pinyin": "Wǒ hěn lèi.",
+       "meaning": {
+        "ko": "나 피곤해요.",
+        "en": "I am tired."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "那",
+       "p": "nà"
+      },
+      {
+       "t": "我们",
+       "p": "wǒmen"
+      },
+      {
+       "t": "去",
+       "p": "qù"
+      },
+      {
+       "t": "吃饭",
+       "p": "chīfàn"
+      },
+      {
+       "t": "好",
+       "p": "hǎo"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "那我们去吃饭好吗？",
+     "pinyin": "Nà wǒmen qù chīfàn hǎo ma?",
+     "meaning": {
+      "ko": "그럼 우리 밥 먹으러 갈래요?",
+      "en": "Then shall we go eat?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "好",
+         "p": "hǎo"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "们",
+         "p": "men"
+        },
+        {
+         "t": "去",
+         "p": "qù"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "好的，我们去。",
+       "pinyin": "Hǎo de, wǒ men qù.",
+       "meaning": {
+        "ko": "좋아요, 가요.",
+        "en": "OK, let's go."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "喝",
+         "p": "hē"
+        },
+        {
+         "t": "水",
+         "p": "shuǐ"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我不喝水。",
+       "pinyin": "Wǒ bù hē shuǐ.",
+       "meaning": {
+        "ko": "저는 물을 안 마셔요.",
+        "en": "I don't drink water."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d26d3": {
+   "id": "zh-d26d3",
+   "title": {
+    "ko": "가격과 물건 사기",
+    "en": "Buying things"
+   },
+   "steps": [
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "这",
+       "p": "zhè"
+      },
+      {
+       "t": "个",
+       "p": "gè"
+      },
+      {
+       "t": "多少钱",
+       "p": "duōshǎo"
+      },
+      {
+       "t": "qián",
+       "p": ""
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "这个多少钱qián？",
+     "pinyin": "Zhè gè duōshǎoqián?",
+     "meaning": {
+      "ko": "이거 얼마예요?",
+      "en": "How much is this?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "买",
+         "p": "mǎi"
+        },
+        {
+         "t": "一",
+         "p": "yī"
+        },
+        {
+         "t": "个",
+         "p": "gè"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我买一个。",
+       "pinyin": "Wǒ mǎi yī gè.",
+       "meaning": {
+        "ko": "하나 살게요.",
+        "en": "I will buy one."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "累",
+         "p": "lèi"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我很累。",
+       "pinyin": "Wǒ hěn lèi.",
+       "meaning": {
+        "ko": "나 피곤해요.",
+        "en": "I am tired."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "今天",
+       "p": "jīntiān"
+      },
+      {
+       "t": "天气",
+       "p": "tiānqì"
+      },
+      {
+       "t": "好",
+       "p": "hǎo"
+      },
+      {
+       "t": "，",
+       "p": ""
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "们",
+       "p": "men"
+      },
+      {
+       "t": "买",
+       "p": "mǎi"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "今天天气好，我们买吗？",
+     "pinyin": "Jīntiān tiānqì hǎo, wǒ men mǎi ma?",
+     "meaning": {
+      "ko": "오늘 날씨 좋으니 사요.",
+      "en": "The weather is nice today, let's buy it."
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "好",
+         "p": "hǎo"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "。",
+         "p": ""
+        },
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "想",
+         "p": "xiǎng"
+        },
+        {
+         "t": "去",
+         "p": "qù"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "好的。我很想去。",
+       "pinyin": "Hǎo de. wǒ hěn xiǎng qù.",
+       "meaning": {
+        "ko": "좋아요, 가고 싶어요.",
+        "en": "OK, I would like to go."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "喝",
+         "p": "hē"
+        },
+        {
+         "t": "水",
+         "p": "shuǐ"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我不喝水。",
+       "pinyin": "Wǒ bù hē shuǐ.",
+       "meaning": {
+        "ko": "저는 물을 안 마셔요.",
+        "en": "I don't drink water."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d26d4": {
+   "id": "zh-d26d4",
+   "title": {
+    "ko": "약속 시간 묻기",
+    "en": "Asking about a meeting time"
+   },
+   "steps": [
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "明天",
+       "p": "míngtiān"
+      },
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "有",
+       "p": "yǒu"
+      },
+      {
+       "t": "时间",
+       "p": "shíjiān"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "明天你有时间吗？",
+     "pinyin": "Míngtiān nǐ yǒu shíjiān ma?",
+     "meaning": {
+      "ko": "내일 시간 있어요?",
+      "en": "Do you have time tomorrow?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "有",
+         "p": "yǒu"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "会",
+         "p": "huì"
+        },
+        {
+         "t": "来",
+         "p": "lái"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "有的，我会来。",
+       "pinyin": "Yǒu de, wǒ huì lái.",
+       "meaning": {
+        "ko": "네, 갈 수 있어요.",
+        "en": "Yes, I can come."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "累",
+         "p": "lèi"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我很累。",
+       "pinyin": "Wǒ hěn lèi.",
+       "meaning": {
+        "ko": "나 피곤해요.",
+        "en": "I am tired."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "那",
+       "p": "nà"
+      },
+      {
+       "t": "我们",
+       "p": "wǒmen"
+      },
+      {
+       "t": "一起",
+       "p": "yìqǐ"
+      },
+      {
+       "t": "喝",
+       "p": "hē"
+      },
+      {
+       "t": "咖啡",
+       "p": "kāfēi"
+      },
+      {
+       "t": "好",
+       "p": "hǎo"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "那我们一起喝咖啡好吗？",
+     "pinyin": "Nà wǒmen yìqǐ hē kāfēi hǎo ma?",
+     "meaning": {
+      "ko": "그럼 같이 커피 마실래요?",
+      "en": "Then shall we have coffee together?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "好",
+         "p": "hǎo"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "喜欢",
+         "p": "xǐhuan"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "好的，我喜欢。",
+       "pinyin": "Hǎo de, wǒ xǐhuan.",
+       "meaning": {
+        "ko": "좋아요, 저 좋아해요.",
+        "en": "OK, I like it."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "喝",
+         "p": "hē"
+        },
+        {
+         "t": "水",
+         "p": "shuǐ"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我不喝水。",
+       "pinyin": "Wǒ bù hē shuǐ.",
+       "meaning": {
+        "ko": "저는 물을 안 마셔요.",
+        "en": "I don't drink water."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d26d5": {
+   "id": "zh-d26d5",
+   "title": {
+    "ko": "날씨 이야기 하기",
+    "en": "Talking about weather"
+   },
+   "steps": [
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "今天",
+       "p": "jīntiān"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "天气",
+       "p": "tiānqì"
+      },
+      {
+       "t": "怎么样",
+       "p": "zěnmeyàng"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "今天的天气怎么样？",
+     "pinyin": "Jīntiān de tiānqì zěnmeyàng?",
+     "meaning": {
+      "ko": "오늘 날씨 어때요?",
+      "en": "How is today's weather?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "天气",
+         "p": "tiānqì"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "好",
+         "p": "hǎo"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "天气很好。",
+       "pinyin": "Tiānqì hěn hǎo.",
+       "meaning": {
+        "ko": "날씨가 좋아요.",
+        "en": "The weather is nice."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "累",
+         "p": "lèi"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我很累。",
+       "pinyin": "Wǒ hěn lèi.",
+       "meaning": {
+        "ko": "나 피곤해요.",
+        "en": "I am tired."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "明天",
+       "p": "míngtiān"
+      },
+      {
+       "t": "会",
+       "p": "huì"
+      },
+      {
+       "t": "下雨",
+       "p": "xiàyǔ"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "明天会下雨吗？",
+     "pinyin": "Míngtiān huì xiàyǔ ma?",
+     "meaning": {
+      "ko": "내일 비 올까요?",
+      "en": "Will it rain tomorrow?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "会",
+         "p": "huì"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "明天",
+         "p": "míngtiān"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "好",
+         "p": "hǎo"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "不会，明天很好。",
+       "pinyin": "Bù huì, míngtiān hěn hǎo.",
+       "meaning": {
+        "ko": "안 올 거예요, 내일도 좋아요.",
+        "en": "No, tomorrow is nice too."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "喝",
+         "p": "hē"
+        },
+        {
+         "t": "水",
+         "p": "shuǐ"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我不喝水。",
+       "pinyin": "Wǒ bù hē shuǐ.",
+       "meaning": {
+        "ko": "저는 물을 안 마셔요.",
+        "en": "I don't drink water."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "days": [
+  {
+   "week": 26,
+   "day": 1,
+   "id": "zh-w26d1",
+   "theme": {
+    "ko": "HSK 1급 종합 복습",
+    "en": "HSK 1 full review"
+   },
+   "newWords": [
+    "zh-w26d1-1",
+    "zh-w26d1-2",
+    "zh-w26d1-3",
+    "zh-w26d1-4"
+   ],
+   "sentences": [
+    "zh-s26d1-1",
+    "zh-s26d1-2",
+    "zh-s26d1-3",
+    "zh-s26d1-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q3641",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w26d1-1"
+     },
+     "audio": "你好",
+     "options": [
+      {
+       "meaning": {
+        "ko": "할 줄 알다",
+        "en": "can"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "안녕하세요",
+        "en": "hello"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "내일",
+        "en": "tomorrow"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "은행",
+        "en": "bank"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q3642",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w26d1-2"
+     },
+     "audio": "名字",
+     "options": [
+      {
+       "meaning": {
+        "ko": "사다",
+        "en": "buy"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "이름",
+        "en": "name"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "내일",
+        "en": "tomorrow"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "마시다",
+        "en": "drink"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q3643",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w26d1-3"
+     },
+     "audio": "谢谢",
+     "options": [
+      {
+       "meaning": {
+        "ko": "좋다",
+        "en": "good"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "고마워요",
+        "en": "thank you"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "이름",
+        "en": "name"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "내일",
+        "en": "tomorrow"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q3644",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w26d1-4"
+     },
+     "audio": "再见",
+     "options": [
+      {
+       "meaning": {
+        "ko": "학교",
+        "en": "school"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "안녕히 가세요",
+        "en": "goodbye"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "날씨",
+        "en": "weather"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "어디",
+        "en": "where"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q3645",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "안녕하세요",
+       "en": "hello"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w26d4-4",
+       "hanzi": "朋友",
+       "pinyin": "péngyou"
+      },
+      {
+       "word": "zh-w26d1-1",
+       "hanzi": "你好",
+       "pinyin": "nǐhǎo"
+      },
+      {
+       "word": "zh-w26d4-3",
+       "hanzi": "时间",
+       "pinyin": "shíjiān"
+      },
+      {
+       "word": "zh-w26d3-3",
+       "hanzi": "多少钱",
+       "pinyin": "duōshaoqián"
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q3646",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "고마워요",
+       "en": "thank you"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w26d2-3",
+       "hanzi": "银行",
+       "pinyin": "yínháng"
+      },
+      {
+       "word": "zh-w26d3-1",
+       "hanzi": "吃饭",
+       "pinyin": "chīfàn"
+      },
+      {
+       "word": "zh-w26d4-2",
+       "hanzi": "明天",
+       "pinyin": "míngtiān"
+      },
+      {
+       "word": "zh-w26d1-3",
+       "hanzi": "谢谢",
+       "pinyin": "xièxie"
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q3647",
+     "type": "pick_tone",
+     "audio": "名",
+     "show": {
+      "hanzi": "名"
+     },
+     "syllable": "míng",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q3648",
+     "type": "pick_tone",
+     "audio": "再",
+     "show": {
+      "hanzi": "再"
+     },
+     "syllable": "zài",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 4,
+     "xp": 10
+    },
+    {
+     "id": "zh-q3649",
+     "type": "pinyin_dictation",
+     "audio": "你好",
+     "blocks": [
+      "nǐ",
+      "hǎo",
+      "qù"
+     ],
+     "answer": [
+      "nǐ",
+      "hǎo"
+     ],
+     "reveal": {
+      "hanzi": "你好",
+      "pinyin": "nǐhǎo"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q3650",
+     "type": "pinyin_dictation",
+     "audio": "再见",
+     "blocks": [
+      "zài",
+      "shao",
+      "jiàn"
+     ],
+     "answer": [
+      "zài",
+      "jiàn"
+     ],
+     "reveal": {
+      "hanzi": "再见",
+      "pinyin": "zàijiàn"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q3651",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "안녕하세요!",
+       "en": "Hello!"
+      }
+     },
+     "blocks": [
+      {
+       "t": "好",
+       "p": "hǎo"
+      },
+      {
+       "t": "你",
+       "p": "nǐ"
+      }
+     ],
+     "answer": [
+      "你",
+      "好"
+     ],
+     "sentence": "zh-s26d1-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q3652",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "이름이 뭐예요?",
+       "en": "What is your name?"
+      }
+     },
+     "blocks": [
+      {
+       "t": "名字",
+       "p": "míngzi"
+      },
+      {
+       "t": "叫",
+       "p": "jiào"
+      },
+      {
+       "t": "什么",
+       "p": "shénme"
+      },
+      {
+       "t": "你",
+       "p": "nǐ"
+      }
+     ],
+     "answer": [
+      "你",
+      "叫",
+      "什么",
+      "名字"
+     ],
+     "sentence": "zh-s26d1-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q3653",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "叫",
+       "p": "jiào"
+      },
+      {
+       "t": "什么",
+       "p": "shénme"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "이름이 뭐예요?",
+      "en": "What is your name?"
+     },
+     "options": [
+      {
+       "word": "zh-w26d1-2",
+       "hanzi": "名字",
+       "pinyin": "míngzi"
+      },
+      {
+       "word": "zh-w26d1-4",
+       "hanzi": "再见",
+       "pinyin": "zàijiàn"
+      },
+      {
+       "word": "zh-w26d1-3",
+       "hanzi": "谢谢",
+       "pinyin": "xièxie"
+      },
+      {
+       "word": "zh-w26d1-1",
+       "hanzi": "你好",
+       "pinyin": "nǐhǎo"
+      }
+     ],
+     "answer": 0,
+     "sentence": "zh-s26d1-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q3654",
+     "type": "listen_true_false",
+     "audio": "你好！",
+     "sentence": "zh-s26d1-1",
+     "statement": {
+      "ko": "안녕하세요!",
+      "en": "Hello!"
+     },
+     "answer": true,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s26d1-1",
+     "zh-s26d1-2",
+     "zh-s26d1-3",
+     "zh-s26d1-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w25d5-1",
+        "zh-w25d5-2",
+        "zh-w25d5-3",
+        "zh-w25d5-4"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w26d1-1",
+        "zh-w26d1-2",
+        "zh-w26d1-3",
+        "zh-w26d1-4"
+       ],
+       "quizzes": [
+        "zh-q3641",
+        "zh-q3642",
+        "zh-q3643",
+        "zh-q3644",
+        "zh-q3645",
+        "zh-q3646"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q3647",
+        "zh-q3648",
+        "zh-q3649",
+        "zh-q3650",
+        "zh-q3654"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q3651",
+        "zh-q3652"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q3653"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d26d1",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w25d5-1",
+        "zh-w25d5-2",
+        "zh-w25d5-3",
+        "zh-w25d5-4"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w26d1-1",
+        "zh-w26d1-2",
+        "zh-w26d1-3",
+        "zh-w26d1-4"
+       ],
+       "sentences": [
+        "zh-s26d1-1",
+        "zh-s26d1-2",
+        "zh-s26d1-3",
+        "zh-s26d1-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q3647",
+        "zh-q3648",
+        "zh-q3649",
+        "zh-q3650",
+        "zh-q3654"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q3651",
+        "zh-q3652"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q3653"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d26d1",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 26,
+   "day": 2,
+   "id": "zh-w26d2",
+   "theme": {
+    "ko": "길과 장소",
+    "en": "Places and directions"
+   },
+   "newWords": [
+    "zh-w26d2-1",
+    "zh-w26d2-2",
+    "zh-w26d2-3",
+    "zh-w26d2-4"
+   ],
+   "sentences": [
+    "zh-s26d2-1",
+    "zh-s26d2-2",
+    "zh-s26d2-3",
+    "zh-s26d2-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q3661",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w26d2-1"
+     },
+     "audio": "哪儿",
+     "options": [
+      {
+       "meaning": {
+        "ko": "내일",
+        "en": "tomorrow"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "친구",
+        "en": "friend"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "얼마예요?",
+        "en": "how much"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "어디",
+        "en": "where"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q3662",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w26d2-2"
+     },
+     "audio": "学校",
+     "options": [
+      {
+       "meaning": {
+        "ko": "은행",
+        "en": "bank"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "가다",
+        "en": "go"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "이름",
+        "en": "name"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "학교",
+        "en": "school"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q3663",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w26d2-3"
+     },
+     "audio": "银行",
+     "options": [
+      {
+       "meaning": {
+        "ko": "오늘",
+        "en": "today"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "은행",
+        "en": "bank"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "할 줄 알다",
+        "en": "can"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "사다",
+        "en": "buy"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q3664",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w26d2-4"
+     },
+     "audio": "去",
+     "options": [
+      {
+       "meaning": {
+        "ko": "날씨",
+        "en": "weather"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "어디",
+        "en": "where"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "가다",
+        "en": "go"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "학교",
+        "en": "school"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q3665",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "어디",
+       "en": "where"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w26d2-1",
+       "hanzi": "哪儿",
+       "pinyin": "nǎr"
+      },
+      {
+       "word": "zh-w26d3-4",
+       "hanzi": "买",
+       "pinyin": "mǎi"
+      },
+      {
+       "word": "zh-w26d1-2",
+       "hanzi": "名字",
+       "pinyin": "míngzi"
+      },
+      {
+       "word": "zh-w26d5-4",
+       "hanzi": "会",
+       "pinyin": "huì"
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q3666",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "은행",
+       "en": "bank"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w26d4-3",
+       "hanzi": "时间",
+       "pinyin": "shíjiān"
+      },
+      {
+       "word": "zh-w26d2-4",
+       "hanzi": "去",
+       "pinyin": "qù"
+      },
+      {
+       "word": "zh-w26d2-3",
+       "hanzi": "银行",
+       "pinyin": "yínháng"
+      },
+      {
+       "word": "zh-w26d1-4",
+       "hanzi": "再见",
+       "pinyin": "zàijiàn"
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q3667",
+     "type": "pick_tone",
+     "audio": "学",
+     "show": {
+      "hanzi": "学"
+     },
+     "syllable": "xué",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q3668",
+     "type": "pick_tone",
+     "audio": "去",
+     "show": {
+      "hanzi": "去"
+     },
+     "syllable": "qù",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 4,
+     "xp": 10
+    },
+    {
+     "id": "zh-q3669",
+     "type": "pinyin_dictation",
+     "audio": "哪儿",
+     "blocks": [
+      "jiàn",
+      "nǎ",
+      "r"
+     ],
+     "answer": [
+      "nǎ",
+      "r"
+     ],
+     "reveal": {
+      "hanzi": "哪儿",
+      "pinyin": "nǎr"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q3670",
+     "type": "pinyin_dictation",
+     "audio": "去",
+     "blocks": [
+      "qì",
+      "qù",
+      "tiān"
+     ],
+     "answer": [
+      "qù"
+     ],
+     "reveal": {
+      "hanzi": "去",
+      "pinyin": "qù"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q3671",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "어디 가요?",
+       "en": "Where are you going?"
+      }
+     },
+     "blocks": [
+      {
+       "t": "哪儿",
+       "p": "nǎr"
+      },
+      {
+       "t": "去",
+       "p": "qù"
+      },
+      {
+       "t": "你",
+       "p": "nǐ"
+      }
+     ],
+     "answer": [
+      "你",
+      "去",
+      "哪儿"
+     ],
+     "sentence": "zh-s26d2-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q3672",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "학교에 가요.",
+       "en": "I am going to school."
+      }
+     },
+     "blocks": [
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "学校",
+       "p": "xuéxiào"
+      },
+      {
+       "t": "去",
+       "p": "qù"
+      }
+     ],
+     "answer": [
+      "我",
+      "去",
+      "学校"
+     ],
+     "sentence": "zh-s26d2-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q3673",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "哪儿",
+       "p": "nǎr"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "어디 가요?",
+      "en": "Where are you going?"
+     },
+     "options": [
+      {
+       "word": "zh-w26d2-2",
+       "hanzi": "学校",
+       "pinyin": "xuéxiào"
+      },
+      {
+       "word": "zh-w26d2-3",
+       "hanzi": "银行",
+       "pinyin": "yínháng"
+      },
+      {
+       "word": "zh-w26d2-4",
+       "hanzi": "去",
+       "pinyin": "qù"
+      },
+      {
+       "word": "zh-w26d2-1",
+       "hanzi": "哪儿",
+       "pinyin": "nǎr"
+      }
+     ],
+     "answer": 2,
+     "sentence": "zh-s26d2-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q3674",
+     "type": "listen_true_false",
+     "audio": "我去学校。",
+     "sentence": "zh-s26d2-2",
+     "statement": {
+      "ko": "어디 가요?",
+      "en": "Where are you going?"
+     },
+     "answer": false,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s26d1-1",
+     "zh-s26d1-2",
+     "zh-s26d1-3",
+     "zh-s26d1-4",
+     "zh-s26d2-1",
+     "zh-s26d2-2",
+     "zh-s26d2-3",
+     "zh-s26d2-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w26d1-1",
+        "zh-w26d1-2",
+        "zh-w26d1-3",
+        "zh-w26d1-4"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w26d2-1",
+        "zh-w26d2-2",
+        "zh-w26d2-3",
+        "zh-w26d2-4"
+       ],
+       "quizzes": [
+        "zh-q3661",
+        "zh-q3662",
+        "zh-q3663",
+        "zh-q3664",
+        "zh-q3665",
+        "zh-q3666"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q3667",
+        "zh-q3668",
+        "zh-q3669",
+        "zh-q3670",
+        "zh-q3674"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q3671",
+        "zh-q3672"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q3673"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d26d2",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w26d1-1",
+        "zh-w26d1-2",
+        "zh-w26d1-3",
+        "zh-w26d1-4"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w26d2-1",
+        "zh-w26d2-2",
+        "zh-w26d2-3",
+        "zh-w26d2-4"
+       ],
+       "sentences": [
+        "zh-s26d2-1",
+        "zh-s26d2-2",
+        "zh-s26d2-3",
+        "zh-s26d2-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q3667",
+        "zh-q3668",
+        "zh-q3669",
+        "zh-q3670",
+        "zh-q3674"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q3671",
+        "zh-q3672"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q3673"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d26d2",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 26,
+   "day": 3,
+   "id": "zh-w26d3",
+   "theme": {
+    "ko": "음식과 쇼핑",
+    "en": "Food and shopping"
+   },
+   "newWords": [
+    "zh-w26d3-1",
+    "zh-w26d3-2",
+    "zh-w26d3-3",
+    "zh-w26d3-4"
+   ],
+   "sentences": [
+    "zh-s26d3-1",
+    "zh-s26d3-2",
+    "zh-s26d3-3",
+    "zh-s26d3-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q3681",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w26d3-1"
+     },
+     "audio": "吃饭",
+     "options": [
+      {
+       "meaning": {
+        "ko": "밥 먹다",
+        "en": "eat a meal"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "은행",
+        "en": "bank"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "이름",
+        "en": "name"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "고마워요",
+        "en": "thank you"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q3682",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w26d3-2"
+     },
+     "audio": "喝",
+     "options": [
+      {
+       "meaning": {
+        "ko": "안녕하세요",
+        "en": "hello"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "마시다",
+        "en": "drink"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "시간",
+        "en": "time"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "좋다",
+        "en": "good"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q3683",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w26d3-3"
+     },
+     "audio": "多少钱",
+     "options": [
+      {
+       "meaning": {
+        "ko": "얼마예요?",
+        "en": "how much"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "내일",
+        "en": "tomorrow"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "안녕히 가세요",
+        "en": "goodbye"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "좋아하다",
+        "en": "like"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q3684",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w26d3-4"
+     },
+     "audio": "买",
+     "options": [
+      {
+       "meaning": {
+        "ko": "사다",
+        "en": "buy"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "은행",
+        "en": "bank"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "마시다",
+        "en": "drink"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "시간",
+        "en": "time"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q3685",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "밥 먹다",
+       "en": "eat a meal"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w26d5-3",
+       "hanzi": "好",
+       "pinyin": "hǎo"
+      },
+      {
+       "word": "zh-w26d4-4",
+       "hanzi": "朋友",
+       "pinyin": "péngyou"
+      },
+      {
+       "word": "zh-w26d5-4",
+       "hanzi": "会",
+       "pinyin": "huì"
+      },
+      {
+       "word": "zh-w26d3-1",
+       "hanzi": "吃饭",
+       "pinyin": "chīfàn"
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q3686",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "얼마예요?",
+       "en": "how much"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w26d2-1",
+       "hanzi": "哪儿",
+       "pinyin": "nǎr"
+      },
+      {
+       "word": "zh-w26d2-2",
+       "hanzi": "学校",
+       "pinyin": "xuéxiào"
+      },
+      {
+       "word": "zh-w26d5-1",
+       "hanzi": "喜欢",
+       "pinyin": "xǐhuan"
+      },
+      {
+       "word": "zh-w26d3-3",
+       "hanzi": "多少钱",
+       "pinyin": "duōshaoqián"
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q3687",
+     "type": "pick_tone",
+     "audio": "喝",
+     "show": {
+      "hanzi": "喝"
+     },
+     "syllable": "hē",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q3688",
+     "type": "pick_tone",
+     "audio": "买",
+     "show": {
+      "hanzi": "买"
+     },
+     "syllable": "mǎi",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q3689",
+     "type": "pinyin_dictation",
+     "audio": "吃饭",
+     "blocks": [
+      "chī",
+      "fàn",
+      "háng"
+     ],
+     "answer": [
+      "chī",
+      "fàn"
+     ],
+     "reveal": {
+      "hanzi": "吃饭",
+      "pinyin": "chīfàn"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q3690",
+     "type": "pinyin_dictation",
+     "audio": "买",
+     "blocks": [
+      "zi",
+      "mǎi",
+      "xiè"
+     ],
+     "answer": [
+      "mǎi"
+     ],
+     "reveal": {
+      "hanzi": "买",
+      "pinyin": "mǎi"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q3691",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "밥을 먹고 싶어요.",
+       "en": "I want to eat."
+      }
+     },
+     "blocks": [
+      {
+       "t": "想",
+       "p": "xiǎng"
+      },
+      {
+       "t": "吃饭",
+       "p": "chīfàn"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      }
+     ],
+     "answer": [
+      "我",
+      "想",
+      "吃饭"
+     ],
+     "sentence": "zh-s26d3-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q3692",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "무엇을 마실래요?",
+       "en": "What will you drink?"
+      }
+     },
+     "blocks": [
+      {
+       "t": "什么",
+       "p": "shénme"
+      },
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "喝",
+       "p": "hē"
+      }
+     ],
+     "answer": [
+      "你",
+      "喝",
+      "什么"
+     ],
+     "sentence": "zh-s26d3-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q3693",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "想",
+       "p": "xiǎng"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "밥을 먹고 싶어요.",
+      "en": "I want to eat."
+     },
+     "options": [
+      {
+       "word": "zh-w26d3-2",
+       "hanzi": "喝",
+       "pinyin": "hē"
+      },
+      {
+       "word": "zh-w26d3-4",
+       "hanzi": "买",
+       "pinyin": "mǎi"
+      },
+      {
+       "word": "zh-w26d3-1",
+       "hanzi": "吃饭",
+       "pinyin": "chīfàn"
+      },
+      {
+       "word": "zh-w26d3-3",
+       "hanzi": "多少钱",
+       "pinyin": "duōshaoqián"
+      }
+     ],
+     "answer": 2,
+     "sentence": "zh-s26d3-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q3694",
+     "type": "listen_true_false",
+     "audio": "这个多少钱？",
+     "sentence": "zh-s26d3-3",
+     "statement": {
+      "ko": "이건 얼마예요?",
+      "en": "How much is this?"
+     },
+     "answer": true,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s26d1-1",
+     "zh-s26d1-2",
+     "zh-s26d1-3",
+     "zh-s26d1-4",
+     "zh-s26d2-1",
+     "zh-s26d2-2",
+     "zh-s26d2-3",
+     "zh-s26d2-4",
+     "zh-s26d3-1",
+     "zh-s26d3-2",
+     "zh-s26d3-3",
+     "zh-s26d3-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w26d1-1",
+        "zh-w26d1-2",
+        "zh-w26d2-1",
+        "zh-w26d2-2"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w26d3-1",
+        "zh-w26d3-2",
+        "zh-w26d3-3",
+        "zh-w26d3-4"
+       ],
+       "quizzes": [
+        "zh-q3681",
+        "zh-q3682",
+        "zh-q3683",
+        "zh-q3684",
+        "zh-q3685",
+        "zh-q3686"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q3687",
+        "zh-q3688",
+        "zh-q3689",
+        "zh-q3690",
+        "zh-q3694"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q3691",
+        "zh-q3692"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q3693"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d26d3",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w26d1-1",
+        "zh-w26d1-2",
+        "zh-w26d2-1",
+        "zh-w26d2-2"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w26d3-1",
+        "zh-w26d3-2",
+        "zh-w26d3-3",
+        "zh-w26d3-4"
+       ],
+       "sentences": [
+        "zh-s26d3-1",
+        "zh-s26d3-2",
+        "zh-s26d3-3",
+        "zh-s26d3-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q3687",
+        "zh-q3688",
+        "zh-q3689",
+        "zh-q3690",
+        "zh-q3694"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q3691",
+        "zh-q3692"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q3693"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d26d3",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 26,
+   "day": 4,
+   "id": "zh-w26d4",
+   "theme": {
+    "ko": "시간과 약속",
+    "en": "Time and plans"
+   },
+   "newWords": [
+    "zh-w26d4-1",
+    "zh-w26d4-2",
+    "zh-w26d4-3",
+    "zh-w26d4-4"
+   ],
+   "sentences": [
+    "zh-s26d4-1",
+    "zh-s26d4-2",
+    "zh-s26d4-3",
+    "zh-s26d4-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q3701",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w26d4-1"
+     },
+     "audio": "今天",
+     "options": [
+      {
+       "meaning": {
+        "ko": "오늘",
+        "en": "today"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "고마워요",
+        "en": "thank you"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "할 줄 알다",
+        "en": "can"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "친구",
+        "en": "friend"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q3702",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w26d4-2"
+     },
+     "audio": "明天",
+     "options": [
+      {
+       "meaning": {
+        "ko": "얼마예요?",
+        "en": "how much"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "내일",
+        "en": "tomorrow"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "날씨",
+        "en": "weather"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "고마워요",
+        "en": "thank you"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q3703",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w26d4-3"
+     },
+     "audio": "时间",
+     "options": [
+      {
+       "meaning": {
+        "ko": "이름",
+        "en": "name"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "시간",
+        "en": "time"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "어디",
+        "en": "where"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "학교",
+        "en": "school"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q3704",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w26d4-4"
+     },
+     "audio": "朋友",
+     "options": [
+      {
+       "meaning": {
+        "ko": "마시다",
+        "en": "drink"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "친구",
+        "en": "friend"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "할 줄 알다",
+        "en": "can"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "가다",
+        "en": "go"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q3705",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "오늘",
+       "en": "today"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w26d4-2",
+       "hanzi": "明天",
+       "pinyin": "míngtiān"
+      },
+      {
+       "word": "zh-w26d5-3",
+       "hanzi": "好",
+       "pinyin": "hǎo"
+      },
+      {
+       "word": "zh-w26d4-3",
+       "hanzi": "时间",
+       "pinyin": "shíjiān"
+      },
+      {
+       "word": "zh-w26d4-1",
+       "hanzi": "今天",
+       "pinyin": "jīntiān"
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q3706",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "시간",
+       "en": "time"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w26d4-3",
+       "hanzi": "时间",
+       "pinyin": "shíjiān"
+      },
+      {
+       "word": "zh-w26d5-3",
+       "hanzi": "好",
+       "pinyin": "hǎo"
+      },
+      {
+       "word": "zh-w26d4-2",
+       "hanzi": "明天",
+       "pinyin": "míngtiān"
+      },
+      {
+       "word": "zh-w26d2-4",
+       "hanzi": "去",
+       "pinyin": "qù"
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q3707",
+     "type": "pick_tone",
+     "audio": "明",
+     "show": {
+      "hanzi": "明"
+     },
+     "syllable": "míng",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q3708",
+     "type": "pick_tone",
+     "audio": "朋",
+     "show": {
+      "hanzi": "朋"
+     },
+     "syllable": "péng",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q3709",
+     "type": "pinyin_dictation",
+     "audio": "今天",
+     "blocks": [
+      "tiān",
+      "jīn",
+      "xiào"
+     ],
+     "answer": [
+      "jīn",
+      "tiān"
+     ],
+     "reveal": {
+      "hanzi": "今天",
+      "pinyin": "jīntiān"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q3710",
+     "type": "pinyin_dictation",
+     "audio": "朋友",
+     "blocks": [
+      "you",
+      "shao",
+      "péng"
+     ],
+     "answer": [
+      "péng",
+      "you"
+     ],
+     "reveal": {
+      "hanzi": "朋友",
+      "pinyin": "péngyou"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q3711",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "오늘 시간 있어요?",
+       "en": "Do you have time today?"
+      }
+     },
+     "blocks": [
+      {
+       "t": "有",
+       "p": "yǒu"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "今天",
+       "p": "jīntiān"
+      },
+      {
+       "t": "时间",
+       "p": "shíjiān"
+      }
+     ],
+     "answer": [
+      "今天",
+      "你",
+      "有",
+      "时间",
+      "吗"
+     ],
+     "sentence": "zh-s26d4-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q3712",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "내일 저는 바빠요.",
+       "en": "I am busy tomorrow."
+      }
+     },
+     "blocks": [
+      {
+       "t": "忙",
+       "p": "máng"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "明天",
+       "p": "míngtiān"
+      }
+     ],
+     "answer": [
+      "明天",
+      "我",
+      "忙"
+     ],
+     "sentence": "zh-s26d4-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q3713",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "有",
+       "p": "yǒu"
+      },
+      {
+       "t": "时间",
+       "p": "shíjiān"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "오늘 시간 있어요?",
+      "en": "Do you have time today?"
+     },
+     "options": [
+      {
+       "word": "zh-w26d4-2",
+       "hanzi": "明天",
+       "pinyin": "míngtiān"
+      },
+      {
+       "word": "zh-w26d4-4",
+       "hanzi": "朋友",
+       "pinyin": "péngyou"
+      },
+      {
+       "word": "zh-w26d4-3",
+       "hanzi": "时间",
+       "pinyin": "shíjiān"
+      },
+      {
+       "word": "zh-w26d4-1",
+       "hanzi": "今天",
+       "pinyin": "jīntiān"
+      }
+     ],
+     "answer": 3,
+     "sentence": "zh-s26d4-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q3714",
+     "type": "listen_true_false",
+     "audio": "今天你有时间吗？",
+     "sentence": "zh-s26d4-1",
+     "statement": {
+      "ko": "내일 저는 바빠요.",
+      "en": "I am busy tomorrow."
+     },
+     "answer": false,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s26d2-1",
+     "zh-s26d2-2",
+     "zh-s26d2-3",
+     "zh-s26d2-4",
+     "zh-s26d3-1",
+     "zh-s26d3-2",
+     "zh-s26d3-3",
+     "zh-s26d3-4",
+     "zh-s26d4-1",
+     "zh-s26d4-2",
+     "zh-s26d4-3",
+     "zh-s26d4-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w26d2-1",
+        "zh-w26d2-2",
+        "zh-w26d3-1",
+        "zh-w26d3-2"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w26d4-1",
+        "zh-w26d4-2",
+        "zh-w26d4-3",
+        "zh-w26d4-4"
+       ],
+       "quizzes": [
+        "zh-q3701",
+        "zh-q3702",
+        "zh-q3703",
+        "zh-q3704",
+        "zh-q3705",
+        "zh-q3706"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q3707",
+        "zh-q3708",
+        "zh-q3709",
+        "zh-q3710",
+        "zh-q3714"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q3711",
+        "zh-q3712"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q3713"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d26d4",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w26d2-1",
+        "zh-w26d2-2",
+        "zh-w26d3-1",
+        "zh-w26d3-2"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w26d4-1",
+        "zh-w26d4-2",
+        "zh-w26d4-3",
+        "zh-w26d4-4"
+       ],
+       "sentences": [
+        "zh-s26d4-1",
+        "zh-s26d4-2",
+        "zh-s26d4-3",
+        "zh-s26d4-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q3707",
+        "zh-q3708",
+        "zh-q3709",
+        "zh-q3710",
+        "zh-q3714"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q3711",
+        "zh-q3712"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q3713"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d26d4",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 26,
+   "day": 5,
+   "id": "zh-w26d5",
+   "theme": {
+    "ko": "종합 대화",
+    "en": "Full conversation"
+   },
+   "newWords": [
+    "zh-w26d5-1",
+    "zh-w26d5-2",
+    "zh-w26d5-3",
+    "zh-w26d5-4"
+   ],
+   "sentences": [
+    "zh-s26d5-1",
+    "zh-s26d5-2",
+    "zh-s26d5-3",
+    "zh-s26d5-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q3721",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w26d5-1"
+     },
+     "audio": "喜欢",
+     "options": [
+      {
+       "meaning": {
+        "ko": "좋아하다",
+        "en": "like"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "안녕하세요",
+        "en": "hello"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "이름",
+        "en": "name"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "마시다",
+        "en": "drink"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q3722",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w26d5-2"
+     },
+     "audio": "天气",
+     "options": [
+      {
+       "meaning": {
+        "ko": "마시다",
+        "en": "drink"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "내일",
+        "en": "tomorrow"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "어디",
+        "en": "where"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "날씨",
+        "en": "weather"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q3723",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w26d5-3"
+     },
+     "audio": "好",
+     "options": [
+      {
+       "meaning": {
+        "ko": "고마워요",
+        "en": "thank you"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "좋아하다",
+        "en": "like"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "날씨",
+        "en": "weather"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "좋다",
+        "en": "good"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q3724",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w26d5-4"
+     },
+     "audio": "会",
+     "options": [
+      {
+       "meaning": {
+        "ko": "은행",
+        "en": "bank"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "할 줄 알다",
+        "en": "can"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "좋아하다",
+        "en": "like"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "안녕히 가세요",
+        "en": "goodbye"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q3725",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "좋아하다",
+       "en": "like"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w26d2-1",
+       "hanzi": "哪儿",
+       "pinyin": "nǎr"
+      },
+      {
+       "word": "zh-w26d3-4",
+       "hanzi": "买",
+       "pinyin": "mǎi"
+      },
+      {
+       "word": "zh-w26d5-1",
+       "hanzi": "喜欢",
+       "pinyin": "xǐhuan"
+      },
+      {
+       "word": "zh-w26d2-2",
+       "hanzi": "学校",
+       "pinyin": "xuéxiào"
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q3726",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "좋다",
+       "en": "good"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w26d5-3",
+       "hanzi": "好",
+       "pinyin": "hǎo"
+      },
+      {
+       "word": "zh-w26d5-1",
+       "hanzi": "喜欢",
+       "pinyin": "xǐhuan"
+      },
+      {
+       "word": "zh-w26d3-1",
+       "hanzi": "吃饭",
+       "pinyin": "chīfàn"
+      },
+      {
+       "word": "zh-w26d2-3",
+       "hanzi": "银行",
+       "pinyin": "yínháng"
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q3727",
+     "type": "pick_tone",
+     "audio": "天",
+     "show": {
+      "hanzi": "天"
+     },
+     "syllable": "tiān",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q3728",
+     "type": "pick_tone",
+     "audio": "会",
+     "show": {
+      "hanzi": "会"
+     },
+     "syllable": "huì",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 4,
+     "xp": 10
+    },
+    {
+     "id": "zh-q3729",
+     "type": "pinyin_dictation",
+     "audio": "喜欢",
+     "blocks": [
+      "mǎi",
+      "huan",
+      "xǐ"
+     ],
+     "answer": [
+      "xǐ",
+      "huan"
+     ],
+     "reveal": {
+      "hanzi": "喜欢",
+      "pinyin": "xǐhuan"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q3730",
+     "type": "pinyin_dictation",
+     "audio": "会",
+     "blocks": [
+      "hǎo",
+      "huì",
+      "xǐ"
+     ],
+     "answer": [
+      "huì"
+     ],
+     "reveal": {
+      "hanzi": "会",
+      "pinyin": "huì"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q3731",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "오늘 날씨가 좋아요.",
+       "en": "The weather is nice today."
+      }
+     },
+     "blocks": [
+      {
+       "t": "好",
+       "p": "hǎo"
+      },
+      {
+       "t": "今天",
+       "p": "jīntiān"
+      },
+      {
+       "t": "天气",
+       "p": "tiānqì"
+      },
+      {
+       "t": "很",
+       "p": "hěn"
+      }
+     ],
+     "answer": [
+      "今天",
+      "天气",
+      "很",
+      "好"
+     ],
+     "sentence": "zh-s26d5-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q3732",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "좋아해요?",
+       "en": "Do you like it?"
+      }
+     },
+     "blocks": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "喜欢",
+       "p": "xǐhuan"
+      }
+     ],
+     "answer": [
+      "你",
+      "喜欢",
+      "吗"
+     ],
+     "sentence": "zh-s26d5-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q3733",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "今天",
+       "p": "jīntiān"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "很",
+       "p": "hěn"
+      },
+      {
+       "t": "好",
+       "p": "hǎo"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "오늘 날씨가 좋아요.",
+      "en": "The weather is nice today."
+     },
+     "options": [
+      {
+       "word": "zh-w26d5-4",
+       "hanzi": "会",
+       "pinyin": "huì"
+      },
+      {
+       "word": "zh-w26d5-3",
+       "hanzi": "好",
+       "pinyin": "hǎo"
+      },
+      {
+       "word": "zh-w26d5-1",
+       "hanzi": "喜欢",
+       "pinyin": "xǐhuan"
+      },
+      {
+       "word": "zh-w26d5-2",
+       "hanzi": "天气",
+       "pinyin": "tiānqì"
+      }
+     ],
+     "answer": 3,
+     "sentence": "zh-s26d5-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q3734",
+     "type": "listen_true_false",
+     "audio": "你喜欢吗？",
+     "sentence": "zh-s26d5-2",
+     "statement": {
+      "ko": "좋아해요?",
+      "en": "Do you like it?"
+     },
+     "answer": true,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s26d3-1",
+     "zh-s26d3-2",
+     "zh-s26d3-3",
+     "zh-s26d3-4",
+     "zh-s26d4-1",
+     "zh-s26d4-2",
+     "zh-s26d4-3",
+     "zh-s26d4-4",
+     "zh-s26d5-1",
+     "zh-s26d5-2",
+     "zh-s26d5-3",
+     "zh-s26d5-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w26d3-1",
+        "zh-w26d3-2",
+        "zh-w26d4-1",
+        "zh-w26d4-2"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w26d5-1",
+        "zh-w26d5-2",
+        "zh-w26d5-3",
+        "zh-w26d5-4"
+       ],
+       "quizzes": [
+        "zh-q3721",
+        "zh-q3722",
+        "zh-q3723",
+        "zh-q3724",
+        "zh-q3725",
+        "zh-q3726"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q3727",
+        "zh-q3728",
+        "zh-q3729",
+        "zh-q3730",
+        "zh-q3734"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q3731",
+        "zh-q3732"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q3733"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d26d5",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w26d3-1",
+        "zh-w26d3-2",
+        "zh-w26d4-1",
+        "zh-w26d4-2"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w26d5-1",
+        "zh-w26d5-2",
+        "zh-w26d5-3",
+        "zh-w26d5-4"
+       ],
+       "sentences": [
+        "zh-s26d5-1",
+        "zh-s26d5-2",
+        "zh-s26d5-3",
+        "zh-s26d5-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q3727",
+        "zh-q3728",
+        "zh-q3729",
+        "zh-q3730",
+        "zh-q3734"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q3731",
+        "zh-q3732"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q3733"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d26d5",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 26,
+   "day": 6,
+   "id": "zh-w26d6",
+   "theme": {
+    "ko": "HSK 1급 모의고사와 대화",
+    "en": "HSK 1 mock test and a chat"
+   },
+   "newWords": [],
+   "sentences": [],
+   "quizzes": [
+    {
+     "id": "zh-q3741",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w26d4-2"
+     },
+     "audio": "明天",
+     "options": [
+      {
+       "meaning": {
+        "ko": "은행",
+        "en": "bank"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "내일",
+        "en": "tomorrow"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "마시다",
+        "en": "drink"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "할 줄 알다",
+        "en": "can"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q3742",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w26d4-4"
+     },
+     "audio": "朋友",
+     "options": [
+      {
+       "meaning": {
+        "ko": "좋다",
+        "en": "good"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "안녕히 가세요",
+        "en": "goodbye"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "친구",
+        "en": "friend"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "이름",
+        "en": "name"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q3743",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "할 줄 알다",
+       "en": "can"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w26d2-3",
+       "hanzi": "银行",
+       "pinyin": "yínháng"
+      },
+      {
+       "word": "zh-w26d5-4",
+       "hanzi": "会",
+       "pinyin": "huì"
+      },
+      {
+       "word": "zh-w26d1-1",
+       "hanzi": "你好",
+       "pinyin": "nǐhǎo"
+      },
+      {
+       "word": "zh-w26d1-2",
+       "hanzi": "名字",
+       "pinyin": "míngzi"
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q3744",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "좋다",
+       "en": "good"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w26d3-2",
+       "hanzi": "喝",
+       "pinyin": "hē"
+      },
+      {
+       "word": "zh-w26d2-4",
+       "hanzi": "去",
+       "pinyin": "qù"
+      },
+      {
+       "word": "zh-w26d4-4",
+       "hanzi": "朋友",
+       "pinyin": "péngyou"
+      },
+      {
+       "word": "zh-w26d5-3",
+       "hanzi": "好",
+       "pinyin": "hǎo"
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q3745",
+     "type": "listen_true_false",
+     "audio": "你叫什么名字？",
+     "sentence": "zh-s26d1-2",
+     "statement": {
+      "ko": "이름이 뭐예요?",
+      "en": "What is your name?"
+     },
+     "answer": true,
+     "xp": 10
+    },
+    {
+     "id": "zh-q3746",
+     "type": "listen_true_false",
+     "audio": "银行在这儿吗？",
+     "sentence": "zh-s26d2-3",
+     "statement": {
+      "ko": "친구와 함께 가요.",
+      "en": "I go with a friend."
+     },
+     "answer": false,
+     "xp": 10
+    },
+    {
+     "id": "zh-q3747",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "叫",
+       "p": "jiào"
+      },
+      {
+       "t": "什么",
+       "p": "shénme"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "이름이 뭐예요?",
+      "en": "What is your name?"
+     },
+     "options": [
+      {
+       "word": "zh-w26d5-1",
+       "hanzi": "喜欢",
+       "pinyin": "xǐhuan"
+      },
+      {
+       "word": "zh-w26d1-3",
+       "hanzi": "谢谢",
+       "pinyin": "xièxie"
+      },
+      {
+       "word": "zh-w26d5-4",
+       "hanzi": "会",
+       "pinyin": "huì"
+      },
+      {
+       "word": "zh-w26d1-2",
+       "hanzi": "名字",
+       "pinyin": "míngzi"
+      }
+     ],
+     "answer": 3,
+     "sentence": "zh-s26d1-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q3748",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "在",
+       "p": "zài"
+      },
+      {
+       "t": "这儿",
+       "p": "zhèr"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "은행이 여기 있어요?",
+      "en": "Is the bank here?"
+     },
+     "options": [
+      {
+       "word": "zh-w26d5-3",
+       "hanzi": "好",
+       "pinyin": "hǎo"
+      },
+      {
+       "word": "zh-w26d2-1",
+       "hanzi": "哪儿",
+       "pinyin": "nǎr"
+      },
+      {
+       "word": "zh-w26d2-3",
+       "hanzi": "银行",
+       "pinyin": "yínháng"
+      },
+      {
+       "word": "zh-w26d4-4",
+       "hanzi": "朋友",
+       "pinyin": "péngyou"
+      }
+     ],
+     "answer": 2,
+     "sentence": "zh-s26d2-3",
+     "xp": 15
+    },
+    {
+     "id": "zh-q3749",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "이름이 뭐예요?",
+       "en": "What is your name?"
+      }
+     },
+     "blocks": [
+      {
+       "t": "什么",
+       "p": "shénme"
+      },
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "名字",
+       "p": "míngzi"
+      },
+      {
+       "t": "叫",
+       "p": "jiào"
+      }
+     ],
+     "answer": [
+      "你",
+      "叫",
+      "什么",
+      "名字"
+     ],
+     "sentence": "zh-s26d1-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q3750",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w26d2-1"
+     },
+     "audio": "哪儿",
+     "options": [
+      {
+       "meaning": {
+        "ko": "은행",
+        "en": "bank"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "어디",
+        "en": "where"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "학교",
+        "en": "school"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "얼마예요?",
+        "en": "how much"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s26d3-1",
+     "zh-s26d3-2",
+     "zh-s26d3-3",
+     "zh-s26d3-4",
+     "zh-s26d4-1",
+     "zh-s26d4-2",
+     "zh-s26d4-3",
+     "zh-s26d4-4",
+     "zh-s26d5-1",
+     "zh-s26d5-2",
+     "zh-s26d5-3",
+     "zh-s26d5-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "mini_mock",
+       "minutes": 60,
+       "quizzes": [
+        "zh-q3741",
+        "zh-q3742",
+        "zh-q3743",
+        "zh-q3744",
+        "zh-q3745",
+        "zh-q3746",
+        "zh-q3747",
+        "zh-q3748",
+        "zh-q3749",
+        "zh-q3750"
+       ]
+      },
+      {
+       "block": "mistake_review",
+       "minutes": 30,
+       "srsWords": [
+        "zh-w26d1-1",
+        "zh-w26d2-2",
+        "zh-w26d3-3",
+        "zh-w26d4-1",
+        "zh-w26d5-4",
+        "zh-w26d5-2"
+       ]
+      },
+      {
+       "block": "weak_words",
+       "minutes": 20,
+       "srsWords": [
+        "zh-w26d2-4",
+        "zh-w26d3-4",
+        "zh-w26d5-2",
+        "zh-w26d5-3"
+       ]
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "story_mission",
+       "minutes": 60,
+       "mission": "zh-m26",
+       "quizzes": []
+      },
+      {
+       "block": "review",
+       "minutes": 50,
+       "srsWords": [
+        "zh-w26d1-1",
+        "zh-w26d2-2",
+        "zh-w26d3-3",
+        "zh-w26d4-1",
+        "zh-w26d5-4",
+        "zh-w26d5-2"
+       ]
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

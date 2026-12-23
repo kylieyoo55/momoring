@@ -1,0 +1,6048 @@
+{
+ "meta": {
+  "app": "Momoring",
+  "language": "zh",
+  "scope": "week 6",
+  "version": "2026-12-23",
+  "nativeLanguages": [
+   "ko",
+   "en"
+  ],
+  "tracks": [
+   "exam",
+   "conversation"
+  ],
+  "rules": {
+   "romanizationUnderEveryChineseItem": true,
+   "maxShadowingSentencesPerDay": 10,
+   "speechRecognition": false,
+   "minutesPerDay": 120,
+   "answerChecking": "on-device (option index, block order)"
+  }
+ },
+ "words": {
+  "zh-w6d1-1": {
+   "id": "zh-w6d1-1",
+   "hanzi": "买",
+   "pinyin": "mǎi",
+   "meaning": {
+    "ko": "사다",
+    "en": "buy"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 6,
+   "day": 1
+  },
+  "zh-w6d1-2": {
+   "id": "zh-w6d1-2",
+   "hanzi": "商店",
+   "pinyin": "shāngdiàn",
+   "meaning": {
+    "ko": "가게",
+    "en": "shop"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 6,
+   "day": 1
+  },
+  "zh-w6d1-3": {
+   "id": "zh-w6d1-3",
+   "hanzi": "便宜",
+   "pinyin": "piányi",
+   "meaning": {
+    "ko": "싸다",
+    "en": "cheap"
+   },
+   "pos": "adj",
+   "image": "",
+   "hsk": 1,
+   "week": 6,
+   "day": 1
+  },
+  "zh-w6d1-4": {
+   "id": "zh-w6d1-4",
+   "hanzi": "贵",
+   "pinyin": "guì",
+   "meaning": {
+    "ko": "비싸다",
+    "en": "expensive"
+   },
+   "pos": "adj",
+   "image": "",
+   "hsk": 1,
+   "week": 6,
+   "day": 1
+  },
+  "zh-w6d2-1": {
+   "id": "zh-w6d2-1",
+   "hanzi": "百",
+   "pinyin": "bǎi",
+   "meaning": {
+    "ko": "백 (100)",
+    "en": "hundred"
+   },
+   "pos": "num",
+   "image": "",
+   "hsk": 1,
+   "week": 6,
+   "day": 2
+  },
+  "zh-w6d2-2": {
+   "id": "zh-w6d2-2",
+   "hanzi": "两",
+   "pinyin": "liǎng",
+   "meaning": {
+    "ko": "둘 (셀 때)",
+    "en": "two (for counting)"
+   },
+   "pos": "num",
+   "image": "",
+   "hsk": 1,
+   "week": 6,
+   "day": 2
+  },
+  "zh-w6d2-3": {
+   "id": "zh-w6d2-3",
+   "hanzi": "个",
+   "pinyin": "gè",
+   "meaning": {
+    "ko": "개 (낱개를 세는 말)",
+    "en": "piece (general measure word)"
+   },
+   "pos": "measure",
+   "image": "",
+   "hsk": 1,
+   "week": 6,
+   "day": 2
+  },
+  "zh-w6d2-4": {
+   "id": "zh-w6d2-4",
+   "hanzi": "多",
+   "pinyin": "duō",
+   "meaning": {
+    "ko": "많다",
+    "en": "many, much"
+   },
+   "pos": "adj",
+   "image": "",
+   "hsk": 1,
+   "week": 6,
+   "day": 2
+  },
+  "zh-w6d3-1": {
+   "id": "zh-w6d3-1",
+   "hanzi": "衣服",
+   "pinyin": "yīfu",
+   "meaning": {
+    "ko": "옷",
+    "en": "clothes"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 6,
+   "day": 3
+  },
+  "zh-w6d3-2": {
+   "id": "zh-w6d3-2",
+   "hanzi": "件",
+   "pinyin": "jiàn",
+   "meaning": {
+    "ko": "벌 (옷을 세는 말)",
+    "en": "piece (for clothes)"
+   },
+   "pos": "measure",
+   "image": "",
+   "hsk": 1,
+   "week": 6,
+   "day": 3
+  },
+  "zh-w6d3-3": {
+   "id": "zh-w6d3-3",
+   "hanzi": "鞋",
+   "pinyin": "xié",
+   "meaning": {
+    "ko": "신발",
+    "en": "shoes"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 6,
+   "day": 3
+  },
+  "zh-w6d3-4": {
+   "id": "zh-w6d3-4",
+   "hanzi": "双",
+   "pinyin": "shuāng",
+   "meaning": {
+    "ko": "켤레 (짝을 세는 말)",
+    "en": "pair (measure word)"
+   },
+   "pos": "measure",
+   "image": "",
+   "hsk": 1,
+   "week": 6,
+   "day": 3
+  },
+  "zh-w6d4-1": {
+   "id": "zh-w6d4-1",
+   "hanzi": "颜色",
+   "pinyin": "yánsè",
+   "meaning": {
+    "ko": "색깔",
+    "en": "colour"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 6,
+   "day": 4
+  },
+  "zh-w6d4-2": {
+   "id": "zh-w6d4-2",
+   "hanzi": "红色",
+   "pinyin": "hóngsè",
+   "meaning": {
+    "ko": "빨간색",
+    "en": "red"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 6,
+   "day": 4
+  },
+  "zh-w6d4-3": {
+   "id": "zh-w6d4-3",
+   "hanzi": "白色",
+   "pinyin": "báisè",
+   "meaning": {
+    "ko": "흰색",
+    "en": "white"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 6,
+   "day": 4
+  },
+  "zh-w6d4-4": {
+   "id": "zh-w6d4-4",
+   "hanzi": "黑色",
+   "pinyin": "hēisè",
+   "meaning": {
+    "ko": "검은색",
+    "en": "black"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 6,
+   "day": 4
+  },
+  "zh-w6d5-1": {
+   "id": "zh-w6d5-1",
+   "hanzi": "试",
+   "pinyin": "shì",
+   "meaning": {
+    "ko": "시도하다, 입어 보다",
+    "en": "try, try on"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 6,
+   "day": 5
+  },
+  "zh-w6d5-2": {
+   "id": "zh-w6d5-2",
+   "hanzi": "一下",
+   "pinyin": "yíxià",
+   "meaning": {
+    "ko": "한번, 좀",
+    "en": "once, a bit"
+   },
+   "pos": "adv",
+   "image": "",
+   "hsk": 1,
+   "week": 6,
+   "day": 5
+  },
+  "zh-w6d5-3": {
+   "id": "zh-w6d5-3",
+   "hanzi": "合适",
+   "pinyin": "héshì",
+   "meaning": {
+    "ko": "알맞다, 잘 맞다",
+    "en": "suitable, fits well"
+   },
+   "pos": "adj",
+   "image": "",
+   "hsk": 1,
+   "week": 6,
+   "day": 5
+  },
+  "zh-w6d5-4": {
+   "id": "zh-w6d5-4",
+   "hanzi": "太",
+   "pinyin": "tài",
+   "meaning": {
+    "ko": "너무",
+    "en": "too"
+   },
+   "pos": "adv",
+   "image": "",
+   "hsk": 1,
+   "week": 6,
+   "day": 5
+  }
+ },
+ "sentences": {
+  "zh-s6d1-1": {
+   "id": "zh-s6d1-1",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "想",
+     "p": "xiǎng"
+    },
+    {
+     "t": "买",
+     "p": "mǎi"
+    },
+    {
+     "t": "东西",
+     "p": "dōngxi"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我想买东西。",
+   "pinyin": "Wǒ xiǎng mǎi dōngxi.",
+   "meaning": {
+    "ko": "나는 물건을 사고 싶어요.",
+    "en": "I want to buy some things."
+   },
+   "week": 6,
+   "day": 1
+  },
+  "zh-s6d1-2": {
+   "id": "zh-s6d1-2",
+   "tokens": [
+    {
+     "t": "商店",
+     "p": "shāngdiàn"
+    },
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "大",
+     "p": "dà"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "商店很大。",
+   "pinyin": "Shāngdiàn hěn dà.",
+   "meaning": {
+    "ko": "가게가 커요.",
+    "en": "The shop is big."
+   },
+   "week": 6,
+   "day": 1
+  },
+  "zh-s6d1-3": {
+   "id": "zh-s6d1-3",
+   "tokens": [
+    {
+     "t": "手机",
+     "p": "shǒujī"
+    },
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "贵",
+     "p": "guì"
+    },
+    {
+     "t": "，",
+     "p": ""
+    },
+    {
+     "t": "书",
+     "p": "shū"
+    },
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "便宜",
+     "p": "piányi"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "手机很贵，书很便宜。",
+   "pinyin": "Shǒujī hěn guì, shū hěn piányi.",
+   "meaning": {
+    "ko": "휴대폰은 비싸고 책은 싸요.",
+    "en": "The phone is expensive and the book is cheap."
+   },
+   "week": 6,
+   "day": 1
+  },
+  "zh-s6d2-1": {
+   "id": "zh-s6d2-1",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "要",
+     "p": "yào"
+    },
+    {
+     "t": "两",
+     "p": "liǎng"
+    },
+    {
+     "t": "个",
+     "p": "gè"
+    },
+    {
+     "t": "苹果",
+     "p": "píngguǒ"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我要两个苹果。",
+   "pinyin": "Wǒ yào liǎng gè píngguǒ.",
+   "meaning": {
+    "ko": "사과 두 개 주세요.",
+    "en": "I'd like two apples."
+   },
+   "week": 6,
+   "day": 2
+  },
+  "zh-s6d2-2": {
+   "id": "zh-s6d2-2",
+   "tokens": [
+    {
+     "t": "这个",
+     "p": "zhège"
+    },
+    {
+     "t": "一",
+     "p": "yì"
+    },
+    {
+     "t": "百",
+     "p": "bǎi"
+    },
+    {
+     "t": "块",
+     "p": "kuài"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "这个一百块。",
+   "pinyin": "Zhège yì bǎi kuài.",
+   "meaning": {
+    "ko": "이건 100위안이에요.",
+    "en": "This one is 100 yuan."
+   },
+   "week": 6,
+   "day": 2
+  },
+  "zh-s6d2-3": {
+   "id": "zh-s6d2-3",
+   "tokens": [
+    {
+     "t": "苹果",
+     "p": "píngguǒ"
+    },
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "多",
+     "p": "duō"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "苹果很多。",
+   "pinyin": "Píngguǒ hěn duō.",
+   "meaning": {
+    "ko": "사과가 많아요.",
+    "en": "There are a lot of apples."
+   },
+   "week": 6,
+   "day": 2
+  },
+  "zh-s6d3-1": {
+   "id": "zh-s6d3-1",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "想",
+     "p": "xiǎng"
+    },
+    {
+     "t": "买",
+     "p": "mǎi"
+    },
+    {
+     "t": "一",
+     "p": "yí"
+    },
+    {
+     "t": "件",
+     "p": "jiàn"
+    },
+    {
+     "t": "衣服",
+     "p": "yīfu"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我想买一件衣服。",
+   "pinyin": "Wǒ xiǎng mǎi yí jiàn yīfu.",
+   "meaning": {
+    "ko": "나는 옷 한 벌을 사고 싶어요.",
+    "en": "I want to buy a piece of clothing."
+   },
+   "week": 6,
+   "day": 3
+  },
+  "zh-s6d3-2": {
+   "id": "zh-s6d3-2",
+   "tokens": [
+    {
+     "t": "这",
+     "p": "zhè"
+    },
+    {
+     "t": "双",
+     "p": "shuāng"
+    },
+    {
+     "t": "鞋",
+     "p": "xié"
+    },
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "好",
+     "p": "hǎo"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "这双鞋很好。",
+   "pinyin": "Zhè shuāng xié hěn hǎo.",
+   "meaning": {
+    "ko": "이 신발은 좋아요.",
+    "en": "These shoes are nice."
+   },
+   "week": 6,
+   "day": 3
+  },
+  "zh-s6d3-3": {
+   "id": "zh-s6d3-3",
+   "tokens": [
+    {
+     "t": "你",
+     "p": "nǐ"
+    },
+    {
+     "t": "要",
+     "p": "yào"
+    },
+    {
+     "t": "一",
+     "p": "yí"
+    },
+    {
+     "t": "件",
+     "p": "jiàn"
+    },
+    {
+     "t": "吗",
+     "p": "ma"
+    },
+    {
+     "t": "？",
+     "p": ""
+    }
+   ],
+   "hanzi": "你要一件吗？",
+   "pinyin": "Nǐ yào yí jiàn ma?",
+   "meaning": {
+    "ko": "한 벌 드릴까요?",
+    "en": "Would you like one?"
+   },
+   "week": 6,
+   "day": 3
+  },
+  "zh-s6d4-1": {
+   "id": "zh-s6d4-1",
+   "tokens": [
+    {
+     "t": "你",
+     "p": "nǐ"
+    },
+    {
+     "t": "要",
+     "p": "yào"
+    },
+    {
+     "t": "什么",
+     "p": "shénme"
+    },
+    {
+     "t": "颜色",
+     "p": "yánsè"
+    },
+    {
+     "t": "？",
+     "p": ""
+    }
+   ],
+   "hanzi": "你要什么颜色？",
+   "pinyin": "Nǐ yào shénme yánsè?",
+   "meaning": {
+    "ko": "무슨 색으로 드릴까요?",
+    "en": "What colour would you like?"
+   },
+   "week": 6,
+   "day": 4
+  },
+  "zh-s6d4-2": {
+   "id": "zh-s6d4-2",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "要",
+     "p": "yào"
+    },
+    {
+     "t": "红色",
+     "p": "hóngsè"
+    },
+    {
+     "t": "的",
+     "p": "de"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我要红色的。",
+   "pinyin": "Wǒ yào hóngsè de.",
+   "meaning": {
+    "ko": "빨간색으로 주세요.",
+    "en": "I'd like the red one."
+   },
+   "week": 6,
+   "day": 4
+  },
+  "zh-s6d4-3": {
+   "id": "zh-s6d4-3",
+   "tokens": [
+    {
+     "t": "这",
+     "p": "zhè"
+    },
+    {
+     "t": "双",
+     "p": "shuāng"
+    },
+    {
+     "t": "鞋",
+     "p": "xié"
+    },
+    {
+     "t": "是",
+     "p": "shì"
+    },
+    {
+     "t": "黑色",
+     "p": "hēisè"
+    },
+    {
+     "t": "的",
+     "p": "de"
+    },
+    {
+     "t": "，",
+     "p": ""
+    },
+    {
+     "t": "那",
+     "p": "nà"
+    },
+    {
+     "t": "件",
+     "p": "jiàn"
+    },
+    {
+     "t": "衣服",
+     "p": "yīfu"
+    },
+    {
+     "t": "是",
+     "p": "shì"
+    },
+    {
+     "t": "白色",
+     "p": "báisè"
+    },
+    {
+     "t": "的",
+     "p": "de"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "这双鞋是黑色的，那件衣服是白色的。",
+   "pinyin": "Zhè shuāng xié shì hēisè de, nà jiàn yīfu shì báisè de.",
+   "meaning": {
+    "ko": "이 신발은 검은색이고 저 옷은 흰색이에요.",
+    "en": "These shoes are black and that piece of clothing is white."
+   },
+   "week": 6,
+   "day": 4
+  },
+  "zh-s6d5-1": {
+   "id": "zh-s6d5-1",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "想",
+     "p": "xiǎng"
+    },
+    {
+     "t": "试",
+     "p": "shì"
+    },
+    {
+     "t": "一下",
+     "p": "yíxià"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我想试一下。",
+   "pinyin": "Wǒ xiǎng shì yíxià.",
+   "meaning": {
+    "ko": "한번 입어 보고 싶어요.",
+    "en": "I'd like to try it on."
+   },
+   "week": 6,
+   "day": 5
+  },
+  "zh-s6d5-2": {
+   "id": "zh-s6d5-2",
+   "tokens": [
+    {
+     "t": "这",
+     "p": "zhè"
+    },
+    {
+     "t": "件",
+     "p": "jiàn"
+    },
+    {
+     "t": "衣服",
+     "p": "yīfu"
+    },
+    {
+     "t": "太",
+     "p": "tài"
+    },
+    {
+     "t": "大",
+     "p": "dà"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "这件衣服太大。",
+   "pinyin": "Zhè jiàn yīfu tài dà.",
+   "meaning": {
+    "ko": "이 옷은 너무 커요.",
+    "en": "This piece of clothing is too big."
+   },
+   "week": 6,
+   "day": 5
+  },
+  "zh-s6d5-3": {
+   "id": "zh-s6d5-3",
+   "tokens": [
+    {
+     "t": "这",
+     "p": "zhè"
+    },
+    {
+     "t": "双",
+     "p": "shuāng"
+    },
+    {
+     "t": "鞋",
+     "p": "xié"
+    },
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "合适",
+     "p": "héshì"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "这双鞋很合适。",
+   "pinyin": "Zhè shuāng xié hěn héshì.",
+   "meaning": {
+    "ko": "이 신발은 잘 맞아요.",
+    "en": "These shoes fit well."
+   },
+   "week": 6,
+   "day": 5
+  }
+ },
+ "grammar": {
+  "zh-g6-0": {
+   "week": 6,
+   "text": {
+    "ko": "물건을 셀 때는 '수 + 단위 + 물건'이에요: 两个苹果 (사과 두 개), 一件衣服 (옷 한 벌), 一双鞋 (신발 한 켤레). 단위 앞에서 2는 二이 아니라 两이라고 해요.",
+    "en": "To count things, say number + measure word + thing: 两个苹果 (two apples), 一件衣服 (one piece of clothing), 一双鞋 (one pair of shoes). Before a measure word, 2 is 两, not 二."
+   },
+   "examples": [
+    "zh-s6d2-1",
+    "zh-s6d3-1"
+   ]
+  }
+ },
+ "missions": {
+  "zh-m6": {
+   "id": "zh-m6",
+   "title": {
+    "ko": "옷 가게에서 옷 사기",
+    "en": "Buying clothes at a shop"
+   },
+   "steps": [
+    {
+     "speaker": "店员",
+     "tokens": [
+      {
+       "t": "你好",
+       "p": "nǐ hǎo"
+      },
+      {
+       "t": "！",
+       "p": ""
+      },
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "想",
+       "p": "xiǎng"
+      },
+      {
+       "t": "买",
+       "p": "mǎi"
+      },
+      {
+       "t": "什么",
+       "p": "shénme"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "你好！你想买什么？",
+     "pinyin": "Nǐ hǎo! nǐ xiǎng mǎi shénme?",
+     "meaning": {
+      "ko": "안녕하세요! 뭘 사고 싶으세요?",
+      "en": "Hello! What would you like to buy?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "想",
+         "p": "xiǎng"
+        },
+        {
+         "t": "买",
+         "p": "mǎi"
+        },
+        {
+         "t": "一",
+         "p": "yí"
+        },
+        {
+         "t": "件",
+         "p": "jiàn"
+        },
+        {
+         "t": "衣服",
+         "p": "yīfu"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我想买一件衣服。",
+       "pinyin": "Wǒ xiǎng mǎi yí jiàn yīfu.",
+       "meaning": {
+        "ko": "옷 한 벌을 사고 싶어요.",
+        "en": "I want to buy a piece of clothing."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "想",
+         "p": "xiǎng"
+        },
+        {
+         "t": "喝",
+         "p": "hē"
+        },
+        {
+         "t": "水",
+         "p": "shuǐ"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我想喝水。",
+       "pinyin": "Wǒ xiǎng hē shuǐ.",
+       "meaning": {
+        "ko": "물을 마시고 싶어요.",
+        "en": "I want to drink water."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "店员",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "要",
+       "p": "yào"
+      },
+      {
+       "t": "什么",
+       "p": "shénme"
+      },
+      {
+       "t": "颜色",
+       "p": "yánsè"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "你要什么颜色？",
+     "pinyin": "Nǐ yào shénme yánsè?",
+     "meaning": {
+      "ko": "무슨 색으로 드릴까요?",
+      "en": "What colour would you like?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "要",
+         "p": "yào"
+        },
+        {
+         "t": "白色",
+         "p": "báisè"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我要白色的。",
+       "pinyin": "Wǒ yào báisè de.",
+       "meaning": {
+        "ko": "흰색으로 주세요.",
+        "en": "I'd like the white one."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "是",
+         "p": "shì"
+        },
+        {
+         "t": "学生",
+         "p": "xuésheng"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我是学生。",
+       "pinyin": "Wǒ shì xuésheng.",
+       "meaning": {
+        "ko": "저는 학생이에요.",
+        "en": "I'm a student."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "店员",
+     "tokens": [
+      {
+       "t": "好的",
+       "p": "hǎo de"
+      },
+      {
+       "t": "，",
+       "p": ""
+      },
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "想",
+       "p": "xiǎng"
+      },
+      {
+       "t": "试",
+       "p": "shì"
+      },
+      {
+       "t": "一下",
+       "p": "yíxià"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "好的，你想试一下吗？",
+     "pinyin": "Hǎo de, nǐ xiǎng shì yíxià ma?",
+     "meaning": {
+      "ko": "좋아요, 입어 보시겠어요?",
+      "en": "Sure. Would you like to try it on?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "想",
+         "p": "xiǎng"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "想",
+         "p": "xiǎng"
+        },
+        {
+         "t": "试",
+         "p": "shì"
+        },
+        {
+         "t": "一下",
+         "p": "yíxià"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "想，我想试一下。",
+       "pinyin": "Xiǎng, wǒ xiǎng shì yíxià.",
+       "meaning": {
+        "ko": "네, 입어 볼게요.",
+        "en": "Yes, I'd like to try it on."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "不客气",
+         "p": "bú kèqi"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "不客气。",
+       "pinyin": "Bú kèqi.",
+       "meaning": {
+        "ko": "천만에요.",
+        "en": "You're welcome."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "店员",
+     "tokens": [
+      {
+       "t": "这",
+       "p": "zhè"
+      },
+      {
+       "t": "件",
+       "p": "jiàn"
+      },
+      {
+       "t": "很",
+       "p": "hěn"
+      },
+      {
+       "t": "合适",
+       "p": "héshì"
+      },
+      {
+       "t": "，",
+       "p": ""
+      },
+      {
+       "t": "一",
+       "p": "yì"
+      },
+      {
+       "t": "百",
+       "p": "bǎi"
+      },
+      {
+       "t": "块",
+       "p": "kuài"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "hanzi": "这件很合适，一百块。",
+     "pinyin": "Zhè jiàn hěn héshì, yì bǎi kuài.",
+     "meaning": {
+      "ko": "이 옷은 잘 맞아요. 100위안이에요.",
+      "en": "This one fits well. It is 100 yuan."
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "好的",
+         "p": "hǎo de"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "给",
+         "p": "gěi"
+        },
+        {
+         "t": "你",
+         "p": "nǐ"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "好的，我给你。",
+       "pinyin": "Hǎo de, wǒ gěi nǐ.",
+       "meaning": {
+        "ko": "좋아요, 드릴게요.",
+        "en": "OK, here you go."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "对不起",
+         "p": "duìbuqǐ"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "再见",
+         "p": "zàijiàn"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "对不起，再见。",
+       "pinyin": "Duìbuqǐ, zàijiàn.",
+       "meaning": {
+        "ko": "죄송해요, 안녕히 계세요.",
+        "en": "Sorry, goodbye."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "店员",
+     "tokens": [
+      {
+       "t": "谢谢",
+       "p": "xièxie"
+      },
+      {
+       "t": "！",
+       "p": ""
+      },
+      {
+       "t": "再见",
+       "p": "zàijiàn"
+      },
+      {
+       "t": "！",
+       "p": ""
+      }
+     ],
+     "hanzi": "谢谢！再见！",
+     "pinyin": "Xièxie! zàijiàn!",
+     "meaning": {
+      "ko": "감사합니다! 안녕히 가세요!",
+      "en": "Thank you! Goodbye!"
+     }
+    }
+   ]
+  },
+  "zh-d6d1": {
+   "id": "zh-d6d1",
+   "title": {
+    "ko": "옷 가게에서 사기",
+    "en": "Buying clothes"
+   },
+   "steps": [
+    {
+     "speaker": "店员",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "想",
+       "p": "xiǎng"
+      },
+      {
+       "t": "买",
+       "p": "mǎi"
+      },
+      {
+       "t": "什么",
+       "p": "shénme"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "你想买什么？",
+     "pinyin": "Nǐ xiǎng mǎi shénme?",
+     "meaning": {
+      "ko": "무엇을 찾으세요?",
+      "en": "What are you looking for?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "想",
+         "p": "xiǎng"
+        },
+        {
+         "t": "买",
+         "p": "mǎi"
+        },
+        {
+         "t": "衣服",
+         "p": "yīfu"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我想买衣服。",
+       "pinyin": "Wǒ xiǎng mǎi yīfu.",
+       "meaning": {
+        "ko": "옷을 사려고요.",
+        "en": "I want to buy clothes."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "累",
+         "p": "lèi"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我很累。",
+       "pinyin": "Wǒ hěn lèi.",
+       "meaning": {
+        "ko": "나 피곤해요.",
+        "en": "I am tired."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "店员",
+     "tokens": [
+      {
+       "t": "这",
+       "p": "zhè"
+      },
+      {
+       "t": "件",
+       "p": "jiàn"
+      },
+      {
+       "t": "衣服",
+       "p": "yīfu"
+      },
+      {
+       "t": "很",
+       "p": "hěn"
+      },
+      {
+       "t": "好看",
+       "p": "hǎokàn"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "hanzi": "这件衣服很好看。",
+     "pinyin": "Zhè jiàn yīfu hěn hǎokàn.",
+     "meaning": {
+      "ko": "이 옷 정말 예뻐요.",
+      "en": "This piece of clothing is very nice."
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "试",
+         "p": "shì"
+        },
+        {
+         "t": "一下",
+         "p": "yíxià"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我试一下。",
+       "pinyin": "Wǒ shì yíxià.",
+       "meaning": {
+        "ko": "한번 입어 볼게요.",
+        "en": "I will try it on."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "喝",
+         "p": "hē"
+        },
+        {
+         "t": "水",
+         "p": "shuǐ"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我不喝水。",
+       "pinyin": "Wǒ bù hē shuǐ.",
+       "meaning": {
+        "ko": "저는 물을 안 마셔요.",
+        "en": "I don't drink water."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d6d2": {
+   "id": "zh-d6d2",
+   "title": {
+    "ko": "가격 흥정하기",
+    "en": "Bargaining a price"
+   },
+   "steps": [
+    {
+     "speaker": "店员",
+     "tokens": [
+      {
+       "t": "这",
+       "p": "zhè"
+      },
+      {
+       "t": "双",
+       "p": "shuāng"
+      },
+      {
+       "t": "鞋",
+       "p": "xié"
+      },
+      {
+       "t": "一",
+       "p": "yī"
+      },
+      {
+       "t": "百",
+       "p": "bǎi"
+      },
+      {
+       "t": "块",
+       "p": "kuài"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "hanzi": "这双鞋一百块。",
+     "pinyin": "Zhè shuāng xié yī bǎi kuài.",
+     "meaning": {
+      "ko": "이 신발 100위안이에요.",
+      "en": "These shoes are 100 yuan."
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "太",
+         "p": "tài"
+        },
+        {
+         "t": "贵",
+         "p": "guì"
+        },
+        {
+         "t": "了",
+         "p": "le"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "便宜",
+         "p": "piányi"
+        },
+        {
+         "t": "一点",
+         "p": "yìdiǎn"
+        },
+        {
+         "t": "好",
+         "p": "hǎo"
+        },
+        {
+         "t": "吗",
+         "p": "ma"
+        },
+        {
+         "t": "？",
+         "p": ""
+        }
+       ],
+       "hanzi": "太贵了，便宜一点好吗？",
+       "pinyin": "Tài guì le, piányi yìdiǎn hǎo ma?",
+       "meaning": {
+        "ko": "너무 비싸요. 좀 싸게 해 주세요.",
+        "en": "Too expensive, a bit cheaper please."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "累",
+         "p": "lèi"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我很累。",
+       "pinyin": "Wǒ hěn lèi.",
+       "meaning": {
+        "ko": "나 피곤해요.",
+        "en": "I am tired."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "店员",
+     "tokens": [
+      {
+       "t": "好",
+       "p": "hǎo"
+      },
+      {
+       "t": "，",
+       "p": ""
+      },
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "要",
+       "p": "yào"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "好，你要吗？",
+     "pinyin": "Hǎo, nǐ yào ma?",
+     "meaning": {
+      "ko": "그럼 가져가실래요?",
+      "en": "OK, would you like it?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "好",
+         "p": "hǎo"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "谢谢",
+         "p": "xièxie"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "好的，谢谢。",
+       "pinyin": "Hǎo de, xièxie.",
+       "meaning": {
+        "ko": "좋아요, 고마워요.",
+        "en": "OK, thank you."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "喝",
+         "p": "hē"
+        },
+        {
+         "t": "水",
+         "p": "shuǐ"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我不喝水。",
+       "pinyin": "Wǒ bù hē shuǐ.",
+       "meaning": {
+        "ko": "저는 물을 안 마셔요.",
+        "en": "I don't drink water."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d6d3": {
+   "id": "zh-d6d3",
+   "title": {
+    "ko": "색깔과 사이즈 고르기",
+    "en": "Choosing a color and size"
+   },
+   "steps": [
+    {
+     "speaker": "店员",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "要",
+       "p": "yào"
+      },
+      {
+       "t": "什么",
+       "p": "shénme"
+      },
+      {
+       "t": "颜色",
+       "p": "yánsè"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "你要什么颜色？",
+     "pinyin": "Nǐ yào shénme yánsè?",
+     "meaning": {
+      "ko": "어떤 색으로 드릴까요?",
+      "en": "Which color would you like?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "要",
+         "p": "yào"
+        },
+        {
+         "t": "白色",
+         "p": "báisè"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我要白色的。",
+       "pinyin": "Wǒ yào báisè de.",
+       "meaning": {
+        "ko": "흰색으로 주세요.",
+        "en": "White, please."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "累",
+         "p": "lèi"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我很累。",
+       "pinyin": "Wǒ hěn lèi.",
+       "meaning": {
+        "ko": "나 피곤해요.",
+        "en": "I am tired."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "店员",
+     "tokens": [
+      {
+       "t": "这",
+       "p": "zhè"
+      },
+      {
+       "t": "个",
+       "p": "gè"
+      },
+      {
+       "t": "合适",
+       "p": "héshì"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "这个合适吗？",
+     "pinyin": "Zhè gè héshì ma?",
+     "meaning": {
+      "ko": "이거 맞으세요?",
+      "en": "Does this fit?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "合适",
+         "p": "héshì"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "谢谢",
+         "p": "xièxie"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "很合适，谢谢。",
+       "pinyin": "Hěn héshì, xièxie.",
+       "meaning": {
+        "ko": "잘 맞아요, 고마워요.",
+        "en": "It fits well, thank you."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "喝",
+         "p": "hē"
+        },
+        {
+         "t": "水",
+         "p": "shuǐ"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我不喝水。",
+       "pinyin": "Wǒ bù hē shuǐ.",
+       "meaning": {
+        "ko": "저는 물을 안 마셔요.",
+        "en": "I don't drink water."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d6d4": {
+   "id": "zh-d6d4",
+   "title": {
+    "ko": "쇼핑한 물건 말하기",
+    "en": "Talking about what you bought"
+   },
+   "steps": [
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "买",
+       "p": "mǎi"
+      },
+      {
+       "t": "了",
+       "p": "le"
+      },
+      {
+       "t": "什么",
+       "p": "shénme"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "你买了什么？",
+     "pinyin": "Nǐ mǎi le shénme?",
+     "meaning": {
+      "ko": "뭘 샀어요?",
+      "en": "What did you buy?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "买",
+         "p": "mǎi"
+        },
+        {
+         "t": "了",
+         "p": "le"
+        },
+        {
+         "t": "两",
+         "p": "liǎng"
+        },
+        {
+         "t": "件",
+         "p": "jiàn"
+        },
+        {
+         "t": "衣服",
+         "p": "yīfu"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我买了两件衣服。",
+       "pinyin": "Wǒ mǎi le liǎng jiàn yīfu.",
+       "meaning": {
+        "ko": "옷을 두 벌 샀어요.",
+        "en": "I bought two pieces of clothing."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "累",
+         "p": "lèi"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我很累。",
+       "pinyin": "Wǒ hěn lèi.",
+       "meaning": {
+        "ko": "나 피곤해요.",
+        "en": "I am tired."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "多",
+       "p": "duō"
+      },
+      {
+       "t": "少",
+       "p": "shǎo"
+      },
+      {
+       "t": "钱",
+       "p": "qián"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "多少钱？",
+     "pinyin": "Duō shǎo qián?",
+     "meaning": {
+      "ko": "얼마 주고 샀어요?",
+      "en": "How much was it?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "太",
+         "p": "tài"
+        },
+        {
+         "t": "贵",
+         "p": "guì"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "便宜",
+         "p": "piányi"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "不太贵，很便宜。",
+       "pinyin": "Bù tài guì, hěn piányi.",
+       "meaning": {
+        "ko": "별로 비싸지 않아요, 아주 싸요.",
+        "en": "Not too expensive, very cheap."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "喝",
+         "p": "hē"
+        },
+        {
+         "t": "水",
+         "p": "shuǐ"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我不喝水。",
+       "pinyin": "Wǒ bù hē shuǐ.",
+       "meaning": {
+        "ko": "저는 물을 안 마셔요.",
+        "en": "I don't drink water."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d6d5": {
+   "id": "zh-d6d5",
+   "title": {
+    "ko": "가게 찾기",
+    "en": "Finding a shop"
+   },
+   "steps": [
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "去",
+       "p": "qù"
+      },
+      {
+       "t": "哪儿",
+       "p": "nǎr"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "你去哪儿？",
+     "pinyin": "Nǐ qù nǎr?",
+     "meaning": {
+      "ko": "어디 가요?",
+      "en": "Where are you going?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "去",
+         "p": "qù"
+        },
+        {
+         "t": "商店",
+         "p": "shāngdiàn"
+        },
+        {
+         "t": "买",
+         "p": "mǎi"
+        },
+        {
+         "t": "东西",
+         "p": "dōngxi"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我去商店买东西。",
+       "pinyin": "Wǒ qù shāngdiàn mǎi dōngxi.",
+       "meaning": {
+        "ko": "가게에 물건 사러 가요.",
+        "en": "I am going to a shop to buy things."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "累",
+         "p": "lèi"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我很累。",
+       "pinyin": "Wǒ hěn lèi.",
+       "meaning": {
+        "ko": "나 피곤해요.",
+        "en": "I am tired."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "商店",
+       "p": "shāngdiàn"
+      },
+      {
+       "t": "很",
+       "p": "hěn"
+      },
+      {
+       "t": "多",
+       "p": "duō"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "商店很多吗？",
+     "pinyin": "Shāngdiàn hěn duō ma?",
+     "meaning": {
+      "ko": "가게 많아요?",
+      "en": "Are there many shops?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "多",
+         "p": "duō"
+        },
+        {
+         "t": "。",
+         "p": ""
+        },
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "们",
+         "p": "men"
+        },
+        {
+         "t": "一起",
+         "p": "yìqǐ"
+        },
+        {
+         "t": "去",
+         "p": "qù"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "多。我们一起去。",
+       "pinyin": "Duō. wǒ men yìqǐ qù.",
+       "meaning": {
+        "ko": "많아요. 같이 가요.",
+        "en": "Many. Let's go together."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "喝",
+         "p": "hē"
+        },
+        {
+         "t": "水",
+         "p": "shuǐ"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我不喝水。",
+       "pinyin": "Wǒ bù hē shuǐ.",
+       "meaning": {
+        "ko": "저는 물을 안 마셔요.",
+        "en": "I don't drink water."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "days": [
+  {
+   "week": 6,
+   "day": 1,
+   "id": "zh-w6d1",
+   "theme": {
+    "ko": "쇼핑: 가게와 옷 사기",
+    "en": "Shopping: shops and clothes"
+   },
+   "newWords": [
+    "zh-w6d1-1",
+    "zh-w6d1-2",
+    "zh-w6d1-3",
+    "zh-w6d1-4"
+   ],
+   "sentences": [
+    "zh-s6d1-1",
+    "zh-s6d1-2",
+    "zh-s6d1-3"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q0801",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w6d1-1"
+     },
+     "audio": "买",
+     "options": [
+      {
+       "meaning": {
+        "ko": "너무",
+        "en": "too"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "사다",
+        "en": "buy"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "빨간색",
+        "en": "red"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "개 (낱개를 세는 말)",
+        "en": "piece (general measure word)"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0802",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w6d1-2"
+     },
+     "audio": "商店",
+     "options": [
+      {
+       "meaning": {
+        "ko": "켤레 (짝을 세는 말)",
+        "en": "pair (measure word)"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "가게",
+        "en": "shop"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "빨간색",
+        "en": "red"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "벌 (옷을 세는 말)",
+        "en": "piece (for clothes)"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0803",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w6d1-3"
+     },
+     "audio": "便宜",
+     "options": [
+      {
+       "meaning": {
+        "ko": "알맞다, 잘 맞다",
+        "en": "suitable, fits well"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "싸다",
+        "en": "cheap"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "가게",
+        "en": "shop"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "빨간색",
+        "en": "red"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0804",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w6d1-4"
+     },
+     "audio": "贵",
+     "options": [
+      {
+       "meaning": {
+        "ko": "둘 (셀 때)",
+        "en": "two (for counting)"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "비싸다",
+        "en": "expensive"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "한번, 좀",
+        "en": "once, a bit"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "백 (100)",
+        "en": "hundred"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0805",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "사다",
+       "en": "buy"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w6d4-4",
+       "hanzi": "黑色",
+       "pinyin": "hēisè"
+      },
+      {
+       "word": "zh-w6d1-1",
+       "hanzi": "买",
+       "pinyin": "mǎi"
+      },
+      {
+       "word": "zh-w6d4-3",
+       "hanzi": "白色",
+       "pinyin": "báisè"
+      },
+      {
+       "word": "zh-w6d3-3",
+       "hanzi": "鞋",
+       "pinyin": "xié"
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0806",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "싸다",
+       "en": "cheap"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w6d2-3",
+       "hanzi": "个",
+       "pinyin": "gè"
+      },
+      {
+       "word": "zh-w6d3-1",
+       "hanzi": "衣服",
+       "pinyin": "yīfu"
+      },
+      {
+       "word": "zh-w6d4-2",
+       "hanzi": "红色",
+       "pinyin": "hóngsè"
+      },
+      {
+       "word": "zh-w6d1-3",
+       "hanzi": "便宜",
+       "pinyin": "piányi"
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0807",
+     "type": "pick_tone",
+     "audio": "商",
+     "show": {
+      "hanzi": "商"
+     },
+     "syllable": "shāng",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0808",
+     "type": "pick_tone",
+     "audio": "贵",
+     "show": {
+      "hanzi": "贵"
+     },
+     "syllable": "guì",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 4,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0809",
+     "type": "pinyin_dictation",
+     "audio": "商店",
+     "blocks": [
+      "xià",
+      "shāng",
+      "diàn"
+     ],
+     "answer": [
+      "shāng",
+      "diàn"
+     ],
+     "reveal": {
+      "hanzi": "商店",
+      "pinyin": "shāngdiàn"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q0810",
+     "type": "pinyin_dictation",
+     "audio": "贵",
+     "blocks": [
+      "sè",
+      "guì",
+      "hóng"
+     ],
+     "answer": [
+      "guì"
+     ],
+     "reveal": {
+      "hanzi": "贵",
+      "pinyin": "guì"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q0811",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "나는 물건을 사고 싶어요.",
+       "en": "I want to buy some things."
+      }
+     },
+     "blocks": [
+      {
+       "t": "东西",
+       "p": "dōngxi"
+      },
+      {
+       "t": "想",
+       "p": "xiǎng"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "买",
+       "p": "mǎi"
+      }
+     ],
+     "answer": [
+      "我",
+      "想",
+      "买",
+      "东西"
+     ],
+     "sentence": "zh-s6d1-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q0812",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "가게가 커요.",
+       "en": "The shop is big."
+      }
+     },
+     "blocks": [
+      {
+       "t": "很",
+       "p": "hěn"
+      },
+      {
+       "t": "商店",
+       "p": "shāngdiàn"
+      },
+      {
+       "t": "大",
+       "p": "dà"
+      }
+     ],
+     "answer": [
+      "商店",
+      "很",
+      "大"
+     ],
+     "sentence": "zh-s6d1-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q0813",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "想",
+       "p": "xiǎng"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "东西",
+       "p": "dōngxi"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "나는 물건을 사고 싶어요.",
+      "en": "I want to buy some things."
+     },
+     "options": [
+      {
+       "word": "zh-w6d1-3",
+       "hanzi": "便宜",
+       "pinyin": "piányi"
+      },
+      {
+       "word": "zh-w6d1-2",
+       "hanzi": "商店",
+       "pinyin": "shāngdiàn"
+      },
+      {
+       "word": "zh-w6d1-4",
+       "hanzi": "贵",
+       "pinyin": "guì"
+      },
+      {
+       "word": "zh-w6d1-1",
+       "hanzi": "买",
+       "pinyin": "mǎi"
+      }
+     ],
+     "answer": 3,
+     "sentence": "zh-s6d1-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q0814",
+     "type": "listen_true_false",
+     "audio": "我想买东西。",
+     "sentence": "zh-s6d1-1",
+     "statement": {
+      "ko": "나는 물건을 사고 싶어요.",
+      "en": "I want to buy some things."
+     },
+     "answer": true,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s6d1-1",
+     "zh-s6d1-2",
+     "zh-s6d1-3"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w5d5-1",
+        "zh-w5d5-2",
+        "zh-w5d5-3",
+        "zh-w5d5-4"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w6d1-1",
+        "zh-w6d1-2",
+        "zh-w6d1-3",
+        "zh-w6d1-4"
+       ],
+       "quizzes": [
+        "zh-q0801",
+        "zh-q0802",
+        "zh-q0803",
+        "zh-q0804",
+        "zh-q0805",
+        "zh-q0806"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q0807",
+        "zh-q0808",
+        "zh-q0809",
+        "zh-q0810",
+        "zh-q0814"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q0811",
+        "zh-q0812"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q0813"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d6d1",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w5d5-1",
+        "zh-w5d5-2",
+        "zh-w5d5-3",
+        "zh-w5d5-4"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w6d1-1",
+        "zh-w6d1-2",
+        "zh-w6d1-3",
+        "zh-w6d1-4"
+       ],
+       "sentences": [
+        "zh-s6d1-1",
+        "zh-s6d1-2",
+        "zh-s6d1-3"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q0807",
+        "zh-q0808",
+        "zh-q0809",
+        "zh-q0810",
+        "zh-q0814"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q0811",
+        "zh-q0812"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q0813"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d6d1",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 6,
+   "day": 2,
+   "id": "zh-w6d2",
+   "theme": {
+    "ko": "수를 세고 값을 말해요",
+    "en": "Counting and saying prices"
+   },
+   "newWords": [
+    "zh-w6d2-1",
+    "zh-w6d2-2",
+    "zh-w6d2-3",
+    "zh-w6d2-4"
+   ],
+   "sentences": [
+    "zh-s6d2-1",
+    "zh-s6d2-2",
+    "zh-s6d2-3"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q0821",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w6d2-1"
+     },
+     "audio": "百",
+     "options": [
+      {
+       "meaning": {
+        "ko": "백 (100)",
+        "en": "hundred"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "개 (낱개를 세는 말)",
+        "en": "piece (general measure word)"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "한번, 좀",
+        "en": "once, a bit"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "켤레 (짝을 세는 말)",
+        "en": "pair (measure word)"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0822",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w6d2-2"
+     },
+     "audio": "两",
+     "options": [
+      {
+       "meaning": {
+        "ko": "가게",
+        "en": "shop"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "둘 (셀 때)",
+        "en": "two (for counting)"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "신발",
+        "en": "shoes"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "빨간색",
+        "en": "red"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0823",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w6d2-3"
+     },
+     "audio": "个",
+     "options": [
+      {
+       "meaning": {
+        "ko": "흰색",
+        "en": "white"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "빨간색",
+        "en": "red"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "옷",
+        "en": "clothes"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "개 (낱개를 세는 말)",
+        "en": "piece (general measure word)"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0824",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w6d2-4"
+     },
+     "audio": "多",
+     "options": [
+      {
+       "meaning": {
+        "ko": "둘 (셀 때)",
+        "en": "two (for counting)"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "많다",
+        "en": "many, much"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "싸다",
+        "en": "cheap"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "옷",
+        "en": "clothes"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0825",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "백 (100)",
+       "en": "hundred"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w6d2-1",
+       "hanzi": "百",
+       "pinyin": "bǎi"
+      },
+      {
+       "word": "zh-w6d1-4",
+       "hanzi": "贵",
+       "pinyin": "guì"
+      },
+      {
+       "word": "zh-w6d4-3",
+       "hanzi": "白色",
+       "pinyin": "báisè"
+      },
+      {
+       "word": "zh-w6d1-2",
+       "hanzi": "商店",
+       "pinyin": "shāngdiàn"
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0826",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "개 (낱개를 세는 말)",
+       "en": "piece (general measure word)"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w6d2-2",
+       "hanzi": "两",
+       "pinyin": "liǎng"
+      },
+      {
+       "word": "zh-w6d5-1",
+       "hanzi": "试",
+       "pinyin": "shì"
+      },
+      {
+       "word": "zh-w6d5-2",
+       "hanzi": "一下",
+       "pinyin": "yíxià"
+      },
+      {
+       "word": "zh-w6d2-3",
+       "hanzi": "个",
+       "pinyin": "gè"
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0827",
+     "type": "pick_tone",
+     "audio": "两",
+     "show": {
+      "hanzi": "两"
+     },
+     "syllable": "liǎng",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0828",
+     "type": "pick_tone",
+     "audio": "多",
+     "show": {
+      "hanzi": "多"
+     },
+     "syllable": "duō",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0829",
+     "type": "pinyin_dictation",
+     "audio": "百",
+     "blocks": [
+      "bǎi",
+      "sè",
+      "yán"
+     ],
+     "answer": [
+      "bǎi"
+     ],
+     "reveal": {
+      "hanzi": "百",
+      "pinyin": "bǎi"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q0830",
+     "type": "pinyin_dictation",
+     "audio": "多",
+     "blocks": [
+      "duō",
+      "hé",
+      "xié"
+     ],
+     "answer": [
+      "duō"
+     ],
+     "reveal": {
+      "hanzi": "多",
+      "pinyin": "duō"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q0831",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "사과 두 개 주세요.",
+       "en": "I'd like two apples."
+      }
+     },
+     "blocks": [
+      {
+       "t": "苹果",
+       "p": "píngguǒ"
+      },
+      {
+       "t": "两",
+       "p": "liǎng"
+      },
+      {
+       "t": "个",
+       "p": "gè"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "要",
+       "p": "yào"
+      }
+     ],
+     "answer": [
+      "我",
+      "要",
+      "两",
+      "个",
+      "苹果"
+     ],
+     "sentence": "zh-s6d2-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q0832",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "이건 100위안이에요.",
+       "en": "This one is 100 yuan."
+      }
+     },
+     "blocks": [
+      {
+       "t": "这个",
+       "p": "zhège"
+      },
+      {
+       "t": "百",
+       "p": "bǎi"
+      },
+      {
+       "t": "块",
+       "p": "kuài"
+      },
+      {
+       "t": "一",
+       "p": "yì"
+      }
+     ],
+     "answer": [
+      "这个",
+      "一",
+      "百",
+      "块"
+     ],
+     "sentence": "zh-s6d2-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q0833",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "要",
+       "p": "yào"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "个",
+       "p": "gè"
+      },
+      {
+       "t": "苹果",
+       "p": "píngguǒ"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "사과 두 개 주세요.",
+      "en": "I'd like two apples."
+     },
+     "options": [
+      {
+       "word": "zh-w6d2-3",
+       "hanzi": "个",
+       "pinyin": "gè"
+      },
+      {
+       "word": "zh-w6d2-4",
+       "hanzi": "多",
+       "pinyin": "duō"
+      },
+      {
+       "word": "zh-w6d2-2",
+       "hanzi": "两",
+       "pinyin": "liǎng"
+      },
+      {
+       "word": "zh-w6d2-1",
+       "hanzi": "百",
+       "pinyin": "bǎi"
+      }
+     ],
+     "answer": 2,
+     "sentence": "zh-s6d2-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q0834",
+     "type": "listen_true_false",
+     "audio": "这个一百块。",
+     "sentence": "zh-s6d2-2",
+     "statement": {
+      "ko": "사과 두 개 주세요.",
+      "en": "I'd like two apples."
+     },
+     "answer": false,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s6d1-1",
+     "zh-s6d1-2",
+     "zh-s6d1-3",
+     "zh-s6d2-1",
+     "zh-s6d2-2",
+     "zh-s6d2-3"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w6d1-1",
+        "zh-w6d1-2",
+        "zh-w6d1-3",
+        "zh-w6d1-4"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w6d2-1",
+        "zh-w6d2-2",
+        "zh-w6d2-3",
+        "zh-w6d2-4"
+       ],
+       "quizzes": [
+        "zh-q0821",
+        "zh-q0822",
+        "zh-q0823",
+        "zh-q0824",
+        "zh-q0825",
+        "zh-q0826"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q0827",
+        "zh-q0828",
+        "zh-q0829",
+        "zh-q0830",
+        "zh-q0834"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q0831",
+        "zh-q0832"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q0833"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d6d2",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w6d1-1",
+        "zh-w6d1-2",
+        "zh-w6d1-3",
+        "zh-w6d1-4"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w6d2-1",
+        "zh-w6d2-2",
+        "zh-w6d2-3",
+        "zh-w6d2-4"
+       ],
+       "sentences": [
+        "zh-s6d2-1",
+        "zh-s6d2-2",
+        "zh-s6d2-3"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q0827",
+        "zh-q0828",
+        "zh-q0829",
+        "zh-q0830",
+        "zh-q0834"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q0831",
+        "zh-q0832"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q0833"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d6d2",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 6,
+   "day": 3,
+   "id": "zh-w6d3",
+   "theme": {
+    "ko": "옷 한 벌, 신발 한 켤레",
+    "en": "A piece of clothing, a pair of shoes"
+   },
+   "newWords": [
+    "zh-w6d3-1",
+    "zh-w6d3-2",
+    "zh-w6d3-3",
+    "zh-w6d3-4"
+   ],
+   "sentences": [
+    "zh-s6d3-1",
+    "zh-s6d3-2",
+    "zh-s6d3-3"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q0841",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w6d3-1"
+     },
+     "audio": "衣服",
+     "options": [
+      {
+       "meaning": {
+        "ko": "둘 (셀 때)",
+        "en": "two (for counting)"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "가게",
+        "en": "shop"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "옷",
+        "en": "clothes"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "한번, 좀",
+        "en": "once, a bit"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0842",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w6d3-2"
+     },
+     "audio": "件",
+     "options": [
+      {
+       "meaning": {
+        "ko": "신발",
+        "en": "shoes"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "켤레 (짝을 세는 말)",
+        "en": "pair (measure word)"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "가게",
+        "en": "shop"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "벌 (옷을 세는 말)",
+        "en": "piece (for clothes)"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0843",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w6d3-3"
+     },
+     "audio": "鞋",
+     "options": [
+      {
+       "meaning": {
+        "ko": "신발",
+        "en": "shoes"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "사다",
+        "en": "buy"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "빨간색",
+        "en": "red"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "너무",
+        "en": "too"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0844",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w6d3-4"
+     },
+     "audio": "双",
+     "options": [
+      {
+       "meaning": {
+        "ko": "켤레 (짝을 세는 말)",
+        "en": "pair (measure word)"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "비싸다",
+        "en": "expensive"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "너무",
+        "en": "too"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "시도하다, 입어 보다",
+        "en": "try, try on"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0845",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "옷",
+       "en": "clothes"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w6d3-2",
+       "hanzi": "件",
+       "pinyin": "jiàn"
+      },
+      {
+       "word": "zh-w6d3-1",
+       "hanzi": "衣服",
+       "pinyin": "yīfu"
+      },
+      {
+       "word": "zh-w6d4-2",
+       "hanzi": "红色",
+       "pinyin": "hóngsè"
+      },
+      {
+       "word": "zh-w6d5-1",
+       "hanzi": "试",
+       "pinyin": "shì"
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0846",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "신발",
+       "en": "shoes"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w6d2-3",
+       "hanzi": "个",
+       "pinyin": "gè"
+      },
+      {
+       "word": "zh-w6d1-1",
+       "hanzi": "买",
+       "pinyin": "mǎi"
+      },
+      {
+       "word": "zh-w6d3-3",
+       "hanzi": "鞋",
+       "pinyin": "xié"
+      },
+      {
+       "word": "zh-w6d5-3",
+       "hanzi": "合适",
+       "pinyin": "héshì"
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0847",
+     "type": "pick_tone",
+     "audio": "件",
+     "show": {
+      "hanzi": "件"
+     },
+     "syllable": "jiàn",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 4,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0848",
+     "type": "pick_tone",
+     "audio": "双",
+     "show": {
+      "hanzi": "双"
+     },
+     "syllable": "shuāng",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0849",
+     "type": "pinyin_dictation",
+     "audio": "衣服",
+     "blocks": [
+      "hóng",
+      "fu",
+      "yī"
+     ],
+     "answer": [
+      "yī",
+      "fu"
+     ],
+     "reveal": {
+      "hanzi": "衣服",
+      "pinyin": "yīfu"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q0850",
+     "type": "pinyin_dictation",
+     "audio": "双",
+     "blocks": [
+      "shuāng",
+      "xié",
+      "guì"
+     ],
+     "answer": [
+      "shuāng"
+     ],
+     "reveal": {
+      "hanzi": "双",
+      "pinyin": "shuāng"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q0851",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "나는 옷 한 벌을 사고 싶어요.",
+       "en": "I want to buy a piece of clothing."
+      }
+     },
+     "blocks": [
+      {
+       "t": "衣服",
+       "p": "yīfu"
+      },
+      {
+       "t": "买",
+       "p": "mǎi"
+      },
+      {
+       "t": "一",
+       "p": "yí"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "件",
+       "p": "jiàn"
+      },
+      {
+       "t": "想",
+       "p": "xiǎng"
+      }
+     ],
+     "answer": [
+      "我",
+      "想",
+      "买",
+      "一",
+      "件",
+      "衣服"
+     ],
+     "sentence": "zh-s6d3-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q0852",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "이 신발은 좋아요.",
+       "en": "These shoes are nice."
+      }
+     },
+     "blocks": [
+      {
+       "t": "鞋",
+       "p": "xié"
+      },
+      {
+       "t": "这",
+       "p": "zhè"
+      },
+      {
+       "t": "好",
+       "p": "hǎo"
+      },
+      {
+       "t": "很",
+       "p": "hěn"
+      },
+      {
+       "t": "双",
+       "p": "shuāng"
+      }
+     ],
+     "answer": [
+      "这",
+      "双",
+      "鞋",
+      "很",
+      "好"
+     ],
+     "sentence": "zh-s6d3-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q0853",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "想",
+       "p": "xiǎng"
+      },
+      {
+       "t": "买",
+       "p": "mǎi"
+      },
+      {
+       "t": "一",
+       "p": "yí"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "衣服",
+       "p": "yīfu"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "나는 옷 한 벌을 사고 싶어요.",
+      "en": "I want to buy a piece of clothing."
+     },
+     "options": [
+      {
+       "word": "zh-w6d3-3",
+       "hanzi": "鞋",
+       "pinyin": "xié"
+      },
+      {
+       "word": "zh-w6d3-1",
+       "hanzi": "衣服",
+       "pinyin": "yīfu"
+      },
+      {
+       "word": "zh-w6d3-4",
+       "hanzi": "双",
+       "pinyin": "shuāng"
+      },
+      {
+       "word": "zh-w6d3-2",
+       "hanzi": "件",
+       "pinyin": "jiàn"
+      }
+     ],
+     "answer": 3,
+     "sentence": "zh-s6d3-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q0854",
+     "type": "listen_true_false",
+     "audio": "你要一件吗？",
+     "sentence": "zh-s6d3-3",
+     "statement": {
+      "ko": "한 벌 드릴까요?",
+      "en": "Would you like one?"
+     },
+     "answer": true,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s6d1-1",
+     "zh-s6d1-2",
+     "zh-s6d1-3",
+     "zh-s6d2-1",
+     "zh-s6d2-2",
+     "zh-s6d2-3",
+     "zh-s6d3-1",
+     "zh-s6d3-2",
+     "zh-s6d3-3"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w6d1-1",
+        "zh-w6d1-2",
+        "zh-w6d2-1",
+        "zh-w6d2-2"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w6d3-1",
+        "zh-w6d3-2",
+        "zh-w6d3-3",
+        "zh-w6d3-4"
+       ],
+       "quizzes": [
+        "zh-q0841",
+        "zh-q0842",
+        "zh-q0843",
+        "zh-q0844",
+        "zh-q0845",
+        "zh-q0846"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q0847",
+        "zh-q0848",
+        "zh-q0849",
+        "zh-q0850",
+        "zh-q0854"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q0851",
+        "zh-q0852"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q0853"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d6d3",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w6d1-1",
+        "zh-w6d1-2",
+        "zh-w6d2-1",
+        "zh-w6d2-2"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w6d3-1",
+        "zh-w6d3-2",
+        "zh-w6d3-3",
+        "zh-w6d3-4"
+       ],
+       "sentences": [
+        "zh-s6d3-1",
+        "zh-s6d3-2",
+        "zh-s6d3-3"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q0847",
+        "zh-q0848",
+        "zh-q0849",
+        "zh-q0850",
+        "zh-q0854"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q0851",
+        "zh-q0852"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q0853"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d6d3",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 6,
+   "day": 4,
+   "id": "zh-w6d4",
+   "theme": {
+    "ko": "무슨 색이에요?",
+    "en": "What colour is it?"
+   },
+   "newWords": [
+    "zh-w6d4-1",
+    "zh-w6d4-2",
+    "zh-w6d4-3",
+    "zh-w6d4-4"
+   ],
+   "sentences": [
+    "zh-s6d4-1",
+    "zh-s6d4-2",
+    "zh-s6d4-3"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q0861",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w6d4-1"
+     },
+     "audio": "颜色",
+     "options": [
+      {
+       "meaning": {
+        "ko": "비싸다",
+        "en": "expensive"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "싸다",
+        "en": "cheap"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "색깔",
+        "en": "colour"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "많다",
+        "en": "many, much"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0862",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w6d4-2"
+     },
+     "audio": "红色",
+     "options": [
+      {
+       "meaning": {
+        "ko": "벌 (옷을 세는 말)",
+        "en": "piece (for clothes)"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "사다",
+        "en": "buy"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "빨간색",
+        "en": "red"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "백 (100)",
+        "en": "hundred"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0863",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w6d4-3"
+     },
+     "audio": "白色",
+     "options": [
+      {
+       "meaning": {
+        "ko": "흰색",
+        "en": "white"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "빨간색",
+        "en": "red"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "싸다",
+        "en": "cheap"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "사다",
+        "en": "buy"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0864",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w6d4-4"
+     },
+     "audio": "黑色",
+     "options": [
+      {
+       "meaning": {
+        "ko": "검은색",
+        "en": "black"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "색깔",
+        "en": "colour"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "신발",
+        "en": "shoes"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "개 (낱개를 세는 말)",
+        "en": "piece (general measure word)"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0865",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "색깔",
+       "en": "colour"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w6d1-3",
+       "hanzi": "便宜",
+       "pinyin": "piányi"
+      },
+      {
+       "word": "zh-w6d5-1",
+       "hanzi": "试",
+       "pinyin": "shì"
+      },
+      {
+       "word": "zh-w6d4-1",
+       "hanzi": "颜色",
+       "pinyin": "yánsè"
+      },
+      {
+       "word": "zh-w6d3-1",
+       "hanzi": "衣服",
+       "pinyin": "yīfu"
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0866",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "흰색",
+       "en": "white"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w6d5-2",
+       "hanzi": "一下",
+       "pinyin": "yíxià"
+      },
+      {
+       "word": "zh-w6d3-3",
+       "hanzi": "鞋",
+       "pinyin": "xié"
+      },
+      {
+       "word": "zh-w6d2-3",
+       "hanzi": "个",
+       "pinyin": "gè"
+      },
+      {
+       "word": "zh-w6d4-3",
+       "hanzi": "白色",
+       "pinyin": "báisè"
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0867",
+     "type": "pick_tone",
+     "audio": "红",
+     "show": {
+      "hanzi": "红"
+     },
+     "syllable": "hóng",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0868",
+     "type": "pick_tone",
+     "audio": "黑",
+     "show": {
+      "hanzi": "黑"
+     },
+     "syllable": "hēi",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0869",
+     "type": "pinyin_dictation",
+     "audio": "颜色",
+     "blocks": [
+      "sè",
+      "yán",
+      "yi"
+     ],
+     "answer": [
+      "yán",
+      "sè"
+     ],
+     "reveal": {
+      "hanzi": "颜色",
+      "pinyin": "yánsè"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q0870",
+     "type": "pinyin_dictation",
+     "audio": "黑色",
+     "blocks": [
+      "sè",
+      "hēi",
+      "xié"
+     ],
+     "answer": [
+      "hēi",
+      "sè"
+     ],
+     "reveal": {
+      "hanzi": "黑色",
+      "pinyin": "hēisè"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q0871",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "무슨 색으로 드릴까요?",
+       "en": "What colour would you like?"
+      }
+     },
+     "blocks": [
+      {
+       "t": "什么",
+       "p": "shénme"
+      },
+      {
+       "t": "颜色",
+       "p": "yánsè"
+      },
+      {
+       "t": "要",
+       "p": "yào"
+      },
+      {
+       "t": "你",
+       "p": "nǐ"
+      }
+     ],
+     "answer": [
+      "你",
+      "要",
+      "什么",
+      "颜色"
+     ],
+     "sentence": "zh-s6d4-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q0872",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "빨간색으로 주세요.",
+       "en": "I'd like the red one."
+      }
+     },
+     "blocks": [
+      {
+       "t": "要",
+       "p": "yào"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "红色",
+       "p": "hóngsè"
+      }
+     ],
+     "answer": [
+      "我",
+      "要",
+      "红色",
+      "的"
+     ],
+     "sentence": "zh-s6d4-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q0873",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "要",
+       "p": "yào"
+      },
+      {
+       "t": "什么",
+       "p": "shénme"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "무슨 색으로 드릴까요?",
+      "en": "What colour would you like?"
+     },
+     "options": [
+      {
+       "word": "zh-w6d4-1",
+       "hanzi": "颜色",
+       "pinyin": "yánsè"
+      },
+      {
+       "word": "zh-w6d4-3",
+       "hanzi": "白色",
+       "pinyin": "báisè"
+      },
+      {
+       "word": "zh-w6d4-4",
+       "hanzi": "黑色",
+       "pinyin": "hēisè"
+      },
+      {
+       "word": "zh-w6d4-2",
+       "hanzi": "红色",
+       "pinyin": "hóngsè"
+      }
+     ],
+     "answer": 0,
+     "sentence": "zh-s6d4-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q0874",
+     "type": "listen_true_false",
+     "audio": "你要什么颜色？",
+     "sentence": "zh-s6d4-1",
+     "statement": {
+      "ko": "빨간색으로 주세요.",
+      "en": "I'd like the red one."
+     },
+     "answer": false,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s6d2-1",
+     "zh-s6d2-2",
+     "zh-s6d2-3",
+     "zh-s6d3-1",
+     "zh-s6d3-2",
+     "zh-s6d3-3",
+     "zh-s6d4-1",
+     "zh-s6d4-2",
+     "zh-s6d4-3"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w6d2-1",
+        "zh-w6d2-2",
+        "zh-w6d3-1",
+        "zh-w6d3-2"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w6d4-1",
+        "zh-w6d4-2",
+        "zh-w6d4-3",
+        "zh-w6d4-4"
+       ],
+       "quizzes": [
+        "zh-q0861",
+        "zh-q0862",
+        "zh-q0863",
+        "zh-q0864",
+        "zh-q0865",
+        "zh-q0866"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q0867",
+        "zh-q0868",
+        "zh-q0869",
+        "zh-q0870",
+        "zh-q0874"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q0871",
+        "zh-q0872"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q0873"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d6d4",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w6d2-1",
+        "zh-w6d2-2",
+        "zh-w6d3-1",
+        "zh-w6d3-2"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w6d4-1",
+        "zh-w6d4-2",
+        "zh-w6d4-3",
+        "zh-w6d4-4"
+       ],
+       "sentences": [
+        "zh-s6d4-1",
+        "zh-s6d4-2",
+        "zh-s6d4-3"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q0867",
+        "zh-q0868",
+        "zh-q0869",
+        "zh-q0870",
+        "zh-q0874"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q0871",
+        "zh-q0872"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q0873"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d6d4",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 6,
+   "day": 5,
+   "id": "zh-w6d5",
+   "theme": {
+    "ko": "입어 보고 골라요",
+    "en": "Try it on and choose"
+   },
+   "newWords": [
+    "zh-w6d5-1",
+    "zh-w6d5-2",
+    "zh-w6d5-3",
+    "zh-w6d5-4"
+   ],
+   "sentences": [
+    "zh-s6d5-1",
+    "zh-s6d5-2",
+    "zh-s6d5-3"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q0881",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w6d5-1"
+     },
+     "audio": "试",
+     "options": [
+      {
+       "meaning": {
+        "ko": "시도하다, 입어 보다",
+        "en": "try, try on"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "사다",
+        "en": "buy"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "싸다",
+        "en": "cheap"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "켤레 (짝을 세는 말)",
+        "en": "pair (measure word)"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0882",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w6d5-2"
+     },
+     "audio": "一下",
+     "options": [
+      {
+       "meaning": {
+        "ko": "흰색",
+        "en": "white"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "너무",
+        "en": "too"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "한번, 좀",
+        "en": "once, a bit"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "시도하다, 입어 보다",
+        "en": "try, try on"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0883",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w6d5-3"
+     },
+     "audio": "合适",
+     "options": [
+      {
+       "meaning": {
+        "ko": "색깔",
+        "en": "colour"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "알맞다, 잘 맞다",
+        "en": "suitable, fits well"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "개 (낱개를 세는 말)",
+        "en": "piece (general measure word)"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "백 (100)",
+        "en": "hundred"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0884",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w6d5-4"
+     },
+     "audio": "太",
+     "options": [
+      {
+       "meaning": {
+        "ko": "너무",
+        "en": "too"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "싸다",
+        "en": "cheap"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "옷",
+        "en": "clothes"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "색깔",
+        "en": "colour"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0885",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "시도하다, 입어 보다",
+       "en": "try, try on"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w6d2-1",
+       "hanzi": "百",
+       "pinyin": "bǎi"
+      },
+      {
+       "word": "zh-w6d1-1",
+       "hanzi": "买",
+       "pinyin": "mǎi"
+      },
+      {
+       "word": "zh-w6d5-2",
+       "hanzi": "一下",
+       "pinyin": "yíxià"
+      },
+      {
+       "word": "zh-w6d5-1",
+       "hanzi": "试",
+       "pinyin": "shì"
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0886",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "알맞다, 잘 맞다",
+       "en": "suitable, fits well"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w6d1-1",
+       "hanzi": "买",
+       "pinyin": "mǎi"
+      },
+      {
+       "word": "zh-w6d5-3",
+       "hanzi": "合适",
+       "pinyin": "héshì"
+      },
+      {
+       "word": "zh-w6d3-2",
+       "hanzi": "件",
+       "pinyin": "jiàn"
+      },
+      {
+       "word": "zh-w6d4-3",
+       "hanzi": "白色",
+       "pinyin": "báisè"
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0887",
+     "type": "pick_tone",
+     "audio": "一",
+     "show": {
+      "hanzi": "一"
+     },
+     "syllable": "yí",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0888",
+     "type": "pick_tone",
+     "audio": "太",
+     "show": {
+      "hanzi": "太"
+     },
+     "syllable": "tài",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 4,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0889",
+     "type": "pinyin_dictation",
+     "audio": "一下",
+     "blocks": [
+      "xià",
+      "yí",
+      "yi"
+     ],
+     "answer": [
+      "yí",
+      "xià"
+     ],
+     "reveal": {
+      "hanzi": "一下",
+      "pinyin": "yíxià"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q0890",
+     "type": "pinyin_dictation",
+     "audio": "太",
+     "blocks": [
+      "tài",
+      "sè",
+      "guì"
+     ],
+     "answer": [
+      "tài"
+     ],
+     "reveal": {
+      "hanzi": "太",
+      "pinyin": "tài"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q0891",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "한번 입어 보고 싶어요.",
+       "en": "I'd like to try it on."
+      }
+     },
+     "blocks": [
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "想",
+       "p": "xiǎng"
+      },
+      {
+       "t": "试",
+       "p": "shì"
+      },
+      {
+       "t": "一下",
+       "p": "yíxià"
+      }
+     ],
+     "answer": [
+      "我",
+      "想",
+      "试",
+      "一下"
+     ],
+     "sentence": "zh-s6d5-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q0892",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "이 옷은 너무 커요.",
+       "en": "This piece of clothing is too big."
+      }
+     },
+     "blocks": [
+      {
+       "t": "这",
+       "p": "zhè"
+      },
+      {
+       "t": "大",
+       "p": "dà"
+      },
+      {
+       "t": "衣服",
+       "p": "yīfu"
+      },
+      {
+       "t": "太",
+       "p": "tài"
+      },
+      {
+       "t": "件",
+       "p": "jiàn"
+      }
+     ],
+     "answer": [
+      "这",
+      "件",
+      "衣服",
+      "太",
+      "大"
+     ],
+     "sentence": "zh-s6d5-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q0893",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "想",
+       "p": "xiǎng"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "一下",
+       "p": "yíxià"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "한번 입어 보고 싶어요.",
+      "en": "I'd like to try it on."
+     },
+     "options": [
+      {
+       "word": "zh-w6d5-3",
+       "hanzi": "合适",
+       "pinyin": "héshì"
+      },
+      {
+       "word": "zh-w6d5-2",
+       "hanzi": "一下",
+       "pinyin": "yíxià"
+      },
+      {
+       "word": "zh-w6d5-4",
+       "hanzi": "太",
+       "pinyin": "tài"
+      },
+      {
+       "word": "zh-w6d5-1",
+       "hanzi": "试",
+       "pinyin": "shì"
+      }
+     ],
+     "answer": 3,
+     "sentence": "zh-s6d5-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q0894",
+     "type": "listen_true_false",
+     "audio": "这件衣服太大。",
+     "sentence": "zh-s6d5-2",
+     "statement": {
+      "ko": "이 옷은 너무 커요.",
+      "en": "This piece of clothing is too big."
+     },
+     "answer": true,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s6d3-1",
+     "zh-s6d3-2",
+     "zh-s6d3-3",
+     "zh-s6d4-1",
+     "zh-s6d4-2",
+     "zh-s6d4-3",
+     "zh-s6d5-1",
+     "zh-s6d5-2",
+     "zh-s6d5-3"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w6d3-1",
+        "zh-w6d3-2",
+        "zh-w6d4-1",
+        "zh-w6d4-2"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w6d5-1",
+        "zh-w6d5-2",
+        "zh-w6d5-3",
+        "zh-w6d5-4"
+       ],
+       "quizzes": [
+        "zh-q0881",
+        "zh-q0882",
+        "zh-q0883",
+        "zh-q0884",
+        "zh-q0885",
+        "zh-q0886"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q0887",
+        "zh-q0888",
+        "zh-q0889",
+        "zh-q0890",
+        "zh-q0894"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q0891",
+        "zh-q0892"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q0893"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d6d5",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w6d3-1",
+        "zh-w6d3-2",
+        "zh-w6d4-1",
+        "zh-w6d4-2"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w6d5-1",
+        "zh-w6d5-2",
+        "zh-w6d5-3",
+        "zh-w6d5-4"
+       ],
+       "sentences": [
+        "zh-s6d5-1",
+        "zh-s6d5-2",
+        "zh-s6d5-3"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q0887",
+        "zh-q0888",
+        "zh-q0889",
+        "zh-q0890",
+        "zh-q0894"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q0891",
+        "zh-q0892"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q0893"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d6d5",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 6,
+   "day": 6,
+   "id": "zh-w6d6",
+   "theme": {
+    "ko": "주간 모의고사와 주말 대화",
+    "en": "Weekly mock test and a weekend chat"
+   },
+   "newWords": [],
+   "sentences": [],
+   "quizzes": [
+    {
+     "id": "zh-q0901",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w6d1-1"
+     },
+     "audio": "买",
+     "options": [
+      {
+       "meaning": {
+        "ko": "흰색",
+        "en": "white"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "사다",
+        "en": "buy"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "시도하다, 입어 보다",
+        "en": "try, try on"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "색깔",
+        "en": "colour"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0902",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w6d5-3"
+     },
+     "audio": "合适",
+     "options": [
+      {
+       "meaning": {
+        "ko": "색깔",
+        "en": "colour"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "백 (100)",
+        "en": "hundred"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "한번, 좀",
+        "en": "once, a bit"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "알맞다, 잘 맞다",
+        "en": "suitable, fits well"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0903",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "많다",
+       "en": "many, much"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w6d5-1",
+       "hanzi": "试",
+       "pinyin": "shì"
+      },
+      {
+       "word": "zh-w6d1-3",
+       "hanzi": "便宜",
+       "pinyin": "piányi"
+      },
+      {
+       "word": "zh-w6d2-4",
+       "hanzi": "多",
+       "pinyin": "duō"
+      },
+      {
+       "word": "zh-w6d2-3",
+       "hanzi": "个",
+       "pinyin": "gè"
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0904",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "시도하다, 입어 보다",
+       "en": "try, try on"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w6d3-2",
+       "hanzi": "件",
+       "pinyin": "jiàn"
+      },
+      {
+       "word": "zh-w6d5-3",
+       "hanzi": "合适",
+       "pinyin": "héshì"
+      },
+      {
+       "word": "zh-w6d5-1",
+       "hanzi": "试",
+       "pinyin": "shì"
+      },
+      {
+       "word": "zh-w6d1-4",
+       "hanzi": "贵",
+       "pinyin": "guì"
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0905",
+     "type": "listen_true_false",
+     "audio": "手机很贵，书很便宜。",
+     "sentence": "zh-s6d1-3",
+     "statement": {
+      "ko": "휴대폰은 비싸고 책은 싸요.",
+      "en": "The phone is expensive and the book is cheap."
+     },
+     "answer": true,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0906",
+     "type": "listen_true_false",
+     "audio": "你要什么颜色？",
+     "sentence": "zh-s6d4-1",
+     "statement": {
+      "ko": "나는 옷 한 벌을 사고 싶어요.",
+      "en": "I want to buy a piece of clothing."
+     },
+     "answer": false,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0907",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "手机",
+       "p": "shǒujī"
+      },
+      {
+       "t": "很",
+       "p": "hěn"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "，",
+       "p": ""
+      },
+      {
+       "t": "书",
+       "p": "shū"
+      },
+      {
+       "t": "很",
+       "p": "hěn"
+      },
+      {
+       "t": "便宜",
+       "p": "piányi"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "휴대폰은 비싸고 책은 싸요.",
+      "en": "The phone is expensive and the book is cheap."
+     },
+     "options": [
+      {
+       "word": "zh-w6d1-4",
+       "hanzi": "贵",
+       "pinyin": "guì"
+      },
+      {
+       "word": "zh-w6d4-1",
+       "hanzi": "颜色",
+       "pinyin": "yánsè"
+      },
+      {
+       "word": "zh-w6d2-1",
+       "hanzi": "百",
+       "pinyin": "bǎi"
+      },
+      {
+       "word": "zh-w6d2-4",
+       "hanzi": "多",
+       "pinyin": "duō"
+      }
+     ],
+     "answer": 0,
+     "sentence": "zh-s6d1-3",
+     "xp": 15
+    },
+    {
+     "id": "zh-q0908",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "要",
+       "p": "yào"
+      },
+      {
+       "t": "什么",
+       "p": "shénme"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "무슨 색으로 드릴까요?",
+      "en": "What colour would you like?"
+     },
+     "options": [
+      {
+       "word": "zh-w6d3-3",
+       "hanzi": "鞋",
+       "pinyin": "xié"
+      },
+      {
+       "word": "zh-w6d5-1",
+       "hanzi": "试",
+       "pinyin": "shì"
+      },
+      {
+       "word": "zh-w6d1-2",
+       "hanzi": "商店",
+       "pinyin": "shāngdiàn"
+      },
+      {
+       "word": "zh-w6d4-1",
+       "hanzi": "颜色",
+       "pinyin": "yánsè"
+      }
+     ],
+     "answer": 3,
+     "sentence": "zh-s6d4-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q0909",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "휴대폰은 비싸고 책은 싸요.",
+       "en": "The phone is expensive and the book is cheap."
+      }
+     },
+     "blocks": [
+      {
+       "t": "便宜",
+       "p": "piányi"
+      },
+      {
+       "t": "很",
+       "p": "hěn"
+      },
+      {
+       "t": "手机",
+       "p": "shǒujī"
+      },
+      {
+       "t": "贵",
+       "p": "guì"
+      },
+      {
+       "t": "书",
+       "p": "shū"
+      },
+      {
+       "t": "很",
+       "p": "hěn"
+      }
+     ],
+     "answer": [
+      "手机",
+      "很",
+      "贵",
+      "书",
+      "很",
+      "便宜"
+     ],
+     "sentence": "zh-s6d1-3",
+     "xp": 15
+    },
+    {
+     "id": "zh-q0910",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w6d1-4"
+     },
+     "audio": "贵",
+     "options": [
+      {
+       "meaning": {
+        "ko": "한번, 좀",
+        "en": "once, a bit"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "시도하다, 입어 보다",
+        "en": "try, try on"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "비싸다",
+        "en": "expensive"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "알맞다, 잘 맞다",
+        "en": "suitable, fits well"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s6d3-1",
+     "zh-s6d3-2",
+     "zh-s6d3-3",
+     "zh-s6d4-1",
+     "zh-s6d4-2",
+     "zh-s6d4-3",
+     "zh-s6d5-1",
+     "zh-s6d5-2",
+     "zh-s6d5-3"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "mini_mock",
+       "minutes": 60,
+       "quizzes": [
+        "zh-q0901",
+        "zh-q0902",
+        "zh-q0903",
+        "zh-q0904",
+        "zh-q0905",
+        "zh-q0906",
+        "zh-q0907",
+        "zh-q0908",
+        "zh-q0909",
+        "zh-q0910"
+       ]
+      },
+      {
+       "block": "mistake_review",
+       "minutes": 30,
+       "srsWords": [
+        "zh-w6d1-1",
+        "zh-w6d2-2",
+        "zh-w6d3-3",
+        "zh-w6d4-1",
+        "zh-w6d5-4",
+        "zh-w6d5-2"
+       ]
+      },
+      {
+       "block": "weak_words",
+       "minutes": 20,
+       "srsWords": [
+        "zh-w6d2-4",
+        "zh-w6d3-4",
+        "zh-w6d5-2",
+        "zh-w6d5-3"
+       ]
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "story_mission",
+       "minutes": 60,
+       "mission": "zh-m6",
+       "quizzes": []
+      },
+      {
+       "block": "review",
+       "minutes": 50,
+       "srsWords": [
+        "zh-w6d1-1",
+        "zh-w6d2-2",
+        "zh-w6d3-3",
+        "zh-w6d4-1",
+        "zh-w6d5-4",
+        "zh-w6d5-2"
+       ]
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,5801 @@
+{
+ "meta": {
+  "app": "Momoring",
+  "language": "zh",
+  "scope": "week 24",
+  "version": "2026-12-23",
+  "nativeLanguages": [
+   "ko",
+   "en"
+  ],
+  "tracks": [
+   "exam",
+   "conversation"
+  ],
+  "rules": {
+   "romanizationUnderEveryChineseItem": true,
+   "maxShadowingSentencesPerDay": 10,
+   "speechRecognition": false,
+   "minutesPerDay": 120,
+   "answerChecking": "on-device (option index, block order)"
+  }
+ },
+ "words": {
+  "zh-w24d1-1": {
+   "id": "zh-w24d1-1",
+   "hanzi": "做饭",
+   "pinyin": "zuòfàn",
+   "meaning": {
+    "ko": "밥을 짓다",
+    "en": "cook"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 24,
+   "day": 1
+  },
+  "zh-w24d1-2": {
+   "id": "zh-w24d1-2",
+   "hanzi": "房间",
+   "pinyin": "fángjiān",
+   "meaning": {
+    "ko": "방",
+    "en": "room"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 24,
+   "day": 1
+  },
+  "zh-w24d1-3": {
+   "id": "zh-w24d1-3",
+   "hanzi": "洗",
+   "pinyin": "xǐ",
+   "meaning": {
+    "ko": "씻다, 빨다",
+    "en": "wash"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 24,
+   "day": 1
+  },
+  "zh-w24d1-4": {
+   "id": "zh-w24d1-4",
+   "hanzi": "衣服",
+   "pinyin": "yīfu",
+   "meaning": {
+    "ko": "옷",
+    "en": "clothes"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 24,
+   "day": 1
+  },
+  "zh-w24d2-1": {
+   "id": "zh-w24d2-1",
+   "hanzi": "我家",
+   "pinyin": "wǒjiā",
+   "meaning": {
+    "ko": "우리 집",
+    "en": "our home"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 24,
+   "day": 2
+  },
+  "zh-w24d2-2": {
+   "id": "zh-w24d2-2",
+   "hanzi": "爸爸",
+   "pinyin": "bàba",
+   "meaning": {
+    "ko": "아빠",
+    "en": "dad"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 24,
+   "day": 2
+  },
+  "zh-w24d2-3": {
+   "id": "zh-w24d2-3",
+   "hanzi": "妈妈",
+   "pinyin": "māma",
+   "meaning": {
+    "ko": "엄마",
+    "en": "mom"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 24,
+   "day": 2
+  },
+  "zh-w24d2-4": {
+   "id": "zh-w24d2-4",
+   "hanzi": "一起",
+   "pinyin": "yìqǐ",
+   "meaning": {
+    "ko": "함께",
+    "en": "together"
+   },
+   "pos": "adv",
+   "image": "",
+   "hsk": 1,
+   "week": 24,
+   "day": 2
+  },
+  "zh-w24d3-1": {
+   "id": "zh-w24d3-1",
+   "hanzi": "大",
+   "pinyin": "dà",
+   "meaning": {
+    "ko": "크다",
+    "en": "big"
+   },
+   "pos": "adj",
+   "image": "",
+   "hsk": 1,
+   "week": 24,
+   "day": 3
+  },
+  "zh-w24d3-2": {
+   "id": "zh-w24d3-2",
+   "hanzi": "厨房",
+   "pinyin": "chúfáng",
+   "meaning": {
+    "ko": "주방",
+    "en": "kitchen"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 24,
+   "day": 3
+  },
+  "zh-w24d3-3": {
+   "id": "zh-w24d3-3",
+   "hanzi": "桌子",
+   "pinyin": "zhuōzi",
+   "meaning": {
+    "ko": "책상, 탁자",
+    "en": "table"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 24,
+   "day": 3
+  },
+  "zh-w24d3-4": {
+   "id": "zh-w24d3-4",
+   "hanzi": "脏",
+   "pinyin": "zāng",
+   "meaning": {
+    "ko": "더럽다",
+    "en": "dirty"
+   },
+   "pos": "adj",
+   "image": "",
+   "hsk": 1,
+   "week": 24,
+   "day": 3
+  },
+  "zh-w24d4-1": {
+   "id": "zh-w24d4-1",
+   "hanzi": "哥哥",
+   "pinyin": "gēge",
+   "meaning": {
+    "ko": "형, 오빠",
+    "en": "older brother"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 24,
+   "day": 4
+  },
+  "zh-w24d4-2": {
+   "id": "zh-w24d4-2",
+   "hanzi": "姐姐",
+   "pinyin": "jiějie",
+   "meaning": {
+    "ko": "누나, 언니",
+    "en": "older sister"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 24,
+   "day": 4
+  },
+  "zh-w24d4-3": {
+   "id": "zh-w24d4-3",
+   "hanzi": "弟弟",
+   "pinyin": "dìdi",
+   "meaning": {
+    "ko": "남동생",
+    "en": "younger brother"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 24,
+   "day": 4
+  },
+  "zh-w24d4-4": {
+   "id": "zh-w24d4-4",
+   "hanzi": "妹妹",
+   "pinyin": "mèimei",
+   "meaning": {
+    "ko": "여동생",
+    "en": "younger sister"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 24,
+   "day": 4
+  },
+  "zh-w24d5-1": {
+   "id": "zh-w24d5-1",
+   "hanzi": "早上",
+   "pinyin": "zǎoshang",
+   "meaning": {
+    "ko": "아침",
+    "en": "morning"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 24,
+   "day": 5
+  },
+  "zh-w24d5-2": {
+   "id": "zh-w24d5-2",
+   "hanzi": "晚上",
+   "pinyin": "wǎnshang",
+   "meaning": {
+    "ko": "저녁, 밤",
+    "en": "evening"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 24,
+   "day": 5
+  },
+  "zh-w24d5-3": {
+   "id": "zh-w24d5-3",
+   "hanzi": "回家",
+   "pinyin": "huíjiā",
+   "meaning": {
+    "ko": "집에 가다",
+    "en": "go home"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 24,
+   "day": 5
+  },
+  "zh-w24d5-4": {
+   "id": "zh-w24d5-4",
+   "hanzi": "休息",
+   "pinyin": "xiūxi",
+   "meaning": {
+    "ko": "쉬다",
+    "en": "rest"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 24,
+   "day": 5
+  }
+ },
+ "sentences": {
+  "zh-s24d1-1": {
+   "id": "zh-s24d1-1",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "做饭",
+     "p": "zuòfàn"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我做饭。",
+   "pinyin": "Wǒ zuòfàn.",
+   "meaning": {
+    "ko": "저는 밥을 해요.",
+    "en": "I cook."
+   },
+   "week": 24,
+   "day": 1
+  },
+  "zh-s24d1-2": {
+   "id": "zh-s24d1-2",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "在",
+     "p": "zài"
+    },
+    {
+     "t": "房间",
+     "p": "fángjiān"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我在房间。",
+   "pinyin": "Wǒ zài fángjiān.",
+   "meaning": {
+    "ko": "저는 방에 있어요.",
+    "en": "I am in the room."
+   },
+   "week": 24,
+   "day": 1
+  },
+  "zh-s24d1-3": {
+   "id": "zh-s24d1-3",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "洗",
+     "p": "xǐ"
+    },
+    {
+     "t": "衣服",
+     "p": "yīfu"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我洗衣服。",
+   "pinyin": "Wǒ xǐ yīfu.",
+   "meaning": {
+    "ko": "옷을 빨아요.",
+    "en": "I wash the clothes."
+   },
+   "week": 24,
+   "day": 1
+  },
+  "zh-s24d1-4": {
+   "id": "zh-s24d1-4",
+   "tokens": [
+    {
+     "t": "房间",
+     "p": "fángjiān"
+    },
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "干净",
+     "p": "gānjìng"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "房间很干净。",
+   "pinyin": "Fángjiān hěn gānjìng.",
+   "meaning": {
+    "ko": "방이 아주 깨끗해요.",
+    "en": "The room is very clean."
+   },
+   "week": 24,
+   "day": 1
+  },
+  "zh-s24d2-1": {
+   "id": "zh-s24d2-1",
+   "tokens": [
+    {
+     "t": "我家",
+     "p": "wǒjiā"
+    },
+    {
+     "t": "有",
+     "p": "yǒu"
+    },
+    {
+     "t": "爸爸",
+     "p": "bàba"
+    },
+    {
+     "t": "妈妈",
+     "p": "māma"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我家有爸爸妈妈。",
+   "pinyin": "Wǒjiā yǒu bàba māma.",
+   "meaning": {
+    "ko": "우리 집에는 아빠와 엄마가 있어요.",
+    "en": "In my home there are Dad and Mom."
+   },
+   "week": 24,
+   "day": 2
+  },
+  "zh-s24d2-2": {
+   "id": "zh-s24d2-2",
+   "tokens": [
+    {
+     "t": "爸爸",
+     "p": "bàba"
+    },
+    {
+     "t": "一起",
+     "p": "yìqǐ"
+    },
+    {
+     "t": "做饭",
+     "p": "zuòfàn"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "爸爸一起做饭。",
+   "pinyin": "Bàba yìqǐ zuòfàn.",
+   "meaning": {
+    "ko": "아빠와 함께 밥을 해요.",
+    "en": "I cook with Dad."
+   },
+   "week": 24,
+   "day": 2
+  },
+  "zh-s24d2-3": {
+   "id": "zh-s24d2-3",
+   "tokens": [
+    {
+     "t": "妈妈",
+     "p": "māma"
+    },
+    {
+     "t": "做饭",
+     "p": "zuòfàn"
+    },
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "好吃",
+     "p": "hǎochī"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "妈妈做饭很好吃。",
+   "pinyin": "Māma zuòfàn hěn hǎochī.",
+   "meaning": {
+    "ko": "엄마가 한 밥은 아주 맛있어요.",
+    "en": "Mom's cooking is very tasty."
+   },
+   "week": 24,
+   "day": 2
+  },
+  "zh-s24d2-4": {
+   "id": "zh-s24d2-4",
+   "tokens": [
+    {
+     "t": "我家",
+     "p": "wǒjiā"
+    },
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "好",
+     "p": "hǎo"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我家很好。",
+   "pinyin": "Wǒjiā hěn hǎo.",
+   "meaning": {
+    "ko": "우리 집은 아주 좋아요.",
+    "en": "Our home is very nice."
+   },
+   "week": 24,
+   "day": 2
+  },
+  "zh-s24d3-1": {
+   "id": "zh-s24d3-1",
+   "tokens": [
+    {
+     "t": "厨房",
+     "p": "chúfáng"
+    },
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "脏",
+     "p": "zāng"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "厨房很脏。",
+   "pinyin": "Chúfáng hěn zāng.",
+   "meaning": {
+    "ko": "주방이 더러워요.",
+    "en": "The kitchen is dirty."
+   },
+   "week": 24,
+   "day": 3
+  },
+  "zh-s24d3-2": {
+   "id": "zh-s24d3-2",
+   "tokens": [
+    {
+     "t": "请",
+     "p": "qǐng"
+    },
+    {
+     "t": "看",
+     "p": "kàn"
+    },
+    {
+     "t": "桌子",
+     "p": "zhuōzi"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "请看桌子。",
+   "pinyin": "Qǐng kàn zhuōzi.",
+   "meaning": {
+    "ko": "책상을 봐 주세요.",
+    "en": "Please look at the table."
+   },
+   "week": 24,
+   "day": 3
+  },
+  "zh-s24d3-3": {
+   "id": "zh-s24d3-3",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "在",
+     "p": "zài"
+    },
+    {
+     "t": "家",
+     "p": "jiā"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我在家。",
+   "pinyin": "Wǒ zài jiā.",
+   "meaning": {
+    "ko": "저는 집에 있어요.",
+    "en": "I am at home."
+   },
+   "week": 24,
+   "day": 3
+  },
+  "zh-s24d3-4": {
+   "id": "zh-s24d3-4",
+   "tokens": [
+    {
+     "t": "桌子",
+     "p": "zhuōzi"
+    },
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "大",
+     "p": "dà"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "桌子很大。",
+   "pinyin": "Zhuōzi hěn dà.",
+   "meaning": {
+    "ko": "책상이 아주 커요.",
+    "en": "The table is very big."
+   },
+   "week": 24,
+   "day": 3
+  },
+  "zh-s24d4-1": {
+   "id": "zh-s24d4-1",
+   "tokens": [
+    {
+     "t": "这",
+     "p": "zhè"
+    },
+    {
+     "t": "是",
+     "p": "shì"
+    },
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "哥哥",
+     "p": "gēge"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "这是我哥哥。",
+   "pinyin": "Zhè shì wǒ gēge.",
+   "meaning": {
+    "ko": "이 사람은 우리 형이에요.",
+    "en": "This is my older brother."
+   },
+   "week": 24,
+   "day": 4
+  },
+  "zh-s24d4-2": {
+   "id": "zh-s24d4-2",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "有",
+     "p": "yǒu"
+    },
+    {
+     "t": "姐姐",
+     "p": "jiějie"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我有姐姐。",
+   "pinyin": "Wǒ yǒu jiějie.",
+   "meaning": {
+    "ko": "저는 누나가 있어요.",
+    "en": "I have an older sister."
+   },
+   "week": 24,
+   "day": 4
+  },
+  "zh-s24d4-3": {
+   "id": "zh-s24d4-3",
+   "tokens": [
+    {
+     "t": "弟弟",
+     "p": "dìdi"
+    },
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "高",
+     "p": "gāo"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "弟弟很高。",
+   "pinyin": "Dìdi hěn gāo.",
+   "meaning": {
+    "ko": "남동생은 키가 커요.",
+    "en": "My younger brother is tall."
+   },
+   "week": 24,
+   "day": 4
+  },
+  "zh-s24d4-4": {
+   "id": "zh-s24d4-4",
+   "tokens": [
+    {
+     "t": "妹妹",
+     "p": "mèimei"
+    },
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "小",
+     "p": "xiǎo"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "妹妹很小。",
+   "pinyin": "Mèimei hěn xiǎo.",
+   "meaning": {
+    "ko": "여동생은 어려요.",
+    "en": "My younger sister is young."
+   },
+   "week": 24,
+   "day": 4
+  },
+  "zh-s24d5-1": {
+   "id": "zh-s24d5-1",
+   "tokens": [
+    {
+     "t": "早上",
+     "p": "zǎoshang"
+    },
+    {
+     "t": "爸爸",
+     "p": "bàba"
+    },
+    {
+     "t": "上班",
+     "p": "shàngbān"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "早上爸爸上班。",
+   "pinyin": "Zǎoshang bàba shàngbān.",
+   "meaning": {
+    "ko": "아침에 아빠는 출근해요.",
+    "en": "In the morning Dad goes to work."
+   },
+   "week": 24,
+   "day": 5
+  },
+  "zh-s24d5-2": {
+   "id": "zh-s24d5-2",
+   "tokens": [
+    {
+     "t": "晚上",
+     "p": "wǎnshang"
+    },
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "回家",
+     "p": "huíjiā"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "晚上我回家。",
+   "pinyin": "Wǎnshang wǒ huíjiā.",
+   "meaning": {
+    "ko": "저녁에 저는 집에 가요.",
+    "en": "In the evening I go home."
+   },
+   "week": 24,
+   "day": 5
+  },
+  "zh-s24d5-3": {
+   "id": "zh-s24d5-3",
+   "tokens": [
+    {
+     "t": "妈妈",
+     "p": "māma"
+    },
+    {
+     "t": "在",
+     "p": "zài"
+    },
+    {
+     "t": "家",
+     "p": "jiā"
+    },
+    {
+     "t": "休息",
+     "p": "xiūxi"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "妈妈在家休息。",
+   "pinyin": "Māma zài jiā xiūxi.",
+   "meaning": {
+    "ko": "엄마는 집에서 쉬어요.",
+    "en": "Mom rests at home."
+   },
+   "week": 24,
+   "day": 5
+  },
+  "zh-s24d5-4": {
+   "id": "zh-s24d5-4",
+   "tokens": [
+    {
+     "t": "家人",
+     "p": "jiārén"
+    },
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "好",
+     "p": "hǎo"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "家人很好。",
+   "pinyin": "Jiārén hěn hǎo.",
+   "meaning": {
+    "ko": "가족은 모두 잘 지내요.",
+    "en": "My family is doing well."
+   },
+   "week": 24,
+   "day": 5
+  }
+ },
+ "grammar": {
+  "zh-g24-0": {
+   "week": 24,
+   "text": {
+    "ko": "一起 (함께)와 很 + 형용사 (아주 ~해요)로 집과 가족 이야기를 해요. 我家 (우리 집)에는 가족 이름을 붙여 말해요.",
+    "en": "Use 一起 (together) and 很 + adjective (is very ~) to talk about home and family. 我家 (our home) takes family members as the subject."
+   },
+   "examples": [
+    "zh-s24d1-1",
+    "zh-s24d2-2"
+   ]
+  }
+ },
+ "missions": {
+  "zh-m24": {
+   "id": "zh-m24",
+   "title": {
+    "ko": "집안일 나누기",
+    "en": "Sharing housework"
+   },
+   "steps": [
+    {
+     "speaker": "妈妈",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "帮忙",
+       "p": "bāngmáng"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "你帮忙吗？",
+     "pinyin": "Nǐ bāngmáng ma?",
+     "meaning": {
+      "ko": "좀 도와줄래요?",
+      "en": "Can you help me?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "好",
+         "p": "hǎo"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "洗",
+         "p": "xǐ"
+        },
+        {
+         "t": "衣服",
+         "p": "yīfu"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "好，我洗衣服。",
+       "pinyin": "Hǎo, wǒ xǐ yīfu.",
+       "meaning": {
+        "ko": "네, 옷을 빨게요.",
+        "en": "OK, I'll wash the clothes."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "累",
+         "p": "lèi"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我很累。",
+       "pinyin": "Wǒ hěn lèi.",
+       "meaning": {
+        "ko": "저는 피곤해요.",
+        "en": "I'm tired."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "妈妈",
+     "tokens": [
+      {
+       "t": "谢谢",
+       "p": "xièxie"
+      },
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "。",
+       "p": ""
+      },
+      {
+       "t": "辛苦",
+       "p": "xīnkǔ"
+      },
+      {
+       "t": "了",
+       "p": "le"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "hanzi": "谢谢你。辛苦了。",
+     "pinyin": "Xièxie nǐ. xīnkǔ le.",
+     "meaning": {
+      "ko": "고마워. 수고했어.",
+      "en": "Thank you. You worked hard."
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "我们",
+         "p": "wǒmen"
+        },
+        {
+         "t": "一起",
+         "p": "yìqǐ"
+        },
+        {
+         "t": "做饭",
+         "p": "zuòfàn"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我们一起做饭。",
+       "pinyin": "Wǒmen yìqǐ zuòfàn.",
+       "meaning": {
+        "ko": "우리 같이 밥 해요.",
+        "en": "Let's cook together."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "喝",
+         "p": "hē"
+        },
+        {
+         "t": "水",
+         "p": "shuǐ"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我不喝水。",
+       "pinyin": "Wǒ bù hē shuǐ.",
+       "meaning": {
+        "ko": "저는 물을 안 마셔요.",
+        "en": "I don't drink water."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "妈妈",
+     "tokens": [
+      {
+       "t": "再见",
+       "p": "zàijiàn"
+      },
+      {
+       "t": "！",
+       "p": ""
+      }
+     ],
+     "hanzi": "再见！",
+     "pinyin": "Zàijiàn!",
+     "meaning": {
+      "ko": "잘 가!",
+      "en": "Bye!"
+     }
+    }
+   ]
+  },
+  "zh-d24d1": {
+   "id": "zh-d24d1",
+   "title": {
+    "ko": "가족 집안일 말하기",
+    "en": "Talking about housework"
+   },
+   "steps": [
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "在",
+       "p": "zài"
+      },
+      {
+       "t": "家",
+       "p": "jiā"
+      },
+      {
+       "t": "做",
+       "p": "zuò"
+      },
+      {
+       "t": "饭",
+       "p": "fàn"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "你在家做饭吗？",
+     "pinyin": "Nǐ zài jiā zuò fàn ma?",
+     "meaning": {
+      "ko": "집에서 요리해요?",
+      "en": "Do you cook at home?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "经常",
+         "p": "jīngcháng"
+        },
+        {
+         "t": "做",
+         "p": "zuò"
+        },
+        {
+         "t": "饭",
+         "p": "fàn"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我经常做饭。",
+       "pinyin": "Wǒ jīngcháng zuò fàn.",
+       "meaning": {
+        "ko": "자주 요리해요.",
+        "en": "I often cook."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "累",
+         "p": "lèi"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我很累。",
+       "pinyin": "Wǒ hěn lèi.",
+       "meaning": {
+        "ko": "나 피곤해요.",
+        "en": "I am tired."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "厨房",
+       "p": "chúfáng"
+      },
+      {
+       "t": "很",
+       "p": "hěn"
+      },
+      {
+       "t": "脏",
+       "p": "zāng"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "厨房很脏吗？",
+     "pinyin": "Chúfáng hěn zāng ma?",
+     "meaning": {
+      "ko": "부엌 더러워요?",
+      "en": "Is the kitchen dirty?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "脏",
+         "p": "zāng"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "每天",
+         "p": "měitiān"
+        },
+        {
+         "t": "洗",
+         "p": "xǐ"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "不脏，我每天洗。",
+       "pinyin": "Bù zāng, wǒ měitiān xǐ.",
+       "meaning": {
+        "ko": "안 더러워요, 매일 닦아요.",
+        "en": "It is not dirty, I clean it every day."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "喝",
+         "p": "hē"
+        },
+        {
+         "t": "水",
+         "p": "shuǐ"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我不喝水。",
+       "pinyin": "Wǒ bù hē shuǐ.",
+       "meaning": {
+        "ko": "저는 물을 안 마셔요.",
+        "en": "I don't drink water."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d24d2": {
+   "id": "zh-d24d2",
+   "title": {
+    "ko": "방 청소하기",
+    "en": "Cleaning the room"
+   },
+   "steps": [
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "房间",
+       "p": "fángjiān"
+      },
+      {
+       "t": "干净",
+       "p": "gānjìng"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "你的房间干净吗？",
+     "pinyin": "Nǐ de fángjiān gānjìng ma?",
+     "meaning": {
+      "ko": "방 깨끗해요?",
+      "en": "Is your room clean?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "干净",
+         "p": "gānjìng"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "昨天",
+         "p": "zuótiān"
+        },
+        {
+         "t": "洗",
+         "p": "xǐ"
+        },
+        {
+         "t": "了",
+         "p": "le"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "很干净，我昨天洗了。",
+       "pinyin": "Hěn gānjìng, wǒ zuótiān xǐ le.",
+       "meaning": {
+        "ko": "깨끗해요. 어제 닦았어요.",
+        "en": "It is clean, I cleaned it yesterday."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "累",
+         "p": "lèi"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我很累。",
+       "pinyin": "Wǒ hěn lèi.",
+       "meaning": {
+        "ko": "나 피곤해요.",
+        "en": "I am tired."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "那",
+       "p": "nà"
+      },
+      {
+       "t": "我们",
+       "p": "wǒmen"
+      },
+      {
+       "t": "一起",
+       "p": "yìqǐ"
+      },
+      {
+       "t": "洗",
+       "p": "xǐ"
+      },
+      {
+       "t": "衣服",
+       "p": "yīfu"
+      },
+      {
+       "t": "好",
+       "p": "hǎo"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "那我们一起洗衣服好吗？",
+     "pinyin": "Nà wǒmen yìqǐ xǐ yīfu hǎo ma?",
+     "meaning": {
+      "ko": "그럼 같이 빨래할래요?",
+      "en": "Then shall we do the laundry together?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "好",
+         "p": "hǎo"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "谢谢",
+         "p": "xièxie"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "好的，谢谢。",
+       "pinyin": "Hǎo de, xièxie.",
+       "meaning": {
+        "ko": "좋아요, 고마워요.",
+        "en": "OK, thank you."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "喝",
+         "p": "hē"
+        },
+        {
+         "t": "水",
+         "p": "shuǐ"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我不喝水。",
+       "pinyin": "Wǒ bù hē shuǐ.",
+       "meaning": {
+        "ko": "저는 물을 안 마셔요.",
+        "en": "I don't drink water."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d24d3": {
+   "id": "zh-d24d3",
+   "title": {
+    "ko": "가족 소개하기",
+    "en": "Introducing family members"
+   },
+   "steps": [
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "家",
+       "p": "jiā"
+      },
+      {
+       "t": "有",
+       "p": "yǒu"
+      },
+      {
+       "t": "几",
+       "p": "jǐ"
+      },
+      {
+       "t": "口",
+       "p": "kǒu"
+      },
+      {
+       "t": "人",
+       "p": "rén"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "你家有几口人？",
+     "pinyin": "Nǐ jiā yǒu jǐ kǒu rén?",
+     "meaning": {
+      "ko": "가족이 몇 명이에요?",
+      "en": "How many people are in your family?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "家",
+         "p": "jiā"
+        },
+        {
+         "t": "有",
+         "p": "yǒu"
+        },
+        {
+         "t": "爸爸",
+         "p": "bàba"
+        },
+        {
+         "t": "、",
+         "p": ""
+        },
+        {
+         "t": "妈妈",
+         "p": "māma"
+        },
+        {
+         "t": "和",
+         "p": "hé"
+        },
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我家有爸爸、妈妈和我。",
+       "pinyin": "Wǒ jiā yǒu bàba、 māma hé wǒ.",
+       "meaning": {
+        "ko": "아빠, 엄마, 저 이렇게 있어요.",
+        "en": "There are my dad, mom and me."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "累",
+         "p": "lèi"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我很累。",
+       "pinyin": "Wǒ hěn lèi.",
+       "meaning": {
+        "ko": "나 피곤해요.",
+        "en": "I am tired."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "有",
+       "p": "yǒu"
+      },
+      {
+       "t": "哥哥",
+       "p": "gēge"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "你有哥哥吗？",
+     "pinyin": "Nǐ yǒu gēge ma?",
+     "meaning": {
+      "ko": "오빠나 형이 있어요?",
+      "en": "Do you have an older brother?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "有",
+         "p": "yǒu"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "有",
+         "p": "yǒu"
+        },
+        {
+         "t": "一个",
+         "p": "yígè"
+        },
+        {
+         "t": "哥哥",
+         "p": "gēge"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "有的，我有一个哥哥。",
+       "pinyin": "Yǒu de, wǒ yǒu yígè gēge.",
+       "meaning": {
+        "ko": "네, 형이 한 명 있어요.",
+        "en": "Yes, I have one older brother."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "喝",
+         "p": "hē"
+        },
+        {
+         "t": "水",
+         "p": "shuǐ"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我不喝水。",
+       "pinyin": "Wǒ bù hē shuǐ.",
+       "meaning": {
+        "ko": "저는 물을 안 마셔요.",
+        "en": "I don't drink water."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d24d4": {
+   "id": "zh-d24d4",
+   "title": {
+    "ko": "동생과 언니 이야기",
+    "en": "Talking about younger and older siblings"
+   },
+   "steps": [
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "有",
+       "p": "yǒu"
+      },
+      {
+       "t": "姐姐",
+       "p": "jiějie"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "你有姐姐吗？",
+     "pinyin": "Nǐ yǒu jiějie ma?",
+     "meaning": {
+      "ko": "언니나 누나가 있어요?",
+      "en": "Do you have an older sister?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "有",
+         "p": "yǒu"
+        },
+        {
+         "t": "一个",
+         "p": "yígè"
+        },
+        {
+         "t": "姐姐",
+         "p": "jiějie"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我有一个姐姐。",
+       "pinyin": "Wǒ yǒu yígè jiějie.",
+       "meaning": {
+        "ko": "언니가 한 명 있어요.",
+        "en": "I have one older sister."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "累",
+         "p": "lèi"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我很累。",
+       "pinyin": "Wǒ hěn lèi.",
+       "meaning": {
+        "ko": "나 피곤해요.",
+        "en": "I am tired."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "有",
+       "p": "yǒu"
+      },
+      {
+       "t": "弟弟",
+       "p": "dìdi"
+      },
+      {
+       "t": "和",
+       "p": "hé"
+      },
+      {
+       "t": "妹妹",
+       "p": "mèimei"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "你有弟弟和妹妹吗？",
+     "pinyin": "Nǐ yǒu dìdi hé mèimei ma?",
+     "meaning": {
+      "ko": "동생들도 있어요?",
+      "en": "Do you have younger siblings too?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "没有",
+         "p": "méiyǒu"
+        },
+        {
+         "t": "弟弟",
+         "p": "dìdi"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "有",
+         "p": "yǒu"
+        },
+        {
+         "t": "妹妹",
+         "p": "mèimei"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我没有弟弟，有妹妹。",
+       "pinyin": "Wǒ méiyǒu dìdi, yǒu mèimei.",
+       "meaning": {
+        "ko": "남동생은 없고 여동생이 있어요.",
+        "en": "I do not have a younger brother, I have a younger sister."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "喝",
+         "p": "hē"
+        },
+        {
+         "t": "水",
+         "p": "shuǐ"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我不喝水。",
+       "pinyin": "Wǒ bù hē shuǐ.",
+       "meaning": {
+        "ko": "저는 물을 안 마셔요.",
+        "en": "I don't drink water."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d24d5": {
+   "id": "zh-d24d5",
+   "title": {
+    "ko": "하루 생활 말하기",
+    "en": "Talking about the daily routine"
+   },
+   "steps": [
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "早上",
+       "p": "zǎoshang"
+      },
+      {
+       "t": "几点",
+       "p": "jǐ"
+      },
+      {
+       "t": "diǎn",
+       "p": ""
+      },
+      {
+       "t": "起床",
+       "p": "qǐchuáng"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "你早上几点diǎn起床？",
+     "pinyin": "Nǐ zǎoshang jǐdiǎn qǐchuáng?",
+     "meaning": {
+      "ko": "아침에 몇 시에 일어나요?",
+      "en": "What time do you get up in the morning?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "早上",
+         "p": "zǎoshang"
+        },
+        {
+         "t": "七",
+         "p": "qī"
+        },
+        {
+         "t": "点",
+         "p": "diǎn"
+        },
+        {
+         "t": "起床",
+         "p": "qǐchuáng"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我早上七点起床。",
+       "pinyin": "Wǒ zǎoshang qī diǎn qǐchuáng.",
+       "meaning": {
+        "ko": "아침 일곱 시에 일어나요.",
+        "en": "I get up at seven in the morning."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "累",
+         "p": "lèi"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我很累。",
+       "pinyin": "Wǒ hěn lèi.",
+       "meaning": {
+        "ko": "나 피곤해요.",
+        "en": "I am tired."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "晚上",
+       "p": "wǎnshang"
+      },
+      {
+       "t": "回家",
+       "p": "huíjiā"
+      },
+      {
+       "t": "以后",
+       "p": "yǐhòu"
+      },
+      {
+       "t": "做",
+       "p": "zuò"
+      },
+      {
+       "t": "什么",
+       "p": "shénme"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "晚上回家以后做什么？",
+     "pinyin": "Wǎnshang huíjiā yǐhòu zuò shénme?",
+     "meaning": {
+      "ko": "저녁에 집에 가서 뭐 해요?",
+      "en": "What do you do after you get home in the evening?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "回家",
+         "p": "huíjiā"
+        },
+        {
+         "t": "以后",
+         "p": "yǐhòu"
+        },
+        {
+         "t": "休息",
+         "p": "xiūxi"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我回家以后休息。",
+       "pinyin": "Wǒ huíjiā yǐhòu xiūxi.",
+       "meaning": {
+        "ko": "집에 가서 쉬어요.",
+        "en": "I rest after I get home."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "喝",
+         "p": "hē"
+        },
+        {
+         "t": "水",
+         "p": "shuǐ"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我不喝水。",
+       "pinyin": "Wǒ bù hē shuǐ.",
+       "meaning": {
+        "ko": "저는 물을 안 마셔요.",
+        "en": "I don't drink water."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "days": [
+  {
+   "week": 24,
+   "day": 1,
+   "id": "zh-w24d1",
+   "theme": {
+    "ko": "집안일과 가족",
+    "en": "Housework and family"
+   },
+   "newWords": [
+    "zh-w24d1-1",
+    "zh-w24d1-2",
+    "zh-w24d1-3",
+    "zh-w24d1-4"
+   ],
+   "sentences": [
+    "zh-s24d1-1",
+    "zh-s24d1-2",
+    "zh-s24d1-3",
+    "zh-s24d1-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q2401",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w24d1-1"
+     },
+     "audio": "做饭",
+     "options": [
+      {
+       "meaning": {
+        "ko": "쉬다",
+        "en": "rest"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "밥을 짓다",
+        "en": "cook"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "누나, 언니",
+        "en": "older sister"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "엄마",
+        "en": "mom"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2402",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w24d1-2"
+     },
+     "audio": "房间",
+     "options": [
+      {
+       "meaning": {
+        "ko": "더럽다",
+        "en": "dirty"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "방",
+        "en": "room"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "누나, 언니",
+        "en": "older sister"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "주방",
+        "en": "kitchen"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2403",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w24d1-3"
+     },
+     "audio": "洗",
+     "options": [
+      {
+       "meaning": {
+        "ko": "집에 가다",
+        "en": "go home"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "씻다, 빨다",
+        "en": "wash"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "방",
+        "en": "room"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "누나, 언니",
+        "en": "older sister"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2404",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w24d1-4"
+     },
+     "audio": "衣服",
+     "options": [
+      {
+       "meaning": {
+        "ko": "아빠",
+        "en": "dad"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "옷",
+        "en": "clothes"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "저녁, 밤",
+        "en": "evening"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "우리 집",
+        "en": "our home"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2405",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "밥을 짓다",
+       "en": "cook"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w24d4-4",
+       "hanzi": "妹妹",
+       "pinyin": "mèimei"
+      },
+      {
+       "word": "zh-w24d1-1",
+       "hanzi": "做饭",
+       "pinyin": "zuòfàn"
+      },
+      {
+       "word": "zh-w24d4-3",
+       "hanzi": "弟弟",
+       "pinyin": "dìdi"
+      },
+      {
+       "word": "zh-w24d3-3",
+       "hanzi": "桌子",
+       "pinyin": "zhuōzi"
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2406",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "씻다, 빨다",
+       "en": "wash"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w24d2-3",
+       "hanzi": "妈妈",
+       "pinyin": "māma"
+      },
+      {
+       "word": "zh-w24d3-1",
+       "hanzi": "大",
+       "pinyin": "dà"
+      },
+      {
+       "word": "zh-w24d4-2",
+       "hanzi": "姐姐",
+       "pinyin": "jiějie"
+      },
+      {
+       "word": "zh-w24d1-3",
+       "hanzi": "洗",
+       "pinyin": "xǐ"
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2407",
+     "type": "pick_tone",
+     "audio": "房",
+     "show": {
+      "hanzi": "房"
+     },
+     "syllable": "fáng",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2408",
+     "type": "pick_tone",
+     "audio": "衣",
+     "show": {
+      "hanzi": "衣"
+     },
+     "syllable": "yī",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2409",
+     "type": "pinyin_dictation",
+     "audio": "做饭",
+     "blocks": [
+      "fàn",
+      "zhuō",
+      "zuò"
+     ],
+     "answer": [
+      "zuò",
+      "fàn"
+     ],
+     "reveal": {
+      "hanzi": "做饭",
+      "pinyin": "zuòfàn"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q2410",
+     "type": "pinyin_dictation",
+     "audio": "衣服",
+     "blocks": [
+      "xiū",
+      "fu",
+      "yī"
+     ],
+     "answer": [
+      "yī",
+      "fu"
+     ],
+     "reveal": {
+      "hanzi": "衣服",
+      "pinyin": "yīfu"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q2411",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "저는 밥을 해요.",
+       "en": "I cook."
+      }
+     },
+     "blocks": [
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "做饭",
+       "p": "zuòfàn"
+      }
+     ],
+     "answer": [
+      "我",
+      "做饭"
+     ],
+     "sentence": "zh-s24d1-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q2412",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "저는 방에 있어요.",
+       "en": "I am in the room."
+      }
+     },
+     "blocks": [
+      {
+       "t": "房间",
+       "p": "fángjiān"
+      },
+      {
+       "t": "在",
+       "p": "zài"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      }
+     ],
+     "answer": [
+      "我",
+      "在",
+      "房间"
+     ],
+     "sentence": "zh-s24d1-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q2413",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "저는 밥을 해요.",
+      "en": "I cook."
+     },
+     "options": [
+      {
+       "word": "zh-w24d1-4",
+       "hanzi": "衣服",
+       "pinyin": "yīfu"
+      },
+      {
+       "word": "zh-w24d1-3",
+       "hanzi": "洗",
+       "pinyin": "xǐ"
+      },
+      {
+       "word": "zh-w24d1-2",
+       "hanzi": "房间",
+       "pinyin": "fángjiān"
+      },
+      {
+       "word": "zh-w24d1-1",
+       "hanzi": "做饭",
+       "pinyin": "zuòfàn"
+      }
+     ],
+     "answer": 3,
+     "sentence": "zh-s24d1-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q2414",
+     "type": "listen_true_false",
+     "audio": "我做饭。",
+     "sentence": "zh-s24d1-1",
+     "statement": {
+      "ko": "저는 밥을 해요.",
+      "en": "I cook."
+     },
+     "answer": true,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s24d1-1",
+     "zh-s24d1-2",
+     "zh-s24d1-3",
+     "zh-s24d1-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w23d5-1",
+        "zh-w23d5-2",
+        "zh-w23d5-3",
+        "zh-w23d5-4"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w24d1-1",
+        "zh-w24d1-2",
+        "zh-w24d1-3",
+        "zh-w24d1-4"
+       ],
+       "quizzes": [
+        "zh-q2401",
+        "zh-q2402",
+        "zh-q2403",
+        "zh-q2404",
+        "zh-q2405",
+        "zh-q2406"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q2407",
+        "zh-q2408",
+        "zh-q2409",
+        "zh-q2410",
+        "zh-q2414"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q2411",
+        "zh-q2412"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q2413"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d24d1",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w23d5-1",
+        "zh-w23d5-2",
+        "zh-w23d5-3",
+        "zh-w23d5-4"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w24d1-1",
+        "zh-w24d1-2",
+        "zh-w24d1-3",
+        "zh-w24d1-4"
+       ],
+       "sentences": [
+        "zh-s24d1-1",
+        "zh-s24d1-2",
+        "zh-s24d1-3",
+        "zh-s24d1-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q2407",
+        "zh-q2408",
+        "zh-q2409",
+        "zh-q2410",
+        "zh-q2414"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q2411",
+        "zh-q2412"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q2413"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d24d1",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 24,
+   "day": 2,
+   "id": "zh-w24d2",
+   "theme": {
+    "ko": "우리 가족",
+    "en": "Our family"
+   },
+   "newWords": [
+    "zh-w24d2-1",
+    "zh-w24d2-2",
+    "zh-w24d2-3",
+    "zh-w24d2-4"
+   ],
+   "sentences": [
+    "zh-s24d2-1",
+    "zh-s24d2-2",
+    "zh-s24d2-3",
+    "zh-s24d2-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q2421",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w24d2-1"
+     },
+     "audio": "我家",
+     "options": [
+      {
+       "meaning": {
+        "ko": "우리 집",
+        "en": "our home"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "여동생",
+        "en": "younger sister"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "아침",
+        "en": "morning"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "형, 오빠",
+        "en": "older brother"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2422",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w24d2-2"
+     },
+     "audio": "爸爸",
+     "options": [
+      {
+       "meaning": {
+        "ko": "아빠",
+        "en": "dad"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "크다",
+        "en": "big"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "주방",
+        "en": "kitchen"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "우리 집",
+        "en": "our home"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2423",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w24d2-3"
+     },
+     "audio": "妈妈",
+     "options": [
+      {
+       "meaning": {
+        "ko": "우리 집",
+        "en": "our home"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "엄마",
+        "en": "mom"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "집에 가다",
+        "en": "go home"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "크다",
+        "en": "big"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2424",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w24d2-4"
+     },
+     "audio": "一起",
+     "options": [
+      {
+       "meaning": {
+        "ko": "아빠",
+        "en": "dad"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "엄마",
+        "en": "mom"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "함께",
+        "en": "together"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "누나, 언니",
+        "en": "older sister"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2425",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "우리 집",
+       "en": "our home"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w24d2-1",
+       "hanzi": "我家",
+       "pinyin": "wǒjiā"
+      },
+      {
+       "word": "zh-w24d4-3",
+       "hanzi": "弟弟",
+       "pinyin": "dìdi"
+      },
+      {
+       "word": "zh-w24d3-4",
+       "hanzi": "脏",
+       "pinyin": "zāng"
+      },
+      {
+       "word": "zh-w24d1-3",
+       "hanzi": "洗",
+       "pinyin": "xǐ"
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2426",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "엄마",
+       "en": "mom"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w24d5-1",
+       "hanzi": "早上",
+       "pinyin": "zǎoshang"
+      },
+      {
+       "word": "zh-w24d2-3",
+       "hanzi": "妈妈",
+       "pinyin": "māma"
+      },
+      {
+       "word": "zh-w24d2-1",
+       "hanzi": "我家",
+       "pinyin": "wǒjiā"
+      },
+      {
+       "word": "zh-w24d1-4",
+       "hanzi": "衣服",
+       "pinyin": "yīfu"
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2427",
+     "type": "pick_tone",
+     "audio": "爸",
+     "show": {
+      "hanzi": "爸"
+     },
+     "syllable": "bà",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 4,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2428",
+     "type": "pick_tone",
+     "audio": "一",
+     "show": {
+      "hanzi": "一"
+     },
+     "syllable": "yì",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 4,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2429",
+     "type": "pinyin_dictation",
+     "audio": "我家",
+     "blocks": [
+      "wǒ",
+      "jiā",
+      "ge"
+     ],
+     "answer": [
+      "wǒ",
+      "jiā"
+     ],
+     "reveal": {
+      "hanzi": "我家",
+      "pinyin": "wǒjiā"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q2430",
+     "type": "pinyin_dictation",
+     "audio": "一起",
+     "blocks": [
+      "dà",
+      "qǐ",
+      "yì"
+     ],
+     "answer": [
+      "yì",
+      "qǐ"
+     ],
+     "reveal": {
+      "hanzi": "一起",
+      "pinyin": "yìqǐ"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q2431",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "우리 집에는 아빠와 엄마가 있어요.",
+       "en": "In my home there are Dad and Mom."
+      }
+     },
+     "blocks": [
+      {
+       "t": "妈妈",
+       "p": "māma"
+      },
+      {
+       "t": "我家",
+       "p": "wǒjiā"
+      },
+      {
+       "t": "有",
+       "p": "yǒu"
+      },
+      {
+       "t": "爸爸",
+       "p": "bàba"
+      }
+     ],
+     "answer": [
+      "我家",
+      "有",
+      "爸爸",
+      "妈妈"
+     ],
+     "sentence": "zh-s24d2-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q2432",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "아빠와 함께 밥을 해요.",
+       "en": "I cook with Dad."
+      }
+     },
+     "blocks": [
+      {
+       "t": "一起",
+       "p": "yìqǐ"
+      },
+      {
+       "t": "做饭",
+       "p": "zuòfàn"
+      },
+      {
+       "t": "爸爸",
+       "p": "bàba"
+      }
+     ],
+     "answer": [
+      "爸爸",
+      "一起",
+      "做饭"
+     ],
+     "sentence": "zh-s24d2-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q2433",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "有",
+       "p": "yǒu"
+      },
+      {
+       "t": "爸爸",
+       "p": "bàba"
+      },
+      {
+       "t": "妈妈",
+       "p": "māma"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "우리 집에는 아빠와 엄마가 있어요.",
+      "en": "In my home there are Dad and Mom."
+     },
+     "options": [
+      {
+       "word": "zh-w24d2-1",
+       "hanzi": "我家",
+       "pinyin": "wǒjiā"
+      },
+      {
+       "word": "zh-w24d2-2",
+       "hanzi": "爸爸",
+       "pinyin": "bàba"
+      },
+      {
+       "word": "zh-w24d2-4",
+       "hanzi": "一起",
+       "pinyin": "yìqǐ"
+      },
+      {
+       "word": "zh-w24d2-3",
+       "hanzi": "妈妈",
+       "pinyin": "māma"
+      }
+     ],
+     "answer": 0,
+     "sentence": "zh-s24d2-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q2434",
+     "type": "listen_true_false",
+     "audio": "爸爸一起做饭。",
+     "sentence": "zh-s24d2-2",
+     "statement": {
+      "ko": "우리 집에는 아빠와 엄마가 있어요.",
+      "en": "In my home there are Dad and Mom."
+     },
+     "answer": false,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s24d1-1",
+     "zh-s24d1-2",
+     "zh-s24d1-3",
+     "zh-s24d1-4",
+     "zh-s24d2-1",
+     "zh-s24d2-2",
+     "zh-s24d2-3",
+     "zh-s24d2-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w24d1-1",
+        "zh-w24d1-2",
+        "zh-w24d1-3",
+        "zh-w24d1-4"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w24d2-1",
+        "zh-w24d2-2",
+        "zh-w24d2-3",
+        "zh-w24d2-4"
+       ],
+       "quizzes": [
+        "zh-q2421",
+        "zh-q2422",
+        "zh-q2423",
+        "zh-q2424",
+        "zh-q2425",
+        "zh-q2426"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q2427",
+        "zh-q2428",
+        "zh-q2429",
+        "zh-q2430",
+        "zh-q2434"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q2431",
+        "zh-q2432"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q2433"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d24d2",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w24d1-1",
+        "zh-w24d1-2",
+        "zh-w24d1-3",
+        "zh-w24d1-4"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w24d2-1",
+        "zh-w24d2-2",
+        "zh-w24d2-3",
+        "zh-w24d2-4"
+       ],
+       "sentences": [
+        "zh-s24d2-1",
+        "zh-s24d2-2",
+        "zh-s24d2-3",
+        "zh-s24d2-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q2427",
+        "zh-q2428",
+        "zh-q2429",
+        "zh-q2430",
+        "zh-q2434"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q2431",
+        "zh-q2432"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q2433"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d24d2",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 24,
+   "day": 3,
+   "id": "zh-w24d3",
+   "theme": {
+    "ko": "방을 정리해요",
+    "en": "Tidying the room"
+   },
+   "newWords": [
+    "zh-w24d3-1",
+    "zh-w24d3-2",
+    "zh-w24d3-3",
+    "zh-w24d3-4"
+   ],
+   "sentences": [
+    "zh-s24d3-1",
+    "zh-s24d3-2",
+    "zh-s24d3-3",
+    "zh-s24d3-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q2441",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w24d3-1"
+     },
+     "audio": "大",
+     "options": [
+      {
+       "meaning": {
+        "ko": "옷",
+        "en": "clothes"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "엄마",
+        "en": "mom"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "크다",
+        "en": "big"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "주방",
+        "en": "kitchen"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2442",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w24d3-2"
+     },
+     "audio": "厨房",
+     "options": [
+      {
+       "meaning": {
+        "ko": "밥을 짓다",
+        "en": "cook"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "씻다, 빨다",
+        "en": "wash"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "주방",
+        "en": "kitchen"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "책상, 탁자",
+        "en": "table"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2443",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w24d3-3"
+     },
+     "audio": "桌子",
+     "options": [
+      {
+       "meaning": {
+        "ko": "크다",
+        "en": "big"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "쉬다",
+        "en": "rest"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "책상, 탁자",
+        "en": "table"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "저녁, 밤",
+        "en": "evening"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2444",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w24d3-4"
+     },
+     "audio": "脏",
+     "options": [
+      {
+       "meaning": {
+        "ko": "엄마",
+        "en": "mom"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "크다",
+        "en": "big"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "더럽다",
+        "en": "dirty"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "저녁, 밤",
+        "en": "evening"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2445",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "크다",
+       "en": "big"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w24d1-3",
+       "hanzi": "洗",
+       "pinyin": "xǐ"
+      },
+      {
+       "word": "zh-w24d3-1",
+       "hanzi": "大",
+       "pinyin": "dà"
+      },
+      {
+       "word": "zh-w24d5-3",
+       "hanzi": "回家",
+       "pinyin": "huíjiā"
+      },
+      {
+       "word": "zh-w24d5-4",
+       "hanzi": "休息",
+       "pinyin": "xiūxi"
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2446",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "책상, 탁자",
+       "en": "table"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w24d3-2",
+       "hanzi": "厨房",
+       "pinyin": "chúfáng"
+      },
+      {
+       "word": "zh-w24d4-1",
+       "hanzi": "哥哥",
+       "pinyin": "gēge"
+      },
+      {
+       "word": "zh-w24d3-3",
+       "hanzi": "桌子",
+       "pinyin": "zhuōzi"
+      },
+      {
+       "word": "zh-w24d1-2",
+       "hanzi": "房间",
+       "pinyin": "fángjiān"
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2447",
+     "type": "pick_tone",
+     "audio": "厨",
+     "show": {
+      "hanzi": "厨"
+     },
+     "syllable": "chú",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2448",
+     "type": "pick_tone",
+     "audio": "脏",
+     "show": {
+      "hanzi": "脏"
+     },
+     "syllable": "zāng",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2449",
+     "type": "pinyin_dictation",
+     "audio": "厨房",
+     "blocks": [
+      "fáng",
+      "chú",
+      "mā"
+     ],
+     "answer": [
+      "chú",
+      "fáng"
+     ],
+     "reveal": {
+      "hanzi": "厨房",
+      "pinyin": "chúfáng"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q2450",
+     "type": "pinyin_dictation",
+     "audio": "脏",
+     "blocks": [
+      "di",
+      "zāng",
+      "wǒ"
+     ],
+     "answer": [
+      "zāng"
+     ],
+     "reveal": {
+      "hanzi": "脏",
+      "pinyin": "zāng"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q2451",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "주방이 더러워요.",
+       "en": "The kitchen is dirty."
+      }
+     },
+     "blocks": [
+      {
+       "t": "脏",
+       "p": "zāng"
+      },
+      {
+       "t": "厨房",
+       "p": "chúfáng"
+      },
+      {
+       "t": "很",
+       "p": "hěn"
+      }
+     ],
+     "answer": [
+      "厨房",
+      "很",
+      "脏"
+     ],
+     "sentence": "zh-s24d3-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q2452",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "책상을 봐 주세요.",
+       "en": "Please look at the table."
+      }
+     },
+     "blocks": [
+      {
+       "t": "看",
+       "p": "kàn"
+      },
+      {
+       "t": "桌子",
+       "p": "zhuōzi"
+      },
+      {
+       "t": "请",
+       "p": "qǐng"
+      }
+     ],
+     "answer": [
+      "请",
+      "看",
+      "桌子"
+     ],
+     "sentence": "zh-s24d3-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q2453",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "很",
+       "p": "hěn"
+      },
+      {
+       "t": "脏",
+       "p": "zāng"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "주방이 더러워요.",
+      "en": "The kitchen is dirty."
+     },
+     "options": [
+      {
+       "word": "zh-w24d3-2",
+       "hanzi": "厨房",
+       "pinyin": "chúfáng"
+      },
+      {
+       "word": "zh-w24d3-1",
+       "hanzi": "大",
+       "pinyin": "dà"
+      },
+      {
+       "word": "zh-w24d3-4",
+       "hanzi": "脏",
+       "pinyin": "zāng"
+      },
+      {
+       "word": "zh-w24d3-3",
+       "hanzi": "桌子",
+       "pinyin": "zhuōzi"
+      }
+     ],
+     "answer": 0,
+     "sentence": "zh-s24d3-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q2454",
+     "type": "listen_true_false",
+     "audio": "我在家。",
+     "sentence": "zh-s24d3-3",
+     "statement": {
+      "ko": "저는 집에 있어요.",
+      "en": "I am at home."
+     },
+     "answer": true,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s24d1-1",
+     "zh-s24d1-2",
+     "zh-s24d1-3",
+     "zh-s24d1-4",
+     "zh-s24d2-1",
+     "zh-s24d2-2",
+     "zh-s24d2-3",
+     "zh-s24d2-4",
+     "zh-s24d3-1",
+     "zh-s24d3-2",
+     "zh-s24d3-3",
+     "zh-s24d3-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w24d1-1",
+        "zh-w24d1-2",
+        "zh-w24d2-1",
+        "zh-w24d2-2"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w24d3-1",
+        "zh-w24d3-2",
+        "zh-w24d3-3",
+        "zh-w24d3-4"
+       ],
+       "quizzes": [
+        "zh-q2441",
+        "zh-q2442",
+        "zh-q2443",
+        "zh-q2444",
+        "zh-q2445",
+        "zh-q2446"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q2447",
+        "zh-q2448",
+        "zh-q2449",
+        "zh-q2450",
+        "zh-q2454"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q2451",
+        "zh-q2452"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q2453"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d24d3",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w24d1-1",
+        "zh-w24d1-2",
+        "zh-w24d2-1",
+        "zh-w24d2-2"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w24d3-1",
+        "zh-w24d3-2",
+        "zh-w24d3-3",
+        "zh-w24d3-4"
+       ],
+       "sentences": [
+        "zh-s24d3-1",
+        "zh-s24d3-2",
+        "zh-s24d3-3",
+        "zh-s24d3-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q2447",
+        "zh-q2448",
+        "zh-q2449",
+        "zh-q2450",
+        "zh-q2454"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q2451",
+        "zh-q2452"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q2453"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d24d3",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 24,
+   "day": 4,
+   "id": "zh-w24d4",
+   "theme": {
+    "ko": "가족을 소개해요",
+    "en": "Introducing family"
+   },
+   "newWords": [
+    "zh-w24d4-1",
+    "zh-w24d4-2",
+    "zh-w24d4-3",
+    "zh-w24d4-4"
+   ],
+   "sentences": [
+    "zh-s24d4-1",
+    "zh-s24d4-2",
+    "zh-s24d4-3",
+    "zh-s24d4-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q2461",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w24d4-1"
+     },
+     "audio": "哥哥",
+     "options": [
+      {
+       "meaning": {
+        "ko": "형, 오빠",
+        "en": "older brother"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "크다",
+        "en": "big"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "옷",
+        "en": "clothes"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "쉬다",
+        "en": "rest"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2462",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w24d4-2"
+     },
+     "audio": "姐姐",
+     "options": [
+      {
+       "meaning": {
+        "ko": "크다",
+        "en": "big"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "누나, 언니",
+        "en": "older sister"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "남동생",
+        "en": "younger brother"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "집에 가다",
+        "en": "go home"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2463",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w24d4-3"
+     },
+     "audio": "弟弟",
+     "options": [
+      {
+       "meaning": {
+        "ko": "방",
+        "en": "room"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "크다",
+        "en": "big"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "형, 오빠",
+        "en": "older brother"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "남동생",
+        "en": "younger brother"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2464",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w24d4-4"
+     },
+     "audio": "妹妹",
+     "options": [
+      {
+       "meaning": {
+        "ko": "누나, 언니",
+        "en": "older sister"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "여동생",
+        "en": "younger sister"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "형, 오빠",
+        "en": "older brother"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "책상, 탁자",
+        "en": "table"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2465",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "형, 오빠",
+       "en": "older brother"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w24d3-4",
+       "hanzi": "脏",
+       "pinyin": "zāng"
+      },
+      {
+       "word": "zh-w24d2-3",
+       "hanzi": "妈妈",
+       "pinyin": "māma"
+      },
+      {
+       "word": "zh-w24d4-3",
+       "hanzi": "弟弟",
+       "pinyin": "dìdi"
+      },
+      {
+       "word": "zh-w24d4-1",
+       "hanzi": "哥哥",
+       "pinyin": "gēge"
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2466",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "남동생",
+       "en": "younger brother"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w24d2-2",
+       "hanzi": "爸爸",
+       "pinyin": "bàba"
+      },
+      {
+       "word": "zh-w24d4-1",
+       "hanzi": "哥哥",
+       "pinyin": "gēge"
+      },
+      {
+       "word": "zh-w24d3-4",
+       "hanzi": "脏",
+       "pinyin": "zāng"
+      },
+      {
+       "word": "zh-w24d4-3",
+       "hanzi": "弟弟",
+       "pinyin": "dìdi"
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2467",
+     "type": "pick_tone",
+     "audio": "姐",
+     "show": {
+      "hanzi": "姐"
+     },
+     "syllable": "jiě",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2468",
+     "type": "pick_tone",
+     "audio": "妹",
+     "show": {
+      "hanzi": "妹"
+     },
+     "syllable": "mèi",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 4,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2469",
+     "type": "pinyin_dictation",
+     "audio": "哥哥",
+     "blocks": [
+      "gē",
+      "jiān",
+      "ge"
+     ],
+     "answer": [
+      "gē",
+      "ge"
+     ],
+     "reveal": {
+      "hanzi": "哥哥",
+      "pinyin": "gēge"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q2470",
+     "type": "pinyin_dictation",
+     "audio": "妹妹",
+     "blocks": [
+      "fu",
+      "mei",
+      "mèi"
+     ],
+     "answer": [
+      "mèi",
+      "mei"
+     ],
+     "reveal": {
+      "hanzi": "妹妹",
+      "pinyin": "mèimei"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q2471",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "이 사람은 우리 형이에요.",
+       "en": "This is my older brother."
+      }
+     },
+     "blocks": [
+      {
+       "t": "哥哥",
+       "p": "gēge"
+      },
+      {
+       "t": "是",
+       "p": "shì"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "这",
+       "p": "zhè"
+      }
+     ],
+     "answer": [
+      "这",
+      "是",
+      "我",
+      "哥哥"
+     ],
+     "sentence": "zh-s24d4-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q2472",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "저는 누나가 있어요.",
+       "en": "I have an older sister."
+      }
+     },
+     "blocks": [
+      {
+       "t": "有",
+       "p": "yǒu"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "姐姐",
+       "p": "jiějie"
+      }
+     ],
+     "answer": [
+      "我",
+      "有",
+      "姐姐"
+     ],
+     "sentence": "zh-s24d4-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q2473",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "这",
+       "p": "zhè"
+      },
+      {
+       "t": "是",
+       "p": "shì"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "이 사람은 우리 형이에요.",
+      "en": "This is my older brother."
+     },
+     "options": [
+      {
+       "word": "zh-w24d4-4",
+       "hanzi": "妹妹",
+       "pinyin": "mèimei"
+      },
+      {
+       "word": "zh-w24d4-3",
+       "hanzi": "弟弟",
+       "pinyin": "dìdi"
+      },
+      {
+       "word": "zh-w24d4-1",
+       "hanzi": "哥哥",
+       "pinyin": "gēge"
+      },
+      {
+       "word": "zh-w24d4-2",
+       "hanzi": "姐姐",
+       "pinyin": "jiějie"
+      }
+     ],
+     "answer": 2,
+     "sentence": "zh-s24d4-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q2474",
+     "type": "listen_true_false",
+     "audio": "这是我哥哥。",
+     "sentence": "zh-s24d4-1",
+     "statement": {
+      "ko": "저는 누나가 있어요.",
+      "en": "I have an older sister."
+     },
+     "answer": false,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s24d2-1",
+     "zh-s24d2-2",
+     "zh-s24d2-3",
+     "zh-s24d2-4",
+     "zh-s24d3-1",
+     "zh-s24d3-2",
+     "zh-s24d3-3",
+     "zh-s24d3-4",
+     "zh-s24d4-1",
+     "zh-s24d4-2",
+     "zh-s24d4-3",
+     "zh-s24d4-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w24d2-1",
+        "zh-w24d2-2",
+        "zh-w24d3-1",
+        "zh-w24d3-2"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w24d4-1",
+        "zh-w24d4-2",
+        "zh-w24d4-3",
+        "zh-w24d4-4"
+       ],
+       "quizzes": [
+        "zh-q2461",
+        "zh-q2462",
+        "zh-q2463",
+        "zh-q2464",
+        "zh-q2465",
+        "zh-q2466"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q2467",
+        "zh-q2468",
+        "zh-q2469",
+        "zh-q2470",
+        "zh-q2474"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q2471",
+        "zh-q2472"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q2473"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d24d4",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w24d2-1",
+        "zh-w24d2-2",
+        "zh-w24d3-1",
+        "zh-w24d3-2"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w24d4-1",
+        "zh-w24d4-2",
+        "zh-w24d4-3",
+        "zh-w24d4-4"
+       ],
+       "sentences": [
+        "zh-s24d4-1",
+        "zh-s24d4-2",
+        "zh-s24d4-3",
+        "zh-s24d4-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q2467",
+        "zh-q2468",
+        "zh-q2469",
+        "zh-q2470",
+        "zh-q2474"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q2471",
+        "zh-q2472"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q2473"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d24d4",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 24,
+   "day": 5,
+   "id": "zh-w24d5",
+   "theme": {
+    "ko": "가족의 하루",
+    "en": "A day in the family"
+   },
+   "newWords": [
+    "zh-w24d5-1",
+    "zh-w24d5-2",
+    "zh-w24d5-3",
+    "zh-w24d5-4"
+   ],
+   "sentences": [
+    "zh-s24d5-1",
+    "zh-s24d5-2",
+    "zh-s24d5-3",
+    "zh-s24d5-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q2481",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w24d5-1"
+     },
+     "audio": "早上",
+     "options": [
+      {
+       "meaning": {
+        "ko": "옷",
+        "en": "clothes"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "방",
+        "en": "room"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "밥을 짓다",
+        "en": "cook"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "아침",
+        "en": "morning"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2482",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w24d5-2"
+     },
+     "audio": "晚上",
+     "options": [
+      {
+       "meaning": {
+        "ko": "엄마",
+        "en": "mom"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "누나, 언니",
+        "en": "older sister"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "저녁, 밤",
+        "en": "evening"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "형, 오빠",
+        "en": "older brother"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2483",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w24d5-3"
+     },
+     "audio": "回家",
+     "options": [
+      {
+       "meaning": {
+        "ko": "크다",
+        "en": "big"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "집에 가다",
+        "en": "go home"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "아빠",
+        "en": "dad"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "쉬다",
+        "en": "rest"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2484",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w24d5-4"
+     },
+     "audio": "休息",
+     "options": [
+      {
+       "meaning": {
+        "ko": "쉬다",
+        "en": "rest"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "책상, 탁자",
+        "en": "table"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "집에 가다",
+        "en": "go home"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "여동생",
+        "en": "younger sister"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2485",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "아침",
+       "en": "morning"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w24d1-2",
+       "hanzi": "房间",
+       "pinyin": "fángjiān"
+      },
+      {
+       "word": "zh-w24d2-2",
+       "hanzi": "爸爸",
+       "pinyin": "bàba"
+      },
+      {
+       "word": "zh-w24d3-2",
+       "hanzi": "厨房",
+       "pinyin": "chúfáng"
+      },
+      {
+       "word": "zh-w24d5-1",
+       "hanzi": "早上",
+       "pinyin": "zǎoshang"
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2486",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "집에 가다",
+       "en": "go home"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w24d5-3",
+       "hanzi": "回家",
+       "pinyin": "huíjiā"
+      },
+      {
+       "word": "zh-w24d1-1",
+       "hanzi": "做饭",
+       "pinyin": "zuòfàn"
+      },
+      {
+       "word": "zh-w24d2-1",
+       "hanzi": "我家",
+       "pinyin": "wǒjiā"
+      },
+      {
+       "word": "zh-w24d3-3",
+       "hanzi": "桌子",
+       "pinyin": "zhuōzi"
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2487",
+     "type": "pick_tone",
+     "audio": "晚",
+     "show": {
+      "hanzi": "晚"
+     },
+     "syllable": "wǎn",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2488",
+     "type": "pick_tone",
+     "audio": "休",
+     "show": {
+      "hanzi": "休"
+     },
+     "syllable": "xiū",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2489",
+     "type": "pinyin_dictation",
+     "audio": "早上",
+     "blocks": [
+      "shang",
+      "zǎo",
+      "fàn"
+     ],
+     "answer": [
+      "zǎo",
+      "shang"
+     ],
+     "reveal": {
+      "hanzi": "早上",
+      "pinyin": "zǎoshang"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q2490",
+     "type": "pinyin_dictation",
+     "audio": "休息",
+     "blocks": [
+      "ba",
+      "xiū",
+      "xi"
+     ],
+     "answer": [
+      "xiū",
+      "xi"
+     ],
+     "reveal": {
+      "hanzi": "休息",
+      "pinyin": "xiūxi"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q2491",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "아침에 아빠는 출근해요.",
+       "en": "In the morning Dad goes to work."
+      }
+     },
+     "blocks": [
+      {
+       "t": "上班",
+       "p": "shàngbān"
+      },
+      {
+       "t": "爸爸",
+       "p": "bàba"
+      },
+      {
+       "t": "早上",
+       "p": "zǎoshang"
+      }
+     ],
+     "answer": [
+      "早上",
+      "爸爸",
+      "上班"
+     ],
+     "sentence": "zh-s24d5-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q2492",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "저녁에 저는 집에 가요.",
+       "en": "In the evening I go home."
+      }
+     },
+     "blocks": [
+      {
+       "t": "晚上",
+       "p": "wǎnshang"
+      },
+      {
+       "t": "回家",
+       "p": "huíjiā"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      }
+     ],
+     "answer": [
+      "晚上",
+      "我",
+      "回家"
+     ],
+     "sentence": "zh-s24d5-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q2493",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "爸爸",
+       "p": "bàba"
+      },
+      {
+       "t": "上班",
+       "p": "shàngbān"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "아침에 아빠는 출근해요.",
+      "en": "In the morning Dad goes to work."
+     },
+     "options": [
+      {
+       "word": "zh-w24d5-1",
+       "hanzi": "早上",
+       "pinyin": "zǎoshang"
+      },
+      {
+       "word": "zh-w24d5-3",
+       "hanzi": "回家",
+       "pinyin": "huíjiā"
+      },
+      {
+       "word": "zh-w24d5-2",
+       "hanzi": "晚上",
+       "pinyin": "wǎnshang"
+      },
+      {
+       "word": "zh-w24d5-4",
+       "hanzi": "休息",
+       "pinyin": "xiūxi"
+      }
+     ],
+     "answer": 0,
+     "sentence": "zh-s24d5-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q2494",
+     "type": "listen_true_false",
+     "audio": "晚上我回家。",
+     "sentence": "zh-s24d5-2",
+     "statement": {
+      "ko": "저녁에 저는 집에 가요.",
+      "en": "In the evening I go home."
+     },
+     "answer": true,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s24d3-1",
+     "zh-s24d3-2",
+     "zh-s24d3-3",
+     "zh-s24d3-4",
+     "zh-s24d4-1",
+     "zh-s24d4-2",
+     "zh-s24d4-3",
+     "zh-s24d4-4",
+     "zh-s24d5-1",
+     "zh-s24d5-2",
+     "zh-s24d5-3",
+     "zh-s24d5-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w24d3-1",
+        "zh-w24d3-2",
+        "zh-w24d4-1",
+        "zh-w24d4-2"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w24d5-1",
+        "zh-w24d5-2",
+        "zh-w24d5-3",
+        "zh-w24d5-4"
+       ],
+       "quizzes": [
+        "zh-q2481",
+        "zh-q2482",
+        "zh-q2483",
+        "zh-q2484",
+        "zh-q2485",
+        "zh-q2486"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q2487",
+        "zh-q2488",
+        "zh-q2489",
+        "zh-q2490",
+        "zh-q2494"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q2491",
+        "zh-q2492"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q2493"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d24d5",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w24d3-1",
+        "zh-w24d3-2",
+        "zh-w24d4-1",
+        "zh-w24d4-2"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w24d5-1",
+        "zh-w24d5-2",
+        "zh-w24d5-3",
+        "zh-w24d5-4"
+       ],
+       "sentences": [
+        "zh-s24d5-1",
+        "zh-s24d5-2",
+        "zh-s24d5-3",
+        "zh-s24d5-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q2487",
+        "zh-q2488",
+        "zh-q2489",
+        "zh-q2490",
+        "zh-q2494"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q2491",
+        "zh-q2492"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q2493"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d24d5",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 24,
+   "day": 6,
+   "id": "zh-w24d6",
+   "theme": {
+    "ko": "주간 모의고사와 주말 대화",
+    "en": "Weekly mock test and a weekend chat"
+   },
+   "newWords": [],
+   "sentences": [],
+   "quizzes": [
+    {
+     "id": "zh-q2501",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w24d4-4"
+     },
+     "audio": "妹妹",
+     "options": [
+      {
+       "meaning": {
+        "ko": "형, 오빠",
+        "en": "older brother"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "여동생",
+        "en": "younger sister"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "더럽다",
+        "en": "dirty"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "아침",
+        "en": "morning"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2502",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w24d1-2"
+     },
+     "audio": "房间",
+     "options": [
+      {
+       "meaning": {
+        "ko": "방",
+        "en": "room"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "우리 집",
+        "en": "our home"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "옷",
+        "en": "clothes"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "누나, 언니",
+        "en": "older sister"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2503",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "남동생",
+       "en": "younger brother"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w24d2-1",
+       "hanzi": "我家",
+       "pinyin": "wǒjiā"
+      },
+      {
+       "word": "zh-w24d1-2",
+       "hanzi": "房间",
+       "pinyin": "fángjiān"
+      },
+      {
+       "word": "zh-w24d1-3",
+       "hanzi": "洗",
+       "pinyin": "xǐ"
+      },
+      {
+       "word": "zh-w24d4-3",
+       "hanzi": "弟弟",
+       "pinyin": "dìdi"
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2504",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "우리 집",
+       "en": "our home"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w24d2-4",
+       "hanzi": "一起",
+       "pinyin": "yìqǐ"
+      },
+      {
+       "word": "zh-w24d5-2",
+       "hanzi": "晚上",
+       "pinyin": "wǎnshang"
+      },
+      {
+       "word": "zh-w24d3-1",
+       "hanzi": "大",
+       "pinyin": "dà"
+      },
+      {
+       "word": "zh-w24d2-1",
+       "hanzi": "我家",
+       "pinyin": "wǒjiā"
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2505",
+     "type": "listen_true_false",
+     "audio": "我在房间。",
+     "sentence": "zh-s24d1-2",
+     "statement": {
+      "ko": "저는 방에 있어요.",
+      "en": "I am in the room."
+     },
+     "answer": true,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2506",
+     "type": "listen_true_false",
+     "audio": "我家很好。",
+     "sentence": "zh-s24d2-4",
+     "statement": {
+      "ko": "엄마가 한 밥은 아주 맛있어요.",
+      "en": "Mom's cooking is very tasty."
+     },
+     "answer": false,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2507",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "在",
+       "p": "zài"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "저는 방에 있어요.",
+      "en": "I am in the room."
+     },
+     "options": [
+      {
+       "word": "zh-w24d2-2",
+       "hanzi": "爸爸",
+       "pinyin": "bàba"
+      },
+      {
+       "word": "zh-w24d3-3",
+       "hanzi": "桌子",
+       "pinyin": "zhuōzi"
+      },
+      {
+       "word": "zh-w24d3-2",
+       "hanzi": "厨房",
+       "pinyin": "chúfáng"
+      },
+      {
+       "word": "zh-w24d1-2",
+       "hanzi": "房间",
+       "pinyin": "fángjiān"
+      }
+     ],
+     "answer": 3,
+     "sentence": "zh-s24d1-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q2508",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "很",
+       "p": "hěn"
+      },
+      {
+       "t": "好",
+       "p": "hǎo"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "우리 집은 아주 좋아요.",
+      "en": "Our home is very nice."
+     },
+     "options": [
+      {
+       "word": "zh-w24d1-1",
+       "hanzi": "做饭",
+       "pinyin": "zuòfàn"
+      },
+      {
+       "word": "zh-w24d2-1",
+       "hanzi": "我家",
+       "pinyin": "wǒjiā"
+      },
+      {
+       "word": "zh-w24d1-3",
+       "hanzi": "洗",
+       "pinyin": "xǐ"
+      },
+      {
+       "word": "zh-w24d4-3",
+       "hanzi": "弟弟",
+       "pinyin": "dìdi"
+      }
+     ],
+     "answer": 1,
+     "sentence": "zh-s24d2-4",
+     "xp": 15
+    },
+    {
+     "id": "zh-q2509",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "이 사람은 우리 형이에요.",
+       "en": "This is my older brother."
+      }
+     },
+     "blocks": [
+      {
+       "t": "哥哥",
+       "p": "gēge"
+      },
+      {
+       "t": "这",
+       "p": "zhè"
+      },
+      {
+       "t": "是",
+       "p": "shì"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      }
+     ],
+     "answer": [
+      "这",
+      "是",
+      "我",
+      "哥哥"
+     ],
+     "sentence": "zh-s24d4-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q2510",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w24d3-2"
+     },
+     "audio": "厨房",
+     "options": [
+      {
+       "meaning": {
+        "ko": "주방",
+        "en": "kitchen"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "엄마",
+        "en": "mom"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "책상, 탁자",
+        "en": "table"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "크다",
+        "en": "big"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s24d3-1",
+     "zh-s24d3-2",
+     "zh-s24d3-3",
+     "zh-s24d3-4",
+     "zh-s24d4-1",
+     "zh-s24d4-2",
+     "zh-s24d4-3",
+     "zh-s24d4-4",
+     "zh-s24d5-1",
+     "zh-s24d5-2",
+     "zh-s24d5-3",
+     "zh-s24d5-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "mini_mock",
+       "minutes": 60,
+       "quizzes": [
+        "zh-q2501",
+        "zh-q2502",
+        "zh-q2503",
+        "zh-q2504",
+        "zh-q2505",
+        "zh-q2506",
+        "zh-q2507",
+        "zh-q2508",
+        "zh-q2509",
+        "zh-q2510"
+       ]
+      },
+      {
+       "block": "mistake_review",
+       "minutes": 30,
+       "srsWords": [
+        "zh-w24d1-1",
+        "zh-w24d2-2",
+        "zh-w24d3-3",
+        "zh-w24d4-1",
+        "zh-w24d5-4",
+        "zh-w24d5-2"
+       ]
+      },
+      {
+       "block": "weak_words",
+       "minutes": 20,
+       "srsWords": [
+        "zh-w24d2-4",
+        "zh-w24d3-4",
+        "zh-w24d5-2",
+        "zh-w24d5-3"
+       ]
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "story_mission",
+       "minutes": 60,
+       "mission": "zh-m24",
+       "quizzes": []
+      },
+      {
+       "block": "review",
+       "minutes": 50,
+       "srsWords": [
+        "zh-w24d1-1",
+        "zh-w24d2-2",
+        "zh-w24d3-3",
+        "zh-w24d4-1",
+        "zh-w24d5-4",
+        "zh-w24d5-2"
+       ]
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,262 @@
+[
+ {
+  "title": {
+   "ko": "집 구경하기",
+   "en": "Showing around the home"
+  },
+  "steps": [
+   {
+    "sp": "朋友",
+    "tok": "这/zhè 是/shì 我/wǒ 的/de 房间/fángjiān 。/",
+    "ko": "여기가 제 방이에요.",
+    "en": "This is my room."
+   },
+   {
+    "choose": [
+     {
+      "tok": "很/hěn 干净/gānjìng ， 床/chuáng 很/hěn 大/dà 。/",
+      "ko": "깨끗하고 침대가 커요.",
+      "en": "It is clean, and the bed is big.",
+      "ok": true
+     },
+     {
+      "tok": "这/zhè 是/shì 我/wǒ 的/de 厨房/chúfáng 。/",
+      "ko": "여기가 제 부엌이에요.",
+      "en": "This is my kitchen.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "朋友",
+    "tok": "厨房/chúfáng 在/zài 哪儿/nǎr ？/",
+    "ko": "부엌은 어디예요?",
+    "en": "Where is the kitchen?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "在/zài 那/nà 边/biān 。/",
+      "ko": "저쪽에 있어요.",
+      "en": "It is over there.",
+      "ok": true
+     },
+     {
+      "tok": "厨房/chúfáng 在/zài 房间/fángjiān 里/lǐ 。/",
+      "ko": "부엌은 방 안에 있어요.",
+      "en": "The kitchen is inside the room.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": {
+   "ko": "몸 상태 묻기",
+   "en": "Asking how someone feels"
+  },
+  "steps": [
+   {
+    "sp": "朋友",
+    "tok": "你/nǐ 怎么/zěnme 了/le ？/",
+    "ko": "어디 아파요?",
+    "en": "What is wrong?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "我/wǒ 头/tóu 疼/téng 。/",
+      "ko": "머리가 아파요.",
+      "en": "My head hurts.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 手/shǒu 疼/téng 。/",
+      "ko": "손이 아파요.",
+      "en": "My hand hurts.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "朋友",
+    "tok": "你/nǐ 感冒/gǎnmào 了/le 吗/ma ？/",
+    "ko": "감기 걸렸어요?",
+    "en": "Did you catch a cold?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "是/shì 的/de ， 我/wǒ 不/bù 舒服/shūfu 。/",
+      "ko": "네, 몸이 안 좋아요.",
+      "en": "Yes, I feel unwell.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 很/hěn 好/hǎo ， 没有/méiyǒu 感冒/gǎnmào 。/",
+      "ko": "저는 건강해요, 감기 안 걸렸어요.",
+      "en": "I am fine, no cold.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": {
+   "ko": "전화하기",
+   "en": "Making a phone call"
+  },
+  "steps": [
+   {
+    "sp": "朋友",
+    "tok": "喂/wéi ， 你/nǐ 在/zài 哪儿/nǎr ？/",
+    "ko": "여보세요, 어디예요?",
+    "en": "Hello, where are you?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "我/wǒ 在/zài 家/jiā 。/",
+      "ko": "집에 있어요.",
+      "en": "I am at home.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 的/de 电话/diànhuà 很/hěn 好/hǎo 。/",
+      "ko": "제 전화기는 좋아요.",
+      "en": "My phone is good.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "朋友",
+    "tok": "你/nǐ 的/de 电话/diànhuà 号码/hàomǎ 是/shì 多少/duōshǎo ？/",
+    "ko": "전화번호가 뭐예요?",
+    "en": "What is your phone number?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "我/wǒ 的/de 号码/hàomǎ 是/shì 一/yī 三/sān 五/wǔ 。/",
+      "ko": "제 번호는 135예요.",
+      "en": "My number is one three five.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 的/de 号码/hàomǎ 不/bù 知道/zhīdao 。/",
+      "ko": "제 번호는 모르겠어요.",
+      "en": "I don't know my number.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": {
+   "ko": "몸 조심 말하기",
+   "en": "Taking care of your body"
+  },
+  "steps": [
+   {
+    "sp": "朋友",
+    "tok": "你/nǐ 应该/yīnggāi 休息/xiūxi 。/",
+    "ko": "쉬어야 해요.",
+    "en": "You should rest."
+   },
+   {
+    "choose": [
+     {
+      "tok": "好/hǎo 的/de ， 谢谢/xièxie 你/nǐ 。/",
+      "ko": "네, 고마워요.",
+      "en": "OK, thank you.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 应该/yīnggāi 洗/xǐ 手/shǒu 。/",
+      "ko": "저는 손을 씻어야 해요.",
+      "en": "I should wash my hands.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "朋友",
+    "tok": "身体/shēntǐ 最/zuì 好/hǎo 。/",
+    "ko": "몸이 제일 중요해요.",
+    "en": "Your body is the most important."
+   },
+   {
+    "choose": [
+     {
+      "tok": "对/duì ， 我/wǒ 会/huì 小心/xiǎoxīn 。/",
+      "ko": "맞아요, 조심할게요.",
+      "en": "Right, I will be careful.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 的/de 头/tóu 不/bù 疼/téng 。/",
+      "ko": "제 머리는 안 아파요.",
+      "en": "My head does not hurt.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": {
+   "ko": "가구 고르기",
+   "en": "Choosing furniture"
+  },
+  "steps": [
+   {
+    "sp": "朋友",
+    "tok": "这/zhè 张/zhāng 桌子/zhuōzi 漂亮/piàoliang 吗/ma ？/",
+    "ko": "이 탁자 예뻐요?",
+    "en": "Is this table pretty?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "很/hěn 漂亮/piàoliang ， 椅子/yǐzi 也/yě 好看/hǎokàn 。/",
+      "ko": "예뻐요. 의자도 예뻐요.",
+      "en": "It is pretty, and the chair is nice too.",
+      "ok": true
+     },
+     {
+      "tok": "这/zhè 张/zhāng 床/chuáng 很/hěn 大/dà 。/",
+      "ko": "이 침대는 커요.",
+      "en": "This bed is big.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "朋友",
+    "tok": "你/nǐ 的/de 房间/fángjiān 大/dà 吗/ma ？/",
+    "ko": "네 방은 커?",
+    "en": "Is your room big?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "不/bù 大/dà ， 但是/dànshì 很/hěn 干净/gānjìng 。/",
+      "ko": "크지 않지만 깨끗해요.",
+      "en": "Not big, but very clean.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 的/de 房间/fángjiān 很/hěn 大/dà ， 很/hěn 漂亮/piàoliang 。/",
+      "ko": "제 방은 크고 예뻐요.",
+      "en": "My room is big and pretty.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ }
+]

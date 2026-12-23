@@ -1,0 +1,47 @@
+[
+ { "title": { "ko": "새치기 금지", "en": "No cutting in" }, "steps": [
+  { "sp": "路人", "tok": "你/nǐ 好/hǎo ， 我/wǒ 有/yǒu 急事/jíshì ， 可以/kěyǐ 让/ràng 我/wǒ 先/xiān 买/mǎi 吗/ma ？/", "ko": "저기요, 급한 일이 있는데 먼저 사도 될까요?", "en": "Excuse me, it's urgent — could I go first?" },
+  { "choose": [
+   { "tok": "对不起/duìbuqǐ ， 大家/dàjiā 都/dōu 在/zài 排队/páiduì ， 请/qǐng 不要/búyào 插队/chāduì 。/", "ko": "죄송하지만 다들 줄 서 있어요, 새치기하지 마세요.", "en": "Sorry, everyone's queuing — please don't cut in.", "ok": true },
+   { "tok": "饭店/fàndiàn 里/li 禁止/jìnzhǐ 吸烟/xīyān 。/", "ko": "식당 안은 금연이에요.", "en": "No smoking in the restaurant.", "ok": false } ] },
+  { "sp": "路人", "tok": "好/hǎo ， 我/wǒ 去/qù 后面/hòumiàn 排/pái 。/", "ko": "알겠어요, 뒤에 가서 설게요.", "en": "Fine, I'll go to the back." },
+  { "choose": [
+   { "tok": "谢谢/xièxie 你/nǐ 的/de 理解/lǐjiě 。/", "ko": "이해해 주셔서 감사해요.", "en": "Thanks for understanding.", "ok": true },
+   { "tok": "每/měi 个/ge 地方/dìfang 的/de 习俗/xísú 不/bù 一样/yíyàng 。/", "ko": "지역마다 풍습이 달라요.", "en": "Customs differ from place to place.", "ok": false } ] } ] },
+ { "title": { "ko": "도서관에서", "en": "In the library" }, "steps": [
+  { "sp": "同学", "tok": "我们/wǒmen 在/zài 这儿/zhèr 吃/chī 面包/miànbāo ， 好/hǎo 吗/ma ？/", "ko": "우리 여기서 빵 먹을까?", "en": "Shall we eat our bread here?" },
+  { "choose": [
+   { "tok": "不/bù 行/xíng ， 图书馆/túshūguǎn 不/bù 允许/yǔnxǔ 吃/chī 东西/dōngxi 。/", "ko": "안 돼, 도서관에선 음식 먹으면 안 돼.", "en": "No — eating isn't allowed in the library.", "ok": true },
+   { "tok": "他/tā 给/gěi 老人/lǎorén 让座/ràngzuò 。/", "ko": "그가 어르신께 자리를 양보해.", "en": "He gives his seat to the elderly.", "ok": false } ] },
+  { "sp": "同学", "tok": "好/hǎo ， 那/nà 我们/wǒmen 小声/xiǎoshēng 说话/shuōhuà 。/", "ko": "알았어, 그럼 작게 말하자.", "en": "OK — let's talk quietly then." },
+  { "choose": [
+   { "tok": "对/duì ， 别/bié 打扰/dǎrǎo 别人/biérén 学习/xuéxí 。/", "ko": "맞아, 다른 사람 공부 방해하지 말자.", "en": "Right — don't disturb others studying.", "ok": true },
+   { "tok": "你/nǐ 看/kàn 这个/zhège 标志/biāozhì ， 不/bù 能/néng 停车/tíngchē 。/", "ko": "이 표지 봐, 주차 금지야.", "en": "Look, no parking.", "ok": false } ] } ] },
+ { "title": { "ko": "지하철 예절", "en": "Subway manners" }, "steps": [
+  { "sp": "妈妈", "tok": "你/nǐ 看/kàn ， 那/nà 位/wèi 奶奶/nǎinai 没有/méiyǒu 座位/zuòwèi 。/", "ko": "봐, 저 할머니 자리가 없으시네.", "en": "Look, that granny has no seat." },
+  { "choose": [
+   { "tok": "我/wǒ 给/gěi 她/tā 让座/ràngzuò 。 奶奶/nǎinai ， 请/qǐng 坐/zuò 这儿/zhèr 。/", "ko": "제가 양보할게요. 할머니, 여기 앉으세요.", "en": "I'll give her my seat. Granny, sit here.", "ok": true },
+   { "tok": "不要/búyào 乱扔/luànrēng 垃圾/lājī 。/", "ko": "쓰레기 함부로 버리지 마.", "en": "Don't litter.", "ok": false } ] },
+  { "sp": "奶奶", "tok": "谢谢/xièxie ， 你/nǐ 真/zhēn 是/shì 个/ge 文明/wénmíng 的/de 好/hǎo 孩子/háizi 。/", "ko": "고마워, 정말 예의 바른 착한 아이구나.", "en": "Thank you — what a well-mannered child." },
+  { "choose": [
+   { "tok": "不/bú 客气/kèqi ， 奶奶/nǎinai 。/", "ko": "천만에요, 할머니.", "en": "You're welcome, Granny.", "ok": true },
+   { "tok": "这儿/zhèr 禁止/jìnzhǐ 拍照/pāizhào 。/", "ko": "여기 촬영 금지예요.", "en": "No photos here.", "ok": false } ] } ] },
+ { "title": { "ko": "흡연 금지", "en": "No smoking" }, "steps": [
+  { "sp": "服务员", "tok": "先生/xiānsheng ， 对不起/duìbuqǐ ， 这儿/zhèr 禁止/jìnzhǐ 吸烟/xīyān 。/", "ko": "손님, 죄송하지만 여기는 금연이에요.", "en": "Sorry sir, no smoking here." },
+  { "choose": [
+   { "tok": "不/bù 好意思/hǎoyìsi ， 哪儿/nǎr 可以/kěyǐ 吸烟/xīyān ？/", "ko": "죄송해요, 어디서 피울 수 있어요?", "en": "Sorry — where can I smoke?", "ok": true },
+   { "tok": "我们/wǒmen 要/yào 尊重/zūnzhòng 别的/biéde 文化/wénhuà 。/", "ko": "다른 문화를 존중해야 해요.", "en": "We should respect other cultures.", "ok": false } ] },
+  { "sp": "服务员", "tok": "外面/wàimiàn 有/yǒu 吸烟/xīyān 的/de 地方/dìfang ， 你/nǐ 看/kàn 那/nà 个/ge 标志/biāozhì 。/", "ko": "밖에 흡연 구역이 있어요, 저 표지 보세요.", "en": "There's a smoking area outside — see that sign." },
+  { "choose": [
+   { "tok": "看到/kàndào 了/le ， 谢谢/xièxie 提醒/tíxǐng 。/", "ko": "봤어요, 알려 주셔서 감사해요.", "en": "I see it — thanks for the reminder.", "ok": true },
+   { "tok": "宝宝/bǎobao 在/zài 睡觉/shuìjiào 。/", "ko": "아기가 자고 있어요.", "en": "The baby's asleep.", "ok": false } ] } ] },
+ { "title": { "ko": "인사법이 달라요", "en": "Different greetings" }, "steps": [
+  { "sp": "外国朋友", "tok": "在/zài 中国/Zhōngguó ， 见面/jiànmiàn 的/de 时候/shíhou 要/yào 拥抱/yōngbào 吗/ma ？/", "ko": "중국에서는 만날 때 포옹해야 해요?", "en": "In China, do people hug when they meet?" },
+  { "choose": [
+   { "tok": "一般/yìbān 不/bù 拥抱/yōngbào ， 第一/dì-yī 次/cì 见面/jiànmiàn 常常/chángcháng 握手/wòshǒu 。/", "ko": "보통 포옹은 안 하고, 처음 만나면 악수를 많이 해요.", "en": "Usually not — people shake hands on first meeting.", "ok": true },
+   { "tok": "请/qǐng 先/xiān 下/xià 后/hòu 上/shàng 。/", "ko": "먼저 내리고 타세요.", "en": "Let people off first.", "ok": false } ] },
+  { "sp": "外国朋友", "tok": "每/měi 个/ge 国家/guójiā 的/de 习俗/xísú 真/zhēn 不/bù 一样/yíyàng 。/", "ko": "나라마다 풍습이 정말 다르네요.", "en": "Customs really differ by country." },
+  { "choose": [
+   { "tok": "对/duì ， 所以/suǒyǐ 我们/wǒmen 要/yào 互相/hùxiāng 尊重/zūnzhòng 。/", "ko": "맞아요, 그래서 서로 존중해야 해요.", "en": "Right — so we should respect each other.", "ok": true },
+   { "tok": "图书馆/túshūguǎn 不/bù 允许/yǔnxǔ 吃/chī 东西/dōngxi 。/", "ko": "도서관에선 음식 금지예요.", "en": "No eating in the library.", "ok": false } ] } ] }
+]

@@ -1,0 +1,262 @@
+[
+ {
+  "title": {
+   "ko": "값 묻기",
+   "en": "Asking the price"
+  },
+  "steps": [
+   {
+    "sp": "店员",
+    "tok": "这/zhè 个/gè 多少/duōshǎo 钱/qián ？/",
+    "ko": "이건 얼마예요?",
+    "en": "How much is this?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "一/yī 块/kuài 钱/qián ， 很/hěn 便宜/piányi 。/",
+      "ko": "1위안이고 아주 싸요.",
+      "en": "One yuan, very cheap.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 很/hěn 累/lèi 。/",
+      "ko": "나 피곤해요.",
+      "en": "I am tired.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "店员",
+    "tok": "一共/yígòng 五/wǔ 块/kuài 。/",
+    "ko": "모두 5위안이에요.",
+    "en": "Five yuan in total."
+   },
+   {
+    "choose": [
+     {
+      "tok": "好/hǎo 的/de ， 给/gěi 你/nǐ 。/",
+      "ko": "네, 여기 있어요.",
+      "en": "OK, here you are.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 不/bù 喝/hē 水/shuǐ 。/",
+      "ko": "저는 물을 안 마셔요.",
+      "en": "I don't drink water.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": {
+   "ko": "결제 방법 고르기",
+   "en": "Choosing how to pay"
+  },
+  "steps": [
+   {
+    "sp": "店员",
+    "tok": "你/nǐ 怎么/zěnme 付/fù 钱/qián ？/",
+    "ko": "어떻게 결제하시겠어요?",
+    "en": "How would you like to pay?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "我/wǒ 刷卡/shuākǎ 。/",
+      "ko": "카드로 할게요.",
+      "en": "I will pay by card.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 很/hěn 累/lèi 。/",
+      "ko": "나 피곤해요.",
+      "en": "I am tired.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "店员",
+    "tok": "请/qǐng 等/děng 一下/yíxià 。/",
+    "ko": "잠시만 기다려 주세요.",
+    "en": "Please wait a moment."
+   },
+   {
+    "choose": [
+     {
+      "tok": "好/hǎo 的/de ， 谢谢/xièxie 。/",
+      "ko": "네, 감사합니다.",
+      "en": "OK, thank you.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 不/bù 喝/hē 水/shuǐ 。/",
+      "ko": "저는 물을 안 마셔요.",
+      "en": "I don't drink water.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": {
+   "ko": "잔돈 받기",
+   "en": "Receiving change"
+  },
+  "steps": [
+   {
+    "sp": "店员",
+    "tok": "找/zhǎo 你/nǐ 零钱/língqián 。/",
+    "ko": "잔돈 드릴게요.",
+    "en": "Here is your change."
+   },
+   {
+    "choose": [
+     {
+      "tok": "谢谢/xièxie ！/ 我/wǒ 的/de 钱/qián 够/gòu 了/le 。/",
+      "ko": "고마워요! 돈이 충분해요.",
+      "en": "Thank you! I have enough money.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 很/hěn 累/lèi 。/",
+      "ko": "나 피곤해요.",
+      "en": "I am tired.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "店员",
+    "tok": "请/qǐng 收/shōu 好/hǎo 。/",
+    "ko": "잘 챙기세요.",
+    "en": "Please take it."
+   },
+   {
+    "choose": [
+     {
+      "tok": "好/hǎo 的/de ， 再见/zàijiàn 。/",
+      "ko": "네, 안녕히 계세요.",
+      "en": "OK, goodbye.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 不/bù 喝/hē 水/shuǐ 。/",
+      "ko": "저는 물을 안 마셔요.",
+      "en": "I don't drink water.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": {
+   "ko": "가격 비교하기",
+   "en": "Comparing prices"
+  },
+  "steps": [
+   {
+    "sp": "朋友",
+    "tok": "这/zhè 个/gè 太/tài 贵/guì 了/le 。/",
+    "ko": "이거 너무 비싸요.",
+    "en": "This is too expensive."
+   },
+   {
+    "choose": [
+     {
+      "tok": "那/nà 个/gè 便宜/piányi 一点/yìdiǎn 。/",
+      "ko": "그건 좀 싸요.",
+      "en": "That one is a bit cheaper.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 很/hěn 累/lèi 。/",
+      "ko": "나 피곤해요.",
+      "en": "I am tired.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "朋友",
+    "tok": "你/nǐ 经常/jīngcháng 买/mǎi 这/zhè 个/gè 吗/ma ？/",
+    "ko": "이거 자주 사요?",
+    "en": "Do you often buy this?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "有时候/yǒushíhou 买/mǎi ， 最近/zuìjìn 不/bù 买/mǎi 了/le 。/",
+      "ko": "가끔 사는데 요즘은 안 사요.",
+      "en": "Sometimes, but not lately.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 不/bù 喝/hē 水/shuǐ 。/",
+      "ko": "저는 물을 안 마셔요.",
+      "en": "I don't drink water.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": {
+   "ko": "예전 습관 말하기",
+   "en": "Talking about past habits"
+  },
+  "steps": [
+   {
+    "sp": "朋友",
+    "tok": "以前/yǐqián 你/nǐ 做/zuò 饭/fàn 吗/ma ？/",
+    "ko": "예전에 요리했어요?",
+    "en": "Did you cook before?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "以前/yǐqián 经常/jīngcháng 做/zuò 。/",
+      "ko": "예전엔 자주 했어요.",
+      "en": "I often did before.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 很/hěn 累/lèi 。/",
+      "ko": "나 피곤해요.",
+      "en": "I am tired.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "朋友",
+    "tok": "现在/xiànzài 怎么样/zěnmeyàng ？/",
+    "ko": "지금은 어때요?",
+    "en": "How about now?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "现在/xiànzài 不/bù 太/tài 做/zuò 了/le 。/",
+      "ko": "지금은 별로 안 해요.",
+      "en": "Not much now.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 不/bù 喝/hē 水/shuǐ 。/",
+      "ko": "저는 물을 안 마셔요.",
+      "en": "I don't drink water.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ }
+]

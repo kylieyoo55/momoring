@@ -1,0 +1,47 @@
+[
+ { "title": { "ko": "살 빠졌네!", "en": "You lost weight!" }, "steps": [
+  { "sp": "朋友", "tok": "你/nǐ 瘦/shòu 了/le ！/", "ko": "너 살 빠졌다!", "en": "You've lost weight!" },
+  { "choose": [
+   { "tok": "是/shì 吗/ma ？ 谢谢/xièxie ！/", "ko": "그래? 고마워!", "en": "Really? Thanks!", "ok": true },
+   { "tok": "我/wǒ 比/bǐ 你/nǐ 高/gāo 。/", "ko": "내가 너보다 키가 커.", "en": "I'm taller than you.", "ok": false } ] },
+  { "sp": "朋友", "tok": "你/nǐ 比/bǐ 以前/yǐqián 瘦/shòu 多/duō 了/le 。/", "ko": "예전보다 훨씬 말랐어.", "en": "You're much thinner than before." },
+  { "choose": [
+   { "tok": "我/wǒ 每天/měitiān 跑步/pǎobù 。/", "ko": "매일 달리기를 해.", "en": "I run every day.", "ok": true },
+   { "tok": "今天/jīntiān 比/bǐ 昨天/zuótiān 更/gèng 冷/lěng 。/", "ko": "오늘이 어제보다 더 추워.", "en": "Today is colder than yesterday.", "ok": false } ] } ] },
+ { "title": { "ko": "어느 게 더 싸요?", "en": "Which is cheaper?" }, "steps": [
+  { "sp": "店员", "tok": "你/nǐ 选择/xuǎnzé 哪个/nǎge ？/", "ko": "어느 걸 고르실래요?", "en": "Which one will you choose?" },
+  { "choose": [
+   { "tok": "哪个/nǎge 更/gèng 便宜/piányi ？/", "ko": "어느 게 더 싸요?", "en": "Which one is cheaper?", "ok": true },
+   { "tok": "我/wǒ 瘦/shòu 了/le 。/", "ko": "저 살 빠졌어요.", "en": "I've lost weight.", "ok": false } ] },
+  { "sp": "店员", "tok": "价格/jiàgé 差不多/chàbuduō ， 这个/zhège 质量/zhìliàng 更/gèng 好/hǎo 。/", "ko": "가격은 비슷한데 이게 품질이 더 좋아요.", "en": "The prices are about the same, but this one's quality is better." },
+  { "choose": [
+   { "tok": "那/nà 我/wǒ 要/yào 这个/zhège 。/", "ko": "그럼 이걸로 할게요.", "en": "Then I'll take this one.", "ok": true },
+   { "tok": "这儿/zhèr 特别/tèbié 热闹/rènao 。/", "ko": "여기는 아주 북적여요.", "en": "It's really lively here.", "ok": false } ] } ] },
+ { "title": { "ko": "서울이 좋아, 베이징이 좋아?", "en": "Seoul or Beijing?" }, "steps": [
+  { "sp": "朋友", "tok": "你/nǐ 喜欢/xǐhuan 哪个/nǎge 城市/chéngshì ？/", "ko": "어느 도시가 좋아?", "en": "Which city do you like?" },
+  { "choose": [
+   { "tok": "我/wǒ 更/gèng 喜欢/xǐhuan 北京/Běijīng 。/", "ko": "나는 베이징이 더 좋아.", "en": "I like Beijing more.", "ok": true },
+   { "tok": "价格/jiàgé 差不多/chàbuduō 。/", "ko": "가격은 비슷해.", "en": "The prices are about the same.", "ok": false } ] },
+  { "sp": "朋友", "tok": "为什么/wèishénme ？/", "ko": "왜?", "en": "Why?" },
+  { "choose": [
+   { "tok": "北京/Běijīng 特别/tèbié 热闹/rènao 。/", "ko": "베이징은 아주 활기차거든.", "en": "Beijing is really lively.", "ok": true },
+   { "tok": "我/wǒ 选择/xuǎnzé 这个/zhège 。/", "ko": "이걸로 고를게.", "en": "I'll choose this one.", "ok": false } ] } ] },
+ { "title": { "ko": "매운 거 좋아해?", "en": "Do you like spicy food?" }, "steps": [
+  { "sp": "朋友", "tok": "你/nǐ 喜欢/xǐhuan 吃/chī 辣/là 的/de 吗/ma ？/", "ko": "매운 거 좋아해?", "en": "Do you like spicy food?" },
+  { "choose": [
+   { "tok": "喜欢/xǐhuan ， 越/yuè 辣/là 越/yuè 好/hǎo ！/", "ko": "좋아해, 매울수록 좋아!", "en": "Yes, the spicier the better!", "ok": true },
+   { "tok": "首尔/Shǒu'ěr 没有/méiyǒu 北京/Běijīng 大/dà 。/", "ko": "서울은 베이징만큼 크지 않아.", "en": "Seoul isn't as big as Beijing.", "ok": false } ] },
+  { "sp": "朋友", "tok": "这个/zhège 菜/cài 的/de 味道/wèidao 怎么样/zěnmeyàng ？/", "ko": "이 요리 맛 어때?", "en": "How does this dish taste?" },
+  { "choose": [
+   { "tok": "非常/fēicháng 好吃/hǎochī ！/", "ko": "정말 맛있어!", "en": "Really delicious!", "ok": true },
+   { "tok": "你/nǐ 瘦/shòu 了/le 。/", "ko": "너 살 빠졌네.", "en": "You've lost weight.", "ok": false } ] } ] },
+ { "title": { "ko": "우리 문화는 달라", "en": "Our cultures differ" }, "steps": [
+  { "sp": "朋友", "tok": "韩国/Hánguó 和/hé 中国/Zhōngguó 的/de 文化/wénhuà 一样/yíyàng 吗/ma ？/", "ko": "한국이랑 중국 문화는 같아?", "en": "Are Korean and Chinese cultures the same?" },
+  { "choose": [
+   { "tok": "不/bù 一样/yíyàng ， 习惯/xíguàn 不同/bùtóng 。/", "ko": "달라, 습관이 달라.", "en": "Not the same, the customs differ.", "ok": true },
+   { "tok": "这个/zhège 比/bǐ 那个/nàge 便宜/piányi 。/", "ko": "이게 저것보다 싸.", "en": "This is cheaper than that.", "ok": false } ] },
+  { "sp": "朋友", "tok": "你/nǐ 喜欢/xǐhuan 不同/bùtóng 的/de 文化/wénhuà 吗/ma ？/", "ko": "다른 문화 좋아해?", "en": "Do you like different cultures?" },
+  { "choose": [
+   { "tok": "非常/fēicháng 喜欢/xǐhuan 。/", "ko": "아주 좋아해.", "en": "I really like them.", "ok": true },
+   { "tok": "天气/tiānqì 越来越/yuèláiyuè 冷/lěng 。/", "ko": "날씨가 점점 추워져.", "en": "It's getting colder.", "ok": false } ] } ] }
+]

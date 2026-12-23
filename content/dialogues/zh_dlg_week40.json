@@ -1,0 +1,47 @@
+[
+ { "title": { "ko": "은행 가는 길", "en": "On the way to the bank" }, "steps": [
+  { "sp": "朋友", "tok": "你/nǐ 去/qù 哪儿/nǎr ？/", "ko": "어디 가?", "en": "Where are you going?" },
+  { "choose": [
+   { "tok": "我/wǒ 去/qù 银行/yínháng 换/huàn 钱/qián 。/", "ko": "은행에 환전하러 가.", "en": "I'm going to the bank to change money.", "ok": true },
+   { "tok": "我/wǒ 没有/méiyǒu 零钱/língqián 。/", "ko": "잔돈이 없어.", "en": "I don't have small change.", "ok": false } ] },
+  { "sp": "朋友", "tok": "银行/yínháng 几点/jǐdiǎn 开门/kāimén ？/", "ko": "은행 몇 시에 열어?", "en": "What time does the bank open?" },
+  { "choose": [
+   { "tok": "十点/shídiǎn 开门/kāimén 。/", "ko": "10시에 열어.", "en": "It opens at ten.", "ok": true },
+   { "tok": "请/qǐng 在/zài 这儿/zhèr 签名/qiānmíng 。/", "ko": "여기에 서명해 주세요.", "en": "Please sign here.", "ok": false } ] } ] },
+ { "title": { "ko": "환전 창구", "en": "The exchange counter" }, "steps": [
+  { "sp": "银行职员", "tok": "你/nǐ 要/yào 换/huàn 什么/shénme 钱/qián ？/", "ko": "어떤 돈으로 바꾸시겠어요?", "en": "Which currency would you like?" },
+  { "choose": [
+   { "tok": "我/wǒ 要/yào 换/huàn 人民币/rénmínbì 。/", "ko": "인민폐로 바꿀게요.", "en": "I'd like renminbi.", "ok": true },
+   { "tok": "我/wǒ 要/yào 取/qǔ 钱/qián 。/", "ko": "돈을 찾을 거예요.", "en": "I want to withdraw money.", "ok": false } ] },
+  { "sp": "银行职员", "tok": "请/qǐng 在/zài 这儿/zhèr 签名/qiānmíng 。/", "ko": "여기에 서명해 주세요.", "en": "Please sign here." },
+  { "choose": [
+   { "tok": "好/hǎo 的/de 。/", "ko": "네.", "en": "OK.", "ok": true },
+   { "tok": "我/wǒ 没有/méiyǒu 现金/xiànjīn 。/", "ko": "현금이 없어요.", "en": "I don't have cash.", "ok": false } ] } ] },
+ { "title": { "ko": "카드로 결제하기", "en": "Paying by card" }, "steps": [
+  { "sp": "店员", "tok": "现金/xiànjīn 还是/háishi 刷卡/shuākǎ ？/", "ko": "현금이에요, 카드예요?", "en": "Cash or card?" },
+  { "choose": [
+   { "tok": "刷卡/shuākǎ ， 可以/kěyǐ 吗/ma ？/", "ko": "카드요, 돼요?", "en": "Card, is that OK?", "ok": true },
+   { "tok": "取款机/qǔkuǎnjī 在/zài 那儿/nàr 。/", "ko": "ATM은 저기 있어요.", "en": "The ATM is over there.", "ok": false } ] },
+  { "sp": "店员", "tok": "可以/kěyǐ ， 请/qǐng 给/gěi 我/wǒ 你/nǐ 的/de 卡/kǎ 。/", "ko": "돼요, 카드 주세요.", "en": "Sure, your card please." },
+  { "choose": [
+   { "tok": "给/gěi 你/nǐ 。/", "ko": "여기요.", "en": "Here you go.", "ok": true },
+   { "tok": "我/wǒ 从/cóng 首尔/Shǒu'ěr 来/lái 。/", "ko": "서울에서 왔어요.", "en": "I came from Seoul.", "ok": false } ] } ] },
+ { "title": { "ko": "ATM 찾기", "en": "Finding an ATM" }, "steps": [
+  { "sp": "朋友", "tok": "你/nǐ 要/yào 取/qǔ 钱/qián 还是/háishi 存/cún 钱/qián ？/", "ko": "돈 찾을 거야, 넣을 거야?", "en": "Withdraw or deposit?" },
+  { "choose": [
+   { "tok": "我/wǒ 要/yào 取/qǔ 钱/qián 。/", "ko": "돈 찾을 거야.", "en": "I want to withdraw.", "ok": true },
+   { "tok": "我/wǒ 要/yào 换/huàn 韩币/hánbì 。/", "ko": "원화로 바꿀 거야.", "en": "I want to change to Korean won.", "ok": false } ] },
+  { "sp": "朋友", "tok": "你/nǐ 知道/zhīdào 取款机/qǔkuǎnjī 在/zài 哪儿/nǎr 吗/ma ？/", "ko": "ATM 어디 있는지 알아?", "en": "Do you know where the ATM is?" },
+  { "choose": [
+   { "tok": "在/zài 银行/yínháng 旁边/pángbiān 。/", "ko": "은행 옆에 있어.", "en": "It's next to the bank.", "ok": true },
+   { "tok": "我/wǒ 忘/wàng 了/le 密码/mìmǎ 。/", "ko": "비밀번호를 잊어버렸어.", "en": "I forgot my PIN.", "ok": false } ] } ] },
+ { "title": { "ko": "가게에서 계산하기", "en": "Paying at a shop" }, "steps": [
+  { "sp": "店员", "tok": "一共/yígòng 五十/wǔshí 块/kuài 。/", "ko": "모두 50위안이에요.", "en": "That's fifty yuan in total." },
+  { "choose": [
+   { "tok": "这/zhè 是/shì 一百/yìbǎi 块/kuài 。/", "ko": "100위안 여기요.", "en": "Here's one hundred yuan.", "ok": true },
+   { "tok": "我/wǒ 要/yào 存/cún 钱/qián 。/", "ko": "돈을 맡기고 싶어요.", "en": "I want to deposit money.", "ok": false } ] },
+  { "sp": "店员", "tok": "找/zhǎo 你/nǐ 五十/wǔshí 块/kuài 。/", "ko": "50위안 거슬러 드릴게요.", "en": "Here is fifty yuan change." },
+  { "choose": [
+   { "tok": "谢谢/xièxie ， 请/qǐng 给/gěi 我/wǒ 收据/shōujù 。/", "ko": "고마워요, 영수증 주세요.", "en": "Thanks, a receipt please.", "ok": true },
+   { "tok": "我/wǒ 有/yǒu 一百/yìbǎi 美元/měiyuán 。/", "ko": "100달러 있어요.", "en": "I have one hundred dollars.", "ok": false } ] } ] }
+]

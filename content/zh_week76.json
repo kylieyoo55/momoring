@@ -1,0 +1,6502 @@
+{
+ "meta": {
+  "app": "Momoring",
+  "language": "zh",
+  "scope": "week 76",
+  "version": "2026-12-23",
+  "nativeLanguages": [
+   "ko",
+   "en"
+  ],
+  "tracks": [
+   "exam",
+   "conversation"
+  ],
+  "rules": {
+   "romanizationUnderEveryChineseItem": true,
+   "maxShadowingSentencesPerDay": 10,
+   "speechRecognition": false,
+   "minutesPerDay": 120,
+   "answerChecking": "on-device (option index, block order)"
+  }
+ },
+ "words": {
+  "zh-w76d1-1": {
+   "id": "zh-w76d1-1",
+   "hanzi": "天气预报",
+   "pinyin": "tiānqìyùbào",
+   "meaning": {
+    "ko": "일기예보",
+    "en": "weather forecast"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 76,
+   "day": 1
+  },
+  "zh-w76d1-2": {
+   "id": "zh-w76d1-2",
+   "hanzi": "气温",
+   "pinyin": "qìwēn",
+   "meaning": {
+    "ko": "기온",
+    "en": "temperature"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 76,
+   "day": 1
+  },
+  "zh-w76d1-3": {
+   "id": "zh-w76d1-3",
+   "hanzi": "零下",
+   "pinyin": "língxià",
+   "meaning": {
+    "ko": "영하",
+    "en": "below zero"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 76,
+   "day": 1
+  },
+  "zh-w76d1-4": {
+   "id": "zh-w76d1-4",
+   "hanzi": "结冰",
+   "pinyin": "jiébīng",
+   "meaning": {
+    "ko": "얼다",
+    "en": "freeze"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 76,
+   "day": 1
+  },
+  "zh-w76d2-1": {
+   "id": "zh-w76d2-1",
+   "hanzi": "刮风",
+   "pinyin": "guāfēng",
+   "meaning": {
+    "ko": "바람이 불다",
+    "en": "be windy"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 76,
+   "day": 2
+  },
+  "zh-w76d2-2": {
+   "id": "zh-w76d2-2",
+   "hanzi": "打雷",
+   "pinyin": "dǎléi",
+   "meaning": {
+    "ko": "천둥 치다",
+    "en": "thunder"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 76,
+   "day": 2
+  },
+  "zh-w76d2-3": {
+   "id": "zh-w76d2-3",
+   "hanzi": "闪电",
+   "pinyin": "shǎndiàn",
+   "meaning": {
+    "ko": "번개",
+    "en": "lightning"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 76,
+   "day": 2
+  },
+  "zh-w76d2-4": {
+   "id": "zh-w76d2-4",
+   "hanzi": "暴雨",
+   "pinyin": "bàoyǔ",
+   "meaning": {
+    "ko": "폭우",
+    "en": "rainstorm"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 76,
+   "day": 2
+  },
+  "zh-w76d3-1": {
+   "id": "zh-w76d3-1",
+   "hanzi": "台风",
+   "pinyin": "táifēng",
+   "meaning": {
+    "ko": "태풍",
+    "en": "typhoon"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 76,
+   "day": 3
+  },
+  "zh-w76d3-2": {
+   "id": "zh-w76d3-2",
+   "hanzi": "停课",
+   "pinyin": "tíngkè",
+   "meaning": {
+    "ko": "휴교하다",
+    "en": "cancel classes"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 76,
+   "day": 3
+  },
+  "zh-w76d3-3": {
+   "id": "zh-w76d3-3",
+   "hanzi": "危险",
+   "pinyin": "wēixiǎn",
+   "meaning": {
+    "ko": "위험하다",
+    "en": "dangerous"
+   },
+   "pos": "adj",
+   "image": "",
+   "hsk": 1,
+   "week": 76,
+   "day": 3
+  },
+  "zh-w76d3-4": {
+   "id": "zh-w76d3-4",
+   "hanzi": "躲",
+   "pinyin": "duǒ",
+   "meaning": {
+    "ko": "피하다, 숨다",
+    "en": "hide, shelter"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 76,
+   "day": 3
+  },
+  "zh-w76d4-1": {
+   "id": "zh-w76d4-1",
+   "hanzi": "地震",
+   "pinyin": "dìzhèn",
+   "meaning": {
+    "ko": "지진",
+    "en": "earthquake"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 76,
+   "day": 4
+  },
+  "zh-w76d4-2": {
+   "id": "zh-w76d4-2",
+   "hanzi": "洪水",
+   "pinyin": "hóngshuǐ",
+   "meaning": {
+    "ko": "홍수",
+    "en": "flood"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 76,
+   "day": 4
+  },
+  "zh-w76d4-3": {
+   "id": "zh-w76d4-3",
+   "hanzi": "受伤",
+   "pinyin": "shòushāng",
+   "meaning": {
+    "ko": "다치다",
+    "en": "get hurt"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 76,
+   "day": 4
+  },
+  "zh-w76d4-4": {
+   "id": "zh-w76d4-4",
+   "hanzi": "救",
+   "pinyin": "jiù",
+   "meaning": {
+    "ko": "구하다",
+    "en": "rescue, save"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 76,
+   "day": 4
+  },
+  "zh-w76d5-1": {
+   "id": "zh-w76d5-1",
+   "hanzi": "炎热",
+   "pinyin": "yánrè",
+   "meaning": {
+    "ko": "무덥다",
+    "en": "scorching"
+   },
+   "pos": "adj",
+   "image": "",
+   "hsk": 1,
+   "week": 76,
+   "day": 5
+  },
+  "zh-w76d5-2": {
+   "id": "zh-w76d5-2",
+   "hanzi": "寒冷",
+   "pinyin": "hánlěng",
+   "meaning": {
+    "ko": "춥다, 한랭하다",
+    "en": "freezing cold"
+   },
+   "pos": "adj",
+   "image": "",
+   "hsk": 1,
+   "week": 76,
+   "day": 5
+  },
+  "zh-w76d5-3": {
+   "id": "zh-w76d5-3",
+   "hanzi": "中暑",
+   "pinyin": "zhòngshǔ",
+   "meaning": {
+    "ko": "더위 먹다",
+    "en": "get heatstroke"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 76,
+   "day": 5
+  },
+  "zh-w76d5-4": {
+   "id": "zh-w76d5-4",
+   "hanzi": "着凉",
+   "pinyin": "zháoliáng",
+   "meaning": {
+    "ko": "감기 들다, 한기 들다",
+    "en": "catch a chill"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 76,
+   "day": 5
+  }
+ },
+ "sentences": {
+  "zh-s76d1-1": {
+   "id": "zh-s76d1-1",
+   "tokens": [
+    {
+     "t": "天气预报",
+     "p": "tiānqìyùbào"
+    },
+    {
+     "t": "说",
+     "p": "shuō"
+    },
+    {
+     "t": "明天",
+     "p": "míngtiān"
+    },
+    {
+     "t": "下雪",
+     "p": "xiàxuě"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "天气预报说明天下雪。",
+   "pinyin": "Tiānqìyùbào shuō míngtiān xiàxuě.",
+   "meaning": {
+    "ko": "일기예보에서 내일 눈이 온대요.",
+    "en": "The forecast says it'll snow tomorrow."
+   },
+   "week": 76,
+   "day": 1
+  },
+  "zh-s76d1-2": {
+   "id": "zh-s76d1-2",
+   "tokens": [
+    {
+     "t": "今天",
+     "p": "jīntiān"
+    },
+    {
+     "t": "气温",
+     "p": "qìwēn"
+    },
+    {
+     "t": "是",
+     "p": "shì"
+    },
+    {
+     "t": "多少",
+     "p": "duōshao"
+    },
+    {
+     "t": "度",
+     "p": "dù"
+    },
+    {
+     "t": "？",
+     "p": ""
+    }
+   ],
+   "hanzi": "今天气温是多少度？",
+   "pinyin": "Jīntiān qìwēn shì duōshao dù?",
+   "meaning": {
+    "ko": "오늘 기온이 몇 도예요?",
+    "en": "What's the temperature today?"
+   },
+   "week": 76,
+   "day": 1
+  },
+  "zh-s76d1-3": {
+   "id": "zh-s76d1-3",
+   "tokens": [
+    {
+     "t": "北京",
+     "p": "Běijīng"
+    },
+    {
+     "t": "的",
+     "p": "de"
+    },
+    {
+     "t": "冬天",
+     "p": "dōngtiān"
+    },
+    {
+     "t": "常常",
+     "p": "chángcháng"
+    },
+    {
+     "t": "零下",
+     "p": "língxià"
+    },
+    {
+     "t": "十",
+     "p": "shí"
+    },
+    {
+     "t": "度",
+     "p": "dù"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "北京的冬天常常零下十度。",
+   "pinyin": "Běijīng de dōngtiān chángcháng língxià shí dù.",
+   "meaning": {
+    "ko": "베이징 겨울은 자주 영하 10도예요.",
+    "en": "Beijing winters are often minus ten."
+   },
+   "week": 76,
+   "day": 1
+  },
+  "zh-s76d1-4": {
+   "id": "zh-s76d1-4",
+   "tokens": [
+    {
+     "t": "太",
+     "p": "tài"
+    },
+    {
+     "t": "冷",
+     "p": "lěng"
+    },
+    {
+     "t": "了",
+     "p": "le"
+    },
+    {
+     "t": "，",
+     "p": ""
+    },
+    {
+     "t": "湖",
+     "p": "hú"
+    },
+    {
+     "t": "上",
+     "p": "shang"
+    },
+    {
+     "t": "结冰",
+     "p": "jiébīng"
+    },
+    {
+     "t": "了",
+     "p": "le"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "太冷了，湖上结冰了。",
+   "pinyin": "Tài lěng le, hú shang jiébīng le.",
+   "meaning": {
+    "ko": "너무 추워서 호수가 얼었어요.",
+    "en": "It's so cold the lake has frozen."
+   },
+   "week": 76,
+   "day": 1
+  },
+  "zh-s76d2-1": {
+   "id": "zh-s76d2-1",
+   "tokens": [
+    {
+     "t": "外面",
+     "p": "wàimiàn"
+    },
+    {
+     "t": "刮",
+     "p": "guā"
+    },
+    {
+     "t": "起",
+     "p": "qǐ"
+    },
+    {
+     "t": "风",
+     "p": "fēng"
+    },
+    {
+     "t": "来",
+     "p": "lái"
+    },
+    {
+     "t": "了",
+     "p": "le"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "外面刮起风来了。",
+   "pinyin": "Wàimiàn guā qǐ fēng lái le.",
+   "meaning": {
+    "ko": "밖에 바람이 불기 시작했어요.",
+    "en": "It's started getting windy outside."
+   },
+   "week": 76,
+   "day": 2
+  },
+  "zh-s76d2-2": {
+   "id": "zh-s76d2-2",
+   "tokens": [
+    {
+     "t": "打雷",
+     "p": "dǎléi"
+    },
+    {
+     "t": "了",
+     "p": "le"
+    },
+    {
+     "t": "，",
+     "p": ""
+    },
+    {
+     "t": "孩子",
+     "p": "háizi"
+    },
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "害怕",
+     "p": "hàipà"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "打雷了，孩子很害怕。",
+   "pinyin": "Dǎléi le, háizi hěn hàipà.",
+   "meaning": {
+    "ko": "천둥이 쳐서 아이가 무서워해요.",
+    "en": "It's thundering, and the child is scared."
+   },
+   "week": 76,
+   "day": 2
+  },
+  "zh-s76d2-3": {
+   "id": "zh-s76d2-3",
+   "tokens": [
+    {
+     "t": "你",
+     "p": "nǐ"
+    },
+    {
+     "t": "看",
+     "p": "kàn"
+    },
+    {
+     "t": "，",
+     "p": ""
+    },
+    {
+     "t": "天上",
+     "p": "tiānshang"
+    },
+    {
+     "t": "有",
+     "p": "yǒu"
+    },
+    {
+     "t": "闪电",
+     "p": "shǎndiàn"
+    },
+    {
+     "t": "！",
+     "p": ""
+    }
+   ],
+   "hanzi": "你看，天上有闪电！",
+   "pinyin": "Nǐ kàn, tiānshang yǒu shǎndiàn!",
+   "meaning": {
+    "ko": "봐, 하늘에 번개가 쳐!",
+    "en": "Look, lightning in the sky!"
+   },
+   "week": 76,
+   "day": 2
+  },
+  "zh-s76d2-4": {
+   "id": "zh-s76d2-4",
+   "tokens": [
+    {
+     "t": "下",
+     "p": "xià"
+    },
+    {
+     "t": "暴雨",
+     "p": "bàoyǔ"
+    },
+    {
+     "t": "的",
+     "p": "de"
+    },
+    {
+     "t": "时候",
+     "p": "shíhou"
+    },
+    {
+     "t": "别",
+     "p": "bié"
+    },
+    {
+     "t": "出门",
+     "p": "chūmén"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "下暴雨的时候别出门。",
+   "pinyin": "Xià bàoyǔ de shíhou bié chūmén.",
+   "meaning": {
+    "ko": "폭우가 올 때는 외출하지 마세요.",
+    "en": "Don't go out in a rainstorm."
+   },
+   "week": 76,
+   "day": 2
+  },
+  "zh-s76d3-1": {
+   "id": "zh-s76d3-1",
+   "tokens": [
+    {
+     "t": "听说",
+     "p": "tīngshuō"
+    },
+    {
+     "t": "明天",
+     "p": "míngtiān"
+    },
+    {
+     "t": "有",
+     "p": "yǒu"
+    },
+    {
+     "t": "台风",
+     "p": "táifēng"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "听说明天有台风。",
+   "pinyin": "Tīngshuō míngtiān yǒu táifēng.",
+   "meaning": {
+    "ko": "내일 태풍이 온대요.",
+    "en": "I hear there's a typhoon tomorrow."
+   },
+   "week": 76,
+   "day": 3
+  },
+  "zh-s76d3-2": {
+   "id": "zh-s76d3-2",
+   "tokens": [
+    {
+     "t": "因为",
+     "p": "yīnwèi"
+    },
+    {
+     "t": "台风",
+     "p": "táifēng"
+    },
+    {
+     "t": "，",
+     "p": ""
+    },
+    {
+     "t": "学校",
+     "p": "xuéxiào"
+    },
+    {
+     "t": "停课",
+     "p": "tíngkè"
+    },
+    {
+     "t": "了",
+     "p": "le"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "因为台风，学校停课了。",
+   "pinyin": "Yīnwèi táifēng, xuéxiào tíngkè le.",
+   "meaning": {
+    "ko": "태풍 때문에 학교가 휴교했어요.",
+    "en": "School's cancelled because of the typhoon."
+   },
+   "week": 76,
+   "day": 3
+  },
+  "zh-s76d3-3": {
+   "id": "zh-s76d3-3",
+   "tokens": [
+    {
+     "t": "台风",
+     "p": "táifēng"
+    },
+    {
+     "t": "天",
+     "p": "tiān"
+    },
+    {
+     "t": "出门",
+     "p": "chūmén"
+    },
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "危险",
+     "p": "wēixiǎn"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "台风天出门很危险。",
+   "pinyin": "Táifēng tiān chūmén hěn wēixiǎn.",
+   "meaning": {
+    "ko": "태풍 부는 날 외출하면 위험해요.",
+    "en": "Going out in a typhoon is dangerous."
+   },
+   "week": 76,
+   "day": 3
+  },
+  "zh-s76d3-4": {
+   "id": "zh-s76d3-4",
+   "tokens": [
+    {
+     "t": "下雨",
+     "p": "xiàyǔ"
+    },
+    {
+     "t": "了",
+     "p": "le"
+    },
+    {
+     "t": "，",
+     "p": ""
+    },
+    {
+     "t": "我们",
+     "p": "wǒmen"
+    },
+    {
+     "t": "先",
+     "p": "xiān"
+    },
+    {
+     "t": "去",
+     "p": "qù"
+    },
+    {
+     "t": "商店",
+     "p": "shāngdiàn"
+    },
+    {
+     "t": "里",
+     "p": "li"
+    },
+    {
+     "t": "躲",
+     "p": "duǒ"
+    },
+    {
+     "t": "一下",
+     "p": "yíxià"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "下雨了，我们先去商店里躲一下。",
+   "pinyin": "Xiàyǔ le, wǒmen xiān qù shāngdiàn li duǒ yíxià.",
+   "meaning": {
+    "ko": "비가 오니까 먼저 가게 안에서 좀 피해요.",
+    "en": "It's raining — let's shelter in the shop for a bit."
+   },
+   "week": 76,
+   "day": 3
+  },
+  "zh-s76d4-1": {
+   "id": "zh-s76d4-1",
+   "tokens": [
+    {
+     "t": "昨天",
+     "p": "zuótiān"
+    },
+    {
+     "t": "晚上",
+     "p": "wǎnshang"
+    },
+    {
+     "t": "有",
+     "p": "yǒu"
+    },
+    {
+     "t": "一",
+     "p": "yí"
+    },
+    {
+     "t": "次",
+     "p": "cì"
+    },
+    {
+     "t": "小",
+     "p": "xiǎo"
+    },
+    {
+     "t": "地震",
+     "p": "dìzhèn"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "昨天晚上有一次小地震。",
+   "pinyin": "Zuótiān wǎnshang yǒu yí cì xiǎo dìzhèn.",
+   "meaning": {
+    "ko": "어젯밤에 작은 지진이 한 번 있었어요.",
+    "en": "There was a small earthquake last night."
+   },
+   "week": 76,
+   "day": 4
+  },
+  "zh-s76d4-2": {
+   "id": "zh-s76d4-2",
+   "tokens": [
+    {
+     "t": "这个",
+     "p": "zhège"
+    },
+    {
+     "t": "地方",
+     "p": "dìfang"
+    },
+    {
+     "t": "发生",
+     "p": "fāshēng"
+    },
+    {
+     "t": "了",
+     "p": "le"
+    },
+    {
+     "t": "洪水",
+     "p": "hóngshuǐ"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "这个地方发生了洪水。",
+   "pinyin": "Zhège dìfang fāshēng le hóngshuǐ.",
+   "meaning": {
+    "ko": "이 지역에 홍수가 났어요.",
+    "en": "This area has been flooded."
+   },
+   "week": 76,
+   "day": 4
+  },
+  "zh-s76d4-3": {
+   "id": "zh-s76d4-3",
+   "tokens": [
+    {
+     "t": "还好",
+     "p": "háihǎo"
+    },
+    {
+     "t": "，",
+     "p": ""
+    },
+    {
+     "t": "没有",
+     "p": "méiyǒu"
+    },
+    {
+     "t": "人",
+     "p": "rén"
+    },
+    {
+     "t": "受伤",
+     "p": "shòushāng"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "还好，没有人受伤。",
+   "pinyin": "Háihǎo, méiyǒu rén shòushāng.",
+   "meaning": {
+    "ko": "다행히 다친 사람은 없어요.",
+    "en": "Luckily, nobody was hurt."
+   },
+   "week": 76,
+   "day": 4
+  },
+  "zh-s76d4-4": {
+   "id": "zh-s76d4-4",
+   "tokens": [
+    {
+     "t": "警察",
+     "p": "jǐngchá"
+    },
+    {
+     "t": "救",
+     "p": "jiù"
+    },
+    {
+     "t": "了",
+     "p": "le"
+    },
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "多",
+     "p": "duō"
+    },
+    {
+     "t": "人",
+     "p": "rén"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "警察救了很多人。",
+   "pinyin": "Jǐngchá jiù le hěn duō rén.",
+   "meaning": {
+    "ko": "경찰이 많은 사람을 구했어요.",
+    "en": "The police rescued many people."
+   },
+   "week": 76,
+   "day": 4
+  },
+  "zh-s76d5-1": {
+   "id": "zh-s76d5-1",
+   "tokens": [
+    {
+     "t": "这儿",
+     "p": "zhèr"
+    },
+    {
+     "t": "的",
+     "p": "de"
+    },
+    {
+     "t": "夏天",
+     "p": "xiàtiān"
+    },
+    {
+     "t": "非常",
+     "p": "fēicháng"
+    },
+    {
+     "t": "炎热",
+     "p": "yánrè"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "这儿的夏天非常炎热。",
+   "pinyin": "Zhèr de xiàtiān fēicháng yánrè.",
+   "meaning": {
+    "ko": "여기 여름은 아주 무더워요.",
+    "en": "Summers here are scorching."
+   },
+   "week": 76,
+   "day": 5
+  },
+  "zh-s76d5-2": {
+   "id": "zh-s76d5-2",
+   "tokens": [
+    {
+     "t": "北方",
+     "p": "běifāng"
+    },
+    {
+     "t": "的",
+     "p": "de"
+    },
+    {
+     "t": "冬天",
+     "p": "dōngtiān"
+    },
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "寒冷",
+     "p": "hánlěng"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "北方的冬天很寒冷。",
+   "pinyin": "Běifāng de dōngtiān hěn hánlěng.",
+   "meaning": {
+    "ko": "북쪽 지방의 겨울은 아주 추워요.",
+    "en": "Northern winters are freezing."
+   },
+   "week": 76,
+   "day": 5
+  },
+  "zh-s76d5-3": {
+   "id": "zh-s76d5-3",
+   "tokens": [
+    {
+     "t": "天气",
+     "p": "tiānqì"
+    },
+    {
+     "t": "太",
+     "p": "tài"
+    },
+    {
+     "t": "热",
+     "p": "rè"
+    },
+    {
+     "t": "，",
+     "p": ""
+    },
+    {
+     "t": "多",
+     "p": "duō"
+    },
+    {
+     "t": "喝",
+     "p": "hē"
+    },
+    {
+     "t": "水",
+     "p": "shuǐ"
+    },
+    {
+     "t": "，",
+     "p": ""
+    },
+    {
+     "t": "别",
+     "p": "bié"
+    },
+    {
+     "t": "中暑",
+     "p": "zhòngshǔ"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "天气太热，多喝水，别中暑。",
+   "pinyin": "Tiānqì tài rè, duō hē shuǐ, bié zhòngshǔ.",
+   "meaning": {
+    "ko": "날씨가 너무 더우니 물 많이 마시고 더위 먹지 마세요.",
+    "en": "It's so hot — drink lots of water and avoid heatstroke."
+   },
+   "week": 76,
+   "day": 5
+  },
+  "zh-s76d5-4": {
+   "id": "zh-s76d5-4",
+   "tokens": [
+    {
+     "t": "晚上",
+     "p": "wǎnshang"
+    },
+    {
+     "t": "冷",
+     "p": "lěng"
+    },
+    {
+     "t": "，",
+     "p": ""
+    },
+    {
+     "t": "小心",
+     "p": "xiǎoxīn"
+    },
+    {
+     "t": "别",
+     "p": "bié"
+    },
+    {
+     "t": "着凉",
+     "p": "zháoliáng"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "晚上冷，小心别着凉。",
+   "pinyin": "Wǎnshang lěng, xiǎoxīn bié zháoliáng.",
+   "meaning": {
+    "ko": "밤엔 추우니 감기 들지 않게 조심해요.",
+    "en": "It's cold at night — careful not to catch a chill."
+   },
+   "week": 76,
+   "day": 5
+  }
+ },
+ "grammar": {
+  "zh-g76-0": {
+   "week": 76,
+   "text": {
+    "ko": "听说: ~라고 해요 (听说明天有台风). 동사 + 起 + 목적어 + 来: ~하기 시작해요 (刮起风来了). 小心别 + 동사: ~하지 않게 조심해요 (小心别着凉).",
+    "en": "听说: I hear that... (听说明天有台风). Verb + 起 + object + 来: start to... (刮起风来了). 小心别 + verb: careful not to... (小心别着凉)."
+   },
+   "examples": [
+    "zh-s76d3-1",
+    "zh-s76d2-1",
+    "zh-s76d5-4"
+   ]
+  }
+ },
+ "missions": {
+  "zh-m76": {
+   "id": "zh-m76",
+   "title": {
+    "ko": "태풍 오는 날 연락하기",
+    "en": "Checking in during a typhoon"
+   },
+   "steps": [
+    {
+     "speaker": "妈妈",
+     "tokens": [
+      {
+       "t": "听说",
+       "p": "tīngshuō"
+      },
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "那儿",
+       "p": "nàr"
+      },
+      {
+       "t": "有",
+       "p": "yǒu"
+      },
+      {
+       "t": "台风",
+       "p": "táifēng"
+      },
+      {
+       "t": "，",
+       "p": ""
+      },
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "没事",
+       "p": "méishì"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "听说你那儿有台风，你没事吗？",
+     "pinyin": "Tīngshuō nǐ nàr yǒu táifēng, nǐ méishì ma?",
+     "meaning": {
+      "ko": "거기 태풍 온다던데, 괜찮아?",
+      "en": "I hear there's a typhoon there — are you OK?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "没事",
+         "p": "méishì"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "学校",
+         "p": "xuéxiào"
+        },
+        {
+         "t": "停课",
+         "p": "tíngkè"
+        },
+        {
+         "t": "了",
+         "p": "le"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "在",
+         "p": "zài"
+        },
+        {
+         "t": "宿舍",
+         "p": "sùshè"
+        },
+        {
+         "t": "里",
+         "p": "li"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我没事，学校停课了，我在宿舍里。",
+       "pinyin": "Wǒ méishì, xuéxiào tíngkè le, wǒ zài sùshè li.",
+       "meaning": {
+        "ko": "괜찮아, 학교가 휴교해서 기숙사에 있어.",
+        "en": "I'm fine — classes are off and I'm in my dorm."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "湖",
+         "p": "hú"
+        },
+        {
+         "t": "上",
+         "p": "shang"
+        },
+        {
+         "t": "结冰",
+         "p": "jiébīng"
+        },
+        {
+         "t": "了",
+         "p": "le"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "湖上结冰了。",
+       "pinyin": "Hú shang jiébīng le.",
+       "meaning": {
+        "ko": "호수가 얼었어.",
+        "en": "The lake's frozen."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "妈妈",
+     "tokens": [
+      {
+       "t": "外面",
+       "p": "wàimiàn"
+      },
+      {
+       "t": "很",
+       "p": "hěn"
+      },
+      {
+       "t": "危险",
+       "p": "wēixiǎn"
+      },
+      {
+       "t": "，",
+       "p": ""
+      },
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "别",
+       "p": "bié"
+      },
+      {
+       "t": "出门",
+       "p": "chūmén"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "hanzi": "外面很危险，你别出门。",
+     "pinyin": "Wàimiàn hěn wēixiǎn, nǐ bié chūmén.",
+     "meaning": {
+      "ko": "밖은 위험하니 나가지 마.",
+      "en": "It's dangerous out there — don't go out."
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "放心",
+         "p": "fàngxīn"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "买",
+         "p": "mǎi"
+        },
+        {
+         "t": "了",
+         "p": "le"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "多",
+         "p": "duō"
+        },
+        {
+         "t": "吃",
+         "p": "chī"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "不",
+         "p": "bú"
+        },
+        {
+         "t": "出去",
+         "p": "chūqù"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "放心，我买了很多吃的，不出去。",
+       "pinyin": "Fàngxīn, wǒ mǎi le hěn duō chī de, bú chūqù.",
+       "meaning": {
+        "ko": "걱정 마, 먹을 거 많이 사 놔서 안 나가.",
+        "en": "Don't worry — I stocked up on food, I'm staying in."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "这儿",
+         "p": "zhèr"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "夏天",
+         "p": "xiàtiān"
+        },
+        {
+         "t": "非常",
+         "p": "fēicháng"
+        },
+        {
+         "t": "炎热",
+         "p": "yánrè"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "这儿的夏天非常炎热。",
+       "pinyin": "Zhèr de xiàtiān fēicháng yánrè.",
+       "meaning": {
+        "ko": "여기 여름은 엄청 더워.",
+        "en": "Summers here are scorching."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d76d1": {
+   "id": "zh-d76d1",
+   "title": {
+    "ko": "내일 날씨",
+    "en": "Tomorrow's weather"
+   },
+   "steps": [
+    {
+     "speaker": "室友",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "看",
+       "p": "kàn"
+      },
+      {
+       "t": "天气预报",
+       "p": "tiānqìyùbào"
+      },
+      {
+       "t": "了",
+       "p": "le"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "你看天气预报了吗？",
+     "pinyin": "Nǐ kàn tiānqìyùbào le ma?",
+     "meaning": {
+      "ko": "일기예보 봤어?",
+      "en": "Did you check the forecast?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "看",
+         "p": "kàn"
+        },
+        {
+         "t": "了",
+         "p": "le"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "明天",
+         "p": "míngtiān"
+        },
+        {
+         "t": "零下",
+         "p": "língxià"
+        },
+        {
+         "t": "五",
+         "p": "wǔ"
+        },
+        {
+         "t": "度",
+         "p": "dù"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "冷",
+         "p": "lěng"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "看了，明天零下五度，很冷。",
+       "pinyin": "Kàn le, míngtiān língxià wǔ dù, hěn lěng.",
+       "meaning": {
+        "ko": "봤어, 내일 영하 5도래, 엄청 추워.",
+        "en": "Yes — minus five tomorrow, really cold."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "警察",
+         "p": "jǐngchá"
+        },
+        {
+         "t": "救",
+         "p": "jiù"
+        },
+        {
+         "t": "了",
+         "p": "le"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "多",
+         "p": "duō"
+        },
+        {
+         "t": "人",
+         "p": "rén"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "警察救了很多人。",
+       "pinyin": "Jǐngchá jiù le hěn duō rén.",
+       "meaning": {
+        "ko": "경찰이 많은 사람을 구했어.",
+        "en": "The police rescued many people."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "室友",
+     "tokens": [
+      {
+       "t": "路",
+       "p": "lù"
+      },
+      {
+       "t": "上",
+       "p": "shang"
+      },
+      {
+       "t": "会",
+       "p": "huì"
+      },
+      {
+       "t": "结冰",
+       "p": "jiébīng"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "路上会结冰吗？",
+     "pinyin": "Lù shang huì jiébīng ma?",
+     "meaning": {
+      "ko": "길이 얼까?",
+      "en": "Will the roads freeze?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "可能",
+         "p": "kěnéng"
+        },
+        {
+         "t": "会",
+         "p": "huì"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "走路",
+         "p": "zǒulù"
+        },
+        {
+         "t": "要",
+         "p": "yào"
+        },
+        {
+         "t": "小心",
+         "p": "xiǎoxīn"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "可能会，走路要小心。",
+       "pinyin": "Kěnéng huì, zǒulù yào xiǎoxīn.",
+       "meaning": {
+        "ko": "아마 그럴 거야, 걸을 때 조심해.",
+        "en": "Probably — be careful walking."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "你",
+         "p": "nǐ"
+        },
+        {
+         "t": "看",
+         "p": "kàn"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "天上",
+         "p": "tiānshang"
+        },
+        {
+         "t": "有",
+         "p": "yǒu"
+        },
+        {
+         "t": "闪电",
+         "p": "shǎndiàn"
+        },
+        {
+         "t": "！",
+         "p": ""
+        }
+       ],
+       "hanzi": "你看，天上有闪电！",
+       "pinyin": "Nǐ kàn, tiānshang yǒu shǎndiàn!",
+       "meaning": {
+        "ko": "봐, 하늘에 번개 쳐!",
+        "en": "Look, lightning!"
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d76d2": {
+   "id": "zh-d76d2",
+   "title": {
+    "ko": "천둥이 무서워",
+    "en": "Scared of thunder"
+   },
+   "steps": [
+    {
+     "speaker": "孩子",
+     "tokens": [
+      {
+       "t": "妈妈",
+       "p": "māma"
+      },
+      {
+       "t": "，",
+       "p": ""
+      },
+      {
+       "t": "打雷",
+       "p": "dǎléi"
+      },
+      {
+       "t": "了",
+       "p": "le"
+      },
+      {
+       "t": "，",
+       "p": ""
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "害怕",
+       "p": "hàipà"
+      },
+      {
+       "t": "！",
+       "p": ""
+      }
+     ],
+     "hanzi": "妈妈，打雷了，我害怕！",
+     "pinyin": "Māma, dǎléi le, wǒ hàipà!",
+     "meaning": {
+      "ko": "엄마, 천둥 쳐, 무서워!",
+      "en": "Mum, it's thundering — I'm scared!"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "别",
+         "p": "bié"
+        },
+        {
+         "t": "害怕",
+         "p": "hàipà"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "我们",
+         "p": "wǒmen"
+        },
+        {
+         "t": "在",
+         "p": "zài"
+        },
+        {
+         "t": "家",
+         "p": "jiā"
+        },
+        {
+         "t": "里",
+         "p": "li"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "安全",
+         "p": "ānquán"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "别害怕，我们在家里，很安全。",
+       "pinyin": "Bié hàipà, wǒmen zài jiā li, hěn ānquán.",
+       "meaning": {
+        "ko": "무서워하지 마, 우리 집 안에 있으니 안전해.",
+        "en": "Don't be scared — we're safe at home."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "这儿",
+         "p": "zhèr"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "夏天",
+         "p": "xiàtiān"
+        },
+        {
+         "t": "非常",
+         "p": "fēicháng"
+        },
+        {
+         "t": "炎热",
+         "p": "yánrè"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "这儿的夏天非常炎热。",
+       "pinyin": "Zhèr de xiàtiān fēicháng yánrè.",
+       "meaning": {
+        "ko": "여기 여름은 엄청 더워.",
+        "en": "Summers here are scorching."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "孩子",
+     "tokens": [
+      {
+       "t": "外面",
+       "p": "wàimiàn"
+      },
+      {
+       "t": "还",
+       "p": "hái"
+      },
+      {
+       "t": "在",
+       "p": "zài"
+      },
+      {
+       "t": "下",
+       "p": "xià"
+      },
+      {
+       "t": "暴雨",
+       "p": "bàoyǔ"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "外面还在下暴雨吗？",
+     "pinyin": "Wàimiàn hái zài xià bàoyǔ ma?",
+     "meaning": {
+      "ko": "밖에 아직 폭우 와?",
+      "en": "Is it still pouring outside?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "对",
+         "p": "duì"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "等",
+         "p": "děng"
+        },
+        {
+         "t": "雨",
+         "p": "yǔ"
+        },
+        {
+         "t": "停",
+         "p": "tíng"
+        },
+        {
+         "t": "了",
+         "p": "le"
+        },
+        {
+         "t": "再",
+         "p": "zài"
+        },
+        {
+         "t": "出去",
+         "p": "chūqù"
+        },
+        {
+         "t": "玩",
+         "p": "wán"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "对，等雨停了再出去玩。",
+       "pinyin": "Duì, děng yǔ tíng le zài chūqù wán.",
+       "meaning": {
+        "ko": "응, 비 그치면 나가서 놀자.",
+        "en": "Yes — we'll go out to play when it stops."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "想",
+         "p": "xiǎng"
+        },
+        {
+         "t": "吃",
+         "p": "chī"
+        },
+        {
+         "t": "水果",
+         "p": "shuǐguǒ"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我想吃水果。",
+       "pinyin": "Wǒ xiǎng chī shuǐguǒ.",
+       "meaning": {
+        "ko": "과일 먹고 싶어.",
+        "en": "I want some fruit."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d76d3": {
+   "id": "zh-d76d3",
+   "title": {
+    "ko": "휴교 소식",
+    "en": "School's off"
+   },
+   "steps": [
+    {
+     "speaker": "同学",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "听说",
+       "p": "tīngshuō"
+      },
+      {
+       "t": "了",
+       "p": "le"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      },
+      {
+       "t": "明天",
+       "p": "míngtiān"
+      },
+      {
+       "t": "停课",
+       "p": "tíngkè"
+      },
+      {
+       "t": "！",
+       "p": ""
+      }
+     ],
+     "hanzi": "你听说了吗？明天停课！",
+     "pinyin": "Nǐ tīngshuō le ma? míngtiān tíngkè!",
+     "meaning": {
+      "ko": "들었어? 내일 휴교래!",
+      "en": "Have you heard? No classes tomorrow!"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "为什么",
+         "p": "wèishénme"
+        },
+        {
+         "t": "？",
+         "p": ""
+        },
+        {
+         "t": "是",
+         "p": "shì"
+        },
+        {
+         "t": "因为",
+         "p": "yīnwèi"
+        },
+        {
+         "t": "台风",
+         "p": "táifēng"
+        },
+        {
+         "t": "吗",
+         "p": "ma"
+        },
+        {
+         "t": "？",
+         "p": ""
+        }
+       ],
+       "hanzi": "为什么？是因为台风吗？",
+       "pinyin": "Wèishénme? shì yīnwèi táifēng ma?",
+       "meaning": {
+        "ko": "왜? 태풍 때문이야?",
+        "en": "Why? Because of the typhoon?"
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "湖",
+         "p": "hú"
+        },
+        {
+         "t": "上",
+         "p": "shang"
+        },
+        {
+         "t": "结冰",
+         "p": "jiébīng"
+        },
+        {
+         "t": "了",
+         "p": "le"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "湖上结冰了。",
+       "pinyin": "Hú shang jiébīng le.",
+       "meaning": {
+        "ko": "호수가 얼었어.",
+        "en": "The lake's frozen."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "同学",
+     "tokens": [
+      {
+       "t": "对",
+       "p": "duì"
+      },
+      {
+       "t": "，",
+       "p": ""
+      },
+      {
+       "t": "台风",
+       "p": "táifēng"
+      },
+      {
+       "t": "很",
+       "p": "hěn"
+      },
+      {
+       "t": "大",
+       "p": "dà"
+      },
+      {
+       "t": "，",
+       "p": ""
+      },
+      {
+       "t": "出门",
+       "p": "chūmén"
+      },
+      {
+       "t": "太",
+       "p": "tài"
+      },
+      {
+       "t": "危险",
+       "p": "wēixiǎn"
+      },
+      {
+       "t": "了",
+       "p": "le"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "hanzi": "对，台风很大，出门太危险了。",
+     "pinyin": "Duì, táifēng hěn dà, chūmén tài wēixiǎn le.",
+     "meaning": {
+      "ko": "응, 태풍이 커서 나가면 너무 위험해.",
+      "en": "Yes — it's a big one, too dangerous to go out."
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "那",
+         "p": "nà"
+        },
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "今天",
+         "p": "jīntiān"
+        },
+        {
+         "t": "去",
+         "p": "qù"
+        },
+        {
+         "t": "超市",
+         "p": "chāoshì"
+        },
+        {
+         "t": "多",
+         "p": "duō"
+        },
+        {
+         "t": "买",
+         "p": "mǎi"
+        },
+        {
+         "t": "点儿",
+         "p": "diǎnr"
+        },
+        {
+         "t": "吃",
+         "p": "chī"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "那我今天去超市多买点儿吃的。",
+       "pinyin": "Nà wǒ jīntiān qù chāoshì duō mǎi diǎnr chī de.",
+       "meaning": {
+        "ko": "그럼 오늘 마트 가서 먹을 거 많이 사 둘게.",
+        "en": "Then I'll stock up on food at the supermarket today."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "她",
+         "p": "tā"
+        },
+        {
+         "t": "中暑",
+         "p": "zhòngshǔ"
+        },
+        {
+         "t": "了",
+         "p": "le"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "她中暑了。",
+       "pinyin": "Tā zhòngshǔ le.",
+       "meaning": {
+        "ko": "그녀가 더위 먹었어.",
+        "en": "She's got heatstroke."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d76d4": {
+   "id": "zh-d76d4",
+   "title": {
+    "ko": "지진 뉴스",
+    "en": "Earthquake news"
+   },
+   "steps": [
+    {
+     "speaker": "同事",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "看",
+       "p": "kàn"
+      },
+      {
+       "t": "新闻",
+       "p": "xīnwén"
+      },
+      {
+       "t": "了",
+       "p": "le"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      },
+      {
+       "t": "那儿",
+       "p": "nàr"
+      },
+      {
+       "t": "发生",
+       "p": "fāshēng"
+      },
+      {
+       "t": "了",
+       "p": "le"
+      },
+      {
+       "t": "地震",
+       "p": "dìzhèn"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "hanzi": "你看新闻了吗？那儿发生了地震。",
+     "pinyin": "Nǐ kàn xīnwén le ma? nàr fāshēng le dìzhèn.",
+     "meaning": {
+      "ko": "뉴스 봤어? 거기 지진 났대.",
+      "en": "Seen the news? There's been an earthquake there."
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "看",
+         "p": "kàn"
+        },
+        {
+         "t": "了",
+         "p": "le"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "有",
+         "p": "yǒu"
+        },
+        {
+         "t": "人",
+         "p": "rén"
+        },
+        {
+         "t": "受伤",
+         "p": "shòushāng"
+        },
+        {
+         "t": "吗",
+         "p": "ma"
+        },
+        {
+         "t": "？",
+         "p": ""
+        }
+       ],
+       "hanzi": "看了，有人受伤吗？",
+       "pinyin": "Kàn le, yǒu rén shòushāng ma?",
+       "meaning": {
+        "ko": "봤어, 다친 사람 있어?",
+        "en": "Yes — was anyone hurt?"
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "明天",
+         "p": "míngtiān"
+        },
+        {
+         "t": "零下",
+         "p": "língxià"
+        },
+        {
+         "t": "五",
+         "p": "wǔ"
+        },
+        {
+         "t": "度",
+         "p": "dù"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "明天零下五度。",
+       "pinyin": "Míngtiān língxià wǔ dù.",
+       "meaning": {
+        "ko": "내일 영하 5도야.",
+        "en": "Minus five tomorrow."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "同事",
+     "tokens": [
+      {
+       "t": "有",
+       "p": "yǒu"
+      },
+      {
+       "t": "几",
+       "p": "jǐ"
+      },
+      {
+       "t": "个",
+       "p": "ge"
+      },
+      {
+       "t": "，",
+       "p": ""
+      },
+      {
+       "t": "很多",
+       "p": "hěnduō"
+      },
+      {
+       "t": "人",
+       "p": "rén"
+      },
+      {
+       "t": "在",
+       "p": "zài"
+      },
+      {
+       "t": "帮忙",
+       "p": "bāngmáng"
+      },
+      {
+       "t": "救",
+       "p": "jiù"
+      },
+      {
+       "t": "人",
+       "p": "rén"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "hanzi": "有几个，很多人在帮忙救人。",
+     "pinyin": "Yǒu jǐ ge, hěnduō rén zài bāngmáng jiù rén.",
+     "meaning": {
+      "ko": "몇 명 있대, 많은 사람이 구조를 돕고 있어.",
+      "en": "A few — lots of people are helping with the rescue."
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "希望",
+         "p": "xīwàng"
+        },
+        {
+         "t": "大家",
+         "p": "dàjiā"
+        },
+        {
+         "t": "都",
+         "p": "dōu"
+        },
+        {
+         "t": "平安",
+         "p": "píng'ān"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "希望大家都平安。",
+       "pinyin": "Xīwàng dàjiā dōu píng'ān.",
+       "meaning": {
+        "ko": "다들 무사하길 바라.",
+        "en": "I hope everyone's safe."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "外面",
+         "p": "wàimiàn"
+        },
+        {
+         "t": "刮",
+         "p": "guā"
+        },
+        {
+         "t": "起",
+         "p": "qǐ"
+        },
+        {
+         "t": "风",
+         "p": "fēng"
+        },
+        {
+         "t": "来",
+         "p": "lái"
+        },
+        {
+         "t": "了",
+         "p": "le"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "外面刮起风来了。",
+       "pinyin": "Wàimiàn guā qǐ fēng lái le.",
+       "meaning": {
+        "ko": "밖에 바람이 불기 시작했어.",
+        "en": "It's getting windy."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d76d5": {
+   "id": "zh-d76d5",
+   "title": {
+    "ko": "더위 조심",
+    "en": "Mind the heat"
+   },
+   "steps": [
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "今天",
+       "p": "jīntiān"
+      },
+      {
+       "t": "三十八",
+       "p": "sānshíbā"
+      },
+      {
+       "t": "度",
+       "p": "dù"
+      },
+      {
+       "t": "，",
+       "p": ""
+      },
+      {
+       "t": "太",
+       "p": "tài"
+      },
+      {
+       "t": "热",
+       "p": "rè"
+      },
+      {
+       "t": "了",
+       "p": "le"
+      },
+      {
+       "t": "！",
+       "p": ""
+      }
+     ],
+     "hanzi": "今天三十八度，太热了！",
+     "pinyin": "Jīntiān sānshíbā dù, tài rè le!",
+     "meaning": {
+      "ko": "오늘 38도야, 너무 덥다!",
+      "en": "It's 38 degrees today — so hot!"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "多",
+         "p": "duō"
+        },
+        {
+         "t": "喝",
+         "p": "hē"
+        },
+        {
+         "t": "水",
+         "p": "shuǐ"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "小心",
+         "p": "xiǎoxīn"
+        },
+        {
+         "t": "别",
+         "p": "bié"
+        },
+        {
+         "t": "中暑",
+         "p": "zhòngshǔ"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "多喝水，小心别中暑。",
+       "pinyin": "Duō hē shuǐ, xiǎoxīn bié zhòngshǔ.",
+       "meaning": {
+        "ko": "물 많이 마셔, 더위 먹지 않게 조심해.",
+        "en": "Drink lots of water — don't get heatstroke."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "这个",
+         "p": "zhège"
+        },
+        {
+         "t": "地方",
+         "p": "dìfang"
+        },
+        {
+         "t": "发生",
+         "p": "fāshēng"
+        },
+        {
+         "t": "了",
+         "p": "le"
+        },
+        {
+         "t": "洪水",
+         "p": "hóngshuǐ"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "这个地方发生了洪水。",
+       "pinyin": "Zhège dìfang fāshēng le hóngshuǐ.",
+       "meaning": {
+        "ko": "이 지역에 홍수가 났어.",
+        "en": "This area has flooded."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "可是",
+       "p": "kěshì"
+      },
+      {
+       "t": "房间",
+       "p": "fángjiān"
+      },
+      {
+       "t": "里",
+       "p": "li"
+      },
+      {
+       "t": "空调",
+       "p": "kōngtiáo"
+      },
+      {
+       "t": "太",
+       "p": "tài"
+      },
+      {
+       "t": "冷",
+       "p": "lěng"
+      },
+      {
+       "t": "了",
+       "p": "le"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "hanzi": "可是房间里空调太冷了。",
+     "pinyin": "Kěshì fángjiān li kōngtiáo tài lěng le.",
+     "meaning": {
+      "ko": "근데 방 안은 에어컨 때문에 너무 추워.",
+      "en": "But the air-con indoors is freezing."
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "那",
+         "p": "nà"
+        },
+        {
+         "t": "你",
+         "p": "nǐ"
+        },
+        {
+         "t": "多",
+         "p": "duō"
+        },
+        {
+         "t": "穿",
+         "p": "chuān"
+        },
+        {
+         "t": "一",
+         "p": "yí"
+        },
+        {
+         "t": "件",
+         "p": "jiàn"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "别",
+         "p": "bié"
+        },
+        {
+         "t": "着凉",
+         "p": "zháoliáng"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "那你多穿一件，别着凉。",
+       "pinyin": "Nà nǐ duō chuān yí jiàn, bié zháoliáng.",
+       "meaning": {
+        "ko": "그럼 하나 더 입어, 감기 들지 말고.",
+        "en": "Then put on another layer — don't catch a chill."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "打雷",
+         "p": "dǎléi"
+        },
+        {
+         "t": "了",
+         "p": "le"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "害怕",
+         "p": "hàipà"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "打雷了，我害怕。",
+       "pinyin": "Dǎléi le, wǒ hàipà.",
+       "meaning": {
+        "ko": "천둥 쳐, 무서워.",
+        "en": "It's thundering — I'm scared."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "days": [
+  {
+   "week": 76,
+   "day": 1,
+   "id": "zh-w76d1",
+   "theme": {
+    "ko": "날씨와 자연재해",
+    "en": "Wild weather and disasters"
+   },
+   "newWords": [
+    "zh-w76d1-1",
+    "zh-w76d1-2",
+    "zh-w76d1-3",
+    "zh-w76d1-4"
+   ],
+   "sentences": [
+    "zh-s76d1-1",
+    "zh-s76d1-2",
+    "zh-s76d1-3",
+    "zh-s76d1-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q10661",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w76d1-1"
+     },
+     "audio": "天气预报",
+     "options": [
+      {
+       "meaning": {
+        "ko": "감기 들다, 한기 들다",
+        "en": "catch a chill"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "일기예보",
+        "en": "weather forecast"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "홍수",
+        "en": "flood"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "번개",
+        "en": "lightning"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q10662",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w76d1-2"
+     },
+     "audio": "气温",
+     "options": [
+      {
+       "meaning": {
+        "ko": "피하다, 숨다",
+        "en": "hide, shelter"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "기온",
+        "en": "temperature"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "홍수",
+        "en": "flood"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "휴교하다",
+        "en": "cancel classes"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q10663",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w76d1-3"
+     },
+     "audio": "零下",
+     "options": [
+      {
+       "meaning": {
+        "ko": "더위 먹다",
+        "en": "get heatstroke"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "영하",
+        "en": "below zero"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "기온",
+        "en": "temperature"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "홍수",
+        "en": "flood"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q10664",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w76d1-4"
+     },
+     "audio": "结冰",
+     "options": [
+      {
+       "meaning": {
+        "ko": "천둥 치다",
+        "en": "thunder"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "얼다",
+        "en": "freeze"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "춥다, 한랭하다",
+        "en": "freezing cold"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "바람이 불다",
+        "en": "be windy"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q10665",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "일기예보",
+       "en": "weather forecast"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w76d4-4",
+       "hanzi": "救",
+       "pinyin": "jiù"
+      },
+      {
+       "word": "zh-w76d1-1",
+       "hanzi": "天气预报",
+       "pinyin": "tiānqìyùbào"
+      },
+      {
+       "word": "zh-w76d4-3",
+       "hanzi": "受伤",
+       "pinyin": "shòushāng"
+      },
+      {
+       "word": "zh-w76d3-3",
+       "hanzi": "危险",
+       "pinyin": "wēixiǎn"
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q10666",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "영하",
+       "en": "below zero"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w76d2-3",
+       "hanzi": "闪电",
+       "pinyin": "shǎndiàn"
+      },
+      {
+       "word": "zh-w76d3-1",
+       "hanzi": "台风",
+       "pinyin": "táifēng"
+      },
+      {
+       "word": "zh-w76d4-2",
+       "hanzi": "洪水",
+       "pinyin": "hóngshuǐ"
+      },
+      {
+       "word": "zh-w76d1-3",
+       "hanzi": "零下",
+       "pinyin": "língxià"
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q10667",
+     "type": "pick_tone",
+     "audio": "气",
+     "show": {
+      "hanzi": "气"
+     },
+     "syllable": "qì",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 4,
+     "xp": 10
+    },
+    {
+     "id": "zh-q10668",
+     "type": "pick_tone",
+     "audio": "结",
+     "show": {
+      "hanzi": "结"
+     },
+     "syllable": "jié",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q10669",
+     "type": "pinyin_dictation",
+     "audio": "天气预报",
+     "blocks": [
+      "yù",
+      "qì",
+      "diàn",
+      "tiān",
+      "bào"
+     ],
+     "answer": [
+      "tiān",
+      "qì",
+      "yù",
+      "bào"
+     ],
+     "reveal": {
+      "hanzi": "天气预报",
+      "pinyin": "tiānqìyùbào"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q10670",
+     "type": "pinyin_dictation",
+     "audio": "结冰",
+     "blocks": [
+      "bīng",
+      "jié",
+      "líng"
+     ],
+     "answer": [
+      "jié",
+      "bīng"
+     ],
+     "reveal": {
+      "hanzi": "结冰",
+      "pinyin": "jiébīng"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q10671",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "일기예보에서 내일 눈이 온대요.",
+       "en": "The forecast says it'll snow tomorrow."
+      }
+     },
+     "blocks": [
+      {
+       "t": "天气预报",
+       "p": "tiānqìyùbào"
+      },
+      {
+       "t": "明天",
+       "p": "míngtiān"
+      },
+      {
+       "t": "下雪",
+       "p": "xiàxuě"
+      },
+      {
+       "t": "说",
+       "p": "shuō"
+      }
+     ],
+     "answer": [
+      "天气预报",
+      "说",
+      "明天",
+      "下雪"
+     ],
+     "sentence": "zh-s76d1-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q10672",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "오늘 기온이 몇 도예요?",
+       "en": "What's the temperature today?"
+      }
+     },
+     "blocks": [
+      {
+       "t": "度",
+       "p": "dù"
+      },
+      {
+       "t": "多少",
+       "p": "duōshao"
+      },
+      {
+       "t": "今天",
+       "p": "jīntiān"
+      },
+      {
+       "t": "是",
+       "p": "shì"
+      },
+      {
+       "t": "气温",
+       "p": "qìwēn"
+      }
+     ],
+     "answer": [
+      "今天",
+      "气温",
+      "是",
+      "多少",
+      "度"
+     ],
+     "sentence": "zh-s76d1-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q10673",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "说",
+       "p": "shuō"
+      },
+      {
+       "t": "明天",
+       "p": "míngtiān"
+      },
+      {
+       "t": "下雪",
+       "p": "xiàxuě"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "일기예보에서 내일 눈이 온대요.",
+      "en": "The forecast says it'll snow tomorrow."
+     },
+     "options": [
+      {
+       "word": "zh-w76d1-1",
+       "hanzi": "天气预报",
+       "pinyin": "tiānqìyùbào"
+      },
+      {
+       "word": "zh-w76d1-3",
+       "hanzi": "零下",
+       "pinyin": "língxià"
+      },
+      {
+       "word": "zh-w76d1-2",
+       "hanzi": "气温",
+       "pinyin": "qìwēn"
+      },
+      {
+       "word": "zh-w76d1-4",
+       "hanzi": "结冰",
+       "pinyin": "jiébīng"
+      }
+     ],
+     "answer": 0,
+     "sentence": "zh-s76d1-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q10674",
+     "type": "listen_true_false",
+     "audio": "天气预报说明天下雪。",
+     "sentence": "zh-s76d1-1",
+     "statement": {
+      "ko": "일기예보에서 내일 눈이 온대요.",
+      "en": "The forecast says it'll snow tomorrow."
+     },
+     "answer": true,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s76d1-1",
+     "zh-s76d1-2",
+     "zh-s76d1-3",
+     "zh-s76d1-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w75d5-1",
+        "zh-w75d5-2",
+        "zh-w75d5-3",
+        "zh-w75d5-4"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w76d1-1",
+        "zh-w76d1-2",
+        "zh-w76d1-3",
+        "zh-w76d1-4"
+       ],
+       "quizzes": [
+        "zh-q10661",
+        "zh-q10662",
+        "zh-q10663",
+        "zh-q10664",
+        "zh-q10665",
+        "zh-q10666"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q10667",
+        "zh-q10668",
+        "zh-q10669",
+        "zh-q10670",
+        "zh-q10674"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q10671",
+        "zh-q10672"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q10673"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d76d1",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w75d5-1",
+        "zh-w75d5-2",
+        "zh-w75d5-3",
+        "zh-w75d5-4"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w76d1-1",
+        "zh-w76d1-2",
+        "zh-w76d1-3",
+        "zh-w76d1-4"
+       ],
+       "sentences": [
+        "zh-s76d1-1",
+        "zh-s76d1-2",
+        "zh-s76d1-3",
+        "zh-s76d1-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q10667",
+        "zh-q10668",
+        "zh-q10669",
+        "zh-q10670",
+        "zh-q10674"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q10671",
+        "zh-q10672"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q10673"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d76d1",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 76,
+   "day": 2,
+   "id": "zh-w76d2",
+   "theme": {
+    "ko": "천둥 번개",
+    "en": "Thunder and lightning"
+   },
+   "newWords": [
+    "zh-w76d2-1",
+    "zh-w76d2-2",
+    "zh-w76d2-3",
+    "zh-w76d2-4"
+   ],
+   "sentences": [
+    "zh-s76d2-1",
+    "zh-s76d2-2",
+    "zh-s76d2-3",
+    "zh-s76d2-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q10681",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w76d2-1"
+     },
+     "audio": "刮风",
+     "options": [
+      {
+       "meaning": {
+        "ko": "기온",
+        "en": "temperature"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "바람이 불다",
+        "en": "be windy"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "위험하다",
+        "en": "dangerous"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "홍수",
+        "en": "flood"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q10682",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w76d2-2"
+     },
+     "audio": "打雷",
+     "options": [
+      {
+       "meaning": {
+        "ko": "다치다",
+        "en": "get hurt"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "홍수",
+        "en": "flood"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "태풍",
+        "en": "typhoon"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "천둥 치다",
+        "en": "thunder"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q10683",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w76d2-3"
+     },
+     "audio": "闪电",
+     "options": [
+      {
+       "meaning": {
+        "ko": "천둥 치다",
+        "en": "thunder"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "번개",
+        "en": "lightning"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "영하",
+        "en": "below zero"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "태풍",
+        "en": "typhoon"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q10684",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w76d2-4"
+     },
+     "audio": "暴雨",
+     "options": [
+      {
+       "meaning": {
+        "ko": "폭우",
+        "en": "rainstorm"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "얼다",
+        "en": "freeze"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "다치다",
+        "en": "get hurt"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "기온",
+        "en": "temperature"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q10685",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "바람이 불다",
+       "en": "be windy"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w76d2-3",
+       "hanzi": "闪电",
+       "pinyin": "shǎndiàn"
+      },
+      {
+       "word": "zh-w76d5-1",
+       "hanzi": "炎热",
+       "pinyin": "yánrè"
+      },
+      {
+       "word": "zh-w76d5-2",
+       "hanzi": "寒冷",
+       "pinyin": "hánlěng"
+      },
+      {
+       "word": "zh-w76d2-1",
+       "hanzi": "刮风",
+       "pinyin": "guāfēng"
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q10686",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "번개",
+       "en": "lightning"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w76d2-4",
+       "hanzi": "暴雨",
+       "pinyin": "bàoyǔ"
+      },
+      {
+       "word": "zh-w76d2-3",
+       "hanzi": "闪电",
+       "pinyin": "shǎndiàn"
+      },
+      {
+       "word": "zh-w76d4-2",
+       "hanzi": "洪水",
+       "pinyin": "hóngshuǐ"
+      },
+      {
+       "word": "zh-w76d2-1",
+       "hanzi": "刮风",
+       "pinyin": "guāfēng"
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q10687",
+     "type": "pick_tone",
+     "audio": "打",
+     "show": {
+      "hanzi": "打"
+     },
+     "syllable": "dǎ",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q10688",
+     "type": "pick_tone",
+     "audio": "暴",
+     "show": {
+      "hanzi": "暴"
+     },
+     "syllable": "bào",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 4,
+     "xp": 10
+    },
+    {
+     "id": "zh-q10689",
+     "type": "pinyin_dictation",
+     "audio": "刮风",
+     "blocks": [
+      "bào",
+      "guā",
+      "fēng"
+     ],
+     "answer": [
+      "guā",
+      "fēng"
+     ],
+     "reveal": {
+      "hanzi": "刮风",
+      "pinyin": "guāfēng"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q10690",
+     "type": "pinyin_dictation",
+     "audio": "暴雨",
+     "blocks": [
+      "yǔ",
+      "dì",
+      "bào"
+     ],
+     "answer": [
+      "bào",
+      "yǔ"
+     ],
+     "reveal": {
+      "hanzi": "暴雨",
+      "pinyin": "bàoyǔ"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q10691",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "밖에 바람이 불기 시작했어요.",
+       "en": "It's started getting windy outside."
+      }
+     },
+     "blocks": [
+      {
+       "t": "来",
+       "p": "lái"
+      },
+      {
+       "t": "风",
+       "p": "fēng"
+      },
+      {
+       "t": "起",
+       "p": "qǐ"
+      },
+      {
+       "t": "刮",
+       "p": "guā"
+      },
+      {
+       "t": "外面",
+       "p": "wàimiàn"
+      },
+      {
+       "t": "了",
+       "p": "le"
+      }
+     ],
+     "answer": [
+      "外面",
+      "刮",
+      "起",
+      "风",
+      "来",
+      "了"
+     ],
+     "sentence": "zh-s76d2-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q10692",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "천둥이 쳐서 아이가 무서워해요.",
+       "en": "It's thundering, and the child is scared."
+      }
+     },
+     "blocks": [
+      {
+       "t": "打雷",
+       "p": "dǎléi"
+      },
+      {
+       "t": "害怕",
+       "p": "hàipà"
+      },
+      {
+       "t": "孩子",
+       "p": "háizi"
+      },
+      {
+       "t": "很",
+       "p": "hěn"
+      },
+      {
+       "t": "了",
+       "p": "le"
+      }
+     ],
+     "answer": [
+      "打雷",
+      "了",
+      "孩子",
+      "很",
+      "害怕"
+     ],
+     "sentence": "zh-s76d2-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q10693",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "了",
+       "p": "le"
+      },
+      {
+       "t": "，",
+       "p": ""
+      },
+      {
+       "t": "孩子",
+       "p": "háizi"
+      },
+      {
+       "t": "很",
+       "p": "hěn"
+      },
+      {
+       "t": "害怕",
+       "p": "hàipà"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "천둥이 쳐서 아이가 무서워해요.",
+      "en": "It's thundering, and the child is scared."
+     },
+     "options": [
+      {
+       "word": "zh-w76d2-2",
+       "hanzi": "打雷",
+       "pinyin": "dǎléi"
+      },
+      {
+       "word": "zh-w76d2-3",
+       "hanzi": "闪电",
+       "pinyin": "shǎndiàn"
+      },
+      {
+       "word": "zh-w76d2-4",
+       "hanzi": "暴雨",
+       "pinyin": "bàoyǔ"
+      },
+      {
+       "word": "zh-w76d2-1",
+       "hanzi": "刮风",
+       "pinyin": "guāfēng"
+      }
+     ],
+     "answer": 0,
+     "sentence": "zh-s76d2-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q10694",
+     "type": "listen_true_false",
+     "audio": "打雷了，孩子很害怕。",
+     "sentence": "zh-s76d2-2",
+     "statement": {
+      "ko": "폭우가 올 때는 외출하지 마세요.",
+      "en": "Don't go out in a rainstorm."
+     },
+     "answer": false,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s76d1-1",
+     "zh-s76d1-2",
+     "zh-s76d1-3",
+     "zh-s76d1-4",
+     "zh-s76d2-1",
+     "zh-s76d2-2",
+     "zh-s76d2-3",
+     "zh-s76d2-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w76d1-1",
+        "zh-w76d1-2",
+        "zh-w76d1-3",
+        "zh-w76d1-4"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w76d2-1",
+        "zh-w76d2-2",
+        "zh-w76d2-3",
+        "zh-w76d2-4"
+       ],
+       "quizzes": [
+        "zh-q10681",
+        "zh-q10682",
+        "zh-q10683",
+        "zh-q10684",
+        "zh-q10685",
+        "zh-q10686"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q10687",
+        "zh-q10688",
+        "zh-q10689",
+        "zh-q10690",
+        "zh-q10694"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q10691",
+        "zh-q10692"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q10693"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d76d2",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w76d1-1",
+        "zh-w76d1-2",
+        "zh-w76d1-3",
+        "zh-w76d1-4"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w76d2-1",
+        "zh-w76d2-2",
+        "zh-w76d2-3",
+        "zh-w76d2-4"
+       ],
+       "sentences": [
+        "zh-s76d2-1",
+        "zh-s76d2-2",
+        "zh-s76d2-3",
+        "zh-s76d2-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q10687",
+        "zh-q10688",
+        "zh-q10689",
+        "zh-q10690",
+        "zh-q10694"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q10691",
+        "zh-q10692"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q10693"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d76d2",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 76,
+   "day": 3,
+   "id": "zh-w76d3",
+   "theme": {
+    "ko": "태풍이 와요",
+    "en": "A typhoon is coming"
+   },
+   "newWords": [
+    "zh-w76d3-1",
+    "zh-w76d3-2",
+    "zh-w76d3-3",
+    "zh-w76d3-4"
+   ],
+   "sentences": [
+    "zh-s76d3-1",
+    "zh-s76d3-2",
+    "zh-s76d3-3",
+    "zh-s76d3-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q10701",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w76d3-1"
+     },
+     "audio": "台风",
+     "options": [
+      {
+       "meaning": {
+        "ko": "태풍",
+        "en": "typhoon"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "일기예보",
+        "en": "weather forecast"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "홍수",
+        "en": "flood"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "감기 들다, 한기 들다",
+        "en": "catch a chill"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q10702",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w76d3-2"
+     },
+     "audio": "停课",
+     "options": [
+      {
+       "meaning": {
+        "ko": "휴교하다",
+        "en": "cancel classes"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "얼다",
+        "en": "freeze"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "감기 들다, 한기 들다",
+        "en": "catch a chill"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "무덥다",
+        "en": "scorching"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q10703",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w76d3-3"
+     },
+     "audio": "危险",
+     "options": [
+      {
+       "meaning": {
+        "ko": "태풍",
+        "en": "typhoon"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "위험하다",
+        "en": "dangerous"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "홍수",
+        "en": "flood"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "무덥다",
+        "en": "scorching"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q10704",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w76d3-4"
+     },
+     "audio": "躲",
+     "options": [
+      {
+       "meaning": {
+        "ko": "번개",
+        "en": "lightning"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "일기예보",
+        "en": "weather forecast"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "피하다, 숨다",
+        "en": "hide, shelter"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "더위 먹다",
+        "en": "get heatstroke"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q10705",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "태풍",
+       "en": "typhoon"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w76d2-3",
+       "hanzi": "闪电",
+       "pinyin": "shǎndiàn"
+      },
+      {
+       "word": "zh-w76d2-1",
+       "hanzi": "刮风",
+       "pinyin": "guāfēng"
+      },
+      {
+       "word": "zh-w76d3-1",
+       "hanzi": "台风",
+       "pinyin": "táifēng"
+      },
+      {
+       "word": "zh-w76d1-4",
+       "hanzi": "结冰",
+       "pinyin": "jiébīng"
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q10706",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "위험하다",
+       "en": "dangerous"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w76d5-3",
+       "hanzi": "中暑",
+       "pinyin": "zhòngshǔ"
+      },
+      {
+       "word": "zh-w76d5-2",
+       "hanzi": "寒冷",
+       "pinyin": "hánlěng"
+      },
+      {
+       "word": "zh-w76d1-2",
+       "hanzi": "气温",
+       "pinyin": "qìwēn"
+      },
+      {
+       "word": "zh-w76d3-3",
+       "hanzi": "危险",
+       "pinyin": "wēixiǎn"
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q10707",
+     "type": "pick_tone",
+     "audio": "停",
+     "show": {
+      "hanzi": "停"
+     },
+     "syllable": "tíng",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q10708",
+     "type": "pick_tone",
+     "audio": "躲",
+     "show": {
+      "hanzi": "躲"
+     },
+     "syllable": "duǒ",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q10709",
+     "type": "pinyin_dictation",
+     "audio": "台风",
+     "blocks": [
+      "tái",
+      "fēng",
+      "yù"
+     ],
+     "answer": [
+      "tái",
+      "fēng"
+     ],
+     "reveal": {
+      "hanzi": "台风",
+      "pinyin": "táifēng"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q10710",
+     "type": "pinyin_dictation",
+     "audio": "躲",
+     "blocks": [
+      "duǒ",
+      "fēng",
+      "yán"
+     ],
+     "answer": [
+      "duǒ"
+     ],
+     "reveal": {
+      "hanzi": "躲",
+      "pinyin": "duǒ"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q10711",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "내일 태풍이 온대요.",
+       "en": "I hear there's a typhoon tomorrow."
+      }
+     },
+     "blocks": [
+      {
+       "t": "听说",
+       "p": "tīngshuō"
+      },
+      {
+       "t": "明天",
+       "p": "míngtiān"
+      },
+      {
+       "t": "台风",
+       "p": "táifēng"
+      },
+      {
+       "t": "有",
+       "p": "yǒu"
+      }
+     ],
+     "answer": [
+      "听说",
+      "明天",
+      "有",
+      "台风"
+     ],
+     "sentence": "zh-s76d3-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q10712",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "태풍 때문에 학교가 휴교했어요.",
+       "en": "School's cancelled because of the typhoon."
+      }
+     },
+     "blocks": [
+      {
+       "t": "台风",
+       "p": "táifēng"
+      },
+      {
+       "t": "因为",
+       "p": "yīnwèi"
+      },
+      {
+       "t": "学校",
+       "p": "xuéxiào"
+      },
+      {
+       "t": "停课",
+       "p": "tíngkè"
+      },
+      {
+       "t": "了",
+       "p": "le"
+      }
+     ],
+     "answer": [
+      "因为",
+      "台风",
+      "学校",
+      "停课",
+      "了"
+     ],
+     "sentence": "zh-s76d3-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q10713",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "听说",
+       "p": "tīngshuō"
+      },
+      {
+       "t": "明天",
+       "p": "míngtiān"
+      },
+      {
+       "t": "有",
+       "p": "yǒu"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "내일 태풍이 온대요.",
+      "en": "I hear there's a typhoon tomorrow."
+     },
+     "options": [
+      {
+       "word": "zh-w76d3-2",
+       "hanzi": "停课",
+       "pinyin": "tíngkè"
+      },
+      {
+       "word": "zh-w76d3-1",
+       "hanzi": "台风",
+       "pinyin": "táifēng"
+      },
+      {
+       "word": "zh-w76d3-3",
+       "hanzi": "危险",
+       "pinyin": "wēixiǎn"
+      },
+      {
+       "word": "zh-w76d3-4",
+       "hanzi": "躲",
+       "pinyin": "duǒ"
+      }
+     ],
+     "answer": 1,
+     "sentence": "zh-s76d3-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q10714",
+     "type": "listen_true_false",
+     "audio": "台风天出门很危险。",
+     "sentence": "zh-s76d3-3",
+     "statement": {
+      "ko": "태풍 부는 날 외출하면 위험해요.",
+      "en": "Going out in a typhoon is dangerous."
+     },
+     "answer": true,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s76d1-1",
+     "zh-s76d1-2",
+     "zh-s76d1-3",
+     "zh-s76d1-4",
+     "zh-s76d2-1",
+     "zh-s76d2-2",
+     "zh-s76d2-3",
+     "zh-s76d2-4",
+     "zh-s76d3-1",
+     "zh-s76d3-2",
+     "zh-s76d3-3",
+     "zh-s76d3-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w76d1-1",
+        "zh-w76d1-2",
+        "zh-w76d2-1",
+        "zh-w76d2-2"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w76d3-1",
+        "zh-w76d3-2",
+        "zh-w76d3-3",
+        "zh-w76d3-4"
+       ],
+       "quizzes": [
+        "zh-q10701",
+        "zh-q10702",
+        "zh-q10703",
+        "zh-q10704",
+        "zh-q10705",
+        "zh-q10706"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q10707",
+        "zh-q10708",
+        "zh-q10709",
+        "zh-q10710",
+        "zh-q10714"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q10711",
+        "zh-q10712"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q10713"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d76d3",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w76d1-1",
+        "zh-w76d1-2",
+        "zh-w76d2-1",
+        "zh-w76d2-2"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w76d3-1",
+        "zh-w76d3-2",
+        "zh-w76d3-3",
+        "zh-w76d3-4"
+       ],
+       "sentences": [
+        "zh-s76d3-1",
+        "zh-s76d3-2",
+        "zh-s76d3-3",
+        "zh-s76d3-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q10707",
+        "zh-q10708",
+        "zh-q10709",
+        "zh-q10710",
+        "zh-q10714"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q10711",
+        "zh-q10712"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q10713"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d76d3",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 76,
+   "day": 4,
+   "id": "zh-w76d4",
+   "theme": {
+    "ko": "지진과 홍수",
+    "en": "Earthquakes and floods"
+   },
+   "newWords": [
+    "zh-w76d4-1",
+    "zh-w76d4-2",
+    "zh-w76d4-3",
+    "zh-w76d4-4"
+   ],
+   "sentences": [
+    "zh-s76d4-1",
+    "zh-s76d4-2",
+    "zh-s76d4-3",
+    "zh-s76d4-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q10721",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w76d4-1"
+     },
+     "audio": "地震",
+     "options": [
+      {
+       "meaning": {
+        "ko": "태풍",
+        "en": "typhoon"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "홍수",
+        "en": "flood"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "지진",
+        "en": "earthquake"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "폭우",
+        "en": "rainstorm"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q10722",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w76d4-2"
+     },
+     "audio": "洪水",
+     "options": [
+      {
+       "meaning": {
+        "ko": "얼다",
+        "en": "freeze"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "바람이 불다",
+        "en": "be windy"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "다치다",
+        "en": "get hurt"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "홍수",
+        "en": "flood"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q10723",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w76d4-3"
+     },
+     "audio": "受伤",
+     "options": [
+      {
+       "meaning": {
+        "ko": "천둥 치다",
+        "en": "thunder"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "일기예보",
+        "en": "weather forecast"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "다치다",
+        "en": "get hurt"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "태풍",
+        "en": "typhoon"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q10724",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w76d4-4"
+     },
+     "audio": "救",
+     "options": [
+      {
+       "meaning": {
+        "ko": "홍수",
+        "en": "flood"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "폭우",
+        "en": "rainstorm"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "영하",
+        "en": "below zero"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "구하다",
+        "en": "rescue, save"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q10725",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "지진",
+       "en": "earthquake"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w76d5-4",
+       "hanzi": "着凉",
+       "pinyin": "zháoliáng"
+      },
+      {
+       "word": "zh-w76d4-1",
+       "hanzi": "地震",
+       "pinyin": "dìzhèn"
+      },
+      {
+       "word": "zh-w76d1-3",
+       "hanzi": "零下",
+       "pinyin": "língxià"
+      },
+      {
+       "word": "zh-w76d3-3",
+       "hanzi": "危险",
+       "pinyin": "wēixiǎn"
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q10726",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "다치다",
+       "en": "get hurt"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w76d4-3",
+       "hanzi": "受伤",
+       "pinyin": "shòushāng"
+      },
+      {
+       "word": "zh-w76d1-3",
+       "hanzi": "零下",
+       "pinyin": "língxià"
+      },
+      {
+       "word": "zh-w76d2-4",
+       "hanzi": "暴雨",
+       "pinyin": "bàoyǔ"
+      },
+      {
+       "word": "zh-w76d2-2",
+       "hanzi": "打雷",
+       "pinyin": "dǎléi"
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q10727",
+     "type": "pick_tone",
+     "audio": "洪",
+     "show": {
+      "hanzi": "洪"
+     },
+     "syllable": "hóng",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q10728",
+     "type": "pick_tone",
+     "audio": "救",
+     "show": {
+      "hanzi": "救"
+     },
+     "syllable": "jiù",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 4,
+     "xp": 10
+    },
+    {
+     "id": "zh-q10729",
+     "type": "pinyin_dictation",
+     "audio": "地震",
+     "blocks": [
+      "dì",
+      "yù",
+      "zhèn"
+     ],
+     "answer": [
+      "dì",
+      "zhèn"
+     ],
+     "reveal": {
+      "hanzi": "地震",
+      "pinyin": "dìzhèn"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q10730",
+     "type": "pinyin_dictation",
+     "audio": "救",
+     "blocks": [
+      "dì",
+      "fēng",
+      "jiù"
+     ],
+     "answer": [
+      "jiù"
+     ],
+     "reveal": {
+      "hanzi": "救",
+      "pinyin": "jiù"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q10731",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "어젯밤에 작은 지진이 한 번 있었어요.",
+       "en": "There was a small earthquake last night."
+      }
+     },
+     "blocks": [
+      {
+       "t": "有",
+       "p": "yǒu"
+      },
+      {
+       "t": "地震",
+       "p": "dìzhèn"
+      },
+      {
+       "t": "晚上",
+       "p": "wǎnshang"
+      },
+      {
+       "t": "次",
+       "p": "cì"
+      },
+      {
+       "t": "一",
+       "p": "yí"
+      },
+      {
+       "t": "小",
+       "p": "xiǎo"
+      },
+      {
+       "t": "昨天",
+       "p": "zuótiān"
+      }
+     ],
+     "answer": [
+      "昨天",
+      "晚上",
+      "有",
+      "一",
+      "次",
+      "小",
+      "地震"
+     ],
+     "sentence": "zh-s76d4-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q10732",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "이 지역에 홍수가 났어요.",
+       "en": "This area has been flooded."
+      }
+     },
+     "blocks": [
+      {
+       "t": "发生",
+       "p": "fāshēng"
+      },
+      {
+       "t": "了",
+       "p": "le"
+      },
+      {
+       "t": "地方",
+       "p": "dìfang"
+      },
+      {
+       "t": "这个",
+       "p": "zhège"
+      },
+      {
+       "t": "洪水",
+       "p": "hóngshuǐ"
+      }
+     ],
+     "answer": [
+      "这个",
+      "地方",
+      "发生",
+      "了",
+      "洪水"
+     ],
+     "sentence": "zh-s76d4-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q10733",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "昨天",
+       "p": "zuótiān"
+      },
+      {
+       "t": "晚上",
+       "p": "wǎnshang"
+      },
+      {
+       "t": "有",
+       "p": "yǒu"
+      },
+      {
+       "t": "一",
+       "p": "yí"
+      },
+      {
+       "t": "次",
+       "p": "cì"
+      },
+      {
+       "t": "小",
+       "p": "xiǎo"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "어젯밤에 작은 지진이 한 번 있었어요.",
+      "en": "There was a small earthquake last night."
+     },
+     "options": [
+      {
+       "word": "zh-w76d4-2",
+       "hanzi": "洪水",
+       "pinyin": "hóngshuǐ"
+      },
+      {
+       "word": "zh-w76d4-1",
+       "hanzi": "地震",
+       "pinyin": "dìzhèn"
+      },
+      {
+       "word": "zh-w76d4-4",
+       "hanzi": "救",
+       "pinyin": "jiù"
+      },
+      {
+       "word": "zh-w76d4-3",
+       "hanzi": "受伤",
+       "pinyin": "shòushāng"
+      }
+     ],
+     "answer": 1,
+     "sentence": "zh-s76d4-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q10734",
+     "type": "listen_true_false",
+     "audio": "昨天晚上有一次小地震。",
+     "sentence": "zh-s76d4-1",
+     "statement": {
+      "ko": "이 지역에 홍수가 났어요.",
+      "en": "This area has been flooded."
+     },
+     "answer": false,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s76d2-1",
+     "zh-s76d2-2",
+     "zh-s76d2-3",
+     "zh-s76d2-4",
+     "zh-s76d3-1",
+     "zh-s76d3-2",
+     "zh-s76d3-3",
+     "zh-s76d3-4",
+     "zh-s76d4-1",
+     "zh-s76d4-2",
+     "zh-s76d4-3",
+     "zh-s76d4-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w76d2-1",
+        "zh-w76d2-2",
+        "zh-w76d3-1",
+        "zh-w76d3-2"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w76d4-1",
+        "zh-w76d4-2",
+        "zh-w76d4-3",
+        "zh-w76d4-4"
+       ],
+       "quizzes": [
+        "zh-q10721",
+        "zh-q10722",
+        "zh-q10723",
+        "zh-q10724",
+        "zh-q10725",
+        "zh-q10726"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q10727",
+        "zh-q10728",
+        "zh-q10729",
+        "zh-q10730",
+        "zh-q10734"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q10731",
+        "zh-q10732"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q10733"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d76d4",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w76d2-1",
+        "zh-w76d2-2",
+        "zh-w76d3-1",
+        "zh-w76d3-2"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w76d4-1",
+        "zh-w76d4-2",
+        "zh-w76d4-3",
+        "zh-w76d4-4"
+       ],
+       "sentences": [
+        "zh-s76d4-1",
+        "zh-s76d4-2",
+        "zh-s76d4-3",
+        "zh-s76d4-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q10727",
+        "zh-q10728",
+        "zh-q10729",
+        "zh-q10730",
+        "zh-q10734"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q10731",
+        "zh-q10732"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q10733"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d76d4",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 76,
+   "day": 5,
+   "id": "zh-w76d5",
+   "theme": {
+    "ko": "더위와 추위",
+    "en": "Heat and cold"
+   },
+   "newWords": [
+    "zh-w76d5-1",
+    "zh-w76d5-2",
+    "zh-w76d5-3",
+    "zh-w76d5-4"
+   ],
+   "sentences": [
+    "zh-s76d5-1",
+    "zh-s76d5-2",
+    "zh-s76d5-3",
+    "zh-s76d5-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q10741",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w76d5-1"
+     },
+     "audio": "炎热",
+     "options": [
+      {
+       "meaning": {
+        "ko": "무덥다",
+        "en": "scorching"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "폭우",
+        "en": "rainstorm"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "얼다",
+        "en": "freeze"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "위험하다",
+        "en": "dangerous"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q10742",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w76d5-2"
+     },
+     "audio": "寒冷",
+     "options": [
+      {
+       "meaning": {
+        "ko": "피하다, 숨다",
+        "en": "hide, shelter"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "번개",
+        "en": "lightning"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "태풍",
+        "en": "typhoon"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "춥다, 한랭하다",
+        "en": "freezing cold"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q10743",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w76d5-3"
+     },
+     "audio": "中暑",
+     "options": [
+      {
+       "meaning": {
+        "ko": "더위 먹다",
+        "en": "get heatstroke"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "위험하다",
+        "en": "dangerous"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "피하다, 숨다",
+        "en": "hide, shelter"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "감기 들다, 한기 들다",
+        "en": "catch a chill"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q10744",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w76d5-4"
+     },
+     "audio": "着凉",
+     "options": [
+      {
+       "meaning": {
+        "ko": "감기 들다, 한기 들다",
+        "en": "catch a chill"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "피하다, 숨다",
+        "en": "hide, shelter"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "태풍",
+        "en": "typhoon"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "무덥다",
+        "en": "scorching"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q10745",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "무덥다",
+       "en": "scorching"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w76d1-2",
+       "hanzi": "气温",
+       "pinyin": "qìwēn"
+      },
+      {
+       "word": "zh-w76d5-1",
+       "hanzi": "炎热",
+       "pinyin": "yánrè"
+      },
+      {
+       "word": "zh-w76d2-1",
+       "hanzi": "刮风",
+       "pinyin": "guāfēng"
+      },
+      {
+       "word": "zh-w76d5-4",
+       "hanzi": "着凉",
+       "pinyin": "zháoliáng"
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q10746",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "더위 먹다",
+       "en": "get heatstroke"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w76d5-3",
+       "hanzi": "中暑",
+       "pinyin": "zhòngshǔ"
+      },
+      {
+       "word": "zh-w76d4-2",
+       "hanzi": "洪水",
+       "pinyin": "hóngshuǐ"
+      },
+      {
+       "word": "zh-w76d2-3",
+       "hanzi": "闪电",
+       "pinyin": "shǎndiàn"
+      },
+      {
+       "word": "zh-w76d3-2",
+       "hanzi": "停课",
+       "pinyin": "tíngkè"
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q10747",
+     "type": "pick_tone",
+     "audio": "寒",
+     "show": {
+      "hanzi": "寒"
+     },
+     "syllable": "hán",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q10748",
+     "type": "pick_tone",
+     "audio": "着",
+     "show": {
+      "hanzi": "着"
+     },
+     "syllable": "zháo",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q10749",
+     "type": "pinyin_dictation",
+     "audio": "炎热",
+     "blocks": [
+      "rè",
+      "yán",
+      "shòu"
+     ],
+     "answer": [
+      "yán",
+      "rè"
+     ],
+     "reveal": {
+      "hanzi": "炎热",
+      "pinyin": "yánrè"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q10750",
+     "type": "pinyin_dictation",
+     "audio": "着凉",
+     "blocks": [
+      "liáng",
+      "duǒ",
+      "zháo"
+     ],
+     "answer": [
+      "zháo",
+      "liáng"
+     ],
+     "reveal": {
+      "hanzi": "着凉",
+      "pinyin": "zháoliáng"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q10751",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "여기 여름은 아주 무더워요.",
+       "en": "Summers here are scorching."
+      }
+     },
+     "blocks": [
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "非常",
+       "p": "fēicháng"
+      },
+      {
+       "t": "夏天",
+       "p": "xiàtiān"
+      },
+      {
+       "t": "炎热",
+       "p": "yánrè"
+      },
+      {
+       "t": "这儿",
+       "p": "zhèr"
+      }
+     ],
+     "answer": [
+      "这儿",
+      "的",
+      "夏天",
+      "非常",
+      "炎热"
+     ],
+     "sentence": "zh-s76d5-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q10752",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "북쪽 지방의 겨울은 아주 추워요.",
+       "en": "Northern winters are freezing."
+      }
+     },
+     "blocks": [
+      {
+       "t": "寒冷",
+       "p": "hánlěng"
+      },
+      {
+       "t": "冬天",
+       "p": "dōngtiān"
+      },
+      {
+       "t": "很",
+       "p": "hěn"
+      },
+      {
+       "t": "北方",
+       "p": "běifāng"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      }
+     ],
+     "answer": [
+      "北方",
+      "的",
+      "冬天",
+      "很",
+      "寒冷"
+     ],
+     "sentence": "zh-s76d5-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q10753",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "这儿",
+       "p": "zhèr"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "夏天",
+       "p": "xiàtiān"
+      },
+      {
+       "t": "非常",
+       "p": "fēicháng"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "여기 여름은 아주 무더워요.",
+      "en": "Summers here are scorching."
+     },
+     "options": [
+      {
+       "word": "zh-w76d5-3",
+       "hanzi": "中暑",
+       "pinyin": "zhòngshǔ"
+      },
+      {
+       "word": "zh-w76d5-2",
+       "hanzi": "寒冷",
+       "pinyin": "hánlěng"
+      },
+      {
+       "word": "zh-w76d5-1",
+       "hanzi": "炎热",
+       "pinyin": "yánrè"
+      },
+      {
+       "word": "zh-w76d5-4",
+       "hanzi": "着凉",
+       "pinyin": "zháoliáng"
+      }
+     ],
+     "answer": 2,
+     "sentence": "zh-s76d5-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q10754",
+     "type": "listen_true_false",
+     "audio": "北方的冬天很寒冷。",
+     "sentence": "zh-s76d5-2",
+     "statement": {
+      "ko": "북쪽 지방의 겨울은 아주 추워요.",
+      "en": "Northern winters are freezing."
+     },
+     "answer": true,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s76d3-1",
+     "zh-s76d3-2",
+     "zh-s76d3-3",
+     "zh-s76d3-4",
+     "zh-s76d4-1",
+     "zh-s76d4-2",
+     "zh-s76d4-3",
+     "zh-s76d4-4",
+     "zh-s76d5-1",
+     "zh-s76d5-2",
+     "zh-s76d5-3",
+     "zh-s76d5-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w76d3-1",
+        "zh-w76d3-2",
+        "zh-w76d4-1",
+        "zh-w76d4-2"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w76d5-1",
+        "zh-w76d5-2",
+        "zh-w76d5-3",
+        "zh-w76d5-4"
+       ],
+       "quizzes": [
+        "zh-q10741",
+        "zh-q10742",
+        "zh-q10743",
+        "zh-q10744",
+        "zh-q10745",
+        "zh-q10746"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q10747",
+        "zh-q10748",
+        "zh-q10749",
+        "zh-q10750",
+        "zh-q10754"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q10751",
+        "zh-q10752"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q10753"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d76d5",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w76d3-1",
+        "zh-w76d3-2",
+        "zh-w76d4-1",
+        "zh-w76d4-2"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w76d5-1",
+        "zh-w76d5-2",
+        "zh-w76d5-3",
+        "zh-w76d5-4"
+       ],
+       "sentences": [
+        "zh-s76d5-1",
+        "zh-s76d5-2",
+        "zh-s76d5-3",
+        "zh-s76d5-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q10747",
+        "zh-q10748",
+        "zh-q10749",
+        "zh-q10750",
+        "zh-q10754"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q10751",
+        "zh-q10752"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q10753"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d76d5",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 76,
+   "day": 6,
+   "id": "zh-w76d6",
+   "theme": {
+    "ko": "모의고사와 날씨 대화",
+    "en": "Mock test and a weather chat"
+   },
+   "newWords": [],
+   "sentences": [],
+   "quizzes": [
+    {
+     "id": "zh-q10761",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w76d3-4"
+     },
+     "audio": "躲",
+     "options": [
+      {
+       "meaning": {
+        "ko": "구하다",
+        "en": "rescue, save"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "피하다, 숨다",
+        "en": "hide, shelter"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "다치다",
+        "en": "get hurt"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "바람이 불다",
+        "en": "be windy"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q10762",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w76d3-3"
+     },
+     "audio": "危险",
+     "options": [
+      {
+       "meaning": {
+        "ko": "춥다, 한랭하다",
+        "en": "freezing cold"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "위험하다",
+        "en": "dangerous"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "번개",
+        "en": "lightning"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "홍수",
+        "en": "flood"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q10763",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "무덥다",
+       "en": "scorching"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w76d1-1",
+       "hanzi": "天气预报",
+       "pinyin": "tiānqìyùbào"
+      },
+      {
+       "word": "zh-w76d5-1",
+       "hanzi": "炎热",
+       "pinyin": "yánrè"
+      },
+      {
+       "word": "zh-w76d3-3",
+       "hanzi": "危险",
+       "pinyin": "wēixiǎn"
+      },
+      {
+       "word": "zh-w76d4-1",
+       "hanzi": "地震",
+       "pinyin": "dìzhèn"
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q10764",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "천둥 치다",
+       "en": "thunder"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w76d2-4",
+       "hanzi": "暴雨",
+       "pinyin": "bàoyǔ"
+      },
+      {
+       "word": "zh-w76d2-2",
+       "hanzi": "打雷",
+       "pinyin": "dǎléi"
+      },
+      {
+       "word": "zh-w76d4-2",
+       "hanzi": "洪水",
+       "pinyin": "hóngshuǐ"
+      },
+      {
+       "word": "zh-w76d4-3",
+       "hanzi": "受伤",
+       "pinyin": "shòushāng"
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q10765",
+     "type": "listen_true_false",
+     "audio": "天气太热，多喝水，别中暑。",
+     "sentence": "zh-s76d5-3",
+     "statement": {
+      "ko": "날씨가 너무 더우니 물 많이 마시고 더위 먹지 마세요.",
+      "en": "It's so hot — drink lots of water and avoid heatstroke."
+     },
+     "answer": true,
+     "xp": 10
+    },
+    {
+     "id": "zh-q10766",
+     "type": "listen_true_false",
+     "audio": "天气预报说明天下雪。",
+     "sentence": "zh-s76d1-1",
+     "statement": {
+      "ko": "베이징 겨울은 자주 영하 10도예요.",
+      "en": "Beijing winters are often minus ten."
+     },
+     "answer": false,
+     "xp": 10
+    },
+    {
+     "id": "zh-q10767",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "说",
+       "p": "shuō"
+      },
+      {
+       "t": "明天",
+       "p": "míngtiān"
+      },
+      {
+       "t": "下雪",
+       "p": "xiàxuě"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "일기예보에서 내일 눈이 온대요.",
+      "en": "The forecast says it'll snow tomorrow."
+     },
+     "options": [
+      {
+       "word": "zh-w76d3-3",
+       "hanzi": "危险",
+       "pinyin": "wēixiǎn"
+      },
+      {
+       "word": "zh-w76d4-3",
+       "hanzi": "受伤",
+       "pinyin": "shòushāng"
+      },
+      {
+       "word": "zh-w76d5-3",
+       "hanzi": "中暑",
+       "pinyin": "zhòngshǔ"
+      },
+      {
+       "word": "zh-w76d1-1",
+       "hanzi": "天气预报",
+       "pinyin": "tiānqìyùbào"
+      }
+     ],
+     "answer": 3,
+     "sentence": "zh-s76d1-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q10768",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "听说",
+       "p": "tīngshuō"
+      },
+      {
+       "t": "明天",
+       "p": "míngtiān"
+      },
+      {
+       "t": "有",
+       "p": "yǒu"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "내일 태풍이 온대요.",
+      "en": "I hear there's a typhoon tomorrow."
+     },
+     "options": [
+      {
+       "word": "zh-w76d1-4",
+       "hanzi": "结冰",
+       "pinyin": "jiébīng"
+      },
+      {
+       "word": "zh-w76d5-4",
+       "hanzi": "着凉",
+       "pinyin": "zháoliáng"
+      },
+      {
+       "word": "zh-w76d3-1",
+       "hanzi": "台风",
+       "pinyin": "táifēng"
+      },
+      {
+       "word": "zh-w76d3-4",
+       "hanzi": "躲",
+       "pinyin": "duǒ"
+      }
+     ],
+     "answer": 2,
+     "sentence": "zh-s76d3-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q10769",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "일기예보에서 내일 눈이 온대요.",
+       "en": "The forecast says it'll snow tomorrow."
+      }
+     },
+     "blocks": [
+      {
+       "t": "下雪",
+       "p": "xiàxuě"
+      },
+      {
+       "t": "天气预报",
+       "p": "tiānqìyùbào"
+      },
+      {
+       "t": "明天",
+       "p": "míngtiān"
+      },
+      {
+       "t": "说",
+       "p": "shuō"
+      }
+     ],
+     "answer": [
+      "天气预报",
+      "说",
+      "明天",
+      "下雪"
+     ],
+     "sentence": "zh-s76d1-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q10770",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w76d4-3"
+     },
+     "audio": "受伤",
+     "options": [
+      {
+       "meaning": {
+        "ko": "천둥 치다",
+        "en": "thunder"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "다치다",
+        "en": "get hurt"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "구하다",
+        "en": "rescue, save"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "태풍",
+        "en": "typhoon"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s76d3-1",
+     "zh-s76d3-2",
+     "zh-s76d3-3",
+     "zh-s76d3-4",
+     "zh-s76d4-1",
+     "zh-s76d4-2",
+     "zh-s76d4-3",
+     "zh-s76d4-4",
+     "zh-s76d5-1",
+     "zh-s76d5-2",
+     "zh-s76d5-3",
+     "zh-s76d5-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "mini_mock",
+       "minutes": 60,
+       "quizzes": [
+        "zh-q10761",
+        "zh-q10762",
+        "zh-q10763",
+        "zh-q10764",
+        "zh-q10765",
+        "zh-q10766",
+        "zh-q10767",
+        "zh-q10768",
+        "zh-q10769",
+        "zh-q10770"
+       ]
+      },
+      {
+       "block": "mistake_review",
+       "minutes": 30,
+       "srsWords": [
+        "zh-w76d1-1",
+        "zh-w76d2-2",
+        "zh-w76d3-3",
+        "zh-w76d4-1",
+        "zh-w76d5-4",
+        "zh-w76d5-2"
+       ]
+      },
+      {
+       "block": "weak_words",
+       "minutes": 20,
+       "srsWords": [
+        "zh-w76d2-4",
+        "zh-w76d3-4",
+        "zh-w76d5-2",
+        "zh-w76d5-3"
+       ]
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "story_mission",
+       "minutes": 60,
+       "mission": "zh-m76",
+       "quizzes": []
+      },
+      {
+       "block": "review",
+       "minutes": 50,
+       "srsWords": [
+        "zh-w76d1-1",
+        "zh-w76d2-2",
+        "zh-w76d3-3",
+        "zh-w76d4-1",
+        "zh-w76d5-4",
+        "zh-w76d5-2"
+       ]
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

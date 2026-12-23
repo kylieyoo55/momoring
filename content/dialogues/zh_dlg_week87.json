@@ -1,0 +1,47 @@
+[
+ { "title": { "ko": "오늘 뭐 시켜 먹을까?", "en": "What shall we order?" }, "steps": [
+  { "sp": "室友", "tok": "今天/jīntiān 不/bù 想/xiǎng 做饭/zuòfàn ， 点外卖/diǎnwàimài 吗/ma ？/", "ko": "오늘 밥하기 싫다, 배달 시킬까?", "en": "Don't feel like cooking — order takeaway?" },
+  { "choose": [
+    { "tok": "好/hǎo ， 这/zhè 家/jiā 商家/shāngjiā 的/de 评价/píngjià 很/hěn 好/hǎo 。/", "ko": "좋아, 이 가게 평점이 좋아.", "en": "Sure — this shop has great reviews.", "ok": true },
+    { "tok": "中文/Zhōngwén 有/yǒu 四/sì 个/ge 声调/shēngdiào 。/", "ko": "중국어엔 성조가 네 개 있어.", "en": "Chinese has four tones.", "ok": false } ] },
+  { "sp": "室友", "tok": "今天/jīntiān 有/yǒu 优惠券/yōuhuìquàn 吗/ma ？/", "ko": "오늘 쿠폰 있어?", "en": "Any coupons today?" },
+  { "choose": [
+    { "tok": "有/yǒu 满减/mǎnjiǎn ， 满/mǎn 一百/yìbǎi 减/jiǎn 二十/èrshí 。/", "ko": "금액 할인 있어, 100위안 넘으면 20위안 할인.", "en": "Spend 100, get 20 off.", "ok": true },
+    { "tok": "我/wǒ 害怕/hàipà 犯错/fàncuò 。/", "ko": "실수할까 봐 무서워.", "en": "I'm afraid of making mistakes.", "ok": false } ] } ] },
+ { "title": { "ko": "안 맵게 해 주세요", "en": "Not spicy, please" }, "steps": [
+  { "sp": "朋友", "tok": "你/nǐ 吃/chī 辣/là 吗/ma ？/", "ko": "너 매운 거 먹어?", "en": "Do you eat spicy food?" },
+  { "choose": [
+    { "tok": "不/bù 太/tài 能/néng 吃/chī ， 在/zài 备注/bèizhù 里/lǐ 写/xiě 少放/shǎofàng 辣/là 。/", "ko": "잘 못 먹어, 요청사항에 덜 맵게 써 줘.", "en": "Not really — write 'less spicy' in the notes.", "ok": true },
+    { "tok": "我/wǒ 每天/měitiān 背/bèi 二十/èrshí 个/ge 单词/dāncí 。/", "ko": "매일 단어 20개 외워.", "en": "I memorise twenty words a day.", "ok": false } ] },
+  { "sp": "朋友", "tok": "要/yào 餐具/cānjù 吗/ma ？/", "ko": "수저 필요해?", "en": "Do we need cutlery?" },
+  { "choose": [
+    { "tok": "不/bú 要/yào ， 家里/jiālǐ 有/yǒu 。/", "ko": "아니, 집에 있어.", "en": "No — we have some at home.", "ok": true },
+    { "tok": "你/nǐ 的/de 发音/fāyīn 很/hěn 标准/biāozhǔn 。/", "ko": "네 발음 아주 표준적이야.", "en": "Your pronunciation is very standard.", "ok": false } ] } ] },
+ { "title": { "ko": "왜 이렇게 안 와?", "en": "Why is it so late?" }, "steps": [
+  { "sp": "朋友", "tok": "外卖/wàimài 怎么/zěnme 还/hái 没/méi 到/dào ？/", "ko": "배달 왜 아직 안 와?", "en": "Why hasn't the food come yet?" },
+  { "choose": [
+    { "tok": "下雨/xiàyǔ 了/le ， 骑手/qíshǒu 说/shuō 再/zài 等/děng 十/shí 分钟/fēnzhōng 。/", "ko": "비가 와서 기사님이 10분만 더 기다려 달래.", "en": "It's raining — the rider says ten more minutes.", "ok": true },
+    { "tok": "写/xiě 日记/rìjì 可以/kěyǐ 提高/tígāo 写作/xiězuò 。/", "ko": "일기 쓰면 작문 실력이 늘어.", "en": "Diaries improve writing.", "ok": false } ] },
+  { "sp": "朋友", "tok": "下雨/xiàyǔ 天/tiān 送餐/sòngcān 真/zhēn 辛苦/xīnkǔ 。/", "ko": "비 오는 날 배달은 정말 힘들겠다.", "en": "Delivering in the rain must be tough." },
+  { "choose": [
+    { "tok": "对/duì ， 我们/wǒmen 给/gěi 他/tā 好评/hǎopíng 。/", "ko": "맞아, 좋은 후기 남겨 주자.", "en": "Right — let's give him a good review.", "ok": true },
+    { "tok": "你/nǐ 的/de 母语/mǔyǔ 是/shì 什么/shénme ？/", "ko": "네 모국어는 뭐야?", "en": "What's your mother tongue?", "ok": false } ] } ] },
+ { "title": { "ko": "음식이 잘못 왔어요", "en": "Wrong order" }, "steps": [
+  { "sp": "客服", "tok": "你好/nǐhǎo ， 请问/qǐngwèn 有/yǒu 什么/shénme 问题/wèntí ？/", "ko": "안녕하세요, 무슨 문제가 있으세요?", "en": "Hello, what's the problem?" },
+  { "choose": [
+    { "tok": "商家/shāngjiā 漏/lòu 了/le 一/yí 个/ge 菜/cài ， 饮料/yǐnliào 也/yě 洒/sǎ 了/le 。/", "ko": "가게에서 요리 하나를 빠뜨렸고, 음료도 쏟아졌어요.", "en": "The shop left out a dish, and the drink spilled.", "ok": true },
+    { "tok": "我/wǒ 想/xiǎng 用/yòng 中文/Zhōngwén 交流/jiāoliú 。/", "ko": "중국어로 소통하고 싶어요.", "en": "I want to communicate in Chinese.", "ok": false } ] },
+  { "sp": "客服", "tok": "非常/fēicháng 抱歉/bàoqiàn ， 我们/wǒmen 马上/mǎshàng 给/gěi 你/nǐ 退款/tuìkuǎn 。/", "ko": "정말 죄송합니다, 바로 환불해 드릴게요.", "en": "We're very sorry — we'll refund you right away." },
+  { "choose": [
+    { "tok": "好/hǎo 的/de ， 谢谢/xièxie 。/", "ko": "네, 감사합니다.", "en": "OK, thank you.", "ok": true },
+    { "tok": "这个/zhège 字/zì 我/wǒ 说/shuō 不/bu 准/zhǔn 。/", "ko": "이 글자는 정확히 발음 못 해요.", "en": "I can't say this character right.", "ok": false } ] } ] },
+ { "title": { "ko": "너무 많이 시켰다", "en": "We ordered too much" }, "steps": [
+  { "sp": "妈妈", "tok": "你们/nǐmen 怎么/zěnme 点/diǎn 了/le 这么/zhème 多/duō 菜/cài ？/", "ko": "너희 왜 이렇게 많이 시켰어?", "en": "Why did you order so much?" },
+  { "choose": [
+    { "tok": "为了/wèile 满减/mǎnjiǎn ， 剩菜/shèngcài 明天/míngtiān 再/zài 吃/chī 。/", "ko": "할인 받으려고요, 남은 건 내일 먹을게요.", "en": "For the discount — we'll eat leftovers tomorrow.", "ok": true },
+    { "tok": "我/wǒ 不/bù 敢/gǎn 开口/kāikǒu 。/", "ko": "말을 못 꺼내겠어요.", "en": "I don't dare speak.", "ok": false } ] },
+  { "sp": "妈妈", "tok": "别/bié 浪费/làngfèi ， 放/fàng 冰箱/bīngxiāng 里/lǐ 。/", "ko": "낭비하지 말고 냉장고에 넣어 둬.", "en": "Don't waste it — put it in the fridge." },
+  { "choose": [
+    { "tok": "知道/zhīdào 了/le ， 我/wǒ 现在/xiànzài 就/jiù 放/fàng 。/", "ko": "알겠어요, 지금 넣을게요.", "en": "Got it — I'll do it now.", "ok": true },
+    { "tok": "多/duō 听/tīng 中文/Zhōngwén 歌/gē 。/", "ko": "중국 노래를 많이 들어.", "en": "Listen to lots of Chinese songs.", "ok": false } ] } ] }
+]

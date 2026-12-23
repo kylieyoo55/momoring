@@ -1,0 +1,262 @@
+[
+ {
+  "title": {
+   "ko": "가족 집안일 말하기",
+   "en": "Talking about housework"
+  },
+  "steps": [
+   {
+    "sp": "朋友",
+    "tok": "你/nǐ 在/zài 家/jiā 做/zuò 饭/fàn 吗/ma ？/",
+    "ko": "집에서 요리해요?",
+    "en": "Do you cook at home?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "我/wǒ 经常/jīngcháng 做/zuò 饭/fàn 。/",
+      "ko": "자주 요리해요.",
+      "en": "I often cook.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 很/hěn 累/lèi 。/",
+      "ko": "나 피곤해요.",
+      "en": "I am tired.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "朋友",
+    "tok": "厨房/chúfáng 很/hěn 脏/zāng 吗/ma ？/",
+    "ko": "부엌 더러워요?",
+    "en": "Is the kitchen dirty?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "不/bù 脏/zāng ， 我/wǒ 每天/měitiān 洗/xǐ 。/",
+      "ko": "안 더러워요, 매일 닦아요.",
+      "en": "It is not dirty, I clean it every day.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 不/bù 喝/hē 水/shuǐ 。/",
+      "ko": "저는 물을 안 마셔요.",
+      "en": "I don't drink water.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": {
+   "ko": "방 청소하기",
+   "en": "Cleaning the room"
+  },
+  "steps": [
+   {
+    "sp": "朋友",
+    "tok": "你/nǐ 的/de 房间/fángjiān 干净/gānjìng 吗/ma ？/",
+    "ko": "방 깨끗해요?",
+    "en": "Is your room clean?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "很/hěn 干净/gānjìng ， 我/wǒ 昨天/zuótiān 洗/xǐ 了/le 。/",
+      "ko": "깨끗해요. 어제 닦았어요.",
+      "en": "It is clean, I cleaned it yesterday.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 很/hěn 累/lèi 。/",
+      "ko": "나 피곤해요.",
+      "en": "I am tired.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "朋友",
+    "tok": "那/nà 我们/wǒmen 一起/yìqǐ 洗/xǐ 衣服/yīfu 好/hǎo 吗/ma ？/",
+    "ko": "그럼 같이 빨래할래요?",
+    "en": "Then shall we do the laundry together?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "好/hǎo 的/de ， 谢谢/xièxie 。/",
+      "ko": "좋아요, 고마워요.",
+      "en": "OK, thank you.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 不/bù 喝/hē 水/shuǐ 。/",
+      "ko": "저는 물을 안 마셔요.",
+      "en": "I don't drink water.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": {
+   "ko": "가족 소개하기",
+   "en": "Introducing family members"
+  },
+  "steps": [
+   {
+    "sp": "朋友",
+    "tok": "你/nǐ 家/jiā 有/yǒu 几/jǐ 口/kǒu 人/rén ？/",
+    "ko": "가족이 몇 명이에요?",
+    "en": "How many people are in your family?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "我/wǒ 家/jiā 有/yǒu 爸爸/bàba 、/ 妈妈/māma 和/hé 我/wǒ 。/",
+      "ko": "아빠, 엄마, 저 이렇게 있어요.",
+      "en": "There are my dad, mom and me.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 很/hěn 累/lèi 。/",
+      "ko": "나 피곤해요.",
+      "en": "I am tired.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "朋友",
+    "tok": "你/nǐ 有/yǒu 哥哥/gēge 吗/ma ？/",
+    "ko": "오빠나 형이 있어요?",
+    "en": "Do you have an older brother?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "有/yǒu 的/de ， 我/wǒ 有/yǒu 一个/yígè 哥哥/gēge 。/",
+      "ko": "네, 형이 한 명 있어요.",
+      "en": "Yes, I have one older brother.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 不/bù 喝/hē 水/shuǐ 。/",
+      "ko": "저는 물을 안 마셔요.",
+      "en": "I don't drink water.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": {
+   "ko": "동생과 언니 이야기",
+   "en": "Talking about younger and older siblings"
+  },
+  "steps": [
+   {
+    "sp": "朋友",
+    "tok": "你/nǐ 有/yǒu 姐姐/jiějie 吗/ma ？/",
+    "ko": "언니나 누나가 있어요?",
+    "en": "Do you have an older sister?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "我/wǒ 有/yǒu 一个/yígè 姐姐/jiějie 。/",
+      "ko": "언니가 한 명 있어요.",
+      "en": "I have one older sister.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 很/hěn 累/lèi 。/",
+      "ko": "나 피곤해요.",
+      "en": "I am tired.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "朋友",
+    "tok": "你/nǐ 有/yǒu 弟弟/dìdi 和/hé 妹妹/mèimei 吗/ma ？/",
+    "ko": "동생들도 있어요?",
+    "en": "Do you have younger siblings too?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "我/wǒ 没有/méiyǒu 弟弟/dìdi ， 有/yǒu 妹妹/mèimei 。/",
+      "ko": "남동생은 없고 여동생이 있어요.",
+      "en": "I do not have a younger brother, I have a younger sister.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 不/bù 喝/hē 水/shuǐ 。/",
+      "ko": "저는 물을 안 마셔요.",
+      "en": "I don't drink water.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": {
+   "ko": "하루 생활 말하기",
+   "en": "Talking about the daily routine"
+  },
+  "steps": [
+   {
+    "sp": "朋友",
+    "tok": "你/nǐ 早上/zǎoshang 几点/jǐ diǎn 起床/qǐchuáng ？/",
+    "ko": "아침에 몇 시에 일어나요?",
+    "en": "What time do you get up in the morning?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "我/wǒ 早上/zǎoshang 七/qī 点/diǎn 起床/qǐchuáng 。/",
+      "ko": "아침 일곱 시에 일어나요.",
+      "en": "I get up at seven in the morning.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 很/hěn 累/lèi 。/",
+      "ko": "나 피곤해요.",
+      "en": "I am tired.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "朋友",
+    "tok": "晚上/wǎnshang 回家/huíjiā 以后/yǐhòu 做/zuò 什么/shénme ？/",
+    "ko": "저녁에 집에 가서 뭐 해요?",
+    "en": "What do you do after you get home in the evening?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "我/wǒ 回家/huíjiā 以后/yǐhòu 休息/xiūxi 。/",
+      "ko": "집에 가서 쉬어요.",
+      "en": "I rest after I get home.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 不/bù 喝/hē 水/shuǐ 。/",
+      "ko": "저는 물을 안 마셔요.",
+      "en": "I don't drink water.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ }
+]

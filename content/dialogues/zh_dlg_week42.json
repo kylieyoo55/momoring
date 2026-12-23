@@ -1,0 +1,47 @@
+[
+ { "title": { "ko": "기분 좋은 날", "en": "A happy day" }, "steps": [
+  { "sp": "朋友", "tok": "你/nǐ 今天/jīntiān 心情/xīnqíng 怎么样/zěnmeyàng ？/", "ko": "오늘 기분 어때?", "en": "How are you feeling today?" },
+  { "choose": [
+   { "tok": "很/hěn 好/hǎo ， 我/wǒ 很/hěn 开心/kāixīn 。/", "ko": "좋아, 아주 기뻐.", "en": "Great, I'm really happy.", "ok": true },
+   { "tok": "孩子/háizi 在/zài 哭/kū 。/", "ko": "아이가 울고 있어.", "en": "The child is crying.", "ok": false } ] },
+  { "sp": "朋友", "tok": "你/nǐ 为什么/wèishénme 开心/kāixīn ？/", "ko": "왜 기분이 좋아?", "en": "Why are you happy?" },
+  { "choose": [
+   { "tok": "因为/yīnwèi 今天/jīntiān 是/shì 我/wǒ 的/de 生日/shēngrì 。/", "ko": "오늘 내 생일이거든.", "en": "Because today is my birthday.", "ok": true },
+   { "tok": "我/wǒ 害怕/hàipà 狗/gǒu 。/", "ko": "나는 개가 무서워.", "en": "I'm afraid of dogs.", "ok": false } ] } ] },
+ { "title": { "ko": "시험 걱정", "en": "Exam worries" }, "steps": [
+  { "sp": "朋友", "tok": "你/nǐ 为什么/wèishénme 担心/dānxīn ？/", "ko": "왜 걱정해?", "en": "Why are you worried?" },
+  { "choose": [
+   { "tok": "因为/yīnwèi 明天/míngtiān 有/yǒu 考试/kǎoshì 。/", "ko": "내일 시험이 있어서.", "en": "Because I have an exam tomorrow.", "ok": true },
+   { "tok": "感谢/gǎnxiè 你/nǐ 的/de 关心/guānxīn 。/", "ko": "걱정해 줘서 고마워.", "en": "Thanks for your concern.", "ok": false } ] },
+  { "sp": "朋友", "tok": "不/bú 要/yào 担心/dānxīn ， 你/nǐ 没/méi 问题/wèntí 。/", "ko": "걱정 마, 넌 문제없어.", "en": "Don't worry, you'll be fine." },
+  { "choose": [
+   { "tok": "谢谢/xièxie ， 我/wǒ 会/huì 加油/jiāyóu 的/de 。/", "ko": "고마워, 힘낼게.", "en": "Thanks, I'll do my best.", "ok": true },
+   { "tok": "她/tā 笑/xiào 了/le 。/", "ko": "그녀가 웃었어.", "en": "She smiled.", "ok": false } ] } ] },
+ { "title": { "ko": "화난 친구", "en": "An angry friend" }, "steps": [
+  { "sp": "朋友", "tok": "他/tā 为什么/wèishénme 生气/shēngqì ？/", "ko": "그는 왜 화났어?", "en": "Why is he angry?" },
+  { "choose": [
+   { "tok": "因为/yīnwèi 我/wǒ 来/lái 晚/wǎn 了/le 。/", "ko": "내가 늦게 와서.", "en": "Because I was late.", "ok": true },
+   { "tok": "我/wǒ 今天/jīntiān 很/hěn 开心/kāixīn 。/", "ko": "나는 오늘 기뻐.", "en": "I'm happy today.", "ok": false } ] },
+  { "sp": "朋友", "tok": "你/nǐ 要/yào 说/shuō 对不起/duìbuqǐ 。/", "ko": "미안하다고 해야 해.", "en": "You should say sorry." },
+  { "choose": [
+   { "tok": "好/hǎo ， 我/wǒ 去/qù 说/shuō 。/", "ko": "응, 가서 말할게.", "en": "OK, I'll go and say it.", "ok": true },
+   { "tok": "我/wǒ 相信/xiāngxìn 你/nǐ 。/", "ko": "너를 믿어.", "en": "I believe in you.", "ok": false } ] } ] },
+ { "title": { "ko": "무서워하는 친구", "en": "A scared friend" }, "steps": [
+  { "sp": "朋友", "tok": "我/wǒ 有点儿/yǒudiǎnr 害怕/hàipà 。/", "ko": "나 좀 무서워.", "en": "I'm a little scared." },
+  { "choose": [
+   { "tok": "放心/fàngxīn ， 我/wǒ 在/zài 这儿/zhèr 。/", "ko": "걱정 마, 내가 여기 있어.", "en": "Don't worry, I'm here.", "ok": true },
+   { "tok": "孩子/háizi 在/zài 哭/kū 。/", "ko": "아이가 울고 있어.", "en": "The child is crying.", "ok": false } ] },
+  { "sp": "朋友", "tok": "我/wǒ 能/néng 做/zuò 好/hǎo 吗/ma ？/", "ko": "나 잘할 수 있을까?", "en": "Can I do it well?" },
+  { "choose": [
+   { "tok": "加油/jiāyóu ！/ 你/nǐ 一定/yídìng 可以/kěyǐ 。/", "ko": "힘내! 넌 꼭 할 수 있어.", "en": "Go for it! You can surely do it.", "ok": true },
+   { "tok": "请/qǐng 原谅/yuánliàng 我/wǒ 。/", "ko": "용서해 줘.", "en": "Please forgive me.", "ok": false } ] } ] },
+ { "title": { "ko": "늦어서 미안해", "en": "Sorry I'm late" }, "steps": [
+  { "sp": "朋友", "tok": "很/hěn 抱歉/bàoqiàn ， 我/wǒ 来/lái 晚/wǎn 了/le 。/", "ko": "늦어서 정말 미안해.", "en": "I'm really sorry I'm late." },
+  { "choose": [
+   { "tok": "没关系/méiguānxi ， 我/wǒ 不/bù 生气/shēngqì 。/", "ko": "괜찮아, 화 안 났어.", "en": "It's OK, I'm not angry.", "ok": true },
+   { "tok": "因为/yīnwèi 下雨/xiàyǔ ， 所以/suǒyǐ 我/wǒ 不/bù 去/qù 。/", "ko": "비가 와서 난 안 가.", "en": "It's raining, so I'm not going.", "ok": false } ] },
+  { "sp": "朋友", "tok": "谢谢/xièxie 你/nǐ 等/děng 我/wǒ 。/", "ko": "기다려 줘서 고마워.", "en": "Thanks for waiting for me." },
+  { "choose": [
+   { "tok": "不/bú 客气/kèqi 。/", "ko": "천만에.", "en": "You're welcome.", "ok": true },
+   { "tok": "我/wǒ 害怕/hàipà 狗/gǒu 。/", "ko": "나는 개가 무서워.", "en": "I'm afraid of dogs.", "ok": false } ] } ] }
+]

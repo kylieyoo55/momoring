@@ -1,0 +1,5692 @@
+{
+ "meta": {
+  "app": "Momoring",
+  "language": "zh",
+  "scope": "week 2",
+  "version": "2026-12-23",
+  "nativeLanguages": [
+   "ko",
+   "en"
+  ],
+  "tracks": [
+   "exam",
+   "conversation"
+  ],
+  "rules": {
+   "romanizationUnderEveryChineseItem": true,
+   "maxShadowingSentencesPerDay": 10,
+   "speechRecognition": false,
+   "minutesPerDay": 120,
+   "answerChecking": "on-device (option index, block order)"
+  }
+ },
+ "words": {
+  "zh-w2d1-1": {
+   "id": "zh-w2d1-1",
+   "hanzi": "叫",
+   "pinyin": "jiào",
+   "meaning": {
+    "ko": "~라고 부르다",
+    "en": "to be called"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 2,
+   "day": 1
+  },
+  "zh-w2d1-2": {
+   "id": "zh-w2d1-2",
+   "hanzi": "名字",
+   "pinyin": "míngzi",
+   "meaning": {
+    "ko": "이름",
+    "en": "name"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 2,
+   "day": 1
+  },
+  "zh-w2d1-3": {
+   "id": "zh-w2d1-3",
+   "hanzi": "什么",
+   "pinyin": "shénme",
+   "meaning": {
+    "ko": "무엇",
+    "en": "what"
+   },
+   "pos": "pron",
+   "image": "",
+   "hsk": 1,
+   "week": 2,
+   "day": 1
+  },
+  "zh-w2d1-4": {
+   "id": "zh-w2d1-4",
+   "hanzi": "是",
+   "pinyin": "shì",
+   "meaning": {
+    "ko": "~이다",
+    "en": "to be"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 2,
+   "day": 1
+  },
+  "zh-w2d2-1": {
+   "id": "zh-w2d2-1",
+   "hanzi": "中国",
+   "pinyin": "Zhōngguó",
+   "meaning": {
+    "ko": "중국",
+    "en": "China"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 2,
+   "day": 2
+  },
+  "zh-w2d2-2": {
+   "id": "zh-w2d2-2",
+   "hanzi": "韩国",
+   "pinyin": "Hánguó",
+   "meaning": {
+    "ko": "한국",
+    "en": "Korea"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 2,
+   "day": 2
+  },
+  "zh-w2d2-3": {
+   "id": "zh-w2d2-3",
+   "hanzi": "美国",
+   "pinyin": "Měiguó",
+   "meaning": {
+    "ko": "미국",
+    "en": "the USA"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 2,
+   "day": 2
+  },
+  "zh-w2d2-4": {
+   "id": "zh-w2d2-4",
+   "hanzi": "人",
+   "pinyin": "rén",
+   "meaning": {
+    "ko": "사람",
+    "en": "person"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 2,
+   "day": 2
+  },
+  "zh-w2d3-1": {
+   "id": "zh-w2d3-1",
+   "hanzi": "学生",
+   "pinyin": "xuéshen",
+   "meaning": {
+    "ko": "학생",
+    "en": "student"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 2,
+   "day": 3
+  },
+  "zh-w2d3-2": {
+   "id": "zh-w2d3-2",
+   "hanzi": "医生",
+   "pinyin": "yīshēn",
+   "meaning": {
+    "ko": "의사",
+    "en": "doctor"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 2,
+   "day": 3
+  },
+  "zh-w2d3-3": {
+   "id": "zh-w2d3-3",
+   "hanzi": "不",
+   "pinyin": "bù",
+   "meaning": {
+    "ko": "아니다 (부정)",
+    "en": "not"
+   },
+   "pos": "adv",
+   "image": "",
+   "hsk": 1,
+   "week": 2,
+   "day": 3
+  },
+  "zh-w2d3-4": {
+   "id": "zh-w2d3-4",
+   "hanzi": "也",
+   "pinyin": "yě",
+   "meaning": {
+    "ko": "~도",
+    "en": "also"
+   },
+   "pos": "adv",
+   "image": "",
+   "hsk": 1,
+   "week": 2,
+   "day": 3
+  },
+  "zh-w2d4-1": {
+   "id": "zh-w2d4-1",
+   "hanzi": "哪",
+   "pinyin": "nǎ",
+   "meaning": {
+    "ko": "어느",
+    "en": "which"
+   },
+   "pos": "pron",
+   "image": "",
+   "hsk": 1,
+   "week": 2,
+   "day": 4
+  },
+  "zh-w2d4-2": {
+   "id": "zh-w2d4-2",
+   "hanzi": "朋友",
+   "pinyin": "péngyou",
+   "meaning": {
+    "ko": "친구",
+    "en": "friend"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 2,
+   "day": 4
+  },
+  "zh-w2d4-3": {
+   "id": "zh-w2d4-3",
+   "hanzi": "家",
+   "pinyin": "jiā",
+   "meaning": {
+    "ko": "집",
+    "en": "home, family"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 2,
+   "day": 4
+  },
+  "zh-w2d4-4": {
+   "id": "zh-w2d4-4",
+   "hanzi": "大家",
+   "pinyin": "dàjiā",
+   "meaning": {
+    "ko": "여러분",
+    "en": "everyone"
+   },
+   "pos": "pron",
+   "image": "",
+   "hsk": 1,
+   "week": 2,
+   "day": 4
+  },
+  "zh-w2d5-1": {
+   "id": "zh-w2d5-1",
+   "hanzi": "说",
+   "pinyin": "shuō",
+   "meaning": {
+    "ko": "말하다",
+    "en": "to speak"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 2,
+   "day": 5
+  },
+  "zh-w2d5-2": {
+   "id": "zh-w2d5-2",
+   "hanzi": "汉语",
+   "pinyin": "Hànyǔ",
+   "meaning": {
+    "ko": "중국어",
+    "en": "Chinese (language)"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 2,
+   "day": 5
+  },
+  "zh-w2d5-3": {
+   "id": "zh-w2d5-3",
+   "hanzi": "英语",
+   "pinyin": "Yīngyǔ",
+   "meaning": {
+    "ko": "영어",
+    "en": "English (language)"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 2,
+   "day": 5
+  },
+  "zh-w2d5-4": {
+   "id": "zh-w2d5-4",
+   "hanzi": "韩语",
+   "pinyin": "Hányǔ",
+   "meaning": {
+    "ko": "한국어",
+    "en": "Korean (language)"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 2,
+   "day": 5
+  }
+ },
+ "sentences": {
+  "zh-s2d1-1": {
+   "id": "zh-s2d1-1",
+   "tokens": [
+    {
+     "t": "你",
+     "p": "nǐ"
+    },
+    {
+     "t": "叫",
+     "p": "jiào"
+    },
+    {
+     "t": "什么",
+     "p": "shénme"
+    },
+    {
+     "t": "名字",
+     "p": "míngzi"
+    },
+    {
+     "t": "？",
+     "p": ""
+    }
+   ],
+   "hanzi": "你叫什么名字？",
+   "pinyin": "Nǐ jiào shénme míngzi?",
+   "meaning": {
+    "ko": "이름이 뭐예요?",
+    "en": "What's your name?"
+   },
+   "week": 2,
+   "day": 1
+  },
+  "zh-s2d1-2": {
+   "id": "zh-s2d1-2",
+   "tokens": [
+    {
+     "t": "你",
+     "p": "nǐ"
+    },
+    {
+     "t": "好",
+     "p": "hǎo"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "你好。",
+   "pinyin": "Nǐ hǎo.",
+   "meaning": {
+    "ko": "안녕하세요.",
+    "en": "Hello."
+   },
+   "week": 2,
+   "day": 1
+  },
+  "zh-s2d1-3": {
+   "id": "zh-s2d1-3",
+   "tokens": [
+    {
+     "t": "她",
+     "p": "tā"
+    },
+    {
+     "t": "是",
+     "p": "shì"
+    },
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "朋友",
+     "p": "péngyou"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "她是我朋友。",
+   "pinyin": "Tā shì wǒ péngyou.",
+   "meaning": {
+    "ko": "그녀는 제 친구예요.",
+    "en": "She is my friend."
+   },
+   "week": 2,
+   "day": 1
+  },
+  "zh-s2d2-1": {
+   "id": "zh-s2d2-1",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "是",
+     "p": "shì"
+    },
+    {
+     "t": "韩国",
+     "p": "Hánguó"
+    },
+    {
+     "t": "人",
+     "p": "rén"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我是韩国人。",
+   "pinyin": "Wǒ shì Hánguó rén.",
+   "meaning": {
+    "ko": "저는 한국 사람이에요.",
+    "en": "I'm Korean."
+   },
+   "week": 2,
+   "day": 2
+  },
+  "zh-s2d2-2": {
+   "id": "zh-s2d2-2",
+   "tokens": [
+    {
+     "t": "他",
+     "p": "tā"
+    },
+    {
+     "t": "是",
+     "p": "shì"
+    },
+    {
+     "t": "中国",
+     "p": "Zhōngguó"
+    },
+    {
+     "t": "人",
+     "p": "rén"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "他是中国人。",
+   "pinyin": "Tā shì Zhōngguó rén.",
+   "meaning": {
+    "ko": "그는 중국 사람이에요.",
+    "en": "He is Chinese."
+   },
+   "week": 2,
+   "day": 2
+  },
+  "zh-s2d2-3": {
+   "id": "zh-s2d2-3",
+   "tokens": [
+    {
+     "t": "她",
+     "p": "tā"
+    },
+    {
+     "t": "是",
+     "p": "shì"
+    },
+    {
+     "t": "美国",
+     "p": "Měiguó"
+    },
+    {
+     "t": "人",
+     "p": "rén"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "她是美国人。",
+   "pinyin": "Tā shì Měiguó rén.",
+   "meaning": {
+    "ko": "그녀는 미국 사람이에요.",
+    "en": "She is American."
+   },
+   "week": 2,
+   "day": 2
+  },
+  "zh-s2d3-1": {
+   "id": "zh-s2d3-1",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "是",
+     "p": "shì"
+    },
+    {
+     "t": "学生",
+     "p": "xuésheng"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我是学生。",
+   "pinyin": "Wǒ shì xuésheng.",
+   "meaning": {
+    "ko": "저는 학생이에요.",
+    "en": "I'm a student."
+   },
+   "week": 2,
+   "day": 3
+  },
+  "zh-s2d3-2": {
+   "id": "zh-s2d3-2",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "不是",
+     "p": "búshì"
+    },
+    {
+     "t": "医生",
+     "p": "yīshēng"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我不是医生。",
+   "pinyin": "Wǒ búshì yīshēng.",
+   "meaning": {
+    "ko": "저는 의사가 아니에요.",
+    "en": "I'm not a doctor."
+   },
+   "week": 2,
+   "day": 3
+  },
+  "zh-s2d3-3": {
+   "id": "zh-s2d3-3",
+   "tokens": [
+    {
+     "t": "他",
+     "p": "tā"
+    },
+    {
+     "t": "也",
+     "p": "yě"
+    },
+    {
+     "t": "是",
+     "p": "shì"
+    },
+    {
+     "t": "学生",
+     "p": "xuésheng"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "他也是学生。",
+   "pinyin": "Tā yě shì xuésheng.",
+   "meaning": {
+    "ko": "그도 학생이에요.",
+    "en": "He is a student too."
+   },
+   "week": 2,
+   "day": 3
+  },
+  "zh-s2d3-4": {
+   "id": "zh-s2d3-4",
+   "tokens": [
+    {
+     "t": "她",
+     "p": "tā"
+    },
+    {
+     "t": "不是",
+     "p": "búshì"
+    },
+    {
+     "t": "中国",
+     "p": "Zhōngguó"
+    },
+    {
+     "t": "人",
+     "p": "rén"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "她不是中国人。",
+   "pinyin": "Tā búshì Zhōngguó rén.",
+   "meaning": {
+    "ko": "그녀는 중국 사람이 아니에요.",
+    "en": "She is not Chinese."
+   },
+   "week": 2,
+   "day": 3
+  },
+  "zh-s2d4-1": {
+   "id": "zh-s2d4-1",
+   "tokens": [
+    {
+     "t": "你",
+     "p": "nǐ"
+    },
+    {
+     "t": "是",
+     "p": "shì"
+    },
+    {
+     "t": "哪国人",
+     "p": "nǎguórén"
+    },
+    {
+     "t": "？",
+     "p": ""
+    }
+   ],
+   "hanzi": "你是哪国人？",
+   "pinyin": "Nǐ shì nǎguórén?",
+   "meaning": {
+    "ko": "어느 나라 사람이에요?",
+    "en": "Where are you from?"
+   },
+   "week": 2,
+   "day": 4
+  },
+  "zh-s2d4-2": {
+   "id": "zh-s2d4-2",
+   "tokens": [
+    {
+     "t": "他",
+     "p": "tā"
+    },
+    {
+     "t": "是",
+     "p": "shì"
+    },
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "朋友",
+     "p": "péngyou"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "他是我朋友。",
+   "pinyin": "Tā shì wǒ péngyou.",
+   "meaning": {
+    "ko": "그는 제 친구예요.",
+    "en": "He is my friend."
+   },
+   "week": 2,
+   "day": 4
+  },
+  "zh-s2d4-3": {
+   "id": "zh-s2d4-3",
+   "tokens": [
+    {
+     "t": "大家",
+     "p": "dàjiā"
+    },
+    {
+     "t": "好",
+     "p": "hǎo"
+    },
+    {
+     "t": "！",
+     "p": ""
+    }
+   ],
+   "hanzi": "大家好！",
+   "pinyin": "Dàjiā hǎo!",
+   "meaning": {
+    "ko": "여러분, 안녕하세요!",
+    "en": "Hello, everyone!"
+   },
+   "week": 2,
+   "day": 4
+  },
+  "zh-s2d4-4": {
+   "id": "zh-s2d4-4",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "家",
+     "p": "jiā"
+    },
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "大",
+     "p": "dà"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我家很大。",
+   "pinyin": "Wǒ jiā hěn dà.",
+   "meaning": {
+    "ko": "우리 집은 커요.",
+    "en": "My home is big."
+   },
+   "week": 2,
+   "day": 4
+  },
+  "zh-s2d5-1": {
+   "id": "zh-s2d5-1",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "说",
+     "p": "shuō"
+    },
+    {
+     "t": "韩语",
+     "p": "Hányǔ"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我说韩语。",
+   "pinyin": "Wǒ shuō Hányǔ.",
+   "meaning": {
+    "ko": "저는 한국어를 해요.",
+    "en": "I speak Korean."
+   },
+   "week": 2,
+   "day": 5
+  },
+  "zh-s2d5-2": {
+   "id": "zh-s2d5-2",
+   "tokens": [
+    {
+     "t": "她",
+     "p": "tā"
+    },
+    {
+     "t": "说",
+     "p": "shuō"
+    },
+    {
+     "t": "英语",
+     "p": "Yīngyǔ"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "她说英语。",
+   "pinyin": "Tā shuō Yīngyǔ.",
+   "meaning": {
+    "ko": "그녀는 영어를 해요.",
+    "en": "She speaks English."
+   },
+   "week": 2,
+   "day": 5
+  },
+  "zh-s2d5-3": {
+   "id": "zh-s2d5-3",
+   "tokens": [
+    {
+     "t": "老师",
+     "p": "lǎoshī"
+    },
+    {
+     "t": "说",
+     "p": "shuō"
+    },
+    {
+     "t": "汉语",
+     "p": "Hànyǔ"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "老师说汉语。",
+   "pinyin": "Lǎoshī shuō Hànyǔ.",
+   "meaning": {
+    "ko": "선생님은 중국어로 말해요.",
+    "en": "The teacher speaks Chinese."
+   },
+   "week": 2,
+   "day": 5
+  },
+  "zh-s2d5-4": {
+   "id": "zh-s2d5-4",
+   "tokens": [
+    {
+     "t": "他",
+     "p": "tā"
+    },
+    {
+     "t": "也",
+     "p": "yě"
+    },
+    {
+     "t": "说",
+     "p": "shuō"
+    },
+    {
+     "t": "英语",
+     "p": "Yīngyǔ"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "他也说英语。",
+   "pinyin": "Tā yě shuō Yīngyǔ.",
+   "meaning": {
+    "ko": "그도 영어를 해요.",
+    "en": "He speaks English too."
+   },
+   "week": 2,
+   "day": 5
+  }
+ },
+ "grammar": {
+  "zh-g2-0": {
+   "week": 2,
+   "text": {
+    "ko": "A 是 B: '~은 ~이에요'. 부정은 不是 (bú shì).",
+    "en": "A 是 B: 'A is B'. Negative: 不是 (bú shì)."
+   },
+   "examples": [
+    "zh-s2d1-1",
+    "zh-s2d2-1"
+   ]
+  }
+ },
+ "missions": {
+  "zh-m2": {
+   "id": "zh-m2",
+   "title": {
+    "ko": "언어 교환 모임에서 자기소개하기",
+    "en": "Introduce yourself at a language exchange"
+   },
+   "steps": [
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "叫",
+       "p": "jiào"
+      },
+      {
+       "t": "什么",
+       "p": "shénme"
+      },
+      {
+       "t": "名字",
+       "p": "míngzi"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "你叫什么名字？",
+     "pinyin": "Nǐ jiào shénme míngzi?",
+     "meaning": {
+      "ko": "이름이 뭐예요?",
+      "en": "What's your name?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "是",
+         "p": "shì"
+        },
+        {
+         "t": "学生",
+         "p": "xuésheng"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我是学生。",
+       "pinyin": "Wǒ shì xuésheng.",
+       "meaning": {
+        "ko": "저는 학생이에요.",
+        "en": "I'm a student."
+       },
+       "correct": false
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "好",
+         "p": "hǎo"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我很好。",
+       "pinyin": "Wǒ hěn hǎo.",
+       "meaning": {
+        "ko": "저는 잘 지내요.",
+        "en": "I am well."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "好",
+         "p": "hǎo"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我很好。",
+       "pinyin": "Wǒ hěn hǎo.",
+       "meaning": {
+        "ko": "저는 잘 지내요.",
+        "en": "I'm fine."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "是",
+       "p": "shì"
+      },
+      {
+       "t": "哪国人",
+       "p": "nǎguórén"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "你是哪国人？",
+     "pinyin": "Nǐ shì nǎguórén?",
+     "meaning": {
+      "ko": "어느 나라 사람이에요?",
+      "en": "Where are you from?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "家",
+         "p": "jiā"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "大",
+         "p": "dà"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我家很大。",
+       "pinyin": "Wǒ jiā hěn dà.",
+       "meaning": {
+        "ko": "우리 집은 커요.",
+        "en": "My home is big."
+       },
+       "correct": false
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "说",
+         "p": "shuō"
+        },
+        {
+         "t": "韩语",
+         "p": "Hányǔ"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我说韩语。",
+       "pinyin": "Wǒ shuō Hányǔ.",
+       "meaning": {
+        "ko": "저는 한국어를 해요.",
+        "en": "I speak Korean."
+       },
+       "correct": false
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "是",
+         "p": "shì"
+        },
+        {
+         "t": "韩国",
+         "p": "Hánguó"
+        },
+        {
+         "t": "人",
+         "p": "rén"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我是韩国人。",
+       "pinyin": "Wǒ shì Hánguó rén.",
+       "meaning": {
+        "ko": "저는 한국 사람이에요.",
+        "en": "I'm Korean."
+       },
+       "correct": true
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d2d1": {
+   "id": "zh-d2d1",
+   "title": {
+    "ko": "이름 묻기",
+    "en": "Asking a name"
+   },
+   "steps": [
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "叫",
+       "p": "jiào"
+      },
+      {
+       "t": "什么",
+       "p": "shénme"
+      },
+      {
+       "t": "名字",
+       "p": "míngzi"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "你叫什么名字？",
+     "pinyin": "Nǐ jiào shénme míngzi?",
+     "meaning": {
+      "ko": "이름이 뭐예요?",
+      "en": "What is your name?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "叫",
+         "p": "jiào"
+        },
+        {
+         "t": "朋友",
+         "p": "péngyou"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我叫朋友。",
+       "pinyin": "Wǒ jiào péngyou.",
+       "meaning": {
+        "ko": "저는 친구라고 해요.",
+        "en": "My name is Friend."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "累",
+         "p": "lèi"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我很累。",
+       "pinyin": "Wǒ hěn lèi.",
+       "meaning": {
+        "ko": "나 피곤해요.",
+        "en": "I am tired."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "是",
+       "p": "shì"
+      },
+      {
+       "t": "中国人",
+       "p": "zhōngguórén"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "你是中国人吗？",
+     "pinyin": "Nǐ shì zhōngguórén ma?",
+     "meaning": {
+      "ko": "중국 사람이에요?",
+      "en": "Are you Chinese?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "是",
+         "p": "shì"
+        },
+        {
+         "t": "中国人",
+         "p": "zhōngguórén"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我不是中国人。",
+       "pinyin": "Wǒ bù shì zhōngguórén.",
+       "meaning": {
+        "ko": "저는 중국 사람이 아니에요.",
+        "en": "I am not Chinese."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "喝",
+         "p": "hē"
+        },
+        {
+         "t": "水",
+         "p": "shuǐ"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我不喝水。",
+       "pinyin": "Wǒ bù hē shuǐ.",
+       "meaning": {
+        "ko": "저는 물을 안 마셔요.",
+        "en": "I don't drink water."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d2d2": {
+   "id": "zh-d2d2",
+   "title": {
+    "ko": "나라 이야기하기",
+    "en": "Talking about countries"
+   },
+   "steps": [
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "是",
+       "p": "shì"
+      },
+      {
+       "t": "韩国人",
+       "p": "hánguórén"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "你是韩国人吗？",
+     "pinyin": "Nǐ shì hánguórén ma?",
+     "meaning": {
+      "ko": "한국 사람이에요?",
+      "en": "Are you Korean?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "是",
+         "p": "shì"
+        },
+        {
+         "t": "韩国人",
+         "p": "hánguórén"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我是韩国人。",
+       "pinyin": "Wǒ shì hánguórén.",
+       "meaning": {
+        "ko": "네, 저는 한국 사람이에요.",
+        "en": "Yes, I am Korean."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "累",
+         "p": "lèi"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我很累。",
+       "pinyin": "Wǒ hěn lèi.",
+       "meaning": {
+        "ko": "나 피곤해요.",
+        "en": "I am tired."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "也",
+       "p": "yě"
+      },
+      {
+       "t": "是",
+       "p": "shì"
+      },
+      {
+       "t": "学生",
+       "p": "xuésheng"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "你也是学生吗？",
+     "pinyin": "Nǐ yě shì xuésheng ma?",
+     "meaning": {
+      "ko": "학생이기도 해요?",
+      "en": "Are you a student too?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "也",
+         "p": "yě"
+        },
+        {
+         "t": "是",
+         "p": "shì"
+        },
+        {
+         "t": "学生",
+         "p": "xuésheng"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我也是学生。",
+       "pinyin": "Wǒ yě shì xuésheng.",
+       "meaning": {
+        "ko": "저도 학생이에요.",
+        "en": "I am a student too."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "喝",
+         "p": "hē"
+        },
+        {
+         "t": "水",
+         "p": "shuǐ"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我不喝水。",
+       "pinyin": "Wǒ bù hē shuǐ.",
+       "meaning": {
+        "ko": "저는 물을 안 마셔요.",
+        "en": "I don't drink water."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d2d3": {
+   "id": "zh-d2d3",
+   "title": {
+    "ko": "직업 말하기",
+    "en": "Talking about jobs"
+   },
+   "steps": [
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "他",
+       "p": "tā"
+      },
+      {
+       "t": "是",
+       "p": "shì"
+      },
+      {
+       "t": "医生",
+       "p": "yīshēng"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "他是医生吗？",
+     "pinyin": "Tā shì yīshēng ma?",
+     "meaning": {
+      "ko": "그 사람 의사예요?",
+      "en": "Is he a doctor?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "他",
+         "p": "tā"
+        },
+        {
+         "t": "是",
+         "p": "shì"
+        },
+        {
+         "t": "医生",
+         "p": "yīshēng"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "他是医生。",
+       "pinyin": "Tā shì yīshēng.",
+       "meaning": {
+        "ko": "네, 그는 의사예요.",
+        "en": "Yes, he is a doctor."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "累",
+         "p": "lèi"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我很累。",
+       "pinyin": "Wǒ hěn lèi.",
+       "meaning": {
+        "ko": "나 피곤해요.",
+        "en": "I am tired."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "大家",
+       "p": "dàjiā"
+      },
+      {
+       "t": "说",
+       "p": "shuō"
+      },
+      {
+       "t": "汉语",
+       "p": "hànyǔ"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "大家说汉语吗？",
+     "pinyin": "Dàjiā shuō hànyǔ ma?",
+     "meaning": {
+      "ko": "다들 중국어로 말해요?",
+      "en": "Does everyone speak Chinese?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "大家",
+         "p": "dàjiā"
+        },
+        {
+         "t": "都",
+         "p": "dōu"
+        },
+        {
+         "t": "说",
+         "p": "shuō"
+        },
+        {
+         "t": "汉语",
+         "p": "hànyǔ"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "大家都说汉语。",
+       "pinyin": "Dàjiā dōu shuō hànyǔ.",
+       "meaning": {
+        "ko": "다들 중국어로 말해요.",
+        "en": "Everyone speaks Chinese."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "喝",
+         "p": "hē"
+        },
+        {
+         "t": "水",
+         "p": "shuǐ"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我不喝水。",
+       "pinyin": "Wǒ bù hē shuǐ.",
+       "meaning": {
+        "ko": "저는 물을 안 마셔요.",
+        "en": "I don't drink water."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d2d4": {
+   "id": "zh-d2d4",
+   "title": {
+    "ko": "친구 소개하기",
+    "en": "Introducing a friend"
+   },
+   "steps": [
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "这",
+       "p": "zhè"
+      },
+      {
+       "t": "是",
+       "p": "shì"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "朋友",
+       "p": "péngyou"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "hanzi": "这是我的朋友。",
+     "pinyin": "Zhè shì wǒ de péngyou.",
+     "meaning": {
+      "ko": "이 사람은 제 친구예요.",
+      "en": "This is my friend."
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "你好",
+         "p": "nǐhǎo"
+        },
+        {
+         "t": "！",
+         "p": ""
+        },
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "是",
+         "p": "shì"
+        },
+        {
+         "t": "学生",
+         "p": "xuésheng"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "你好！我是学生。",
+       "pinyin": "Nǐhǎo! wǒ shì xuésheng.",
+       "meaning": {
+        "ko": "안녕하세요! 저는 학생이에요.",
+        "en": "Hello! I am a student."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "累",
+         "p": "lèi"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我很累。",
+       "pinyin": "Wǒ hěn lèi.",
+       "meaning": {
+        "ko": "나 피곤해요.",
+        "en": "I am tired."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "家",
+       "p": "jiā"
+      },
+      {
+       "t": "在",
+       "p": "zài"
+      },
+      {
+       "t": "哪儿",
+       "p": "nǎr"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "你家在哪儿？",
+     "pinyin": "Nǐ jiā zài nǎr?",
+     "meaning": {
+      "ko": "집이 어디예요?",
+      "en": "Where is your home?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "家",
+         "p": "jiā"
+        },
+        {
+         "t": "在",
+         "p": "zài"
+        },
+        {
+         "t": "中国",
+         "p": "zhōngguó"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我家在中国。",
+       "pinyin": "Wǒ jiā zài zhōngguó.",
+       "meaning": {
+        "ko": "우리 집은 중국에 있어요.",
+        "en": "My home is in China."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "喝",
+         "p": "hē"
+        },
+        {
+         "t": "水",
+         "p": "shuǐ"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我不喝水。",
+       "pinyin": "Wǒ bù hē shuǐ.",
+       "meaning": {
+        "ko": "저는 물을 안 마셔요.",
+        "en": "I don't drink water."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d2d5": {
+   "id": "zh-d2d5",
+   "title": {
+    "ko": "학교 이야기",
+    "en": "Talking about school"
+   },
+   "steps": [
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "是",
+       "p": "shì"
+      },
+      {
+       "t": "哪",
+       "p": "nǎ"
+      },
+      {
+       "t": "国",
+       "p": "guó"
+      },
+      {
+       "t": "人",
+       "p": "rén"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "你是哪国人？",
+     "pinyin": "Nǐ shì nǎ guó rén?",
+     "meaning": {
+      "ko": "어느 나라 사람이에요?",
+      "en": "Which country are you from?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "是",
+         "p": "shì"
+        },
+        {
+         "t": "英国人",
+         "p": "yīngguórén"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我是英国人。",
+       "pinyin": "Wǒ shì yīngguórén.",
+       "meaning": {
+        "ko": "저는 영국 사람이에요.",
+        "en": "I am British."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "累",
+         "p": "lèi"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我很累。",
+       "pinyin": "Wǒ hěn lèi.",
+       "meaning": {
+        "ko": "나 피곤해요.",
+        "en": "I am tired."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "说",
+       "p": "shuō"
+      },
+      {
+       "t": "英语",
+       "p": "yīngyǔ"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "你说英语吗？",
+     "pinyin": "Nǐ shuō yīngyǔ ma?",
+     "meaning": {
+      "ko": "영어 할 줄 아세요?",
+      "en": "Do you speak English?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "说",
+         "p": "shuō"
+        },
+        {
+         "t": "一点",
+         "p": "yìdiǎn"
+        },
+        {
+         "t": "英语",
+         "p": "yīngyǔ"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我说一点英语。",
+       "pinyin": "Wǒ shuō yìdiǎn yīngyǔ.",
+       "meaning": {
+        "ko": "영어를 조금 해요.",
+        "en": "I speak a little English."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "喝",
+         "p": "hē"
+        },
+        {
+         "t": "水",
+         "p": "shuǐ"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我不喝水。",
+       "pinyin": "Wǒ bù hē shuǐ.",
+       "meaning": {
+        "ko": "저는 물을 안 마셔요.",
+        "en": "I don't drink water."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "days": [
+  {
+   "week": 2,
+   "day": 1,
+   "id": "zh-w2d1",
+   "theme": {
+    "ko": "자기소개",
+    "en": "Introducing yourself"
+   },
+   "newWords": [
+    "zh-w2d1-1",
+    "zh-w2d1-2",
+    "zh-w2d1-3",
+    "zh-w2d1-4"
+   ],
+   "sentences": [
+    "zh-s2d1-1",
+    "zh-s2d1-2",
+    "zh-s2d1-3"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q0141",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w2d1-1"
+     },
+     "audio": "叫",
+     "options": [
+      {
+       "meaning": {
+        "ko": "한국어",
+        "en": "Korean (language)"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "~라고 부르다",
+        "en": "to be called"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "친구",
+        "en": "friend"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "미국",
+        "en": "the USA"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0142",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w2d1-2"
+     },
+     "audio": "名字",
+     "options": [
+      {
+       "meaning": {
+        "ko": "~도",
+        "en": "also"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "이름",
+        "en": "name"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "친구",
+        "en": "friend"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "의사",
+        "en": "doctor"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0143",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w2d1-3"
+     },
+     "audio": "什么",
+     "options": [
+      {
+       "meaning": {
+        "ko": "영어",
+        "en": "English (language)"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "무엇",
+        "en": "what"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "이름",
+        "en": "name"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "친구",
+        "en": "friend"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0144",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w2d1-4"
+     },
+     "audio": "是",
+     "options": [
+      {
+       "meaning": {
+        "ko": "한국",
+        "en": "Korea"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "~이다",
+        "en": "to be"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "중국어",
+        "en": "Chinese (language)"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "중국",
+        "en": "China"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0145",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "~라고 부르다",
+       "en": "to be called"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w2d4-4",
+       "hanzi": "大家",
+       "pinyin": "dàjiā"
+      },
+      {
+       "word": "zh-w2d1-1",
+       "hanzi": "叫",
+       "pinyin": "jiào"
+      },
+      {
+       "word": "zh-w2d4-3",
+       "hanzi": "家",
+       "pinyin": "jiā"
+      },
+      {
+       "word": "zh-w2d3-3",
+       "hanzi": "不",
+       "pinyin": "bù"
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0146",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "무엇",
+       "en": "what"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w2d2-3",
+       "hanzi": "美国",
+       "pinyin": "Měiguó"
+      },
+      {
+       "word": "zh-w2d3-1",
+       "hanzi": "学生",
+       "pinyin": "xuéshen"
+      },
+      {
+       "word": "zh-w2d4-2",
+       "hanzi": "朋友",
+       "pinyin": "péngyou"
+      },
+      {
+       "word": "zh-w2d1-3",
+       "hanzi": "什么",
+       "pinyin": "shénme"
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0147",
+     "type": "pick_tone",
+     "audio": "名",
+     "show": {
+      "hanzi": "名"
+     },
+     "syllable": "mín",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0148",
+     "type": "pick_tone",
+     "audio": "是",
+     "show": {
+      "hanzi": "是"
+     },
+     "syllable": "shì",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 4,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0149",
+     "type": "pinyin_dictation",
+     "audio": "名字",
+     "blocks": [
+      "xué",
+      "mín",
+      "gzi"
+     ],
+     "answer": [
+      "mín",
+      "gzi"
+     ],
+     "reveal": {
+      "hanzi": "名字",
+      "pinyin": "míngzi"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q0150",
+     "type": "pinyin_dictation",
+     "audio": "是",
+     "blocks": [
+      "jiā",
+      "gzi",
+      "shì"
+     ],
+     "answer": [
+      "shì"
+     ],
+     "reveal": {
+      "hanzi": "是",
+      "pinyin": "shì"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q0151",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "이름이 뭐예요?",
+       "en": "What's your name?"
+      }
+     },
+     "blocks": [
+      {
+       "t": "叫",
+       "p": "jiào"
+      },
+      {
+       "t": "名字",
+       "p": "míngzi"
+      },
+      {
+       "t": "什么",
+       "p": "shénme"
+      },
+      {
+       "t": "你",
+       "p": "nǐ"
+      }
+     ],
+     "answer": [
+      "你",
+      "叫",
+      "什么",
+      "名字"
+     ],
+     "sentence": "zh-s2d1-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q0152",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "안녕하세요.",
+       "en": "Hello."
+      }
+     },
+     "blocks": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "好",
+       "p": "hǎo"
+      }
+     ],
+     "answer": [
+      "你",
+      "好"
+     ],
+     "sentence": "zh-s2d1-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q0153",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "什么",
+       "p": "shénme"
+      },
+      {
+       "t": "名字",
+       "p": "míngzi"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "이름이 뭐예요?",
+      "en": "What's your name?"
+     },
+     "options": [
+      {
+       "word": "zh-w2d1-4",
+       "hanzi": "是",
+       "pinyin": "shì"
+      },
+      {
+       "word": "zh-w2d1-1",
+       "hanzi": "叫",
+       "pinyin": "jiào"
+      },
+      {
+       "word": "zh-w2d1-3",
+       "hanzi": "什么",
+       "pinyin": "shénme"
+      },
+      {
+       "word": "zh-w2d1-2",
+       "hanzi": "名字",
+       "pinyin": "míngzi"
+      }
+     ],
+     "answer": 1,
+     "sentence": "zh-s2d1-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q0154",
+     "type": "listen_true_false",
+     "audio": "你叫什么名字？",
+     "sentence": "zh-s2d1-1",
+     "statement": {
+      "ko": "이름이 뭐예요?",
+      "en": "What's your name?"
+     },
+     "answer": true,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s2d1-1",
+     "zh-s2d1-2",
+     "zh-s2d1-3"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w1d5-1",
+        "zh-w1d5-2",
+        "zh-w1d5-3",
+        "zh-w1d5-4"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w2d1-1",
+        "zh-w2d1-2",
+        "zh-w2d1-3",
+        "zh-w2d1-4"
+       ],
+       "quizzes": [
+        "zh-q0141",
+        "zh-q0142",
+        "zh-q0143",
+        "zh-q0144",
+        "zh-q0145",
+        "zh-q0146"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q0147",
+        "zh-q0148",
+        "zh-q0149",
+        "zh-q0150",
+        "zh-q0154"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q0151",
+        "zh-q0152"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q0153"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d2d1",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w1d5-1",
+        "zh-w1d5-2",
+        "zh-w1d5-3",
+        "zh-w1d5-4"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w2d1-1",
+        "zh-w2d1-2",
+        "zh-w2d1-3",
+        "zh-w2d1-4"
+       ],
+       "sentences": [
+        "zh-s2d1-1",
+        "zh-s2d1-2",
+        "zh-s2d1-3"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q0147",
+        "zh-q0148",
+        "zh-q0149",
+        "zh-q0150",
+        "zh-q0154"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q0151",
+        "zh-q0152"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q0153"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d2d1",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 2,
+   "day": 2,
+   "id": "zh-w2d2",
+   "theme": {
+    "ko": "어느 나라에서 왔어요?",
+    "en": "Where are you from?"
+   },
+   "newWords": [
+    "zh-w2d2-1",
+    "zh-w2d2-2",
+    "zh-w2d2-3",
+    "zh-w2d2-4"
+   ],
+   "sentences": [
+    "zh-s2d2-1",
+    "zh-s2d2-2",
+    "zh-s2d2-3"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q0161",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w2d2-1"
+     },
+     "audio": "中国",
+     "options": [
+      {
+       "meaning": {
+        "ko": "의사",
+        "en": "doctor"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "말하다",
+        "en": "to speak"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "중국",
+        "en": "China"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "한국",
+        "en": "Korea"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0162",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w2d2-2"
+     },
+     "audio": "韩国",
+     "options": [
+      {
+       "meaning": {
+        "ko": "무엇",
+        "en": "what"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "한국",
+        "en": "Korea"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "~이다",
+        "en": "to be"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "말하다",
+        "en": "to speak"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0163",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w2d2-3"
+     },
+     "audio": "美国",
+     "options": [
+      {
+       "meaning": {
+        "ko": "영어",
+        "en": "English (language)"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "중국어",
+        "en": "Chinese (language)"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "미국",
+        "en": "the USA"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "무엇",
+        "en": "what"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0164",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w2d2-4"
+     },
+     "audio": "人",
+     "options": [
+      {
+       "meaning": {
+        "ko": "친구",
+        "en": "friend"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "여러분",
+        "en": "everyone"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "사람",
+        "en": "person"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "중국",
+        "en": "China"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0165",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "중국",
+       "en": "China"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w2d2-1",
+       "hanzi": "中国",
+       "pinyin": "Zhōngguó"
+      },
+      {
+       "word": "zh-w2d4-3",
+       "hanzi": "家",
+       "pinyin": "jiā"
+      },
+      {
+       "word": "zh-w2d4-2",
+       "hanzi": "朋友",
+       "pinyin": "péngyou"
+      },
+      {
+       "word": "zh-w2d4-1",
+       "hanzi": "哪",
+       "pinyin": "nǎ"
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0166",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "미국",
+       "en": "the USA"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w2d5-2",
+       "hanzi": "汉语",
+       "pinyin": "Hànyǔ"
+      },
+      {
+       "word": "zh-w2d2-3",
+       "hanzi": "美国",
+       "pinyin": "Měiguó"
+      },
+      {
+       "word": "zh-w2d3-4",
+       "hanzi": "也",
+       "pinyin": "yě"
+      },
+      {
+       "word": "zh-w2d3-3",
+       "hanzi": "不",
+       "pinyin": "bù"
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0167",
+     "type": "pick_tone",
+     "audio": "韩",
+     "show": {
+      "hanzi": "韩"
+     },
+     "syllable": "Hán",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0168",
+     "type": "pick_tone",
+     "audio": "人",
+     "show": {
+      "hanzi": "人"
+     },
+     "syllable": "rén",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0169",
+     "type": "pinyin_dictation",
+     "audio": "中国",
+     "blocks": [
+      "pén",
+      "gguó",
+      "Zhōn"
+     ],
+     "answer": [
+      "Zhōn",
+      "gguó"
+     ],
+     "reveal": {
+      "hanzi": "中国",
+      "pinyin": "Zhōngguó"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q0170",
+     "type": "pinyin_dictation",
+     "audio": "人",
+     "blocks": [
+      "Yīn",
+      "rén",
+      "Měi"
+     ],
+     "answer": [
+      "rén"
+     ],
+     "reveal": {
+      "hanzi": "人",
+      "pinyin": "rén"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q0171",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "저는 한국 사람이에요.",
+       "en": "I'm Korean."
+      }
+     },
+     "blocks": [
+      {
+       "t": "韩国",
+       "p": "Hánguó"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "是",
+       "p": "shì"
+      },
+      {
+       "t": "人",
+       "p": "rén"
+      }
+     ],
+     "answer": [
+      "我",
+      "是",
+      "韩国",
+      "人"
+     ],
+     "sentence": "zh-s2d2-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q0172",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "그는 중국 사람이에요.",
+       "en": "He is Chinese."
+      }
+     },
+     "blocks": [
+      {
+       "t": "人",
+       "p": "rén"
+      },
+      {
+       "t": "中国",
+       "p": "Zhōngguó"
+      },
+      {
+       "t": "他",
+       "p": "tā"
+      },
+      {
+       "t": "是",
+       "p": "shì"
+      }
+     ],
+     "answer": [
+      "他",
+      "是",
+      "中国",
+      "人"
+     ],
+     "sentence": "zh-s2d2-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q0173",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "是",
+       "p": "shì"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "人",
+       "p": "rén"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "저는 한국 사람이에요.",
+      "en": "I'm Korean."
+     },
+     "options": [
+      {
+       "word": "zh-w2d2-1",
+       "hanzi": "中国",
+       "pinyin": "Zhōngguó"
+      },
+      {
+       "word": "zh-w2d2-3",
+       "hanzi": "美国",
+       "pinyin": "Měiguó"
+      },
+      {
+       "word": "zh-w2d2-4",
+       "hanzi": "人",
+       "pinyin": "rén"
+      },
+      {
+       "word": "zh-w2d2-2",
+       "hanzi": "韩国",
+       "pinyin": "Hánguó"
+      }
+     ],
+     "answer": 3,
+     "sentence": "zh-s2d2-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q0174",
+     "type": "listen_true_false",
+     "audio": "他是中国人。",
+     "sentence": "zh-s2d2-2",
+     "statement": {
+      "ko": "그녀는 미국 사람이에요.",
+      "en": "She is American."
+     },
+     "answer": false,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s2d1-1",
+     "zh-s2d1-2",
+     "zh-s2d1-3",
+     "zh-s2d2-1",
+     "zh-s2d2-2",
+     "zh-s2d2-3"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w2d1-1",
+        "zh-w2d1-2",
+        "zh-w2d1-3",
+        "zh-w2d1-4"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w2d2-1",
+        "zh-w2d2-2",
+        "zh-w2d2-3",
+        "zh-w2d2-4"
+       ],
+       "quizzes": [
+        "zh-q0161",
+        "zh-q0162",
+        "zh-q0163",
+        "zh-q0164",
+        "zh-q0165",
+        "zh-q0166"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q0167",
+        "zh-q0168",
+        "zh-q0169",
+        "zh-q0170",
+        "zh-q0174"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q0171",
+        "zh-q0172"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q0173"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d2d2",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w2d1-1",
+        "zh-w2d1-2",
+        "zh-w2d1-3",
+        "zh-w2d1-4"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w2d2-1",
+        "zh-w2d2-2",
+        "zh-w2d2-3",
+        "zh-w2d2-4"
+       ],
+       "sentences": [
+        "zh-s2d2-1",
+        "zh-s2d2-2",
+        "zh-s2d2-3"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q0167",
+        "zh-q0168",
+        "zh-q0169",
+        "zh-q0170",
+        "zh-q0174"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q0171",
+        "zh-q0172"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q0173"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d2d2",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 2,
+   "day": 3,
+   "id": "zh-w2d3",
+   "theme": {
+    "ko": "나는 학생이에요",
+    "en": "I'm a student"
+   },
+   "newWords": [
+    "zh-w2d3-1",
+    "zh-w2d3-2",
+    "zh-w2d3-3",
+    "zh-w2d3-4"
+   ],
+   "sentences": [
+    "zh-s2d3-1",
+    "zh-s2d3-2",
+    "zh-s2d3-3",
+    "zh-s2d3-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q0181",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w2d3-1"
+     },
+     "audio": "学生",
+     "options": [
+      {
+       "meaning": {
+        "ko": "여러분",
+        "en": "everyone"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "학생",
+        "en": "student"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "친구",
+        "en": "friend"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "중국",
+        "en": "China"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0182",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w2d3-2"
+     },
+     "audio": "医生",
+     "options": [
+      {
+       "meaning": {
+        "ko": "영어",
+        "en": "English (language)"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "~도",
+        "en": "also"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "중국",
+        "en": "China"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "의사",
+        "en": "doctor"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0183",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w2d3-3"
+     },
+     "audio": "不",
+     "options": [
+      {
+       "meaning": {
+        "ko": "아니다 (부정)",
+        "en": "not"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "의사",
+        "en": "doctor"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "중국",
+        "en": "China"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "한국어",
+        "en": "Korean (language)"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0184",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w2d3-4"
+     },
+     "audio": "也",
+     "options": [
+      {
+       "meaning": {
+        "ko": "학생",
+        "en": "student"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "어느",
+        "en": "which"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "~도",
+        "en": "also"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "무엇",
+        "en": "what"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0185",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "학생",
+       "en": "student"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w2d2-2",
+       "hanzi": "韩国",
+       "pinyin": "Hánguó"
+      },
+      {
+       "word": "zh-w2d3-1",
+       "hanzi": "学生",
+       "pinyin": "xuéshen"
+      },
+      {
+       "word": "zh-w2d4-1",
+       "hanzi": "哪",
+       "pinyin": "nǎ"
+      },
+      {
+       "word": "zh-w2d1-2",
+       "hanzi": "名字",
+       "pinyin": "míngzi"
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0186",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "아니다 (부정)",
+       "en": "not"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w2d2-1",
+       "hanzi": "中国",
+       "pinyin": "Zhōngguó"
+      },
+      {
+       "word": "zh-w2d4-1",
+       "hanzi": "哪",
+       "pinyin": "nǎ"
+      },
+      {
+       "word": "zh-w2d3-4",
+       "hanzi": "也",
+       "pinyin": "yě"
+      },
+      {
+       "word": "zh-w2d3-3",
+       "hanzi": "不",
+       "pinyin": "bù"
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0187",
+     "type": "pick_tone",
+     "audio": "医",
+     "show": {
+      "hanzi": "医"
+     },
+     "syllable": "yī",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0188",
+     "type": "pick_tone",
+     "audio": "也",
+     "show": {
+      "hanzi": "也"
+     },
+     "syllable": "yě",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0189",
+     "type": "pinyin_dictation",
+     "audio": "学生",
+     "blocks": [
+      "shen",
+      "yě",
+      "xué"
+     ],
+     "answer": [
+      "xué",
+      "shen"
+     ],
+     "reveal": {
+      "hanzi": "学生",
+      "pinyin": "xuéshen"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q0190",
+     "type": "pinyin_dictation",
+     "audio": "也",
+     "blocks": [
+      "yě",
+      "gzi",
+      "guó"
+     ],
+     "answer": [
+      "yě"
+     ],
+     "reveal": {
+      "hanzi": "也",
+      "pinyin": "yě"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q0191",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "저는 학생이에요.",
+       "en": "I'm a student."
+      }
+     },
+     "blocks": [
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "是",
+       "p": "shì"
+      },
+      {
+       "t": "学生",
+       "p": "xuésheng"
+      }
+     ],
+     "answer": [
+      "我",
+      "是",
+      "学生"
+     ],
+     "sentence": "zh-s2d3-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q0192",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "저는 의사가 아니에요.",
+       "en": "I'm not a doctor."
+      }
+     },
+     "blocks": [
+      {
+       "t": "不是",
+       "p": "búshì"
+      },
+      {
+       "t": "医生",
+       "p": "yīshēng"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      }
+     ],
+     "answer": [
+      "我",
+      "不是",
+      "医生"
+     ],
+     "sentence": "zh-s2d3-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q0193",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "是",
+       "p": "shì"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "저는 학생이에요.",
+      "en": "I'm a student."
+     },
+     "options": [
+      {
+       "word": "zh-w2d3-1",
+       "hanzi": "学生",
+       "pinyin": "xuéshen"
+      },
+      {
+       "word": "zh-w2d3-3",
+       "hanzi": "不",
+       "pinyin": "bù"
+      },
+      {
+       "word": "zh-w2d3-4",
+       "hanzi": "也",
+       "pinyin": "yě"
+      },
+      {
+       "word": "zh-w2d3-2",
+       "hanzi": "医生",
+       "pinyin": "yīshēn"
+      }
+     ],
+     "answer": 0,
+     "sentence": "zh-s2d3-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q0194",
+     "type": "listen_true_false",
+     "audio": "他也是学生。",
+     "sentence": "zh-s2d3-3",
+     "statement": {
+      "ko": "그도 학생이에요.",
+      "en": "He is a student too."
+     },
+     "answer": true,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s2d1-1",
+     "zh-s2d1-2",
+     "zh-s2d1-3",
+     "zh-s2d2-1",
+     "zh-s2d2-2",
+     "zh-s2d2-3",
+     "zh-s2d3-1",
+     "zh-s2d3-2",
+     "zh-s2d3-3",
+     "zh-s2d3-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w2d1-1",
+        "zh-w2d1-2",
+        "zh-w2d2-1",
+        "zh-w2d2-2"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w2d3-1",
+        "zh-w2d3-2",
+        "zh-w2d3-3",
+        "zh-w2d3-4"
+       ],
+       "quizzes": [
+        "zh-q0181",
+        "zh-q0182",
+        "zh-q0183",
+        "zh-q0184",
+        "zh-q0185",
+        "zh-q0186"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q0187",
+        "zh-q0188",
+        "zh-q0189",
+        "zh-q0190",
+        "zh-q0194"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q0191",
+        "zh-q0192"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q0193"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d2d3",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w2d1-1",
+        "zh-w2d1-2",
+        "zh-w2d2-1",
+        "zh-w2d2-2"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w2d3-1",
+        "zh-w2d3-2",
+        "zh-w2d3-3",
+        "zh-w2d3-4"
+       ],
+       "sentences": [
+        "zh-s2d3-1",
+        "zh-s2d3-2",
+        "zh-s2d3-3",
+        "zh-s2d3-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q0187",
+        "zh-q0188",
+        "zh-q0189",
+        "zh-q0190",
+        "zh-q0194"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q0191",
+        "zh-q0192"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q0193"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d2d3",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 2,
+   "day": 4,
+   "id": "zh-w2d4",
+   "theme": {
+    "ko": "친구와 우리 집",
+    "en": "Friends and home"
+   },
+   "newWords": [
+    "zh-w2d4-1",
+    "zh-w2d4-2",
+    "zh-w2d4-3",
+    "zh-w2d4-4"
+   ],
+   "sentences": [
+    "zh-s2d4-1",
+    "zh-s2d4-2",
+    "zh-s2d4-3",
+    "zh-s2d4-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q0201",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w2d4-1"
+     },
+     "audio": "哪",
+     "options": [
+      {
+       "meaning": {
+        "ko": "여러분",
+        "en": "everyone"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "영어",
+        "en": "English (language)"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "어느",
+        "en": "which"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "미국",
+        "en": "the USA"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0202",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w2d4-2"
+     },
+     "audio": "朋友",
+     "options": [
+      {
+       "meaning": {
+        "ko": "친구",
+        "en": "friend"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "무엇",
+        "en": "what"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "한국어",
+        "en": "Korean (language)"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "여러분",
+        "en": "everyone"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0203",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w2d4-3"
+     },
+     "audio": "家",
+     "options": [
+      {
+       "meaning": {
+        "ko": "아니다 (부정)",
+        "en": "not"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "집",
+        "en": "home, family"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "중국어",
+        "en": "Chinese (language)"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "무엇",
+        "en": "what"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0204",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w2d4-4"
+     },
+     "audio": "大家",
+     "options": [
+      {
+       "meaning": {
+        "ko": "이름",
+        "en": "name"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "여러분",
+        "en": "everyone"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "중국",
+        "en": "China"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "한국",
+        "en": "Korea"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0205",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "어느",
+       "en": "which"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w2d3-2",
+       "hanzi": "医生",
+       "pinyin": "yīshēn"
+      },
+      {
+       "word": "zh-w2d4-1",
+       "hanzi": "哪",
+       "pinyin": "nǎ"
+      },
+      {
+       "word": "zh-w2d5-4",
+       "hanzi": "韩语",
+       "pinyin": "Hányǔ"
+      },
+      {
+       "word": "zh-w2d2-4",
+       "hanzi": "人",
+       "pinyin": "rén"
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0206",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "집",
+       "en": "home, family"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w2d4-1",
+       "hanzi": "哪",
+       "pinyin": "nǎ"
+      },
+      {
+       "word": "zh-w2d5-3",
+       "hanzi": "英语",
+       "pinyin": "Yīngyǔ"
+      },
+      {
+       "word": "zh-w2d4-2",
+       "hanzi": "朋友",
+       "pinyin": "péngyou"
+      },
+      {
+       "word": "zh-w2d4-3",
+       "hanzi": "家",
+       "pinyin": "jiā"
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0207",
+     "type": "pick_tone",
+     "audio": "朋",
+     "show": {
+      "hanzi": "朋"
+     },
+     "syllable": "pén",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0208",
+     "type": "pick_tone",
+     "audio": "大",
+     "show": {
+      "hanzi": "大"
+     },
+     "syllable": "dà",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 4,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0209",
+     "type": "pinyin_dictation",
+     "audio": "朋友",
+     "blocks": [
+      "pén",
+      "Měi",
+      "gyou"
+     ],
+     "answer": [
+      "pén",
+      "gyou"
+     ],
+     "reveal": {
+      "hanzi": "朋友",
+      "pinyin": "péngyou"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q0210",
+     "type": "pinyin_dictation",
+     "audio": "大家",
+     "blocks": [
+      "dà",
+      "shén",
+      "jiā"
+     ],
+     "answer": [
+      "dà",
+      "jiā"
+     ],
+     "reveal": {
+      "hanzi": "大家",
+      "pinyin": "dàjiā"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q0211",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "어느 나라 사람이에요?",
+       "en": "Where are you from?"
+      }
+     },
+     "blocks": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "哪国人",
+       "p": "nǎguórén"
+      },
+      {
+       "t": "是",
+       "p": "shì"
+      }
+     ],
+     "answer": [
+      "你",
+      "是",
+      "哪国人"
+     ],
+     "sentence": "zh-s2d4-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q0212",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "그는 제 친구예요.",
+       "en": "He is my friend."
+      }
+     },
+     "blocks": [
+      {
+       "t": "是",
+       "p": "shì"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "他",
+       "p": "tā"
+      },
+      {
+       "t": "朋友",
+       "p": "péngyou"
+      }
+     ],
+     "answer": [
+      "他",
+      "是",
+      "我",
+      "朋友"
+     ],
+     "sentence": "zh-s2d4-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q0213",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "他",
+       "p": "tā"
+      },
+      {
+       "t": "是",
+       "p": "shì"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "그는 제 친구예요.",
+      "en": "He is my friend."
+     },
+     "options": [
+      {
+       "word": "zh-w2d4-1",
+       "hanzi": "哪",
+       "pinyin": "nǎ"
+      },
+      {
+       "word": "zh-w2d4-4",
+       "hanzi": "大家",
+       "pinyin": "dàjiā"
+      },
+      {
+       "word": "zh-w2d4-3",
+       "hanzi": "家",
+       "pinyin": "jiā"
+      },
+      {
+       "word": "zh-w2d4-2",
+       "hanzi": "朋友",
+       "pinyin": "péngyou"
+      }
+     ],
+     "answer": 3,
+     "sentence": "zh-s2d4-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q0214",
+     "type": "listen_true_false",
+     "audio": "你是哪国人？",
+     "sentence": "zh-s2d4-1",
+     "statement": {
+      "ko": "그는 제 친구예요.",
+      "en": "He is my friend."
+     },
+     "answer": false,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s2d2-1",
+     "zh-s2d2-2",
+     "zh-s2d2-3",
+     "zh-s2d3-1",
+     "zh-s2d3-2",
+     "zh-s2d3-3",
+     "zh-s2d3-4",
+     "zh-s2d4-1",
+     "zh-s2d4-2",
+     "zh-s2d4-3",
+     "zh-s2d4-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w2d2-1",
+        "zh-w2d2-2",
+        "zh-w2d3-1",
+        "zh-w2d3-2"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w2d4-1",
+        "zh-w2d4-2",
+        "zh-w2d4-3",
+        "zh-w2d4-4"
+       ],
+       "quizzes": [
+        "zh-q0201",
+        "zh-q0202",
+        "zh-q0203",
+        "zh-q0204",
+        "zh-q0205",
+        "zh-q0206"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q0207",
+        "zh-q0208",
+        "zh-q0209",
+        "zh-q0210",
+        "zh-q0214"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q0211",
+        "zh-q0212"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q0213"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d2d4",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w2d2-1",
+        "zh-w2d2-2",
+        "zh-w2d3-1",
+        "zh-w2d3-2"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w2d4-1",
+        "zh-w2d4-2",
+        "zh-w2d4-3",
+        "zh-w2d4-4"
+       ],
+       "sentences": [
+        "zh-s2d4-1",
+        "zh-s2d4-2",
+        "zh-s2d4-3",
+        "zh-s2d4-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q0207",
+        "zh-q0208",
+        "zh-q0209",
+        "zh-q0210",
+        "zh-q0214"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q0211",
+        "zh-q0212"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q0213"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d2d4",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 2,
+   "day": 5,
+   "id": "zh-w2d5",
+   "theme": {
+    "ko": "중국어를 말해요",
+    "en": "Speaking Chinese"
+   },
+   "newWords": [
+    "zh-w2d5-1",
+    "zh-w2d5-2",
+    "zh-w2d5-3",
+    "zh-w2d5-4"
+   ],
+   "sentences": [
+    "zh-s2d5-1",
+    "zh-s2d5-2",
+    "zh-s2d5-3",
+    "zh-s2d5-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q0221",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w2d5-1"
+     },
+     "audio": "说",
+     "options": [
+      {
+       "meaning": {
+        "ko": "집",
+        "en": "home, family"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "한국어",
+        "en": "Korean (language)"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "말하다",
+        "en": "to speak"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "중국어",
+        "en": "Chinese (language)"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0222",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w2d5-2"
+     },
+     "audio": "汉语",
+     "options": [
+      {
+       "meaning": {
+        "ko": "어느",
+        "en": "which"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "중국어",
+        "en": "Chinese (language)"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "미국",
+        "en": "the USA"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "중국",
+        "en": "China"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0223",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w2d5-3"
+     },
+     "audio": "英语",
+     "options": [
+      {
+       "meaning": {
+        "ko": "영어",
+        "en": "English (language)"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "무엇",
+        "en": "what"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "학생",
+        "en": "student"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "어느",
+        "en": "which"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0224",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w2d5-4"
+     },
+     "audio": "韩语",
+     "options": [
+      {
+       "meaning": {
+        "ko": "중국",
+        "en": "China"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "~라고 부르다",
+        "en": "to be called"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "말하다",
+        "en": "to speak"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "한국어",
+        "en": "Korean (language)"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0225",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "말하다",
+       "en": "to speak"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w2d1-1",
+       "hanzi": "叫",
+       "pinyin": "jiào"
+      },
+      {
+       "word": "zh-w2d5-1",
+       "hanzi": "说",
+       "pinyin": "shuō"
+      },
+      {
+       "word": "zh-w2d3-2",
+       "hanzi": "医生",
+       "pinyin": "yīshēn"
+      },
+      {
+       "word": "zh-w2d4-3",
+       "hanzi": "家",
+       "pinyin": "jiā"
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0226",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "영어",
+       "en": "English (language)"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w2d3-2",
+       "hanzi": "医生",
+       "pinyin": "yīshēn"
+      },
+      {
+       "word": "zh-w2d3-4",
+       "hanzi": "也",
+       "pinyin": "yě"
+      },
+      {
+       "word": "zh-w2d5-3",
+       "hanzi": "英语",
+       "pinyin": "Yīngyǔ"
+      },
+      {
+       "word": "zh-w2d4-2",
+       "hanzi": "朋友",
+       "pinyin": "péngyou"
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0227",
+     "type": "pick_tone",
+     "audio": "汉",
+     "show": {
+      "hanzi": "汉"
+     },
+     "syllable": "Hàn",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 4,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0228",
+     "type": "pick_tone",
+     "audio": "韩",
+     "show": {
+      "hanzi": "韩"
+     },
+     "syllable": "Hán",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0229",
+     "type": "pinyin_dictation",
+     "audio": "汉语",
+     "blocks": [
+      "pén",
+      "Hàn",
+      "yǔ"
+     ],
+     "answer": [
+      "Hàn",
+      "yǔ"
+     ],
+     "reveal": {
+      "hanzi": "汉语",
+      "pinyin": "Hànyǔ"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q0230",
+     "type": "pinyin_dictation",
+     "audio": "韩语",
+     "blocks": [
+      "shén",
+      "Hán",
+      "yǔ"
+     ],
+     "answer": [
+      "Hán",
+      "yǔ"
+     ],
+     "reveal": {
+      "hanzi": "韩语",
+      "pinyin": "Hányǔ"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q0231",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "저는 한국어를 해요.",
+       "en": "I speak Korean."
+      }
+     },
+     "blocks": [
+      {
+       "t": "韩语",
+       "p": "Hányǔ"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "说",
+       "p": "shuō"
+      }
+     ],
+     "answer": [
+      "我",
+      "说",
+      "韩语"
+     ],
+     "sentence": "zh-s2d5-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q0232",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "그녀는 영어를 해요.",
+       "en": "She speaks English."
+      }
+     },
+     "blocks": [
+      {
+       "t": "说",
+       "p": "shuō"
+      },
+      {
+       "t": "她",
+       "p": "tā"
+      },
+      {
+       "t": "英语",
+       "p": "Yīngyǔ"
+      }
+     ],
+     "answer": [
+      "她",
+      "说",
+      "英语"
+     ],
+     "sentence": "zh-s2d5-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q0233",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "韩语",
+       "p": "Hányǔ"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "저는 한국어를 해요.",
+      "en": "I speak Korean."
+     },
+     "options": [
+      {
+       "word": "zh-w2d5-2",
+       "hanzi": "汉语",
+       "pinyin": "Hànyǔ"
+      },
+      {
+       "word": "zh-w2d5-1",
+       "hanzi": "说",
+       "pinyin": "shuō"
+      },
+      {
+       "word": "zh-w2d5-4",
+       "hanzi": "韩语",
+       "pinyin": "Hányǔ"
+      },
+      {
+       "word": "zh-w2d5-3",
+       "hanzi": "英语",
+       "pinyin": "Yīngyǔ"
+      }
+     ],
+     "answer": 1,
+     "sentence": "zh-s2d5-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q0234",
+     "type": "listen_true_false",
+     "audio": "她说英语。",
+     "sentence": "zh-s2d5-2",
+     "statement": {
+      "ko": "그녀는 영어를 해요.",
+      "en": "She speaks English."
+     },
+     "answer": true,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s2d3-1",
+     "zh-s2d3-2",
+     "zh-s2d3-3",
+     "zh-s2d3-4",
+     "zh-s2d4-1",
+     "zh-s2d4-2",
+     "zh-s2d4-3",
+     "zh-s2d4-4",
+     "zh-s2d5-1",
+     "zh-s2d5-2",
+     "zh-s2d5-3",
+     "zh-s2d5-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w2d3-1",
+        "zh-w2d3-2",
+        "zh-w2d4-1",
+        "zh-w2d4-2"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w2d5-1",
+        "zh-w2d5-2",
+        "zh-w2d5-3",
+        "zh-w2d5-4"
+       ],
+       "quizzes": [
+        "zh-q0221",
+        "zh-q0222",
+        "zh-q0223",
+        "zh-q0224",
+        "zh-q0225",
+        "zh-q0226"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q0227",
+        "zh-q0228",
+        "zh-q0229",
+        "zh-q0230",
+        "zh-q0234"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q0231",
+        "zh-q0232"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q0233"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d2d5",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w2d3-1",
+        "zh-w2d3-2",
+        "zh-w2d4-1",
+        "zh-w2d4-2"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w2d5-1",
+        "zh-w2d5-2",
+        "zh-w2d5-3",
+        "zh-w2d5-4"
+       ],
+       "sentences": [
+        "zh-s2d5-1",
+        "zh-s2d5-2",
+        "zh-s2d5-3",
+        "zh-s2d5-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q0227",
+        "zh-q0228",
+        "zh-q0229",
+        "zh-q0230",
+        "zh-q0234"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q0231",
+        "zh-q0232"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q0233"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d2d5",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 2,
+   "day": 6,
+   "id": "zh-w2d6",
+   "theme": {
+    "ko": "자기소개",
+    "en": "Introducing yourself"
+   },
+   "newWords": [],
+   "sentences": [],
+   "quizzes": [
+    {
+     "id": "zh-q0241",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w2d2-3"
+     },
+     "audio": "美国",
+     "options": [
+      {
+       "meaning": {
+        "ko": "미국",
+        "en": "the USA"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "중국어",
+        "en": "Chinese (language)"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "어느",
+        "en": "which"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "여러분",
+        "en": "everyone"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0242",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w2d1-4"
+     },
+     "audio": "是",
+     "options": [
+      {
+       "meaning": {
+        "ko": "~이다",
+        "en": "to be"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "영어",
+        "en": "English (language)"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "미국",
+        "en": "the USA"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "중국",
+        "en": "China"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0243",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "어느",
+       "en": "which"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w2d2-1",
+       "hanzi": "中国",
+       "pinyin": "Zhōngguó"
+      },
+      {
+       "word": "zh-w2d4-1",
+       "hanzi": "哪",
+       "pinyin": "nǎ"
+      },
+      {
+       "word": "zh-w2d4-2",
+       "hanzi": "朋友",
+       "pinyin": "péngyou"
+      },
+      {
+       "word": "zh-w2d2-3",
+       "hanzi": "美国",
+       "pinyin": "Měiguó"
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0244",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "~도",
+       "en": "also"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w2d3-4",
+       "hanzi": "也",
+       "pinyin": "yě"
+      },
+      {
+       "word": "zh-w2d4-2",
+       "hanzi": "朋友",
+       "pinyin": "péngyou"
+      },
+      {
+       "word": "zh-w2d5-3",
+       "hanzi": "英语",
+       "pinyin": "Yīngyǔ"
+      },
+      {
+       "word": "zh-w2d4-1",
+       "hanzi": "哪",
+       "pinyin": "nǎ"
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0245",
+     "type": "listen_true_false",
+     "audio": "他是我朋友。",
+     "sentence": "zh-s2d4-2",
+     "statement": {
+      "ko": "그는 제 친구예요.",
+      "en": "He is my friend."
+     },
+     "answer": true,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0246",
+     "type": "listen_true_false",
+     "audio": "我不是医生。",
+     "sentence": "zh-s2d3-2",
+     "statement": {
+      "ko": "저는 학생이에요.",
+      "en": "I'm a student."
+     },
+     "answer": false,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0247",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "他",
+       "p": "tā"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "朋友",
+       "p": "péngyou"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "그는 제 친구예요.",
+      "en": "He is my friend."
+     },
+     "options": [
+      {
+       "word": "zh-w2d4-4",
+       "hanzi": "大家",
+       "pinyin": "dàjiā"
+      },
+      {
+       "word": "zh-w2d3-2",
+       "hanzi": "医生",
+       "pinyin": "yīshēn"
+      },
+      {
+       "word": "zh-w2d1-4",
+       "hanzi": "是",
+       "pinyin": "shì"
+      },
+      {
+       "word": "zh-w2d2-3",
+       "hanzi": "美国",
+       "pinyin": "Měiguó"
+      }
+     ],
+     "answer": 2,
+     "sentence": "zh-s2d4-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q0248",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "不是",
+       "p": "búshì"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "저는 의사가 아니에요.",
+      "en": "I'm not a doctor."
+     },
+     "options": [
+      {
+       "word": "zh-w2d5-2",
+       "hanzi": "汉语",
+       "pinyin": "Hànyǔ"
+      },
+      {
+       "word": "zh-w2d5-1",
+       "hanzi": "说",
+       "pinyin": "shuō"
+      },
+      {
+       "word": "zh-w2d3-2",
+       "hanzi": "医生",
+       "pinyin": "yīshēn"
+      },
+      {
+       "word": "zh-w2d5-3",
+       "hanzi": "英语",
+       "pinyin": "Yīngyǔ"
+      }
+     ],
+     "answer": 2,
+     "sentence": "zh-s2d3-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q0249",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "그는 제 친구예요.",
+       "en": "He is my friend."
+      }
+     },
+     "blocks": [
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "朋友",
+       "p": "péngyou"
+      },
+      {
+       "t": "是",
+       "p": "shì"
+      },
+      {
+       "t": "他",
+       "p": "tā"
+      }
+     ],
+     "answer": [
+      "他",
+      "是",
+      "我",
+      "朋友"
+     ],
+     "sentence": "zh-s2d4-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q0250",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w2d2-4"
+     },
+     "audio": "人",
+     "options": [
+      {
+       "meaning": {
+        "ko": "이름",
+        "en": "name"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "중국어",
+        "en": "Chinese (language)"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "사람",
+        "en": "person"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "~라고 부르다",
+        "en": "to be called"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s2d3-1",
+     "zh-s2d3-2",
+     "zh-s2d3-3",
+     "zh-s2d3-4",
+     "zh-s2d4-1",
+     "zh-s2d4-2",
+     "zh-s2d4-3",
+     "zh-s2d4-4",
+     "zh-s2d5-1",
+     "zh-s2d5-2",
+     "zh-s2d5-3",
+     "zh-s2d5-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "mini_mock",
+       "minutes": 60,
+       "quizzes": [
+        "zh-q0241",
+        "zh-q0242",
+        "zh-q0243",
+        "zh-q0244",
+        "zh-q0245",
+        "zh-q0246",
+        "zh-q0247",
+        "zh-q0248",
+        "zh-q0249",
+        "zh-q0250"
+       ]
+      },
+      {
+       "block": "mistake_review",
+       "minutes": 30,
+       "srsWords": [
+        "zh-w2d1-1",
+        "zh-w2d2-2",
+        "zh-w2d3-3",
+        "zh-w2d4-1",
+        "zh-w2d5-4",
+        "zh-w2d5-2"
+       ]
+      },
+      {
+       "block": "weak_words",
+       "minutes": 20,
+       "srsWords": [
+        "zh-w2d2-4",
+        "zh-w2d3-4",
+        "zh-w2d5-2",
+        "zh-w2d5-3"
+       ]
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "story_mission",
+       "minutes": 60,
+       "mission": "zh-m2",
+       "quizzes": []
+      },
+      {
+       "block": "review",
+       "minutes": 50,
+       "srsWords": [
+        "zh-w2d1-1",
+        "zh-w2d2-2",
+        "zh-w2d3-3",
+        "zh-w2d4-1",
+        "zh-w2d5-4",
+        "zh-w2d5-2"
+       ]
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

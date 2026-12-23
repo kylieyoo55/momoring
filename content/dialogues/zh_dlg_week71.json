@@ -1,0 +1,47 @@
+[
+ { "title": { "ko": "방 좀 치워!", "en": "Tidy your room!" }, "steps": [
+  { "sp": "妈妈", "tok": "你/nǐ 的/de 房间/fángjiān 怎么/zěnme 这么/zhème 乱/luàn ？/", "ko": "네 방이 왜 이렇게 어지러워?", "en": "Why is your room such a mess?" },
+  { "choose": [
+   { "tok": "对不起/duìbuqǐ ， 我/wǒ 马上/mǎshàng 收拾/shōushi 。/", "ko": "죄송해요, 바로 치울게요.", "en": "Sorry, I'll tidy it right away.", "ok": true },
+   { "tok": "洗洁精/xǐjiéjīng 用/yòng 完/wán 了/le 。/", "ko": "주방 세제 다 썼어요.", "en": "We're out of dish soap.", "ok": false } ] },
+  { "sp": "妈妈", "tok": "衣服/yīfu 也/yě 要/yào 叠/dié 好/hǎo ， 放/fàng 在/zài 衣柜/yīguì 里/li 。/", "ko": "옷도 잘 개서 옷장에 넣어.", "en": "Fold your clothes and put them in the wardrobe too." },
+  { "choose": [
+   { "tok": "知道/zhīdào 了/le ， 我/wǒ 会/huì 收拾/shōushi 得/de 很/hěn 整齐/zhěngqí 。/", "ko": "알겠어요, 깔끔하게 정리할게요.", "en": "OK, I'll make it nice and neat.", "ok": true },
+   { "tok": "我们/wǒmen 家/jiā 有/yǒu 智能/zhìnéng 吸尘器/xīchénqì 。/", "ko": "우리 집엔 로봇 청소기가 있어요.", "en": "We have a smart vacuum.", "ok": false } ] } ] },
+ { "title": { "ko": "누구 차례야?", "en": "Whose turn is it?" }, "steps": [
+  { "sp": "室友", "tok": "垃圾/lājī 满/mǎn 了/le ， 今天/jīntiān 该/gāi 谁/shéi 倒/dào ？/", "ko": "쓰레기가 꽉 찼어, 오늘 누가 버릴 차례야?", "en": "The bin's full — whose turn is it today?" },
+  { "choose": [
+   { "tok": "昨天/zuótiān 是/shì 我/wǒ ， 今天/jīntiān 该/gāi 你/nǐ 了/le 。/", "ko": "어제는 나였으니까 오늘은 네 차례야.", "en": "It was me yesterday, so it's you today.", "ok": true },
+   { "tok": "她/tā 的/de 房间/fángjiān 很/hěn 整齐/zhěngqí 。/", "ko": "그녀의 방은 깔끔해.", "en": "Her room is neat.", "ok": false } ] },
+  { "sp": "室友", "tok": "好/hǎo ， 那/nà 你/nǐ 去/qù 拖地/tuōdì 。/", "ko": "좋아, 그럼 넌 바닥 닦아.", "en": "OK — then you mop the floor." },
+  { "choose": [
+   { "tok": "没/méi 问题/wèntí ， 我/wǒ 现在/xiànzài 就/jiù 拖/tuō 。/", "ko": "문제없어, 지금 바로 닦을게.", "en": "No problem, I'll do it now.", "ok": true },
+   { "tok": "我/wǒ 不/bú 会/huì 叠/dié 衣服/yīfu 。/", "ko": "나 옷 갤 줄 몰라.", "en": "I can't fold clothes.", "ok": false } ] } ] },
+ { "title": { "ko": "빨래 널기", "en": "Hanging the washing" }, "steps": [
+  { "sp": "妈妈", "tok": "洗衣机/xǐyījī 停/tíng 了/le ， 帮/bāng 我/wǒ 晾/liàng 一下/yíxià 衣服/yīfu 。/", "ko": "세탁기 끝났어, 빨래 좀 널어 줘.", "en": "The machine's finished — help me hang the washing." },
+  { "choose": [
+   { "tok": "好/hǎo ， 可是/kěshì 衣架/yījià 不/bú 够/gòu 了/le 。/", "ko": "네, 근데 옷걸이가 모자라요.", "en": "OK, but there aren't enough hangers.", "ok": true },
+   { "tok": "你/nǐ 的/de 桌子/zhuōzi 太/tài 乱/luàn 了/le 。/", "ko": "네 책상 너무 어지러워.", "en": "Your desk is so messy.", "ok": false } ] },
+  { "sp": "妈妈", "tok": "阳台/yángtái 上/shang 还/hái 有/yǒu 几/jǐ 个/ge 。/", "ko": "베란다에 몇 개 더 있어.", "en": "There are a few more on the balcony." },
+  { "choose": [
+   { "tok": "找到/zhǎodào 了/le ， 我/wǒ 把/bǎ 被子/bèizi 也/yě 晾/liàng 一下/yíxià 。/", "ko": "찾았어요, 이불도 널어 둘게요.", "en": "Found them — I'll air the duvet too.", "ok": true },
+   { "tok": "今天/jīntiān 该/gāi 你/nǐ 倒垃圾/dàolājī 了/le 。/", "ko": "오늘은 네가 쓰레기 버릴 차례야.", "en": "It's your turn for the rubbish.", "ok": false } ] } ] },
+ { "title": { "ko": "할머니 돌보기", "en": "Looking after Grandma" }, "steps": [
+  { "sp": "同事", "tok": "你/nǐ 周末/zhōumò 做/zuò 什么/shénme 了/le ？/", "ko": "주말에 뭐 했어요?", "en": "What did you do at the weekend?" },
+  { "choose": [
+   { "tok": "我/wǒ 回/huí 老家/lǎojiā 照顾/zhàogù 奶奶/nǎinai 了/le 。/", "ko": "고향에 가서 할머니를 돌봐 드렸어요.", "en": "I went home to look after my grandma.", "ok": true },
+   { "tok": "我/wǒ 想/xiǎng 整理/zhěnglǐ 一下/yíxià 书架/shūjià 。/", "ko": "책장 좀 정리하고 싶어요.", "en": "I want to sort my bookshelf.", "ok": false } ] },
+  { "sp": "同事", "tok": "你/nǐ 真/zhēn 好/hǎo 。 奶奶/nǎinai 身体/shēntǐ 怎么样/zěnmeyàng ？/", "ko": "정말 착하네요. 할머니 건강은 어떠세요?", "en": "That's kind of you. How's her health?" },
+  { "choose": [
+   { "tok": "还/hái 可以/kěyǐ ， 我/wǒ 和/hé 姐姐/jiějie 轮流/lúnliú 回去/huíqù 。/", "ko": "괜찮으세요, 언니랑 돌아가며 내려가요.", "en": "Not bad — my sister and I take turns going back.", "ok": true },
+   { "tok": "地/dì 很/hěn 脏/zāng ， 我/wǒ 去/qù 拖地/tuōdì 。/", "ko": "바닥이 더러워서 닦을게요.", "en": "The floor's dirty — I'll mop.", "ok": false } ] } ] },
+ { "title": { "ko": "이건 불공평해!", "en": "That's not fair!" }, "steps": [
+  { "sp": "妹妹", "tok": "每次/měicì 都/dōu 是/shì 我/wǒ 洗碗/xǐwǎn ， 不/bù 公平/gōngpíng ！/", "ko": "매번 내가 설거지해, 불공평해!", "en": "I always do the dishes — not fair!" },
+  { "choose": [
+   { "tok": "好/hǎo ， 以后/yǐhòu 我们/wǒmen 轮流/lúnliú 洗/xǐ 。/", "ko": "알았어, 앞으로 돌아가며 하자.", "en": "OK, from now on we take turns.", "ok": true },
+   { "tok": "衣柜/yīguì 里/li 没有/méiyǒu 衣架/yījià 了/le 。/", "ko": "옷장에 옷걸이가 없어.", "en": "No hangers in the wardrobe.", "ok": false } ] },
+  { "sp": "妹妹", "tok": "那/nà 今天/jīntiān 你/nǐ 洗/xǐ ！/", "ko": "그럼 오늘은 네가 해!", "en": "Then you do them today!" },
+  { "choose": [
+   { "tok": "行/xíng ， 洗洁精/xǐjiéjīng 在/zài 哪儿/nǎr ？/", "ko": "그래, 세제 어디 있어?", "en": "Fine — where's the dish soap?", "ok": true },
+   { "tok": "我/wǒ 回/huí 老家/lǎojiā 了/le 。/", "ko": "고향에 갔다 왔어.", "en": "I went back home.", "ok": false } ] } ] }
+]

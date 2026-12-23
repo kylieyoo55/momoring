@@ -1,0 +1,6552 @@
+{
+ "meta": {
+  "app": "Momoring",
+  "language": "zh",
+  "scope": "week 72",
+  "version": "2026-12-23",
+  "nativeLanguages": [
+   "ko",
+   "en"
+  ],
+  "tracks": [
+   "exam",
+   "conversation"
+  ],
+  "rules": {
+   "romanizationUnderEveryChineseItem": true,
+   "maxShadowingSentencesPerDay": 10,
+   "speechRecognition": false,
+   "minutesPerDay": 120,
+   "answerChecking": "on-device (option index, block order)"
+  }
+ },
+ "words": {
+  "zh-w72d1-1": {
+   "id": "zh-w72d1-1",
+   "hanzi": "律师",
+   "pinyin": "lǜshī",
+   "meaning": {
+    "ko": "변호사",
+    "en": "lawyer"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 72,
+   "day": 1
+  },
+  "zh-w72d1-2": {
+   "id": "zh-w72d1-2",
+   "hanzi": "记者",
+   "pinyin": "jìzhě",
+   "meaning": {
+    "ko": "기자",
+    "en": "journalist"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 72,
+   "day": 1
+  },
+  "zh-w72d1-3": {
+   "id": "zh-w72d1-3",
+   "hanzi": "翻译",
+   "pinyin": "fānyì",
+   "meaning": {
+    "ko": "통역사, 번역하다",
+    "en": "translator; translate"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 72,
+   "day": 1
+  },
+  "zh-w72d1-4": {
+   "id": "zh-w72d1-4",
+   "hanzi": "秘书",
+   "pinyin": "mìshū",
+   "meaning": {
+    "ko": "비서",
+    "en": "secretary"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 72,
+   "day": 1
+  },
+  "zh-w72d2-1": {
+   "id": "zh-w72d2-1",
+   "hanzi": "工程师",
+   "pinyin": "gōngchéngshī",
+   "meaning": {
+    "ko": "엔지니어",
+    "en": "engineer"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 72,
+   "day": 2
+  },
+  "zh-w72d2-2": {
+   "id": "zh-w72d2-2",
+   "hanzi": "程序员",
+   "pinyin": "chéngxùyuán",
+   "meaning": {
+    "ko": "프로그래머",
+    "en": "programmer"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 72,
+   "day": 2
+  },
+  "zh-w72d2-3": {
+   "id": "zh-w72d2-3",
+   "hanzi": "设计师",
+   "pinyin": "shèjìshī",
+   "meaning": {
+    "ko": "디자이너",
+    "en": "designer"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 72,
+   "day": 2
+  },
+  "zh-w72d2-4": {
+   "id": "zh-w72d2-4",
+   "hanzi": "会计",
+   "pinyin": "kuàijì",
+   "meaning": {
+    "ko": "회계사",
+    "en": "accountant"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 72,
+   "day": 2
+  },
+  "zh-w72d3-1": {
+   "id": "zh-w72d3-1",
+   "hanzi": "演员",
+   "pinyin": "yǎnyuán",
+   "meaning": {
+    "ko": "배우",
+    "en": "actor"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 72,
+   "day": 3
+  },
+  "zh-w72d3-2": {
+   "id": "zh-w72d3-2",
+   "hanzi": "导演",
+   "pinyin": "dǎoyǎn",
+   "meaning": {
+    "ko": "감독",
+    "en": "director"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 72,
+   "day": 3
+  },
+  "zh-w72d3-3": {
+   "id": "zh-w72d3-3",
+   "hanzi": "歌手",
+   "pinyin": "gēshǒu",
+   "meaning": {
+    "ko": "가수",
+    "en": "singer"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 72,
+   "day": 3
+  },
+  "zh-w72d3-4": {
+   "id": "zh-w72d3-4",
+   "hanzi": "画家",
+   "pinyin": "huàjiā",
+   "meaning": {
+    "ko": "화가",
+    "en": "painter"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 72,
+   "day": 3
+  },
+  "zh-w72d4-1": {
+   "id": "zh-w72d4-1",
+   "hanzi": "厨师",
+   "pinyin": "chúshī",
+   "meaning": {
+    "ko": "요리사",
+    "en": "chef"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 72,
+   "day": 4
+  },
+  "zh-w72d4-2": {
+   "id": "zh-w72d4-2",
+   "hanzi": "农民",
+   "pinyin": "nóngmín",
+   "meaning": {
+    "ko": "농부",
+    "en": "farmer"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 72,
+   "day": 4
+  },
+  "zh-w72d4-3": {
+   "id": "zh-w72d4-3",
+   "hanzi": "售货员",
+   "pinyin": "shòuhuòyuán",
+   "meaning": {
+    "ko": "판매원",
+    "en": "shop assistant"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 72,
+   "day": 4
+  },
+  "zh-w72d4-4": {
+   "id": "zh-w72d4-4",
+   "hanzi": "公务员",
+   "pinyin": "gōngwùyuán",
+   "meaning": {
+    "ko": "공무원",
+    "en": "civil servant"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 72,
+   "day": 4
+  },
+  "zh-w72d5-1": {
+   "id": "zh-w72d5-1",
+   "hanzi": "收入",
+   "pinyin": "shōurù",
+   "meaning": {
+    "ko": "수입",
+    "en": "income"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 72,
+   "day": 5
+  },
+  "zh-w72d5-2": {
+   "id": "zh-w72d5-2",
+   "hanzi": "稳定",
+   "pinyin": "wěndìng",
+   "meaning": {
+    "ko": "안정적이다",
+    "en": "stable"
+   },
+   "pos": "adj",
+   "image": "",
+   "hsk": 1,
+   "week": 72,
+   "day": 5
+  },
+  "zh-w72d5-3": {
+   "id": "zh-w72d5-3",
+   "hanzi": "适合",
+   "pinyin": "shìhé",
+   "meaning": {
+    "ko": "적합하다, 어울리다",
+    "en": "suit, fit"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 72,
+   "day": 5
+  },
+  "zh-w72d5-4": {
+   "id": "zh-w72d5-4",
+   "hanzi": "理想",
+   "pinyin": "lǐxiǎng",
+   "meaning": {
+    "ko": "이상, 꿈",
+    "en": "ideal, dream"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 72,
+   "day": 5
+  }
+ },
+ "sentences": {
+  "zh-s72d1-1": {
+   "id": "zh-s72d1-1",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "哥哥",
+     "p": "gēge"
+    },
+    {
+     "t": "想",
+     "p": "xiǎng"
+    },
+    {
+     "t": "当",
+     "p": "dāng"
+    },
+    {
+     "t": "律师",
+     "p": "lǜshī"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我哥哥想当律师。",
+   "pinyin": "Wǒ gēge xiǎng dāng lǜshī.",
+   "meaning": {
+    "ko": "우리 형은 변호사가 되고 싶어 해요.",
+    "en": "My brother wants to be a lawyer."
+   },
+   "week": 72,
+   "day": 1
+  },
+  "zh-s72d1-2": {
+   "id": "zh-s72d1-2",
+   "tokens": [
+    {
+     "t": "记者",
+     "p": "jìzhě"
+    },
+    {
+     "t": "每天",
+     "p": "měitiān"
+    },
+    {
+     "t": "都",
+     "p": "dōu"
+    },
+    {
+     "t": "要",
+     "p": "yào"
+    },
+    {
+     "t": "写",
+     "p": "xiě"
+    },
+    {
+     "t": "新闻",
+     "p": "xīnwén"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "记者每天都要写新闻。",
+   "pinyin": "Jìzhě měitiān dōu yào xiě xīnwén.",
+   "meaning": {
+    "ko": "기자는 매일 기사를 써야 해요.",
+    "en": "Journalists have to write news every day."
+   },
+   "week": 72,
+   "day": 1
+  },
+  "zh-s72d1-3": {
+   "id": "zh-s72d1-3",
+   "tokens": [
+    {
+     "t": "她",
+     "p": "tā"
+    },
+    {
+     "t": "中文",
+     "p": "Zhōngwén"
+    },
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "好",
+     "p": "hǎo"
+    },
+    {
+     "t": "，",
+     "p": ""
+    },
+    {
+     "t": "是",
+     "p": "shì"
+    },
+    {
+     "t": "一",
+     "p": "yí"
+    },
+    {
+     "t": "个",
+     "p": "ge"
+    },
+    {
+     "t": "翻译",
+     "p": "fānyì"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "她中文很好，是一个翻译。",
+   "pinyin": "Tā Zhōngwén hěn hǎo, shì yí ge fānyì.",
+   "meaning": {
+    "ko": "그녀는 중국어를 잘해서 통역사예요.",
+    "en": "Her Chinese is great — she's a translator."
+   },
+   "week": 72,
+   "day": 1
+  },
+  "zh-s72d1-4": {
+   "id": "zh-s72d1-4",
+   "tokens": [
+    {
+     "t": "经理",
+     "p": "jīnglǐ"
+    },
+    {
+     "t": "的",
+     "p": "de"
+    },
+    {
+     "t": "秘书",
+     "p": "mìshū"
+    },
+    {
+     "t": "非常",
+     "p": "fēicháng"
+    },
+    {
+     "t": "忙",
+     "p": "máng"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "经理的秘书非常忙。",
+   "pinyin": "Jīnglǐ de mìshū fēicháng máng.",
+   "meaning": {
+    "ko": "사장님 비서는 엄청 바빠요.",
+    "en": "The manager's secretary is very busy."
+   },
+   "week": 72,
+   "day": 1
+  },
+  "zh-s72d2-1": {
+   "id": "zh-s72d2-1",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "爸爸",
+     "p": "bàba"
+    },
+    {
+     "t": "是",
+     "p": "shì"
+    },
+    {
+     "t": "工程师",
+     "p": "gōngchéngshī"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我爸爸是工程师。",
+   "pinyin": "Wǒ bàba shì gōngchéngshī.",
+   "meaning": {
+    "ko": "우리 아빠는 엔지니어예요.",
+    "en": "My dad is an engineer."
+   },
+   "week": 72,
+   "day": 2
+  },
+  "zh-s72d2-2": {
+   "id": "zh-s72d2-2",
+   "tokens": [
+    {
+     "t": "程序员",
+     "p": "chéngxùyuán"
+    },
+    {
+     "t": "常常",
+     "p": "chángcháng"
+    },
+    {
+     "t": "加班",
+     "p": "jiābān"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "程序员常常加班。",
+   "pinyin": "Chéngxùyuán chángcháng jiābān.",
+   "meaning": {
+    "ko": "프로그래머는 자주 야근해요.",
+    "en": "Programmers often work overtime."
+   },
+   "week": 72,
+   "day": 2
+  },
+  "zh-s72d2-3": {
+   "id": "zh-s72d2-3",
+   "tokens": [
+    {
+     "t": "这",
+     "p": "zhè"
+    },
+    {
+     "t": "件",
+     "p": "jiàn"
+    },
+    {
+     "t": "衣服",
+     "p": "yīfu"
+    },
+    {
+     "t": "是",
+     "p": "shì"
+    },
+    {
+     "t": "一",
+     "p": "yí"
+    },
+    {
+     "t": "个",
+     "p": "ge"
+    },
+    {
+     "t": "有名",
+     "p": "yǒumíng"
+    },
+    {
+     "t": "的",
+     "p": "de"
+    },
+    {
+     "t": "设计师",
+     "p": "shèjìshī"
+    },
+    {
+     "t": "做",
+     "p": "zuò"
+    },
+    {
+     "t": "的",
+     "p": "de"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "这件衣服是一个有名的设计师做的。",
+   "pinyin": "Zhè jiàn yīfu shì yí ge yǒumíng de shèjìshī zuò de.",
+   "meaning": {
+    "ko": "이 옷은 유명한 디자이너가 만든 거예요.",
+    "en": "This was made by a famous designer."
+   },
+   "week": 72,
+   "day": 2
+  },
+  "zh-s72d2-4": {
+   "id": "zh-s72d2-4",
+   "tokens": [
+    {
+     "t": "会计",
+     "p": "kuàijì"
+    },
+    {
+     "t": "要",
+     "p": "yào"
+    },
+    {
+     "t": "非常",
+     "p": "fēicháng"
+    },
+    {
+     "t": "仔细",
+     "p": "zǐxì"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "会计要非常仔细。",
+   "pinyin": "Kuàijì yào fēicháng zǐxì.",
+   "meaning": {
+    "ko": "회계사는 아주 꼼꼼해야 해요.",
+    "en": "Accountants have to be very careful."
+   },
+   "week": 72,
+   "day": 2
+  },
+  "zh-s72d3-1": {
+   "id": "zh-s72d3-1",
+   "tokens": [
+    {
+     "t": "这个",
+     "p": "zhège"
+    },
+    {
+     "t": "演员",
+     "p": "yǎnyuán"
+    },
+    {
+     "t": "演",
+     "p": "yǎn"
+    },
+    {
+     "t": "得",
+     "p": "de"
+    },
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "好",
+     "p": "hǎo"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "这个演员演得很好。",
+   "pinyin": "Zhège yǎnyuán yǎn de hěn hǎo.",
+   "meaning": {
+    "ko": "이 배우는 연기를 아주 잘해요.",
+    "en": "This actor acts really well."
+   },
+   "week": 72,
+   "day": 3
+  },
+  "zh-s72d3-2": {
+   "id": "zh-s72d3-2",
+   "tokens": [
+    {
+     "t": "这个",
+     "p": "zhège"
+    },
+    {
+     "t": "电影",
+     "p": "diànyǐng"
+    },
+    {
+     "t": "的",
+     "p": "de"
+    },
+    {
+     "t": "导演",
+     "p": "dǎoyǎn"
+    },
+    {
+     "t": "是",
+     "p": "shì"
+    },
+    {
+     "t": "谁",
+     "p": "shéi"
+    },
+    {
+     "t": "？",
+     "p": ""
+    }
+   ],
+   "hanzi": "这个电影的导演是谁？",
+   "pinyin": "Zhège diànyǐng de dǎoyǎn shì shéi?",
+   "meaning": {
+    "ko": "이 영화 감독이 누구예요?",
+    "en": "Who directed this film?"
+   },
+   "week": 72,
+   "day": 3
+  },
+  "zh-s72d3-3": {
+   "id": "zh-s72d3-3",
+   "tokens": [
+    {
+     "t": "她",
+     "p": "tā"
+    },
+    {
+     "t": "是",
+     "p": "shì"
+    },
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "最",
+     "p": "zuì"
+    },
+    {
+     "t": "喜欢",
+     "p": "xǐhuan"
+    },
+    {
+     "t": "的",
+     "p": "de"
+    },
+    {
+     "t": "歌手",
+     "p": "gēshǒu"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "她是我最喜欢的歌手。",
+   "pinyin": "Tā shì wǒ zuì xǐhuan de gēshǒu.",
+   "meaning": {
+    "ko": "그녀는 제가 제일 좋아하는 가수예요.",
+    "en": "She's my favourite singer."
+   },
+   "week": 72,
+   "day": 3
+  },
+  "zh-s72d3-4": {
+   "id": "zh-s72d3-4",
+   "tokens": [
+    {
+     "t": "那",
+     "p": "nà"
+    },
+    {
+     "t": "个",
+     "p": "ge"
+    },
+    {
+     "t": "画家",
+     "p": "huàjiā"
+    },
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "喜欢",
+     "p": "xǐhuan"
+    },
+    {
+     "t": "画",
+     "p": "huà"
+    },
+    {
+     "t": "山",
+     "p": "shān"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "那个画家很喜欢画山。",
+   "pinyin": "Nà ge huàjiā hěn xǐhuan huà shān.",
+   "meaning": {
+    "ko": "그 화가는 산 그리는 걸 좋아해요.",
+    "en": "That painter loves painting mountains."
+   },
+   "week": 72,
+   "day": 3
+  },
+  "zh-s72d4-1": {
+   "id": "zh-s72d4-1",
+   "tokens": [
+    {
+     "t": "这",
+     "p": "zhè"
+    },
+    {
+     "t": "家",
+     "p": "jiā"
+    },
+    {
+     "t": "饭店",
+     "p": "fàndiàn"
+    },
+    {
+     "t": "的",
+     "p": "de"
+    },
+    {
+     "t": "厨师",
+     "p": "chúshī"
+    },
+    {
+     "t": "做",
+     "p": "zuò"
+    },
+    {
+     "t": "菜",
+     "p": "cài"
+    },
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "好吃",
+     "p": "hǎochī"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "这家饭店的厨师做菜很好吃。",
+   "pinyin": "Zhè jiā fàndiàn de chúshī zuò cài hěn hǎochī.",
+   "meaning": {
+    "ko": "이 식당 요리사는 음식을 맛있게 해요.",
+    "en": "The chef here cooks really well."
+   },
+   "week": 72,
+   "day": 4
+  },
+  "zh-s72d4-2": {
+   "id": "zh-s72d4-2",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "爷爷",
+     "p": "yéye"
+    },
+    {
+     "t": "以前",
+     "p": "yǐqián"
+    },
+    {
+     "t": "是",
+     "p": "shì"
+    },
+    {
+     "t": "农民",
+     "p": "nóngmín"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我爷爷以前是农民。",
+   "pinyin": "Wǒ yéye yǐqián shì nóngmín.",
+   "meaning": {
+    "ko": "우리 할아버지는 예전에 농부셨어요.",
+    "en": "My grandpa used to be a farmer."
+   },
+   "week": 72,
+   "day": 4
+  },
+  "zh-s72d4-3": {
+   "id": "zh-s72d4-3",
+   "tokens": [
+    {
+     "t": "售货员",
+     "p": "shòuhuòyuán"
+    },
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "热情",
+     "p": "rèqíng"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "售货员很热情。",
+   "pinyin": "Shòuhuòyuán hěn rèqíng.",
+   "meaning": {
+    "ko": "판매원이 아주 친절해요.",
+    "en": "The shop assistant is very friendly."
+   },
+   "week": 72,
+   "day": 4
+  },
+  "zh-s72d4-4": {
+   "id": "zh-s72d4-4",
+   "tokens": [
+    {
+     "t": "她",
+     "p": "tā"
+    },
+    {
+     "t": "是",
+     "p": "shì"
+    },
+    {
+     "t": "公务员",
+     "p": "gōngwùyuán"
+    },
+    {
+     "t": "，",
+     "p": ""
+    },
+    {
+     "t": "每天",
+     "p": "měitiān"
+    },
+    {
+     "t": "准时",
+     "p": "zhǔnshí"
+    },
+    {
+     "t": "下班",
+     "p": "xiàbān"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "她是公务员，每天准时下班。",
+   "pinyin": "Tā shì gōngwùyuán, měitiān zhǔnshí xiàbān.",
+   "meaning": {
+    "ko": "그녀는 공무원이라 매일 제시간에 퇴근해요.",
+    "en": "She's a civil servant and leaves on time every day."
+   },
+   "week": 72,
+   "day": 4
+  },
+  "zh-s72d5-1": {
+   "id": "zh-s72d5-1",
+   "tokens": [
+    {
+     "t": "这个",
+     "p": "zhège"
+    },
+    {
+     "t": "工作",
+     "p": "gōngzuò"
+    },
+    {
+     "t": "收入",
+     "p": "shōurù"
+    },
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "高",
+     "p": "gāo"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "这个工作收入很高。",
+   "pinyin": "Zhège gōngzuò shōurù hěn gāo.",
+   "meaning": {
+    "ko": "이 일은 수입이 높아요.",
+    "en": "This job pays well."
+   },
+   "week": 72,
+   "day": 5
+  },
+  "zh-s72d5-2": {
+   "id": "zh-s72d5-2",
+   "tokens": [
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "多",
+     "p": "duō"
+    },
+    {
+     "t": "人",
+     "p": "rén"
+    },
+    {
+     "t": "想",
+     "p": "xiǎng"
+    },
+    {
+     "t": "找",
+     "p": "zhǎo"
+    },
+    {
+     "t": "稳定",
+     "p": "wěndìng"
+    },
+    {
+     "t": "的",
+     "p": "de"
+    },
+    {
+     "t": "工作",
+     "p": "gōngzuò"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "很多人想找稳定的工作。",
+   "pinyin": "Hěn duō rén xiǎng zhǎo wěndìng de gōngzuò.",
+   "meaning": {
+    "ko": "많은 사람이 안정적인 일을 찾고 싶어 해요.",
+    "en": "Lots of people want a stable job."
+   },
+   "week": 72,
+   "day": 5
+  },
+  "zh-s72d5-3": {
+   "id": "zh-s72d5-3",
+   "tokens": [
+    {
+     "t": "你",
+     "p": "nǐ"
+    },
+    {
+     "t": "性格",
+     "p": "xìnggé"
+    },
+    {
+     "t": "活泼",
+     "p": "huópō"
+    },
+    {
+     "t": "，",
+     "p": ""
+    },
+    {
+     "t": "这个",
+     "p": "zhège"
+    },
+    {
+     "t": "工作",
+     "p": "gōngzuò"
+    },
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "适合",
+     "p": "shìhé"
+    },
+    {
+     "t": "你",
+     "p": "nǐ"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "你性格活泼，这个工作很适合你。",
+   "pinyin": "Nǐ xìnggé huópō, zhège gōngzuò hěn shìhé nǐ.",
+   "meaning": {
+    "ko": "너는 성격이 활발해서 이 일이 잘 맞아.",
+    "en": "You're outgoing — this job suits you."
+   },
+   "week": 72,
+   "day": 5
+  },
+  "zh-s72d5-4": {
+   "id": "zh-s72d5-4",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "的",
+     "p": "de"
+    },
+    {
+     "t": "理想",
+     "p": "lǐxiǎng"
+    },
+    {
+     "t": "是",
+     "p": "shì"
+    },
+    {
+     "t": "当",
+     "p": "dāng"
+    },
+    {
+     "t": "老师",
+     "p": "lǎoshī"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我的理想是当老师。",
+   "pinyin": "Wǒ de lǐxiǎng shì dāng lǎoshī.",
+   "meaning": {
+    "ko": "제 꿈은 선생님이 되는 거예요.",
+    "en": "My dream is to be a teacher."
+   },
+   "week": 72,
+   "day": 5
+  }
+ },
+ "grammar": {
+  "zh-g72-0": {
+   "week": 72,
+   "text": {
+    "ko": "当 + 직업: ~가 되다 (我想当律师). 在 + 장소 + 工作: ~에서 일해요. 适合 + 사람/일: ~에 잘 맞아요 (这个工作很适合你).",
+    "en": "当 + job: work as / become (我想当律师). 在 + place + 工作: work at... . 适合: suit (这个工作很适合你)."
+   },
+   "examples": [
+    "zh-s72d1-1",
+    "zh-s72d4-4",
+    "zh-s72d5-3"
+   ]
+  }
+ },
+ "missions": {
+  "zh-m72": {
+   "id": "zh-m72",
+   "title": {
+    "ko": "진로 상담하기",
+    "en": "Career advice"
+   },
+   "steps": [
+    {
+     "speaker": "老师",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "毕业",
+       "p": "bìyè"
+      },
+      {
+       "t": "以后",
+       "p": "yǐhòu"
+      },
+      {
+       "t": "想",
+       "p": "xiǎng"
+      },
+      {
+       "t": "做",
+       "p": "zuò"
+      },
+      {
+       "t": "什么",
+       "p": "shénme"
+      },
+      {
+       "t": "工作",
+       "p": "gōngzuò"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "你毕业以后想做什么工作？",
+     "pinyin": "Nǐ bìyè yǐhòu xiǎng zuò shénme gōngzuò?",
+     "meaning": {
+      "ko": "졸업하고 무슨 일을 하고 싶어요?",
+      "en": "What job do you want after graduating?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "想",
+         "p": "xiǎng"
+        },
+        {
+         "t": "当",
+         "p": "dāng"
+        },
+        {
+         "t": "翻译",
+         "p": "fānyì"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "因为",
+         "p": "yīnwèi"
+        },
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "喜欢",
+         "p": "xǐhuan"
+        },
+        {
+         "t": "语言",
+         "p": "yǔyán"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我想当翻译，因为我喜欢语言。",
+       "pinyin": "Wǒ xiǎng dāng fānyì, yīnwèi wǒ xǐhuan yǔyán.",
+       "meaning": {
+        "ko": "언어를 좋아해서 통역사가 되고 싶어요.",
+        "en": "I want to be a translator — I love languages."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "程序员",
+         "p": "chéngxùyuán"
+        },
+        {
+         "t": "常常",
+         "p": "chángcháng"
+        },
+        {
+         "t": "加班",
+         "p": "jiābān"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "程序员常常加班。",
+       "pinyin": "Chéngxùyuán chángcháng jiābān.",
+       "meaning": {
+        "ko": "프로그래머는 자주 야근해요.",
+        "en": "Programmers often work overtime."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "老师",
+     "tokens": [
+      {
+       "t": "很",
+       "p": "hěn"
+      },
+      {
+       "t": "好",
+       "p": "hǎo"
+      },
+      {
+       "t": "！",
+       "p": ""
+      },
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "中文",
+       "p": "Zhōngwén"
+      },
+      {
+       "t": "不错",
+       "p": "búcuò"
+      },
+      {
+       "t": "，",
+       "p": ""
+      },
+      {
+       "t": "很",
+       "p": "hěn"
+      },
+      {
+       "t": "适合",
+       "p": "shìhé"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "hanzi": "很好！你中文不错，很适合。",
+     "pinyin": "Hěn hǎo! nǐ Zhōngwén búcuò, hěn shìhé.",
+     "meaning": {
+      "ko": "좋아요! 중국어도 잘하니 잘 맞겠네요.",
+      "en": "Great! Your Chinese is good — it suits you."
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "谢谢",
+         "p": "xièxie"
+        },
+        {
+         "t": "老师",
+         "p": "lǎoshī"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "会",
+         "p": "huì"
+        },
+        {
+         "t": "更",
+         "p": "gèng"
+        },
+        {
+         "t": "努力",
+         "p": "nǔlì"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "谢谢老师，我会更努力的。",
+       "pinyin": "Xièxie lǎoshī, wǒ huì gèng nǔlì de.",
+       "meaning": {
+        "ko": "감사합니다, 더 열심히 할게요.",
+        "en": "Thank you — I'll work even harder."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "爷爷",
+         "p": "yéye"
+        },
+        {
+         "t": "以前",
+         "p": "yǐqián"
+        },
+        {
+         "t": "是",
+         "p": "shì"
+        },
+        {
+         "t": "农民",
+         "p": "nóngmín"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我爷爷以前是农民。",
+       "pinyin": "Wǒ yéye yǐqián shì nóngmín.",
+       "meaning": {
+        "ko": "우리 할아버지는 예전에 농부셨어요.",
+        "en": "My grandpa used to be a farmer."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d72d1": {
+   "id": "zh-d72d1",
+   "title": {
+    "ko": "무슨 일 하세요?",
+    "en": "What do you do?"
+   },
+   "steps": [
+    {
+     "speaker": "新朋友",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "是",
+       "p": "shì"
+      },
+      {
+       "t": "做",
+       "p": "zuò"
+      },
+      {
+       "t": "什么",
+       "p": "shénme"
+      },
+      {
+       "t": "工作",
+       "p": "gōngzuò"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "你是做什么工作的？",
+     "pinyin": "Nǐ shì zuò shénme gōngzuò de?",
+     "meaning": {
+      "ko": "무슨 일 하세요?",
+      "en": "What do you do for work?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "是",
+         "p": "shì"
+        },
+        {
+         "t": "程序员",
+         "p": "chéngxùyuán"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "在",
+         "p": "zài"
+        },
+        {
+         "t": "一",
+         "p": "yì"
+        },
+        {
+         "t": "家",
+         "p": "jiā"
+        },
+        {
+         "t": "网络",
+         "p": "wǎngluò"
+        },
+        {
+         "t": "公司",
+         "p": "gōngsī"
+        },
+        {
+         "t": "工作",
+         "p": "gōngzuò"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我是程序员，在一家网络公司工作。",
+       "pinyin": "Wǒ shì chéngxùyuán, zài yì jiā wǎngluò gōngsī gōngzuò.",
+       "meaning": {
+        "ko": "프로그래머예요, 인터넷 회사에서 일해요.",
+        "en": "I'm a programmer at an internet company."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "那",
+         "p": "nà"
+        },
+        {
+         "t": "个",
+         "p": "ge"
+        },
+        {
+         "t": "画家",
+         "p": "huàjiā"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "喜欢",
+         "p": "xǐhuan"
+        },
+        {
+         "t": "画",
+         "p": "huà"
+        },
+        {
+         "t": "山",
+         "p": "shān"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "那个画家很喜欢画山。",
+       "pinyin": "Nà ge huàjiā hěn xǐhuan huà shān.",
+       "meaning": {
+        "ko": "그 화가는 산 그리는 걸 좋아해요.",
+        "en": "That painter loves painting mountains."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "新朋友",
+     "tokens": [
+      {
+       "t": "听说",
+       "p": "tīngshuō"
+      },
+      {
+       "t": "程序员",
+       "p": "chéngxùyuán"
+      },
+      {
+       "t": "常常",
+       "p": "chángcháng"
+      },
+      {
+       "t": "加班",
+       "p": "jiābān"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "听说程序员常常加班？",
+     "pinyin": "Tīngshuō chéngxùyuán chángcháng jiābān?",
+     "meaning": {
+      "ko": "프로그래머는 자주 야근한다던데요?",
+      "en": "I hear programmers often work late?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "对",
+         "p": "duì"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "辛苦",
+         "p": "xīnkǔ"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "不过",
+         "p": "búguò"
+        },
+        {
+         "t": "收入",
+         "p": "shōurù"
+        },
+        {
+         "t": "不错",
+         "p": "búcuò"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "对，很辛苦，不过收入不错。",
+       "pinyin": "Duì, hěn xīnkǔ, búguò shōurù búcuò.",
+       "meaning": {
+        "ko": "네, 힘들지만 수입은 괜찮아요.",
+        "en": "Yes, it's hard, but the pay is good."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "售货员",
+         "p": "shòuhuòyuán"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "热情",
+         "p": "rèqíng"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "售货员很热情。",
+       "pinyin": "Shòuhuòyuán hěn rèqíng.",
+       "meaning": {
+        "ko": "판매원이 친절해요.",
+        "en": "The shop assistant is friendly."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d72d2": {
+   "id": "zh-d72d2",
+   "title": {
+    "ko": "꿈이 뭐야?",
+    "en": "What's your dream?"
+   },
+   "steps": [
+    {
+     "speaker": "同学",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "小时候",
+       "p": "xiǎoshíhou"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "理想",
+       "p": "lǐxiǎng"
+      },
+      {
+       "t": "是",
+       "p": "shì"
+      },
+      {
+       "t": "什么",
+       "p": "shénme"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "你小时候的理想是什么？",
+     "pinyin": "Nǐ xiǎoshíhou de lǐxiǎng shì shénme?",
+     "meaning": {
+      "ko": "어릴 때 꿈이 뭐였어?",
+      "en": "What was your dream as a kid?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "想",
+         "p": "xiǎng"
+        },
+        {
+         "t": "当",
+         "p": "dāng"
+        },
+        {
+         "t": "歌手",
+         "p": "gēshǒu"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "每天",
+         "p": "měitiān"
+        },
+        {
+         "t": "都",
+         "p": "dōu"
+        },
+        {
+         "t": "唱歌",
+         "p": "chànggē"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我想当歌手，每天都唱歌。",
+       "pinyin": "Wǒ xiǎng dāng gēshǒu, měitiān dōu chànggē.",
+       "meaning": {
+        "ko": "가수가 되고 싶어서 매일 노래했어.",
+        "en": "I wanted to be a singer — I sang every day."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "会计",
+         "p": "kuàijì"
+        },
+        {
+         "t": "要",
+         "p": "yào"
+        },
+        {
+         "t": "非常",
+         "p": "fēicháng"
+        },
+        {
+         "t": "仔细",
+         "p": "zǐxì"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "会计要非常仔细。",
+       "pinyin": "Kuàijì yào fēicháng zǐxì.",
+       "meaning": {
+        "ko": "회계사는 꼼꼼해야 해.",
+        "en": "Accountants must be careful."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "同学",
+     "tokens": [
+      {
+       "t": "现在",
+       "p": "xiànzài"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "理想",
+       "p": "lǐxiǎng"
+      },
+      {
+       "t": "是",
+       "p": "shì"
+      },
+      {
+       "t": "什么",
+       "p": "shénme"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "现在的理想是什么？",
+     "pinyin": "Xiànzài de lǐxiǎng shì shénme?",
+     "meaning": {
+      "ko": "지금 꿈은 뭐야?",
+      "en": "And your dream now?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "现在",
+         "p": "xiànzài"
+        },
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "想",
+         "p": "xiǎng"
+        },
+        {
+         "t": "找",
+         "p": "zhǎo"
+        },
+        {
+         "t": "一",
+         "p": "yí"
+        },
+        {
+         "t": "个",
+         "p": "ge"
+        },
+        {
+         "t": "稳定",
+         "p": "wěndìng"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "工作",
+         "p": "gōngzuò"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "现在我想找一个稳定的工作。",
+       "pinyin": "Xiànzài wǒ xiǎng zhǎo yí ge wěndìng de gōngzuò.",
+       "meaning": {
+        "ko": "지금은 안정적인 일을 찾고 싶어.",
+        "en": "Now I want a stable job."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "这个",
+         "p": "zhège"
+        },
+        {
+         "t": "电影",
+         "p": "diànyǐng"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "导演",
+         "p": "dǎoyǎn"
+        },
+        {
+         "t": "是",
+         "p": "shì"
+        },
+        {
+         "t": "谁",
+         "p": "shéi"
+        },
+        {
+         "t": "？",
+         "p": ""
+        }
+       ],
+       "hanzi": "这个电影的导演是谁？",
+       "pinyin": "Zhège diànyǐng de dǎoyǎn shì shéi?",
+       "meaning": {
+        "ko": "이 영화 감독이 누구야?",
+        "en": "Who directed this film?"
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d72d3": {
+   "id": "zh-d72d3",
+   "title": {
+    "ko": "영화 이야기",
+    "en": "Talking about a film"
+   },
+   "steps": [
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "昨天",
+       "p": "zuótiān"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "电影",
+       "p": "diànyǐng"
+      },
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "觉得",
+       "p": "juéde"
+      },
+      {
+       "t": "怎么样",
+       "p": "zěnmeyàng"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "昨天的电影你觉得怎么样？",
+     "pinyin": "Zuótiān de diànyǐng nǐ juéde zěnmeyàng?",
+     "meaning": {
+      "ko": "어제 영화 어땠어?",
+      "en": "What did you think of yesterday's film?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "好看",
+         "p": "hǎokàn"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "那",
+         "p": "nà"
+        },
+        {
+         "t": "个",
+         "p": "ge"
+        },
+        {
+         "t": "演员",
+         "p": "yǎnyuán"
+        },
+        {
+         "t": "演",
+         "p": "yǎn"
+        },
+        {
+         "t": "得",
+         "p": "de"
+        },
+        {
+         "t": "特别",
+         "p": "tèbié"
+        },
+        {
+         "t": "好",
+         "p": "hǎo"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "很好看，那个演员演得特别好。",
+       "pinyin": "Hěn hǎokàn, nà ge yǎnyuán yǎn de tèbié hǎo.",
+       "meaning": {
+        "ko": "재밌었어, 그 배우 연기가 정말 좋았어.",
+        "en": "Great — that actor was brilliant."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "爸爸",
+         "p": "bàba"
+        },
+        {
+         "t": "是",
+         "p": "shì"
+        },
+        {
+         "t": "工程师",
+         "p": "gōngchéngshī"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我爸爸是工程师。",
+       "pinyin": "Wǒ bàba shì gōngchéngshī.",
+       "meaning": {
+        "ko": "우리 아빠는 엔지니어야.",
+        "en": "My dad's an engineer."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "导演",
+       "p": "dǎoyǎn"
+      },
+      {
+       "t": "也",
+       "p": "yě"
+      },
+      {
+       "t": "很",
+       "p": "hěn"
+      },
+      {
+       "t": "有名",
+       "p": "yǒumíng"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "hanzi": "导演也很有名。",
+     "pinyin": "Dǎoyǎn yě hěn yǒumíng.",
+     "meaning": {
+      "ko": "감독도 유명해.",
+      "en": "The director is famous too."
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "怪不得",
+         "p": "guàibude"
+        },
+        {
+         "t": "这么",
+         "p": "zhème"
+        },
+        {
+         "t": "精彩",
+         "p": "jīngcǎi"
+        },
+        {
+         "t": "！",
+         "p": ""
+        }
+       ],
+       "hanzi": "怪不得这么精彩！",
+       "pinyin": "Guàibude zhème jīngcǎi!",
+       "meaning": {
+        "ko": "어쩐지 그렇게 재밌더라!",
+        "en": "No wonder it was so good!"
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "爷爷",
+         "p": "yéye"
+        },
+        {
+         "t": "以前",
+         "p": "yǐqián"
+        },
+        {
+         "t": "是",
+         "p": "shì"
+        },
+        {
+         "t": "农民",
+         "p": "nóngmín"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我爷爷以前是农民。",
+       "pinyin": "Wǒ yéye yǐqián shì nóngmín.",
+       "meaning": {
+        "ko": "우리 할아버지는 농부셨어.",
+        "en": "My grandpa was a farmer."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d72d4": {
+   "id": "zh-d72d4",
+   "title": {
+    "ko": "통역 부탁",
+    "en": "Asking for a translator"
+   },
+   "steps": [
+    {
+     "speaker": "经理",
+     "tokens": [
+      {
+       "t": "明天",
+       "p": "míngtiān"
+      },
+      {
+       "t": "有",
+       "p": "yǒu"
+      },
+      {
+       "t": "中国",
+       "p": "Zhōngguó"
+      },
+      {
+       "t": "客户",
+       "p": "kèhù"
+      },
+      {
+       "t": "来",
+       "p": "lái"
+      },
+      {
+       "t": "，",
+       "p": ""
+      },
+      {
+       "t": "我们",
+       "p": "wǒmen"
+      },
+      {
+       "t": "需要",
+       "p": "xūyào"
+      },
+      {
+       "t": "翻译",
+       "p": "fānyì"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "hanzi": "明天有中国客户来，我们需要翻译。",
+     "pinyin": "Míngtiān yǒu Zhōngguó kèhù lái, wǒmen xūyào fānyì.",
+     "meaning": {
+      "ko": "내일 중국 고객이 오는데 통역이 필요해요.",
+      "en": "Chinese clients come tomorrow — we need a translator."
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "可以",
+         "p": "kěyǐ"
+        },
+        {
+         "t": "试试",
+         "p": "shìshi"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "学",
+         "p": "xué"
+        },
+        {
+         "t": "了",
+         "p": "le"
+        },
+        {
+         "t": "三",
+         "p": "sān"
+        },
+        {
+         "t": "年",
+         "p": "nián"
+        },
+        {
+         "t": "中文",
+         "p": "Zhōngwén"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我可以试试，我学了三年中文。",
+       "pinyin": "Wǒ kěyǐ shìshi, wǒ xué le sān nián Zhōngwén.",
+       "meaning": {
+        "ko": "제가 해 볼게요, 중국어를 3년 공부했어요.",
+        "en": "I can try — I've studied Chinese for three years."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "她",
+         "p": "tā"
+        },
+        {
+         "t": "是",
+         "p": "shì"
+        },
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "最",
+         "p": "zuì"
+        },
+        {
+         "t": "喜欢",
+         "p": "xǐhuan"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "歌手",
+         "p": "gēshǒu"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "她是我最喜欢的歌手。",
+       "pinyin": "Tā shì wǒ zuì xǐhuan de gēshǒu.",
+       "meaning": {
+        "ko": "그녀는 제가 제일 좋아하는 가수예요.",
+        "en": "She's my favourite singer."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "经理",
+     "tokens": [
+      {
+       "t": "太",
+       "p": "tài"
+      },
+      {
+       "t": "好",
+       "p": "hǎo"
+      },
+      {
+       "t": "了",
+       "p": "le"
+      },
+      {
+       "t": "！",
+       "p": ""
+      },
+      {
+       "t": "让",
+       "p": "ràng"
+      },
+      {
+       "t": "秘书",
+       "p": "mìshū"
+      },
+      {
+       "t": "给",
+       "p": "gěi"
+      },
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "材料",
+       "p": "cáiliào"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "hanzi": "太好了！让秘书给你材料。",
+     "pinyin": "Tài hǎo le! ràng mìshū gěi nǐ cáiliào.",
+     "meaning": {
+      "ko": "잘됐다! 비서한테 자료 받으세요.",
+      "en": "Great! I'll have my secretary give you the materials."
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "好",
+         "p": "hǎo"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "今天",
+         "p": "jīntiān"
+        },
+        {
+         "t": "晚上",
+         "p": "wǎnshang"
+        },
+        {
+         "t": "准备",
+         "p": "zhǔnbèi"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "好的，我今天晚上准备。",
+       "pinyin": "Hǎo de, wǒ jīntiān wǎnshang zhǔnbèi.",
+       "meaning": {
+        "ko": "네, 오늘 저녁에 준비할게요.",
+        "en": "OK, I'll prepare tonight."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "这个",
+         "p": "zhège"
+        },
+        {
+         "t": "演员",
+         "p": "yǎnyuán"
+        },
+        {
+         "t": "演",
+         "p": "yǎn"
+        },
+        {
+         "t": "得",
+         "p": "de"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "好",
+         "p": "hǎo"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "这个演员演得很好。",
+       "pinyin": "Zhège yǎnyuán yǎn de hěn hǎo.",
+       "meaning": {
+        "ko": "이 배우 연기 잘해요.",
+        "en": "This actor is good."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d72d5": {
+   "id": "zh-d72d5",
+   "title": {
+    "ko": "요리사가 되고 싶어",
+    "en": "I want to be a chef"
+   },
+   "steps": [
+    {
+     "speaker": "妈妈",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "真",
+       "p": "zhēn"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "想",
+       "p": "xiǎng"
+      },
+      {
+       "t": "当",
+       "p": "dāng"
+      },
+      {
+       "t": "厨师",
+       "p": "chúshī"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "你真的想当厨师吗？",
+     "pinyin": "Nǐ zhēn de xiǎng dāng chúshī ma?",
+     "meaning": {
+      "ko": "너 진짜 요리사가 되고 싶어?",
+      "en": "Do you really want to be a chef?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "对",
+         "p": "duì"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "对",
+         "p": "duì"
+        },
+        {
+         "t": "做",
+         "p": "zuò"
+        },
+        {
+         "t": "饭",
+         "p": "fàn"
+        },
+        {
+         "t": "特别",
+         "p": "tèbié"
+        },
+        {
+         "t": "感兴趣",
+         "p": "gǎnxìngqù"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "对，我对做饭特别感兴趣。",
+       "pinyin": "Duì, wǒ duì zuò fàn tèbié gǎnxìngqù.",
+       "meaning": {
+        "ko": "응, 요리에 정말 관심 있어.",
+        "en": "Yes, I'm really into cooking."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "记者",
+         "p": "jìzhě"
+        },
+        {
+         "t": "每天",
+         "p": "měitiān"
+        },
+        {
+         "t": "写",
+         "p": "xiě"
+        },
+        {
+         "t": "新闻",
+         "p": "xīnwén"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "记者每天写新闻。",
+       "pinyin": "Jìzhě měitiān xiě xīnwén.",
+       "meaning": {
+        "ko": "기자는 매일 기사를 써.",
+        "en": "Journalists write news daily."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "妈妈",
+     "tokens": [
+      {
+       "t": "厨师",
+       "p": "chúshī"
+      },
+      {
+       "t": "很",
+       "p": "hěn"
+      },
+      {
+       "t": "辛苦",
+       "p": "xīnkǔ"
+      },
+      {
+       "t": "，",
+       "p": ""
+      },
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "想",
+       "p": "xiǎng"
+      },
+      {
+       "t": "好",
+       "p": "hǎo"
+      },
+      {
+       "t": "了",
+       "p": "le"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "厨师很辛苦，你想好了吗？",
+     "pinyin": "Chúshī hěn xīnkǔ, nǐ xiǎng hǎo le ma?",
+     "meaning": {
+      "ko": "요리사는 힘든데 잘 생각해 봤어?",
+      "en": "Chefs work hard — have you thought it through?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "想",
+         "p": "xiǎng"
+        },
+        {
+         "t": "好",
+         "p": "hǎo"
+        },
+        {
+         "t": "了",
+         "p": "le"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "觉得",
+         "p": "juéde"
+        },
+        {
+         "t": "这个",
+         "p": "zhège"
+        },
+        {
+         "t": "工作",
+         "p": "gōngzuò"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "适合",
+         "p": "shìhé"
+        },
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "想好了，我觉得这个工作很适合我。",
+       "pinyin": "Xiǎng hǎo le, wǒ juéde zhège gōngzuò hěn shìhé wǒ.",
+       "meaning": {
+        "ko": "생각했어, 이 일이 나한테 잘 맞는 것 같아.",
+        "en": "Yes — I think this job suits me."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "经理",
+         "p": "jīnglǐ"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "秘书",
+         "p": "mìshū"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "忙",
+         "p": "máng"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "经理的秘书很忙。",
+       "pinyin": "Jīnglǐ de mìshū hěn máng.",
+       "meaning": {
+        "ko": "사장님 비서는 바빠.",
+        "en": "The manager's secretary is busy."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "days": [
+  {
+   "week": 72,
+   "day": 1,
+   "id": "zh-w72d1",
+   "theme": {
+    "ko": "여러 가지 직업",
+    "en": "All kinds of jobs"
+   },
+   "newWords": [
+    "zh-w72d1-1",
+    "zh-w72d1-2",
+    "zh-w72d1-3",
+    "zh-w72d1-4"
+   ],
+   "sentences": [
+    "zh-s72d1-1",
+    "zh-s72d1-2",
+    "zh-s72d1-3",
+    "zh-s72d1-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q10101",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w72d1-1"
+     },
+     "audio": "律师",
+     "options": [
+      {
+       "meaning": {
+        "ko": "이상, 꿈",
+        "en": "ideal, dream"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "변호사",
+        "en": "lawyer"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "농부",
+        "en": "farmer"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "디자이너",
+        "en": "designer"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q10102",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w72d1-2"
+     },
+     "audio": "记者",
+     "options": [
+      {
+       "meaning": {
+        "ko": "화가",
+        "en": "painter"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "기자",
+        "en": "journalist"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "농부",
+        "en": "farmer"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "감독",
+        "en": "director"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q10103",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w72d1-3"
+     },
+     "audio": "翻译",
+     "options": [
+      {
+       "meaning": {
+        "ko": "적합하다, 어울리다",
+        "en": "suit, fit"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "통역사, 번역하다",
+        "en": "translator; translate"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "기자",
+        "en": "journalist"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "농부",
+        "en": "farmer"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q10104",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w72d1-4"
+     },
+     "audio": "秘书",
+     "options": [
+      {
+       "meaning": {
+        "ko": "프로그래머",
+        "en": "programmer"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "비서",
+        "en": "secretary"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "안정적이다",
+        "en": "stable"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "엔지니어",
+        "en": "engineer"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q10105",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "변호사",
+       "en": "lawyer"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w72d4-4",
+       "hanzi": "公务员",
+       "pinyin": "gōngwùyuán"
+      },
+      {
+       "word": "zh-w72d1-1",
+       "hanzi": "律师",
+       "pinyin": "lǜshī"
+      },
+      {
+       "word": "zh-w72d4-3",
+       "hanzi": "售货员",
+       "pinyin": "shòuhuòyuán"
+      },
+      {
+       "word": "zh-w72d3-3",
+       "hanzi": "歌手",
+       "pinyin": "gēshǒu"
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q10106",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "통역사, 번역하다",
+       "en": "translator; translate"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w72d2-3",
+       "hanzi": "设计师",
+       "pinyin": "shèjìshī"
+      },
+      {
+       "word": "zh-w72d3-1",
+       "hanzi": "演员",
+       "pinyin": "yǎnyuán"
+      },
+      {
+       "word": "zh-w72d4-2",
+       "hanzi": "农民",
+       "pinyin": "nóngmín"
+      },
+      {
+       "word": "zh-w72d1-3",
+       "hanzi": "翻译",
+       "pinyin": "fānyì"
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q10107",
+     "type": "pick_tone",
+     "audio": "记",
+     "show": {
+      "hanzi": "记"
+     },
+     "syllable": "jì",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 4,
+     "xp": 10
+    },
+    {
+     "id": "zh-q10108",
+     "type": "pick_tone",
+     "audio": "秘",
+     "show": {
+      "hanzi": "秘"
+     },
+     "syllable": "mì",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 4,
+     "xp": 10
+    },
+    {
+     "id": "zh-q10109",
+     "type": "pinyin_dictation",
+     "audio": "律师",
+     "blocks": [
+      "shī",
+      "yuán",
+      "lǜ"
+     ],
+     "answer": [
+      "lǜ",
+      "shī"
+     ],
+     "reveal": {
+      "hanzi": "律师",
+      "pinyin": "lǜshī"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q10110",
+     "type": "pinyin_dictation",
+     "audio": "秘书",
+     "blocks": [
+      "mì",
+      "shū",
+      "jì"
+     ],
+     "answer": [
+      "mì",
+      "shū"
+     ],
+     "reveal": {
+      "hanzi": "秘书",
+      "pinyin": "mìshū"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q10111",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "우리 형은 변호사가 되고 싶어 해요.",
+       "en": "My brother wants to be a lawyer."
+      }
+     },
+     "blocks": [
+      {
+       "t": "律师",
+       "p": "lǜshī"
+      },
+      {
+       "t": "哥哥",
+       "p": "gēge"
+      },
+      {
+       "t": "当",
+       "p": "dāng"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "想",
+       "p": "xiǎng"
+      }
+     ],
+     "answer": [
+      "我",
+      "哥哥",
+      "想",
+      "当",
+      "律师"
+     ],
+     "sentence": "zh-s72d1-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q10112",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "기자는 매일 기사를 써야 해요.",
+       "en": "Journalists have to write news every day."
+      }
+     },
+     "blocks": [
+      {
+       "t": "要",
+       "p": "yào"
+      },
+      {
+       "t": "写",
+       "p": "xiě"
+      },
+      {
+       "t": "新闻",
+       "p": "xīnwén"
+      },
+      {
+       "t": "都",
+       "p": "dōu"
+      },
+      {
+       "t": "记者",
+       "p": "jìzhě"
+      },
+      {
+       "t": "每天",
+       "p": "měitiān"
+      }
+     ],
+     "answer": [
+      "记者",
+      "每天",
+      "都",
+      "要",
+      "写",
+      "新闻"
+     ],
+     "sentence": "zh-s72d1-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q10113",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "哥哥",
+       "p": "gēge"
+      },
+      {
+       "t": "想",
+       "p": "xiǎng"
+      },
+      {
+       "t": "当",
+       "p": "dāng"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "우리 형은 변호사가 되고 싶어 해요.",
+      "en": "My brother wants to be a lawyer."
+     },
+     "options": [
+      {
+       "word": "zh-w72d1-2",
+       "hanzi": "记者",
+       "pinyin": "jìzhě"
+      },
+      {
+       "word": "zh-w72d1-3",
+       "hanzi": "翻译",
+       "pinyin": "fānyì"
+      },
+      {
+       "word": "zh-w72d1-4",
+       "hanzi": "秘书",
+       "pinyin": "mìshū"
+      },
+      {
+       "word": "zh-w72d1-1",
+       "hanzi": "律师",
+       "pinyin": "lǜshī"
+      }
+     ],
+     "answer": 3,
+     "sentence": "zh-s72d1-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q10114",
+     "type": "listen_true_false",
+     "audio": "我哥哥想当律师。",
+     "sentence": "zh-s72d1-1",
+     "statement": {
+      "ko": "우리 형은 변호사가 되고 싶어 해요.",
+      "en": "My brother wants to be a lawyer."
+     },
+     "answer": true,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s72d1-1",
+     "zh-s72d1-2",
+     "zh-s72d1-3",
+     "zh-s72d1-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w71d5-1",
+        "zh-w71d5-2",
+        "zh-w71d5-3",
+        "zh-w71d5-4"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w72d1-1",
+        "zh-w72d1-2",
+        "zh-w72d1-3",
+        "zh-w72d1-4"
+       ],
+       "quizzes": [
+        "zh-q10101",
+        "zh-q10102",
+        "zh-q10103",
+        "zh-q10104",
+        "zh-q10105",
+        "zh-q10106"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q10107",
+        "zh-q10108",
+        "zh-q10109",
+        "zh-q10110",
+        "zh-q10114"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q10111",
+        "zh-q10112"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q10113"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d72d1",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w71d5-1",
+        "zh-w71d5-2",
+        "zh-w71d5-3",
+        "zh-w71d5-4"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w72d1-1",
+        "zh-w72d1-2",
+        "zh-w72d1-3",
+        "zh-w72d1-4"
+       ],
+       "sentences": [
+        "zh-s72d1-1",
+        "zh-s72d1-2",
+        "zh-s72d1-3",
+        "zh-s72d1-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q10107",
+        "zh-q10108",
+        "zh-q10109",
+        "zh-q10110",
+        "zh-q10114"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q10111",
+        "zh-q10112"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q10113"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d72d1",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 72,
+   "day": 2,
+   "id": "zh-w72d2",
+   "theme": {
+    "ko": "기술직",
+    "en": "Technical jobs"
+   },
+   "newWords": [
+    "zh-w72d2-1",
+    "zh-w72d2-2",
+    "zh-w72d2-3",
+    "zh-w72d2-4"
+   ],
+   "sentences": [
+    "zh-s72d2-1",
+    "zh-s72d2-2",
+    "zh-s72d2-3",
+    "zh-s72d2-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q10121",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w72d2-1"
+     },
+     "audio": "工程师",
+     "options": [
+      {
+       "meaning": {
+        "ko": "디자이너",
+        "en": "designer"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "회계사",
+        "en": "accountant"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "기자",
+        "en": "journalist"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "엔지니어",
+        "en": "engineer"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q10122",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w72d2-2"
+     },
+     "audio": "程序员",
+     "options": [
+      {
+       "meaning": {
+        "ko": "요리사",
+        "en": "chef"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "프로그래머",
+        "en": "programmer"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "이상, 꿈",
+        "en": "ideal, dream"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "화가",
+        "en": "painter"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q10123",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w72d2-3"
+     },
+     "audio": "设计师",
+     "options": [
+      {
+       "meaning": {
+        "ko": "안정적이다",
+        "en": "stable"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "엔지니어",
+        "en": "engineer"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "디자이너",
+        "en": "designer"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "프로그래머",
+        "en": "programmer"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q10124",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w72d2-4"
+     },
+     "audio": "会计",
+     "options": [
+      {
+       "meaning": {
+        "ko": "회계사",
+        "en": "accountant"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "화가",
+        "en": "painter"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "기자",
+        "en": "journalist"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "이상, 꿈",
+        "en": "ideal, dream"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q10125",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "엔지니어",
+       "en": "engineer"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w72d4-3",
+       "hanzi": "售货员",
+       "pinyin": "shòuhuòyuán"
+      },
+      {
+       "word": "zh-w72d2-4",
+       "hanzi": "会计",
+       "pinyin": "kuàijì"
+      },
+      {
+       "word": "zh-w72d2-1",
+       "hanzi": "工程师",
+       "pinyin": "gōngchéngshī"
+      },
+      {
+       "word": "zh-w72d1-4",
+       "hanzi": "秘书",
+       "pinyin": "mìshū"
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q10126",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "디자이너",
+       "en": "designer"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w72d2-2",
+       "hanzi": "程序员",
+       "pinyin": "chéngxùyuán"
+      },
+      {
+       "word": "zh-w72d2-3",
+       "hanzi": "设计师",
+       "pinyin": "shèjìshī"
+      },
+      {
+       "word": "zh-w72d4-3",
+       "hanzi": "售货员",
+       "pinyin": "shòuhuòyuán"
+      },
+      {
+       "word": "zh-w72d1-1",
+       "hanzi": "律师",
+       "pinyin": "lǜshī"
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q10127",
+     "type": "pick_tone",
+     "audio": "程",
+     "show": {
+      "hanzi": "程"
+     },
+     "syllable": "chéng",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q10128",
+     "type": "pick_tone",
+     "audio": "会",
+     "show": {
+      "hanzi": "会"
+     },
+     "syllable": "kuài",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 4,
+     "xp": 10
+    },
+    {
+     "id": "zh-q10129",
+     "type": "pinyin_dictation",
+     "audio": "工程师",
+     "blocks": [
+      "shī",
+      "gōng",
+      "chéng",
+      "jì"
+     ],
+     "answer": [
+      "gōng",
+      "chéng",
+      "shī"
+     ],
+     "reveal": {
+      "hanzi": "工程师",
+      "pinyin": "gōngchéngshī"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q10130",
+     "type": "pinyin_dictation",
+     "audio": "会计",
+     "blocks": [
+      "chú",
+      "kuài",
+      "jì"
+     ],
+     "answer": [
+      "kuài",
+      "jì"
+     ],
+     "reveal": {
+      "hanzi": "会计",
+      "pinyin": "kuàijì"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q10131",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "우리 아빠는 엔지니어예요.",
+       "en": "My dad is an engineer."
+      }
+     },
+     "blocks": [
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "是",
+       "p": "shì"
+      },
+      {
+       "t": "工程师",
+       "p": "gōngchéngshī"
+      },
+      {
+       "t": "爸爸",
+       "p": "bàba"
+      }
+     ],
+     "answer": [
+      "我",
+      "爸爸",
+      "是",
+      "工程师"
+     ],
+     "sentence": "zh-s72d2-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q10132",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "프로그래머는 자주 야근해요.",
+       "en": "Programmers often work overtime."
+      }
+     },
+     "blocks": [
+      {
+       "t": "常常",
+       "p": "chángcháng"
+      },
+      {
+       "t": "程序员",
+       "p": "chéngxùyuán"
+      },
+      {
+       "t": "加班",
+       "p": "jiābān"
+      }
+     ],
+     "answer": [
+      "程序员",
+      "常常",
+      "加班"
+     ],
+     "sentence": "zh-s72d2-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q10133",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "爸爸",
+       "p": "bàba"
+      },
+      {
+       "t": "是",
+       "p": "shì"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "우리 아빠는 엔지니어예요.",
+      "en": "My dad is an engineer."
+     },
+     "options": [
+      {
+       "word": "zh-w72d2-3",
+       "hanzi": "设计师",
+       "pinyin": "shèjìshī"
+      },
+      {
+       "word": "zh-w72d2-1",
+       "hanzi": "工程师",
+       "pinyin": "gōngchéngshī"
+      },
+      {
+       "word": "zh-w72d2-2",
+       "hanzi": "程序员",
+       "pinyin": "chéngxùyuán"
+      },
+      {
+       "word": "zh-w72d2-4",
+       "hanzi": "会计",
+       "pinyin": "kuàijì"
+      }
+     ],
+     "answer": 1,
+     "sentence": "zh-s72d2-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q10134",
+     "type": "listen_true_false",
+     "audio": "程序员常常加班。",
+     "sentence": "zh-s72d2-2",
+     "statement": {
+      "ko": "우리 아빠는 엔지니어예요.",
+      "en": "My dad is an engineer."
+     },
+     "answer": false,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s72d1-1",
+     "zh-s72d1-2",
+     "zh-s72d1-3",
+     "zh-s72d1-4",
+     "zh-s72d2-1",
+     "zh-s72d2-2",
+     "zh-s72d2-3",
+     "zh-s72d2-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w72d1-1",
+        "zh-w72d1-2",
+        "zh-w72d1-3",
+        "zh-w72d1-4"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w72d2-1",
+        "zh-w72d2-2",
+        "zh-w72d2-3",
+        "zh-w72d2-4"
+       ],
+       "quizzes": [
+        "zh-q10121",
+        "zh-q10122",
+        "zh-q10123",
+        "zh-q10124",
+        "zh-q10125",
+        "zh-q10126"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q10127",
+        "zh-q10128",
+        "zh-q10129",
+        "zh-q10130",
+        "zh-q10134"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q10131",
+        "zh-q10132"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q10133"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d72d2",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w72d1-1",
+        "zh-w72d1-2",
+        "zh-w72d1-3",
+        "zh-w72d1-4"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w72d2-1",
+        "zh-w72d2-2",
+        "zh-w72d2-3",
+        "zh-w72d2-4"
+       ],
+       "sentences": [
+        "zh-s72d2-1",
+        "zh-s72d2-2",
+        "zh-s72d2-3",
+        "zh-s72d2-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q10127",
+        "zh-q10128",
+        "zh-q10129",
+        "zh-q10130",
+        "zh-q10134"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q10131",
+        "zh-q10132"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q10133"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d72d2",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 72,
+   "day": 3,
+   "id": "zh-w72d3",
+   "theme": {
+    "ko": "예술가",
+    "en": "Artists"
+   },
+   "newWords": [
+    "zh-w72d3-1",
+    "zh-w72d3-2",
+    "zh-w72d3-3",
+    "zh-w72d3-4"
+   ],
+   "sentences": [
+    "zh-s72d3-1",
+    "zh-s72d3-2",
+    "zh-s72d3-3",
+    "zh-s72d3-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q10141",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w72d3-1"
+     },
+     "audio": "演员",
+     "options": [
+      {
+       "meaning": {
+        "ko": "변호사",
+        "en": "lawyer"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "배우",
+        "en": "actor"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "판매원",
+        "en": "shop assistant"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "적합하다, 어울리다",
+        "en": "suit, fit"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q10142",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w72d3-2"
+     },
+     "audio": "导演",
+     "options": [
+      {
+       "meaning": {
+        "ko": "비서",
+        "en": "secretary"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "감독",
+        "en": "director"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "요리사",
+        "en": "chef"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "판매원",
+        "en": "shop assistant"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q10143",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w72d3-3"
+     },
+     "audio": "歌手",
+     "options": [
+      {
+       "meaning": {
+        "ko": "가수",
+        "en": "singer"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "디자이너",
+        "en": "designer"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "회계사",
+        "en": "accountant"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "공무원",
+        "en": "civil servant"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q10144",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w72d3-4"
+     },
+     "audio": "画家",
+     "options": [
+      {
+       "meaning": {
+        "ko": "판매원",
+        "en": "shop assistant"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "기자",
+        "en": "journalist"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "화가",
+        "en": "painter"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "엔지니어",
+        "en": "engineer"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q10145",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "배우",
+       "en": "actor"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w72d3-1",
+       "hanzi": "演员",
+       "pinyin": "yǎnyuán"
+      },
+      {
+       "word": "zh-w72d5-4",
+       "hanzi": "理想",
+       "pinyin": "lǐxiǎng"
+      },
+      {
+       "word": "zh-w72d3-2",
+       "hanzi": "导演",
+       "pinyin": "dǎoyǎn"
+      },
+      {
+       "word": "zh-w72d1-2",
+       "hanzi": "记者",
+       "pinyin": "jìzhě"
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q10146",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "가수",
+       "en": "singer"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w72d3-3",
+       "hanzi": "歌手",
+       "pinyin": "gēshǒu"
+      },
+      {
+       "word": "zh-w72d3-4",
+       "hanzi": "画家",
+       "pinyin": "huàjiā"
+      },
+      {
+       "word": "zh-w72d5-1",
+       "hanzi": "收入",
+       "pinyin": "shōurù"
+      },
+      {
+       "word": "zh-w72d1-4",
+       "hanzi": "秘书",
+       "pinyin": "mìshū"
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q10147",
+     "type": "pick_tone",
+     "audio": "导",
+     "show": {
+      "hanzi": "导"
+     },
+     "syllable": "dǎo",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q10148",
+     "type": "pick_tone",
+     "audio": "画",
+     "show": {
+      "hanzi": "画"
+     },
+     "syllable": "huà",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 4,
+     "xp": 10
+    },
+    {
+     "id": "zh-q10149",
+     "type": "pinyin_dictation",
+     "audio": "演员",
+     "blocks": [
+      "yuán",
+      "zhě",
+      "yǎn"
+     ],
+     "answer": [
+      "yǎn",
+      "yuán"
+     ],
+     "reveal": {
+      "hanzi": "演员",
+      "pinyin": "yǎnyuán"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q10150",
+     "type": "pinyin_dictation",
+     "audio": "画家",
+     "blocks": [
+      "lǐ",
+      "huà",
+      "jiā"
+     ],
+     "answer": [
+      "huà",
+      "jiā"
+     ],
+     "reveal": {
+      "hanzi": "画家",
+      "pinyin": "huàjiā"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q10151",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "이 배우는 연기를 아주 잘해요.",
+       "en": "This actor acts really well."
+      }
+     },
+     "blocks": [
+      {
+       "t": "很",
+       "p": "hěn"
+      },
+      {
+       "t": "得",
+       "p": "de"
+      },
+      {
+       "t": "好",
+       "p": "hǎo"
+      },
+      {
+       "t": "演员",
+       "p": "yǎnyuán"
+      },
+      {
+       "t": "演",
+       "p": "yǎn"
+      },
+      {
+       "t": "这个",
+       "p": "zhège"
+      }
+     ],
+     "answer": [
+      "这个",
+      "演员",
+      "演",
+      "得",
+      "很",
+      "好"
+     ],
+     "sentence": "zh-s72d3-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q10152",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "이 영화 감독이 누구예요?",
+       "en": "Who directed this film?"
+      }
+     },
+     "blocks": [
+      {
+       "t": "导演",
+       "p": "dǎoyǎn"
+      },
+      {
+       "t": "电影",
+       "p": "diànyǐng"
+      },
+      {
+       "t": "是",
+       "p": "shì"
+      },
+      {
+       "t": "这个",
+       "p": "zhège"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "谁",
+       "p": "shéi"
+      }
+     ],
+     "answer": [
+      "这个",
+      "电影",
+      "的",
+      "导演",
+      "是",
+      "谁"
+     ],
+     "sentence": "zh-s72d3-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q10153",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "这个",
+       "p": "zhège"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "演",
+       "p": "yǎn"
+      },
+      {
+       "t": "得",
+       "p": "de"
+      },
+      {
+       "t": "很",
+       "p": "hěn"
+      },
+      {
+       "t": "好",
+       "p": "hǎo"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "이 배우는 연기를 아주 잘해요.",
+      "en": "This actor acts really well."
+     },
+     "options": [
+      {
+       "word": "zh-w72d3-4",
+       "hanzi": "画家",
+       "pinyin": "huàjiā"
+      },
+      {
+       "word": "zh-w72d3-2",
+       "hanzi": "导演",
+       "pinyin": "dǎoyǎn"
+      },
+      {
+       "word": "zh-w72d3-1",
+       "hanzi": "演员",
+       "pinyin": "yǎnyuán"
+      },
+      {
+       "word": "zh-w72d3-3",
+       "hanzi": "歌手",
+       "pinyin": "gēshǒu"
+      }
+     ],
+     "answer": 2,
+     "sentence": "zh-s72d3-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q10154",
+     "type": "listen_true_false",
+     "audio": "她是我最喜欢的歌手。",
+     "sentence": "zh-s72d3-3",
+     "statement": {
+      "ko": "그녀는 제가 제일 좋아하는 가수예요.",
+      "en": "She's my favourite singer."
+     },
+     "answer": true,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s72d1-1",
+     "zh-s72d1-2",
+     "zh-s72d1-3",
+     "zh-s72d1-4",
+     "zh-s72d2-1",
+     "zh-s72d2-2",
+     "zh-s72d2-3",
+     "zh-s72d2-4",
+     "zh-s72d3-1",
+     "zh-s72d3-2",
+     "zh-s72d3-3",
+     "zh-s72d3-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w72d1-1",
+        "zh-w72d1-2",
+        "zh-w72d2-1",
+        "zh-w72d2-2"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w72d3-1",
+        "zh-w72d3-2",
+        "zh-w72d3-3",
+        "zh-w72d3-4"
+       ],
+       "quizzes": [
+        "zh-q10141",
+        "zh-q10142",
+        "zh-q10143",
+        "zh-q10144",
+        "zh-q10145",
+        "zh-q10146"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q10147",
+        "zh-q10148",
+        "zh-q10149",
+        "zh-q10150",
+        "zh-q10154"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q10151",
+        "zh-q10152"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q10153"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d72d3",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w72d1-1",
+        "zh-w72d1-2",
+        "zh-w72d2-1",
+        "zh-w72d2-2"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w72d3-1",
+        "zh-w72d3-2",
+        "zh-w72d3-3",
+        "zh-w72d3-4"
+       ],
+       "sentences": [
+        "zh-s72d3-1",
+        "zh-s72d3-2",
+        "zh-s72d3-3",
+        "zh-s72d3-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q10147",
+        "zh-q10148",
+        "zh-q10149",
+        "zh-q10150",
+        "zh-q10154"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q10151",
+        "zh-q10152"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q10153"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d72d3",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 72,
+   "day": 4,
+   "id": "zh-w72d4",
+   "theme": {
+    "ko": "생활 속 직업",
+    "en": "Everyday jobs"
+   },
+   "newWords": [
+    "zh-w72d4-1",
+    "zh-w72d4-2",
+    "zh-w72d4-3",
+    "zh-w72d4-4"
+   ],
+   "sentences": [
+    "zh-s72d4-1",
+    "zh-s72d4-2",
+    "zh-s72d4-3",
+    "zh-s72d4-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q10161",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w72d4-1"
+     },
+     "audio": "厨师",
+     "options": [
+      {
+       "meaning": {
+        "ko": "비서",
+        "en": "secretary"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "엔지니어",
+        "en": "engineer"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "판매원",
+        "en": "shop assistant"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "요리사",
+        "en": "chef"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q10162",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w72d4-2"
+     },
+     "audio": "农民",
+     "options": [
+      {
+       "meaning": {
+        "ko": "프로그래머",
+        "en": "programmer"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "변호사",
+        "en": "lawyer"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "농부",
+        "en": "farmer"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "배우",
+        "en": "actor"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q10163",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w72d4-3"
+     },
+     "audio": "售货员",
+     "options": [
+      {
+       "meaning": {
+        "ko": "농부",
+        "en": "farmer"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "회계사",
+        "en": "accountant"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "통역사, 번역하다",
+        "en": "translator; translate"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "판매원",
+        "en": "shop assistant"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q10164",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w72d4-4"
+     },
+     "audio": "公务员",
+     "options": [
+      {
+       "meaning": {
+        "ko": "이상, 꿈",
+        "en": "ideal, dream"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "공무원",
+        "en": "civil servant"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "통역사, 번역하다",
+        "en": "translator; translate"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "가수",
+        "en": "singer"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q10165",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "요리사",
+       "en": "chef"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w72d4-1",
+       "hanzi": "厨师",
+       "pinyin": "chúshī"
+      },
+      {
+       "word": "zh-w72d1-3",
+       "hanzi": "翻译",
+       "pinyin": "fānyì"
+      },
+      {
+       "word": "zh-w72d2-4",
+       "hanzi": "会计",
+       "pinyin": "kuàijì"
+      },
+      {
+       "word": "zh-w72d2-2",
+       "hanzi": "程序员",
+       "pinyin": "chéngxùyuán"
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q10166",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "판매원",
+       "en": "shop assistant"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w72d4-3",
+       "hanzi": "售货员",
+       "pinyin": "shòuhuòyuán"
+      },
+      {
+       "word": "zh-w72d1-3",
+       "hanzi": "翻译",
+       "pinyin": "fānyì"
+      },
+      {
+       "word": "zh-w72d4-1",
+       "hanzi": "厨师",
+       "pinyin": "chúshī"
+      },
+      {
+       "word": "zh-w72d1-1",
+       "hanzi": "律师",
+       "pinyin": "lǜshī"
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q10167",
+     "type": "pick_tone",
+     "audio": "农",
+     "show": {
+      "hanzi": "农"
+     },
+     "syllable": "nóng",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q10168",
+     "type": "pick_tone",
+     "audio": "公",
+     "show": {
+      "hanzi": "公"
+     },
+     "syllable": "gōng",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q10169",
+     "type": "pinyin_dictation",
+     "audio": "厨师",
+     "blocks": [
+      "shī",
+      "chú",
+      "shū"
+     ],
+     "answer": [
+      "chú",
+      "shī"
+     ],
+     "reveal": {
+      "hanzi": "厨师",
+      "pinyin": "chúshī"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q10170",
+     "type": "pinyin_dictation",
+     "audio": "公务员",
+     "blocks": [
+      "wù",
+      "gōng",
+      "gē",
+      "yuán"
+     ],
+     "answer": [
+      "gōng",
+      "wù",
+      "yuán"
+     ],
+     "reveal": {
+      "hanzi": "公务员",
+      "pinyin": "gōngwùyuán"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q10171",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "이 식당 요리사는 음식을 맛있게 해요.",
+       "en": "The chef here cooks really well."
+      }
+     },
+     "blocks": [
+      {
+       "t": "很",
+       "p": "hěn"
+      },
+      {
+       "t": "饭店",
+       "p": "fàndiàn"
+      },
+      {
+       "t": "做",
+       "p": "zuò"
+      },
+      {
+       "t": "厨师",
+       "p": "chúshī"
+      },
+      {
+       "t": "这",
+       "p": "zhè"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "家",
+       "p": "jiā"
+      },
+      {
+       "t": "菜",
+       "p": "cài"
+      },
+      {
+       "t": "好吃",
+       "p": "hǎochī"
+      }
+     ],
+     "answer": [
+      "这",
+      "家",
+      "饭店",
+      "的",
+      "厨师",
+      "做",
+      "菜",
+      "很",
+      "好吃"
+     ],
+     "sentence": "zh-s72d4-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q10172",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "우리 할아버지는 예전에 농부셨어요.",
+       "en": "My grandpa used to be a farmer."
+      }
+     },
+     "blocks": [
+      {
+       "t": "爷爷",
+       "p": "yéye"
+      },
+      {
+       "t": "是",
+       "p": "shì"
+      },
+      {
+       "t": "农民",
+       "p": "nóngmín"
+      },
+      {
+       "t": "以前",
+       "p": "yǐqián"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      }
+     ],
+     "answer": [
+      "我",
+      "爷爷",
+      "以前",
+      "是",
+      "农民"
+     ],
+     "sentence": "zh-s72d4-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q10173",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "这",
+       "p": "zhè"
+      },
+      {
+       "t": "家",
+       "p": "jiā"
+      },
+      {
+       "t": "饭店",
+       "p": "fàndiàn"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "做",
+       "p": "zuò"
+      },
+      {
+       "t": "菜",
+       "p": "cài"
+      },
+      {
+       "t": "很",
+       "p": "hěn"
+      },
+      {
+       "t": "好吃",
+       "p": "hǎochī"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "이 식당 요리사는 음식을 맛있게 해요.",
+      "en": "The chef here cooks really well."
+     },
+     "options": [
+      {
+       "word": "zh-w72d4-2",
+       "hanzi": "农民",
+       "pinyin": "nóngmín"
+      },
+      {
+       "word": "zh-w72d4-1",
+       "hanzi": "厨师",
+       "pinyin": "chúshī"
+      },
+      {
+       "word": "zh-w72d4-4",
+       "hanzi": "公务员",
+       "pinyin": "gōngwùyuán"
+      },
+      {
+       "word": "zh-w72d4-3",
+       "hanzi": "售货员",
+       "pinyin": "shòuhuòyuán"
+      }
+     ],
+     "answer": 1,
+     "sentence": "zh-s72d4-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q10174",
+     "type": "listen_true_false",
+     "audio": "这家饭店的厨师做菜很好吃。",
+     "sentence": "zh-s72d4-1",
+     "statement": {
+      "ko": "판매원이 아주 친절해요.",
+      "en": "The shop assistant is very friendly."
+     },
+     "answer": false,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s72d2-1",
+     "zh-s72d2-2",
+     "zh-s72d2-3",
+     "zh-s72d2-4",
+     "zh-s72d3-1",
+     "zh-s72d3-2",
+     "zh-s72d3-3",
+     "zh-s72d3-4",
+     "zh-s72d4-1",
+     "zh-s72d4-2",
+     "zh-s72d4-3",
+     "zh-s72d4-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w72d2-1",
+        "zh-w72d2-2",
+        "zh-w72d3-1",
+        "zh-w72d3-2"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w72d4-1",
+        "zh-w72d4-2",
+        "zh-w72d4-3",
+        "zh-w72d4-4"
+       ],
+       "quizzes": [
+        "zh-q10161",
+        "zh-q10162",
+        "zh-q10163",
+        "zh-q10164",
+        "zh-q10165",
+        "zh-q10166"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q10167",
+        "zh-q10168",
+        "zh-q10169",
+        "zh-q10170",
+        "zh-q10174"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q10171",
+        "zh-q10172"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q10173"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d72d4",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w72d2-1",
+        "zh-w72d2-2",
+        "zh-w72d3-1",
+        "zh-w72d3-2"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w72d4-1",
+        "zh-w72d4-2",
+        "zh-w72d4-3",
+        "zh-w72d4-4"
+       ],
+       "sentences": [
+        "zh-s72d4-1",
+        "zh-s72d4-2",
+        "zh-s72d4-3",
+        "zh-s72d4-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q10167",
+        "zh-q10168",
+        "zh-q10169",
+        "zh-q10170",
+        "zh-q10174"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q10171",
+        "zh-q10172"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q10173"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d72d4",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 72,
+   "day": 5,
+   "id": "zh-w72d5",
+   "theme": {
+    "ko": "어떤 일을 할까?",
+    "en": "Which job to choose?"
+   },
+   "newWords": [
+    "zh-w72d5-1",
+    "zh-w72d5-2",
+    "zh-w72d5-3",
+    "zh-w72d5-4"
+   ],
+   "sentences": [
+    "zh-s72d5-1",
+    "zh-s72d5-2",
+    "zh-s72d5-3",
+    "zh-s72d5-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q10181",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w72d5-1"
+     },
+     "audio": "收入",
+     "options": [
+      {
+       "meaning": {
+        "ko": "수입",
+        "en": "income"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "가수",
+        "en": "singer"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "이상, 꿈",
+        "en": "ideal, dream"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "공무원",
+        "en": "civil servant"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q10182",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w72d5-2"
+     },
+     "audio": "稳定",
+     "options": [
+      {
+       "meaning": {
+        "ko": "기자",
+        "en": "journalist"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "프로그래머",
+        "en": "programmer"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "감독",
+        "en": "director"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "안정적이다",
+        "en": "stable"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q10183",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w72d5-3"
+     },
+     "audio": "适合",
+     "options": [
+      {
+       "meaning": {
+        "ko": "적합하다, 어울리다",
+        "en": "suit, fit"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "변호사",
+        "en": "lawyer"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "엔지니어",
+        "en": "engineer"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "가수",
+        "en": "singer"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q10184",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w72d5-4"
+     },
+     "audio": "理想",
+     "options": [
+      {
+       "meaning": {
+        "ko": "수입",
+        "en": "income"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "가수",
+        "en": "singer"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "적합하다, 어울리다",
+        "en": "suit, fit"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "이상, 꿈",
+        "en": "ideal, dream"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q10185",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "수입",
+       "en": "income"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w72d5-1",
+       "hanzi": "收入",
+       "pinyin": "shōurù"
+      },
+      {
+       "word": "zh-w72d2-2",
+       "hanzi": "程序员",
+       "pinyin": "chéngxùyuán"
+      },
+      {
+       "word": "zh-w72d4-3",
+       "hanzi": "售货员",
+       "pinyin": "shòuhuòyuán"
+      },
+      {
+       "word": "zh-w72d1-3",
+       "hanzi": "翻译",
+       "pinyin": "fānyì"
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q10186",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "적합하다, 어울리다",
+       "en": "suit, fit"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w72d3-3",
+       "hanzi": "歌手",
+       "pinyin": "gēshǒu"
+      },
+      {
+       "word": "zh-w72d4-4",
+       "hanzi": "公务员",
+       "pinyin": "gōngwùyuán"
+      },
+      {
+       "word": "zh-w72d5-3",
+       "hanzi": "适合",
+       "pinyin": "shìhé"
+      },
+      {
+       "word": "zh-w72d4-2",
+       "hanzi": "农民",
+       "pinyin": "nóngmín"
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q10187",
+     "type": "pick_tone",
+     "audio": "稳",
+     "show": {
+      "hanzi": "稳"
+     },
+     "syllable": "wěn",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q10188",
+     "type": "pick_tone",
+     "audio": "理",
+     "show": {
+      "hanzi": "理"
+     },
+     "syllable": "lǐ",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q10189",
+     "type": "pinyin_dictation",
+     "audio": "收入",
+     "blocks": [
+      "shōu",
+      "rù",
+      "hé"
+     ],
+     "answer": [
+      "shōu",
+      "rù"
+     ],
+     "reveal": {
+      "hanzi": "收入",
+      "pinyin": "shōurù"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q10190",
+     "type": "pinyin_dictation",
+     "audio": "理想",
+     "blocks": [
+      "xiǎng",
+      "lǐ",
+      "dìng"
+     ],
+     "answer": [
+      "lǐ",
+      "xiǎng"
+     ],
+     "reveal": {
+      "hanzi": "理想",
+      "pinyin": "lǐxiǎng"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q10191",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "이 일은 수입이 높아요.",
+       "en": "This job pays well."
+      }
+     },
+     "blocks": [
+      {
+       "t": "很",
+       "p": "hěn"
+      },
+      {
+       "t": "工作",
+       "p": "gōngzuò"
+      },
+      {
+       "t": "收入",
+       "p": "shōurù"
+      },
+      {
+       "t": "高",
+       "p": "gāo"
+      },
+      {
+       "t": "这个",
+       "p": "zhège"
+      }
+     ],
+     "answer": [
+      "这个",
+      "工作",
+      "收入",
+      "很",
+      "高"
+     ],
+     "sentence": "zh-s72d5-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q10192",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "많은 사람이 안정적인 일을 찾고 싶어 해요.",
+       "en": "Lots of people want a stable job."
+      }
+     },
+     "blocks": [
+      {
+       "t": "稳定",
+       "p": "wěndìng"
+      },
+      {
+       "t": "很",
+       "p": "hěn"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "多",
+       "p": "duō"
+      },
+      {
+       "t": "人",
+       "p": "rén"
+      },
+      {
+       "t": "想",
+       "p": "xiǎng"
+      },
+      {
+       "t": "工作",
+       "p": "gōngzuò"
+      },
+      {
+       "t": "找",
+       "p": "zhǎo"
+      }
+     ],
+     "answer": [
+      "很",
+      "多",
+      "人",
+      "想",
+      "找",
+      "稳定",
+      "的",
+      "工作"
+     ],
+     "sentence": "zh-s72d5-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q10193",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "这个",
+       "p": "zhège"
+      },
+      {
+       "t": "工作",
+       "p": "gōngzuò"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "很",
+       "p": "hěn"
+      },
+      {
+       "t": "高",
+       "p": "gāo"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "이 일은 수입이 높아요.",
+      "en": "This job pays well."
+     },
+     "options": [
+      {
+       "word": "zh-w72d5-4",
+       "hanzi": "理想",
+       "pinyin": "lǐxiǎng"
+      },
+      {
+       "word": "zh-w72d5-1",
+       "hanzi": "收入",
+       "pinyin": "shōurù"
+      },
+      {
+       "word": "zh-w72d5-2",
+       "hanzi": "稳定",
+       "pinyin": "wěndìng"
+      },
+      {
+       "word": "zh-w72d5-3",
+       "hanzi": "适合",
+       "pinyin": "shìhé"
+      }
+     ],
+     "answer": 1,
+     "sentence": "zh-s72d5-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q10194",
+     "type": "listen_true_false",
+     "audio": "很多人想找稳定的工作。",
+     "sentence": "zh-s72d5-2",
+     "statement": {
+      "ko": "많은 사람이 안정적인 일을 찾고 싶어 해요.",
+      "en": "Lots of people want a stable job."
+     },
+     "answer": true,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s72d3-1",
+     "zh-s72d3-2",
+     "zh-s72d3-3",
+     "zh-s72d3-4",
+     "zh-s72d4-1",
+     "zh-s72d4-2",
+     "zh-s72d4-3",
+     "zh-s72d4-4",
+     "zh-s72d5-1",
+     "zh-s72d5-2",
+     "zh-s72d5-3",
+     "zh-s72d5-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w72d3-1",
+        "zh-w72d3-2",
+        "zh-w72d4-1",
+        "zh-w72d4-2"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w72d5-1",
+        "zh-w72d5-2",
+        "zh-w72d5-3",
+        "zh-w72d5-4"
+       ],
+       "quizzes": [
+        "zh-q10181",
+        "zh-q10182",
+        "zh-q10183",
+        "zh-q10184",
+        "zh-q10185",
+        "zh-q10186"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q10187",
+        "zh-q10188",
+        "zh-q10189",
+        "zh-q10190",
+        "zh-q10194"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q10191",
+        "zh-q10192"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q10193"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d72d5",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w72d3-1",
+        "zh-w72d3-2",
+        "zh-w72d4-1",
+        "zh-w72d4-2"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w72d5-1",
+        "zh-w72d5-2",
+        "zh-w72d5-3",
+        "zh-w72d5-4"
+       ],
+       "sentences": [
+        "zh-s72d5-1",
+        "zh-s72d5-2",
+        "zh-s72d5-3",
+        "zh-s72d5-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q10187",
+        "zh-q10188",
+        "zh-q10189",
+        "zh-q10190",
+        "zh-q10194"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q10191",
+        "zh-q10192"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q10193"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d72d5",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 72,
+   "day": 6,
+   "id": "zh-w72d6",
+   "theme": {
+    "ko": "모의고사와 진로 대화",
+    "en": "Mock test and a career chat"
+   },
+   "newWords": [],
+   "sentences": [],
+   "quizzes": [
+    {
+     "id": "zh-q10201",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w72d4-3"
+     },
+     "audio": "售货员",
+     "options": [
+      {
+       "meaning": {
+        "ko": "통역사, 번역하다",
+        "en": "translator; translate"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "판매원",
+        "en": "shop assistant"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "이상, 꿈",
+        "en": "ideal, dream"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "배우",
+        "en": "actor"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q10202",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w72d2-2"
+     },
+     "audio": "程序员",
+     "options": [
+      {
+       "meaning": {
+        "ko": "이상, 꿈",
+        "en": "ideal, dream"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "감독",
+        "en": "director"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "적합하다, 어울리다",
+        "en": "suit, fit"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "프로그래머",
+        "en": "programmer"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q10203",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "엔지니어",
+       "en": "engineer"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w72d1-2",
+       "hanzi": "记者",
+       "pinyin": "jìzhě"
+      },
+      {
+       "word": "zh-w72d4-4",
+       "hanzi": "公务员",
+       "pinyin": "gōngwùyuán"
+      },
+      {
+       "word": "zh-w72d2-1",
+       "hanzi": "工程师",
+       "pinyin": "gōngchéngshī"
+      },
+      {
+       "word": "zh-w72d3-4",
+       "hanzi": "画家",
+       "pinyin": "huàjiā"
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q10204",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "통역사, 번역하다",
+       "en": "translator; translate"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w72d2-1",
+       "hanzi": "工程师",
+       "pinyin": "gōngchéngshī"
+      },
+      {
+       "word": "zh-w72d4-2",
+       "hanzi": "农民",
+       "pinyin": "nóngmín"
+      },
+      {
+       "word": "zh-w72d1-3",
+       "hanzi": "翻译",
+       "pinyin": "fānyì"
+      },
+      {
+       "word": "zh-w72d5-2",
+       "hanzi": "稳定",
+       "pinyin": "wěndìng"
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q10205",
+     "type": "listen_true_false",
+     "audio": "她是我最喜欢的歌手。",
+     "sentence": "zh-s72d3-3",
+     "statement": {
+      "ko": "그녀는 제가 제일 좋아하는 가수예요.",
+      "en": "She's my favourite singer."
+     },
+     "answer": true,
+     "xp": 10
+    },
+    {
+     "id": "zh-q10206",
+     "type": "listen_true_false",
+     "audio": "这个电影的导演是谁？",
+     "sentence": "zh-s72d3-2",
+     "statement": {
+      "ko": "우리 아빠는 엔지니어예요.",
+      "en": "My dad is an engineer."
+     },
+     "answer": false,
+     "xp": 10
+    },
+    {
+     "id": "zh-q10207",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "这个",
+       "p": "zhège"
+      },
+      {
+       "t": "电影",
+       "p": "diànyǐng"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "是",
+       "p": "shì"
+      },
+      {
+       "t": "谁",
+       "p": "shéi"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "이 영화 감독이 누구예요?",
+      "en": "Who directed this film?"
+     },
+     "options": [
+      {
+       "word": "zh-w72d4-3",
+       "hanzi": "售货员",
+       "pinyin": "shòuhuòyuán"
+      },
+      {
+       "word": "zh-w72d3-1",
+       "hanzi": "演员",
+       "pinyin": "yǎnyuán"
+      },
+      {
+       "word": "zh-w72d1-3",
+       "hanzi": "翻译",
+       "pinyin": "fānyì"
+      },
+      {
+       "word": "zh-w72d3-2",
+       "hanzi": "导演",
+       "pinyin": "dǎoyǎn"
+      }
+     ],
+     "answer": 3,
+     "sentence": "zh-s72d3-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q10208",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "这个",
+       "p": "zhège"
+      },
+      {
+       "t": "工作",
+       "p": "gōngzuò"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "很",
+       "p": "hěn"
+      },
+      {
+       "t": "高",
+       "p": "gāo"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "이 일은 수입이 높아요.",
+      "en": "This job pays well."
+     },
+     "options": [
+      {
+       "word": "zh-w72d4-2",
+       "hanzi": "农民",
+       "pinyin": "nóngmín"
+      },
+      {
+       "word": "zh-w72d5-1",
+       "hanzi": "收入",
+       "pinyin": "shōurù"
+      },
+      {
+       "word": "zh-w72d1-4",
+       "hanzi": "秘书",
+       "pinyin": "mìshū"
+      },
+      {
+       "word": "zh-w72d5-4",
+       "hanzi": "理想",
+       "pinyin": "lǐxiǎng"
+      }
+     ],
+     "answer": 1,
+     "sentence": "zh-s72d5-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q10209",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "이 영화 감독이 누구예요?",
+       "en": "Who directed this film?"
+      }
+     },
+     "blocks": [
+      {
+       "t": "导演",
+       "p": "dǎoyǎn"
+      },
+      {
+       "t": "谁",
+       "p": "shéi"
+      },
+      {
+       "t": "这个",
+       "p": "zhège"
+      },
+      {
+       "t": "是",
+       "p": "shì"
+      },
+      {
+       "t": "电影",
+       "p": "diànyǐng"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      }
+     ],
+     "answer": [
+      "这个",
+      "电影",
+      "的",
+      "导演",
+      "是",
+      "谁"
+     ],
+     "sentence": "zh-s72d3-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q10210",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w72d3-1"
+     },
+     "audio": "演员",
+     "options": [
+      {
+       "meaning": {
+        "ko": "변호사",
+        "en": "lawyer"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "배우",
+        "en": "actor"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "엔지니어",
+        "en": "engineer"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "기자",
+        "en": "journalist"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s72d3-1",
+     "zh-s72d3-2",
+     "zh-s72d3-3",
+     "zh-s72d3-4",
+     "zh-s72d4-1",
+     "zh-s72d4-2",
+     "zh-s72d4-3",
+     "zh-s72d4-4",
+     "zh-s72d5-1",
+     "zh-s72d5-2",
+     "zh-s72d5-3",
+     "zh-s72d5-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "mini_mock",
+       "minutes": 60,
+       "quizzes": [
+        "zh-q10201",
+        "zh-q10202",
+        "zh-q10203",
+        "zh-q10204",
+        "zh-q10205",
+        "zh-q10206",
+        "zh-q10207",
+        "zh-q10208",
+        "zh-q10209",
+        "zh-q10210"
+       ]
+      },
+      {
+       "block": "mistake_review",
+       "minutes": 30,
+       "srsWords": [
+        "zh-w72d1-1",
+        "zh-w72d2-2",
+        "zh-w72d3-3",
+        "zh-w72d4-1",
+        "zh-w72d5-4",
+        "zh-w72d5-2"
+       ]
+      },
+      {
+       "block": "weak_words",
+       "minutes": 20,
+       "srsWords": [
+        "zh-w72d2-4",
+        "zh-w72d3-4",
+        "zh-w72d5-2",
+        "zh-w72d5-3"
+       ]
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "story_mission",
+       "minutes": 60,
+       "mission": "zh-m72",
+       "quizzes": []
+      },
+      {
+       "block": "review",
+       "minutes": 50,
+       "srsWords": [
+        "zh-w72d1-1",
+        "zh-w72d2-2",
+        "zh-w72d3-3",
+        "zh-w72d4-1",
+        "zh-w72d5-4",
+        "zh-w72d5-2"
+       ]
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

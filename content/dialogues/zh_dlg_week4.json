@@ -1,0 +1,262 @@
+[
+ {
+  "title": {
+   "ko": "직장 이야기하기",
+   "en": "Talking about work"
+  },
+  "steps": [
+   {
+    "sp": "同事",
+    "tok": "你/nǐ 在/zài 哪儿/nǎr 工作/gōngzuò ？/",
+    "ko": "어디에서 일해요?",
+    "en": "Where do you work?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "我/wǒ 在/zài 公司/gōngsī 工作/gōngzuò 。/",
+      "ko": "회사에서 일해요.",
+      "en": "I work at a company.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 住/zhù 在/zài 北京/běijīng 。/",
+      "ko": "저는 베이징에 살아요.",
+      "en": "I live in Beijing.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "同事",
+    "tok": "这/zhè 是/shì 我/wǒ 的/de 名片/míngpiàn 。/",
+    "ko": "이건 제 명함이에요.",
+    "en": "This is my business card."
+   },
+   {
+    "choose": [
+     {
+      "tok": "谢谢/xièxie ， 我/wǒ 有/yǒu 书/shū 。/",
+      "ko": "고마워요. 저는 책이 있어요.",
+      "en": "Thank you, I have a book.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 是/shì 老板/lǎobǎn 。/",
+      "ko": "저는 사장이에요.",
+      "en": "I am the boss.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": {
+   "ko": "누구 물건인지 묻기",
+   "en": "Asking whose thing it is"
+  },
+  "steps": [
+   {
+    "sp": "朋友",
+    "tok": "这/zhè 是/shì 谁/shéi 的/de 手机/shǒujī ？/",
+    "ko": "이 휴대폰 누구 거예요?",
+    "en": "Whose phone is this?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "这/zhè 是/shì 我/wǒ 的/de 。/",
+      "ko": "제 거예요.",
+      "en": "It is mine.",
+      "ok": true
+     },
+     {
+      "tok": "这/zhè 是/shì 老板/lǎobǎn 的/de 。/",
+      "ko": "이건 사장님 거예요.",
+      "en": "This is the boss's.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "朋友",
+    "tok": "那/nà 是/shì 你/nǐ 的/de 东西/dōngxi 吗/ma ？/",
+    "ko": "저건 네 물건이야?",
+    "en": "Is that your thing?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "不/bù 是/shì ， 那/nà 是/shì 老板/lǎobǎn 的/de 。/",
+      "ko": "아니, 저건 사장님 거예요.",
+      "en": "No, that is the boss's.",
+      "ok": true
+     },
+     {
+      "tok": "不/bù 是/shì ， 这/zhè 是/shì 我/wǒ 的/de 。/",
+      "ko": "아니요, 이건 제 거예요.",
+      "en": "No, this is mine.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": {
+   "ko": "출신 지역 말하기",
+   "en": "Talking about where you live"
+  },
+  "steps": [
+   {
+    "sp": "朋友",
+    "tok": "你/nǐ 住/zhù 在/zài 哪儿/nǎr ？/",
+    "ko": "어디에 살아요?",
+    "en": "Where do you live?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "我/wǒ 住/zhù 在/zài 北京/běijīng 。/",
+      "ko": "저는 베이징에 살아요.",
+      "en": "I live in Beijing.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 在/zài 公司/gōngsī 工作/gōngzuò 。/",
+      "ko": "저는 회사에서 일해요.",
+      "en": "I work at a company.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "朋友",
+    "tok": "你/nǐ 是/shì 日本人/rìběnrén 吗/ma ？/",
+    "ko": "일본 사람이에요?",
+    "en": "Are you Japanese?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "不/bù 是/shì ， 我/wǒ 是/shì 韩国人/hánguórén 。/",
+      "ko": "아니요, 저는 한국 사람이에요.",
+      "en": "No, I am Korean.",
+      "ok": true
+     },
+     {
+      "tok": "是/shì 的/de ， 我/wǒ 是/shì 日本人/rìběnrén 。/",
+      "ko": "네, 저는 일본 사람이에요.",
+      "en": "Yes, I am Japanese.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": {
+   "ko": "회사 사람 소개하기",
+   "en": "Introducing a colleague"
+  },
+  "steps": [
+   {
+    "sp": "老板",
+    "tok": "他/tā 是/shì 我/wǒ 们/men 的/de 老板/lǎobǎn 。/",
+    "ko": "그분은 우리 사장님이에요.",
+    "en": "He is our boss."
+   },
+   {
+    "choose": [
+     {
+      "tok": "你/nǐ 好/hǎo ， 老板/lǎobǎn 。/",
+      "ko": "안녕하세요, 사장님.",
+      "en": "Hello, boss.",
+      "ok": true
+     },
+     {
+      "tok": "再见/zàijiàn ， 老板/lǎobǎn 。/",
+      "ko": "안녕히 계세요, 사장님.",
+      "en": "Goodbye, boss.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "老板",
+    "tok": "你/nǐ 是/shì 新/xīn 职员/zhíyuán 吗/ma ？/",
+    "ko": "새로 온 직원이에요?",
+    "en": "Are you a new staff member?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "是/shì 的/de ， 我/wǒ 是/shì 职员/zhíyuán 。/",
+      "ko": "네, 저는 직원이에요.",
+      "en": "Yes, I am a staff member.",
+      "ok": true
+     },
+     {
+      "tok": "不/bù 是/shì ， 我/wǒ 是/shì 老板/lǎobǎn 。/",
+      "ko": "아니요, 저는 사장이에요.",
+      "en": "No, I am the boss.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": {
+   "ko": "물건 빌려주기",
+   "en": "Lending something"
+  },
+  "steps": [
+   {
+    "sp": "朋友",
+    "tok": "这/zhè 本/běn 书/shū 是/shì 你/nǐ 的/de 吗/ma ？/",
+    "ko": "이 책 네 거야?",
+    "en": "Is this book yours?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "是/shì 的/de ， 谢谢/xièxie 。/",
+      "ko": "응, 고마워.",
+      "en": "Yes, thank you.",
+      "ok": true
+     },
+     {
+      "tok": "不/bù 是/shì ， 这/zhè 是/shì 老板/lǎobǎn 的/de 。/",
+      "ko": "아니, 이건 사장님 거예요.",
+      "en": "No, this is the boss's.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "朋友",
+    "tok": "那/nà 我/wǒ 来/lái 。/",
+    "ko": "그럼 내가 가져갈게.",
+    "en": "Then I will come and get it."
+   },
+   {
+    "choose": [
+     {
+      "tok": "好/hǎo 的/de 。/",
+      "ko": "좋아.",
+      "en": "OK.",
+      "ok": true
+     },
+     {
+      "tok": "不/bù 要/yào ， 谢谢/xièxie 。/",
+      "ko": "필요 없어요, 고마워요.",
+      "en": "No need, thank you.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ }
+]

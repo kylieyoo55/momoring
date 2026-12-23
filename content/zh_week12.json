@@ -1,0 +1,6040 @@
+{
+ "meta": {
+  "app": "Momoring",
+  "language": "zh",
+  "scope": "week 12",
+  "version": "2026-12-23",
+  "nativeLanguages": [
+   "ko",
+   "en"
+  ],
+  "tracks": [
+   "exam",
+   "conversation"
+  ],
+  "rules": {
+   "romanizationUnderEveryChineseItem": true,
+   "maxShadowingSentencesPerDay": 10,
+   "speechRecognition": false,
+   "minutesPerDay": 120,
+   "answerChecking": "on-device (option index, block order)"
+  }
+ },
+ "words": {
+  "zh-w12d1-1": {
+   "id": "zh-w12d1-1",
+   "hanzi": "机场",
+   "pinyin": "jīchǎng",
+   "meaning": {
+    "ko": "공항",
+    "en": "airport"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 12,
+   "day": 1
+  },
+  "zh-w12d1-2": {
+   "id": "zh-w12d1-2",
+   "hanzi": "火车",
+   "pinyin": "huǒchē",
+   "meaning": {
+    "ko": "기차",
+    "en": "train"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 12,
+   "day": 1
+  },
+  "zh-w12d1-3": {
+   "id": "zh-w12d1-3",
+   "hanzi": "票",
+   "pinyin": "piào",
+   "meaning": {
+    "ko": "표",
+    "en": "ticket"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 12,
+   "day": 1
+  },
+  "zh-w12d1-4": {
+   "id": "zh-w12d1-4",
+   "hanzi": "行李",
+   "pinyin": "xíngli",
+   "meaning": {
+    "ko": "짐, 수하물",
+    "en": "luggage"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 12,
+   "day": 1
+  },
+  "zh-w12d2-1": {
+   "id": "zh-w12d2-1",
+   "hanzi": "住",
+   "pinyin": "zhù",
+   "meaning": {
+    "ko": "묵다, 살다",
+    "en": "stay, live"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 12,
+   "day": 2
+  },
+  "zh-w12d2-2": {
+   "id": "zh-w12d2-2",
+   "hanzi": "酒店",
+   "pinyin": "jiǔdiàn",
+   "meaning": {
+    "ko": "호텔",
+    "en": "hotel"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 12,
+   "day": 2
+  },
+  "zh-w12d2-3": {
+   "id": "zh-w12d2-3",
+   "hanzi": "预订",
+   "pinyin": "yùdìng",
+   "meaning": {
+    "ko": "예약하다",
+    "en": "book, reserve"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 12,
+   "day": 2
+  },
+  "zh-w12d2-4": {
+   "id": "zh-w12d2-4",
+   "hanzi": "护照",
+   "pinyin": "hùzhào",
+   "meaning": {
+    "ko": "여권",
+    "en": "passport"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 12,
+   "day": 2
+  },
+  "zh-w12d3-1": {
+   "id": "zh-w12d3-1",
+   "hanzi": "出口",
+   "pinyin": "chūkǒu",
+   "meaning": {
+    "ko": "출구",
+    "en": "exit"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 12,
+   "day": 3
+  },
+  "zh-w12d3-2": {
+   "id": "zh-w12d3-2",
+   "hanzi": "地图",
+   "pinyin": "dìtú",
+   "meaning": {
+    "ko": "지도",
+    "en": "map"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 12,
+   "day": 3
+  },
+  "zh-w12d3-3": {
+   "id": "zh-w12d3-3",
+   "hanzi": "懂",
+   "pinyin": "dǒng",
+   "meaning": {
+    "ko": "이해하다, 알다",
+    "en": "understand"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 12,
+   "day": 3
+  },
+  "zh-w12d3-4": {
+   "id": "zh-w12d3-4",
+   "hanzi": "容易",
+   "pinyin": "róngyì",
+   "meaning": {
+    "ko": "쉽다",
+    "en": "easy"
+   },
+   "pos": "adj",
+   "image": "",
+   "hsk": 1,
+   "week": 12,
+   "day": 3
+  },
+  "zh-w12d4-1": {
+   "id": "zh-w12d4-1",
+   "hanzi": "礼物",
+   "pinyin": "lǐwù",
+   "meaning": {
+    "ko": "선물",
+    "en": "gift"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 12,
+   "day": 4
+  },
+  "zh-w12d4-2": {
+   "id": "zh-w12d4-2",
+   "hanzi": "送",
+   "pinyin": "sòng",
+   "meaning": {
+    "ko": "선물하다, 보내다",
+    "en": "give, send"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 12,
+   "day": 4
+  },
+  "zh-w12d4-3": {
+   "id": "zh-w12d4-3",
+   "hanzi": "包",
+   "pinyin": "bāo",
+   "meaning": {
+    "ko": "가방",
+    "en": "bag"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 12,
+   "day": 4
+  },
+  "zh-w12d4-4": {
+   "id": "zh-w12d4-4",
+   "hanzi": "纪念品",
+   "pinyin": "jìniànpǐn",
+   "meaning": {
+    "ko": "기념품",
+    "en": "souvenir"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 12,
+   "day": 4
+  },
+  "zh-w12d5-1": {
+   "id": "zh-w12d5-1",
+   "hanzi": "厕所",
+   "pinyin": "cèsuǒ",
+   "meaning": {
+    "ko": "화장실",
+    "en": "toilet"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 12,
+   "day": 5
+  },
+  "zh-w12d5-2": {
+   "id": "zh-w12d5-2",
+   "hanzi": "帮",
+   "pinyin": "bāng",
+   "meaning": {
+    "ko": "돕다",
+    "en": "help"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 12,
+   "day": 5
+  },
+  "zh-w12d5-3": {
+   "id": "zh-w12d5-3",
+   "hanzi": "帮忙",
+   "pinyin": "bāngmáng",
+   "meaning": {
+    "ko": "도와주다",
+    "en": "lend a hand"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 12,
+   "day": 5
+  },
+  "zh-w12d5-4": {
+   "id": "zh-w12d5-4",
+   "hanzi": "安全",
+   "pinyin": "ānquán",
+   "meaning": {
+    "ko": "안전하다",
+    "en": "safe"
+   },
+   "pos": "adj",
+   "image": "",
+   "hsk": 1,
+   "week": 12,
+   "day": 5
+  }
+ },
+ "sentences": {
+  "zh-s12d1-1": {
+   "id": "zh-s12d1-1",
+   "tokens": [
+    {
+     "t": "机场",
+     "p": "jīchǎng"
+    },
+    {
+     "t": "在",
+     "p": "zài"
+    },
+    {
+     "t": "哪儿",
+     "p": "nǎr"
+    },
+    {
+     "t": "？",
+     "p": ""
+    }
+   ],
+   "hanzi": "机场在哪儿？",
+   "pinyin": "Jīchǎng zài nǎr?",
+   "meaning": {
+    "ko": "공항은 어디예요?",
+    "en": "Where is the airport?"
+   },
+   "week": 12,
+   "day": 1
+  },
+  "zh-s12d1-2": {
+   "id": "zh-s12d1-2",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "要",
+     "p": "yào"
+    },
+    {
+     "t": "买",
+     "p": "mǎi"
+    },
+    {
+     "t": "票",
+     "p": "piào"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我要买票。",
+   "pinyin": "Wǒ yào mǎi piào.",
+   "meaning": {
+    "ko": "표를 사야 해요.",
+    "en": "I need to buy a ticket."
+   },
+   "week": 12,
+   "day": 1
+  },
+  "zh-s12d1-3": {
+   "id": "zh-s12d1-3",
+   "tokens": [
+    {
+     "t": "火车",
+     "p": "huǒchē"
+    },
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "大",
+     "p": "dà"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "火车很大。",
+   "pinyin": "Huǒchē hěn dà.",
+   "meaning": {
+    "ko": "기차는 커요.",
+    "en": "The train is big."
+   },
+   "week": 12,
+   "day": 1
+  },
+  "zh-s12d1-4": {
+   "id": "zh-s12d1-4",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "的",
+     "p": "de"
+    },
+    {
+     "t": "行李",
+     "p": "xíngli"
+    },
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "多",
+     "p": "duō"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我的行李很多。",
+   "pinyin": "Wǒ de xíngli hěn duō.",
+   "meaning": {
+    "ko": "제 짐이 많아요.",
+    "en": "I have a lot of luggage."
+   },
+   "week": 12,
+   "day": 1
+  },
+  "zh-s12d2-1": {
+   "id": "zh-s12d2-1",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "住",
+     "p": "zhù"
+    },
+    {
+     "t": "在",
+     "p": "zài"
+    },
+    {
+     "t": "酒店",
+     "p": "jiǔdiàn"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我住在酒店。",
+   "pinyin": "Wǒ zhù zài jiǔdiàn.",
+   "meaning": {
+    "ko": "저는 호텔에 묵어요.",
+    "en": "I stay at a hotel."
+   },
+   "week": 12,
+   "day": 2
+  },
+  "zh-s12d2-2": {
+   "id": "zh-s12d2-2",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "想",
+     "p": "xiǎng"
+    },
+    {
+     "t": "预订",
+     "p": "yùdìng"
+    },
+    {
+     "t": "房间",
+     "p": "fángjiān"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我想预订房间。",
+   "pinyin": "Wǒ xiǎng yùdìng fángjiān.",
+   "meaning": {
+    "ko": "방을 예약하고 싶어요.",
+    "en": "I want to book a room."
+   },
+   "week": 12,
+   "day": 2
+  },
+  "zh-s12d2-3": {
+   "id": "zh-s12d2-3",
+   "tokens": [
+    {
+     "t": "请",
+     "p": "qǐng"
+    },
+    {
+     "t": "给",
+     "p": "gěi"
+    },
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "护照",
+     "p": "hùzhào"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "请给我护照。",
+   "pinyin": "Qǐng gěi wǒ hùzhào.",
+   "meaning": {
+    "ko": "여권을 주세요.",
+    "en": "Please give me your passport."
+   },
+   "week": 12,
+   "day": 2
+  },
+  "zh-s12d2-4": {
+   "id": "zh-s12d2-4",
+   "tokens": [
+    {
+     "t": "你",
+     "p": "nǐ"
+    },
+    {
+     "t": "住",
+     "p": "zhù"
+    },
+    {
+     "t": "在",
+     "p": "zài"
+    },
+    {
+     "t": "哪儿",
+     "p": "nǎr"
+    },
+    {
+     "t": "？",
+     "p": ""
+    }
+   ],
+   "hanzi": "你住在哪儿？",
+   "pinyin": "Nǐ zhù zài nǎr?",
+   "meaning": {
+    "ko": "어디에 묵어요?",
+    "en": "Where are you staying?"
+   },
+   "week": 12,
+   "day": 2
+  },
+  "zh-s12d3-1": {
+   "id": "zh-s12d3-1",
+   "tokens": [
+    {
+     "t": "出口",
+     "p": "chūkǒu"
+    },
+    {
+     "t": "在",
+     "p": "zài"
+    },
+    {
+     "t": "哪儿",
+     "p": "nǎr"
+    },
+    {
+     "t": "？",
+     "p": ""
+    }
+   ],
+   "hanzi": "出口在哪儿？",
+   "pinyin": "Chūkǒu zài nǎr?",
+   "meaning": {
+    "ko": "출구는 어디예요?",
+    "en": "Where is the exit?"
+   },
+   "week": 12,
+   "day": 3
+  },
+  "zh-s12d3-2": {
+   "id": "zh-s12d3-2",
+   "tokens": [
+    {
+     "t": "请",
+     "p": "qǐng"
+    },
+    {
+     "t": "给",
+     "p": "gěi"
+    },
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "看",
+     "p": "kàn"
+    },
+    {
+     "t": "地图",
+     "p": "dìtú"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "请给我看地图。",
+   "pinyin": "Qǐng gěi wǒ kàn dìtú.",
+   "meaning": {
+    "ko": "지도를 보여 주세요.",
+    "en": "Please show me the map."
+   },
+   "week": 12,
+   "day": 3
+  },
+  "zh-s12d3-3": {
+   "id": "zh-s12d3-3",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "不",
+     "p": "bù"
+    },
+    {
+     "t": "懂",
+     "p": "dǒng"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我不懂。",
+   "pinyin": "Wǒ bù dǒng.",
+   "meaning": {
+    "ko": "이해가 안 돼요.",
+    "en": "I don't understand."
+   },
+   "week": 12,
+   "day": 3
+  },
+  "zh-s12d3-4": {
+   "id": "zh-s12d3-4",
+   "tokens": [
+    {
+     "t": "这个",
+     "p": "zhège"
+    },
+    {
+     "t": "容易",
+     "p": "róngyì"
+    },
+    {
+     "t": "吗",
+     "p": "ma"
+    },
+    {
+     "t": "？",
+     "p": ""
+    }
+   ],
+   "hanzi": "这个容易吗？",
+   "pinyin": "Zhège róngyì ma?",
+   "meaning": {
+    "ko": "이건 쉬워요?",
+    "en": "Is this easy?"
+   },
+   "week": 12,
+   "day": 3
+  },
+  "zh-s12d4-1": {
+   "id": "zh-s12d4-1",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "要",
+     "p": "yào"
+    },
+    {
+     "t": "买",
+     "p": "mǎi"
+    },
+    {
+     "t": "礼物",
+     "p": "lǐwù"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我要买礼物。",
+   "pinyin": "Wǒ yào mǎi lǐwù.",
+   "meaning": {
+    "ko": "선물을 사려고 해요.",
+    "en": "I'm going to buy a gift."
+   },
+   "week": 12,
+   "day": 4
+  },
+  "zh-s12d4-2": {
+   "id": "zh-s12d4-2",
+   "tokens": [
+    {
+     "t": "这个",
+     "p": "zhège"
+    },
+    {
+     "t": "礼物",
+     "p": "lǐwù"
+    },
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "好看",
+     "p": "hǎokàn"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "这个礼物很好看。",
+   "pinyin": "Zhège lǐwù hěn hǎokàn.",
+   "meaning": {
+    "ko": "이 선물은 예뻐요.",
+    "en": "This gift is nice."
+   },
+   "week": 12,
+   "day": 4
+  },
+  "zh-s12d4-3": {
+   "id": "zh-s12d4-3",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "送",
+     "p": "sòng"
+    },
+    {
+     "t": "你",
+     "p": "nǐ"
+    },
+    {
+     "t": "一",
+     "p": "yī"
+    },
+    {
+     "t": "个",
+     "p": "gè"
+    },
+    {
+     "t": "包",
+     "p": "bāo"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我送你一个包。",
+   "pinyin": "Wǒ sòng nǐ yī gè bāo.",
+   "meaning": {
+    "ko": "가방 하나를 선물할게요.",
+    "en": "I'll give you a bag."
+   },
+   "week": 12,
+   "day": 4
+  },
+  "zh-s12d4-4": {
+   "id": "zh-s12d4-4",
+   "tokens": [
+    {
+     "t": "纪念品",
+     "p": "jìniànpǐn"
+    },
+    {
+     "t": "便宜",
+     "p": "piányi"
+    },
+    {
+     "t": "吗",
+     "p": "ma"
+    },
+    {
+     "t": "？",
+     "p": ""
+    }
+   ],
+   "hanzi": "纪念品便宜吗？",
+   "pinyin": "Jìniànpǐn piányi ma?",
+   "meaning": {
+    "ko": "기념품은 싸요?",
+    "en": "Are the souvenirs cheap?"
+   },
+   "week": 12,
+   "day": 4
+  },
+  "zh-s12d5-1": {
+   "id": "zh-s12d5-1",
+   "tokens": [
+    {
+     "t": "厕所",
+     "p": "cèsuǒ"
+    },
+    {
+     "t": "在",
+     "p": "zài"
+    },
+    {
+     "t": "哪儿",
+     "p": "nǎr"
+    },
+    {
+     "t": "？",
+     "p": ""
+    }
+   ],
+   "hanzi": "厕所在哪儿？",
+   "pinyin": "Cèsuǒ zài nǎr?",
+   "meaning": {
+    "ko": "화장실은 어디예요?",
+    "en": "Where is the toilet?"
+   },
+   "week": 12,
+   "day": 5
+  },
+  "zh-s12d5-2": {
+   "id": "zh-s12d5-2",
+   "tokens": [
+    {
+     "t": "请",
+     "p": "qǐng"
+    },
+    {
+     "t": "帮",
+     "p": "bāng"
+    },
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "一下",
+     "p": "yíxià"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "请帮我一下。",
+   "pinyin": "Qǐng bāng wǒ yíxià.",
+   "meaning": {
+    "ko": "저를 좀 도와 주세요.",
+    "en": "Please help me."
+   },
+   "week": 12,
+   "day": 5
+  },
+  "zh-s12d5-3": {
+   "id": "zh-s12d5-3",
+   "tokens": [
+    {
+     "t": "你",
+     "p": "nǐ"
+    },
+    {
+     "t": "帮忙",
+     "p": "bāngmáng"
+    },
+    {
+     "t": "吗",
+     "p": "ma"
+    },
+    {
+     "t": "？",
+     "p": ""
+    }
+   ],
+   "hanzi": "你帮忙吗？",
+   "pinyin": "Nǐ bāngmáng ma?",
+   "meaning": {
+    "ko": "도와 줄 수 있어요?",
+    "en": "Can you help?"
+   },
+   "week": 12,
+   "day": 5
+  },
+  "zh-s12d5-4": {
+   "id": "zh-s12d5-4",
+   "tokens": [
+    {
+     "t": "你",
+     "p": "nǐ"
+    },
+    {
+     "t": "安全",
+     "p": "ānquán"
+    },
+    {
+     "t": "吗",
+     "p": "ma"
+    },
+    {
+     "t": "？",
+     "p": ""
+    }
+   ],
+   "hanzi": "你安全吗？",
+   "pinyin": "Nǐ ānquán ma?",
+   "meaning": {
+    "ko": "괜찮아요?",
+    "en": "Are you safe?"
+   },
+   "week": 12,
+   "day": 5
+  }
+ },
+ "grammar": {
+  "zh-g12-0": {
+   "week": 12,
+   "text": {
+    "ko": "무엇을 하고 싶은지는 想 + 동사, 무엇을 살지는 要 + 동사로 말해요: 我想住酒店 (호텔에서 묵고 싶어요), 我要买票 (표를 사야 해요). 도움을 청할 때는 请帮我 (저를 도와 주세요)를 써요.",
+    "en": "Say what you want to do with 想 + verb, and what you will buy with 要 + verb: 我想住酒店 (I want to stay at a hotel), 我要买票 (I need to buy a ticket). Ask for help with 请帮我 (please help me)."
+   },
+   "examples": [
+    "zh-s12d2-1",
+    "zh-s12d5-2"
+   ]
+  }
+ },
+ "missions": {
+  "zh-m12": {
+   "id": "zh-m12",
+   "title": {
+    "ko": "호텔에서 체크인하고 길 묻기",
+    "en": "Checking in at a hotel and asking the way"
+   },
+   "steps": [
+    {
+     "speaker": "服务员",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "好",
+       "p": "hǎo"
+      },
+      {
+       "t": "！",
+       "p": ""
+      },
+      {
+       "t": "有",
+       "p": "yǒu"
+      },
+      {
+       "t": "预订",
+       "p": "yùdìng"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "你好！有预订吗？",
+     "pinyin": "Nǐ hǎo! yǒu yùdìng ma?",
+     "meaning": {
+      "ko": "안녕하세요! 예약하셨어요?",
+      "en": "Hello! Do you have a reservation?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "有",
+         "p": "yǒu"
+        },
+        {
+         "t": "。",
+         "p": ""
+        },
+        {
+         "t": "请",
+         "p": "qǐng"
+        },
+        {
+         "t": "给",
+         "p": "gěi"
+        },
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "护照",
+         "p": "hùzhào"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "有。请给我护照。",
+       "pinyin": "Yǒu. qǐng gěi wǒ hùzhào.",
+       "meaning": {
+        "ko": "있어요. 여권 여기 있어요.",
+        "en": "Yes. Here is my passport."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "是",
+         "p": "shì"
+        },
+        {
+         "t": "学生",
+         "p": "xuésheng"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我是学生。",
+       "pinyin": "Wǒ shì xuésheng.",
+       "meaning": {
+        "ko": "저는 학생이에요.",
+        "en": "I'm a student."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "服务员",
+     "tokens": [
+      {
+       "t": "好",
+       "p": "hǎo"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "。",
+       "p": ""
+      },
+      {
+       "t": "房间",
+       "p": "fángjiān"
+      },
+      {
+       "t": "在",
+       "p": "zài"
+      },
+      {
+       "t": "左边",
+       "p": "zuǒbian"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "hanzi": "好的。房间在左边。",
+     "pinyin": "Hǎo de. fángjiān zài zuǒbian.",
+     "meaning": {
+      "ko": "네. 방은 왼쪽에 있어요.",
+      "en": "OK. The room is on the left."
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "出口",
+         "p": "chūkǒu"
+        },
+        {
+         "t": "在",
+         "p": "zài"
+        },
+        {
+         "t": "哪儿",
+         "p": "nǎr"
+        },
+        {
+         "t": "？",
+         "p": ""
+        }
+       ],
+       "hanzi": "出口在哪儿？",
+       "pinyin": "Chūkǒu zài nǎr?",
+       "meaning": {
+        "ko": "출구는 어디예요?",
+        "en": "Where is the exit?"
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "累",
+         "p": "lèi"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我很累。",
+       "pinyin": "Wǒ hěn lèi.",
+       "meaning": {
+        "ko": "저는 피곤해요.",
+        "en": "I'm tired."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "服务员",
+     "tokens": [
+      {
+       "t": "出口",
+       "p": "chūkǒu"
+      },
+      {
+       "t": "在",
+       "p": "zài"
+      },
+      {
+       "t": "右边",
+       "p": "yòubian"
+      },
+      {
+       "t": "，",
+       "p": ""
+      },
+      {
+       "t": "一直",
+       "p": "yìzhí"
+      },
+      {
+       "t": "走",
+       "p": "zǒu"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "hanzi": "出口在右边，一直走。",
+     "pinyin": "Chūkǒu zài yòubian, yìzhí zǒu.",
+     "meaning": {
+      "ko": "출구는 오른쪽에 있어요. 쭉 가세요.",
+      "en": "The exit is on the right. Go straight on."
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "谢谢",
+         "p": "xièxie"
+        },
+        {
+         "t": "！",
+         "p": ""
+        },
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "懂",
+         "p": "dǒng"
+        },
+        {
+         "t": "了",
+         "p": "le"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "谢谢！我懂了。",
+       "pinyin": "Xièxie! wǒ dǒng le.",
+       "meaning": {
+        "ko": "고맙습니다! 알겠어요.",
+        "en": "Thanks! I understand."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "喝",
+         "p": "hē"
+        },
+        {
+         "t": "水",
+         "p": "shuǐ"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我不喝水。",
+       "pinyin": "Wǒ bù hē shuǐ.",
+       "meaning": {
+        "ko": "저는 물을 안 마셔요.",
+        "en": "I don't drink water."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "服务员",
+     "tokens": [
+      {
+       "t": "再见",
+       "p": "zàijiàn"
+      },
+      {
+       "t": "！",
+       "p": ""
+      }
+     ],
+     "hanzi": "再见！",
+     "pinyin": "Zàijiàn!",
+     "meaning": {
+      "ko": "안녕히 가세요!",
+      "en": "Goodbye!"
+     }
+    }
+   ]
+  },
+  "zh-d12d1": {
+   "id": "zh-d12d1",
+   "title": {
+    "ko": "공항 가기",
+    "en": "Going to the airport"
+   },
+   "steps": [
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "去",
+       "p": "qù"
+      },
+      {
+       "t": "机场",
+       "p": "jīchǎng"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "你去机场吗？",
+     "pinyin": "Nǐ qù jīchǎng ma?",
+     "meaning": {
+      "ko": "공항 가요?",
+      "en": "Are you going to the airport?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "坐",
+         "p": "zuò"
+        },
+        {
+         "t": "火车",
+         "p": "huǒchē"
+        },
+        {
+         "t": "去",
+         "p": "qù"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我坐火车去。",
+       "pinyin": "Wǒ zuò huǒchē qù.",
+       "meaning": {
+        "ko": "기차 타고 가요.",
+        "en": "I am taking the train."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "累",
+         "p": "lèi"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我很累。",
+       "pinyin": "Wǒ hěn lèi.",
+       "meaning": {
+        "ko": "나 피곤해요.",
+        "en": "I am tired."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "行李",
+       "p": "xíngli"
+      },
+      {
+       "t": "多",
+       "p": "duō"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "你的行李多吗？",
+     "pinyin": "Nǐ de xíngli duō ma?",
+     "meaning": {
+      "ko": "짐 많아요?",
+      "en": "Do you have a lot of luggage?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "多",
+         "p": "duō"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "有",
+         "p": "yǒu"
+        },
+        {
+         "t": "一",
+         "p": "yī"
+        },
+        {
+         "t": "个",
+         "p": "gè"
+        },
+        {
+         "t": "包",
+         "p": "bāo"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "不多，我有一个包。",
+       "pinyin": "Bù duō, wǒ yǒu yī gè bāo.",
+       "meaning": {
+        "ko": "많지 않아요, 가방 하나예요.",
+        "en": "Not much, one bag."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "喝",
+         "p": "hē"
+        },
+        {
+         "t": "水",
+         "p": "shuǐ"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我不喝水。",
+       "pinyin": "Wǒ bù hē shuǐ.",
+       "meaning": {
+        "ko": "저는 물을 안 마셔요.",
+        "en": "I don't drink water."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d12d2": {
+   "id": "zh-d12d2",
+   "title": {
+    "ko": "호텔 예약하기",
+    "en": "Booking a hotel"
+   },
+   "steps": [
+    {
+     "speaker": "服务员/fúwùyuán",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "好",
+       "p": "hǎo"
+      },
+      {
+       "t": "，",
+       "p": ""
+      },
+      {
+       "t": "要",
+       "p": "yào"
+      },
+      {
+       "t": "预订",
+       "p": "yùdìng"
+      },
+      {
+       "t": "房间",
+       "p": "fángjiān"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "你好，要预订房间吗？",
+     "pinyin": "Nǐ hǎo, yào yùdìng fángjiān ma?",
+     "meaning": {
+      "ko": "안녕하세요, 방 예약하실 건가요?",
+      "en": "Hello, would you like to book a room?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "好",
+         "p": "hǎo"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "要",
+         "p": "yào"
+        },
+        {
+         "t": "一",
+         "p": "yī"
+        },
+        {
+         "t": "个",
+         "p": "gè"
+        },
+        {
+         "t": "房间",
+         "p": "fángjiān"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "好的，我要一个房间。",
+       "pinyin": "Hǎo de, wǒ yào yī gè fángjiān.",
+       "meaning": {
+        "ko": "네, 방 하나 주세요.",
+        "en": "Yes, one room please."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "累",
+         "p": "lèi"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我很累。",
+       "pinyin": "Wǒ hěn lèi.",
+       "meaning": {
+        "ko": "나 피곤해요.",
+        "en": "I am tired."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "服务员/fúwùyuán",
+     "tokens": [
+      {
+       "t": "请",
+       "p": "qǐng"
+      },
+      {
+       "t": "给",
+       "p": "gěi"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "看",
+       "p": "kàn"
+      },
+      {
+       "t": "一下",
+       "p": "yíxià"
+      },
+      {
+       "t": "护照",
+       "p": "hùzhào"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "hanzi": "请给我看一下护照。",
+     "pinyin": "Qǐng gěi wǒ kàn yíxià hùzhào.",
+     "meaning": {
+      "ko": "여권 좀 보여 주세요.",
+      "en": "Please show me your passport."
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "好",
+         "p": "hǎo"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "给",
+         "p": "gěi"
+        },
+        {
+         "t": "你",
+         "p": "nǐ"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "好的，给你。",
+       "pinyin": "Hǎo de, gěi nǐ.",
+       "meaning": {
+        "ko": "네, 여기 있어요.",
+        "en": "OK, here you are."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "喝",
+         "p": "hē"
+        },
+        {
+         "t": "水",
+         "p": "shuǐ"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我不喝水。",
+       "pinyin": "Wǒ bù hē shuǐ.",
+       "meaning": {
+        "ko": "저는 물을 안 마셔요.",
+        "en": "I don't drink water."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d12d3": {
+   "id": "zh-d12d3",
+   "title": {
+    "ko": "길 찾기 도와주기",
+    "en": "Helping someone find the way"
+   },
+   "steps": [
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "出口",
+       "p": "chūkǒu"
+      },
+      {
+       "t": "在",
+       "p": "zài"
+      },
+      {
+       "t": "哪儿",
+       "p": "nǎr"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "出口在哪儿？",
+     "pinyin": "Chūkǒu zài nǎr?",
+     "meaning": {
+      "ko": "출구가 어디예요?",
+      "en": "Where is the exit?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "在",
+         "p": "zài"
+        },
+        {
+         "t": "那",
+         "p": "nà"
+        },
+        {
+         "t": "边",
+         "p": "biān"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "帮",
+         "p": "bāng"
+        },
+        {
+         "t": "你",
+         "p": "nǐ"
+        },
+        {
+         "t": "看",
+         "p": "kàn"
+        },
+        {
+         "t": "地图",
+         "p": "dìtú"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "在那边，我帮你看地图。",
+       "pinyin": "Zài nà biān, wǒ bāng nǐ kàn dìtú.",
+       "meaning": {
+        "ko": "저쪽에 있어요. 지도를 같이 봐요.",
+        "en": "It is over there. I will look at the map with you."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "累",
+         "p": "lèi"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我很累。",
+       "pinyin": "Wǒ hěn lèi.",
+       "meaning": {
+        "ko": "나 피곤해요.",
+        "en": "I am tired."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "不",
+       "p": "bù"
+      },
+      {
+       "t": "太",
+       "p": "tài"
+      },
+      {
+       "t": "懂",
+       "p": "dǒng"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "hanzi": "我不太懂。",
+     "pinyin": "Wǒ bù tài dǒng.",
+     "meaning": {
+      "ko": "잘 모르겠어요.",
+      "en": "I don't quite understand."
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "没",
+         "p": "méi"
+        },
+        {
+         "t": "关系",
+         "p": "guānxi"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "容易",
+         "p": "róngyì"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "没关系，很容易。",
+       "pinyin": "Méi guānxi, hěn róngyì.",
+       "meaning": {
+        "ko": "괜찮아요, 쉬워요.",
+        "en": "It is OK, it is easy."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "喝",
+         "p": "hē"
+        },
+        {
+         "t": "水",
+         "p": "shuǐ"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我不喝水。",
+       "pinyin": "Wǒ bù hē shuǐ.",
+       "meaning": {
+        "ko": "저는 물을 안 마셔요.",
+        "en": "I don't drink water."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d12d4": {
+   "id": "zh-d12d4",
+   "title": {
+    "ko": "선물 나눠 주기",
+    "en": "Giving a gift"
+   },
+   "steps": [
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "这",
+       "p": "zhè"
+      },
+      {
+       "t": "是",
+       "p": "shì"
+      },
+      {
+       "t": "送给",
+       "p": "sònggěi"
+      },
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "礼物",
+       "p": "lǐwù"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "hanzi": "这是送给你的礼物。",
+     "pinyin": "Zhè shì sònggěi nǐ de lǐwù.",
+     "meaning": {
+      "ko": "이거 너한테 주는 선물이야.",
+      "en": "This is a gift for you."
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "谢谢",
+         "p": "xièxie"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "喜欢",
+         "p": "xǐhuan"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "谢谢，我很喜欢。",
+       "pinyin": "Xièxie, wǒ hěn xǐhuan.",
+       "meaning": {
+        "ko": "고마워, 정말 좋아해.",
+        "en": "Thank you, I really like it."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "累",
+         "p": "lèi"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我很累。",
+       "pinyin": "Wǒ hěn lèi.",
+       "meaning": {
+        "ko": "나 피곤해요.",
+        "en": "I am tired."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "这",
+       "p": "zhè"
+      },
+      {
+       "t": "个",
+       "p": "gè"
+      },
+      {
+       "t": "纪念品",
+       "p": "jìniànpǐn"
+      },
+      {
+       "t": "也",
+       "p": "yě"
+      },
+      {
+       "t": "给",
+       "p": "gěi"
+      },
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "hanzi": "这个纪念品也给你。",
+     "pinyin": "Zhè gè jìniànpǐn yě gěi nǐ.",
+     "meaning": {
+      "ko": "이 기념품도 줄게.",
+      "en": "This souvenir is for you too."
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "你",
+         "p": "nǐ"
+        },
+        {
+         "t": "太",
+         "p": "tài"
+        },
+        {
+         "t": "好",
+         "p": "hǎo"
+        },
+        {
+         "t": "了",
+         "p": "le"
+        },
+        {
+         "t": "！",
+         "p": ""
+        }
+       ],
+       "hanzi": "你太好了！",
+       "pinyin": "Nǐ tài hǎo le!",
+       "meaning": {
+        "ko": "정말 고마워!",
+        "en": "You are so kind!"
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "喝",
+         "p": "hē"
+        },
+        {
+         "t": "水",
+         "p": "shuǐ"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我不喝水。",
+       "pinyin": "Wǒ bù hē shuǐ.",
+       "meaning": {
+        "ko": "저는 물을 안 마셔요.",
+        "en": "I don't drink water."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d12d5": {
+   "id": "zh-d12d5",
+   "title": {
+    "ko": "화장실 위치 묻기",
+    "en": "Asking where the restroom is"
+   },
+   "steps": [
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "厕所",
+       "p": "cèsuǒ"
+      },
+      {
+       "t": "在",
+       "p": "zài"
+      },
+      {
+       "t": "哪儿",
+       "p": "nǎr"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "厕所在哪儿？",
+     "pinyin": "Cèsuǒ zài nǎr?",
+     "meaning": {
+      "ko": "화장실 어디예요?",
+      "en": "Where is the restroom?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "在",
+         "p": "zài"
+        },
+        {
+         "t": "那",
+         "p": "nà"
+        },
+        {
+         "t": "边",
+         "p": "biān"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "在",
+         "p": "zài"
+        },
+        {
+         "t": "出口",
+         "p": "chūkǒu"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "在那边，在出口。",
+       "pinyin": "Zài nà biān, zài chūkǒu.",
+       "meaning": {
+        "ko": "저쪽에 있어요, 출구 쪽이에요.",
+        "en": "It is over there, near the exit."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "累",
+         "p": "lèi"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我很累。",
+       "pinyin": "Wǒ hěn lèi.",
+       "meaning": {
+        "ko": "나 피곤해요.",
+        "en": "I am tired."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "请",
+       "p": "qǐng"
+      },
+      {
+       "t": "帮",
+       "p": "bāng"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "看",
+       "p": "kàn"
+      },
+      {
+       "t": "包",
+       "p": "bāo"
+      },
+      {
+       "t": "好",
+       "p": "hǎo"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "请帮我看包好吗？",
+     "pinyin": "Qǐng bāng wǒ kàn bāo hǎo ma?",
+     "meaning": {
+      "ko": "제 가방 좀 봐 줄래요?",
+      "en": "Could you watch my bag for me?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "好",
+         "p": "hǎo"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "安全",
+         "p": "ānquán"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "好的，很安全。",
+       "pinyin": "Hǎo de, hěn ānquán.",
+       "meaning": {
+        "ko": "네, 안전해요.",
+        "en": "OK, it is safe."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "喝",
+         "p": "hē"
+        },
+        {
+         "t": "水",
+         "p": "shuǐ"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我不喝水。",
+       "pinyin": "Wǒ bù hē shuǐ.",
+       "meaning": {
+        "ko": "저는 물을 안 마셔요.",
+        "en": "I don't drink water."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "days": [
+  {
+   "week": 12,
+   "day": 1,
+   "id": "zh-w12d1",
+   "theme": {
+    "ko": "여행 준비",
+    "en": "Getting ready to travel"
+   },
+   "newWords": [
+    "zh-w12d1-1",
+    "zh-w12d1-2",
+    "zh-w12d1-3",
+    "zh-w12d1-4"
+   ],
+   "sentences": [
+    "zh-s12d1-1",
+    "zh-s12d1-2",
+    "zh-s12d1-3",
+    "zh-s12d1-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q1501",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w12d1-1"
+     },
+     "audio": "机场",
+     "options": [
+      {
+       "meaning": {
+        "ko": "안전하다",
+        "en": "safe"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "공항",
+        "en": "airport"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "선물하다, 보내다",
+        "en": "give, send"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "예약하다",
+        "en": "book, reserve"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1502",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w12d1-2"
+     },
+     "audio": "火车",
+     "options": [
+      {
+       "meaning": {
+        "ko": "쉽다",
+        "en": "easy"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "기차",
+        "en": "train"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "선물하다, 보내다",
+        "en": "give, send"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "지도",
+        "en": "map"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1503",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w12d1-3"
+     },
+     "audio": "票",
+     "options": [
+      {
+       "meaning": {
+        "ko": "도와주다",
+        "en": "lend a hand"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "표",
+        "en": "ticket"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "기차",
+        "en": "train"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "선물하다, 보내다",
+        "en": "give, send"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1504",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w12d1-4"
+     },
+     "audio": "行李",
+     "options": [
+      {
+       "meaning": {
+        "ko": "호텔",
+        "en": "hotel"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "짐, 수하물",
+        "en": "luggage"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "돕다",
+        "en": "help"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "묵다, 살다",
+        "en": "stay, live"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1505",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "공항",
+       "en": "airport"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w12d4-4",
+       "hanzi": "纪念品",
+       "pinyin": "jìniànpǐn"
+      },
+      {
+       "word": "zh-w12d1-1",
+       "hanzi": "机场",
+       "pinyin": "jīchǎng"
+      },
+      {
+       "word": "zh-w12d4-3",
+       "hanzi": "包",
+       "pinyin": "bāo"
+      },
+      {
+       "word": "zh-w12d3-3",
+       "hanzi": "懂",
+       "pinyin": "dǒng"
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1506",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "표",
+       "en": "ticket"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w12d2-3",
+       "hanzi": "预订",
+       "pinyin": "yùdìng"
+      },
+      {
+       "word": "zh-w12d3-1",
+       "hanzi": "出口",
+       "pinyin": "chūkǒu"
+      },
+      {
+       "word": "zh-w12d4-2",
+       "hanzi": "送",
+       "pinyin": "sòng"
+      },
+      {
+       "word": "zh-w12d1-3",
+       "hanzi": "票",
+       "pinyin": "piào"
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1507",
+     "type": "pick_tone",
+     "audio": "火",
+     "show": {
+      "hanzi": "火"
+     },
+     "syllable": "huǒ",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1508",
+     "type": "pick_tone",
+     "audio": "行",
+     "show": {
+      "hanzi": "行"
+     },
+     "syllable": "xíng",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1509",
+     "type": "pinyin_dictation",
+     "audio": "机场",
+     "blocks": [
+      "jī",
+      "chǎng",
+      "chū"
+     ],
+     "answer": [
+      "jī",
+      "chǎng"
+     ],
+     "reveal": {
+      "hanzi": "机场",
+      "pinyin": "jīchǎng"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q1510",
+     "type": "pinyin_dictation",
+     "audio": "行李",
+     "blocks": [
+      "chū",
+      "xíng",
+      "li"
+     ],
+     "answer": [
+      "xíng",
+      "li"
+     ],
+     "reveal": {
+      "hanzi": "行李",
+      "pinyin": "xíngli"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q1511",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "공항은 어디예요?",
+       "en": "Where is the airport?"
+      }
+     },
+     "blocks": [
+      {
+       "t": "在",
+       "p": "zài"
+      },
+      {
+       "t": "机场",
+       "p": "jīchǎng"
+      },
+      {
+       "t": "哪儿",
+       "p": "nǎr"
+      }
+     ],
+     "answer": [
+      "机场",
+      "在",
+      "哪儿"
+     ],
+     "sentence": "zh-s12d1-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q1512",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "표를 사야 해요.",
+       "en": "I need to buy a ticket."
+      }
+     },
+     "blocks": [
+      {
+       "t": "票",
+       "p": "piào"
+      },
+      {
+       "t": "要",
+       "p": "yào"
+      },
+      {
+       "t": "买",
+       "p": "mǎi"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      }
+     ],
+     "answer": [
+      "我",
+      "要",
+      "买",
+      "票"
+     ],
+     "sentence": "zh-s12d1-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q1513",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "在",
+       "p": "zài"
+      },
+      {
+       "t": "哪儿",
+       "p": "nǎr"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "공항은 어디예요?",
+      "en": "Where is the airport?"
+     },
+     "options": [
+      {
+       "word": "zh-w12d1-2",
+       "hanzi": "火车",
+       "pinyin": "huǒchē"
+      },
+      {
+       "word": "zh-w12d1-4",
+       "hanzi": "行李",
+       "pinyin": "xíngli"
+      },
+      {
+       "word": "zh-w12d1-3",
+       "hanzi": "票",
+       "pinyin": "piào"
+      },
+      {
+       "word": "zh-w12d1-1",
+       "hanzi": "机场",
+       "pinyin": "jīchǎng"
+      }
+     ],
+     "answer": 3,
+     "sentence": "zh-s12d1-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q1514",
+     "type": "listen_true_false",
+     "audio": "机场在哪儿？",
+     "sentence": "zh-s12d1-1",
+     "statement": {
+      "ko": "공항은 어디예요?",
+      "en": "Where is the airport?"
+     },
+     "answer": true,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s12d1-1",
+     "zh-s12d1-2",
+     "zh-s12d1-3",
+     "zh-s12d1-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w11d5-1",
+        "zh-w11d5-2",
+        "zh-w11d5-3",
+        "zh-w11d5-4"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w12d1-1",
+        "zh-w12d1-2",
+        "zh-w12d1-3",
+        "zh-w12d1-4"
+       ],
+       "quizzes": [
+        "zh-q1501",
+        "zh-q1502",
+        "zh-q1503",
+        "zh-q1504",
+        "zh-q1505",
+        "zh-q1506"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q1507",
+        "zh-q1508",
+        "zh-q1509",
+        "zh-q1510",
+        "zh-q1514"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q1511",
+        "zh-q1512"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q1513"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d12d1",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w11d5-1",
+        "zh-w11d5-2",
+        "zh-w11d5-3",
+        "zh-w11d5-4"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w12d1-1",
+        "zh-w12d1-2",
+        "zh-w12d1-3",
+        "zh-w12d1-4"
+       ],
+       "sentences": [
+        "zh-s12d1-1",
+        "zh-s12d1-2",
+        "zh-s12d1-3",
+        "zh-s12d1-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q1507",
+        "zh-q1508",
+        "zh-q1509",
+        "zh-q1510",
+        "zh-q1514"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q1511",
+        "zh-q1512"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q1513"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d12d1",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 12,
+   "day": 2,
+   "id": "zh-w12d2",
+   "theme": {
+    "ko": "호텔에서 묵어요",
+    "en": "Staying at a hotel"
+   },
+   "newWords": [
+    "zh-w12d2-1",
+    "zh-w12d2-2",
+    "zh-w12d2-3",
+    "zh-w12d2-4"
+   ],
+   "sentences": [
+    "zh-s12d2-1",
+    "zh-s12d2-2",
+    "zh-s12d2-3",
+    "zh-s12d2-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q1521",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w12d2-1"
+     },
+     "audio": "住",
+     "options": [
+      {
+       "meaning": {
+        "ko": "선물하다, 보내다",
+        "en": "give, send"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "기념품",
+        "en": "souvenir"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "이해하다, 알다",
+        "en": "understand"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "묵다, 살다",
+        "en": "stay, live"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1522",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w12d2-2"
+     },
+     "audio": "酒店",
+     "options": [
+      {
+       "meaning": {
+        "ko": "예약하다",
+        "en": "book, reserve"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "여권",
+        "en": "passport"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "기차",
+        "en": "train"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "호텔",
+        "en": "hotel"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1523",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w12d2-3"
+     },
+     "audio": "预订",
+     "options": [
+      {
+       "meaning": {
+        "ko": "선물",
+        "en": "gift"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "예약하다",
+        "en": "book, reserve"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "안전하다",
+        "en": "safe"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "쉽다",
+        "en": "easy"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1524",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w12d2-4"
+     },
+     "audio": "护照",
+     "options": [
+      {
+       "meaning": {
+        "ko": "돕다",
+        "en": "help"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "묵다, 살다",
+        "en": "stay, live"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "여권",
+        "en": "passport"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "호텔",
+        "en": "hotel"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1525",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "묵다, 살다",
+       "en": "stay, live"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w12d2-1",
+       "hanzi": "住",
+       "pinyin": "zhù"
+      },
+      {
+       "word": "zh-w12d3-4",
+       "hanzi": "容易",
+       "pinyin": "róngyì"
+      },
+      {
+       "word": "zh-w12d1-2",
+       "hanzi": "火车",
+       "pinyin": "huǒchē"
+      },
+      {
+       "word": "zh-w12d5-4",
+       "hanzi": "安全",
+       "pinyin": "ānquán"
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1526",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "예약하다",
+       "en": "book, reserve"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w12d4-3",
+       "hanzi": "包",
+       "pinyin": "bāo"
+      },
+      {
+       "word": "zh-w12d2-4",
+       "hanzi": "护照",
+       "pinyin": "hùzhào"
+      },
+      {
+       "word": "zh-w12d2-3",
+       "hanzi": "预订",
+       "pinyin": "yùdìng"
+      },
+      {
+       "word": "zh-w12d1-4",
+       "hanzi": "行李",
+       "pinyin": "xíngli"
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1527",
+     "type": "pick_tone",
+     "audio": "酒",
+     "show": {
+      "hanzi": "酒"
+     },
+     "syllable": "jiǔ",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1528",
+     "type": "pick_tone",
+     "audio": "护",
+     "show": {
+      "hanzi": "护"
+     },
+     "syllable": "hù",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 4,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1529",
+     "type": "pinyin_dictation",
+     "audio": "酒店",
+     "blocks": [
+      "jiǔ",
+      "dǒng",
+      "diàn"
+     ],
+     "answer": [
+      "jiǔ",
+      "diàn"
+     ],
+     "reveal": {
+      "hanzi": "酒店",
+      "pinyin": "jiǔdiàn"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q1530",
+     "type": "pinyin_dictation",
+     "audio": "护照",
+     "blocks": [
+      "hù",
+      "niàn",
+      "zhào"
+     ],
+     "answer": [
+      "hù",
+      "zhào"
+     ],
+     "reveal": {
+      "hanzi": "护照",
+      "pinyin": "hùzhào"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q1531",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "저는 호텔에 묵어요.",
+       "en": "I stay at a hotel."
+      }
+     },
+     "blocks": [
+      {
+       "t": "酒店",
+       "p": "jiǔdiàn"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "住",
+       "p": "zhù"
+      },
+      {
+       "t": "在",
+       "p": "zài"
+      }
+     ],
+     "answer": [
+      "我",
+      "住",
+      "在",
+      "酒店"
+     ],
+     "sentence": "zh-s12d2-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q1532",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "방을 예약하고 싶어요.",
+       "en": "I want to book a room."
+      }
+     },
+     "blocks": [
+      {
+       "t": "房间",
+       "p": "fángjiān"
+      },
+      {
+       "t": "预订",
+       "p": "yùdìng"
+      },
+      {
+       "t": "想",
+       "p": "xiǎng"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      }
+     ],
+     "answer": [
+      "我",
+      "想",
+      "预订",
+      "房间"
+     ],
+     "sentence": "zh-s12d2-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q1533",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "在",
+       "p": "zài"
+      },
+      {
+       "t": "酒店",
+       "p": "jiǔdiàn"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "저는 호텔에 묵어요.",
+      "en": "I stay at a hotel."
+     },
+     "options": [
+      {
+       "word": "zh-w12d2-2",
+       "hanzi": "酒店",
+       "pinyin": "jiǔdiàn"
+      },
+      {
+       "word": "zh-w12d2-4",
+       "hanzi": "护照",
+       "pinyin": "hùzhào"
+      },
+      {
+       "word": "zh-w12d2-1",
+       "hanzi": "住",
+       "pinyin": "zhù"
+      },
+      {
+       "word": "zh-w12d2-3",
+       "hanzi": "预订",
+       "pinyin": "yùdìng"
+      }
+     ],
+     "answer": 2,
+     "sentence": "zh-s12d2-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q1534",
+     "type": "listen_true_false",
+     "audio": "我想预订房间。",
+     "sentence": "zh-s12d2-2",
+     "statement": {
+      "ko": "어디에 묵어요?",
+      "en": "Where are you staying?"
+     },
+     "answer": false,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s12d1-1",
+     "zh-s12d1-2",
+     "zh-s12d1-3",
+     "zh-s12d1-4",
+     "zh-s12d2-1",
+     "zh-s12d2-2",
+     "zh-s12d2-3",
+     "zh-s12d2-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w12d1-1",
+        "zh-w12d1-2",
+        "zh-w12d1-3",
+        "zh-w12d1-4"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w12d2-1",
+        "zh-w12d2-2",
+        "zh-w12d2-3",
+        "zh-w12d2-4"
+       ],
+       "quizzes": [
+        "zh-q1521",
+        "zh-q1522",
+        "zh-q1523",
+        "zh-q1524",
+        "zh-q1525",
+        "zh-q1526"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q1527",
+        "zh-q1528",
+        "zh-q1529",
+        "zh-q1530",
+        "zh-q1534"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q1531",
+        "zh-q1532"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q1533"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d12d2",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w12d1-1",
+        "zh-w12d1-2",
+        "zh-w12d1-3",
+        "zh-w12d1-4"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w12d2-1",
+        "zh-w12d2-2",
+        "zh-w12d2-3",
+        "zh-w12d2-4"
+       ],
+       "sentences": [
+        "zh-s12d2-1",
+        "zh-s12d2-2",
+        "zh-s12d2-3",
+        "zh-s12d2-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q1527",
+        "zh-q1528",
+        "zh-q1529",
+        "zh-q1530",
+        "zh-q1534"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q1531",
+        "zh-q1532"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q1533"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d12d2",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 12,
+   "day": 3,
+   "id": "zh-w12d3",
+   "theme": {
+    "ko": "지도를 보고 찾아가요",
+    "en": "Finding the way with a map"
+   },
+   "newWords": [
+    "zh-w12d3-1",
+    "zh-w12d3-2",
+    "zh-w12d3-3",
+    "zh-w12d3-4"
+   ],
+   "sentences": [
+    "zh-s12d3-1",
+    "zh-s12d3-2",
+    "zh-s12d3-3",
+    "zh-s12d3-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q1541",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w12d3-1"
+     },
+     "audio": "出口",
+     "options": [
+      {
+       "meaning": {
+        "ko": "이해하다, 알다",
+        "en": "understand"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "쉽다",
+        "en": "easy"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "기차",
+        "en": "train"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "출구",
+        "en": "exit"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1542",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w12d3-2"
+     },
+     "audio": "地图",
+     "options": [
+      {
+       "meaning": {
+        "ko": "지도",
+        "en": "map"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "공항",
+        "en": "airport"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "선물하다, 보내다",
+        "en": "give, send"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "안전하다",
+        "en": "safe"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1543",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w12d3-3"
+     },
+     "audio": "懂",
+     "options": [
+      {
+       "meaning": {
+        "ko": "이해하다, 알다",
+        "en": "understand"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "짐, 수하물",
+        "en": "luggage"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "안전하다",
+        "en": "safe"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "화장실",
+        "en": "toilet"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1544",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w12d3-4"
+     },
+     "audio": "容易",
+     "options": [
+      {
+       "meaning": {
+        "ko": "출구",
+        "en": "exit"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "쉽다",
+        "en": "easy"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "선물하다, 보내다",
+        "en": "give, send"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "화장실",
+        "en": "toilet"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1545",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "출구",
+       "en": "exit"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w12d2-3",
+       "hanzi": "预订",
+       "pinyin": "yùdìng"
+      },
+      {
+       "word": "zh-w12d1-1",
+       "hanzi": "机场",
+       "pinyin": "jīchǎng"
+      },
+      {
+       "word": "zh-w12d3-1",
+       "hanzi": "出口",
+       "pinyin": "chūkǒu"
+      },
+      {
+       "word": "zh-w12d5-3",
+       "hanzi": "帮忙",
+       "pinyin": "bāngmáng"
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1546",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "이해하다, 알다",
+       "en": "understand"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w12d2-3",
+       "hanzi": "预订",
+       "pinyin": "yùdìng"
+      },
+      {
+       "word": "zh-w12d2-1",
+       "hanzi": "住",
+       "pinyin": "zhù"
+      },
+      {
+       "word": "zh-w12d3-3",
+       "hanzi": "懂",
+       "pinyin": "dǒng"
+      },
+      {
+       "word": "zh-w12d1-4",
+       "hanzi": "行李",
+       "pinyin": "xíngli"
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1547",
+     "type": "pick_tone",
+     "audio": "地",
+     "show": {
+      "hanzi": "地"
+     },
+     "syllable": "dì",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 4,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1548",
+     "type": "pick_tone",
+     "audio": "容",
+     "show": {
+      "hanzi": "容"
+     },
+     "syllable": "róng",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1549",
+     "type": "pinyin_dictation",
+     "audio": "出口",
+     "blocks": [
+      "kǒu",
+      "chū",
+      "dìng"
+     ],
+     "answer": [
+      "chū",
+      "kǒu"
+     ],
+     "reveal": {
+      "hanzi": "出口",
+      "pinyin": "chūkǒu"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q1550",
+     "type": "pinyin_dictation",
+     "audio": "容易",
+     "blocks": [
+      "lǐ",
+      "róng",
+      "yì"
+     ],
+     "answer": [
+      "róng",
+      "yì"
+     ],
+     "reveal": {
+      "hanzi": "容易",
+      "pinyin": "róngyì"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q1551",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "출구는 어디예요?",
+       "en": "Where is the exit?"
+      }
+     },
+     "blocks": [
+      {
+       "t": "哪儿",
+       "p": "nǎr"
+      },
+      {
+       "t": "出口",
+       "p": "chūkǒu"
+      },
+      {
+       "t": "在",
+       "p": "zài"
+      }
+     ],
+     "answer": [
+      "出口",
+      "在",
+      "哪儿"
+     ],
+     "sentence": "zh-s12d3-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q1552",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "지도를 보여 주세요.",
+       "en": "Please show me the map."
+      }
+     },
+     "blocks": [
+      {
+       "t": "给",
+       "p": "gěi"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "地图",
+       "p": "dìtú"
+      },
+      {
+       "t": "请",
+       "p": "qǐng"
+      },
+      {
+       "t": "看",
+       "p": "kàn"
+      }
+     ],
+     "answer": [
+      "请",
+      "给",
+      "我",
+      "看",
+      "地图"
+     ],
+     "sentence": "zh-s12d3-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q1553",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "在",
+       "p": "zài"
+      },
+      {
+       "t": "哪儿",
+       "p": "nǎr"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "출구는 어디예요?",
+      "en": "Where is the exit?"
+     },
+     "options": [
+      {
+       "word": "zh-w12d3-3",
+       "hanzi": "懂",
+       "pinyin": "dǒng"
+      },
+      {
+       "word": "zh-w12d3-4",
+       "hanzi": "容易",
+       "pinyin": "róngyì"
+      },
+      {
+       "word": "zh-w12d3-1",
+       "hanzi": "出口",
+       "pinyin": "chūkǒu"
+      },
+      {
+       "word": "zh-w12d3-2",
+       "hanzi": "地图",
+       "pinyin": "dìtú"
+      }
+     ],
+     "answer": 2,
+     "sentence": "zh-s12d3-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q1554",
+     "type": "listen_true_false",
+     "audio": "我不懂。",
+     "sentence": "zh-s12d3-3",
+     "statement": {
+      "ko": "이해가 안 돼요.",
+      "en": "I don't understand."
+     },
+     "answer": true,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s12d1-1",
+     "zh-s12d1-2",
+     "zh-s12d1-3",
+     "zh-s12d1-4",
+     "zh-s12d2-1",
+     "zh-s12d2-2",
+     "zh-s12d2-3",
+     "zh-s12d2-4",
+     "zh-s12d3-1",
+     "zh-s12d3-2",
+     "zh-s12d3-3",
+     "zh-s12d3-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w12d1-1",
+        "zh-w12d1-2",
+        "zh-w12d2-1",
+        "zh-w12d2-2"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w12d3-1",
+        "zh-w12d3-2",
+        "zh-w12d3-3",
+        "zh-w12d3-4"
+       ],
+       "quizzes": [
+        "zh-q1541",
+        "zh-q1542",
+        "zh-q1543",
+        "zh-q1544",
+        "zh-q1545",
+        "zh-q1546"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q1547",
+        "zh-q1548",
+        "zh-q1549",
+        "zh-q1550",
+        "zh-q1554"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q1551",
+        "zh-q1552"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q1553"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d12d3",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w12d1-1",
+        "zh-w12d1-2",
+        "zh-w12d2-1",
+        "zh-w12d2-2"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w12d3-1",
+        "zh-w12d3-2",
+        "zh-w12d3-3",
+        "zh-w12d3-4"
+       ],
+       "sentences": [
+        "zh-s12d3-1",
+        "zh-s12d3-2",
+        "zh-s12d3-3",
+        "zh-s12d3-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q1547",
+        "zh-q1548",
+        "zh-q1549",
+        "zh-q1550",
+        "zh-q1554"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q1551",
+        "zh-q1552"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q1553"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d12d3",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 12,
+   "day": 4,
+   "id": "zh-w12d4",
+   "theme": {
+    "ko": "선물을 골라요",
+    "en": "Choosing a gift"
+   },
+   "newWords": [
+    "zh-w12d4-1",
+    "zh-w12d4-2",
+    "zh-w12d4-3",
+    "zh-w12d4-4"
+   ],
+   "sentences": [
+    "zh-s12d4-1",
+    "zh-s12d4-2",
+    "zh-s12d4-3",
+    "zh-s12d4-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q1561",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w12d4-1"
+     },
+     "audio": "礼物",
+     "options": [
+      {
+       "meaning": {
+        "ko": "기념품",
+        "en": "souvenir"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "선물",
+        "en": "gift"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "여권",
+        "en": "passport"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "호텔",
+        "en": "hotel"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1562",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w12d4-2"
+     },
+     "audio": "送",
+     "options": [
+      {
+       "meaning": {
+        "ko": "기념품",
+        "en": "souvenir"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "쉽다",
+        "en": "easy"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "선물하다, 보내다",
+        "en": "give, send"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "기차",
+        "en": "train"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1563",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w12d4-3"
+     },
+     "audio": "包",
+     "options": [
+      {
+       "meaning": {
+        "ko": "가방",
+        "en": "bag"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "지도",
+        "en": "map"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "기차",
+        "en": "train"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "짐, 수하물",
+        "en": "luggage"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1564",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w12d4-4"
+     },
+     "audio": "纪念品",
+     "options": [
+      {
+       "meaning": {
+        "ko": "출구",
+        "en": "exit"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "기념품",
+        "en": "souvenir"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "호텔",
+        "en": "hotel"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "돕다",
+        "en": "help"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1565",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "선물",
+       "en": "gift"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w12d2-4",
+       "hanzi": "护照",
+       "pinyin": "hùzhào"
+      },
+      {
+       "word": "zh-w12d5-3",
+       "hanzi": "帮忙",
+       "pinyin": "bāngmáng"
+      },
+      {
+       "word": "zh-w12d4-1",
+       "hanzi": "礼物",
+       "pinyin": "lǐwù"
+      },
+      {
+       "word": "zh-w12d3-3",
+       "hanzi": "懂",
+       "pinyin": "dǒng"
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1566",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "가방",
+       "en": "bag"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w12d2-4",
+       "hanzi": "护照",
+       "pinyin": "hùzhào"
+      },
+      {
+       "word": "zh-w12d4-3",
+       "hanzi": "包",
+       "pinyin": "bāo"
+      },
+      {
+       "word": "zh-w12d2-3",
+       "hanzi": "预订",
+       "pinyin": "yùdìng"
+      },
+      {
+       "word": "zh-w12d2-2",
+       "hanzi": "酒店",
+       "pinyin": "jiǔdiàn"
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1567",
+     "type": "pick_tone",
+     "audio": "送",
+     "show": {
+      "hanzi": "送"
+     },
+     "syllable": "sòng",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 4,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1568",
+     "type": "pick_tone",
+     "audio": "纪",
+     "show": {
+      "hanzi": "纪"
+     },
+     "syllable": "jì",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 4,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1569",
+     "type": "pinyin_dictation",
+     "audio": "礼物",
+     "blocks": [
+      "lǐ",
+      "wù",
+      "dǒng"
+     ],
+     "answer": [
+      "lǐ",
+      "wù"
+     ],
+     "reveal": {
+      "hanzi": "礼物",
+      "pinyin": "lǐwù"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q1570",
+     "type": "pinyin_dictation",
+     "audio": "纪念品",
+     "blocks": [
+      "niàn",
+      "suǒ",
+      "jì",
+      "pǐn"
+     ],
+     "answer": [
+      "jì",
+      "niàn",
+      "pǐn"
+     ],
+     "reveal": {
+      "hanzi": "纪念品",
+      "pinyin": "jìniànpǐn"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q1571",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "선물을 사려고 해요.",
+       "en": "I'm going to buy a gift."
+      }
+     },
+     "blocks": [
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "买",
+       "p": "mǎi"
+      },
+      {
+       "t": "礼物",
+       "p": "lǐwù"
+      },
+      {
+       "t": "要",
+       "p": "yào"
+      }
+     ],
+     "answer": [
+      "我",
+      "要",
+      "买",
+      "礼物"
+     ],
+     "sentence": "zh-s12d4-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q1572",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "이 선물은 예뻐요.",
+       "en": "This gift is nice."
+      }
+     },
+     "blocks": [
+      {
+       "t": "很",
+       "p": "hěn"
+      },
+      {
+       "t": "好看",
+       "p": "hǎokàn"
+      },
+      {
+       "t": "礼物",
+       "p": "lǐwù"
+      },
+      {
+       "t": "这个",
+       "p": "zhège"
+      }
+     ],
+     "answer": [
+      "这个",
+      "礼物",
+      "很",
+      "好看"
+     ],
+     "sentence": "zh-s12d4-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q1573",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "要",
+       "p": "yào"
+      },
+      {
+       "t": "买",
+       "p": "mǎi"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "선물을 사려고 해요.",
+      "en": "I'm going to buy a gift."
+     },
+     "options": [
+      {
+       "word": "zh-w12d4-2",
+       "hanzi": "送",
+       "pinyin": "sòng"
+      },
+      {
+       "word": "zh-w12d4-4",
+       "hanzi": "纪念品",
+       "pinyin": "jìniànpǐn"
+      },
+      {
+       "word": "zh-w12d4-3",
+       "hanzi": "包",
+       "pinyin": "bāo"
+      },
+      {
+       "word": "zh-w12d4-1",
+       "hanzi": "礼物",
+       "pinyin": "lǐwù"
+      }
+     ],
+     "answer": 3,
+     "sentence": "zh-s12d4-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q1574",
+     "type": "listen_true_false",
+     "audio": "我要买礼物。",
+     "sentence": "zh-s12d4-1",
+     "statement": {
+      "ko": "가방 하나를 선물할게요.",
+      "en": "I'll give you a bag."
+     },
+     "answer": false,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s12d2-1",
+     "zh-s12d2-2",
+     "zh-s12d2-3",
+     "zh-s12d2-4",
+     "zh-s12d3-1",
+     "zh-s12d3-2",
+     "zh-s12d3-3",
+     "zh-s12d3-4",
+     "zh-s12d4-1",
+     "zh-s12d4-2",
+     "zh-s12d4-3",
+     "zh-s12d4-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w12d2-1",
+        "zh-w12d2-2",
+        "zh-w12d3-1",
+        "zh-w12d3-2"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w12d4-1",
+        "zh-w12d4-2",
+        "zh-w12d4-3",
+        "zh-w12d4-4"
+       ],
+       "quizzes": [
+        "zh-q1561",
+        "zh-q1562",
+        "zh-q1563",
+        "zh-q1564",
+        "zh-q1565",
+        "zh-q1566"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q1567",
+        "zh-q1568",
+        "zh-q1569",
+        "zh-q1570",
+        "zh-q1574"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q1571",
+        "zh-q1572"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q1573"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d12d4",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w12d2-1",
+        "zh-w12d2-2",
+        "zh-w12d3-1",
+        "zh-w12d3-2"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w12d4-1",
+        "zh-w12d4-2",
+        "zh-w12d4-3",
+        "zh-w12d4-4"
+       ],
+       "sentences": [
+        "zh-s12d4-1",
+        "zh-s12d4-2",
+        "zh-s12d4-3",
+        "zh-s12d4-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q1567",
+        "zh-q1568",
+        "zh-q1569",
+        "zh-q1570",
+        "zh-q1574"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q1571",
+        "zh-q1572"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q1573"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d12d4",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 12,
+   "day": 5,
+   "id": "zh-w12d5",
+   "theme": {
+    "ko": "도움이 필요해요",
+    "en": "I need some help"
+   },
+   "newWords": [
+    "zh-w12d5-1",
+    "zh-w12d5-2",
+    "zh-w12d5-3",
+    "zh-w12d5-4"
+   ],
+   "sentences": [
+    "zh-s12d5-1",
+    "zh-s12d5-2",
+    "zh-s12d5-3",
+    "zh-s12d5-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q1581",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w12d5-1"
+     },
+     "audio": "厕所",
+     "options": [
+      {
+       "meaning": {
+        "ko": "화장실",
+        "en": "toilet"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "안전하다",
+        "en": "safe"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "공항",
+        "en": "airport"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "돕다",
+        "en": "help"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1582",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w12d5-2"
+     },
+     "audio": "帮",
+     "options": [
+      {
+       "meaning": {
+        "ko": "쉽다",
+        "en": "easy"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "여권",
+        "en": "passport"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "짐, 수하물",
+        "en": "luggage"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "돕다",
+        "en": "help"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1583",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w12d5-3"
+     },
+     "audio": "帮忙",
+     "options": [
+      {
+       "meaning": {
+        "ko": "표",
+        "en": "ticket"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "이해하다, 알다",
+        "en": "understand"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "기차",
+        "en": "train"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "도와주다",
+        "en": "lend a hand"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1584",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w12d5-4"
+     },
+     "audio": "安全",
+     "options": [
+      {
+       "meaning": {
+        "ko": "안전하다",
+        "en": "safe"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "호텔",
+        "en": "hotel"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "기차",
+        "en": "train"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "지도",
+        "en": "map"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1585",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "화장실",
+       "en": "toilet"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w12d5-1",
+       "hanzi": "厕所",
+       "pinyin": "cèsuǒ"
+      },
+      {
+       "word": "zh-w12d1-2",
+       "hanzi": "火车",
+       "pinyin": "huǒchē"
+      },
+      {
+       "word": "zh-w12d1-4",
+       "hanzi": "行李",
+       "pinyin": "xíngli"
+      },
+      {
+       "word": "zh-w12d2-1",
+       "hanzi": "住",
+       "pinyin": "zhù"
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1586",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "도와주다",
+       "en": "lend a hand"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w12d4-4",
+       "hanzi": "纪念品",
+       "pinyin": "jìniànpǐn"
+      },
+      {
+       "word": "zh-w12d1-4",
+       "hanzi": "行李",
+       "pinyin": "xíngli"
+      },
+      {
+       "word": "zh-w12d5-3",
+       "hanzi": "帮忙",
+       "pinyin": "bāngmáng"
+      },
+      {
+       "word": "zh-w12d3-4",
+       "hanzi": "容易",
+       "pinyin": "róngyì"
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1587",
+     "type": "pick_tone",
+     "audio": "帮",
+     "show": {
+      "hanzi": "帮"
+     },
+     "syllable": "bāng",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1588",
+     "type": "pick_tone",
+     "audio": "安",
+     "show": {
+      "hanzi": "安"
+     },
+     "syllable": "ān",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1589",
+     "type": "pinyin_dictation",
+     "audio": "厕所",
+     "blocks": [
+      "bāo",
+      "cè",
+      "suǒ"
+     ],
+     "answer": [
+      "cè",
+      "suǒ"
+     ],
+     "reveal": {
+      "hanzi": "厕所",
+      "pinyin": "cèsuǒ"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q1590",
+     "type": "pinyin_dictation",
+     "audio": "安全",
+     "blocks": [
+      "jì",
+      "quán",
+      "ān"
+     ],
+     "answer": [
+      "ān",
+      "quán"
+     ],
+     "reveal": {
+      "hanzi": "安全",
+      "pinyin": "ānquán"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q1591",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "화장실은 어디예요?",
+       "en": "Where is the toilet?"
+      }
+     },
+     "blocks": [
+      {
+       "t": "哪儿",
+       "p": "nǎr"
+      },
+      {
+       "t": "在",
+       "p": "zài"
+      },
+      {
+       "t": "厕所",
+       "p": "cèsuǒ"
+      }
+     ],
+     "answer": [
+      "厕所",
+      "在",
+      "哪儿"
+     ],
+     "sentence": "zh-s12d5-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q1592",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "저를 좀 도와 주세요.",
+       "en": "Please help me."
+      }
+     },
+     "blocks": [
+      {
+       "t": "一下",
+       "p": "yíxià"
+      },
+      {
+       "t": "请",
+       "p": "qǐng"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "帮",
+       "p": "bāng"
+      }
+     ],
+     "answer": [
+      "请",
+      "帮",
+      "我",
+      "一下"
+     ],
+     "sentence": "zh-s12d5-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q1593",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "在",
+       "p": "zài"
+      },
+      {
+       "t": "哪儿",
+       "p": "nǎr"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "화장실은 어디예요?",
+      "en": "Where is the toilet?"
+     },
+     "options": [
+      {
+       "word": "zh-w12d5-4",
+       "hanzi": "安全",
+       "pinyin": "ānquán"
+      },
+      {
+       "word": "zh-w12d5-1",
+       "hanzi": "厕所",
+       "pinyin": "cèsuǒ"
+      },
+      {
+       "word": "zh-w12d5-2",
+       "hanzi": "帮",
+       "pinyin": "bāng"
+      },
+      {
+       "word": "zh-w12d5-3",
+       "hanzi": "帮忙",
+       "pinyin": "bāngmáng"
+      }
+     ],
+     "answer": 1,
+     "sentence": "zh-s12d5-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q1594",
+     "type": "listen_true_false",
+     "audio": "请帮我一下。",
+     "sentence": "zh-s12d5-2",
+     "statement": {
+      "ko": "저를 좀 도와 주세요.",
+      "en": "Please help me."
+     },
+     "answer": true,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s12d3-1",
+     "zh-s12d3-2",
+     "zh-s12d3-3",
+     "zh-s12d3-4",
+     "zh-s12d4-1",
+     "zh-s12d4-2",
+     "zh-s12d4-3",
+     "zh-s12d4-4",
+     "zh-s12d5-1",
+     "zh-s12d5-2",
+     "zh-s12d5-3",
+     "zh-s12d5-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w12d3-1",
+        "zh-w12d3-2",
+        "zh-w12d4-1",
+        "zh-w12d4-2"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w12d5-1",
+        "zh-w12d5-2",
+        "zh-w12d5-3",
+        "zh-w12d5-4"
+       ],
+       "quizzes": [
+        "zh-q1581",
+        "zh-q1582",
+        "zh-q1583",
+        "zh-q1584",
+        "zh-q1585",
+        "zh-q1586"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q1587",
+        "zh-q1588",
+        "zh-q1589",
+        "zh-q1590",
+        "zh-q1594"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q1591",
+        "zh-q1592"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q1593"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d12d5",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w12d3-1",
+        "zh-w12d3-2",
+        "zh-w12d4-1",
+        "zh-w12d4-2"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w12d5-1",
+        "zh-w12d5-2",
+        "zh-w12d5-3",
+        "zh-w12d5-4"
+       ],
+       "sentences": [
+        "zh-s12d5-1",
+        "zh-s12d5-2",
+        "zh-s12d5-3",
+        "zh-s12d5-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q1587",
+        "zh-q1588",
+        "zh-q1589",
+        "zh-q1590",
+        "zh-q1594"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q1591",
+        "zh-q1592"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q1593"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d12d5",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 12,
+   "day": 6,
+   "id": "zh-w12d6",
+   "theme": {
+    "ko": "주간 모의고사와 주말 대화",
+    "en": "Weekly mock test and a weekend chat"
+   },
+   "newWords": [],
+   "sentences": [],
+   "quizzes": [
+    {
+     "id": "zh-q1601",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w12d2-1"
+     },
+     "audio": "住",
+     "options": [
+      {
+       "meaning": {
+        "ko": "짐, 수하물",
+        "en": "luggage"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "기념품",
+        "en": "souvenir"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "이해하다, 알다",
+        "en": "understand"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "묵다, 살다",
+        "en": "stay, live"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1602",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w12d5-1"
+     },
+     "audio": "厕所",
+     "options": [
+      {
+       "meaning": {
+        "ko": "화장실",
+        "en": "toilet"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "호텔",
+        "en": "hotel"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "출구",
+        "en": "exit"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "지도",
+        "en": "map"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1603",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "도와주다",
+       "en": "lend a hand"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w12d5-3",
+       "hanzi": "帮忙",
+       "pinyin": "bāngmáng"
+      },
+      {
+       "word": "zh-w12d3-1",
+       "hanzi": "出口",
+       "pinyin": "chūkǒu"
+      },
+      {
+       "word": "zh-w12d5-4",
+       "hanzi": "安全",
+       "pinyin": "ānquán"
+      },
+      {
+       "word": "zh-w12d1-1",
+       "hanzi": "机场",
+       "pinyin": "jīchǎng"
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1604",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "호텔",
+       "en": "hotel"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w12d5-1",
+       "hanzi": "厕所",
+       "pinyin": "cèsuǒ"
+      },
+      {
+       "word": "zh-w12d2-2",
+       "hanzi": "酒店",
+       "pinyin": "jiǔdiàn"
+      },
+      {
+       "word": "zh-w12d4-3",
+       "hanzi": "包",
+       "pinyin": "bāo"
+      },
+      {
+       "word": "zh-w12d2-3",
+       "hanzi": "预订",
+       "pinyin": "yùdìng"
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1605",
+     "type": "listen_true_false",
+     "audio": "请帮我一下。",
+     "sentence": "zh-s12d5-2",
+     "statement": {
+      "ko": "저를 좀 도와 주세요.",
+      "en": "Please help me."
+     },
+     "answer": true,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1606",
+     "type": "listen_true_false",
+     "audio": "我的行李很多。",
+     "sentence": "zh-s12d1-4",
+     "statement": {
+      "ko": "화장실은 어디예요?",
+      "en": "Where is the toilet?"
+     },
+     "answer": false,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1607",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "请",
+       "p": "qǐng"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "一下",
+       "p": "yíxià"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "저를 좀 도와 주세요.",
+      "en": "Please help me."
+     },
+     "options": [
+      {
+       "word": "zh-w12d1-1",
+       "hanzi": "机场",
+       "pinyin": "jīchǎng"
+      },
+      {
+       "word": "zh-w12d5-2",
+       "hanzi": "帮",
+       "pinyin": "bāng"
+      },
+      {
+       "word": "zh-w12d3-3",
+       "hanzi": "懂",
+       "pinyin": "dǒng"
+      },
+      {
+       "word": "zh-w12d4-1",
+       "hanzi": "礼物",
+       "pinyin": "lǐwù"
+      }
+     ],
+     "answer": 1,
+     "sentence": "zh-s12d5-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q1608",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "很",
+       "p": "hěn"
+      },
+      {
+       "t": "多",
+       "p": "duō"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "제 짐이 많아요.",
+      "en": "I have a lot of luggage."
+     },
+     "options": [
+      {
+       "word": "zh-w12d2-4",
+       "hanzi": "护照",
+       "pinyin": "hùzhào"
+      },
+      {
+       "word": "zh-w12d1-4",
+       "hanzi": "行李",
+       "pinyin": "xíngli"
+      },
+      {
+       "word": "zh-w12d4-2",
+       "hanzi": "送",
+       "pinyin": "sòng"
+      },
+      {
+       "word": "zh-w12d4-3",
+       "hanzi": "包",
+       "pinyin": "bāo"
+      }
+     ],
+     "answer": 1,
+     "sentence": "zh-s12d1-4",
+     "xp": 15
+    },
+    {
+     "id": "zh-q1609",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "저를 좀 도와 주세요.",
+       "en": "Please help me."
+      }
+     },
+     "blocks": [
+      {
+       "t": "请",
+       "p": "qǐng"
+      },
+      {
+       "t": "一下",
+       "p": "yíxià"
+      },
+      {
+       "t": "帮",
+       "p": "bāng"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      }
+     ],
+     "answer": [
+      "请",
+      "帮",
+      "我",
+      "一下"
+     ],
+     "sentence": "zh-s12d5-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q1610",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w12d5-2"
+     },
+     "audio": "帮",
+     "options": [
+      {
+       "meaning": {
+        "ko": "짐, 수하물",
+        "en": "luggage"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "가방",
+        "en": "bag"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "돕다",
+        "en": "help"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "표",
+        "en": "ticket"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s12d3-1",
+     "zh-s12d3-2",
+     "zh-s12d3-3",
+     "zh-s12d3-4",
+     "zh-s12d4-1",
+     "zh-s12d4-2",
+     "zh-s12d4-3",
+     "zh-s12d4-4",
+     "zh-s12d5-1",
+     "zh-s12d5-2",
+     "zh-s12d5-3",
+     "zh-s12d5-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "mini_mock",
+       "minutes": 60,
+       "quizzes": [
+        "zh-q1601",
+        "zh-q1602",
+        "zh-q1603",
+        "zh-q1604",
+        "zh-q1605",
+        "zh-q1606",
+        "zh-q1607",
+        "zh-q1608",
+        "zh-q1609",
+        "zh-q1610"
+       ]
+      },
+      {
+       "block": "mistake_review",
+       "minutes": 30,
+       "srsWords": [
+        "zh-w12d1-1",
+        "zh-w12d2-2",
+        "zh-w12d3-3",
+        "zh-w12d4-1",
+        "zh-w12d5-4",
+        "zh-w12d5-2"
+       ]
+      },
+      {
+       "block": "weak_words",
+       "minutes": 20,
+       "srsWords": [
+        "zh-w12d2-4",
+        "zh-w12d3-4",
+        "zh-w12d5-2",
+        "zh-w12d5-3"
+       ]
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "story_mission",
+       "minutes": 60,
+       "mission": "zh-m12",
+       "quizzes": []
+      },
+      {
+       "block": "review",
+       "minutes": 50,
+       "srsWords": [
+        "zh-w12d1-1",
+        "zh-w12d2-2",
+        "zh-w12d3-3",
+        "zh-w12d4-1",
+        "zh-w12d5-4",
+        "zh-w12d5-2"
+       ]
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

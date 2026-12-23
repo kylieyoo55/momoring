@@ -1,0 +1,6743 @@
+{
+ "meta": {
+  "app": "Momoring",
+  "language": "zh",
+  "scope": "week 86",
+  "version": "2026-12-23",
+  "nativeLanguages": [
+   "ko",
+   "en"
+  ],
+  "tracks": [
+   "exam",
+   "conversation"
+  ],
+  "rules": {
+   "romanizationUnderEveryChineseItem": true,
+   "maxShadowingSentencesPerDay": 10,
+   "speechRecognition": false,
+   "minutesPerDay": 120,
+   "answerChecking": "on-device (option index, block order)"
+  }
+ },
+ "words": {
+  "zh-w86d1-1": {
+   "id": "zh-w86d1-1",
+   "hanzi": "外国人",
+   "pinyin": "wàiguórén",
+   "meaning": {
+    "ko": "외국인",
+    "en": "foreigner"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 86,
+   "day": 1
+  },
+  "zh-w86d1-2": {
+   "id": "zh-w86d1-2",
+   "hanzi": "母语",
+   "pinyin": "mǔyǔ",
+   "meaning": {
+    "ko": "모국어",
+    "en": "mother tongue"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 86,
+   "day": 1
+  },
+  "zh-w86d1-3": {
+   "id": "zh-w86d1-3",
+   "hanzi": "交流",
+   "pinyin": "jiāoliú",
+   "meaning": {
+    "ko": "교류하다, 소통하다",
+    "en": "communicate"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 86,
+   "day": 1
+  },
+  "zh-w86d1-4": {
+   "id": "zh-w86d1-4",
+   "hanzi": "流利",
+   "pinyin": "liúlì",
+   "meaning": {
+    "ko": "유창하다",
+    "en": "fluent"
+   },
+   "pos": "adj",
+   "image": "",
+   "hsk": 1,
+   "week": 86,
+   "day": 1
+  },
+  "zh-w86d2-1": {
+   "id": "zh-w86d2-1",
+   "hanzi": "发音",
+   "pinyin": "fāyīn",
+   "meaning": {
+    "ko": "발음",
+    "en": "pronunciation"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 86,
+   "day": 2
+  },
+  "zh-w86d2-2": {
+   "id": "zh-w86d2-2",
+   "hanzi": "声调",
+   "pinyin": "shēngdiào",
+   "meaning": {
+    "ko": "성조",
+    "en": "tone"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 86,
+   "day": 2
+  },
+  "zh-w86d2-3": {
+   "id": "zh-w86d2-3",
+   "hanzi": "准",
+   "pinyin": "zhǔn",
+   "meaning": {
+    "ko": "정확하다",
+    "en": "accurate"
+   },
+   "pos": "adj",
+   "image": "",
+   "hsk": 1,
+   "week": 86,
+   "day": 2
+  },
+  "zh-w86d2-4": {
+   "id": "zh-w86d2-4",
+   "hanzi": "标准",
+   "pinyin": "biāozhǔn",
+   "meaning": {
+    "ko": "표준적이다",
+    "en": "standard"
+   },
+   "pos": "adj",
+   "image": "",
+   "hsk": 1,
+   "week": 86,
+   "day": 2
+  },
+  "zh-w86d3-1": {
+   "id": "zh-w86d3-1",
+   "hanzi": "单词",
+   "pinyin": "dāncí",
+   "meaning": {
+    "ko": "단어",
+    "en": "word"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 86,
+   "day": 3
+  },
+  "zh-w86d3-2": {
+   "id": "zh-w86d3-2",
+   "hanzi": "生词",
+   "pinyin": "shēngcí",
+   "meaning": {
+    "ko": "새 단어",
+    "en": "new word"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 86,
+   "day": 3
+  },
+  "zh-w86d3-3": {
+   "id": "zh-w86d3-3",
+   "hanzi": "背",
+   "pinyin": "bèi",
+   "meaning": {
+    "ko": "외우다",
+    "en": "memorise"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 86,
+   "day": 3
+  },
+  "zh-w86d3-4": {
+   "id": "zh-w86d3-4",
+   "hanzi": "记住",
+   "pinyin": "jìzhù",
+   "meaning": {
+    "ko": "기억해 두다",
+    "en": "remember"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 86,
+   "day": 3
+  },
+  "zh-w86d4-1": {
+   "id": "zh-w86d4-1",
+   "hanzi": "口语",
+   "pinyin": "kǒuyǔ",
+   "meaning": {
+    "ko": "회화, 말하기",
+    "en": "spoken language"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 86,
+   "day": 4
+  },
+  "zh-w86d4-2": {
+   "id": "zh-w86d4-2",
+   "hanzi": "开口",
+   "pinyin": "kāikǒu",
+   "meaning": {
+    "ko": "입을 열다, 말을 꺼내다",
+    "en": "open one's mouth, speak up"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 86,
+   "day": 4
+  },
+  "zh-w86d4-3": {
+   "id": "zh-w86d4-3",
+   "hanzi": "勇敢",
+   "pinyin": "yǒnggǎn",
+   "meaning": {
+    "ko": "용감하다",
+    "en": "brave"
+   },
+   "pos": "adj",
+   "image": "",
+   "hsk": 1,
+   "week": 86,
+   "day": 4
+  },
+  "zh-w86d4-4": {
+   "id": "zh-w86d4-4",
+   "hanzi": "犯错",
+   "pinyin": "fàncuò",
+   "meaning": {
+    "ko": "실수하다",
+    "en": "make a mistake"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 86,
+   "day": 4
+  },
+  "zh-w86d5-1": {
+   "id": "zh-w86d5-1",
+   "hanzi": "方法",
+   "pinyin": "fāngfǎ",
+   "meaning": {
+    "ko": "방법",
+    "en": "method"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 86,
+   "day": 5
+  },
+  "zh-w86d5-2": {
+   "id": "zh-w86d5-2",
+   "hanzi": "听力",
+   "pinyin": "tīnglì",
+   "meaning": {
+    "ko": "듣기 능력",
+    "en": "listening"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 86,
+   "day": 5
+  },
+  "zh-w86d5-3": {
+   "id": "zh-w86d5-3",
+   "hanzi": "写作",
+   "pinyin": "xiězuò",
+   "meaning": {
+    "ko": "작문, 글쓰기",
+    "en": "writing"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 86,
+   "day": 5
+  },
+  "zh-w86d5-4": {
+   "id": "zh-w86d5-4",
+   "hanzi": "表达",
+   "pinyin": "biǎodá",
+   "meaning": {
+    "ko": "표현하다",
+    "en": "express"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 86,
+   "day": 5
+  }
+ },
+ "sentences": {
+  "zh-s86d1-1": {
+   "id": "zh-s86d1-1",
+   "tokens": [
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "多",
+     "p": "duō"
+    },
+    {
+     "t": "外国人",
+     "p": "wàiguórén"
+    },
+    {
+     "t": "在",
+     "p": "zài"
+    },
+    {
+     "t": "学",
+     "p": "xué"
+    },
+    {
+     "t": "中文",
+     "p": "Zhōngwén"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "很多外国人在学中文。",
+   "pinyin": "Hěn duō wàiguórén zài xué Zhōngwén.",
+   "meaning": {
+    "ko": "많은 외국인이 중국어를 배우고 있어요.",
+    "en": "Lots of foreigners are learning Chinese."
+   },
+   "week": 86,
+   "day": 1
+  },
+  "zh-s86d1-2": {
+   "id": "zh-s86d1-2",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "的",
+     "p": "de"
+    },
+    {
+     "t": "母语",
+     "p": "mǔyǔ"
+    },
+    {
+     "t": "是",
+     "p": "shì"
+    },
+    {
+     "t": "韩语",
+     "p": "Hányǔ"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我的母语是韩语。",
+   "pinyin": "Wǒ de mǔyǔ shì Hányǔ.",
+   "meaning": {
+    "ko": "제 모국어는 한국어예요.",
+    "en": "My mother tongue is Korean."
+   },
+   "week": 86,
+   "day": 1
+  },
+  "zh-s86d1-3": {
+   "id": "zh-s86d1-3",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "想",
+     "p": "xiǎng"
+    },
+    {
+     "t": "用",
+     "p": "yòng"
+    },
+    {
+     "t": "中文",
+     "p": "Zhōngwén"
+    },
+    {
+     "t": "和",
+     "p": "hé"
+    },
+    {
+     "t": "中国",
+     "p": "Zhōngguó"
+    },
+    {
+     "t": "朋友",
+     "p": "péngyou"
+    },
+    {
+     "t": "交流",
+     "p": "jiāoliú"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我想用中文和中国朋友交流。",
+   "pinyin": "Wǒ xiǎng yòng Zhōngwén hé Zhōngguó péngyou jiāoliú.",
+   "meaning": {
+    "ko": "중국 친구와 중국어로 소통하고 싶어요.",
+    "en": "I want to talk with Chinese friends in Chinese."
+   },
+   "week": 86,
+   "day": 1
+  },
+  "zh-s86d1-4": {
+   "id": "zh-s86d1-4",
+   "tokens": [
+    {
+     "t": "你",
+     "p": "nǐ"
+    },
+    {
+     "t": "的",
+     "p": "de"
+    },
+    {
+     "t": "中文",
+     "p": "Zhōngwén"
+    },
+    {
+     "t": "越来越",
+     "p": "yuèláiyuè"
+    },
+    {
+     "t": "流利",
+     "p": "liúlì"
+    },
+    {
+     "t": "了",
+     "p": "le"
+    },
+    {
+     "t": "！",
+     "p": ""
+    }
+   ],
+   "hanzi": "你的中文越来越流利了！",
+   "pinyin": "Nǐ de Zhōngwén yuèláiyuè liúlì le!",
+   "meaning": {
+    "ko": "중국어가 점점 유창해지네요!",
+    "en": "Your Chinese is getting more and more fluent!"
+   },
+   "week": 86,
+   "day": 1
+  },
+  "zh-s86d2-1": {
+   "id": "zh-s86d2-1",
+   "tokens": [
+    {
+     "t": "中文",
+     "p": "Zhōngwén"
+    },
+    {
+     "t": "的",
+     "p": "de"
+    },
+    {
+     "t": "发音",
+     "p": "fāyīn"
+    },
+    {
+     "t": "难",
+     "p": "nán"
+    },
+    {
+     "t": "不",
+     "p": "bu"
+    },
+    {
+     "t": "难",
+     "p": "nán"
+    },
+    {
+     "t": "？",
+     "p": ""
+    }
+   ],
+   "hanzi": "中文的发音难不难？",
+   "pinyin": "Zhōngwén de fāyīn nán bu nán?",
+   "meaning": {
+    "ko": "중국어 발음 어려워요?",
+    "en": "Is Chinese pronunciation hard?"
+   },
+   "week": 86,
+   "day": 2
+  },
+  "zh-s86d2-2": {
+   "id": "zh-s86d2-2",
+   "tokens": [
+    {
+     "t": "中文",
+     "p": "Zhōngwén"
+    },
+    {
+     "t": "有",
+     "p": "yǒu"
+    },
+    {
+     "t": "四",
+     "p": "sì"
+    },
+    {
+     "t": "个",
+     "p": "ge"
+    },
+    {
+     "t": "声调",
+     "p": "shēngdiào"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "中文有四个声调。",
+   "pinyin": "Zhōngwén yǒu sì ge shēngdiào.",
+   "meaning": {
+    "ko": "중국어에는 성조가 네 개 있어요.",
+    "en": "Chinese has four tones."
+   },
+   "week": 86,
+   "day": 2
+  },
+  "zh-s86d2-3": {
+   "id": "zh-s86d2-3",
+   "tokens": [
+    {
+     "t": "这个",
+     "p": "zhège"
+    },
+    {
+     "t": "字",
+     "p": "zì"
+    },
+    {
+     "t": "的",
+     "p": "de"
+    },
+    {
+     "t": "声调",
+     "p": "shēngdiào"
+    },
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "总是",
+     "p": "zǒngshì"
+    },
+    {
+     "t": "说",
+     "p": "shuō"
+    },
+    {
+     "t": "不",
+     "p": "bu"
+    },
+    {
+     "t": "准",
+     "p": "zhǔn"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "这个字的声调我总是说不准。",
+   "pinyin": "Zhège zì de shēngdiào wǒ zǒngshì shuō bu zhǔn.",
+   "meaning": {
+    "ko": "이 글자 성조는 늘 정확하게 못 해요.",
+    "en": "I can never get this character's tone right."
+   },
+   "week": 86,
+   "day": 2
+  },
+  "zh-s86d2-4": {
+   "id": "zh-s86d2-4",
+   "tokens": [
+    {
+     "t": "她",
+     "p": "tā"
+    },
+    {
+     "t": "不但",
+     "p": "búdàn"
+    },
+    {
+     "t": "发音",
+     "p": "fāyīn"
+    },
+    {
+     "t": "标准",
+     "p": "biāozhǔn"
+    },
+    {
+     "t": "，",
+     "p": ""
+    },
+    {
+     "t": "而且",
+     "p": "érqiě"
+    },
+    {
+     "t": "说",
+     "p": "shuō"
+    },
+    {
+     "t": "得",
+     "p": "de"
+    },
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "快",
+     "p": "kuài"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "她不但发音标准，而且说得很快。",
+   "pinyin": "Tā búdàn fāyīn biāozhǔn, érqiě shuō de hěn kuài.",
+   "meaning": {
+    "ko": "그녀는 발음이 표준적일 뿐만 아니라 말도 빨라요.",
+    "en": "Her pronunciation is standard and she speaks fast too."
+   },
+   "week": 86,
+   "day": 2
+  },
+  "zh-s86d3-1": {
+   "id": "zh-s86d3-1",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "每天",
+     "p": "měitiān"
+    },
+    {
+     "t": "学",
+     "p": "xué"
+    },
+    {
+     "t": "二十",
+     "p": "èrshí"
+    },
+    {
+     "t": "个",
+     "p": "ge"
+    },
+    {
+     "t": "单词",
+     "p": "dāncí"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我每天学二十个单词。",
+   "pinyin": "Wǒ měitiān xué èrshí ge dāncí.",
+   "meaning": {
+    "ko": "저는 매일 단어 20개를 배워요.",
+    "en": "I learn twenty words a day."
+   },
+   "week": 86,
+   "day": 3
+  },
+  "zh-s86d3-2": {
+   "id": "zh-s86d3-2",
+   "tokens": [
+    {
+     "t": "这",
+     "p": "zhè"
+    },
+    {
+     "t": "课",
+     "p": "kè"
+    },
+    {
+     "t": "的",
+     "p": "de"
+    },
+    {
+     "t": "生词",
+     "p": "shēngcí"
+    },
+    {
+     "t": "太",
+     "p": "tài"
+    },
+    {
+     "t": "多",
+     "p": "duō"
+    },
+    {
+     "t": "了",
+     "p": "le"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "这课的生词太多了。",
+   "pinyin": "Zhè kè de shēngcí tài duō le.",
+   "meaning": {
+    "ko": "이번 과에는 새 단어가 너무 많아요.",
+    "en": "This lesson has too many new words."
+   },
+   "week": 86,
+   "day": 3
+  },
+  "zh-s86d3-3": {
+   "id": "zh-s86d3-3",
+   "tokens": [
+    {
+     "t": "背",
+     "p": "bèi"
+    },
+    {
+     "t": "了",
+     "p": "le"
+    },
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "多",
+     "p": "duō"
+    },
+    {
+     "t": "次",
+     "p": "cì"
+    },
+    {
+     "t": "，",
+     "p": ""
+    },
+    {
+     "t": "还是",
+     "p": "háishi"
+    },
+    {
+     "t": "记",
+     "p": "jì"
+    },
+    {
+     "t": "不",
+     "p": "bu"
+    },
+    {
+     "t": "住",
+     "p": "zhù"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "背了很多次，还是记不住。",
+   "pinyin": "Bèi le hěn duō cì, háishi jì bu zhù.",
+   "meaning": {
+    "ko": "여러 번 외웠는데 아직도 기억이 안 나요.",
+    "en": "I've memorised it many times and still can't remember."
+   },
+   "week": 86,
+   "day": 3
+  },
+  "zh-s86d3-4": {
+   "id": "zh-s86d3-4",
+   "tokens": [
+    {
+     "t": "用",
+     "p": "yòng"
+    },
+    {
+     "t": "句子",
+     "p": "jùzi"
+    },
+    {
+     "t": "学",
+     "p": "xué"
+    },
+    {
+     "t": "单词",
+     "p": "dāncí"
+    },
+    {
+     "t": "，",
+     "p": ""
+    },
+    {
+     "t": "更",
+     "p": "gèng"
+    },
+    {
+     "t": "容易",
+     "p": "róngyì"
+    },
+    {
+     "t": "记住",
+     "p": "jìzhù"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "用句子学单词，更容易记住。",
+   "pinyin": "Yòng jùzi xué dāncí, gèng róngyì jìzhù.",
+   "meaning": {
+    "ko": "문장으로 단어를 배우면 더 쉽게 기억해요.",
+    "en": "Learning words in sentences makes them easier to remember."
+   },
+   "week": 86,
+   "day": 3
+  },
+  "zh-s86d4-1": {
+   "id": "zh-s86d4-1",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "的",
+     "p": "de"
+    },
+    {
+     "t": "听力",
+     "p": "tīnglì"
+    },
+    {
+     "t": "还",
+     "p": "hái"
+    },
+    {
+     "t": "可以",
+     "p": "kěyǐ"
+    },
+    {
+     "t": "，",
+     "p": ""
+    },
+    {
+     "t": "口语",
+     "p": "kǒuyǔ"
+    },
+    {
+     "t": "不",
+     "p": "bù"
+    },
+    {
+     "t": "好",
+     "p": "hǎo"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我的听力还可以，口语不好。",
+   "pinyin": "Wǒ de tīnglì hái kěyǐ, kǒuyǔ bù hǎo.",
+   "meaning": {
+    "ko": "듣기는 괜찮은데 말하기가 약해요.",
+    "en": "My listening's OK but my speaking is weak."
+   },
+   "week": 86,
+   "day": 4
+  },
+  "zh-s86d4-2": {
+   "id": "zh-s86d4-2",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "害羞",
+     "p": "hàixiū"
+    },
+    {
+     "t": "，",
+     "p": ""
+    },
+    {
+     "t": "不",
+     "p": "bù"
+    },
+    {
+     "t": "敢",
+     "p": "gǎn"
+    },
+    {
+     "t": "开口",
+     "p": "kāikǒu"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我害羞，不敢开口。",
+   "pinyin": "Wǒ hàixiū, bù gǎn kāikǒu.",
+   "meaning": {
+    "ko": "부끄러워서 말을 못 꺼내겠어요.",
+    "en": "I'm shy and don't dare speak."
+   },
+   "week": 86,
+   "day": 4
+  },
+  "zh-s86d4-3": {
+   "id": "zh-s86d4-3",
+   "tokens": [
+    {
+     "t": "勇敢",
+     "p": "yǒnggǎn"
+    },
+    {
+     "t": "一点儿",
+     "p": "yìdiǎnr"
+    },
+    {
+     "t": "，",
+     "p": ""
+    },
+    {
+     "t": "犯错",
+     "p": "fàncuò"
+    },
+    {
+     "t": "没",
+     "p": "méi"
+    },
+    {
+     "t": "关系",
+     "p": "guānxi"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "勇敢一点儿，犯错没关系。",
+   "pinyin": "Yǒnggǎn yìdiǎnr, fàncuò méi guānxi.",
+   "meaning": {
+    "ko": "좀 용기를 내요, 실수해도 괜찮아요.",
+    "en": "Be brave — mistakes are fine."
+   },
+   "week": 86,
+   "day": 4
+  },
+  "zh-s86d4-4": {
+   "id": "zh-s86d4-4",
+   "tokens": [
+    {
+     "t": "越",
+     "p": "yuè"
+    },
+    {
+     "t": "说",
+     "p": "shuō"
+    },
+    {
+     "t": "越",
+     "p": "yuè"
+    },
+    {
+     "t": "好",
+     "p": "hǎo"
+    },
+    {
+     "t": "，",
+     "p": ""
+    },
+    {
+     "t": "多",
+     "p": "duō"
+    },
+    {
+     "t": "练习",
+     "p": "liànxí"
+    },
+    {
+     "t": "就",
+     "p": "jiù"
+    },
+    {
+     "t": "行",
+     "p": "xíng"
+    },
+    {
+     "t": "了",
+     "p": "le"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "越说越好，多练习就行了。",
+   "pinyin": "Yuè shuō yuè hǎo, duō liànxí jiù xíng le.",
+   "meaning": {
+    "ko": "말할수록 늘어요, 많이 연습하면 돼요.",
+    "en": "The more you speak the better — just practise."
+   },
+   "week": 86,
+   "day": 4
+  },
+  "zh-s86d5-1": {
+   "id": "zh-s86d5-1",
+   "tokens": [
+    {
+     "t": "你",
+     "p": "nǐ"
+    },
+    {
+     "t": "学",
+     "p": "xué"
+    },
+    {
+     "t": "中文",
+     "p": "Zhōngwén"
+    },
+    {
+     "t": "有",
+     "p": "yǒu"
+    },
+    {
+     "t": "什么",
+     "p": "shénme"
+    },
+    {
+     "t": "好",
+     "p": "hǎo"
+    },
+    {
+     "t": "方法",
+     "p": "fāngfǎ"
+    },
+    {
+     "t": "？",
+     "p": ""
+    }
+   ],
+   "hanzi": "你学中文有什么好方法？",
+   "pinyin": "Nǐ xué Zhōngwén yǒu shénme hǎo fāngfǎ?",
+   "meaning": {
+    "ko": "중국어 공부하는 좋은 방법 있어요?",
+    "en": "Do you have a good way to learn Chinese?"
+   },
+   "week": 86,
+   "day": 5
+  },
+  "zh-s86d5-2": {
+   "id": "zh-s86d5-2",
+   "tokens": [
+    {
+     "t": "每天",
+     "p": "měitiān"
+    },
+    {
+     "t": "听",
+     "p": "tīng"
+    },
+    {
+     "t": "中文",
+     "p": "Zhōngwén"
+    },
+    {
+     "t": "歌",
+     "p": "gē"
+    },
+    {
+     "t": "，",
+     "p": ""
+    },
+    {
+     "t": "听力",
+     "p": "tīnglì"
+    },
+    {
+     "t": "进步",
+     "p": "jìnbù"
+    },
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "快",
+     "p": "kuài"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "每天听中文歌，听力进步很快。",
+   "pinyin": "Měitiān tīng Zhōngwén gē, tīnglì jìnbù hěn kuài.",
+   "meaning": {
+    "ko": "매일 중국 노래를 들으니 듣기가 빨리 늘어요.",
+    "en": "Listening to Chinese songs daily improves listening fast."
+   },
+   "week": 86,
+   "day": 5
+  },
+  "zh-s86d5-3": {
+   "id": "zh-s86d5-3",
+   "tokens": [
+    {
+     "t": "写",
+     "p": "xiě"
+    },
+    {
+     "t": "日记",
+     "p": "rìjì"
+    },
+    {
+     "t": "可以",
+     "p": "kěyǐ"
+    },
+    {
+     "t": "提高",
+     "p": "tígāo"
+    },
+    {
+     "t": "写作",
+     "p": "xiězuò"
+    },
+    {
+     "t": "水平",
+     "p": "shuǐpíng"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "写日记可以提高写作水平。",
+   "pinyin": "Xiě rìjì kěyǐ tígāo xiězuò shuǐpíng.",
+   "meaning": {
+    "ko": "일기를 쓰면 작문 실력을 높일 수 있어요.",
+    "en": "Keeping a diary improves your writing."
+   },
+   "week": 86,
+   "day": 5
+  },
+  "zh-s86d5-4": {
+   "id": "zh-s86d5-4",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "不",
+     "p": "bù"
+    },
+    {
+     "t": "知道",
+     "p": "zhīdào"
+    },
+    {
+     "t": "怎么",
+     "p": "zěnme"
+    },
+    {
+     "t": "用",
+     "p": "yòng"
+    },
+    {
+     "t": "中文",
+     "p": "Zhōngwén"
+    },
+    {
+     "t": "表达",
+     "p": "biǎodá"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我不知道怎么用中文表达。",
+   "pinyin": "Wǒ bù zhīdào zěnme yòng Zhōngwén biǎodá.",
+   "meaning": {
+    "ko": "중국어로 어떻게 표현해야 할지 모르겠어요.",
+    "en": "I don't know how to say it in Chinese."
+   },
+   "week": 86,
+   "day": 5
+  }
+ },
+ "grammar": {
+  "zh-g86-0": {
+   "week": 86,
+   "text": {
+    "ko": "越来越 + 형용사: 점점 더 ~해요 (越来越流利). 越 A 越 B: A할수록 B해요 (越说越好). 不但…而且…: ~할 뿐만 아니라 ~도 (不但发音准，而且很流利).",
+    "en": "越来越 + adj: more and more (越来越流利). 越A越B: the more A, the more B (越说越好). 不但…而且…: not only… but also…"
+   },
+   "examples": [
+    "zh-s86d1-4",
+    "zh-s86d4-4",
+    "zh-s86d2-4"
+   ]
+  }
+ },
+ "missions": {
+  "zh-m86": {
+   "id": "zh-m86",
+   "title": {
+    "ko": "선생님께 공부법 묻기",
+    "en": "Asking the teacher for advice"
+   },
+   "steps": [
+    {
+     "speaker": "老师",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "觉得",
+       "p": "juéde"
+      },
+      {
+       "t": "学",
+       "p": "xué"
+      },
+      {
+       "t": "中文",
+       "p": "Zhōngwén"
+      },
+      {
+       "t": "什么",
+       "p": "shénme"
+      },
+      {
+       "t": "最",
+       "p": "zuì"
+      },
+      {
+       "t": "难",
+       "p": "nán"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "你觉得学中文什么最难？",
+     "pinyin": "Nǐ juéde xué Zhōngwén shénme zuì nán?",
+     "meaning": {
+      "ko": "중국어 공부에서 뭐가 제일 어려워요?",
+      "en": "What's hardest about learning Chinese?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "声调",
+         "p": "shēngdiào"
+        },
+        {
+         "t": "最",
+         "p": "zuì"
+        },
+        {
+         "t": "难",
+         "p": "nán"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "总是",
+         "p": "zǒngshì"
+        },
+        {
+         "t": "说",
+         "p": "shuō"
+        },
+        {
+         "t": "不",
+         "p": "bu"
+        },
+        {
+         "t": "准",
+         "p": "zhǔn"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "声调最难，我总是说不准。",
+       "pinyin": "Shēngdiào zuì nán, wǒ zǒngshì shuō bu zhǔn.",
+       "meaning": {
+        "ko": "성조가 제일 어려워요, 늘 정확하게 못 해요.",
+        "en": "Tones — I never get them right."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "母语",
+         "p": "mǔyǔ"
+        },
+        {
+         "t": "是",
+         "p": "shì"
+        },
+        {
+         "t": "韩语",
+         "p": "Hányǔ"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "喜欢",
+         "p": "xǐhuan"
+        },
+        {
+         "t": "照相",
+         "p": "zhàoxiàng"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我的母语是韩语，我喜欢照相。",
+       "pinyin": "Wǒ de mǔyǔ shì Hányǔ, wǒ xǐhuan zhàoxiàng.",
+       "meaning": {
+        "ko": "제 모국어는 한국어고, 사진 찍는 걸 좋아해요.",
+        "en": "My mother tongue is Korean and I like taking photos."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "老师",
+     "tokens": [
+      {
+       "t": "多",
+       "p": "duō"
+      },
+      {
+       "t": "听",
+       "p": "tīng"
+      },
+      {
+       "t": "多",
+       "p": "duō"
+      },
+      {
+       "t": "跟",
+       "p": "gēn"
+      },
+      {
+       "t": "读",
+       "p": "dú"
+      },
+      {
+       "t": "，",
+       "p": ""
+      },
+      {
+       "t": "越",
+       "p": "yuè"
+      },
+      {
+       "t": "练",
+       "p": "liàn"
+      },
+      {
+       "t": "越",
+       "p": "yuè"
+      },
+      {
+       "t": "好",
+       "p": "hǎo"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "hanzi": "多听多跟读，越练越好。",
+     "pinyin": "Duō tīng duō gēn dú, yuè liàn yuè hǎo.",
+     "meaning": {
+      "ko": "많이 듣고 많이 따라 읽어요, 연습할수록 좋아져요.",
+      "en": "Listen and repeat a lot — the more you practise the better."
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "好",
+         "p": "hǎo"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "每天",
+         "p": "měitiān"
+        },
+        {
+         "t": "都",
+         "p": "dōu"
+        },
+        {
+         "t": "坚持",
+         "p": "jiānchí"
+        },
+        {
+         "t": "练习",
+         "p": "liànxí"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "好的，我每天都坚持练习。",
+       "pinyin": "Hǎo de, wǒ měitiān dōu jiānchí liànxí.",
+       "meaning": {
+        "ko": "네, 매일 꾸준히 연습할게요.",
+        "en": "OK — I'll keep practising every day."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "这",
+         "p": "zhè"
+        },
+        {
+         "t": "张",
+         "p": "zhāng"
+        },
+        {
+         "t": "照片",
+         "p": "zhàopiàn"
+        },
+        {
+         "t": "有点儿",
+         "p": "yǒudiǎnr"
+        },
+        {
+         "t": "模糊",
+         "p": "móhu"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "这张照片有点儿模糊。",
+       "pinyin": "Zhè zhāng zhàopiàn yǒudiǎnr móhu.",
+       "meaning": {
+        "ko": "이 사진은 좀 흐릿해요.",
+        "en": "This photo's a bit blurry."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d86d1": {
+   "id": "zh-d86d1",
+   "title": {
+    "ko": "중국어 정말 잘하시네요",
+    "en": "Your Chinese is great"
+   },
+   "steps": [
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "中文",
+       "p": "Zhōngwén"
+      },
+      {
+       "t": "越来越",
+       "p": "yuèláiyuè"
+      },
+      {
+       "t": "流利",
+       "p": "liúlì"
+      },
+      {
+       "t": "了",
+       "p": "le"
+      },
+      {
+       "t": "！",
+       "p": ""
+      }
+     ],
+     "hanzi": "你的中文越来越流利了！",
+     "pinyin": "Nǐ de Zhōngwén yuèláiyuè liúlì le!",
+     "meaning": {
+      "ko": "너 중국어 점점 유창해진다!",
+      "en": "Your Chinese is getting so fluent!"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "谢谢",
+         "p": "xièxie"
+        },
+        {
+         "t": "！",
+         "p": ""
+        },
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "每天",
+         "p": "měitiān"
+        },
+        {
+         "t": "都",
+         "p": "dōu"
+        },
+        {
+         "t": "和",
+         "p": "hé"
+        },
+        {
+         "t": "中国",
+         "p": "Zhōngguó"
+        },
+        {
+         "t": "朋友",
+         "p": "péngyou"
+        },
+        {
+         "t": "交流",
+         "p": "jiāoliú"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "谢谢！我每天都和中国朋友交流。",
+       "pinyin": "Xièxie! wǒ měitiān dōu hé Zhōngguó péngyou jiāoliú.",
+       "meaning": {
+        "ko": "고마워! 매일 중국 친구랑 이야기해.",
+        "en": "Thanks! I talk with Chinese friends every day."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "把",
+         "p": "bǎ"
+        },
+        {
+         "t": "包",
+         "p": "bāo"
+        },
+        {
+         "t": "落",
+         "p": "là"
+        },
+        {
+         "t": "在",
+         "p": "zài"
+        },
+        {
+         "t": "出租车",
+         "p": "chūzūchē"
+        },
+        {
+         "t": "上",
+         "p": "shang"
+        },
+        {
+         "t": "了",
+         "p": "le"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我把包落在出租车上了。",
+       "pinyin": "Wǒ bǎ bāo là zài chūzūchē shang le.",
+       "meaning": {
+        "ko": "가방을 택시에 두고 내렸어.",
+        "en": "I left my bag in a taxi."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "母语",
+       "p": "mǔyǔ"
+      },
+      {
+       "t": "是",
+       "p": "shì"
+      },
+      {
+       "t": "什么",
+       "p": "shénme"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "你的母语是什么？",
+     "pinyin": "Nǐ de mǔyǔ shì shénme?",
+     "meaning": {
+      "ko": "네 모국어는 뭐야?",
+      "en": "What's your mother tongue?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "是",
+         "p": "shì"
+        },
+        {
+         "t": "韩语",
+         "p": "Hányǔ"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "不过",
+         "p": "búguò"
+        },
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "也",
+         "p": "yě"
+        },
+        {
+         "t": "会",
+         "p": "huì"
+        },
+        {
+         "t": "说",
+         "p": "shuō"
+        },
+        {
+         "t": "一点儿",
+         "p": "yìdiǎnr"
+        },
+        {
+         "t": "英语",
+         "p": "Yīngyǔ"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "是韩语，不过我也会说一点儿英语。",
+       "pinyin": "Shì Hányǔ, búguò wǒ yě huì shuō yìdiǎnr Yīngyǔ.",
+       "meaning": {
+        "ko": "한국어야, 그런데 영어도 조금 해.",
+        "en": "Korean — but I speak a little English too."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "这",
+         "p": "zhè"
+        },
+        {
+         "t": "张",
+         "p": "zhāng"
+        },
+        {
+         "t": "照片",
+         "p": "zhàopiàn"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "模糊",
+         "p": "móhu"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "这张照片很模糊。",
+       "pinyin": "Zhè zhāng zhàopiàn hěn móhu.",
+       "meaning": {
+        "ko": "이 사진 흐릿해.",
+        "en": "This photo's blurry."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d86d2": {
+   "id": "zh-d86d2",
+   "title": {
+    "ko": "성조가 어려워요",
+    "en": "Tones are hard"
+   },
+   "steps": [
+    {
+     "speaker": "老师",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "再",
+       "p": "zài"
+      },
+      {
+       "t": "说",
+       "p": "shuō"
+      },
+      {
+       "t": "一",
+       "p": "yí"
+      },
+      {
+       "t": "次",
+       "p": "cì"
+      },
+      {
+       "t": "，",
+       "p": ""
+      },
+      {
+       "t": "声调",
+       "p": "shēngdiào"
+      },
+      {
+       "t": "不",
+       "p": "bú"
+      },
+      {
+       "t": "太",
+       "p": "tài"
+      },
+      {
+       "t": "准",
+       "p": "zhǔn"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "hanzi": "你再说一次，声调不太准。",
+     "pinyin": "Nǐ zài shuō yí cì, shēngdiào bú tài zhǔn.",
+     "meaning": {
+      "ko": "한 번 더 말해 보세요, 성조가 좀 부정확해요.",
+      "en": "Say it again — the tone's a bit off."
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "好",
+         "p": "hǎo"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "是",
+         "p": "shì"
+        },
+        {
+         "t": "第",
+         "p": "dì"
+        },
+        {
+         "t": "三",
+         "p": "sān"
+        },
+        {
+         "t": "声",
+         "p": "shēng"
+        },
+        {
+         "t": "吗",
+         "p": "ma"
+        },
+        {
+         "t": "？",
+         "p": ""
+        }
+       ],
+       "hanzi": "好的，是第三声吗？",
+       "pinyin": "Hǎo de, shì dì sān shēng ma?",
+       "meaning": {
+        "ko": "네, 3성인가요?",
+        "en": "OK — is it the third tone?"
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "想",
+         "p": "xiǎng"
+        },
+        {
+         "t": "续住",
+         "p": "xùzhù"
+        },
+        {
+         "t": "一",
+         "p": "yí"
+        },
+        {
+         "t": "个",
+         "p": "ge"
+        },
+        {
+         "t": "晚上",
+         "p": "wǎnshang"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我想续住一个晚上。",
+       "pinyin": "Wǒ xiǎng xùzhù yí ge wǎnshang.",
+       "meaning": {
+        "ko": "하룻밤 더 묵고 싶어요.",
+        "en": "I'd like to stay one more night."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "老师",
+     "tokens": [
+      {
+       "t": "对",
+       "p": "duì"
+      },
+      {
+       "t": "，",
+       "p": ""
+      },
+      {
+       "t": "现在",
+       "p": "xiànzài"
+      },
+      {
+       "t": "很",
+       "p": "hěn"
+      },
+      {
+       "t": "标准",
+       "p": "biāozhǔn"
+      },
+      {
+       "t": "了",
+       "p": "le"
+      },
+      {
+       "t": "！",
+       "p": ""
+      }
+     ],
+     "hanzi": "对，现在很标准了！",
+     "pinyin": "Duì, xiànzài hěn biāozhǔn le!",
+     "meaning": {
+      "ko": "맞아요, 이제 아주 표준적이에요!",
+      "en": "Right — now it's perfect!"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "太",
+         "p": "tài"
+        },
+        {
+         "t": "好",
+         "p": "hǎo"
+        },
+        {
+         "t": "了",
+         "p": "le"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "回家",
+         "p": "huíjiā"
+        },
+        {
+         "t": "再",
+         "p": "zài"
+        },
+        {
+         "t": "多",
+         "p": "duō"
+        },
+        {
+         "t": "练习",
+         "p": "liànxí"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "太好了，我回家再多练习。",
+       "pinyin": "Tài hǎo le, wǒ huíjiā zài duō liànxí.",
+       "meaning": {
+        "ko": "잘됐다, 집에 가서 더 연습할게요.",
+        "en": "Great — I'll practise more at home."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "请",
+         "p": "qǐng"
+        },
+        {
+         "t": "帮",
+         "p": "bāng"
+        },
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "叫车",
+         "p": "jiàochē"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "请帮我叫车。",
+       "pinyin": "Qǐng bāng wǒ jiàochē.",
+       "meaning": {
+        "ko": "차 좀 불러 주세요.",
+        "en": "Please call me a car."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d86d3": {
+   "id": "zh-d86d3",
+   "title": {
+    "ko": "단어가 안 외워져",
+    "en": "Words won't stick"
+   },
+   "steps": [
+    {
+     "speaker": "同学",
+     "tokens": [
+      {
+       "t": "生词",
+       "p": "shēngcí"
+      },
+      {
+       "t": "太",
+       "p": "tài"
+      },
+      {
+       "t": "多",
+       "p": "duō"
+      },
+      {
+       "t": "了",
+       "p": "le"
+      },
+      {
+       "t": "，",
+       "p": ""
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "背",
+       "p": "bèi"
+      },
+      {
+       "t": "了",
+       "p": "le"
+      },
+      {
+       "t": "还是",
+       "p": "háishi"
+      },
+      {
+       "t": "记",
+       "p": "jì"
+      },
+      {
+       "t": "不",
+       "p": "bu"
+      },
+      {
+       "t": "住",
+       "p": "zhù"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "hanzi": "生词太多了，我背了还是记不住。",
+     "pinyin": "Shēngcí tài duō le, wǒ bèi le háishi jì bu zhù.",
+     "meaning": {
+      "ko": "새 단어가 너무 많아, 외워도 기억이 안 나.",
+      "en": "Too many new words — I memorise them and still forget."
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "用",
+         "p": "yòng"
+        },
+        {
+         "t": "句子",
+         "p": "jùzi"
+        },
+        {
+         "t": "记",
+         "p": "jì"
+        },
+        {
+         "t": "单词",
+         "p": "dāncí"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "更",
+         "p": "gèng"
+        },
+        {
+         "t": "容易",
+         "p": "róngyì"
+        },
+        {
+         "t": "记住",
+         "p": "jìzhù"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "用句子记单词，更容易记住。",
+       "pinyin": "Yòng jùzi jì dāncí, gèng róngyì jìzhù.",
+       "meaning": {
+        "ko": "문장으로 단어를 외우면 더 잘 기억돼.",
+        "en": "Learn words in sentences — they stick better."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "早上",
+         "p": "zǎoshang"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "光线",
+         "p": "guāngxiàn"
+        },
+        {
+         "t": "最",
+         "p": "zuì"
+        },
+        {
+         "t": "好",
+         "p": "hǎo"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "早上的光线最好。",
+       "pinyin": "Zǎoshang de guāngxiàn zuì hǎo.",
+       "meaning": {
+        "ko": "아침 빛이 제일 좋아.",
+        "en": "Morning light is best."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "同学",
+     "tokens": [
+      {
+       "t": "每天",
+       "p": "měitiān"
+      },
+      {
+       "t": "背",
+       "p": "bèi"
+      },
+      {
+       "t": "多少",
+       "p": "duōshao"
+      },
+      {
+       "t": "个",
+       "p": "ge"
+      },
+      {
+       "t": "好",
+       "p": "hǎo"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "每天背多少个好？",
+     "pinyin": "Měitiān bèi duōshao ge hǎo?",
+     "meaning": {
+      "ko": "매일 몇 개씩 외우는 게 좋아?",
+      "en": "How many a day is good?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "二十",
+         "p": "èrshí"
+        },
+        {
+         "t": "个",
+         "p": "ge"
+        },
+        {
+         "t": "就",
+         "p": "jiù"
+        },
+        {
+         "t": "够",
+         "p": "gòu"
+        },
+        {
+         "t": "了",
+         "p": "le"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "重要",
+         "p": "zhòngyào"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "是",
+         "p": "shì"
+        },
+        {
+         "t": "复习",
+         "p": "fùxí"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "二十个就够了，重要的是复习。",
+       "pinyin": "Èrshí ge jiù gòu le, zhòngyào de shì fùxí.",
+       "meaning": {
+        "ko": "20개면 충분해, 중요한 건 복습이야.",
+        "en": "Twenty is enough — reviewing is what matters."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "钱包",
+         "p": "qiánbāo"
+        },
+        {
+         "t": "找到",
+         "p": "zhǎodào"
+        },
+        {
+         "t": "了",
+         "p": "le"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我的钱包找到了。",
+       "pinyin": "Wǒ de qiánbāo zhǎodào le.",
+       "meaning": {
+        "ko": "내 지갑 찾았어.",
+        "en": "I found my wallet."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d86d4": {
+   "id": "zh-d86d4",
+   "title": {
+    "ko": "말하는 게 무서워요",
+    "en": "Scared to speak"
+   },
+   "steps": [
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "为什么",
+       "p": "wèishénme"
+      },
+      {
+       "t": "不",
+       "p": "bù"
+      },
+      {
+       "t": "说",
+       "p": "shuō"
+      },
+      {
+       "t": "中文",
+       "p": "Zhōngwén"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "你为什么不说中文？",
+     "pinyin": "Nǐ wèishénme bù shuō Zhōngwén?",
+     "meaning": {
+      "ko": "왜 중국어로 말 안 해?",
+      "en": "Why don't you speak Chinese?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "害怕",
+         "p": "hàipà"
+        },
+        {
+         "t": "犯错",
+         "p": "fàncuò"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "敢",
+         "p": "gǎn"
+        },
+        {
+         "t": "开口",
+         "p": "kāikǒu"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我害怕犯错，不敢开口。",
+       "pinyin": "Wǒ hàipà fàncuò, bù gǎn kāikǒu.",
+       "meaning": {
+        "ko": "실수할까 봐 무서워서 말을 못 꺼내겠어.",
+        "en": "I'm afraid of mistakes, so I don't dare speak."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "加",
+         "p": "jiā"
+        },
+        {
+         "t": "一",
+         "p": "yí"
+        },
+        {
+         "t": "个",
+         "p": "ge"
+        },
+        {
+         "t": "滤镜",
+         "p": "lǜjìng"
+        },
+        {
+         "t": "更",
+         "p": "gèng"
+        },
+        {
+         "t": "好看",
+         "p": "hǎokàn"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "加一个滤镜更好看。",
+       "pinyin": "Jiā yí ge lǜjìng gèng hǎokàn.",
+       "meaning": {
+        "ko": "필터 넣으면 더 예뻐.",
+        "en": "A filter makes it nicer."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "勇敢",
+       "p": "yǒnggǎn"
+      },
+      {
+       "t": "一点儿",
+       "p": "yìdiǎnr"
+      },
+      {
+       "t": "，",
+       "p": ""
+      },
+      {
+       "t": "越",
+       "p": "yuè"
+      },
+      {
+       "t": "说",
+       "p": "shuō"
+      },
+      {
+       "t": "越",
+       "p": "yuè"
+      },
+      {
+       "t": "好",
+       "p": "hǎo"
+      },
+      {
+       "t": "！",
+       "p": ""
+      }
+     ],
+     "hanzi": "勇敢一点儿，越说越好！",
+     "pinyin": "Yǒnggǎn yìdiǎnr, yuè shuō yuè hǎo!",
+     "meaning": {
+      "ko": "용기 좀 내, 말할수록 늘어!",
+      "en": "Be brave — the more you speak, the better!"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "好",
+         "p": "hǎo"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "那",
+         "p": "nà"
+        },
+        {
+         "t": "我们",
+         "p": "wǒmen"
+        },
+        {
+         "t": "现在",
+         "p": "xiànzài"
+        },
+        {
+         "t": "用",
+         "p": "yòng"
+        },
+        {
+         "t": "中文",
+         "p": "Zhōngwén"
+        },
+        {
+         "t": "聊天",
+         "p": "liáotiān"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "好，那我们现在用中文聊天。",
+       "pinyin": "Hǎo, nà wǒmen xiànzài yòng Zhōngwén liáotiān.",
+       "meaning": {
+        "ko": "좋아, 그럼 지금부터 중국어로 이야기하자.",
+        "en": "OK — let's chat in Chinese now."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "博物馆",
+         "p": "bówùguǎn"
+        },
+        {
+         "t": "里",
+         "p": "lǐ"
+        },
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "能",
+         "p": "néng"
+        },
+        {
+         "t": "录像",
+         "p": "lùxiàng"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "博物馆里不能录像。",
+       "pinyin": "Bówùguǎn lǐ bù néng lùxiàng.",
+       "meaning": {
+        "ko": "박물관에서는 촬영하면 안 돼.",
+        "en": "No filming in the museum."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d86d5": {
+   "id": "zh-d86d5",
+   "title": {
+    "ko": "좋은 공부법 있어?",
+    "en": "Any good method?"
+   },
+   "steps": [
+    {
+     "speaker": "同事",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "学",
+       "p": "xué"
+      },
+      {
+       "t": "中文",
+       "p": "Zhōngwén"
+      },
+      {
+       "t": "有",
+       "p": "yǒu"
+      },
+      {
+       "t": "什么",
+       "p": "shénme"
+      },
+      {
+       "t": "好",
+       "p": "hǎo"
+      },
+      {
+       "t": "方法",
+       "p": "fāngfǎ"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "你学中文有什么好方法？",
+     "pinyin": "Nǐ xué Zhōngwén yǒu shénme hǎo fāngfǎ?",
+     "meaning": {
+      "ko": "중국어 공부하는 좋은 방법 있어?",
+      "en": "Any good way to learn Chinese?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "每天",
+         "p": "měitiān"
+        },
+        {
+         "t": "听",
+         "p": "tīng"
+        },
+        {
+         "t": "中文",
+         "p": "Zhōngwén"
+        },
+        {
+         "t": "歌",
+         "p": "gē"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "听力",
+         "p": "tīnglì"
+        },
+        {
+         "t": "进步",
+         "p": "jìnbù"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "快",
+         "p": "kuài"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我每天听中文歌，听力进步很快。",
+       "pinyin": "Wǒ měitiān tīng Zhōngwén gē, tīnglì jìnbù hěn kuài.",
+       "meaning": {
+        "ko": "매일 중국 노래를 들어, 듣기가 빨리 늘어.",
+        "en": "I listen to Chinese songs daily — my listening's improved fast."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "钱包",
+         "p": "qiánbāo"
+        },
+        {
+         "t": "被",
+         "p": "bèi"
+        },
+        {
+         "t": "小偷",
+         "p": "xiǎotōu"
+        },
+        {
+         "t": "偷",
+         "p": "tōu"
+        },
+        {
+         "t": "了",
+         "p": "le"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "钱包被小偷偷了。",
+       "pinyin": "Qiánbāo bèi xiǎotōu tōu le.",
+       "meaning": {
+        "ko": "지갑을 도둑맞았어.",
+        "en": "A thief stole the wallet."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "同事",
+     "tokens": [
+      {
+       "t": "写作",
+       "p": "xiězuò"
+      },
+      {
+       "t": "怎么",
+       "p": "zěnme"
+      },
+      {
+       "t": "练习",
+       "p": "liànxí"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "写作怎么练习？",
+     "pinyin": "Xiězuò zěnme liànxí?",
+     "meaning": {
+      "ko": "작문은 어떻게 연습해?",
+      "en": "How do you practise writing?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "用",
+         "p": "yòng"
+        },
+        {
+         "t": "中文",
+         "p": "Zhōngwén"
+        },
+        {
+         "t": "写",
+         "p": "xiě"
+        },
+        {
+         "t": "日记",
+         "p": "rìjì"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "每天",
+         "p": "měitiān"
+        },
+        {
+         "t": "写",
+         "p": "xiě"
+        },
+        {
+         "t": "几",
+         "p": "jǐ"
+        },
+        {
+         "t": "句",
+         "p": "jù"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "用中文写日记，每天写几句。",
+       "pinyin": "Yòng Zhōngwén xiě rìjì, měitiān xiě jǐ jù.",
+       "meaning": {
+        "ko": "중국어로 일기를 써, 매일 몇 문장씩.",
+        "en": "I keep a diary in Chinese — a few lines a day."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "这个",
+         "p": "zhège"
+        },
+        {
+         "t": "相机",
+         "p": "xiàngjī"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "镜头",
+         "p": "jìngtóu"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "贵",
+         "p": "guì"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "这个相机的镜头很贵。",
+       "pinyin": "Zhège xiàngjī de jìngtóu hěn guì.",
+       "meaning": {
+        "ko": "이 카메라 렌즈 비싸.",
+        "en": "This camera lens is pricey."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "days": [
+  {
+   "week": 86,
+   "day": 1,
+   "id": "zh-w86d1",
+   "theme": {
+    "ko": "외국어 공부법",
+    "en": "How to learn a language"
+   },
+   "newWords": [
+    "zh-w86d1-1",
+    "zh-w86d1-2",
+    "zh-w86d1-3",
+    "zh-w86d1-4"
+   ],
+   "sentences": [
+    "zh-s86d1-1",
+    "zh-s86d1-2",
+    "zh-s86d1-3",
+    "zh-s86d1-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q12061",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w86d1-1"
+     },
+     "audio": "外国人",
+     "options": [
+      {
+       "meaning": {
+        "ko": "표현하다",
+        "en": "express"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "외국인",
+        "en": "foreigner"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "입을 열다, 말을 꺼내다",
+        "en": "open one's mouth, speak up"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "정확하다",
+        "en": "accurate"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q12062",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w86d1-2"
+     },
+     "audio": "母语",
+     "options": [
+      {
+       "meaning": {
+        "ko": "기억해 두다",
+        "en": "remember"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "모국어",
+        "en": "mother tongue"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "입을 열다, 말을 꺼내다",
+        "en": "open one's mouth, speak up"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "새 단어",
+        "en": "new word"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q12063",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w86d1-3"
+     },
+     "audio": "交流",
+     "options": [
+      {
+       "meaning": {
+        "ko": "작문, 글쓰기",
+        "en": "writing"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "교류하다, 소통하다",
+        "en": "communicate"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "모국어",
+        "en": "mother tongue"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "입을 열다, 말을 꺼내다",
+        "en": "open one's mouth, speak up"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q12064",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w86d1-4"
+     },
+     "audio": "流利",
+     "options": [
+      {
+       "meaning": {
+        "ko": "성조",
+        "en": "tone"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "유창하다",
+        "en": "fluent"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "듣기 능력",
+        "en": "listening"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "발음",
+        "en": "pronunciation"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q12065",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "외국인",
+       "en": "foreigner"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w86d4-4",
+       "hanzi": "犯错",
+       "pinyin": "fàncuò"
+      },
+      {
+       "word": "zh-w86d1-1",
+       "hanzi": "外国人",
+       "pinyin": "wàiguórén"
+      },
+      {
+       "word": "zh-w86d4-3",
+       "hanzi": "勇敢",
+       "pinyin": "yǒnggǎn"
+      },
+      {
+       "word": "zh-w86d3-3",
+       "hanzi": "背",
+       "pinyin": "bèi"
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q12066",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "교류하다, 소통하다",
+       "en": "communicate"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w86d2-3",
+       "hanzi": "准",
+       "pinyin": "zhǔn"
+      },
+      {
+       "word": "zh-w86d3-1",
+       "hanzi": "单词",
+       "pinyin": "dāncí"
+      },
+      {
+       "word": "zh-w86d4-2",
+       "hanzi": "开口",
+       "pinyin": "kāikǒu"
+      },
+      {
+       "word": "zh-w86d1-3",
+       "hanzi": "交流",
+       "pinyin": "jiāoliú"
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q12067",
+     "type": "pick_tone",
+     "audio": "母",
+     "show": {
+      "hanzi": "母"
+     },
+     "syllable": "mǔ",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q12068",
+     "type": "pick_tone",
+     "audio": "流",
+     "show": {
+      "hanzi": "流"
+     },
+     "syllable": "liú",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q12069",
+     "type": "pinyin_dictation",
+     "audio": "外国人",
+     "blocks": [
+      "gǎn",
+      "rén",
+      "guó",
+      "wài"
+     ],
+     "answer": [
+      "wài",
+      "guó",
+      "rén"
+     ],
+     "reveal": {
+      "hanzi": "外国人",
+      "pinyin": "wàiguórén"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q12070",
+     "type": "pinyin_dictation",
+     "audio": "流利",
+     "blocks": [
+      "lì",
+      "liú",
+      "jiāo"
+     ],
+     "answer": [
+      "liú",
+      "lì"
+     ],
+     "reveal": {
+      "hanzi": "流利",
+      "pinyin": "liúlì"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q12071",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "많은 외국인이 중국어를 배우고 있어요.",
+       "en": "Lots of foreigners are learning Chinese."
+      }
+     },
+     "blocks": [
+      {
+       "t": "学",
+       "p": "xué"
+      },
+      {
+       "t": "外国人",
+       "p": "wàiguórén"
+      },
+      {
+       "t": "在",
+       "p": "zài"
+      },
+      {
+       "t": "多",
+       "p": "duō"
+      },
+      {
+       "t": "很",
+       "p": "hěn"
+      },
+      {
+       "t": "中文",
+       "p": "Zhōngwén"
+      }
+     ],
+     "answer": [
+      "很",
+      "多",
+      "外国人",
+      "在",
+      "学",
+      "中文"
+     ],
+     "sentence": "zh-s86d1-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q12072",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "제 모국어는 한국어예요.",
+       "en": "My mother tongue is Korean."
+      }
+     },
+     "blocks": [
+      {
+       "t": "韩语",
+       "p": "Hányǔ"
+      },
+      {
+       "t": "是",
+       "p": "shì"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "母语",
+       "p": "mǔyǔ"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      }
+     ],
+     "answer": [
+      "我",
+      "的",
+      "母语",
+      "是",
+      "韩语"
+     ],
+     "sentence": "zh-s86d1-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q12073",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "很",
+       "p": "hěn"
+      },
+      {
+       "t": "多",
+       "p": "duō"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "在",
+       "p": "zài"
+      },
+      {
+       "t": "学",
+       "p": "xué"
+      },
+      {
+       "t": "中文",
+       "p": "Zhōngwén"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "많은 외국인이 중국어를 배우고 있어요.",
+      "en": "Lots of foreigners are learning Chinese."
+     },
+     "options": [
+      {
+       "word": "zh-w86d1-1",
+       "hanzi": "外国人",
+       "pinyin": "wàiguórén"
+      },
+      {
+       "word": "zh-w86d1-3",
+       "hanzi": "交流",
+       "pinyin": "jiāoliú"
+      },
+      {
+       "word": "zh-w86d1-2",
+       "hanzi": "母语",
+       "pinyin": "mǔyǔ"
+      },
+      {
+       "word": "zh-w86d1-4",
+       "hanzi": "流利",
+       "pinyin": "liúlì"
+      }
+     ],
+     "answer": 0,
+     "sentence": "zh-s86d1-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q12074",
+     "type": "listen_true_false",
+     "audio": "很多外国人在学中文。",
+     "sentence": "zh-s86d1-1",
+     "statement": {
+      "ko": "많은 외국인이 중국어를 배우고 있어요.",
+      "en": "Lots of foreigners are learning Chinese."
+     },
+     "answer": true,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s86d1-1",
+     "zh-s86d1-2",
+     "zh-s86d1-3",
+     "zh-s86d1-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w85d5-1",
+        "zh-w85d5-2",
+        "zh-w85d5-3",
+        "zh-w85d5-4"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w86d1-1",
+        "zh-w86d1-2",
+        "zh-w86d1-3",
+        "zh-w86d1-4"
+       ],
+       "quizzes": [
+        "zh-q12061",
+        "zh-q12062",
+        "zh-q12063",
+        "zh-q12064",
+        "zh-q12065",
+        "zh-q12066"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q12067",
+        "zh-q12068",
+        "zh-q12069",
+        "zh-q12070",
+        "zh-q12074"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q12071",
+        "zh-q12072"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q12073"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d86d1",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w85d5-1",
+        "zh-w85d5-2",
+        "zh-w85d5-3",
+        "zh-w85d5-4"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w86d1-1",
+        "zh-w86d1-2",
+        "zh-w86d1-3",
+        "zh-w86d1-4"
+       ],
+       "sentences": [
+        "zh-s86d1-1",
+        "zh-s86d1-2",
+        "zh-s86d1-3",
+        "zh-s86d1-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q12067",
+        "zh-q12068",
+        "zh-q12069",
+        "zh-q12070",
+        "zh-q12074"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q12071",
+        "zh-q12072"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q12073"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d86d1",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 86,
+   "day": 2,
+   "id": "zh-w86d2",
+   "theme": {
+    "ko": "발음과 성조",
+    "en": "Pronunciation and tones"
+   },
+   "newWords": [
+    "zh-w86d2-1",
+    "zh-w86d2-2",
+    "zh-w86d2-3",
+    "zh-w86d2-4"
+   ],
+   "sentences": [
+    "zh-s86d2-1",
+    "zh-s86d2-2",
+    "zh-s86d2-3",
+    "zh-s86d2-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q12081",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w86d2-1"
+     },
+     "audio": "发音",
+     "options": [
+      {
+       "meaning": {
+        "ko": "모국어",
+        "en": "mother tongue"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "발음",
+        "en": "pronunciation"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "외우다",
+        "en": "memorise"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "입을 열다, 말을 꺼내다",
+        "en": "open one's mouth, speak up"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q12082",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w86d2-2"
+     },
+     "audio": "声调",
+     "options": [
+      {
+       "meaning": {
+        "ko": "용감하다",
+        "en": "brave"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "입을 열다, 말을 꺼내다",
+        "en": "open one's mouth, speak up"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "단어",
+        "en": "word"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "성조",
+        "en": "tone"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q12083",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w86d2-3"
+     },
+     "audio": "准",
+     "options": [
+      {
+       "meaning": {
+        "ko": "성조",
+        "en": "tone"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "정확하다",
+        "en": "accurate"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "교류하다, 소통하다",
+        "en": "communicate"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "단어",
+        "en": "word"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q12084",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w86d2-4"
+     },
+     "audio": "标准",
+     "options": [
+      {
+       "meaning": {
+        "ko": "표준적이다",
+        "en": "standard"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "유창하다",
+        "en": "fluent"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "용감하다",
+        "en": "brave"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "모국어",
+        "en": "mother tongue"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q12085",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "발음",
+       "en": "pronunciation"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w86d2-3",
+       "hanzi": "准",
+       "pinyin": "zhǔn"
+      },
+      {
+       "word": "zh-w86d5-1",
+       "hanzi": "方法",
+       "pinyin": "fāngfǎ"
+      },
+      {
+       "word": "zh-w86d5-2",
+       "hanzi": "听力",
+       "pinyin": "tīnglì"
+      },
+      {
+       "word": "zh-w86d2-1",
+       "hanzi": "发音",
+       "pinyin": "fāyīn"
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q12086",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "정확하다",
+       "en": "accurate"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w86d2-4",
+       "hanzi": "标准",
+       "pinyin": "biāozhǔn"
+      },
+      {
+       "word": "zh-w86d2-3",
+       "hanzi": "准",
+       "pinyin": "zhǔn"
+      },
+      {
+       "word": "zh-w86d4-2",
+       "hanzi": "开口",
+       "pinyin": "kāikǒu"
+      },
+      {
+       "word": "zh-w86d2-1",
+       "hanzi": "发音",
+       "pinyin": "fāyīn"
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q12087",
+     "type": "pick_tone",
+     "audio": "声",
+     "show": {
+      "hanzi": "声"
+     },
+     "syllable": "shēng",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q12088",
+     "type": "pick_tone",
+     "audio": "标",
+     "show": {
+      "hanzi": "标"
+     },
+     "syllable": "biāo",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q12089",
+     "type": "pinyin_dictation",
+     "audio": "发音",
+     "blocks": [
+      "dān",
+      "fā",
+      "yīn"
+     ],
+     "answer": [
+      "fā",
+      "yīn"
+     ],
+     "reveal": {
+      "hanzi": "发音",
+      "pinyin": "fāyīn"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q12090",
+     "type": "pinyin_dictation",
+     "audio": "标准",
+     "blocks": [
+      "gǎn",
+      "biāo",
+      "zhǔn"
+     ],
+     "answer": [
+      "biāo",
+      "zhǔn"
+     ],
+     "reveal": {
+      "hanzi": "标准",
+      "pinyin": "biāozhǔn"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q12091",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "중국어 발음 어려워요?",
+       "en": "Is Chinese pronunciation hard?"
+      }
+     },
+     "blocks": [
+      {
+       "t": "难",
+       "p": "nán"
+      },
+      {
+       "t": "发音",
+       "p": "fāyīn"
+      },
+      {
+       "t": "难",
+       "p": "nán"
+      },
+      {
+       "t": "中文",
+       "p": "Zhōngwén"
+      },
+      {
+       "t": "不",
+       "p": "bu"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      }
+     ],
+     "answer": [
+      "中文",
+      "的",
+      "发音",
+      "难",
+      "不",
+      "难"
+     ],
+     "sentence": "zh-s86d2-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q12092",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "중국어에는 성조가 네 개 있어요.",
+       "en": "Chinese has four tones."
+      }
+     },
+     "blocks": [
+      {
+       "t": "中文",
+       "p": "Zhōngwén"
+      },
+      {
+       "t": "个",
+       "p": "ge"
+      },
+      {
+       "t": "四",
+       "p": "sì"
+      },
+      {
+       "t": "有",
+       "p": "yǒu"
+      },
+      {
+       "t": "声调",
+       "p": "shēngdiào"
+      }
+     ],
+     "answer": [
+      "中文",
+      "有",
+      "四",
+      "个",
+      "声调"
+     ],
+     "sentence": "zh-s86d2-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q12093",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "中文",
+       "p": "Zhōngwén"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "难",
+       "p": "nán"
+      },
+      {
+       "t": "不",
+       "p": "bu"
+      },
+      {
+       "t": "难",
+       "p": "nán"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "중국어 발음 어려워요?",
+      "en": "Is Chinese pronunciation hard?"
+     },
+     "options": [
+      {
+       "word": "zh-w86d2-2",
+       "hanzi": "声调",
+       "pinyin": "shēngdiào"
+      },
+      {
+       "word": "zh-w86d2-4",
+       "hanzi": "标准",
+       "pinyin": "biāozhǔn"
+      },
+      {
+       "word": "zh-w86d2-1",
+       "hanzi": "发音",
+       "pinyin": "fāyīn"
+      },
+      {
+       "word": "zh-w86d2-3",
+       "hanzi": "准",
+       "pinyin": "zhǔn"
+      }
+     ],
+     "answer": 2,
+     "sentence": "zh-s86d2-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q12094",
+     "type": "listen_true_false",
+     "audio": "中文有四个声调。",
+     "sentence": "zh-s86d2-2",
+     "statement": {
+      "ko": "그녀는 발음이 표준적일 뿐만 아니라 말도 빨라요.",
+      "en": "Her pronunciation is standard and she speaks fast too."
+     },
+     "answer": false,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s86d1-1",
+     "zh-s86d1-2",
+     "zh-s86d1-3",
+     "zh-s86d1-4",
+     "zh-s86d2-1",
+     "zh-s86d2-2",
+     "zh-s86d2-3",
+     "zh-s86d2-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w86d1-1",
+        "zh-w86d1-2",
+        "zh-w86d1-3",
+        "zh-w86d1-4"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w86d2-1",
+        "zh-w86d2-2",
+        "zh-w86d2-3",
+        "zh-w86d2-4"
+       ],
+       "quizzes": [
+        "zh-q12081",
+        "zh-q12082",
+        "zh-q12083",
+        "zh-q12084",
+        "zh-q12085",
+        "zh-q12086"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q12087",
+        "zh-q12088",
+        "zh-q12089",
+        "zh-q12090",
+        "zh-q12094"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q12091",
+        "zh-q12092"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q12093"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d86d2",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w86d1-1",
+        "zh-w86d1-2",
+        "zh-w86d1-3",
+        "zh-w86d1-4"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w86d2-1",
+        "zh-w86d2-2",
+        "zh-w86d2-3",
+        "zh-w86d2-4"
+       ],
+       "sentences": [
+        "zh-s86d2-1",
+        "zh-s86d2-2",
+        "zh-s86d2-3",
+        "zh-s86d2-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q12087",
+        "zh-q12088",
+        "zh-q12089",
+        "zh-q12090",
+        "zh-q12094"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q12091",
+        "zh-q12092"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q12093"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d86d2",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 86,
+   "day": 3,
+   "id": "zh-w86d3",
+   "theme": {
+    "ko": "단어 외우기",
+    "en": "Memorising words"
+   },
+   "newWords": [
+    "zh-w86d3-1",
+    "zh-w86d3-2",
+    "zh-w86d3-3",
+    "zh-w86d3-4"
+   ],
+   "sentences": [
+    "zh-s86d3-1",
+    "zh-s86d3-2",
+    "zh-s86d3-3",
+    "zh-s86d3-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q12101",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w86d3-1"
+     },
+     "audio": "单词",
+     "options": [
+      {
+       "meaning": {
+        "ko": "외국인",
+        "en": "foreigner"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "발음",
+        "en": "pronunciation"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "입을 열다, 말을 꺼내다",
+        "en": "open one's mouth, speak up"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "단어",
+        "en": "word"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q12102",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w86d3-2"
+     },
+     "audio": "生词",
+     "options": [
+      {
+       "meaning": {
+        "ko": "작문, 글쓰기",
+        "en": "writing"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "새 단어",
+        "en": "new word"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "발음",
+        "en": "pronunciation"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "표현하다",
+        "en": "express"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q12103",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w86d3-3"
+     },
+     "audio": "背",
+     "options": [
+      {
+       "meaning": {
+        "ko": "표준적이다",
+        "en": "standard"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "외우다",
+        "en": "memorise"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "단어",
+        "en": "word"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "성조",
+        "en": "tone"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q12104",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w86d3-4"
+     },
+     "audio": "记住",
+     "options": [
+      {
+       "meaning": {
+        "ko": "교류하다, 소통하다",
+        "en": "communicate"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "기억해 두다",
+        "en": "remember"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "외국인",
+        "en": "foreigner"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "듣기 능력",
+        "en": "listening"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q12105",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "단어",
+       "en": "word"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w86d1-4",
+       "hanzi": "流利",
+       "pinyin": "liúlì"
+      },
+      {
+       "word": "zh-w86d3-1",
+       "hanzi": "单词",
+       "pinyin": "dāncí"
+      },
+      {
+       "word": "zh-w86d5-2",
+       "hanzi": "听力",
+       "pinyin": "tīnglì"
+      },
+      {
+       "word": "zh-w86d5-4",
+       "hanzi": "表达",
+       "pinyin": "biǎodá"
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q12106",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "외우다",
+       "en": "memorise"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w86d5-2",
+       "hanzi": "听力",
+       "pinyin": "tīnglì"
+      },
+      {
+       "word": "zh-w86d2-1",
+       "hanzi": "发音",
+       "pinyin": "fāyīn"
+      },
+      {
+       "word": "zh-w86d1-2",
+       "hanzi": "母语",
+       "pinyin": "mǔyǔ"
+      },
+      {
+       "word": "zh-w86d3-3",
+       "hanzi": "背",
+       "pinyin": "bèi"
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q12107",
+     "type": "pick_tone",
+     "audio": "生",
+     "show": {
+      "hanzi": "生"
+     },
+     "syllable": "shēng",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q12108",
+     "type": "pick_tone",
+     "audio": "记",
+     "show": {
+      "hanzi": "记"
+     },
+     "syllable": "jì",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 4,
+     "xp": 10
+    },
+    {
+     "id": "zh-q12109",
+     "type": "pinyin_dictation",
+     "audio": "单词",
+     "blocks": [
+      "jì",
+      "dān",
+      "cí"
+     ],
+     "answer": [
+      "dān",
+      "cí"
+     ],
+     "reveal": {
+      "hanzi": "单词",
+      "pinyin": "dāncí"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q12110",
+     "type": "pinyin_dictation",
+     "audio": "记住",
+     "blocks": [
+      "zhù",
+      "diào",
+      "jì"
+     ],
+     "answer": [
+      "jì",
+      "zhù"
+     ],
+     "reveal": {
+      "hanzi": "记住",
+      "pinyin": "jìzhù"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q12111",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "저는 매일 단어 20개를 배워요.",
+       "en": "I learn twenty words a day."
+      }
+     },
+     "blocks": [
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "学",
+       "p": "xué"
+      },
+      {
+       "t": "个",
+       "p": "ge"
+      },
+      {
+       "t": "每天",
+       "p": "měitiān"
+      },
+      {
+       "t": "单词",
+       "p": "dāncí"
+      },
+      {
+       "t": "二十",
+       "p": "èrshí"
+      }
+     ],
+     "answer": [
+      "我",
+      "每天",
+      "学",
+      "二十",
+      "个",
+      "单词"
+     ],
+     "sentence": "zh-s86d3-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q12112",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "이번 과에는 새 단어가 너무 많아요.",
+       "en": "This lesson has too many new words."
+      }
+     },
+     "blocks": [
+      {
+       "t": "课",
+       "p": "kè"
+      },
+      {
+       "t": "这",
+       "p": "zhè"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "多",
+       "p": "duō"
+      },
+      {
+       "t": "太",
+       "p": "tài"
+      },
+      {
+       "t": "生词",
+       "p": "shēngcí"
+      },
+      {
+       "t": "了",
+       "p": "le"
+      }
+     ],
+     "answer": [
+      "这",
+      "课",
+      "的",
+      "生词",
+      "太",
+      "多",
+      "了"
+     ],
+     "sentence": "zh-s86d3-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q12113",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "每天",
+       "p": "měitiān"
+      },
+      {
+       "t": "学",
+       "p": "xué"
+      },
+      {
+       "t": "二十",
+       "p": "èrshí"
+      },
+      {
+       "t": "个",
+       "p": "ge"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "저는 매일 단어 20개를 배워요.",
+      "en": "I learn twenty words a day."
+     },
+     "options": [
+      {
+       "word": "zh-w86d3-2",
+       "hanzi": "生词",
+       "pinyin": "shēngcí"
+      },
+      {
+       "word": "zh-w86d3-1",
+       "hanzi": "单词",
+       "pinyin": "dāncí"
+      },
+      {
+       "word": "zh-w86d3-3",
+       "hanzi": "背",
+       "pinyin": "bèi"
+      },
+      {
+       "word": "zh-w86d3-4",
+       "hanzi": "记住",
+       "pinyin": "jìzhù"
+      }
+     ],
+     "answer": 1,
+     "sentence": "zh-s86d3-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q12114",
+     "type": "listen_true_false",
+     "audio": "背了很多次，还是记不住。",
+     "sentence": "zh-s86d3-3",
+     "statement": {
+      "ko": "여러 번 외웠는데 아직도 기억이 안 나요.",
+      "en": "I've memorised it many times and still can't remember."
+     },
+     "answer": true,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s86d1-1",
+     "zh-s86d1-2",
+     "zh-s86d1-3",
+     "zh-s86d1-4",
+     "zh-s86d2-1",
+     "zh-s86d2-2",
+     "zh-s86d2-3",
+     "zh-s86d2-4",
+     "zh-s86d3-1",
+     "zh-s86d3-2",
+     "zh-s86d3-3",
+     "zh-s86d3-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w86d1-1",
+        "zh-w86d1-2",
+        "zh-w86d2-1",
+        "zh-w86d2-2"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w86d3-1",
+        "zh-w86d3-2",
+        "zh-w86d3-3",
+        "zh-w86d3-4"
+       ],
+       "quizzes": [
+        "zh-q12101",
+        "zh-q12102",
+        "zh-q12103",
+        "zh-q12104",
+        "zh-q12105",
+        "zh-q12106"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q12107",
+        "zh-q12108",
+        "zh-q12109",
+        "zh-q12110",
+        "zh-q12114"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q12111",
+        "zh-q12112"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q12113"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d86d3",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w86d1-1",
+        "zh-w86d1-2",
+        "zh-w86d2-1",
+        "zh-w86d2-2"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w86d3-1",
+        "zh-w86d3-2",
+        "zh-w86d3-3",
+        "zh-w86d3-4"
+       ],
+       "sentences": [
+        "zh-s86d3-1",
+        "zh-s86d3-2",
+        "zh-s86d3-3",
+        "zh-s86d3-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q12107",
+        "zh-q12108",
+        "zh-q12109",
+        "zh-q12110",
+        "zh-q12114"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q12111",
+        "zh-q12112"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q12113"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d86d3",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 86,
+   "day": 4,
+   "id": "zh-w86d4",
+   "theme": {
+    "ko": "용기 내서 말하기",
+    "en": "Daring to speak"
+   },
+   "newWords": [
+    "zh-w86d4-1",
+    "zh-w86d4-2",
+    "zh-w86d4-3",
+    "zh-w86d4-4"
+   ],
+   "sentences": [
+    "zh-s86d4-1",
+    "zh-s86d4-2",
+    "zh-s86d4-3",
+    "zh-s86d4-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q12121",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w86d4-1"
+     },
+     "audio": "口语",
+     "options": [
+      {
+       "meaning": {
+        "ko": "단어",
+        "en": "word"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "입을 열다, 말을 꺼내다",
+        "en": "open one's mouth, speak up"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "회화, 말하기",
+        "en": "spoken language"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "표준적이다",
+        "en": "standard"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q12122",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w86d4-2"
+     },
+     "audio": "开口",
+     "options": [
+      {
+       "meaning": {
+        "ko": "유창하다",
+        "en": "fluent"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "발음",
+        "en": "pronunciation"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "용감하다",
+        "en": "brave"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "입을 열다, 말을 꺼내다",
+        "en": "open one's mouth, speak up"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q12123",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w86d4-3"
+     },
+     "audio": "勇敢",
+     "options": [
+      {
+       "meaning": {
+        "ko": "성조",
+        "en": "tone"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "외국인",
+        "en": "foreigner"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "용감하다",
+        "en": "brave"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "단어",
+        "en": "word"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q12124",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w86d4-4"
+     },
+     "audio": "犯错",
+     "options": [
+      {
+       "meaning": {
+        "ko": "입을 열다, 말을 꺼내다",
+        "en": "open one's mouth, speak up"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "표준적이다",
+        "en": "standard"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "교류하다, 소통하다",
+        "en": "communicate"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "실수하다",
+        "en": "make a mistake"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q12125",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "회화, 말하기",
+       "en": "spoken language"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w86d5-4",
+       "hanzi": "表达",
+       "pinyin": "biǎodá"
+      },
+      {
+       "word": "zh-w86d4-1",
+       "hanzi": "口语",
+       "pinyin": "kǒuyǔ"
+      },
+      {
+       "word": "zh-w86d1-3",
+       "hanzi": "交流",
+       "pinyin": "jiāoliú"
+      },
+      {
+       "word": "zh-w86d3-3",
+       "hanzi": "背",
+       "pinyin": "bèi"
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q12126",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "용감하다",
+       "en": "brave"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w86d4-3",
+       "hanzi": "勇敢",
+       "pinyin": "yǒnggǎn"
+      },
+      {
+       "word": "zh-w86d1-3",
+       "hanzi": "交流",
+       "pinyin": "jiāoliú"
+      },
+      {
+       "word": "zh-w86d2-4",
+       "hanzi": "标准",
+       "pinyin": "biāozhǔn"
+      },
+      {
+       "word": "zh-w86d2-2",
+       "hanzi": "声调",
+       "pinyin": "shēngdiào"
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q12127",
+     "type": "pick_tone",
+     "audio": "开",
+     "show": {
+      "hanzi": "开"
+     },
+     "syllable": "kāi",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q12128",
+     "type": "pick_tone",
+     "audio": "犯",
+     "show": {
+      "hanzi": "犯"
+     },
+     "syllable": "fàn",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 4,
+     "xp": 10
+    },
+    {
+     "id": "zh-q12129",
+     "type": "pinyin_dictation",
+     "audio": "口语",
+     "blocks": [
+      "yǔ",
+      "fāng",
+      "kǒu"
+     ],
+     "answer": [
+      "kǒu",
+      "yǔ"
+     ],
+     "reveal": {
+      "hanzi": "口语",
+      "pinyin": "kǒuyǔ"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q12130",
+     "type": "pinyin_dictation",
+     "audio": "犯错",
+     "blocks": [
+      "wài",
+      "fàn",
+      "cuò"
+     ],
+     "answer": [
+      "fàn",
+      "cuò"
+     ],
+     "reveal": {
+      "hanzi": "犯错",
+      "pinyin": "fàncuò"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q12131",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "듣기는 괜찮은데 말하기가 약해요.",
+       "en": "My listening's OK but my speaking is weak."
+      }
+     },
+     "blocks": [
+      {
+       "t": "还",
+       "p": "hái"
+      },
+      {
+       "t": "可以",
+       "p": "kěyǐ"
+      },
+      {
+       "t": "不",
+       "p": "bù"
+      },
+      {
+       "t": "听力",
+       "p": "tīnglì"
+      },
+      {
+       "t": "好",
+       "p": "hǎo"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "口语",
+       "p": "kǒuyǔ"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      }
+     ],
+     "answer": [
+      "我",
+      "的",
+      "听力",
+      "还",
+      "可以",
+      "口语",
+      "不",
+      "好"
+     ],
+     "sentence": "zh-s86d4-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q12132",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "부끄러워서 말을 못 꺼내겠어요.",
+       "en": "I'm shy and don't dare speak."
+      }
+     },
+     "blocks": [
+      {
+       "t": "不",
+       "p": "bù"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "害羞",
+       "p": "hàixiū"
+      },
+      {
+       "t": "开口",
+       "p": "kāikǒu"
+      },
+      {
+       "t": "敢",
+       "p": "gǎn"
+      }
+     ],
+     "answer": [
+      "我",
+      "害羞",
+      "不",
+      "敢",
+      "开口"
+     ],
+     "sentence": "zh-s86d4-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q12133",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "听力",
+       "p": "tīnglì"
+      },
+      {
+       "t": "还",
+       "p": "hái"
+      },
+      {
+       "t": "可以",
+       "p": "kěyǐ"
+      },
+      {
+       "t": "，",
+       "p": ""
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "不",
+       "p": "bù"
+      },
+      {
+       "t": "好",
+       "p": "hǎo"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "듣기는 괜찮은데 말하기가 약해요.",
+      "en": "My listening's OK but my speaking is weak."
+     },
+     "options": [
+      {
+       "word": "zh-w86d4-3",
+       "hanzi": "勇敢",
+       "pinyin": "yǒnggǎn"
+      },
+      {
+       "word": "zh-w86d4-2",
+       "hanzi": "开口",
+       "pinyin": "kāikǒu"
+      },
+      {
+       "word": "zh-w86d4-1",
+       "hanzi": "口语",
+       "pinyin": "kǒuyǔ"
+      },
+      {
+       "word": "zh-w86d4-4",
+       "hanzi": "犯错",
+       "pinyin": "fàncuò"
+      }
+     ],
+     "answer": 2,
+     "sentence": "zh-s86d4-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q12134",
+     "type": "listen_true_false",
+     "audio": "我的听力还可以，口语不好。",
+     "sentence": "zh-s86d4-1",
+     "statement": {
+      "ko": "말할수록 늘어요, 많이 연습하면 돼요.",
+      "en": "The more you speak the better — just practise."
+     },
+     "answer": false,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s86d2-1",
+     "zh-s86d2-2",
+     "zh-s86d2-3",
+     "zh-s86d2-4",
+     "zh-s86d3-1",
+     "zh-s86d3-2",
+     "zh-s86d3-3",
+     "zh-s86d3-4",
+     "zh-s86d4-1",
+     "zh-s86d4-2",
+     "zh-s86d4-3",
+     "zh-s86d4-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w86d2-1",
+        "zh-w86d2-2",
+        "zh-w86d3-1",
+        "zh-w86d3-2"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w86d4-1",
+        "zh-w86d4-2",
+        "zh-w86d4-3",
+        "zh-w86d4-4"
+       ],
+       "quizzes": [
+        "zh-q12121",
+        "zh-q12122",
+        "zh-q12123",
+        "zh-q12124",
+        "zh-q12125",
+        "zh-q12126"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q12127",
+        "zh-q12128",
+        "zh-q12129",
+        "zh-q12130",
+        "zh-q12134"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q12131",
+        "zh-q12132"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q12133"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d86d4",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w86d2-1",
+        "zh-w86d2-2",
+        "zh-w86d3-1",
+        "zh-w86d3-2"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w86d4-1",
+        "zh-w86d4-2",
+        "zh-w86d4-3",
+        "zh-w86d4-4"
+       ],
+       "sentences": [
+        "zh-s86d4-1",
+        "zh-s86d4-2",
+        "zh-s86d4-3",
+        "zh-s86d4-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q12127",
+        "zh-q12128",
+        "zh-q12129",
+        "zh-q12130",
+        "zh-q12134"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q12131",
+        "zh-q12132"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q12133"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d86d4",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 86,
+   "day": 5,
+   "id": "zh-w86d5",
+   "theme": {
+    "ko": "나만의 공부법",
+    "en": "My study method"
+   },
+   "newWords": [
+    "zh-w86d5-1",
+    "zh-w86d5-2",
+    "zh-w86d5-3",
+    "zh-w86d5-4"
+   ],
+   "sentences": [
+    "zh-s86d5-1",
+    "zh-s86d5-2",
+    "zh-s86d5-3",
+    "zh-s86d5-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q12141",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w86d5-1"
+     },
+     "audio": "方法",
+     "options": [
+      {
+       "meaning": {
+        "ko": "표준적이다",
+        "en": "standard"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "회화, 말하기",
+        "en": "spoken language"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "방법",
+        "en": "method"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "성조",
+        "en": "tone"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q12142",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w86d5-2"
+     },
+     "audio": "听力",
+     "options": [
+      {
+       "meaning": {
+        "ko": "듣기 능력",
+        "en": "listening"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "방법",
+        "en": "method"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "실수하다",
+        "en": "make a mistake"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "용감하다",
+        "en": "brave"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q12143",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w86d5-3"
+     },
+     "audio": "写作",
+     "options": [
+      {
+       "meaning": {
+        "ko": "모국어",
+        "en": "mother tongue"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "작문, 글쓰기",
+        "en": "writing"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "발음",
+        "en": "pronunciation"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "유창하다",
+        "en": "fluent"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q12144",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w86d5-4"
+     },
+     "audio": "表达",
+     "options": [
+      {
+       "meaning": {
+        "ko": "실수하다",
+        "en": "make a mistake"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "회화, 말하기",
+        "en": "spoken language"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "용감하다",
+        "en": "brave"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "표현하다",
+        "en": "express"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q12145",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "방법",
+       "en": "method"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w86d5-1",
+       "hanzi": "方法",
+       "pinyin": "fāngfǎ"
+      },
+      {
+       "word": "zh-w86d3-1",
+       "hanzi": "单词",
+       "pinyin": "dāncí"
+      },
+      {
+       "word": "zh-w86d2-1",
+       "hanzi": "发音",
+       "pinyin": "fāyīn"
+      },
+      {
+       "word": "zh-w86d1-2",
+       "hanzi": "母语",
+       "pinyin": "mǔyǔ"
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q12146",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "작문, 글쓰기",
+       "en": "writing"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w86d5-3",
+       "hanzi": "写作",
+       "pinyin": "xiězuò"
+      },
+      {
+       "word": "zh-w86d5-2",
+       "hanzi": "听力",
+       "pinyin": "tīnglì"
+      },
+      {
+       "word": "zh-w86d2-4",
+       "hanzi": "标准",
+       "pinyin": "biāozhǔn"
+      },
+      {
+       "word": "zh-w86d1-1",
+       "hanzi": "外国人",
+       "pinyin": "wàiguórén"
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q12147",
+     "type": "pick_tone",
+     "audio": "听",
+     "show": {
+      "hanzi": "听"
+     },
+     "syllable": "tīng",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q12148",
+     "type": "pick_tone",
+     "audio": "表",
+     "show": {
+      "hanzi": "表"
+     },
+     "syllable": "biǎo",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q12149",
+     "type": "pinyin_dictation",
+     "audio": "方法",
+     "blocks": [
+      "fǎ",
+      "fā",
+      "fāng"
+     ],
+     "answer": [
+      "fāng",
+      "fǎ"
+     ],
+     "reveal": {
+      "hanzi": "方法",
+      "pinyin": "fāngfǎ"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q12150",
+     "type": "pinyin_dictation",
+     "audio": "表达",
+     "blocks": [
+      "dá",
+      "biǎo",
+      "jiāo"
+     ],
+     "answer": [
+      "biǎo",
+      "dá"
+     ],
+     "reveal": {
+      "hanzi": "表达",
+      "pinyin": "biǎodá"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q12151",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "중국어 공부하는 좋은 방법 있어요?",
+       "en": "Do you have a good way to learn Chinese?"
+      }
+     },
+     "blocks": [
+      {
+       "t": "学",
+       "p": "xué"
+      },
+      {
+       "t": "有",
+       "p": "yǒu"
+      },
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "方法",
+       "p": "fāngfǎ"
+      },
+      {
+       "t": "什么",
+       "p": "shénme"
+      },
+      {
+       "t": "好",
+       "p": "hǎo"
+      },
+      {
+       "t": "中文",
+       "p": "Zhōngwén"
+      }
+     ],
+     "answer": [
+      "你",
+      "学",
+      "中文",
+      "有",
+      "什么",
+      "好",
+      "方法"
+     ],
+     "sentence": "zh-s86d5-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q12152",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "매일 중국 노래를 들으니 듣기가 빨리 늘어요.",
+       "en": "Listening to Chinese songs daily improves listening fast."
+      }
+     },
+     "blocks": [
+      {
+       "t": "歌",
+       "p": "gē"
+      },
+      {
+       "t": "中文",
+       "p": "Zhōngwén"
+      },
+      {
+       "t": "很",
+       "p": "hěn"
+      },
+      {
+       "t": "听力",
+       "p": "tīnglì"
+      },
+      {
+       "t": "听",
+       "p": "tīng"
+      },
+      {
+       "t": "进步",
+       "p": "jìnbù"
+      },
+      {
+       "t": "快",
+       "p": "kuài"
+      },
+      {
+       "t": "每天",
+       "p": "měitiān"
+      }
+     ],
+     "answer": [
+      "每天",
+      "听",
+      "中文",
+      "歌",
+      "听力",
+      "进步",
+      "很",
+      "快"
+     ],
+     "sentence": "zh-s86d5-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q12153",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "学",
+       "p": "xué"
+      },
+      {
+       "t": "中文",
+       "p": "Zhōngwén"
+      },
+      {
+       "t": "有",
+       "p": "yǒu"
+      },
+      {
+       "t": "什么",
+       "p": "shénme"
+      },
+      {
+       "t": "好",
+       "p": "hǎo"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "중국어 공부하는 좋은 방법 있어요?",
+      "en": "Do you have a good way to learn Chinese?"
+     },
+     "options": [
+      {
+       "word": "zh-w86d5-2",
+       "hanzi": "听力",
+       "pinyin": "tīnglì"
+      },
+      {
+       "word": "zh-w86d5-4",
+       "hanzi": "表达",
+       "pinyin": "biǎodá"
+      },
+      {
+       "word": "zh-w86d5-3",
+       "hanzi": "写作",
+       "pinyin": "xiězuò"
+      },
+      {
+       "word": "zh-w86d5-1",
+       "hanzi": "方法",
+       "pinyin": "fāngfǎ"
+      }
+     ],
+     "answer": 3,
+     "sentence": "zh-s86d5-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q12154",
+     "type": "listen_true_false",
+     "audio": "每天听中文歌，听力进步很快。",
+     "sentence": "zh-s86d5-2",
+     "statement": {
+      "ko": "매일 중국 노래를 들으니 듣기가 빨리 늘어요.",
+      "en": "Listening to Chinese songs daily improves listening fast."
+     },
+     "answer": true,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s86d3-1",
+     "zh-s86d3-2",
+     "zh-s86d3-3",
+     "zh-s86d3-4",
+     "zh-s86d4-1",
+     "zh-s86d4-2",
+     "zh-s86d4-3",
+     "zh-s86d4-4",
+     "zh-s86d5-1",
+     "zh-s86d5-2",
+     "zh-s86d5-3",
+     "zh-s86d5-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w86d3-1",
+        "zh-w86d3-2",
+        "zh-w86d4-1",
+        "zh-w86d4-2"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w86d5-1",
+        "zh-w86d5-2",
+        "zh-w86d5-3",
+        "zh-w86d5-4"
+       ],
+       "quizzes": [
+        "zh-q12141",
+        "zh-q12142",
+        "zh-q12143",
+        "zh-q12144",
+        "zh-q12145",
+        "zh-q12146"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q12147",
+        "zh-q12148",
+        "zh-q12149",
+        "zh-q12150",
+        "zh-q12154"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q12151",
+        "zh-q12152"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q12153"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d86d5",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w86d3-1",
+        "zh-w86d3-2",
+        "zh-w86d4-1",
+        "zh-w86d4-2"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w86d5-1",
+        "zh-w86d5-2",
+        "zh-w86d5-3",
+        "zh-w86d5-4"
+       ],
+       "sentences": [
+        "zh-s86d5-1",
+        "zh-s86d5-2",
+        "zh-s86d5-3",
+        "zh-s86d5-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q12147",
+        "zh-q12148",
+        "zh-q12149",
+        "zh-q12150",
+        "zh-q12154"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q12151",
+        "zh-q12152"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q12153"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d86d5",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 86,
+   "day": 6,
+   "id": "zh-w86d6",
+   "theme": {
+    "ko": "모의고사와 공부법 대화",
+    "en": "Mock test and a study chat"
+   },
+   "newWords": [],
+   "sentences": [],
+   "quizzes": [
+    {
+     "id": "zh-q12161",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w86d3-3"
+     },
+     "audio": "背",
+     "options": [
+      {
+       "meaning": {
+        "ko": "외우다",
+        "en": "memorise"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "듣기 능력",
+        "en": "listening"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "교류하다, 소통하다",
+        "en": "communicate"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "입을 열다, 말을 꺼내다",
+        "en": "open one's mouth, speak up"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q12162",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w86d5-3"
+     },
+     "audio": "写作",
+     "options": [
+      {
+       "meaning": {
+        "ko": "작문, 글쓰기",
+        "en": "writing"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "새 단어",
+        "en": "new word"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "표현하다",
+        "en": "express"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "외우다",
+        "en": "memorise"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q12163",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "발음",
+       "en": "pronunciation"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w86d2-1",
+       "hanzi": "发音",
+       "pinyin": "fāyīn"
+      },
+      {
+       "word": "zh-w86d1-1",
+       "hanzi": "外国人",
+       "pinyin": "wàiguórén"
+      },
+      {
+       "word": "zh-w86d1-4",
+       "hanzi": "流利",
+       "pinyin": "liúlì"
+      },
+      {
+       "word": "zh-w86d4-1",
+       "hanzi": "口语",
+       "pinyin": "kǒuyǔ"
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q12164",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "표현하다",
+       "en": "express"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w86d4-1",
+       "hanzi": "口语",
+       "pinyin": "kǒuyǔ"
+      },
+      {
+       "word": "zh-w86d5-4",
+       "hanzi": "表达",
+       "pinyin": "biǎodá"
+      },
+      {
+       "word": "zh-w86d3-4",
+       "hanzi": "记住",
+       "pinyin": "jìzhù"
+      },
+      {
+       "word": "zh-w86d2-2",
+       "hanzi": "声调",
+       "pinyin": "shēngdiào"
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q12165",
+     "type": "listen_true_false",
+     "audio": "中文有四个声调。",
+     "sentence": "zh-s86d2-2",
+     "statement": {
+      "ko": "중국어에는 성조가 네 개 있어요.",
+      "en": "Chinese has four tones."
+     },
+     "answer": true,
+     "xp": 10
+    },
+    {
+     "id": "zh-q12166",
+     "type": "listen_true_false",
+     "audio": "很多外国人在学中文。",
+     "sentence": "zh-s86d1-1",
+     "statement": {
+      "ko": "저는 매일 단어 20개를 배워요.",
+      "en": "I learn twenty words a day."
+     },
+     "answer": false,
+     "xp": 10
+    },
+    {
+     "id": "zh-q12167",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "中文",
+       "p": "Zhōngwén"
+      },
+      {
+       "t": "有",
+       "p": "yǒu"
+      },
+      {
+       "t": "四",
+       "p": "sì"
+      },
+      {
+       "t": "个",
+       "p": "ge"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "중국어에는 성조가 네 개 있어요.",
+      "en": "Chinese has four tones."
+     },
+     "options": [
+      {
+       "word": "zh-w86d1-4",
+       "hanzi": "流利",
+       "pinyin": "liúlì"
+      },
+      {
+       "word": "zh-w86d4-2",
+       "hanzi": "开口",
+       "pinyin": "kāikǒu"
+      },
+      {
+       "word": "zh-w86d2-2",
+       "hanzi": "声调",
+       "pinyin": "shēngdiào"
+      },
+      {
+       "word": "zh-w86d5-2",
+       "hanzi": "听力",
+       "pinyin": "tīnglì"
+      }
+     ],
+     "answer": 2,
+     "sentence": "zh-s86d2-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q12168",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "很",
+       "p": "hěn"
+      },
+      {
+       "t": "多",
+       "p": "duō"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "在",
+       "p": "zài"
+      },
+      {
+       "t": "学",
+       "p": "xué"
+      },
+      {
+       "t": "中文",
+       "p": "Zhōngwén"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "많은 외국인이 중국어를 배우고 있어요.",
+      "en": "Lots of foreigners are learning Chinese."
+     },
+     "options": [
+      {
+       "word": "zh-w86d4-4",
+       "hanzi": "犯错",
+       "pinyin": "fàncuò"
+      },
+      {
+       "word": "zh-w86d1-1",
+       "hanzi": "外国人",
+       "pinyin": "wàiguórén"
+      },
+      {
+       "word": "zh-w86d3-3",
+       "hanzi": "背",
+       "pinyin": "bèi"
+      },
+      {
+       "word": "zh-w86d2-2",
+       "hanzi": "声调",
+       "pinyin": "shēngdiào"
+      }
+     ],
+     "answer": 1,
+     "sentence": "zh-s86d1-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q12169",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "중국어에는 성조가 네 개 있어요.",
+       "en": "Chinese has four tones."
+      }
+     },
+     "blocks": [
+      {
+       "t": "声调",
+       "p": "shēngdiào"
+      },
+      {
+       "t": "中文",
+       "p": "Zhōngwén"
+      },
+      {
+       "t": "四",
+       "p": "sì"
+      },
+      {
+       "t": "有",
+       "p": "yǒu"
+      },
+      {
+       "t": "个",
+       "p": "ge"
+      }
+     ],
+     "answer": [
+      "中文",
+      "有",
+      "四",
+      "个",
+      "声调"
+     ],
+     "sentence": "zh-s86d2-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q12170",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w86d3-2"
+     },
+     "audio": "生词",
+     "options": [
+      {
+       "meaning": {
+        "ko": "성조",
+        "en": "tone"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "새 단어",
+        "en": "new word"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "실수하다",
+        "en": "make a mistake"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "단어",
+        "en": "word"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s86d3-1",
+     "zh-s86d3-2",
+     "zh-s86d3-3",
+     "zh-s86d3-4",
+     "zh-s86d4-1",
+     "zh-s86d4-2",
+     "zh-s86d4-3",
+     "zh-s86d4-4",
+     "zh-s86d5-1",
+     "zh-s86d5-2",
+     "zh-s86d5-3",
+     "zh-s86d5-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "mini_mock",
+       "minutes": 60,
+       "quizzes": [
+        "zh-q12161",
+        "zh-q12162",
+        "zh-q12163",
+        "zh-q12164",
+        "zh-q12165",
+        "zh-q12166",
+        "zh-q12167",
+        "zh-q12168",
+        "zh-q12169",
+        "zh-q12170"
+       ]
+      },
+      {
+       "block": "mistake_review",
+       "minutes": 30,
+       "srsWords": [
+        "zh-w86d1-1",
+        "zh-w86d2-2",
+        "zh-w86d3-3",
+        "zh-w86d4-1",
+        "zh-w86d5-4",
+        "zh-w86d5-2"
+       ]
+      },
+      {
+       "block": "weak_words",
+       "minutes": 20,
+       "srsWords": [
+        "zh-w86d2-4",
+        "zh-w86d3-4",
+        "zh-w86d5-2",
+        "zh-w86d5-3"
+       ]
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "story_mission",
+       "minutes": 60,
+       "mission": "zh-m86",
+       "quizzes": []
+      },
+      {
+       "block": "review",
+       "minutes": 50,
+       "srsWords": [
+        "zh-w86d1-1",
+        "zh-w86d2-2",
+        "zh-w86d3-3",
+        "zh-w86d4-1",
+        "zh-w86d5-4",
+        "zh-w86d5-2"
+       ]
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

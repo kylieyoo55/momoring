@@ -1,0 +1,47 @@
+[
+ { "title": { "ko": "이 상자 어디 버려?", "en": "Where does this box go?" }, "steps": [
+  { "sp": "朋友", "tok": "这个/zhège 纸箱/zhǐxiāng 放/fàng 哪儿/nǎr ？/", "ko": "이 종이 상자 어디 버려?", "en": "Where does this cardboard box go?" },
+  { "choose": [
+    { "tok": "放进/fàngjìn 可回收/kěhuíshōu 的/de 箱子/xiāngzi 里/lǐ ， 为了/wèile 环保/huánbǎo 。/", "ko": "재활용함에 넣어, 환경을 위해서.", "en": "Put it in the recycling bin — for the environment.", "ok": true },
+    { "tok": "我/wǒ 的/de 钱包/qiánbāo 被/bèi 偷/tōu 了/le 。/", "ko": "내 지갑을 도둑맞았어.", "en": "My wallet was stolen.", "ok": false } ] },
+  { "sp": "朋友", "tok": "那/nà 旧/jiù 电池/diànchí 怎么/zěnme 办/bàn ？/", "ko": "그럼 낡은 건전지는 어떻게 해?", "en": "And what about old batteries?" },
+  { "choose": [
+    { "tok": "废电池/fèidiànchí 是/shì 有害/yǒuhài 垃圾/lājī ， 要/yào 单独/dāndú 放/fàng 。/", "ko": "폐건전지는 유해 쓰레기라 따로 버려.", "en": "Batteries are hazardous — keep them separate.", "ok": true },
+    { "tok": "我/wǒ 想/xiǎng 骑/qí 自行车/zìxíngchē 。/", "ko": "나는 자전거를 타고 싶어.", "en": "I want to ride a bike.", "ok": false } ] } ] },
+ { "title": { "ko": "걸어갈까?", "en": "Walk or not?" }, "steps": [
+  { "sp": "同事", "tok": "我们/wǒmen 去/qù 那家/nàjiā 店/diàn 怎么/zěnme 去/qù ？/", "ko": "그 가게 어떻게 갈까?", "en": "How shall we get to that shop?" },
+  { "choose": [
+    { "tok": "近/jìn 的/de 地方/dìfang 我们/wǒmen 步行/bùxíng 去/qù 。/", "ko": "가까우니까 걸어가자.", "en": "It's close — let's walk.", "ok": true },
+    { "tok": "这/zhè 件/jiàn 衣服/yīfu 很/hěn 好看/hǎokàn 。/", "ko": "이 옷 예쁘네요.", "en": "This clothing looks nice.", "ok": false } ] },
+  { "sp": "同事", "tok": "公交车/gōngjiāochē 比/bǐ 开车/kāichē 低碳/dītàn 吗/ma ？/", "ko": "버스가 운전보다 저탄소지?", "en": "Is the bus lower-carbon than driving?" },
+  { "choose": [
+    { "tok": "是/shì 的/de ， 坐/zuò 公交车/gōngjiāochē 更/gèng 环保/huánbǎo 。/", "ko": "맞아, 버스가 더 친환경적이야.", "en": "Yes — the bus is greener.", "ok": true },
+    { "tok": "我/wǒ 的/de 手机/shǒujī 没/méi 电/diàn 了/le 。/", "ko": "휴대폰 배터리가 나갔어.", "en": "My phone's dead.", "ok": false } ] } ] },
+ { "title": { "ko": "스모그가 심해", "en": "So much smog" }, "steps": [
+  { "sp": "朋友", "tok": "今天/jīntiān 的/de 雾霾/wùmái 很/hěn 严重/yánzhòng ！/", "ko": "오늘 스모그 진짜 심하다!", "en": "The smog is so bad today!" },
+  { "choose": [
+    { "tok": "车/chē 的/de 尾气/wěiqì 也/yě 是/shì 原因/yuányīn ， 我们/wǒmen 要/yào 减排/jiǎnpái 。/", "ko": "자동차 배기가스도 원인이야, 우리가 배출을 줄여야 해.", "en": "Car exhaust is part of it — we need to cut emissions.", "ok": true },
+    { "tok": "我/wǒ 喜欢/xǐhuan 白色/báisè 的/de 衣服/yīfu 。/", "ko": "나는 흰 옷을 좋아해.", "en": "I like white clothes.", "ok": false } ] },
+  { "sp": "朋友", "tok": "那/nà 我们/wǒmen 周末/zhōumò 一起/yìqǐ 去/qù 种树/zhòngshù ？/", "ko": "그럼 주말에 같이 나무 심으러 갈래?", "en": "Then shall we go plant trees together at the weekend?" },
+  { "choose": [
+    { "tok": "好/hǎo ！ 为了/wèile 地球/dìqiú ， 我们/wǒmen 一起/yìqǐ 去/qù 。/", "ko": "좋아! 지구를 위해서 같이 가자.", "en": "Great! Let's go together for the planet.", "ok": true },
+    { "tok": "我/wǒ 的/de 护照/hùzhào 在/zài 哪儿/nǎr ？/", "ko": "내 여권 어디 있지?", "en": "Where's my passport?", "ok": false } ] } ] },
+ { "title": { "ko": "물 아끼기", "en": "Saving water" }, "steps": [
+  { "sp": "妈妈", "tok": "你/nǐ 为什么/wèishénme 关灯/guāndēng ？/", "ko": "왜 불을 끄니?", "en": "Why are you turning off the lights?" },
+  { "choose": [
+    { "tok": "为了/wèile 节约/jiéyuē 用电/yòngdiàn ， 不但/búdàn 省钱/shěngqián ， 还/hái 保护/bǎohù 资源/zīyuán 。/", "ko": "전기를 아끼려고요, 돈도 아끼고 자원도 지키잖아요.", "en": "To save electricity — it saves money and protects resources.", "ok": true },
+    { "tok": "我/wǒ 不/bù 敢/gǎn 开口/kāikǒu 。/", "ko": "말을 꺼내기가 무서워요.", "en": "I don't dare speak up.", "ok": false } ] },
+  { "sp": "妈妈", "tok": "水/shuǐ 也/yě 要/yào 节约/jiéyuē 。/", "ko": "물도 아껴야 해.", "en": "We should save water too." },
+  { "choose": [
+    { "tok": "好/hǎo 的/de ， 我/wǒ 以后/yǐhòu 减少/jiǎnshǎo 用/yòng 水/shuǐ 。/", "ko": "알겠어요, 앞으로 물 덜 쓸게요.", "en": "OK — I'll use less water from now on.", "ok": true },
+    { "tok": "这/zhè 是/shì 我/wǒ 的/de 秘密/mìmì 。/", "ko": "이건 내 비밀이야.", "en": "This is my secret.", "ok": false } ] } ] },
+ { "title": { "ko": "폐휴대폰 버리기", "en": "Getting rid of an old phone" }, "steps": [
+  { "sp": "同学", "tok": "我/wǒ 的/de 旧/jiù 手机/shǒujī 怎么/zěnme 处理/chǔlǐ ？/", "ko": "내 낡은 휴대폰 어떻게 처리하지?", "en": "What should I do with my old phone?" },
+  { "choose": [
+    { "tok": "送到/sòngdào 回收站/huíshōuzhàn ， 别/bié 扔/rēng 垃圾箱/lājīxiāng 。/", "ko": "재활용 수거소에 보내, 쓰레기통에 버리지 말고.", "en": "Take it to a recycling station — don't bin it.", "ok": true },
+    { "tok": "乱/luàn 砍树/kǎnshù 不/bú 好/hǎo 。/", "ko": "나무를 함부로 베면 안 좋아.", "en": "Cutting trees carelessly is bad.", "ok": false } ] },
+  { "sp": "同学", "tok": "好/hǎo 的/de ， 绿色/lǜsè 生活/shēnghuó 从/cóng 我/wǒ 做起/zuòqǐ 。/", "ko": "좋아, 친환경 생활은 나부터 시작이지.", "en": "OK — green living starts with me." },
+  { "choose": [
+    { "tok": "说得/shuōde 对/duì ！ 我们/wǒmen 一起/yìqǐ 保护/bǎohù 地球/dìqiú 。/", "ko": "맞아! 같이 지구를 지키자.", "en": "Well said! Let's protect the planet together.", "ok": true },
+    { "tok": "今天/jīntiān 的/de 天气/tiānqì 很/hěn 冷/lěng 。/", "ko": "오늘 날씨가 추워.", "en": "It's cold today.", "ok": false } ] } ] }
+]

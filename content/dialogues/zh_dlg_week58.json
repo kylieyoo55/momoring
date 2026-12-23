@@ -1,0 +1,47 @@
+[
+ { "title": { "ko": "출장 가?", "en": "Off on a trip?" }, "steps": [
+  { "sp": "同事", "tok": "你/nǐ 下周/xiàzhōu 去/qù 哪儿/nǎr 出差/chūchāi ？/", "ko": "다음 주에 어디로 출장 가요?", "en": "Where's your trip next week?" },
+  { "choose": [
+   { "tok": "去/qù 上海/Shànghǎi 见/jiàn 客户/kèhù 。/", "ko": "상하이에 거래처 만나러 가요.", "en": "Shanghai, to see a client.", "ok": true },
+   { "tok": "我们/wǒmen 的/de 团队/tuánduì 很/hěn 好/hǎo 。/", "ko": "우리 팀 아주 좋아요.", "en": "Our team is great.", "ok": false } ] },
+  { "sp": "同事", "tok": "合同/hétong 准备/zhǔnbèi 好/hǎo 了/le 吗/ma ？/", "ko": "계약서 준비됐어요?", "en": "Is the contract ready?" },
+  { "choose": [
+   { "tok": "准备/zhǔnbèi 好/hǎo 了/le ， 客户/kèhù 签字/qiānzì 就/jiù 行/xíng 。/", "ko": "다 됐어요, 거래처가 서명만 하면 돼요.", "en": "All set — the client just has to sign.", "ok": true },
+   { "tok": "听说/tīngshuō 你/nǐ 升职/shēngzhí 了/le ！/", "ko": "승진했다면서요!", "en": "I hear you got promoted!", "ok": false } ] } ] },
+ { "title": { "ko": "누가 담당해?", "en": "Who's in charge?" }, "steps": [
+  { "sp": "经理", "tok": "这个/zhège 项目/xiàngmù 谁/shéi 负责/fùzé ？/", "ko": "이 프로젝트 누가 담당해요?", "en": "Who's in charge of this project?" },
+  { "choose": [
+   { "tok": "我/wǒ 负责/fùzé 。/", "ko": "제가 담당해요.", "en": "I am.", "ok": true },
+   { "tok": "请/qǐng 在/zài 这儿/zhèr 签字/qiānzì 。/", "ko": "여기에 서명해 주세요.", "en": "Please sign here.", "ok": false } ] },
+  { "sp": "经理", "tok": "好/hǎo ， 请/qǐng 把/bǎ 这个/zhège 文件/wénjiàn 复印/fùyìn 一下/yíxià 。/", "ko": "좋아요, 이 서류 좀 복사해 주세요.", "en": "Good. Please copy this document." },
+  { "choose": [
+   { "tok": "好/hǎo 的/de ， 我/wǒ 马上/mǎshàng 去/qù 。/", "ko": "네, 바로 할게요.", "en": "Sure, right away.", "ok": true },
+   { "tok": "他/tā 为什么/wèishénme 辞职/cízhí 了/le ？/", "ko": "그 사람 왜 그만뒀어요?", "en": "Why did he quit?", "ok": false } ] } ] },
+ { "title": { "ko": "도와줘서 고마워", "en": "Thanks for the help" }, "steps": [
+  { "sp": "同事", "tok": "这个/zhège 任务/rènwu 太/tài 多/duō 了/le ， 我/wǒ 来/lái 帮/bāng 你/nǐ 。/", "ko": "일이 너무 많네, 내가 도와줄게요.", "en": "That's a lot of work — let me help." },
+  { "choose": [
+   { "tok": "太/tài 好/hǎo 了/le ， 谢谢/xièxie 你/nǐ 的/de 帮助/bāngzhù ！/", "ko": "잘됐다, 도와줘서 고마워요!", "en": "Great, thanks for your help!", "ok": true },
+   { "tok": "报告/bàogào 里/li 有/yǒu 一个/yíge 错误/cuòwù 。/", "ko": "보고서에 실수가 있어요.", "en": "There's a mistake in the report.", "ok": false } ] },
+  { "sp": "同事", "tok": "不/bú 客气/kèqi ， 我们/wǒmen 是/shì 一个/yíge 团队/tuánduì 。/", "ko": "별말씀을요, 우린 한 팀이잖아요.", "en": "No problem, we're a team." },
+  { "choose": [
+   { "tok": "对/duì ， 我们/wǒmen 要/yào 互相/hùxiāng 帮助/bāngzhù 。/", "ko": "맞아요, 서로 도와야죠.", "en": "Right, we should help each other.", "ok": true },
+   { "tok": "我/wǒ 明天/míngtiān 要/yào 见/jiàn 客户/kèhù 。/", "ko": "내일 거래처 만나야 해요.", "en": "I'm seeing a client tomorrow.", "ok": false } ] } ] },
+ { "title": { "ko": "실수했어", "en": "I made a mistake" }, "steps": [
+  { "sp": "经理", "tok": "你/nǐ 的/de 报告/bàogào 里/li 有/yǒu 一个/yíge 错误/cuòwù 。/", "ko": "보고서에 실수가 하나 있어요.", "en": "There's a mistake in your report." },
+  { "choose": [
+   { "tok": "对不起/duìbuqǐ ， 我/wǒ 太/tài 粗心/cūxīn 了/le 。/", "ko": "죄송해요, 너무 덤벙댔어요.", "en": "Sorry, I was careless.", "ok": true },
+   { "tok": "很/hěn 高兴/gāoxìng 跟/gēn 你/nǐ 合作/hézuò 。/", "ko": "함께 일하게 돼서 기뻐요.", "en": "Great to work with you.", "ok": false } ] },
+  { "sp": "经理", "tok": "没/méi 关系/guānxi ， 下次/xiàcì 仔细/zǐxì 检查/jiǎnchá 。/", "ko": "괜찮아요, 다음엔 꼼꼼히 확인해요.", "en": "It's fine — check carefully next time." },
+  { "choose": [
+   { "tok": "好/hǎo 的/de ， 我/wǒ 马上/mǎshàng 改/gǎi 。/", "ko": "네, 바로 고칠게요.", "en": "OK, I'll fix it now.", "ok": true },
+   { "tok": "今年/jīnnián 公司/gōngsī 给/gěi 我们/wǒmen 加薪/jiāxīn 了/le 。/", "ko": "올해 월급이 올랐어요.", "en": "We got a raise this year.", "ok": false } ] } ] },
+ { "title": { "ko": "승진 축하해!", "en": "Congrats on the promotion!" }, "steps": [
+  { "sp": "朋友", "tok": "听说/tīngshuō 你/nǐ 升职/shēngzhí 了/le ！/", "ko": "승진했다며!", "en": "I hear you got promoted!" },
+  { "choose": [
+   { "tok": "对/duì ， 而且/érqiě 还/hái 加薪/jiāxīn 了/le 。/", "ko": "응, 게다가 월급도 올랐어.", "en": "Yes, and I got a raise too.", "ok": true },
+   { "tok": "请/qǐng 帮/bāng 我/wǒ 复印/fùyìn 一下/yíxià 。/", "ko": "복사 좀 해 줘.", "en": "Copy this for me.", "ok": false } ] },
+  { "sp": "朋友", "tok": "太/tài 厉害/lìhai 了/le ！ 经理/jīnglǐ 一定/yídìng 很/hěn 喜欢/xǐhuan 你/nǐ 。/", "ko": "대단하다! 매니저님이 널 엄청 좋아하나 봐.", "en": "Amazing! Your manager must like you." },
+  { "choose": [
+   { "tok": "上个月/shànggeyuè 我/wǒ 被/bèi 经理/jīnglǐ 表扬/biǎoyáng 了/le 。/", "ko": "지난달에 매니저님한테 칭찬받았어.", "en": "The manager praised me last month.", "ok": true },
+   { "tok": "这个/zhège 项目/xiàngmù 谁/shéi 负责/fùzé ？/", "ko": "이 프로젝트 누가 담당해?", "en": "Who's in charge of this project?", "ok": false } ] } ] }
+]

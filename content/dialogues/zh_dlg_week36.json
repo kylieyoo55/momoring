@@ -1,0 +1,262 @@
+[
+ {
+  "title": {
+   "ko": "좋아하는 운동 말하기",
+   "en": "Talking about favorite sports"
+  },
+  "steps": [
+   {
+    "sp": "朋友",
+    "tok": "你/nǐ 喜欢/xǐhuan 运动/yùndòng 吗/ma ？/",
+    "ko": "운동 좋아해요?",
+    "en": "Do you like sports?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "我/wǒ 喜欢/xǐhuan 足球/zúqiú 。/",
+      "ko": "축구를 좋아해요.",
+      "en": "I like football.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 很/hěn 累/lèi 。/",
+      "ko": "나 피곤해요.",
+      "en": "I am tired.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "朋友",
+    "tok": "你/nǐ 会/huì 游泳/yóuyǒng 吗/ma ？/",
+    "ko": "수영할 줄 알아요?",
+    "en": "Can you swim?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "我/wǒ 会/huì 游泳/yóuyǒng 。/",
+      "ko": "수영할 줄 알아요.",
+      "en": "I can swim.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 不/bù 喝/hē 水/shuǐ 。/",
+      "ko": "저는 물을 안 마셔요.",
+      "en": "I don't drink water.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": {
+   "ko": "헬스장에서 운동하기",
+   "en": "Working out at the gym"
+  },
+  "steps": [
+   {
+    "sp": "朋友",
+    "tok": "你/nǐ 去/qù 健身房/jiànshēnfáng 健身/jiànshēn 吗/ma ？/",
+    "ko": "헬스장에 가서 운동해요?",
+    "en": "Do you go to the gym to work out?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "我/wǒ 每天/měitiān 去/qù 健身/jiànshēn 。/",
+      "ko": "매일 가서 운동해요.",
+      "en": "I go every day to work out.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 很/hěn 累/lèi 。/",
+      "ko": "나 피곤해요.",
+      "en": "I am tired.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "朋友",
+    "tok": "教练/jiàoliàn 怎么样/zěnmeyàng ？/",
+    "ko": "트레이너는 어때요?",
+    "en": "How is the trainer?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "很/hěn 好/hǎo ， 我/wǒ 很/hěn 累/lèi 。/",
+      "ko": "아주 좋아요, 저는 많이 피곤해요.",
+      "en": "Very good, I am very tired.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 不/bù 喝/hē 水/shuǐ 。/",
+      "ko": "저는 물을 안 마셔요.",
+      "en": "I don't drink water.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": {
+   "ko": "경기 응원하기",
+   "en": "Cheering for a match"
+  },
+  "steps": [
+   {
+    "sp": "朋友",
+    "tok": "今天/jīntiān 的/de 比赛/bǐsài 你/nǐ 看/kàn 了/le 吗/ma ？/",
+    "ko": "오늘 경기 봤어요?",
+    "en": "Did you watch today's match?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "看/kàn 了/le ， 我们/wǒmen 赢/yíng 了/le 。/",
+      "ko": "봤어요. 우리가 이겼어요.",
+      "en": "I watched it, we won.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 很/hěn 累/lèi 。/",
+      "ko": "나 피곤해요.",
+      "en": "I am tired.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "朋友",
+    "tok": "他们/tāmen 输/shū 了/le 吗/ma ？/",
+    "ko": "그들은 졌어요?",
+    "en": "Did they lose?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "是/shì 的/de ， 他们/tāmen 输/shū 了/le 。/",
+      "ko": "네, 그들이 졌어요.",
+      "en": "Yes, they lost.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 不/bù 喝/hē 水/shuǐ 。/",
+      "ko": "저는 물을 안 마셔요.",
+      "en": "I don't drink water.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": {
+   "ko": "운동 계획 말하기",
+   "en": "Talking about exercise plans"
+  },
+  "steps": [
+   {
+    "sp": "朋友",
+    "tok": "你/nǐ 的/de 计划/jìhuà 是/shì 什么/shénme ？/",
+    "ko": "계획이 뭐예요?",
+    "en": "What is your plan?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "我/wǒ 每天/měitiān 跑步/pǎobù 。/",
+      "ko": "매일 달리기를 해요.",
+      "en": "I run every day.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 很/hěn 累/lèi 。/",
+      "ko": "나 피곤해요.",
+      "en": "I am tired.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "朋友",
+    "tok": "你/nǐ 能/néng 坚持/jiānchí 吗/ma ？/",
+    "ko": "꾸준히 할 수 있어요?",
+    "en": "Can you keep it up?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "我/wǒ 会/huì 坚持/jiānchí 。/",
+      "ko": "꾸준히 할 거예요.",
+      "en": "I will keep it up.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 不/bù 喝/hē 水/shuǐ 。/",
+      "ko": "저는 물을 안 마셔요.",
+      "en": "I don't drink water.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": {
+   "ko": "공원에서 쉬기",
+   "en": "Resting in the park"
+  },
+  "steps": [
+   {
+    "sp": "朋友",
+    "tok": "我们/wǒmen 去/qù 公园/gōngyuán 好/hǎo 吗/ma ？/",
+    "ko": "공원 갈래요?",
+    "en": "Shall we go to the park?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "好/hǎo 的/de ， 我/wǒ 想/xiǎng 休息/xiūxi 一下/yíxià 。/",
+      "ko": "좋아요, 조금 쉬고 싶어요.",
+      "en": "OK, I want to rest a little.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 很/hěn 累/lèi 。/",
+      "ko": "나 피곤해요.",
+      "en": "I am tired.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "朋友",
+    "tok": "你/nǐ 喝/hē 水/shuǐ 吗/ma ？/",
+    "ko": "물 마실래요?",
+    "en": "Would you like some water?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "好/hǎo 的/de ， 谢谢/xièxie 。/",
+      "ko": "네, 고마워요.",
+      "en": "OK, thank you.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 不/bù 喝/hē 水/shuǐ 。/",
+      "ko": "저는 물을 안 마셔요.",
+      "en": "I don't drink water.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ }
+]

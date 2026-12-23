@@ -1,0 +1,262 @@
+[
+ {
+  "title": {
+   "ko": "요리 재료 고르기",
+   "en": "Choosing ingredients"
+  },
+  "steps": [
+   {
+    "sp": "朋友",
+    "tok": "今天/jīntiān 做/zuò 什么/shénme ？/",
+    "ko": "오늘 뭐 만들래요?",
+    "en": "What shall we cook today?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "我/wǒ 们/men 做/zuò 肉/ròu 和/hé 鸡蛋/jīdàn 好/hǎo 吗/ma ？/",
+      "ko": "고기랑 계란 요리 해요, 어때요?",
+      "en": "Let us make meat and eggs, shall we?",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 很/hěn 累/lèi 。/",
+      "ko": "나 피곤해요.",
+      "en": "I am tired.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "朋友",
+    "tok": "西红柿/xīhóngshì 也/yě 要/yào 吗/ma ？/",
+    "ko": "토마토도 넣을까요?",
+    "en": "Shall we add tomatoes too?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "好/hǎo 的/de ， 我/wǒ 切/qiē 。/",
+      "ko": "좋아요, 제가 썰게요.",
+      "en": "OK, I will cut them.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 不/bù 喝/hē 水/shuǐ 。/",
+      "ko": "저는 물을 안 마셔요.",
+      "en": "I don't drink water.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": {
+   "ko": "요리하기",
+   "en": "Cooking"
+  },
+  "steps": [
+   {
+    "sp": "朋友",
+    "tok": "鸡蛋/jīdàn 炒/chǎo 好/hǎo 了/le 吗/ma ？/",
+    "ko": "계란 다 볶았어요?",
+    "en": "Are the eggs done?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "慢慢/mànman 炒/chǎo 。/",
+      "ko": "천천히 볶아요.",
+      "en": "Stir-fry slowly.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 很/hěn 累/lèi 。/",
+      "ko": "나 피곤해요.",
+      "en": "I am tired.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "朋友",
+    "tok": "盐/yán 放/fàng 了/le 吗/ma ？/",
+    "ko": "소금 넣었어요?",
+    "en": "Did you add salt?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "放/fàng 了/le ， 有点/yǒudiǎn 咸/xián 。/",
+      "ko": "넣었어요, 조금 짜요.",
+      "en": "Yes, it is a bit salty.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 不/bù 喝/hē 水/shuǐ 。/",
+      "ko": "저는 물을 안 마셔요.",
+      "en": "I don't drink water.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": {
+   "ko": "맛 평가하기",
+   "en": "Tasting"
+  },
+  "steps": [
+   {
+    "sp": "朋友",
+    "tok": "这/zhè 个/gè 菜/cài 怎么样/zěnmeyàng ？/",
+    "ko": "이 요리 어때요?",
+    "en": "How is this dish?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "很/hěn 好吃/hǎochī ， 有点/yǒudiǎn 辣/là 。/",
+      "ko": "맛있어요. 조금 매워요.",
+      "en": "It is delicious, a bit spicy.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 很/hěn 累/lèi 。/",
+      "ko": "나 피곤해요.",
+      "en": "I am tired.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "朋友",
+    "tok": "我/wǒ 做/zuò 得/de 淡/dàn 吗/ma ？/",
+    "ko": "제가 싱겁게 했어요?",
+    "en": "Did I make it bland?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "不/bù ， 很/hěn 好/hǎo 。/",
+      "ko": "아니요, 맛 좋아요.",
+      "en": "No, it tastes good.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 不/bù 喝/hē 水/shuǐ 。/",
+      "ko": "저는 물을 안 마셔요.",
+      "en": "I don't drink water.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": {
+   "ko": "밥 먹자고 하기",
+   "en": "Inviting to a meal"
+  },
+  "steps": [
+   {
+    "sp": "朋友",
+    "tok": "饭/fàn 好/hǎo 了/le ， 来/lái 吃/chī 。/",
+    "ko": "밥 다 됐어요, 와서 드세요.",
+    "en": "The food is ready, come and eat."
+   },
+   {
+    "choose": [
+     {
+      "tok": "好/hǎo 的/de ， 我/wǒ 饿/è 了/le 。/",
+      "ko": "좋아요, 배고파요.",
+      "en": "OK, I am hungry.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 很/hěn 累/lèi 。/",
+      "ko": "나 피곤해요.",
+      "en": "I am tired.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "朋友",
+    "tok": "慢慢/mànman 吃/chī 。/",
+    "ko": "천천히 드세요, 서두르지 마세요.",
+    "en": "Eat slowly, do not hurry."
+   },
+   {
+    "choose": [
+     {
+      "tok": "好/hǎo 的/de ， 谢谢/xièxie 你/nǐ 。/",
+      "ko": "네, 고마워요.",
+      "en": "OK, thank you.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 不/bù 喝/hē 水/shuǐ 。/",
+      "ko": "저는 물을 안 마셔요.",
+      "en": "I don't drink water.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": {
+   "ko": "설거지 함께 하기",
+   "en": "Washing dishes together"
+  },
+  "steps": [
+   {
+    "sp": "朋友",
+    "tok": "碗/wǎn 我/wǒ 来/lái 洗/xǐ 。/",
+    "ko": "그릇은 제가 씻을게요.",
+    "en": "I will wash the bowls."
+   },
+   {
+    "choose": [
+     {
+      "tok": "谢谢/xièxie ， 厨房/chúfáng 很/hěn 干净/gānjìng 了/le 。/",
+      "ko": "고마워요, 부엌이 깨끗해졌어요.",
+      "en": "Thank you, the kitchen is clean now.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 很/hěn 累/lèi 。/",
+      "ko": "나 피곤해요.",
+      "en": "I am tired.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "朋友",
+    "tok": "下次/xiàcì 你/nǐ 做/zuò 饭/fàn ， 我/wǒ 洗碗/xǐwǎn 。/",
+    "ko": "다음엔 당신이 요리하면 제가 설거지할게요.",
+    "en": "Next time you cook, and I will wash the dishes."
+   },
+   {
+    "choose": [
+     {
+      "tok": "好/hǎo 的/de ！/",
+      "ko": "좋아요, 약속해요!",
+      "en": "OK, it is a deal!",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 不/bù 喝/hē 水/shuǐ 。/",
+      "ko": "저는 물을 안 마셔요.",
+      "en": "I don't drink water.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ }
+]

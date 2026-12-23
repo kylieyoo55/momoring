@@ -1,0 +1,5925 @@
+{
+ "meta": {
+  "app": "Momoring",
+  "language": "zh",
+  "scope": "week 30",
+  "version": "2026-12-23",
+  "nativeLanguages": [
+   "ko",
+   "en"
+  ],
+  "tracks": [
+   "exam",
+   "conversation"
+  ],
+  "rules": {
+   "romanizationUnderEveryChineseItem": true,
+   "maxShadowingSentencesPerDay": 10,
+   "speechRecognition": false,
+   "minutesPerDay": 120,
+   "answerChecking": "on-device (option index, block order)"
+  }
+ },
+ "words": {
+  "zh-w30d1-1": {
+   "id": "zh-w30d1-1",
+   "hanzi": "票",
+   "pinyin": "piào",
+   "meaning": {
+    "ko": "표",
+    "en": "ticket"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 30,
+   "day": 1
+  },
+  "zh-w30d1-2": {
+   "id": "zh-w30d1-2",
+   "hanzi": "车站",
+   "pinyin": "chēzhàn",
+   "meaning": {
+    "ko": "역, 정거장",
+    "en": "station"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 30,
+   "day": 1
+  },
+  "zh-w30d1-3": {
+   "id": "zh-w30d1-3",
+   "hanzi": "火车",
+   "pinyin": "huǒchē",
+   "meaning": {
+    "ko": "기차",
+    "en": "train"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 30,
+   "day": 1
+  },
+  "zh-w30d1-4": {
+   "id": "zh-w30d1-4",
+   "hanzi": "从",
+   "pinyin": "cóng",
+   "meaning": {
+    "ko": "~에서",
+    "en": "from"
+   },
+   "pos": "prep",
+   "image": "",
+   "hsk": 1,
+   "week": 30,
+   "day": 1
+  },
+  "zh-w30d2-1": {
+   "id": "zh-w30d2-1",
+   "hanzi": "出发",
+   "pinyin": "chūfā",
+   "meaning": {
+    "ko": "출발하다",
+    "en": "depart"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 30,
+   "day": 2
+  },
+  "zh-w30d2-2": {
+   "id": "zh-w30d2-2",
+   "hanzi": "到达",
+   "pinyin": "dàodá",
+   "meaning": {
+    "ko": "도착하다",
+    "en": "arrive"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 30,
+   "day": 2
+  },
+  "zh-w30d2-3": {
+   "id": "zh-w30d2-3",
+   "hanzi": "时候",
+   "pinyin": "shíhou",
+   "meaning": {
+    "ko": "때",
+    "en": "time, moment"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 30,
+   "day": 2
+  },
+  "zh-w30d2-4": {
+   "id": "zh-w30d2-4",
+   "hanzi": "班",
+   "pinyin": "bān",
+   "meaning": {
+    "ko": "편, 차편",
+    "en": "service, train"
+   },
+   "pos": "measure",
+   "image": "",
+   "hsk": 1,
+   "week": 30,
+   "day": 2
+  },
+  "zh-w30d3-1": {
+   "id": "zh-w30d3-1",
+   "hanzi": "座位",
+   "pinyin": "zuòwèi",
+   "meaning": {
+    "ko": "좌석",
+    "en": "seat"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 30,
+   "day": 3
+  },
+  "zh-w30d3-2": {
+   "id": "zh-w30d3-2",
+   "hanzi": "靠窗",
+   "pinyin": "kàochuāng",
+   "meaning": {
+    "ko": "창가",
+    "en": "by the window"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 30,
+   "day": 3
+  },
+  "zh-w30d3-3": {
+   "id": "zh-w30d3-3",
+   "hanzi": "坐",
+   "pinyin": "zuò",
+   "meaning": {
+    "ko": "앉다, 타다",
+    "en": "sit, take (a vehicle)"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 30,
+   "day": 3
+  },
+  "zh-w30d3-4": {
+   "id": "zh-w30d3-4",
+   "hanzi": "窗户",
+   "pinyin": "chuānghu",
+   "meaning": {
+    "ko": "창문",
+    "en": "window"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 30,
+   "day": 3
+  },
+  "zh-w30d4-1": {
+   "id": "zh-w30d4-1",
+   "hanzi": "站台",
+   "pinyin": "zhàntái",
+   "meaning": {
+    "ko": "승강장",
+    "en": "platform"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 30,
+   "day": 4
+  },
+  "zh-w30d4-2": {
+   "id": "zh-w30d4-2",
+   "hanzi": "上",
+   "pinyin": "shàng",
+   "meaning": {
+    "ko": "타다, 오르다",
+    "en": "board"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 30,
+   "day": 4
+  },
+  "zh-w30d4-3": {
+   "id": "zh-w30d4-3",
+   "hanzi": "下",
+   "pinyin": "xià",
+   "meaning": {
+    "ko": "내리다",
+    "en": "get off"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 30,
+   "day": 4
+  },
+  "zh-w30d4-4": {
+   "id": "zh-w30d4-4",
+   "hanzi": "迟",
+   "pinyin": "chí",
+   "meaning": {
+    "ko": "늦다",
+    "en": "late"
+   },
+   "pos": "adj",
+   "image": "",
+   "hsk": 1,
+   "week": 30,
+   "day": 4
+  },
+  "zh-w30d5-1": {
+   "id": "zh-w30d5-1",
+   "hanzi": "饭店",
+   "pinyin": "fàndiàn",
+   "meaning": {
+    "ko": "식당, 식당차",
+    "en": "dining car"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 30,
+   "day": 5
+  },
+  "zh-w30d5-2": {
+   "id": "zh-w30d5-2",
+   "hanzi": "睡觉",
+   "pinyin": "shuìjiào",
+   "meaning": {
+    "ko": "자다",
+    "en": "sleep"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 30,
+   "day": 5
+  },
+  "zh-w30d5-3": {
+   "id": "zh-w30d5-3",
+   "hanzi": "累",
+   "pinyin": "lèi",
+   "meaning": {
+    "ko": "피곤하다",
+    "en": "tired"
+   },
+   "pos": "adj",
+   "image": "",
+   "hsk": 1,
+   "week": 30,
+   "day": 5
+  },
+  "zh-w30d5-4": {
+   "id": "zh-w30d5-4",
+   "hanzi": "舒服",
+   "pinyin": "shūfu",
+   "meaning": {
+    "ko": "편안하다",
+    "en": "comfortable"
+   },
+   "pos": "adj",
+   "image": "",
+   "hsk": 1,
+   "week": 30,
+   "day": 5
+  }
+ },
+ "sentences": {
+  "zh-s30d1-1": {
+   "id": "zh-s30d1-1",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "要",
+     "p": "yào"
+    },
+    {
+     "t": "票",
+     "p": "piào"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我要票。",
+   "pinyin": "Wǒ yào piào.",
+   "meaning": {
+    "ko": "표 한 장 주세요.",
+    "en": "I'd like one ticket."
+   },
+   "week": 30,
+   "day": 1
+  },
+  "zh-s30d1-2": {
+   "id": "zh-s30d1-2",
+   "tokens": [
+    {
+     "t": "火车",
+     "p": "huǒchē"
+    },
+    {
+     "t": "票",
+     "p": "piào"
+    },
+    {
+     "t": "在",
+     "p": "zài"
+    },
+    {
+     "t": "哪儿",
+     "p": "nǎr"
+    },
+    {
+     "t": "？",
+     "p": ""
+    }
+   ],
+   "hanzi": "火车票在哪儿？",
+   "pinyin": "Huǒchē piào zài nǎr?",
+   "meaning": {
+    "ko": "기차표는 어디서 사요?",
+    "en": "Where can I buy train tickets?"
+   },
+   "week": 30,
+   "day": 1
+  },
+  "zh-s30d1-3": {
+   "id": "zh-s30d1-3",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "想",
+     "p": "xiǎng"
+    },
+    {
+     "t": "去",
+     "p": "qù"
+    },
+    {
+     "t": "北京",
+     "p": "Běijīng"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我想去北京。",
+   "pinyin": "Wǒ xiǎng qù Běijīng.",
+   "meaning": {
+    "ko": "베이징에 가고 싶어요.",
+    "en": "I want to go to Beijing."
+   },
+   "week": 30,
+   "day": 1
+  },
+  "zh-s30d1-4": {
+   "id": "zh-s30d1-4",
+   "tokens": [
+    {
+     "t": "车站",
+     "p": "chēzhàn"
+    },
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "远",
+     "p": "yuǎn"
+    },
+    {
+     "t": "吗",
+     "p": "ma"
+    },
+    {
+     "t": "？",
+     "p": ""
+    }
+   ],
+   "hanzi": "车站很远吗？",
+   "pinyin": "Chēzhàn hěn yuǎn ma?",
+   "meaning": {
+    "ko": "역이 멀어요?",
+    "en": "Is the station far?"
+   },
+   "week": 30,
+   "day": 1
+  },
+  "zh-s30d2-1": {
+   "id": "zh-s30d2-1",
+   "tokens": [
+    {
+     "t": "这",
+     "p": "zhè"
+    },
+    {
+     "t": "班",
+     "p": "bān"
+    },
+    {
+     "t": "车",
+     "p": "chē"
+    },
+    {
+     "t": "几点",
+     "p": "jǐdiǎn"
+    },
+    {
+     "t": "出发",
+     "p": "chūfā"
+    },
+    {
+     "t": "？",
+     "p": ""
+    }
+   ],
+   "hanzi": "这班车几点出发？",
+   "pinyin": "Zhè bān chē jǐdiǎn chūfā?",
+   "meaning": {
+    "ko": "이 열차는 몇 시에 출발해요?",
+    "en": "What time does this train leave?"
+   },
+   "week": 30,
+   "day": 2
+  },
+  "zh-s30d2-2": {
+   "id": "zh-s30d2-2",
+   "tokens": [
+    {
+     "t": "几点",
+     "p": "jǐdiǎn"
+    },
+    {
+     "t": "到达",
+     "p": "dàodá"
+    },
+    {
+     "t": "？",
+     "p": ""
+    }
+   ],
+   "hanzi": "几点到达？",
+   "pinyin": "Jǐdiǎn dàodá?",
+   "meaning": {
+    "ko": "몇 시에 도착해요?",
+    "en": "What time does it arrive?"
+   },
+   "week": 30,
+   "day": 2
+  },
+  "zh-s30d2-3": {
+   "id": "zh-s30d2-3",
+   "tokens": [
+    {
+     "t": "从",
+     "p": "cóng"
+    },
+    {
+     "t": "上海",
+     "p": "Shànghǎi"
+    },
+    {
+     "t": "出发",
+     "p": "chūfā"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "从上海出发。",
+   "pinyin": "Cóng Shànghǎi chūfā.",
+   "meaning": {
+    "ko": "상하이에서 출발해요.",
+    "en": "It leaves from Shanghai."
+   },
+   "week": 30,
+   "day": 2
+  },
+  "zh-s30d2-4": {
+   "id": "zh-s30d2-4",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "什么",
+     "p": "shénme"
+    },
+    {
+     "t": "时候",
+     "p": "shíhou"
+    },
+    {
+     "t": "出发",
+     "p": "chūfā"
+    },
+    {
+     "t": "？",
+     "p": ""
+    }
+   ],
+   "hanzi": "我什么时候出发？",
+   "pinyin": "Wǒ shénme shíhou chūfā?",
+   "meaning": {
+    "ko": "저는 언제 출발해요?",
+    "en": "When do I leave?"
+   },
+   "week": 30,
+   "day": 2
+  },
+  "zh-s30d3-1": {
+   "id": "zh-s30d3-1",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "想",
+     "p": "xiǎng"
+    },
+    {
+     "t": "要",
+     "p": "yào"
+    },
+    {
+     "t": "靠窗",
+     "p": "kàochuāng"
+    },
+    {
+     "t": "的",
+     "p": "de"
+    },
+    {
+     "t": "座位",
+     "p": "zuòwèi"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我想要靠窗的座位。",
+   "pinyin": "Wǒ xiǎng yào kàochuāng de zuòwèi.",
+   "meaning": {
+    "ko": "창가 좌석으로 주세요.",
+    "en": "I'd like a seat by the window."
+   },
+   "week": 30,
+   "day": 3
+  },
+  "zh-s30d3-2": {
+   "id": "zh-s30d3-2",
+   "tokens": [
+    {
+     "t": "这",
+     "p": "zhè"
+    },
+    {
+     "t": "是",
+     "p": "shì"
+    },
+    {
+     "t": "你",
+     "p": "nǐ"
+    },
+    {
+     "t": "的",
+     "p": "de"
+    },
+    {
+     "t": "座位",
+     "p": "zuòwèi"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "这是你的座位。",
+   "pinyin": "Zhè shì nǐ de zuòwèi.",
+   "meaning": {
+    "ko": "여기가 당신 좌석이에요.",
+    "en": "This is your seat."
+   },
+   "week": 30,
+   "day": 3
+  },
+  "zh-s30d3-3": {
+   "id": "zh-s30d3-3",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "坐",
+     "p": "zuò"
+    },
+    {
+     "t": "这儿",
+     "p": "zhèr"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我坐这儿。",
+   "pinyin": "Wǒ zuò zhèr.",
+   "meaning": {
+    "ko": "여기 앉을게요.",
+    "en": "I'll sit here."
+   },
+   "week": 30,
+   "day": 3
+  },
+  "zh-s30d3-4": {
+   "id": "zh-s30d3-4",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "开",
+     "p": "kāi"
+    },
+    {
+     "t": "窗户",
+     "p": "chuānghu"
+    },
+    {
+     "t": "吗",
+     "p": "ma"
+    },
+    {
+     "t": "？",
+     "p": ""
+    }
+   ],
+   "hanzi": "我开窗户吗？",
+   "pinyin": "Wǒ kāi chuānghu ma?",
+   "meaning": {
+    "ko": "창문을 열어도 돼요?",
+    "en": "May I open the window?"
+   },
+   "week": 30,
+   "day": 3
+  },
+  "zh-s30d4-1": {
+   "id": "zh-s30d4-1",
+   "tokens": [
+    {
+     "t": "站台",
+     "p": "zhàntái"
+    },
+    {
+     "t": "在",
+     "p": "zài"
+    },
+    {
+     "t": "哪儿",
+     "p": "nǎr"
+    },
+    {
+     "t": "？",
+     "p": ""
+    }
+   ],
+   "hanzi": "站台在哪儿？",
+   "pinyin": "Zhàntái zài nǎr?",
+   "meaning": {
+    "ko": "승강장은 어디예요?",
+    "en": "Where is the platform?"
+   },
+   "week": 30,
+   "day": 4
+  },
+  "zh-s30d4-2": {
+   "id": "zh-s30d4-2",
+   "tokens": [
+    {
+     "t": "我们",
+     "p": "wǒmen"
+    },
+    {
+     "t": "现在",
+     "p": "xiànzài"
+    },
+    {
+     "t": "上",
+     "p": "shàng"
+    },
+    {
+     "t": "车",
+     "p": "chē"
+    },
+    {
+     "t": "吗",
+     "p": "ma"
+    },
+    {
+     "t": "？",
+     "p": ""
+    }
+   ],
+   "hanzi": "我们现在上车吗？",
+   "pinyin": "Wǒmen xiànzài shàng chē ma?",
+   "meaning": {
+    "ko": "지금 타요?",
+    "en": "Shall we board now?"
+   },
+   "week": 30,
+   "day": 4
+  },
+  "zh-s30d4-3": {
+   "id": "zh-s30d4-3",
+   "tokens": [
+    {
+     "t": "请",
+     "p": "qǐng"
+    },
+    {
+     "t": "在",
+     "p": "zài"
+    },
+    {
+     "t": "这儿",
+     "p": "zhèr"
+    },
+    {
+     "t": "下",
+     "p": "xià"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "请在这儿下。",
+   "pinyin": "Qǐng zài zhèr xià.",
+   "meaning": {
+    "ko": "여기서 내려 주세요.",
+    "en": "Please get off here."
+   },
+   "week": 30,
+   "day": 4
+  },
+  "zh-s30d4-4": {
+   "id": "zh-s30d4-4",
+   "tokens": [
+    {
+     "t": "火车",
+     "p": "huǒchē"
+    },
+    {
+     "t": "迟到",
+     "p": "chídào"
+    },
+    {
+     "t": "了",
+     "p": "le"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "火车迟到了。",
+   "pinyin": "Huǒchē chídào le.",
+   "meaning": {
+    "ko": "기차가 늦었어요.",
+    "en": "The train is late."
+   },
+   "week": 30,
+   "day": 4
+  },
+  "zh-s30d5-1": {
+   "id": "zh-s30d5-1",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "累",
+     "p": "lèi"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我很累。",
+   "pinyin": "Wǒ hěn lèi.",
+   "meaning": {
+    "ko": "저는 피곤해요.",
+    "en": "I am tired."
+   },
+   "week": 30,
+   "day": 5
+  },
+  "zh-s30d5-2": {
+   "id": "zh-s30d5-2",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "想",
+     "p": "xiǎng"
+    },
+    {
+     "t": "睡觉",
+     "p": "shuìjiào"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我想睡觉。",
+   "pinyin": "Wǒ xiǎng shuìjiào.",
+   "meaning": {
+    "ko": "저는 자고 싶어요.",
+    "en": "I want to sleep."
+   },
+   "week": 30,
+   "day": 5
+  },
+  "zh-s30d5-3": {
+   "id": "zh-s30d5-3",
+   "tokens": [
+    {
+     "t": "座位",
+     "p": "zuòwèi"
+    },
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "舒服",
+     "p": "shūfu"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "座位很舒服。",
+   "pinyin": "Zuòwèi hěn shūfu.",
+   "meaning": {
+    "ko": "좌석이 편해요.",
+    "en": "The seat is comfortable."
+   },
+   "week": 30,
+   "day": 5
+  },
+  "zh-s30d5-4": {
+   "id": "zh-s30d5-4",
+   "tokens": [
+    {
+     "t": "饭店",
+     "p": "fàndiàn"
+    },
+    {
+     "t": "在",
+     "p": "zài"
+    },
+    {
+     "t": "哪儿",
+     "p": "nǎr"
+    },
+    {
+     "t": "？",
+     "p": ""
+    }
+   ],
+   "hanzi": "饭店在哪儿？",
+   "pinyin": "Fàndiàn zài nǎr?",
+   "meaning": {
+    "ko": "식당차는 어디예요?",
+    "en": "Where is the dining car?"
+   },
+   "week": 30,
+   "day": 5
+  }
+ },
+ "grammar": {
+  "zh-g30-0": {
+   "week": 30,
+   "text": {
+    "ko": "从 + 장소 + 出发: ~에서 출발해요. 几点 + 出发/到: 몇 시에 출발/도착해요?",
+    "en": "从 + place + 出发: leave from ~. 几点 + 出发 / 到: what time does it leave / arrive?"
+   },
+   "examples": [
+    "zh-s30d1-1",
+    "zh-s30d2-1"
+   ]
+  }
+ },
+ "missions": {
+  "zh-m30": {
+   "id": "zh-m30",
+   "title": {
+    "ko": "기차표 사러 가기",
+    "en": "Buying a train ticket"
+   },
+   "steps": [
+    {
+     "speaker": "售票员",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "要",
+       "p": "yào"
+      },
+      {
+       "t": "去",
+       "p": "qù"
+      },
+      {
+       "t": "哪儿",
+       "p": "nǎr"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "你要去哪儿？",
+     "pinyin": "Nǐ yào qù nǎr?",
+     "meaning": {
+      "ko": "어디 가세요?",
+      "en": "Where are you going?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "想",
+         "p": "xiǎng"
+        },
+        {
+         "t": "去",
+         "p": "qù"
+        },
+        {
+         "t": "北京",
+         "p": "Běijīng"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我想去北京。",
+       "pinyin": "Wǒ xiǎng qù Běijīng.",
+       "meaning": {
+        "ko": "베이징에 가고 싶어요.",
+        "en": "I want to go to Beijing."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "喝",
+         "p": "hē"
+        },
+        {
+         "t": "水",
+         "p": "shuǐ"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我不喝水。",
+       "pinyin": "Wǒ bù hē shuǐ.",
+       "meaning": {
+        "ko": "저는 물을 안 마셔요.",
+        "en": "I don't drink water."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "售票员",
+     "tokens": [
+      {
+       "t": "几点",
+       "p": "jǐdiǎn"
+      },
+      {
+       "t": "出发",
+       "p": "chūfā"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "几点出发？",
+     "pinyin": "Jǐdiǎn chūfā?",
+     "meaning": {
+      "ko": "몇 시에 출발하고 싶으세요?",
+      "en": "What time would you like to leave?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "什么",
+         "p": "shénme"
+        },
+        {
+         "t": "时候",
+         "p": "shíhou"
+        },
+        {
+         "t": "出发",
+         "p": "chūfā"
+        },
+        {
+         "t": "？",
+         "p": ""
+        }
+       ],
+       "hanzi": "我什么时候出发？",
+       "pinyin": "Wǒ shénme shíhou chūfā?",
+       "meaning": {
+        "ko": "언제 출발해요?",
+        "en": "When does it leave?"
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "累",
+         "p": "lèi"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我很累。",
+       "pinyin": "Wǒ hěn lèi.",
+       "meaning": {
+        "ko": "저는 피곤해요.",
+        "en": "I am tired."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "售票员",
+     "tokens": [
+      {
+       "t": "好",
+       "p": "hǎo"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "，",
+       "p": ""
+      },
+      {
+       "t": "给",
+       "p": "gěi"
+      },
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "票",
+       "p": "piào"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "hanzi": "好的，给你票。",
+     "pinyin": "Hǎo de, gěi nǐ piào.",
+     "meaning": {
+      "ko": "네, 표 드릴게요.",
+      "en": "OK, here is your ticket."
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "谢谢",
+         "p": "xièxie"
+        },
+        {
+         "t": "！",
+         "p": ""
+        },
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "想",
+         "p": "xiǎng"
+        },
+        {
+         "t": "要",
+         "p": "yào"
+        },
+        {
+         "t": "靠窗",
+         "p": "kàochuāng"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "座位",
+         "p": "zuòwèi"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "谢谢！我想要靠窗的座位。",
+       "pinyin": "Xièxie! wǒ xiǎng yào kàochuāng de zuòwèi.",
+       "meaning": {
+        "ko": "고마워요! 창가 좌석으로 주세요.",
+        "en": "Thank you! I'd like a seat by the window."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "好",
+         "p": "hǎo"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我很好。",
+       "pinyin": "Wǒ hěn hǎo.",
+       "meaning": {
+        "ko": "저는 잘 지내요.",
+        "en": "I am fine."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d30d1": {
+   "id": "zh-d30d1",
+   "title": {
+    "ko": "기차표 사기",
+    "en": "Buying a train ticket"
+   },
+   "steps": [
+    {
+     "speaker": "售票员/shòupiàoyuán",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "要",
+       "p": "yào"
+      },
+      {
+       "t": "什么",
+       "p": "shénme"
+      },
+      {
+       "t": "票",
+       "p": "piào"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "你要什么票？",
+     "pinyin": "Nǐ yào shénme piào?",
+     "meaning": {
+      "ko": "어떤 표 드릴까요?",
+      "en": "What ticket would you like?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "要",
+         "p": "yào"
+        },
+        {
+         "t": "一",
+         "p": "yī"
+        },
+        {
+         "t": "张",
+         "p": "zhāng"
+        },
+        {
+         "t": "票",
+         "p": "piào"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我要一张票。",
+       "pinyin": "Wǒ yào yī zhāng piào.",
+       "meaning": {
+        "ko": "표 한 장 주세요.",
+        "en": "One ticket, please."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "累",
+         "p": "lèi"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我很累。",
+       "pinyin": "Wǒ hěn lèi.",
+       "meaning": {
+        "ko": "나 피곤해요.",
+        "en": "I am tired."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "售票员/shòupiàoyuán",
+     "tokens": [
+      {
+       "t": "几",
+       "p": "jǐ"
+      },
+      {
+       "t": "点",
+       "p": "diǎn"
+      },
+      {
+       "t": "出发",
+       "p": "chūfā"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "几点出发？",
+     "pinyin": "Jǐ diǎn chūfā?",
+     "meaning": {
+      "ko": "몇 시에 출발하세요?",
+      "en": "What time do you depart?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "下午",
+         "p": "xiàwǔ"
+        },
+        {
+         "t": "三",
+         "p": "sān"
+        },
+        {
+         "t": "点",
+         "p": "diǎn"
+        },
+        {
+         "t": "出发",
+         "p": "chūfā"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "下午三点出发。",
+       "pinyin": "Xiàwǔ sān diǎn chūfā.",
+       "meaning": {
+        "ko": "오후 세 시에 출발해요.",
+        "en": "I depart at three in the afternoon."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "喝",
+         "p": "hē"
+        },
+        {
+         "t": "水",
+         "p": "shuǐ"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我不喝水。",
+       "pinyin": "Wǒ bù hē shuǐ.",
+       "meaning": {
+        "ko": "저는 물을 안 마셔요.",
+        "en": "I don't drink water."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d30d2": {
+   "id": "zh-d30d2",
+   "title": {
+    "ko": "좌석 고르기",
+    "en": "Choosing a seat"
+   },
+   "steps": [
+    {
+     "speaker": "售票员/shòupiàoyuán",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "要",
+       "p": "yào"
+      },
+      {
+       "t": "靠窗",
+       "p": "kàochuāng"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "座位",
+       "p": "zuòwèi"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "你要靠窗的座位吗？",
+     "pinyin": "Nǐ yào kàochuāng de zuòwèi ma?",
+     "meaning": {
+      "ko": "창가 좌석 원하세요?",
+      "en": "Would you like a window seat?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "好",
+         "p": "hǎo"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "要",
+         "p": "yào"
+        },
+        {
+         "t": "靠窗",
+         "p": "kàochuāng"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "好的，我要靠窗的。",
+       "pinyin": "Hǎo de, wǒ yào kàochuāng de.",
+       "meaning": {
+        "ko": "네, 창가로 주세요.",
+        "en": "OK, a window seat, please."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "累",
+         "p": "lèi"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我很累。",
+       "pinyin": "Wǒ hěn lèi.",
+       "meaning": {
+        "ko": "나 피곤해요.",
+        "en": "I am tired."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "售票员/shòupiàoyuán",
+     "tokens": [
+      {
+       "t": "火车",
+       "p": "huǒchē"
+      },
+      {
+       "t": "从",
+       "p": "cóng"
+      },
+      {
+       "t": "北京",
+       "p": "běijīng"
+      },
+      {
+       "t": "到",
+       "p": "dào"
+      },
+      {
+       "t": "首尔",
+       "p": "shǒu'ěr"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "hanzi": "火车从北京到首尔。",
+     "pinyin": "Huǒchē cóng běijīng dào shǒu'ěr.",
+     "meaning": {
+      "ko": "기차는 베이징에서 서울로 가요.",
+      "en": "The train goes from Beijing to Seoul."
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "好",
+         "p": "hǎo"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "谢谢",
+         "p": "xièxie"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "好的，谢谢。",
+       "pinyin": "Hǎo de, xièxie.",
+       "meaning": {
+        "ko": "네, 고마워요.",
+        "en": "OK, thank you."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "喝",
+         "p": "hē"
+        },
+        {
+         "t": "水",
+         "p": "shuǐ"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我不喝水。",
+       "pinyin": "Wǒ bù hē shuǐ.",
+       "meaning": {
+        "ko": "저는 물을 안 마셔요.",
+        "en": "I don't drink water."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d30d3": {
+   "id": "zh-d30d3",
+   "title": {
+    "ko": "기차 시간 확인하기",
+    "en": "Checking the train time"
+   },
+   "steps": [
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "火车",
+       "p": "huǒchē"
+      },
+      {
+       "t": "几",
+       "p": "jǐ"
+      },
+      {
+       "t": "点",
+       "p": "diǎn"
+      },
+      {
+       "t": "到达",
+       "p": "dàodá"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "火车几点到达？",
+     "pinyin": "Huǒchē jǐ diǎn dàodá?",
+     "meaning": {
+      "ko": "기차는 몇 시에 도착해요?",
+      "en": "What time does the train arrive?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "晚上",
+         "p": "wǎnshang"
+        },
+        {
+         "t": "十",
+         "p": "shí"
+        },
+        {
+         "t": "点",
+         "p": "diǎn"
+        },
+        {
+         "t": "到达",
+         "p": "dàodá"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "晚上十点到达。",
+       "pinyin": "Wǎnshang shí diǎn dàodá.",
+       "meaning": {
+        "ko": "저녁 열 시에 도착해요.",
+        "en": "It arrives at ten in the evening."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "累",
+         "p": "lèi"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我很累。",
+       "pinyin": "Wǒ hěn lèi.",
+       "meaning": {
+        "ko": "나 피곤해요.",
+        "en": "I am tired."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "车站",
+       "p": "chēzhàn"
+      },
+      {
+       "t": "远",
+       "p": "yuǎn"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "车站远吗？",
+     "pinyin": "Chēzhàn yuǎn ma?",
+     "meaning": {
+      "ko": "기차역 멀어요?",
+      "en": "Is the station far?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "远",
+         "p": "yuǎn"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "坐",
+         "p": "zuò"
+        },
+        {
+         "t": "地铁",
+         "p": "dìtiě"
+        },
+        {
+         "t": "到",
+         "p": "dào"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "不远，坐地铁到。",
+       "pinyin": "Bù yuǎn, zuò dìtiě dào.",
+       "meaning": {
+        "ko": "안 멀어요, 지하철 타면 바로 가요.",
+        "en": "Not far, you arrive by subway."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "喝",
+         "p": "hē"
+        },
+        {
+         "t": "水",
+         "p": "shuǐ"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我不喝水。",
+       "pinyin": "Wǒ bù hē shuǐ.",
+       "meaning": {
+        "ko": "저는 물을 안 마셔요.",
+        "en": "I don't drink water."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d30d4": {
+   "id": "zh-d30d4",
+   "title": {
+    "ko": "기차 탑승하기",
+    "en": "Boarding the train"
+   },
+   "steps": [
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "我们",
+       "p": "wǒmen"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "座位",
+       "p": "zuòwèi"
+      },
+      {
+       "t": "在",
+       "p": "zài"
+      },
+      {
+       "t": "哪儿",
+       "p": "nǎr"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "我们的座位在哪儿？",
+     "pinyin": "Wǒmen de zuòwèi zài nǎr?",
+     "meaning": {
+      "ko": "우리 자리는 어디예요?",
+      "en": "Where is our seat?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "在",
+         "p": "zài"
+        },
+        {
+         "t": "这儿",
+         "p": "zhèr"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "靠窗",
+         "p": "kàochuāng"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "在这儿，靠窗。",
+       "pinyin": "Zài zhèr, kàochuāng.",
+       "meaning": {
+        "ko": "여기요, 창가예요.",
+        "en": "Here, by the window."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "累",
+         "p": "lèi"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我很累。",
+       "pinyin": "Wǒ hěn lèi.",
+       "meaning": {
+        "ko": "나 피곤해요.",
+        "en": "I am tired."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "站台",
+       "p": "zhàntái"
+      },
+      {
+       "t": "在",
+       "p": "zài"
+      },
+      {
+       "t": "哪儿",
+       "p": "nǎr"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "站台在哪儿？",
+     "pinyin": "Zhàntái zài nǎr?",
+     "meaning": {
+      "ko": "승강장은 어디예요?",
+      "en": "Where is the platform?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "在",
+         "p": "zài"
+        },
+        {
+         "t": "上",
+         "p": "shàng"
+        },
+        {
+         "t": "面",
+         "p": "miàn"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "下",
+         "p": "xià"
+        },
+        {
+         "t": "楼",
+         "p": "lóu"
+        },
+        {
+         "t": "到",
+         "p": "dào"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "在上面，下楼到。",
+       "pinyin": "Zài shàng miàn, xià lóu dào.",
+       "meaning": {
+        "ko": "위쪽에 있어요, 계단 내려가면 돼요.",
+        "en": "It is up there, go down the stairs."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "喝",
+         "p": "hē"
+        },
+        {
+         "t": "水",
+         "p": "shuǐ"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我不喝水。",
+       "pinyin": "Wǒ bù hē shuǐ.",
+       "meaning": {
+        "ko": "저는 물을 안 마셔요.",
+        "en": "I don't drink water."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d30d5": {
+   "id": "zh-d30d5",
+   "title": {
+    "ko": "기차에서 쉬기",
+    "en": "Resting on the train"
+   },
+   "steps": [
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "累",
+       "p": "lèi"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "你累吗？",
+     "pinyin": "Nǐ lèi ma?",
+     "meaning": {
+      "ko": "피곤해요?",
+      "en": "Are you tired?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "有点",
+         "p": "yǒudiǎn"
+        },
+        {
+         "t": "累",
+         "p": "lèi"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "想",
+         "p": "xiǎng"
+        },
+        {
+         "t": "睡觉",
+         "p": "shuìjiào"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "有点累，我想睡觉。",
+       "pinyin": "Yǒudiǎn lèi, wǒ xiǎng shuìjiào.",
+       "meaning": {
+        "ko": "조금 피곤해요. 자고 싶어요.",
+        "en": "A bit tired, I want to sleep."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "累",
+         "p": "lèi"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我很累。",
+       "pinyin": "Wǒ hěn lèi.",
+       "meaning": {
+        "ko": "나 피곤해요.",
+        "en": "I am tired."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "舒服",
+       "p": "shūfu"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "你舒服吗？",
+     "pinyin": "Nǐ shūfu ma?",
+     "meaning": {
+      "ko": "편해요?",
+      "en": "Are you comfortable?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "舒服",
+         "p": "shūfu"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "谢谢",
+         "p": "xièxie"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "很舒服，谢谢。",
+       "pinyin": "Hěn shūfu, xièxie.",
+       "meaning": {
+        "ko": "편해요, 고마워요.",
+        "en": "Very comfortable, thank you."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "喝",
+         "p": "hē"
+        },
+        {
+         "t": "水",
+         "p": "shuǐ"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我不喝水。",
+       "pinyin": "Wǒ bù hē shuǐ.",
+       "meaning": {
+        "ko": "저는 물을 안 마셔요.",
+        "en": "I don't drink water."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "days": [
+  {
+   "week": 30,
+   "day": 1,
+   "id": "zh-w30d1",
+   "theme": {
+    "ko": "기차표 사기",
+    "en": "Buying train tickets"
+   },
+   "newWords": [
+    "zh-w30d1-1",
+    "zh-w30d1-2",
+    "zh-w30d1-3",
+    "zh-w30d1-4"
+   ],
+   "sentences": [
+    "zh-s30d1-1",
+    "zh-s30d1-2",
+    "zh-s30d1-3",
+    "zh-s30d1-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q4221",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w30d1-1"
+     },
+     "audio": "票",
+     "options": [
+      {
+       "meaning": {
+        "ko": "편안하다",
+        "en": "comfortable"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "표",
+        "en": "ticket"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "타다, 오르다",
+        "en": "board"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "때",
+        "en": "time, moment"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q4222",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w30d1-2"
+     },
+     "audio": "车站",
+     "options": [
+      {
+       "meaning": {
+        "ko": "창문",
+        "en": "window"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "역, 정거장",
+        "en": "station"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "타다, 오르다",
+        "en": "board"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "창가",
+        "en": "by the window"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q4223",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w30d1-3"
+     },
+     "audio": "火车",
+     "options": [
+      {
+       "meaning": {
+        "ko": "피곤하다",
+        "en": "tired"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "기차",
+        "en": "train"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "역, 정거장",
+        "en": "station"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "타다, 오르다",
+        "en": "board"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q4224",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w30d1-4"
+     },
+     "audio": "从",
+     "options": [
+      {
+       "meaning": {
+        "ko": "도착하다",
+        "en": "arrive"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "~에서",
+        "en": "from"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "자다",
+        "en": "sleep"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "출발하다",
+        "en": "depart"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q4225",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "표",
+       "en": "ticket"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w30d4-4",
+       "hanzi": "迟",
+       "pinyin": "chí"
+      },
+      {
+       "word": "zh-w30d1-1",
+       "hanzi": "票",
+       "pinyin": "piào"
+      },
+      {
+       "word": "zh-w30d4-3",
+       "hanzi": "下",
+       "pinyin": "xià"
+      },
+      {
+       "word": "zh-w30d3-3",
+       "hanzi": "坐",
+       "pinyin": "zuò"
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q4226",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "기차",
+       "en": "train"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w30d2-3",
+       "hanzi": "时候",
+       "pinyin": "shíhou"
+      },
+      {
+       "word": "zh-w30d3-1",
+       "hanzi": "座位",
+       "pinyin": "zuòwèi"
+      },
+      {
+       "word": "zh-w30d4-2",
+       "hanzi": "上",
+       "pinyin": "shàng"
+      },
+      {
+       "word": "zh-w30d1-3",
+       "hanzi": "火车",
+       "pinyin": "huǒchē"
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q4227",
+     "type": "pick_tone",
+     "audio": "车",
+     "show": {
+      "hanzi": "车"
+     },
+     "syllable": "chē",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q4228",
+     "type": "pick_tone",
+     "audio": "从",
+     "show": {
+      "hanzi": "从"
+     },
+     "syllable": "cóng",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q4229",
+     "type": "pinyin_dictation",
+     "audio": "车站",
+     "blocks": [
+      "chē",
+      "tái",
+      "zhàn"
+     ],
+     "answer": [
+      "chē",
+      "zhàn"
+     ],
+     "reveal": {
+      "hanzi": "车站",
+      "pinyin": "chēzhàn"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q4230",
+     "type": "pinyin_dictation",
+     "audio": "从",
+     "blocks": [
+      "cóng",
+      "xià",
+      "zhàn"
+     ],
+     "answer": [
+      "cóng"
+     ],
+     "reveal": {
+      "hanzi": "从",
+      "pinyin": "cóng"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q4231",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "표 한 장 주세요.",
+       "en": "I'd like one ticket."
+      }
+     },
+     "blocks": [
+      {
+       "t": "要",
+       "p": "yào"
+      },
+      {
+       "t": "票",
+       "p": "piào"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      }
+     ],
+     "answer": [
+      "我",
+      "要",
+      "票"
+     ],
+     "sentence": "zh-s30d1-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q4232",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "기차표는 어디서 사요?",
+       "en": "Where can I buy train tickets?"
+      }
+     },
+     "blocks": [
+      {
+       "t": "票",
+       "p": "piào"
+      },
+      {
+       "t": "哪儿",
+       "p": "nǎr"
+      },
+      {
+       "t": "在",
+       "p": "zài"
+      },
+      {
+       "t": "火车",
+       "p": "huǒchē"
+      }
+     ],
+     "answer": [
+      "火车",
+      "票",
+      "在",
+      "哪儿"
+     ],
+     "sentence": "zh-s30d1-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q4233",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "要",
+       "p": "yào"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "표 한 장 주세요.",
+      "en": "I'd like one ticket."
+     },
+     "options": [
+      {
+       "word": "zh-w30d1-1",
+       "hanzi": "票",
+       "pinyin": "piào"
+      },
+      {
+       "word": "zh-w30d1-4",
+       "hanzi": "从",
+       "pinyin": "cóng"
+      },
+      {
+       "word": "zh-w30d1-2",
+       "hanzi": "车站",
+       "pinyin": "chēzhàn"
+      },
+      {
+       "word": "zh-w30d1-3",
+       "hanzi": "火车",
+       "pinyin": "huǒchē"
+      }
+     ],
+     "answer": 0,
+     "sentence": "zh-s30d1-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q4234",
+     "type": "listen_true_false",
+     "audio": "我要票。",
+     "sentence": "zh-s30d1-1",
+     "statement": {
+      "ko": "표 한 장 주세요.",
+      "en": "I'd like one ticket."
+     },
+     "answer": true,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s30d1-1",
+     "zh-s30d1-2",
+     "zh-s30d1-3",
+     "zh-s30d1-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w29d5-1",
+        "zh-w29d5-2",
+        "zh-w29d5-3",
+        "zh-w29d5-4"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w30d1-1",
+        "zh-w30d1-2",
+        "zh-w30d1-3",
+        "zh-w30d1-4"
+       ],
+       "quizzes": [
+        "zh-q4221",
+        "zh-q4222",
+        "zh-q4223",
+        "zh-q4224",
+        "zh-q4225",
+        "zh-q4226"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q4227",
+        "zh-q4228",
+        "zh-q4229",
+        "zh-q4230",
+        "zh-q4234"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q4231",
+        "zh-q4232"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q4233"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d30d1",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w29d5-1",
+        "zh-w29d5-2",
+        "zh-w29d5-3",
+        "zh-w29d5-4"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w30d1-1",
+        "zh-w30d1-2",
+        "zh-w30d1-3",
+        "zh-w30d1-4"
+       ],
+       "sentences": [
+        "zh-s30d1-1",
+        "zh-s30d1-2",
+        "zh-s30d1-3",
+        "zh-s30d1-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q4227",
+        "zh-q4228",
+        "zh-q4229",
+        "zh-q4230",
+        "zh-q4234"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q4231",
+        "zh-q4232"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q4233"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d30d1",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 30,
+   "day": 2,
+   "id": "zh-w30d2",
+   "theme": {
+    "ko": "출발 시간 묻기",
+    "en": "Asking the departure time"
+   },
+   "newWords": [
+    "zh-w30d2-1",
+    "zh-w30d2-2",
+    "zh-w30d2-3",
+    "zh-w30d2-4"
+   ],
+   "sentences": [
+    "zh-s30d2-1",
+    "zh-s30d2-2",
+    "zh-s30d2-3",
+    "zh-s30d2-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q4241",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w30d2-1"
+     },
+     "audio": "出发",
+     "options": [
+      {
+       "meaning": {
+        "ko": "창문",
+        "en": "window"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "좌석",
+        "en": "seat"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "창가",
+        "en": "by the window"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "출발하다",
+        "en": "depart"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q4242",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w30d2-2"
+     },
+     "audio": "到达",
+     "options": [
+      {
+       "meaning": {
+        "ko": "앉다, 타다",
+        "en": "sit, take (a vehicle)"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "도착하다",
+        "en": "arrive"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "편안하다",
+        "en": "comfortable"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "늦다",
+        "en": "late"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q4243",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w30d2-3"
+     },
+     "audio": "时候",
+     "options": [
+      {
+       "meaning": {
+        "ko": "도착하다",
+        "en": "arrive"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "자다",
+        "en": "sleep"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "타다, 오르다",
+        "en": "board"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "때",
+        "en": "time, moment"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q4244",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w30d2-4"
+     },
+     "audio": "班",
+     "options": [
+      {
+       "meaning": {
+        "ko": "내리다",
+        "en": "get off"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "~에서",
+        "en": "from"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "편, 차편",
+        "en": "service, train"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "자다",
+        "en": "sleep"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q4245",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "출발하다",
+       "en": "depart"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w30d4-1",
+       "hanzi": "站台",
+       "pinyin": "zhàntái"
+      },
+      {
+       "word": "zh-w30d2-1",
+       "hanzi": "出发",
+       "pinyin": "chūfā"
+      },
+      {
+       "word": "zh-w30d2-2",
+       "hanzi": "到达",
+       "pinyin": "dàodá"
+      },
+      {
+       "word": "zh-w30d4-4",
+       "hanzi": "迟",
+       "pinyin": "chí"
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q4246",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "때",
+       "en": "time, moment"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w30d3-2",
+       "hanzi": "靠窗",
+       "pinyin": "kàochuāng"
+      },
+      {
+       "word": "zh-w30d1-4",
+       "hanzi": "从",
+       "pinyin": "cóng"
+      },
+      {
+       "word": "zh-w30d5-1",
+       "hanzi": "饭店",
+       "pinyin": "fàndiàn"
+      },
+      {
+       "word": "zh-w30d2-3",
+       "hanzi": "时候",
+       "pinyin": "shíhou"
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q4247",
+     "type": "pick_tone",
+     "audio": "到",
+     "show": {
+      "hanzi": "到"
+     },
+     "syllable": "dào",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 4,
+     "xp": 10
+    },
+    {
+     "id": "zh-q4248",
+     "type": "pick_tone",
+     "audio": "班",
+     "show": {
+      "hanzi": "班"
+     },
+     "syllable": "bān",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q4249",
+     "type": "pinyin_dictation",
+     "audio": "出发",
+     "blocks": [
+      "fā",
+      "bān",
+      "chū"
+     ],
+     "answer": [
+      "chū",
+      "fā"
+     ],
+     "reveal": {
+      "hanzi": "出发",
+      "pinyin": "chūfā"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q4250",
+     "type": "pinyin_dictation",
+     "audio": "班",
+     "blocks": [
+      "fàn",
+      "shū",
+      "bān"
+     ],
+     "answer": [
+      "bān"
+     ],
+     "reveal": {
+      "hanzi": "班",
+      "pinyin": "bān"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q4251",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "이 열차는 몇 시에 출발해요?",
+       "en": "What time does this train leave?"
+      }
+     },
+     "blocks": [
+      {
+       "t": "车",
+       "p": "chē"
+      },
+      {
+       "t": "出发",
+       "p": "chūfā"
+      },
+      {
+       "t": "班",
+       "p": "bān"
+      },
+      {
+       "t": "几点",
+       "p": "jǐdiǎn"
+      },
+      {
+       "t": "这",
+       "p": "zhè"
+      }
+     ],
+     "answer": [
+      "这",
+      "班",
+      "车",
+      "几点",
+      "出发"
+     ],
+     "sentence": "zh-s30d2-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q4252",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "몇 시에 도착해요?",
+       "en": "What time does it arrive?"
+      }
+     },
+     "blocks": [
+      {
+       "t": "到达",
+       "p": "dàodá"
+      },
+      {
+       "t": "几点",
+       "p": "jǐdiǎn"
+      }
+     ],
+     "answer": [
+      "几点",
+      "到达"
+     ],
+     "sentence": "zh-s30d2-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q4253",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "这",
+       "p": "zhè"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "车",
+       "p": "chē"
+      },
+      {
+       "t": "几点",
+       "p": "jǐdiǎn"
+      },
+      {
+       "t": "出发",
+       "p": "chūfā"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "이 열차는 몇 시에 출발해요?",
+      "en": "What time does this train leave?"
+     },
+     "options": [
+      {
+       "word": "zh-w30d2-2",
+       "hanzi": "到达",
+       "pinyin": "dàodá"
+      },
+      {
+       "word": "zh-w30d2-3",
+       "hanzi": "时候",
+       "pinyin": "shíhou"
+      },
+      {
+       "word": "zh-w30d2-4",
+       "hanzi": "班",
+       "pinyin": "bān"
+      },
+      {
+       "word": "zh-w30d2-1",
+       "hanzi": "出发",
+       "pinyin": "chūfā"
+      }
+     ],
+     "answer": 2,
+     "sentence": "zh-s30d2-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q4254",
+     "type": "listen_true_false",
+     "audio": "几点到达？",
+     "sentence": "zh-s30d2-2",
+     "statement": {
+      "ko": "이 열차는 몇 시에 출발해요?",
+      "en": "What time does this train leave?"
+     },
+     "answer": false,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s30d1-1",
+     "zh-s30d1-2",
+     "zh-s30d1-3",
+     "zh-s30d1-4",
+     "zh-s30d2-1",
+     "zh-s30d2-2",
+     "zh-s30d2-3",
+     "zh-s30d2-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w30d1-1",
+        "zh-w30d1-2",
+        "zh-w30d1-3",
+        "zh-w30d1-4"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w30d2-1",
+        "zh-w30d2-2",
+        "zh-w30d2-3",
+        "zh-w30d2-4"
+       ],
+       "quizzes": [
+        "zh-q4241",
+        "zh-q4242",
+        "zh-q4243",
+        "zh-q4244",
+        "zh-q4245",
+        "zh-q4246"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q4247",
+        "zh-q4248",
+        "zh-q4249",
+        "zh-q4250",
+        "zh-q4254"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q4251",
+        "zh-q4252"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q4253"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d30d2",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w30d1-1",
+        "zh-w30d1-2",
+        "zh-w30d1-3",
+        "zh-w30d1-4"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w30d2-1",
+        "zh-w30d2-2",
+        "zh-w30d2-3",
+        "zh-w30d2-4"
+       ],
+       "sentences": [
+        "zh-s30d2-1",
+        "zh-s30d2-2",
+        "zh-s30d2-3",
+        "zh-s30d2-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q4247",
+        "zh-q4248",
+        "zh-q4249",
+        "zh-q4250",
+        "zh-q4254"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q4251",
+        "zh-q4252"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q4253"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d30d2",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 30,
+   "day": 3,
+   "id": "zh-w30d3",
+   "theme": {
+    "ko": "좌석 고르기",
+    "en": "Choosing a seat"
+   },
+   "newWords": [
+    "zh-w30d3-1",
+    "zh-w30d3-2",
+    "zh-w30d3-3",
+    "zh-w30d3-4"
+   ],
+   "sentences": [
+    "zh-s30d3-1",
+    "zh-s30d3-2",
+    "zh-s30d3-3",
+    "zh-s30d3-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q4261",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w30d3-1"
+     },
+     "audio": "座位",
+     "options": [
+      {
+       "meaning": {
+        "ko": "승강장",
+        "en": "platform"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "~에서",
+        "en": "from"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "자다",
+        "en": "sleep"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "좌석",
+        "en": "seat"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q4262",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w30d3-2"
+     },
+     "audio": "靠窗",
+     "options": [
+      {
+       "meaning": {
+        "ko": "출발하다",
+        "en": "depart"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "앉다, 타다",
+        "en": "sit, take (a vehicle)"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "창가",
+        "en": "by the window"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "승강장",
+        "en": "platform"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q4263",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w30d3-3"
+     },
+     "audio": "坐",
+     "options": [
+      {
+       "meaning": {
+        "ko": "타다, 오르다",
+        "en": "board"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "앉다, 타다",
+        "en": "sit, take (a vehicle)"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "편, 차편",
+        "en": "service, train"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "승강장",
+        "en": "platform"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q4264",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w30d3-4"
+     },
+     "audio": "窗户",
+     "options": [
+      {
+       "meaning": {
+        "ko": "앉다, 타다",
+        "en": "sit, take (a vehicle)"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "때",
+        "en": "time, moment"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "피곤하다",
+        "en": "tired"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "창문",
+        "en": "window"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q4265",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "좌석",
+       "en": "seat"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w30d3-1",
+       "hanzi": "座位",
+       "pinyin": "zuòwèi"
+      },
+      {
+       "word": "zh-w30d5-4",
+       "hanzi": "舒服",
+       "pinyin": "shūfu"
+      },
+      {
+       "word": "zh-w30d5-1",
+       "hanzi": "饭店",
+       "pinyin": "fàndiàn"
+      },
+      {
+       "word": "zh-w30d1-3",
+       "hanzi": "火车",
+       "pinyin": "huǒchē"
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q4266",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "앉다, 타다",
+       "en": "sit, take (a vehicle)"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w30d3-4",
+       "hanzi": "窗户",
+       "pinyin": "chuānghu"
+      },
+      {
+       "word": "zh-w30d2-4",
+       "hanzi": "班",
+       "pinyin": "bān"
+      },
+      {
+       "word": "zh-w30d3-3",
+       "hanzi": "坐",
+       "pinyin": "zuò"
+      },
+      {
+       "word": "zh-w30d3-2",
+       "hanzi": "靠窗",
+       "pinyin": "kàochuāng"
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q4267",
+     "type": "pick_tone",
+     "audio": "靠",
+     "show": {
+      "hanzi": "靠"
+     },
+     "syllable": "kào",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 4,
+     "xp": 10
+    },
+    {
+     "id": "zh-q4268",
+     "type": "pick_tone",
+     "audio": "窗",
+     "show": {
+      "hanzi": "窗"
+     },
+     "syllable": "chuāng",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q4269",
+     "type": "pinyin_dictation",
+     "audio": "座位",
+     "blocks": [
+      "tái",
+      "zuò",
+      "wèi"
+     ],
+     "answer": [
+      "zuò",
+      "wèi"
+     ],
+     "reveal": {
+      "hanzi": "座位",
+      "pinyin": "zuòwèi"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q4270",
+     "type": "pinyin_dictation",
+     "audio": "窗户",
+     "blocks": [
+      "hou",
+      "chuāng",
+      "hu"
+     ],
+     "answer": [
+      "chuāng",
+      "hu"
+     ],
+     "reveal": {
+      "hanzi": "窗户",
+      "pinyin": "chuānghu"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q4271",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "창가 좌석으로 주세요.",
+       "en": "I'd like a seat by the window."
+      }
+     },
+     "blocks": [
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "靠窗",
+       "p": "kàochuāng"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "想",
+       "p": "xiǎng"
+      },
+      {
+       "t": "座位",
+       "p": "zuòwèi"
+      },
+      {
+       "t": "要",
+       "p": "yào"
+      }
+     ],
+     "answer": [
+      "我",
+      "想",
+      "要",
+      "靠窗",
+      "的",
+      "座位"
+     ],
+     "sentence": "zh-s30d3-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q4272",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "여기가 당신 좌석이에요.",
+       "en": "This is your seat."
+      }
+     },
+     "blocks": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "座位",
+       "p": "zuòwèi"
+      },
+      {
+       "t": "是",
+       "p": "shì"
+      },
+      {
+       "t": "这",
+       "p": "zhè"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      }
+     ],
+     "answer": [
+      "这",
+      "是",
+      "你",
+      "的",
+      "座位"
+     ],
+     "sentence": "zh-s30d3-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q4273",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "想",
+       "p": "xiǎng"
+      },
+      {
+       "t": "要",
+       "p": "yào"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "座位",
+       "p": "zuòwèi"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "창가 좌석으로 주세요.",
+      "en": "I'd like a seat by the window."
+     },
+     "options": [
+      {
+       "word": "zh-w30d3-1",
+       "hanzi": "座位",
+       "pinyin": "zuòwèi"
+      },
+      {
+       "word": "zh-w30d3-4",
+       "hanzi": "窗户",
+       "pinyin": "chuānghu"
+      },
+      {
+       "word": "zh-w30d3-3",
+       "hanzi": "坐",
+       "pinyin": "zuò"
+      },
+      {
+       "word": "zh-w30d3-2",
+       "hanzi": "靠窗",
+       "pinyin": "kàochuāng"
+      }
+     ],
+     "answer": 3,
+     "sentence": "zh-s30d3-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q4274",
+     "type": "listen_true_false",
+     "audio": "我坐这儿。",
+     "sentence": "zh-s30d3-3",
+     "statement": {
+      "ko": "여기 앉을게요.",
+      "en": "I'll sit here."
+     },
+     "answer": true,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s30d1-1",
+     "zh-s30d1-2",
+     "zh-s30d1-3",
+     "zh-s30d1-4",
+     "zh-s30d2-1",
+     "zh-s30d2-2",
+     "zh-s30d2-3",
+     "zh-s30d2-4",
+     "zh-s30d3-1",
+     "zh-s30d3-2",
+     "zh-s30d3-3",
+     "zh-s30d3-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w30d1-1",
+        "zh-w30d1-2",
+        "zh-w30d2-1",
+        "zh-w30d2-2"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w30d3-1",
+        "zh-w30d3-2",
+        "zh-w30d3-3",
+        "zh-w30d3-4"
+       ],
+       "quizzes": [
+        "zh-q4261",
+        "zh-q4262",
+        "zh-q4263",
+        "zh-q4264",
+        "zh-q4265",
+        "zh-q4266"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q4267",
+        "zh-q4268",
+        "zh-q4269",
+        "zh-q4270",
+        "zh-q4274"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q4271",
+        "zh-q4272"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q4273"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d30d3",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w30d1-1",
+        "zh-w30d1-2",
+        "zh-w30d2-1",
+        "zh-w30d2-2"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w30d3-1",
+        "zh-w30d3-2",
+        "zh-w30d3-3",
+        "zh-w30d3-4"
+       ],
+       "sentences": [
+        "zh-s30d3-1",
+        "zh-s30d3-2",
+        "zh-s30d3-3",
+        "zh-s30d3-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q4267",
+        "zh-q4268",
+        "zh-q4269",
+        "zh-q4270",
+        "zh-q4274"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q4271",
+        "zh-q4272"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q4273"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d30d3",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 30,
+   "day": 4,
+   "id": "zh-w30d4",
+   "theme": {
+    "ko": "승강장 찾기",
+    "en": "Finding the platform"
+   },
+   "newWords": [
+    "zh-w30d4-1",
+    "zh-w30d4-2",
+    "zh-w30d4-3",
+    "zh-w30d4-4"
+   ],
+   "sentences": [
+    "zh-s30d4-1",
+    "zh-s30d4-2",
+    "zh-s30d4-3",
+    "zh-s30d4-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q4281",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w30d4-1"
+     },
+     "audio": "站台",
+     "options": [
+      {
+       "meaning": {
+        "ko": "식당, 식당차",
+        "en": "dining car"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "~에서",
+        "en": "from"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "창문",
+        "en": "window"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "승강장",
+        "en": "platform"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q4282",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w30d4-2"
+     },
+     "audio": "上",
+     "options": [
+      {
+       "meaning": {
+        "ko": "타다, 오르다",
+        "en": "board"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "때",
+        "en": "time, moment"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "~에서",
+        "en": "from"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "도착하다",
+        "en": "arrive"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q4283",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w30d4-3"
+     },
+     "audio": "下",
+     "options": [
+      {
+       "meaning": {
+        "ko": "늦다",
+        "en": "late"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "때",
+        "en": "time, moment"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "내리다",
+        "en": "get off"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "타다, 오르다",
+        "en": "board"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q4284",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w30d4-4"
+     },
+     "audio": "迟",
+     "options": [
+      {
+       "meaning": {
+        "ko": "기차",
+        "en": "train"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "도착하다",
+        "en": "arrive"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "늦다",
+        "en": "late"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "때",
+        "en": "time, moment"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q4285",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "승강장",
+       "en": "platform"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w30d3-4",
+       "hanzi": "窗户",
+       "pinyin": "chuānghu"
+      },
+      {
+       "word": "zh-w30d3-1",
+       "hanzi": "座位",
+       "pinyin": "zuòwèi"
+      },
+      {
+       "word": "zh-w30d4-1",
+       "hanzi": "站台",
+       "pinyin": "zhàntái"
+      },
+      {
+       "word": "zh-w30d3-3",
+       "hanzi": "坐",
+       "pinyin": "zuò"
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q4286",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "내리다",
+       "en": "get off"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w30d4-3",
+       "hanzi": "下",
+       "pinyin": "xià"
+      },
+      {
+       "word": "zh-w30d4-4",
+       "hanzi": "迟",
+       "pinyin": "chí"
+      },
+      {
+       "word": "zh-w30d5-4",
+       "hanzi": "舒服",
+       "pinyin": "shūfu"
+      },
+      {
+       "word": "zh-w30d3-3",
+       "hanzi": "坐",
+       "pinyin": "zuò"
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q4287",
+     "type": "pick_tone",
+     "audio": "上",
+     "show": {
+      "hanzi": "上"
+     },
+     "syllable": "shàng",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 4,
+     "xp": 10
+    },
+    {
+     "id": "zh-q4288",
+     "type": "pick_tone",
+     "audio": "迟",
+     "show": {
+      "hanzi": "迟"
+     },
+     "syllable": "chí",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q4289",
+     "type": "pinyin_dictation",
+     "audio": "站台",
+     "blocks": [
+      "zhàn",
+      "hou",
+      "tái"
+     ],
+     "answer": [
+      "zhàn",
+      "tái"
+     ],
+     "reveal": {
+      "hanzi": "站台",
+      "pinyin": "zhàntái"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q4290",
+     "type": "pinyin_dictation",
+     "audio": "迟",
+     "blocks": [
+      "chí",
+      "hou",
+      "diàn"
+     ],
+     "answer": [
+      "chí"
+     ],
+     "reveal": {
+      "hanzi": "迟",
+      "pinyin": "chí"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q4291",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "승강장은 어디예요?",
+       "en": "Where is the platform?"
+      }
+     },
+     "blocks": [
+      {
+       "t": "在",
+       "p": "zài"
+      },
+      {
+       "t": "站台",
+       "p": "zhàntái"
+      },
+      {
+       "t": "哪儿",
+       "p": "nǎr"
+      }
+     ],
+     "answer": [
+      "站台",
+      "在",
+      "哪儿"
+     ],
+     "sentence": "zh-s30d4-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q4292",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "지금 타요?",
+       "en": "Shall we board now?"
+      }
+     },
+     "blocks": [
+      {
+       "t": "我们",
+       "p": "wǒmen"
+      },
+      {
+       "t": "车",
+       "p": "chē"
+      },
+      {
+       "t": "上",
+       "p": "shàng"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "现在",
+       "p": "xiànzài"
+      }
+     ],
+     "answer": [
+      "我们",
+      "现在",
+      "上",
+      "车",
+      "吗"
+     ],
+     "sentence": "zh-s30d4-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q4293",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "在",
+       "p": "zài"
+      },
+      {
+       "t": "哪儿",
+       "p": "nǎr"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "승강장은 어디예요?",
+      "en": "Where is the platform?"
+     },
+     "options": [
+      {
+       "word": "zh-w30d4-1",
+       "hanzi": "站台",
+       "pinyin": "zhàntái"
+      },
+      {
+       "word": "zh-w30d4-4",
+       "hanzi": "迟",
+       "pinyin": "chí"
+      },
+      {
+       "word": "zh-w30d4-3",
+       "hanzi": "下",
+       "pinyin": "xià"
+      },
+      {
+       "word": "zh-w30d4-2",
+       "hanzi": "上",
+       "pinyin": "shàng"
+      }
+     ],
+     "answer": 0,
+     "sentence": "zh-s30d4-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q4294",
+     "type": "listen_true_false",
+     "audio": "站台在哪儿？",
+     "sentence": "zh-s30d4-1",
+     "statement": {
+      "ko": "기차가 늦었어요.",
+      "en": "The train is late."
+     },
+     "answer": false,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s30d2-1",
+     "zh-s30d2-2",
+     "zh-s30d2-3",
+     "zh-s30d2-4",
+     "zh-s30d3-1",
+     "zh-s30d3-2",
+     "zh-s30d3-3",
+     "zh-s30d3-4",
+     "zh-s30d4-1",
+     "zh-s30d4-2",
+     "zh-s30d4-3",
+     "zh-s30d4-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w30d2-1",
+        "zh-w30d2-2",
+        "zh-w30d3-1",
+        "zh-w30d3-2"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w30d4-1",
+        "zh-w30d4-2",
+        "zh-w30d4-3",
+        "zh-w30d4-4"
+       ],
+       "quizzes": [
+        "zh-q4281",
+        "zh-q4282",
+        "zh-q4283",
+        "zh-q4284",
+        "zh-q4285",
+        "zh-q4286"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q4287",
+        "zh-q4288",
+        "zh-q4289",
+        "zh-q4290",
+        "zh-q4294"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q4291",
+        "zh-q4292"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q4293"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d30d4",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w30d2-1",
+        "zh-w30d2-2",
+        "zh-w30d3-1",
+        "zh-w30d3-2"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w30d4-1",
+        "zh-w30d4-2",
+        "zh-w30d4-3",
+        "zh-w30d4-4"
+       ],
+       "sentences": [
+        "zh-s30d4-1",
+        "zh-s30d4-2",
+        "zh-s30d4-3",
+        "zh-s30d4-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q4287",
+        "zh-q4288",
+        "zh-q4289",
+        "zh-q4290",
+        "zh-q4294"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q4291",
+        "zh-q4292"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q4293"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d30d4",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 30,
+   "day": 5,
+   "id": "zh-w30d5",
+   "theme": {
+    "ko": "기차 안에서",
+    "en": "On the train"
+   },
+   "newWords": [
+    "zh-w30d5-1",
+    "zh-w30d5-2",
+    "zh-w30d5-3",
+    "zh-w30d5-4"
+   ],
+   "sentences": [
+    "zh-s30d5-1",
+    "zh-s30d5-2",
+    "zh-s30d5-3",
+    "zh-s30d5-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q4301",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w30d5-1"
+     },
+     "audio": "饭店",
+     "options": [
+      {
+       "meaning": {
+        "ko": "~에서",
+        "en": "from"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "편, 차편",
+        "en": "service, train"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "식당, 식당차",
+        "en": "dining car"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "도착하다",
+        "en": "arrive"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q4302",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w30d5-2"
+     },
+     "audio": "睡觉",
+     "options": [
+      {
+       "meaning": {
+        "ko": "자다",
+        "en": "sleep"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "승강장",
+        "en": "platform"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "표",
+        "en": "ticket"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "식당, 식당차",
+        "en": "dining car"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q4303",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w30d5-3"
+     },
+     "audio": "累",
+     "options": [
+      {
+       "meaning": {
+        "ko": "창가",
+        "en": "by the window"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "출발하다",
+        "en": "depart"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "피곤하다",
+        "en": "tired"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "때",
+        "en": "time, moment"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q4304",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w30d5-4"
+     },
+     "audio": "舒服",
+     "options": [
+      {
+       "meaning": {
+        "ko": "식당, 식당차",
+        "en": "dining car"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "편, 차편",
+        "en": "service, train"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "출발하다",
+        "en": "depart"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "편안하다",
+        "en": "comfortable"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q4305",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "식당, 식당차",
+       "en": "dining car"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w30d1-1",
+       "hanzi": "票",
+       "pinyin": "piào"
+      },
+      {
+       "word": "zh-w30d5-2",
+       "hanzi": "睡觉",
+       "pinyin": "shuìjiào"
+      },
+      {
+       "word": "zh-w30d2-1",
+       "hanzi": "出发",
+       "pinyin": "chūfā"
+      },
+      {
+       "word": "zh-w30d5-1",
+       "hanzi": "饭店",
+       "pinyin": "fàndiàn"
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q4306",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "피곤하다",
+       "en": "tired"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w30d4-1",
+       "hanzi": "站台",
+       "pinyin": "zhàntái"
+      },
+      {
+       "word": "zh-w30d5-1",
+       "hanzi": "饭店",
+       "pinyin": "fàndiàn"
+      },
+      {
+       "word": "zh-w30d5-3",
+       "hanzi": "累",
+       "pinyin": "lèi"
+      },
+      {
+       "word": "zh-w30d1-4",
+       "hanzi": "从",
+       "pinyin": "cóng"
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q4307",
+     "type": "pick_tone",
+     "audio": "睡",
+     "show": {
+      "hanzi": "睡"
+     },
+     "syllable": "shuì",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 4,
+     "xp": 10
+    },
+    {
+     "id": "zh-q4308",
+     "type": "pick_tone",
+     "audio": "舒",
+     "show": {
+      "hanzi": "舒"
+     },
+     "syllable": "shū",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q4309",
+     "type": "pinyin_dictation",
+     "audio": "饭店",
+     "blocks": [
+      "zhàn",
+      "fàn",
+      "diàn"
+     ],
+     "answer": [
+      "fàn",
+      "diàn"
+     ],
+     "reveal": {
+      "hanzi": "饭店",
+      "pinyin": "fàndiàn"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q4310",
+     "type": "pinyin_dictation",
+     "audio": "舒服",
+     "blocks": [
+      "shū",
+      "chū",
+      "fu"
+     ],
+     "answer": [
+      "shū",
+      "fu"
+     ],
+     "reveal": {
+      "hanzi": "舒服",
+      "pinyin": "shūfu"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q4311",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "저는 피곤해요.",
+       "en": "I am tired."
+      }
+     },
+     "blocks": [
+      {
+       "t": "累",
+       "p": "lèi"
+      },
+      {
+       "t": "很",
+       "p": "hěn"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      }
+     ],
+     "answer": [
+      "我",
+      "很",
+      "累"
+     ],
+     "sentence": "zh-s30d5-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q4312",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "저는 자고 싶어요.",
+       "en": "I want to sleep."
+      }
+     },
+     "blocks": [
+      {
+       "t": "想",
+       "p": "xiǎng"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "睡觉",
+       "p": "shuìjiào"
+      }
+     ],
+     "answer": [
+      "我",
+      "想",
+      "睡觉"
+     ],
+     "sentence": "zh-s30d5-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q4313",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "很",
+       "p": "hěn"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "저는 피곤해요.",
+      "en": "I am tired."
+     },
+     "options": [
+      {
+       "word": "zh-w30d5-2",
+       "hanzi": "睡觉",
+       "pinyin": "shuìjiào"
+      },
+      {
+       "word": "zh-w30d5-3",
+       "hanzi": "累",
+       "pinyin": "lèi"
+      },
+      {
+       "word": "zh-w30d5-1",
+       "hanzi": "饭店",
+       "pinyin": "fàndiàn"
+      },
+      {
+       "word": "zh-w30d5-4",
+       "hanzi": "舒服",
+       "pinyin": "shūfu"
+      }
+     ],
+     "answer": 1,
+     "sentence": "zh-s30d5-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q4314",
+     "type": "listen_true_false",
+     "audio": "我想睡觉。",
+     "sentence": "zh-s30d5-2",
+     "statement": {
+      "ko": "저는 자고 싶어요.",
+      "en": "I want to sleep."
+     },
+     "answer": true,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s30d3-1",
+     "zh-s30d3-2",
+     "zh-s30d3-3",
+     "zh-s30d3-4",
+     "zh-s30d4-1",
+     "zh-s30d4-2",
+     "zh-s30d4-3",
+     "zh-s30d4-4",
+     "zh-s30d5-1",
+     "zh-s30d5-2",
+     "zh-s30d5-3",
+     "zh-s30d5-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w30d3-1",
+        "zh-w30d3-2",
+        "zh-w30d4-1",
+        "zh-w30d4-2"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w30d5-1",
+        "zh-w30d5-2",
+        "zh-w30d5-3",
+        "zh-w30d5-4"
+       ],
+       "quizzes": [
+        "zh-q4301",
+        "zh-q4302",
+        "zh-q4303",
+        "zh-q4304",
+        "zh-q4305",
+        "zh-q4306"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q4307",
+        "zh-q4308",
+        "zh-q4309",
+        "zh-q4310",
+        "zh-q4314"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q4311",
+        "zh-q4312"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q4313"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d30d5",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w30d3-1",
+        "zh-w30d3-2",
+        "zh-w30d4-1",
+        "zh-w30d4-2"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w30d5-1",
+        "zh-w30d5-2",
+        "zh-w30d5-3",
+        "zh-w30d5-4"
+       ],
+       "sentences": [
+        "zh-s30d5-1",
+        "zh-s30d5-2",
+        "zh-s30d5-3",
+        "zh-s30d5-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q4307",
+        "zh-q4308",
+        "zh-q4309",
+        "zh-q4310",
+        "zh-q4314"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q4311",
+        "zh-q4312"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q4313"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d30d5",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 30,
+   "day": 6,
+   "id": "zh-w30d6",
+   "theme": {
+    "ko": "주간 모의고사와 기차 대화",
+    "en": "Weekly mock test and a train chat"
+   },
+   "newWords": [],
+   "sentences": [],
+   "quizzes": [
+    {
+     "id": "zh-q4321",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w30d5-1"
+     },
+     "audio": "饭店",
+     "options": [
+      {
+       "meaning": {
+        "ko": "식당, 식당차",
+        "en": "dining car"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "늦다",
+        "en": "late"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "좌석",
+        "en": "seat"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "자다",
+        "en": "sleep"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q4322",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w30d3-3"
+     },
+     "audio": "坐",
+     "options": [
+      {
+       "meaning": {
+        "ko": "창가",
+        "en": "by the window"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "편, 차편",
+        "en": "service, train"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "앉다, 타다",
+        "en": "sit, take (a vehicle)"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "~에서",
+        "en": "from"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q4323",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "창문",
+       "en": "window"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w30d4-2",
+       "hanzi": "上",
+       "pinyin": "shàng"
+      },
+      {
+       "word": "zh-w30d3-4",
+       "hanzi": "窗户",
+       "pinyin": "chuānghu"
+      },
+      {
+       "word": "zh-w30d4-1",
+       "hanzi": "站台",
+       "pinyin": "zhàntái"
+      },
+      {
+       "word": "zh-w30d5-1",
+       "hanzi": "饭店",
+       "pinyin": "fàndiàn"
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q4324",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "때",
+       "en": "time, moment"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w30d2-3",
+       "hanzi": "时候",
+       "pinyin": "shíhou"
+      },
+      {
+       "word": "zh-w30d1-4",
+       "hanzi": "从",
+       "pinyin": "cóng"
+      },
+      {
+       "word": "zh-w30d1-3",
+       "hanzi": "火车",
+       "pinyin": "huǒchē"
+      },
+      {
+       "word": "zh-w30d4-2",
+       "hanzi": "上",
+       "pinyin": "shàng"
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q4325",
+     "type": "listen_true_false",
+     "audio": "我坐这儿。",
+     "sentence": "zh-s30d3-3",
+     "statement": {
+      "ko": "여기 앉을게요.",
+      "en": "I'll sit here."
+     },
+     "answer": true,
+     "xp": 10
+    },
+    {
+     "id": "zh-q4326",
+     "type": "listen_true_false",
+     "audio": "火车票在哪儿？",
+     "sentence": "zh-s30d1-2",
+     "statement": {
+      "ko": "몇 시에 도착해요?",
+      "en": "What time does it arrive?"
+     },
+     "answer": false,
+     "xp": 10
+    },
+    {
+     "id": "zh-q4327",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "这儿",
+       "p": "zhèr"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "여기 앉을게요.",
+      "en": "I'll sit here."
+     },
+     "options": [
+      {
+       "word": "zh-w30d4-2",
+       "hanzi": "上",
+       "pinyin": "shàng"
+      },
+      {
+       "word": "zh-w30d3-4",
+       "hanzi": "窗户",
+       "pinyin": "chuānghu"
+      },
+      {
+       "word": "zh-w30d3-3",
+       "hanzi": "坐",
+       "pinyin": "zuò"
+      },
+      {
+       "word": "zh-w30d2-2",
+       "hanzi": "到达",
+       "pinyin": "dàodá"
+      }
+     ],
+     "answer": 2,
+     "sentence": "zh-s30d3-3",
+     "xp": 15
+    },
+    {
+     "id": "zh-q4328",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "票",
+       "p": "piào"
+      },
+      {
+       "t": "在",
+       "p": "zài"
+      },
+      {
+       "t": "哪儿",
+       "p": "nǎr"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "기차표는 어디서 사요?",
+      "en": "Where can I buy train tickets?"
+     },
+     "options": [
+      {
+       "word": "zh-w30d2-1",
+       "hanzi": "出发",
+       "pinyin": "chūfā"
+      },
+      {
+       "word": "zh-w30d2-3",
+       "hanzi": "时候",
+       "pinyin": "shíhou"
+      },
+      {
+       "word": "zh-w30d5-2",
+       "hanzi": "睡觉",
+       "pinyin": "shuìjiào"
+      },
+      {
+       "word": "zh-w30d1-3",
+       "hanzi": "火车",
+       "pinyin": "huǒchē"
+      }
+     ],
+     "answer": 3,
+     "sentence": "zh-s30d1-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q4329",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "기차표는 어디서 사요?",
+       "en": "Where can I buy train tickets?"
+      }
+     },
+     "blocks": [
+      {
+       "t": "哪儿",
+       "p": "nǎr"
+      },
+      {
+       "t": "火车",
+       "p": "huǒchē"
+      },
+      {
+       "t": "在",
+       "p": "zài"
+      },
+      {
+       "t": "票",
+       "p": "piào"
+      }
+     ],
+     "answer": [
+      "火车",
+      "票",
+      "在",
+      "哪儿"
+     ],
+     "sentence": "zh-s30d1-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q4330",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w30d5-3"
+     },
+     "audio": "累",
+     "options": [
+      {
+       "meaning": {
+        "ko": "피곤하다",
+        "en": "tired"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "승강장",
+        "en": "platform"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "내리다",
+        "en": "get off"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "창문",
+        "en": "window"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s30d3-1",
+     "zh-s30d3-2",
+     "zh-s30d3-3",
+     "zh-s30d3-4",
+     "zh-s30d4-1",
+     "zh-s30d4-2",
+     "zh-s30d4-3",
+     "zh-s30d4-4",
+     "zh-s30d5-1",
+     "zh-s30d5-2",
+     "zh-s30d5-3",
+     "zh-s30d5-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "mini_mock",
+       "minutes": 60,
+       "quizzes": [
+        "zh-q4321",
+        "zh-q4322",
+        "zh-q4323",
+        "zh-q4324",
+        "zh-q4325",
+        "zh-q4326",
+        "zh-q4327",
+        "zh-q4328",
+        "zh-q4329",
+        "zh-q4330"
+       ]
+      },
+      {
+       "block": "mistake_review",
+       "minutes": 30,
+       "srsWords": [
+        "zh-w30d1-1",
+        "zh-w30d2-2",
+        "zh-w30d3-3",
+        "zh-w30d4-1",
+        "zh-w30d5-4",
+        "zh-w30d5-2"
+       ]
+      },
+      {
+       "block": "weak_words",
+       "minutes": 20,
+       "srsWords": [
+        "zh-w30d2-4",
+        "zh-w30d3-4",
+        "zh-w30d5-2",
+        "zh-w30d5-3"
+       ]
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "story_mission",
+       "minutes": 60,
+       "mission": "zh-m30",
+       "quizzes": []
+      },
+      {
+       "block": "review",
+       "minutes": 50,
+       "srsWords": [
+        "zh-w30d1-1",
+        "zh-w30d2-2",
+        "zh-w30d3-3",
+        "zh-w30d4-1",
+        "zh-w30d5-4",
+        "zh-w30d5-2"
+       ]
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

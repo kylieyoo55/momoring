@@ -1,0 +1,5351 @@
+{
+ "meta": {
+  "app": "Momoring",
+  "language": "zh",
+  "scope": "week 99",
+  "version": "2026-12-23",
+  "nativeLanguages": [
+   "ko",
+   "en"
+  ],
+  "tracks": [
+   "exam",
+   "conversation"
+  ],
+  "rules": {
+   "romanizationUnderEveryChineseItem": true,
+   "maxShadowingSentencesPerDay": 10,
+   "speechRecognition": false,
+   "minutesPerDay": 120,
+   "answerChecking": "on-device (option index, block order)"
+  }
+ },
+ "words": {
+  "zh-w99d1-1": {
+   "id": "zh-w99d1-1",
+   "hanzi": "现金",
+   "pinyin": "xiànjīn",
+   "meaning": {
+    "ko": "현금",
+    "en": "cash"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 99,
+   "day": 1
+  },
+  "zh-w99d1-2": {
+   "id": "zh-w99d1-2",
+   "hanzi": "找零",
+   "pinyin": "zhǎolíng",
+   "meaning": {
+    "ko": "거스름돈",
+    "en": "change (money back)"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 99,
+   "day": 1
+  },
+  "zh-w99d1-3": {
+   "id": "zh-w99d1-3",
+   "hanzi": "收银员",
+   "pinyin": "shōuyínyuán",
+   "meaning": {
+    "ko": "계산원",
+    "en": "cashier"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 99,
+   "day": 1
+  },
+  "zh-w99d1-4": {
+   "id": "zh-w99d1-4",
+   "hanzi": "积分",
+   "pinyin": "jīfēn",
+   "meaning": {
+    "ko": "포인트",
+    "en": "points"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 99,
+   "day": 1
+  },
+  "zh-w99d2-1": {
+   "id": "zh-w99d2-1",
+   "hanzi": "保修",
+   "pinyin": "bǎoxiū",
+   "meaning": {
+    "ko": "보증 수리",
+    "en": "warranty repair"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 99,
+   "day": 2
+  },
+  "zh-w99d2-2": {
+   "id": "zh-w99d2-2",
+   "hanzi": "说明书",
+   "pinyin": "shuōmíngshū",
+   "meaning": {
+    "ko": "설명서",
+    "en": "manual"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 99,
+   "day": 2
+  },
+  "zh-w99d2-3": {
+   "id": "zh-w99d2-3",
+   "hanzi": "更换",
+   "pinyin": "gēnghuàn",
+   "meaning": {
+    "ko": "교체하다",
+    "en": "replace"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 99,
+   "day": 2
+  },
+  "zh-w99d2-4": {
+   "id": "zh-w99d2-4",
+   "hanzi": "质量",
+   "pinyin": "zhìliàng",
+   "meaning": {
+    "ko": "품질",
+    "en": "quality"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 99,
+   "day": 2
+  },
+  "zh-w99d3-1": {
+   "id": "zh-w99d3-1",
+   "hanzi": "故障",
+   "pinyin": "gùzhàng",
+   "meaning": {
+    "ko": "고장",
+    "en": "fault, breakdown"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 99,
+   "day": 3
+  },
+  "zh-w99d3-2": {
+   "id": "zh-w99d3-2",
+   "hanzi": "维修",
+   "pinyin": "wéixiū",
+   "meaning": {
+    "ko": "정비·수리하다",
+    "en": "repair (service)"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 99,
+   "day": 3
+  },
+  "zh-w99d3-3": {
+   "id": "zh-w99d3-3",
+   "hanzi": "修理",
+   "pinyin": "xiūlǐ",
+   "meaning": {
+    "ko": "수리하다",
+    "en": "fix"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 99,
+   "day": 3
+  },
+  "zh-w99d3-4": {
+   "id": "zh-w99d3-4",
+   "hanzi": "电话",
+   "pinyin": "diànhuà",
+   "meaning": {
+    "ko": "전화",
+    "en": "phone call"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 99,
+   "day": 3
+  },
+  "zh-w99d4-1": {
+   "id": "zh-w99d4-1",
+   "hanzi": "退货",
+   "pinyin": "tuìhuò",
+   "meaning": {
+    "ko": "반품하다",
+    "en": "return goods"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 99,
+   "day": 4
+  },
+  "zh-w99d4-2": {
+   "id": "zh-w99d4-2",
+   "hanzi": "换货",
+   "pinyin": "huànhuò",
+   "meaning": {
+    "ko": "교환하다",
+    "en": "exchange goods"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 99,
+   "day": 4
+  },
+  "zh-w99d4-3": {
+   "id": "zh-w99d4-3",
+   "hanzi": "购物车",
+   "pinyin": "gòuwùchē",
+   "meaning": {
+    "ko": "장바구니",
+    "en": "shopping cart"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 99,
+   "day": 4
+  },
+  "zh-w99d4-4": {
+   "id": "zh-w99d4-4",
+   "hanzi": "礼品卡",
+   "pinyin": "lǐpǐnkǎ",
+   "meaning": {
+    "ko": "기프트 카드",
+    "en": "gift card"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 99,
+   "day": 4
+  }
+ },
+ "sentences": {
+  "zh-s99d1-1": {
+   "id": "zh-s99d1-1",
+   "tokens": [
+    {
+     "t": "请",
+     "p": "qǐng"
+    },
+    {
+     "t": "问",
+     "p": "wèn"
+    },
+    {
+     "t": "可以",
+     "p": "kěyǐ"
+    },
+    {
+     "t": "用",
+     "p": "yòng"
+    },
+    {
+     "t": "现金",
+     "p": "xiànjīn"
+    },
+    {
+     "t": "吗",
+     "p": "ma"
+    },
+    {
+     "t": "？",
+     "p": ""
+    }
+   ],
+   "hanzi": "请问可以用现金吗？",
+   "pinyin": "Qǐng wèn kěyǐ yòng xiànjīn ma?",
+   "meaning": {
+    "ko": "현금 결제 되나요?",
+    "en": "Can I pay in cash?"
+   },
+   "week": 99,
+   "day": 1
+  },
+  "zh-s99d1-2": {
+   "id": "zh-s99d1-2",
+   "tokens": [
+    {
+     "t": "收银员",
+     "p": "shōuyínyuán"
+    },
+    {
+     "t": "找",
+     "p": "zhǎo"
+    },
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "十",
+     "p": "shí"
+    },
+    {
+     "t": "块",
+     "p": "kuài"
+    },
+    {
+     "t": "钱",
+     "p": "qián"
+    },
+    {
+     "t": "的",
+     "p": "de"
+    },
+    {
+     "t": "零钱",
+     "p": "língqián"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "收银员找我十块钱的零钱。",
+   "pinyin": "Shōuyínyuán zhǎo wǒ shí kuài qián de língqián.",
+   "meaning": {
+    "ko": "계산원이 10위안 거스름돈을 줬어요.",
+    "en": "The cashier gave me ten yuan change."
+   },
+   "week": 99,
+   "day": 1
+  },
+  "zh-s99d1-3": {
+   "id": "zh-s99d1-3",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "的",
+     "p": "de"
+    },
+    {
+     "t": "积分",
+     "p": "jīfēn"
+    },
+    {
+     "t": "可以",
+     "p": "kěyǐ"
+    },
+    {
+     "t": "用",
+     "p": "yòng"
+    },
+    {
+     "t": "来",
+     "p": "lái"
+    },
+    {
+     "t": "付钱",
+     "p": "fùqián"
+    },
+    {
+     "t": "吗",
+     "p": "ma"
+    },
+    {
+     "t": "？",
+     "p": ""
+    }
+   ],
+   "hanzi": "我的积分可以用来付钱吗？",
+   "pinyin": "Wǒ de jīfēn kěyǐ yòng lái fùqián ma?",
+   "meaning": {
+    "ko": "제 포인트로 돈을 깎을 수 있어요?",
+    "en": "Can I use my points to pay?"
+   },
+   "week": 99,
+   "day": 1
+  },
+  "zh-s99d1-4": {
+   "id": "zh-s99d1-4",
+   "tokens": [
+    {
+     "t": "能",
+     "p": "néng"
+    },
+    {
+     "t": "给",
+     "p": "gěi"
+    },
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "开",
+     "p": "kāi"
+    },
+    {
+     "t": "发票",
+     "p": "fāpiào"
+    },
+    {
+     "t": "吗",
+     "p": "ma"
+    },
+    {
+     "t": "？",
+     "p": ""
+    }
+   ],
+   "hanzi": "能给我开发票吗？",
+   "pinyin": "Néng gěi wǒ kāi fāpiào ma?",
+   "meaning": {
+    "ko": "영수증 발행해 주실 수 있어요?",
+    "en": "Could you give me a receipt?"
+   },
+   "week": 99,
+   "day": 1
+  },
+  "zh-s99d2-1": {
+   "id": "zh-s99d2-1",
+   "tokens": [
+    {
+     "t": "这",
+     "p": "zhè"
+    },
+    {
+     "t": "台",
+     "p": "tái"
+    },
+    {
+     "t": "电脑",
+     "p": "diànnǎo"
+    },
+    {
+     "t": "包修",
+     "p": "bāoxiū"
+    },
+    {
+     "t": "吗",
+     "p": "ma"
+    },
+    {
+     "t": "？",
+     "p": ""
+    }
+   ],
+   "hanzi": "这台电脑包修吗？",
+   "pinyin": "Zhè tái diànnǎo bāoxiū ma?",
+   "meaning": {
+    "ko": "이 컴퓨터 보증 수리 되나요?",
+    "en": "Does this computer come with a warranty?"
+   },
+   "week": 99,
+   "day": 2
+  },
+  "zh-s99d2-2": {
+   "id": "zh-s99d2-2",
+   "tokens": [
+    {
+     "t": "说明书",
+     "p": "shuōmíngshū"
+    },
+    {
+     "t": "在",
+     "p": "zài"
+    },
+    {
+     "t": "盒子",
+     "p": "hézi"
+    },
+    {
+     "t": "里",
+     "p": "lǐ"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "说明书在盒子里。",
+   "pinyin": "Shuōmíngshū zài hézi lǐ.",
+   "meaning": {
+    "ko": "설명서는 상자 안에 있어요.",
+    "en": "The manual is in the box."
+   },
+   "week": 99,
+   "day": 2
+  },
+  "zh-s99d2-3": {
+   "id": "zh-s99d2-3",
+   "tokens": [
+    {
+     "t": "这",
+     "p": "zhè"
+    },
+    {
+     "t": "个",
+     "p": "ge"
+    },
+    {
+     "t": "东西",
+     "p": "dōngxi"
+    },
+    {
+     "t": "的",
+     "p": "de"
+    },
+    {
+     "t": "质量",
+     "p": "zhìliàng"
+    },
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "好",
+     "p": "hǎo"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "这个东西的质量很好。",
+   "pinyin": "Zhè ge dōngxi de zhìliàng hěn hǎo.",
+   "meaning": {
+    "ko": "이 물건은 품질이 좋아요.",
+    "en": "This item is good quality."
+   },
+   "week": 99,
+   "day": 2
+  },
+  "zh-s99d2-4": {
+   "id": "zh-s99d2-4",
+   "tokens": [
+    {
+     "t": "坏",
+     "p": "huài"
+    },
+    {
+     "t": "了",
+     "p": "le"
+    },
+    {
+     "t": "可以",
+     "p": "kěyǐ"
+    },
+    {
+     "t": "更换",
+     "p": "gēnghuàn"
+    },
+    {
+     "t": "新",
+     "p": "xīn"
+    },
+    {
+     "t": "的",
+     "p": "de"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "坏了可以更换新的。",
+   "pinyin": "Huài le kěyǐ gēnghuàn xīn de.",
+   "meaning": {
+    "ko": "고장 나면 새것으로 교체할 수 있어요.",
+    "en": "If it breaks, you can have a new one."
+   },
+   "week": 99,
+   "day": 2
+  },
+  "zh-s99d3-1": {
+   "id": "zh-s99d3-1",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "的",
+     "p": "de"
+    },
+    {
+     "t": "手机",
+     "p": "shǒujī"
+    },
+    {
+     "t": "出",
+     "p": "chū"
+    },
+    {
+     "t": "故障",
+     "p": "gùzhàng"
+    },
+    {
+     "t": "了",
+     "p": "le"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我的手机出故障了。",
+   "pinyin": "Wǒ de shǒujī chū gùzhàng le.",
+   "meaning": {
+    "ko": "제 휴대폰에 고장이 났어요.",
+    "en": "My phone has developed a fault."
+   },
+   "week": 99,
+   "day": 3
+  },
+  "zh-s99d3-2": {
+   "id": "zh-s99d3-2",
+   "tokens": [
+    {
+     "t": "这",
+     "p": "zhè"
+    },
+    {
+     "t": "个",
+     "p": "ge"
+    },
+    {
+     "t": "空调",
+     "p": "kōngtiáo"
+    },
+    {
+     "t": "需要",
+     "p": "xūyào"
+    },
+    {
+     "t": "维修",
+     "p": "wéixiū"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "这个空调需要维修。",
+   "pinyin": "Zhè ge kōngtiáo xūyào wéixiū.",
+   "meaning": {
+    "ko": "이 에어컨은 수리가 필요해요.",
+    "en": "This air conditioner needs repair."
+   },
+   "week": 99,
+   "day": 3
+  },
+  "zh-s99d3-3": {
+   "id": "zh-s99d3-3",
+   "tokens": [
+    {
+     "t": "师傅",
+     "p": "shīfu"
+    },
+    {
+     "t": "说",
+     "p": "shuō"
+    },
+    {
+     "t": "今天",
+     "p": "jīntiān"
+    },
+    {
+     "t": "能",
+     "p": "néng"
+    },
+    {
+     "t": "修理",
+     "p": "xiūlǐ"
+    },
+    {
+     "t": "好",
+     "p": "hǎo"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "师傅说今天能修理好。",
+   "pinyin": "Shīfu shuō jīntiān néng xiūlǐ hǎo.",
+   "meaning": {
+    "ko": "기사님이 오늘 고칠 수 있대요.",
+    "en": "The technician says he can fix it today."
+   },
+   "week": 99,
+   "day": 3
+  },
+  "zh-s99d3-4": {
+   "id": "zh-s99d3-4",
+   "tokens": [
+    {
+     "t": "请",
+     "p": "qǐng"
+    },
+    {
+     "t": "帮",
+     "p": "bāng"
+    },
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "把",
+     "p": "bǎ"
+    },
+    {
+     "t": "这个",
+     "p": "zhège"
+    },
+    {
+     "t": "修好",
+     "p": "xiūhǎo"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "请帮我把这个修好。",
+   "pinyin": "Qǐng bāng wǒ bǎ zhège xiūhǎo.",
+   "meaning": {
+    "ko": "고쳐 주세요.",
+    "en": "Please get it fixed for me."
+   },
+   "week": 99,
+   "day": 3
+  },
+  "zh-s99d4-1": {
+   "id": "zh-s99d4-1",
+   "tokens": [
+    {
+     "t": "这个",
+     "p": "zhège"
+    },
+    {
+     "t": "东西",
+     "p": "dōngxi"
+    },
+    {
+     "t": "不",
+     "p": "bù"
+    },
+    {
+     "t": "好用",
+     "p": "hǎoyòng"
+    },
+    {
+     "t": "，",
+     "p": ""
+    },
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "想",
+     "p": "xiǎng"
+    },
+    {
+     "t": "退货",
+     "p": "tuìhuò"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "这个东西不好用，我想退货。",
+   "pinyin": "Zhège dōngxi bù hǎoyòng, wǒ xiǎng tuìhuò.",
+   "meaning": {
+    "ko": "이건 잘 안 써져서 반품하고 싶어요.",
+    "en": "This doesn't work well — I'd like to return it."
+   },
+   "week": 99,
+   "day": 4
+  },
+  "zh-s99d4-2": {
+   "id": "zh-s99d4-2",
+   "tokens": [
+    {
+     "t": "能",
+     "p": "néng"
+    },
+    {
+     "t": "换货",
+     "p": "huànhuò"
+    },
+    {
+     "t": "吗",
+     "p": "ma"
+    },
+    {
+     "t": "？",
+     "p": ""
+    },
+    {
+     "t": "换",
+     "p": "huàn"
+    },
+    {
+     "t": "一",
+     "p": "yí"
+    },
+    {
+     "t": "个",
+     "p": "ge"
+    },
+    {
+     "t": "大",
+     "p": "dà"
+    },
+    {
+     "t": "的",
+     "p": "de"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "能换货吗？换一个大的。",
+   "pinyin": "Néng huànhuò ma? huàn yí ge dà de.",
+   "meaning": {
+    "ko": "교환 되나요? 큰 걸로 바꿔 주세요.",
+    "en": "Can I exchange it? I'd like a bigger one."
+   },
+   "week": 99,
+   "day": 4
+  },
+  "zh-s99d4-3": {
+   "id": "zh-s99d4-3",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "把",
+     "p": "bǎ"
+    },
+    {
+     "t": "东西",
+     "p": "dōngxi"
+    },
+    {
+     "t": "放进",
+     "p": "fàngjìn"
+    },
+    {
+     "t": "购物车",
+     "p": "gòuwùchē"
+    },
+    {
+     "t": "了",
+     "p": "le"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我把东西放进购物车了。",
+   "pinyin": "Wǒ bǎ dōngxi fàngjìn gòuwùchē le.",
+   "meaning": {
+    "ko": "물건을 장바구니에 넣었어요.",
+    "en": "I've put the items in the shopping cart."
+   },
+   "week": 99,
+   "day": 4
+  },
+  "zh-s99d4-4": {
+   "id": "zh-s99d4-4",
+   "tokens": [
+    {
+     "t": "除非",
+     "p": "chúfēi"
+    },
+    {
+     "t": "坏",
+     "p": "huài"
+    },
+    {
+     "t": "了",
+     "p": "le"
+    },
+    {
+     "t": "，",
+     "p": ""
+    },
+    {
+     "t": "不然",
+     "p": "bùrán"
+    },
+    {
+     "t": "不",
+     "p": "bù"
+    },
+    {
+     "t": "能",
+     "p": "néng"
+    },
+    {
+     "t": "退货",
+     "p": "tuìhuò"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "除非坏了，不然不能退货。",
+   "pinyin": "Chúfēi huài le, bùrán bù néng tuìhuò.",
+   "meaning": {
+    "ko": "고장 난 게 아니면 반품할 수 없어요.",
+    "en": "Unless it's broken, you can't return it."
+   },
+   "week": 99,
+   "day": 4
+  }
+ },
+ "grammar": {
+  "zh-g99-0": {
+   "week": 99,
+   "text": {
+    "ko": "把 + 물건 + 修好/换掉: ~을 고치다/바꾸다 (把它修好). 是否…: ~인지 여부 (是否包修?). 除非…，否则…: ~가 아니면 ~하지 않아요 (除非坏了，否则不能退).",
+    "en": "把 + item + 修好/换掉: fix/replace. 是否…: whether. 除非…，否则…: unless… otherwise…"
+   },
+   "examples": [
+    "zh-s99d2-2",
+    "zh-s99d4-1",
+    "zh-s99d3-3"
+   ]
+  }
+ },
+ "missions": {
+  "zh-m99": {
+   "id": "zh-m99",
+   "title": {
+    "ko": "고장 난 물건 수리 맡기기",
+    "en": "Taking a broken item in for repair"
+   },
+   "steps": [
+    {
+     "speaker": "店员",
+     "tokens": [
+      {
+       "t": "你好",
+       "p": "nǐhǎo"
+      },
+      {
+       "t": "，",
+       "p": ""
+      },
+      {
+       "t": "有",
+       "p": "yǒu"
+      },
+      {
+       "t": "什么",
+       "p": "shénme"
+      },
+      {
+       "t": "问题",
+       "p": "wèntí"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "你好，有什么问题？",
+     "pinyin": "Nǐhǎo, yǒu shénme wèntí?",
+     "meaning": {
+      "ko": "안녕하세요, 무슨 문제 있으세요?",
+      "en": "Hello — what's the problem?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "手机",
+         "p": "shǒujī"
+        },
+        {
+         "t": "出",
+         "p": "chū"
+        },
+        {
+         "t": "故障",
+         "p": "gùzhàng"
+        },
+        {
+         "t": "了",
+         "p": "le"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "能",
+         "p": "néng"
+        },
+        {
+         "t": "维修",
+         "p": "wéixiū"
+        },
+        {
+         "t": "吗",
+         "p": "ma"
+        },
+        {
+         "t": "？",
+         "p": ""
+        }
+       ],
+       "hanzi": "我的手机出故障了，能维修吗？",
+       "pinyin": "Wǒ de shǒujī chū gùzhàng le, néng wéixiū ma?",
+       "meaning": {
+        "ko": "휴대폰에 고장이 났는데 수리 되나요?",
+        "en": "My phone's developed a fault — can you repair it?"
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "想",
+         "p": "xiǎng"
+        },
+        {
+         "t": "去",
+         "p": "qù"
+        },
+        {
+         "t": "西安",
+         "p": "Xī'ān"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我想去西安。",
+       "pinyin": "Wǒ xiǎng qù Xī'ān.",
+       "meaning": {
+        "ko": "시안에 가고 싶어요.",
+        "en": "I want to go to Xi'an."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "店员",
+     "tokens": [
+      {
+       "t": "还",
+       "p": "hái"
+      },
+      {
+       "t": "在",
+       "p": "zài"
+      },
+      {
+       "t": "保修",
+       "p": "bǎoxiū"
+      },
+      {
+       "t": "期",
+       "p": "qī"
+      },
+      {
+       "t": "内",
+       "p": "nèi"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "还在保修期内吗？",
+     "pinyin": "Hái zài bǎoxiū qī nèi ma?",
+     "meaning": {
+      "ko": "아직 보증 기간 안이에요?",
+      "en": "Is it still within the warranty period?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "在",
+         "p": "zài"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "请",
+         "p": "qǐng"
+        },
+        {
+         "t": "帮",
+         "p": "bāng"
+        },
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "修理",
+         "p": "xiūlǐ"
+        },
+        {
+         "t": "好",
+         "p": "hǎo"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "在的，请帮我修理好。",
+       "pinyin": "Zài de, qǐng bāng wǒ xiūlǐ hǎo.",
+       "meaning": {
+        "ko": "네, 보증 기간이에요. 고쳐 주세요.",
+        "en": "Yes, it is — please get it fixed."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "这个",
+         "p": "zhège"
+        },
+        {
+         "t": "东西",
+         "p": "dōngxi"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "便宜",
+         "p": "piányi"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "这个东西很便宜。",
+       "pinyin": "Zhège dōngxi hěn piányi.",
+       "meaning": {
+        "ko": "이건 아주 싸요.",
+        "en": "This is very cheap."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d99d1": {
+   "id": "zh-d99d1",
+   "title": {
+    "ko": "현금으로 낼게요",
+    "en": "I'll pay in cash"
+   },
+   "steps": [
+    {
+     "speaker": "收银员",
+     "tokens": [
+      {
+       "t": "你好",
+       "p": "nǐhǎo"
+      },
+      {
+       "t": "，",
+       "p": ""
+      },
+      {
+       "t": "一共",
+       "p": "yígòng"
+      },
+      {
+       "t": "一百",
+       "p": "yìbǎi"
+      },
+      {
+       "t": "块",
+       "p": "kuài"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "hanzi": "你好，一共一百块。",
+     "pinyin": "Nǐhǎo, yígòng yìbǎi kuài.",
+     "meaning": {
+      "ko": "안녕하세요, 모두 100위안이에요.",
+      "en": "Hello — that's 100 yuan in total."
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "可以",
+         "p": "kěyǐ"
+        },
+        {
+         "t": "用",
+         "p": "yòng"
+        },
+        {
+         "t": "现金",
+         "p": "xiànjīn"
+        },
+        {
+         "t": "吗",
+         "p": "ma"
+        },
+        {
+         "t": "？",
+         "p": ""
+        }
+       ],
+       "hanzi": "可以用现金吗？",
+       "pinyin": "Kěyǐ yòng xiànjīn ma?",
+       "meaning": {
+        "ko": "현금으로 낼 수 있어요?",
+        "en": "Can I pay in cash?"
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "猫",
+         "p": "māo"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "可爱",
+         "p": "kě'ài"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我的猫很可爱。",
+       "pinyin": "Wǒ de māo hěn kě'ài.",
+       "meaning": {
+        "ko": "제 고양이는 귀여워요.",
+        "en": "My cat is cute."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "收银员",
+     "tokens": [
+      {
+       "t": "好",
+       "p": "hǎo"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "，",
+       "p": ""
+      },
+      {
+       "t": "这",
+       "p": "zhè"
+      },
+      {
+       "t": "是",
+       "p": "shì"
+      },
+      {
+       "t": "找零",
+       "p": "zhǎolíng"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "hanzi": "好的，这是找零。",
+     "pinyin": "Hǎo de, zhè shì zhǎolíng.",
+     "meaning": {
+      "ko": "네, 거스름돈 여기 있어요.",
+      "en": "OK — here's your change."
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "谢谢",
+         "p": "xièxie"
+        },
+        {
+         "t": "！",
+         "p": ""
+        },
+        {
+         "t": "能",
+         "p": "néng"
+        },
+        {
+         "t": "开",
+         "p": "kāi"
+        },
+        {
+         "t": "发票",
+         "p": "fāpiào"
+        },
+        {
+         "t": "吗",
+         "p": "ma"
+        },
+        {
+         "t": "？",
+         "p": ""
+        }
+       ],
+       "hanzi": "谢谢！能开发票吗？",
+       "pinyin": "Xièxie! néng kāi fāpiào ma?",
+       "meaning": {
+        "ko": "감사합니다! 영수증 발행해 주실래요?",
+        "en": "Thanks! Could I have a receipt?"
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "不",
+         "p": "bú"
+        },
+        {
+         "t": "敢",
+         "p": "gǎn"
+        },
+        {
+         "t": "开口",
+         "p": "kāikǒu"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我不敢开口。",
+       "pinyin": "Wǒ bú gǎn kāikǒu.",
+       "meaning": {
+        "ko": "말을 꺼내기가 무서워요.",
+        "en": "I don't dare speak up."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d99d2": {
+   "id": "zh-d99d2",
+   "title": {
+    "ko": "보증 되는 거예요?",
+    "en": "Is it under warranty?"
+   },
+   "steps": [
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "这",
+       "p": "zhè"
+      },
+      {
+       "t": "台",
+       "p": "tái"
+      },
+      {
+       "t": "电脑",
+       "p": "diànnǎo"
+      },
+      {
+       "t": "买",
+       "p": "mǎi"
+      },
+      {
+       "t": "了",
+       "p": "le"
+      },
+      {
+       "t": "多长时间",
+       "p": "duōcháng"
+      },
+      {
+       "t": "shíjiān",
+       "p": ""
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "你这台电脑买了多长时间shíjiān？",
+     "pinyin": "Nǐ zhè tái diànnǎo mǎi le duōchángshíjiān?",
+     "meaning": {
+      "ko": "이 컴퓨터 산 지 얼마나 됐어?",
+      "en": "How long have you had this laptop?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "一",
+         "p": "yì"
+        },
+        {
+         "t": "年",
+         "p": "nián"
+        },
+        {
+         "t": "了",
+         "p": "le"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "还",
+         "p": "hái"
+        },
+        {
+         "t": "在",
+         "p": "zài"
+        },
+        {
+         "t": "包修",
+         "p": "bāoxiū"
+        },
+        {
+         "t": "期",
+         "p": "qī"
+        },
+        {
+         "t": "内",
+         "p": "nèi"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "一年了，还在包修期内。",
+       "pinyin": "Yì nián le, hái zài bāoxiū qī nèi.",
+       "meaning": {
+        "ko": "1년 됐어, 아직 보증 기간 안이야.",
+        "en": "A year — it's still under warranty."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "喜欢",
+         "p": "xǐhuan"
+        },
+        {
+         "t": "看",
+         "p": "kàn"
+        },
+        {
+         "t": "喜剧",
+         "p": "xǐjù"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我喜欢看喜剧。",
+       "pinyin": "Wǒ xǐhuan kàn xǐjù.",
+       "meaning": {
+        "ko": "나는 코미디 보는 걸 좋아해.",
+        "en": "I like watching comedies."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "说明书",
+       "p": "shuōmíngshū"
+      },
+      {
+       "t": "在",
+       "p": "zài"
+      },
+      {
+       "t": "哪儿",
+       "p": "nǎr"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "说明书在哪儿？",
+     "pinyin": "Shuōmíngshū zài nǎr?",
+     "meaning": {
+      "ko": "설명서 어디 있어?",
+      "en": "Where's the manual?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "在",
+         "p": "zài"
+        },
+        {
+         "t": "盒子",
+         "p": "hézi"
+        },
+        {
+         "t": "里",
+         "p": "lǐ"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "找",
+         "p": "zhǎo"
+        },
+        {
+         "t": "给",
+         "p": "gěi"
+        },
+        {
+         "t": "你",
+         "p": "nǐ"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "在盒子里，我找给你。",
+       "pinyin": "Zài hézi lǐ, wǒ zhǎo gěi nǐ.",
+       "meaning": {
+        "ko": "상자 안에 있어, 찾아 줄게.",
+        "en": "In the box — I'll find it for you."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "手机",
+         "p": "shǒujī"
+        },
+        {
+         "t": "没",
+         "p": "méi"
+        },
+        {
+         "t": "电",
+         "p": "diàn"
+        },
+        {
+         "t": "了",
+         "p": "le"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我的手机没电了。",
+       "pinyin": "Wǒ de shǒujī méi diàn le.",
+       "meaning": {
+        "ko": "휴대폰 배터리가 나갔어.",
+        "en": "My phone's dead."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d99d3": {
+   "id": "zh-d99d3",
+   "title": {
+    "ko": "고장이 났어요",
+    "en": "It's broken"
+   },
+   "steps": [
+    {
+     "speaker": "店员",
+     "tokens": [
+      {
+       "t": "你好",
+       "p": "nǐhǎo"
+      },
+      {
+       "t": "，",
+       "p": ""
+      },
+      {
+       "t": "有",
+       "p": "yǒu"
+      },
+      {
+       "t": "什么",
+       "p": "shénme"
+      },
+      {
+       "t": "问题",
+       "p": "wèntí"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "你好，有什么问题？",
+     "pinyin": "Nǐhǎo, yǒu shénme wèntí?",
+     "meaning": {
+      "ko": "안녕하세요, 무슨 문제 있으세요?",
+      "en": "Hello — what's wrong?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "空调",
+         "p": "kōngtiáo"
+        },
+        {
+         "t": "出",
+         "p": "chū"
+        },
+        {
+         "t": "故障",
+         "p": "gùzhàng"
+        },
+        {
+         "t": "了",
+         "p": "le"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "太",
+         "p": "tài"
+        },
+        {
+         "t": "凉",
+         "p": "liáng"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我的空调出故障了，不太凉。",
+       "pinyin": "Wǒ de kōngtiáo chū gùzhàng le, bù tài liáng.",
+       "meaning": {
+        "ko": "에어컨이 고장 났어요, 시원하지 않아요.",
+        "en": "My air con's broken — it's not cooling."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "想",
+         "p": "xiǎng"
+        },
+        {
+         "t": "去",
+         "p": "qù"
+        },
+        {
+         "t": "成都",
+         "p": "Chéngdū"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我想去成都。",
+       "pinyin": "Wǒ xiǎng qù Chéngdū.",
+       "meaning": {
+        "ko": "청두에 가고 싶어요.",
+        "en": "I want to go to Chengdu."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "店员",
+     "tokens": [
+      {
+       "t": "我们",
+       "p": "wǒmen"
+      },
+      {
+       "t": "可以",
+       "p": "kěyǐ"
+      },
+      {
+       "t": "派",
+       "p": "pài"
+      },
+      {
+       "t": "师傅",
+       "p": "shīfu"
+      },
+      {
+       "t": "来",
+       "p": "lái"
+      },
+      {
+       "t": "维修",
+       "p": "wéixiū"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "hanzi": "我们可以派师傅来维修。",
+     "pinyin": "Wǒmen kěyǐ pài shīfu lái wéixiū.",
+     "meaning": {
+      "ko": "저희가 기사님을 보내서 수리해 드릴 수 있어요.",
+      "en": "We can send a technician to repair it."
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "太",
+         "p": "tài"
+        },
+        {
+         "t": "好",
+         "p": "hǎo"
+        },
+        {
+         "t": "了",
+         "p": "le"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "什么",
+         "p": "shénme"
+        },
+        {
+         "t": "时候",
+         "p": "shíhou"
+        },
+        {
+         "t": "能",
+         "p": "néng"
+        },
+        {
+         "t": "来",
+         "p": "lái"
+        },
+        {
+         "t": "？",
+         "p": ""
+        }
+       ],
+       "hanzi": "太好了，什么时候能来？",
+       "pinyin": "Tài hǎo le, shénme shíhou néng lái?",
+       "meaning": {
+        "ko": "잘됐네요, 언제 오실 수 있어요?",
+        "en": "Great — when can they come?"
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "这",
+         "p": "zhè"
+        },
+        {
+         "t": "个",
+         "p": "ge"
+        },
+        {
+         "t": "水果",
+         "p": "shuǐguǒ"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "甜",
+         "p": "tián"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "这个水果很甜。",
+       "pinyin": "Zhè ge shuǐguǒ hěn tián.",
+       "meaning": {
+        "ko": "이 과일 아주 달아요.",
+        "en": "This fruit is sweet."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d99d4": {
+   "id": "zh-d99d4",
+   "title": {
+    "ko": "반품하고 싶어요",
+    "en": "I want to return it"
+   },
+   "steps": [
+    {
+     "speaker": "店员",
+     "tokens": [
+      {
+       "t": "请",
+       "p": "qǐng"
+      },
+      {
+       "t": "问",
+       "p": "wèn"
+      },
+      {
+       "t": "有",
+       "p": "yǒu"
+      },
+      {
+       "t": "什么",
+       "p": "shénme"
+      },
+      {
+       "t": "需要",
+       "p": "xūyào"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "请问有什么需要？",
+     "pinyin": "Qǐng wèn yǒu shénme xūyào?",
+     "meaning": {
+      "ko": "무엇이 필요하세요?",
+      "en": "What do you need?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "这个",
+         "p": "zhège"
+        },
+        {
+         "t": "东西",
+         "p": "dōngxi"
+        },
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "好用",
+         "p": "hǎoyòng"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "想",
+         "p": "xiǎng"
+        },
+        {
+         "t": "退货",
+         "p": "tuìhuò"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "这个东西不好用，我想退货。",
+       "pinyin": "Zhège dōngxi bù hǎoyòng, wǒ xiǎng tuìhuò.",
+       "meaning": {
+        "ko": "이건 잘 안 써져서 반품하고 싶어요.",
+        "en": "This doesn't work well — I'd like to return it."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "朋友",
+         "p": "péngyou"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "善良",
+         "p": "shànliáng"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我的朋友很善良。",
+       "pinyin": "Wǒ de péngyou hěn shànliáng.",
+       "meaning": {
+        "ko": "제 친구는 아주 착해요.",
+        "en": "My friend is very kind."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "店员",
+     "tokens": [
+      {
+       "t": "是",
+       "p": "shì"
+      },
+      {
+       "t": "坏",
+       "p": "huài"
+      },
+      {
+       "t": "了",
+       "p": "le"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      },
+      {
+       "t": "没",
+       "p": "méi"
+      },
+      {
+       "t": "坏",
+       "p": "huài"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "话",
+       "p": "huà"
+      },
+      {
+       "t": "，",
+       "p": ""
+      },
+      {
+       "t": "不",
+       "p": "bù"
+      },
+      {
+       "t": "能",
+       "p": "néng"
+      },
+      {
+       "t": "退货",
+       "p": "tuìhuò"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "hanzi": "是坏了吗？没坏的话，不能退货。",
+     "pinyin": "Shì huài le ma? méi huài de huà, bù néng tuìhuò.",
+     "meaning": {
+      "ko": "고장 났나요? 고장 난 게 아니면 반품은 안 돼요.",
+      "en": "Is it broken? If it isn't, we can't accept a return."
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "坏",
+         "p": "huài"
+        },
+        {
+         "t": "了",
+         "p": "le"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "能",
+         "p": "néng"
+        },
+        {
+         "t": "换货",
+         "p": "huànhuò"
+        },
+        {
+         "t": "吗",
+         "p": "ma"
+        },
+        {
+         "t": "？",
+         "p": ""
+        }
+       ],
+       "hanzi": "坏了，能换货吗？",
+       "pinyin": "Huài le, néng huànhuò ma?",
+       "meaning": {
+        "ko": "고장 났어요, 교환할 수 있어요?",
+        "en": "It's broken — can I exchange it?"
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "喜欢",
+         "p": "xǐhuan"
+        },
+        {
+         "t": "跑步",
+         "p": "pǎobù"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我喜欢跑步。",
+       "pinyin": "Wǒ xǐhuan pǎobù.",
+       "meaning": {
+        "ko": "나는 달리기를 좋아해요.",
+        "en": "I like running."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "days": [
+  {
+   "week": 99,
+   "day": 1,
+   "id": "zh-w99d1",
+   "theme": {
+    "ko": "구매 후 A/S",
+    "en": "After-sales and repairs"
+   },
+   "newWords": [
+    "zh-w99d1-1",
+    "zh-w99d1-2",
+    "zh-w99d1-3",
+    "zh-w99d1-4"
+   ],
+   "sentences": [
+    "zh-s99d1-1",
+    "zh-s99d1-2",
+    "zh-s99d1-3",
+    "zh-s99d1-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q13881",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w99d1-1"
+     },
+     "audio": "现金",
+     "options": [
+      {
+       "meaning": {
+        "ko": "보증 수리",
+        "en": "warranty repair"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "설명서",
+        "en": "manual"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "장바구니",
+        "en": "shopping cart"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "현금",
+        "en": "cash"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q13882",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w99d1-2"
+     },
+     "audio": "找零",
+     "options": [
+      {
+       "meaning": {
+        "ko": "교환하다",
+        "en": "exchange goods"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "고장",
+        "en": "fault, breakdown"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "정비·수리하다",
+        "en": "repair (service)"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "거스름돈",
+        "en": "change (money back)"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q13883",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w99d1-3"
+     },
+     "audio": "收银员",
+     "options": [
+      {
+       "meaning": {
+        "ko": "품질",
+        "en": "quality"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "계산원",
+        "en": "cashier"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "정비·수리하다",
+        "en": "repair (service)"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "교체하다",
+        "en": "replace"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q13884",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w99d1-4"
+     },
+     "audio": "积分",
+     "options": [
+      {
+       "meaning": {
+        "ko": "포인트",
+        "en": "points"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "반품하다",
+        "en": "return goods"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "거스름돈",
+        "en": "change (money back)"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "계산원",
+        "en": "cashier"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q13885",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "현금",
+       "en": "cash"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w99d2-1",
+       "hanzi": "保修",
+       "pinyin": "bǎoxiū"
+      },
+      {
+       "word": "zh-w99d2-3",
+       "hanzi": "更换",
+       "pinyin": "gēnghuàn"
+      },
+      {
+       "word": "zh-w99d1-1",
+       "hanzi": "现金",
+       "pinyin": "xiànjīn"
+      },
+      {
+       "word": "zh-w99d2-2",
+       "hanzi": "说明书",
+       "pinyin": "shuōmíngshū"
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q13886",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "계산원",
+       "en": "cashier"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w99d2-4",
+       "hanzi": "质量",
+       "pinyin": "zhìliàng"
+      },
+      {
+       "word": "zh-w99d1-3",
+       "hanzi": "收银员",
+       "pinyin": "shōuyínyuán"
+      },
+      {
+       "word": "zh-w99d3-1",
+       "hanzi": "故障",
+       "pinyin": "gùzhàng"
+      },
+      {
+       "word": "zh-w99d3-4",
+       "hanzi": "电话",
+       "pinyin": "diànhuà"
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q13887",
+     "type": "pick_tone",
+     "audio": "找",
+     "show": {
+      "hanzi": "找"
+     },
+     "syllable": "zhǎo",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q13888",
+     "type": "pick_tone",
+     "audio": "积",
+     "show": {
+      "hanzi": "积"
+     },
+     "syllable": "jī",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q13889",
+     "type": "pinyin_dictation",
+     "audio": "现金",
+     "blocks": [
+      "gù",
+      "xiàn",
+      "jīn"
+     ],
+     "answer": [
+      "xiàn",
+      "jīn"
+     ],
+     "reveal": {
+      "hanzi": "现金",
+      "pinyin": "xiànjīn"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q13890",
+     "type": "pinyin_dictation",
+     "audio": "积分",
+     "blocks": [
+      "jī",
+      "chē",
+      "fēn"
+     ],
+     "answer": [
+      "jī",
+      "fēn"
+     ],
+     "reveal": {
+      "hanzi": "积分",
+      "pinyin": "jīfēn"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q13891",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "현금 결제 되나요?",
+       "en": "Can I pay in cash?"
+      }
+     },
+     "blocks": [
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "用",
+       "p": "yòng"
+      },
+      {
+       "t": "问",
+       "p": "wèn"
+      },
+      {
+       "t": "可以",
+       "p": "kěyǐ"
+      },
+      {
+       "t": "现金",
+       "p": "xiànjīn"
+      },
+      {
+       "t": "请",
+       "p": "qǐng"
+      }
+     ],
+     "answer": [
+      "请",
+      "问",
+      "可以",
+      "用",
+      "现金",
+      "吗"
+     ],
+     "sentence": "zh-s99d1-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q13892",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "계산원이 10위안 거스름돈을 줬어요.",
+       "en": "The cashier gave me ten yuan change."
+      }
+     },
+     "blocks": [
+      {
+       "t": "十",
+       "p": "shí"
+      },
+      {
+       "t": "找",
+       "p": "zhǎo"
+      },
+      {
+       "t": "钱",
+       "p": "qián"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "块",
+       "p": "kuài"
+      },
+      {
+       "t": "零钱",
+       "p": "língqián"
+      },
+      {
+       "t": "收银员",
+       "p": "shōuyínyuán"
+      }
+     ],
+     "answer": [
+      "收银员",
+      "找",
+      "我",
+      "十",
+      "块",
+      "钱",
+      "的",
+      "零钱"
+     ],
+     "sentence": "zh-s99d1-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q13893",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "请",
+       "p": "qǐng"
+      },
+      {
+       "t": "问",
+       "p": "wèn"
+      },
+      {
+       "t": "可以",
+       "p": "kěyǐ"
+      },
+      {
+       "t": "用",
+       "p": "yòng"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "현금 결제 되나요?",
+      "en": "Can I pay in cash?"
+     },
+     "options": [
+      {
+       "word": "zh-w99d1-1",
+       "hanzi": "现金",
+       "pinyin": "xiànjīn"
+      },
+      {
+       "word": "zh-w99d1-3",
+       "hanzi": "收银员",
+       "pinyin": "shōuyínyuán"
+      },
+      {
+       "word": "zh-w99d1-4",
+       "hanzi": "积分",
+       "pinyin": "jīfēn"
+      },
+      {
+       "word": "zh-w99d1-2",
+       "hanzi": "找零",
+       "pinyin": "zhǎolíng"
+      }
+     ],
+     "answer": 0,
+     "sentence": "zh-s99d1-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q13894",
+     "type": "listen_true_false",
+     "audio": "请问可以用现金吗？",
+     "sentence": "zh-s99d1-1",
+     "statement": {
+      "ko": "현금 결제 되나요?",
+      "en": "Can I pay in cash?"
+     },
+     "answer": true,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s99d1-1",
+     "zh-s99d1-2",
+     "zh-s99d1-3",
+     "zh-s99d1-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w98d5-1",
+        "zh-w98d5-2",
+        "zh-w98d5-3",
+        "zh-w98d5-4"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w99d1-1",
+        "zh-w99d1-2",
+        "zh-w99d1-3",
+        "zh-w99d1-4"
+       ],
+       "quizzes": [
+        "zh-q13881",
+        "zh-q13882",
+        "zh-q13883",
+        "zh-q13884",
+        "zh-q13885",
+        "zh-q13886"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q13887",
+        "zh-q13888",
+        "zh-q13889",
+        "zh-q13890",
+        "zh-q13894"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q13891",
+        "zh-q13892"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q13893"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d99d1",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w98d5-1",
+        "zh-w98d5-2",
+        "zh-w98d5-3",
+        "zh-w98d5-4"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w99d1-1",
+        "zh-w99d1-2",
+        "zh-w99d1-3",
+        "zh-w99d1-4"
+       ],
+       "sentences": [
+        "zh-s99d1-1",
+        "zh-s99d1-2",
+        "zh-s99d1-3",
+        "zh-s99d1-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q13887",
+        "zh-q13888",
+        "zh-q13889",
+        "zh-q13890",
+        "zh-q13894"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q13891",
+        "zh-q13892"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q13893"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d99d1",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 99,
+   "day": 2,
+   "id": "zh-w99d2",
+   "theme": {
+    "ko": "보증서",
+    "en": "Warranties"
+   },
+   "newWords": [
+    "zh-w99d2-1",
+    "zh-w99d2-2",
+    "zh-w99d2-3",
+    "zh-w99d2-4"
+   ],
+   "sentences": [
+    "zh-s99d2-1",
+    "zh-s99d2-2",
+    "zh-s99d2-3",
+    "zh-s99d2-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q13901",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w99d2-1"
+     },
+     "audio": "保修",
+     "options": [
+      {
+       "meaning": {
+        "ko": "수리하다",
+        "en": "fix"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "고장",
+        "en": "fault, breakdown"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "교환하다",
+        "en": "exchange goods"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "보증 수리",
+        "en": "warranty repair"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q13902",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w99d2-2"
+     },
+     "audio": "说明书",
+     "options": [
+      {
+       "meaning": {
+        "ko": "계산원",
+        "en": "cashier"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "기프트 카드",
+        "en": "gift card"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "설명서",
+        "en": "manual"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "반품하다",
+        "en": "return goods"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q13903",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w99d2-3"
+     },
+     "audio": "更换",
+     "options": [
+      {
+       "meaning": {
+        "ko": "계산원",
+        "en": "cashier"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "교체하다",
+        "en": "replace"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "포인트",
+        "en": "points"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "거스름돈",
+        "en": "change (money back)"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q13904",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w99d2-4"
+     },
+     "audio": "质量",
+     "options": [
+      {
+       "meaning": {
+        "ko": "고장",
+        "en": "fault, breakdown"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "품질",
+        "en": "quality"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "장바구니",
+        "en": "shopping cart"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "계산원",
+        "en": "cashier"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q13905",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "보증 수리",
+       "en": "warranty repair"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w99d3-1",
+       "hanzi": "故障",
+       "pinyin": "gùzhàng"
+      },
+      {
+       "word": "zh-w99d2-1",
+       "hanzi": "保修",
+       "pinyin": "bǎoxiū"
+      },
+      {
+       "word": "zh-w99d4-1",
+       "hanzi": "退货",
+       "pinyin": "tuìhuò"
+      },
+      {
+       "word": "zh-w99d4-2",
+       "hanzi": "换货",
+       "pinyin": "huànhuò"
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q13906",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "교체하다",
+       "en": "replace"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w99d4-3",
+       "hanzi": "购物车",
+       "pinyin": "gòuwùchē"
+      },
+      {
+       "word": "zh-w99d2-4",
+       "hanzi": "质量",
+       "pinyin": "zhìliàng"
+      },
+      {
+       "word": "zh-w99d2-1",
+       "hanzi": "保修",
+       "pinyin": "bǎoxiū"
+      },
+      {
+       "word": "zh-w99d2-3",
+       "hanzi": "更换",
+       "pinyin": "gēnghuàn"
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q13907",
+     "type": "pick_tone",
+     "audio": "说",
+     "show": {
+      "hanzi": "说"
+     },
+     "syllable": "shuō",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q13908",
+     "type": "pick_tone",
+     "audio": "质",
+     "show": {
+      "hanzi": "质"
+     },
+     "syllable": "zhì",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 4,
+     "xp": 10
+    },
+    {
+     "id": "zh-q13909",
+     "type": "pinyin_dictation",
+     "audio": "保修",
+     "blocks": [
+      "xiū",
+      "bǎo",
+      "lǐ"
+     ],
+     "answer": [
+      "bǎo",
+      "xiū"
+     ],
+     "reveal": {
+      "hanzi": "保修",
+      "pinyin": "bǎoxiū"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q13910",
+     "type": "pinyin_dictation",
+     "audio": "质量",
+     "blocks": [
+      "shōu",
+      "liàng",
+      "zhì"
+     ],
+     "answer": [
+      "zhì",
+      "liàng"
+     ],
+     "reveal": {
+      "hanzi": "质量",
+      "pinyin": "zhìliàng"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q13911",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "이 컴퓨터 보증 수리 되나요?",
+       "en": "Does this computer come with a warranty?"
+      }
+     },
+     "blocks": [
+      {
+       "t": "电脑",
+       "p": "diànnǎo"
+      },
+      {
+       "t": "包修",
+       "p": "bāoxiū"
+      },
+      {
+       "t": "这",
+       "p": "zhè"
+      },
+      {
+       "t": "台",
+       "p": "tái"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      }
+     ],
+     "answer": [
+      "这",
+      "台",
+      "电脑",
+      "包修",
+      "吗"
+     ],
+     "sentence": "zh-s99d2-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q13912",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "설명서는 상자 안에 있어요.",
+       "en": "The manual is in the box."
+      }
+     },
+     "blocks": [
+      {
+       "t": "说明书",
+       "p": "shuōmíngshū"
+      },
+      {
+       "t": "里",
+       "p": "lǐ"
+      },
+      {
+       "t": "在",
+       "p": "zài"
+      },
+      {
+       "t": "盒子",
+       "p": "hézi"
+      }
+     ],
+     "answer": [
+      "说明书",
+      "在",
+      "盒子",
+      "里"
+     ],
+     "sentence": "zh-s99d2-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q13913",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "在",
+       "p": "zài"
+      },
+      {
+       "t": "盒子",
+       "p": "hézi"
+      },
+      {
+       "t": "里",
+       "p": "lǐ"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "설명서는 상자 안에 있어요.",
+      "en": "The manual is in the box."
+     },
+     "options": [
+      {
+       "word": "zh-w99d2-4",
+       "hanzi": "质量",
+       "pinyin": "zhìliàng"
+      },
+      {
+       "word": "zh-w99d2-1",
+       "hanzi": "保修",
+       "pinyin": "bǎoxiū"
+      },
+      {
+       "word": "zh-w99d2-2",
+       "hanzi": "说明书",
+       "pinyin": "shuōmíngshū"
+      },
+      {
+       "word": "zh-w99d2-3",
+       "hanzi": "更换",
+       "pinyin": "gēnghuàn"
+      }
+     ],
+     "answer": 2,
+     "sentence": "zh-s99d2-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q13914",
+     "type": "listen_true_false",
+     "audio": "说明书在盒子里。",
+     "sentence": "zh-s99d2-2",
+     "statement": {
+      "ko": "이 물건은 품질이 좋아요.",
+      "en": "This item is good quality."
+     },
+     "answer": false,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s99d1-1",
+     "zh-s99d1-2",
+     "zh-s99d1-3",
+     "zh-s99d1-4",
+     "zh-s99d2-1",
+     "zh-s99d2-2",
+     "zh-s99d2-3",
+     "zh-s99d2-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w99d1-1",
+        "zh-w99d1-2",
+        "zh-w99d1-3",
+        "zh-w99d1-4"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w99d2-1",
+        "zh-w99d2-2",
+        "zh-w99d2-3",
+        "zh-w99d2-4"
+       ],
+       "quizzes": [
+        "zh-q13901",
+        "zh-q13902",
+        "zh-q13903",
+        "zh-q13904",
+        "zh-q13905",
+        "zh-q13906"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q13907",
+        "zh-q13908",
+        "zh-q13909",
+        "zh-q13910",
+        "zh-q13914"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q13911",
+        "zh-q13912"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q13913"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d99d2",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w99d1-1",
+        "zh-w99d1-2",
+        "zh-w99d1-3",
+        "zh-w99d1-4"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w99d2-1",
+        "zh-w99d2-2",
+        "zh-w99d2-3",
+        "zh-w99d2-4"
+       ],
+       "sentences": [
+        "zh-s99d2-1",
+        "zh-s99d2-2",
+        "zh-s99d2-3",
+        "zh-s99d2-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q13907",
+        "zh-q13908",
+        "zh-q13909",
+        "zh-q13910",
+        "zh-q13914"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q13911",
+        "zh-q13912"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q13913"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d99d2",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 99,
+   "day": 3,
+   "id": "zh-w99d3",
+   "theme": {
+    "ko": "고장 신고",
+    "en": "Reporting a fault"
+   },
+   "newWords": [
+    "zh-w99d3-1",
+    "zh-w99d3-2",
+    "zh-w99d3-3",
+    "zh-w99d3-4"
+   ],
+   "sentences": [
+    "zh-s99d3-1",
+    "zh-s99d3-2",
+    "zh-s99d3-3",
+    "zh-s99d3-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q13921",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w99d3-1"
+     },
+     "audio": "故障",
+     "options": [
+      {
+       "meaning": {
+        "ko": "교환하다",
+        "en": "exchange goods"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "보증 수리",
+        "en": "warranty repair"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "고장",
+        "en": "fault, breakdown"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "전화",
+        "en": "phone call"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q13922",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w99d3-2"
+     },
+     "audio": "维修",
+     "options": [
+      {
+       "meaning": {
+        "ko": "정비·수리하다",
+        "en": "repair (service)"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "기프트 카드",
+        "en": "gift card"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "보증 수리",
+        "en": "warranty repair"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "반품하다",
+        "en": "return goods"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q13923",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w99d3-3"
+     },
+     "audio": "修理",
+     "options": [
+      {
+       "meaning": {
+        "ko": "고장",
+        "en": "fault, breakdown"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "수리하다",
+        "en": "fix"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "계산원",
+        "en": "cashier"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "설명서",
+        "en": "manual"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q13924",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w99d3-4"
+     },
+     "audio": "电话",
+     "options": [
+      {
+       "meaning": {
+        "ko": "교체하다",
+        "en": "replace"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "수리하다",
+        "en": "fix"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "보증 수리",
+        "en": "warranty repair"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "전화",
+        "en": "phone call"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q13925",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "고장",
+       "en": "fault, breakdown"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w99d1-1",
+       "hanzi": "现金",
+       "pinyin": "xiànjīn"
+      },
+      {
+       "word": "zh-w99d3-1",
+       "hanzi": "故障",
+       "pinyin": "gùzhàng"
+      },
+      {
+       "word": "zh-w99d3-4",
+       "hanzi": "电话",
+       "pinyin": "diànhuà"
+      },
+      {
+       "word": "zh-w99d2-4",
+       "hanzi": "质量",
+       "pinyin": "zhìliàng"
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q13926",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "수리하다",
+       "en": "fix"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w99d3-3",
+       "hanzi": "修理",
+       "pinyin": "xiūlǐ"
+      },
+      {
+       "word": "zh-w99d4-2",
+       "hanzi": "换货",
+       "pinyin": "huànhuò"
+      },
+      {
+       "word": "zh-w99d1-4",
+       "hanzi": "积分",
+       "pinyin": "jīfēn"
+      },
+      {
+       "word": "zh-w99d2-2",
+       "hanzi": "说明书",
+       "pinyin": "shuōmíngshū"
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q13927",
+     "type": "pick_tone",
+     "audio": "维",
+     "show": {
+      "hanzi": "维"
+     },
+     "syllable": "wéi",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q13928",
+     "type": "pick_tone",
+     "audio": "电",
+     "show": {
+      "hanzi": "电"
+     },
+     "syllable": "diàn",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 4,
+     "xp": 10
+    },
+    {
+     "id": "zh-q13929",
+     "type": "pinyin_dictation",
+     "audio": "故障",
+     "blocks": [
+      "zhàng",
+      "gù",
+      "shuō"
+     ],
+     "answer": [
+      "gù",
+      "zhàng"
+     ],
+     "reveal": {
+      "hanzi": "故障",
+      "pinyin": "gùzhàng"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q13930",
+     "type": "pinyin_dictation",
+     "audio": "电话",
+     "blocks": [
+      "diàn",
+      "huà",
+      "yuán"
+     ],
+     "answer": [
+      "diàn",
+      "huà"
+     ],
+     "reveal": {
+      "hanzi": "电话",
+      "pinyin": "diànhuà"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q13931",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "제 휴대폰에 고장이 났어요.",
+       "en": "My phone has developed a fault."
+      }
+     },
+     "blocks": [
+      {
+       "t": "了",
+       "p": "le"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "故障",
+       "p": "gùzhàng"
+      },
+      {
+       "t": "出",
+       "p": "chū"
+      },
+      {
+       "t": "手机",
+       "p": "shǒujī"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      }
+     ],
+     "answer": [
+      "我",
+      "的",
+      "手机",
+      "出",
+      "故障",
+      "了"
+     ],
+     "sentence": "zh-s99d3-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q13932",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "이 에어컨은 수리가 필요해요.",
+       "en": "This air conditioner needs repair."
+      }
+     },
+     "blocks": [
+      {
+       "t": "空调",
+       "p": "kōngtiáo"
+      },
+      {
+       "t": "维修",
+       "p": "wéixiū"
+      },
+      {
+       "t": "个",
+       "p": "ge"
+      },
+      {
+       "t": "这",
+       "p": "zhè"
+      },
+      {
+       "t": "需要",
+       "p": "xūyào"
+      }
+     ],
+     "answer": [
+      "这",
+      "个",
+      "空调",
+      "需要",
+      "维修"
+     ],
+     "sentence": "zh-s99d3-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q13933",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "手机",
+       "p": "shǒujī"
+      },
+      {
+       "t": "出",
+       "p": "chū"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "了",
+       "p": "le"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "제 휴대폰에 고장이 났어요.",
+      "en": "My phone has developed a fault."
+     },
+     "options": [
+      {
+       "word": "zh-w99d3-2",
+       "hanzi": "维修",
+       "pinyin": "wéixiū"
+      },
+      {
+       "word": "zh-w99d3-3",
+       "hanzi": "修理",
+       "pinyin": "xiūlǐ"
+      },
+      {
+       "word": "zh-w99d3-4",
+       "hanzi": "电话",
+       "pinyin": "diànhuà"
+      },
+      {
+       "word": "zh-w99d3-1",
+       "hanzi": "故障",
+       "pinyin": "gùzhàng"
+      }
+     ],
+     "answer": 3,
+     "sentence": "zh-s99d3-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q13934",
+     "type": "listen_true_false",
+     "audio": "师傅说今天能修理好。",
+     "sentence": "zh-s99d3-3",
+     "statement": {
+      "ko": "기사님이 오늘 고칠 수 있대요.",
+      "en": "The technician says he can fix it today."
+     },
+     "answer": true,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s99d1-1",
+     "zh-s99d1-2",
+     "zh-s99d1-3",
+     "zh-s99d1-4",
+     "zh-s99d2-1",
+     "zh-s99d2-2",
+     "zh-s99d2-3",
+     "zh-s99d2-4",
+     "zh-s99d3-1",
+     "zh-s99d3-2",
+     "zh-s99d3-3",
+     "zh-s99d3-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w99d1-1",
+        "zh-w99d1-2",
+        "zh-w99d2-1",
+        "zh-w99d2-2"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w99d3-1",
+        "zh-w99d3-2",
+        "zh-w99d3-3",
+        "zh-w99d3-4"
+       ],
+       "quizzes": [
+        "zh-q13921",
+        "zh-q13922",
+        "zh-q13923",
+        "zh-q13924",
+        "zh-q13925",
+        "zh-q13926"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q13927",
+        "zh-q13928",
+        "zh-q13929",
+        "zh-q13930",
+        "zh-q13934"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q13931",
+        "zh-q13932"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q13933"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d99d3",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w99d1-1",
+        "zh-w99d1-2",
+        "zh-w99d2-1",
+        "zh-w99d2-2"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w99d3-1",
+        "zh-w99d3-2",
+        "zh-w99d3-3",
+        "zh-w99d3-4"
+       ],
+       "sentences": [
+        "zh-s99d3-1",
+        "zh-s99d3-2",
+        "zh-s99d3-3",
+        "zh-s99d3-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q13927",
+        "zh-q13928",
+        "zh-q13929",
+        "zh-q13930",
+        "zh-q13934"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q13931",
+        "zh-q13932"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q13933"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d99d3",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 99,
+   "day": 4,
+   "id": "zh-w99d4",
+   "theme": {
+    "ko": "환불과 교환",
+    "en": "Returns and exchanges"
+   },
+   "newWords": [
+    "zh-w99d4-1",
+    "zh-w99d4-2",
+    "zh-w99d4-3",
+    "zh-w99d4-4"
+   ],
+   "sentences": [
+    "zh-s99d4-1",
+    "zh-s99d4-2",
+    "zh-s99d4-3",
+    "zh-s99d4-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q13941",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w99d4-1"
+     },
+     "audio": "退货",
+     "options": [
+      {
+       "meaning": {
+        "ko": "설명서",
+        "en": "manual"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "반품하다",
+        "en": "return goods"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "장바구니",
+        "en": "shopping cart"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "기프트 카드",
+        "en": "gift card"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q13942",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w99d4-2"
+     },
+     "audio": "换货",
+     "options": [
+      {
+       "meaning": {
+        "ko": "전화",
+        "en": "phone call"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "교환하다",
+        "en": "exchange goods"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "수리하다",
+        "en": "fix"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "포인트",
+        "en": "points"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q13943",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w99d4-3"
+     },
+     "audio": "购物车",
+     "options": [
+      {
+       "meaning": {
+        "ko": "전화",
+        "en": "phone call"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "정비·수리하다",
+        "en": "repair (service)"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "장바구니",
+        "en": "shopping cart"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "포인트",
+        "en": "points"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q13944",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w99d4-4"
+     },
+     "audio": "礼品卡",
+     "options": [
+      {
+       "meaning": {
+        "ko": "수리하다",
+        "en": "fix"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "고장",
+        "en": "fault, breakdown"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "기프트 카드",
+        "en": "gift card"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "포인트",
+        "en": "points"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q13945",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "반품하다",
+       "en": "return goods"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w99d4-1",
+       "hanzi": "退货",
+       "pinyin": "tuìhuò"
+      },
+      {
+       "word": "zh-w99d1-1",
+       "hanzi": "现金",
+       "pinyin": "xiànjīn"
+      },
+      {
+       "word": "zh-w99d3-2",
+       "hanzi": "维修",
+       "pinyin": "wéixiū"
+      },
+      {
+       "word": "zh-w99d3-1",
+       "hanzi": "故障",
+       "pinyin": "gùzhàng"
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q13946",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "장바구니",
+       "en": "shopping cart"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w99d4-4",
+       "hanzi": "礼品卡",
+       "pinyin": "lǐpǐnkǎ"
+      },
+      {
+       "word": "zh-w99d2-3",
+       "hanzi": "更换",
+       "pinyin": "gēnghuàn"
+      },
+      {
+       "word": "zh-w99d4-3",
+       "hanzi": "购物车",
+       "pinyin": "gòuwùchē"
+      },
+      {
+       "word": "zh-w99d4-2",
+       "hanzi": "换货",
+       "pinyin": "huànhuò"
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q13947",
+     "type": "pick_tone",
+     "audio": "换",
+     "show": {
+      "hanzi": "换"
+     },
+     "syllable": "huàn",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 4,
+     "xp": 10
+    },
+    {
+     "id": "zh-q13948",
+     "type": "pick_tone",
+     "audio": "礼",
+     "show": {
+      "hanzi": "礼"
+     },
+     "syllable": "lǐ",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q13949",
+     "type": "pinyin_dictation",
+     "audio": "退货",
+     "blocks": [
+      "huò",
+      "shōu",
+      "tuì"
+     ],
+     "answer": [
+      "tuì",
+      "huò"
+     ],
+     "reveal": {
+      "hanzi": "退货",
+      "pinyin": "tuìhuò"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q13950",
+     "type": "pinyin_dictation",
+     "audio": "礼品卡",
+     "blocks": [
+      "lǐ",
+      "huàn",
+      "kǎ",
+      "pǐn"
+     ],
+     "answer": [
+      "lǐ",
+      "pǐn",
+      "kǎ"
+     ],
+     "reveal": {
+      "hanzi": "礼品卡",
+      "pinyin": "lǐpǐnkǎ"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q13951",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "이건 잘 안 써져서 반품하고 싶어요.",
+       "en": "This doesn't work well — I'd like to return it."
+      }
+     },
+     "blocks": [
+      {
+       "t": "不",
+       "p": "bù"
+      },
+      {
+       "t": "这个",
+       "p": "zhège"
+      },
+      {
+       "t": "好用",
+       "p": "hǎoyòng"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "想",
+       "p": "xiǎng"
+      },
+      {
+       "t": "退货",
+       "p": "tuìhuò"
+      },
+      {
+       "t": "东西",
+       "p": "dōngxi"
+      }
+     ],
+     "answer": [
+      "这个",
+      "东西",
+      "不",
+      "好用",
+      "我",
+      "想",
+      "退货"
+     ],
+     "sentence": "zh-s99d4-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q13952",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "교환 되나요? 큰 걸로 바꿔 주세요.",
+       "en": "Can I exchange it? I'd like a bigger one."
+      }
+     },
+     "blocks": [
+      {
+       "t": "一",
+       "p": "yí"
+      },
+      {
+       "t": "能",
+       "p": "néng"
+      },
+      {
+       "t": "换",
+       "p": "huàn"
+      },
+      {
+       "t": "个",
+       "p": "ge"
+      },
+      {
+       "t": "换货",
+       "p": "huànhuò"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "大",
+       "p": "dà"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      }
+     ],
+     "answer": [
+      "能",
+      "换货",
+      "吗",
+      "换",
+      "一",
+      "个",
+      "大",
+      "的"
+     ],
+     "sentence": "zh-s99d4-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q13953",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "这个",
+       "p": "zhège"
+      },
+      {
+       "t": "东西",
+       "p": "dōngxi"
+      },
+      {
+       "t": "不",
+       "p": "bù"
+      },
+      {
+       "t": "好用",
+       "p": "hǎoyòng"
+      },
+      {
+       "t": "，",
+       "p": ""
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "想",
+       "p": "xiǎng"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "이건 잘 안 써져서 반품하고 싶어요.",
+      "en": "This doesn't work well — I'd like to return it."
+     },
+     "options": [
+      {
+       "word": "zh-w99d4-1",
+       "hanzi": "退货",
+       "pinyin": "tuìhuò"
+      },
+      {
+       "word": "zh-w99d4-2",
+       "hanzi": "换货",
+       "pinyin": "huànhuò"
+      },
+      {
+       "word": "zh-w99d4-4",
+       "hanzi": "礼品卡",
+       "pinyin": "lǐpǐnkǎ"
+      },
+      {
+       "word": "zh-w99d4-3",
+       "hanzi": "购物车",
+       "pinyin": "gòuwùchē"
+      }
+     ],
+     "answer": 0,
+     "sentence": "zh-s99d4-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q13954",
+     "type": "listen_true_false",
+     "audio": "这个东西不好用，我想退货。",
+     "sentence": "zh-s99d4-1",
+     "statement": {
+      "ko": "고장 난 게 아니면 반품할 수 없어요.",
+      "en": "Unless it's broken, you can't return it."
+     },
+     "answer": false,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s99d2-1",
+     "zh-s99d2-2",
+     "zh-s99d2-3",
+     "zh-s99d2-4",
+     "zh-s99d3-1",
+     "zh-s99d3-2",
+     "zh-s99d3-3",
+     "zh-s99d3-4",
+     "zh-s99d4-1",
+     "zh-s99d4-2",
+     "zh-s99d4-3",
+     "zh-s99d4-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w99d2-1",
+        "zh-w99d2-2",
+        "zh-w99d3-1",
+        "zh-w99d3-2"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w99d4-1",
+        "zh-w99d4-2",
+        "zh-w99d4-3",
+        "zh-w99d4-4"
+       ],
+       "quizzes": [
+        "zh-q13941",
+        "zh-q13942",
+        "zh-q13943",
+        "zh-q13944",
+        "zh-q13945",
+        "zh-q13946"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q13947",
+        "zh-q13948",
+        "zh-q13949",
+        "zh-q13950",
+        "zh-q13954"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q13951",
+        "zh-q13952"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q13953"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d99d4",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w99d2-1",
+        "zh-w99d2-2",
+        "zh-w99d3-1",
+        "zh-w99d3-2"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w99d4-1",
+        "zh-w99d4-2",
+        "zh-w99d4-3",
+        "zh-w99d4-4"
+       ],
+       "sentences": [
+        "zh-s99d4-1",
+        "zh-s99d4-2",
+        "zh-s99d4-3",
+        "zh-s99d4-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q13947",
+        "zh-q13948",
+        "zh-q13949",
+        "zh-q13950",
+        "zh-q13954"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q13951",
+        "zh-q13952"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q13953"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d99d4",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 99,
+   "day": 5,
+   "id": "zh-w99d5",
+   "theme": {
+    "ko": "모의고사와 A/S 대화",
+    "en": "Mock test and an after-sales chat"
+   },
+   "newWords": [],
+   "sentences": [],
+   "quizzes": [
+    {
+     "id": "zh-q13961",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w99d4-3"
+     },
+     "audio": "购物车",
+     "options": [
+      {
+       "meaning": {
+        "ko": "장바구니",
+        "en": "shopping cart"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "현금",
+        "en": "cash"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "계산원",
+        "en": "cashier"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "전화",
+        "en": "phone call"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q13962",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w99d1-2"
+     },
+     "audio": "找零",
+     "options": [
+      {
+       "meaning": {
+        "ko": "교체하다",
+        "en": "replace"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "장바구니",
+        "en": "shopping cart"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "기프트 카드",
+        "en": "gift card"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "거스름돈",
+        "en": "change (money back)"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q13963",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "계산원",
+       "en": "cashier"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w99d2-1",
+       "hanzi": "保修",
+       "pinyin": "bǎoxiū"
+      },
+      {
+       "word": "zh-w99d1-1",
+       "hanzi": "现金",
+       "pinyin": "xiànjīn"
+      },
+      {
+       "word": "zh-w99d1-3",
+       "hanzi": "收银员",
+       "pinyin": "shōuyínyuán"
+      },
+      {
+       "word": "zh-w99d3-4",
+       "hanzi": "电话",
+       "pinyin": "diànhuà"
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q13964",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "고장",
+       "en": "fault, breakdown"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w99d3-1",
+       "hanzi": "故障",
+       "pinyin": "gùzhàng"
+      },
+      {
+       "word": "zh-w99d1-1",
+       "hanzi": "现金",
+       "pinyin": "xiànjīn"
+      },
+      {
+       "word": "zh-w99d4-1",
+       "hanzi": "退货",
+       "pinyin": "tuìhuò"
+      },
+      {
+       "word": "zh-w99d1-2",
+       "hanzi": "找零",
+       "pinyin": "zhǎolíng"
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q13965",
+     "type": "listen_true_false",
+     "audio": "这个东西不好用，我想退货。",
+     "sentence": "zh-s99d4-1",
+     "statement": {
+      "ko": "이건 잘 안 써져서 반품하고 싶어요.",
+      "en": "This doesn't work well — I'd like to return it."
+     },
+     "answer": true,
+     "xp": 10
+    },
+    {
+     "id": "zh-q13966",
+     "type": "listen_true_false",
+     "audio": "这个空调需要维修。",
+     "sentence": "zh-s99d3-2",
+     "statement": {
+      "ko": "이건 잘 안 써져서 반품하고 싶어요.",
+      "en": "This doesn't work well — I'd like to return it."
+     },
+     "answer": false,
+     "xp": 10
+    },
+    {
+     "id": "zh-q13967",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "这",
+       "p": "zhè"
+      },
+      {
+       "t": "个",
+       "p": "ge"
+      },
+      {
+       "t": "空调",
+       "p": "kōngtiáo"
+      },
+      {
+       "t": "需要",
+       "p": "xūyào"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "이 에어컨은 수리가 필요해요.",
+      "en": "This air conditioner needs repair."
+     },
+     "options": [
+      {
+       "word": "zh-w99d1-1",
+       "hanzi": "现金",
+       "pinyin": "xiànjīn"
+      },
+      {
+       "word": "zh-w99d3-2",
+       "hanzi": "维修",
+       "pinyin": "wéixiū"
+      },
+      {
+       "word": "zh-w99d3-3",
+       "hanzi": "修理",
+       "pinyin": "xiūlǐ"
+      },
+      {
+       "word": "zh-w99d4-2",
+       "hanzi": "换货",
+       "pinyin": "huànhuò"
+      }
+     ],
+     "answer": 1,
+     "sentence": "zh-s99d3-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q13968",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "在",
+       "p": "zài"
+      },
+      {
+       "t": "盒子",
+       "p": "hézi"
+      },
+      {
+       "t": "里",
+       "p": "lǐ"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "설명서는 상자 안에 있어요.",
+      "en": "The manual is in the box."
+     },
+     "options": [
+      {
+       "word": "zh-w99d3-2",
+       "hanzi": "维修",
+       "pinyin": "wéixiū"
+      },
+      {
+       "word": "zh-w99d2-2",
+       "hanzi": "说明书",
+       "pinyin": "shuōmíngshū"
+      },
+      {
+       "word": "zh-w99d2-3",
+       "hanzi": "更换",
+       "pinyin": "gēnghuàn"
+      },
+      {
+       "word": "zh-w99d4-4",
+       "hanzi": "礼品卡",
+       "pinyin": "lǐpǐnkǎ"
+      }
+     ],
+     "answer": 1,
+     "sentence": "zh-s99d2-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q13969",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "이 에어컨은 수리가 필요해요.",
+       "en": "This air conditioner needs repair."
+      }
+     },
+     "blocks": [
+      {
+       "t": "这",
+       "p": "zhè"
+      },
+      {
+       "t": "维修",
+       "p": "wéixiū"
+      },
+      {
+       "t": "个",
+       "p": "ge"
+      },
+      {
+       "t": "需要",
+       "p": "xūyào"
+      },
+      {
+       "t": "空调",
+       "p": "kōngtiáo"
+      }
+     ],
+     "answer": [
+      "这",
+      "个",
+      "空调",
+      "需要",
+      "维修"
+     ],
+     "sentence": "zh-s99d3-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q13970",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w99d3-3"
+     },
+     "audio": "修理",
+     "options": [
+      {
+       "meaning": {
+        "ko": "수리하다",
+        "en": "fix"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "전화",
+        "en": "phone call"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "정비·수리하다",
+        "en": "repair (service)"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "기프트 카드",
+        "en": "gift card"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s99d2-1",
+     "zh-s99d2-2",
+     "zh-s99d2-3",
+     "zh-s99d2-4",
+     "zh-s99d3-1",
+     "zh-s99d3-2",
+     "zh-s99d3-3",
+     "zh-s99d3-4",
+     "zh-s99d4-1",
+     "zh-s99d4-2",
+     "zh-s99d4-3",
+     "zh-s99d4-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "mini_mock",
+       "minutes": 60,
+       "quizzes": [
+        "zh-q13961",
+        "zh-q13962",
+        "zh-q13963",
+        "zh-q13964",
+        "zh-q13965",
+        "zh-q13966",
+        "zh-q13967",
+        "zh-q13968",
+        "zh-q13969",
+        "zh-q13970"
+       ]
+      },
+      {
+       "block": "mistake_review",
+       "minutes": 30,
+       "srsWords": [
+        "zh-w99d1-1",
+        "zh-w99d2-2",
+        "zh-w99d3-3",
+        "zh-w99d4-1",
+        "zh-w99d5-4",
+        "zh-w99d5-2"
+       ]
+      },
+      {
+       "block": "weak_words",
+       "minutes": 20,
+       "srsWords": [
+        "zh-w99d2-4",
+        "zh-w99d3-4",
+        "zh-w99d5-2",
+        "zh-w99d5-3"
+       ]
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "story_mission",
+       "minutes": 60,
+       "mission": "zh-m99",
+       "quizzes": []
+      },
+      {
+       "block": "review",
+       "minutes": 50,
+       "srsWords": [
+        "zh-w99d1-1",
+        "zh-w99d2-2",
+        "zh-w99d3-3",
+        "zh-w99d4-1",
+        "zh-w99d5-4",
+        "zh-w99d5-2"
+       ]
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

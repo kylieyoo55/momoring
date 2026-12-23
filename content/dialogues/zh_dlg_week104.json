@@ -1,0 +1,38 @@
+[
+ { "title": { "ko": "처음부터 지금까지", "en": "From the start until now" }, "steps": [
+  { "sp": "朋友", "tok": "你/nǐ 回顾/huígù 这/zhè 一/yì 路/lù ， 感觉/gǎnjué 怎么样/zěnmeyàng ？/", "ko": "지나온 길을 돌아보니 기분 어때?", "en": "Looking back, how do you feel?" },
+  { "choose": [
+    { "tok": "我/wǒ 从/cóng 起点/qǐdiǎn 走/zǒu 到/dào 了/le 这里/zhèlǐ ， 一步一步/yíbùyíbù 的/de 。/", "ko": "출발점에서 여기까지 한 걸음씩 왔어.", "en": "I came from the starting point to here, one step at a time.", "ok": true },
+    { "tok": "我/wǒ 不/bù 喜欢/xǐhuan 吃/chī 辣/là 的/de 。/", "ko": "나는 매운 거 싫어해.", "en": "I don't like spicy food.", "ok": false } ] },
+  { "sp": "朋友", "tok": "这/zhè 次/cì 旅程/lǚchéng 很/hěn 长/cháng ， 你/nǐ 累/lèi 吗/ma ？/", "ko": "이 여정 길었는데, 힘들었어?", "en": "That journey was long. Were you tired?" },
+  { "choose": [
+    { "tok": "累/lèi 是/shì 累/lèi ， 但/dàn 很/hěn 值得/zhíde 。/", "ko": "힘들긴 했지만 정말 가치 있었어.", "en": "It was tiring, but well worth it.", "ok": true },
+    { "tok": "我/wǒ 的/de 猫/māo 很/hěn 可爱/kěài 。/", "ko": "내 고양이는 정말 귀여워.", "en": "My cat is very cute.", "ok": false } ] } ] },
+ { "title": { "ko": "시험과 증명", "en": "Tests and proof" }, "steps": [
+  { "sp": "同学", "tok": "你/nǐ 终于/zhōngyú 通过/tōngguò 考试/kǎoshì 了/le ！/", "ko": "드디어 시험에 통과했구나!", "en": "You finally passed the exam!" },
+  { "choose": [
+    { "tok": "谢谢/xièxie ， 我/wǒ 很/hěn 自豪/zìháo 。/", "ko": "고마워, 정말 자랑스러워.", "en": "Thanks, I'm really proud.", "ok": true },
+    { "tok": "我/wǒ 不/bù 会/huì 唱/chàng 歌/gē 。/", "ko": "나는 노래 못 불러.", "en": "I can't sing.", "ok": false } ] },
+  { "sp": "同学", "tok": "这/zhè 张/zhāng 证书/zhèngshū 证明/zhèngmíng 了/le 你/nǐ 的/de 努力/nǔlì 。/", "ko": "이 증서가 네 노력을 증명하네.", "en": "This certificate proves your effort." },
+  { "choose": [
+    { "tok": "是/shì 的/de ， 我/wǒ 的/de 成绩/chéngjì 进步/jìnbù 了/le 。/", "ko": "맞아, 성적이 올랐어.", "en": "Yes, my score has improved.", "ok": true },
+    { "tok": "我/wǒ 的/de 钱包/qiánbāo 被/bèi 偷/tōu 了/le 。/", "ko": "지갑을 도둑맞았어.", "en": "My wallet was stolen.", "ok": false } ] } ] },
+ { "title": { "ko": "감사의 마음", "en": "Gratitude" }, "steps": [
+  { "sp": "老师", "tok": "你/nǐ 辛苦/xīnkǔ 了/le ！/", "ko": "정말 고생했어요!", "en": "You've worked hard!" },
+  { "choose": [
+    { "tok": "谢谢/xièxie 老师/lǎoshī ， 没有/méiyǒu 你们/nǐmen ， 就/jiù 没有/méiyǒu 今天/jīntiān 的/de 我/wǒ 。/", "ko": "선생님, 여러분이 없었다면 오늘의 저도 없었어요.", "en": "Thank you, teacher. Without you all, there would be no me today.", "ok": true },
+    { "tok": "我/wǒ 的/de 猫/māo 很/hěn 可爱/kěài 。/", "ko": "내 고양이는 정말 귀여워.", "en": "My cat is very cute.", "ok": false } ] },
+  { "sp": "同学", "tok": "谢谢/xièxie 你/nǐ 一直/yìzhí 陪/péi 着/zhe 我/wǒ 。/", "ko": "늘 곁에 있어 줘서 고마워.", "en": "Thank you for always being by my side." },
+  { "choose": [
+    { "tok": "不/bú 客气/kèqi ， 我们/wǒmen 一起/yìqǐ 祝贺/zhùhè 你/nǐ ！/", "ko": "천만에, 같이 축하하자!", "en": "You're welcome, let's celebrate together!", "ok": true },
+    { "tok": "我/wǒ 不/bù 喜欢/xǐhuan 吃/chī 辣/là 的/de 。/", "ko": "나는 매운 거 싫어해.", "en": "I don't like spicy food.", "ok": false } ] } ] },
+ { "title": { "ko": "다음 목표", "en": "The next goal" }, "steps": [
+  { "sp": "朋友", "tok": "你/nǐ 下/xià 一/yí 步/bù 想/xiǎng 做/zuò 什么/shénme ？/", "ko": "다음 목표는 뭐야?", "en": "What's your next step?" },
+  { "choose": [
+    { "tok": "我/wǒ 要/yào 继续学习/jìxùxuéxí ， 学无止境/xuéwúzhǐjìng 。/", "ko": "계속 배울 거야. 배움에는 끝이 없으니까.", "en": "I'll keep learning, because learning never ends.", "ok": true },
+    { "tok": "我/wǒ 的/de 钱包/qiánbāo 被/bèi 偷/tōu 了/le 。/", "ko": "지갑을 도둑맞았어.", "en": "My wallet was stolen.", "ok": false } ] },
+  { "sp": "朋友", "tok": "你/nǐ 想/xiǎng 去/qù 中国/Zhōngguó 工作/gōngzuò 吗/ma ？/", "ko": "중국에서 일하고 싶어?", "en": "Do you want to work in China?" },
+  { "choose": [
+    { "tok": "我/wǒ 想/xiǎng 把/bǎ 梦想/mèngxiǎng 变成/biànchéng 现实/xiànshí 。/", "ko": "꿈을 현실로 만들고 싶어.", "en": "I want to turn my dream into reality.", "ok": true },
+    { "tok": "我/wǒ 不/bù 会/huì 唱/chàng 歌/gē 。/", "ko": "나는 노래 못 불러.", "en": "I can't sing.", "ok": false } ] } ] }
+]

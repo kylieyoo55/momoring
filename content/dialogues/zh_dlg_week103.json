@@ -1,0 +1,38 @@
+[
+ { "title": { "ko": "데이터가 다 떨어졌어", "en": "I've run out of data" }, "steps": [
+  { "sp": "朋友", "tok": "你/nǐ 的/de 手机/shǒujī 怎么/zěnme 这么/zhème 慢/màn ？/", "ko": "네 휴대폰 왜 이렇게 느려?", "en": "Why is your phone so slow?" },
+  { "choose": [
+    { "tok": "我/wǒ 的/de 流量/liúliàng 用完/yòngwán 了/le ， 信号/xìnhào 也/yě 不好/bùhǎo 。/", "ko": "데이터를 다 써서 신호도 안 좋아.", "en": "I've used up my data, and the signal's bad too.", "ok": true },
+    { "tok": "我/wǒ 喜欢/xǐhuan 吃/chī 辣/là 的/de 。/", "ko": "나는 매운 거 좋아해.", "en": "I like spicy food.", "ok": false } ] },
+  { "sp": "朋友", "tok": "那/nà 赶快/gǎnkuài 充值/chōngzhí ！/", "ko": "그럼 빨리 충전해!", "en": "Then top up quickly!" },
+  { "choose": [
+    { "tok": "好/hǎo 的/de ， 我/wǒ 现在/xiànzài 就/jiù 充/chōng 。/", "ko": "알았어, 지금 바로 충전할게.", "en": "OK, I'll top up right now.", "ok": true },
+    { "tok": "这/zhè 是/shì 我/wǒ 的/de 猫/māo 。/", "ko": "이건 제 고양이예요.", "en": "This is my cat.", "ok": false } ] } ] },
+ { "title": { "ko": "이걸로 결제할게요", "en": "I'll pay with this" }, "steps": [
+  { "sp": "店员", "tok": "请/qǐng 扫/sǎo 这个/zhège 二维码/èrwéimǎ 付款/fùkuǎn 。/", "ko": "이 QR코드 스캔해서 결제해 주세요.", "en": "Please scan this QR code to pay." },
+  { "choose": [
+    { "tok": "好/hǎo 的/de ， 我/wǒ 用/yòng 支付宝/zhīfùbǎo 扫码/sǎomǎ 。/", "ko": "네, 알리페이로 스캔할게요.", "en": "OK, I'll scan with Alipay.", "ok": true },
+    { "tok": "我/wǒ 的/de 行李箱/xínglǐxiāng 很/hěn 重/zhòng 。/", "ko": "내 캐리어 무거워요.", "en": "My suitcase is heavy.", "ok": false } ] },
+  { "sp": "店员", "tok": "付/fù 好/hǎo 了/le ， 谢谢/xièxie ！/", "ko": "결제됐어요, 감사합니다!", "en": "Paid — thank you!" },
+  { "choose": [
+    { "tok": "谢谢/xièxie ！ 这个/zhège 网上/wǎngshàng 也/yě 能/néng 购买/gòumǎi 吗/ma ？/", "ko": "감사합니다! 이건 인터넷에서도 살 수 있어요?", "en": "Thanks! Can I buy this online too?", "ok": true },
+    { "tok": "我/wǒ 不/bù 喜欢/xǐhuan 看/kàn 恐怖/kǒngbù 片/piàn 。/", "ko": "저는 공포 영화를 안 좋아해요.", "en": "I don't like horror films.", "ok": false } ] } ] },
+ { "title": { "ko": "저장 공간이 꽉 찼어", "en": "Storage is full" }, "steps": [
+  { "sp": "同学", "tok": "你/nǐ 的/de 手机/shǒujī 为什么/wèishénme 提示/tíshì 空间/kōngjiān 不够/bùgòu ？/", "ko": "네 휴대폰 왜 공간이 부족하다고 떠?", "en": "Why does your phone say storage is full?" },
+  { "choose": [
+    { "tok": "存储空间/cúnchǔkōngjiān 满/mǎn 了/le ， 我/wǒ 要/yào 删/shān 几/jǐ 张/zhāng 照片/zhàopiàn 。/", "ko": "저장 공간이 꽉 차서 사진을 좀 지워야 해.", "en": "Storage is full — I need to delete some photos.", "ok": true },
+    { "tok": "长城/Chángchéng 非常/fēicháng 大/dà 。/", "ko": "만리장성은 정말 커.", "en": "The Great Wall is huge.", "ok": false } ] },
+  { "sp": "同学", "tok": "先/xiān 更新/gēngxīn 应用/yìngyòng 再/zài 清理/qīnglǐ ， 好/hǎo 吗/ma ？/", "ko": "먼저 앱 업데이트하고 정리하는 게 어때?", "en": "How about updating apps first, then tidying up?" },
+  { "choose": [
+    { "tok": "好/hǎo 的/de ， 我/wǒ 还/hái 没/méi 更新/gēngxīn ， 马上/mǎshàng 试/shì 。/", "ko": "좋아, 아직 업데이트 안 했으니까 바로 해 볼게.", "en": "OK — I haven't updated yet, I'll try right away.", "ok": true },
+    { "tok": "我/wǒ 的/de 护照/hùzhào 在/zài 哪儿/nǎr ？/", "ko": "내 여권 어디 있지?", "en": "Where's my passport?", "ok": false } ] } ] },
+ { "title": { "ko": "인증번호가 안 와요", "en": "No verification code" }, "steps": [
+  { "sp": "朋友", "tok": "我/wǒ 的/de 验证码/yànzhèngmǎ 怎么/zěnme 还/hái 没/méi 来/lái ？/", "ko": "인증번호가 왜 아직 안 오지?", "en": "Why hasn't my verification code come yet?" },
+  { "choose": [
+    { "tok": "你/nǐ 的/de 信号差/xìnhàochà 吗/ma ？ 试试/shìshi 重启/chóngqǐ 一下/yíxià 。/", "ko": "신호가 약한 거 아니야? 재시작 한번 해 봐.", "en": "Is your signal weak? Try restarting.", "ok": true },
+    { "tok": "我/wǒ 喜欢/xǐhuan 唱/chàng 歌/gē 。/", "ko": "나는 노래하는 걸 좋아해.", "en": "I like singing.", "ok": false } ] },
+  { "sp": "朋友", "tok": "重启/chóngqǐ 了/le ， 还/hái 是/shì 没有/méiyǒu ， 我/wǒ 很/hěn 着急/zháojí 。/", "ko": "재시작했는데도 없어, 너무 급해.", "en": "I restarted and it's still not here — I'm really worried." },
+  { "choose": [
+    { "tok": "别/bié 着急/zháojí ， 再/zài 等/děng 一下/yíxià ， 再/zài 发/fā 一/yí 次/cì 。/", "ko": "걱정 마, 잠깐 더 기다리거나 다시 요청해 봐.", "en": "Don't worry — wait a moment, or request it again.", "ok": true },
+    { "tok": "长城/Chángchéng 很/hěn 古老/gǔlǎo 。/", "ko": "만리장성은 아주 오래됐어.", "en": "The Great Wall is very old.", "ok": false } ] } ] }
+]

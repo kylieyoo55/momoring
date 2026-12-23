@@ -1,0 +1,262 @@
+[
+ {
+  "title": {
+   "ko": "쇼핑 약속하기",
+   "en": "Making a shopping plan"
+  },
+  "steps": [
+   {
+    "sp": "朋友",
+    "tok": "周末/zhōumò 我们/wǒmen 去/qù 逛街/guàngjiē 好/hǎo 吗/ma ？/",
+    "ko": "주말에 같이 쇼핑 갈래요?",
+    "en": "Shall we go shopping on the weekend?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "好/hǎo 的/de ， 我/wǒ 想/xiǎng 买/mǎi 衣服/yīfu 。/",
+      "ko": "좋아요, 옷을 사고 싶어요.",
+      "en": "OK, I want to buy clothes.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 不/bù 去/qù 。/",
+      "ko": "저는 안 가요.",
+      "en": "I'm not going.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "朋友",
+    "tok": "这/zhè 件/jiàn 衣服/yīfu 好看/hǎokàn 吗/ma ？/",
+    "ko": "이 옷 예뻐요?",
+    "en": "Is this piece of clothing pretty?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "很/hěn 好看/hǎokàn ， 也/yě 很/hěn 便宜/piányi 。/",
+      "ko": "예쁘고 싸요.",
+      "en": "It is pretty and cheap.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 很/hěn 累/lèi 。/",
+      "ko": "피곤해요.",
+      "en": "I am tired.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": {
+   "ko": "주말 활동 말하기",
+   "en": "Talking about weekend activities"
+  },
+  "steps": [
+   {
+    "sp": "朋友",
+    "tok": "你/nǐ 周末/zhōumò 做/zuò 什么/shénme ？/",
+    "ko": "주말에 뭐 해요?",
+    "en": "What do you do on weekends?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "我/wǒ 看书/kànshū ， 也/yě 游泳/yóuyǒng 。/",
+      "ko": "책도 보고 수영도 해요.",
+      "en": "I read books and swim too.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 很/hěn 饿/è 。/",
+      "ko": "배고파요.",
+      "en": "I'm hungry.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "朋友",
+    "tok": "玩/wán 游戏/yóuxì 吗/ma ？/",
+    "ko": "게임도 해요?",
+    "en": "Do you play games too?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "有时候/yǒushíhou 玩/wán ， 不/bù 常/cháng 玩/wán 。/",
+      "ko": "가끔 해요, 자주는 안 해요.",
+      "en": "Sometimes, not often.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 不/bù 喜/xǐ 欢/huan 。/",
+      "ko": "저는 안 좋아해요.",
+      "en": "I don't like it.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": {
+   "ko": "잠과 휴식 이야기",
+   "en": "Talking about sleep and rest"
+  },
+  "steps": [
+   {
+    "sp": "朋友",
+    "tok": "你/nǐ 今天/jīntiān 累/lèi 吗/ma ？/",
+    "ko": "오늘 피곤해요?",
+    "en": "Are you tired today?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "很/hěn 累/lèi ， 我/wǒ 想/xiǎng 睡觉/shuìjiào 。/",
+      "ko": "많이 피곤해요. 자고 싶어요.",
+      "en": "I am very tired, I want to sleep.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 很/hěn 好/hǎo 。/",
+      "ko": "잘 지내요.",
+      "en": "I am doing well.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "朋友",
+    "tok": "休息/xiūxi 一下/yíxià 。/",
+    "ko": "조금 쉬어요.",
+    "en": "Take a rest for a while."
+   },
+   {
+    "choose": [
+     {
+      "tok": "好/hǎo 的/de ， 谢谢/xièxie 。/",
+      "ko": "네, 고마워요.",
+      "en": "OK, thank you.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 没/méi 有/yǒu 书/shū 。/",
+      "ko": "책이 없어요.",
+      "en": "I don't have a book.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": {
+   "ko": "이 근처 쇼핑 말하기",
+   "en": "Talking about shopping nearby"
+  },
+  "steps": [
+   {
+    "sp": "朋友",
+    "tok": "这儿/zhèr 有/yǒu 商店/shāngdiàn 吗/ma ？/",
+    "ko": "여기 가게 있어요?",
+    "en": "Is there a shop here?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "有/yǒu 的/de ， 在/zài 那/nà 边/biān 。/",
+      "ko": "있어요, 저쪽에 있어요.",
+      "en": "Yes, it is over there.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 不/bù 喝/hē 水/shuǐ 。/",
+      "ko": "물을 안 마셔요.",
+      "en": "I don't drink water.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "朋友",
+    "tok": "商品/shāngpǐn 便宜/piányi 吗/ma ？/",
+    "ko": "물건 싼가요?",
+    "en": "Are the goods cheap?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "有/yǒu 的/de 很/hěn 便宜/piányi ， 有/yǒu 的/de 贵/guì 。/",
+      "ko": "싼 것도 있고 비싼 것도 있어요.",
+      "en": "Some are cheap, some are expensive.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 很/hěn 小/xiǎo 。/",
+      "ko": "저는 어려요.",
+      "en": "I am young.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": {
+   "ko": "운동 시간 정하기",
+   "en": "Setting an exercise time"
+  },
+  "steps": [
+   {
+    "sp": "朋友",
+    "tok": "你/nǐ 每天/měitiān 运动/yùndòng 吗/ma ？/",
+    "ko": "매일 운동해요?",
+    "en": "Do you exercise every day?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "是/shì 的/de ， 我/wǒ 经常/jīngcháng 跑步/pǎobù 。/",
+      "ko": "네, 자주 달리기해요.",
+      "en": "Yes, I often run.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 很/hěn 忙/máng 。/",
+      "ko": "저는 바빠요.",
+      "en": "I am busy.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "朋友",
+    "tok": "睡觉/shuìjiào 前/qián 运动/yùndòng 舒服/shūfu 吗/ma ？/",
+    "ko": "자기 전에 운동하면 편해요?",
+    "en": "Is it comfortable to exercise before bed?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "不/bù 太/tài 舒服/shūfu ， 早上/zǎoshang 比较/bǐjiào 好/hǎo 。/",
+      "ko": "별로 편하지 않아요, 아침이 더 좋아요.",
+      "en": "Not so comfortable, mornings are better.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 不/bù 冷/lěng 。/",
+      "ko": "저는 안 추워요.",
+      "en": "I'm not cold.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ }
+]

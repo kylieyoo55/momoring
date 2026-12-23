@@ -1,0 +1,47 @@
+[
+ { "title": { "ko": "변한 고향", "en": "My changed hometown" }, "steps": [
+  { "sp": "朋友", "tok": "你/nǐ 回/huí 老家/lǎojiā 了/le ， 那儿/nàr 怎么样/zěnmeyàng ？/", "ko": "고향 다녀왔지, 거기 어때?", "en": "You went home — how is it there?" },
+  { "choose": [
+   { "tok": "变化/biànhuà 很/hěn 大/dà ， 发展/fāzhǎn 得/de 很/hěn 快/kuài 。/", "ko": "많이 변했어, 빠르게 발전하고 있어.", "en": "It's changed a lot — it's developing fast.", "ok": true },
+   { "tok": "手机/shǒujī 的/de 数据/shùjù 用/yòng 完/wán 了/le 。/", "ko": "휴대폰 데이터 다 썼어.", "en": "I've used up my phone data.", "ok": false } ] },
+  { "sp": "朋友", "tok": "经济/jīngjì 也/yě 好/hǎo 了/le 吗/ma ？/", "ko": "경제도 좋아졌어?", "en": "Is the economy better too?" },
+  { "choose": [
+   { "tok": "好/hǎo 多/duō 了/le ， 大家/dàjiā 的/de 生活/shēnghuó 越来越/yuèláiyuè 好/hǎo 。/", "ko": "훨씬 좋아졌어, 다들 생활이 점점 나아져.", "en": "Much better — everyone's life keeps improving.", "ok": true },
+   { "tok": "我/wǒ 家/jiā 有/yǒu 智能/zhìnéng 音箱/yīnxiāng 。/", "ko": "우리 집에 스마트 스피커 있어.", "en": "We have a smart speaker at home.", "ok": false } ] } ] },
+ { "title": { "ko": "라이브 방송", "en": "The livestream" }, "steps": [
+  { "sp": "室友", "tok": "你/nǐ 在/zài 看/kàn 什么/shénme ？/", "ko": "뭐 보고 있어?", "en": "What are you watching?" },
+  { "choose": [
+   { "tok": "我/wǒ 在/zài 看/kàn 直播/zhíbō ， 想/xiǎng 买/mǎi 衣服/yīfu 。/", "ko": "라이브 방송 보고 있어, 옷 사고 싶어서.", "en": "A livestream — I want to buy clothes.", "ok": true },
+   { "tok": "纸/zhǐ 是/shì 中国人/Zhōngguórén 发明/fāmíng 的/de 。/", "ko": "종이는 중국인이 발명했어.", "en": "Paper was invented by the Chinese.", "ok": false } ] },
+  { "sp": "室友", "tok": "这儿/zhèr 网络/wǎngluò 怎么样/zěnmeyàng ？ 卡/kǎ 不/bu 卡/kǎ ？/", "ko": "여기 인터넷 어때? 끊기지 않아?", "en": "How's the connection here? Is it laggy?" },
+  { "choose": [
+   { "tok": "有点儿/yǒudiǎnr 慢/màn ， 可是/kěshì 还/hái 可以/kěyǐ 。/", "ko": "좀 느린데 그래도 괜찮아.", "en": "A bit slow, but OK.", "ok": true },
+   { "tok": "饭店/fàndiàn 里/li 有/yǒu 机器人/jīqìrén 。/", "ko": "식당에 로봇이 있어.", "en": "There's a robot in the restaurant.", "ok": false } ] } ] },
+ { "title": { "ko": "로봇 식당", "en": "The robot restaurant" }, "steps": [
+  { "sp": "朋友", "tok": "你/nǐ 看/kàn ， 送/sòng 菜/cài 的/de 是/shì 机器人/jīqìrén ！/", "ko": "봐, 음식 나르는 게 로봇이야!", "en": "Look, a robot's bringing the food!" },
+  { "choose": [
+   { "tok": "真/zhēn 厉害/lìhai ！ 现在/xiànzài 的/de 技术/jìshù 太/tài 好/hǎo 了/le 。/", "ko": "진짜 대단하다! 요즘 기술 정말 좋다.", "en": "Amazing! Technology is so good now.", "ok": true },
+   { "tok": "古代/gǔdài 的/de 人/rén 没有/méiyǒu 手机/shǒujī 。/", "ko": "옛날 사람들은 휴대폰이 없었어.", "en": "People long ago had no phones.", "ok": false } ] },
+  { "sp": "朋友", "tok": "以后/yǐhòu 服务员/fúwùyuán 会/huì 不/bú 会/huì 都/dōu 是/shì 机器人/jīqìrén ？/", "ko": "나중에 종업원이 다 로봇이 될까?", "en": "Will all waiters be robots someday?" },
+  { "choose": [
+   { "tok": "可能/kěnéng 会/huì ， 人工智能/réngōngzhìnéng 发展/fāzhǎn 得/de 很/hěn 快/kuài 。/", "ko": "그럴 수도 있어, 인공지능이 빠르게 발전하니까.", "en": "Maybe — AI is developing fast.", "ok": true },
+   { "tok": "我/wǒ 想/xiǎng 点/diǎn 一/yí 杯/bēi 咖啡/kāfēi 。/", "ko": "커피 한 잔 주문하고 싶어.", "en": "I'd like to order a coffee.", "ok": false } ] } ] },
+ { "title": { "ko": "휴대폰과 아이들", "en": "Kids and phones" }, "steps": [
+  { "sp": "妈妈", "tok": "孩子/háizi 每天/měitiān 玩/wán 手机/shǒujī ， 我/wǒ 很/hěn 着急/zháojí 。/", "ko": "애가 매일 휴대폰만 해서 걱정이야.", "en": "The kid's on the phone every day — I'm worried." },
+  { "choose": [
+   { "tok": "对/duì ， 手机/shǒujī 对/duì 孩子/háizi 的/de 影响/yǐngxiǎng 很/hěn 大/dà 。/", "ko": "맞아, 휴대폰은 아이한테 영향이 커.", "en": "Right, phones affect kids a lot.", "ok": true },
+   { "tok": "我/wǒ 想/xiǎng 买/mǎi 电动车/diàndòngchē 。/", "ko": "전기차 사고 싶어.", "en": "I want to buy an EV.", "ok": false } ] },
+  { "sp": "妈妈", "tok": "那/nà 怎么/zěnme 办/bàn ？/", "ko": "그럼 어떻게 하지?", "en": "So what should I do?" },
+  { "choose": [
+   { "tok": "可以/kěyǐ 每天/měitiān 只/zhǐ 玩/wán 一/yí 个/ge 小时/xiǎoshí 。/", "ko": "하루에 한 시간만 하게 하면 돼.", "en": "Let them play just one hour a day.", "ok": true },
+   { "tok": "现代/xiàndài 生活/shēnghuó 很/hěn 忙/máng 。/", "ko": "현대 생활은 바빠.", "en": "Modern life is busy.", "ok": false } ] } ] },
+ { "title": { "ko": "미래의 우리", "en": "Us in the future" }, "steps": [
+  { "sp": "朋友", "tok": "你/nǐ 觉得/juéde 十/shí 年/nián 以后/yǐhòu 生活/shēnghuó 会/huì 怎么样/zěnmeyàng ？/", "ko": "10년 후에 생활이 어떨 것 같아?", "en": "What will life be like in ten years?" },
+  { "choose": [
+   { "tok": "我/wǒ 觉得/juéde 科技/kējì 会/huì 改变/gǎibiàn 很/hěn 多/duō 东西/dōngxi 。/", "ko": "과학 기술이 많은 걸 바꿀 것 같아.", "en": "I think technology will change a lot of things.", "ok": true },
+   { "tok": "这儿/zhèr 的/de 网络/wǎngluò 很/hěn 慢/màn 。/", "ko": "여기 인터넷이 느려.", "en": "The connection here is slow.", "ok": false } ] },
+  { "sp": "朋友", "tok": "你/nǐ 想/xiǎng 有/yǒu 一/yí 个/ge 机器人/jīqìrén 吗/ma ？/", "ko": "로봇 하나 갖고 싶어?", "en": "Would you want a robot?" },
+  { "choose": [
+   { "tok": "想/xiǎng ！ 让/ràng 机器人/jīqìrén 帮/bāng 我/wǒ 打扫/dǎsǎo 房间/fángjiān 。/", "ko": "응! 방 청소를 시키고 싶어.", "en": "Yes! I'd have it clean my room.", "ok": true },
+   { "tok": "经济/jīngjì 不/bú 太/tài 好/hǎo 。/", "ko": "경제가 별로 안 좋아.", "en": "The economy isn't great.", "ok": false } ] } ] }
+]

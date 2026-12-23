@@ -1,0 +1,262 @@
+[
+ {
+  "title": {
+   "ko": "커피 주문하기",
+   "en": "Ordering coffee"
+  },
+  "steps": [
+   {
+    "sp": "店员",
+    "tok": "你/nǐ 要/yào 什么/shénme ？/",
+    "ko": "뭐 드릴까요?",
+    "en": "What would you like?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "我/wǒ 要/yào 一杯/yìbēi 咖啡/kāfēi 。/",
+      "ko": "커피 한 잔 주세요.",
+      "en": "One coffee, please.",
+      "ok": true
+     },
+     {
+      "tok": "谢谢/xièxie 。/",
+      "ko": "고맙습니다.",
+      "en": "Thank you.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "店员",
+    "tok": "要/yào 热/rè 的/de 吗/ma ？/",
+    "ko": "따뜻한 거 드릴까요?",
+    "en": "Hot or iced?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "我/wǒ 要/yào 热/rè 的/de 。/",
+      "ko": "따뜻한 걸로 주세요.",
+      "en": "Hot, please.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 不/bù 喝/hē 咖啡/kāfēi 。/",
+      "ko": "저는 커피를 안 마셔요.",
+      "en": "I do not drink coffee.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": {
+   "ko": "음료 고르기",
+   "en": "Choosing a drink"
+  },
+  "steps": [
+   {
+    "sp": "朋友",
+    "tok": "你/nǐ 想/xiǎng 喝/hē 茶/chá 吗/ma ？/",
+    "ko": "차 마실래요?",
+    "en": "Do you want some tea?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "好/hǎo 的/de ， 谢谢/xièxie 。/",
+      "ko": "좋아요, 고마워요.",
+      "en": "OK, thank you.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 不/bù 吃/chī 面包/miànbāo 。/",
+      "ko": "저는 빵은 안 먹어요.",
+      "en": "I do not eat bread.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "朋友",
+    "tok": "你/nǐ 喝/hē 牛奶/niúnǎi 吗/ma ？/",
+    "ko": "우유 마실래요, 물 마실래요?",
+    "en": "Milk or water?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "我/wǒ 喝/hē 牛奶/niúnǎi 。/",
+      "ko": "저는 물 마실게요.",
+      "en": "I will drink water.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 喝/hē 咖啡/kāfēi 。/",
+      "ko": "저는 커피 마실게요.",
+      "en": "I will drink coffee.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": {
+   "ko": "간식 고르기",
+   "en": "Choosing a snack"
+  },
+  "steps": [
+   {
+    "sp": "朋友",
+    "tok": "你/nǐ 吃/chī 苹果/píngguǒ 吗/ma ？/",
+    "ko": "사과 먹을래요?",
+    "en": "Do you want an apple?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "好/hǎo 的/de ， 我/wǒ 吃/chī 。/",
+      "ko": "좋아요, 먹을게요.",
+      "en": "OK, I will eat it.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 要/yào 咖啡/kāfēi 。/",
+      "ko": "커피 주세요.",
+      "en": "Coffee, please.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "朋友",
+    "tok": "要/yào 面包/miànbāo 吗/ma ？/",
+    "ko": "빵도 더 드릴까요?",
+    "en": "Do you want some bread too?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "不/bù 要/yào 了/le ， 谢谢/xièxie 。/",
+      "ko": "이제 됐어요, 고마워요.",
+      "en": "No more, thank you.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 要/yào 一/yī 杯/bēi 茶/chá 。/",
+      "ko": "차 한 잔 주세요.",
+      "en": "One tea, please.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": {
+   "ko": "가격 묻기",
+   "en": "Asking the price"
+  },
+  "steps": [
+   {
+    "sp": "店员",
+    "tok": "这个/zhège 多少钱/duōshao qián ？/",
+    "ko": "이거 얼마예요?",
+    "en": "How much is this?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "多少钱/duōshao qián ？/",
+      "ko": "얼마예요?",
+      "en": "How much?",
+      "ok": true
+     },
+     {
+      "tok": "谢谢/xièxie 。/",
+      "ko": "고맙습니다.",
+      "en": "Thank you.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "店员",
+    "tok": "三/sān 块/kuài ， 谢谢/xièxie 。/",
+    "ko": "3위안이에요, 감사합니다.",
+    "en": "Three yuan, thank you."
+   },
+   {
+    "choose": [
+     {
+      "tok": "好/hǎo 的/de ， 给/gěi 你/nǐ 。/",
+      "ko": "네, 여기 있어요.",
+      "en": "OK, here you are.",
+      "ok": true
+     },
+     {
+      "tok": "不/bù 客气/kèqi 。/",
+      "ko": "천만에요.",
+      "en": "You are welcome.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": {
+   "ko": "작은 컵 주문하기",
+   "en": "Ordering a small cup"
+  },
+  "steps": [
+   {
+    "sp": "店员",
+    "tok": "要/yào 小/xiǎo 杯/bēi 吗/ma ？/",
+    "ko": "작은 컵이요, 중간 컵이요?",
+    "en": "Small or medium?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "我/wǒ 要/yào 小/xiǎo 杯/bēi 。/",
+      "ko": "작은 컵으로 주세요.",
+      "en": "A small cup, please.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 要/yào 热/rè 的/de 。/",
+      "ko": "따뜻한 걸로 주세요.",
+      "en": "Hot, please.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "店员",
+    "tok": "好的/hǎode ， 想/xiǎng 吃/chī 面包/miànbāo 吗/ma ？/",
+    "ko": "네, 빵도 드릴까요?",
+    "en": "OK, would you like bread?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "好/hǎo 的/de 。/",
+      "ko": "좋아요.",
+      "en": "Sure.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 不/bù 喝/hē 水/shuǐ 。/",
+      "ko": "저는 물을 안 마셔요.",
+      "en": "I don't drink water.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ }
+]

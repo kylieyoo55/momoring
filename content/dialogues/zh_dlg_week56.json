@@ -1,0 +1,47 @@
+[
+ { "title": { "ko": "어떻게 생각해?", "en": "What do you think?" }, "steps": [
+  { "sp": "朋友", "tok": "我/wǒ 想/xiǎng 学/xué 游泳/yóuyǒng ， 你/nǐ 有/yǒu 什么/shénme 看法/kànfǎ ？/", "ko": "나 수영 배우고 싶은데 어떻게 생각해?", "en": "I want to learn to swim — what do you think?" },
+  { "choose": [
+   { "tok": "我/wǒ 认为/rènwéi 这/zhè 是/shì 一个/yíge 好/hǎo 想法/xiǎngfǎ 。/", "ko": "좋은 생각이라고 봐.", "en": "I think it's a good idea.", "ok": true },
+   { "tok": "我/wǒ 有/yǒu 两/liǎng 个/ge 理由/lǐyóu 。/", "ko": "이유가 두 개 있어.", "en": "I have two reasons.", "ok": false } ] },
+  { "sp": "朋友", "tok": "那/nà 你/nǐ 跟/gēn 我/wǒ 一起/yìqǐ 学/xué ， 怎么样/zěnmeyàng ？/", "ko": "그럼 나랑 같이 배울래?", "en": "Then learn with me?" },
+  { "choose": [
+   { "tok": "好/hǎo 主意/zhǔyi ！/", "ko": "좋은 생각이야!", "en": "Good idea!", "ok": true },
+   { "tok": "我/wǒ 反对/fǎnduì 这个/zhège 计划/jìhuà 。/", "ko": "이 계획 반대야.", "en": "I'm against this plan.", "ok": false } ] } ] },
+ { "title": { "ko": "난 반대야", "en": "I disagree" }, "steps": [
+  { "sp": "同事", "tok": "我们/wǒmen 周末/zhōumò 加班/jiābān ， 你/nǐ 同意/tóngyì 吗/ma ？/", "ko": "우리 주말에 야근하는 거 동의해요?", "en": "We work this weekend — do you agree?" },
+  { "choose": [
+   { "tok": "我/wǒ 反对/fǎnduì ， 周末/zhōumò 应该/yīnggāi 休息/xiūxi 。/", "ko": "반대예요, 주말엔 쉬어야죠.", "en": "I'm against it — weekends are for rest.", "ok": true },
+   { "tok": "我/wǒ 喜欢/xǐhuan 运动/yùndòng ， 比如/bǐrú 跑步/pǎobù 。/", "ko": "운동 좋아해요, 예를 들면 달리기요.", "en": "I like sports, like running.", "ok": false } ] },
+  { "sp": "同事", "tok": "你/nǐ 说/shuō 得/de 也/yě 有道理/yǒudàolǐ 。/", "ko": "당신 말도 일리 있네요.", "en": "You have a point too." },
+  { "choose": [
+   { "tok": "我们/wǒmen 跟/gēn 经理/jīnglǐ 讨论/tǎolùn 一下/yíxià 。/", "ko": "매니저님이랑 의논해 봐요.", "en": "Let's discuss it with the manager.", "ok": true },
+   { "tok": "你/nǐ 决定/juédìng 了/le 吗/ma ？/", "ko": "결정했어요?", "en": "Have you decided?", "ok": false } ] } ] },
+ { "title": { "ko": "왜 그렇게 생각해?", "en": "Why do you think so?" }, "steps": [
+  { "sp": "朋友", "tok": "你/nǐ 为什么/wèishénme 不/bù 喜欢/xǐhuan 这个/zhège 城市/chéngshì ？/", "ko": "왜 이 도시가 싫어?", "en": "Why don't you like this city?" },
+  { "choose": [
+   { "tok": "原因/yuányīn 很/hěn 简单/jiǎndān ， 空气/kōngqì 不/bù 好/hǎo 。/", "ko": "이유는 간단해, 공기가 안 좋아.", "en": "Simple — the air is bad.", "ok": true },
+   { "tok": "我/wǒ 支持/zhīchí 你/nǐ ！/", "ko": "응원할게!", "en": "I'm behind you!", "ok": false } ] },
+  { "sp": "朋友", "tok": "还有/háiyǒu 别/bié 的/de 理由/lǐyóu 吗/ma ？/", "ko": "다른 이유도 있어?", "en": "Any other reasons?" },
+  { "choose": [
+   { "tok": "有/yǒu ， 比如/bǐrú 东西/dōngxi 太/tài 贵/guì 。/", "ko": "있어, 예를 들면 물가가 너무 비싸.", "en": "Yes, for example things are too pricey.", "ok": true },
+   { "tok": "好/hǎo 主意/zhǔyi ！/", "ko": "좋은 생각이야!", "en": "Good idea!", "ok": false } ] } ] },
+ { "title": { "ko": "어디서 밥 먹지?", "en": "Where shall we eat?" }, "steps": [
+  { "sp": "朋友", "tok": "晚上/wǎnshang 我们/wǒmen 去/qù 哪儿/nǎr 吃饭/chīfàn ？ 你/nǐ 有/yǒu 什么/shénme 建议/jiànyì ？/", "ko": "저녁에 어디서 먹을까? 뭐 제안할 거 있어?", "en": "Where should we eat tonight? Any suggestions?" },
+  { "choose": [
+   { "tok": "我/wǒ 建议/jiànyì 去/qù 吃/chī 中国菜/Zhōngguócài 。/", "ko": "중국 음식 먹으러 가자.", "en": "I suggest Chinese food.", "ok": true },
+   { "tok": "对不起/duìbuqǐ ， 是/shì 我/wǒ 错/cuò 了/le 。/", "ko": "미안, 내가 틀렸어.", "en": "Sorry, I was wrong.", "ok": false } ] },
+  { "sp": "朋友", "tok": "好/hǎo 主意/zhǔyi ， 不过/búguò 那儿/nàr 人/rén 很/hěn 多/duō 。/", "ko": "좋은 생각인데, 거기 사람 많아.", "en": "Good idea, but it gets crowded." },
+  { "choose": [
+   { "tok": "那/nà 我们/wǒmen 早/zǎo 点儿/diǎnr 去/qù 。/", "ko": "그럼 좀 일찍 가자.", "en": "Then let's go early.", "ok": true },
+   { "tok": "关于/guānyú 这个/zhège 问题/wèntí ， 我/wǒ 想/xiǎng 说/shuō 几/jǐ 句/jù 。/", "ko": "이 문제에 관해 몇 마디 할게.", "en": "Let me say a few words on this.", "ok": false } ] } ] },
+ { "title": { "ko": "결정했어!", "en": "I've decided!" }, "steps": [
+  { "sp": "朋友", "tok": "你/nǐ 决定/juédìng 了/le 吗/ma ？ 去/qù 不/bu 去/qù 中国/Zhōngguó ？/", "ko": "결정했어? 중국 갈 거야?", "en": "Have you decided? China or not?" },
+  { "choose": [
+   { "tok": "我/wǒ 决定/juédìng 去/qù 中国/Zhōngguó 学习/xuéxí 。/", "ko": "중국 가서 공부하기로 했어.", "en": "I've decided to study in China.", "ok": true },
+   { "tok": "你/nǐ 反对/fǎnduì 的/de 原因/yuányīn 是/shì 什么/shénme ？/", "ko": "반대하는 이유가 뭐야?", "en": "Why are you against it?", "ok": false } ] },
+  { "sp": "朋友", "tok": "太/tài 好/hǎo 了/le ， 我/wǒ 支持/zhīchí 你/nǐ ！ 你/nǐ 首先/shǒuxiān 要/yào 做/zuò 什么/shénme ？/", "ko": "잘됐다, 응원할게! 먼저 뭐부터 해야 해?", "en": "Great, I'm behind you! What's first?" },
+  { "choose": [
+   { "tok": "首先/shǒuxiān 办/bàn 签证/qiānzhèng ， 最后/zuìhòu 买/mǎi 机票/jīpiào 。/", "ko": "먼저 비자 받고, 마지막에 비행기표 살 거야.", "en": "Visa first, and plane tickets last.", "ok": true },
+   { "tok": "你/nǐ 说/shuō 得/de 很/hěn 有道理/yǒudàolǐ 。/", "ko": "네 말 일리 있다.", "en": "That makes sense.", "ok": false } ] } ] }
+]

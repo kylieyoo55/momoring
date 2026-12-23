@@ -41,9 +41,10 @@ export type CourseProgress = {
   dayDone: string[]; // finished daily-course days ("zh-w1d3")
   skipTo: number; // week opened by a skip test (1 = none)
   wordsMissed: string[]; // daily-course word ids to review
+  testsPassed: string[]; // checkpoint tests passed ("mini-3", "band-1"), see checkpoints() in daily.ts
 };
 export const emptyCourse: CourseProgress = {
-  placementBand: null, placementLabel: null, startWeek: 1, calib: [], calibAsked: false, dayDone: [], skipTo: 1, wordsMissed: [],
+  placementBand: null, placementLabel: null, startWeek: 1, calib: [], calibAsked: false, dayDone: [], skipTo: 1, wordsMissed: [], testsPassed: [],
 };
 export const trackOf = (goal: State['goal']): CourseTrack => (goal === 'exam' ? 'exam' : 'speak');
 export const courseKey = (tl: TL, goal: State['goal']) => `${tl}.${trackOf(goal)}`;
@@ -52,7 +53,7 @@ export const isPlaced = (s: State, tl: TL | null = s.tl) => s.course[courseKey(t
 
 const initial: State = {
   nl: null, name: '', tl: null, goal: null, exam: null, level: null, onboarded: false,
-  xp: 0, weekXp: [60, 90, 40, 120, 160, 70, 0], streak: 0, lastStudy: null, progress: {}, missed: {}, unit: {}, unlocked: {}, sound: true, resume: null,
+  xp: 0, weekXp: [0, 0, 0, 0, 0, 0, 0], streak: 0, lastStudy: null, progress: {}, missed: {}, unit: {}, unlocked: {}, sound: true, resume: null,
   course: {},
 };
 
@@ -82,7 +83,7 @@ function normalize(raw: Record<string, unknown>): State {
       state.course[key] = {
         placementBand: old.placementBand ?? null, placementLabel: old.placementLabel ?? null, startWeek: old.startWeek ?? 1,
         calib: old.calib ?? [], calibAsked: old.calibAsked ?? false,
-        dayDone: old.dayDone?.[tl] ?? [], skipTo: old.skipTo?.[tl] ?? 1, wordsMissed: old.wordsMissed?.[tl] ?? [],
+        dayDone: old.dayDone?.[tl] ?? [], skipTo: old.skipTo?.[tl] ?? 1, wordsMissed: old.wordsMissed?.[tl] ?? [], testsPassed: [],
       };
     }
     for (const k of ['placementBand', 'placementLabel', 'startWeek', 'calib', 'calibAsked', 'dayDone', 'skipTo', 'wordsMissed']) delete state[k];
@@ -180,7 +181,10 @@ export function useCourseProgress() {
   const key = courseKey(tl, s.goal);
   const cp: CourseProgress = { ...emptyCourse, ...(s.course[key] ?? {}) };
   const setCp = (p: Partial<CourseProgress>) => set({ course: { ...s.course, [key]: { ...cp, ...p } } });
-  return { tl, track: trackOf(s.goal), cp, setCp };
+  // Admins can open every week without the skip test; everyone else sees their own progress.
+  // Everyone, admins included, passes the skip test before entering a week they have not reached.
+  const shown: CourseProgress = cp;
+  return { tl, track: trackOf(s.goal), cp: shown, setCp };
 }
 
 /** Mon=0 … Sun=6 */

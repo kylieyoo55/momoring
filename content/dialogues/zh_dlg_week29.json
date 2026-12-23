@@ -1,0 +1,262 @@
+[
+ {
+  "title": {
+   "ko": "호텔 예약 확인하기",
+   "en": "Checking a hotel booking"
+  },
+  "steps": [
+   {
+    "sp": "服务员/fúwùyuán",
+    "tok": "你/nǐ 预订/yùdìng 了/le 房间/fángjiān 吗/ma ？/",
+    "ko": "방 예약하셨어요?",
+    "en": "Did you book a room?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "预订/yùdìng 了/le 。/ 我/wǒ 叫/jiào 朋友/péngyou 。/",
+      "ko": "예약했어요. 제 이름은 친구예요.",
+      "en": "I booked it. My name is Friend.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 很/hěn 累/lèi 。/",
+      "ko": "나 피곤해요.",
+      "en": "I am tired.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "服务员/fúwùyuán",
+    "tok": "请/qǐng 给/gěi 我/wǒ 护照/hùzhào 。/",
+    "ko": "여권 주세요.",
+    "en": "Please give me your passport."
+   },
+   {
+    "choose": [
+     {
+      "tok": "好/hǎo 的/de ， 给/gěi 你/nǐ 。/",
+      "ko": "네, 여기 있어요.",
+      "en": "OK, here it is.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 不/bù 喝/hē 水/shuǐ 。/",
+      "ko": "저는 물을 안 마셔요.",
+      "en": "I don't drink water.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": {
+   "ko": "방 설명 듣기",
+   "en": "Hearing about a room"
+  },
+  "steps": [
+   {
+    "sp": "服务员/fúwùyuán",
+    "tok": "房间/fángjiān 在/zài 三/sān 楼/lóu 。/",
+    "ko": "방은 3층에 있어요.",
+    "en": "The room is on the third floor."
+   },
+   {
+    "choose": [
+     {
+      "tok": "好/hǎo 的/de ， 安静/ānjìng 吗/ma ？/",
+      "ko": "네, 조용해요?",
+      "en": "OK, is it quiet?",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 很/hěn 累/lèi 。/",
+      "ko": "나 피곤해요.",
+      "en": "I am tired.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "服务员/fúwùyuán",
+    "tok": "很/hěn 安静/ānjìng ， 也/yě 有/yǒu 地铁站/dìtiězhàn 。/",
+    "ko": "아주 조용하고, 지하철역도 있어요.",
+    "en": "It is very quiet, and there is a subway station too."
+   },
+   {
+    "choose": [
+     {
+      "tok": "好/hǎo 的/de ， 我/wǒ 很/hěn 喜欢/xǐhuan 。/",
+      "ko": "좋아요, 마음에 들어요.",
+      "en": "OK, I like it.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 不/bù 喝/hē 水/shuǐ 。/",
+      "ko": "저는 물을 안 마셔요.",
+      "en": "I don't drink water.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": {
+   "ko": "체크인과 열쇠",
+   "en": "Check-in and key"
+  },
+  "steps": [
+   {
+    "sp": "服务员/fúwùyuán",
+    "tok": "这/zhè 是/shì 你/nǐ 的/de 钥匙/yàoshi 。/",
+    "ko": "이건 방 열쇠예요.",
+    "en": "This is your key."
+   },
+   {
+    "choose": [
+     {
+      "tok": "谢谢/xièxie ， 我/wǒ 住/zhù 三/sān 天/tiān 。/",
+      "ko": "고마워요, 3일 머무를 거예요.",
+      "en": "Thank you, I will stay three days.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 很/hěn 累/lèi 。/",
+      "ko": "나 피곤해요.",
+      "en": "I am tired.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "服务员/fúwùyuán",
+    "tok": "欢迎/huānyíng 入住/rùzhù ！/",
+    "ko": "체크인을 환영합니다!",
+    "en": "Welcome to check in!"
+   },
+   {
+    "choose": [
+     {
+      "tok": "谢谢/xièxie ！/",
+      "ko": "고마워요!",
+      "en": "Thank you!",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 不/bù 喝/hē 水/shuǐ 。/",
+      "ko": "저는 물을 안 마셔요.",
+      "en": "I don't drink water.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": {
+   "ko": "문제 해결 요청하기",
+   "en": "Asking for a repair"
+  },
+  "steps": [
+   {
+    "sp": "朋友",
+    "tok": "房间/fángjiān 有点/yǒudiǎn 脏/zāng 。/",
+    "ko": "방이 조금 지저분해요.",
+    "en": "The room is a bit dirty."
+   },
+   {
+    "choose": [
+     {
+      "tok": "我/wǒ 想/xiǎng 请/qǐng 人/rén 洗/xǐ 一下/yíxià 。/",
+      "ko": "사람을 불러서 청소해 달라고 하고 싶어요.",
+      "en": "I would like to ask someone to fix it.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 很/hěn 累/lèi 。/",
+      "ko": "나 피곤해요.",
+      "en": "I am tired.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "朋友",
+    "tok": "有点/yǒudiǎn 远/yuǎn 吗/ma ？/",
+    "ko": "조금 멀어요?",
+    "en": "Is it a bit far?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "不/bù 远/yuǎn ， 走路/zǒulù 很/hěn 快/kuài 。/",
+      "ko": "안 멀어요, 걸어서 금방 가요.",
+      "en": "Not far, we can walk there quickly.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 不/bù 喝/hē 水/shuǐ 。/",
+      "ko": "저는 물을 안 마셔요.",
+      "en": "I don't drink water.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": {
+   "ko": "퇴실하기",
+   "en": "Checking out"
+  },
+  "steps": [
+   {
+    "sp": "服务员/fúwùyuán",
+    "tok": "你/nǐ 几点/jǐ diǎn 退房/tuìfáng ？/",
+    "ko": "몇 시에 체크아웃하세요?",
+    "en": "What time will you check out?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "我/wǒ 十/shí 一/yī 点/diǎn 退房/tuìfáng 。/",
+      "ko": "11시에 체크아웃해요.",
+      "en": "I will check out at eleven.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 很/hěn 累/lèi 。/",
+      "ko": "나 피곤해요.",
+      "en": "I am tired.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "服务员/fúwùyuán",
+    "tok": "请/qǐng 再/zài 来/lái ！/",
+    "ko": "또 오세요!",
+    "en": "Please come again!"
+   },
+   {
+    "choose": [
+     {
+      "tok": "好/hǎo 的/de ， 谢谢/xièxie 。/",
+      "ko": "네, 고마워요.",
+      "en": "OK, thank you.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 不/bù 喝/hē 水/shuǐ 。/",
+      "ko": "저는 물을 안 마셔요.",
+      "en": "I don't drink water.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ }
+]

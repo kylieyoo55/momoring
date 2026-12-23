@@ -1,0 +1,5960 @@
+{
+ "meta": {
+  "app": "Momoring",
+  "language": "zh",
+  "scope": "week 14",
+  "version": "2026-12-23",
+  "nativeLanguages": [
+   "ko",
+   "en"
+  ],
+  "tracks": [
+   "exam",
+   "conversation"
+  ],
+  "rules": {
+   "romanizationUnderEveryChineseItem": true,
+   "maxShadowingSentencesPerDay": 10,
+   "speechRecognition": false,
+   "minutesPerDay": 120,
+   "answerChecking": "on-device (option index, block order)"
+  }
+ },
+ "words": {
+  "zh-w14d1-1": {
+   "id": "zh-w14d1-1",
+   "hanzi": "年",
+   "pinyin": "nián",
+   "meaning": {
+    "ko": "해, 년",
+    "en": "year"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 14,
+   "day": 1
+  },
+  "zh-w14d1-2": {
+   "id": "zh-w14d1-2",
+   "hanzi": "岁",
+   "pinyin": "suì",
+   "meaning": {
+    "ko": "살, 세(나이)",
+    "en": "years old"
+   },
+   "pos": "measure",
+   "image": "",
+   "hsk": 1,
+   "week": 14,
+   "day": 1
+  },
+  "zh-w14d1-3": {
+   "id": "zh-w14d1-3",
+   "hanzi": "生日",
+   "pinyin": "shēngrì",
+   "meaning": {
+    "ko": "생일",
+    "en": "birthday"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 14,
+   "day": 1
+  },
+  "zh-w14d1-4": {
+   "id": "zh-w14d1-4",
+   "hanzi": "今年",
+   "pinyin": "jīnnián",
+   "meaning": {
+    "ko": "올해",
+    "en": "this year"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 14,
+   "day": 1
+  },
+  "zh-w14d2-1": {
+   "id": "zh-w14d2-1",
+   "hanzi": "爷爷",
+   "pinyin": "yéye",
+   "meaning": {
+    "ko": "할아버지",
+    "en": "grandfather (paternal)"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 14,
+   "day": 2
+  },
+  "zh-w14d2-2": {
+   "id": "zh-w14d2-2",
+   "hanzi": "奶奶",
+   "pinyin": "nǎinai",
+   "meaning": {
+    "ko": "할머니",
+    "en": "grandmother (paternal)"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 14,
+   "day": 2
+  },
+  "zh-w14d2-3": {
+   "id": "zh-w14d2-3",
+   "hanzi": "女儿",
+   "pinyin": "nǚér",
+   "meaning": {
+    "ko": "딸",
+    "en": "daughter"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 14,
+   "day": 2
+  },
+  "zh-w14d2-4": {
+   "id": "zh-w14d2-4",
+   "hanzi": "儿子",
+   "pinyin": "érzi",
+   "meaning": {
+    "ko": "아들",
+    "en": "son"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 14,
+   "day": 2
+  },
+  "zh-w14d3-1": {
+   "id": "zh-w14d3-1",
+   "hanzi": "快乐",
+   "pinyin": "kuàilè",
+   "meaning": {
+    "ko": "즐겁다, 기쁘다",
+    "en": "happy"
+   },
+   "pos": "adj",
+   "image": "",
+   "hsk": 1,
+   "week": 14,
+   "day": 3
+  },
+  "zh-w14d3-2": {
+   "id": "zh-w14d3-2",
+   "hanzi": "蛋糕",
+   "pinyin": "dàngāo",
+   "meaning": {
+    "ko": "케이크",
+    "en": "cake"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 14,
+   "day": 3
+  },
+  "zh-w14d3-3": {
+   "id": "zh-w14d3-3",
+   "hanzi": "唱歌",
+   "pinyin": "chànggē",
+   "meaning": {
+    "ko": "노래하다",
+    "en": "sing"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 14,
+   "day": 3
+  },
+  "zh-w14d3-4": {
+   "id": "zh-w14d3-4",
+   "hanzi": "一起",
+   "pinyin": "yìqǐ",
+   "meaning": {
+    "ko": "함께",
+    "en": "together"
+   },
+   "pos": "adv",
+   "image": "",
+   "hsk": 1,
+   "week": 14,
+   "day": 3
+  },
+  "zh-w14d4-1": {
+   "id": "zh-w14d4-1",
+   "hanzi": "多大",
+   "pinyin": "duōdà",
+   "meaning": {
+    "ko": "얼마나 나이가 많은지",
+    "en": "how old"
+   },
+   "pos": "adj",
+   "image": "",
+   "hsk": 1,
+   "week": 14,
+   "day": 4
+  },
+  "zh-w14d4-2": {
+   "id": "zh-w14d4-2",
+   "hanzi": "老",
+   "pinyin": "lǎo",
+   "meaning": {
+    "ko": "늙다, 나이 많다",
+    "en": "old"
+   },
+   "pos": "adj",
+   "image": "",
+   "hsk": 1,
+   "week": 14,
+   "day": 4
+  },
+  "zh-w14d4-3": {
+   "id": "zh-w14d4-3",
+   "hanzi": "年轻",
+   "pinyin": "niánqīng",
+   "meaning": {
+    "ko": "젊다",
+    "en": "young"
+   },
+   "pos": "adj",
+   "image": "",
+   "hsk": 1,
+   "week": 14,
+   "day": 4
+  },
+  "zh-w14d4-4": {
+   "id": "zh-w14d4-4",
+   "hanzi": "孩子",
+   "pinyin": "háizi",
+   "meaning": {
+    "ko": "아이",
+    "en": "child"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 14,
+   "day": 4
+  },
+  "zh-w14d5-1": {
+   "id": "zh-w14d5-1",
+   "hanzi": "男",
+   "pinyin": "nán",
+   "meaning": {
+    "ko": "남자, 남성",
+    "en": "male"
+   },
+   "pos": "adj",
+   "image": "",
+   "hsk": 1,
+   "week": 14,
+   "day": 5
+  },
+  "zh-w14d5-2": {
+   "id": "zh-w14d5-2",
+   "hanzi": "女",
+   "pinyin": "nǚ",
+   "meaning": {
+    "ko": "여자, 여성",
+    "en": "female"
+   },
+   "pos": "adj",
+   "image": "",
+   "hsk": 1,
+   "week": 14,
+   "day": 5
+  },
+  "zh-w14d5-3": {
+   "id": "zh-w14d5-3",
+   "hanzi": "丈夫",
+   "pinyin": "zhàngfu",
+   "meaning": {
+    "ko": "남편",
+    "en": "husband"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 14,
+   "day": 5
+  },
+  "zh-w14d5-4": {
+   "id": "zh-w14d5-4",
+   "hanzi": "妻子",
+   "pinyin": "qīzi",
+   "meaning": {
+    "ko": "아내",
+    "en": "wife"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 14,
+   "day": 5
+  }
+ },
+ "sentences": {
+  "zh-s14d1-1": {
+   "id": "zh-s14d1-1",
+   "tokens": [
+    {
+     "t": "你",
+     "p": "nǐ"
+    },
+    {
+     "t": "今年",
+     "p": "jīnnián"
+    },
+    {
+     "t": "几",
+     "p": "jǐ"
+    },
+    {
+     "t": "岁",
+     "p": "suì"
+    },
+    {
+     "t": "？",
+     "p": ""
+    }
+   ],
+   "hanzi": "你今年几岁？",
+   "pinyin": "Nǐ jīnnián jǐ suì?",
+   "meaning": {
+    "ko": "올해 몇 살이에요?",
+    "en": "How old are you this year?"
+   },
+   "week": 14,
+   "day": 1
+  },
+  "zh-s14d1-2": {
+   "id": "zh-s14d1-2",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "今年",
+     "p": "jīnnián"
+    },
+    {
+     "t": "十",
+     "p": "shí"
+    },
+    {
+     "t": "岁",
+     "p": "suì"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我今年十岁。",
+   "pinyin": "Wǒ jīnnián shí suì.",
+   "meaning": {
+    "ko": "저는 올해 열 살이에요.",
+    "en": "I'm ten this year."
+   },
+   "week": 14,
+   "day": 1
+  },
+  "zh-s14d1-3": {
+   "id": "zh-s14d1-3",
+   "tokens": [
+    {
+     "t": "今天",
+     "p": "jīntiān"
+    },
+    {
+     "t": "是",
+     "p": "shì"
+    },
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "的",
+     "p": "de"
+    },
+    {
+     "t": "生日",
+     "p": "shēngrì"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "今天是我的生日。",
+   "pinyin": "Jīntiān shì wǒ de shēngrì.",
+   "meaning": {
+    "ko": "오늘은 제 생일이에요.",
+    "en": "Today is my birthday."
+   },
+   "week": 14,
+   "day": 1
+  },
+  "zh-s14d1-4": {
+   "id": "zh-s14d1-4",
+   "tokens": [
+    {
+     "t": "你",
+     "p": "nǐ"
+    },
+    {
+     "t": "的",
+     "p": "de"
+    },
+    {
+     "t": "生日",
+     "p": "shēngrì"
+    },
+    {
+     "t": "是",
+     "p": "shì"
+    },
+    {
+     "t": "什么",
+     "p": "shénme"
+    },
+    {
+     "t": "时候",
+     "p": "shíhou"
+    },
+    {
+     "t": "？",
+     "p": ""
+    }
+   ],
+   "hanzi": "你的生日是什么时候？",
+   "pinyin": "Nǐ de shēngrì shì shénme shíhou?",
+   "meaning": {
+    "ko": "생일이 언제예요?",
+    "en": "When is your birthday?"
+   },
+   "week": 14,
+   "day": 1
+  },
+  "zh-s14d2-1": {
+   "id": "zh-s14d2-1",
+   "tokens": [
+    {
+     "t": "爷爷",
+     "p": "yéye"
+    },
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "好",
+     "p": "hǎo"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "爷爷很好。",
+   "pinyin": "Yéye hěn hǎo.",
+   "meaning": {
+    "ko": "할아버지는 건강하세요.",
+    "en": "Grandfather is well."
+   },
+   "week": 14,
+   "day": 2
+  },
+  "zh-s14d2-2": {
+   "id": "zh-s14d2-2",
+   "tokens": [
+    {
+     "t": "奶奶",
+     "p": "nǎinai"
+    },
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "大",
+     "p": "dà"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "奶奶很大。",
+   "pinyin": "Nǎinai hěn dà.",
+   "meaning": {
+    "ko": "할머니는 연세가 많으세요.",
+    "en": "Grandmother is old."
+   },
+   "week": 14,
+   "day": 2
+  },
+  "zh-s14d2-3": {
+   "id": "zh-s14d2-3",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "有",
+     "p": "yǒu"
+    },
+    {
+     "t": "一",
+     "p": "yī"
+    },
+    {
+     "t": "个",
+     "p": "gè"
+    },
+    {
+     "t": "女儿",
+     "p": "nǚ’ér"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我有一个女儿。",
+   "pinyin": "Wǒ yǒu yī gè nǚ’ér.",
+   "meaning": {
+    "ko": "저에게는 딸이 한 명 있어요.",
+    "en": "I have one daughter."
+   },
+   "week": 14,
+   "day": 2
+  },
+  "zh-s14d2-4": {
+   "id": "zh-s14d2-4",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "的",
+     "p": "de"
+    },
+    {
+     "t": "儿子",
+     "p": "érzi"
+    },
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "小",
+     "p": "xiǎo"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我的儿子很小。",
+   "pinyin": "Wǒ de érzi hěn xiǎo.",
+   "meaning": {
+    "ko": "제 아들은 아주 어려요.",
+    "en": "My son is very young."
+   },
+   "week": 14,
+   "day": 2
+  },
+  "zh-s14d3-1": {
+   "id": "zh-s14d3-1",
+   "tokens": [
+    {
+     "t": "生日",
+     "p": "shēngrì"
+    },
+    {
+     "t": "快乐",
+     "p": "kuàilè"
+    },
+    {
+     "t": "！",
+     "p": ""
+    }
+   ],
+   "hanzi": "生日快乐！",
+   "pinyin": "Shēngrì kuàilè!",
+   "meaning": {
+    "ko": "생일 축하해요!",
+    "en": "Happy birthday!"
+   },
+   "week": 14,
+   "day": 3
+  },
+  "zh-s14d3-2": {
+   "id": "zh-s14d3-2",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "喜欢",
+     "p": "xǐhuan"
+    },
+    {
+     "t": "吃",
+     "p": "chī"
+    },
+    {
+     "t": "蛋糕",
+     "p": "dàngāo"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我喜欢吃蛋糕。",
+   "pinyin": "Wǒ xǐhuan chī dàngāo.",
+   "meaning": {
+    "ko": "저는 케이크를 좋아해요.",
+    "en": "I like eating cake."
+   },
+   "week": 14,
+   "day": 3
+  },
+  "zh-s14d3-3": {
+   "id": "zh-s14d3-3",
+   "tokens": [
+    {
+     "t": "我们",
+     "p": "wǒmen"
+    },
+    {
+     "t": "一起",
+     "p": "yìqǐ"
+    },
+    {
+     "t": "唱歌",
+     "p": "chànggē"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我们一起唱歌。",
+   "pinyin": "Wǒmen yìqǐ chànggē.",
+   "meaning": {
+    "ko": "우리 같이 노래해요.",
+    "en": "Let's sing together."
+   },
+   "week": 14,
+   "day": 3
+  },
+  "zh-s14d3-4": {
+   "id": "zh-s14d3-4",
+   "tokens": [
+    {
+     "t": "送",
+     "p": "sòng"
+    },
+    {
+     "t": "你",
+     "p": "nǐ"
+    },
+    {
+     "t": "礼物",
+     "p": "lǐwù"
+    },
+    {
+     "t": "！",
+     "p": ""
+    }
+   ],
+   "hanzi": "送你礼物！",
+   "pinyin": "Sòng nǐ lǐwù!",
+   "meaning": {
+    "ko": "선물 드릴게요!",
+    "en": "Here is a gift for you!"
+   },
+   "week": 14,
+   "day": 3
+  },
+  "zh-s14d4-1": {
+   "id": "zh-s14d4-1",
+   "tokens": [
+    {
+     "t": "你",
+     "p": "nǐ"
+    },
+    {
+     "t": "多大",
+     "p": "duōdà"
+    },
+    {
+     "t": "？",
+     "p": ""
+    }
+   ],
+   "hanzi": "你多大？",
+   "pinyin": "Nǐ duōdà?",
+   "meaning": {
+    "ko": "나이가 어떻게 되세요?",
+    "en": "How old are you?"
+   },
+   "week": 14,
+   "day": 4
+  },
+  "zh-s14d4-2": {
+   "id": "zh-s14d4-2",
+   "tokens": [
+    {
+     "t": "他",
+     "p": "tā"
+    },
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "年轻",
+     "p": "niánqīng"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "他很年轻。",
+   "pinyin": "Tā hěn niánqīng.",
+   "meaning": {
+    "ko": "그는 아주 젊어요.",
+    "en": "He is very young."
+   },
+   "week": 14,
+   "day": 4
+  },
+  "zh-s14d4-3": {
+   "id": "zh-s14d4-3",
+   "tokens": [
+    {
+     "t": "爷爷",
+     "p": "yéye"
+    },
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "老",
+     "p": "lǎo"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "爷爷很老。",
+   "pinyin": "Yéye hěn lǎo.",
+   "meaning": {
+    "ko": "할아버지는 연세가 많으세요.",
+    "en": "Grandfather is old."
+   },
+   "week": 14,
+   "day": 4
+  },
+  "zh-s14d4-4": {
+   "id": "zh-s14d4-4",
+   "tokens": [
+    {
+     "t": "孩子",
+     "p": "háizi"
+    },
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "小",
+     "p": "xiǎo"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "孩子很小。",
+   "pinyin": "Háizi hěn xiǎo.",
+   "meaning": {
+    "ko": "아이는 아주 어려요.",
+    "en": "The child is very small."
+   },
+   "week": 14,
+   "day": 4
+  },
+  "zh-s14d5-1": {
+   "id": "zh-s14d5-1",
+   "tokens": [
+    {
+     "t": "他",
+     "p": "tā"
+    },
+    {
+     "t": "是",
+     "p": "shì"
+    },
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "的",
+     "p": "de"
+    },
+    {
+     "t": "丈夫",
+     "p": "zhàngfu"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "他是我的丈夫。",
+   "pinyin": "Tā shì wǒ de zhàngfu.",
+   "meaning": {
+    "ko": "그는 제 남편이에요.",
+    "en": "He is my husband."
+   },
+   "week": 14,
+   "day": 5
+  },
+  "zh-s14d5-2": {
+   "id": "zh-s14d5-2",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "的",
+     "p": "de"
+    },
+    {
+     "t": "妻子",
+     "p": "qīzi"
+    },
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "好",
+     "p": "hǎo"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我的妻子很好。",
+   "pinyin": "Wǒ de qīzi hěn hǎo.",
+   "meaning": {
+    "ko": "제 아내는 좋은 사람이에요.",
+    "en": "My wife is kind."
+   },
+   "week": 14,
+   "day": 5
+  },
+  "zh-s14d5-3": {
+   "id": "zh-s14d5-3",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "有",
+     "p": "yǒu"
+    },
+    {
+     "t": "朋友",
+     "p": "péngyou"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我有朋友。",
+   "pinyin": "Wǒ yǒu péngyou.",
+   "meaning": {
+    "ko": "저는 친구가 있어요.",
+    "en": "I have a friend."
+   },
+   "week": 14,
+   "day": 5
+  },
+  "zh-s14d5-4": {
+   "id": "zh-s14d5-4",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "的",
+     "p": "de"
+    },
+    {
+     "t": "爸爸",
+     "p": "bàba"
+    },
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "好",
+     "p": "hǎo"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我的爸爸很好。",
+   "pinyin": "Wǒ de bàba hěn hǎo.",
+   "meaning": {
+    "ko": "우리 아빠는 좋아요.",
+    "en": "My dad is good."
+   },
+   "week": 14,
+   "day": 5
+  }
+ },
+ "grammar": {
+  "zh-g14-0": {
+   "week": 14,
+   "text": {
+    "ko": "나이는 几岁 (몇 살)으로 물어보고, 나이를 말할 때는 숫자 + 岁로 말해요: 我十岁 (저는 열 살이에요). 생일은 生日 + 快乐 (생일 축하해요)로 축하해요.",
+    "en": "Ask age with 几岁 (how old). Say your age as number + 岁: 我十岁 (I am ten). Wish someone well on their birthday with 生日快乐."
+   },
+   "examples": [
+    "zh-s14d1-1",
+    "zh-s14d3-1"
+   ]
+  }
+ },
+ "missions": {
+  "zh-m14": {
+   "id": "zh-m14",
+   "title": {
+    "ko": "생일 파티에 초대하기",
+    "en": "Inviting someone to a birthday party"
+   },
+   "steps": [
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "生日",
+       "p": "shēngrì"
+      },
+      {
+       "t": "是",
+       "p": "shì"
+      },
+      {
+       "t": "什么",
+       "p": "shénme"
+      },
+      {
+       "t": "时候",
+       "p": "shíhou"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "你的生日是什么时候？",
+     "pinyin": "Nǐ de shēngrì shì shénme shíhou?",
+     "meaning": {
+      "ko": "생일이 언제예요?",
+      "en": "When is your birthday?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "今天",
+         "p": "jīntiān"
+        },
+        {
+         "t": "是",
+         "p": "shì"
+        },
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "生日",
+         "p": "shēngrì"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "今天是我的生日。",
+       "pinyin": "Jīntiān shì wǒ de shēngrì.",
+       "meaning": {
+        "ko": "오늘이 제 생일이에요.",
+        "en": "Today is my birthday."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "是",
+         "p": "shì"
+        },
+        {
+         "t": "学生",
+         "p": "xuésheng"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我是学生。",
+       "pinyin": "Wǒ shì xuésheng.",
+       "meaning": {
+        "ko": "저는 학생이에요.",
+        "en": "I'm a student."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "生日",
+       "p": "shēngrì"
+      },
+      {
+       "t": "快乐",
+       "p": "kuàilè"
+      },
+      {
+       "t": "！",
+       "p": ""
+      },
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "今年",
+       "p": "jīnnián"
+      },
+      {
+       "t": "几",
+       "p": "jǐ"
+      },
+      {
+       "t": "岁",
+       "p": "suì"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "生日快乐！你今年几岁？",
+     "pinyin": "Shēngrì kuàilè! nǐ jīnnián jǐ suì?",
+     "meaning": {
+      "ko": "생일 축하해요! 올해 몇 살이에요?",
+      "en": "Happy birthday! How old are you this year?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "今年",
+         "p": "jīnnián"
+        },
+        {
+         "t": "十",
+         "p": "shí"
+        },
+        {
+         "t": "岁",
+         "p": "suì"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我今年十岁。",
+       "pinyin": "Wǒ jīnnián shí suì.",
+       "meaning": {
+        "ko": "올해 열 살이에요.",
+        "en": "I'm ten this year."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "累",
+         "p": "lèi"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我很累。",
+       "pinyin": "Wǒ hěn lèi.",
+       "meaning": {
+        "ko": "저는 피곤해요.",
+        "en": "I'm tired."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "我们",
+       "p": "wǒmen"
+      },
+      {
+       "t": "一起",
+       "p": "yìqǐ"
+      },
+      {
+       "t": "唱歌",
+       "p": "chànggē"
+      },
+      {
+       "t": "。",
+       "p": ""
+      },
+      {
+       "t": "好",
+       "p": "hǎo"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "我们一起唱歌。好吗？",
+     "pinyin": "Wǒmen yìqǐ chànggē. hǎo ma?",
+     "meaning": {
+      "ko": "같이 노래해요. 괜찮아요?",
+      "en": "Shall we sing together? OK?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "好",
+         "p": "hǎo"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "！",
+         "p": ""
+        },
+        {
+         "t": "谢谢",
+         "p": "xièxie"
+        },
+        {
+         "t": "！",
+         "p": ""
+        }
+       ],
+       "hanzi": "好的！谢谢！",
+       "pinyin": "Hǎo de! xièxie!",
+       "meaning": {
+        "ko": "좋아요! 고마워요!",
+        "en": "Sounds good! Thanks!"
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "喝",
+         "p": "hē"
+        },
+        {
+         "t": "水",
+         "p": "shuǐ"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我不喝水。",
+       "pinyin": "Wǒ bù hē shuǐ.",
+       "meaning": {
+        "ko": "저는 물을 안 마셔요.",
+        "en": "I don't drink water."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "再见",
+       "p": "zàijiàn"
+      },
+      {
+       "t": "！",
+       "p": ""
+      }
+     ],
+     "hanzi": "再见！",
+     "pinyin": "Zàijiàn!",
+     "meaning": {
+      "ko": "안녕히 가세요!",
+      "en": "Goodbye!"
+     }
+    }
+   ]
+  },
+  "zh-d14d1": {
+   "id": "zh-d14d1",
+   "title": {
+    "ko": "나이 묻기",
+    "en": "Asking about age"
+   },
+   "steps": [
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "今年",
+       "p": "jīnnián"
+      },
+      {
+       "t": "多大",
+       "p": "duōdà"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "你今年多大？",
+     "pinyin": "Nǐ jīnnián duōdà?",
+     "meaning": {
+      "ko": "올해 몇 살이에요?",
+      "en": "How old are you this year?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "今年",
+         "p": "jīnnián"
+        },
+        {
+         "t": "三",
+         "p": "sān"
+        },
+        {
+         "t": "十",
+         "p": "shí"
+        },
+        {
+         "t": "岁",
+         "p": "suì"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我今年三十岁。",
+       "pinyin": "Wǒ jīnnián sān shí suì.",
+       "meaning": {
+        "ko": "올해 서른 살이에요.",
+        "en": "I am thirty this year."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "是",
+         "p": "shì"
+        },
+        {
+         "t": "学",
+         "p": "xué"
+        },
+        {
+         "t": "生",
+         "p": "shēng"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我是学生。",
+       "pinyin": "Wǒ shì xué shēng.",
+       "meaning": {
+        "ko": "저는 학생이에요.",
+        "en": "I am a student."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "有",
+       "p": "yǒu"
+      },
+      {
+       "t": "女儿",
+       "p": "nǚ'ér"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "你有女儿吗？",
+     "pinyin": "Nǐ yǒu nǚ'ér ma?",
+     "meaning": {
+      "ko": "딸이 있어요?",
+      "en": "Do you have a daughter?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "没有",
+         "p": "méiyǒu"
+        },
+        {
+         "t": "女儿",
+         "p": "nǚ'ér"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "有",
+         "p": "yǒu"
+        },
+        {
+         "t": "儿子",
+         "p": "érzi"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我没有女儿，有儿子。",
+       "pinyin": "Wǒ méiyǒu nǚ'ér, yǒu érzi.",
+       "meaning": {
+        "ko": "딸은 없고 아들이 있어요.",
+        "en": "I do not have a daughter, I have a son."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "有",
+         "p": "yǒu"
+        },
+        {
+         "t": "两",
+         "p": "liǎng"
+        },
+        {
+         "t": "个",
+         "p": "gè"
+        },
+        {
+         "t": "哥",
+         "p": "gē"
+        },
+        {
+         "t": "哥",
+         "p": "gē"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我有两个哥哥。",
+       "pinyin": "Wǒ yǒu liǎng gè gē gē.",
+       "meaning": {
+        "ko": "오빠가 두 명 있어요.",
+        "en": "I have two older brothers."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d14d2": {
+   "id": "zh-d14d2",
+   "title": {
+    "ko": "생일 축하하기",
+    "en": "Celebrating a birthday"
+   },
+   "steps": [
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "今天",
+       "p": "jīntiān"
+      },
+      {
+       "t": "是",
+       "p": "shì"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "生日",
+       "p": "shēngrì"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "hanzi": "今天是我的生日。",
+     "pinyin": "Jīntiān shì wǒ de shēngrì.",
+     "meaning": {
+      "ko": "오늘 제 생일이에요.",
+      "en": "Today is my birthday."
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "生日",
+         "p": "shēngrì"
+        },
+        {
+         "t": "快乐",
+         "p": "kuàilè"
+        },
+        {
+         "t": "！",
+         "p": ""
+        }
+       ],
+       "hanzi": "生日快乐！",
+       "pinyin": "Shēngrì kuàilè!",
+       "meaning": {
+        "ko": "생일 축하해요!",
+        "en": "Happy birthday!"
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "今",
+         "p": "jīn"
+        },
+        {
+         "t": "天",
+         "p": "tiān"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "热",
+         "p": "rè"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "今天很热。",
+       "pinyin": "Jīn tiān hěn rè.",
+       "meaning": {
+        "ko": "오늘 더워요.",
+        "en": "It is hot today."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "我们",
+       "p": "wǒmen"
+      },
+      {
+       "t": "一起",
+       "p": "yìqǐ"
+      },
+      {
+       "t": "吃",
+       "p": "chī"
+      },
+      {
+       "t": "蛋糕",
+       "p": "dàngāo"
+      },
+      {
+       "t": "好",
+       "p": "hǎo"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "我们一起吃蛋糕好吗？",
+     "pinyin": "Wǒmen yìqǐ chī dàngāo hǎo ma?",
+     "meaning": {
+      "ko": "우리 같이 케이크 먹을래요?",
+      "en": "Shall we eat cake together?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "好",
+         "p": "hǎo"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "喜欢",
+         "p": "xǐhuan"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "好的，我很喜欢。",
+       "pinyin": "Hǎo de, wǒ hěn xǐhuan.",
+       "meaning": {
+        "ko": "좋아요, 저 케이크 좋아해요.",
+        "en": "OK, I like cake."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "吃",
+         "p": "chī"
+        },
+        {
+         "t": "饭",
+         "p": "fàn"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我不吃饭。",
+       "pinyin": "Wǒ bù chī fàn.",
+       "meaning": {
+        "ko": "밥 안 먹어요.",
+        "en": "I don't eat rice."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d14d3": {
+   "id": "zh-d14d3",
+   "title": {
+    "ko": "가족 소개하기",
+    "en": "Introducing family"
+   },
+   "steps": [
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "这",
+       "p": "zhè"
+      },
+      {
+       "t": "是",
+       "p": "shì"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "爷爷",
+       "p": "yéye"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "hanzi": "这是我的爷爷。",
+     "pinyin": "Zhè shì wǒ de yéye.",
+     "meaning": {
+      "ko": "이분은 제 할아버지예요.",
+      "en": "This is my grandpa."
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "你",
+         "p": "nǐ"
+        },
+        {
+         "t": "好",
+         "p": "hǎo"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "爷爷",
+         "p": "yéye"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "你好，爷爷。",
+       "pinyin": "Nǐ hǎo, yéye.",
+       "meaning": {
+        "ko": "안녕하세요, 할아버지.",
+        "en": "Hello, grandpa."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "小",
+         "p": "xiǎo"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我很小。",
+       "pinyin": "Wǒ hěn xiǎo.",
+       "meaning": {
+        "ko": "저는 어려요.",
+        "en": "I am young."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "他",
+       "p": "tā"
+      },
+      {
+       "t": "老",
+       "p": "lǎo"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "他老吗？",
+     "pinyin": "Tā lǎo ma?",
+     "meaning": {
+      "ko": "할아버지는 나이가 많으세요?",
+      "en": "Is he old?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "老",
+         "p": "lǎo"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "年轻",
+         "p": "niánqīng"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "不老，很年轻。",
+       "pinyin": "Bù lǎo, hěn niánqīng.",
+       "meaning": {
+        "ko": "안 늙으셨어요, 젊으세요.",
+        "en": "He is not old, he is young."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "高",
+         "p": "gāo"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我很高。",
+       "pinyin": "Wǒ hěn gāo.",
+       "meaning": {
+        "ko": "저는 키가 커요.",
+        "en": "I am tall."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d14d4": {
+   "id": "zh-d14d4",
+   "title": {
+    "ko": "가족 관계 말하기",
+    "en": "Talking about family roles"
+   },
+   "steps": [
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "丈夫",
+       "p": "zhàngfu"
+      },
+      {
+       "t": "怎么样",
+       "p": "zěnmeyàng"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "你的丈夫怎么样？",
+     "pinyin": "Nǐ de zhàngfu zěnmeyàng?",
+     "meaning": {
+      "ko": "남편분은 어떠세요?",
+      "en": "How about your husband?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "没有",
+         "p": "méiyǒu"
+        },
+        {
+         "t": "丈夫",
+         "p": "zhàngfu"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我没有丈夫。",
+       "pinyin": "Wǒ méiyǒu zhàngfu.",
+       "meaning": {
+        "ko": "저는 남편이 없어요.",
+        "en": "I do not have a husband."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "忙",
+         "p": "máng"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我很忙。",
+       "pinyin": "Wǒ hěn máng.",
+       "meaning": {
+        "ko": "저는 바빠요.",
+        "en": "I am busy."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "那",
+       "p": "nà"
+      },
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "孩子",
+       "p": "háizi"
+      },
+      {
+       "t": "有",
+       "p": "yǒu"
+      },
+      {
+       "t": "几",
+       "p": "jǐ"
+      },
+      {
+       "t": "个",
+       "p": "gè"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "那你的孩子有几个？",
+     "pinyin": "Nà nǐ de háizi yǒu jǐ gè?",
+     "meaning": {
+      "ko": "그럼 아이는 몇 명이에요?",
+      "en": "Then how many children do you have?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "有",
+         "p": "yǒu"
+        },
+        {
+         "t": "一",
+         "p": "yī"
+        },
+        {
+         "t": "个",
+         "p": "gè"
+        },
+        {
+         "t": "儿子",
+         "p": "érzi"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我有一个儿子。",
+       "pinyin": "Wǒ yǒu yī gè érzi.",
+       "meaning": {
+        "ko": "아들이 한 명 있어요.",
+        "en": "I have one son."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "饿",
+         "p": "è"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我很饿。",
+       "pinyin": "Wǒ hěn è.",
+       "meaning": {
+        "ko": "배고파요.",
+        "en": "I'm hungry."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d14d5": {
+   "id": "zh-d14d5",
+   "title": {
+    "ko": "나이 많은 사람 대하기",
+    "en": "Speaking to elders"
+   },
+   "steps": [
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "奶奶",
+       "p": "nǎinai"
+      },
+      {
+       "t": "多大",
+       "p": "duōdà"
+      },
+      {
+       "t": "了",
+       "p": "le"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "你奶奶多大了？",
+     "pinyin": "Nǐ nǎinai duōdà le?",
+     "meaning": {
+      "ko": "할머니 연세가 어떻게 되세요?",
+      "en": "How old is your grandma?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "奶奶",
+         "p": "nǎinai"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "老",
+         "p": "lǎo"
+        },
+        {
+         "t": "了",
+         "p": "le"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "奶奶很老了。",
+       "pinyin": "Nǎinai hěn lǎo le.",
+       "meaning": {
+        "ko": "할머니는 많이 연세가 드셨어요.",
+        "en": "Grandma is very old."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "累",
+         "p": "lèi"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我很累。",
+       "pinyin": "Wǒ hěn lèi.",
+       "meaning": {
+        "ko": "피곤해요.",
+        "en": "I am tired."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "是",
+       "p": "shì"
+      },
+      {
+       "t": "男",
+       "p": "nán"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "是男的吗？",
+     "pinyin": "Shì nán de ma?",
+     "meaning": {
+      "ko": "남자 분이에요?",
+      "en": "Is it a man?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "是",
+         "p": "shì"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "是",
+         "p": "shì"
+        },
+        {
+         "t": "女",
+         "p": "nǚ"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "不是，是女的。",
+       "pinyin": "Bù shì, shì nǚ de.",
+       "meaning": {
+        "ko": "아니요, 여자 분이에요.",
+        "en": "No, a woman."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "好",
+         "p": "hǎo"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我很好。",
+       "pinyin": "Wǒ hěn hǎo.",
+       "meaning": {
+        "ko": "잘 지내요.",
+        "en": "I am doing well."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "days": [
+  {
+   "week": 14,
+   "day": 1,
+   "id": "zh-w14d1",
+   "theme": {
+    "ko": "생일과 나이",
+    "en": "Birthdays and age"
+   },
+   "newWords": [
+    "zh-w14d1-1",
+    "zh-w14d1-2",
+    "zh-w14d1-3",
+    "zh-w14d1-4"
+   ],
+   "sentences": [
+    "zh-s14d1-1",
+    "zh-s14d1-2",
+    "zh-s14d1-3",
+    "zh-s14d1-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q1701",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w14d1-1"
+     },
+     "audio": "年",
+     "options": [
+      {
+       "meaning": {
+        "ko": "아내",
+        "en": "wife"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "해, 년",
+        "en": "year"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "늙다, 나이 많다",
+        "en": "old"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "딸",
+        "en": "daughter"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1702",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w14d1-2"
+     },
+     "audio": "岁",
+     "options": [
+      {
+       "meaning": {
+        "ko": "함께",
+        "en": "together"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "살, 세(나이)",
+        "en": "years old"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "늙다, 나이 많다",
+        "en": "old"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "케이크",
+        "en": "cake"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1703",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w14d1-3"
+     },
+     "audio": "生日",
+     "options": [
+      {
+       "meaning": {
+        "ko": "남편",
+        "en": "husband"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "생일",
+        "en": "birthday"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "살, 세(나이)",
+        "en": "years old"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "늙다, 나이 많다",
+        "en": "old"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1704",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w14d1-4"
+     },
+     "audio": "今年",
+     "options": [
+      {
+       "meaning": {
+        "ko": "할머니",
+        "en": "grandmother (paternal)"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "올해",
+        "en": "this year"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "여자, 여성",
+        "en": "female"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "할아버지",
+        "en": "grandfather (paternal)"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1705",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "해, 년",
+       "en": "year"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w14d4-4",
+       "hanzi": "孩子",
+       "pinyin": "háizi"
+      },
+      {
+       "word": "zh-w14d1-1",
+       "hanzi": "年",
+       "pinyin": "nián"
+      },
+      {
+       "word": "zh-w14d4-3",
+       "hanzi": "年轻",
+       "pinyin": "niánqīng"
+      },
+      {
+       "word": "zh-w14d3-3",
+       "hanzi": "唱歌",
+       "pinyin": "chànggē"
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1706",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "생일",
+       "en": "birthday"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w14d2-3",
+       "hanzi": "女儿",
+       "pinyin": "nǚér"
+      },
+      {
+       "word": "zh-w14d3-1",
+       "hanzi": "快乐",
+       "pinyin": "kuàilè"
+      },
+      {
+       "word": "zh-w14d4-2",
+       "hanzi": "老",
+       "pinyin": "lǎo"
+      },
+      {
+       "word": "zh-w14d1-3",
+       "hanzi": "生日",
+       "pinyin": "shēngrì"
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1707",
+     "type": "pick_tone",
+     "audio": "岁",
+     "show": {
+      "hanzi": "岁"
+     },
+     "syllable": "suì",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 4,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1708",
+     "type": "pick_tone",
+     "audio": "今",
+     "show": {
+      "hanzi": "今"
+     },
+     "syllable": "jīn",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1709",
+     "type": "pinyin_dictation",
+     "audio": "生日",
+     "blocks": [
+      "shēng",
+      "rì",
+      "kuài"
+     ],
+     "answer": [
+      "shēng",
+      "rì"
+     ],
+     "reveal": {
+      "hanzi": "生日",
+      "pinyin": "shēngrì"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q1710",
+     "type": "pinyin_dictation",
+     "audio": "今年",
+     "blocks": [
+      "nián",
+      "jīn",
+      "zi"
+     ],
+     "answer": [
+      "jīn",
+      "nián"
+     ],
+     "reveal": {
+      "hanzi": "今年",
+      "pinyin": "jīnnián"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q1711",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "올해 몇 살이에요?",
+       "en": "How old are you this year?"
+      }
+     },
+     "blocks": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "岁",
+       "p": "suì"
+      },
+      {
+       "t": "今年",
+       "p": "jīnnián"
+      },
+      {
+       "t": "几",
+       "p": "jǐ"
+      }
+     ],
+     "answer": [
+      "你",
+      "今年",
+      "几",
+      "岁"
+     ],
+     "sentence": "zh-s14d1-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q1712",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "저는 올해 열 살이에요.",
+       "en": "I'm ten this year."
+      }
+     },
+     "blocks": [
+      {
+       "t": "十",
+       "p": "shí"
+      },
+      {
+       "t": "岁",
+       "p": "suì"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "今年",
+       "p": "jīnnián"
+      }
+     ],
+     "answer": [
+      "我",
+      "今年",
+      "十",
+      "岁"
+     ],
+     "sentence": "zh-s14d1-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q1713",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "几",
+       "p": "jǐ"
+      },
+      {
+       "t": "岁",
+       "p": "suì"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "올해 몇 살이에요?",
+      "en": "How old are you this year?"
+     },
+     "options": [
+      {
+       "word": "zh-w14d1-3",
+       "hanzi": "生日",
+       "pinyin": "shēngrì"
+      },
+      {
+       "word": "zh-w14d1-2",
+       "hanzi": "岁",
+       "pinyin": "suì"
+      },
+      {
+       "word": "zh-w14d1-1",
+       "hanzi": "年",
+       "pinyin": "nián"
+      },
+      {
+       "word": "zh-w14d1-4",
+       "hanzi": "今年",
+       "pinyin": "jīnnián"
+      }
+     ],
+     "answer": 3,
+     "sentence": "zh-s14d1-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q1714",
+     "type": "listen_true_false",
+     "audio": "你今年几岁？",
+     "sentence": "zh-s14d1-1",
+     "statement": {
+      "ko": "올해 몇 살이에요?",
+      "en": "How old are you this year?"
+     },
+     "answer": true,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s14d1-1",
+     "zh-s14d1-2",
+     "zh-s14d1-3",
+     "zh-s14d1-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w13d5-1",
+        "zh-w13d5-2",
+        "zh-w13d5-3",
+        "zh-w13d5-4"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w14d1-1",
+        "zh-w14d1-2",
+        "zh-w14d1-3",
+        "zh-w14d1-4"
+       ],
+       "quizzes": [
+        "zh-q1701",
+        "zh-q1702",
+        "zh-q1703",
+        "zh-q1704",
+        "zh-q1705",
+        "zh-q1706"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q1707",
+        "zh-q1708",
+        "zh-q1709",
+        "zh-q1710",
+        "zh-q1714"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q1711",
+        "zh-q1712"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q1713"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d14d1",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w13d5-1",
+        "zh-w13d5-2",
+        "zh-w13d5-3",
+        "zh-w13d5-4"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w14d1-1",
+        "zh-w14d1-2",
+        "zh-w14d1-3",
+        "zh-w14d1-4"
+       ],
+       "sentences": [
+        "zh-s14d1-1",
+        "zh-s14d1-2",
+        "zh-s14d1-3",
+        "zh-s14d1-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q1707",
+        "zh-q1708",
+        "zh-q1709",
+        "zh-q1710",
+        "zh-q1714"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q1711",
+        "zh-q1712"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q1713"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d14d1",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 14,
+   "day": 2,
+   "id": "zh-w14d2",
+   "theme": {
+    "ko": "우리 가족 나이",
+    "en": "Ages in my family"
+   },
+   "newWords": [
+    "zh-w14d2-1",
+    "zh-w14d2-2",
+    "zh-w14d2-3",
+    "zh-w14d2-4"
+   ],
+   "sentences": [
+    "zh-s14d2-1",
+    "zh-s14d2-2",
+    "zh-s14d2-3",
+    "zh-s14d2-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q1721",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w14d2-1"
+     },
+     "audio": "爷爷",
+     "options": [
+      {
+       "meaning": {
+        "ko": "아이",
+        "en": "child"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "아내",
+        "en": "wife"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "남자, 남성",
+        "en": "male"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "할아버지",
+        "en": "grandfather (paternal)"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1722",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w14d2-2"
+     },
+     "audio": "奶奶",
+     "options": [
+      {
+       "meaning": {
+        "ko": "할아버지",
+        "en": "grandfather (paternal)"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "딸",
+        "en": "daughter"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "할머니",
+        "en": "grandmother (paternal)"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "생일",
+        "en": "birthday"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1723",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w14d2-3"
+     },
+     "audio": "女儿",
+     "options": [
+      {
+       "meaning": {
+        "ko": "딸",
+        "en": "daughter"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "아들",
+        "en": "son"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "남편",
+        "en": "husband"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "아내",
+        "en": "wife"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1724",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w14d2-4"
+     },
+     "audio": "儿子",
+     "options": [
+      {
+       "meaning": {
+        "ko": "할아버지",
+        "en": "grandfather (paternal)"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "아들",
+        "en": "son"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "아이",
+        "en": "child"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "남자, 남성",
+        "en": "male"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1725",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "할아버지",
+       "en": "grandfather (paternal)"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w14d5-4",
+       "hanzi": "妻子",
+       "pinyin": "qīzi"
+      },
+      {
+       "word": "zh-w14d4-4",
+       "hanzi": "孩子",
+       "pinyin": "háizi"
+      },
+      {
+       "word": "zh-w14d5-3",
+       "hanzi": "丈夫",
+       "pinyin": "zhàngfu"
+      },
+      {
+       "word": "zh-w14d2-1",
+       "hanzi": "爷爷",
+       "pinyin": "yéye"
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1726",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "딸",
+       "en": "daughter"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w14d2-1",
+       "hanzi": "爷爷",
+       "pinyin": "yéye"
+      },
+      {
+       "word": "zh-w14d2-3",
+       "hanzi": "女儿",
+       "pinyin": "nǚér"
+      },
+      {
+       "word": "zh-w14d1-3",
+       "hanzi": "生日",
+       "pinyin": "shēngrì"
+      },
+      {
+       "word": "zh-w14d2-2",
+       "hanzi": "奶奶",
+       "pinyin": "nǎinai"
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1727",
+     "type": "pick_tone",
+     "audio": "奶",
+     "show": {
+      "hanzi": "奶"
+     },
+     "syllable": "nǎi",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1728",
+     "type": "pick_tone",
+     "audio": "儿",
+     "show": {
+      "hanzi": "儿"
+     },
+     "syllable": "ér",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1729",
+     "type": "pinyin_dictation",
+     "audio": "爷爷",
+     "blocks": [
+      "dàn",
+      "ye",
+      "yé"
+     ],
+     "answer": [
+      "yé",
+      "ye"
+     ],
+     "reveal": {
+      "hanzi": "爷爷",
+      "pinyin": "yéye"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q1730",
+     "type": "pinyin_dictation",
+     "audio": "儿子",
+     "blocks": [
+      "zi",
+      "qī",
+      "ér"
+     ],
+     "answer": [
+      "ér",
+      "zi"
+     ],
+     "reveal": {
+      "hanzi": "儿子",
+      "pinyin": "érzi"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q1731",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "할아버지는 건강하세요.",
+       "en": "Grandfather is well."
+      }
+     },
+     "blocks": [
+      {
+       "t": "爷爷",
+       "p": "yéye"
+      },
+      {
+       "t": "好",
+       "p": "hǎo"
+      },
+      {
+       "t": "很",
+       "p": "hěn"
+      }
+     ],
+     "answer": [
+      "爷爷",
+      "很",
+      "好"
+     ],
+     "sentence": "zh-s14d2-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q1732",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "할머니는 연세가 많으세요.",
+       "en": "Grandmother is old."
+      }
+     },
+     "blocks": [
+      {
+       "t": "奶奶",
+       "p": "nǎinai"
+      },
+      {
+       "t": "大",
+       "p": "dà"
+      },
+      {
+       "t": "很",
+       "p": "hěn"
+      }
+     ],
+     "answer": [
+      "奶奶",
+      "很",
+      "大"
+     ],
+     "sentence": "zh-s14d2-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q1733",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "很",
+       "p": "hěn"
+      },
+      {
+       "t": "好",
+       "p": "hǎo"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "할아버지는 건강하세요.",
+      "en": "Grandfather is well."
+     },
+     "options": [
+      {
+       "word": "zh-w14d2-4",
+       "hanzi": "儿子",
+       "pinyin": "érzi"
+      },
+      {
+       "word": "zh-w14d2-1",
+       "hanzi": "爷爷",
+       "pinyin": "yéye"
+      },
+      {
+       "word": "zh-w14d2-2",
+       "hanzi": "奶奶",
+       "pinyin": "nǎinai"
+      },
+      {
+       "word": "zh-w14d2-3",
+       "hanzi": "女儿",
+       "pinyin": "nǚér"
+      }
+     ],
+     "answer": 1,
+     "sentence": "zh-s14d2-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q1734",
+     "type": "listen_true_false",
+     "audio": "奶奶很大。",
+     "sentence": "zh-s14d2-2",
+     "statement": {
+      "ko": "제 아들은 아주 어려요.",
+      "en": "My son is very young."
+     },
+     "answer": false,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s14d1-1",
+     "zh-s14d1-2",
+     "zh-s14d1-3",
+     "zh-s14d1-4",
+     "zh-s14d2-1",
+     "zh-s14d2-2",
+     "zh-s14d2-3",
+     "zh-s14d2-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w14d1-1",
+        "zh-w14d1-2",
+        "zh-w14d1-3",
+        "zh-w14d1-4"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w14d2-1",
+        "zh-w14d2-2",
+        "zh-w14d2-3",
+        "zh-w14d2-4"
+       ],
+       "quizzes": [
+        "zh-q1721",
+        "zh-q1722",
+        "zh-q1723",
+        "zh-q1724",
+        "zh-q1725",
+        "zh-q1726"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q1727",
+        "zh-q1728",
+        "zh-q1729",
+        "zh-q1730",
+        "zh-q1734"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q1731",
+        "zh-q1732"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q1733"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d14d2",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w14d1-1",
+        "zh-w14d1-2",
+        "zh-w14d1-3",
+        "zh-w14d1-4"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w14d2-1",
+        "zh-w14d2-2",
+        "zh-w14d2-3",
+        "zh-w14d2-4"
+       ],
+       "sentences": [
+        "zh-s14d2-1",
+        "zh-s14d2-2",
+        "zh-s14d2-3",
+        "zh-s14d2-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q1727",
+        "zh-q1728",
+        "zh-q1729",
+        "zh-q1730",
+        "zh-q1734"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q1731",
+        "zh-q1732"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q1733"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d14d2",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 14,
+   "day": 3,
+   "id": "zh-w14d3",
+   "theme": {
+    "ko": "생일 축하해요",
+    "en": "Happy birthday!"
+   },
+   "newWords": [
+    "zh-w14d3-1",
+    "zh-w14d3-2",
+    "zh-w14d3-3",
+    "zh-w14d3-4"
+   ],
+   "sentences": [
+    "zh-s14d3-1",
+    "zh-s14d3-2",
+    "zh-s14d3-3",
+    "zh-s14d3-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q1741",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w14d3-1"
+     },
+     "audio": "快乐",
+     "options": [
+      {
+       "meaning": {
+        "ko": "즐겁다, 기쁘다",
+        "en": "happy"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "생일",
+        "en": "birthday"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "올해",
+        "en": "this year"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "젊다",
+        "en": "young"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1742",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w14d3-2"
+     },
+     "audio": "蛋糕",
+     "options": [
+      {
+       "meaning": {
+        "ko": "케이크",
+        "en": "cake"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "함께",
+        "en": "together"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "할아버지",
+        "en": "grandfather (paternal)"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "아들",
+        "en": "son"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1743",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w14d3-3"
+     },
+     "audio": "唱歌",
+     "options": [
+      {
+       "meaning": {
+        "ko": "늙다, 나이 많다",
+        "en": "old"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "해, 년",
+        "en": "year"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "노래하다",
+        "en": "sing"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "아들",
+        "en": "son"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1744",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w14d3-4"
+     },
+     "audio": "一起",
+     "options": [
+      {
+       "meaning": {
+        "ko": "늙다, 나이 많다",
+        "en": "old"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "여자, 여성",
+        "en": "female"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "함께",
+        "en": "together"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "할아버지",
+        "en": "grandfather (paternal)"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1745",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "즐겁다, 기쁘다",
+       "en": "happy"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w14d3-4",
+       "hanzi": "一起",
+       "pinyin": "yìqǐ"
+      },
+      {
+       "word": "zh-w14d3-1",
+       "hanzi": "快乐",
+       "pinyin": "kuàilè"
+      },
+      {
+       "word": "zh-w14d2-1",
+       "hanzi": "爷爷",
+       "pinyin": "yéye"
+      },
+      {
+       "word": "zh-w14d4-1",
+       "hanzi": "多大",
+       "pinyin": "duōdà"
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1746",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "노래하다",
+       "en": "sing"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w14d4-2",
+       "hanzi": "老",
+       "pinyin": "lǎo"
+      },
+      {
+       "word": "zh-w14d5-2",
+       "hanzi": "女",
+       "pinyin": "nǚ"
+      },
+      {
+       "word": "zh-w14d4-3",
+       "hanzi": "年轻",
+       "pinyin": "niánqīng"
+      },
+      {
+       "word": "zh-w14d3-3",
+       "hanzi": "唱歌",
+       "pinyin": "chànggē"
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1747",
+     "type": "pick_tone",
+     "audio": "蛋",
+     "show": {
+      "hanzi": "蛋"
+     },
+     "syllable": "dàn",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 4,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1748",
+     "type": "pick_tone",
+     "audio": "一",
+     "show": {
+      "hanzi": "一"
+     },
+     "syllable": "yì",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 4,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1749",
+     "type": "pinyin_dictation",
+     "audio": "快乐",
+     "blocks": [
+      "qǐ",
+      "kuài",
+      "lè"
+     ],
+     "answer": [
+      "kuài",
+      "lè"
+     ],
+     "reveal": {
+      "hanzi": "快乐",
+      "pinyin": "kuàilè"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q1750",
+     "type": "pinyin_dictation",
+     "audio": "一起",
+     "blocks": [
+      "yì",
+      "qǐ",
+      "duō"
+     ],
+     "answer": [
+      "yì",
+      "qǐ"
+     ],
+     "reveal": {
+      "hanzi": "一起",
+      "pinyin": "yìqǐ"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q1751",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "생일 축하해요!",
+       "en": "Happy birthday!"
+      }
+     },
+     "blocks": [
+      {
+       "t": "生日",
+       "p": "shēngrì"
+      },
+      {
+       "t": "快乐",
+       "p": "kuàilè"
+      }
+     ],
+     "answer": [
+      "生日",
+      "快乐"
+     ],
+     "sentence": "zh-s14d3-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q1752",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "저는 케이크를 좋아해요.",
+       "en": "I like eating cake."
+      }
+     },
+     "blocks": [
+      {
+       "t": "喜欢",
+       "p": "xǐhuan"
+      },
+      {
+       "t": "蛋糕",
+       "p": "dàngāo"
+      },
+      {
+       "t": "吃",
+       "p": "chī"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      }
+     ],
+     "answer": [
+      "我",
+      "喜欢",
+      "吃",
+      "蛋糕"
+     ],
+     "sentence": "zh-s14d3-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q1753",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "生日",
+       "p": "shēngrì"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "！",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "생일 축하해요!",
+      "en": "Happy birthday!"
+     },
+     "options": [
+      {
+       "word": "zh-w14d3-3",
+       "hanzi": "唱歌",
+       "pinyin": "chànggē"
+      },
+      {
+       "word": "zh-w14d3-4",
+       "hanzi": "一起",
+       "pinyin": "yìqǐ"
+      },
+      {
+       "word": "zh-w14d3-1",
+       "hanzi": "快乐",
+       "pinyin": "kuàilè"
+      },
+      {
+       "word": "zh-w14d3-2",
+       "hanzi": "蛋糕",
+       "pinyin": "dàngāo"
+      }
+     ],
+     "answer": 2,
+     "sentence": "zh-s14d3-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q1754",
+     "type": "listen_true_false",
+     "audio": "我们一起唱歌。",
+     "sentence": "zh-s14d3-3",
+     "statement": {
+      "ko": "우리 같이 노래해요.",
+      "en": "Let's sing together."
+     },
+     "answer": true,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s14d1-1",
+     "zh-s14d1-2",
+     "zh-s14d1-3",
+     "zh-s14d1-4",
+     "zh-s14d2-1",
+     "zh-s14d2-2",
+     "zh-s14d2-3",
+     "zh-s14d2-4",
+     "zh-s14d3-1",
+     "zh-s14d3-2",
+     "zh-s14d3-3",
+     "zh-s14d3-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w14d1-1",
+        "zh-w14d1-2",
+        "zh-w14d2-1",
+        "zh-w14d2-2"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w14d3-1",
+        "zh-w14d3-2",
+        "zh-w14d3-3",
+        "zh-w14d3-4"
+       ],
+       "quizzes": [
+        "zh-q1741",
+        "zh-q1742",
+        "zh-q1743",
+        "zh-q1744",
+        "zh-q1745",
+        "zh-q1746"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q1747",
+        "zh-q1748",
+        "zh-q1749",
+        "zh-q1750",
+        "zh-q1754"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q1751",
+        "zh-q1752"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q1753"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d14d3",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w14d1-1",
+        "zh-w14d1-2",
+        "zh-w14d2-1",
+        "zh-w14d2-2"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w14d3-1",
+        "zh-w14d3-2",
+        "zh-w14d3-3",
+        "zh-w14d3-4"
+       ],
+       "sentences": [
+        "zh-s14d3-1",
+        "zh-s14d3-2",
+        "zh-s14d3-3",
+        "zh-s14d3-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q1747",
+        "zh-q1748",
+        "zh-q1749",
+        "zh-q1750",
+        "zh-q1754"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q1751",
+        "zh-q1752"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q1753"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d14d3",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 14,
+   "day": 4,
+   "id": "zh-w14d4",
+   "theme": {
+    "ko": "누가 더 나이가 많아요?",
+    "en": "Who is older?"
+   },
+   "newWords": [
+    "zh-w14d4-1",
+    "zh-w14d4-2",
+    "zh-w14d4-3",
+    "zh-w14d4-4"
+   ],
+   "sentences": [
+    "zh-s14d4-1",
+    "zh-s14d4-2",
+    "zh-s14d4-3",
+    "zh-s14d4-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q1761",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w14d4-1"
+     },
+     "audio": "多大",
+     "options": [
+      {
+       "meaning": {
+        "ko": "케이크",
+        "en": "cake"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "해, 년",
+        "en": "year"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "얼마나 나이가 많은지",
+        "en": "how old"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "할아버지",
+        "en": "grandfather (paternal)"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1762",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w14d4-2"
+     },
+     "audio": "老",
+     "options": [
+      {
+       "meaning": {
+        "ko": "늙다, 나이 많다",
+        "en": "old"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "젊다",
+        "en": "young"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "생일",
+        "en": "birthday"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "해, 년",
+        "en": "year"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1763",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w14d4-3"
+     },
+     "audio": "年轻",
+     "options": [
+      {
+       "meaning": {
+        "ko": "젊다",
+        "en": "young"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "얼마나 나이가 많은지",
+        "en": "how old"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "노래하다",
+        "en": "sing"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "딸",
+        "en": "daughter"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1764",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w14d4-4"
+     },
+     "audio": "孩子",
+     "options": [
+      {
+       "meaning": {
+        "ko": "생일",
+        "en": "birthday"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "남자, 남성",
+        "en": "male"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "아이",
+        "en": "child"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "즐겁다, 기쁘다",
+        "en": "happy"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1765",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "얼마나 나이가 많은지",
+       "en": "how old"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w14d5-2",
+       "hanzi": "女",
+       "pinyin": "nǚ"
+      },
+      {
+       "word": "zh-w14d3-3",
+       "hanzi": "唱歌",
+       "pinyin": "chànggē"
+      },
+      {
+       "word": "zh-w14d2-3",
+       "hanzi": "女儿",
+       "pinyin": "nǚér"
+      },
+      {
+       "word": "zh-w14d4-1",
+       "hanzi": "多大",
+       "pinyin": "duōdà"
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1766",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "젊다",
+       "en": "young"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w14d3-2",
+       "hanzi": "蛋糕",
+       "pinyin": "dàngāo"
+      },
+      {
+       "word": "zh-w14d5-2",
+       "hanzi": "女",
+       "pinyin": "nǚ"
+      },
+      {
+       "word": "zh-w14d4-3",
+       "hanzi": "年轻",
+       "pinyin": "niánqīng"
+      },
+      {
+       "word": "zh-w14d2-4",
+       "hanzi": "儿子",
+       "pinyin": "érzi"
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1767",
+     "type": "pick_tone",
+     "audio": "老",
+     "show": {
+      "hanzi": "老"
+     },
+     "syllable": "lǎo",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1768",
+     "type": "pick_tone",
+     "audio": "孩",
+     "show": {
+      "hanzi": "孩"
+     },
+     "syllable": "hái",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1769",
+     "type": "pinyin_dictation",
+     "audio": "多大",
+     "blocks": [
+      "shēng",
+      "duō",
+      "dà"
+     ],
+     "answer": [
+      "duō",
+      "dà"
+     ],
+     "reveal": {
+      "hanzi": "多大",
+      "pinyin": "duōdà"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q1770",
+     "type": "pinyin_dictation",
+     "audio": "孩子",
+     "blocks": [
+      "zi",
+      "hái",
+      "gāo"
+     ],
+     "answer": [
+      "hái",
+      "zi"
+     ],
+     "reveal": {
+      "hanzi": "孩子",
+      "pinyin": "háizi"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q1771",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "나이가 어떻게 되세요?",
+       "en": "How old are you?"
+      }
+     },
+     "blocks": [
+      {
+       "t": "多大",
+       "p": "duōdà"
+      },
+      {
+       "t": "你",
+       "p": "nǐ"
+      }
+     ],
+     "answer": [
+      "你",
+      "多大"
+     ],
+     "sentence": "zh-s14d4-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q1772",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "그는 아주 젊어요.",
+       "en": "He is very young."
+      }
+     },
+     "blocks": [
+      {
+       "t": "很",
+       "p": "hěn"
+      },
+      {
+       "t": "他",
+       "p": "tā"
+      },
+      {
+       "t": "年轻",
+       "p": "niánqīng"
+      }
+     ],
+     "answer": [
+      "他",
+      "很",
+      "年轻"
+     ],
+     "sentence": "zh-s14d4-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q1773",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "나이가 어떻게 되세요?",
+      "en": "How old are you?"
+     },
+     "options": [
+      {
+       "word": "zh-w14d4-3",
+       "hanzi": "年轻",
+       "pinyin": "niánqīng"
+      },
+      {
+       "word": "zh-w14d4-2",
+       "hanzi": "老",
+       "pinyin": "lǎo"
+      },
+      {
+       "word": "zh-w14d4-1",
+       "hanzi": "多大",
+       "pinyin": "duōdà"
+      },
+      {
+       "word": "zh-w14d4-4",
+       "hanzi": "孩子",
+       "pinyin": "háizi"
+      }
+     ],
+     "answer": 2,
+     "sentence": "zh-s14d4-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q1774",
+     "type": "listen_true_false",
+     "audio": "你多大？",
+     "sentence": "zh-s14d4-1",
+     "statement": {
+      "ko": "아이는 아주 어려요.",
+      "en": "The child is very small."
+     },
+     "answer": false,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s14d2-1",
+     "zh-s14d2-2",
+     "zh-s14d2-3",
+     "zh-s14d2-4",
+     "zh-s14d3-1",
+     "zh-s14d3-2",
+     "zh-s14d3-3",
+     "zh-s14d3-4",
+     "zh-s14d4-1",
+     "zh-s14d4-2",
+     "zh-s14d4-3",
+     "zh-s14d4-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w14d2-1",
+        "zh-w14d2-2",
+        "zh-w14d3-1",
+        "zh-w14d3-2"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w14d4-1",
+        "zh-w14d4-2",
+        "zh-w14d4-3",
+        "zh-w14d4-4"
+       ],
+       "quizzes": [
+        "zh-q1761",
+        "zh-q1762",
+        "zh-q1763",
+        "zh-q1764",
+        "zh-q1765",
+        "zh-q1766"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q1767",
+        "zh-q1768",
+        "zh-q1769",
+        "zh-q1770",
+        "zh-q1774"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q1771",
+        "zh-q1772"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q1773"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d14d4",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w14d2-1",
+        "zh-w14d2-2",
+        "zh-w14d3-1",
+        "zh-w14d3-2"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w14d4-1",
+        "zh-w14d4-2",
+        "zh-w14d4-3",
+        "zh-w14d4-4"
+       ],
+       "sentences": [
+        "zh-s14d4-1",
+        "zh-s14d4-2",
+        "zh-s14d4-3",
+        "zh-s14d4-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q1767",
+        "zh-q1768",
+        "zh-q1769",
+        "zh-q1770",
+        "zh-q1774"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q1771",
+        "zh-q1772"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q1773"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d14d4",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 14,
+   "day": 5,
+   "id": "zh-w14d5",
+   "theme": {
+    "ko": "가족 소개",
+    "en": "Introducing family"
+   },
+   "newWords": [
+    "zh-w14d5-1",
+    "zh-w14d5-2",
+    "zh-w14d5-3",
+    "zh-w14d5-4"
+   ],
+   "sentences": [
+    "zh-s14d5-1",
+    "zh-s14d5-2",
+    "zh-s14d5-3",
+    "zh-s14d5-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q1781",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w14d5-1"
+     },
+     "audio": "男",
+     "options": [
+      {
+       "meaning": {
+        "ko": "아내",
+        "en": "wife"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "젊다",
+        "en": "young"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "아이",
+        "en": "child"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "남자, 남성",
+        "en": "male"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1782",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w14d5-2"
+     },
+     "audio": "女",
+     "options": [
+      {
+       "meaning": {
+        "ko": "해, 년",
+        "en": "year"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "살, 세(나이)",
+        "en": "years old"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "생일",
+        "en": "birthday"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "여자, 여성",
+        "en": "female"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1783",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w14d5-3"
+     },
+     "audio": "丈夫",
+     "options": [
+      {
+       "meaning": {
+        "ko": "딸",
+        "en": "daughter"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "얼마나 나이가 많은지",
+        "en": "how old"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "남편",
+        "en": "husband"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "아내",
+        "en": "wife"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1784",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w14d5-4"
+     },
+     "audio": "妻子",
+     "options": [
+      {
+       "meaning": {
+        "ko": "할아버지",
+        "en": "grandfather (paternal)"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "할머니",
+        "en": "grandmother (paternal)"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "아내",
+        "en": "wife"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "올해",
+        "en": "this year"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1785",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "남자, 남성",
+       "en": "male"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w14d5-3",
+       "hanzi": "丈夫",
+       "pinyin": "zhàngfu"
+      },
+      {
+       "word": "zh-w14d4-4",
+       "hanzi": "孩子",
+       "pinyin": "háizi"
+      },
+      {
+       "word": "zh-w14d1-4",
+       "hanzi": "今年",
+       "pinyin": "jīnnián"
+      },
+      {
+       "word": "zh-w14d5-1",
+       "hanzi": "男",
+       "pinyin": "nán"
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1786",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "남편",
+       "en": "husband"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w14d1-4",
+       "hanzi": "今年",
+       "pinyin": "jīnnián"
+      },
+      {
+       "word": "zh-w14d1-2",
+       "hanzi": "岁",
+       "pinyin": "suì"
+      },
+      {
+       "word": "zh-w14d5-3",
+       "hanzi": "丈夫",
+       "pinyin": "zhàngfu"
+      },
+      {
+       "word": "zh-w14d2-1",
+       "hanzi": "爷爷",
+       "pinyin": "yéye"
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1787",
+     "type": "pick_tone",
+     "audio": "女",
+     "show": {
+      "hanzi": "女"
+     },
+     "syllable": "nǚ",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1788",
+     "type": "pick_tone",
+     "audio": "妻",
+     "show": {
+      "hanzi": "妻"
+     },
+     "syllable": "qī",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1789",
+     "type": "pinyin_dictation",
+     "audio": "丈夫",
+     "blocks": [
+      "zhàng",
+      "nǎi",
+      "fu"
+     ],
+     "answer": [
+      "zhàng",
+      "fu"
+     ],
+     "reveal": {
+      "hanzi": "丈夫",
+      "pinyin": "zhàngfu"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q1790",
+     "type": "pinyin_dictation",
+     "audio": "妻子",
+     "blocks": [
+      "gē",
+      "zi",
+      "qī"
+     ],
+     "answer": [
+      "qī",
+      "zi"
+     ],
+     "reveal": {
+      "hanzi": "妻子",
+      "pinyin": "qīzi"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q1791",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "그는 제 남편이에요.",
+       "en": "He is my husband."
+      }
+     },
+     "blocks": [
+      {
+       "t": "丈夫",
+       "p": "zhàngfu"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "他",
+       "p": "tā"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "是",
+       "p": "shì"
+      }
+     ],
+     "answer": [
+      "他",
+      "是",
+      "我",
+      "的",
+      "丈夫"
+     ],
+     "sentence": "zh-s14d5-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q1792",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "제 아내는 좋은 사람이에요.",
+       "en": "My wife is kind."
+      }
+     },
+     "blocks": [
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "好",
+       "p": "hǎo"
+      },
+      {
+       "t": "很",
+       "p": "hěn"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "妻子",
+       "p": "qīzi"
+      }
+     ],
+     "answer": [
+      "我",
+      "的",
+      "妻子",
+      "很",
+      "好"
+     ],
+     "sentence": "zh-s14d5-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q1793",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "他",
+       "p": "tā"
+      },
+      {
+       "t": "是",
+       "p": "shì"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "그는 제 남편이에요.",
+      "en": "He is my husband."
+     },
+     "options": [
+      {
+       "word": "zh-w14d5-3",
+       "hanzi": "丈夫",
+       "pinyin": "zhàngfu"
+      },
+      {
+       "word": "zh-w14d5-2",
+       "hanzi": "女",
+       "pinyin": "nǚ"
+      },
+      {
+       "word": "zh-w14d5-1",
+       "hanzi": "男",
+       "pinyin": "nán"
+      },
+      {
+       "word": "zh-w14d5-4",
+       "hanzi": "妻子",
+       "pinyin": "qīzi"
+      }
+     ],
+     "answer": 0,
+     "sentence": "zh-s14d5-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q1794",
+     "type": "listen_true_false",
+     "audio": "我的妻子很好。",
+     "sentence": "zh-s14d5-2",
+     "statement": {
+      "ko": "제 아내는 좋은 사람이에요.",
+      "en": "My wife is kind."
+     },
+     "answer": true,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s14d3-1",
+     "zh-s14d3-2",
+     "zh-s14d3-3",
+     "zh-s14d3-4",
+     "zh-s14d4-1",
+     "zh-s14d4-2",
+     "zh-s14d4-3",
+     "zh-s14d4-4",
+     "zh-s14d5-1",
+     "zh-s14d5-2",
+     "zh-s14d5-3",
+     "zh-s14d5-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w14d3-1",
+        "zh-w14d3-2",
+        "zh-w14d4-1",
+        "zh-w14d4-2"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w14d5-1",
+        "zh-w14d5-2",
+        "zh-w14d5-3",
+        "zh-w14d5-4"
+       ],
+       "quizzes": [
+        "zh-q1781",
+        "zh-q1782",
+        "zh-q1783",
+        "zh-q1784",
+        "zh-q1785",
+        "zh-q1786"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q1787",
+        "zh-q1788",
+        "zh-q1789",
+        "zh-q1790",
+        "zh-q1794"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q1791",
+        "zh-q1792"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q1793"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d14d5",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w14d3-1",
+        "zh-w14d3-2",
+        "zh-w14d4-1",
+        "zh-w14d4-2"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w14d5-1",
+        "zh-w14d5-2",
+        "zh-w14d5-3",
+        "zh-w14d5-4"
+       ],
+       "sentences": [
+        "zh-s14d5-1",
+        "zh-s14d5-2",
+        "zh-s14d5-3",
+        "zh-s14d5-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q1787",
+        "zh-q1788",
+        "zh-q1789",
+        "zh-q1790",
+        "zh-q1794"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q1791",
+        "zh-q1792"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q1793"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d14d5",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 14,
+   "day": 6,
+   "id": "zh-w14d6",
+   "theme": {
+    "ko": "주간 모의고사와 주말 대화",
+    "en": "Weekly mock test and a weekend chat"
+   },
+   "newWords": [],
+   "sentences": [],
+   "quizzes": [
+    {
+     "id": "zh-q1801",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w14d3-3"
+     },
+     "audio": "唱歌",
+     "options": [
+      {
+       "meaning": {
+        "ko": "노래하다",
+        "en": "sing"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "올해",
+        "en": "this year"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "아들",
+        "en": "son"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "살, 세(나이)",
+        "en": "years old"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1802",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w14d1-2"
+     },
+     "audio": "岁",
+     "options": [
+      {
+       "meaning": {
+        "ko": "케이크",
+        "en": "cake"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "살, 세(나이)",
+        "en": "years old"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "남자, 남성",
+        "en": "male"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "늙다, 나이 많다",
+        "en": "old"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1803",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "아들",
+       "en": "son"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w14d2-4",
+       "hanzi": "儿子",
+       "pinyin": "érzi"
+      },
+      {
+       "word": "zh-w14d1-4",
+       "hanzi": "今年",
+       "pinyin": "jīnnián"
+      },
+      {
+       "word": "zh-w14d5-3",
+       "hanzi": "丈夫",
+       "pinyin": "zhàngfu"
+      },
+      {
+       "word": "zh-w14d1-1",
+       "hanzi": "年",
+       "pinyin": "nián"
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1804",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "남자, 남성",
+       "en": "male"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w14d1-1",
+       "hanzi": "年",
+       "pinyin": "nián"
+      },
+      {
+       "word": "zh-w14d5-1",
+       "hanzi": "男",
+       "pinyin": "nán"
+      },
+      {
+       "word": "zh-w14d1-2",
+       "hanzi": "岁",
+       "pinyin": "suì"
+      },
+      {
+       "word": "zh-w14d4-1",
+       "hanzi": "多大",
+       "pinyin": "duōdà"
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1805",
+     "type": "listen_true_false",
+     "audio": "他是我的丈夫。",
+     "sentence": "zh-s14d5-1",
+     "statement": {
+      "ko": "그는 제 남편이에요.",
+      "en": "He is my husband."
+     },
+     "answer": true,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1806",
+     "type": "listen_true_false",
+     "audio": "我的儿子很小。",
+     "sentence": "zh-s14d2-4",
+     "statement": {
+      "ko": "그는 제 남편이에요.",
+      "en": "He is my husband."
+     },
+     "answer": false,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1807",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "他",
+       "p": "tā"
+      },
+      {
+       "t": "是",
+       "p": "shì"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "그는 제 남편이에요.",
+      "en": "He is my husband."
+     },
+     "options": [
+      {
+       "word": "zh-w14d2-2",
+       "hanzi": "奶奶",
+       "pinyin": "nǎinai"
+      },
+      {
+       "word": "zh-w14d3-1",
+       "hanzi": "快乐",
+       "pinyin": "kuàilè"
+      },
+      {
+       "word": "zh-w14d5-3",
+       "hanzi": "丈夫",
+       "pinyin": "zhàngfu"
+      },
+      {
+       "word": "zh-w14d4-3",
+       "hanzi": "年轻",
+       "pinyin": "niánqīng"
+      }
+     ],
+     "answer": 2,
+     "sentence": "zh-s14d5-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q1808",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "很",
+       "p": "hěn"
+      },
+      {
+       "t": "小",
+       "p": "xiǎo"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "제 아들은 아주 어려요.",
+      "en": "My son is very young."
+     },
+     "options": [
+      {
+       "word": "zh-w14d3-2",
+       "hanzi": "蛋糕",
+       "pinyin": "dàngāo"
+      },
+      {
+       "word": "zh-w14d2-4",
+       "hanzi": "儿子",
+       "pinyin": "érzi"
+      },
+      {
+       "word": "zh-w14d3-1",
+       "hanzi": "快乐",
+       "pinyin": "kuàilè"
+      },
+      {
+       "word": "zh-w14d1-4",
+       "hanzi": "今年",
+       "pinyin": "jīnnián"
+      }
+     ],
+     "answer": 1,
+     "sentence": "zh-s14d2-4",
+     "xp": 15
+    },
+    {
+     "id": "zh-q1809",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "그는 제 남편이에요.",
+       "en": "He is my husband."
+      }
+     },
+     "blocks": [
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "丈夫",
+       "p": "zhàngfu"
+      },
+      {
+       "t": "他",
+       "p": "tā"
+      },
+      {
+       "t": "是",
+       "p": "shì"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      }
+     ],
+     "answer": [
+      "他",
+      "是",
+      "我",
+      "的",
+      "丈夫"
+     ],
+     "sentence": "zh-s14d5-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q1810",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w14d2-2"
+     },
+     "audio": "奶奶",
+     "options": [
+      {
+       "meaning": {
+        "ko": "살, 세(나이)",
+        "en": "years old"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "할머니",
+        "en": "grandmother (paternal)"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "함께",
+        "en": "together"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "올해",
+        "en": "this year"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s14d3-1",
+     "zh-s14d3-2",
+     "zh-s14d3-3",
+     "zh-s14d3-4",
+     "zh-s14d4-1",
+     "zh-s14d4-2",
+     "zh-s14d4-3",
+     "zh-s14d4-4",
+     "zh-s14d5-1",
+     "zh-s14d5-2",
+     "zh-s14d5-3",
+     "zh-s14d5-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "mini_mock",
+       "minutes": 60,
+       "quizzes": [
+        "zh-q1801",
+        "zh-q1802",
+        "zh-q1803",
+        "zh-q1804",
+        "zh-q1805",
+        "zh-q1806",
+        "zh-q1807",
+        "zh-q1808",
+        "zh-q1809",
+        "zh-q1810"
+       ]
+      },
+      {
+       "block": "mistake_review",
+       "minutes": 30,
+       "srsWords": [
+        "zh-w14d1-1",
+        "zh-w14d2-2",
+        "zh-w14d3-3",
+        "zh-w14d4-1",
+        "zh-w14d5-4",
+        "zh-w14d5-2"
+       ]
+      },
+      {
+       "block": "weak_words",
+       "minutes": 20,
+       "srsWords": [
+        "zh-w14d2-4",
+        "zh-w14d3-4",
+        "zh-w14d5-2",
+        "zh-w14d5-3"
+       ]
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "story_mission",
+       "minutes": 60,
+       "mission": "zh-m14",
+       "quizzes": []
+      },
+      {
+       "block": "review",
+       "minutes": 50,
+       "srsWords": [
+        "zh-w14d1-1",
+        "zh-w14d2-2",
+        "zh-w14d3-3",
+        "zh-w14d4-1",
+        "zh-w14d5-4",
+        "zh-w14d5-2"
+       ]
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

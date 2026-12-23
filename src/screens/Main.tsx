@@ -2,12 +2,12 @@ import { Ionicons } from '@expo/vector-icons';
 import { LinearGradient } from 'expo-linear-gradient';
 import React, { useEffect, useRef, useState } from 'react';
 import Svg, { Path } from 'react-native-svg';
-import { WeekMap, firstOpenDay } from './Daily';
-import { Animated, Platform, Pressable, ScrollView, Text, View } from 'react-native';
+import { Animated, Platform, Pressable, ScrollView, Text, useWindowDimensions, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { LANGS, Lang, Note, PATH_IMG, STEP_NAMES, Unit, targetsFor } from '../content';
 import { isOpen, useCourse } from '../course';
 import { chapterOf, courseState, dayTitle, daysOfWeek, packOf } from '../daily';
+import { HomeRoad, testTitle } from './Daily';
 import { START_WEEK, bandLabel } from '../placement';
 import { signOut, useAuth } from '../lib/auth';
 import { supabase } from '../lib/supabase';
@@ -59,6 +59,7 @@ export function HomeScreen() {
   const { cp, setCp, track } = useCourseProgress();
   const nav = useNav();
   const ins = useSafeAreaInsets();
+  const { width: winW } = useWindowDimensions();
   const nl = s.nl ?? 'en';
   const { L, units, unit, u, done } = useCourse();
   const nextUnit = units && u + 1 < units.length ? units[u + 1] : null;
@@ -67,15 +68,13 @@ export function HomeScreen() {
   const exam = s.exam ?? L.exams[0].label;
   const hasDaily = !!packOf(s.tl); // languages with the daily course show only that course on home
   const week = s.weekXp;
-  const max = Math.max(...week, 1);
-  const weekTotal = week.reduce((a, b) => a + b, 0);
   return (
     <View style={{ flex: 1, backgroundColor: C.bg }}>
       <ScrollView contentContainerStyle={{ paddingBottom: 24 }} showsVerticalScrollIndicator={false}>
         {/* hero */}
         <LinearGradient colors={[C.headerFrom, C.headerTo]} style={{ paddingTop: ins.top, borderBottomLeftRadius: 28, borderBottomRightRadius: 28, overflow: 'hidden' }}>
-          <Mascot k={L.img.home} width="100%" bob={false} />
-          <LinearGradient colors={['rgba(243,111,112,0)', 'rgba(243,111,112,0.55)']} style={{ position: 'absolute', left: 0, right: 0, bottom: 0, height: 120 }} />
+          <Mascot k={L.img.home} width={Math.min(winW, 640)} bob={false} style={{ marginTop: L.img.home === 'zh_home_wide' || L.img.home === 'zh_home_3d' ? -6 : -30 }} />
+          <LinearGradient colors={['rgba(243,111,112,0)', 'rgba(243,111,112,0.55)']} style={{ position: 'absolute', left: 0, right: 0, bottom: 0, height: 45 }} />
           <View style={{ position: 'absolute', top: ins.top + 10, left: 16, right: 16, flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' }}>
             <View style={{ flexDirection: 'row', alignItems: 'center', backgroundColor: 'rgba(255,255,255,0.35)', borderRadius: 16, paddingHorizontal: 11, paddingVertical: 5 }}>
               <Ionicons name="flame" size={15} color="#fff" />
@@ -89,36 +88,24 @@ export function HomeScreen() {
         </LinearGradient>
 
         {/* stats */}
-        <View style={{ flexDirection: 'row', paddingHorizontal: 16, marginTop: -38 }}>
-          <View style={{ flex: 1, marginRight: 10 }}>
-            <Card style={{ padding: 12 }}>
+        <View style={{ flexDirection: 'row', paddingHorizontal: 16, marginTop: -16 }}>
+          <View style={{ flex: 1, flexDirection: 'row' }}>
+            <Card style={{ flex: 1, marginRight: 5, padding: 12 }}>
               <Text style={{ fontWeight: '600', color: C.text, fontSize: 14.5 }}>🔥 {s.streak}-day streak</Text>
-              <View style={{ flexDirection: 'row', justifyContent: 'space-between', marginTop: 8 }}>
+              <View style={{ flexDirection: 'row', marginTop: 8 }}>
                 {DAYS.map((d, i) => (
-                  <View key={i} style={{ alignItems: 'center' }}>
+                  <View key={i} style={{ alignItems: 'center', marginRight: 8 }}>
                     <Text style={{ fontSize: 10.5, color: C.sub }}>{d}</Text>
                     <View style={{ width: 10, height: 10, borderRadius: 5, marginTop: 4, backgroundColor: i <= t && i > t - s.streak ? C.coral : C.dotOff }} />
                   </View>
                 ))}
               </View>
             </Card>
-            <Card style={{ padding: 12, marginTop: 10 }}>
+            <Card style={{ flex: 1, marginLeft: 5, padding: 12 }}>
               <Text style={{ fontWeight: '600', color: C.text, fontSize: 14.5 }}>🎯 Daily Goal</Text>
               <Progress value={Math.min(1, week[t] / 100)} style={{ marginTop: 10 }} />
             </Card>
           </View>
-          <Card style={{ flex: 1, padding: 12 }}>
-            <Text style={{ fontWeight: '600', color: C.text, fontSize: 14.5 }}>Weekly XP: <Text style={{ color: C.coralText }}>{weekTotal} XP</Text></Text>
-            <Text style={{ fontSize: 11.5, color: C.sub, marginTop: 2 }}>+16% vs last week</Text>
-            <View style={{ flexDirection: 'row', alignItems: 'flex-end', justifyContent: 'space-between', height: 62, marginTop: 8 }}>
-              {week.map((v, i) => (
-                <LinearGradient key={i} colors={i === t ? ['#F66B6B', '#F38C7C'] : ['#F9B2AC', '#FBD0CA']} style={{ width: 11, height: Math.max(6, (v / max) * 60), borderRadius: 4 }} />
-              ))}
-            </View>
-            <View style={{ flexDirection: 'row', justifyContent: 'space-between', marginTop: 4 }}>
-              {DAYS.map((d, i) => <Text key={i} style={{ fontSize: 10.5, color: C.sub, width: 11, textAlign: 'center' }}>{d}</Text>)}
-            </View>
-          </Card>
         </View>
 
         {/* today's lesson: the older single course, only for languages without the daily course */}
@@ -159,13 +146,13 @@ export function HomeScreen() {
           const avg = cp.calib.length >= 3 ? cp.calib.slice(0, 3).reduce((a, b) => a + b, 0) / 3 : null;
           const up = avg !== null && avg >= 90 && band < 5, down = avg !== null && avg < 60 && band > 0;
           const check = cp.placementBand !== null && (up || down) && !cp.calibAsked ? (
-            <Card style={{ marginHorizontal: 16, marginBottom: 10, padding: 16 }}>
+            <Card style={{ marginHorizontal: 16, marginTop: 14, marginBottom: 0, padding: 16 }}>
               <Text style={{ fontSize: 15.5, fontWeight: '700', color: C.text }}>
                 {ko ? (up ? `첫 3일 평균 ${Math.round(avg!)}%! 한 단계 앞으로 갈까요?` : `첫 3일 평균 ${Math.round(avg!)}%. 한 단계 쉬운 곳에서 할까요?`) : up ? `First 3 days: ${Math.round(avg!)}%. Move up a level?` : `First 3 days: ${Math.round(avg!)}%. Step down a level?`}
               </Text>
-              <Text style={{ fontSize: 13, color: C.sub, marginTop: 4 }}>{bandLabel(L.code, band, nl)} → {bandLabel(L.code, up ? band + 1 : band - 1, nl)}</Text>
+              <Text style={{ fontSize: 13, color: C.sub, marginTop: 4 }}>{bandLabel(L.code, band, nl, s.goal === 'exam' ? 'exam' : 'conversation')} → {bandLabel(L.code, up ? band + 1 : band - 1, nl, s.goal === 'exam' ? 'exam' : 'conversation')}</Text>
               <View style={{ flexDirection: 'row', marginTop: 12 }}>
-                <Pressable onPress={() => { const nb = up ? band + 1 : band - 1; setCp({ placementBand: nb, placementLabel: bandLabel(L.code, nb, nl), startWeek: START_WEEK[nb], calibAsked: true }); }} style={{ backgroundColor: C.coral, borderRadius: 12, paddingHorizontal: 16, paddingVertical: 9, marginRight: 8 }}>
+                <Pressable onPress={() => { const nb = up ? band + 1 : band - 1; setCp({ placementBand: nb, placementLabel: bandLabel(L.code, nb, nl, s.goal === 'exam' ? 'exam' : 'conversation'), startWeek: START_WEEK[nb], calibAsked: true }); }} style={{ backgroundColor: C.coral, borderRadius: 12, paddingHorizontal: 16, paddingVertical: 9, marginRight: 8 }}>
                   <Text style={{ color: '#fff', fontWeight: '700' }}>{ko ? '네, 바꿀래요' : 'Yes, change'}</Text>
                 </Pressable>
                 <Pressable onPress={() => setCp({ calibAsked: true })} style={{ borderRadius: 12, paddingHorizontal: 16, paddingVertical: 9, borderWidth: 1.5, borderColor: C.line }}>
@@ -175,51 +162,47 @@ export function HomeScreen() {
             </Card>
           ) : null;
           if (!pk) return check;
-          const cs = courseState(pk, cp.dayDone, cp.startWeek, cp.skipTo);
+          const cs = courseState(pk, cp.dayDone, cp.startWeek, cp.skipTo, cp.testsPassed);
           const nx = cs.next;
           const wd = nx ? daysOfWeek(pk, nx.week).filter((d) => cs.doneSet.has(d.id)).length : 7;
-          const last = Math.max(...pk.weeks);
           return (
             <>
               {check}
-              <Card style={{ marginHorizontal: 16, marginTop: 18, padding: 18 }}>
+              <Card style={{ marginHorizontal: 16, marginTop: 14, padding: 14 }}>
                 <View style={{ flexDirection: 'row', alignItems: 'center' }}>
                   <View style={{ flex: 1 }}>
-                    <Text style={{ fontSize: 13.5, fontWeight: '700', color: C.coralText }}>{ko ? `${track === 'exam' ? '시험 준비' : '일상 회화'} 데일리 코스 · 2년 104주` : `${track === 'exam' ? 'Exam prep' : 'Conversation'} daily course · 104 weeks`}</Text>
-                    <Text style={{ fontSize: 22, fontWeight: '800', color: C.text, marginTop: 4 }} numberOfLines={2}>{nx ? `${chapterOf(pk, nx.id)}  ${dayTitle(nx, nl)}` : ko ? '다음 단원 준비 중' : 'Next unit coming soon'}</Text>
-                    <Text style={{ fontSize: 15, color: C.sub, marginTop: 2 }} numberOfLines={1}>{nx ? nx.theme[nl] : ko ? `지금은 ${last}주차까지 있어요 · 열린 단원 복습` : `Weeks 1–${last} so far · review open units`}</Text>
+                    <Text style={{ fontSize: 19, fontWeight: '800', color: C.text }} numberOfLines={1}>{ko ? (track === 'exam' ? '시험 준비 코스' : '일상회화 코스') : (track === 'exam' ? 'Exam prep course' : 'Conversation course')}</Text>
+                    <Text style={{ fontSize: 14, color: C.sub, marginTop: 2 }} numberOfLines={1}>{nx ? `${chapterOf(pk, nx.id, nl)} · ${dayTitle(nx, nl)}` : ko ? '열린 단원을 복습해요' : 'Review the units you have opened'}</Text>
                   </View>
                   {cp.placementLabel ? <View style={{ backgroundColor: C.coralSoft, borderRadius: 10, paddingHorizontal: 9, paddingVertical: 4 }}><Text style={{ color: C.coralText, fontWeight: '700', fontSize: 12 }}>{cp.placementLabel}</Text></View> : null}
                 </View>
-                <View style={{ flexDirection: 'row', alignItems: 'center', marginTop: 10, marginBottom: 14 }}>
+                <View style={{ flexDirection: 'row', alignItems: 'center', marginTop: 8, marginBottom: 10 }}>
                   <Progress value={wd / 7} style={{ flex: 1 }} />
                   <Text style={{ marginLeft: 8, color: C.sub, fontSize: 12.5 }}>{wd}/7</Text>
                 </View>
                 {cp.placementBand === null ? (
-                  <Pressable onPress={() => nav.push({ name: 'level' })} style={{ alignItems: 'center', marginBottom: 10 }}>
+                  <Pressable onPress={() => nav.push({ name: isExam ? 'levelTest' : 'level' })} style={{ alignItems: 'center', marginBottom: 10 }}>
                     <Text style={{ color: C.text, fontWeight: '600', fontSize: 13.5 }}>{ko ? '이 코스 레벨을 아직 안 정했어요 · 레벨 정하기 →' : 'Level not set for this course yet · Set level →'}</Text>
                   </Pressable>
                 ) : null}
-                <CTA label={ko ? '오늘 공부 시작' : "Start today's study"} icon="play" onPress={() => nav.push(nx ? { name: 'day', id: nx.id } : { name: 'daily' })} />
-                <Pressable onPress={() => nav.push({ name: 'daily' })} style={{ alignItems: 'center', marginTop: 10 }}>
-                  <Text style={{ color: C.coralText, fontWeight: '700', fontSize: 13.5 }}>{ko ? '전체 코스 보기 (104주)' : 'See the whole course (104 weeks)'}</Text>
+                {cs.gate ? (
+                  <CTA label={ko ? `시험 보기 · ${testTitle(cs.gate, s.tl!, nl, track === 'exam' ? 'exam' : 'conversation')}` : `Take the test · ${testTitle(cs.gate, s.tl!, nl, track === 'exam' ? 'exam' : 'conversation')}`} icon="school" onPress={() => nav.push({ name: 'dailyTest', id: cs.gate!.id })} />
+                ) : (
+                  <CTA label={ko ? '오늘 공부 시작' : "Start today's study"} icon="play" onPress={() => nav.push(nx ? { name: 'day', id: nx.id } : { name: 'daily' })} />
+                )}
+                <Pressable onPress={() => nav.push({ name: 'daily' })} style={{ alignItems: 'center', marginTop: 6 }}>
+                  <Text style={{ color: C.coralText, fontWeight: '700', fontSize: 13.5 }}>{ko ? '전체 코스 보기' : 'See the whole course'}</Text>
                 </Pressable>
               </Card>
-              {/* the week road, right on home: tap an open week to jump into its next day */}
-              <Card style={{ marginHorizontal: 16, marginTop: 16, paddingTop: 14, paddingBottom: 8 }}>
-                <Text style={{ fontSize: 15, fontWeight: '800', color: C.text, marginLeft: 16 }}>{ko ? '내 학습 지도' : 'My learning road'}</Text>
-                <WeekMap p={pk} st={cs} nl={nl} onOpen={(wk) => { const day = firstOpenDay(pk, cs, wk); if (day) nav.push({ name: 'day', id: day.id }); }} />
-              </Card>
+              <View style={{ marginTop: 14 }}>
+                <HomeRoad p={pk} st={cs} nl={nl} />
+              </View>
             </>
           );
         })()}
 
         {/* the older lesson path stays reachable for languages with the daily course */}
-        {hasDaily ? (
-          <Pressable onPress={() => nav.push({ name: 'path' })} style={{ marginHorizontal: 16, marginTop: 18, alignItems: 'center' }}>
-            <Text style={{ color: C.sub, fontWeight: '600', fontSize: 13.5 }}>{nl === 'ko' ? '기존 강의 보기 (기초 · 시험 강의)' : 'Open the existing lessons (basics · exam units)'}</Text>
-          </Pressable>
-        ) : null}
+        {/* the old lesson path is hidden on home for daily-course languages; its route still exists */}
 
         {/* switch course: conversation <-> exam prep */}
         <Tap onPress={() => set(isExam ? { goal: 'speak' } : { goal: 'exam', exam })} style={{ marginHorizontal: 16, marginTop: 26 }}>
@@ -235,7 +218,7 @@ export function HomeScreen() {
                 <Text style={{ fontSize: 12.5, color: C.sub, marginTop: 3 }}>{tr('speakLocals', nl)}</Text>
               ) : (
                 <View style={{ flexDirection: 'row', flexWrap: 'wrap' }}>
-                  {L.exams.map((e) => <ExamChip key={e.label} label={e.label} color={e.color} />)}
+                  <Text style={{ fontSize: 12.5, color: C.sub }}>{nl === 'ko' ? '시험 종류를 골라요' : 'Choose your exam'}</Text>
                 </View>
               )}
             </View>
@@ -529,7 +512,9 @@ export function TryoutScreen() {
   const { s } = useStore();
   const nav = useNav();
   const nl = s.nl ?? 'en';
-  const { L } = useCourse();
+  const { L, done } = useCourse();
+  // The mock test uses this lesson's words and sentences, so it opens once the lesson (6 steps) is finished.
+  const ready = done >= 6;
   return (
     <Screen>
       <ScrollView contentContainerStyle={{ padding: 20, paddingBottom: 30 }}>
@@ -540,20 +525,20 @@ export function TryoutScreen() {
           <View style={{ padding: 14 }}>
             <Text style={{ fontSize: 18, fontWeight: '600', color: C.text }}>Exam Prep{tr('examPrep', nl)}</Text>
             <View style={{ flexDirection: 'row', flexWrap: 'wrap' }}>
-              {L.exams.map((e) => <ExamChip key={e.label} label={e.label} color={e.color} active={(s.exam ?? L.exams[0].label) === e.label} />)}
+              {s.goal === 'exam' ? L.exams.map((e) => <ExamChip key={e.label} label={e.label} color={e.color} active={(s.exam ?? L.exams[0].label) === e.label} />) : null}
             </View>
           </View>
         </Card>
         {L.exams.map((e, i) => (
-          <Card key={e.label} style={{ marginTop: 12, padding: 16, flexDirection: 'row', alignItems: 'center', opacity: i === 0 ? 1 : 0.6 }}>
+          <Card key={e.label} style={{ marginTop: 12, padding: 16, flexDirection: 'row', alignItems: 'center', opacity: i === 0 && ready ? 1 : 0.6 }}>
             <View style={{ width: 46, height: 46, borderRadius: 12, backgroundColor: C.coralSoft, alignItems: 'center', justifyContent: 'center', marginRight: 12 }}>
-              <Ionicons name={i === 0 ? 'timer-outline' : 'lock-closed'} size={22} color={C.coral} />
+              <Ionicons name={i === 0 && ready ? 'timer-outline' : 'lock-closed'} size={22} color={C.coral} />
             </View>
             <View style={{ flex: 1 }}>
-              <Text style={{ fontSize: 16, fontWeight: '700', color: C.text }}>{e.label} Mock Test · Level 1</Text>
-              <Text style={{ fontSize: 12.5, color: C.sub, marginTop: 2 }}>{i === 0 ? tr('mockDesc', nl) : tr('locked', nl)}</Text>
+              <Text style={{ fontSize: 16, fontWeight: '700', color: C.text }}>{s.goal === 'exam' ? `${e.label} Mock Test · Level 1` : 'Mock Test · Level 1'}</Text>
+              <Text style={{ fontSize: 12.5, color: C.sub, marginTop: 2 }}>{i === 0 ? (ready ? tr('mockDesc', nl) : nl === 'ko' ? '이 단원 수업을 모두 마치면 열려요 (' + done + '/6단계)' : 'Opens after you finish this lesson (' + done + '/6 steps)') : tr('locked', nl)}</Text>
             </View>
-            {i === 0 ? <Pressable onPress={() => nav.push({ name: 'lesson', step: 5, mode: 'mock' })}><Ionicons name="play-circle" size={36} color={C.coral} /></Pressable> : null}
+            {i === 0 && ready ? <Pressable onPress={() => nav.push({ name: 'lesson', step: 5, mode: 'mock' })}><Ionicons name="play-circle" size={36} color={C.coral} /></Pressable> : null}
           </Card>
         ))}
       </ScrollView>

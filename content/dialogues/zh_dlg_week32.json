@@ -1,0 +1,262 @@
+[
+ {
+  "title": {
+   "ko": "지하철 타기",
+   "en": "Taking the subway"
+  },
+  "steps": [
+   {
+    "sp": "朋友",
+    "tok": "我们/wǒmen 坐/zuò 地铁/dìtiě 去/qù 北京/Běijīng ， 好/hǎo 吗/ma ？/",
+    "ko": "우리 베이징 지하철 타고 갈래요?",
+    "en": "Shall we take the subway to Beijing?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "好/hǎo 的/de ， 几/jǐ 号/hào 线/xiàn ？/",
+      "ko": "좋아요, 몇 호선이에요?",
+      "en": "OK, which line?",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 很/hěn 累/lèi 。/",
+      "ko": "나 피곤해요.",
+      "en": "I am tired.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "朋友",
+    "tok": "一/yī 号/hào 线/xiàn 。/",
+    "ko": "1호선이에요.",
+    "en": "Line one."
+   },
+   {
+    "choose": [
+     {
+      "tok": "好/hǎo 的/de ， 下一站/xiàyízhàn 下车/xiàchē 。/",
+      "ko": "네, 다음 역에서 내려요.",
+      "en": "OK, we get off at the next stop.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 不/bù 喝/hē 水/shuǐ 。/",
+      "ko": "저는 물을 안 마셔요.",
+      "en": "I don't drink water.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": {
+   "ko": "갈아타기",
+   "en": "Changing lines"
+  },
+  "steps": [
+   {
+    "sp": "朋友",
+    "tok": "这/zhè 里/lǐ 要/yào 换/huàn 车/chē 吗/ma ？/",
+    "ko": "여기서 갈아타요?",
+    "en": "Do we need to change trains here?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "对/duì ， 在/zài 这/zhè 里/lǐ 换/huàn 线/xiàn 。/",
+      "ko": "네, 여기서 갈아타요.",
+      "en": "Yes, change lines here.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 很/hěn 累/lèi 。/",
+      "ko": "나 피곤해요.",
+      "en": "I am tired.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "朋友",
+    "tok": "换/huàn 的/de 方向/fāngxiàng 对/duì 吗/ma ？/",
+    "ko": "갈아탈 방향 맞아요?",
+    "en": "Is the direction for the change correct?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "对/duì 的/de ， 往/wǎng 前面/qiánmiàn 走/zǒu 。/",
+      "ko": "맞아요, 앞으로 가요.",
+      "en": "Correct, go forward.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 不/bù 喝/hē 水/shuǐ 。/",
+      "ko": "저는 물을 안 마셔요.",
+      "en": "I don't drink water.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": {
+   "ko": "교통카드 충전하기",
+   "en": "Topping up a transport card"
+  },
+  "steps": [
+   {
+    "sp": "朋友",
+    "tok": "你/nǐ 的/de 卡/kǎ 够/gòu 吗/ma ？/",
+    "ko": "카드 잔액 충분해요?",
+    "en": "Is your card balance enough?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "不/bù 够/gòu ， 我/wǒ 要/yào 充/chōng 钱/qián 。/",
+      "ko": "부족해요, 충전할 거예요.",
+      "en": "Not enough, I will top it up.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 很/hěn 累/lèi 。/",
+      "ko": "나 피곤해요.",
+      "en": "I am tired.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "朋友",
+    "tok": "没/méi 关系/guānxi ， 在/zài 那/nà 里/lǐ 充/chōng 。/",
+    "ko": "괜찮아요, 저기서 충전해요.",
+    "en": "It is OK, top it up over there."
+   },
+   {
+    "choose": [
+     {
+      "tok": "好/hǎo 的/de ， 谢谢/xièxie 。/",
+      "ko": "네, 고마워요.",
+      "en": "OK, thank you.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 不/bù 喝/hē 水/shuǐ 。/",
+      "ko": "저는 물을 안 마셔요.",
+      "en": "I don't drink water.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": {
+   "ko": "출구 찾기",
+   "en": "Finding the exit"
+  },
+  "steps": [
+   {
+    "sp": "朋友",
+    "tok": "出口/chūkǒu 在/zài 哪儿/nǎr ？/",
+    "ko": "출구가 어디예요?",
+    "en": "Where is the exit?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "往/wǎng 左/zuǒ 走/zǒu ， 出口/chūkǒu 在/zài 前面/qiánmiàn 。/",
+      "ko": "왼쪽으로 가면 출구가 앞에 있어요.",
+      "en": "Go left, the exit is ahead.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 很/hěn 累/lèi 。/",
+      "ko": "나 피곤해요.",
+      "en": "I am tired.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "朋友",
+    "tok": "请/qǐng 慢/màn 一点/yìdiǎn 说/shuō 。/",
+    "ko": "천천히 말해 주세요.",
+    "en": "Please speak a bit more slowly."
+   },
+   {
+    "choose": [
+     {
+      "tok": "好/hǎo 的/de ， 我/wǒ 说/shuō 慢/màn 一点/yìdiǎn 。/",
+      "ko": "네, 천천히 말할게요.",
+      "en": "OK, I will speak slowly.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 不/bù 喝/hē 水/shuǐ 。/",
+      "ko": "저는 물을 안 마셔요.",
+      "en": "I don't drink water.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": {
+   "ko": "지하철 안에서",
+   "en": "Inside the subway"
+  },
+  "steps": [
+   {
+    "sp": "朋友",
+    "tok": "车/chē 上/shàng 人/rén 很/hěn 多/duō 。/",
+    "ko": "차 안에 사람이 많아요.",
+    "en": "There are many people on the train."
+   },
+   {
+    "choose": [
+     {
+      "tok": "请/qǐng 让/ràng 一下/yíxià ， 我/wǒ 下车/xiàchē 。/",
+      "ko": "좀 비켜 주세요, 내릴게요.",
+      "en": "Please let me pass, I am getting off.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 很/hěn 累/lèi 。/",
+      "ko": "나 피곤해요.",
+      "en": "I am tired.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "朋友",
+    "tok": "下一站/xiàyízhàn 下车/xiàchē 吗/ma ？/",
+    "ko": "다음 역에서 내려요?",
+    "en": "Are we getting off at the next stop?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "是/shì 的/de ， 下/xià 车/chē 。/",
+      "ko": "네, 내려요.",
+      "en": "Yes, we get off.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 不/bù 喝/hē 水/shuǐ 。/",
+      "ko": "저는 물을 안 마셔요.",
+      "en": "I don't drink water.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ }
+]

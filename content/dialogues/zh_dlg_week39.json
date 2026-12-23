@@ -1,0 +1,47 @@
+[
+ { "title": { "ko": "공항 가는 날", "en": "Off to the airport" }, "steps": [
+  { "sp": "朋友", "tok": "你/nǐ 今天/jīntiān 去/qù 哪儿/nǎr ？/", "ko": "오늘 어디 가?", "en": "Where are you going today?" },
+  { "choose": [
+   { "tok": "我/wǒ 要/yào 去/qù 机场/jīchǎng 。/", "ko": "공항에 가야 해.", "en": "I need to go to the airport.", "ok": true },
+   { "tok": "我/wǒ 有点儿/yǒudiǎnr 冷/lěng 。/", "ko": "좀 추워.", "en": "I am a little cold.", "ok": false } ] },
+  { "sp": "朋友", "tok": "你/nǐ 的/de 护照/hùzhào 在/zài 哪儿/nǎr ？/", "ko": "여권 어디 있어?", "en": "Where is your passport?" },
+  { "choose": [
+   { "tok": "在/zài 这儿/zhèr 。/", "ko": "여기 있어.", "en": "It's here.", "ok": true },
+   { "tok": "飞机/fēijī 晚点/wǎndiǎn 了/le 。/", "ko": "비행기가 연착됐어.", "en": "The flight is delayed.", "ok": false } ] } ] },
+ { "title": { "ko": "체크인 카운터에서", "en": "At the check-in counter" }, "steps": [
+  { "sp": "工作人员", "tok": "你/nǐ 有/yǒu 行李/xíngli 吗/ma ？/", "ko": "짐 있으세요?", "en": "Do you have luggage?" },
+  { "choose": [
+   { "tok": "有/yǒu ， 在/zài 这儿/zhèr 。/", "ko": "네, 여기요.", "en": "Yes, here it is.", "ok": true },
+   { "tok": "我/wǒ 从/cóng 首尔/Shǒu'ěr 来/lái 。/", "ko": "서울에서 왔어요.", "en": "I came from Seoul.", "ok": false } ] },
+  { "sp": "工作人员", "tok": "这/zhè 是/shì 你/nǐ 的/de 登机牌/dēngjīpái 。/", "ko": "탑승권 여기 있어요.", "en": "Here is your boarding pass." },
+  { "choose": [
+   { "tok": "谢谢/xièxie 。/", "ko": "고맙습니다.", "en": "Thank you.", "ok": true },
+   { "tok": "我/wǒ 要/yào 去/qù 机场/jīchǎng 。/", "ko": "공항에 가야 해요.", "en": "I need to go to the airport.", "ok": false } ] } ] },
+ { "title": { "ko": "기내 서비스", "en": "In-flight service" }, "steps": [
+  { "sp": "乘务员", "tok": "你/nǐ 需要/xūyào 饮料/yǐnliào 吗/ma ？/", "ko": "음료 필요하세요?", "en": "Would you like a drink?" },
+  { "choose": [
+   { "tok": "我/wǒ 要/yào 水/shuǐ ， 谢谢/xièxie 。/", "ko": "물 주세요, 고마워요.", "en": "Water, please. Thanks.", "ok": true },
+   { "tok": "我/wǒ 的/de 座位/zuòwèi 在/zài 哪儿/nǎr ？/", "ko": "제 자리는 어디예요?", "en": "Where is my seat?", "ok": false } ] },
+  { "sp": "乘务员", "tok": "你/nǐ 冷/lěng 吗/ma ？/", "ko": "추우세요?", "en": "Are you cold?" },
+  { "choose": [
+   { "tok": "有点儿/yǒudiǎnr 冷/lěng ， 请/qǐng 给/gěi 我/wǒ 一个/yíge 毯子/tǎnzi 。/", "ko": "조금 추워요, 담요 하나 주세요.", "en": "A little. Please give me a blanket.", "ok": true },
+   { "tok": "出口/chūkǒu 在/zài 那儿/nàr 。/", "ko": "출구는 저기예요.", "en": "The exit is over there.", "ok": false } ] } ] },
+ { "title": { "ko": "어디서 오셨어요?", "en": "Where did you fly from?" }, "steps": [
+  { "sp": "朋友", "tok": "你/nǐ 从/cóng 哪儿/nǎr 来/lái ？/", "ko": "어디서 왔어요?", "en": "Where did you come from?" },
+  { "choose": [
+   { "tok": "我/wǒ 从/cóng 首尔/Shǒu'ěr 来/lái 。/", "ko": "서울에서 왔어요.", "en": "I came from Seoul.", "ok": true },
+   { "tok": "我/wǒ 坐/zuò 飞机/fēijī 去/qù 。/", "ko": "비행기 타고 가요.", "en": "I am going by plane.", "ok": false } ] },
+  { "sp": "朋友", "tok": "从/cóng 首尔/Shǒu'ěr 到/dào 北京/Běijīng 要/yào 几/jǐ 个/ge 小时/xiǎoshí ？/", "ko": "서울에서 베이징까지 몇 시간 걸려요?", "en": "How many hours from Seoul to Beijing?" },
+  { "choose": [
+   { "tok": "要/yào 两/liǎng 个/ge 小时/xiǎoshí 。/", "ko": "두 시간 걸려요.", "en": "It takes two hours.", "ok": true },
+   { "tok": "我/wǒ 要/yào 窗户/chuānghu 旁边/pángbiān 的/de 座位/zuòwèi 。/", "ko": "창가 자리로 주세요.", "en": "I would like a window seat.", "ok": false } ] } ] },
+ { "title": { "ko": "마중 나온 친구", "en": "A friend comes to meet you" }, "steps": [
+  { "sp": "朋友", "tok": "我/wǒ 在/zài 出口/chūkǒu 等/děng 你/nǐ 。/", "ko": "출구에서 기다릴게.", "en": "I'll wait for you at the exit." },
+  { "choose": [
+   { "tok": "好/hǎo 的/de ， 飞机/fēijī 到/dào 了/le 。/", "ko": "좋아, 비행기 도착했어.", "en": "OK, the plane has landed.", "ok": true },
+   { "tok": "我/wǒ 需要/xūyào 一个/yíge 毯子/tǎnzi 。/", "ko": "담요가 필요해.", "en": "I need a blanket.", "ok": false } ] },
+  { "sp": "朋友", "tok": "路上/lùshang 累/lèi 吗/ma ？/", "ko": "오는 길 힘들었어?", "en": "Was the trip tiring?" },
+  { "choose": [
+   { "tok": "有点儿/yǒudiǎnr 累/lèi 。/ 谢谢/xièxie 你/nǐ 来/lái 接/jiē 我/wǒ 。/", "ko": "조금 피곤해. 마중 나와 줘서 고마워.", "en": "A little tired. Thanks for picking me up.", "ok": true },
+   { "tok": "这/zhè 是/shì 你/nǐ 的/de 登机牌/dēngjīpái 。/", "ko": "이게 네 탑승권이야.", "en": "This is your boarding pass.", "ok": false } ] } ] }
+]

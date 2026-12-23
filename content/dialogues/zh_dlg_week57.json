@@ -1,0 +1,47 @@
+[
+ { "title": { "ko": "내일 시간 돼?", "en": "Free tomorrow?" }, "steps": [
+  { "sp": "朋友", "tok": "你/nǐ 明天/míngtiān 有空/yǒukòng 吗/ma ？ 一起/yìqǐ 看/kàn 电影/diànyǐng 。/", "ko": "내일 시간 있어? 같이 영화 보자.", "en": "Free tomorrow? Let's see a film." },
+  { "choose": [
+   { "tok": "明天/míngtiān 我/wǒ 有/yǒu 约会/yuēhuì ， 我们/wǒmen 改天/gǎitiān 见/jiàn 。/", "ko": "내일은 약속 있어, 다른 날 하자.", "en": "I've got plans tomorrow — another day?", "ok": true },
+   { "tok": "我/wǒ 把/bǎ 约会/yuēhuì 写/xiě 在/zài 日历/rìlì 上/shang 了/le 。/", "ko": "약속을 달력에 적었어.", "en": "I wrote it on the calendar.", "ok": false } ] },
+  { "sp": "朋友", "tok": "那/nà 下周/xiàzhōu 怎么样/zěnmeyàng ？/", "ko": "그럼 다음 주는 어때?", "en": "How about next week?" },
+  { "choose": [
+   { "tok": "下周/xiàzhōu 可以/kěyǐ 。/", "ko": "다음 주 괜찮아.", "en": "Next week works.", "ok": true },
+   { "tok": "这/zhè 是/shì 一个/yíge 误会/wùhuì 。/", "ko": "이건 오해야.", "en": "It's a misunderstanding.", "ok": false } ] } ] },
+ { "title": { "ko": "회의가 미뤄졌어", "en": "Meeting moved" }, "steps": [
+  { "sp": "同事", "tok": "会议/huìyì 推迟/tuīchí 到/dào 下午/xiàwǔ 三/sān 点/diǎn 了/le 。/", "ko": "회의가 오후 세 시로 미뤄졌어요.", "en": "The meeting moved to 3pm." },
+  { "choose": [
+   { "tok": "太/tài 好/hǎo 了/le ， 我/wǒ 还/hái 没/méi 准备/zhǔnbèi 好/hǎo 。/", "ko": "잘됐다, 아직 준비 못 했거든요.", "en": "Great, I'm not ready yet.", "ok": true },
+   { "tok": "年底/niándǐ 我/wǒ 打算/dǎsuàn 回/huí 国/guó 。/", "ko": "연말에 귀국할 거예요.", "en": "I'm going home at year end.", "ok": false } ] },
+  { "sp": "同事", "tok": "别/bié 忘/wàng 了/le ， 三/sān 点/diǎn 准时/zhǔnshí 到/dào 。/", "ko": "잊지 마요, 세 시 정각에 와요.", "en": "Don't forget, be there at three sharp." },
+  { "choose": [
+   { "tok": "好/hǎo ， 到/dào 时候/shíhou 请/qǐng 提醒/tíxǐng 我/wǒ 。/", "ko": "네, 그때 알려 주세요.", "en": "OK, please remind me then.", "ok": true },
+   { "tok": "今天/jīntiān 太/tài 忙/máng 了/le ， 改天/gǎitiān 见/jiàn 。/", "ko": "오늘 너무 바빠요, 다른 날 봐요.", "en": "Too busy today, another day.", "ok": false } ] } ] },
+ { "title": { "ko": "또 늦잠 잤어", "en": "Overslept again" }, "steps": [
+  { "sp": "室友", "tok": "你/nǐ 怎么/zěnme 还/hái 在/zài 睡/shuì ？ 已经/yǐjīng 九/jiǔ 点/diǎn 了/le ！/", "ko": "왜 아직 자? 벌써 아홉 시야!", "en": "Still asleep? It's nine already!" },
+  { "choose": [
+   { "tok": "我/wǒ 的/de 闹钟/nàozhōng 坏/huài 了/le ！/", "ko": "내 알람 시계 고장 났어!", "en": "My alarm clock is broken!", "ok": true },
+   { "tok": "我们/wǒmen 下周/xiàzhōu 见/jiàn 。/", "ko": "다음 주에 보자.", "en": "See you next week.", "ok": false } ] },
+  { "sp": "室友", "tok": "明天/míngtiān 我/wǒ 叫醒/jiàoxǐng 你/nǐ 。/", "ko": "내일은 내가 깨워 줄게.", "en": "I'll wake you tomorrow." },
+  { "choose": [
+   { "tok": "谢谢/xièxie ， 七/qī 点/diǎn 叫醒/jiàoxǐng 我/wǒ 。/", "ko": "고마워, 일곱 시에 깨워 줘.", "en": "Thanks, wake me at seven.", "ok": true },
+   { "tok": "见面/jiànmiàn 的/de 地点/dìdiǎn 在/zài 哪儿/nǎr ？/", "ko": "만날 장소가 어디야?", "en": "Where are we meeting?", "ok": false } ] } ] },
+ { "title": { "ko": "오해야", "en": "It's a misunderstanding" }, "steps": [
+  { "sp": "朋友", "tok": "你/nǐ 昨天/zuótiān 为什么/wèishénme 没/méi 来/lái ？ 我/wǒ 等/děng 了/le 一/yí 个/ge 小时/xiǎoshí 。/", "ko": "어제 왜 안 왔어? 한 시간 기다렸잖아.", "en": "Why didn't you come? I waited an hour." },
+  { "choose": [
+   { "tok": "对不起/duìbuqǐ ， 你/nǐ 听/tīng 我/wǒ 解释/jiěshì 。/", "ko": "미안해, 내 설명 좀 들어 봐.", "en": "Sorry, let me explain.", "ok": true },
+   { "tok": "会议/huìyì 推迟/tuīchí 到/dào 下午/xiàwǔ 了/le 。/", "ko": "회의가 오후로 미뤄졌어.", "en": "The meeting moved to the afternoon.", "ok": false } ] },
+  { "sp": "朋友", "tok": "好/hǎo ， 你/nǐ 说/shuō 。/", "ko": "그래, 말해 봐.", "en": "OK, go on." },
+  { "choose": [
+   { "tok": "我/wǒ 以为/yǐwéi 是/shì 今天/jīntiān ， 这/zhè 是/shì 一个/yíge 误会/wùhuì 。/", "ko": "오늘인 줄 알았어, 오해였어.", "en": "I thought it was today — a misunderstanding.", "ok": true },
+   { "tok": "明天/míngtiān 请/qǐng 准时/zhǔnshí 到/dào 。/", "ko": "내일 정시에 와.", "en": "Be on time tomorrow.", "ok": false } ] } ] },
+ { "title": { "ko": "연말 계획", "en": "Year-end plans" }, "steps": [
+  { "sp": "同事", "tok": "年底/niándǐ 你/nǐ 有/yǒu 什么/shénme 计划/jìhuà ？/", "ko": "연말에 무슨 계획 있어요?", "en": "Any plans for the end of the year?" },
+  { "choose": [
+   { "tok": "我/wǒ 打算/dǎsuàn 回/huí 国/guó 看/kàn 家人/jiārén 。/", "ko": "귀국해서 가족 보러 갈 거예요.", "en": "I'm going home to see family.", "ok": true },
+   { "tok": "我/wǒ 的/de 闹钟/nàozhōng 坏/huài 了/le 。/", "ko": "알람 시계가 고장 났어요.", "en": "My alarm clock is broken.", "ok": false } ] },
+  { "sp": "同事", "tok": "那/nà 这个/zhège 工作/gōngzuò 要/yào 月底/yuèdǐ 以前/yǐqián 完成/wánchéng 。/", "ko": "그럼 이 일은 월말 전에 끝내야 해요.", "en": "Then this work must be done by month's end." },
+  { "choose": [
+   { "tok": "没/méi 问题/wèntí ， 我/wǒ 会/huì 抓紧/zhuājǐn 时间/shíjiān 。/", "ko": "문제없어요, 서두를게요.", "en": "No problem, I'll get on with it.", "ok": true },
+   { "tok": "你/nǐ 明天/míngtiān 有空/yǒukòng 吗/ma ？/", "ko": "내일 시간 있어요?", "en": "Free tomorrow?", "ok": false } ] } ] }
+]

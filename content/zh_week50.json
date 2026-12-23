@@ -1,0 +1,6288 @@
+{
+ "meta": {
+  "app": "Momoring",
+  "language": "zh",
+  "scope": "week 50",
+  "version": "2026-12-23",
+  "nativeLanguages": [
+   "ko",
+   "en"
+  ],
+  "tracks": [
+   "exam",
+   "conversation"
+  ],
+  "rules": {
+   "romanizationUnderEveryChineseItem": true,
+   "maxShadowingSentencesPerDay": 10,
+   "speechRecognition": false,
+   "minutesPerDay": 120,
+   "answerChecking": "on-device (option index, block order)"
+  }
+ },
+ "words": {
+  "zh-w50d1-1": {
+   "id": "zh-w50d1-1",
+   "hanzi": "水平",
+   "pinyin": "shuǐpíng",
+   "meaning": {
+    "ko": "수준",
+    "en": "level"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 50,
+   "day": 1
+  },
+  "zh-w50d1-2": {
+   "id": "zh-w50d1-2",
+   "hanzi": "提高",
+   "pinyin": "tígāo",
+   "meaning": {
+    "ko": "높이다, 향상시키다",
+    "en": "improve, raise"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 50,
+   "day": 1
+  },
+  "zh-w50d1-3": {
+   "id": "zh-w50d1-3",
+   "hanzi": "普通话",
+   "pinyin": "pǔtōnghuà",
+   "meaning": {
+    "ko": "표준 중국어",
+    "en": "Mandarin"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 50,
+   "day": 1
+  },
+  "zh-w50d1-4": {
+   "id": "zh-w50d1-4",
+   "hanzi": "说话",
+   "pinyin": "shuōhuà",
+   "meaning": {
+    "ko": "말하다",
+    "en": "speak, talk"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 50,
+   "day": 1
+  },
+  "zh-w50d2-1": {
+   "id": "zh-w50d2-1",
+   "hanzi": "词典",
+   "pinyin": "cídiǎn",
+   "meaning": {
+    "ko": "사전",
+    "en": "dictionary"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 50,
+   "day": 2
+  },
+  "zh-w50d2-2": {
+   "id": "zh-w50d2-2",
+   "hanzi": "意思",
+   "pinyin": "yìsi",
+   "meaning": {
+    "ko": "뜻",
+    "en": "meaning"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 50,
+   "day": 2
+  },
+  "zh-w50d2-3": {
+   "id": "zh-w50d2-3",
+   "hanzi": "字",
+   "pinyin": "zì",
+   "meaning": {
+    "ko": "글자",
+    "en": "character"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 50,
+   "day": 2
+  },
+  "zh-w50d2-4": {
+   "id": "zh-w50d2-4",
+   "hanzi": "语法",
+   "pinyin": "yǔfǎ",
+   "meaning": {
+    "ko": "문법",
+    "en": "grammar"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 50,
+   "day": 2
+  },
+  "zh-w50d3-1": {
+   "id": "zh-w50d3-1",
+   "hanzi": "故事",
+   "pinyin": "gùshi",
+   "meaning": {
+    "ko": "이야기",
+    "en": "story"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 50,
+   "day": 3
+  },
+  "zh-w50d3-2": {
+   "id": "zh-w50d3-2",
+   "hanzi": "报纸",
+   "pinyin": "bàozhǐ",
+   "meaning": {
+    "ko": "신문",
+    "en": "newspaper"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 50,
+   "day": 3
+  },
+  "zh-w50d3-3": {
+   "id": "zh-w50d3-3",
+   "hanzi": "杂志",
+   "pinyin": "zázhì",
+   "meaning": {
+    "ko": "잡지",
+    "en": "magazine"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 50,
+   "day": 3
+  },
+  "zh-w50d3-4": {
+   "id": "zh-w50d3-4",
+   "hanzi": "新闻",
+   "pinyin": "xīnwén",
+   "meaning": {
+    "ko": "뉴스",
+    "en": "news"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 50,
+   "day": 3
+  },
+  "zh-w50d4-1": {
+   "id": "zh-w50d4-1",
+   "hanzi": "如果",
+   "pinyin": "rúguǒ",
+   "meaning": {
+    "ko": "만약",
+    "en": "if"
+   },
+   "pos": "conj",
+   "image": "",
+   "hsk": 1,
+   "week": 50,
+   "day": 4
+  },
+  "zh-w50d4-2": {
+   "id": "zh-w50d4-2",
+   "hanzi": "只要",
+   "pinyin": "zhǐyào",
+   "meaning": {
+    "ko": "~하기만 하면",
+    "en": "as long as"
+   },
+   "pos": "conj",
+   "image": "",
+   "hsk": 1,
+   "week": 50,
+   "day": 4
+  },
+  "zh-w50d4-3": {
+   "id": "zh-w50d4-3",
+   "hanzi": "可能",
+   "pinyin": "kěnéng",
+   "meaning": {
+    "ko": "아마, 가능하다",
+    "en": "maybe, possible"
+   },
+   "pos": "adv",
+   "image": "",
+   "hsk": 1,
+   "week": 50,
+   "day": 4
+  },
+  "zh-w50d4-4": {
+   "id": "zh-w50d4-4",
+   "hanzi": "大概",
+   "pinyin": "dàgài",
+   "meaning": {
+    "ko": "대략, 아마",
+    "en": "probably, about"
+   },
+   "pos": "adv",
+   "image": "",
+   "hsk": 1,
+   "week": 50,
+   "day": 4
+  },
+  "zh-w50d5-1": {
+   "id": "zh-w50d5-1",
+   "hanzi": "感兴趣",
+   "pinyin": "gǎnxìngqù",
+   "meaning": {
+    "ko": "관심이 있다",
+    "en": "be interested"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 50,
+   "day": 5
+  },
+  "zh-w50d5-2": {
+   "id": "zh-w50d5-2",
+   "hanzi": "节目",
+   "pinyin": "jiémù",
+   "meaning": {
+    "ko": "프로그램",
+    "en": "TV programme, show"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 50,
+   "day": 5
+  },
+  "zh-w50d5-3": {
+   "id": "zh-w50d5-3",
+   "hanzi": "奇怪",
+   "pinyin": "qíguài",
+   "meaning": {
+    "ko": "이상하다",
+    "en": "strange"
+   },
+   "pos": "adj",
+   "image": "",
+   "hsk": 1,
+   "week": 50,
+   "day": 5
+  },
+  "zh-w50d5-4": {
+   "id": "zh-w50d5-4",
+   "hanzi": "文章",
+   "pinyin": "wénzhāng",
+   "meaning": {
+    "ko": "글",
+    "en": "article, essay"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 50,
+   "day": 5
+  }
+ },
+ "sentences": {
+  "zh-s50d1-1": {
+   "id": "zh-s50d1-1",
+   "tokens": [
+    {
+     "t": "你",
+     "p": "nǐ"
+    },
+    {
+     "t": "的",
+     "p": "de"
+    },
+    {
+     "t": "中文",
+     "p": "Zhōngwén"
+    },
+    {
+     "t": "水平",
+     "p": "shuǐpíng"
+    },
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "高",
+     "p": "gāo"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "你的中文水平很高。",
+   "pinyin": "Nǐ de Zhōngwén shuǐpíng hěn gāo.",
+   "meaning": {
+    "ko": "중국어 수준이 높네요.",
+    "en": "Your Chinese is very good."
+   },
+   "week": 50,
+   "day": 1
+  },
+  "zh-s50d1-2": {
+   "id": "zh-s50d1-2",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "想",
+     "p": "xiǎng"
+    },
+    {
+     "t": "提高",
+     "p": "tígāo"
+    },
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "的",
+     "p": "de"
+    },
+    {
+     "t": "中文",
+     "p": "Zhōngwén"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我想提高我的中文。",
+   "pinyin": "Wǒ xiǎng tígāo wǒ de Zhōngwén.",
+   "meaning": {
+    "ko": "중국어 실력을 높이고 싶어요.",
+    "en": "I want to improve my Chinese."
+   },
+   "week": 50,
+   "day": 1
+  },
+  "zh-s50d1-3": {
+   "id": "zh-s50d1-3",
+   "tokens": [
+    {
+     "t": "他",
+     "p": "tā"
+    },
+    {
+     "t": "的",
+     "p": "de"
+    },
+    {
+     "t": "普通话",
+     "p": "pǔtōnghuà"
+    },
+    {
+     "t": "说",
+     "p": "shuō"
+    },
+    {
+     "t": "得",
+     "p": "de"
+    },
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "好",
+     "p": "hǎo"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "他的普通话说得很好。",
+   "pinyin": "Tā de pǔtōnghuà shuō de hěn hǎo.",
+   "meaning": {
+    "ko": "그는 표준 중국어를 잘해요.",
+    "en": "He speaks Mandarin really well."
+   },
+   "week": 50,
+   "day": 1
+  },
+  "zh-s50d1-4": {
+   "id": "zh-s50d1-4",
+   "tokens": [
+    {
+     "t": "请",
+     "p": "qǐng"
+    },
+    {
+     "t": "你",
+     "p": "nǐ"
+    },
+    {
+     "t": "说话",
+     "p": "shuōhuà"
+    },
+    {
+     "t": "慢",
+     "p": "màn"
+    },
+    {
+     "t": "一点儿",
+     "p": "yìdiǎnr"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "请你说话慢一点儿。",
+   "pinyin": "Qǐng nǐ shuōhuà màn yìdiǎnr.",
+   "meaning": {
+    "ko": "좀 천천히 말해 주세요.",
+    "en": "Please speak a little slower."
+   },
+   "week": 50,
+   "day": 1
+  },
+  "zh-s50d2-1": {
+   "id": "zh-s50d2-1",
+   "tokens": [
+    {
+     "t": "这个",
+     "p": "zhège"
+    },
+    {
+     "t": "字",
+     "p": "zì"
+    },
+    {
+     "t": "是",
+     "p": "shì"
+    },
+    {
+     "t": "什么",
+     "p": "shénme"
+    },
+    {
+     "t": "意思",
+     "p": "yìsi"
+    },
+    {
+     "t": "？",
+     "p": ""
+    }
+   ],
+   "hanzi": "这个字是什么意思？",
+   "pinyin": "Zhège zì shì shénme yìsi?",
+   "meaning": {
+    "ko": "이 글자는 무슨 뜻이에요?",
+    "en": "What does this character mean?"
+   },
+   "week": 50,
+   "day": 2
+  },
+  "zh-s50d2-2": {
+   "id": "zh-s50d2-2",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "查",
+     "p": "chá"
+    },
+    {
+     "t": "一下",
+     "p": "yíxià"
+    },
+    {
+     "t": "词典",
+     "p": "cídiǎn"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我查一下词典。",
+   "pinyin": "Wǒ chá yíxià cídiǎn.",
+   "meaning": {
+    "ko": "사전 좀 찾아볼게요.",
+    "en": "Let me look it up in the dictionary."
+   },
+   "week": 50,
+   "day": 2
+  },
+  "zh-s50d2-3": {
+   "id": "zh-s50d2-3",
+   "tokens": [
+    {
+     "t": "中文",
+     "p": "Zhōngwén"
+    },
+    {
+     "t": "语法",
+     "p": "yǔfǎ"
+    },
+    {
+     "t": "不",
+     "p": "bù"
+    },
+    {
+     "t": "难",
+     "p": "nán"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "中文语法不难。",
+   "pinyin": "Zhōngwén yǔfǎ bù nán.",
+   "meaning": {
+    "ko": "중국어 문법은 어렵지 않아요.",
+    "en": "Chinese grammar isn't hard."
+   },
+   "week": 50,
+   "day": 2
+  },
+  "zh-s50d2-4": {
+   "id": "zh-s50d2-4",
+   "tokens": [
+    {
+     "t": "汉字",
+     "p": "Hànzì"
+    },
+    {
+     "t": "有",
+     "p": "yǒu"
+    },
+    {
+     "t": "一点儿",
+     "p": "yìdiǎnr"
+    },
+    {
+     "t": "难",
+     "p": "nán"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "汉字有一点儿难。",
+   "pinyin": "Hànzì yǒu yìdiǎnr nán.",
+   "meaning": {
+    "ko": "한자는 좀 어려워요.",
+    "en": "Chinese characters are a bit hard."
+   },
+   "week": 50,
+   "day": 2
+  },
+  "zh-s50d3-1": {
+   "id": "zh-s50d3-1",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "每天",
+     "p": "měitiān"
+    },
+    {
+     "t": "读",
+     "p": "dú"
+    },
+    {
+     "t": "一个",
+     "p": "yíge"
+    },
+    {
+     "t": "中文",
+     "p": "Zhōngwén"
+    },
+    {
+     "t": "故事",
+     "p": "gùshi"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我每天读一个中文故事。",
+   "pinyin": "Wǒ měitiān dú yíge Zhōngwén gùshi.",
+   "meaning": {
+    "ko": "매일 중국어 이야기를 하나 읽어요.",
+    "en": "I read a Chinese story every day."
+   },
+   "week": 50,
+   "day": 3
+  },
+  "zh-s50d3-2": {
+   "id": "zh-s50d3-2",
+   "tokens": [
+    {
+     "t": "爷爷",
+     "p": "yéye"
+    },
+    {
+     "t": "喜欢",
+     "p": "xǐhuan"
+    },
+    {
+     "t": "看",
+     "p": "kàn"
+    },
+    {
+     "t": "报纸",
+     "p": "bàozhǐ"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "爷爷喜欢看报纸。",
+   "pinyin": "Yéye xǐhuan kàn bàozhǐ.",
+   "meaning": {
+    "ko": "할아버지는 신문 보는 걸 좋아하세요.",
+    "en": "Grandpa likes reading the newspaper."
+   },
+   "week": 50,
+   "day": 3
+  },
+  "zh-s50d3-3": {
+   "id": "zh-s50d3-3",
+   "tokens": [
+    {
+     "t": "这",
+     "p": "zhè"
+    },
+    {
+     "t": "本",
+     "p": "běn"
+    },
+    {
+     "t": "杂志",
+     "p": "zázhì"
+    },
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "有意思",
+     "p": "yǒuyìsi"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "这本杂志很有意思。",
+   "pinyin": "Zhè běn zázhì hěn yǒuyìsi.",
+   "meaning": {
+    "ko": "이 잡지는 아주 재미있어요.",
+    "en": "This magazine is really interesting."
+   },
+   "week": 50,
+   "day": 3
+  },
+  "zh-s50d3-4": {
+   "id": "zh-s50d3-4",
+   "tokens": [
+    {
+     "t": "你",
+     "p": "nǐ"
+    },
+    {
+     "t": "看",
+     "p": "kàn"
+    },
+    {
+     "t": "今天",
+     "p": "jīntiān"
+    },
+    {
+     "t": "的",
+     "p": "de"
+    },
+    {
+     "t": "新闻",
+     "p": "xīnwén"
+    },
+    {
+     "t": "了",
+     "p": "le"
+    },
+    {
+     "t": "吗",
+     "p": "ma"
+    },
+    {
+     "t": "？",
+     "p": ""
+    }
+   ],
+   "hanzi": "你看今天的新闻了吗？",
+   "pinyin": "Nǐ kàn jīntiān de xīnwén le ma?",
+   "meaning": {
+    "ko": "오늘 뉴스 봤어요?",
+    "en": "Did you see today's news?"
+   },
+   "week": 50,
+   "day": 3
+  },
+  "zh-s50d4-1": {
+   "id": "zh-s50d4-1",
+   "tokens": [
+    {
+     "t": "如果",
+     "p": "rúguǒ"
+    },
+    {
+     "t": "你",
+     "p": "nǐ"
+    },
+    {
+     "t": "不",
+     "p": "bù"
+    },
+    {
+     "t": "懂",
+     "p": "dǒng"
+    },
+    {
+     "t": "，",
+     "p": ""
+    },
+    {
+     "t": "就",
+     "p": "jiù"
+    },
+    {
+     "t": "问",
+     "p": "wèn"
+    },
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "如果你不懂，就问我。",
+   "pinyin": "Rúguǒ nǐ bù dǒng, jiù wèn wǒ.",
+   "meaning": {
+    "ko": "모르면 저한테 물어보세요.",
+    "en": "If you don't understand, just ask me."
+   },
+   "week": 50,
+   "day": 4
+  },
+  "zh-s50d4-2": {
+   "id": "zh-s50d4-2",
+   "tokens": [
+    {
+     "t": "只要",
+     "p": "zhǐyào"
+    },
+    {
+     "t": "每天",
+     "p": "měitiān"
+    },
+    {
+     "t": "练习",
+     "p": "liànxí"
+    },
+    {
+     "t": "，",
+     "p": ""
+    },
+    {
+     "t": "就",
+     "p": "jiù"
+    },
+    {
+     "t": "能",
+     "p": "néng"
+    },
+    {
+     "t": "提高",
+     "p": "tígāo"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "只要每天练习，就能提高。",
+   "pinyin": "Zhǐyào měitiān liànxí, jiù néng tígāo.",
+   "meaning": {
+    "ko": "매일 연습하기만 하면 늘 수 있어요.",
+    "en": "As long as you practise daily, you'll improve."
+   },
+   "week": 50,
+   "day": 4
+  },
+  "zh-s50d4-3": {
+   "id": "zh-s50d4-3",
+   "tokens": [
+    {
+     "t": "明天",
+     "p": "míngtiān"
+    },
+    {
+     "t": "可能",
+     "p": "kěnéng"
+    },
+    {
+     "t": "下雨",
+     "p": "xiàyǔ"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "明天可能下雨。",
+   "pinyin": "Míngtiān kěnéng xiàyǔ.",
+   "meaning": {
+    "ko": "내일 아마 비가 올 거예요.",
+    "en": "It might rain tomorrow."
+   },
+   "week": 50,
+   "day": 4
+  },
+  "zh-s50d4-4": {
+   "id": "zh-s50d4-4",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "大概",
+     "p": "dàgài"
+    },
+    {
+     "t": "学",
+     "p": "xué"
+    },
+    {
+     "t": "了",
+     "p": "le"
+    },
+    {
+     "t": "一",
+     "p": "yì"
+    },
+    {
+     "t": "年",
+     "p": "nián"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我大概学了一年。",
+   "pinyin": "Wǒ dàgài xué le yì nián.",
+   "meaning": {
+    "ko": "대략 1년 배웠어요.",
+    "en": "I've studied for about a year."
+   },
+   "week": 50,
+   "day": 4
+  },
+  "zh-s50d5-1": {
+   "id": "zh-s50d5-1",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "对",
+     "p": "duì"
+    },
+    {
+     "t": "中国",
+     "p": "Zhōngguó"
+    },
+    {
+     "t": "文化",
+     "p": "wénhuà"
+    },
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "感兴趣",
+     "p": "gǎnxìngqù"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我对中国文化很感兴趣。",
+   "pinyin": "Wǒ duì Zhōngguó wénhuà hěn gǎnxìngqù.",
+   "meaning": {
+    "ko": "저는 중국 문화에 관심이 많아요.",
+    "en": "I'm very interested in Chinese culture."
+   },
+   "week": 50,
+   "day": 5
+  },
+  "zh-s50d5-2": {
+   "id": "zh-s50d5-2",
+   "tokens": [
+    {
+     "t": "这个",
+     "p": "zhège"
+    },
+    {
+     "t": "节目",
+     "p": "jiémù"
+    },
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "好看",
+     "p": "hǎokàn"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "这个节目很好看。",
+   "pinyin": "Zhège jiémù hěn hǎokàn.",
+   "meaning": {
+    "ko": "이 프로그램 정말 재미있어요.",
+    "en": "This show is really good."
+   },
+   "week": 50,
+   "day": 5
+  },
+  "zh-s50d5-3": {
+   "id": "zh-s50d5-3",
+   "tokens": [
+    {
+     "t": "这个",
+     "p": "zhège"
+    },
+    {
+     "t": "字",
+     "p": "zì"
+    },
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "奇怪",
+     "p": "qíguài"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "这个字很奇怪。",
+   "pinyin": "Zhège zì hěn qíguài.",
+   "meaning": {
+    "ko": "이 글자 이상하네요.",
+    "en": "This character is strange."
+   },
+   "week": 50,
+   "day": 5
+  },
+  "zh-s50d5-4": {
+   "id": "zh-s50d5-4",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "喜欢",
+     "p": "xǐhuan"
+    },
+    {
+     "t": "读",
+     "p": "dú"
+    },
+    {
+     "t": "中文",
+     "p": "Zhōngwén"
+    },
+    {
+     "t": "文章",
+     "p": "wénzhāng"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我喜欢读中文文章。",
+   "pinyin": "Wǒ xǐhuan dú Zhōngwén wénzhāng.",
+   "meaning": {
+    "ko": "중국어로 된 글 읽는 걸 좋아해요.",
+    "en": "I like reading articles in Chinese."
+   },
+   "week": 50,
+   "day": 5
+  }
+ },
+ "grammar": {
+  "zh-g50-0": {
+   "week": 50,
+   "text": {
+    "ko": "如果 A, 就 B: 만약 A라면 B해요. 只要 A, 就 B: A하기만 하면 B해요. 对 ~ 感兴趣: ~에 관심이 있어요.",
+    "en": "如果 A, 就 B: if A, then B. 只要 A, 就 B: as long as A, B. 对 ~ 感兴趣: be interested in ~."
+   },
+   "examples": [
+    "zh-s50d4-1",
+    "zh-s50d4-2"
+   ]
+  }
+ },
+ "missions": {
+  "zh-m50": {
+   "id": "zh-m50",
+   "title": {
+    "ko": "선생님과 공부 상담",
+    "en": "Study advice from a teacher"
+   },
+   "steps": [
+    {
+     "speaker": "老师",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "学",
+       "p": "xué"
+      },
+      {
+       "t": "中文",
+       "p": "Zhōngwén"
+      },
+      {
+       "t": "多",
+       "p": "duō"
+      },
+      {
+       "t": "长",
+       "p": "cháng"
+      },
+      {
+       "t": "时间",
+       "p": "shíjiān"
+      },
+      {
+       "t": "了",
+       "p": "le"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "你学中文多长时间了？",
+     "pinyin": "Nǐ xué Zhōngwén duō cháng shíjiān le?",
+     "meaning": {
+      "ko": "중국어 얼마나 배웠어요?",
+      "en": "How long have you studied Chinese?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "大概",
+         "p": "dàgài"
+        },
+        {
+         "t": "一",
+         "p": "yì"
+        },
+        {
+         "t": "年",
+         "p": "nián"
+        },
+        {
+         "t": "。",
+         "p": ""
+        },
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "想",
+         "p": "xiǎng"
+        },
+        {
+         "t": "提高",
+         "p": "tígāo"
+        },
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "水平",
+         "p": "shuǐpíng"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "大概一年。我想提高我的水平。",
+       "pinyin": "Dàgài yì nián. wǒ xiǎng tígāo wǒ de shuǐpíng.",
+       "meaning": {
+        "ko": "대략 1년이요. 실력을 높이고 싶어요.",
+        "en": "About a year. I want to improve my level."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "爷爷",
+         "p": "yéye"
+        },
+        {
+         "t": "喜欢",
+         "p": "xǐhuan"
+        },
+        {
+         "t": "看",
+         "p": "kàn"
+        },
+        {
+         "t": "报纸",
+         "p": "bàozhǐ"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "爷爷喜欢看报纸。",
+       "pinyin": "Yéye xǐhuan kàn bàozhǐ.",
+       "meaning": {
+        "ko": "할아버지는 신문 보는 걸 좋아하세요.",
+        "en": "Grandpa likes the newspaper."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "老师",
+     "tokens": [
+      {
+       "t": "只要",
+       "p": "zhǐyào"
+      },
+      {
+       "t": "每天",
+       "p": "měitiān"
+      },
+      {
+       "t": "练习",
+       "p": "liànxí"
+      },
+      {
+       "t": "，",
+       "p": ""
+      },
+      {
+       "t": "就",
+       "p": "jiù"
+      },
+      {
+       "t": "能",
+       "p": "néng"
+      },
+      {
+       "t": "提高",
+       "p": "tígāo"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "hanzi": "只要每天练习，就能提高。",
+     "pinyin": "Zhǐyào měitiān liànxí, jiù néng tígāo.",
+     "meaning": {
+      "ko": "매일 연습하기만 하면 늘 수 있어요.",
+      "en": "As long as you practise daily, you'll improve."
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "好",
+         "p": "hǎo"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "如果",
+         "p": "rúguǒ"
+        },
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "懂",
+         "p": "dǒng"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "就",
+         "p": "jiù"
+        },
+        {
+         "t": "问",
+         "p": "wèn"
+        },
+        {
+         "t": "老师",
+         "p": "lǎoshī"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "好的，如果我不懂，就问老师。",
+       "pinyin": "Hǎo de, rúguǒ wǒ bù dǒng, jiù wèn lǎoshī.",
+       "meaning": {
+        "ko": "네, 모르면 여쭤볼게요.",
+        "en": "OK, if I don't understand, I'll ask you."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "明天",
+         "p": "míngtiān"
+        },
+        {
+         "t": "可能",
+         "p": "kěnéng"
+        },
+        {
+         "t": "下雨",
+         "p": "xiàyǔ"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "明天可能下雨。",
+       "pinyin": "Míngtiān kěnéng xiàyǔ.",
+       "meaning": {
+        "ko": "내일 비가 올지도 몰라요.",
+        "en": "It might rain tomorrow."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d50d1": {
+   "id": "zh-d50d1",
+   "title": {
+    "ko": "중국어 잘하시네요",
+    "en": "Your Chinese is good"
+   },
+   "steps": [
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "中文",
+       "p": "Zhōngwén"
+      },
+      {
+       "t": "水平",
+       "p": "shuǐpíng"
+      },
+      {
+       "t": "很",
+       "p": "hěn"
+      },
+      {
+       "t": "高",
+       "p": "gāo"
+      },
+      {
+       "t": "！",
+       "p": ""
+      }
+     ],
+     "hanzi": "你的中文水平很高！",
+     "pinyin": "Nǐ de Zhōngwén shuǐpíng hěn gāo!",
+     "meaning": {
+      "ko": "중국어 실력 좋다!",
+      "en": "Your Chinese is really good!"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "哪里",
+         "p": "nǎli"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "还",
+         "p": "hái"
+        },
+        {
+         "t": "要",
+         "p": "yào"
+        },
+        {
+         "t": "提高",
+         "p": "tígāo"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "哪里，我还要提高。",
+       "pinyin": "Nǎli, wǒ hái yào tígāo.",
+       "meaning": {
+        "ko": "아니야, 아직 더 늘어야 해.",
+        "en": "Not at all, I still need to improve."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "爷爷",
+         "p": "yéye"
+        },
+        {
+         "t": "喜欢",
+         "p": "xǐhuan"
+        },
+        {
+         "t": "看",
+         "p": "kàn"
+        },
+        {
+         "t": "报纸",
+         "p": "bàozhǐ"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "爷爷喜欢看报纸。",
+       "pinyin": "Yéye xǐhuan kàn bàozhǐ.",
+       "meaning": {
+        "ko": "할아버지는 신문 보는 걸 좋아해.",
+        "en": "Grandpa likes newspapers."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "学",
+       "p": "xué"
+      },
+      {
+       "t": "了",
+       "p": "le"
+      },
+      {
+       "t": "多",
+       "p": "duō"
+      },
+      {
+       "t": "长",
+       "p": "cháng"
+      },
+      {
+       "t": "时间",
+       "p": "shíjiān"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "你学了多长时间？",
+     "pinyin": "Nǐ xué le duō cháng shíjiān?",
+     "meaning": {
+      "ko": "얼마나 배웠어?",
+      "en": "How long have you studied?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "大概",
+         "p": "dàgài"
+        },
+        {
+         "t": "一",
+         "p": "yì"
+        },
+        {
+         "t": "年",
+         "p": "nián"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "大概一年。",
+       "pinyin": "Dàgài yì nián.",
+       "meaning": {
+        "ko": "대략 1년.",
+        "en": "About a year."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "这个",
+         "p": "zhège"
+        },
+        {
+         "t": "节目",
+         "p": "jiémù"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "好看",
+         "p": "hǎokàn"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "这个节目很好看。",
+       "pinyin": "Zhège jiémù hěn hǎokàn.",
+       "meaning": {
+        "ko": "이 프로그램 재밌어.",
+        "en": "This show is great."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d50d2": {
+   "id": "zh-d50d2",
+   "title": {
+    "ko": "이 글자 뜻이 뭐야?",
+    "en": "What does it mean?"
+   },
+   "steps": [
+    {
+     "speaker": "同学",
+     "tokens": [
+      {
+       "t": "这个",
+       "p": "zhège"
+      },
+      {
+       "t": "字",
+       "p": "zì"
+      },
+      {
+       "t": "是",
+       "p": "shì"
+      },
+      {
+       "t": "什么",
+       "p": "shénme"
+      },
+      {
+       "t": "意思",
+       "p": "yìsi"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "这个字是什么意思？",
+     "pinyin": "Zhège zì shì shénme yìsi?",
+     "meaning": {
+      "ko": "이 글자 무슨 뜻이야?",
+      "en": "What does this character mean?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "也",
+         "p": "yě"
+        },
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "知道",
+         "p": "zhīdào"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "查",
+         "p": "chá"
+        },
+        {
+         "t": "一下",
+         "p": "yíxià"
+        },
+        {
+         "t": "词典",
+         "p": "cídiǎn"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我也不知道，查一下词典。",
+       "pinyin": "Wǒ yě bù zhīdào, chá yíxià cídiǎn.",
+       "meaning": {
+        "ko": "나도 몰라, 사전 찾아보자.",
+        "en": "I don't know either — let's check the dictionary."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "明天",
+         "p": "míngtiān"
+        },
+        {
+         "t": "可能",
+         "p": "kěnéng"
+        },
+        {
+         "t": "下雨",
+         "p": "xiàyǔ"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "明天可能下雨。",
+       "pinyin": "Míngtiān kěnéng xiàyǔ.",
+       "meaning": {
+        "ko": "내일 비 올지도 몰라.",
+        "en": "It might rain tomorrow."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "同学",
+     "tokens": [
+      {
+       "t": "中文",
+       "p": "Zhōngwén"
+      },
+      {
+       "t": "语法",
+       "p": "yǔfǎ"
+      },
+      {
+       "t": "难",
+       "p": "nán"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "中文语法难吗？",
+     "pinyin": "Zhōngwén yǔfǎ nán ma?",
+     "meaning": {
+      "ko": "중국어 문법 어려워?",
+      "en": "Is Chinese grammar hard?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "语法",
+         "p": "yǔfǎ"
+        },
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "难",
+         "p": "nán"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "汉字",
+         "p": "Hànzì"
+        },
+        {
+         "t": "有",
+         "p": "yǒu"
+        },
+        {
+         "t": "一点儿",
+         "p": "yìdiǎnr"
+        },
+        {
+         "t": "难",
+         "p": "nán"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "语法不难，汉字有一点儿难。",
+       "pinyin": "Yǔfǎ bù nán, Hànzì yǒu yìdiǎnr nán.",
+       "meaning": {
+        "ko": "문법은 안 어려운데 한자가 좀 어려워.",
+        "en": "Grammar's not hard; characters are a bit hard."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "对",
+         "p": "duì"
+        },
+        {
+         "t": "中国",
+         "p": "Zhōngguó"
+        },
+        {
+         "t": "文化",
+         "p": "wénhuà"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "感兴趣",
+         "p": "gǎnxìngqù"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我对中国文化很感兴趣。",
+       "pinyin": "Wǒ duì Zhōngguó wénhuà hěn gǎnxìngqù.",
+       "meaning": {
+        "ko": "중국 문화에 관심 많아.",
+        "en": "I'm into Chinese culture."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d50d3": {
+   "id": "zh-d50d3",
+   "title": {
+    "ko": "뉴스 봤어?",
+    "en": "Seen the news?"
+   },
+   "steps": [
+    {
+     "speaker": "同事",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "看",
+       "p": "kàn"
+      },
+      {
+       "t": "今天",
+       "p": "jīntiān"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "新闻",
+       "p": "xīnwén"
+      },
+      {
+       "t": "了",
+       "p": "le"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "你看今天的新闻了吗？",
+     "pinyin": "Nǐ kàn jīntiān de xīnwén le ma?",
+     "meaning": {
+      "ko": "오늘 뉴스 봤어요?",
+      "en": "Did you see today's news?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "还",
+         "p": "hái"
+        },
+        {
+         "t": "没",
+         "p": "méi"
+        },
+        {
+         "t": "看",
+         "p": "kàn"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "有",
+         "p": "yǒu"
+        },
+        {
+         "t": "什么",
+         "p": "shénme"
+        },
+        {
+         "t": "新闻",
+         "p": "xīnwén"
+        },
+        {
+         "t": "？",
+         "p": ""
+        }
+       ],
+       "hanzi": "还没看，有什么新闻？",
+       "pinyin": "Hái méi kàn, yǒu shénme xīnwén?",
+       "meaning": {
+        "ko": "아직요, 무슨 뉴스 있어요?",
+        "en": "Not yet — what's the news?"
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "请",
+         "p": "qǐng"
+        },
+        {
+         "t": "你",
+         "p": "nǐ"
+        },
+        {
+         "t": "说话",
+         "p": "shuōhuà"
+        },
+        {
+         "t": "慢",
+         "p": "màn"
+        },
+        {
+         "t": "一点儿",
+         "p": "yìdiǎnr"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "请你说话慢一点儿。",
+       "pinyin": "Qǐng nǐ shuōhuà màn yìdiǎnr.",
+       "meaning": {
+        "ko": "좀 천천히 말해 주세요.",
+        "en": "Please speak slower."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "同事",
+     "tokens": [
+      {
+       "t": "明天",
+       "p": "míngtiān"
+      },
+      {
+       "t": "可能",
+       "p": "kěnéng"
+      },
+      {
+       "t": "下",
+       "p": "xià"
+      },
+      {
+       "t": "大",
+       "p": "dà"
+      },
+      {
+       "t": "雪",
+       "p": "xuě"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "hanzi": "明天可能下大雪。",
+     "pinyin": "Míngtiān kěnéng xià dà xuě.",
+     "meaning": {
+      "ko": "내일 눈이 많이 올 수도 있대요.",
+      "en": "There might be heavy snow tomorrow."
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "如果",
+         "p": "rúguǒ"
+        },
+        {
+         "t": "下雪",
+         "p": "xiàxuě"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "就",
+         "p": "jiù"
+        },
+        {
+         "t": "坐",
+         "p": "zuò"
+        },
+        {
+         "t": "地铁",
+         "p": "dìtiě"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "如果下雪，我就坐地铁。",
+       "pinyin": "Rúguǒ xiàxuě, wǒ jiù zuò dìtiě.",
+       "meaning": {
+        "ko": "눈 오면 지하철 탈게요.",
+        "en": "If it snows, I'll take the subway."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "这",
+         "p": "zhè"
+        },
+        {
+         "t": "本",
+         "p": "běn"
+        },
+        {
+         "t": "杂志",
+         "p": "zázhì"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "有意思",
+         "p": "yǒuyìsi"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "这本杂志很有意思。",
+       "pinyin": "Zhè běn zázhì hěn yǒuyìsi.",
+       "meaning": {
+        "ko": "이 잡지 재밌어요.",
+        "en": "This magazine is interesting."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d50d4": {
+   "id": "zh-d50d4",
+   "title": {
+    "ko": "어떻게 공부해?",
+    "en": "How do you study?"
+   },
+   "steps": [
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "怎么样",
+       "p": "zěnmeyàng"
+      },
+      {
+       "t": "才",
+       "p": "cái"
+      },
+      {
+       "t": "能",
+       "p": "néng"
+      },
+      {
+       "t": "提高",
+       "p": "tígāo"
+      },
+      {
+       "t": "中文",
+       "p": "Zhōngwén"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "怎么样才能提高中文？",
+     "pinyin": "Zěnmeyàng cái néng tígāo Zhōngwén?",
+     "meaning": {
+      "ko": "어떻게 해야 중국어가 늘어?",
+      "en": "How can I improve my Chinese?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "只要",
+         "p": "zhǐyào"
+        },
+        {
+         "t": "每天",
+         "p": "měitiān"
+        },
+        {
+         "t": "练习",
+         "p": "liànxí"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "就",
+         "p": "jiù"
+        },
+        {
+         "t": "能",
+         "p": "néng"
+        },
+        {
+         "t": "提高",
+         "p": "tígāo"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "只要每天练习，就能提高。",
+       "pinyin": "Zhǐyào měitiān liànxí, jiù néng tígāo.",
+       "meaning": {
+        "ko": "매일 연습만 하면 늘어.",
+        "en": "Just practise every day and you'll improve."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "这个",
+         "p": "zhège"
+        },
+        {
+         "t": "字",
+         "p": "zì"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "奇怪",
+         "p": "qíguài"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "这个字很奇怪。",
+       "pinyin": "Zhège zì hěn qíguài.",
+       "meaning": {
+        "ko": "이 글자 이상해.",
+        "en": "This character is odd."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "每天",
+       "p": "měitiān"
+      },
+      {
+       "t": "做",
+       "p": "zuò"
+      },
+      {
+       "t": "什么",
+       "p": "shénme"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "你每天做什么？",
+     "pinyin": "Nǐ měitiān zuò shénme?",
+     "meaning": {
+      "ko": "너는 매일 뭐 해?",
+      "en": "What do you do every day?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "每天",
+         "p": "měitiān"
+        },
+        {
+         "t": "读",
+         "p": "dú"
+        },
+        {
+         "t": "一个",
+         "p": "yíge"
+        },
+        {
+         "t": "中文",
+         "p": "Zhōngwén"
+        },
+        {
+         "t": "故事",
+         "p": "gùshi"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我每天读一个中文故事。",
+       "pinyin": "Wǒ měitiān dú yíge Zhōngwén gùshi.",
+       "meaning": {
+        "ko": "매일 중국어 이야기를 하나 읽어.",
+        "en": "I read a Chinese story every day."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "查",
+         "p": "chá"
+        },
+        {
+         "t": "一下",
+         "p": "yíxià"
+        },
+        {
+         "t": "词典",
+         "p": "cídiǎn"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我查一下词典。",
+       "pinyin": "Wǒ chá yíxià cídiǎn.",
+       "meaning": {
+        "ko": "사전 찾아볼게.",
+        "en": "Let me check the dictionary."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d50d5": {
+   "id": "zh-d50d5",
+   "title": {
+    "ko": "중국 드라마 좋아해?",
+    "en": "Like Chinese dramas?"
+   },
+   "steps": [
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "对",
+       "p": "duì"
+      },
+      {
+       "t": "什么",
+       "p": "shénme"
+      },
+      {
+       "t": "感兴趣",
+       "p": "gǎnxìngqù"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "你对什么感兴趣？",
+     "pinyin": "Nǐ duì shénme gǎnxìngqù?",
+     "meaning": {
+      "ko": "너 뭐에 관심 있어?",
+      "en": "What are you interested in?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "对",
+         "p": "duì"
+        },
+        {
+         "t": "中国",
+         "p": "Zhōngguó"
+        },
+        {
+         "t": "电影",
+         "p": "diànyǐng"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "感兴趣",
+         "p": "gǎnxìngqù"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我对中国电影很感兴趣。",
+       "pinyin": "Wǒ duì Zhōngguó diànyǐng hěn gǎnxìngqù.",
+       "meaning": {
+        "ko": "중국 영화에 관심 많아.",
+        "en": "I'm really into Chinese films."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "大概",
+         "p": "dàgài"
+        },
+        {
+         "t": "一",
+         "p": "yì"
+        },
+        {
+         "t": "年",
+         "p": "nián"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "大概一年。",
+       "pinyin": "Dàgài yì nián.",
+       "meaning": {
+        "ko": "대략 1년.",
+        "en": "About a year."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "知道",
+       "p": "zhīdào"
+      },
+      {
+       "t": "一个",
+       "p": "yíge"
+      },
+      {
+       "t": "很",
+       "p": "hěn"
+      },
+      {
+       "t": "好看",
+       "p": "hǎokàn"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "节目",
+       "p": "jiémù"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "hanzi": "我知道一个很好看的节目。",
+     "pinyin": "Wǒ zhīdào yíge hěn hǎokàn de jiémù.",
+     "meaning": {
+      "ko": "나 진짜 재밌는 프로그램 알아.",
+      "en": "I know a really good show."
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "真",
+         "p": "zhēn"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "吗",
+         "p": "ma"
+        },
+        {
+         "t": "？",
+         "p": ""
+        },
+        {
+         "t": "叫",
+         "p": "jiào"
+        },
+        {
+         "t": "什么",
+         "p": "shénme"
+        },
+        {
+         "t": "名字",
+         "p": "míngzi"
+        },
+        {
+         "t": "？",
+         "p": ""
+        }
+       ],
+       "hanzi": "真的吗？叫什么名字？",
+       "pinyin": "Zhēn de ma? jiào shénme míngzi?",
+       "meaning": {
+        "ko": "정말? 이름이 뭐야?",
+        "en": "Really? What's it called?"
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "中文",
+         "p": "Zhōngwén"
+        },
+        {
+         "t": "语法",
+         "p": "yǔfǎ"
+        },
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "难",
+         "p": "nán"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "中文语法不难。",
+       "pinyin": "Zhōngwén yǔfǎ bù nán.",
+       "meaning": {
+        "ko": "중국어 문법 안 어려워.",
+        "en": "Chinese grammar isn't hard."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "days": [
+  {
+   "week": 50,
+   "day": 1,
+   "id": "zh-w50d1",
+   "theme": {
+    "ko": "중국어 실력 키우기",
+    "en": "Getting better at Chinese"
+   },
+   "newWords": [
+    "zh-w50d1-1",
+    "zh-w50d1-2",
+    "zh-w50d1-3",
+    "zh-w50d1-4"
+   ],
+   "sentences": [
+    "zh-s50d1-1",
+    "zh-s50d1-2",
+    "zh-s50d1-3",
+    "zh-s50d1-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q7021",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w50d1-1"
+     },
+     "audio": "水平",
+     "options": [
+      {
+       "meaning": {
+        "ko": "글",
+        "en": "article, essay"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "수준",
+        "en": "level"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "~하기만 하면",
+        "en": "as long as"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "글자",
+        "en": "character"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q7022",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w50d1-2"
+     },
+     "audio": "提高",
+     "options": [
+      {
+       "meaning": {
+        "ko": "뉴스",
+        "en": "news"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "높이다, 향상시키다",
+        "en": "improve, raise"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "~하기만 하면",
+        "en": "as long as"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "신문",
+        "en": "newspaper"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q7023",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w50d1-3"
+     },
+     "audio": "普通话",
+     "options": [
+      {
+       "meaning": {
+        "ko": "이상하다",
+        "en": "strange"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "표준 중국어",
+        "en": "Mandarin"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "높이다, 향상시키다",
+        "en": "improve, raise"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "~하기만 하면",
+        "en": "as long as"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q7024",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w50d1-4"
+     },
+     "audio": "说话",
+     "options": [
+      {
+       "meaning": {
+        "ko": "뜻",
+        "en": "meaning"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "말하다",
+        "en": "speak, talk"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "프로그램",
+        "en": "TV programme, show"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "사전",
+        "en": "dictionary"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q7025",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "수준",
+       "en": "level"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w50d4-4",
+       "hanzi": "大概",
+       "pinyin": "dàgài"
+      },
+      {
+       "word": "zh-w50d1-1",
+       "hanzi": "水平",
+       "pinyin": "shuǐpíng"
+      },
+      {
+       "word": "zh-w50d4-3",
+       "hanzi": "可能",
+       "pinyin": "kěnéng"
+      },
+      {
+       "word": "zh-w50d3-3",
+       "hanzi": "杂志",
+       "pinyin": "zázhì"
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q7026",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "표준 중국어",
+       "en": "Mandarin"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w50d2-3",
+       "hanzi": "字",
+       "pinyin": "zì"
+      },
+      {
+       "word": "zh-w50d3-1",
+       "hanzi": "故事",
+       "pinyin": "gùshi"
+      },
+      {
+       "word": "zh-w50d4-2",
+       "hanzi": "只要",
+       "pinyin": "zhǐyào"
+      },
+      {
+       "word": "zh-w50d1-3",
+       "hanzi": "普通话",
+       "pinyin": "pǔtōnghuà"
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q7027",
+     "type": "pick_tone",
+     "audio": "提",
+     "show": {
+      "hanzi": "提"
+     },
+     "syllable": "tí",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q7028",
+     "type": "pick_tone",
+     "audio": "说",
+     "show": {
+      "hanzi": "说"
+     },
+     "syllable": "shuō",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q7029",
+     "type": "pinyin_dictation",
+     "audio": "水平",
+     "blocks": [
+      "píng",
+      "yì",
+      "shuǐ"
+     ],
+     "answer": [
+      "shuǐ",
+      "píng"
+     ],
+     "reveal": {
+      "hanzi": "水平",
+      "pinyin": "shuǐpíng"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q7030",
+     "type": "pinyin_dictation",
+     "audio": "说话",
+     "blocks": [
+      "shuō",
+      "bào",
+      "huà"
+     ],
+     "answer": [
+      "shuō",
+      "huà"
+     ],
+     "reveal": {
+      "hanzi": "说话",
+      "pinyin": "shuōhuà"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q7031",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "중국어 수준이 높네요.",
+       "en": "Your Chinese is very good."
+      }
+     },
+     "blocks": [
+      {
+       "t": "高",
+       "p": "gāo"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "很",
+       "p": "hěn"
+      },
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "水平",
+       "p": "shuǐpíng"
+      },
+      {
+       "t": "中文",
+       "p": "Zhōngwén"
+      }
+     ],
+     "answer": [
+      "你",
+      "的",
+      "中文",
+      "水平",
+      "很",
+      "高"
+     ],
+     "sentence": "zh-s50d1-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q7032",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "중국어 실력을 높이고 싶어요.",
+       "en": "I want to improve my Chinese."
+      }
+     },
+     "blocks": [
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "想",
+       "p": "xiǎng"
+      },
+      {
+       "t": "中文",
+       "p": "Zhōngwén"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "提高",
+       "p": "tígāo"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      }
+     ],
+     "answer": [
+      "我",
+      "想",
+      "提高",
+      "我",
+      "的",
+      "中文"
+     ],
+     "sentence": "zh-s50d1-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q7033",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "中文",
+       "p": "Zhōngwén"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "很",
+       "p": "hěn"
+      },
+      {
+       "t": "高",
+       "p": "gāo"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "중국어 수준이 높네요.",
+      "en": "Your Chinese is very good."
+     },
+     "options": [
+      {
+       "word": "zh-w50d1-3",
+       "hanzi": "普通话",
+       "pinyin": "pǔtōnghuà"
+      },
+      {
+       "word": "zh-w50d1-2",
+       "hanzi": "提高",
+       "pinyin": "tígāo"
+      },
+      {
+       "word": "zh-w50d1-4",
+       "hanzi": "说话",
+       "pinyin": "shuōhuà"
+      },
+      {
+       "word": "zh-w50d1-1",
+       "hanzi": "水平",
+       "pinyin": "shuǐpíng"
+      }
+     ],
+     "answer": 3,
+     "sentence": "zh-s50d1-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q7034",
+     "type": "listen_true_false",
+     "audio": "你的中文水平很高。",
+     "sentence": "zh-s50d1-1",
+     "statement": {
+      "ko": "중국어 수준이 높네요.",
+      "en": "Your Chinese is very good."
+     },
+     "answer": true,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s50d1-1",
+     "zh-s50d1-2",
+     "zh-s50d1-3",
+     "zh-s50d1-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w49d5-1",
+        "zh-w49d5-2",
+        "zh-w49d5-3",
+        "zh-w49d5-4"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w50d1-1",
+        "zh-w50d1-2",
+        "zh-w50d1-3",
+        "zh-w50d1-4"
+       ],
+       "quizzes": [
+        "zh-q7021",
+        "zh-q7022",
+        "zh-q7023",
+        "zh-q7024",
+        "zh-q7025",
+        "zh-q7026"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q7027",
+        "zh-q7028",
+        "zh-q7029",
+        "zh-q7030",
+        "zh-q7034"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q7031",
+        "zh-q7032"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q7033"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d50d1",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w49d5-1",
+        "zh-w49d5-2",
+        "zh-w49d5-3",
+        "zh-w49d5-4"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w50d1-1",
+        "zh-w50d1-2",
+        "zh-w50d1-3",
+        "zh-w50d1-4"
+       ],
+       "sentences": [
+        "zh-s50d1-1",
+        "zh-s50d1-2",
+        "zh-s50d1-3",
+        "zh-s50d1-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q7027",
+        "zh-q7028",
+        "zh-q7029",
+        "zh-q7030",
+        "zh-q7034"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q7031",
+        "zh-q7032"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q7033"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d50d1",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 50,
+   "day": 2,
+   "id": "zh-w50d2",
+   "theme": {
+    "ko": "사전 찾기",
+    "en": "Using a dictionary"
+   },
+   "newWords": [
+    "zh-w50d2-1",
+    "zh-w50d2-2",
+    "zh-w50d2-3",
+    "zh-w50d2-4"
+   ],
+   "sentences": [
+    "zh-s50d2-1",
+    "zh-s50d2-2",
+    "zh-s50d2-3",
+    "zh-s50d2-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q7041",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w50d2-1"
+     },
+     "audio": "词典",
+     "options": [
+      {
+       "meaning": {
+        "ko": "프로그램",
+        "en": "TV programme, show"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "표준 중국어",
+        "en": "Mandarin"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "사전",
+        "en": "dictionary"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "뜻",
+        "en": "meaning"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q7042",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w50d2-2"
+     },
+     "audio": "意思",
+     "options": [
+      {
+       "meaning": {
+        "ko": "사전",
+        "en": "dictionary"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "표준 중국어",
+        "en": "Mandarin"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "이상하다",
+        "en": "strange"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "뜻",
+        "en": "meaning"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q7043",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w50d2-3"
+     },
+     "audio": "字",
+     "options": [
+      {
+       "meaning": {
+        "ko": "아마, 가능하다",
+        "en": "maybe, possible"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "만약",
+        "en": "if"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "관심이 있다",
+        "en": "be interested"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "글자",
+        "en": "character"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q7044",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w50d2-4"
+     },
+     "audio": "语法",
+     "options": [
+      {
+       "meaning": {
+        "ko": "문법",
+        "en": "grammar"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "대략, 아마",
+        "en": "probably, about"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "~하기만 하면",
+        "en": "as long as"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "아마, 가능하다",
+        "en": "maybe, possible"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q7045",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "사전",
+       "en": "dictionary"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w50d3-4",
+       "hanzi": "新闻",
+       "pinyin": "xīnwén"
+      },
+      {
+       "word": "zh-w50d4-2",
+       "hanzi": "只要",
+       "pinyin": "zhǐyào"
+      },
+      {
+       "word": "zh-w50d2-1",
+       "hanzi": "词典",
+       "pinyin": "cídiǎn"
+      },
+      {
+       "word": "zh-w50d5-3",
+       "hanzi": "奇怪",
+       "pinyin": "qíguài"
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q7046",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "글자",
+       "en": "character"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w50d3-4",
+       "hanzi": "新闻",
+       "pinyin": "xīnwén"
+      },
+      {
+       "word": "zh-w50d4-2",
+       "hanzi": "只要",
+       "pinyin": "zhǐyào"
+      },
+      {
+       "word": "zh-w50d4-1",
+       "hanzi": "如果",
+       "pinyin": "rúguǒ"
+      },
+      {
+       "word": "zh-w50d2-3",
+       "hanzi": "字",
+       "pinyin": "zì"
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q7047",
+     "type": "pick_tone",
+     "audio": "意",
+     "show": {
+      "hanzi": "意"
+     },
+     "syllable": "yì",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 4,
+     "xp": 10
+    },
+    {
+     "id": "zh-q7048",
+     "type": "pick_tone",
+     "audio": "语",
+     "show": {
+      "hanzi": "语"
+     },
+     "syllable": "yǔ",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q7049",
+     "type": "pinyin_dictation",
+     "audio": "词典",
+     "blocks": [
+      "diǎn",
+      "zhǐ",
+      "cí"
+     ],
+     "answer": [
+      "cí",
+      "diǎn"
+     ],
+     "reveal": {
+      "hanzi": "词典",
+      "pinyin": "cídiǎn"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q7050",
+     "type": "pinyin_dictation",
+     "audio": "语法",
+     "blocks": [
+      "qí",
+      "yǔ",
+      "fǎ"
+     ],
+     "answer": [
+      "yǔ",
+      "fǎ"
+     ],
+     "reveal": {
+      "hanzi": "语法",
+      "pinyin": "yǔfǎ"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q7051",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "이 글자는 무슨 뜻이에요?",
+       "en": "What does this character mean?"
+      }
+     },
+     "blocks": [
+      {
+       "t": "是",
+       "p": "shì"
+      },
+      {
+       "t": "什么",
+       "p": "shénme"
+      },
+      {
+       "t": "字",
+       "p": "zì"
+      },
+      {
+       "t": "意思",
+       "p": "yìsi"
+      },
+      {
+       "t": "这个",
+       "p": "zhège"
+      }
+     ],
+     "answer": [
+      "这个",
+      "字",
+      "是",
+      "什么",
+      "意思"
+     ],
+     "sentence": "zh-s50d2-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q7052",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "사전 좀 찾아볼게요.",
+       "en": "Let me look it up in the dictionary."
+      }
+     },
+     "blocks": [
+      {
+       "t": "词典",
+       "p": "cídiǎn"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "查",
+       "p": "chá"
+      },
+      {
+       "t": "一下",
+       "p": "yíxià"
+      }
+     ],
+     "answer": [
+      "我",
+      "查",
+      "一下",
+      "词典"
+     ],
+     "sentence": "zh-s50d2-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q7053",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "这个",
+       "p": "zhège"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "是",
+       "p": "shì"
+      },
+      {
+       "t": "什么",
+       "p": "shénme"
+      },
+      {
+       "t": "意思",
+       "p": "yìsi"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "이 글자는 무슨 뜻이에요?",
+      "en": "What does this character mean?"
+     },
+     "options": [
+      {
+       "word": "zh-w50d2-1",
+       "hanzi": "词典",
+       "pinyin": "cídiǎn"
+      },
+      {
+       "word": "zh-w50d2-2",
+       "hanzi": "意思",
+       "pinyin": "yìsi"
+      },
+      {
+       "word": "zh-w50d2-4",
+       "hanzi": "语法",
+       "pinyin": "yǔfǎ"
+      },
+      {
+       "word": "zh-w50d2-3",
+       "hanzi": "字",
+       "pinyin": "zì"
+      }
+     ],
+     "answer": 3,
+     "sentence": "zh-s50d2-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q7054",
+     "type": "listen_true_false",
+     "audio": "我查一下词典。",
+     "sentence": "zh-s50d2-2",
+     "statement": {
+      "ko": "한자는 좀 어려워요.",
+      "en": "Chinese characters are a bit hard."
+     },
+     "answer": false,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s50d1-1",
+     "zh-s50d1-2",
+     "zh-s50d1-3",
+     "zh-s50d1-4",
+     "zh-s50d2-1",
+     "zh-s50d2-2",
+     "zh-s50d2-3",
+     "zh-s50d2-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w50d1-1",
+        "zh-w50d1-2",
+        "zh-w50d1-3",
+        "zh-w50d1-4"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w50d2-1",
+        "zh-w50d2-2",
+        "zh-w50d2-3",
+        "zh-w50d2-4"
+       ],
+       "quizzes": [
+        "zh-q7041",
+        "zh-q7042",
+        "zh-q7043",
+        "zh-q7044",
+        "zh-q7045",
+        "zh-q7046"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q7047",
+        "zh-q7048",
+        "zh-q7049",
+        "zh-q7050",
+        "zh-q7054"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q7051",
+        "zh-q7052"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q7053"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d50d2",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w50d1-1",
+        "zh-w50d1-2",
+        "zh-w50d1-3",
+        "zh-w50d1-4"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w50d2-1",
+        "zh-w50d2-2",
+        "zh-w50d2-3",
+        "zh-w50d2-4"
+       ],
+       "sentences": [
+        "zh-s50d2-1",
+        "zh-s50d2-2",
+        "zh-s50d2-3",
+        "zh-s50d2-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q7047",
+        "zh-q7048",
+        "zh-q7049",
+        "zh-q7050",
+        "zh-q7054"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q7051",
+        "zh-q7052"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q7053"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d50d2",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 50,
+   "day": 3,
+   "id": "zh-w50d3",
+   "theme": {
+    "ko": "읽기 연습",
+    "en": "Reading practice"
+   },
+   "newWords": [
+    "zh-w50d3-1",
+    "zh-w50d3-2",
+    "zh-w50d3-3",
+    "zh-w50d3-4"
+   ],
+   "sentences": [
+    "zh-s50d3-1",
+    "zh-s50d3-2",
+    "zh-s50d3-3",
+    "zh-s50d3-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q7061",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w50d3-1"
+     },
+     "audio": "故事",
+     "options": [
+      {
+       "meaning": {
+        "ko": "~하기만 하면",
+        "en": "as long as"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "이야기",
+        "en": "story"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "문법",
+        "en": "grammar"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "만약",
+        "en": "if"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q7062",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w50d3-2"
+     },
+     "audio": "报纸",
+     "options": [
+      {
+       "meaning": {
+        "ko": "뉴스",
+        "en": "news"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "글자",
+        "en": "character"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "이상하다",
+        "en": "strange"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "신문",
+        "en": "newspaper"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q7063",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w50d3-3"
+     },
+     "audio": "杂志",
+     "options": [
+      {
+       "meaning": {
+        "ko": "잡지",
+        "en": "magazine"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "글",
+        "en": "article, essay"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "관심이 있다",
+        "en": "be interested"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "표준 중국어",
+        "en": "Mandarin"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q7064",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w50d3-4"
+     },
+     "audio": "新闻",
+     "options": [
+      {
+       "meaning": {
+        "ko": "잡지",
+        "en": "magazine"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "문법",
+        "en": "grammar"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "뉴스",
+        "en": "news"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "신문",
+        "en": "newspaper"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q7065",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "이야기",
+       "en": "story"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w50d3-4",
+       "hanzi": "新闻",
+       "pinyin": "xīnwén"
+      },
+      {
+       "word": "zh-w50d5-1",
+       "hanzi": "感兴趣",
+       "pinyin": "gǎnxìngqù"
+      },
+      {
+       "word": "zh-w50d2-1",
+       "hanzi": "词典",
+       "pinyin": "cídiǎn"
+      },
+      {
+       "word": "zh-w50d3-1",
+       "hanzi": "故事",
+       "pinyin": "gùshi"
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q7066",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "잡지",
+       "en": "magazine"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w50d2-1",
+       "hanzi": "词典",
+       "pinyin": "cídiǎn"
+      },
+      {
+       "word": "zh-w50d4-1",
+       "hanzi": "如果",
+       "pinyin": "rúguǒ"
+      },
+      {
+       "word": "zh-w50d3-3",
+       "hanzi": "杂志",
+       "pinyin": "zázhì"
+      },
+      {
+       "word": "zh-w50d5-3",
+       "hanzi": "奇怪",
+       "pinyin": "qíguài"
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q7067",
+     "type": "pick_tone",
+     "audio": "报",
+     "show": {
+      "hanzi": "报"
+     },
+     "syllable": "bào",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 4,
+     "xp": 10
+    },
+    {
+     "id": "zh-q7068",
+     "type": "pick_tone",
+     "audio": "新",
+     "show": {
+      "hanzi": "新"
+     },
+     "syllable": "xīn",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q7069",
+     "type": "pinyin_dictation",
+     "audio": "故事",
+     "blocks": [
+      "xīn",
+      "shi",
+      "gù"
+     ],
+     "answer": [
+      "gù",
+      "shi"
+     ],
+     "reveal": {
+      "hanzi": "故事",
+      "pinyin": "gùshi"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q7070",
+     "type": "pinyin_dictation",
+     "audio": "新闻",
+     "blocks": [
+      "xīn",
+      "wén",
+      "zì"
+     ],
+     "answer": [
+      "xīn",
+      "wén"
+     ],
+     "reveal": {
+      "hanzi": "新闻",
+      "pinyin": "xīnwén"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q7071",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "매일 중국어 이야기를 하나 읽어요.",
+       "en": "I read a Chinese story every day."
+      }
+     },
+     "blocks": [
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "中文",
+       "p": "Zhōngwén"
+      },
+      {
+       "t": "故事",
+       "p": "gùshi"
+      },
+      {
+       "t": "一个",
+       "p": "yíge"
+      },
+      {
+       "t": "每天",
+       "p": "měitiān"
+      },
+      {
+       "t": "读",
+       "p": "dú"
+      }
+     ],
+     "answer": [
+      "我",
+      "每天",
+      "读",
+      "一个",
+      "中文",
+      "故事"
+     ],
+     "sentence": "zh-s50d3-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q7072",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "할아버지는 신문 보는 걸 좋아하세요.",
+       "en": "Grandpa likes reading the newspaper."
+      }
+     },
+     "blocks": [
+      {
+       "t": "喜欢",
+       "p": "xǐhuan"
+      },
+      {
+       "t": "报纸",
+       "p": "bàozhǐ"
+      },
+      {
+       "t": "看",
+       "p": "kàn"
+      },
+      {
+       "t": "爷爷",
+       "p": "yéye"
+      }
+     ],
+     "answer": [
+      "爷爷",
+      "喜欢",
+      "看",
+      "报纸"
+     ],
+     "sentence": "zh-s50d3-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q7073",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "每天",
+       "p": "měitiān"
+      },
+      {
+       "t": "读",
+       "p": "dú"
+      },
+      {
+       "t": "一个",
+       "p": "yíge"
+      },
+      {
+       "t": "中文",
+       "p": "Zhōngwén"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "매일 중국어 이야기를 하나 읽어요.",
+      "en": "I read a Chinese story every day."
+     },
+     "options": [
+      {
+       "word": "zh-w50d3-4",
+       "hanzi": "新闻",
+       "pinyin": "xīnwén"
+      },
+      {
+       "word": "zh-w50d3-3",
+       "hanzi": "杂志",
+       "pinyin": "zázhì"
+      },
+      {
+       "word": "zh-w50d3-1",
+       "hanzi": "故事",
+       "pinyin": "gùshi"
+      },
+      {
+       "word": "zh-w50d3-2",
+       "hanzi": "报纸",
+       "pinyin": "bàozhǐ"
+      }
+     ],
+     "answer": 2,
+     "sentence": "zh-s50d3-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q7074",
+     "type": "listen_true_false",
+     "audio": "这本杂志很有意思。",
+     "sentence": "zh-s50d3-3",
+     "statement": {
+      "ko": "이 잡지는 아주 재미있어요.",
+      "en": "This magazine is really interesting."
+     },
+     "answer": true,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s50d1-1",
+     "zh-s50d1-2",
+     "zh-s50d1-3",
+     "zh-s50d1-4",
+     "zh-s50d2-1",
+     "zh-s50d2-2",
+     "zh-s50d2-3",
+     "zh-s50d2-4",
+     "zh-s50d3-1",
+     "zh-s50d3-2",
+     "zh-s50d3-3",
+     "zh-s50d3-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w50d1-1",
+        "zh-w50d1-2",
+        "zh-w50d2-1",
+        "zh-w50d2-2"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w50d3-1",
+        "zh-w50d3-2",
+        "zh-w50d3-3",
+        "zh-w50d3-4"
+       ],
+       "quizzes": [
+        "zh-q7061",
+        "zh-q7062",
+        "zh-q7063",
+        "zh-q7064",
+        "zh-q7065",
+        "zh-q7066"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q7067",
+        "zh-q7068",
+        "zh-q7069",
+        "zh-q7070",
+        "zh-q7074"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q7071",
+        "zh-q7072"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q7073"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d50d3",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w50d1-1",
+        "zh-w50d1-2",
+        "zh-w50d2-1",
+        "zh-w50d2-2"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w50d3-1",
+        "zh-w50d3-2",
+        "zh-w50d3-3",
+        "zh-w50d3-4"
+       ],
+       "sentences": [
+        "zh-s50d3-1",
+        "zh-s50d3-2",
+        "zh-s50d3-3",
+        "zh-s50d3-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q7067",
+        "zh-q7068",
+        "zh-q7069",
+        "zh-q7070",
+        "zh-q7074"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q7071",
+        "zh-q7072"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q7073"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d50d3",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 50,
+   "day": 4,
+   "id": "zh-w50d4",
+   "theme": {
+    "ko": "만약에",
+    "en": "If and as long as"
+   },
+   "newWords": [
+    "zh-w50d4-1",
+    "zh-w50d4-2",
+    "zh-w50d4-3",
+    "zh-w50d4-4"
+   ],
+   "sentences": [
+    "zh-s50d4-1",
+    "zh-s50d4-2",
+    "zh-s50d4-3",
+    "zh-s50d4-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q7081",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w50d4-1"
+     },
+     "audio": "如果",
+     "options": [
+      {
+       "meaning": {
+        "ko": "만약",
+        "en": "if"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "신문",
+        "en": "newspaper"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "높이다, 향상시키다",
+        "en": "improve, raise"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "말하다",
+        "en": "speak, talk"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q7082",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w50d4-2"
+     },
+     "audio": "只要",
+     "options": [
+      {
+       "meaning": {
+        "ko": "이야기",
+        "en": "story"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "~하기만 하면",
+        "en": "as long as"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "뜻",
+        "en": "meaning"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "프로그램",
+        "en": "TV programme, show"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q7083",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w50d4-3"
+     },
+     "audio": "可能",
+     "options": [
+      {
+       "meaning": {
+        "ko": "문법",
+        "en": "grammar"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "이상하다",
+        "en": "strange"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "아마, 가능하다",
+        "en": "maybe, possible"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "잡지",
+        "en": "magazine"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q7084",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w50d4-4"
+     },
+     "audio": "大概",
+     "options": [
+      {
+       "meaning": {
+        "ko": "문법",
+        "en": "grammar"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "대략, 아마",
+        "en": "probably, about"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "글자",
+        "en": "character"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "뜻",
+        "en": "meaning"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q7085",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "만약",
+       "en": "if"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w50d4-2",
+       "hanzi": "只要",
+       "pinyin": "zhǐyào"
+      },
+      {
+       "word": "zh-w50d4-1",
+       "hanzi": "如果",
+       "pinyin": "rúguǒ"
+      },
+      {
+       "word": "zh-w50d5-1",
+       "hanzi": "感兴趣",
+       "pinyin": "gǎnxìngqù"
+      },
+      {
+       "word": "zh-w50d4-4",
+       "hanzi": "大概",
+       "pinyin": "dàgài"
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q7086",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "아마, 가능하다",
+       "en": "maybe, possible"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w50d4-3",
+       "hanzi": "可能",
+       "pinyin": "kěnéng"
+      },
+      {
+       "word": "zh-w50d4-2",
+       "hanzi": "只要",
+       "pinyin": "zhǐyào"
+      },
+      {
+       "word": "zh-w50d5-2",
+       "hanzi": "节目",
+       "pinyin": "jiémù"
+      },
+      {
+       "word": "zh-w50d1-4",
+       "hanzi": "说话",
+       "pinyin": "shuōhuà"
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q7087",
+     "type": "pick_tone",
+     "audio": "只",
+     "show": {
+      "hanzi": "只"
+     },
+     "syllable": "zhǐ",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q7088",
+     "type": "pick_tone",
+     "audio": "大",
+     "show": {
+      "hanzi": "大"
+     },
+     "syllable": "dà",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 4,
+     "xp": 10
+    },
+    {
+     "id": "zh-q7089",
+     "type": "pinyin_dictation",
+     "audio": "如果",
+     "blocks": [
+      "rú",
+      "tí",
+      "guǒ"
+     ],
+     "answer": [
+      "rú",
+      "guǒ"
+     ],
+     "reveal": {
+      "hanzi": "如果",
+      "pinyin": "rúguǒ"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q7090",
+     "type": "pinyin_dictation",
+     "audio": "大概",
+     "blocks": [
+      "qí",
+      "gài",
+      "dà"
+     ],
+     "answer": [
+      "dà",
+      "gài"
+     ],
+     "reveal": {
+      "hanzi": "大概",
+      "pinyin": "dàgài"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q7091",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "모르면 저한테 물어보세요.",
+       "en": "If you don't understand, just ask me."
+      }
+     },
+     "blocks": [
+      {
+       "t": "问",
+       "p": "wèn"
+      },
+      {
+       "t": "如果",
+       "p": "rúguǒ"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "不",
+       "p": "bù"
+      },
+      {
+       "t": "懂",
+       "p": "dǒng"
+      },
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "就",
+       "p": "jiù"
+      }
+     ],
+     "answer": [
+      "如果",
+      "你",
+      "不",
+      "懂",
+      "就",
+      "问",
+      "我"
+     ],
+     "sentence": "zh-s50d4-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q7092",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "매일 연습하기만 하면 늘 수 있어요.",
+       "en": "As long as you practise daily, you'll improve."
+      }
+     },
+     "blocks": [
+      {
+       "t": "只要",
+       "p": "zhǐyào"
+      },
+      {
+       "t": "就",
+       "p": "jiù"
+      },
+      {
+       "t": "能",
+       "p": "néng"
+      },
+      {
+       "t": "练习",
+       "p": "liànxí"
+      },
+      {
+       "t": "提高",
+       "p": "tígāo"
+      },
+      {
+       "t": "每天",
+       "p": "měitiān"
+      }
+     ],
+     "answer": [
+      "只要",
+      "每天",
+      "练习",
+      "就",
+      "能",
+      "提高"
+     ],
+     "sentence": "zh-s50d4-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q7093",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "不",
+       "p": "bù"
+      },
+      {
+       "t": "懂",
+       "p": "dǒng"
+      },
+      {
+       "t": "，",
+       "p": ""
+      },
+      {
+       "t": "就",
+       "p": "jiù"
+      },
+      {
+       "t": "问",
+       "p": "wèn"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "모르면 저한테 물어보세요.",
+      "en": "If you don't understand, just ask me."
+     },
+     "options": [
+      {
+       "word": "zh-w50d4-4",
+       "hanzi": "大概",
+       "pinyin": "dàgài"
+      },
+      {
+       "word": "zh-w50d4-2",
+       "hanzi": "只要",
+       "pinyin": "zhǐyào"
+      },
+      {
+       "word": "zh-w50d4-3",
+       "hanzi": "可能",
+       "pinyin": "kěnéng"
+      },
+      {
+       "word": "zh-w50d4-1",
+       "hanzi": "如果",
+       "pinyin": "rúguǒ"
+      }
+     ],
+     "answer": 3,
+     "sentence": "zh-s50d4-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q7094",
+     "type": "listen_true_false",
+     "audio": "如果你不懂，就问我。",
+     "sentence": "zh-s50d4-1",
+     "statement": {
+      "ko": "대략 1년 배웠어요.",
+      "en": "I've studied for about a year."
+     },
+     "answer": false,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s50d2-1",
+     "zh-s50d2-2",
+     "zh-s50d2-3",
+     "zh-s50d2-4",
+     "zh-s50d3-1",
+     "zh-s50d3-2",
+     "zh-s50d3-3",
+     "zh-s50d3-4",
+     "zh-s50d4-1",
+     "zh-s50d4-2",
+     "zh-s50d4-3",
+     "zh-s50d4-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w50d2-1",
+        "zh-w50d2-2",
+        "zh-w50d3-1",
+        "zh-w50d3-2"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w50d4-1",
+        "zh-w50d4-2",
+        "zh-w50d4-3",
+        "zh-w50d4-4"
+       ],
+       "quizzes": [
+        "zh-q7081",
+        "zh-q7082",
+        "zh-q7083",
+        "zh-q7084",
+        "zh-q7085",
+        "zh-q7086"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q7087",
+        "zh-q7088",
+        "zh-q7089",
+        "zh-q7090",
+        "zh-q7094"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q7091",
+        "zh-q7092"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q7093"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d50d4",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w50d2-1",
+        "zh-w50d2-2",
+        "zh-w50d3-1",
+        "zh-w50d3-2"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w50d4-1",
+        "zh-w50d4-2",
+        "zh-w50d4-3",
+        "zh-w50d4-4"
+       ],
+       "sentences": [
+        "zh-s50d4-1",
+        "zh-s50d4-2",
+        "zh-s50d4-3",
+        "zh-s50d4-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q7087",
+        "zh-q7088",
+        "zh-q7089",
+        "zh-q7090",
+        "zh-q7094"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q7091",
+        "zh-q7092"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q7093"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d50d4",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 50,
+   "day": 5,
+   "id": "zh-w50d5",
+   "theme": {
+    "ko": "관심 있는 것",
+    "en": "What interests me"
+   },
+   "newWords": [
+    "zh-w50d5-1",
+    "zh-w50d5-2",
+    "zh-w50d5-3",
+    "zh-w50d5-4"
+   ],
+   "sentences": [
+    "zh-s50d5-1",
+    "zh-s50d5-2",
+    "zh-s50d5-3",
+    "zh-s50d5-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q7101",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w50d5-1"
+     },
+     "audio": "感兴趣",
+     "options": [
+      {
+       "meaning": {
+        "ko": "프로그램",
+        "en": "TV programme, show"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "글자",
+        "en": "character"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "관심이 있다",
+        "en": "be interested"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "수준",
+        "en": "level"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q7102",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w50d5-2"
+     },
+     "audio": "节目",
+     "options": [
+      {
+       "meaning": {
+        "ko": "글자",
+        "en": "character"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "표준 중국어",
+        "en": "Mandarin"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "대략, 아마",
+        "en": "probably, about"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "프로그램",
+        "en": "TV programme, show"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q7103",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w50d5-3"
+     },
+     "audio": "奇怪",
+     "options": [
+      {
+       "meaning": {
+        "ko": "신문",
+        "en": "newspaper"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "아마, 가능하다",
+        "en": "maybe, possible"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "이상하다",
+        "en": "strange"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "글",
+        "en": "article, essay"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q7104",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w50d5-4"
+     },
+     "audio": "文章",
+     "options": [
+      {
+       "meaning": {
+        "ko": "높이다, 향상시키다",
+        "en": "improve, raise"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "글",
+        "en": "article, essay"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "표준 중국어",
+        "en": "Mandarin"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "수준",
+        "en": "level"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q7105",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "관심이 있다",
+       "en": "be interested"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w50d5-1",
+       "hanzi": "感兴趣",
+       "pinyin": "gǎnxìngqù"
+      },
+      {
+       "word": "zh-w50d1-3",
+       "hanzi": "普通话",
+       "pinyin": "pǔtōnghuà"
+      },
+      {
+       "word": "zh-w50d2-2",
+       "hanzi": "意思",
+       "pinyin": "yìsi"
+      },
+      {
+       "word": "zh-w50d5-4",
+       "hanzi": "文章",
+       "pinyin": "wénzhāng"
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q7106",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "이상하다",
+       "en": "strange"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w50d2-2",
+       "hanzi": "意思",
+       "pinyin": "yìsi"
+      },
+      {
+       "word": "zh-w50d3-1",
+       "hanzi": "故事",
+       "pinyin": "gùshi"
+      },
+      {
+       "word": "zh-w50d3-3",
+       "hanzi": "杂志",
+       "pinyin": "zázhì"
+      },
+      {
+       "word": "zh-w50d5-3",
+       "hanzi": "奇怪",
+       "pinyin": "qíguài"
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q7107",
+     "type": "pick_tone",
+     "audio": "节",
+     "show": {
+      "hanzi": "节"
+     },
+     "syllable": "jié",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q7108",
+     "type": "pick_tone",
+     "audio": "文",
+     "show": {
+      "hanzi": "文"
+     },
+     "syllable": "wén",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q7109",
+     "type": "pinyin_dictation",
+     "audio": "感兴趣",
+     "blocks": [
+      "qù",
+      "wén",
+      "gǎn",
+      "xìng"
+     ],
+     "answer": [
+      "gǎn",
+      "xìng",
+      "qù"
+     ],
+     "reveal": {
+      "hanzi": "感兴趣",
+      "pinyin": "gǎnxìngqù"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q7110",
+     "type": "pinyin_dictation",
+     "audio": "文章",
+     "blocks": [
+      "zhāng",
+      "wén",
+      "dà"
+     ],
+     "answer": [
+      "wén",
+      "zhāng"
+     ],
+     "reveal": {
+      "hanzi": "文章",
+      "pinyin": "wénzhāng"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q7111",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "저는 중국 문화에 관심이 많아요.",
+       "en": "I'm very interested in Chinese culture."
+      }
+     },
+     "blocks": [
+      {
+       "t": "感兴趣",
+       "p": "gǎnxìngqù"
+      },
+      {
+       "t": "文化",
+       "p": "wénhuà"
+      },
+      {
+       "t": "对",
+       "p": "duì"
+      },
+      {
+       "t": "中国",
+       "p": "Zhōngguó"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "很",
+       "p": "hěn"
+      }
+     ],
+     "answer": [
+      "我",
+      "对",
+      "中国",
+      "文化",
+      "很",
+      "感兴趣"
+     ],
+     "sentence": "zh-s50d5-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q7112",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "이 프로그램 정말 재미있어요.",
+       "en": "This show is really good."
+      }
+     },
+     "blocks": [
+      {
+       "t": "很",
+       "p": "hěn"
+      },
+      {
+       "t": "这个",
+       "p": "zhège"
+      },
+      {
+       "t": "好看",
+       "p": "hǎokàn"
+      },
+      {
+       "t": "节目",
+       "p": "jiémù"
+      }
+     ],
+     "answer": [
+      "这个",
+      "节目",
+      "很",
+      "好看"
+     ],
+     "sentence": "zh-s50d5-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q7113",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "对",
+       "p": "duì"
+      },
+      {
+       "t": "中国",
+       "p": "Zhōngguó"
+      },
+      {
+       "t": "文化",
+       "p": "wénhuà"
+      },
+      {
+       "t": "很",
+       "p": "hěn"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "저는 중국 문화에 관심이 많아요.",
+      "en": "I'm very interested in Chinese culture."
+     },
+     "options": [
+      {
+       "word": "zh-w50d5-3",
+       "hanzi": "奇怪",
+       "pinyin": "qíguài"
+      },
+      {
+       "word": "zh-w50d5-1",
+       "hanzi": "感兴趣",
+       "pinyin": "gǎnxìngqù"
+      },
+      {
+       "word": "zh-w50d5-2",
+       "hanzi": "节目",
+       "pinyin": "jiémù"
+      },
+      {
+       "word": "zh-w50d5-4",
+       "hanzi": "文章",
+       "pinyin": "wénzhāng"
+      }
+     ],
+     "answer": 1,
+     "sentence": "zh-s50d5-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q7114",
+     "type": "listen_true_false",
+     "audio": "这个节目很好看。",
+     "sentence": "zh-s50d5-2",
+     "statement": {
+      "ko": "이 프로그램 정말 재미있어요.",
+      "en": "This show is really good."
+     },
+     "answer": true,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s50d3-1",
+     "zh-s50d3-2",
+     "zh-s50d3-3",
+     "zh-s50d3-4",
+     "zh-s50d4-1",
+     "zh-s50d4-2",
+     "zh-s50d4-3",
+     "zh-s50d4-4",
+     "zh-s50d5-1",
+     "zh-s50d5-2",
+     "zh-s50d5-3",
+     "zh-s50d5-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w50d3-1",
+        "zh-w50d3-2",
+        "zh-w50d4-1",
+        "zh-w50d4-2"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w50d5-1",
+        "zh-w50d5-2",
+        "zh-w50d5-3",
+        "zh-w50d5-4"
+       ],
+       "quizzes": [
+        "zh-q7101",
+        "zh-q7102",
+        "zh-q7103",
+        "zh-q7104",
+        "zh-q7105",
+        "zh-q7106"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q7107",
+        "zh-q7108",
+        "zh-q7109",
+        "zh-q7110",
+        "zh-q7114"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q7111",
+        "zh-q7112"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q7113"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d50d5",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w50d3-1",
+        "zh-w50d3-2",
+        "zh-w50d4-1",
+        "zh-w50d4-2"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w50d5-1",
+        "zh-w50d5-2",
+        "zh-w50d5-3",
+        "zh-w50d5-4"
+       ],
+       "sentences": [
+        "zh-s50d5-1",
+        "zh-s50d5-2",
+        "zh-s50d5-3",
+        "zh-s50d5-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q7107",
+        "zh-q7108",
+        "zh-q7109",
+        "zh-q7110",
+        "zh-q7114"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q7111",
+        "zh-q7112"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q7113"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d50d5",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 50,
+   "day": 6,
+   "id": "zh-w50d6",
+   "theme": {
+    "ko": "모의고사와 공부 상담",
+    "en": "Mock test and a study chat"
+   },
+   "newWords": [],
+   "sentences": [],
+   "quizzes": [
+    {
+     "id": "zh-q7121",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w50d2-2"
+     },
+     "audio": "意思",
+     "options": [
+      {
+       "meaning": {
+        "ko": "글자",
+        "en": "character"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "관심이 있다",
+        "en": "be interested"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "뜻",
+        "en": "meaning"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "문법",
+        "en": "grammar"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q7122",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w50d1-1"
+     },
+     "audio": "水平",
+     "options": [
+      {
+       "meaning": {
+        "ko": "수준",
+        "en": "level"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "뜻",
+        "en": "meaning"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "글",
+        "en": "article, essay"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "이상하다",
+        "en": "strange"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q7123",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "신문",
+       "en": "newspaper"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w50d4-3",
+       "hanzi": "可能",
+       "pinyin": "kěnéng"
+      },
+      {
+       "word": "zh-w50d2-2",
+       "hanzi": "意思",
+       "pinyin": "yìsi"
+      },
+      {
+       "word": "zh-w50d3-2",
+       "hanzi": "报纸",
+       "pinyin": "bàozhǐ"
+      },
+      {
+       "word": "zh-w50d4-1",
+       "hanzi": "如果",
+       "pinyin": "rúguǒ"
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q7124",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "말하다",
+       "en": "speak, talk"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w50d1-2",
+       "hanzi": "提高",
+       "pinyin": "tígāo"
+      },
+      {
+       "word": "zh-w50d1-4",
+       "hanzi": "说话",
+       "pinyin": "shuōhuà"
+      },
+      {
+       "word": "zh-w50d3-4",
+       "hanzi": "新闻",
+       "pinyin": "xīnwén"
+      },
+      {
+       "word": "zh-w50d2-1",
+       "hanzi": "词典",
+       "pinyin": "cídiǎn"
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q7125",
+     "type": "listen_true_false",
+     "audio": "他的普通话说得很好。",
+     "sentence": "zh-s50d1-3",
+     "statement": {
+      "ko": "그는 표준 중국어를 잘해요.",
+      "en": "He speaks Mandarin really well."
+     },
+     "answer": true,
+     "xp": 10
+    },
+    {
+     "id": "zh-q7126",
+     "type": "listen_true_false",
+     "audio": "这个字很奇怪。",
+     "sentence": "zh-s50d5-3",
+     "statement": {
+      "ko": "이 글자는 무슨 뜻이에요?",
+      "en": "What does this character mean?"
+     },
+     "answer": false,
+     "xp": 10
+    },
+    {
+     "id": "zh-q7127",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "这个",
+       "p": "zhège"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "很",
+       "p": "hěn"
+      },
+      {
+       "t": "奇怪",
+       "p": "qíguài"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "이 글자 이상하네요.",
+      "en": "This character is strange."
+     },
+     "options": [
+      {
+       "word": "zh-w50d1-3",
+       "hanzi": "普通话",
+       "pinyin": "pǔtōnghuà"
+      },
+      {
+       "word": "zh-w50d5-2",
+       "hanzi": "节目",
+       "pinyin": "jiémù"
+      },
+      {
+       "word": "zh-w50d3-1",
+       "hanzi": "故事",
+       "pinyin": "gùshi"
+      },
+      {
+       "word": "zh-w50d2-3",
+       "hanzi": "字",
+       "pinyin": "zì"
+      }
+     ],
+     "answer": 3,
+     "sentence": "zh-s50d5-3",
+     "xp": 15
+    },
+    {
+     "id": "zh-q7128",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "爷爷",
+       "p": "yéye"
+      },
+      {
+       "t": "喜欢",
+       "p": "xǐhuan"
+      },
+      {
+       "t": "看",
+       "p": "kàn"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "할아버지는 신문 보는 걸 좋아하세요.",
+      "en": "Grandpa likes reading the newspaper."
+     },
+     "options": [
+      {
+       "word": "zh-w50d4-1",
+       "hanzi": "如果",
+       "pinyin": "rúguǒ"
+      },
+      {
+       "word": "zh-w50d3-2",
+       "hanzi": "报纸",
+       "pinyin": "bàozhǐ"
+      },
+      {
+       "word": "zh-w50d1-2",
+       "hanzi": "提高",
+       "pinyin": "tígāo"
+      },
+      {
+       "word": "zh-w50d1-3",
+       "hanzi": "普通话",
+       "pinyin": "pǔtōnghuà"
+      }
+     ],
+     "answer": 1,
+     "sentence": "zh-s50d3-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q7129",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "이 글자 이상하네요.",
+       "en": "This character is strange."
+      }
+     },
+     "blocks": [
+      {
+       "t": "很",
+       "p": "hěn"
+      },
+      {
+       "t": "奇怪",
+       "p": "qíguài"
+      },
+      {
+       "t": "这个",
+       "p": "zhège"
+      },
+      {
+       "t": "字",
+       "p": "zì"
+      }
+     ],
+     "answer": [
+      "这个",
+      "字",
+      "很",
+      "奇怪"
+     ],
+     "sentence": "zh-s50d5-3",
+     "xp": 15
+    },
+    {
+     "id": "zh-q7130",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w50d2-4"
+     },
+     "audio": "语法",
+     "options": [
+      {
+       "meaning": {
+        "ko": "이상하다",
+        "en": "strange"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "표준 중국어",
+        "en": "Mandarin"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "신문",
+        "en": "newspaper"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "문법",
+        "en": "grammar"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s50d3-1",
+     "zh-s50d3-2",
+     "zh-s50d3-3",
+     "zh-s50d3-4",
+     "zh-s50d4-1",
+     "zh-s50d4-2",
+     "zh-s50d4-3",
+     "zh-s50d4-4",
+     "zh-s50d5-1",
+     "zh-s50d5-2",
+     "zh-s50d5-3",
+     "zh-s50d5-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "mini_mock",
+       "minutes": 60,
+       "quizzes": [
+        "zh-q7121",
+        "zh-q7122",
+        "zh-q7123",
+        "zh-q7124",
+        "zh-q7125",
+        "zh-q7126",
+        "zh-q7127",
+        "zh-q7128",
+        "zh-q7129",
+        "zh-q7130"
+       ]
+      },
+      {
+       "block": "mistake_review",
+       "minutes": 30,
+       "srsWords": [
+        "zh-w50d1-1",
+        "zh-w50d2-2",
+        "zh-w50d3-3",
+        "zh-w50d4-1",
+        "zh-w50d5-4",
+        "zh-w50d5-2"
+       ]
+      },
+      {
+       "block": "weak_words",
+       "minutes": 20,
+       "srsWords": [
+        "zh-w50d2-4",
+        "zh-w50d3-4",
+        "zh-w50d5-2",
+        "zh-w50d5-3"
+       ]
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "story_mission",
+       "minutes": 60,
+       "mission": "zh-m50",
+       "quizzes": []
+      },
+      {
+       "block": "review",
+       "minutes": 50,
+       "srsWords": [
+        "zh-w50d1-1",
+        "zh-w50d2-2",
+        "zh-w50d3-3",
+        "zh-w50d4-1",
+        "zh-w50d5-4",
+        "zh-w50d5-2"
+       ]
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

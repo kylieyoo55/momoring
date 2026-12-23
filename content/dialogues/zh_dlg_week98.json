@@ -1,0 +1,47 @@
+[
+ { "title": { "ko": "이번 주 일정 짰어?", "en": "Did you plan the week?" }, "steps": [
+  { "sp": "同事", "tok": "这个/zhège 星期/xīngqī 的/de 日程/rìchéng 你/nǐ 安排/ānpái 好/hǎo 了/le 吗/ma ？/", "ko": "이번 주 일정 짰어요?", "en": "Have you sorted this week's schedule?" },
+  { "choose": [
+    { "tok": "安排/ānpái 好/hǎo 了/le ， 周三/zhōusān 我/wǒ 有空/yǒukòng 。/", "ko": "짰어요, 수요일에는 시간 돼요.", "en": "Yes — I'm free on Wednesday.", "ok": true },
+    { "tok": "我/wǒ 喜欢/xǐhuan 看/kàn 恐怖/kǒngbù 电影/diànyǐng 。/", "ko": "저는 공포 영화를 좋아해요.", "en": "I like horror films.", "ok": false } ] },
+  { "sp": "同事", "tok": "那/nà 周三/zhōusān 下午/xiàwǔ 开会/kāihuì ， 你/nǐ 准时/zhǔnshí 来/lái 。/", "ko": "그럼 수요일 오후 회의에 정시에 오세요.", "en": "Then come to the afternoon meeting on Wednesday — on time." },
+  { "choose": [
+    { "tok": "好/hǎo 的/de ， 我/wǒ 一定/yídìng 准时/zhǔnshí 到/dào 。/", "ko": "네, 꼭 정시에 도착할게요.", "en": "OK, I'll definitely be there on time.", "ok": true },
+    { "tok": "饮料/yǐnliào 洒/sǎ 了/le 。/", "ko": "음료가 쏟아졌어요.", "en": "The drink spilled.", "ok": false } ] } ] },
+ { "title": { "ko": "회의 미룰게요", "en": "Pushing the meeting back" }, "steps": [
+  { "sp": "同事", "tok": "明天/míngtiān 的/de 会议/huìyì 推迟/tuīchí 到/dào 下午/xiàwǔ … 不/bù ， 直接/zhíjiē 说/shuō ：/", "ko": "내일 회의 오후로 미룰까요... 아니, 그냥 말할게요:", "en": "Shall we push tomorrow's meeting to the afternoon... no, let me just say it:" },
+  { "choose": [
+    { "tok": "会议/huìyì 推迟/tuīchí 到/dào 下午/xiàwǔ 三/sān 点/diǎn 。 可以/kěyǐ 吗/ma ？/", "ko": "회의를 오후 3시로 미룹시다. 괜찮으세요?", "en": "Let's push the meeting to 3 p.m. Is that OK?", "ok": true },
+    { "tok": "这/zhè 是/shì 我/wǒ 的/de 护照/hùzhào 。/", "ko": "이건 제 여권이에요.", "en": "This is my passport.", "ok": false } ] },
+  { "sp": "同事", "tok": "我/wǒ 没/méi 问题/wèntí ， 客户/kèhù 也/yě 同意/tóngyì 了/le 。/", "ko": "저는 괜찮아요, 고객도 동의했어요.", "en": "No problem — the client has agreed too." },
+  { "choose": [
+    { "tok": "太/tài 好/hǎo 了/le ， 谢谢/xièxie 你/nǐ ！/", "ko": "잘됐네요, 감사합니다!", "en": "Great, thank you!", "ok": true },
+    { "tok": "我/wǒ 不/bù 喜欢/xǐhuan 猫/māo 。/", "ko": "저는 고양이를 싫어해요.", "en": "I don't like cats.", "ok": false } ] } ] },
+ { "title": { "ko": "그 의견엔 반대예요", "en": "I disagree with that" }, "steps": [
+  { "sp": "经理", "tok": "你/nǐ 们/men 对/duì 这/zhè 个/ge 方案/fāng'àn 有/yǒu 什么/shénme 意见/yìjiàn ？/", "ko": "이 방안에 대해 어떤 의견이 있어요?", "en": "What do you all think of this plan?" },
+  { "choose": [
+    { "tok": "我/wǒ 同意/tóngyì 大家/dàjiā 的/de 想法/xiǎngfǎ ， 但是/dànshì 时间/shíjiān 有点儿/yǒudiǎnr 紧/jǐn 。/", "ko": "다들 생각에 동의하지만 시간이 좀 빠듯해요.", "en": "I agree with everyone, but the timing is tight.", "ok": true },
+    { "tok": "猫/māo 很/hěn 可爱/kě'ài 。/", "ko": "고양이는 귀여워요.", "en": "Cats are cute.", "ok": false } ] },
+  { "sp": "经理", "tok": "那/nà 你/nǐ 觉得/juéde 应该/yīnggāi 怎么/zěnme 做/zuò ？/", "ko": "그럼 어떻게 하는 게 좋을 것 같아요?", "en": "So what do you think we should do?" },
+  { "choose": [
+    { "tok": "我/wǒ 反对/fǎnduì 提前/tíqián 交/jiāo ， 我们/wǒmen 再/zài 讨论/tǎolùn 一下/yíxià 。/", "ko": "앞당겨 제출하는 건 반대예요, 다시 얘기해 봐요.", "en": "I oppose moving the deadline earlier — let's discuss again.", "ok": true },
+    { "tok": "我/wǒ 去/qù 过/guo 西安/Xī'ān 。/", "ko": "저는 시안에 가 봤어요.", "en": "I've been to Xi'an.", "ok": false } ] } ] },
+ { "title": { "ko": "보고서 결재 부탁해요", "en": "Please approve the report" }, "steps": [
+  { "sp": "经理", "tok": "这个/zhège 报告/bàogào 写/xiě 完/wán 了/le 吗/ma ？/", "ko": "이 보고서 다 썼어요?", "en": "Have you finished this report?" },
+  { "choose": [
+    { "tok": "写/xiě 完/wán 了/le ， 请/qǐng 签字/qiānzì 。/", "ko": "다 썼어요, 서명 부탁드려요.", "en": "Finished — please sign it.", "ok": true },
+    { "tok": "我/wǒ 的/de 行李/xíngli 很/hěn 重/zhòng 。/", "ko": "제 짐이 무거워요.", "en": "My luggage is heavy.", "ok": false } ] },
+  { "sp": "经理", "tok": "好/hǎo ， 我/wǒ 看/kàn 一下/yíxià 。 这/zhè 个/ge 计划/jìhuà 很/hěn 好/hǎo ， 批准/pīzhǔn 了/le 。/", "ko": "좋아요, 한번 볼게요. 이 계획 좋아서 승인합니다.", "en": "Good — I'll look. This plan is good — approved." },
+  { "choose": [
+    { "tok": "谢谢/xièxie 经理/jīnglǐ ！ 我/wǒ 再/zài 复印/fùyìn 一/yí 份/fèn 给/gěi 你/nǐ 。/", "ko": "감사합니다, 팀장님! 한 부 더 복사해 드릴게요.", "en": "Thank you! I'll make you a copy too.", "ok": true },
+    { "tok": "猫/māo 很/hěn 可爱/kě'ài 。/", "ko": "고양이는 귀여워요.", "en": "Cats are cute.", "ok": false } ] } ] },
+ { "title": { "ko": "휴가 낼게요", "en": "I'd like some time off" }, "steps": [
+  { "sp": "经理", "tok": "你/nǐ 有/yǒu 什么/shénme 事/shì 吗/ma ？/", "ko": "무슨 일 있어요?", "en": "Is there something you need?" },
+  { "choose": [
+    { "tok": "我/wǒ 下/xià 周/zhōu 想/xiǎng 请假/qǐngjià 三/sān 天/tiān 。/", "ko": "다음 주에 사흘 휴가를 내고 싶어요.", "en": "I'd like to take three days off next week.", "ok": true },
+    { "tok": "我/wǒ 最/zuì 喜欢/xǐhuan 吃/chī 饭/fàn 。/", "ko": "저는 밥 먹는 걸 제일 좋아해요.", "en": "I love eating.", "ok": false } ] },
+  { "sp": "经理", "tok": "好/hǎo 的/de ， 那/nà 报告/bàogào 来得及/láidejí 写/xiě 完/wán 吗/ma ？/", "ko": "알겠어요, 그럼 보고서 제때 다 쓸 수 있어요?", "en": "OK — can you finish the report in time?" },
+  { "choose": [
+    { "tok": "来得及/láidejí ， 我/wǒ 先/xiān 写/xiě 完/wán 再/zài 走/zǒu 。/", "ko": "네, 먼저 다 쓰고 갈게요.", "en": "Yes — I'll finish it before I leave.", "ok": true },
+    { "tok": "我/wǒ 很/hěn 怕/pà 黑/hēi 。/", "ko": "저는 어둠이 무서워요.", "en": "I'm scared of the dark.", "ok": false } ] } ] }
+]

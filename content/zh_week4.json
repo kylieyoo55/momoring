@@ -1,0 +1,5939 @@
+{
+ "meta": {
+  "app": "Momoring",
+  "language": "zh",
+  "scope": "week 4",
+  "version": "2026-12-23",
+  "nativeLanguages": [
+   "ko",
+   "en"
+  ],
+  "tracks": [
+   "exam",
+   "conversation"
+  ],
+  "rules": {
+   "romanizationUnderEveryChineseItem": true,
+   "maxShadowingSentencesPerDay": 10,
+   "speechRecognition": false,
+   "minutesPerDay": 120,
+   "answerChecking": "on-device (option index, block order)"
+  }
+ },
+ "words": {
+  "zh-w4d1-1": {
+   "id": "zh-w4d1-1",
+   "hanzi": "这",
+   "pinyin": "zhè",
+   "meaning": {
+    "ko": "이, 이것",
+    "en": "this"
+   },
+   "pos": "pron",
+   "image": "",
+   "hsk": 1,
+   "week": 4,
+   "day": 1
+  },
+  "zh-w4d1-2": {
+   "id": "zh-w4d1-2",
+   "hanzi": "那",
+   "pinyin": "nà",
+   "meaning": {
+    "ko": "저, 저것",
+    "en": "that"
+   },
+   "pos": "pron",
+   "image": "",
+   "hsk": 1,
+   "week": 4,
+   "day": 1
+  },
+  "zh-w4d1-3": {
+   "id": "zh-w4d1-3",
+   "hanzi": "的",
+   "pinyin": "de",
+   "meaning": {
+    "ko": "~의",
+    "en": "possessive particle"
+   },
+   "pos": "particle",
+   "image": "",
+   "hsk": 1,
+   "week": 4,
+   "day": 1
+  },
+  "zh-w4d1-4": {
+   "id": "zh-w4d1-4",
+   "hanzi": "谁",
+   "pinyin": "shéi",
+   "meaning": {
+    "ko": "누구",
+    "en": "who"
+   },
+   "pos": "pron",
+   "image": "",
+   "hsk": 1,
+   "week": 4,
+   "day": 1
+  },
+  "zh-w4d2-1": {
+   "id": "zh-w4d2-1",
+   "hanzi": "工作",
+   "pinyin": "gōngzuò",
+   "meaning": {
+    "ko": "일, 일하다",
+    "en": "work, to work"
+   },
+   "pos": "noun/verb",
+   "image": "",
+   "hsk": 1,
+   "week": 4,
+   "day": 2
+  },
+  "zh-w4d2-2": {
+   "id": "zh-w4d2-2",
+   "hanzi": "公司",
+   "pinyin": "gōngsī",
+   "meaning": {
+    "ko": "회사",
+    "en": "company"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 4,
+   "day": 2
+  },
+  "zh-w4d2-3": {
+   "id": "zh-w4d2-3",
+   "hanzi": "老板",
+   "pinyin": "lǎobǎn",
+   "meaning": {
+    "ko": "사장",
+    "en": "boss"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 4,
+   "day": 2
+  },
+  "zh-w4d2-4": {
+   "id": "zh-w4d2-4",
+   "hanzi": "职员",
+   "pinyin": "zhíyuán",
+   "meaning": {
+    "ko": "직원",
+    "en": "staff member"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 4,
+   "day": 2
+  },
+  "zh-w4d3-1": {
+   "id": "zh-w4d3-1",
+   "hanzi": "日本",
+   "pinyin": "Rìběn",
+   "meaning": {
+    "ko": "일본",
+    "en": "Japan"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 4,
+   "day": 3
+  },
+  "zh-w4d3-2": {
+   "id": "zh-w4d3-2",
+   "hanzi": "英国",
+   "pinyin": "Yīngguó",
+   "meaning": {
+    "ko": "영국",
+    "en": "the UK"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 4,
+   "day": 3
+  },
+  "zh-w4d3-3": {
+   "id": "zh-w4d3-3",
+   "hanzi": "哪儿",
+   "pinyin": "nǎr",
+   "meaning": {
+    "ko": "어디",
+    "en": "where"
+   },
+   "pos": "pron",
+   "image": "",
+   "hsk": 1,
+   "week": 4,
+   "day": 3
+  },
+  "zh-w4d3-4": {
+   "id": "zh-w4d3-4",
+   "hanzi": "住",
+   "pinyin": "zhù",
+   "meaning": {
+    "ko": "살다",
+    "en": "to live"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 4,
+   "day": 3
+  },
+  "zh-w4d4-1": {
+   "id": "zh-w4d4-1",
+   "hanzi": "北京",
+   "pinyin": "Běijīn",
+   "meaning": {
+    "ko": "베이징",
+    "en": "Beijing"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 4,
+   "day": 4
+  },
+  "zh-w4d4-2": {
+   "id": "zh-w4d4-2",
+   "hanzi": "首尔",
+   "pinyin": "Shǒuěr",
+   "meaning": {
+    "ko": "서울",
+    "en": "Seoul"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 4,
+   "day": 4
+  },
+  "zh-w4d4-3": {
+   "id": "zh-w4d4-3",
+   "hanzi": "来",
+   "pinyin": "lái",
+   "meaning": {
+    "ko": "오다",
+    "en": "to come"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 4,
+   "day": 4
+  },
+  "zh-w4d4-4": {
+   "id": "zh-w4d4-4",
+   "hanzi": "在",
+   "pinyin": "zài",
+   "meaning": {
+    "ko": "~에서, ~에 있다",
+    "en": "at, in"
+   },
+   "pos": "prep/verb",
+   "image": "",
+   "hsk": 1,
+   "week": 4,
+   "day": 4
+  },
+  "zh-w4d5-1": {
+   "id": "zh-w4d5-1",
+   "hanzi": "书",
+   "pinyin": "shū",
+   "meaning": {
+    "ko": "책",
+    "en": "book"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 4,
+   "day": 5
+  },
+  "zh-w4d5-2": {
+   "id": "zh-w4d5-2",
+   "hanzi": "手机",
+   "pinyin": "shǒujī",
+   "meaning": {
+    "ko": "휴대폰",
+    "en": "mobile phone"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 4,
+   "day": 5
+  },
+  "zh-w4d5-3": {
+   "id": "zh-w4d5-3",
+   "hanzi": "东西",
+   "pinyin": "dōngxi",
+   "meaning": {
+    "ko": "물건",
+    "en": "thing"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 4,
+   "day": 5
+  },
+  "zh-w4d5-4": {
+   "id": "zh-w4d5-4",
+   "hanzi": "名片",
+   "pinyin": "míngpiàn",
+   "meaning": {
+    "ko": "명함",
+    "en": "business card"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 4,
+   "day": 5
+  }
+ },
+ "sentences": {
+  "zh-s4d1-1": {
+   "id": "zh-s4d1-1",
+   "tokens": [
+    {
+     "t": "这",
+     "p": "zhè"
+    },
+    {
+     "t": "是",
+     "p": "shì"
+    },
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "的",
+     "p": "de"
+    },
+    {
+     "t": "咖啡",
+     "p": "kāfēi"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "这是我的咖啡。",
+   "pinyin": "Zhè shì wǒ de kāfēi.",
+   "meaning": {
+    "ko": "이건 제 커피예요.",
+    "en": "This is my coffee."
+   },
+   "week": 4,
+   "day": 1
+  },
+  "zh-s4d1-2": {
+   "id": "zh-s4d1-2",
+   "tokens": [
+    {
+     "t": "那",
+     "p": "nà"
+    },
+    {
+     "t": "是",
+     "p": "shì"
+    },
+    {
+     "t": "谁",
+     "p": "shéi"
+    },
+    {
+     "t": "？",
+     "p": ""
+    }
+   ],
+   "hanzi": "那是谁？",
+   "pinyin": "Nà shì shéi?",
+   "meaning": {
+    "ko": "저 사람은 누구예요?",
+    "en": "Who is that?"
+   },
+   "week": 4,
+   "day": 1
+  },
+  "zh-s4d1-3": {
+   "id": "zh-s4d1-3",
+   "tokens": [
+    {
+     "t": "这",
+     "p": "zhè"
+    },
+    {
+     "t": "是",
+     "p": "shì"
+    },
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "朋友",
+     "p": "péngyou"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "这是我朋友。",
+   "pinyin": "Zhè shì wǒ péngyou.",
+   "meaning": {
+    "ko": "이쪽은 제 친구예요.",
+    "en": "This is my friend."
+   },
+   "week": 4,
+   "day": 1
+  },
+  "zh-s4d1-4": {
+   "id": "zh-s4d1-4",
+   "tokens": [
+    {
+     "t": "那",
+     "p": "nà"
+    },
+    {
+     "t": "是",
+     "p": "shì"
+    },
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "的",
+     "p": "de"
+    },
+    {
+     "t": "老师",
+     "p": "lǎoshī"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "那是我的老师。",
+   "pinyin": "Nà shì wǒ de lǎoshī.",
+   "meaning": {
+    "ko": "저분은 제 선생님이에요.",
+    "en": "That is my teacher."
+   },
+   "week": 4,
+   "day": 1
+  },
+  "zh-s4d2-1": {
+   "id": "zh-s4d2-1",
+   "tokens": [
+    {
+     "t": "你",
+     "p": "nǐ"
+    },
+    {
+     "t": "是",
+     "p": "shì"
+    },
+    {
+     "t": "老师",
+     "p": "lǎoshī"
+    },
+    {
+     "t": "吗",
+     "p": "ma"
+    },
+    {
+     "t": "？",
+     "p": ""
+    }
+   ],
+   "hanzi": "你是老师吗？",
+   "pinyin": "Nǐ shì lǎoshī ma?",
+   "meaning": {
+    "ko": "선생님이에요?",
+    "en": "Are you a teacher?"
+   },
+   "week": 4,
+   "day": 2
+  },
+  "zh-s4d2-2": {
+   "id": "zh-s4d2-2",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "是",
+     "p": "shì"
+    },
+    {
+     "t": "公司",
+     "p": "gōngsī"
+    },
+    {
+     "t": "职员",
+     "p": "zhíyuán"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我是公司职员。",
+   "pinyin": "Wǒ shì gōngsī zhíyuán.",
+   "meaning": {
+    "ko": "저는 회사원이에요.",
+    "en": "I'm an office worker."
+   },
+   "week": 4,
+   "day": 2
+  },
+  "zh-s4d2-3": {
+   "id": "zh-s4d2-3",
+   "tokens": [
+    {
+     "t": "他",
+     "p": "tā"
+    },
+    {
+     "t": "是",
+     "p": "shì"
+    },
+    {
+     "t": "老板",
+     "p": "lǎobǎn"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "他是老板。",
+   "pinyin": "Tā shì lǎobǎn.",
+   "meaning": {
+    "ko": "그는 사장님이에요.",
+    "en": "He is the boss."
+   },
+   "week": 4,
+   "day": 2
+  },
+  "zh-s4d2-4": {
+   "id": "zh-s4d2-4",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "爸爸",
+     "p": "bàba"
+    },
+    {
+     "t": "是",
+     "p": "shì"
+    },
+    {
+     "t": "老板",
+     "p": "lǎobǎn"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我爸爸是老板。",
+   "pinyin": "Wǒ bàba shì lǎobǎn.",
+   "meaning": {
+    "ko": "우리 아빠는 사장님이에요.",
+    "en": "My dad is a boss."
+   },
+   "week": 4,
+   "day": 2
+  },
+  "zh-s4d3-1": {
+   "id": "zh-s4d3-1",
+   "tokens": [
+    {
+     "t": "你",
+     "p": "nǐ"
+    },
+    {
+     "t": "住",
+     "p": "zhù"
+    },
+    {
+     "t": "哪儿",
+     "p": "nǎr"
+    },
+    {
+     "t": "？",
+     "p": ""
+    }
+   ],
+   "hanzi": "你住哪儿？",
+   "pinyin": "Nǐ zhù nǎr?",
+   "meaning": {
+    "ko": "어디 살아요?",
+    "en": "Where do you live?"
+   },
+   "week": 4,
+   "day": 3
+  },
+  "zh-s4d3-2": {
+   "id": "zh-s4d3-2",
+   "tokens": [
+    {
+     "t": "她",
+     "p": "tā"
+    },
+    {
+     "t": "是",
+     "p": "shì"
+    },
+    {
+     "t": "日本人",
+     "p": "Rìběnrén"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "她是日本人。",
+   "pinyin": "Tā shì Rìběnrén.",
+   "meaning": {
+    "ko": "그녀는 일본 사람이에요.",
+    "en": "She is Japanese."
+   },
+   "week": 4,
+   "day": 3
+  },
+  "zh-s4d3-3": {
+   "id": "zh-s4d3-3",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "朋友",
+     "p": "péngyou"
+    },
+    {
+     "t": "是",
+     "p": "shì"
+    },
+    {
+     "t": "英国人",
+     "p": "Yīngguórén"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我朋友是英国人。",
+   "pinyin": "Wǒ péngyou shì Yīngguórén.",
+   "meaning": {
+    "ko": "제 친구는 영국 사람이에요.",
+    "en": "My friend is British."
+   },
+   "week": 4,
+   "day": 3
+  },
+  "zh-s4d4-1": {
+   "id": "zh-s4d4-1",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "住",
+     "p": "zhù"
+    },
+    {
+     "t": "在",
+     "p": "zài"
+    },
+    {
+     "t": "首尔",
+     "p": "Shǒu'ěr"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我住在首尔。",
+   "pinyin": "Wǒ zhù zài Shǒu'ěr.",
+   "meaning": {
+    "ko": "저는 서울에 살아요.",
+    "en": "I live in Seoul."
+   },
+   "week": 4,
+   "day": 4
+  },
+  "zh-s4d4-2": {
+   "id": "zh-s4d4-2",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "在",
+     "p": "zài"
+    },
+    {
+     "t": "公司",
+     "p": "gōngsī"
+    },
+    {
+     "t": "工作",
+     "p": "gōngzuò"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我在公司工作。",
+   "pinyin": "Wǒ zài gōngsī gōngzuò.",
+   "meaning": {
+    "ko": "저는 회사에서 일해요.",
+    "en": "I work at a company."
+   },
+   "week": 4,
+   "day": 4
+  },
+  "zh-s4d4-3": {
+   "id": "zh-s4d4-3",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "来",
+     "p": "lái"
+    },
+    {
+     "t": "北京",
+     "p": "Běijīng"
+    },
+    {
+     "t": "工作",
+     "p": "gōngzuò"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我来北京工作。",
+   "pinyin": "Wǒ lái Běijīng gōngzuò.",
+   "meaning": {
+    "ko": "저는 베이징에 일하러 왔어요.",
+    "en": "I came to Beijing to work."
+   },
+   "week": 4,
+   "day": 4
+  },
+  "zh-s4d4-4": {
+   "id": "zh-s4d4-4",
+   "tokens": [
+    {
+     "t": "老师",
+     "p": "lǎoshī"
+    },
+    {
+     "t": "在",
+     "p": "zài"
+    },
+    {
+     "t": "家",
+     "p": "jiā"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "老师在家。",
+   "pinyin": "Lǎoshī zài jiā.",
+   "meaning": {
+    "ko": "선생님은 집에 계세요.",
+    "en": "The teacher is at home."
+   },
+   "week": 4,
+   "day": 4
+  },
+  "zh-s4d5-1": {
+   "id": "zh-s4d5-1",
+   "tokens": [
+    {
+     "t": "这",
+     "p": "zhè"
+    },
+    {
+     "t": "是",
+     "p": "shì"
+    },
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "的",
+     "p": "de"
+    },
+    {
+     "t": "名片",
+     "p": "míngpiàn"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "这是我的名片。",
+   "pinyin": "Zhè shì wǒ de míngpiàn.",
+   "meaning": {
+    "ko": "이건 제 명함이에요.",
+    "en": "This is my business card."
+   },
+   "week": 4,
+   "day": 5
+  },
+  "zh-s4d5-2": {
+   "id": "zh-s4d5-2",
+   "tokens": [
+    {
+     "t": "那",
+     "p": "nà"
+    },
+    {
+     "t": "是",
+     "p": "shì"
+    },
+    {
+     "t": "谁",
+     "p": "shéi"
+    },
+    {
+     "t": "的",
+     "p": "de"
+    },
+    {
+     "t": "手机",
+     "p": "shǒujī"
+    },
+    {
+     "t": "？",
+     "p": ""
+    }
+   ],
+   "hanzi": "那是谁的手机？",
+   "pinyin": "Nà shì shéi de shǒujī?",
+   "meaning": {
+    "ko": "저건 누구 휴대폰이에요?",
+    "en": "Whose phone is that?"
+   },
+   "week": 4,
+   "day": 5
+  },
+  "zh-s4d5-3": {
+   "id": "zh-s4d5-3",
+   "tokens": [
+    {
+     "t": "这",
+     "p": "zhè"
+    },
+    {
+     "t": "是",
+     "p": "shì"
+    },
+    {
+     "t": "什么",
+     "p": "shénme"
+    },
+    {
+     "t": "东西",
+     "p": "dōngxi"
+    },
+    {
+     "t": "？",
+     "p": ""
+    }
+   ],
+   "hanzi": "这是什么东西？",
+   "pinyin": "Zhè shì shénme dōngxi?",
+   "meaning": {
+    "ko": "이건 무슨 물건이에요?",
+    "en": "What is this thing?"
+   },
+   "week": 4,
+   "day": 5
+  },
+  "zh-s4d5-4": {
+   "id": "zh-s4d5-4",
+   "tokens": [
+    {
+     "t": "这",
+     "p": "zhè"
+    },
+    {
+     "t": "是",
+     "p": "shì"
+    },
+    {
+     "t": "老师",
+     "p": "lǎoshī"
+    },
+    {
+     "t": "的",
+     "p": "de"
+    },
+    {
+     "t": "书",
+     "p": "shū"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "这是老师的书。",
+   "pinyin": "Zhè shì lǎoshī de shū.",
+   "meaning": {
+    "ko": "이건 선생님의 책이에요.",
+    "en": "This is the teacher's book."
+   },
+   "week": 4,
+   "day": 5
+  }
+ },
+ "grammar": {
+  "zh-g4-0": {
+   "week": 4,
+   "text": {
+    "ko": "这 (이것) / 那 (저것) + 是 + 명사: 这是我朋友.",
+    "en": "这 (this) / 那 (that) + 是 + noun: 这是我朋友."
+   },
+   "examples": [
+    "zh-s4d1-1",
+    "zh-s4d2-1"
+   ]
+  }
+ },
+ "missions": {
+  "zh-m4": {
+   "id": "zh-m4",
+   "title": {
+    "ko": "비즈니스 모임에서 명함 주고받으며 소개하기",
+    "en": "Exchange business cards and introduce yourself"
+   },
+   "steps": [
+    {
+     "speaker": "王经理",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "好",
+       "p": "hǎo"
+      },
+      {
+       "t": "！",
+       "p": ""
+      },
+      {
+       "t": "这",
+       "p": "zhè"
+      },
+      {
+       "t": "是",
+       "p": "shì"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "名片",
+       "p": "míngpiàn"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "hanzi": "你好！这是我的名片。",
+     "pinyin": "Nǐ hǎo! zhè shì wǒ de míngpiàn.",
+     "meaning": {
+      "ko": "안녕하세요! 제 명함입니다.",
+      "en": "Hello! This is my business card."
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "谢谢",
+         "p": "xièxie"
+        },
+        {
+         "t": "！",
+         "p": ""
+        },
+        {
+         "t": "这",
+         "p": "zhè"
+        },
+        {
+         "t": "是",
+         "p": "shì"
+        },
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "名片",
+         "p": "míngpiàn"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "谢谢！这是我的名片。",
+       "pinyin": "Xièxie! zhè shì wǒ de míngpiàn.",
+       "meaning": {
+        "ko": "감사합니다! 제 명함이에요.",
+        "en": "Thank you! Here's mine."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "吃",
+         "p": "chī"
+        },
+        {
+         "t": "苹果",
+         "p": "píngguǒ"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我不吃苹果。",
+       "pinyin": "Wǒ bù chī píngguǒ.",
+       "meaning": {
+        "ko": "저는 사과를 안 먹어요.",
+        "en": "I don't eat apples."
+       },
+       "correct": false
+      },
+      {
+       "tokens": [
+        {
+         "t": "那",
+         "p": "nà"
+        },
+        {
+         "t": "是",
+         "p": "shì"
+        },
+        {
+         "t": "谁",
+         "p": "shéi"
+        },
+        {
+         "t": "？",
+         "p": ""
+        }
+       ],
+       "hanzi": "那是谁？",
+       "pinyin": "Nà shì shéi?",
+       "meaning": {
+        "ko": "저 사람은 누구예요?",
+        "en": "Who is that?"
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "王经理",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "在",
+       "p": "zài"
+      },
+      {
+       "t": "哪儿",
+       "p": "nǎr"
+      },
+      {
+       "t": "工作",
+       "p": "gōngzuò"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "你在哪儿工作？",
+     "pinyin": "Nǐ zài nǎr gōngzuò?",
+     "meaning": {
+      "ko": "어디에서 일하세요?",
+      "en": "Where do you work?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "是",
+         "p": "shì"
+        },
+        {
+         "t": "学生",
+         "p": "xuésheng"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我是学生。",
+       "pinyin": "Wǒ shì xuésheng.",
+       "meaning": {
+        "ko": "저는 학생이에요.",
+        "en": "I'm a student."
+       },
+       "correct": false
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "在",
+         "p": "zài"
+        },
+        {
+         "t": "公司",
+         "p": "gōngsī"
+        },
+        {
+         "t": "工作",
+         "p": "gōngzuò"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "是",
+         "p": "shì"
+        },
+        {
+         "t": "职员",
+         "p": "zhíyuán"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我在公司工作，我是职员。",
+       "pinyin": "Wǒ zài gōngsī gōngzuò, wǒ shì zhíyuán.",
+       "meaning": {
+        "ko": "회사에서 일해요, 직원이에요.",
+        "en": "I work at a company; I'm on staff."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "住",
+         "p": "zhù"
+        },
+        {
+         "t": "在",
+         "p": "zài"
+        },
+        {
+         "t": "首尔",
+         "p": "Shǒu'ěr"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我住在首尔。",
+       "pinyin": "Wǒ zhù zài Shǒu'ěr.",
+       "meaning": {
+        "ko": "저는 서울에 살아요.",
+        "en": "I live in Seoul."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d4d1": {
+   "id": "zh-d4d1",
+   "title": {
+    "ko": "직장 이야기하기",
+    "en": "Talking about work"
+   },
+   "steps": [
+    {
+     "speaker": "同事",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "在",
+       "p": "zài"
+      },
+      {
+       "t": "哪儿",
+       "p": "nǎr"
+      },
+      {
+       "t": "工作",
+       "p": "gōngzuò"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "你在哪儿工作？",
+     "pinyin": "Nǐ zài nǎr gōngzuò?",
+     "meaning": {
+      "ko": "어디에서 일해요?",
+      "en": "Where do you work?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "在",
+         "p": "zài"
+        },
+        {
+         "t": "公司",
+         "p": "gōngsī"
+        },
+        {
+         "t": "工作",
+         "p": "gōngzuò"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我在公司工作。",
+       "pinyin": "Wǒ zài gōngsī gōngzuò.",
+       "meaning": {
+        "ko": "회사에서 일해요.",
+        "en": "I work at a company."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "累",
+         "p": "lèi"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我很累。",
+       "pinyin": "Wǒ hěn lèi.",
+       "meaning": {
+        "ko": "나 피곤해요.",
+        "en": "I am tired."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "同事",
+     "tokens": [
+      {
+       "t": "这",
+       "p": "zhè"
+      },
+      {
+       "t": "是",
+       "p": "shì"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "名片",
+       "p": "míngpiàn"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "hanzi": "这是我的名片。",
+     "pinyin": "Zhè shì wǒ de míngpiàn.",
+     "meaning": {
+      "ko": "이건 제 명함이에요.",
+      "en": "This is my business card."
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "谢谢",
+         "p": "xièxie"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "有",
+         "p": "yǒu"
+        },
+        {
+         "t": "书",
+         "p": "shū"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "谢谢，我有书。",
+       "pinyin": "Xièxie, wǒ yǒu shū.",
+       "meaning": {
+        "ko": "고마워요. 저는 책이 있어요.",
+        "en": "Thank you, I have a book."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "喝",
+         "p": "hē"
+        },
+        {
+         "t": "水",
+         "p": "shuǐ"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我不喝水。",
+       "pinyin": "Wǒ bù hē shuǐ.",
+       "meaning": {
+        "ko": "저는 물을 안 마셔요.",
+        "en": "I don't drink water."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d4d2": {
+   "id": "zh-d4d2",
+   "title": {
+    "ko": "누구 물건인지 묻기",
+    "en": "Asking whose thing it is"
+   },
+   "steps": [
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "这",
+       "p": "zhè"
+      },
+      {
+       "t": "是",
+       "p": "shì"
+      },
+      {
+       "t": "谁",
+       "p": "shéi"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "手机",
+       "p": "shǒujī"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "这是谁的手机？",
+     "pinyin": "Zhè shì shéi de shǒujī?",
+     "meaning": {
+      "ko": "이 휴대폰 누구 거예요?",
+      "en": "Whose phone is this?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "这",
+         "p": "zhè"
+        },
+        {
+         "t": "是",
+         "p": "shì"
+        },
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "这是我的。",
+       "pinyin": "Zhè shì wǒ de.",
+       "meaning": {
+        "ko": "제 거예요.",
+        "en": "It is mine."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "累",
+         "p": "lèi"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我很累。",
+       "pinyin": "Wǒ hěn lèi.",
+       "meaning": {
+        "ko": "나 피곤해요.",
+        "en": "I am tired."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "那",
+       "p": "nà"
+      },
+      {
+       "t": "是",
+       "p": "shì"
+      },
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "东西",
+       "p": "dōngxi"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "那是你的东西吗？",
+     "pinyin": "Nà shì nǐ de dōngxi ma?",
+     "meaning": {
+      "ko": "저건 네 물건이야?",
+      "en": "Is that your thing?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "是",
+         "p": "shì"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "那",
+         "p": "nà"
+        },
+        {
+         "t": "是",
+         "p": "shì"
+        },
+        {
+         "t": "老板",
+         "p": "lǎobǎn"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "不是，那是老板的。",
+       "pinyin": "Bù shì, nà shì lǎobǎn de.",
+       "meaning": {
+        "ko": "아니, 저건 사장님 거예요.",
+        "en": "No, that is the boss's."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "喝",
+         "p": "hē"
+        },
+        {
+         "t": "水",
+         "p": "shuǐ"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我不喝水。",
+       "pinyin": "Wǒ bù hē shuǐ.",
+       "meaning": {
+        "ko": "저는 물을 안 마셔요.",
+        "en": "I don't drink water."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d4d3": {
+   "id": "zh-d4d3",
+   "title": {
+    "ko": "출신 지역 말하기",
+    "en": "Talking about where you live"
+   },
+   "steps": [
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "住",
+       "p": "zhù"
+      },
+      {
+       "t": "在",
+       "p": "zài"
+      },
+      {
+       "t": "哪儿",
+       "p": "nǎr"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "你住在哪儿？",
+     "pinyin": "Nǐ zhù zài nǎr?",
+     "meaning": {
+      "ko": "어디에 살아요?",
+      "en": "Where do you live?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "住",
+         "p": "zhù"
+        },
+        {
+         "t": "在",
+         "p": "zài"
+        },
+        {
+         "t": "北京",
+         "p": "běijīng"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我住在北京。",
+       "pinyin": "Wǒ zhù zài běijīng.",
+       "meaning": {
+        "ko": "저는 베이징에 살아요.",
+        "en": "I live in Beijing."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "累",
+         "p": "lèi"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我很累。",
+       "pinyin": "Wǒ hěn lèi.",
+       "meaning": {
+        "ko": "나 피곤해요.",
+        "en": "I am tired."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "是",
+       "p": "shì"
+      },
+      {
+       "t": "日本人",
+       "p": "rìběnrén"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "你是日本人吗？",
+     "pinyin": "Nǐ shì rìběnrén ma?",
+     "meaning": {
+      "ko": "일본 사람이에요?",
+      "en": "Are you Japanese?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "是",
+         "p": "shì"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "是",
+         "p": "shì"
+        },
+        {
+         "t": "韩国人",
+         "p": "hánguórén"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "不是，我是韩国人。",
+       "pinyin": "Bù shì, wǒ shì hánguórén.",
+       "meaning": {
+        "ko": "아니요, 저는 한국 사람이에요.",
+        "en": "No, I am Korean."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "喝",
+         "p": "hē"
+        },
+        {
+         "t": "水",
+         "p": "shuǐ"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我不喝水。",
+       "pinyin": "Wǒ bù hē shuǐ.",
+       "meaning": {
+        "ko": "저는 물을 안 마셔요.",
+        "en": "I don't drink water."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d4d4": {
+   "id": "zh-d4d4",
+   "title": {
+    "ko": "회사 사람 소개하기",
+    "en": "Introducing a colleague"
+   },
+   "steps": [
+    {
+     "speaker": "老板",
+     "tokens": [
+      {
+       "t": "他",
+       "p": "tā"
+      },
+      {
+       "t": "是",
+       "p": "shì"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "们",
+       "p": "men"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "老板",
+       "p": "lǎobǎn"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "hanzi": "他是我们的老板。",
+     "pinyin": "Tā shì wǒ men de lǎobǎn.",
+     "meaning": {
+      "ko": "그분은 우리 사장님이에요.",
+      "en": "He is our boss."
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "你",
+         "p": "nǐ"
+        },
+        {
+         "t": "好",
+         "p": "hǎo"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "老板",
+         "p": "lǎobǎn"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "你好，老板。",
+       "pinyin": "Nǐ hǎo, lǎobǎn.",
+       "meaning": {
+        "ko": "안녕하세요, 사장님.",
+        "en": "Hello, boss."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "累",
+         "p": "lèi"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我很累。",
+       "pinyin": "Wǒ hěn lèi.",
+       "meaning": {
+        "ko": "나 피곤해요.",
+        "en": "I am tired."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "老板",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "是",
+       "p": "shì"
+      },
+      {
+       "t": "新",
+       "p": "xīn"
+      },
+      {
+       "t": "职员",
+       "p": "zhíyuán"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "你是新职员吗？",
+     "pinyin": "Nǐ shì xīn zhíyuán ma?",
+     "meaning": {
+      "ko": "새로 온 직원이에요?",
+      "en": "Are you a new staff member?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "是",
+         "p": "shì"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "是",
+         "p": "shì"
+        },
+        {
+         "t": "职员",
+         "p": "zhíyuán"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "是的，我是职员。",
+       "pinyin": "Shì de, wǒ shì zhíyuán.",
+       "meaning": {
+        "ko": "네, 저는 직원이에요.",
+        "en": "Yes, I am a staff member."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "喝",
+         "p": "hē"
+        },
+        {
+         "t": "水",
+         "p": "shuǐ"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我不喝水。",
+       "pinyin": "Wǒ bù hē shuǐ.",
+       "meaning": {
+        "ko": "저는 물을 안 마셔요.",
+        "en": "I don't drink water."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d4d5": {
+   "id": "zh-d4d5",
+   "title": {
+    "ko": "물건 빌려주기",
+    "en": "Lending something"
+   },
+   "steps": [
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "这",
+       "p": "zhè"
+      },
+      {
+       "t": "本",
+       "p": "běn"
+      },
+      {
+       "t": "书",
+       "p": "shū"
+      },
+      {
+       "t": "是",
+       "p": "shì"
+      },
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "这本书是你的吗？",
+     "pinyin": "Zhè běn shū shì nǐ de ma?",
+     "meaning": {
+      "ko": "이 책 네 거야?",
+      "en": "Is this book yours?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "是",
+         "p": "shì"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "谢谢",
+         "p": "xièxie"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "是的，谢谢。",
+       "pinyin": "Shì de, xièxie.",
+       "meaning": {
+        "ko": "응, 고마워.",
+        "en": "Yes, thank you."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "累",
+         "p": "lèi"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我很累。",
+       "pinyin": "Wǒ hěn lèi.",
+       "meaning": {
+        "ko": "나 피곤해요.",
+        "en": "I am tired."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "那",
+       "p": "nà"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "来",
+       "p": "lái"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "hanzi": "那我来。",
+     "pinyin": "Nà wǒ lái.",
+     "meaning": {
+      "ko": "그럼 내가 가져갈게.",
+      "en": "Then I will come and get it."
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "好",
+         "p": "hǎo"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "好的。",
+       "pinyin": "Hǎo de.",
+       "meaning": {
+        "ko": "좋아.",
+        "en": "OK."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "喝",
+         "p": "hē"
+        },
+        {
+         "t": "水",
+         "p": "shuǐ"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我不喝水。",
+       "pinyin": "Wǒ bù hē shuǐ.",
+       "meaning": {
+        "ko": "저는 물을 안 마셔요.",
+        "en": "I don't drink water."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "days": [
+  {
+   "week": 4,
+   "day": 1,
+   "id": "zh-w4d1",
+   "theme": {
+    "ko": "나라·직업·가족",
+    "en": "Countries, jobs and family"
+   },
+   "newWords": [
+    "zh-w4d1-1",
+    "zh-w4d1-2",
+    "zh-w4d1-3",
+    "zh-w4d1-4"
+   ],
+   "sentences": [
+    "zh-s4d1-1",
+    "zh-s4d1-2",
+    "zh-s4d1-3",
+    "zh-s4d1-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q0421",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w4d1-1"
+     },
+     "audio": "这",
+     "options": [
+      {
+       "meaning": {
+        "ko": "명함",
+        "en": "business card"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "이, 이것",
+        "en": "this"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "서울",
+        "en": "Seoul"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "사장",
+        "en": "boss"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0422",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w4d1-2"
+     },
+     "audio": "那",
+     "options": [
+      {
+       "meaning": {
+        "ko": "살다",
+        "en": "to live"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "저, 저것",
+        "en": "that"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "서울",
+        "en": "Seoul"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "영국",
+        "en": "the UK"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0423",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w4d1-3"
+     },
+     "audio": "的",
+     "options": [
+      {
+       "meaning": {
+        "ko": "물건",
+        "en": "thing"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "~의",
+        "en": "possessive particle"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "저, 저것",
+        "en": "that"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "서울",
+        "en": "Seoul"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0424",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w4d1-4"
+     },
+     "audio": "谁",
+     "options": [
+      {
+       "meaning": {
+        "ko": "회사",
+        "en": "company"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "누구",
+        "en": "who"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "휴대폰",
+        "en": "mobile phone"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "일, 일하다",
+        "en": "work, to work"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0425",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "이, 이것",
+       "en": "this"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w4d4-4",
+       "hanzi": "在",
+       "pinyin": "zài"
+      },
+      {
+       "word": "zh-w4d1-1",
+       "hanzi": "这",
+       "pinyin": "zhè"
+      },
+      {
+       "word": "zh-w4d4-3",
+       "hanzi": "来",
+       "pinyin": "lái"
+      },
+      {
+       "word": "zh-w4d3-3",
+       "hanzi": "哪儿",
+       "pinyin": "nǎr"
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0426",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "~의",
+       "en": "possessive particle"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w4d2-3",
+       "hanzi": "老板",
+       "pinyin": "lǎobǎn"
+      },
+      {
+       "word": "zh-w4d3-1",
+       "hanzi": "日本",
+       "pinyin": "Rìběn"
+      },
+      {
+       "word": "zh-w4d4-2",
+       "hanzi": "首尔",
+       "pinyin": "Shǒuěr"
+      },
+      {
+       "word": "zh-w4d1-3",
+       "hanzi": "的",
+       "pinyin": "de"
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0427",
+     "type": "pick_tone",
+     "audio": "那",
+     "show": {
+      "hanzi": "那"
+     },
+     "syllable": "nà",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 4,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0428",
+     "type": "pick_tone",
+     "audio": "谁",
+     "show": {
+      "hanzi": "谁"
+     },
+     "syllable": "shéi",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0429",
+     "type": "pinyin_dictation",
+     "audio": "这",
+     "blocks": [
+      "běn",
+      "gōn",
+      "zhè"
+     ],
+     "answer": [
+      "zhè"
+     ],
+     "reveal": {
+      "hanzi": "这",
+      "pinyin": "zhè"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q0430",
+     "type": "pinyin_dictation",
+     "audio": "谁",
+     "blocks": [
+      "gzuò",
+      "jī",
+      "shéi"
+     ],
+     "answer": [
+      "shéi"
+     ],
+     "reveal": {
+      "hanzi": "谁",
+      "pinyin": "shéi"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q0431",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "이건 제 커피예요.",
+       "en": "This is my coffee."
+      }
+     },
+     "blocks": [
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "咖啡",
+       "p": "kāfēi"
+      },
+      {
+       "t": "是",
+       "p": "shì"
+      },
+      {
+       "t": "这",
+       "p": "zhè"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      }
+     ],
+     "answer": [
+      "这",
+      "是",
+      "我",
+      "的",
+      "咖啡"
+     ],
+     "sentence": "zh-s4d1-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q0432",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "저 사람은 누구예요?",
+       "en": "Who is that?"
+      }
+     },
+     "blocks": [
+      {
+       "t": "是",
+       "p": "shì"
+      },
+      {
+       "t": "那",
+       "p": "nà"
+      },
+      {
+       "t": "谁",
+       "p": "shéi"
+      }
+     ],
+     "answer": [
+      "那",
+      "是",
+      "谁"
+     ],
+     "sentence": "zh-s4d1-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q0433",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "是",
+       "p": "shì"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "咖啡",
+       "p": "kāfēi"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "이건 제 커피예요.",
+      "en": "This is my coffee."
+     },
+     "options": [
+      {
+       "word": "zh-w4d1-4",
+       "hanzi": "谁",
+       "pinyin": "shéi"
+      },
+      {
+       "word": "zh-w4d1-2",
+       "hanzi": "那",
+       "pinyin": "nà"
+      },
+      {
+       "word": "zh-w4d1-3",
+       "hanzi": "的",
+       "pinyin": "de"
+      },
+      {
+       "word": "zh-w4d1-1",
+       "hanzi": "这",
+       "pinyin": "zhè"
+      }
+     ],
+     "answer": 3,
+     "sentence": "zh-s4d1-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q0434",
+     "type": "listen_true_false",
+     "audio": "这是我的咖啡。",
+     "sentence": "zh-s4d1-1",
+     "statement": {
+      "ko": "이건 제 커피예요.",
+      "en": "This is my coffee."
+     },
+     "answer": true,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s4d1-1",
+     "zh-s4d1-2",
+     "zh-s4d1-3",
+     "zh-s4d1-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w3d5-1",
+        "zh-w3d5-2",
+        "zh-w3d5-3",
+        "zh-w3d5-4"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w4d1-1",
+        "zh-w4d1-2",
+        "zh-w4d1-3",
+        "zh-w4d1-4"
+       ],
+       "quizzes": [
+        "zh-q0421",
+        "zh-q0422",
+        "zh-q0423",
+        "zh-q0424",
+        "zh-q0425",
+        "zh-q0426"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q0427",
+        "zh-q0428",
+        "zh-q0429",
+        "zh-q0430",
+        "zh-q0434"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q0431",
+        "zh-q0432"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q0433"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d4d1",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w3d5-1",
+        "zh-w3d5-2",
+        "zh-w3d5-3",
+        "zh-w3d5-4"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w4d1-1",
+        "zh-w4d1-2",
+        "zh-w4d1-3",
+        "zh-w4d1-4"
+       ],
+       "sentences": [
+        "zh-s4d1-1",
+        "zh-s4d1-2",
+        "zh-s4d1-3",
+        "zh-s4d1-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q0427",
+        "zh-q0428",
+        "zh-q0429",
+        "zh-q0430",
+        "zh-q0434"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q0431",
+        "zh-q0432"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q0433"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d4d1",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 4,
+   "day": 2,
+   "id": "zh-w4d2",
+   "theme": {
+    "ko": "나는 회사에서 일해요",
+    "en": "I work at a company"
+   },
+   "newWords": [
+    "zh-w4d2-1",
+    "zh-w4d2-2",
+    "zh-w4d2-3",
+    "zh-w4d2-4"
+   ],
+   "sentences": [
+    "zh-s4d2-1",
+    "zh-s4d2-2",
+    "zh-s4d2-3",
+    "zh-s4d2-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q0441",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w4d2-1"
+     },
+     "audio": "工作",
+     "options": [
+      {
+       "meaning": {
+        "ko": "오다",
+        "en": "to come"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "일, 일하다",
+        "en": "work, to work"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "살다",
+        "en": "to live"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "물건",
+        "en": "thing"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0442",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w4d2-2"
+     },
+     "audio": "公司",
+     "options": [
+      {
+       "meaning": {
+        "ko": "누구",
+        "en": "who"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "명함",
+        "en": "business card"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "휴대폰",
+        "en": "mobile phone"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "회사",
+        "en": "company"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0443",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w4d2-3"
+     },
+     "audio": "老板",
+     "options": [
+      {
+       "meaning": {
+        "ko": "사장",
+        "en": "boss"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "영국",
+        "en": "the UK"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "누구",
+        "en": "who"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "책",
+        "en": "book"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0444",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w4d2-4"
+     },
+     "audio": "职员",
+     "options": [
+      {
+       "meaning": {
+        "ko": "직원",
+        "en": "staff member"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "영국",
+        "en": "the UK"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "오다",
+        "en": "to come"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "누구",
+        "en": "who"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0445",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "일, 일하다",
+       "en": "work, to work"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w4d5-1",
+       "hanzi": "书",
+       "pinyin": "shū"
+      },
+      {
+       "word": "zh-w4d1-2",
+       "hanzi": "那",
+       "pinyin": "nà"
+      },
+      {
+       "word": "zh-w4d2-1",
+       "hanzi": "工作",
+       "pinyin": "gōngzuò"
+      },
+      {
+       "word": "zh-w4d4-2",
+       "hanzi": "首尔",
+       "pinyin": "Shǒuěr"
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0446",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "사장",
+       "en": "boss"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w4d1-4",
+       "hanzi": "谁",
+       "pinyin": "shéi"
+      },
+      {
+       "word": "zh-w4d4-1",
+       "hanzi": "北京",
+       "pinyin": "Běijīn"
+      },
+      {
+       "word": "zh-w4d1-3",
+       "hanzi": "的",
+       "pinyin": "de"
+      },
+      {
+       "word": "zh-w4d2-3",
+       "hanzi": "老板",
+       "pinyin": "lǎobǎn"
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0447",
+     "type": "pick_tone",
+     "audio": "公",
+     "show": {
+      "hanzi": "公"
+     },
+     "syllable": "gōn",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0448",
+     "type": "pick_tone",
+     "audio": "职",
+     "show": {
+      "hanzi": "职"
+     },
+     "syllable": "zhí",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0449",
+     "type": "pinyin_dictation",
+     "audio": "工作",
+     "blocks": [
+      "gōn",
+      "gsī",
+      "gzuò"
+     ],
+     "answer": [
+      "gōn",
+      "gzuò"
+     ],
+     "reveal": {
+      "hanzi": "工作",
+      "pinyin": "gōngzuò"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q0450",
+     "type": "pinyin_dictation",
+     "audio": "职员",
+     "blocks": [
+      "gzuò",
+      "yuán",
+      "zhí"
+     ],
+     "answer": [
+      "zhí",
+      "yuán"
+     ],
+     "reveal": {
+      "hanzi": "职员",
+      "pinyin": "zhíyuán"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q0451",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "선생님이에요?",
+       "en": "Are you a teacher?"
+      }
+     },
+     "blocks": [
+      {
+       "t": "是",
+       "p": "shì"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "老师",
+       "p": "lǎoshī"
+      }
+     ],
+     "answer": [
+      "你",
+      "是",
+      "老师",
+      "吗"
+     ],
+     "sentence": "zh-s4d2-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q0452",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "저는 회사원이에요.",
+       "en": "I'm an office worker."
+      }
+     },
+     "blocks": [
+      {
+       "t": "是",
+       "p": "shì"
+      },
+      {
+       "t": "公司",
+       "p": "gōngsī"
+      },
+      {
+       "t": "职员",
+       "p": "zhíyuán"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      }
+     ],
+     "answer": [
+      "我",
+      "是",
+      "公司",
+      "职员"
+     ],
+     "sentence": "zh-s4d2-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q0453",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "是",
+       "p": "shì"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "职员",
+       "p": "zhíyuán"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "저는 회사원이에요.",
+      "en": "I'm an office worker."
+     },
+     "options": [
+      {
+       "word": "zh-w4d2-2",
+       "hanzi": "公司",
+       "pinyin": "gōngsī"
+      },
+      {
+       "word": "zh-w4d2-1",
+       "hanzi": "工作",
+       "pinyin": "gōngzuò"
+      },
+      {
+       "word": "zh-w4d2-4",
+       "hanzi": "职员",
+       "pinyin": "zhíyuán"
+      },
+      {
+       "word": "zh-w4d2-3",
+       "hanzi": "老板",
+       "pinyin": "lǎobǎn"
+      }
+     ],
+     "answer": 0,
+     "sentence": "zh-s4d2-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q0454",
+     "type": "listen_true_false",
+     "audio": "我是公司职员。",
+     "sentence": "zh-s4d2-2",
+     "statement": {
+      "ko": "선생님이에요?",
+      "en": "Are you a teacher?"
+     },
+     "answer": false,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s4d1-1",
+     "zh-s4d1-2",
+     "zh-s4d1-3",
+     "zh-s4d1-4",
+     "zh-s4d2-1",
+     "zh-s4d2-2",
+     "zh-s4d2-3",
+     "zh-s4d2-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w4d1-1",
+        "zh-w4d1-2",
+        "zh-w4d1-3",
+        "zh-w4d1-4"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w4d2-1",
+        "zh-w4d2-2",
+        "zh-w4d2-3",
+        "zh-w4d2-4"
+       ],
+       "quizzes": [
+        "zh-q0441",
+        "zh-q0442",
+        "zh-q0443",
+        "zh-q0444",
+        "zh-q0445",
+        "zh-q0446"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q0447",
+        "zh-q0448",
+        "zh-q0449",
+        "zh-q0450",
+        "zh-q0454"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q0451",
+        "zh-q0452"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q0453"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d4d2",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w4d1-1",
+        "zh-w4d1-2",
+        "zh-w4d1-3",
+        "zh-w4d1-4"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w4d2-1",
+        "zh-w4d2-2",
+        "zh-w4d2-3",
+        "zh-w4d2-4"
+       ],
+       "sentences": [
+        "zh-s4d2-1",
+        "zh-s4d2-2",
+        "zh-s4d2-3",
+        "zh-s4d2-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q0447",
+        "zh-q0448",
+        "zh-q0449",
+        "zh-q0450",
+        "zh-q0454"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q0451",
+        "zh-q0452"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q0453"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d4d2",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 4,
+   "day": 3,
+   "id": "zh-w4d3",
+   "theme": {
+    "ko": "어디에 살아요?",
+    "en": "Where do you live?"
+   },
+   "newWords": [
+    "zh-w4d3-1",
+    "zh-w4d3-2",
+    "zh-w4d3-3",
+    "zh-w4d3-4"
+   ],
+   "sentences": [
+    "zh-s4d3-1",
+    "zh-s4d3-2",
+    "zh-s4d3-3"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q0461",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w4d3-1"
+     },
+     "audio": "日本",
+     "options": [
+      {
+       "meaning": {
+        "ko": "~에서, ~에 있다",
+        "en": "at, in"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "휴대폰",
+        "en": "mobile phone"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "회사",
+        "en": "company"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "일본",
+        "en": "Japan"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0462",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w4d3-2"
+     },
+     "audio": "英国",
+     "options": [
+      {
+       "meaning": {
+        "ko": "영국",
+        "en": "the UK"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "명함",
+        "en": "business card"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "살다",
+        "en": "to live"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "저, 저것",
+        "en": "that"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0463",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w4d3-3"
+     },
+     "audio": "哪儿",
+     "options": [
+      {
+       "meaning": {
+        "ko": "어디",
+        "en": "where"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "누구",
+        "en": "who"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "회사",
+        "en": "company"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "이, 이것",
+        "en": "this"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0464",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w4d3-4"
+     },
+     "audio": "住",
+     "options": [
+      {
+       "meaning": {
+        "ko": "~의",
+        "en": "possessive particle"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "누구",
+        "en": "who"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "어디",
+        "en": "where"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "살다",
+        "en": "to live"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0465",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "일본",
+       "en": "Japan"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w4d3-1",
+       "hanzi": "日本",
+       "pinyin": "Rìběn"
+      },
+      {
+       "word": "zh-w4d1-3",
+       "hanzi": "的",
+       "pinyin": "de"
+      },
+      {
+       "word": "zh-w4d4-3",
+       "hanzi": "来",
+       "pinyin": "lái"
+      },
+      {
+       "word": "zh-w4d2-3",
+       "hanzi": "老板",
+       "pinyin": "lǎobǎn"
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0466",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "어디",
+       "en": "where"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w4d1-2",
+       "hanzi": "那",
+       "pinyin": "nà"
+      },
+      {
+       "word": "zh-w4d5-2",
+       "hanzi": "手机",
+       "pinyin": "shǒujī"
+      },
+      {
+       "word": "zh-w4d2-1",
+       "hanzi": "工作",
+       "pinyin": "gōngzuò"
+      },
+      {
+       "word": "zh-w4d3-3",
+       "hanzi": "哪儿",
+       "pinyin": "nǎr"
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0467",
+     "type": "pick_tone",
+     "audio": "英",
+     "show": {
+      "hanzi": "英"
+     },
+     "syllable": "Yīn",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0468",
+     "type": "pick_tone",
+     "audio": "住",
+     "show": {
+      "hanzi": "住"
+     },
+     "syllable": "zhù",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 4,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0469",
+     "type": "pinyin_dictation",
+     "audio": "日本",
+     "blocks": [
+      "běn",
+      "r",
+      "Rì"
+     ],
+     "answer": [
+      "Rì",
+      "běn"
+     ],
+     "reveal": {
+      "hanzi": "日本",
+      "pinyin": "Rìběn"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q0470",
+     "type": "pinyin_dictation",
+     "audio": "住",
+     "blocks": [
+      "zhù",
+      "shǒu",
+      "gguó"
+     ],
+     "answer": [
+      "zhù"
+     ],
+     "reveal": {
+      "hanzi": "住",
+      "pinyin": "zhù"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q0471",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "어디 살아요?",
+       "en": "Where do you live?"
+      }
+     },
+     "blocks": [
+      {
+       "t": "住",
+       "p": "zhù"
+      },
+      {
+       "t": "哪儿",
+       "p": "nǎr"
+      },
+      {
+       "t": "你",
+       "p": "nǐ"
+      }
+     ],
+     "answer": [
+      "你",
+      "住",
+      "哪儿"
+     ],
+     "sentence": "zh-s4d3-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q0472",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "그녀는 일본 사람이에요.",
+       "en": "She is Japanese."
+      }
+     },
+     "blocks": [
+      {
+       "t": "日本人",
+       "p": "Rìběnrén"
+      },
+      {
+       "t": "她",
+       "p": "tā"
+      },
+      {
+       "t": "是",
+       "p": "shì"
+      }
+     ],
+     "answer": [
+      "她",
+      "是",
+      "日本人"
+     ],
+     "sentence": "zh-s4d3-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q0473",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "哪儿",
+       "p": "nǎr"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "어디 살아요?",
+      "en": "Where do you live?"
+     },
+     "options": [
+      {
+       "word": "zh-w4d3-2",
+       "hanzi": "英国",
+       "pinyin": "Yīngguó"
+      },
+      {
+       "word": "zh-w4d3-1",
+       "hanzi": "日本",
+       "pinyin": "Rìběn"
+      },
+      {
+       "word": "zh-w4d3-3",
+       "hanzi": "哪儿",
+       "pinyin": "nǎr"
+      },
+      {
+       "word": "zh-w4d3-4",
+       "hanzi": "住",
+       "pinyin": "zhù"
+      }
+     ],
+     "answer": 3,
+     "sentence": "zh-s4d3-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q0474",
+     "type": "listen_true_false",
+     "audio": "我朋友是英国人。",
+     "sentence": "zh-s4d3-3",
+     "statement": {
+      "ko": "제 친구는 영국 사람이에요.",
+      "en": "My friend is British."
+     },
+     "answer": true,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s4d1-1",
+     "zh-s4d1-2",
+     "zh-s4d1-3",
+     "zh-s4d1-4",
+     "zh-s4d2-1",
+     "zh-s4d2-2",
+     "zh-s4d2-3",
+     "zh-s4d2-4",
+     "zh-s4d3-1",
+     "zh-s4d3-2",
+     "zh-s4d3-3"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w4d1-1",
+        "zh-w4d1-2",
+        "zh-w4d2-1",
+        "zh-w4d2-2"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w4d3-1",
+        "zh-w4d3-2",
+        "zh-w4d3-3",
+        "zh-w4d3-4"
+       ],
+       "quizzes": [
+        "zh-q0461",
+        "zh-q0462",
+        "zh-q0463",
+        "zh-q0464",
+        "zh-q0465",
+        "zh-q0466"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q0467",
+        "zh-q0468",
+        "zh-q0469",
+        "zh-q0470",
+        "zh-q0474"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q0471",
+        "zh-q0472"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q0473"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d4d3",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w4d1-1",
+        "zh-w4d1-2",
+        "zh-w4d2-1",
+        "zh-w4d2-2"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w4d3-1",
+        "zh-w4d3-2",
+        "zh-w4d3-3",
+        "zh-w4d3-4"
+       ],
+       "sentences": [
+        "zh-s4d3-1",
+        "zh-s4d3-2",
+        "zh-s4d3-3"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q0467",
+        "zh-q0468",
+        "zh-q0469",
+        "zh-q0470",
+        "zh-q0474"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q0471",
+        "zh-q0472"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q0473"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d4d3",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 4,
+   "day": 4,
+   "id": "zh-w4d4",
+   "theme": {
+    "ko": "베이징과 서울",
+    "en": "Beijing and Seoul"
+   },
+   "newWords": [
+    "zh-w4d4-1",
+    "zh-w4d4-2",
+    "zh-w4d4-3",
+    "zh-w4d4-4"
+   ],
+   "sentences": [
+    "zh-s4d4-1",
+    "zh-s4d4-2",
+    "zh-s4d4-3",
+    "zh-s4d4-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q0481",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w4d4-1"
+     },
+     "audio": "北京",
+     "options": [
+      {
+       "meaning": {
+        "ko": "어디",
+        "en": "where"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "일, 일하다",
+        "en": "work, to work"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "누구",
+        "en": "who"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "베이징",
+        "en": "Beijing"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0482",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w4d4-2"
+     },
+     "audio": "首尔",
+     "options": [
+      {
+       "meaning": {
+        "ko": "서울",
+        "en": "Seoul"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "사장",
+        "en": "boss"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "~에서, ~에 있다",
+        "en": "at, in"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "직원",
+        "en": "staff member"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0483",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w4d4-3"
+     },
+     "audio": "来",
+     "options": [
+      {
+       "meaning": {
+        "ko": "~에서, ~에 있다",
+        "en": "at, in"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "누구",
+        "en": "who"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "휴대폰",
+        "en": "mobile phone"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "오다",
+        "en": "to come"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0484",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w4d4-4"
+     },
+     "audio": "在",
+     "options": [
+      {
+       "meaning": {
+        "ko": "사장",
+        "en": "boss"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "저, 저것",
+        "en": "that"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "직원",
+        "en": "staff member"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "~에서, ~에 있다",
+        "en": "at, in"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0485",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "베이징",
+       "en": "Beijing"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w4d4-1",
+       "hanzi": "北京",
+       "pinyin": "Běijīn"
+      },
+      {
+       "word": "zh-w4d3-1",
+       "hanzi": "日本",
+       "pinyin": "Rìběn"
+      },
+      {
+       "word": "zh-w4d4-2",
+       "hanzi": "首尔",
+       "pinyin": "Shǒuěr"
+      },
+      {
+       "word": "zh-w4d3-4",
+       "hanzi": "住",
+       "pinyin": "zhù"
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0486",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "오다",
+       "en": "to come"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w4d3-4",
+       "hanzi": "住",
+       "pinyin": "zhù"
+      },
+      {
+       "word": "zh-w4d4-3",
+       "hanzi": "来",
+       "pinyin": "lái"
+      },
+      {
+       "word": "zh-w4d3-2",
+       "hanzi": "英国",
+       "pinyin": "Yīngguó"
+      },
+      {
+       "word": "zh-w4d4-1",
+       "hanzi": "北京",
+       "pinyin": "Běijīn"
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0487",
+     "type": "pick_tone",
+     "audio": "首",
+     "show": {
+      "hanzi": "首"
+     },
+     "syllable": "Shǒu",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0488",
+     "type": "pick_tone",
+     "audio": "在",
+     "show": {
+      "hanzi": "在"
+     },
+     "syllable": "zài",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 4,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0489",
+     "type": "pinyin_dictation",
+     "audio": "北京",
+     "blocks": [
+      "jīn",
+      "Rì",
+      "Běi"
+     ],
+     "answer": [
+      "Běi",
+      "jīn"
+     ],
+     "reveal": {
+      "hanzi": "北京",
+      "pinyin": "Běijīn"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q0490",
+     "type": "pinyin_dictation",
+     "audio": "在",
+     "blocks": [
+      "zhù",
+      "zài",
+      "lǎo"
+     ],
+     "answer": [
+      "zài"
+     ],
+     "reveal": {
+      "hanzi": "在",
+      "pinyin": "zài"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q0491",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "저는 서울에 살아요.",
+       "en": "I live in Seoul."
+      }
+     },
+     "blocks": [
+      {
+       "t": "在",
+       "p": "zài"
+      },
+      {
+       "t": "首尔",
+       "p": "Shǒu'ěr"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "住",
+       "p": "zhù"
+      }
+     ],
+     "answer": [
+      "我",
+      "住",
+      "在",
+      "首尔"
+     ],
+     "sentence": "zh-s4d4-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q0492",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "저는 회사에서 일해요.",
+       "en": "I work at a company."
+      }
+     },
+     "blocks": [
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "工作",
+       "p": "gōngzuò"
+      },
+      {
+       "t": "在",
+       "p": "zài"
+      },
+      {
+       "t": "公司",
+       "p": "gōngsī"
+      }
+     ],
+     "answer": [
+      "我",
+      "在",
+      "公司",
+      "工作"
+     ],
+     "sentence": "zh-s4d4-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q0493",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "住",
+       "p": "zhù"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "首尔",
+       "p": "Shǒu'ěr"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "저는 서울에 살아요.",
+      "en": "I live in Seoul."
+     },
+     "options": [
+      {
+       "word": "zh-w4d4-4",
+       "hanzi": "在",
+       "pinyin": "zài"
+      },
+      {
+       "word": "zh-w4d4-2",
+       "hanzi": "首尔",
+       "pinyin": "Shǒuěr"
+      },
+      {
+       "word": "zh-w4d4-1",
+       "hanzi": "北京",
+       "pinyin": "Běijīn"
+      },
+      {
+       "word": "zh-w4d4-3",
+       "hanzi": "来",
+       "pinyin": "lái"
+      }
+     ],
+     "answer": 0,
+     "sentence": "zh-s4d4-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q0494",
+     "type": "listen_true_false",
+     "audio": "我住在首尔。",
+     "sentence": "zh-s4d4-1",
+     "statement": {
+      "ko": "저는 회사에서 일해요.",
+      "en": "I work at a company."
+     },
+     "answer": false,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s4d2-1",
+     "zh-s4d2-2",
+     "zh-s4d2-3",
+     "zh-s4d2-4",
+     "zh-s4d3-1",
+     "zh-s4d3-2",
+     "zh-s4d3-3",
+     "zh-s4d4-1",
+     "zh-s4d4-2",
+     "zh-s4d4-3",
+     "zh-s4d4-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w4d2-1",
+        "zh-w4d2-2",
+        "zh-w4d3-1",
+        "zh-w4d3-2"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w4d4-1",
+        "zh-w4d4-2",
+        "zh-w4d4-3",
+        "zh-w4d4-4"
+       ],
+       "quizzes": [
+        "zh-q0481",
+        "zh-q0482",
+        "zh-q0483",
+        "zh-q0484",
+        "zh-q0485",
+        "zh-q0486"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q0487",
+        "zh-q0488",
+        "zh-q0489",
+        "zh-q0490",
+        "zh-q0494"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q0491",
+        "zh-q0492"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q0493"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d4d4",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w4d2-1",
+        "zh-w4d2-2",
+        "zh-w4d3-1",
+        "zh-w4d3-2"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w4d4-1",
+        "zh-w4d4-2",
+        "zh-w4d4-3",
+        "zh-w4d4-4"
+       ],
+       "sentences": [
+        "zh-s4d4-1",
+        "zh-s4d4-2",
+        "zh-s4d4-3",
+        "zh-s4d4-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q0487",
+        "zh-q0488",
+        "zh-q0489",
+        "zh-q0490",
+        "zh-q0494"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q0491",
+        "zh-q0492"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q0493"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d4d4",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 4,
+   "day": 5,
+   "id": "zh-w4d5",
+   "theme": {
+    "ko": "내 책과 휴대폰",
+    "en": "My book and phone"
+   },
+   "newWords": [
+    "zh-w4d5-1",
+    "zh-w4d5-2",
+    "zh-w4d5-3",
+    "zh-w4d5-4"
+   ],
+   "sentences": [
+    "zh-s4d5-1",
+    "zh-s4d5-2",
+    "zh-s4d5-3",
+    "zh-s4d5-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q0501",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w4d5-1"
+     },
+     "audio": "书",
+     "options": [
+      {
+       "meaning": {
+        "ko": "일본",
+        "en": "Japan"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "사장",
+        "en": "boss"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "책",
+        "en": "book"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "~에서, ~에 있다",
+        "en": "at, in"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0502",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w4d5-2"
+     },
+     "audio": "手机",
+     "options": [
+      {
+       "meaning": {
+        "ko": "휴대폰",
+        "en": "mobile phone"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "이, 이것",
+        "en": "this"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "직원",
+        "en": "staff member"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "명함",
+        "en": "business card"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0503",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w4d5-3"
+     },
+     "audio": "东西",
+     "options": [
+      {
+       "meaning": {
+        "ko": "휴대폰",
+        "en": "mobile phone"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "살다",
+        "en": "to live"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "물건",
+        "en": "thing"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "일본",
+        "en": "Japan"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0504",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w4d5-4"
+     },
+     "audio": "名片",
+     "options": [
+      {
+       "meaning": {
+        "ko": "~의",
+        "en": "possessive particle"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "물건",
+        "en": "thing"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "휴대폰",
+        "en": "mobile phone"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "명함",
+        "en": "business card"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0505",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "책",
+       "en": "book"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w4d3-1",
+       "hanzi": "日本",
+       "pinyin": "Rìběn"
+      },
+      {
+       "word": "zh-w4d1-1",
+       "hanzi": "这",
+       "pinyin": "zhè"
+      },
+      {
+       "word": "zh-w4d5-1",
+       "hanzi": "书",
+       "pinyin": "shū"
+      },
+      {
+       "word": "zh-w4d4-1",
+       "hanzi": "北京",
+       "pinyin": "Běijīn"
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0506",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "물건",
+       "en": "thing"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w4d1-3",
+       "hanzi": "的",
+       "pinyin": "de"
+      },
+      {
+       "word": "zh-w4d5-3",
+       "hanzi": "东西",
+       "pinyin": "dōngxi"
+      },
+      {
+       "word": "zh-w4d4-1",
+       "hanzi": "北京",
+       "pinyin": "Běijīn"
+      },
+      {
+       "word": "zh-w4d1-4",
+       "hanzi": "谁",
+       "pinyin": "shéi"
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0507",
+     "type": "pick_tone",
+     "audio": "手",
+     "show": {
+      "hanzi": "手"
+     },
+     "syllable": "shǒu",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0508",
+     "type": "pick_tone",
+     "audio": "名",
+     "show": {
+      "hanzi": "名"
+     },
+     "syllable": "mín",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0509",
+     "type": "pinyin_dictation",
+     "audio": "手机",
+     "blocks": [
+      "shǒu",
+      "gzuò",
+      "jī"
+     ],
+     "answer": [
+      "shǒu",
+      "jī"
+     ],
+     "reveal": {
+      "hanzi": "手机",
+      "pinyin": "shǒujī"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q0510",
+     "type": "pinyin_dictation",
+     "audio": "名片",
+     "blocks": [
+      "gxi",
+      "gpiàn",
+      "mín"
+     ],
+     "answer": [
+      "mín",
+      "gpiàn"
+     ],
+     "reveal": {
+      "hanzi": "名片",
+      "pinyin": "míngpiàn"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q0511",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "이건 제 명함이에요.",
+       "en": "This is my business card."
+      }
+     },
+     "blocks": [
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "这",
+       "p": "zhè"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "是",
+       "p": "shì"
+      },
+      {
+       "t": "名片",
+       "p": "míngpiàn"
+      }
+     ],
+     "answer": [
+      "这",
+      "是",
+      "我",
+      "的",
+      "名片"
+     ],
+     "sentence": "zh-s4d5-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q0512",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "저건 누구 휴대폰이에요?",
+       "en": "Whose phone is that?"
+      }
+     },
+     "blocks": [
+      {
+       "t": "手机",
+       "p": "shǒujī"
+      },
+      {
+       "t": "那",
+       "p": "nà"
+      },
+      {
+       "t": "谁",
+       "p": "shéi"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "是",
+       "p": "shì"
+      }
+     ],
+     "answer": [
+      "那",
+      "是",
+      "谁",
+      "的",
+      "手机"
+     ],
+     "sentence": "zh-s4d5-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q0513",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "这",
+       "p": "zhè"
+      },
+      {
+       "t": "是",
+       "p": "shì"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "이건 제 명함이에요.",
+      "en": "This is my business card."
+     },
+     "options": [
+      {
+       "word": "zh-w4d5-1",
+       "hanzi": "书",
+       "pinyin": "shū"
+      },
+      {
+       "word": "zh-w4d5-3",
+       "hanzi": "东西",
+       "pinyin": "dōngxi"
+      },
+      {
+       "word": "zh-w4d5-2",
+       "hanzi": "手机",
+       "pinyin": "shǒujī"
+      },
+      {
+       "word": "zh-w4d5-4",
+       "hanzi": "名片",
+       "pinyin": "míngpiàn"
+      }
+     ],
+     "answer": 3,
+     "sentence": "zh-s4d5-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q0514",
+     "type": "listen_true_false",
+     "audio": "那是谁的手机？",
+     "sentence": "zh-s4d5-2",
+     "statement": {
+      "ko": "저건 누구 휴대폰이에요?",
+      "en": "Whose phone is that?"
+     },
+     "answer": true,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s4d3-1",
+     "zh-s4d3-2",
+     "zh-s4d3-3",
+     "zh-s4d4-1",
+     "zh-s4d4-2",
+     "zh-s4d4-3",
+     "zh-s4d4-4",
+     "zh-s4d5-1",
+     "zh-s4d5-2",
+     "zh-s4d5-3",
+     "zh-s4d5-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w4d3-1",
+        "zh-w4d3-2",
+        "zh-w4d4-1",
+        "zh-w4d4-2"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w4d5-1",
+        "zh-w4d5-2",
+        "zh-w4d5-3",
+        "zh-w4d5-4"
+       ],
+       "quizzes": [
+        "zh-q0501",
+        "zh-q0502",
+        "zh-q0503",
+        "zh-q0504",
+        "zh-q0505",
+        "zh-q0506"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q0507",
+        "zh-q0508",
+        "zh-q0509",
+        "zh-q0510",
+        "zh-q0514"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q0511",
+        "zh-q0512"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q0513"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d4d5",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w4d3-1",
+        "zh-w4d3-2",
+        "zh-w4d4-1",
+        "zh-w4d4-2"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w4d5-1",
+        "zh-w4d5-2",
+        "zh-w4d5-3",
+        "zh-w4d5-4"
+       ],
+       "sentences": [
+        "zh-s4d5-1",
+        "zh-s4d5-2",
+        "zh-s4d5-3",
+        "zh-s4d5-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q0507",
+        "zh-q0508",
+        "zh-q0509",
+        "zh-q0510",
+        "zh-q0514"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q0511",
+        "zh-q0512"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q0513"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d4d5",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 4,
+   "day": 6,
+   "id": "zh-w4d6",
+   "theme": {
+    "ko": "나라·직업·가족",
+    "en": "Countries, jobs and family"
+   },
+   "newWords": [],
+   "sentences": [],
+   "quizzes": [
+    {
+     "id": "zh-q0521",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w4d3-4"
+     },
+     "audio": "住",
+     "options": [
+      {
+       "meaning": {
+        "ko": "영국",
+        "en": "the UK"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "책",
+        "en": "book"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "저, 저것",
+        "en": "that"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "살다",
+        "en": "to live"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0522",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w4d4-4"
+     },
+     "audio": "在",
+     "options": [
+      {
+       "meaning": {
+        "ko": "회사",
+        "en": "company"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "어디",
+        "en": "where"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "~에서, ~에 있다",
+        "en": "at, in"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "누구",
+        "en": "who"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0523",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "오다",
+       "en": "to come"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w4d5-2",
+       "hanzi": "手机",
+       "pinyin": "shǒujī"
+      },
+      {
+       "word": "zh-w4d5-3",
+       "hanzi": "东西",
+       "pinyin": "dōngxi"
+      },
+      {
+       "word": "zh-w4d2-4",
+       "hanzi": "职员",
+       "pinyin": "zhíyuán"
+      },
+      {
+       "word": "zh-w4d4-3",
+       "hanzi": "来",
+       "pinyin": "lái"
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0524",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "영국",
+       "en": "the UK"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w4d3-2",
+       "hanzi": "英国",
+       "pinyin": "Yīngguó"
+      },
+      {
+       "word": "zh-w4d1-1",
+       "hanzi": "这",
+       "pinyin": "zhè"
+      },
+      {
+       "word": "zh-w4d2-1",
+       "hanzi": "工作",
+       "pinyin": "gōngzuò"
+      },
+      {
+       "word": "zh-w4d5-1",
+       "hanzi": "书",
+       "pinyin": "shū"
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0525",
+     "type": "listen_true_false",
+     "audio": "这是我朋友。",
+     "sentence": "zh-s4d1-3",
+     "statement": {
+      "ko": "이쪽은 제 친구예요.",
+      "en": "This is my friend."
+     },
+     "answer": true,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0526",
+     "type": "listen_true_false",
+     "audio": "这是我的咖啡。",
+     "sentence": "zh-s4d1-1",
+     "statement": {
+      "ko": "저는 서울에 살아요.",
+      "en": "I live in Seoul."
+     },
+     "answer": false,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0527",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "是",
+       "p": "shì"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "朋友",
+       "p": "péngyou"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "이쪽은 제 친구예요.",
+      "en": "This is my friend."
+     },
+     "options": [
+      {
+       "word": "zh-w4d2-4",
+       "hanzi": "职员",
+       "pinyin": "zhíyuán"
+      },
+      {
+       "word": "zh-w4d1-1",
+       "hanzi": "这",
+       "pinyin": "zhè"
+      },
+      {
+       "word": "zh-w4d5-1",
+       "hanzi": "书",
+       "pinyin": "shū"
+      },
+      {
+       "word": "zh-w4d4-2",
+       "hanzi": "首尔",
+       "pinyin": "Shǒuěr"
+      }
+     ],
+     "answer": 1,
+     "sentence": "zh-s4d1-3",
+     "xp": 15
+    },
+    {
+     "id": "zh-q0528",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "是",
+       "p": "shì"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "咖啡",
+       "p": "kāfēi"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "이건 제 커피예요.",
+      "en": "This is my coffee."
+     },
+     "options": [
+      {
+       "word": "zh-w4d3-3",
+       "hanzi": "哪儿",
+       "pinyin": "nǎr"
+      },
+      {
+       "word": "zh-w4d1-1",
+       "hanzi": "这",
+       "pinyin": "zhè"
+      },
+      {
+       "word": "zh-w4d5-3",
+       "hanzi": "东西",
+       "pinyin": "dōngxi"
+      },
+      {
+       "word": "zh-w4d2-4",
+       "hanzi": "职员",
+       "pinyin": "zhíyuán"
+      }
+     ],
+     "answer": 1,
+     "sentence": "zh-s4d1-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q0529",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "이쪽은 제 친구예요.",
+       "en": "This is my friend."
+      }
+     },
+     "blocks": [
+      {
+       "t": "这",
+       "p": "zhè"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "是",
+       "p": "shì"
+      },
+      {
+       "t": "朋友",
+       "p": "péngyou"
+      }
+     ],
+     "answer": [
+      "这",
+      "是",
+      "我",
+      "朋友"
+     ],
+     "sentence": "zh-s4d1-3",
+     "xp": 15
+    },
+    {
+     "id": "zh-q0530",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w4d4-2"
+     },
+     "audio": "首尔",
+     "options": [
+      {
+       "meaning": {
+        "ko": "일본",
+        "en": "Japan"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "서울",
+        "en": "Seoul"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "책",
+        "en": "book"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "휴대폰",
+        "en": "mobile phone"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s4d3-1",
+     "zh-s4d3-2",
+     "zh-s4d3-3",
+     "zh-s4d4-1",
+     "zh-s4d4-2",
+     "zh-s4d4-3",
+     "zh-s4d4-4",
+     "zh-s4d5-1",
+     "zh-s4d5-2",
+     "zh-s4d5-3",
+     "zh-s4d5-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "mini_mock",
+       "minutes": 60,
+       "quizzes": [
+        "zh-q0521",
+        "zh-q0522",
+        "zh-q0523",
+        "zh-q0524",
+        "zh-q0525",
+        "zh-q0526",
+        "zh-q0527",
+        "zh-q0528",
+        "zh-q0529",
+        "zh-q0530"
+       ]
+      },
+      {
+       "block": "mistake_review",
+       "minutes": 30,
+       "srsWords": [
+        "zh-w4d1-1",
+        "zh-w4d2-2",
+        "zh-w4d3-3",
+        "zh-w4d4-1",
+        "zh-w4d5-4",
+        "zh-w4d5-2"
+       ]
+      },
+      {
+       "block": "weak_words",
+       "minutes": 20,
+       "srsWords": [
+        "zh-w4d2-4",
+        "zh-w4d3-4",
+        "zh-w4d5-2",
+        "zh-w4d5-3"
+       ]
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "story_mission",
+       "minutes": 60,
+       "mission": "zh-m4",
+       "quizzes": []
+      },
+      {
+       "block": "review",
+       "minutes": 50,
+       "srsWords": [
+        "zh-w4d1-1",
+        "zh-w4d2-2",
+        "zh-w4d3-3",
+        "zh-w4d4-1",
+        "zh-w4d5-4",
+        "zh-w4d5-2"
+       ]
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

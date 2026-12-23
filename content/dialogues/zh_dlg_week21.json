@@ -1,0 +1,262 @@
+[
+ {
+  "title": {
+   "ko": "길 물어보기",
+   "en": "Asking for directions"
+  },
+  "steps": [
+   {
+    "sp": "路人",
+    "tok": "请问/qǐngwèn ， 医院/yīyuàn 在/zài 哪儿/nǎr ？/",
+    "ko": "실례합니다, 병원이 어디예요?",
+    "en": "Excuse me, where is the hospital?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "在/zài 那/nà 边/biān 。/",
+      "ko": "저쪽에 있어요.",
+      "en": "It is over there.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 很/hěn 累/lèi 。/",
+      "ko": "나 피곤해요.",
+      "en": "I am tired.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "路人",
+    "tok": "怎么/zěnme 走/zǒu ？/",
+    "ko": "어떻게 가요?",
+    "en": "How do I go?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "一直/yìzhí 走/zǒu ， 在/zài 右边/yòubian 。/",
+      "ko": "쭉 가면 오른쪽에 있어요.",
+      "en": "Go straight, it is on the right.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 不/bù 喝/hē 水/shuǐ 。/",
+      "ko": "저는 물을 안 마셔요.",
+      "en": "I don't drink water.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": {
+   "ko": "잘못 알았을 때 말하기",
+   "en": "Correcting a mistake"
+  },
+  "steps": [
+   {
+    "sp": "朋友",
+    "tok": "你/nǐ 是/shì 老师/lǎoshī ， 对/duì 不对/bú duì ？/",
+    "ko": "선생님이시죠, 맞아요?",
+    "en": "You are a teacher, right?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "不/bù 对/duì ， 我/wǒ 是/shì 学生/xuésheng 。/",
+      "ko": "아니요, 저는 학생이에요.",
+      "en": "No, I am a student.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 很/hěn 累/lèi 。/",
+      "ko": "나 피곤해요.",
+      "en": "I am tired.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "朋友",
+    "tok": "对不起/duìbuqǐ ！/",
+    "ko": "미안해요!",
+    "en": "Sorry!"
+   },
+   {
+    "choose": [
+     {
+      "tok": "没关系/méi guānxi ， 不客气/bú kèqi 。/",
+      "ko": "괜찮아요, 천만에요.",
+      "en": "It is OK, you are welcome.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 不/bù 喝/hē 水/shuǐ 。/",
+      "ko": "저는 물을 안 마셔요.",
+      "en": "I don't drink water.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": {
+   "ko": "도움 요청하기",
+   "en": "Asking for help"
+  },
+  "steps": [
+   {
+    "sp": "朋友",
+    "tok": "请/qǐng 帮忙/bāngmáng 一下/yíxià 。/",
+    "ko": "좀 도와주세요.",
+    "en": "Please help me for a moment."
+   },
+   {
+    "choose": [
+     {
+      "tok": "好/hǎo 的/de ， 你/nǐ 说/shuō 。/",
+      "ko": "네, 말씀해 보세요.",
+      "en": "OK, tell me.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 很/hěn 累/lèi 。/",
+      "ko": "나 피곤해요.",
+      "en": "I am tired.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "朋友",
+    "tok": "这/zhè 个/gè 是/shì 什么/shénme ？/",
+    "ko": "이거 뭐예요?",
+    "en": "What is this?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "我/wǒ 说/shuō 明白/míngbai 了/le ， 谢谢/xièxie 。/",
+      "ko": "알겠어요, 고마워요.",
+      "en": "I understand, thank you.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 不/bù 喝/hē 水/shuǐ 。/",
+      "ko": "저는 물을 안 마셔요.",
+      "en": "I don't drink water.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": {
+   "ko": "이름 묻기",
+   "en": "Asking who someone is"
+  },
+  "steps": [
+   {
+    "sp": "朋友",
+    "tok": "这/zhè 位/wèi 是/shì 谁/shéi ？/",
+    "ko": "이분은 누구예요?",
+    "en": "Who is this?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "这/zhè 是/shì 我/wǒ 的/de 老师/lǎoshī 。/",
+      "ko": "제 선생님이에요.",
+      "en": "This is my teacher.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 很/hěn 累/lèi 。/",
+      "ko": "나 피곤해요.",
+      "en": "I am tired.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "朋友",
+    "tok": "为什么/wèishénme 你/nǐ 知道/zhīdao ？/",
+    "ko": "왜 아세요?",
+    "en": "Why do you know?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "因为/yīnwèi 我/wǒ 认识/rènshi 他/tā 。/",
+      "ko": "그분을 알기 때문이에요.",
+      "en": "Because I know him.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 不/bù 喝/hē 水/shuǐ 。/",
+      "ko": "저는 물을 안 마셔요.",
+      "en": "I don't drink water.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": {
+   "ko": "다시 말해 주기",
+   "en": "Asking someone to repeat"
+  },
+  "steps": [
+   {
+    "sp": "朋友",
+    "tok": "请/qǐng 再/zài 说/shuō 一/yī 次/cì 。/",
+    "ko": "다시 한번 말해 주세요.",
+    "en": "Please say it again."
+   },
+   {
+    "choose": [
+     {
+      "tok": "好/hǎo 的/de ， 我/wǒ 再/zài 说/shuō 。/",
+      "ko": "네, 다시 말할게요.",
+      "en": "OK, I will say it again.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 很/hěn 累/lèi 。/",
+      "ko": "나 피곤해요.",
+      "en": "I am tired.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "朋友",
+    "tok": "我/wǒ 不/bù 知道/zhīdao 谁/shéi 是/shì 老板/lǎobǎn 。/",
+    "ko": "누가 사장님인지 모르겠어요.",
+    "en": "I do not know who the boss is."
+   },
+   {
+    "choose": [
+     {
+      "tok": "他/tā 是/shì 那/nà 位/wèi 。/",
+      "ko": "저분이에요.",
+      "en": "He is that person.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 不/bù 喝/hē 水/shuǐ 。/",
+      "ko": "저는 물을 안 마셔요.",
+      "en": "I don't drink water.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ }
+]

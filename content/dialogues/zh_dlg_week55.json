@@ -1,0 +1,47 @@
+[
+ { "title": { "ko": "어디서 샀어?", "en": "Where did you buy it?" }, "steps": [
+  { "sp": "朋友", "tok": "你/nǐ 的/de 衣服/yīfu 真/zhēn 漂亮/piàoliang ！ 在/zài 哪儿/nǎr 买/mǎi 的/de ？/", "ko": "옷 예쁘다! 어디서 샀어?", "en": "Nice top! Where did you get it?" },
+  { "choose": [
+   { "tok": "是/shì 在/zài 网上/wǎngshàng 买/mǎi 的/de 。/", "ko": "인터넷에서 샀어.", "en": "I bought it online.", "ok": true },
+   { "tok": "我/wǒ 怎么/zěnme 联系/liánxì 你们/nǐmen ？/", "ko": "어떻게 연락하면 돼요?", "en": "How can I contact you?", "ok": false } ] },
+  { "sp": "朋友", "tok": "网上/wǎngshàng 的/de 价钱/jiàqián 贵/guì 吗/ma ？/", "ko": "인터넷 가격 비싸?", "en": "Is it expensive online?" },
+  { "choose": [
+   { "tok": "不/bú 贵/guì ， 比/bǐ 商店/shāngdiàn 便宜/piányi 。/", "ko": "안 비싸, 가게보다 싸.", "en": "No, cheaper than shops.", "ok": true },
+   { "tok": "你/nǐ 的/de 快递/kuàidì 到/dào 了/le 。/", "ko": "택배 왔어.", "en": "Your parcel's here.", "ok": false } ] } ] },
+ { "title": { "ko": "택배 왔어!", "en": "Parcel's here!" }, "steps": [
+  { "sp": "室友", "tok": "你/nǐ 的/de 快递/kuàidì 到/dào 了/le ， 一个/yíge 大/dà 盒子/hézi 。/", "ko": "네 택배 왔어, 큰 상자야.", "en": "Your delivery came — a big box." },
+  { "choose": [
+   { "tok": "太/tài 好/hǎo 了/le ！ 是/shì 我/wǒ 妈妈/māma 寄/jì 的/de 。/", "ko": "잘됐다! 엄마가 보낸 거야.", "en": "Great! My mum sent it.", "ok": true },
+   { "tok": "运费/yùnfèi 是/shì 免费/miǎnfèi 的/de 。/", "ko": "배송비는 무료야.", "en": "Shipping is free.", "ok": false } ] },
+  { "sp": "室友", "tok": "盒子/hézi 里/li 是/shì 什么/shénme ？/", "ko": "상자 안에 뭐 있어?", "en": "What's in the box?" },
+  { "choose": [
+   { "tok": "都/dōu 是/shì 吃/chī 的/de ， 我们/wǒmen 一起/yìqǐ 吃/chī ！/", "ko": "다 먹을 거야, 같이 먹자!", "en": "All food — let's eat together!", "ok": true },
+   { "tok": "这个/zhège 品牌/pǐnpái 很/hěn 有名/yǒumíng 。/", "ko": "이 브랜드 유명해.", "en": "This brand is famous.", "ok": false } ] } ] },
+ { "title": { "ko": "할인 중이야", "en": "It's on sale" }, "steps": [
+  { "sp": "朋友", "tok": "今天/jīntiān 网上/wǎngshàng 有/yǒu 很/hěn 多/duō 优惠/yōuhuì 。/", "ko": "오늘 인터넷에 할인 많이 해.", "en": "Lots of deals online today." },
+  { "choose": [
+   { "tok": "真/zhēn 的/de ？ 运费/yùnfèi 免费/miǎnfèi 吗/ma ？/", "ko": "진짜? 배송비 무료야?", "en": "Really? Is shipping free?", "ok": true },
+   { "tok": "衣服/yīfu 的/de 尺寸/chǐcùn 不/bù 合适/héshì 。/", "ko": "옷 사이즈가 안 맞아.", "en": "The size doesn't fit.", "ok": false } ] },
+  { "sp": "朋友", "tok": "免费/miǎnfèi ， 而且/érqiě 这个/zhège 品牌/pǐnpái 打/dǎ 五/wǔ 折/zhé 。/", "ko": "무료야, 게다가 이 브랜드 50% 할인해.", "en": "Free, and this brand is half price." },
+  { "choose": [
+   { "tok": "那/nà 我/wǒ 也/yě 买/mǎi 一/yí 件/jiàn 。/", "ko": "그럼 나도 하나 살래.", "en": "Then I'll buy one too.", "ok": true },
+   { "tok": "我/wǒ 的/de 订单/dìngdān 还/hái 没/méi 到/dào 。/", "ko": "내 주문 아직 안 왔어.", "en": "My order hasn't come.", "ok": false } ] } ] },
+ { "title": { "ko": "사이즈가 안 맞아", "en": "Wrong size" }, "steps": [
+  { "sp": "朋友", "tok": "新/xīn 鞋/xié 怎么样/zěnmeyàng ？/", "ko": "새 신발 어때?", "en": "How are the new shoes?" },
+  { "choose": [
+   { "tok": "尺寸/chǐcùn 太/tài 小/xiǎo 了/le ， 我/wǒ 想/xiǎng 换货/huànhuò 。/", "ko": "사이즈가 너무 작아서 교환하려고.", "en": "Too small, I want to exchange them.", "ok": true },
+   { "tok": "今天/jīntiān 有/yǒu 优惠/yōuhuì 吗/ma ？/", "ko": "오늘 할인 있어?", "en": "Any deals today?", "ok": false } ] },
+  { "sp": "朋友", "tok": "你/nǐ 联系/liánxì 客服/kèfú 了/le 吗/ma ？/", "ko": "고객 센터에 연락했어?", "en": "Did you contact customer service?" },
+  { "choose": [
+   { "tok": "联系/liánxì 了/le ， 他们/tāmen 说/shuō 可以/kěyǐ 换/huàn 。/", "ko": "했어, 교환된대.", "en": "Yes, they said I can exchange.", "ok": true },
+   { "tok": "盒子/hézi 里/li 是/shì 什么/shénme ？/", "ko": "상자 안에 뭐야?", "en": "What's in the box?", "ok": false } ] } ] },
+ { "title": { "ko": "이거 진짜야?", "en": "Is it real?" }, "steps": [
+  { "sp": "朋友", "tok": "这个/zhège 包/bāo 这么/zhème 便宜/piányi ， 是/shì 真/zhēn 的/de 吗/ma ？/", "ko": "이 가방 이렇게 싼데 진짜야?", "en": "This bag is so cheap — is it real?" },
+  { "choose": [
+   { "tok": "我/wǒ 也/yě 不/bù 知道/zhīdào ， 可能/kěnéng 是/shì 假/jiǎ 的/de 。/", "ko": "나도 몰라, 가짜일 수도 있어.", "en": "No idea, it might be fake.", "ok": true },
+   { "tok": "妈妈/māma 给/gěi 我/wǒ 寄/jì 了/le 很/hěn 多/duō 吃/chī 的/de 。/", "ko": "엄마가 먹을 걸 많이 보내 줬어.", "en": "Mum sent me lots of food.", "ok": false } ] },
+  { "sp": "朋友", "tok": "你/nǐ 看/kàn 一下/yíxià 评价/píngjià 。/", "ko": "후기 좀 봐 봐.", "en": "Check the reviews." },
+  { "choose": [
+   { "tok": "评价/píngjià 不/bù 太/tài 好/hǎo ， 我/wǒ 不/bù 买/mǎi 了/le 。/", "ko": "후기가 별로네, 안 살래.", "en": "The reviews aren't good; I won't buy it.", "ok": true },
+   { "tok": "我/wǒ 喜欢/xǐhuan 在/zài 网上/wǎngshàng 购物/gòuwù 。/", "ko": "나 인터넷 쇼핑 좋아해.", "en": "I like shopping online.", "ok": false } ] } ] }
+]

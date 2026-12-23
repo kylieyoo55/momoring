@@ -1,0 +1,47 @@
+[
+ { "title": { "ko": "그 배우 알아?", "en": "Know that actor?" }, "steps": [
+  { "sp": "朋友", "tok": "这个/zhège 电影/diànyǐng 是/shì 谁/shéi 演/yǎn 的/de ？/", "ko": "이 영화 누가 나와?", "en": "Who's in this film?" },
+  { "choose": [
+    { "tok": "是/shì 一/yí 个/ge 很/hěn 有名/yǒumíng 的/de 明星/míngxīng 。/", "ko": "아주 유명한 스타야.", "en": "A very famous star.", "ok": true },
+    { "tok": "我/wǒ 的/de 手机/shǒujī 没/méi 电/diàn 了/le 。/", "ko": "내 휴대폰 배터리 나갔어.", "en": "My phone's dead.", "ok": false } ] },
+  { "sp": "朋友", "tok": "什么/shénme 时候/shíhou 上映/shàngyìng ？/", "ko": "언제 개봉해?", "en": "When does it open?" },
+  { "choose": [
+    { "tok": "下/xià 个/ge 星期/xīngqī ， 我们/wǒmen 一起/yìqǐ 去/qù 看/kàn 。/", "ko": "다음 주야, 같이 보러 가자.", "en": "Next week — let's go together.", "ok": true },
+    { "tok": "男/nán 主角/zhǔjué 是/shì 医生/yīshēng 。/", "ko": "남자 주인공은 의사야.", "en": "The male lead is a doctor.", "ok": false } ] } ] },
+ { "title": { "ko": "공포 영화는 싫어", "en": "No horror, please" }, "steps": [
+  { "sp": "朋友", "tok": "我们/wǒmen 看/kàn 恐怖/kǒngbù 电影/diànyǐng 怎么样/zěnmeyàng ？/", "ko": "우리 공포 영화 볼까?", "en": "How about a horror film?" },
+  { "choose": [
+    { "tok": "不/bù 要/yào ， 我/wǒ 害怕/hàipà ， 看/kàn 喜剧/xǐjù 好/hǎo 吗/ma ？/", "ko": "싫어, 무서워. 코미디 볼래?", "en": "No, I'm scared — a comedy instead?", "ok": true },
+    { "tok": "这/zhè 条/tiáo 裙子/qúnzi 真/zhēn 漂亮/piàoliang 。/", "ko": "이 치마 정말 예쁘다.", "en": "This skirt is so pretty.", "ok": false } ] },
+  { "sp": "朋友", "tok": "那/nà 看/kàn 爱情片/àiqíngpiàn ， 可以/kěyǐ 吗/ma ？/", "ko": "그럼 로맨스 영화 볼까?", "en": "A romance then — OK?" },
+  { "choose": [
+    { "tok": "也/yě 可以/kěyǐ ， 我/wǒ 都/dōu 喜欢/xǐhuan 。/", "ko": "그것도 좋아, 다 좋아해.", "en": "That's fine too — I like both.", "ok": true },
+    { "tok": "外面/wàimiàn 很/hěn 冷/lěng 。/", "ko": "밖에 추워.", "en": "It's cold out.", "ok": false } ] } ] },
+ { "title": { "ko": "밤새 드라마", "en": "Up all night with a drama" }, "steps": [
+  { "sp": "同事", "tok": "你/nǐ 今天/jīntiān 怎么/zěnme 这么/zhème 累/lèi ？/", "ko": "오늘 왜 이렇게 피곤해 보여?", "en": "Why are you so tired today?" },
+  { "choose": [
+    { "tok": "昨天/zuótiān 晚上/wǎnshang 追剧/zhuījù ， 看/kàn 了/le 十/shí 集/jí 。/", "ko": "어젯밤에 드라마 몰아서 열 편 봤어.", "en": "I binge-watched ten episodes last night.", "ok": true },
+    { "tok": "今年/jīnnián 流行/liúxíng 白色/báisè 。/", "ko": "올해 흰색이 유행이야.", "en": "White is in this year.", "ok": false } ] },
+  { "sp": "同事", "tok": "看完/kànwán 了/le 吗/ma ？ 结局/jiéjú 怎么样/zěnmeyàng ？/", "ko": "다 봤어? 결말 어때?", "en": "Finished it? How's the ending?" },
+  { "choose": [
+    { "tok": "还/hái 没/méi 看完/kànwán ， 别/bié 跟/gēn 我/wǒ 说/shuō ！/", "ko": "아직 다 못 봤어, 말하지 마!", "en": "Not yet — don't tell me!", "ok": true },
+    { "tok": "我/wǒ 要/yào 戴/dài 眼镜/yǎnjìng 。/", "ko": "나 안경 써야 해.", "en": "I need my glasses.", "ok": false } ] } ] },
+ { "title": { "ko": "자막 있어요?", "en": "Are there subtitles?" }, "steps": [
+  { "sp": "老师", "tok": "你/nǐ 看/kàn 中文/Zhōngwén 电视剧/diànshìjù 吗/ma ？/", "ko": "중국 드라마 봐요?", "en": "Do you watch Chinese dramas?" },
+  { "choose": [
+    { "tok": "看/kàn ， 不过/búguò 要/yào 看/kàn 字幕/zìmù 。/", "ko": "봐요, 그런데 자막을 봐야 해요.", "en": "Yes, but I need subtitles.", "ok": true },
+    { "tok": "我/wǒ 喜欢/xǐhuan 简单/jiǎndān 的/de 风格/fēnggé 。/", "ko": "전 심플한 스타일 좋아해요.", "en": "I like a simple style.", "ok": false } ] },
+  { "sp": "老师", "tok": "这样/zhèyàng 学/xué 中文/Zhōngwén 很/hěn 有/yǒu 用/yòng 。/", "ko": "그렇게 중국어 공부하면 아주 도움이 돼요.", "en": "That's a very useful way to learn." },
+  { "choose": [
+    { "tok": "对/duì ， 我/wǒ 学/xué 了/le 很/hěn 多/duō 新/xīn 的/de 词/cí 。/", "ko": "맞아요, 새 단어를 많이 배웠어요.", "en": "Yes, I've learned lots of new words.", "ok": true },
+    { "tok": "我/wǒ 平时/píngshí 穿/chuān 牛仔裤/niúzǎikù 。/", "ko": "저는 평소에 청바지 입어요.", "en": "I usually wear jeans.", "ok": false } ] } ] },
+ { "title": { "ko": "영화 어땠어?", "en": "How was the film?" }, "steps": [
+  { "sp": "妈妈", "tok": "电影/diànyǐng 好看/hǎokàn 吗/ma ？/", "ko": "영화 재밌었어?", "en": "Was the film good?" },
+  { "choose": [
+    { "tok": "特别/tèbié 感人/gǎnrén ， 结局/jiéjú 让/ràng 我/wǒ 哭/kū 了/le 。/", "ko": "정말 감동적이었어요, 결말에서 울었어요.", "en": "Really moving — the ending made me cry.", "ok": true },
+    { "tok": "多/duō 喝/hē 水/shuǐ 对/duì 皮肤/pífū 好/hǎo 。/", "ko": "물 많이 마시면 피부에 좋아요.", "en": "Water is good for your skin.", "ok": false } ] },
+  { "sp": "妈妈", "tok": "那/nà 我/wǒ 也/yě 去/qù 看/kàn 。/", "ko": "그럼 나도 보러 가야겠다.", "en": "Then I'll go and see it too." },
+  { "choose": [
+    { "tok": "一定/yídìng 要/yào 去/qù ， 我/wǒ 推荐/tuījiàn 。/", "ko": "꼭 보세요, 추천해요.", "en": "You must — I recommend it.", "ok": true },
+    { "tok": "我/wǒ 的/de 手套/shǒutào 丢/diū 了/le 。/", "ko": "장갑 잃어버렸어요.", "en": "I've lost my gloves.", "ok": false } ] } ] }
+]

@@ -1,0 +1,47 @@
+[
+ { "title": { "ko": "이사 소식", "en": "News of a move" }, "steps": [
+  { "sp": "朋友", "tok": "你/nǐ 搬家/bānjiā 了/le 吗/ma ？/", "ko": "이사했어?", "en": "Did you move?" },
+  { "choose": [
+   { "tok": "对/duì ， 我/wǒ 刚/gāng 搬家/bānjiā 。/", "ko": "응, 막 이사했어.", "en": "Yes, I just moved.", "ok": true },
+   { "tok": "放/fàng 在/zài 桌子/zhuōzi 上/shang 。/", "ko": "책상 위에 둬.", "en": "Put it on the table.", "ok": false } ] },
+  { "sp": "朋友", "tok": "新/xīn 房子/fángzi 怎么样/zěnmeyàng ？/", "ko": "새 집은 어때?", "en": "How is the new place?" },
+  { "choose": [
+   { "tok": "很/hěn 大/dà ， 也/yě 很/hěn 漂亮/piàoliang 。/", "ko": "크고 예뻐.", "en": "It's big and pretty.", "ok": true },
+   { "tok": "我/wǒ 能/néng 借/jiè 你/nǐ 的/de 椅子/yǐzi 吗/ma ？/", "ko": "의자 좀 빌려도 돼?", "en": "Can I borrow your chair?", "ok": false } ] } ] },
+ { "title": { "ko": "무거운 상자", "en": "A heavy box" }, "steps": [
+  { "sp": "朋友", "tok": "这个/zhège 箱子/xiāngzi 很/hěn 重/zhòng 。/", "ko": "이 상자 무거워.", "en": "This box is heavy." },
+  { "choose": [
+   { "tok": "我/wǒ 帮/bāng 你/nǐ 。/", "ko": "내가 도와줄게.", "en": "I'll help you.", "ok": true },
+   { "tok": "我/wǒ 住/zhù 在/zài 三/sān 楼/lóu 。/", "ko": "나는 3층에 살아.", "en": "I live on the third floor.", "ok": false } ] },
+  { "sp": "朋友", "tok": "箱子/xiāngzi 放/fàng 在/zài 哪儿/nǎr ？/", "ko": "상자 어디에 둬?", "en": "Where do I put the box?" },
+  { "choose": [
+   { "tok": "放/fàng 在/zài 客厅/kètīng 。/", "ko": "거실에 둬.", "en": "Put it in the living room.", "ok": true },
+   { "tok": "很/hěn 高兴/gāoxìng 认识/rènshi 你/nǐ 。/", "ko": "만나서 반가워.", "en": "Nice to meet you.", "ok": false } ] } ] },
+ { "title": { "ko": "옆집 이웃", "en": "The neighbour next door" }, "steps": [
+  { "sp": "邻居", "tok": "你/nǐ 好/hǎo ， 我/wǒ 住/zhù 在/zài 你/nǐ 旁边/pángbiān 。/", "ko": "안녕하세요, 옆집에 살아요.", "en": "Hi, I live next door." },
+  { "choose": [
+   { "tok": "你/nǐ 好/hǎo ， 很/hěn 高兴/gāoxìng 认识/rènshi 你/nǐ 。/", "ko": "안녕하세요, 만나서 반가워요.", "en": "Hi, nice to meet you.", "ok": true },
+   { "tok": "这个/zhège 箱子/xiāngzi 很/hěn 重/zhòng 。/", "ko": "이 상자는 무거워요.", "en": "This box is heavy.", "ok": false } ] },
+  { "sp": "邻居", "tok": "你/nǐ 住/zhù 几/jǐ 楼/lóu ？/", "ko": "몇 층에 살아요?", "en": "Which floor do you live on?" },
+  { "choose": [
+   { "tok": "我/wǒ 住/zhù 在/zài 三/sān 楼/lóu 。/", "ko": "3층에 살아요.", "en": "I live on the third floor.", "ok": true },
+   { "tok": "这/zhè 是/shì 厨房/chúfáng 。/", "ko": "여기는 부엌이에요.", "en": "This is the kitchen.", "ok": false } ] } ] },
+ { "title": { "ko": "의자 빌리기", "en": "Borrowing a chair" }, "steps": [
+  { "sp": "邻居", "tok": "我/wǒ 能/néng 借/jiè 你/nǐ 的/de 椅子/yǐzi 吗/ma ？/", "ko": "의자 좀 빌릴 수 있어요?", "en": "Can I borrow your chair?" },
+  { "choose": [
+   { "tok": "可以/kěyǐ ， 给/gěi 你/nǐ 。/", "ko": "그럼요, 여기요.", "en": "Sure, here you are.", "ok": true },
+   { "tok": "我/wǒ 刚/gāng 搬家/bānjiā 。/", "ko": "막 이사했어요.", "en": "I just moved.", "ok": false } ] },
+  { "sp": "邻居", "tok": "晚上/wǎnshang 请/qǐng 安静/ānjìng 一点儿/yìdiǎnr 。/", "ko": "밤에는 좀 조용히 해 주세요.", "en": "Please be a little quieter at night." },
+  { "choose": [
+   { "tok": "好/hǎo 的/de ， 对不起/duìbuqǐ 。/", "ko": "네, 죄송해요.", "en": "OK, sorry.", "ok": true },
+   { "tok": "卧室/wòshì 很/hěn 漂亮/piàoliang 。/", "ko": "침실이 예뻐요.", "en": "The bedroom is pretty.", "ok": false } ] } ] },
+ { "title": { "ko": "친구네 집들이", "en": "A friend's house-warming" }, "steps": [
+  { "sp": "朋友", "tok": "欢迎/huānyíng 来/lái 我/wǒ 家/jiā ！/", "ko": "우리 집에 온 걸 환영해!", "en": "Welcome to my home!" },
+  { "choose": [
+   { "tok": "谢谢/xièxie ， 你/nǐ 的/de 家/jiā 很/hěn 漂亮/piàoliang 。/", "ko": "고마워, 집이 예쁘다.", "en": "Thanks, your home is lovely.", "ok": true },
+   { "tok": "箱子/xiāngzi 放/fàng 在/zài 哪儿/nǎr ？/", "ko": "상자 어디에 둬?", "en": "Where do I put the box?", "ok": false } ] },
+  { "sp": "朋友", "tok": "我/wǒ 带/dài 你/nǐ 参观/cānguān 一下/yíxià 。/", "ko": "집 구경시켜 줄게.", "en": "Let me show you around." },
+  { "choose": [
+   { "tok": "好/hǎo 的/de ， 谢谢/xièxie 。/", "ko": "좋아, 고마워.", "en": "Great, thanks.", "ok": true },
+   { "tok": "声音/shēngyīn 有点儿/yǒudiǎnr 大/dà 。/", "ko": "소리가 좀 커.", "en": "It's a bit loud.", "ok": false } ] } ] }
+]

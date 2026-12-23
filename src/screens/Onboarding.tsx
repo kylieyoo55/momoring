@@ -1,5 +1,5 @@
 import { Ionicons } from '@expo/vector-icons';
-import React, { useEffect, useMemo, useState } from 'react';
+import React, { useEffect, useLayoutEffect, useMemo, useState } from 'react';
 import { Image, Pressable, ScrollView, StyleSheet, Text, TextInput, View, useWindowDimensions } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { LANGS, LANG_ORDER, NL, targetsFor } from '../content';
@@ -10,7 +10,7 @@ import { useNav } from '../nav';
 import { Level, useCourseProgress, useStore } from '../store';
 import { C } from '../theme';
 import { Answer, BAND_LABEL, START_WEEK, bandLabel, nextStep, sessionBank } from '../placement';
-import { BigRound, Card, ExamChip, FlatCTA, FullMascot, Img, Mascot, Option, Progress, RoundIcon, Screen, Tap, say, st } from '../ui';
+import { BigRound, Card, ExamChip, FlatCTA, FullMascot, Img, Mascot, Option, Progress, RoundIcon, Screen, Tap, say, st, stopAllSpeech } from '../ui';
 
 function Footer({ children }: { children: React.ReactNode }) {
   const ins = useSafeAreaInsets();
@@ -123,8 +123,7 @@ export function GoalScreen() {
   const nl = s.nl ?? 'en';
   const L = LANGS[s.tl ?? 'zh'];
   const [goal, setGoal] = useState(s.goal);
-  const [exam, setExam] = useState<string | null>(s.exam);
-  const pick = (g: 'speak' | 'exam') => { setGoal(g); if (g === 'exam' && !exam) setExam(L.exams[0].label); };
+  const pick = (g: 'speak' | 'exam') => setGoal(g);
   return (
     <Screen>
       <ScrollView contentContainerStyle={{ paddingBottom: 12 }}>
@@ -144,18 +143,55 @@ export function GoalScreen() {
               <ExamArt L={L} />
               <View style={{ padding: 14 }}>
                 <Text style={s2.goalT}>Exam Prep{tr('examPrep', nl)}</Text>
-                <View style={{ flexDirection: 'row', flexWrap: 'wrap' }}>
-                  {L.exams.map((e) => (
-                    <ExamChip key={e.label} label={e.label} color={e.color} active={goal === 'exam' && exam === e.label} onPress={() => { setGoal('exam'); setExam(e.label); }} />
-                  ))}
-                </View>
+                <Text style={s2.goalS}>{nl === 'ko' ? '시험 종류를 골라요' : 'Choose your exam'}</Text>
               </View>
             </View>
           </Tap>
         </View>
       </ScrollView>
       <Footer>
-        <FlatCTA label="Continue" disabled={!goal} onPress={() => { set({ goal, exam: goal === 'exam' ? exam : null }); nav.push({ name: 'level' }); }} />
+        <FlatCTA label="Continue" disabled={!goal} onPress={() => { set({ goal, exam: goal === 'exam' ? s.exam : null }); nav.push({ name: goal === 'exam' ? 'exam' : 'level' }); }} />
+      </Footer>
+    </Screen>
+  );
+}
+
+/* ---------- 2b. Which exam? (exam goal only; the learner chooses, nothing is preselected) ---------- */
+const EXAM_INFO: Record<string, { ko: string; en: string }> = {
+  HSK: { ko: '중국어 능력 시험 · 1~6급', en: 'Chinese proficiency test · levels 1–6' },
+  JLPT: { ko: '일본어 능력 시험 · N5~N1', en: 'Japanese proficiency test · N5–N1' },
+  FLEX: { ko: '한국 취업·자격용 튀르키예어 시험', en: 'Turkish test for Korean jobs and credentials' },
+  TYS: { ko: '유누스 엠레 국제 튀르키예어 인증 시험', en: 'Yunus Emre international Turkish certificate' },
+  UKBI: { ko: '인도네시아어 능력 시험', en: 'Indonesian proficiency test' },
+  OPI: { ko: '인도네시아어 말하기 인터뷰 시험', en: 'Indonesian oral proficiency interview' },
+  'TOEIC L&R': { ko: '토익 듣기·읽기 (점수제)', en: 'TOEIC Listening & Reading (scored)' },
+  'TOEIC S&W': { ko: '토익 말하기·쓰기', en: 'TOEIC Speaking & Writing' },
+};
+
+export function ExamScreen() {
+  const { s, set } = useStore();
+  const nav = useNav();
+  const nl = s.nl ?? 'en';
+  const ko = nl === 'ko';
+  const L = LANGS[s.tl ?? 'zh'];
+  const [exam, setExam] = useState<string | null>(s.exam && L.exams.some((e) => e.label === s.exam) ? s.exam : L.exams.length === 1 ? L.exams[0].label : null);
+  return (
+    <Screen>
+      <ScrollView contentContainerStyle={{ paddingBottom: 12 }}>
+        <Header title={ko ? '어떤 시험을 준비하나요?' : 'Which exam are you preparing for?'} sub={ko ? '고른 시험에 맞춰 레벨 테스트와 코스를 준비해요' : 'The level test and course follow your exam'} onBack={nav.back} />
+        <View style={{ paddingHorizontal: 22, paddingTop: 8 }}>
+          {L.exams.map((e) => (
+            <Tap key={e.label} onPress={() => setExam(e.label)} style={{ marginBottom: 14 }}>
+              <View style={[st.card, sel(exam === e.label), { padding: 16, flexDirection: 'row', alignItems: 'center' }]}>
+                <ExamChip label={e.label} color={e.color} active />
+                <Text style={{ flex: 1, marginLeft: 12, fontSize: 14, color: C.sub, lineHeight: 20 }}>{EXAM_INFO[e.label]?.[nl] ?? ''}</Text>
+              </View>
+            </Tap>
+          ))}
+        </View>
+      </ScrollView>
+      <Footer>
+        <FlatCTA label="Continue" disabled={!exam} onPress={() => { set({ exam }); nav.push({ name: 'levelTest' }); }} />
       </Footer>
     </Screen>
   );
@@ -191,13 +227,13 @@ export function LevelScreen() {
     if (entry === 'some' || entry === 'many') { nav.push({ name: 'levelTest' }); return; }
     const band = 0;
     set({ level: BAND_TO_LEVEL[band], onboarded: true });
-    setCp({ placementBand: band, placementLabel: bandLabel(L.code, band, nl), startWeek: START_WEEK[band], calib: [], calibAsked: false });
+    setCp({ placementBand: band, placementLabel: bandLabel(L.code, band, nl, s.goal === 'exam' ? 'exam' : 'conversation'), startWeek: START_WEEK[band], calib: [], calibAsked: false });
     nav.reset({ name: 'tabs', tab: 'learn' });
   };
   return (
     <Screen>
       <ScrollView contentContainerStyle={{ paddingBottom: 12 }}>
-        <Header title={ko ? '지금 실력이 어느 정도예요?' : 'How much do you know?'} sub={speak ? (ko ? '회화 기준으로 하나를 고르세요' : 'Pick one for conversation') : (ko ? '시험 기준으로 하나를 고르세요' : 'Pick one for the exam')} onBack={nav.back} />
+        <Header title={ko ? '지금 실력이 어느 정도예요?' : 'How much do you know?'} sub={speak ? (ko ? '회화 기준으로 하나를 고르세요' : 'Pick one for conversation') : (ko ? `${s.exam ?? '시험'} 기준으로 하나를 고르세요` : `Pick one for ${s.exam ?? 'the exam'}`)} onBack={nav.back} />
         <View style={{ alignItems: 'center', marginBottom: -16, zIndex: 3 }}>
           <Mascot k={L.img.peek} width={170 * IMG[L.img.peek].ar} />
         </View>
@@ -226,6 +262,18 @@ export function LevelScreen() {
 // Items mix hand-written anchors with items generated from the daily-course content, so a retake differs.
 const BAND_TO_LEVEL: Level[] = ['A1', 'A1', 'A2', 'B1', 'B1', 'C1'];
 
+/** Which course this test places: exam prep (with the exam's name) or everyday conversation. */
+function TrackBadge({ exam, name, nl }: { exam: boolean; name: string | null; nl: NL }) {
+  const ko = nl === 'ko';
+  const text = exam ? `${ko ? '시험 준비' : 'Exam prep'}${name ? ` · ${name}` : ''}` : ko ? '일상 회화' : 'Conversation';
+  return (
+    <View style={{ flexDirection: 'row', alignItems: 'center', backgroundColor: C.coralSoft, borderRadius: 14, paddingHorizontal: 12, paddingVertical: 5 }}>
+      <Ionicons name={exam ? 'school' : 'chatbubbles'} size={15} color={C.coralText} />
+      <Text style={{ marginLeft: 6, fontWeight: '800', fontSize: 13, color: C.coralText }}>{text}</Text>
+    </View>
+  );
+}
+
 export function LevelTestScreen() {
   const { s, set } = useStore();
   const { setCp, track } = useCourseProgress();
@@ -234,6 +282,7 @@ export function LevelTestScreen() {
   const ko = nl === 'ko';
   const L = LANGS[s.tl ?? 'zh'];
   const { height } = useWindowDimensions();
+  const isExam = s.goal === 'exam';
   const bank = useMemo(() => sessionBank(L.code, 8, track), [L.code, track]);
   const sizes = [0, ...bank.map((b) => b.length)];
   const [hist, setHist] = useState<Answer[]>([]);
@@ -241,6 +290,7 @@ export function LevelTestScreen() {
   const step = nextStep(hist, 15, sizes);
   const item = !step.done ? bank[step.band - 1][step.idx] : null;
   const opts = useMemo(() => (item ? shuffle(item.opts.map((g, i) => ({ g, k: `${i}`, ok: i === 0 }))) : []), [item]);
+  useLayoutEffect(() => { stopAllSpeech(); }, [hist.length]);
   useEffect(() => {
     if (item?.listen) say(item.t, L.tts);
   }, [item, L.tts]);
@@ -248,15 +298,17 @@ export function LevelTestScreen() {
   if (step.done) {
     const band = step.band;
     const week = START_WEEK[band];
-    const label = bandLabel(L.code, band, nl);
+    const label = bandLabel(L.code, band, nl, s.goal === 'exam' ? 'exam' : 'conversation');
     return (
       <View style={{ flex: 1, backgroundColor: C.bg }}>
         <FullMascot k={L.img.done} maxH={height * 0.42} />
         <Text style={{ fontSize: 28, fontWeight: '800', color: C.coralText, textAlign: 'center', marginTop: -24 }}>{tr('levelResult', nl)}</Text>
         <Text style={{ fontSize: 15, color: C.sub, textAlign: 'center', marginTop: 4, marginBottom: 16 }}>{ko ? `${hist.length}문제 중 ${hist.filter((h) => h.ok).length}개 정답` : `${hist.filter((h) => h.ok).length} of ${hist.length} correct`}</Text>
         <Card style={{ marginHorizontal: 22, padding: 20, alignItems: 'center' }}>
-          <Text style={{ fontSize: 32, fontWeight: '800', color: C.coralText }}>{label}</Text>
-          <Text style={{ fontSize: 16, color: C.text, marginTop: 8, fontWeight: '600' }}>{ko ? `데일리 코스 ${week}주차부터 (전체 104주)` : `Daily course: week ${week} of 104`}</Text>
+          <TrackBadge exam={isExam} name={s.exam} nl={nl} />
+          <Text style={{ fontSize: 32, fontWeight: '800', color: C.coralText, marginTop: 10 }}>{label}</Text>
+          <Text style={{ fontSize: 13, color: C.sub, marginTop: 4 }}>{isExam ? (ko ? '시험 준비 코스로 시작해요' : 'You will start the exam-prep course') : ko ? '회화 실력은 이 정도 수준이에요' : 'Your conversation level is about this'}</Text>
+          <Text style={{ fontSize: 16, color: C.text, marginTop: 8, fontWeight: '600' }}>{ko ? '이 단원부터 시작해요' : 'Starting from this unit'}</Text>
           <Text style={{ fontSize: 13, color: C.sub, marginTop: 6, textAlign: 'center', lineHeight: 19 }}>
             {week > 1
               ? ko ? '앞 단원은 자유 복습으로 열어 둬요. 첫 3일 결과를 보고 다시 조정해 드릴게요.' : 'Earlier units stay open for review. We will adjust after your first 3 days.'
@@ -278,7 +330,8 @@ export function LevelTestScreen() {
           <RoundIcon name="close" size={34} onPress={nav.back} />
           <Progress value={Math.min(1, (hist.length + 1) / 15)} style={{ flex: 1, marginLeft: 12 }} />
         </View>
-        <Text style={{ textAlign: 'center', color: C.sub, fontSize: 13, marginTop: 10 }}>{ko ? '레벨 테스트 · 맞힐수록 어려워져요 (말하기 없음)' : 'Level test · gets harder as you go (no speaking)'}</Text>
+        <View style={{ alignItems: 'center', marginTop: 10 }}><TrackBadge exam={isExam} name={s.exam} nl={nl} /></View>
+        <Text style={{ textAlign: 'center', color: C.sub, fontSize: 13, marginTop: 8 }}>{ko ? (isExam ? '레벨 테스트 · 단어와 문장 뜻 · 맞힐수록 어려워져요' : '레벨 테스트 · 대화 문장 위주 · 맞힐수록 어려워져요') : isExam ? 'Level test · words and sentences · gets harder as you go' : 'Level test · conversation sentences · gets harder as you go'}</Text>
       </View>
       <ScrollView contentContainerStyle={{ padding: 22 }}>
         <Text style={{ fontSize: 15, color: C.text, marginBottom: 10, textAlign: 'center' }}>{item!.listen ? (ko ? '듣고 뜻을 고르세요' : 'Listen and choose the meaning') : ko ? '뜻을 고르세요' : 'Choose the meaning'}</Text>

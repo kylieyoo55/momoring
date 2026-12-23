@@ -1,0 +1,47 @@
+[
+ { "title": { "ko": "황제가 살던 곳", "en": "Where emperors lived" }, "steps": [
+  { "sp": "导游", "tok": "这里/zhèlǐ 以前/yǐqián 是/shì 皇帝/huángdì 住/zhù 的/de 地方/dìfang 。/", "ko": "이곳은 예전에 황제가 살던 곳이에요.", "en": "Emperors used to live here." },
+  { "choose": [
+    { "tok": "哪个/nǎge 朝代/cháodài 的/de 皇帝/huángdì ？/", "ko": "어느 왕조의 황제요?", "en": "Emperors from which dynasty?", "ok": true },
+    { "tok": "成都/Chéngdū 以/yǐ 火锅/huǒguō 有名/yǒumíng 。/", "ko": "청두는 훠궈로 유명해요.", "en": "Chengdu is famous for hotpot.", "ok": false } ] },
+  { "sp": "导游", "tok": "明朝/Míngcháo 和/hé 清朝/Qīngcháo ， 一共/yígòng 二十四/èrshísì 个/ge 皇帝/huángdì 。/", "ko": "명나라와 청나라, 모두 24명의 황제요.", "en": "The Ming and Qing — 24 emperors in all." },
+  { "choose": [
+    { "tok": "这么/zhème 多/duō ！ 真/zhēn 是/shì 一/yí 个/ge 古老/gǔlǎo 的/de 地方/dìfang 。/", "ko": "그렇게 많아요! 정말 오래된 곳이네요.", "en": "So many! It really is an ancient place.", "ok": true },
+    { "tok": "我/wǒ 想/xiǎng 跟/gēn 旅游团/lǚyóutuán 。/", "ko": "단체 관광으로 가고 싶어요.", "en": "I want to join a tour group.", "ok": false } ] } ] },
+ { "title": { "ko": "공자 알아?", "en": "Know Confucius?" }, "steps": [
+  { "sp": "中国朋友", "tok": "你们/nǐmen 韩国/Hánguó 也/yě 学/xué 孔子/Kǒngzǐ 吗/ma ？/", "ko": "한국에서도 공자를 배워?", "en": "Do you learn about Confucius in Korea too?" },
+  { "choose": [
+    { "tok": "学/xué ， 孔子/Kǒngzǐ 的/de 思想/sīxiǎng 对/duì 韩国/Hánguó 影响/yǐngxiǎng 很/hěn 大/dà 。/", "ko": "배워, 공자 사상은 한국에 영향이 아주 커.", "en": "Yes — his ideas have hugely influenced Korea.", "ok": true },
+    { "tok": "西安/Xī'ān 的/de 小吃/xiǎochī 很/hěn 好吃/hǎochī 。/", "ko": "시안 길거리 음식 맛있어.", "en": "Xi'an street food is tasty.", "ok": false } ] },
+  { "sp": "中国朋友", "tok": "他/tā 真/zhēn 是/shì 一/yí 个/ge 伟大/wěidà 的/de 老师/lǎoshī 。/", "ko": "그분은 정말 위대한 스승이야.", "en": "He truly was a great teacher." },
+  { "choose": [
+    { "tok": "对/duì ， 他/tā 很/hěn 重视/zhòngshì 教育/jiàoyù 。/", "ko": "맞아, 교육을 아주 중시했지.", "en": "Yes, he valued education highly.", "ok": true },
+    { "tok": "我/wǒ 在/zài 网上/wǎngshang 看/kàn 攻略/gōnglüè 。/", "ko": "인터넷에서 여행 정보 봐.", "en": "I read travel tips online.", "ok": false } ] } ] },
+ { "title": { "ko": "누가 발명했게?", "en": "Guess who invented it" }, "steps": [
+  { "sp": "老师", "tok": "四/sì 大/dà 发明/fāmíng 是/shì 哪/nǎ 四/sì 个/ge ？/", "ko": "4대 발명은 뭐 뭐예요?", "en": "What are the four great inventions?" },
+  { "choose": [
+    { "tok": "造纸/zàozhǐ 、 指南针/zhǐnánzhēn 、 印刷/yìnshuā 和/hé 火药/huǒyào 。/", "ko": "제지, 나침반, 인쇄, 화약이요.", "en": "Paper, compass, printing and gunpowder.", "ok": true },
+    { "tok": "北方/běifāng 的/de 冬天/dōngtiān 很/hěn 冷/lěng 。/", "ko": "북쪽 겨울은 추워요.", "en": "Northern winters are cold.", "ok": false } ] },
+  { "sp": "老师", "tok": "很/hěn 好/hǎo ！ 哪/nǎ 个/ge 对/duì 你/nǐ 最/zuì 有/yǒu 用/yòng ？/", "ko": "좋아요! 어느 게 가장 쓸모 있어요?", "en": "Good! Which is most useful to you?" },
+  { "choose": [
+    { "tok": "印刷/yìnshuā ， 因为/yīnwèi 我/wǒ 每天/měitiān 都/dōu 看/kàn 书/shū 。/", "ko": "인쇄요, 매일 책을 보니까요.", "en": "Printing — I read books every day.", "ok": true },
+    { "tok": "上海/Shànghǎi 人口/rénkǒu 很/hěn 多/duō 。/", "ko": "상하이는 인구가 많아요.", "en": "Shanghai has many people.", "ok": false } ] } ] },
+ { "title": { "ko": "실크로드 출발점", "en": "Where the Silk Road began" }, "steps": [
+  { "sp": "朋友", "tok": "丝绸之路/Sīchóuzhīlù 是/shì 从/cóng 哪儿/nǎr 开始/kāishǐ 的/de ？/", "ko": "실크로드는 어디서 시작됐어?", "en": "Where did the Silk Road start?" },
+  { "choose": [
+    { "tok": "从/cóng 西安/Xī'ān 开始/kāishǐ 的/de 。/", "ko": "시안에서 시작됐어.", "en": "In Xi'an.", "ok": true },
+    { "tok": "我/wǒ 喜欢/xǐhuan 大熊猫/dàxióngmāo 。/", "ko": "나 판다 좋아해.", "en": "I like pandas.", "ok": false } ] },
+  { "sp": "朋友", "tok": "那/nà 时候/shíhou 他们/tāmen 卖/mài 什么/shénme ？/", "ko": "그때 뭘 팔았어?", "en": "What did they sell back then?" },
+  { "choose": [
+    { "tok": "主要/zhǔyào 是/shì 丝绸/sīchóu 和/hé 茶叶/cháyè ， 贸易/màoyì 很/hěn 多/duō 。/", "ko": "주로 비단이랑 찻잎이야, 무역이 많았어.", "en": "Mainly silk and tea — lots of trade.", "ok": true },
+    { "tok": "南方/nánfāng 人/rén 喜欢/xǐhuan 吃/chī 米饭/mǐfàn 。/", "ko": "남쪽 사람은 밥을 좋아해.", "en": "Southerners like rice.", "ok": false } ] } ] },
+ { "title": { "ko": "좋아하는 시인", "en": "A favourite poet" }, "steps": [
+  { "sp": "老师", "tok": "你/nǐ 会/huì 背/bèi 中国/Zhōngguó 诗/shī 吗/ma ？/", "ko": "중국 시 외울 수 있어요?", "en": "Can you recite a Chinese poem?" },
+  { "choose": [
+    { "tok": "会/huì 一/yì 首/shǒu ， 是/shì 李白/Lǐ Bái 写/xiě 的/de 。/", "ko": "한 수 외워요, 이백이 쓴 거예요.", "en": "One — by Li Bai.", "ok": true },
+    { "tok": "西安/Xī'ān 是/shì 古城/gǔchéng 。/", "ko": "시안은 고도예요.", "en": "Xi'an is an ancient city.", "ok": false } ] },
+  { "sp": "老师", "tok": "李白/Lǐ Bái 是/shì 唐朝/Tángcháo 最/zuì 有名/yǒumíng 的/de 诗人/shīrén 。/", "ko": "이백은 당나라에서 가장 유명한 시인이에요.", "en": "Li Bai is the Tang's most famous poet." },
+  { "choose": [
+    { "tok": "他/tā 的/de 诗/shī 很/hěn 美/měi ， 也/yě 有/yǒu 很/hěn 多/duō 传说/chuánshuō 。/", "ko": "그의 시는 아름답고, 전설도 많아요.", "en": "His poems are beautiful, and there are many legends about him.", "ok": true },
+    { "tok": "外滩/Wàitān 夜景/yèjǐng 很/hěn 美/měi 。/", "ko": "와이탄 야경 예뻐요.", "en": "The Bund looks lovely at night.", "ok": false } ] } ] }
+]

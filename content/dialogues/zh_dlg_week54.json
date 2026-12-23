@@ -1,0 +1,47 @@
+[
+ { "title": { "ko": "넌 어떤 성격이야?", "en": "What are you like?" }, "steps": [
+  { "sp": "朋友", "tok": "你/nǐ 的/de 性格/xìnggé 怎么样/zěnmeyàng ？/", "ko": "너 성격 어때?", "en": "What's your personality like?" },
+  { "choose": [
+   { "tok": "我/wǒ 有/yǒu 一点儿/yìdiǎnr 内向/nèixiàng 。/", "ko": "나 좀 내성적이야.", "en": "I'm a bit introverted.", "ok": true },
+   { "tok": "他/tā 个子/gèzi 很/hěn 高/gāo 。/", "ko": "그는 키가 커.", "en": "He's tall.", "ok": false } ] },
+  { "sp": "朋友", "tok": "真/zhēn 的/de ？ 你/nǐ 看起来/kànqǐlái 很/hěn 外向/wàixiàng 。/", "ko": "진짜? 너 외향적으로 보이는데.", "en": "Really? You seem outgoing." },
+  { "choose": [
+   { "tok": "跟/gēn 朋友/péngyou 在/zài 一起/yìqǐ 的/de 时候/shíhou 很/hěn 活泼/huópo 。/", "ko": "친구랑 있을 땐 활발해.", "en": "I'm lively when I'm with friends.", "ok": true },
+   { "tok": "别/bié 这么/zhème 小气/xiǎoqi ！/", "ko": "그렇게 쩨쩨하게 굴지 마!", "en": "Don't be so stingy!", "ok": false } ] } ] },
+ { "title": { "ko": "선생님 어때?", "en": "How's the teacher?" }, "steps": [
+  { "sp": "朋友", "tok": "你/nǐ 们/men 的/de 新/xīn 老师/lǎoshī 怎么样/zěnmeyàng ？/", "ko": "새 선생님 어때?", "en": "How's your new teacher?" },
+  { "choose": [
+   { "tok": "她/tā 非常/fēicháng 有/yǒu 耐心/nàixīn 。/", "ko": "인내심이 엄청 많으셔.", "en": "She's really patient.", "ok": true },
+   { "tok": "我/wǒ 周末/zhōumò 很/hěn 懒/lǎn 。/", "ko": "나 주말엔 게을러.", "en": "I'm lazy on weekends.", "ok": false } ] },
+  { "sp": "朋友", "tok": "她/tā 对/duì 学生/xuésheng 友好/yǒuhǎo 吗/ma ？/", "ko": "학생들한테 친절해?", "en": "Is she friendly to students?" },
+  { "choose": [
+   { "tok": "很/hěn 友好/yǒuhǎo ， 大家/dàjiā 都/dōu 喜欢/xǐhuan 她/tā 。/", "ko": "아주 친절해, 다들 좋아해.", "en": "Very friendly, everyone likes her.", "ok": true },
+   { "tok": "他/tā 很/hěn 会/huì 讲/jiǎng 笑话/xiàohua 。/", "ko": "그는 농담을 잘해.", "en": "He tells great jokes.", "ok": false } ] } ] },
+ { "title": { "ko": "왜 화났어?", "en": "Why so angry?" }, "steps": [
+  { "sp": "朋友", "tok": "小张/Xiǎo Zhāng 又/yòu 生气/shēngqì 了/le 。/", "ko": "샤오장 또 화났어.", "en": "Xiao Zhang is angry again." },
+  { "choose": [
+   { "tok": "他/tā 的/de 脾气/píqi 不/bù 太/tài 好/hǎo 。/", "ko": "걔 성질이 좀 안 좋아.", "en": "He has a bit of a temper.", "ok": true },
+   { "tok": "这个/zhège 孩子/háizi 很/hěn 有/yǒu 礼貌/lǐmào 。/", "ko": "이 아이는 예의 발라.", "en": "This kid is polite.", "ok": false } ] },
+  { "sp": "朋友", "tok": "而且/érqiě 他/tā 有/yǒu 一点儿/yìdiǎnr 骄傲/jiāo'ào 。/", "ko": "게다가 좀 거만해.", "en": "And he's a bit arrogant." },
+  { "choose": [
+   { "tok": "可是/kěshì 他/tā 很/hěn 诚实/chéngshí 。/", "ko": "그래도 정직하잖아.", "en": "But he's honest.", "ok": true },
+   { "tok": "你/nǐ 长得/zhǎngde 很/hěn 像/xiàng 你/nǐ 妈妈/māma 。/", "ko": "너 엄마 많이 닮았다.", "en": "You look like your mum.", "ok": false } ] } ] },
+ { "title": { "ko": "농담 하나 해 줘", "en": "Tell a joke" }, "steps": [
+  { "sp": "朋友", "tok": "你/nǐ 爸爸/bàba 真/zhēn 幽默/yōumò ！/", "ko": "너희 아빠 진짜 웃기시다!", "en": "Your dad is so funny!" },
+  { "choose": [
+   { "tok": "对/duì ， 他/tā 很/hěn 会/huì 讲/jiǎng 笑话/xiàohua 。/", "ko": "응, 농담을 엄청 잘하셔.", "en": "Yes, he's great at jokes.", "ok": true },
+   { "tok": "他/tā 的/de 脾气/píqi 不/bù 太/tài 好/hǎo 。/", "ko": "성질이 좀 안 좋아.", "en": "He has a temper.", "ok": false } ] },
+  { "sp": "朋友", "tok": "你/nǐ 也/yě 给/gěi 我们/wǒmen 讲/jiǎng 一个/yíge ！/", "ko": "너도 하나 해 줘!", "en": "You tell us one too!" },
+  { "choose": [
+   { "tok": "我/wǒ 不/bú 会/huì ， 我/wǒ 很/hěn 害羞/hàixiū 。/", "ko": "나 못 해, 부끄러워.", "en": "I can't, I'm shy.", "ok": true },
+   { "tok": "她/tā 看起来/kànqǐlái 很/hěn 年轻/niánqīng 。/", "ko": "그녀는 젊어 보여.", "en": "She looks young.", "ok": false } ] } ] },
+ { "title": { "ko": "엄마 닮았네", "en": "Just like your mum" }, "steps": [
+  { "sp": "阿姨", "tok": "你/nǐ 长得/zhǎngde 很/hěn 像/xiàng 你/nǐ 妈妈/māma 。/", "ko": "엄마를 많이 닮았구나.", "en": "You look so much like your mum." },
+  { "choose": [
+   { "tok": "大家/dàjiā 都/dōu 这么/zhème 说/shuō 。/", "ko": "다들 그렇게 말해요.", "en": "Everyone says that.", "ok": true },
+   { "tok": "我/wǒ 有/yǒu 一点儿/yìdiǎnr 内向/nèixiàng 。/", "ko": "저 좀 내성적이에요.", "en": "I'm a bit introverted.", "ok": false } ] },
+  { "sp": "阿姨", "tok": "你/nǐ 今天/jīntiān 看起来/kànqǐlái 很/hěn 累/lèi 。/", "ko": "오늘 피곤해 보이네.", "en": "You look tired today." },
+  { "choose": [
+   { "tok": "昨天/zuótiān 熬夜/áoyè 了/le 。/", "ko": "어제 밤샜어요.", "en": "I stayed up late last night.", "ok": true },
+   { "tok": "他/tā 是/shì 一个/yíge 诚实/chéngshí 的/de 人/rén 。/", "ko": "그는 정직한 사람이에요.", "en": "He's honest.", "ok": false } ] } ] }
+]

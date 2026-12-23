@@ -1,0 +1,47 @@
+[
+ { "title": { "ko": "설에 집에 가?", "en": "Home for New Year?" }, "steps": [
+  { "sp": "同事", "tok": "春节/Chūnjié 你/nǐ 回/huí 家/jiā 过年/guònián 吗/ma ？/", "ko": "춘절에 설 쇠러 집에 가요?", "en": "Going home for Spring Festival?" },
+  { "choose": [
+   { "tok": "回/huí ， 除夕/chúxī 晚上/wǎnshang 跟/gēn 家人/jiārén 吃/chī 年夜饭/niányèfàn 。/", "ko": "네, 그믐 저녁에 가족이랑 저녁 먹어요.", "en": "Yes, New Year's Eve dinner with family.", "ok": true },
+   { "tok": "中秋节/Zhōngqiūjié 我们/wǒmen 吃/chī 月饼/yuèbing 。/", "ko": "추석엔 월병 먹어요.", "en": "We eat mooncakes at Mid-Autumn.", "ok": false } ] },
+  { "sp": "同事", "tok": "你/nǐ 们/men 吃/chī 饺子/jiǎozi 吗/ma ？/", "ko": "만두 먹어요?", "en": "Do you eat dumplings?" },
+  { "choose": [
+   { "tok": "吃/chī ， 我们/wǒmen 一起/yìqǐ 包/bāo 饺子/jiǎozi 。/", "ko": "먹어요, 같이 만두 빚어요.", "en": "Yes, we make them together.", "ok": true },
+   { "tok": "门/mén 上/shang 挂/guà 着/zhe 红/hóng 灯笼/dēnglong 。/", "ko": "문에 빨간 등롱이 걸려 있어요.", "en": "Red lanterns hang on the door.", "ok": false } ] } ] },
+ { "title": { "ko": "세뱃돈 받았어!", "en": "Got a red envelope!" }, "steps": [
+  { "sp": "爷爷", "tok": "新年/xīnnián 好/hǎo ！ 来/lái ， 这/zhè 是/shì 给/gěi 你/nǐ 的/de 红包/hóngbāo 。/", "ko": "새해 좋구나! 자, 세뱃돈이다.", "en": "Happy New Year! Here's a red envelope for you." },
+  { "choose": [
+   { "tok": "谢谢/xièxie 爷爷/yéye ！ 祝/zhù 你/nǐ 身体/shēntǐ 健康/jiànkāng ！/", "ko": "고맙습니다, 할아버지! 건강하세요!", "en": "Thank you, Grandpa! Stay healthy!", "ok": true },
+   { "tok": "晚上/wǎnshang 我们/wǒmen 去/qù 看/kàn 烟花/yānhuā 。/", "ko": "저녁에 불꽃놀이 보러 가요.", "en": "Let's see fireworks tonight.", "ok": false } ] },
+  { "sp": "爷爷", "tok": "好/hǎo 孩子/háizi ， 今年/jīnnián 好好/hǎohǎo 学习/xuéxí 。/", "ko": "착하지, 올해 열심히 공부하렴.", "en": "Good kid — study hard this year." },
+  { "choose": [
+   { "tok": "我/wǒ 一定/yídìng 努力/nǔlì ！/", "ko": "꼭 열심히 할게요!", "en": "I'll definitely work hard!", "ok": true },
+   { "tok": "端午节/Duānwǔjié 有/yǒu 很/hěn 多/duō 活动/huódòng 。/", "ko": "단오절에 행사가 많아요.", "en": "Lots happens at Dragon Boat Festival.", "ok": false } ] } ] },
+ { "title": { "ko": "친척이 많네", "en": "So many relatives" }, "steps": [
+  { "sp": "朋友", "tok": "你/nǐ 家/jiā 今天/jīntiān 好/hǎo 热闹/rènao ！/", "ko": "너희 집 오늘 엄청 북적이네!", "en": "Your place is so lively today!" },
+  { "choose": [
+   { "tok": "亲戚/qīnqi 都/dōu 来/lái 拜年/bàinián 了/le 。/", "ko": "친척들이 다 세배하러 왔어.", "en": "All the relatives came to pay New Year visits.", "ok": true },
+   { "tok": "今天/jīntiān 的/de 月亮/yuèliang 又/yòu 大/dà 又/yòu 圆/yuán 。/", "ko": "오늘 달 크고 둥글다.", "en": "Big round moon tonight.", "ok": false } ] },
+  { "sp": "朋友", "tok": "一家人/yìjiārén 团圆/tuányuán ， 真/zhēn 好/hǎo 。/", "ko": "온 가족이 모이니 정말 좋다.", "en": "The whole family together — lovely." },
+  { "choose": [
+   { "tok": "对/duì ， 这/zhè 是/shì 我们/wǒmen 的/de 传统/chuántǒng 。/", "ko": "응, 이게 우리 전통이야.", "en": "Yes, it's our tradition.", "ok": true },
+   { "tok": "恭喜/gōngxǐ 恭喜/gōngxǐ ！/", "ko": "축하해요!", "en": "Congratulations!", "ok": false } ] } ] },
+ { "title": { "ko": "불꽃놀이 보러 가자", "en": "Let's watch fireworks" }, "steps": [
+  { "sp": "朋友", "tok": "晚上/wǎnshang 去/qù 看/kàn 烟花/yānhuā ， 好/hǎo 吗/ma ？/", "ko": "저녁에 불꽃놀이 보러 갈래?", "en": "Want to watch fireworks tonight?" },
+  { "choose": [
+   { "tok": "好/hǎo ！ 在/zài 哪儿/nǎr 看/kàn ？/", "ko": "좋아! 어디서 봐?", "en": "Sure! Where?", "ok": true },
+   { "tok": "奶奶/nǎinai 给/gěi 了/le 我/wǒ 一个/yíge 红包/hóngbāo 。/", "ko": "할머니가 세뱃돈 주셨어.", "en": "Grandma gave me a red envelope.", "ok": false } ] },
+  { "sp": "朋友", "tok": "在/zài 公园/gōngyuán ， 那儿/nàr 还/hái 挂/guà 着/zhe 很/hěn 多/duō 灯笼/dēnglong 。/", "ko": "공원에서. 거기 등롱도 많이 걸려 있어.", "en": "In the park — lots of lanterns there too." },
+  { "choose": [
+   { "tok": "太/tài 好/hǎo 了/le ， 我们/wǒmen 一起/yìqǐ 庆祝/qìngzhù 新年/xīnnián ！/", "ko": "좋다, 같이 새해 축하하자!", "en": "Great, let's celebrate New Year together!", "ok": true },
+   { "tok": "见到/jiàndào 长辈/zhǎngbèi 要/yào 有/yǒu 礼貌/lǐmào 。/", "ko": "어른 만나면 예의 지켜야 해.", "en": "Be polite to elders.", "ok": false } ] } ] },
+ { "title": { "ko": "한국도 추석 있어?", "en": "Korea has Chuseok?" }, "steps": [
+  { "sp": "朋友", "tok": "韩国/Hánguó 也/yě 过/guò 中秋节/Zhōngqiūjié 吗/ma ？/", "ko": "한국도 중추절 쇠어?", "en": "Does Korea celebrate Mid-Autumn?" },
+  { "choose": [
+   { "tok": "过/guò ， 韩国/Hánguó 叫/jiào 秋夕/Qiūxī 。/", "ko": "쇠지, 한국에선 추석이라고 해.", "en": "Yes, in Korea it's called Chuseok.", "ok": true },
+   { "tok": "现在/xiànzài 很/hěn 多/duō 城市/chéngshì 不/bù 能/néng 放/fàng 鞭炮/biānpào 。/", "ko": "요즘 많은 도시에서 폭죽 금지야.", "en": "Many cities ban firecrackers.", "ok": false } ] },
+  { "sp": "朋友", "tok": "你/nǐ 们/men 吃/chī 月饼/yuèbing 吗/ma ？/", "ko": "너희도 월병 먹어?", "en": "Do you eat mooncakes?" },
+  { "choose": [
+   { "tok": "不/bù 吃/chī 月饼/yuèbing ， 我们/wǒmen 吃/chī 松饼/sōngbǐng 。/", "ko": "월병은 안 먹고 송편 먹어.", "en": "No mooncakes — we eat songpyeon.", "ok": true },
+   { "tok": "我们/wǒmen 一起/yìqǐ 包/bāo 饺子/jiǎozi 。/", "ko": "같이 만두 빚자.", "en": "Let's make dumplings together.", "ok": false } ] } ] }
+]

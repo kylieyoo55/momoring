@@ -1,0 +1,47 @@
+[
+ { "title": { "ko": "휴대폰이 꺼졌어", "en": "My phone died" }, "steps": [
+  { "sp": "朋友", "tok": "你/nǐ 的/de 手机/shǒujī 怎么/zěnme 了/le ？/", "ko": "휴대폰 왜 그래?", "en": "What's wrong with your phone?" },
+  { "choose": [
+   { "tok": "没电/méidiàn 了/le 。/", "ko": "배터리가 없어.", "en": "It's out of battery.", "ok": true },
+   { "tok": "我/wǒ 正在/zhèngzài 上网/shàngwǎng 。/", "ko": "인터넷 하는 중이야.", "en": "I'm online right now.", "ok": false } ] },
+  { "sp": "朋友", "tok": "你/nǐ 要/yào 充电器/chōngdiànqì 吗/ma ？/", "ko": "충전기 필요해?", "en": "Do you need a charger?" },
+  { "choose": [
+   { "tok": "要/yào ， 谢谢/xièxie 。/", "ko": "응, 고마워.", "en": "Yes, thanks.", "ok": true },
+   { "tok": "请/qǐng 打开/dǎkāi 邮件/yóujiàn 。/", "ko": "이메일을 열어 봐.", "en": "Please open the email.", "ok": false } ] } ] },
+ { "title": { "ko": "지금 뭐 해?", "en": "What are you up to?" }, "steps": [
+  { "sp": "朋友", "tok": "你/nǐ 正在/zhèngzài 做/zuò 什么/shénme ？/", "ko": "지금 뭐 하고 있어?", "en": "What are you doing right now?" },
+  { "choose": [
+   { "tok": "我/wǒ 在/zài 和/hé 朋友/péngyou 聊天/liáotiān 。/", "ko": "친구랑 채팅하고 있어.", "en": "I'm chatting with a friend.", "ok": true },
+   { "tok": "这儿/zhèr 没有/méiyǒu 信号/xìnhào 。/", "ko": "여기는 신호가 없어.", "en": "There's no signal here.", "ok": false } ] },
+  { "sp": "朋友", "tok": "我们/wǒmen 一起/yìqǐ 看/kàn 视频/shìpín ， 好/hǎo 吗/ma ？/", "ko": "우리 같이 동영상 볼래?", "en": "Shall we watch a video together?" },
+  { "choose": [
+   { "tok": "好/hǎo 的/de 。/", "ko": "좋아.", "en": "Sure.", "ok": true },
+   { "tok": "我/wǒ 扫/sǎo 你/nǐ 的/de 二维码/èrwéimǎ 。/", "ko": "네 QR코드 스캔할게.", "en": "I'll scan your QR code.", "ok": false } ] } ] },
+ { "title": { "ko": "위챗 친구 하기", "en": "Becoming WeChat friends" }, "steps": [
+  { "sp": "朋友", "tok": "你/nǐ 有/yǒu 微信/wēixìn 吗/ma ？/", "ko": "위챗 있어?", "en": "Do you have WeChat?" },
+  { "choose": [
+   { "tok": "有/yǒu ， 我/wǒ 扫/sǎo 你/nǐ 的/de 二维码/èrwéimǎ 。/", "ko": "있어, 네 QR코드 스캔할게.", "en": "Yes, I'll scan your QR code.", "ok": true },
+   { "tok": "我/wǒ 要/yào 充电/chōngdiàn 。/", "ko": "충전해야 해.", "en": "I need to charge it.", "ok": false } ] },
+  { "sp": "朋友", "tok": "我/wǒ 给/gěi 你/nǐ 发/fā 消息/xiāoxi 了/le 。/", "ko": "메시지 보냈어.", "en": "I sent you a message." },
+  { "choose": [
+   { "tok": "收到/shōudào 了/le ， 谢谢/xièxie 。/", "ko": "받았어, 고마워.", "en": "Got it, thanks.", "ok": true },
+   { "tok": "我/wǒ 喜欢/xǐhuan 看/kàn 视频/shìpín 。/", "ko": "나는 동영상 보는 걸 좋아해.", "en": "I like watching videos.", "ok": false } ] } ] },
+ { "title": { "ko": "느린 인터넷", "en": "Slow internet" }, "steps": [
+  { "sp": "朋友", "tok": "这儿/zhèr 的/de 网速/wǎngsù 很/hěn 慢/màn 。/", "ko": "여기 인터넷 느리다.", "en": "The internet is slow here." },
+  { "choose": [
+   { "tok": "对/duì ， 这儿/zhèr 信号/xìnhào 不/bù 好/hǎo 。/", "ko": "맞아, 여기 신호가 안 좋아.", "en": "Yes, the signal is bad here.", "ok": true },
+   { "tok": "你/nǐ 的/de 邮件/yóujiàn 地址/dìzhǐ 是/shì 什么/shénme ？/", "ko": "이메일 주소가 뭐야?", "en": "What's your email address?", "ok": false } ] },
+  { "sp": "朋友", "tok": "你/nǐ 会/huì 下载/xiàzài 这个/zhège 软件/ruǎnjiàn 吗/ma ？/", "ko": "이 앱 다운로드할 줄 알아?", "en": "Do you know how to download this app?" },
+  { "choose": [
+   { "tok": "我/wǒ 会/huì ， 我/wǒ 帮/bāng 你/nǐ 。/", "ko": "할 줄 알아, 도와줄게.", "en": "I know how, I'll help you.", "ok": true },
+   { "tok": "手机/shǒujī 关机/guānjī 了/le 。/", "ko": "휴대폰이 꺼졌어.", "en": "The phone has switched off.", "ok": false } ] } ] },
+ { "title": { "ko": "사진 받았어요?", "en": "Did you get the photos?" }, "steps": [
+  { "sp": "同事", "tok": "你/nǐ 的/de 邮件/yóujiàn 地址/dìzhǐ 是/shì 什么/shénme ？/", "ko": "이메일 주소가 뭐예요?", "en": "What is your email address?" },
+  { "choose": [
+   { "tok": "我/wǒ 写/xiě 给/gěi 你/nǐ 。/", "ko": "적어 드릴게요.", "en": "I'll write it down for you.", "ok": true },
+   { "tok": "这儿/zhèr 没有/méiyǒu 信号/xìnhào 。/", "ko": "여기는 신호가 없어요.", "en": "There's no signal here.", "ok": false } ] },
+  { "sp": "同事", "tok": "我/wǒ 给/gěi 你/nǐ 发/fā 照片/zhàopiàn 了/le ， 收到/shōudào 了/le 吗/ma ？/", "ko": "사진 보냈는데, 받았어요?", "en": "I sent the photos, did you get them?" },
+  { "choose": [
+   { "tok": "收到/shōudào 了/le ， 照片/zhàopiàn 很/hěn 好看/hǎokàn 。/", "ko": "받았어요, 사진 예뻐요.", "en": "Got them, the photos look great.", "ok": true },
+   { "tok": "我/wǒ 正在/zhèngzài 充电/chōngdiàn 。/", "ko": "충전하는 중이에요.", "en": "I'm charging right now.", "ok": false } ] } ] }
+]

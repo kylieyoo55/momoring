@@ -1,0 +1,47 @@
+[
+ { "title": { "ko": "채소 좀 먹어", "en": "Eat your veggies" }, "steps": [
+  { "sp": "妈妈", "tok": "你/nǐ 怎么/zěnme 不/bù 吃/chī 蔬菜/shūcài ？/", "ko": "왜 채소를 안 먹어?", "en": "Why aren't you eating vegetables?" },
+  { "choose": [
+   { "tok": "我/wǒ 不/bù 喜欢/xǐhuan 吃/chī 蔬菜/shūcài 。/", "ko": "채소 먹는 거 안 좋아해요.", "en": "I don't like vegetables.", "ok": true },
+   { "tok": "我/wǒ 瘦/shòu 了/le 三/sān 公斤/gōngjīn 。/", "ko": "3킬로 빠졌어요.", "en": "I lost three kilos.", "ok": false } ] },
+  { "sp": "妈妈", "tok": "多/duō 吃/chī 蔬菜/shūcài 和/hé 水果/shuǐguǒ ， 对/duì 身体/shēntǐ 好/hǎo 。/", "ko": "채소랑 과일 많이 먹어, 몸에 좋아.", "en": "Eat more veggies and fruit, it's good for you." },
+  { "choose": [
+   { "tok": "好/hǎo ， 我/wǒ 吃/chī 一点儿/yìdiǎnr 。/", "ko": "알았어요, 조금 먹을게요.", "en": "Fine, I'll eat a little.", "ok": true },
+   { "tok": "这儿/zhèr 不/bù 能/néng 抽烟/chōuyān 。/", "ko": "여기서는 담배 못 피워요.", "en": "You can't smoke here.", "ok": false } ] } ] },
+ { "title": { "ko": "간식 그만!", "en": "No more snacks!" }, "steps": [
+  { "sp": "朋友", "tok": "你/nǐ 要/yào 吃/chī 零食/língshí 吗/ma ？/", "ko": "간식 먹을래?", "en": "Want some snacks?" },
+  { "choose": [
+   { "tok": "不/bù 要/yào ， 我/wǒ 在/zài 减肥/jiǎnféi 。/", "ko": "아니, 나 다이어트 중이야.", "en": "No, I'm on a diet.", "ok": true },
+   { "tok": "最近/zuìjìn 工作/gōngzuò 压力/yālì 很/hěn 大/dà 。/", "ko": "요즘 일 스트레스가 커.", "en": "Work stress is heavy lately.", "ok": false } ] },
+  { "sp": "朋友", "tok": "你/nǐ 已经/yǐjīng 瘦/shòu 了/le 很/hěn 多/duō 了/le ！/", "ko": "너 벌써 많이 빠졌는데!", "en": "You've already lost a lot!" },
+  { "choose": [
+   { "tok": "我/wǒ 瘦/shòu 了/le 五/wǔ 公斤/gōngjīn 。/", "ko": "5킬로 빠졌어.", "en": "I lost five kilos.", "ok": true },
+   { "tok": "这个/zhège 菜/cài 油/yóu 太/tài 多/duō 了/le 。/", "ko": "이 요리 기름이 너무 많아.", "en": "This dish is too oily.", "ok": false } ] } ] },
+ { "title": { "ko": "요즘 스트레스 받아", "en": "Stressed out" }, "steps": [
+  { "sp": "同事", "tok": "你/nǐ 最近/zuìjìn 怎么样/zěnmeyàng ？/", "ko": "요즘 어때요?", "en": "How have you been?" },
+  { "choose": [
+   { "tok": "工作/gōngzuò 压力/yālì 很/hěn 大/dà 。/", "ko": "일 스트레스가 커요.", "en": "Work is really stressful.", "ok": true },
+   { "tok": "我/wǒ 每天/měitiān 吃/chī 水果/shuǐguǒ 。/", "ko": "매일 과일 먹어요.", "en": "I eat fruit every day.", "ok": false } ] },
+  { "sp": "同事", "tok": "周末/zhōumò 去/qù 散步/sànbù ， 放松/fàngsōng 一下/yíxià 。/", "ko": "주말에 산책 가요, 좀 쉬어요.", "en": "Go for a walk this weekend and relax." },
+  { "choose": [
+   { "tok": "好/hǎo 办法/bànfǎ ， 谢谢/xièxie ！/", "ko": "좋은 방법이네요, 고마워요!", "en": "Good idea, thanks!", "ok": true },
+   { "tok": "我/wǒ 在/zài 减肥/jiǎnféi 。/", "ko": "저 다이어트 중이에요.", "en": "I'm on a diet.", "ok": false } ] } ] },
+ { "title": { "ko": "또 밤샜어?", "en": "Up all night again?" }, "steps": [
+  { "sp": "朋友", "tok": "你/nǐ 今天/jīntiān 怎么/zěnme 没有/méiyǒu 精神/jīngshen ？/", "ko": "오늘 왜 이렇게 기운이 없어?", "en": "Why do you look so tired today?" },
+  { "choose": [
+   { "tok": "昨天/zuótiān 我/wǒ 熬夜/áoyè 了/le 。/", "ko": "어제 밤샜어.", "en": "I stayed up late last night.", "ok": true },
+   { "tok": "健康/jiànkāng 最/zuì 重要/zhòngyào 。/", "ko": "건강이 제일 중요해.", "en": "Health matters most.", "ok": false } ] },
+  { "sp": "朋友", "tok": "不要/búyào 熬夜/áoyè 了/le ， 对/duì 身体/shēntǐ 不/bù 好/hǎo 。/", "ko": "이제 밤새지 마, 몸에 안 좋아.", "en": "Stop staying up, it's bad for you." },
+  { "choose": [
+   { "tok": "你/nǐ 说/shuō 得/de 对/duì ， 今天/jīntiān 早/zǎo 点儿/diǎnr 睡/shuì 。/", "ko": "네 말이 맞아, 오늘은 일찍 잘게.", "en": "You're right, I'll sleep early tonight.", "ok": true },
+   { "tok": "我/wǒ 很/hěn 喜欢/xǐhuan 吃/chī 零食/língshí 。/", "ko": "나 간식 엄청 좋아해.", "en": "I really love snacks.", "ok": false } ] } ] },
+ { "title": { "ko": "담배 끊어요", "en": "Quit smoking" }, "steps": [
+  { "sp": "医生", "tok": "你/nǐ 抽烟/chōuyān 吗/ma ？/", "ko": "담배 피우세요?", "en": "Do you smoke?" },
+  { "choose": [
+   { "tok": "抽/chōu ， 我/wǒ 每天/měitiān 都/dōu 抽/chōu 。/", "ko": "네, 매일 피워요.", "en": "Yes, every day.", "ok": true },
+   { "tok": "我/wǒ 每天/měitiān 跑步/pǎobù 三十/sānshí 分钟/fēnzhōng 。/", "ko": "매일 30분 달려요.", "en": "I run thirty minutes a day.", "ok": false } ] },
+  { "sp": "医生", "tok": "你/nǐ 必须/bìxū 少/shǎo 抽烟/chōuyān ， 也/yě 要/yào 少/shǎo 喝酒/hējiǔ 。/", "ko": "반드시 담배를 줄이고 술도 줄여야 해요.", "en": "You must smoke less and drink less, too." },
+  { "choose": [
+   { "tok": "好/hǎo 的/de ， 我/wǒ 会/huì 注意/zhùyì 的/de 。/", "ko": "네, 신경 쓸게요.", "en": "OK, I'll be careful.", "ok": true },
+   { "tok": "周末/zhōumò 我/wǒ 想/xiǎng 放松/fàngsōng 一下/yíxià 。/", "ko": "주말엔 좀 쉬고 싶어요.", "en": "I want to relax this weekend.", "ok": false } ] } ] }
+]

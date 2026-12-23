@@ -1,0 +1,47 @@
+[
+ { "title": { "ko": "체크인할게요", "en": "Checking in" }, "steps": [
+  { "sp": "服务员", "tok": "你好/nǐhǎo ， 请问/qǐngwèn 有/yǒu 预订/yùdìng 吗/ma ？/", "ko": "안녕하세요, 예약하셨나요?", "en": "Hello, do you have a booking?" },
+  { "choose": [
+    { "tok": "有/yǒu ， 我/wǒ 在/zài 网上/wǎngshang 订/dìng 了/le 一/yí 个/ge 单人间/dānrénjiān 。/", "ko": "네, 인터넷으로 싱글룸 하나 예약했어요.", "en": "Yes, I booked a single room online.", "ok": true },
+    { "tok": "这个/zhège 喜剧/xǐjù 特别/tèbié 好笑/hǎoxiào 。/", "ko": "이 코미디 정말 웃겨요.", "en": "This comedy is really funny.", "ok": false } ] },
+  { "sp": "服务员", "tok": "这/zhè 是/shì 你/nǐ 的/de 房卡/fángkǎ ， 房间/fángjiān 在/zài 十/shí 楼/lóu 。/", "ko": "카드키 여기 있습니다, 방은 10층이에요.", "en": "Here's your key card — room on the 10th floor." },
+  { "choose": [
+    { "tok": "谢谢/xièxie ！ 电梯/diàntī 在/zài 哪儿/nǎr ？/", "ko": "감사합니다! 엘리베이터는 어디예요?", "en": "Thanks! Where's the lift?", "ok": true },
+    { "tok": "我/wǒ 喜欢/xǐhuan 看/kàn 爱情片/àiqíngpiàn 。/", "ko": "전 로맨스 영화 좋아해요.", "en": "I like romance films.", "ok": false } ] } ] },
+ { "title": { "ko": "조식 있어요?", "en": "Is breakfast included?" }, "steps": [
+  { "sp": "客人", "tok": "房间/fángjiān 有/yǒu 早餐/zǎocān 吗/ma ？/", "ko": "방에 조식 포함돼 있어요?", "en": "Does the room include breakfast?" },
+  { "choose": [
+    { "tok": "有/yǒu ， 早上/zǎoshang 七/qī 点/diǎn 到/dào 十/shí 点/diǎn 在/zài 二/èr 楼/lóu 。/", "ko": "네, 아침 7시부터 10시까지 2층에서요.", "en": "Yes — 7 to 10 a.m. on the 2nd floor.", "ok": true },
+    { "tok": "我/wǒ 想/xiǎng 要/yào 高/gāo 一点儿/yìdiǎnr 的/de 楼层/lóucéng 。/", "ko": "좀 더 높은 층으로 하고 싶어요.", "en": "I'd like a higher floor.", "ok": false } ] },
+  { "sp": "客人", "tok": "无线网/wúxiànwǎng 收费/shōufèi 吗/ma ？/", "ko": "와이파이는 유료예요?", "en": "Is the Wi-Fi charged?" },
+  { "choose": [
+    { "tok": "不/bù 收费/shōufèi ， 密码/mìmǎ 在/zài 房卡/fángkǎ 上/shang 。/", "ko": "무료예요, 비밀번호는 카드키에 있어요.", "en": "It's free — the password's on your key card.", "ok": true },
+    { "tok": "对不起/duìbuqǐ ， 已经/yǐjīng 客满/kèmǎn 了/le 。/", "ko": "죄송합니다, 이미 만실이에요.", "en": "Sorry, we're fully booked.", "ok": false } ] } ] },
+ { "title": { "ko": "옆방이 시끄러워요", "en": "Noisy neighbours" }, "steps": [
+  { "sp": "服务员", "tok": "你好/nǐhǎo ， 有/yǒu 什么/shénme 问题/wèntí 吗/ma ？/", "ko": "안녕하세요, 무슨 문제 있으세요?", "en": "Hello, is there a problem?" },
+  { "choose": [
+    { "tok": "隔壁/gébì 太/tài 吵/chǎo 了/le ， 我/wǒ 睡/shuì 不/bu 着/zháo 。/", "ko": "옆방이 너무 시끄러워서 잠을 못 자겠어요.", "en": "Next door is so noisy I can't sleep.", "ok": true },
+    { "tok": "早餐/zǎocān 很/hěn 好吃/hǎochī 。/", "ko": "조식이 맛있어요.", "en": "Breakfast is tasty.", "ok": false } ] },
+  { "sp": "服务员", "tok": "对不起/duìbuqǐ ， 给/gěi 你/nǐ 换/huàn 一/yí 个/ge 安静/ānjìng 的/de 房间/fángjiān 。/", "ko": "죄송합니다, 조용한 방으로 바꿔 드릴게요.", "en": "Sorry — we'll give you a quieter room." },
+  { "choose": [
+    { "tok": "太/tài 感谢/gǎnxiè 了/le ！/", "ko": "정말 감사해요!", "en": "Thank you so much!", "ok": true },
+    { "tok": "这/zhè 是/shì 我/wǒ 的/de 牙刷/yáshuā 。/", "ko": "이건 내 칫솔이야.", "en": "This is my toothbrush.", "ok": false } ] } ] },
+ { "title": { "ko": "짐 맡겨도 돼요?", "en": "Can I leave my bags?" }, "steps": [
+  { "sp": "客人", "tok": "我/wǒ 要/yào 退房/tuìfáng ， 可以/kěyǐ 寄存/jìcún 行李/xíngli 吗/ma ？/", "ko": "체크아웃하려는데 짐 맡길 수 있어요?", "en": "I'm checking out — can I leave my bags?" },
+  { "choose": [
+    { "tok": "可以/kěyǐ ， 你/nǐ 几/jǐ 点/diǎn 回来/huílai ？/", "ko": "네, 몇 시에 돌아오세요?", "en": "Sure — what time will you be back?", "ok": true },
+    { "tok": "枕头/zhěntou 太/tài 高/gāo 了/le 。/", "ko": "베개가 너무 높아요.", "en": "The pillow's too high.", "ok": false } ] },
+  { "sp": "客人", "tok": "下午/xiàwǔ 三/sān 点/diǎn 。 还/hái 要/yào 一/yì 张/zhāng 发票/fāpiào 。/", "ko": "오후 3시요. 영수증도 한 장 주세요.", "en": "3 p.m. And I need a receipt, please." },
+  { "choose": [
+    { "tok": "好/hǎo 的/de ， 请/qǐng 等/děng 一下/yíxià 。/", "ko": "네, 잠시만 기다려 주세요.", "en": "Certainly, one moment please.", "ok": true },
+    { "tok": "海景/hǎijǐng 房/fáng 很/hěn 贵/guì 。/", "ko": "바다 전망 방은 비싸요.", "en": "Sea-view rooms are expensive.", "ok": false } ] } ] },
+ { "title": { "ko": "하루 더 묵을래요", "en": "One more night" }, "steps": [
+  { "sp": "朋友", "tok": "这里/zhèlǐ 景色/jǐngsè 真/zhēn 美/měi ， 我们/wǒmen 再/zài 住/zhù 一/yí 个/ge 晚上/wǎnshang 吗/ma ？/", "ko": "여기 경치 정말 예쁘다, 하룻밤 더 묵을까?", "en": "The view here is gorgeous — stay one more night?" },
+  { "choose": [
+    { "tok": "好/hǎo ， 我/wǒ 去/qù 前台/qiántái 问/wèn 能/néng 不/bu 能/néng 续住/xùzhù 。/", "ko": "좋아, 프런트에 연장 되는지 물어볼게.", "en": "Sure — I'll ask the front desk if we can extend.", "ok": true },
+    { "tok": "请/qǐng 帮/bāng 我/wǒ 叫车/jiàochē 。/", "ko": "차 좀 불러 주세요.", "en": "Please call me a car.", "ok": false } ] },
+  { "sp": "朋友", "tok": "要/yào 海景/hǎijǐng 房/fáng 吗/ma ？/", "ko": "바다 전망 방으로 할까?", "en": "Shall we get a sea-view room?" },
+  { "choose": [
+    { "tok": "海景/hǎijǐng 房/fáng 太/tài 贵/guì 了/le ， 标准间/biāozhǔnjiān 就/jiù 可以/kěyǐ 。/", "ko": "바다 전망 방은 너무 비싸, 스탠다드룸이면 돼.", "en": "Sea view's too pricey — a standard room is fine.", "ok": true },
+    { "tok": "房间/fángjiān 里/lǐ 没有/méiyǒu 牙刷/yáshuā 。/", "ko": "방에 칫솔이 없어.", "en": "There's no toothbrush in the room.", "ok": false } ] } ] }
+]

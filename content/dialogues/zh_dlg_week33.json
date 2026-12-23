@@ -1,0 +1,262 @@
+[
+ {
+  "title": {
+   "ko": "사진 찍기",
+   "en": "Taking photos"
+  },
+  "steps": [
+   {
+    "sp": "朋友",
+    "tok": "我/wǒ 们/men 拍/pāi 照片/zhàopiàn 好/hǎo 吗/ma ？/",
+    "ko": "우리 사진 찍을까요?",
+    "en": "Shall we take a photo?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "好/hǎo 的/de ， 我/wǒ 拍/pāi 一/yī 张/zhāng 。/",
+      "ko": "좋아요, 한 장 찍을게요.",
+      "en": "OK, I will take one.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 很/hěn 累/lèi 。/",
+      "ko": "나 피곤해요.",
+      "en": "I am tired.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "朋友",
+    "tok": "你/nǐ 的/de 相机/xiàngjī 在/zài 哪儿/nǎr ？/",
+    "ko": "카메라는 어디 있어요?",
+    "en": "Where is your camera?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "在/zài 这儿/zhèr 。/",
+      "ko": "여기 있어요.",
+      "en": "It is here.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 不/bù 喝/hē 水/shuǐ 。/",
+      "ko": "저는 물을 안 마셔요.",
+      "en": "I don't drink water.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": {
+   "ko": "옛날 기억 나누기",
+   "en": "Sharing old memories"
+  },
+  "steps": [
+   {
+    "sp": "朋友",
+    "tok": "你/nǐ 记得/jìde 去年/qùnián 的/de 事情/shìqing 吗/ma ？/",
+    "ko": "작년 일 기억나요?",
+    "en": "Do you remember what happened last year?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "记得/jìde ， 那/nà 时候/shíhou 很/hěn 有/yǒu 意思/yìsi 。/",
+      "ko": "기억나요, 그때 정말 재밌었어요.",
+      "en": "I remember, it was very fun back then.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 很/hěn 累/lèi 。/",
+      "ko": "나 피곤해요.",
+      "en": "I am tired.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "朋友",
+    "tok": "我/wǒ 忘记/wàngjì 了/le 那/nà 个/gè 地方/dìfang 。/",
+    "ko": "그 장소를 잊어버렸어요.",
+    "en": "I forgot that place."
+   },
+   {
+    "choose": [
+     {
+      "tok": "没/méi 关系/guānxi ， 我/wǒ 想起来/xiǎngqilai 了/le 。/",
+      "ko": "괜찮아요, 생각났어요.",
+      "en": "It is OK, I remember now.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 不/bù 喝/hē 水/shuǐ 。/",
+      "ko": "저는 물을 안 마셔요.",
+      "en": "I don't drink water.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": {
+   "ko": "풍경 이야기하기",
+   "en": "Talking about scenery"
+  },
+  "steps": [
+   {
+    "sp": "朋友",
+    "tok": "这/zhè 里/lǐ 的/de 风景/fēngjǐng 美丽/měilì 吗/ma ？/",
+    "ko": "여기 풍경 아름다워요?",
+    "en": "Is the scenery here beautiful?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "很/hěn 美丽/měilì ， 我/wǒ 喜欢/xǐhuan 。/",
+      "ko": "아주 아름다워요, 좋아해요.",
+      "en": "Very beautiful, I like it.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 很/hěn 累/lèi 。/",
+      "ko": "나 피곤해요.",
+      "en": "I am tired.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "朋友",
+    "tok": "我/wǒ 想/xiǎng 分享/fēnxiǎng 给/gěi 你/nǐ 。/",
+    "ko": "당신과 나누고 싶어요.",
+    "en": "I want to share it with you."
+   },
+   {
+    "choose": [
+     {
+      "tok": "好/hǎo 的/de ， 谢谢/xièxie 。/",
+      "ko": "네, 고마워요.",
+      "en": "OK, thank you.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 不/bù 喝/hē 水/shuǐ 。/",
+      "ko": "저는 물을 안 마셔요.",
+      "en": "I don't drink water.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": {
+   "ko": "사진 공유하기",
+   "en": "Sharing photos"
+  },
+  "steps": [
+   {
+    "sp": "朋友",
+    "tok": "照片/zhàopiàn 收到/shōudào 了/le 吗/ma ？/",
+    "ko": "사진 받았어요?",
+    "en": "Did you get the photos?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "收到/shōudào 了/le ， 很/hěn 好看/hǎokàn 。/",
+      "ko": "받았어요, 예뻐요.",
+      "en": "I got them, they are nice.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 很/hěn 累/lèi 。/",
+      "ko": "나 피곤해요.",
+      "en": "I am tired.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "朋友",
+    "tok": "我们/wǒmen 的/de 群/qún 里/lǐ 有/yǒu 很/hěn 多/duō 照片/zhàopiàn 。/",
+    "ko": "우리 단체방에 사진이 많아요.",
+    "en": "There are many photos in our group."
+   },
+   {
+    "choose": [
+     {
+      "tok": "好/hǎo 的/de ， 我/wǒ 跟/gēn 你/nǐ 一起/yìqǐ 看/kàn 。/",
+      "ko": "좋아요, 같이 봐요.",
+      "en": "OK, let us look together.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 不/bù 喝/hē 水/shuǐ 。/",
+      "ko": "저는 물을 안 마셔요.",
+      "en": "I don't drink water.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": {
+   "ko": "추억 이야기하기",
+   "en": "Talking about memories"
+  },
+  "steps": [
+   {
+    "sp": "朋友",
+    "tok": "那/nà 时候/shíhou 的/de 回忆/huíyì 很/hěn 美丽/měilì 。/",
+    "ko": "그때의 추억은 아름다웠어요.",
+    "en": "The memories from that time are beautiful."
+   },
+   {
+    "choose": [
+     {
+      "tok": "是/shì 的/de ， 我/wǒ 希望/xīwàng 以后/yǐhòu 也/yě 有/yǒu 。/",
+      "ko": "맞아요, 앞으로도 그러길 바라요.",
+      "en": "Yes, I hope we will have more in the future.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 很/hěn 累/lèi 。/",
+      "ko": "나 피곤해요.",
+      "en": "I am tired.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "朋友",
+    "tok": "我/wǒ 忘记/wàngjì 了/le 很/hěn 多/duō 事情/shìqing 。/",
+    "ko": "많은 일을 잊어버렸어요.",
+    "en": "I forgot many things."
+   },
+   {
+    "choose": [
+     {
+      "tok": "没/méi 关系/guānxi ， 我/wǒ 们/men 一起/yìqǐ 记得/jìde 。/",
+      "ko": "괜찮아요, 우리 같이 기억해요.",
+      "en": "It is OK, let us remember together.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 不/bù 喝/hē 水/shuǐ 。/",
+      "ko": "저는 물을 안 마셔요.",
+      "en": "I don't drink water.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ }
+]

@@ -1,0 +1,5912 @@
+{
+ "meta": {
+  "app": "Momoring",
+  "language": "zh",
+  "scope": "week 16",
+  "version": "2026-12-23",
+  "nativeLanguages": [
+   "ko",
+   "en"
+  ],
+  "tracks": [
+   "exam",
+   "conversation"
+  ],
+  "rules": {
+   "romanizationUnderEveryChineseItem": true,
+   "maxShadowingSentencesPerDay": 10,
+   "speechRecognition": false,
+   "minutesPerDay": 120,
+   "answerChecking": "on-device (option index, block order)"
+  }
+ },
+ "words": {
+  "zh-w16d1-1": {
+   "id": "zh-w16d1-1",
+   "hanzi": "课",
+   "pinyin": "kè",
+   "meaning": {
+    "ko": "수업",
+    "en": "lesson, class"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 16,
+   "day": 1
+  },
+  "zh-w16d1-2": {
+   "id": "zh-w16d1-2",
+   "hanzi": "上课",
+   "pinyin": "shàngkè",
+   "meaning": {
+    "ko": "수업을 시작하다",
+    "en": "start class"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 16,
+   "day": 1
+  },
+  "zh-w16d1-3": {
+   "id": "zh-w16d1-3",
+   "hanzi": "下课",
+   "pinyin": "xiàkè",
+   "meaning": {
+    "ko": "수업이 끝나다",
+    "en": "end class"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 16,
+   "day": 1
+  },
+  "zh-w16d1-4": {
+   "id": "zh-w16d1-4",
+   "hanzi": "教室",
+   "pinyin": "jiàoshì",
+   "meaning": {
+    "ko": "교실",
+    "en": "classroom"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 16,
+   "day": 1
+  },
+  "zh-w16d2-1": {
+   "id": "zh-w16d2-1",
+   "hanzi": "班",
+   "pinyin": "bān",
+   "meaning": {
+    "ko": "반, 학급",
+    "en": "class (group)"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 16,
+   "day": 2
+  },
+  "zh-w16d2-2": {
+   "id": "zh-w16d2-2",
+   "hanzi": "作业",
+   "pinyin": "zuòyè",
+   "meaning": {
+    "ko": "숙제",
+    "en": "homework"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 16,
+   "day": 2
+  },
+  "zh-w16d2-3": {
+   "id": "zh-w16d2-3",
+   "hanzi": "汉字",
+   "pinyin": "hànzì",
+   "meaning": {
+    "ko": "한자",
+    "en": "Chinese character"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 16,
+   "day": 2
+  },
+  "zh-w16d2-4": {
+   "id": "zh-w16d2-4",
+   "hanzi": "名字",
+   "pinyin": "míngzi",
+   "meaning": {
+    "ko": "이름",
+    "en": "name"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 16,
+   "day": 2
+  },
+  "zh-w16d3-1": {
+   "id": "zh-w16d3-1",
+   "hanzi": "考试",
+   "pinyin": "kǎoshì",
+   "meaning": {
+    "ko": "시험",
+    "en": "exam"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 16,
+   "day": 3
+  },
+  "zh-w16d3-2": {
+   "id": "zh-w16d3-2",
+   "hanzi": "听写",
+   "pinyin": "tīngxiě",
+   "meaning": {
+    "ko": "받아쓰기",
+    "en": "dictation"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 16,
+   "day": 3
+  },
+  "zh-w16d3-3": {
+   "id": "zh-w16d3-3",
+   "hanzi": "准备",
+   "pinyin": "zhǔnbèi",
+   "meaning": {
+    "ko": "준비하다",
+    "en": "prepare"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 16,
+   "day": 3
+  },
+  "zh-w16d3-4": {
+   "id": "zh-w16d3-4",
+   "hanzi": "成绩",
+   "pinyin": "chéngjì",
+   "meaning": {
+    "ko": "성적",
+    "en": "grade, score"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 16,
+   "day": 3
+  },
+  "zh-w16d4-1": {
+   "id": "zh-w16d4-1",
+   "hanzi": "书包",
+   "pinyin": "shūbāo",
+   "meaning": {
+    "ko": "책가방",
+    "en": "school bag"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 16,
+   "day": 4
+  },
+  "zh-w16d4-2": {
+   "id": "zh-w16d4-2",
+   "hanzi": "铅笔",
+   "pinyin": "qiānbǐ",
+   "meaning": {
+    "ko": "연필",
+    "en": "pencil"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 16,
+   "day": 4
+  },
+  "zh-w16d4-3": {
+   "id": "zh-w16d4-3",
+   "hanzi": "本子",
+   "pinyin": "běnzi",
+   "meaning": {
+    "ko": "공책",
+    "en": "notebook"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 16,
+   "day": 4
+  },
+  "zh-w16d4-4": {
+   "id": "zh-w16d4-4",
+   "hanzi": "笔",
+   "pinyin": "bǐ",
+   "meaning": {
+    "ko": "펜, 필기구",
+    "en": "pen"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 16,
+   "day": 4
+  },
+  "zh-w16d5-1": {
+   "id": "zh-w16d5-1",
+   "hanzi": "知道",
+   "pinyin": "zhīdào",
+   "meaning": {
+    "ko": "알다",
+    "en": "know"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 16,
+   "day": 5
+  },
+  "zh-w16d5-2": {
+   "id": "zh-w16d5-2",
+   "hanzi": "不知道",
+   "pinyin": "bùzhīdào",
+   "meaning": {
+    "ko": "모르다",
+    "en": "do not know"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 16,
+   "day": 5
+  },
+  "zh-w16d5-3": {
+   "id": "zh-w16d5-3",
+   "hanzi": "明白",
+   "pinyin": "míngbai",
+   "meaning": {
+    "ko": "이해하다",
+    "en": "understand"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 16,
+   "day": 5
+  },
+  "zh-w16d5-4": {
+   "id": "zh-w16d5-4",
+   "hanzi": "问题",
+   "pinyin": "wèntí",
+   "meaning": {
+    "ko": "문제, 질문",
+    "en": "question, problem"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 16,
+   "day": 5
+  }
+ },
+ "sentences": {
+  "zh-s16d1-1": {
+   "id": "zh-s16d1-1",
+   "tokens": [
+    {
+     "t": "我们",
+     "p": "wǒmen"
+    },
+    {
+     "t": "七",
+     "p": "qī"
+    },
+    {
+     "t": "点",
+     "p": "diǎn"
+    },
+    {
+     "t": "上课",
+     "p": "shàngkè"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我们七点上课。",
+   "pinyin": "Wǒmen qī diǎn shàngkè.",
+   "meaning": {
+    "ko": "우리는 7시에 수업을 시작해요.",
+    "en": "Our class starts at 7."
+   },
+   "week": 16,
+   "day": 1
+  },
+  "zh-s16d1-2": {
+   "id": "zh-s16d1-2",
+   "tokens": [
+    {
+     "t": "十",
+     "p": "shí"
+    },
+    {
+     "t": "点",
+     "p": "diǎn"
+    },
+    {
+     "t": "下课",
+     "p": "xiàkè"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "十点下课。",
+   "pinyin": "Shí diǎn xiàkè.",
+   "meaning": {
+    "ko": "10시에 수업이 끝나요.",
+    "en": "Class ends at 10."
+   },
+   "week": 16,
+   "day": 1
+  },
+  "zh-s16d1-3": {
+   "id": "zh-s16d1-3",
+   "tokens": [
+    {
+     "t": "教室",
+     "p": "jiàoshì"
+    },
+    {
+     "t": "在",
+     "p": "zài"
+    },
+    {
+     "t": "哪儿",
+     "p": "nǎr"
+    },
+    {
+     "t": "？",
+     "p": ""
+    }
+   ],
+   "hanzi": "教室在哪儿？",
+   "pinyin": "Jiàoshì zài nǎr?",
+   "meaning": {
+    "ko": "교실은 어디예요?",
+    "en": "Where is the classroom?"
+   },
+   "week": 16,
+   "day": 1
+  },
+  "zh-s16d1-4": {
+   "id": "zh-s16d1-4",
+   "tokens": [
+    {
+     "t": "这个",
+     "p": "zhège"
+    },
+    {
+     "t": "课",
+     "p": "kè"
+    },
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "好",
+     "p": "hǎo"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "这个课很好。",
+   "pinyin": "Zhège kè hěn hǎo.",
+   "meaning": {
+    "ko": "이 수업은 좋아요.",
+    "en": "This class is good."
+   },
+   "week": 16,
+   "day": 1
+  },
+  "zh-s16d2-1": {
+   "id": "zh-s16d2-1",
+   "tokens": [
+    {
+     "t": "我们",
+     "p": "wǒmen"
+    },
+    {
+     "t": "班",
+     "p": "bān"
+    },
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "好",
+     "p": "hǎo"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我们班很好。",
+   "pinyin": "Wǒmen bān hěn hǎo.",
+   "meaning": {
+    "ko": "우리 반은 좋아요.",
+    "en": "Our class is good."
+   },
+   "week": 16,
+   "day": 2
+  },
+  "zh-s16d2-2": {
+   "id": "zh-s16d2-2",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "的",
+     "p": "de"
+    },
+    {
+     "t": "作业",
+     "p": "zuòyè"
+    },
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "多",
+     "p": "duō"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我的作业很多。",
+   "pinyin": "Wǒ de zuòyè hěn duō.",
+   "meaning": {
+    "ko": "제 숙제는 많아요.",
+    "en": "I have a lot of homework."
+   },
+   "week": 16,
+   "day": 2
+  },
+  "zh-s16d2-3": {
+   "id": "zh-s16d2-3",
+   "tokens": [
+    {
+     "t": "汉字",
+     "p": "hànzì"
+    },
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "难",
+     "p": "nán"
+    },
+    {
+     "t": "吗",
+     "p": "ma"
+    },
+    {
+     "t": "？",
+     "p": ""
+    }
+   ],
+   "hanzi": "汉字很难吗？",
+   "pinyin": "Hànzì hěn nán ma?",
+   "meaning": {
+    "ko": "한자는 어려워요?",
+    "en": "Are Chinese characters hard?"
+   },
+   "week": 16,
+   "day": 2
+  },
+  "zh-s16d2-4": {
+   "id": "zh-s16d2-4",
+   "tokens": [
+    {
+     "t": "你",
+     "p": "nǐ"
+    },
+    {
+     "t": "的",
+     "p": "de"
+    },
+    {
+     "t": "名字",
+     "p": "míngzi"
+    },
+    {
+     "t": "是",
+     "p": "shì"
+    },
+    {
+     "t": "什么",
+     "p": "shénme"
+    },
+    {
+     "t": "？",
+     "p": ""
+    }
+   ],
+   "hanzi": "你的名字是什么？",
+   "pinyin": "Nǐ de míngzi shì shénme?",
+   "meaning": {
+    "ko": "이름이 뭐예요?",
+    "en": "What's your name?"
+   },
+   "week": 16,
+   "day": 2
+  },
+  "zh-s16d3-1": {
+   "id": "zh-s16d3-1",
+   "tokens": [
+    {
+     "t": "明天",
+     "p": "míngtiān"
+    },
+    {
+     "t": "有",
+     "p": "yǒu"
+    },
+    {
+     "t": "考试",
+     "p": "kǎoshì"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "明天有考试。",
+   "pinyin": "Míngtiān yǒu kǎoshì.",
+   "meaning": {
+    "ko": "내일 시험이 있어요.",
+    "en": "There is a test tomorrow."
+   },
+   "week": 16,
+   "day": 3
+  },
+  "zh-s16d3-2": {
+   "id": "zh-s16d3-2",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "在",
+     "p": "zài"
+    },
+    {
+     "t": "准备",
+     "p": "zhǔnbèi"
+    },
+    {
+     "t": "考试",
+     "p": "kǎoshì"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我在准备考试。",
+   "pinyin": "Wǒ zài zhǔnbèi kǎoshì.",
+   "meaning": {
+    "ko": "저는 시험을 준비하고 있어요.",
+    "en": "I'm preparing for the test."
+   },
+   "week": 16,
+   "day": 3
+  },
+  "zh-s16d3-3": {
+   "id": "zh-s16d3-3",
+   "tokens": [
+    {
+     "t": "今天",
+     "p": "jīntiān"
+    },
+    {
+     "t": "我们",
+     "p": "wǒmen"
+    },
+    {
+     "t": "听写",
+     "p": "tīngxiě"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "今天我们听写。",
+   "pinyin": "Jīntiān wǒmen tīngxiě.",
+   "meaning": {
+    "ko": "오늘 우리는 받아쓰기를 해요.",
+    "en": "Today we have a dictation."
+   },
+   "week": 16,
+   "day": 3
+  },
+  "zh-s16d3-4": {
+   "id": "zh-s16d3-4",
+   "tokens": [
+    {
+     "t": "你",
+     "p": "nǐ"
+    },
+    {
+     "t": "的",
+     "p": "de"
+    },
+    {
+     "t": "成绩",
+     "p": "chéngjì"
+    },
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "好",
+     "p": "hǎo"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "你的成绩很好。",
+   "pinyin": "Nǐ de chéngjì hěn hǎo.",
+   "meaning": {
+    "ko": "당신의 성적은 좋아요.",
+    "en": "Your grade is good."
+   },
+   "week": 16,
+   "day": 3
+  },
+  "zh-s16d4-1": {
+   "id": "zh-s16d4-1",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "的",
+     "p": "de"
+    },
+    {
+     "t": "书包",
+     "p": "shūbāo"
+    },
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "大",
+     "p": "dà"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我的书包很大。",
+   "pinyin": "Wǒ de shūbāo hěn dà.",
+   "meaning": {
+    "ko": "제 책가방은 커요.",
+    "en": "My school bag is big."
+   },
+   "week": 16,
+   "day": 4
+  },
+  "zh-s16d4-2": {
+   "id": "zh-s16d4-2",
+   "tokens": [
+    {
+     "t": "你",
+     "p": "nǐ"
+    },
+    {
+     "t": "有",
+     "p": "yǒu"
+    },
+    {
+     "t": "铅笔",
+     "p": "qiānbǐ"
+    },
+    {
+     "t": "吗",
+     "p": "ma"
+    },
+    {
+     "t": "？",
+     "p": ""
+    }
+   ],
+   "hanzi": "你有铅笔吗？",
+   "pinyin": "Nǐ yǒu qiānbǐ ma?",
+   "meaning": {
+    "ko": "연필 있어요?",
+    "en": "Do you have a pencil?"
+   },
+   "week": 16,
+   "day": 4
+  },
+  "zh-s16d4-3": {
+   "id": "zh-s16d4-3",
+   "tokens": [
+    {
+     "t": "这个",
+     "p": "zhège"
+    },
+    {
+     "t": "本子",
+     "p": "běnzi"
+    },
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "好",
+     "p": "hǎo"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "这个本子很好。",
+   "pinyin": "Zhège běnzi hěn hǎo.",
+   "meaning": {
+    "ko": "이 공책은 좋아요.",
+    "en": "This notebook is good."
+   },
+   "week": 16,
+   "day": 4
+  },
+  "zh-s16d4-4": {
+   "id": "zh-s16d4-4",
+   "tokens": [
+    {
+     "t": "笔",
+     "p": "bǐ"
+    },
+    {
+     "t": "在",
+     "p": "zài"
+    },
+    {
+     "t": "桌子",
+     "p": "zhuōzi"
+    },
+    {
+     "t": "上",
+     "p": "shàng"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "笔在桌子上。",
+   "pinyin": "Bǐ zài zhuōzi shàng.",
+   "meaning": {
+    "ko": "펜은 책상 위에 있어요.",
+    "en": "The pen is on the desk."
+   },
+   "week": 16,
+   "day": 4
+  },
+  "zh-s16d5-1": {
+   "id": "zh-s16d5-1",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "知道",
+     "p": "zhīdào"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我知道。",
+   "pinyin": "Wǒ zhīdào.",
+   "meaning": {
+    "ko": "알아요.",
+    "en": "I know."
+   },
+   "week": 16,
+   "day": 5
+  },
+  "zh-s16d5-2": {
+   "id": "zh-s16d5-2",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "不",
+     "p": "bù"
+    },
+    {
+     "t": "知道",
+     "p": "zhīdào"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我不知道。",
+   "pinyin": "Wǒ bù zhīdào.",
+   "meaning": {
+    "ko": "몰라요.",
+    "en": "I do not know."
+   },
+   "week": 16,
+   "day": 5
+  },
+  "zh-s16d5-3": {
+   "id": "zh-s16d5-3",
+   "tokens": [
+    {
+     "t": "你",
+     "p": "nǐ"
+    },
+    {
+     "t": "明白",
+     "p": "míngbai"
+    },
+    {
+     "t": "吗",
+     "p": "ma"
+    },
+    {
+     "t": "？",
+     "p": ""
+    }
+   ],
+   "hanzi": "你明白吗？",
+   "pinyin": "Nǐ míngbai ma?",
+   "meaning": {
+    "ko": "이해했어요?",
+    "en": "Do you understand?"
+   },
+   "week": 16,
+   "day": 5
+  },
+  "zh-s16d5-4": {
+   "id": "zh-s16d5-4",
+   "tokens": [
+    {
+     "t": "这个",
+     "p": "zhège"
+    },
+    {
+     "t": "问题",
+     "p": "wèntí"
+    },
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "难",
+     "p": "nán"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "这个问题很难。",
+   "pinyin": "Zhège wèntí hěn nán.",
+   "meaning": {
+    "ko": "이 문제는 어려워요.",
+    "en": "This question is hard."
+   },
+   "week": 16,
+   "day": 5
+  }
+ },
+ "grammar": {
+  "zh-g16-0": {
+   "week": 16,
+   "text": {
+    "ko": "무엇을 아는지는 知道 + 내용, 모르는지는 不知道 + 내용으로 말해요: 我不知道 (저는 몰라요). 이해했는지는 明白吗 (이해했어요?)로 물어요.",
+    "en": "Say what you know with 知道 + content, and what you do not know with 不知道: 我不知道 (I do not know). Ask whether someone understood with 明白吗?"
+   },
+   "examples": [
+    "zh-s16d5-1",
+    "zh-s16d5-3"
+   ]
+  }
+ },
+ "missions": {
+  "zh-m16": {
+   "id": "zh-m16",
+   "title": {
+    "ko": "친구에게 물어보기",
+    "en": "Asking a classmate"
+   },
+   "steps": [
+    {
+     "speaker": "同学",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "明白",
+       "p": "míngbai"
+      },
+      {
+       "t": "了",
+       "p": "le"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "你明白了吗？",
+     "pinyin": "Nǐ míngbai le ma?",
+     "meaning": {
+      "ko": "이해했어요?",
+      "en": "Did you understand?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "明白",
+         "p": "míngbai"
+        },
+        {
+         "t": "了",
+         "p": "le"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我明白了。",
+       "pinyin": "Wǒ míngbai le.",
+       "meaning": {
+        "ko": "이해했어요.",
+        "en": "I understand now."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "累",
+         "p": "lèi"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我很累。",
+       "pinyin": "Wǒ hěn lèi.",
+       "meaning": {
+        "ko": "저는 피곤해요.",
+        "en": "I'm tired."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "同学",
+     "tokens": [
+      {
+       "t": "作业",
+       "p": "zuòyè"
+      },
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "写",
+       "p": "xiě"
+      },
+      {
+       "t": "了",
+       "p": "le"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "作业你写了吗？",
+     "pinyin": "Zuòyè nǐ xiě le ma?",
+     "meaning": {
+      "ko": "숙제 했어요?",
+      "en": "Did you do the homework?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "写",
+         "p": "xiě"
+        },
+        {
+         "t": "了",
+         "p": "le"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "难",
+         "p": "nán"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "写了，很难。",
+       "pinyin": "Xiě le, hěn nán.",
+       "meaning": {
+        "ko": "했어요. 어려웠어요.",
+        "en": "Yes, it was hard."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "喝",
+         "p": "hē"
+        },
+        {
+         "t": "水",
+         "p": "shuǐ"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我喝水。",
+       "pinyin": "Wǒ hē shuǐ.",
+       "meaning": {
+        "ko": "저는 물을 마셔요.",
+        "en": "I drink water."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "同学",
+     "tokens": [
+      {
+       "t": "明天",
+       "p": "míngtiān"
+      },
+      {
+       "t": "见面",
+       "p": "jiànmiàn"
+      },
+      {
+       "t": "！",
+       "p": ""
+      }
+     ],
+     "hanzi": "明天见面！",
+     "pinyin": "Míngtiān jiànmiàn!",
+     "meaning": {
+      "ko": "내일 봐요!",
+      "en": "See you tomorrow!"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "好",
+         "p": "hǎo"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "！",
+         "p": ""
+        }
+       ],
+       "hanzi": "好的！",
+       "pinyin": "Hǎo de!",
+       "meaning": {
+        "ko": "좋아요!",
+        "en": "OK!"
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "知道",
+         "p": "zhīdào"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我不知道。",
+       "pinyin": "Wǒ bù zhīdào.",
+       "meaning": {
+        "ko": "몰라요.",
+        "en": "I don't know."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "同学",
+     "tokens": [
+      {
+       "t": "再见",
+       "p": "zàijiàn"
+      },
+      {
+       "t": "！",
+       "p": ""
+      }
+     ],
+     "hanzi": "再见！",
+     "pinyin": "Zàijiàn!",
+     "meaning": {
+      "ko": "안녕히 가세요!",
+      "en": "Goodbye!"
+     }
+    }
+   ]
+  },
+  "zh-d16d1": {
+   "id": "zh-d16d1",
+   "title": {
+    "ko": "수업 시작하기",
+    "en": "Starting class"
+   },
+   "steps": [
+    {
+     "speaker": "老师",
+     "tokens": [
+      {
+       "t": "大家",
+       "p": "dàjiā"
+      },
+      {
+       "t": "上课",
+       "p": "shàngkè"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "hanzi": "大家上课。",
+     "pinyin": "Dàjiā shàngkè.",
+     "meaning": {
+      "ko": "여러분, 수업 시작합니다.",
+      "en": "Everyone, class begins."
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "老师",
+         "p": "lǎoshī"
+        },
+        {
+         "t": "好",
+         "p": "hǎo"
+        },
+        {
+         "t": "！",
+         "p": ""
+        }
+       ],
+       "hanzi": "老师好！",
+       "pinyin": "Lǎoshī hǎo!",
+       "meaning": {
+        "ko": "선생님, 안녕하세요!",
+        "en": "Hello, teacher!"
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "老",
+         "p": "lǎo"
+        },
+        {
+         "t": "师",
+         "p": "shī"
+        },
+        {
+         "t": "再",
+         "p": "zài"
+        },
+        {
+         "t": "见",
+         "p": "jiàn"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "老师再见。",
+       "pinyin": "Lǎo shī zài jiàn.",
+       "meaning": {
+        "ko": "선생님, 안녕히 계세요.",
+        "en": "Goodbye, teacher."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "老师",
+     "tokens": [
+      {
+       "t": "今天",
+       "p": "jīntiān"
+      },
+      {
+       "t": "学",
+       "p": "xué"
+      },
+      {
+       "t": "汉字",
+       "p": "hànzì"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "hanzi": "今天学汉字。",
+     "pinyin": "Jīntiān xué hànzì.",
+     "meaning": {
+      "ko": "오늘은 한자를 배웁니다.",
+      "en": "Today we study Chinese characters."
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "好",
+         "p": "hǎo"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "好的。",
+       "pinyin": "Hǎo de.",
+       "meaning": {
+        "ko": "네.",
+        "en": "OK."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "知",
+         "p": "zhī"
+        },
+        {
+         "t": "道",
+         "p": "dào"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我不知道。",
+       "pinyin": "Wǒ bù zhī dào.",
+       "meaning": {
+        "ko": "잘 모르겠어요.",
+        "en": "I don't know."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d16d2": {
+   "id": "zh-d16d2",
+   "title": {
+    "ko": "시험 준비 묻기",
+    "en": "Asking about exam prep"
+   },
+   "steps": [
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "明天",
+       "p": "míngtiān"
+      },
+      {
+       "t": "考试",
+       "p": "kǎoshì"
+      },
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "准备",
+       "p": "zhǔnbèi"
+      },
+      {
+       "t": "好",
+       "p": "hǎo"
+      },
+      {
+       "t": "了",
+       "p": "le"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "明天考试你准备好了吗？",
+     "pinyin": "Míngtiān kǎoshì nǐ zhǔnbèi hǎo le ma?",
+     "meaning": {
+      "ko": "내일 시험 준비 다 했어요?",
+      "en": "Are you ready for tomorrow's exam?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "没",
+         "p": "méi"
+        },
+        {
+         "t": "准备",
+         "p": "zhǔnbèi"
+        },
+        {
+         "t": "好",
+         "p": "hǎo"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "没准备好。",
+       "pinyin": "Méi zhǔnbèi hǎo.",
+       "meaning": {
+        "ko": "아직 다 못 했어요.",
+        "en": "Not quite ready yet."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "没",
+         "p": "méi"
+        },
+        {
+         "t": "做",
+         "p": "zuò"
+        },
+        {
+         "t": "完",
+         "p": "wán"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我没做完。",
+       "pinyin": "Wǒ méi zuò wán.",
+       "meaning": {
+        "ko": "다 못 했어요.",
+        "en": "I did not finish."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "成绩",
+       "p": "chéngjì"
+      },
+      {
+       "t": "怎么样",
+       "p": "zěnmeyàng"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "成绩怎么样？",
+     "pinyin": "Chéngjì zěnmeyàng?",
+     "meaning": {
+      "ko": "성적은 어때요?",
+      "en": "How are your grades?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "成绩",
+         "p": "chéngjì"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "好",
+         "p": "hǎo"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我的成绩很好。",
+       "pinyin": "Wǒ de chéngjì hěn hǎo.",
+       "meaning": {
+        "ko": "성적이 좋아요.",
+        "en": "My grades are good."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "好",
+         "p": "hǎo"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我很好。",
+       "pinyin": "Wǒ hěn hǎo.",
+       "meaning": {
+        "ko": "잘 지내요.",
+        "en": "I am doing well."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d16d3": {
+   "id": "zh-d16d3",
+   "title": {
+    "ko": "숙제 묻기",
+    "en": "Asking about homework"
+   },
+   "steps": [
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "今天",
+       "p": "jīntiān"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "作业",
+       "p": "zuòyè"
+      },
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "做",
+       "p": "zuò"
+      },
+      {
+       "t": "了",
+       "p": "le"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "今天的作业你做了吗？",
+     "pinyin": "Jīntiān de zuòyè nǐ zuò le ma?",
+     "meaning": {
+      "ko": "오늘 숙제 했어요?",
+      "en": "Did you do today's homework?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "做",
+         "p": "zuò"
+        },
+        {
+         "t": "了",
+         "p": "le"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "好",
+         "p": "hǎo"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "做了，我很好。",
+       "pinyin": "Zuò le, wǒ hěn hǎo.",
+       "meaning": {
+        "ko": "했어요. 잘했어요.",
+        "en": "Yes, I did well."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "是",
+         "p": "shì"
+        },
+        {
+         "t": "学",
+         "p": "xué"
+        },
+        {
+         "t": "生",
+         "p": "shēng"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我不是学生。",
+       "pinyin": "Wǒ bù shì xué shēng.",
+       "meaning": {
+        "ko": "저는 학생이 아니에요.",
+        "en": "I'm not a student."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "书包",
+       "p": "shūbāo"
+      },
+      {
+       "t": "里",
+       "p": "lǐ"
+      },
+      {
+       "t": "有",
+       "p": "yǒu"
+      },
+      {
+       "t": "本子",
+       "p": "běnzi"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "书包里有本子吗？",
+     "pinyin": "Shūbāo lǐ yǒu běnzi ma?",
+     "meaning": {
+      "ko": "가방 안에 공책 있어요?",
+      "en": "Is there a notebook in your bag?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "有",
+         "p": "yǒu"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "在",
+         "p": "zài"
+        },
+        {
+         "t": "这儿",
+         "p": "zhèr"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "有的，在这儿。",
+       "pinyin": "Yǒu de, zài zhèr.",
+       "meaning": {
+        "ko": "있어요, 여기 있어요.",
+        "en": "Yes, it is here."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "没",
+         "p": "méi"
+        },
+        {
+         "t": "有",
+         "p": "yǒu"
+        },
+        {
+         "t": "书",
+         "p": "shū"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我没有书。",
+       "pinyin": "Wǒ méi yǒu shū.",
+       "meaning": {
+        "ko": "책이 없어요.",
+        "en": "I don't have a book."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d16d4": {
+   "id": "zh-d16d4",
+   "title": {
+    "ko": "문제 이해하기",
+    "en": "Understanding a question"
+   },
+   "steps": [
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "这",
+       "p": "zhè"
+      },
+      {
+       "t": "个",
+       "p": "gè"
+      },
+      {
+       "t": "问题",
+       "p": "wèntí"
+      },
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "知道",
+       "p": "zhīdao"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "这个问题你知道吗？",
+     "pinyin": "Zhè gè wèntí nǐ zhīdao ma?",
+     "meaning": {
+      "ko": "이 문제 알아요?",
+      "en": "Do you know this question?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "知道",
+         "p": "zhīdao"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "请",
+         "p": "qǐng"
+        },
+        {
+         "t": "说",
+         "p": "shuō"
+        },
+        {
+         "t": "一下",
+         "p": "yíxià"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我不知道，请说一下。",
+       "pinyin": "Wǒ bù zhīdao, qǐng shuō yíxià.",
+       "meaning": {
+        "ko": "모르겠어요. 다시 설명해 주세요.",
+        "en": "I don't know, please explain."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "饿",
+         "p": "è"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我很饿。",
+       "pinyin": "Wǒ hěn è.",
+       "meaning": {
+        "ko": "배고파요.",
+        "en": "I'm hungry."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "明白",
+       "p": "míngbai"
+      },
+      {
+       "t": "了",
+       "p": "le"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "hanzi": "我明白了。",
+     "pinyin": "Wǒ míngbai le.",
+     "meaning": {
+      "ko": "이제 알겠어요.",
+      "en": "I understand now."
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "好",
+         "p": "hǎo"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "好",
+         "p": "hǎo"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "好的，很好。",
+       "pinyin": "Hǎo de, hěn hǎo.",
+       "meaning": {
+        "ko": "좋아요, 잘됐어요.",
+        "en": "Good, that is great."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "累",
+         "p": "lèi"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我很累。",
+       "pinyin": "Wǒ hěn lèi.",
+       "meaning": {
+        "ko": "피곤해요.",
+        "en": "I am tired."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d16d5": {
+   "id": "zh-d16d5",
+   "title": {
+    "ko": "교실 이야기하기",
+    "en": "Talking about the classroom"
+   },
+   "steps": [
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "们",
+       "p": "men"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "教室",
+       "p": "jiàoshì"
+      },
+      {
+       "t": "在",
+       "p": "zài"
+      },
+      {
+       "t": "哪儿",
+       "p": "nǎr"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "你们的教室在哪儿？",
+     "pinyin": "Nǐ men de jiàoshì zài nǎr?",
+     "meaning": {
+      "ko": "너희 교실은 어디에 있어요?",
+      "en": "Where is your classroom?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "在",
+         "p": "zài"
+        },
+        {
+         "t": "三",
+         "p": "sān"
+        },
+        {
+         "t": "楼",
+         "p": "lóu"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "在三楼。",
+       "pinyin": "Zài sān lóu.",
+       "meaning": {
+        "ko": "3층에 있어요.",
+        "en": "It is on the third floor."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "在",
+         "p": "zài"
+        },
+        {
+         "t": "家",
+         "p": "jiā"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我在家。",
+       "pinyin": "Wǒ zài jiā.",
+       "meaning": {
+        "ko": "저는 집에 있어요.",
+        "en": "I am at home."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "下课",
+       "p": "xiàkè"
+      },
+      {
+       "t": "以后",
+       "p": "yǐhòu"
+      },
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "做",
+       "p": "zuò"
+      },
+      {
+       "t": "什么",
+       "p": "shénme"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "下课以后你做什么？",
+     "pinyin": "Xiàkè yǐhòu nǐ zuò shénme?",
+     "meaning": {
+      "ko": "수업 끝나고 뭐 해요?",
+      "en": "What do you do after class?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "下课",
+         "p": "xiàkè"
+        },
+        {
+         "t": "以后",
+         "p": "yǐhòu"
+        },
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "回家",
+         "p": "huíjiā"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "下课以后我回家。",
+       "pinyin": "Xiàkè yǐhòu wǒ huíjiā.",
+       "meaning": {
+        "ko": "수업 끝나고 집에 가요.",
+        "en": "After class I go home."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "喝",
+         "p": "hē"
+        },
+        {
+         "t": "水",
+         "p": "shuǐ"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我不喝水。",
+       "pinyin": "Wǒ bù hē shuǐ.",
+       "meaning": {
+        "ko": "물을 안 마셔요.",
+        "en": "I don't drink water."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "days": [
+  {
+   "week": 16,
+   "day": 1,
+   "id": "zh-w16d1",
+   "theme": {
+    "ko": "학교 생활",
+    "en": "School life"
+   },
+   "newWords": [
+    "zh-w16d1-1",
+    "zh-w16d1-2",
+    "zh-w16d1-3",
+    "zh-w16d1-4"
+   ],
+   "sentences": [
+    "zh-s16d1-1",
+    "zh-s16d1-2",
+    "zh-s16d1-3",
+    "zh-s16d1-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q1901",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w16d1-1"
+     },
+     "audio": "课",
+     "options": [
+      {
+       "meaning": {
+        "ko": "문제, 질문",
+        "en": "question, problem"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "수업",
+        "en": "lesson, class"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "연필",
+        "en": "pencil"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "한자",
+        "en": "Chinese character"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1902",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w16d1-2"
+     },
+     "audio": "上课",
+     "options": [
+      {
+       "meaning": {
+        "ko": "성적",
+        "en": "grade, score"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "수업을 시작하다",
+        "en": "start class"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "연필",
+        "en": "pencil"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "받아쓰기",
+        "en": "dictation"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1903",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w16d1-3"
+     },
+     "audio": "下课",
+     "options": [
+      {
+       "meaning": {
+        "ko": "이해하다",
+        "en": "understand"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "수업이 끝나다",
+        "en": "end class"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "수업을 시작하다",
+        "en": "start class"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "연필",
+        "en": "pencil"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1904",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w16d1-4"
+     },
+     "audio": "教室",
+     "options": [
+      {
+       "meaning": {
+        "ko": "숙제",
+        "en": "homework"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "교실",
+        "en": "classroom"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "모르다",
+        "en": "do not know"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "반, 학급",
+        "en": "class (group)"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1905",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "수업",
+       "en": "lesson, class"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w16d4-4",
+       "hanzi": "笔",
+       "pinyin": "bǐ"
+      },
+      {
+       "word": "zh-w16d1-1",
+       "hanzi": "课",
+       "pinyin": "kè"
+      },
+      {
+       "word": "zh-w16d4-3",
+       "hanzi": "本子",
+       "pinyin": "běnzi"
+      },
+      {
+       "word": "zh-w16d3-3",
+       "hanzi": "准备",
+       "pinyin": "zhǔnbèi"
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1906",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "수업이 끝나다",
+       "en": "end class"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w16d2-3",
+       "hanzi": "汉字",
+       "pinyin": "hànzì"
+      },
+      {
+       "word": "zh-w16d3-1",
+       "hanzi": "考试",
+       "pinyin": "kǎoshì"
+      },
+      {
+       "word": "zh-w16d4-2",
+       "hanzi": "铅笔",
+       "pinyin": "qiānbǐ"
+      },
+      {
+       "word": "zh-w16d1-3",
+       "hanzi": "下课",
+       "pinyin": "xiàkè"
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1907",
+     "type": "pick_tone",
+     "audio": "上",
+     "show": {
+      "hanzi": "上"
+     },
+     "syllable": "shàng",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 4,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1908",
+     "type": "pick_tone",
+     "audio": "教",
+     "show": {
+      "hanzi": "教"
+     },
+     "syllable": "jiào",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 4,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1909",
+     "type": "pinyin_dictation",
+     "audio": "上课",
+     "blocks": [
+      "kè",
+      "shàng",
+      "kǎo"
+     ],
+     "answer": [
+      "shàng",
+      "kè"
+     ],
+     "reveal": {
+      "hanzi": "上课",
+      "pinyin": "shàngkè"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q1910",
+     "type": "pinyin_dictation",
+     "audio": "教室",
+     "blocks": [
+      "shì",
+      "bān",
+      "jiào"
+     ],
+     "answer": [
+      "jiào",
+      "shì"
+     ],
+     "reveal": {
+      "hanzi": "教室",
+      "pinyin": "jiàoshì"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q1911",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "우리는 7시에 수업을 시작해요.",
+       "en": "Our class starts at 7."
+      }
+     },
+     "blocks": [
+      {
+       "t": "七",
+       "p": "qī"
+      },
+      {
+       "t": "我们",
+       "p": "wǒmen"
+      },
+      {
+       "t": "点",
+       "p": "diǎn"
+      },
+      {
+       "t": "上课",
+       "p": "shàngkè"
+      }
+     ],
+     "answer": [
+      "我们",
+      "七",
+      "点",
+      "上课"
+     ],
+     "sentence": "zh-s16d1-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q1912",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "10시에 수업이 끝나요.",
+       "en": "Class ends at 10."
+      }
+     },
+     "blocks": [
+      {
+       "t": "点",
+       "p": "diǎn"
+      },
+      {
+       "t": "十",
+       "p": "shí"
+      },
+      {
+       "t": "下课",
+       "p": "xiàkè"
+      }
+     ],
+     "answer": [
+      "十",
+      "点",
+      "下课"
+     ],
+     "sentence": "zh-s16d1-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q1913",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "我们",
+       "p": "wǒmen"
+      },
+      {
+       "t": "七",
+       "p": "qī"
+      },
+      {
+       "t": "点",
+       "p": "diǎn"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "우리는 7시에 수업을 시작해요.",
+      "en": "Our class starts at 7."
+     },
+     "options": [
+      {
+       "word": "zh-w16d1-1",
+       "hanzi": "课",
+       "pinyin": "kè"
+      },
+      {
+       "word": "zh-w16d1-3",
+       "hanzi": "下课",
+       "pinyin": "xiàkè"
+      },
+      {
+       "word": "zh-w16d1-4",
+       "hanzi": "教室",
+       "pinyin": "jiàoshì"
+      },
+      {
+       "word": "zh-w16d1-2",
+       "hanzi": "上课",
+       "pinyin": "shàngkè"
+      }
+     ],
+     "answer": 3,
+     "sentence": "zh-s16d1-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q1914",
+     "type": "listen_true_false",
+     "audio": "我们七点上课。",
+     "sentence": "zh-s16d1-1",
+     "statement": {
+      "ko": "우리는 7시에 수업을 시작해요.",
+      "en": "Our class starts at 7."
+     },
+     "answer": true,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s16d1-1",
+     "zh-s16d1-2",
+     "zh-s16d1-3",
+     "zh-s16d1-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w15d5-1",
+        "zh-w15d5-2",
+        "zh-w15d5-3",
+        "zh-w15d5-4"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w16d1-1",
+        "zh-w16d1-2",
+        "zh-w16d1-3",
+        "zh-w16d1-4"
+       ],
+       "quizzes": [
+        "zh-q1901",
+        "zh-q1902",
+        "zh-q1903",
+        "zh-q1904",
+        "zh-q1905",
+        "zh-q1906"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q1907",
+        "zh-q1908",
+        "zh-q1909",
+        "zh-q1910",
+        "zh-q1914"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q1911",
+        "zh-q1912"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q1913"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d16d1",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w15d5-1",
+        "zh-w15d5-2",
+        "zh-w15d5-3",
+        "zh-w15d5-4"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w16d1-1",
+        "zh-w16d1-2",
+        "zh-w16d1-3",
+        "zh-w16d1-4"
+       ],
+       "sentences": [
+        "zh-s16d1-1",
+        "zh-s16d1-2",
+        "zh-s16d1-3",
+        "zh-s16d1-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q1907",
+        "zh-q1908",
+        "zh-q1909",
+        "zh-q1910",
+        "zh-q1914"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q1911",
+        "zh-q1912"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q1913"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d16d1",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 16,
+   "day": 2,
+   "id": "zh-w16d2",
+   "theme": {
+    "ko": "우리 반",
+    "en": "My class"
+   },
+   "newWords": [
+    "zh-w16d2-1",
+    "zh-w16d2-2",
+    "zh-w16d2-3",
+    "zh-w16d2-4"
+   ],
+   "sentences": [
+    "zh-s16d2-1",
+    "zh-s16d2-2",
+    "zh-s16d2-3",
+    "zh-s16d2-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q1921",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w16d2-1"
+     },
+     "audio": "班",
+     "options": [
+      {
+       "meaning": {
+        "ko": "반, 학급",
+        "en": "class (group)"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "한자",
+        "en": "Chinese character"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "이해하다",
+        "en": "understand"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "공책",
+        "en": "notebook"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1922",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w16d2-2"
+     },
+     "audio": "作业",
+     "options": [
+      {
+       "meaning": {
+        "ko": "받아쓰기",
+        "en": "dictation"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "숙제",
+        "en": "homework"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "책가방",
+        "en": "school bag"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "수업이 끝나다",
+        "en": "end class"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1923",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w16d2-3"
+     },
+     "audio": "汉字",
+     "options": [
+      {
+       "meaning": {
+        "ko": "알다",
+        "en": "know"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "한자",
+        "en": "Chinese character"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "숙제",
+        "en": "homework"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "받아쓰기",
+        "en": "dictation"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1924",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w16d2-4"
+     },
+     "audio": "名字",
+     "options": [
+      {
+       "meaning": {
+        "ko": "공책",
+        "en": "notebook"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "한자",
+        "en": "Chinese character"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "반, 학급",
+        "en": "class (group)"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "이름",
+        "en": "name"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1925",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "반, 학급",
+       "en": "class (group)"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w16d4-2",
+       "hanzi": "铅笔",
+       "pinyin": "qiānbǐ"
+      },
+      {
+       "word": "zh-w16d2-1",
+       "hanzi": "班",
+       "pinyin": "bān"
+      },
+      {
+       "word": "zh-w16d2-2",
+       "hanzi": "作业",
+       "pinyin": "zuòyè"
+      },
+      {
+       "word": "zh-w16d1-3",
+       "hanzi": "下课",
+       "pinyin": "xiàkè"
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1926",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "한자",
+       "en": "Chinese character"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w16d2-2",
+       "hanzi": "作业",
+       "pinyin": "zuòyè"
+      },
+      {
+       "word": "zh-w16d2-1",
+       "hanzi": "班",
+       "pinyin": "bān"
+      },
+      {
+       "word": "zh-w16d2-3",
+       "hanzi": "汉字",
+       "pinyin": "hànzì"
+      },
+      {
+       "word": "zh-w16d5-1",
+       "hanzi": "知道",
+       "pinyin": "zhīdào"
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1927",
+     "type": "pick_tone",
+     "audio": "作",
+     "show": {
+      "hanzi": "作"
+     },
+     "syllable": "zuò",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 4,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1928",
+     "type": "pick_tone",
+     "audio": "名",
+     "show": {
+      "hanzi": "名"
+     },
+     "syllable": "míng",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1929",
+     "type": "pinyin_dictation",
+     "audio": "作业",
+     "blocks": [
+      "běn",
+      "zuò",
+      "yè"
+     ],
+     "answer": [
+      "zuò",
+      "yè"
+     ],
+     "reveal": {
+      "hanzi": "作业",
+      "pinyin": "zuòyè"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q1930",
+     "type": "pinyin_dictation",
+     "audio": "名字",
+     "blocks": [
+      "míng",
+      "zhī",
+      "zi"
+     ],
+     "answer": [
+      "míng",
+      "zi"
+     ],
+     "reveal": {
+      "hanzi": "名字",
+      "pinyin": "míngzi"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q1931",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "우리 반은 좋아요.",
+       "en": "Our class is good."
+      }
+     },
+     "blocks": [
+      {
+       "t": "班",
+       "p": "bān"
+      },
+      {
+       "t": "很",
+       "p": "hěn"
+      },
+      {
+       "t": "好",
+       "p": "hǎo"
+      },
+      {
+       "t": "我们",
+       "p": "wǒmen"
+      }
+     ],
+     "answer": [
+      "我们",
+      "班",
+      "很",
+      "好"
+     ],
+     "sentence": "zh-s16d2-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q1932",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "제 숙제는 많아요.",
+       "en": "I have a lot of homework."
+      }
+     },
+     "blocks": [
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "作业",
+       "p": "zuòyè"
+      },
+      {
+       "t": "多",
+       "p": "duō"
+      },
+      {
+       "t": "很",
+       "p": "hěn"
+      }
+     ],
+     "answer": [
+      "我",
+      "的",
+      "作业",
+      "很",
+      "多"
+     ],
+     "sentence": "zh-s16d2-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q1933",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "我们",
+       "p": "wǒmen"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "很",
+       "p": "hěn"
+      },
+      {
+       "t": "好",
+       "p": "hǎo"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "우리 반은 좋아요.",
+      "en": "Our class is good."
+     },
+     "options": [
+      {
+       "word": "zh-w16d2-3",
+       "hanzi": "汉字",
+       "pinyin": "hànzì"
+      },
+      {
+       "word": "zh-w16d2-1",
+       "hanzi": "班",
+       "pinyin": "bān"
+      },
+      {
+       "word": "zh-w16d2-2",
+       "hanzi": "作业",
+       "pinyin": "zuòyè"
+      },
+      {
+       "word": "zh-w16d2-4",
+       "hanzi": "名字",
+       "pinyin": "míngzi"
+      }
+     ],
+     "answer": 1,
+     "sentence": "zh-s16d2-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q1934",
+     "type": "listen_true_false",
+     "audio": "我的作业很多。",
+     "sentence": "zh-s16d2-2",
+     "statement": {
+      "ko": "이름이 뭐예요?",
+      "en": "What's your name?"
+     },
+     "answer": false,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s16d1-1",
+     "zh-s16d1-2",
+     "zh-s16d1-3",
+     "zh-s16d1-4",
+     "zh-s16d2-1",
+     "zh-s16d2-2",
+     "zh-s16d2-3",
+     "zh-s16d2-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w16d1-1",
+        "zh-w16d1-2",
+        "zh-w16d1-3",
+        "zh-w16d1-4"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w16d2-1",
+        "zh-w16d2-2",
+        "zh-w16d2-3",
+        "zh-w16d2-4"
+       ],
+       "quizzes": [
+        "zh-q1921",
+        "zh-q1922",
+        "zh-q1923",
+        "zh-q1924",
+        "zh-q1925",
+        "zh-q1926"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q1927",
+        "zh-q1928",
+        "zh-q1929",
+        "zh-q1930",
+        "zh-q1934"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q1931",
+        "zh-q1932"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q1933"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d16d2",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w16d1-1",
+        "zh-w16d1-2",
+        "zh-w16d1-3",
+        "zh-w16d1-4"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w16d2-1",
+        "zh-w16d2-2",
+        "zh-w16d2-3",
+        "zh-w16d2-4"
+       ],
+       "sentences": [
+        "zh-s16d2-1",
+        "zh-s16d2-2",
+        "zh-s16d2-3",
+        "zh-s16d2-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q1927",
+        "zh-q1928",
+        "zh-q1929",
+        "zh-q1930",
+        "zh-q1934"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q1931",
+        "zh-q1932"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q1933"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d16d2",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 16,
+   "day": 3,
+   "id": "zh-w16d3",
+   "theme": {
+    "ko": "시험 준비",
+    "en": "Getting ready for the test"
+   },
+   "newWords": [
+    "zh-w16d3-1",
+    "zh-w16d3-2",
+    "zh-w16d3-3",
+    "zh-w16d3-4"
+   ],
+   "sentences": [
+    "zh-s16d3-1",
+    "zh-s16d3-2",
+    "zh-s16d3-3",
+    "zh-s16d3-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q1941",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w16d3-1"
+     },
+     "audio": "考试",
+     "options": [
+      {
+       "meaning": {
+        "ko": "반, 학급",
+        "en": "class (group)"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "준비하다",
+        "en": "prepare"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "시험",
+        "en": "exam"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "책가방",
+        "en": "school bag"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1942",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w16d3-2"
+     },
+     "audio": "听写",
+     "options": [
+      {
+       "meaning": {
+        "ko": "연필",
+        "en": "pencil"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "받아쓰기",
+        "en": "dictation"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "이름",
+        "en": "name"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "책가방",
+        "en": "school bag"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1943",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w16d3-3"
+     },
+     "audio": "准备",
+     "options": [
+      {
+       "meaning": {
+        "ko": "성적",
+        "en": "grade, score"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "한자",
+        "en": "Chinese character"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "이해하다",
+        "en": "understand"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "준비하다",
+        "en": "prepare"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1944",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w16d3-4"
+     },
+     "audio": "成绩",
+     "options": [
+      {
+       "meaning": {
+        "ko": "성적",
+        "en": "grade, score"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "문제, 질문",
+        "en": "question, problem"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "알다",
+        "en": "know"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "수업이 끝나다",
+        "en": "end class"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1945",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "시험",
+       "en": "exam"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w16d3-4",
+       "hanzi": "成绩",
+       "pinyin": "chéngjì"
+      },
+      {
+       "word": "zh-w16d2-4",
+       "hanzi": "名字",
+       "pinyin": "míngzi"
+      },
+      {
+       "word": "zh-w16d3-1",
+       "hanzi": "考试",
+       "pinyin": "kǎoshì"
+      },
+      {
+       "word": "zh-w16d3-3",
+       "hanzi": "准备",
+       "pinyin": "zhǔnbèi"
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1946",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "준비하다",
+       "en": "prepare"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w16d3-4",
+       "hanzi": "成绩",
+       "pinyin": "chéngjì"
+      },
+      {
+       "word": "zh-w16d5-1",
+       "hanzi": "知道",
+       "pinyin": "zhīdào"
+      },
+      {
+       "word": "zh-w16d2-1",
+       "hanzi": "班",
+       "pinyin": "bān"
+      },
+      {
+       "word": "zh-w16d3-3",
+       "hanzi": "准备",
+       "pinyin": "zhǔnbèi"
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1947",
+     "type": "pick_tone",
+     "audio": "听",
+     "show": {
+      "hanzi": "听"
+     },
+     "syllable": "tīng",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1948",
+     "type": "pick_tone",
+     "audio": "成",
+     "show": {
+      "hanzi": "成"
+     },
+     "syllable": "chéng",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1949",
+     "type": "pinyin_dictation",
+     "audio": "考试",
+     "blocks": [
+      "kǎo",
+      "shì",
+      "shū"
+     ],
+     "answer": [
+      "kǎo",
+      "shì"
+     ],
+     "reveal": {
+      "hanzi": "考试",
+      "pinyin": "kǎoshì"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q1950",
+     "type": "pinyin_dictation",
+     "audio": "成绩",
+     "blocks": [
+      "dào",
+      "jì",
+      "chéng"
+     ],
+     "answer": [
+      "chéng",
+      "jì"
+     ],
+     "reveal": {
+      "hanzi": "成绩",
+      "pinyin": "chéngjì"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q1951",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "내일 시험이 있어요.",
+       "en": "There is a test tomorrow."
+      }
+     },
+     "blocks": [
+      {
+       "t": "有",
+       "p": "yǒu"
+      },
+      {
+       "t": "明天",
+       "p": "míngtiān"
+      },
+      {
+       "t": "考试",
+       "p": "kǎoshì"
+      }
+     ],
+     "answer": [
+      "明天",
+      "有",
+      "考试"
+     ],
+     "sentence": "zh-s16d3-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q1952",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "저는 시험을 준비하고 있어요.",
+       "en": "I'm preparing for the test."
+      }
+     },
+     "blocks": [
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "考试",
+       "p": "kǎoshì"
+      },
+      {
+       "t": "准备",
+       "p": "zhǔnbèi"
+      },
+      {
+       "t": "在",
+       "p": "zài"
+      }
+     ],
+     "answer": [
+      "我",
+      "在",
+      "准备",
+      "考试"
+     ],
+     "sentence": "zh-s16d3-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q1953",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "明天",
+       "p": "míngtiān"
+      },
+      {
+       "t": "有",
+       "p": "yǒu"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "내일 시험이 있어요.",
+      "en": "There is a test tomorrow."
+     },
+     "options": [
+      {
+       "word": "zh-w16d3-2",
+       "hanzi": "听写",
+       "pinyin": "tīngxiě"
+      },
+      {
+       "word": "zh-w16d3-4",
+       "hanzi": "成绩",
+       "pinyin": "chéngjì"
+      },
+      {
+       "word": "zh-w16d3-3",
+       "hanzi": "准备",
+       "pinyin": "zhǔnbèi"
+      },
+      {
+       "word": "zh-w16d3-1",
+       "hanzi": "考试",
+       "pinyin": "kǎoshì"
+      }
+     ],
+     "answer": 3,
+     "sentence": "zh-s16d3-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q1954",
+     "type": "listen_true_false",
+     "audio": "今天我们听写。",
+     "sentence": "zh-s16d3-3",
+     "statement": {
+      "ko": "오늘 우리는 받아쓰기를 해요.",
+      "en": "Today we have a dictation."
+     },
+     "answer": true,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s16d1-1",
+     "zh-s16d1-2",
+     "zh-s16d1-3",
+     "zh-s16d1-4",
+     "zh-s16d2-1",
+     "zh-s16d2-2",
+     "zh-s16d2-3",
+     "zh-s16d2-4",
+     "zh-s16d3-1",
+     "zh-s16d3-2",
+     "zh-s16d3-3",
+     "zh-s16d3-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w16d1-1",
+        "zh-w16d1-2",
+        "zh-w16d2-1",
+        "zh-w16d2-2"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w16d3-1",
+        "zh-w16d3-2",
+        "zh-w16d3-3",
+        "zh-w16d3-4"
+       ],
+       "quizzes": [
+        "zh-q1941",
+        "zh-q1942",
+        "zh-q1943",
+        "zh-q1944",
+        "zh-q1945",
+        "zh-q1946"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q1947",
+        "zh-q1948",
+        "zh-q1949",
+        "zh-q1950",
+        "zh-q1954"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q1951",
+        "zh-q1952"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q1953"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d16d3",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w16d1-1",
+        "zh-w16d1-2",
+        "zh-w16d2-1",
+        "zh-w16d2-2"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w16d3-1",
+        "zh-w16d3-2",
+        "zh-w16d3-3",
+        "zh-w16d3-4"
+       ],
+       "sentences": [
+        "zh-s16d3-1",
+        "zh-s16d3-2",
+        "zh-s16d3-3",
+        "zh-s16d3-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q1947",
+        "zh-q1948",
+        "zh-q1949",
+        "zh-q1950",
+        "zh-q1954"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q1951",
+        "zh-q1952"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q1953"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d16d3",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 16,
+   "day": 4,
+   "id": "zh-w16d4",
+   "theme": {
+    "ko": "학용품",
+    "en": "School supplies"
+   },
+   "newWords": [
+    "zh-w16d4-1",
+    "zh-w16d4-2",
+    "zh-w16d4-3",
+    "zh-w16d4-4"
+   ],
+   "sentences": [
+    "zh-s16d4-1",
+    "zh-s16d4-2",
+    "zh-s16d4-3",
+    "zh-s16d4-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q1961",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w16d4-1"
+     },
+     "audio": "书包",
+     "options": [
+      {
+       "meaning": {
+        "ko": "펜, 필기구",
+        "en": "pen"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "책가방",
+        "en": "school bag"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "성적",
+        "en": "grade, score"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "수업",
+        "en": "lesson, class"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1962",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w16d4-2"
+     },
+     "audio": "铅笔",
+     "options": [
+      {
+       "meaning": {
+        "ko": "성적",
+        "en": "grade, score"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "이름",
+        "en": "name"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "시험",
+        "en": "exam"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "연필",
+        "en": "pencil"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1963",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w16d4-3"
+     },
+     "audio": "本子",
+     "options": [
+      {
+       "meaning": {
+        "ko": "이름",
+        "en": "name"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "반, 학급",
+        "en": "class (group)"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "수업이 끝나다",
+        "en": "end class"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "공책",
+        "en": "notebook"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1964",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w16d4-4"
+     },
+     "audio": "笔",
+     "options": [
+      {
+       "meaning": {
+        "ko": "한자",
+        "en": "Chinese character"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "수업을 시작하다",
+        "en": "start class"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "연필",
+        "en": "pencil"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "펜, 필기구",
+        "en": "pen"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1965",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "책가방",
+       "en": "school bag"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w16d4-2",
+       "hanzi": "铅笔",
+       "pinyin": "qiānbǐ"
+      },
+      {
+       "word": "zh-w16d5-1",
+       "hanzi": "知道",
+       "pinyin": "zhīdào"
+      },
+      {
+       "word": "zh-w16d4-1",
+       "hanzi": "书包",
+       "pinyin": "shūbāo"
+      },
+      {
+       "word": "zh-w16d3-2",
+       "hanzi": "听写",
+       "pinyin": "tīngxiě"
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1966",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "공책",
+       "en": "notebook"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w16d4-3",
+       "hanzi": "本子",
+       "pinyin": "běnzi"
+      },
+      {
+       "word": "zh-w16d3-2",
+       "hanzi": "听写",
+       "pinyin": "tīngxiě"
+      },
+      {
+       "word": "zh-w16d4-4",
+       "hanzi": "笔",
+       "pinyin": "bǐ"
+      },
+      {
+       "word": "zh-w16d1-3",
+       "hanzi": "下课",
+       "pinyin": "xiàkè"
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1967",
+     "type": "pick_tone",
+     "audio": "铅",
+     "show": {
+      "hanzi": "铅"
+     },
+     "syllable": "qiān",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1968",
+     "type": "pick_tone",
+     "audio": "笔",
+     "show": {
+      "hanzi": "笔"
+     },
+     "syllable": "bǐ",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1969",
+     "type": "pinyin_dictation",
+     "audio": "书包",
+     "blocks": [
+      "shàng",
+      "bāo",
+      "shū"
+     ],
+     "answer": [
+      "shū",
+      "bāo"
+     ],
+     "reveal": {
+      "hanzi": "书包",
+      "pinyin": "shūbāo"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q1970",
+     "type": "pinyin_dictation",
+     "audio": "笔",
+     "blocks": [
+      "shì",
+      "kǎo",
+      "bǐ"
+     ],
+     "answer": [
+      "bǐ"
+     ],
+     "reveal": {
+      "hanzi": "笔",
+      "pinyin": "bǐ"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q1971",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "제 책가방은 커요.",
+       "en": "My school bag is big."
+      }
+     },
+     "blocks": [
+      {
+       "t": "很",
+       "p": "hěn"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "书包",
+       "p": "shūbāo"
+      },
+      {
+       "t": "大",
+       "p": "dà"
+      }
+     ],
+     "answer": [
+      "我",
+      "的",
+      "书包",
+      "很",
+      "大"
+     ],
+     "sentence": "zh-s16d4-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q1972",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "연필 있어요?",
+       "en": "Do you have a pencil?"
+      }
+     },
+     "blocks": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "有",
+       "p": "yǒu"
+      },
+      {
+       "t": "铅笔",
+       "p": "qiānbǐ"
+      }
+     ],
+     "answer": [
+      "你",
+      "有",
+      "铅笔",
+      "吗"
+     ],
+     "sentence": "zh-s16d4-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q1973",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "很",
+       "p": "hěn"
+      },
+      {
+       "t": "大",
+       "p": "dà"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "제 책가방은 커요.",
+      "en": "My school bag is big."
+     },
+     "options": [
+      {
+       "word": "zh-w16d4-1",
+       "hanzi": "书包",
+       "pinyin": "shūbāo"
+      },
+      {
+       "word": "zh-w16d4-4",
+       "hanzi": "笔",
+       "pinyin": "bǐ"
+      },
+      {
+       "word": "zh-w16d4-3",
+       "hanzi": "本子",
+       "pinyin": "běnzi"
+      },
+      {
+       "word": "zh-w16d4-2",
+       "hanzi": "铅笔",
+       "pinyin": "qiānbǐ"
+      }
+     ],
+     "answer": 0,
+     "sentence": "zh-s16d4-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q1974",
+     "type": "listen_true_false",
+     "audio": "我的书包很大。",
+     "sentence": "zh-s16d4-1",
+     "statement": {
+      "ko": "연필 있어요?",
+      "en": "Do you have a pencil?"
+     },
+     "answer": false,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s16d2-1",
+     "zh-s16d2-2",
+     "zh-s16d2-3",
+     "zh-s16d2-4",
+     "zh-s16d3-1",
+     "zh-s16d3-2",
+     "zh-s16d3-3",
+     "zh-s16d3-4",
+     "zh-s16d4-1",
+     "zh-s16d4-2",
+     "zh-s16d4-3",
+     "zh-s16d4-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w16d2-1",
+        "zh-w16d2-2",
+        "zh-w16d3-1",
+        "zh-w16d3-2"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w16d4-1",
+        "zh-w16d4-2",
+        "zh-w16d4-3",
+        "zh-w16d4-4"
+       ],
+       "quizzes": [
+        "zh-q1961",
+        "zh-q1962",
+        "zh-q1963",
+        "zh-q1964",
+        "zh-q1965",
+        "zh-q1966"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q1967",
+        "zh-q1968",
+        "zh-q1969",
+        "zh-q1970",
+        "zh-q1974"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q1971",
+        "zh-q1972"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q1973"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d16d4",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w16d2-1",
+        "zh-w16d2-2",
+        "zh-w16d3-1",
+        "zh-w16d3-2"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w16d4-1",
+        "zh-w16d4-2",
+        "zh-w16d4-3",
+        "zh-w16d4-4"
+       ],
+       "sentences": [
+        "zh-s16d4-1",
+        "zh-s16d4-2",
+        "zh-s16d4-3",
+        "zh-s16d4-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q1967",
+        "zh-q1968",
+        "zh-q1969",
+        "zh-q1970",
+        "zh-q1974"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q1971",
+        "zh-q1972"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q1973"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d16d4",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 16,
+   "day": 5,
+   "id": "zh-w16d5",
+   "theme": {
+    "ko": "모르면 물어봐요",
+    "en": "Ask if you do not know"
+   },
+   "newWords": [
+    "zh-w16d5-1",
+    "zh-w16d5-2",
+    "zh-w16d5-3",
+    "zh-w16d5-4"
+   ],
+   "sentences": [
+    "zh-s16d5-1",
+    "zh-s16d5-2",
+    "zh-s16d5-3",
+    "zh-s16d5-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q1981",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w16d5-1"
+     },
+     "audio": "知道",
+     "options": [
+      {
+       "meaning": {
+        "ko": "준비하다",
+        "en": "prepare"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "알다",
+        "en": "know"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "이름",
+        "en": "name"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "모르다",
+        "en": "do not know"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1982",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w16d5-2"
+     },
+     "audio": "不知道",
+     "options": [
+      {
+       "meaning": {
+        "ko": "이해하다",
+        "en": "understand"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "연필",
+        "en": "pencil"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "모르다",
+        "en": "do not know"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "알다",
+        "en": "know"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1983",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w16d5-3"
+     },
+     "audio": "明白",
+     "options": [
+      {
+       "meaning": {
+        "ko": "수업",
+        "en": "lesson, class"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "이해하다",
+        "en": "understand"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "모르다",
+        "en": "do not know"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "이름",
+        "en": "name"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1984",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w16d5-4"
+     },
+     "audio": "问题",
+     "options": [
+      {
+       "meaning": {
+        "ko": "반, 학급",
+        "en": "class (group)"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "모르다",
+        "en": "do not know"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "수업이 끝나다",
+        "en": "end class"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "문제, 질문",
+        "en": "question, problem"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1985",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "알다",
+       "en": "know"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w16d5-1",
+       "hanzi": "知道",
+       "pinyin": "zhīdào"
+      },
+      {
+       "word": "zh-w16d1-2",
+       "hanzi": "上课",
+       "pinyin": "shàngkè"
+      },
+      {
+       "word": "zh-w16d5-2",
+       "hanzi": "不知道",
+       "pinyin": "bùzhīdào"
+      },
+      {
+       "word": "zh-w16d4-1",
+       "hanzi": "书包",
+       "pinyin": "shūbāo"
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1986",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "이해하다",
+       "en": "understand"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w16d4-4",
+       "hanzi": "笔",
+       "pinyin": "bǐ"
+      },
+      {
+       "word": "zh-w16d1-1",
+       "hanzi": "课",
+       "pinyin": "kè"
+      },
+      {
+       "word": "zh-w16d1-3",
+       "hanzi": "下课",
+       "pinyin": "xiàkè"
+      },
+      {
+       "word": "zh-w16d5-3",
+       "hanzi": "明白",
+       "pinyin": "míngbai"
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1987",
+     "type": "pick_tone",
+     "audio": "不",
+     "show": {
+      "hanzi": "不"
+     },
+     "syllable": "bù",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 4,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1988",
+     "type": "pick_tone",
+     "audio": "问",
+     "show": {
+      "hanzi": "问"
+     },
+     "syllable": "wèn",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 4,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1989",
+     "type": "pinyin_dictation",
+     "audio": "知道",
+     "blocks": [
+      "kè",
+      "zhī",
+      "dào"
+     ],
+     "answer": [
+      "zhī",
+      "dào"
+     ],
+     "reveal": {
+      "hanzi": "知道",
+      "pinyin": "zhīdào"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q1990",
+     "type": "pinyin_dictation",
+     "audio": "问题",
+     "blocks": [
+      "tí",
+      "qiān",
+      "wèn"
+     ],
+     "answer": [
+      "wèn",
+      "tí"
+     ],
+     "reveal": {
+      "hanzi": "问题",
+      "pinyin": "wèntí"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q1991",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "알아요.",
+       "en": "I know."
+      }
+     },
+     "blocks": [
+      {
+       "t": "知道",
+       "p": "zhīdào"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      }
+     ],
+     "answer": [
+      "我",
+      "知道"
+     ],
+     "sentence": "zh-s16d5-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q1992",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "몰라요.",
+       "en": "I do not know."
+      }
+     },
+     "blocks": [
+      {
+       "t": "不",
+       "p": "bù"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "知道",
+       "p": "zhīdào"
+      }
+     ],
+     "answer": [
+      "我",
+      "不",
+      "知道"
+     ],
+     "sentence": "zh-s16d5-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q1993",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "알아요.",
+      "en": "I know."
+     },
+     "options": [
+      {
+       "word": "zh-w16d5-3",
+       "hanzi": "明白",
+       "pinyin": "míngbai"
+      },
+      {
+       "word": "zh-w16d5-1",
+       "hanzi": "知道",
+       "pinyin": "zhīdào"
+      },
+      {
+       "word": "zh-w16d5-2",
+       "hanzi": "不知道",
+       "pinyin": "bùzhīdào"
+      },
+      {
+       "word": "zh-w16d5-4",
+       "hanzi": "问题",
+       "pinyin": "wèntí"
+      }
+     ],
+     "answer": 1,
+     "sentence": "zh-s16d5-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q1994",
+     "type": "listen_true_false",
+     "audio": "我不知道。",
+     "sentence": "zh-s16d5-2",
+     "statement": {
+      "ko": "몰라요.",
+      "en": "I do not know."
+     },
+     "answer": true,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s16d3-1",
+     "zh-s16d3-2",
+     "zh-s16d3-3",
+     "zh-s16d3-4",
+     "zh-s16d4-1",
+     "zh-s16d4-2",
+     "zh-s16d4-3",
+     "zh-s16d4-4",
+     "zh-s16d5-1",
+     "zh-s16d5-2",
+     "zh-s16d5-3",
+     "zh-s16d5-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w16d3-1",
+        "zh-w16d3-2",
+        "zh-w16d4-1",
+        "zh-w16d4-2"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w16d5-1",
+        "zh-w16d5-2",
+        "zh-w16d5-3",
+        "zh-w16d5-4"
+       ],
+       "quizzes": [
+        "zh-q1981",
+        "zh-q1982",
+        "zh-q1983",
+        "zh-q1984",
+        "zh-q1985",
+        "zh-q1986"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q1987",
+        "zh-q1988",
+        "zh-q1989",
+        "zh-q1990",
+        "zh-q1994"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q1991",
+        "zh-q1992"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q1993"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d16d5",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w16d3-1",
+        "zh-w16d3-2",
+        "zh-w16d4-1",
+        "zh-w16d4-2"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w16d5-1",
+        "zh-w16d5-2",
+        "zh-w16d5-3",
+        "zh-w16d5-4"
+       ],
+       "sentences": [
+        "zh-s16d5-1",
+        "zh-s16d5-2",
+        "zh-s16d5-3",
+        "zh-s16d5-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q1987",
+        "zh-q1988",
+        "zh-q1989",
+        "zh-q1990",
+        "zh-q1994"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q1991",
+        "zh-q1992"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q1993"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d16d5",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 16,
+   "day": 6,
+   "id": "zh-w16d6",
+   "theme": {
+    "ko": "주간 모의고사와 주말 대화",
+    "en": "Weekly mock test and a weekend chat"
+   },
+   "newWords": [],
+   "sentences": [],
+   "quizzes": [
+    {
+     "id": "zh-q2001",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w16d5-4"
+     },
+     "audio": "问题",
+     "options": [
+      {
+       "meaning": {
+        "ko": "문제, 질문",
+        "en": "question, problem"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "숙제",
+        "en": "homework"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "시험",
+        "en": "exam"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "받아쓰기",
+        "en": "dictation"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2002",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w16d1-2"
+     },
+     "audio": "上课",
+     "options": [
+      {
+       "meaning": {
+        "ko": "수업을 시작하다",
+        "en": "start class"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "받아쓰기",
+        "en": "dictation"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "문제, 질문",
+        "en": "question, problem"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "수업",
+        "en": "lesson, class"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2003",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "숙제",
+       "en": "homework"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w16d5-1",
+       "hanzi": "知道",
+       "pinyin": "zhīdào"
+      },
+      {
+       "word": "zh-w16d2-2",
+       "hanzi": "作业",
+       "pinyin": "zuòyè"
+      },
+      {
+       "word": "zh-w16d4-3",
+       "hanzi": "本子",
+       "pinyin": "běnzi"
+      },
+      {
+       "word": "zh-w16d2-3",
+       "hanzi": "汉字",
+       "pinyin": "hànzì"
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2004",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "성적",
+       "en": "grade, score"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w16d3-1",
+       "hanzi": "考试",
+       "pinyin": "kǎoshì"
+      },
+      {
+       "word": "zh-w16d5-2",
+       "hanzi": "不知道",
+       "pinyin": "bùzhīdào"
+      },
+      {
+       "word": "zh-w16d3-4",
+       "hanzi": "成绩",
+       "pinyin": "chéngjì"
+      },
+      {
+       "word": "zh-w16d5-1",
+       "hanzi": "知道",
+       "pinyin": "zhīdào"
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2005",
+     "type": "listen_true_false",
+     "audio": "我们班很好。",
+     "sentence": "zh-s16d2-1",
+     "statement": {
+      "ko": "우리 반은 좋아요.",
+      "en": "Our class is good."
+     },
+     "answer": true,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2006",
+     "type": "listen_true_false",
+     "audio": "我的书包很大。",
+     "sentence": "zh-s16d4-1",
+     "statement": {
+      "ko": "이 공책은 좋아요.",
+      "en": "This notebook is good."
+     },
+     "answer": false,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2007",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "我们",
+       "p": "wǒmen"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "很",
+       "p": "hěn"
+      },
+      {
+       "t": "好",
+       "p": "hǎo"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "우리 반은 좋아요.",
+      "en": "Our class is good."
+     },
+     "options": [
+      {
+       "word": "zh-w16d2-4",
+       "hanzi": "名字",
+       "pinyin": "míngzi"
+      },
+      {
+       "word": "zh-w16d2-1",
+       "hanzi": "班",
+       "pinyin": "bān"
+      },
+      {
+       "word": "zh-w16d4-2",
+       "hanzi": "铅笔",
+       "pinyin": "qiānbǐ"
+      },
+      {
+       "word": "zh-w16d4-3",
+       "hanzi": "本子",
+       "pinyin": "běnzi"
+      }
+     ],
+     "answer": 1,
+     "sentence": "zh-s16d2-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q2008",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "很",
+       "p": "hěn"
+      },
+      {
+       "t": "大",
+       "p": "dà"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "제 책가방은 커요.",
+      "en": "My school bag is big."
+     },
+     "options": [
+      {
+       "word": "zh-w16d1-2",
+       "hanzi": "上课",
+       "pinyin": "shàngkè"
+      },
+      {
+       "word": "zh-w16d4-3",
+       "hanzi": "本子",
+       "pinyin": "běnzi"
+      },
+      {
+       "word": "zh-w16d1-3",
+       "hanzi": "下课",
+       "pinyin": "xiàkè"
+      },
+      {
+       "word": "zh-w16d4-1",
+       "hanzi": "书包",
+       "pinyin": "shūbāo"
+      }
+     ],
+     "answer": 3,
+     "sentence": "zh-s16d4-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q2009",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "우리 반은 좋아요.",
+       "en": "Our class is good."
+      }
+     },
+     "blocks": [
+      {
+       "t": "好",
+       "p": "hǎo"
+      },
+      {
+       "t": "班",
+       "p": "bān"
+      },
+      {
+       "t": "我们",
+       "p": "wǒmen"
+      },
+      {
+       "t": "很",
+       "p": "hěn"
+      }
+     ],
+     "answer": [
+      "我们",
+      "班",
+      "很",
+      "好"
+     ],
+     "sentence": "zh-s16d2-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q2010",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w16d2-3"
+     },
+     "audio": "汉字",
+     "options": [
+      {
+       "meaning": {
+        "ko": "한자",
+        "en": "Chinese character"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "준비하다",
+        "en": "prepare"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "펜, 필기구",
+        "en": "pen"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "수업을 시작하다",
+        "en": "start class"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s16d3-1",
+     "zh-s16d3-2",
+     "zh-s16d3-3",
+     "zh-s16d3-4",
+     "zh-s16d4-1",
+     "zh-s16d4-2",
+     "zh-s16d4-3",
+     "zh-s16d4-4",
+     "zh-s16d5-1",
+     "zh-s16d5-2",
+     "zh-s16d5-3",
+     "zh-s16d5-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "mini_mock",
+       "minutes": 60,
+       "quizzes": [
+        "zh-q2001",
+        "zh-q2002",
+        "zh-q2003",
+        "zh-q2004",
+        "zh-q2005",
+        "zh-q2006",
+        "zh-q2007",
+        "zh-q2008",
+        "zh-q2009",
+        "zh-q2010"
+       ]
+      },
+      {
+       "block": "mistake_review",
+       "minutes": 30,
+       "srsWords": [
+        "zh-w16d1-1",
+        "zh-w16d2-2",
+        "zh-w16d3-3",
+        "zh-w16d4-1",
+        "zh-w16d5-4",
+        "zh-w16d5-2"
+       ]
+      },
+      {
+       "block": "weak_words",
+       "minutes": 20,
+       "srsWords": [
+        "zh-w16d2-4",
+        "zh-w16d3-4",
+        "zh-w16d5-2",
+        "zh-w16d5-3"
+       ]
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "story_mission",
+       "minutes": 60,
+       "mission": "zh-m16",
+       "quizzes": []
+      },
+      {
+       "block": "review",
+       "minutes": 50,
+       "srsWords": [
+        "zh-w16d1-1",
+        "zh-w16d2-2",
+        "zh-w16d3-3",
+        "zh-w16d4-1",
+        "zh-w16d5-4",
+        "zh-w16d5-2"
+       ]
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

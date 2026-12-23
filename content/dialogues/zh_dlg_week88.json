@@ -1,0 +1,47 @@
+[
+ { "title": { "ko": "주말에 봉사 갈래?", "en": "Volunteer this weekend?" }, "steps": [
+  { "sp": "朋友", "tok": "周末/zhōumò 社区/shèqū 有/yǒu 志愿者/zhìyuànzhě 活动/huódòng ， 你/nǐ 去/qù 吗/ma ？/", "ko": "주말에 동네 봉사 활동 있는데 갈래?", "en": "There's a community volunteer event this weekend — coming?" },
+  { "choose": [
+    { "tok": "去/qù ！ 是/shì 什么/shénme 活动/huódòng ？/", "ko": "갈래! 무슨 활동이야?", "en": "Yes! What kind of event?", "ok": true },
+    { "tok": "外卖/wàimài 怎么/zěnme 还/hái 没/méi 到/dào ？/", "ko": "배달 왜 아직 안 와?", "en": "Why isn't the food here yet?", "ok": false } ] },
+  { "sp": "朋友", "tok": "帮/bāng 老人/lǎorén 打扫/dǎsǎo 房间/fángjiān ， 是/shì 社区/shèqū 组织/zǔzhī 的/de 。/", "ko": "어르신들 방 청소 도와드리는 거야, 동네에서 조직했어.", "en": "Cleaning rooms for elderly people — the community organised it." },
+  { "choose": [
+    { "tok": "很/hěn 有/yǒu 意义/yìyì ， 我/wǒ 也/yě 报名/bàomíng 。/", "ko": "의미 있네, 나도 신청할게.", "en": "That's meaningful — I'll sign up too.", "ok": true },
+    { "tok": "请/qǐng 少放/shǎofàng 一点儿/yìdiǎnr 辣/là 。/", "ko": "덜 맵게 해 주세요.", "en": "Less spicy, please.", "ok": false } ] } ] },
+ { "title": { "ko": "헌 옷 기부", "en": "Donating old clothes" }, "steps": [
+  { "sp": "妈妈", "tok": "这/zhè 几/jǐ 件/jiàn 旧/jiù 衣服/yīfu 你/nǐ 还/hái 穿/chuān 吗/ma ？/", "ko": "이 헌 옷 몇 벌 아직 입니?", "en": "Do you still wear these old clothes?" },
+  { "choose": [
+    { "tok": "不/bù 穿/chuān 了/le ， 我们/wǒmen 捐/juān 给/gěi 有/yǒu 困难/kùnnan 的/de 人/rén 。/", "ko": "안 입어요, 어려운 사람들한테 기부해요.", "en": "No — let's donate them to people in need.", "ok": true },
+    { "tok": "满/mǎn 一百/yìbǎi 减/jiǎn 二十/èrshí 。/", "ko": "100위안 넘으면 20위안 할인이야.", "en": "Spend 100, save 20.", "ok": false } ] },
+  { "sp": "妈妈", "tok": "好/hǎo 主意/zhǔyi ， 你/nǐ 真/zhēn 有/yǒu 爱心/àixīn 。/", "ko": "좋은 생각이다, 너 정말 마음이 따뜻하구나.", "en": "Good idea — you're so caring." },
+  { "choose": [
+    { "tok": "社区/shèqū 有/yǒu 捐/juān 衣服/yīfu 的/de 地方/dìfang ， 我/wǒ 明天/míngtiān 送/sòng 去/qù 。/", "ko": "동네에 옷 기부하는 곳이 있어요, 내일 가져갈게요.", "en": "There's a donation point nearby — I'll take them tomorrow.", "ok": true },
+    { "tok": "这/zhè 家/jiā 配送/pèisòng 很/hěn 快/kuài 。/", "ko": "여기 배달 빨라요.", "en": "This place delivers fast.", "ok": false } ] } ] },
+ { "title": { "ko": "양로원에서", "en": "At the care home" }, "steps": [
+  { "sp": "奶奶", "tok": "你们/nǐmen 又/yòu 来/lái 看/kàn 我/wǒ 了/le ， 真/zhēn 好/hǎo ！/", "ko": "너희 또 보러 왔구나, 정말 좋다!", "en": "You've come to see me again — how lovely!" },
+  { "choose": [
+    { "tok": "奶奶/nǎinai 好/hǎo ！ 今天/jīntiān 我们/wǒmen 陪/péi 你/nǐ 聊天/liáotiān 。/", "ko": "할머니 안녕하세요! 오늘은 저희가 말동무해 드릴게요.", "en": "Hi Grandma! Today we'll keep you company and chat.", "ok": true },
+    { "tok": "骑手/qíshǒu 说/shuō 十/shí 分钟/fēnzhōng 以后/yǐhòu 到/dào 。/", "ko": "기사님이 10분 뒤 도착한대요.", "en": "The rider will arrive in ten minutes.", "ok": false } ] },
+  { "sp": "奶奶", "tok": "看到/kàndào 你们/nǐmen 微笑/wēixiào ， 我/wǒ 心里/xīnlǐ 很/hěn 温暖/wēnnuǎn 。/", "ko": "너희가 웃는 걸 보니 마음이 따뜻해진다.", "en": "Seeing you smile warms my heart." },
+  { "choose": [
+    { "tok": "我们/wǒmen 下/xià 个/ge 月/yuè 还/hái 来/lái ！/", "ko": "다음 달에 또 올게요!", "en": "We'll come again next month!", "ok": true },
+    { "tok": "我/wǒ 想/xiǎng 给/gěi 差评/chàpíng 。/", "ko": "나쁜 후기 남기고 싶어요.", "en": "I want to leave a bad review.", "ok": false } ] } ] },
+ { "title": { "ko": "헌혈하러 가자", "en": "Let's give blood" }, "steps": [
+  { "sp": "同事", "tok": "公司/gōngsī 楼下/lóuxià 有/yǒu 献血/xiànxuè 车/chē ， 一起/yìqǐ 去/qù 吗/ma ？/", "ko": "회사 아래 헌혈 버스 왔는데 같이 갈래?", "en": "There's a blood donation bus downstairs — want to go?" },
+  { "choose": [
+    { "tok": "好/hǎo ， 我/wǒ 每年/měinián 都/dōu 献血/xiànxuè 。/", "ko": "좋아, 나 매년 헌혈해.", "en": "Sure — I give blood every year.", "ok": true },
+    { "tok": "我们/wǒmen 吃/chī 剩菜/shèngcài 。/", "ko": "남은 음식 먹자.", "en": "Let's eat the leftovers.", "ok": false } ] },
+  { "sp": "同事", "tok": "我/wǒ 有点儿/yǒudiǎnr 害怕/hàipà 。/", "ko": "나 좀 무서워.", "en": "I'm a bit scared." },
+  { "choose": [
+    { "tok": "别/bié 怕/pà ， 一点儿/yìdiǎnr 也/yě 不/bù 疼/téng ， 而且/érqiě 很/hěn 有/yǒu 意义/yìyì 。/", "ko": "걱정 마, 하나도 안 아프고 게다가 의미 있어.", "en": "Don't worry — it doesn't hurt, and it's meaningful.", "ok": true },
+    { "tok": "饮料/yǐnliào 洒/sǎ 了/le 。/", "ko": "음료가 쏟아졌어.", "en": "The drink spilled.", "ok": false } ] } ] },
+ { "title": { "ko": "산골 학교에 간대", "en": "Off to teach in the mountains" }, "steps": [
+  { "sp": "朋友", "tok": "毕业/bìyè 以后/yǐhòu 我/wǒ 想/xiǎng 去/qù 山区/shānqū 支教/zhījiào 。/", "ko": "졸업하면 산간 지역에 교육 봉사 가고 싶어.", "en": "After graduating I want to teach in the mountains." },
+  { "choose": [
+    { "tok": "真/zhēn 了不起/liǎobuqǐ ！ 那里/nàlǐ 的/de 孩子/háizi 很/hěn 需要/xūyào 老师/lǎoshī 。/", "ko": "정말 대단하다! 거기 아이들한테 선생님이 정말 필요해.", "en": "Amazing! The kids there really need teachers.", "ok": true },
+    { "tok": "在/zài 备注/bèizhù 里/lǐ 写/xiě 要求/yāoqiú 。/", "ko": "요청사항에 써.", "en": "Write it in the notes.", "ok": false } ] },
+  { "sp": "朋友", "tok": "虽然/suīrán 很/hěn 辛苦/xīnkǔ ， 但是/dànshì 我/wǒ 想/xiǎng 做/zuò 一点儿/yìdiǎnr 贡献/gòngxiàn 。/", "ko": "힘들겠지만 조금이라도 공헌하고 싶어.", "en": "It'll be tough, but I want to contribute a little." },
+  { "choose": [
+    { "tok": "我/wǒ 支持/zhīchí 你/nǐ ， 加油/jiāyóu ！/", "ko": "응원할게, 힘내!", "en": "I support you — go for it!", "ok": true },
+    { "tok": "用/yòng 优惠券/yōuhuìquàn 便宜/piányi 十/shí 块/kuài 。/", "ko": "쿠폰 쓰면 10위안 싸져.", "en": "The coupon saves ten yuan.", "ok": false } ] } ] }
+]

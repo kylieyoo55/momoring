@@ -18,7 +18,7 @@ const toMap = (clips: Record<string, number>) => {
 const LOOKUP: Record<string, Map<string, number>> = { 'id-ID': toMap(ID_CLIPS), 'ja-JP': toMap(JA_CLIPS) };
 
 /* Native (iOS/Android app): one player per clip. */
-const players = new Map<number, AudioPlayer>();
+const players = new Map<number | string, AudioPlayer>();
 
 /* Web (Safari, Chrome on a phone): iOS only lets an <audio> element play after a tap, and a
    new element is blocked again. So one shared element is unlocked on the first tap, then reused
@@ -41,9 +41,34 @@ if (Platform.OS === 'web' && typeof window !== 'undefined' && typeof Audio !== '
 
 // onFail runs when the browser refuses to play, so the caller can fall back to the phone voice.
 /** Stops whatever clip is playing. */
+const extra = new Set<AudioPlayer>(); // players made elsewhere (bare syllables) that stopIdClip must also stop
+export const registerPlayer = (p: AudioPlayer) => { extra.add(p); };
 export function stopIdClip() {
   if (webEl) webEl.pause();
   for (const p of players.values()) p.pause();
+  for (const p of extra) { try { p.pause(); } catch { /* already released */ } }
+}
+
+/** Plays a downloaded audio file or blob URL (Google Text-to-Speech). Returns false when it can't start. */
+export function playUri(uri: string): boolean {
+  initAudio();
+  if (Platform.OS === 'web') {
+    if (!webEl) return false;
+    webEl.pause();
+    webEl.src = uri;
+    webEl.currentTime = 0;
+    webEl.play().catch(() => {});
+    return true;
+  }
+  try {
+    let p = players.get(uri);
+    if (!p) { p = createAudioPlayer({ uri }); players.set(uri, p); }
+    p.seekTo(0).catch(() => {});
+    p.play();
+    return true;
+  } catch {
+    return false;
+  }
 }
 
 export function playClip(lang: string, text: string, onFail: () => void): boolean {

@@ -1,0 +1,262 @@
+[
+ {
+  "title": {
+   "ko": "동물 이야기하기",
+   "en": "Talking about animals"
+  },
+  "steps": [
+   {
+    "sp": "朋友",
+    "tok": "你/nǐ 喜欢/xǐhuan 什么/shénme 动物/dòngwù ？/",
+    "ko": "어떤 동물을 좋아해요?",
+    "en": "What animals do you like?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "我/wǒ 喜欢/xǐhuan 猫/māo 和/hé 狗/gǒu 。/",
+      "ko": "고양이랑 개를 좋아해요.",
+      "en": "I like cats and dogs.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 不/bù 喜/xǐ 欢/huan 。/",
+      "ko": "저는 안 좋아해요.",
+      "en": "I don't like it.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "朋友",
+    "tok": "熊猫/xióngmāo 也/yě 很/hěn 好看/hǎokàn 吗/ma ？/",
+    "ko": "판다도 예뻐요?",
+    "en": "Are pandas cute too?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "很/hěn 好看/hǎokàn ， 我/wǒ 喜欢/xǐhuan 熊猫/xióngmāo 。/",
+      "ko": "아주 예뻐요, 판다도 좋아해요.",
+      "en": "Very cute, I like pandas.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 不/bù 去/qù 。/",
+      "ko": "저는 안 가요.",
+      "en": "I'm not going.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": {
+   "ko": "동물원 가기",
+   "en": "Going to the zoo"
+  },
+  "steps": [
+   {
+    "sp": "朋友",
+    "tok": "明天/míngtiān 我们/wǒmen 去/qù 动物园/dòngwùyuán 好/hǎo 吗/ma ？/",
+    "ko": "내일 동물원 갈래요?",
+    "en": "Shall we go to the zoo tomorrow?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "好/hǎo 的/de ， 我/wǒ 很/hěn 想/xiǎng 去/qù 。/",
+      "ko": "좋아요, 정말 가고 싶어요.",
+      "en": "OK, I really want to go.",
+      "ok": true
+     },
+     {
+      "tok": "山/shān 很/hěn 矮/ǎi 。/",
+      "ko": "산이 낮아요.",
+      "en": "The mountain is low.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "朋友",
+    "tok": "动物园/dòngwùyuán 里/lǐ 有/yǒu 很/hěn 多/duō 鸟/niǎo 。/",
+    "ko": "동물원에 새가 많아요.",
+    "en": "There are many birds in the zoo."
+   },
+   {
+    "choose": [
+     {
+      "tok": "是/shì 吗/ma ？/ 我/wǒ 想/xiǎng 看/kàn 。/",
+      "ko": "그래요? 보고 싶어요.",
+      "en": "Is that so? I want to see them.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 不/bù 想/xiǎng 去/qù 。/",
+      "ko": "가고 싶지 않아요.",
+      "en": "I don't want to go.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": {
+   "ko": "자연 풍경 말하기",
+   "en": "Talking about nature"
+  },
+  "steps": [
+   {
+    "sp": "朋友",
+    "tok": "这/zhè 座/zuò 山/shān 很/hěn 高/gāo 。/",
+    "ko": "이 산은 아주 높아요.",
+    "en": "This mountain is very high."
+   },
+   {
+    "choose": [
+     {
+      "tok": "山/shān 上/shàng 的/de 树/shù 很/hěn 绿/lǜ 。/",
+      "ko": "산 위의 나무가 아주 푸르러요.",
+      "en": "The trees on the mountain are very green.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 很/hěn 小/xiǎo 。/",
+      "ko": "저는 어려요.",
+      "en": "I am young.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "朋友",
+    "tok": "河/hé 和/hé 海/hǎi 哪个/nǎge 好看/hǎokàn ？/",
+    "ko": "강이랑 바다 중 어디가 예뻐요?",
+    "en": "Which is prettier, the river or the sea?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "海/hǎi 很/hěn 蓝/lán ， 很/hěn 好看/hǎokàn 。/",
+      "ko": "바다가 파랗고 예뻐요.",
+      "en": "The sea is blue and pretty.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 很/hěn 饿/è 。/",
+      "ko": "배고파요.",
+      "en": "I'm hungry.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": {
+   "ko": "꽃과 풀 이야기",
+   "en": "Talking about flowers and grass"
+  },
+  "steps": [
+   {
+    "sp": "朋友",
+    "tok": "这/zhè 个/gè 花/huā 漂亮/piàoliang 吗/ma ？/",
+    "ko": "이 꽃 예뻐요?",
+    "en": "Is this flower pretty?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "很/hěn 漂亮/piàoliang ， 草/cǎo 也/yě 很/hěn 绿/lǜ 。/",
+      "ko": "예뻐요, 풀도 아주 푸르러요.",
+      "en": "Very pretty, the grass is green too.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 没/méi 有/yǒu 书/shū 。/",
+      "ko": "책이 없어요.",
+      "en": "I don't have a book.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "朋友",
+    "tok": "叶子/yèzi 黄/huáng 了/le 。/",
+    "ko": "잎이 노래졌어요.",
+    "en": "The leaves have turned yellow."
+   },
+   {
+    "choose": [
+     {
+      "tok": "对/duì ， 秋天/qiūtiān 了/le 。/",
+      "ko": "맞아요, 가을이 됐어요.",
+      "en": "Yes, it is autumn now.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 很/hěn 累/lèi 。/",
+      "ko": "피곤해요.",
+      "en": "I am tired.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": {
+   "ko": "운동 장소 말하기",
+   "en": "Talking about exercise places"
+  },
+  "steps": [
+   {
+    "sp": "朋友",
+    "tok": "你/nǐ 会/huì 游泳/yóuyǒng 吗/ma ？/",
+    "ko": "수영할 줄 알아요?",
+    "en": "Can you swim?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "我/wǒ 会/huì 游泳/yóuyǒng ， 也/yě 会/huì 跑步/pǎobù 。/",
+      "ko": "수영도 하고 달리기도 해요.",
+      "en": "I can swim, and I can run too.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 很/hěn 好/hǎo 。/",
+      "ko": "잘 지내요.",
+      "en": "I am doing well.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "朋友",
+    "tok": "天空/tiānkōng 很/hěn 蓝/lán ， 我们/wǒmen 去/qù 跑/pǎo 吗/ma ？/",
+    "ko": "하늘이 파란데, 우리 달리러 갈래요?",
+    "en": "The sky is blue, shall we go running?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "好/hǎo 的/de ， 我/wǒ 能/néng 跑/pǎo 。/",
+      "ko": "좋아요, 저도 달릴 수 있어요.",
+      "en": "OK, I can run too.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 不/bù 是/shì 学/xué 生/shēng 。/",
+      "ko": "저는 학생이 아니에요.",
+      "en": "I'm not a student.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ }
+]

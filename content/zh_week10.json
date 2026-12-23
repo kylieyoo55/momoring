@@ -1,0 +1,5977 @@
+{
+ "meta": {
+  "app": "Momoring",
+  "language": "zh",
+  "scope": "week 10",
+  "version": "2026-12-23",
+  "nativeLanguages": [
+   "ko",
+   "en"
+  ],
+  "tracks": [
+   "exam",
+   "conversation"
+  ],
+  "rules": {
+   "romanizationUnderEveryChineseItem": true,
+   "maxShadowingSentencesPerDay": 10,
+   "speechRecognition": false,
+   "minutesPerDay": 120,
+   "answerChecking": "on-device (option index, block order)"
+  }
+ },
+ "words": {
+  "zh-w10d1-1": {
+   "id": "zh-w10d1-1",
+   "hanzi": "房间",
+   "pinyin": "fángjiān",
+   "meaning": {
+    "ko": "방",
+    "en": "room"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 10,
+   "day": 1
+  },
+  "zh-w10d1-2": {
+   "id": "zh-w10d1-2",
+   "hanzi": "厨房",
+   "pinyin": "chúfáng",
+   "meaning": {
+    "ko": "주방",
+    "en": "kitchen"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 10,
+   "day": 1
+  },
+  "zh-w10d1-3": {
+   "id": "zh-w10d1-3",
+   "hanzi": "卫生间",
+   "pinyin": "wèishēngjiān",
+   "meaning": {
+    "ko": "화장실, 욕실",
+    "en": "bathroom"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 10,
+   "day": 1
+  },
+  "zh-w10d1-4": {
+   "id": "zh-w10d1-4",
+   "hanzi": "床",
+   "pinyin": "chuáng",
+   "meaning": {
+    "ko": "침대",
+    "en": "bed"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 10,
+   "day": 1
+  },
+  "zh-w10d2-1": {
+   "id": "zh-w10d2-1",
+   "hanzi": "桌子",
+   "pinyin": "zhuōzi",
+   "meaning": {
+    "ko": "책상, 탁자",
+    "en": "table, desk"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 10,
+   "day": 2
+  },
+  "zh-w10d2-2": {
+   "id": "zh-w10d2-2",
+   "hanzi": "椅子",
+   "pinyin": "yǐzi",
+   "meaning": {
+    "ko": "의자",
+    "en": "chair"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 10,
+   "day": 2
+  },
+  "zh-w10d2-3": {
+   "id": "zh-w10d2-3",
+   "hanzi": "洗",
+   "pinyin": "xǐ",
+   "meaning": {
+    "ko": "씻다, 빨다",
+    "en": "wash"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 10,
+   "day": 2
+  },
+  "zh-w10d2-4": {
+   "id": "zh-w10d2-4",
+   "hanzi": "穿",
+   "pinyin": "chuān",
+   "meaning": {
+    "ko": "입다",
+    "en": "wear"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 10,
+   "day": 2
+  },
+  "zh-w10d3-1": {
+   "id": "zh-w10d3-1",
+   "hanzi": "身体",
+   "pinyin": "shēntǐ",
+   "meaning": {
+    "ko": "몸, 신체",
+    "en": "body, health"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 10,
+   "day": 3
+  },
+  "zh-w10d3-2": {
+   "id": "zh-w10d3-2",
+   "hanzi": "头",
+   "pinyin": "tóu",
+   "meaning": {
+    "ko": "머리",
+    "en": "head"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 10,
+   "day": 3
+  },
+  "zh-w10d3-3": {
+   "id": "zh-w10d3-3",
+   "hanzi": "手",
+   "pinyin": "shǒu",
+   "meaning": {
+    "ko": "손",
+    "en": "hand"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 10,
+   "day": 3
+  },
+  "zh-w10d3-4": {
+   "id": "zh-w10d3-4",
+   "hanzi": "疼",
+   "pinyin": "téng",
+   "meaning": {
+    "ko": "아프다",
+    "en": "hurt, ache"
+   },
+   "pos": "adj",
+   "image": "",
+   "hsk": 1,
+   "week": 10,
+   "day": 3
+  },
+  "zh-w10d4-1": {
+   "id": "zh-w10d4-1",
+   "hanzi": "不舒服",
+   "pinyin": "bùshūfu",
+   "meaning": {
+    "ko": "불편하다, 몸이 안 좋다",
+    "en": "feel unwell"
+   },
+   "pos": "adj",
+   "image": "",
+   "hsk": 1,
+   "week": 10,
+   "day": 4
+  },
+  "zh-w10d4-2": {
+   "id": "zh-w10d4-2",
+   "hanzi": "感冒",
+   "pinyin": "gǎnmào",
+   "meaning": {
+    "ko": "감기",
+    "en": "cold (illness)"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 10,
+   "day": 4
+  },
+  "zh-w10d4-3": {
+   "id": "zh-w10d4-3",
+   "hanzi": "生病",
+   "pinyin": "shēngbìng",
+   "meaning": {
+    "ko": "병이 나다",
+    "en": "be sick"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 10,
+   "day": 4
+  },
+  "zh-w10d4-4": {
+   "id": "zh-w10d4-4",
+   "hanzi": "应该",
+   "pinyin": "yīnggāi",
+   "meaning": {
+    "ko": "~해야 한다",
+    "en": "should"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 10,
+   "day": 4
+  },
+  "zh-w10d5-1": {
+   "id": "zh-w10d5-1",
+   "hanzi": "打电话",
+   "pinyin": "dǎdiànhuà",
+   "meaning": {
+    "ko": "전화하다",
+    "en": "make a phone call"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 10,
+   "day": 5
+  },
+  "zh-w10d5-2": {
+   "id": "zh-w10d5-2",
+   "hanzi": "电话",
+   "pinyin": "diànhuà",
+   "meaning": {
+    "ko": "전화, 전화기",
+    "en": "phone, phone call"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 10,
+   "day": 5
+  },
+  "zh-w10d5-3": {
+   "id": "zh-w10d5-3",
+   "hanzi": "喂",
+   "pinyin": "wéi",
+   "meaning": {
+    "ko": "여보세요",
+    "en": "hello (on the phone)"
+   },
+   "pos": "interj",
+   "image": "",
+   "hsk": 1,
+   "week": 10,
+   "day": 5
+  },
+  "zh-w10d5-4": {
+   "id": "zh-w10d5-4",
+   "hanzi": "号码",
+   "pinyin": "hàomǎ",
+   "meaning": {
+    "ko": "번호",
+    "en": "number"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 10,
+   "day": 5
+  }
+ },
+ "sentences": {
+  "zh-s10d1-1": {
+   "id": "zh-s10d1-1",
+   "tokens": [
+    {
+     "t": "房间",
+     "p": "fángjiān"
+    },
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "大",
+     "p": "dà"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "房间很大。",
+   "pinyin": "Fángjiān hěn dà.",
+   "meaning": {
+    "ko": "방이 커요.",
+    "en": "The room is big."
+   },
+   "week": 10,
+   "day": 1
+  },
+  "zh-s10d1-2": {
+   "id": "zh-s10d1-2",
+   "tokens": [
+    {
+     "t": "厨房",
+     "p": "chúfáng"
+    },
+    {
+     "t": "在",
+     "p": "zài"
+    },
+    {
+     "t": "哪儿",
+     "p": "nǎr"
+    },
+    {
+     "t": "？",
+     "p": ""
+    }
+   ],
+   "hanzi": "厨房在哪儿？",
+   "pinyin": "Chúfáng zài nǎr?",
+   "meaning": {
+    "ko": "주방은 어디에 있어요?",
+    "en": "Where is the kitchen?"
+   },
+   "week": 10,
+   "day": 1
+  },
+  "zh-s10d1-3": {
+   "id": "zh-s10d1-3",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "在",
+     "p": "zài"
+    },
+    {
+     "t": "房间",
+     "p": "fángjiān"
+    },
+    {
+     "t": "睡觉",
+     "p": "shuìjiào"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我在房间睡觉。",
+   "pinyin": "Wǒ zài fángjiān shuìjiào.",
+   "meaning": {
+    "ko": "저는 방에서 자요.",
+    "en": "I sleep in my room."
+   },
+   "week": 10,
+   "day": 1
+  },
+  "zh-s10d1-4": {
+   "id": "zh-s10d1-4",
+   "tokens": [
+    {
+     "t": "床",
+     "p": "chuáng"
+    },
+    {
+     "t": "上",
+     "p": "shàng"
+    },
+    {
+     "t": "有",
+     "p": "yǒu"
+    },
+    {
+     "t": "书",
+     "p": "shū"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "床上有书。",
+   "pinyin": "Chuáng shàng yǒu shū.",
+   "meaning": {
+    "ko": "침대 위에 책이 있어요.",
+    "en": "There is a book on the bed."
+   },
+   "week": 10,
+   "day": 1
+  },
+  "zh-s10d2-1": {
+   "id": "zh-s10d2-1",
+   "tokens": [
+    {
+     "t": "桌子",
+     "p": "zhuōzi"
+    },
+    {
+     "t": "上",
+     "p": "shàng"
+    },
+    {
+     "t": "有",
+     "p": "yǒu"
+    },
+    {
+     "t": "手机",
+     "p": "shǒujī"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "桌子上有手机。",
+   "pinyin": "Zhuōzi shàng yǒu shǒujī.",
+   "meaning": {
+    "ko": "책상 위에 휴대폰이 있어요.",
+    "en": "There is a phone on the desk."
+   },
+   "week": 10,
+   "day": 2
+  },
+  "zh-s10d2-2": {
+   "id": "zh-s10d2-2",
+   "tokens": [
+    {
+     "t": "椅子",
+     "p": "yǐzi"
+    },
+    {
+     "t": "在",
+     "p": "zài"
+    },
+    {
+     "t": "这儿",
+     "p": "zhèr"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "椅子在这儿。",
+   "pinyin": "Yǐzi zài zhèr.",
+   "meaning": {
+    "ko": "의자는 여기 있어요.",
+    "en": "The chair is here."
+   },
+   "week": 10,
+   "day": 2
+  },
+  "zh-s10d2-3": {
+   "id": "zh-s10d2-3",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "洗",
+     "p": "xǐ"
+    },
+    {
+     "t": "衣服",
+     "p": "yīfu"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我洗衣服。",
+   "pinyin": "Wǒ xǐ yīfu.",
+   "meaning": {
+    "ko": "저는 빨래를 해요.",
+    "en": "I do the laundry."
+   },
+   "week": 10,
+   "day": 2
+  },
+  "zh-s10d2-4": {
+   "id": "zh-s10d2-4",
+   "tokens": [
+    {
+     "t": "你",
+     "p": "nǐ"
+    },
+    {
+     "t": "穿",
+     "p": "chuān"
+    },
+    {
+     "t": "什么",
+     "p": "shénme"
+    },
+    {
+     "t": "？",
+     "p": ""
+    }
+   ],
+   "hanzi": "你穿什么？",
+   "pinyin": "Nǐ chuān shénme?",
+   "meaning": {
+    "ko": "무슨 옷을 입어요?",
+    "en": "What are you wearing?"
+   },
+   "week": 10,
+   "day": 2
+  },
+  "zh-s10d3-1": {
+   "id": "zh-s10d3-1",
+   "tokens": [
+    {
+     "t": "你",
+     "p": "nǐ"
+    },
+    {
+     "t": "身体",
+     "p": "shēntǐ"
+    },
+    {
+     "t": "好",
+     "p": "hǎo"
+    },
+    {
+     "t": "吗",
+     "p": "ma"
+    },
+    {
+     "t": "？",
+     "p": ""
+    }
+   ],
+   "hanzi": "你身体好吗？",
+   "pinyin": "Nǐ shēntǐ hǎo ma?",
+   "meaning": {
+    "ko": "건강은 괜찮아요?",
+    "en": "Are you well?"
+   },
+   "week": 10,
+   "day": 3
+  },
+  "zh-s10d3-2": {
+   "id": "zh-s10d3-2",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "头",
+     "p": "tóu"
+    },
+    {
+     "t": "疼",
+     "p": "téng"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我头疼。",
+   "pinyin": "Wǒ tóu téng.",
+   "meaning": {
+    "ko": "머리가 아파요.",
+    "en": "My head hurts."
+   },
+   "week": 10,
+   "day": 3
+  },
+  "zh-s10d3-3": {
+   "id": "zh-s10d3-3",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "的",
+     "p": "de"
+    },
+    {
+     "t": "手",
+     "p": "shǒu"
+    },
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "热",
+     "p": "rè"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我的手很热。",
+   "pinyin": "Wǒ de shǒu hěn rè.",
+   "meaning": {
+    "ko": "제 손이 뜨거워요.",
+    "en": "My hand is hot."
+   },
+   "week": 10,
+   "day": 3
+  },
+  "zh-s10d3-4": {
+   "id": "zh-s10d3-4",
+   "tokens": [
+    {
+     "t": "你",
+     "p": "nǐ"
+    },
+    {
+     "t": "哪儿",
+     "p": "nǎr"
+    },
+    {
+     "t": "疼",
+     "p": "téng"
+    },
+    {
+     "t": "？",
+     "p": ""
+    }
+   ],
+   "hanzi": "你哪儿疼？",
+   "pinyin": "Nǐ nǎr téng?",
+   "meaning": {
+    "ko": "어디가 아파요?",
+    "en": "Where does it hurt?"
+   },
+   "week": 10,
+   "day": 3
+  },
+  "zh-s10d4-1": {
+   "id": "zh-s10d4-1",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "不",
+     "p": "bù"
+    },
+    {
+     "t": "舒服",
+     "p": "shūfu"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我不舒服。",
+   "pinyin": "Wǒ bù shūfu.",
+   "meaning": {
+    "ko": "몸이 안 좋아요.",
+    "en": "I feel unwell."
+   },
+   "week": 10,
+   "day": 4
+  },
+  "zh-s10d4-2": {
+   "id": "zh-s10d4-2",
+   "tokens": [
+    {
+     "t": "他",
+     "p": "tā"
+    },
+    {
+     "t": "感冒",
+     "p": "gǎnmào"
+    },
+    {
+     "t": "了",
+     "p": "le"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "他感冒了。",
+   "pinyin": "Tā gǎnmào le.",
+   "meaning": {
+    "ko": "그는 감기에 걸렸어요.",
+    "en": "He caught a cold."
+   },
+   "week": 10,
+   "day": 4
+  },
+  "zh-s10d4-3": {
+   "id": "zh-s10d4-3",
+   "tokens": [
+    {
+     "t": "你",
+     "p": "nǐ"
+    },
+    {
+     "t": "应该",
+     "p": "yīnggāi"
+    },
+    {
+     "t": "去",
+     "p": "qù"
+    },
+    {
+     "t": "医院",
+     "p": "yīyuàn"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "你应该去医院。",
+   "pinyin": "Nǐ yīnggāi qù yīyuàn.",
+   "meaning": {
+    "ko": "병원에 가야 해요.",
+    "en": "You should go to the hospital."
+   },
+   "week": 10,
+   "day": 4
+  },
+  "zh-s10d4-4": {
+   "id": "zh-s10d4-4",
+   "tokens": [
+    {
+     "t": "你",
+     "p": "nǐ"
+    },
+    {
+     "t": "生病",
+     "p": "shēngbìng"
+    },
+    {
+     "t": "了",
+     "p": "le"
+    },
+    {
+     "t": "吗",
+     "p": "ma"
+    },
+    {
+     "t": "？",
+     "p": ""
+    }
+   ],
+   "hanzi": "你生病了吗？",
+   "pinyin": "Nǐ shēngbìng le ma?",
+   "meaning": {
+    "ko": "아파요?",
+    "en": "Are you sick?"
+   },
+   "week": 10,
+   "day": 4
+  },
+  "zh-s10d5-1": {
+   "id": "zh-s10d5-1",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "给",
+     "p": "gěi"
+    },
+    {
+     "t": "你",
+     "p": "nǐ"
+    },
+    {
+     "t": "打电话",
+     "p": "dǎdiànhuà"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我给你打电话。",
+   "pinyin": "Wǒ gěi nǐ dǎdiànhuà.",
+   "meaning": {
+    "ko": "당신에게 전화할게요.",
+    "en": "I'll call you."
+   },
+   "week": 10,
+   "day": 5
+  },
+  "zh-s10d5-2": {
+   "id": "zh-s10d5-2",
+   "tokens": [
+    {
+     "t": "你",
+     "p": "nǐ"
+    },
+    {
+     "t": "的",
+     "p": "de"
+    },
+    {
+     "t": "电话",
+     "p": "diànhuà"
+    },
+    {
+     "t": "号码",
+     "p": "hàomǎ"
+    },
+    {
+     "t": "是",
+     "p": "shì"
+    },
+    {
+     "t": "什么",
+     "p": "shénme"
+    },
+    {
+     "t": "？",
+     "p": ""
+    }
+   ],
+   "hanzi": "你的电话号码是什么？",
+   "pinyin": "Nǐ de diànhuà hàomǎ shì shénme?",
+   "meaning": {
+    "ko": "전화번호가 뭐예요?",
+    "en": "What's your phone number?"
+   },
+   "week": 10,
+   "day": 5
+  },
+  "zh-s10d5-3": {
+   "id": "zh-s10d5-3",
+   "tokens": [
+    {
+     "t": "喂",
+     "p": "wéi"
+    },
+    {
+     "t": "，",
+     "p": ""
+    },
+    {
+     "t": "你",
+     "p": "nǐ"
+    },
+    {
+     "t": "在",
+     "p": "zài"
+    },
+    {
+     "t": "哪儿",
+     "p": "nǎr"
+    },
+    {
+     "t": "？",
+     "p": ""
+    }
+   ],
+   "hanzi": "喂，你在哪儿？",
+   "pinyin": "Wéi, nǐ zài nǎr?",
+   "meaning": {
+    "ko": "여보세요, 어디예요?",
+    "en": "Hello, where are you?"
+   },
+   "week": 10,
+   "day": 5
+  },
+  "zh-s10d5-4": {
+   "id": "zh-s10d5-4",
+   "tokens": [
+    {
+     "t": "请",
+     "p": "qǐng"
+    },
+    {
+     "t": "等",
+     "p": "děng"
+    },
+    {
+     "t": "一下",
+     "p": "yíxià"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "请等一下。",
+   "pinyin": "Qǐng děng yíxià.",
+   "meaning": {
+    "ko": "잠깐만 기다려 주세요.",
+    "en": "Please wait a moment."
+   },
+   "week": 10,
+   "day": 5
+  }
+ },
+ "grammar": {
+  "zh-g10-0": {
+   "week": 10,
+   "text": {
+    "ko": "어디에 무엇이 있는지는 在 + 장소, 무엇이 어디에 있는지는 장소 + 有 + 물건으로 말해요: 桌子上有手机 (책상 위에 휴대폰이 있어요). 몸이 아플 때는 头疼 (머리가 아파요)처럼 말해요.",
+    "en": "Say where something is with 在 + place, and what is in a place with place + 有 + thing: 桌子上有手机 (there is a phone on the table). Say what hurts with body part + 疼: 头疼 (my head hurts)."
+   },
+   "examples": [
+    "zh-s10d2-1",
+    "zh-s10d3-2"
+   ]
+  }
+ },
+ "missions": {
+  "zh-m10": {
+   "id": "zh-m10",
+   "title": {
+    "ko": "몸이 아파서 전화하기",
+    "en": "Calling because you feel unwell"
+   },
+   "steps": [
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "喂",
+       "p": "wéi"
+      },
+      {
+       "t": "！",
+       "p": ""
+      },
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "好",
+       "p": "hǎo"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "喂！你好吗？",
+     "pinyin": "Wéi! nǐ hǎo ma?",
+     "meaning": {
+      "ko": "여보세요! 잘 지내요?",
+      "en": "Hello! How are you?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "舒服",
+         "p": "shūfu"
+        },
+        {
+         "t": "。",
+         "p": ""
+        },
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "头",
+         "p": "tóu"
+        },
+        {
+         "t": "疼",
+         "p": "téng"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我不舒服。我头疼。",
+       "pinyin": "Wǒ bù shūfu. wǒ tóu téng.",
+       "meaning": {
+        "ko": "몸이 안 좋아요. 머리가 아파요.",
+        "en": "I feel unwell. My head hurts."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "好",
+         "p": "hǎo"
+        },
+        {
+         "t": "。",
+         "p": ""
+        },
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "去",
+         "p": "qù"
+        },
+        {
+         "t": "银行",
+         "p": "yínháng"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我很好。我去银行。",
+       "pinyin": "Wǒ hěn hǎo. wǒ qù yínháng.",
+       "meaning": {
+        "ko": "저는 잘 지내요. 은행에 가요.",
+        "en": "I'm fine. I'm going to the bank."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "应该",
+       "p": "yīnggāi"
+      },
+      {
+       "t": "去",
+       "p": "qù"
+      },
+      {
+       "t": "医院",
+       "p": "yīyuàn"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "hanzi": "你应该去医院。",
+     "pinyin": "Nǐ yīnggāi qù yīyuàn.",
+     "meaning": {
+      "ko": "병원에 가 보세요.",
+      "en": "You should go to the hospital."
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "好",
+         "p": "hǎo"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "。",
+         "p": ""
+        },
+        {
+         "t": "谢谢",
+         "p": "xièxie"
+        },
+        {
+         "t": "！",
+         "p": ""
+        }
+       ],
+       "hanzi": "好的。谢谢！",
+       "pinyin": "Hǎo de. xièxie!",
+       "meaning": {
+        "ko": "네, 고마워요!",
+        "en": "OK. Thanks!"
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "房间",
+         "p": "fángjiān"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "大",
+         "p": "dà"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我的房间很大。",
+       "pinyin": "Wǒ de fángjiān hěn dà.",
+       "meaning": {
+        "ko": "제 방은 커요.",
+        "en": "My room is big."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "电话",
+       "p": "diànhuà"
+      },
+      {
+       "t": "号码",
+       "p": "hàomǎ"
+      },
+      {
+       "t": "是",
+       "p": "shì"
+      },
+      {
+       "t": "什么",
+       "p": "shénme"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "你的电话号码是什么？",
+     "pinyin": "Nǐ de diànhuà hàomǎ shì shénme?",
+     "meaning": {
+      "ko": "전화번호가 뭐예요?",
+      "en": "What's your phone number?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "请",
+         "p": "qǐng"
+        },
+        {
+         "t": "等",
+         "p": "děng"
+        },
+        {
+         "t": "一下",
+         "p": "yíxià"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "看",
+         "p": "kàn"
+        },
+        {
+         "t": "一下",
+         "p": "yíxià"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "请等一下，我看一下。",
+       "pinyin": "Qǐng děng yíxià, wǒ kàn yíxià.",
+       "meaning": {
+        "ko": "잠깐만요, 한번 볼게요.",
+        "en": "Wait a moment, let me take a look."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "穿",
+         "p": "chuān"
+        },
+        {
+         "t": "衣服",
+         "p": "yīfu"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我不穿衣服。",
+       "pinyin": "Wǒ bù chuān yīfu.",
+       "meaning": {
+        "ko": "저는 옷을 안 입어요.",
+        "en": "I don't wear clothes."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "再见",
+       "p": "zàijiàn"
+      },
+      {
+       "t": "！",
+       "p": ""
+      }
+     ],
+     "hanzi": "再见！",
+     "pinyin": "Zàijiàn!",
+     "meaning": {
+      "ko": "안녕히 계세요!",
+      "en": "Goodbye!"
+     }
+    }
+   ]
+  },
+  "zh-d10d1": {
+   "id": "zh-d10d1",
+   "title": {
+    "ko": "집 구경하기",
+    "en": "Showing around the home"
+   },
+   "steps": [
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "这",
+       "p": "zhè"
+      },
+      {
+       "t": "是",
+       "p": "shì"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "房间",
+       "p": "fángjiān"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "hanzi": "这是我的房间。",
+     "pinyin": "Zhè shì wǒ de fángjiān.",
+     "meaning": {
+      "ko": "여기가 제 방이에요.",
+      "en": "This is my room."
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "干净",
+         "p": "gānjìng"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "床",
+         "p": "chuáng"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "大",
+         "p": "dà"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "很干净，床很大。",
+       "pinyin": "Hěn gānjìng, chuáng hěn dà.",
+       "meaning": {
+        "ko": "깨끗하고 침대가 커요.",
+        "en": "It is clean, and the bed is big."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "累",
+         "p": "lèi"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我很累。",
+       "pinyin": "Wǒ hěn lèi.",
+       "meaning": {
+        "ko": "나 피곤해요.",
+        "en": "I am tired."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "厨房",
+       "p": "chúfáng"
+      },
+      {
+       "t": "在",
+       "p": "zài"
+      },
+      {
+       "t": "哪儿",
+       "p": "nǎr"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "厨房在哪儿？",
+     "pinyin": "Chúfáng zài nǎr?",
+     "meaning": {
+      "ko": "부엌은 어디예요?",
+      "en": "Where is the kitchen?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "在",
+         "p": "zài"
+        },
+        {
+         "t": "那",
+         "p": "nà"
+        },
+        {
+         "t": "边",
+         "p": "biān"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "在那边。",
+       "pinyin": "Zài nà biān.",
+       "meaning": {
+        "ko": "저쪽에 있어요.",
+        "en": "It is over there."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "喝",
+         "p": "hē"
+        },
+        {
+         "t": "水",
+         "p": "shuǐ"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我不喝水。",
+       "pinyin": "Wǒ bù hē shuǐ.",
+       "meaning": {
+        "ko": "저는 물을 안 마셔요.",
+        "en": "I don't drink water."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d10d2": {
+   "id": "zh-d10d2",
+   "title": {
+    "ko": "몸 상태 묻기",
+    "en": "Asking how someone feels"
+   },
+   "steps": [
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "怎么",
+       "p": "zěnme"
+      },
+      {
+       "t": "了",
+       "p": "le"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "你怎么了？",
+     "pinyin": "Nǐ zěnme le?",
+     "meaning": {
+      "ko": "어디 아파요?",
+      "en": "What is wrong?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "头",
+         "p": "tóu"
+        },
+        {
+         "t": "疼",
+         "p": "téng"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我头疼。",
+       "pinyin": "Wǒ tóu téng.",
+       "meaning": {
+        "ko": "머리가 아파요.",
+        "en": "My head hurts."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "累",
+         "p": "lèi"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我很累。",
+       "pinyin": "Wǒ hěn lèi.",
+       "meaning": {
+        "ko": "나 피곤해요.",
+        "en": "I am tired."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "感冒",
+       "p": "gǎnmào"
+      },
+      {
+       "t": "了",
+       "p": "le"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "你感冒了吗？",
+     "pinyin": "Nǐ gǎnmào le ma?",
+     "meaning": {
+      "ko": "감기 걸렸어요?",
+      "en": "Did you catch a cold?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "是",
+         "p": "shì"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "舒服",
+         "p": "shūfu"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "是的，我不舒服。",
+       "pinyin": "Shì de, wǒ bù shūfu.",
+       "meaning": {
+        "ko": "네, 몸이 안 좋아요.",
+        "en": "Yes, I feel unwell."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "喝",
+         "p": "hē"
+        },
+        {
+         "t": "水",
+         "p": "shuǐ"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我不喝水。",
+       "pinyin": "Wǒ bù hē shuǐ.",
+       "meaning": {
+        "ko": "저는 물을 안 마셔요.",
+        "en": "I don't drink water."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d10d3": {
+   "id": "zh-d10d3",
+   "title": {
+    "ko": "전화하기",
+    "en": "Making a phone call"
+   },
+   "steps": [
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "喂",
+       "p": "wéi"
+      },
+      {
+       "t": "，",
+       "p": ""
+      },
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "在",
+       "p": "zài"
+      },
+      {
+       "t": "哪儿",
+       "p": "nǎr"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "喂，你在哪儿？",
+     "pinyin": "Wéi, nǐ zài nǎr?",
+     "meaning": {
+      "ko": "여보세요, 어디예요?",
+      "en": "Hello, where are you?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "在",
+         "p": "zài"
+        },
+        {
+         "t": "家",
+         "p": "jiā"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我在家。",
+       "pinyin": "Wǒ zài jiā.",
+       "meaning": {
+        "ko": "집에 있어요.",
+        "en": "I am at home."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "累",
+         "p": "lèi"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我很累。",
+       "pinyin": "Wǒ hěn lèi.",
+       "meaning": {
+        "ko": "나 피곤해요.",
+        "en": "I am tired."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "电话",
+       "p": "diànhuà"
+      },
+      {
+       "t": "号码",
+       "p": "hàomǎ"
+      },
+      {
+       "t": "是",
+       "p": "shì"
+      },
+      {
+       "t": "多少",
+       "p": "duōshǎo"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "你的电话号码是多少？",
+     "pinyin": "Nǐ de diànhuà hàomǎ shì duōshǎo?",
+     "meaning": {
+      "ko": "전화번호가 뭐예요?",
+      "en": "What is your phone number?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "号码",
+         "p": "hàomǎ"
+        },
+        {
+         "t": "是",
+         "p": "shì"
+        },
+        {
+         "t": "一",
+         "p": "yī"
+        },
+        {
+         "t": "三",
+         "p": "sān"
+        },
+        {
+         "t": "五",
+         "p": "wǔ"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我的号码是一三五。",
+       "pinyin": "Wǒ de hàomǎ shì yī sān wǔ.",
+       "meaning": {
+        "ko": "제 번호는 135예요.",
+        "en": "My number is one three five."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "喝",
+         "p": "hē"
+        },
+        {
+         "t": "水",
+         "p": "shuǐ"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我不喝水。",
+       "pinyin": "Wǒ bù hē shuǐ.",
+       "meaning": {
+        "ko": "저는 물을 안 마셔요.",
+        "en": "I don't drink water."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d10d4": {
+   "id": "zh-d10d4",
+   "title": {
+    "ko": "몸 조심 말하기",
+    "en": "Taking care of your body"
+   },
+   "steps": [
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "应该",
+       "p": "yīnggāi"
+      },
+      {
+       "t": "休息",
+       "p": "xiūxi"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "hanzi": "你应该休息。",
+     "pinyin": "Nǐ yīnggāi xiūxi.",
+     "meaning": {
+      "ko": "쉬어야 해요.",
+      "en": "You should rest."
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "好",
+         "p": "hǎo"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "谢谢",
+         "p": "xièxie"
+        },
+        {
+         "t": "你",
+         "p": "nǐ"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "好的，谢谢你。",
+       "pinyin": "Hǎo de, xièxie nǐ.",
+       "meaning": {
+        "ko": "네, 고마워요.",
+        "en": "OK, thank you."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "累",
+         "p": "lèi"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我很累。",
+       "pinyin": "Wǒ hěn lèi.",
+       "meaning": {
+        "ko": "나 피곤해요.",
+        "en": "I am tired."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "身体",
+       "p": "shēntǐ"
+      },
+      {
+       "t": "最",
+       "p": "zuì"
+      },
+      {
+       "t": "好",
+       "p": "hǎo"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "hanzi": "身体最好。",
+     "pinyin": "Shēntǐ zuì hǎo.",
+     "meaning": {
+      "ko": "몸이 제일 중요해요.",
+      "en": "Your body is the most important."
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "对",
+         "p": "duì"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "会",
+         "p": "huì"
+        },
+        {
+         "t": "小心",
+         "p": "xiǎoxīn"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "对，我会小心。",
+       "pinyin": "Duì, wǒ huì xiǎoxīn.",
+       "meaning": {
+        "ko": "맞아요, 조심할게요.",
+        "en": "Right, I will be careful."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "喝",
+         "p": "hē"
+        },
+        {
+         "t": "水",
+         "p": "shuǐ"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我不喝水。",
+       "pinyin": "Wǒ bù hē shuǐ.",
+       "meaning": {
+        "ko": "저는 물을 안 마셔요.",
+        "en": "I don't drink water."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d10d5": {
+   "id": "zh-d10d5",
+   "title": {
+    "ko": "가구 고르기",
+    "en": "Choosing furniture"
+   },
+   "steps": [
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "这",
+       "p": "zhè"
+      },
+      {
+       "t": "张",
+       "p": "zhāng"
+      },
+      {
+       "t": "桌子",
+       "p": "zhuōzi"
+      },
+      {
+       "t": "漂亮",
+       "p": "piàoliang"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "这张桌子漂亮吗？",
+     "pinyin": "Zhè zhāng zhuōzi piàoliang ma?",
+     "meaning": {
+      "ko": "이 탁자 예뻐요?",
+      "en": "Is this table pretty?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "漂亮",
+         "p": "piàoliang"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "椅子",
+         "p": "yǐzi"
+        },
+        {
+         "t": "也",
+         "p": "yě"
+        },
+        {
+         "t": "好看",
+         "p": "hǎokàn"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "很漂亮，椅子也好看。",
+       "pinyin": "Hěn piàoliang, yǐzi yě hǎokàn.",
+       "meaning": {
+        "ko": "예뻐요. 의자도 예뻐요.",
+        "en": "It is pretty, and the chair is nice too."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "累",
+         "p": "lèi"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我很累。",
+       "pinyin": "Wǒ hěn lèi.",
+       "meaning": {
+        "ko": "나 피곤해요.",
+        "en": "I am tired."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "房间",
+       "p": "fángjiān"
+      },
+      {
+       "t": "大",
+       "p": "dà"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "你的房间大吗？",
+     "pinyin": "Nǐ de fángjiān dà ma?",
+     "meaning": {
+      "ko": "네 방은 커?",
+      "en": "Is your room big?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "大",
+         "p": "dà"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "但是",
+         "p": "dànshì"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "干净",
+         "p": "gānjìng"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "不大，但是很干净。",
+       "pinyin": "Bù dà, dànshì hěn gānjìng.",
+       "meaning": {
+        "ko": "크지 않지만 깨끗해요.",
+        "en": "Not big, but very clean."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "喝",
+         "p": "hē"
+        },
+        {
+         "t": "水",
+         "p": "shuǐ"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我不喝水。",
+       "pinyin": "Wǒ bù hē shuǐ.",
+       "meaning": {
+        "ko": "저는 물을 안 마셔요.",
+        "en": "I don't drink water."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "days": [
+  {
+   "week": 10,
+   "day": 1,
+   "id": "zh-w10d1",
+   "theme": {
+    "ko": "집과 생활",
+    "en": "Home and daily life"
+   },
+   "newWords": [
+    "zh-w10d1-1",
+    "zh-w10d1-2",
+    "zh-w10d1-3",
+    "zh-w10d1-4"
+   ],
+   "sentences": [
+    "zh-s10d1-1",
+    "zh-s10d1-2",
+    "zh-s10d1-3",
+    "zh-s10d1-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q1301",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w10d1-1"
+     },
+     "audio": "房间",
+     "options": [
+      {
+       "meaning": {
+        "ko": "번호",
+        "en": "number"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "방",
+        "en": "room"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "감기",
+        "en": "cold (illness)"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "씻다, 빨다",
+        "en": "wash"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1302",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w10d1-2"
+     },
+     "audio": "厨房",
+     "options": [
+      {
+       "meaning": {
+        "ko": "아프다",
+        "en": "hurt, ache"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "주방",
+        "en": "kitchen"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "감기",
+        "en": "cold (illness)"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "머리",
+        "en": "head"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1303",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w10d1-3"
+     },
+     "audio": "卫生间",
+     "options": [
+      {
+       "meaning": {
+        "ko": "여보세요",
+        "en": "hello (on the phone)"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "화장실, 욕실",
+        "en": "bathroom"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "주방",
+        "en": "kitchen"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "감기",
+        "en": "cold (illness)"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1304",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w10d1-4"
+     },
+     "audio": "床",
+     "options": [
+      {
+       "meaning": {
+        "ko": "의자",
+        "en": "chair"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "침대",
+        "en": "bed"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "전화, 전화기",
+        "en": "phone, phone call"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "책상, 탁자",
+        "en": "table, desk"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1305",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "방",
+       "en": "room"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w10d4-4",
+       "hanzi": "应该",
+       "pinyin": "yīnggāi"
+      },
+      {
+       "word": "zh-w10d1-1",
+       "hanzi": "房间",
+       "pinyin": "fángjiān"
+      },
+      {
+       "word": "zh-w10d4-3",
+       "hanzi": "生病",
+       "pinyin": "shēngbìng"
+      },
+      {
+       "word": "zh-w10d3-3",
+       "hanzi": "手",
+       "pinyin": "shǒu"
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1306",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "화장실, 욕실",
+       "en": "bathroom"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w10d2-3",
+       "hanzi": "洗",
+       "pinyin": "xǐ"
+      },
+      {
+       "word": "zh-w10d3-1",
+       "hanzi": "身体",
+       "pinyin": "shēntǐ"
+      },
+      {
+       "word": "zh-w10d4-2",
+       "hanzi": "感冒",
+       "pinyin": "gǎnmào"
+      },
+      {
+       "word": "zh-w10d1-3",
+       "hanzi": "卫生间",
+       "pinyin": "wèishēngjiān"
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1307",
+     "type": "pick_tone",
+     "audio": "厨",
+     "show": {
+      "hanzi": "厨"
+     },
+     "syllable": "chú",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1308",
+     "type": "pick_tone",
+     "audio": "床",
+     "show": {
+      "hanzi": "床"
+     },
+     "syllable": "chuáng",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1309",
+     "type": "pinyin_dictation",
+     "audio": "房间",
+     "blocks": [
+      "fáng",
+      "bù",
+      "jiān"
+     ],
+     "answer": [
+      "fáng",
+      "jiān"
+     ],
+     "reveal": {
+      "hanzi": "房间",
+      "pinyin": "fángjiān"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q1310",
+     "type": "pinyin_dictation",
+     "audio": "床",
+     "blocks": [
+      "chuáng",
+      "mào",
+      "téng"
+     ],
+     "answer": [
+      "chuáng"
+     ],
+     "reveal": {
+      "hanzi": "床",
+      "pinyin": "chuáng"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q1311",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "방이 커요.",
+       "en": "The room is big."
+      }
+     },
+     "blocks": [
+      {
+       "t": "很",
+       "p": "hěn"
+      },
+      {
+       "t": "大",
+       "p": "dà"
+      },
+      {
+       "t": "房间",
+       "p": "fángjiān"
+      }
+     ],
+     "answer": [
+      "房间",
+      "很",
+      "大"
+     ],
+     "sentence": "zh-s10d1-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q1312",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "주방은 어디에 있어요?",
+       "en": "Where is the kitchen?"
+      }
+     },
+     "blocks": [
+      {
+       "t": "厨房",
+       "p": "chúfáng"
+      },
+      {
+       "t": "在",
+       "p": "zài"
+      },
+      {
+       "t": "哪儿",
+       "p": "nǎr"
+      }
+     ],
+     "answer": [
+      "厨房",
+      "在",
+      "哪儿"
+     ],
+     "sentence": "zh-s10d1-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q1313",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "很",
+       "p": "hěn"
+      },
+      {
+       "t": "大",
+       "p": "dà"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "방이 커요.",
+      "en": "The room is big."
+     },
+     "options": [
+      {
+       "word": "zh-w10d1-2",
+       "hanzi": "厨房",
+       "pinyin": "chúfáng"
+      },
+      {
+       "word": "zh-w10d1-4",
+       "hanzi": "床",
+       "pinyin": "chuáng"
+      },
+      {
+       "word": "zh-w10d1-3",
+       "hanzi": "卫生间",
+       "pinyin": "wèishēngjiān"
+      },
+      {
+       "word": "zh-w10d1-1",
+       "hanzi": "房间",
+       "pinyin": "fángjiān"
+      }
+     ],
+     "answer": 3,
+     "sentence": "zh-s10d1-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q1314",
+     "type": "listen_true_false",
+     "audio": "房间很大。",
+     "sentence": "zh-s10d1-1",
+     "statement": {
+      "ko": "방이 커요.",
+      "en": "The room is big."
+     },
+     "answer": true,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s10d1-1",
+     "zh-s10d1-2",
+     "zh-s10d1-3",
+     "zh-s10d1-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w9d5-1",
+        "zh-w9d5-2",
+        "zh-w9d5-3",
+        "zh-w9d5-4"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w10d1-1",
+        "zh-w10d1-2",
+        "zh-w10d1-3",
+        "zh-w10d1-4"
+       ],
+       "quizzes": [
+        "zh-q1301",
+        "zh-q1302",
+        "zh-q1303",
+        "zh-q1304",
+        "zh-q1305",
+        "zh-q1306"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q1307",
+        "zh-q1308",
+        "zh-q1309",
+        "zh-q1310",
+        "zh-q1314"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q1311",
+        "zh-q1312"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q1313"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d10d1",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w9d5-1",
+        "zh-w9d5-2",
+        "zh-w9d5-3",
+        "zh-w9d5-4"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w10d1-1",
+        "zh-w10d1-2",
+        "zh-w10d1-3",
+        "zh-w10d1-4"
+       ],
+       "sentences": [
+        "zh-s10d1-1",
+        "zh-s10d1-2",
+        "zh-s10d1-3",
+        "zh-s10d1-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q1307",
+        "zh-q1308",
+        "zh-q1309",
+        "zh-q1310",
+        "zh-q1314"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q1311",
+        "zh-q1312"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q1313"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d10d1",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 10,
+   "day": 2,
+   "id": "zh-w10d2",
+   "theme": {
+    "ko": "책상과 의자",
+    "en": "Desk and chair"
+   },
+   "newWords": [
+    "zh-w10d2-1",
+    "zh-w10d2-2",
+    "zh-w10d2-3",
+    "zh-w10d2-4"
+   ],
+   "sentences": [
+    "zh-s10d2-1",
+    "zh-s10d2-2",
+    "zh-s10d2-3",
+    "zh-s10d2-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q1321",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w10d2-1"
+     },
+     "audio": "桌子",
+     "options": [
+      {
+       "meaning": {
+        "ko": "감기",
+        "en": "cold (illness)"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "~해야 한다",
+        "en": "should"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "손",
+        "en": "hand"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "책상, 탁자",
+        "en": "table, desk"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1322",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w10d2-2"
+     },
+     "audio": "椅子",
+     "options": [
+      {
+       "meaning": {
+        "ko": "씻다, 빨다",
+        "en": "wash"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "입다",
+        "en": "wear"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "주방",
+        "en": "kitchen"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "의자",
+        "en": "chair"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1323",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w10d2-3"
+     },
+     "audio": "洗",
+     "options": [
+      {
+       "meaning": {
+        "ko": "불편하다, 몸이 안 좋다",
+        "en": "feel unwell"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "씻다, 빨다",
+        "en": "wash"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "번호",
+        "en": "number"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "아프다",
+        "en": "hurt, ache"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1324",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w10d2-4"
+     },
+     "audio": "穿",
+     "options": [
+      {
+       "meaning": {
+        "ko": "전화, 전화기",
+        "en": "phone, phone call"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "책상, 탁자",
+        "en": "table, desk"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "입다",
+        "en": "wear"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "의자",
+        "en": "chair"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1325",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "책상, 탁자",
+       "en": "table, desk"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w10d2-1",
+       "hanzi": "桌子",
+       "pinyin": "zhuōzi"
+      },
+      {
+       "word": "zh-w10d3-4",
+       "hanzi": "疼",
+       "pinyin": "téng"
+      },
+      {
+       "word": "zh-w10d1-2",
+       "hanzi": "厨房",
+       "pinyin": "chúfáng"
+      },
+      {
+       "word": "zh-w10d5-4",
+       "hanzi": "号码",
+       "pinyin": "hàomǎ"
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1326",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "씻다, 빨다",
+       "en": "wash"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w10d4-3",
+       "hanzi": "生病",
+       "pinyin": "shēngbìng"
+      },
+      {
+       "word": "zh-w10d2-4",
+       "hanzi": "穿",
+       "pinyin": "chuān"
+      },
+      {
+       "word": "zh-w10d2-3",
+       "hanzi": "洗",
+       "pinyin": "xǐ"
+      },
+      {
+       "word": "zh-w10d1-4",
+       "hanzi": "床",
+       "pinyin": "chuáng"
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1327",
+     "type": "pick_tone",
+     "audio": "椅",
+     "show": {
+      "hanzi": "椅"
+     },
+     "syllable": "yǐ",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1328",
+     "type": "pick_tone",
+     "audio": "穿",
+     "show": {
+      "hanzi": "穿"
+     },
+     "syllable": "chuān",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1329",
+     "type": "pinyin_dictation",
+     "audio": "桌子",
+     "blocks": [
+      "zhuō",
+      "bù",
+      "zi"
+     ],
+     "answer": [
+      "zhuō",
+      "zi"
+     ],
+     "reveal": {
+      "hanzi": "桌子",
+      "pinyin": "zhuōzi"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q1330",
+     "type": "pinyin_dictation",
+     "audio": "穿",
+     "blocks": [
+      "shēng",
+      "chuān",
+      "chuáng"
+     ],
+     "answer": [
+      "chuān"
+     ],
+     "reveal": {
+      "hanzi": "穿",
+      "pinyin": "chuān"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q1331",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "책상 위에 휴대폰이 있어요.",
+       "en": "There is a phone on the desk."
+      }
+     },
+     "blocks": [
+      {
+       "t": "有",
+       "p": "yǒu"
+      },
+      {
+       "t": "手机",
+       "p": "shǒujī"
+      },
+      {
+       "t": "桌子",
+       "p": "zhuōzi"
+      },
+      {
+       "t": "上",
+       "p": "shàng"
+      }
+     ],
+     "answer": [
+      "桌子",
+      "上",
+      "有",
+      "手机"
+     ],
+     "sentence": "zh-s10d2-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q1332",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "의자는 여기 있어요.",
+       "en": "The chair is here."
+      }
+     },
+     "blocks": [
+      {
+       "t": "椅子",
+       "p": "yǐzi"
+      },
+      {
+       "t": "这儿",
+       "p": "zhèr"
+      },
+      {
+       "t": "在",
+       "p": "zài"
+      }
+     ],
+     "answer": [
+      "椅子",
+      "在",
+      "这儿"
+     ],
+     "sentence": "zh-s10d2-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q1333",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "上",
+       "p": "shàng"
+      },
+      {
+       "t": "有",
+       "p": "yǒu"
+      },
+      {
+       "t": "手机",
+       "p": "shǒujī"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "책상 위에 휴대폰이 있어요.",
+      "en": "There is a phone on the desk."
+     },
+     "options": [
+      {
+       "word": "zh-w10d2-2",
+       "hanzi": "椅子",
+       "pinyin": "yǐzi"
+      },
+      {
+       "word": "zh-w10d2-3",
+       "hanzi": "洗",
+       "pinyin": "xǐ"
+      },
+      {
+       "word": "zh-w10d2-4",
+       "hanzi": "穿",
+       "pinyin": "chuān"
+      },
+      {
+       "word": "zh-w10d2-1",
+       "hanzi": "桌子",
+       "pinyin": "zhuōzi"
+      }
+     ],
+     "answer": 3,
+     "sentence": "zh-s10d2-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q1334",
+     "type": "listen_true_false",
+     "audio": "椅子在这儿。",
+     "sentence": "zh-s10d2-2",
+     "statement": {
+      "ko": "책상 위에 휴대폰이 있어요.",
+      "en": "There is a phone on the desk."
+     },
+     "answer": false,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s10d1-1",
+     "zh-s10d1-2",
+     "zh-s10d1-3",
+     "zh-s10d1-4",
+     "zh-s10d2-1",
+     "zh-s10d2-2",
+     "zh-s10d2-3",
+     "zh-s10d2-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w10d1-1",
+        "zh-w10d1-2",
+        "zh-w10d1-3",
+        "zh-w10d1-4"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w10d2-1",
+        "zh-w10d2-2",
+        "zh-w10d2-3",
+        "zh-w10d2-4"
+       ],
+       "quizzes": [
+        "zh-q1321",
+        "zh-q1322",
+        "zh-q1323",
+        "zh-q1324",
+        "zh-q1325",
+        "zh-q1326"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q1327",
+        "zh-q1328",
+        "zh-q1329",
+        "zh-q1330",
+        "zh-q1334"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q1331",
+        "zh-q1332"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q1333"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d10d2",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w10d1-1",
+        "zh-w10d1-2",
+        "zh-w10d1-3",
+        "zh-w10d1-4"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w10d2-1",
+        "zh-w10d2-2",
+        "zh-w10d2-3",
+        "zh-w10d2-4"
+       ],
+       "sentences": [
+        "zh-s10d2-1",
+        "zh-s10d2-2",
+        "zh-s10d2-3",
+        "zh-s10d2-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q1327",
+        "zh-q1328",
+        "zh-q1329",
+        "zh-q1330",
+        "zh-q1334"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q1331",
+        "zh-q1332"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q1333"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d10d2",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 10,
+   "day": 3,
+   "id": "zh-w10d3",
+   "theme": {
+    "ko": "몸이 어때요?",
+    "en": "How is your body?"
+   },
+   "newWords": [
+    "zh-w10d3-1",
+    "zh-w10d3-2",
+    "zh-w10d3-3",
+    "zh-w10d3-4"
+   ],
+   "sentences": [
+    "zh-s10d3-1",
+    "zh-s10d3-2",
+    "zh-s10d3-3",
+    "zh-s10d3-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q1341",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w10d3-1"
+     },
+     "audio": "身体",
+     "options": [
+      {
+       "meaning": {
+        "ko": "몸, 신체",
+        "en": "body, health"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "씻다, 빨다",
+        "en": "wash"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "주방",
+        "en": "kitchen"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "화장실, 욕실",
+        "en": "bathroom"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1342",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w10d3-2"
+     },
+     "audio": "头",
+     "options": [
+      {
+       "meaning": {
+        "ko": "방",
+        "en": "room"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "머리",
+        "en": "head"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "병이 나다",
+        "en": "be sick"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "여보세요",
+        "en": "hello (on the phone)"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1343",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w10d3-3"
+     },
+     "audio": "手",
+     "options": [
+      {
+       "meaning": {
+        "ko": "손",
+        "en": "hand"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "감기",
+        "en": "cold (illness)"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "침대",
+        "en": "bed"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "전화하다",
+        "en": "make a phone call"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1344",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w10d3-4"
+     },
+     "audio": "疼",
+     "options": [
+      {
+       "meaning": {
+        "ko": "아프다",
+        "en": "hurt, ache"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "씻다, 빨다",
+        "en": "wash"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "머리",
+        "en": "head"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "병이 나다",
+        "en": "be sick"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1345",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "몸, 신체",
+       "en": "body, health"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w10d5-3",
+       "hanzi": "喂",
+       "pinyin": "wéi"
+      },
+      {
+       "word": "zh-w10d4-4",
+       "hanzi": "应该",
+       "pinyin": "yīnggāi"
+      },
+      {
+       "word": "zh-w10d5-4",
+       "hanzi": "号码",
+       "pinyin": "hàomǎ"
+      },
+      {
+       "word": "zh-w10d3-1",
+       "hanzi": "身体",
+       "pinyin": "shēntǐ"
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1346",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "손",
+       "en": "hand"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w10d2-1",
+       "hanzi": "桌子",
+       "pinyin": "zhuōzi"
+      },
+      {
+       "word": "zh-w10d2-2",
+       "hanzi": "椅子",
+       "pinyin": "yǐzi"
+      },
+      {
+       "word": "zh-w10d5-1",
+       "hanzi": "打电话",
+       "pinyin": "dǎdiànhuà"
+      },
+      {
+       "word": "zh-w10d3-3",
+       "hanzi": "手",
+       "pinyin": "shǒu"
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1347",
+     "type": "pick_tone",
+     "audio": "头",
+     "show": {
+      "hanzi": "头"
+     },
+     "syllable": "tóu",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1348",
+     "type": "pick_tone",
+     "audio": "疼",
+     "show": {
+      "hanzi": "疼"
+     },
+     "syllable": "téng",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1349",
+     "type": "pinyin_dictation",
+     "audio": "身体",
+     "blocks": [
+      "shēn",
+      "tǐ",
+      "chuān"
+     ],
+     "answer": [
+      "shēn",
+      "tǐ"
+     ],
+     "reveal": {
+      "hanzi": "身体",
+      "pinyin": "shēntǐ"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q1350",
+     "type": "pinyin_dictation",
+     "audio": "疼",
+     "blocks": [
+      "fáng",
+      "téng",
+      "wèi"
+     ],
+     "answer": [
+      "téng"
+     ],
+     "reveal": {
+      "hanzi": "疼",
+      "pinyin": "téng"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q1351",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "건강은 괜찮아요?",
+       "en": "Are you well?"
+      }
+     },
+     "blocks": [
+      {
+       "t": "好",
+       "p": "hǎo"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "身体",
+       "p": "shēntǐ"
+      },
+      {
+       "t": "你",
+       "p": "nǐ"
+      }
+     ],
+     "answer": [
+      "你",
+      "身体",
+      "好",
+      "吗"
+     ],
+     "sentence": "zh-s10d3-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q1352",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "머리가 아파요.",
+       "en": "My head hurts."
+      }
+     },
+     "blocks": [
+      {
+       "t": "疼",
+       "p": "téng"
+      },
+      {
+       "t": "头",
+       "p": "tóu"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      }
+     ],
+     "answer": [
+      "我",
+      "头",
+      "疼"
+     ],
+     "sentence": "zh-s10d3-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q1353",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "好",
+       "p": "hǎo"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "건강은 괜찮아요?",
+      "en": "Are you well?"
+     },
+     "options": [
+      {
+       "word": "zh-w10d3-2",
+       "hanzi": "头",
+       "pinyin": "tóu"
+      },
+      {
+       "word": "zh-w10d3-3",
+       "hanzi": "手",
+       "pinyin": "shǒu"
+      },
+      {
+       "word": "zh-w10d3-4",
+       "hanzi": "疼",
+       "pinyin": "téng"
+      },
+      {
+       "word": "zh-w10d3-1",
+       "hanzi": "身体",
+       "pinyin": "shēntǐ"
+      }
+     ],
+     "answer": 3,
+     "sentence": "zh-s10d3-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q1354",
+     "type": "listen_true_false",
+     "audio": "我的手很热。",
+     "sentence": "zh-s10d3-3",
+     "statement": {
+      "ko": "제 손이 뜨거워요.",
+      "en": "My hand is hot."
+     },
+     "answer": true,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s10d1-1",
+     "zh-s10d1-2",
+     "zh-s10d1-3",
+     "zh-s10d1-4",
+     "zh-s10d2-1",
+     "zh-s10d2-2",
+     "zh-s10d2-3",
+     "zh-s10d2-4",
+     "zh-s10d3-1",
+     "zh-s10d3-2",
+     "zh-s10d3-3",
+     "zh-s10d3-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w10d1-1",
+        "zh-w10d1-2",
+        "zh-w10d2-1",
+        "zh-w10d2-2"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w10d3-1",
+        "zh-w10d3-2",
+        "zh-w10d3-3",
+        "zh-w10d3-4"
+       ],
+       "quizzes": [
+        "zh-q1341",
+        "zh-q1342",
+        "zh-q1343",
+        "zh-q1344",
+        "zh-q1345",
+        "zh-q1346"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q1347",
+        "zh-q1348",
+        "zh-q1349",
+        "zh-q1350",
+        "zh-q1354"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q1351",
+        "zh-q1352"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q1353"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d10d3",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w10d1-1",
+        "zh-w10d1-2",
+        "zh-w10d2-1",
+        "zh-w10d2-2"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w10d3-1",
+        "zh-w10d3-2",
+        "zh-w10d3-3",
+        "zh-w10d3-4"
+       ],
+       "sentences": [
+        "zh-s10d3-1",
+        "zh-s10d3-2",
+        "zh-s10d3-3",
+        "zh-s10d3-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q1347",
+        "zh-q1348",
+        "zh-q1349",
+        "zh-q1350",
+        "zh-q1354"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q1351",
+        "zh-q1352"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q1353"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d10d3",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 10,
+   "day": 4,
+   "id": "zh-w10d4",
+   "theme": {
+    "ko": "몸이 안 좋을 때",
+    "en": "When you feel unwell"
+   },
+   "newWords": [
+    "zh-w10d4-1",
+    "zh-w10d4-2",
+    "zh-w10d4-3",
+    "zh-w10d4-4"
+   ],
+   "sentences": [
+    "zh-s10d4-1",
+    "zh-s10d4-2",
+    "zh-s10d4-3",
+    "zh-s10d4-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q1361",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w10d4-1"
+     },
+     "audio": "不舒服",
+     "options": [
+      {
+       "meaning": {
+        "ko": "불편하다, 몸이 안 좋다",
+        "en": "feel unwell"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "씻다, 빨다",
+        "en": "wash"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "침대",
+        "en": "bed"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "의자",
+        "en": "chair"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1362",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w10d4-2"
+     },
+     "audio": "感冒",
+     "options": [
+      {
+       "meaning": {
+        "ko": "~해야 한다",
+        "en": "should"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "씻다, 빨다",
+        "en": "wash"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "감기",
+        "en": "cold (illness)"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "병이 나다",
+        "en": "be sick"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1363",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w10d4-3"
+     },
+     "audio": "生病",
+     "options": [
+      {
+       "meaning": {
+        "ko": "화장실, 욕실",
+        "en": "bathroom"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "의자",
+        "en": "chair"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "병이 나다",
+        "en": "be sick"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "씻다, 빨다",
+        "en": "wash"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1364",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w10d4-4"
+     },
+     "audio": "应该",
+     "options": [
+      {
+       "meaning": {
+        "ko": "아프다",
+        "en": "hurt, ache"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "몸, 신체",
+        "en": "body, health"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "~해야 한다",
+        "en": "should"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "손",
+        "en": "hand"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1365",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "불편하다, 몸이 안 좋다",
+       "en": "feel unwell"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w10d4-1",
+       "hanzi": "不舒服",
+       "pinyin": "bùshūfu"
+      },
+      {
+       "word": "zh-w10d4-4",
+       "hanzi": "应该",
+       "pinyin": "yīnggāi"
+      },
+      {
+       "word": "zh-w10d5-4",
+       "hanzi": "号码",
+       "pinyin": "hàomǎ"
+      },
+      {
+       "word": "zh-w10d3-3",
+       "hanzi": "手",
+       "pinyin": "shǒu"
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1366",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "병이 나다",
+       "en": "be sick"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w10d4-3",
+       "hanzi": "生病",
+       "pinyin": "shēngbìng"
+      },
+      {
+       "word": "zh-w10d5-4",
+       "hanzi": "号码",
+       "pinyin": "hàomǎ"
+      },
+      {
+       "word": "zh-w10d4-4",
+       "hanzi": "应该",
+       "pinyin": "yīnggāi"
+      },
+      {
+       "word": "zh-w10d3-1",
+       "hanzi": "身体",
+       "pinyin": "shēntǐ"
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1367",
+     "type": "pick_tone",
+     "audio": "感",
+     "show": {
+      "hanzi": "感"
+     },
+     "syllable": "gǎn",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1368",
+     "type": "pick_tone",
+     "audio": "应",
+     "show": {
+      "hanzi": "应"
+     },
+     "syllable": "yīng",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1369",
+     "type": "pinyin_dictation",
+     "audio": "不舒服",
+     "blocks": [
+      "bù",
+      "fu",
+      "shū",
+      "téng"
+     ],
+     "answer": [
+      "bù",
+      "shū",
+      "fu"
+     ],
+     "reveal": {
+      "hanzi": "不舒服",
+      "pinyin": "bùshūfu"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q1370",
+     "type": "pinyin_dictation",
+     "audio": "应该",
+     "blocks": [
+      "gāi",
+      "diàn",
+      "yīng"
+     ],
+     "answer": [
+      "yīng",
+      "gāi"
+     ],
+     "reveal": {
+      "hanzi": "应该",
+      "pinyin": "yīnggāi"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q1371",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "몸이 안 좋아요.",
+       "en": "I feel unwell."
+      }
+     },
+     "blocks": [
+      {
+       "t": "舒服",
+       "p": "shūfu"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "不",
+       "p": "bù"
+      }
+     ],
+     "answer": [
+      "我",
+      "不",
+      "舒服"
+     ],
+     "sentence": "zh-s10d4-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q1372",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "그는 감기에 걸렸어요.",
+       "en": "He caught a cold."
+      }
+     },
+     "blocks": [
+      {
+       "t": "感冒",
+       "p": "gǎnmào"
+      },
+      {
+       "t": "他",
+       "p": "tā"
+      },
+      {
+       "t": "了",
+       "p": "le"
+      }
+     ],
+     "answer": [
+      "他",
+      "感冒",
+      "了"
+     ],
+     "sentence": "zh-s10d4-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q1373",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "他",
+       "p": "tā"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "了",
+       "p": "le"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "그는 감기에 걸렸어요.",
+      "en": "He caught a cold."
+     },
+     "options": [
+      {
+       "word": "zh-w10d4-3",
+       "hanzi": "生病",
+       "pinyin": "shēngbìng"
+      },
+      {
+       "word": "zh-w10d4-2",
+       "hanzi": "感冒",
+       "pinyin": "gǎnmào"
+      },
+      {
+       "word": "zh-w10d4-1",
+       "hanzi": "不舒服",
+       "pinyin": "bùshūfu"
+      },
+      {
+       "word": "zh-w10d4-4",
+       "hanzi": "应该",
+       "pinyin": "yīnggāi"
+      }
+     ],
+     "answer": 1,
+     "sentence": "zh-s10d4-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q1374",
+     "type": "listen_true_false",
+     "audio": "我不舒服。",
+     "sentence": "zh-s10d4-1",
+     "statement": {
+      "ko": "그는 감기에 걸렸어요.",
+      "en": "He caught a cold."
+     },
+     "answer": false,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s10d2-1",
+     "zh-s10d2-2",
+     "zh-s10d2-3",
+     "zh-s10d2-4",
+     "zh-s10d3-1",
+     "zh-s10d3-2",
+     "zh-s10d3-3",
+     "zh-s10d3-4",
+     "zh-s10d4-1",
+     "zh-s10d4-2",
+     "zh-s10d4-3",
+     "zh-s10d4-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w10d2-1",
+        "zh-w10d2-2",
+        "zh-w10d3-1",
+        "zh-w10d3-2"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w10d4-1",
+        "zh-w10d4-2",
+        "zh-w10d4-3",
+        "zh-w10d4-4"
+       ],
+       "quizzes": [
+        "zh-q1361",
+        "zh-q1362",
+        "zh-q1363",
+        "zh-q1364",
+        "zh-q1365",
+        "zh-q1366"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q1367",
+        "zh-q1368",
+        "zh-q1369",
+        "zh-q1370",
+        "zh-q1374"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q1371",
+        "zh-q1372"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q1373"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d10d4",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w10d2-1",
+        "zh-w10d2-2",
+        "zh-w10d3-1",
+        "zh-w10d3-2"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w10d4-1",
+        "zh-w10d4-2",
+        "zh-w10d4-3",
+        "zh-w10d4-4"
+       ],
+       "sentences": [
+        "zh-s10d4-1",
+        "zh-s10d4-2",
+        "zh-s10d4-3",
+        "zh-s10d4-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q1367",
+        "zh-q1368",
+        "zh-q1369",
+        "zh-q1370",
+        "zh-q1374"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q1371",
+        "zh-q1372"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q1373"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d10d4",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 10,
+   "day": 5,
+   "id": "zh-w10d5",
+   "theme": {
+    "ko": "전화를 걸어요",
+    "en": "Making a phone call"
+   },
+   "newWords": [
+    "zh-w10d5-1",
+    "zh-w10d5-2",
+    "zh-w10d5-3",
+    "zh-w10d5-4"
+   ],
+   "sentences": [
+    "zh-s10d5-1",
+    "zh-s10d5-2",
+    "zh-s10d5-3",
+    "zh-s10d5-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q1381",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w10d5-1"
+     },
+     "audio": "打电话",
+     "options": [
+      {
+       "meaning": {
+        "ko": "전화하다",
+        "en": "make a phone call"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "방",
+        "en": "room"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "아프다",
+        "en": "hurt, ache"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "주방",
+        "en": "kitchen"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1382",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w10d5-2"
+     },
+     "audio": "电话",
+     "options": [
+      {
+       "meaning": {
+        "ko": "병이 나다",
+        "en": "be sick"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "전화, 전화기",
+        "en": "phone, phone call"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "의자",
+        "en": "chair"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "~해야 한다",
+        "en": "should"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1383",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w10d5-3"
+     },
+     "audio": "喂",
+     "options": [
+      {
+       "meaning": {
+        "ko": "화장실, 욕실",
+        "en": "bathroom"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "의자",
+        "en": "chair"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "전화, 전화기",
+        "en": "phone, phone call"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "여보세요",
+        "en": "hello (on the phone)"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1384",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w10d5-4"
+     },
+     "audio": "号码",
+     "options": [
+      {
+       "meaning": {
+        "ko": "전화, 전화기",
+        "en": "phone, phone call"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "몸, 신체",
+        "en": "body, health"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "번호",
+        "en": "number"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "여보세요",
+        "en": "hello (on the phone)"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1385",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "전화하다",
+       "en": "make a phone call"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w10d2-1",
+       "hanzi": "桌子",
+       "pinyin": "zhuōzi"
+      },
+      {
+       "word": "zh-w10d4-1",
+       "hanzi": "不舒服",
+       "pinyin": "bùshūfu"
+      },
+      {
+       "word": "zh-w10d2-2",
+       "hanzi": "椅子",
+       "pinyin": "yǐzi"
+      },
+      {
+       "word": "zh-w10d5-1",
+       "hanzi": "打电话",
+       "pinyin": "dǎdiànhuà"
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1386",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "여보세요",
+       "en": "hello (on the phone)"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w10d3-2",
+       "hanzi": "头",
+       "pinyin": "tóu"
+      },
+      {
+       "word": "zh-w10d5-3",
+       "hanzi": "喂",
+       "pinyin": "wéi"
+      },
+      {
+       "word": "zh-w10d2-3",
+       "hanzi": "洗",
+       "pinyin": "xǐ"
+      },
+      {
+       "word": "zh-w10d2-4",
+       "hanzi": "穿",
+       "pinyin": "chuān"
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1387",
+     "type": "pick_tone",
+     "audio": "电",
+     "show": {
+      "hanzi": "电"
+     },
+     "syllable": "diàn",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 4,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1388",
+     "type": "pick_tone",
+     "audio": "号",
+     "show": {
+      "hanzi": "号"
+     },
+     "syllable": "hào",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 4,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1389",
+     "type": "pinyin_dictation",
+     "audio": "打电话",
+     "blocks": [
+      "wéi",
+      "dǎ",
+      "huà",
+      "diàn"
+     ],
+     "answer": [
+      "dǎ",
+      "diàn",
+      "huà"
+     ],
+     "reveal": {
+      "hanzi": "打电话",
+      "pinyin": "dǎdiànhuà"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q1390",
+     "type": "pinyin_dictation",
+     "audio": "号码",
+     "blocks": [
+      "mǎ",
+      "hào",
+      "tǐ"
+     ],
+     "answer": [
+      "hào",
+      "mǎ"
+     ],
+     "reveal": {
+      "hanzi": "号码",
+      "pinyin": "hàomǎ"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q1391",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "당신에게 전화할게요.",
+       "en": "I'll call you."
+      }
+     },
+     "blocks": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "给",
+       "p": "gěi"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "打电话",
+       "p": "dǎdiànhuà"
+      }
+     ],
+     "answer": [
+      "我",
+      "给",
+      "你",
+      "打电话"
+     ],
+     "sentence": "zh-s10d5-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q1392",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "전화번호가 뭐예요?",
+       "en": "What's your phone number?"
+      }
+     },
+     "blocks": [
+      {
+       "t": "号码",
+       "p": "hàomǎ"
+      },
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "是",
+       "p": "shì"
+      },
+      {
+       "t": "什么",
+       "p": "shénme"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "电话",
+       "p": "diànhuà"
+      }
+     ],
+     "answer": [
+      "你",
+      "的",
+      "电话",
+      "号码",
+      "是",
+      "什么"
+     ],
+     "sentence": "zh-s10d5-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q1393",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "给",
+       "p": "gěi"
+      },
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "당신에게 전화할게요.",
+      "en": "I'll call you."
+     },
+     "options": [
+      {
+       "word": "zh-w10d5-3",
+       "hanzi": "喂",
+       "pinyin": "wéi"
+      },
+      {
+       "word": "zh-w10d5-2",
+       "hanzi": "电话",
+       "pinyin": "diànhuà"
+      },
+      {
+       "word": "zh-w10d5-4",
+       "hanzi": "号码",
+       "pinyin": "hàomǎ"
+      },
+      {
+       "word": "zh-w10d5-1",
+       "hanzi": "打电话",
+       "pinyin": "dǎdiànhuà"
+      }
+     ],
+     "answer": 3,
+     "sentence": "zh-s10d5-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q1394",
+     "type": "listen_true_false",
+     "audio": "你的电话号码是什么？",
+     "sentence": "zh-s10d5-2",
+     "statement": {
+      "ko": "전화번호가 뭐예요?",
+      "en": "What's your phone number?"
+     },
+     "answer": true,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s10d3-1",
+     "zh-s10d3-2",
+     "zh-s10d3-3",
+     "zh-s10d3-4",
+     "zh-s10d4-1",
+     "zh-s10d4-2",
+     "zh-s10d4-3",
+     "zh-s10d4-4",
+     "zh-s10d5-1",
+     "zh-s10d5-2",
+     "zh-s10d5-3",
+     "zh-s10d5-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w10d3-1",
+        "zh-w10d3-2",
+        "zh-w10d4-1",
+        "zh-w10d4-2"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w10d5-1",
+        "zh-w10d5-2",
+        "zh-w10d5-3",
+        "zh-w10d5-4"
+       ],
+       "quizzes": [
+        "zh-q1381",
+        "zh-q1382",
+        "zh-q1383",
+        "zh-q1384",
+        "zh-q1385",
+        "zh-q1386"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q1387",
+        "zh-q1388",
+        "zh-q1389",
+        "zh-q1390",
+        "zh-q1394"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q1391",
+        "zh-q1392"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q1393"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d10d5",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w10d3-1",
+        "zh-w10d3-2",
+        "zh-w10d4-1",
+        "zh-w10d4-2"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w10d5-1",
+        "zh-w10d5-2",
+        "zh-w10d5-3",
+        "zh-w10d5-4"
+       ],
+       "sentences": [
+        "zh-s10d5-1",
+        "zh-s10d5-2",
+        "zh-s10d5-3",
+        "zh-s10d5-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q1387",
+        "zh-q1388",
+        "zh-q1389",
+        "zh-q1390",
+        "zh-q1394"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q1391",
+        "zh-q1392"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q1393"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d10d5",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 10,
+   "day": 6,
+   "id": "zh-w10d6",
+   "theme": {
+    "ko": "주간 모의고사와 주말 대화",
+    "en": "Weekly mock test and a weekend chat"
+   },
+   "newWords": [],
+   "sentences": [],
+   "quizzes": [
+    {
+     "id": "zh-q1401",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w10d4-4"
+     },
+     "audio": "应该",
+     "options": [
+      {
+       "meaning": {
+        "ko": "번호",
+        "en": "number"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "의자",
+        "en": "chair"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "~해야 한다",
+        "en": "should"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "입다",
+        "en": "wear"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1402",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w10d3-1"
+     },
+     "audio": "身体",
+     "options": [
+      {
+       "meaning": {
+        "ko": "책상, 탁자",
+        "en": "table, desk"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "주방",
+        "en": "kitchen"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "몸, 신체",
+        "en": "body, health"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "불편하다, 몸이 안 좋다",
+        "en": "feel unwell"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1403",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "전화, 전화기",
+       "en": "phone, phone call"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w10d4-1",
+       "hanzi": "不舒服",
+       "pinyin": "bùshūfu"
+      },
+      {
+       "word": "zh-w10d1-1",
+       "hanzi": "房间",
+       "pinyin": "fángjiān"
+      },
+      {
+       "word": "zh-w10d5-2",
+       "hanzi": "电话",
+       "pinyin": "diànhuà"
+      },
+      {
+       "word": "zh-w10d1-2",
+       "hanzi": "厨房",
+       "pinyin": "chúfáng"
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1404",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "의자",
+       "en": "chair"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w10d2-2",
+       "hanzi": "椅子",
+       "pinyin": "yǐzi"
+      },
+      {
+       "word": "zh-w10d3-4",
+       "hanzi": "疼",
+       "pinyin": "téng"
+      },
+      {
+       "word": "zh-w10d5-2",
+       "hanzi": "电话",
+       "pinyin": "diànhuà"
+      },
+      {
+       "word": "zh-w10d2-1",
+       "hanzi": "桌子",
+       "pinyin": "zhuōzi"
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1405",
+     "type": "listen_true_false",
+     "audio": "床上有书。",
+     "sentence": "zh-s10d1-4",
+     "statement": {
+      "ko": "침대 위에 책이 있어요.",
+      "en": "There is a book on the bed."
+     },
+     "answer": true,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1406",
+     "type": "listen_true_false",
+     "audio": "你穿什么？",
+     "sentence": "zh-s10d2-4",
+     "statement": {
+      "ko": "아파요?",
+      "en": "Are you sick?"
+     },
+     "answer": false,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1407",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "上",
+       "p": "shàng"
+      },
+      {
+       "t": "有",
+       "p": "yǒu"
+      },
+      {
+       "t": "书",
+       "p": "shū"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "침대 위에 책이 있어요.",
+      "en": "There is a book on the bed."
+     },
+     "options": [
+      {
+       "word": "zh-w10d3-4",
+       "hanzi": "疼",
+       "pinyin": "téng"
+      },
+      {
+       "word": "zh-w10d5-4",
+       "hanzi": "号码",
+       "pinyin": "hàomǎ"
+      },
+      {
+       "word": "zh-w10d1-4",
+       "hanzi": "床",
+       "pinyin": "chuáng"
+      },
+      {
+       "word": "zh-w10d1-1",
+       "hanzi": "房间",
+       "pinyin": "fángjiān"
+      }
+     ],
+     "answer": 2,
+     "sentence": "zh-s10d1-4",
+     "xp": 15
+    },
+    {
+     "id": "zh-q1408",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "什么",
+       "p": "shénme"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "무슨 옷을 입어요?",
+      "en": "What are you wearing?"
+     },
+     "options": [
+      {
+       "word": "zh-w10d5-1",
+       "hanzi": "打电话",
+       "pinyin": "dǎdiànhuà"
+      },
+      {
+       "word": "zh-w10d2-4",
+       "hanzi": "穿",
+       "pinyin": "chuān"
+      },
+      {
+       "word": "zh-w10d4-2",
+       "hanzi": "感冒",
+       "pinyin": "gǎnmào"
+      },
+      {
+       "word": "zh-w10d5-4",
+       "hanzi": "号码",
+       "pinyin": "hàomǎ"
+      }
+     ],
+     "answer": 1,
+     "sentence": "zh-s10d2-4",
+     "xp": 15
+    },
+    {
+     "id": "zh-q1409",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "침대 위에 책이 있어요.",
+       "en": "There is a book on the bed."
+      }
+     },
+     "blocks": [
+      {
+       "t": "书",
+       "p": "shū"
+      },
+      {
+       "t": "上",
+       "p": "shàng"
+      },
+      {
+       "t": "床",
+       "p": "chuáng"
+      },
+      {
+       "t": "有",
+       "p": "yǒu"
+      }
+     ],
+     "answer": [
+      "床",
+      "上",
+      "有",
+      "书"
+     ],
+     "sentence": "zh-s10d1-4",
+     "xp": 15
+    },
+    {
+     "id": "zh-q1410",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w10d5-1"
+     },
+     "audio": "打电话",
+     "options": [
+      {
+       "meaning": {
+        "ko": "씻다, 빨다",
+        "en": "wash"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "전화, 전화기",
+        "en": "phone, phone call"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "전화하다",
+        "en": "make a phone call"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "의자",
+        "en": "chair"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s10d3-1",
+     "zh-s10d3-2",
+     "zh-s10d3-3",
+     "zh-s10d3-4",
+     "zh-s10d4-1",
+     "zh-s10d4-2",
+     "zh-s10d4-3",
+     "zh-s10d4-4",
+     "zh-s10d5-1",
+     "zh-s10d5-2",
+     "zh-s10d5-3",
+     "zh-s10d5-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "mini_mock",
+       "minutes": 60,
+       "quizzes": [
+        "zh-q1401",
+        "zh-q1402",
+        "zh-q1403",
+        "zh-q1404",
+        "zh-q1405",
+        "zh-q1406",
+        "zh-q1407",
+        "zh-q1408",
+        "zh-q1409",
+        "zh-q1410"
+       ]
+      },
+      {
+       "block": "mistake_review",
+       "minutes": 30,
+       "srsWords": [
+        "zh-w10d1-1",
+        "zh-w10d2-2",
+        "zh-w10d3-3",
+        "zh-w10d4-1",
+        "zh-w10d5-4",
+        "zh-w10d5-2"
+       ]
+      },
+      {
+       "block": "weak_words",
+       "minutes": 20,
+       "srsWords": [
+        "zh-w10d2-4",
+        "zh-w10d3-4",
+        "zh-w10d5-2",
+        "zh-w10d5-3"
+       ]
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "story_mission",
+       "minutes": 60,
+       "mission": "zh-m10",
+       "quizzes": []
+      },
+      {
+       "block": "review",
+       "minutes": 50,
+       "srsWords": [
+        "zh-w10d1-1",
+        "zh-w10d2-2",
+        "zh-w10d3-3",
+        "zh-w10d4-1",
+        "zh-w10d5-4",
+        "zh-w10d5-2"
+       ]
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

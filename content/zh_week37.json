@@ -1,0 +1,6045 @@
+{
+ "meta": {
+  "app": "Momoring",
+  "language": "zh",
+  "scope": "week 37",
+  "version": "2026-12-23",
+  "nativeLanguages": [
+   "ko",
+   "en"
+  ],
+  "tracks": [
+   "exam",
+   "conversation"
+  ],
+  "rules": {
+   "romanizationUnderEveryChineseItem": true,
+   "maxShadowingSentencesPerDay": 10,
+   "speechRecognition": false,
+   "minutesPerDay": 120,
+   "answerChecking": "on-device (option index, block order)"
+  }
+ },
+ "words": {
+  "zh-w37d1-1": {
+   "id": "zh-w37d1-1",
+   "hanzi": "天气",
+   "pinyin": "tiānqì",
+   "meaning": {
+    "ko": "날씨",
+    "en": "weather"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 37,
+   "day": 1
+  },
+  "zh-w37d1-2": {
+   "id": "zh-w37d1-2",
+   "hanzi": "热",
+   "pinyin": "rè",
+   "meaning": {
+    "ko": "덥다",
+    "en": "hot"
+   },
+   "pos": "adj",
+   "image": "",
+   "hsk": 1,
+   "week": 37,
+   "day": 1
+  },
+  "zh-w37d1-3": {
+   "id": "zh-w37d1-3",
+   "hanzi": "冷",
+   "pinyin": "lěng",
+   "meaning": {
+    "ko": "춥다",
+    "en": "cold"
+   },
+   "pos": "adj",
+   "image": "",
+   "hsk": 1,
+   "week": 37,
+   "day": 1
+  },
+  "zh-w37d1-4": {
+   "id": "zh-w37d1-4",
+   "hanzi": "下雨",
+   "pinyin": "xiàyǔ",
+   "meaning": {
+    "ko": "비가 오다",
+    "en": "rain"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 37,
+   "day": 1
+  },
+  "zh-w37d2-1": {
+   "id": "zh-w37d2-1",
+   "hanzi": "季节",
+   "pinyin": "jìjié",
+   "meaning": {
+    "ko": "계절",
+    "en": "season"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 37,
+   "day": 2
+  },
+  "zh-w37d2-2": {
+   "id": "zh-w37d2-2",
+   "hanzi": "春天",
+   "pinyin": "chūntiān",
+   "meaning": {
+    "ko": "봄",
+    "en": "spring"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 37,
+   "day": 2
+  },
+  "zh-w37d2-3": {
+   "id": "zh-w37d2-3",
+   "hanzi": "夏天",
+   "pinyin": "xiàtiān",
+   "meaning": {
+    "ko": "여름",
+    "en": "summer"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 37,
+   "day": 2
+  },
+  "zh-w37d2-4": {
+   "id": "zh-w37d2-4",
+   "hanzi": "最",
+   "pinyin": "zuì",
+   "meaning": {
+    "ko": "가장",
+    "en": "most"
+   },
+   "pos": "adv",
+   "image": "",
+   "hsk": 1,
+   "week": 37,
+   "day": 2
+  },
+  "zh-w37d3-1": {
+   "id": "zh-w37d3-1",
+   "hanzi": "穿",
+   "pinyin": "chuān",
+   "meaning": {
+    "ko": "입다",
+    "en": "wear"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 37,
+   "day": 3
+  },
+  "zh-w37d3-2": {
+   "id": "zh-w37d3-2",
+   "hanzi": "外套",
+   "pinyin": "wàitào",
+   "meaning": {
+    "ko": "겉옷, 코트",
+    "en": "coat, jacket"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 37,
+   "day": 3
+  },
+  "zh-w37d3-3": {
+   "id": "zh-w37d3-3",
+   "hanzi": "雨伞",
+   "pinyin": "yǔsǎn",
+   "meaning": {
+    "ko": "우산",
+    "en": "umbrella"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 37,
+   "day": 3
+  },
+  "zh-w37d3-4": {
+   "id": "zh-w37d3-4",
+   "hanzi": "带",
+   "pinyin": "dài",
+   "meaning": {
+    "ko": "가지고 가다",
+    "en": "bring"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 37,
+   "day": 3
+  },
+  "zh-w37d4-1": {
+   "id": "zh-w37d4-1",
+   "hanzi": "雨",
+   "pinyin": "yǔ",
+   "meaning": {
+    "ko": "비",
+    "en": "rain"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 37,
+   "day": 4
+  },
+  "zh-w37d4-2": {
+   "id": "zh-w37d4-2",
+   "hanzi": "室内",
+   "pinyin": "shìnèi",
+   "meaning": {
+    "ko": "실내",
+    "en": "indoors"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 37,
+   "day": 4
+  },
+  "zh-w37d4-3": {
+   "id": "zh-w37d4-3",
+   "hanzi": "回家",
+   "pinyin": "huíjiā",
+   "meaning": {
+    "ko": "집에 가다",
+    "en": "go home"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 37,
+   "day": 4
+  },
+  "zh-w37d4-4": {
+   "id": "zh-w37d4-4",
+   "hanzi": "等",
+   "pinyin": "děng",
+   "meaning": {
+    "ko": "기다리다",
+    "en": "wait"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 37,
+   "day": 4
+  },
+  "zh-w37d5-1": {
+   "id": "zh-w37d5-1",
+   "hanzi": "晴",
+   "pinyin": "qíng",
+   "meaning": {
+    "ko": "맑다",
+    "en": "sunny, clear"
+   },
+   "pos": "adj",
+   "image": "",
+   "hsk": 1,
+   "week": 37,
+   "day": 5
+  },
+  "zh-w37d5-2": {
+   "id": "zh-w37d5-2",
+   "hanzi": "风",
+   "pinyin": "fēng",
+   "meaning": {
+    "ko": "바람",
+    "en": "wind"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 37,
+   "day": 5
+  },
+  "zh-w37d5-3": {
+   "id": "zh-w37d5-3",
+   "hanzi": "出去",
+   "pinyin": "chūqu",
+   "meaning": {
+    "ko": "나가다",
+    "en": "go out"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 37,
+   "day": 5
+  },
+  "zh-w37d5-4": {
+   "id": "zh-w37d5-4",
+   "hanzi": "散步",
+   "pinyin": "sànbù",
+   "meaning": {
+    "ko": "산책하다",
+    "en": "take a walk"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 37,
+   "day": 5
+  }
+ },
+ "sentences": {
+  "zh-s37d1-1": {
+   "id": "zh-s37d1-1",
+   "tokens": [
+    {
+     "t": "今天",
+     "p": "jīntiān"
+    },
+    {
+     "t": "天气",
+     "p": "tiānqì"
+    },
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "好",
+     "p": "hǎo"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "今天天气很好。",
+   "pinyin": "Jīntiān tiānqì hěn hǎo.",
+   "meaning": {
+    "ko": "오늘 날씨가 좋아요.",
+    "en": "The weather is nice today."
+   },
+   "week": 37,
+   "day": 1
+  },
+  "zh-s37d1-2": {
+   "id": "zh-s37d1-2",
+   "tokens": [
+    {
+     "t": "今天",
+     "p": "jīntiān"
+    },
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "热",
+     "p": "rè"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "今天很热。",
+   "pinyin": "Jīntiān hěn rè.",
+   "meaning": {
+    "ko": "오늘 많이 더워요.",
+    "en": "It is very hot today."
+   },
+   "week": 37,
+   "day": 1
+  },
+  "zh-s37d1-3": {
+   "id": "zh-s37d1-3",
+   "tokens": [
+    {
+     "t": "外面",
+     "p": "wàimiàn"
+    },
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "冷",
+     "p": "lěng"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "外面很冷。",
+   "pinyin": "Wàimiàn hěn lěng.",
+   "meaning": {
+    "ko": "밖이 많이 추워요.",
+    "en": "It is very cold outside."
+   },
+   "week": 37,
+   "day": 1
+  },
+  "zh-s37d1-4": {
+   "id": "zh-s37d1-4",
+   "tokens": [
+    {
+     "t": "下雨",
+     "p": "xiàyǔ"
+    },
+    {
+     "t": "了",
+     "p": "le"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "下雨了。",
+   "pinyin": "Xiàyǔ le.",
+   "meaning": {
+    "ko": "비가 와요.",
+    "en": "It is raining."
+   },
+   "week": 37,
+   "day": 1
+  },
+  "zh-s37d2-1": {
+   "id": "zh-s37d2-1",
+   "tokens": [
+    {
+     "t": "你",
+     "p": "nǐ"
+    },
+    {
+     "t": "喜欢",
+     "p": "xǐhuan"
+    },
+    {
+     "t": "什么",
+     "p": "shénme"
+    },
+    {
+     "t": "季节",
+     "p": "jìjié"
+    },
+    {
+     "t": "？",
+     "p": ""
+    }
+   ],
+   "hanzi": "你喜欢什么季节？",
+   "pinyin": "Nǐ xǐhuan shénme jìjié?",
+   "meaning": {
+    "ko": "어떤 계절을 좋아해요?",
+    "en": "Which season do you like?"
+   },
+   "week": 37,
+   "day": 2
+  },
+  "zh-s37d2-2": {
+   "id": "zh-s37d2-2",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "最",
+     "p": "zuì"
+    },
+    {
+     "t": "喜欢",
+     "p": "xǐhuan"
+    },
+    {
+     "t": "春天",
+     "p": "chūntiān"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我最喜欢春天。",
+   "pinyin": "Wǒ zuì xǐhuan chūntiān.",
+   "meaning": {
+    "ko": "저는 봄을 가장 좋아해요.",
+    "en": "I like spring the most."
+   },
+   "week": 37,
+   "day": 2
+  },
+  "zh-s37d2-3": {
+   "id": "zh-s37d2-3",
+   "tokens": [
+    {
+     "t": "夏天",
+     "p": "xiàtiān"
+    },
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "热",
+     "p": "rè"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "夏天很热。",
+   "pinyin": "Xiàtiān hěn rè.",
+   "meaning": {
+    "ko": "여름은 많이 더워요.",
+    "en": "Summer is very hot."
+   },
+   "week": 37,
+   "day": 2
+  },
+  "zh-s37d2-4": {
+   "id": "zh-s37d2-4",
+   "tokens": [
+    {
+     "t": "春天",
+     "p": "chūntiān"
+    },
+    {
+     "t": "的",
+     "p": "de"
+    },
+    {
+     "t": "天气",
+     "p": "tiānqì"
+    },
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "好",
+     "p": "hǎo"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "春天的天气很好。",
+   "pinyin": "Chūntiān de tiānqì hěn hǎo.",
+   "meaning": {
+    "ko": "봄 날씨는 좋아요.",
+    "en": "The spring weather is nice."
+   },
+   "week": 37,
+   "day": 2
+  },
+  "zh-s37d3-1": {
+   "id": "zh-s37d3-1",
+   "tokens": [
+    {
+     "t": "今天",
+     "p": "jīntiān"
+    },
+    {
+     "t": "冷",
+     "p": "lěng"
+    },
+    {
+     "t": "，",
+     "p": ""
+    },
+    {
+     "t": "你",
+     "p": "nǐ"
+    },
+    {
+     "t": "要",
+     "p": "yào"
+    },
+    {
+     "t": "穿",
+     "p": "chuān"
+    },
+    {
+     "t": "外套",
+     "p": "wàitào"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "今天冷，你要穿外套。",
+   "pinyin": "Jīntiān lěng, nǐ yào chuān wàitào.",
+   "meaning": {
+    "ko": "오늘 추우니 코트를 입으세요.",
+    "en": "It is cold today, so wear a coat."
+   },
+   "week": 37,
+   "day": 3
+  },
+  "zh-s37d3-2": {
+   "id": "zh-s37d3-2",
+   "tokens": [
+    {
+     "t": "你",
+     "p": "nǐ"
+    },
+    {
+     "t": "带",
+     "p": "dài"
+    },
+    {
+     "t": "雨伞",
+     "p": "yǔsǎn"
+    },
+    {
+     "t": "了",
+     "p": "le"
+    },
+    {
+     "t": "吗",
+     "p": "ma"
+    },
+    {
+     "t": "？",
+     "p": ""
+    }
+   ],
+   "hanzi": "你带雨伞了吗？",
+   "pinyin": "Nǐ dài yǔsǎn le ma?",
+   "meaning": {
+    "ko": "우산 챙겼어요?",
+    "en": "Did you bring an umbrella?"
+   },
+   "week": 37,
+   "day": 3
+  },
+  "zh-s37d3-3": {
+   "id": "zh-s37d3-3",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "没",
+     "p": "méi"
+    },
+    {
+     "t": "带",
+     "p": "dài"
+    },
+    {
+     "t": "雨伞",
+     "p": "yǔsǎn"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我没带雨伞。",
+   "pinyin": "Wǒ méi dài yǔsǎn.",
+   "meaning": {
+    "ko": "우산을 안 가져왔어요.",
+    "en": "I did not bring an umbrella."
+   },
+   "week": 37,
+   "day": 3
+  },
+  "zh-s37d3-4": {
+   "id": "zh-s37d3-4",
+   "tokens": [
+    {
+     "t": "天气",
+     "p": "tiānqì"
+    },
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "热",
+     "p": "rè"
+    },
+    {
+     "t": "，",
+     "p": ""
+    },
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "不",
+     "p": "bù"
+    },
+    {
+     "t": "穿",
+     "p": "chuān"
+    },
+    {
+     "t": "外套",
+     "p": "wàitào"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "天气很热，我不穿外套。",
+   "pinyin": "Tiānqì hěn rè, wǒ bù chuān wàitào.",
+   "meaning": {
+    "ko": "날씨가 더워서 코트는 안 입어요.",
+    "en": "It is hot, so I won't wear a coat."
+   },
+   "week": 37,
+   "day": 3
+  },
+  "zh-s37d4-1": {
+   "id": "zh-s37d4-1",
+   "tokens": [
+    {
+     "t": "今天",
+     "p": "jīntiān"
+    },
+    {
+     "t": "下雨",
+     "p": "xiàyǔ"
+    },
+    {
+     "t": "，",
+     "p": ""
+    },
+    {
+     "t": "我们",
+     "p": "wǒmen"
+    },
+    {
+     "t": "去",
+     "p": "qù"
+    },
+    {
+     "t": "室内",
+     "p": "shìnèi"
+    },
+    {
+     "t": "好",
+     "p": "hǎo"
+    },
+    {
+     "t": "吗",
+     "p": "ma"
+    },
+    {
+     "t": "？",
+     "p": ""
+    }
+   ],
+   "hanzi": "今天下雨，我们去室内好吗？",
+   "pinyin": "Jīntiān xiàyǔ, wǒmen qù shìnèi hǎo ma?",
+   "meaning": {
+    "ko": "비가 와서 실내로 갈래요?",
+    "en": "It is raining, shall we go indoors?"
+   },
+   "week": 37,
+   "day": 4
+  },
+  "zh-s37d4-2": {
+   "id": "zh-s37d4-2",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "要",
+     "p": "yào"
+    },
+    {
+     "t": "回家",
+     "p": "huíjiā"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我要回家。",
+   "pinyin": "Wǒ yào huíjiā.",
+   "meaning": {
+    "ko": "저는 집에 갈 거예요.",
+    "en": "I am going home."
+   },
+   "week": 37,
+   "day": 4
+  },
+  "zh-s37d4-3": {
+   "id": "zh-s37d4-3",
+   "tokens": [
+    {
+     "t": "我们",
+     "p": "wǒmen"
+    },
+    {
+     "t": "等",
+     "p": "děng"
+    },
+    {
+     "t": "一下",
+     "p": "yíxià"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我们等一下。",
+   "pinyin": "Wǒmen děng yíxià.",
+   "meaning": {
+    "ko": "조금 기다려요.",
+    "en": "Let's wait a little."
+   },
+   "week": 37,
+   "day": 4
+  },
+  "zh-s37d4-4": {
+   "id": "zh-s37d4-4",
+   "tokens": [
+    {
+     "t": "下雨",
+     "p": "xiàyǔ"
+    },
+    {
+     "t": "了",
+     "p": "le"
+    },
+    {
+     "t": "，",
+     "p": ""
+    },
+    {
+     "t": "你",
+     "p": "nǐ"
+    },
+    {
+     "t": "带",
+     "p": "dài"
+    },
+    {
+     "t": "伞",
+     "p": "sǎn"
+    },
+    {
+     "t": "了",
+     "p": "le"
+    },
+    {
+     "t": "吗",
+     "p": "ma"
+    },
+    {
+     "t": "？",
+     "p": ""
+    }
+   ],
+   "hanzi": "下雨了，你带伞了吗？",
+   "pinyin": "Xiàyǔ le, nǐ dài sǎn le ma?",
+   "meaning": {
+    "ko": "비가 와요. 우산 챙겼어요?",
+    "en": "It is raining. Did you bring an umbrella?"
+   },
+   "week": 37,
+   "day": 4
+  },
+  "zh-s37d5-1": {
+   "id": "zh-s37d5-1",
+   "tokens": [
+    {
+     "t": "今天",
+     "p": "jīntiān"
+    },
+    {
+     "t": "天",
+     "p": "tiān"
+    },
+    {
+     "t": "晴",
+     "p": "qíng"
+    },
+    {
+     "t": "了",
+     "p": "le"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "今天天晴了。",
+   "pinyin": "Jīntiān tiān qíng le.",
+   "meaning": {
+    "ko": "오늘 날씨가 맑아요.",
+    "en": "It is sunny today."
+   },
+   "week": 37,
+   "day": 5
+  },
+  "zh-s37d5-2": {
+   "id": "zh-s37d5-2",
+   "tokens": [
+    {
+     "t": "风",
+     "p": "fēng"
+    },
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "好",
+     "p": "hǎo"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "风很好。",
+   "pinyin": "Fēng hěn hǎo.",
+   "meaning": {
+    "ko": "바람이 시원해요.",
+    "en": "The breeze is nice."
+   },
+   "week": 37,
+   "day": 5
+  },
+  "zh-s37d5-3": {
+   "id": "zh-s37d5-3",
+   "tokens": [
+    {
+     "t": "我们",
+     "p": "wǒmen"
+    },
+    {
+     "t": "出去",
+     "p": "chūqu"
+    },
+    {
+     "t": "散步",
+     "p": "sànbù"
+    },
+    {
+     "t": "好",
+     "p": "hǎo"
+    },
+    {
+     "t": "吗",
+     "p": "ma"
+    },
+    {
+     "t": "？",
+     "p": ""
+    }
+   ],
+   "hanzi": "我们出去散步好吗？",
+   "pinyin": "Wǒmen chūqu sànbù hǎo ma?",
+   "meaning": {
+    "ko": "우리 산책하러 나갈래요?",
+    "en": "Shall we go out for a walk?"
+   },
+   "week": 37,
+   "day": 5
+  },
+  "zh-s37d5-4": {
+   "id": "zh-s37d5-4",
+   "tokens": [
+    {
+     "t": "天气",
+     "p": "tiānqì"
+    },
+    {
+     "t": "这么",
+     "p": "zhème"
+    },
+    {
+     "t": "好",
+     "p": "hǎo"
+    },
+    {
+     "t": "，",
+     "p": ""
+    },
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "开心",
+     "p": "kāixīn"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "天气这么好，我很开心。",
+   "pinyin": "Tiānqì zhème hǎo, wǒ hěn kāixīn.",
+   "meaning": {
+    "ko": "날씨가 이렇게 좋아서 기뻐요.",
+    "en": "The weather is so nice, I am happy."
+   },
+   "week": 37,
+   "day": 5
+  }
+ },
+ "grammar": {
+  "zh-g37-0": {
+   "week": 37,
+   "text": {
+    "ko": "很 + 형용사: 아주 ~해요. 要 + 동사: ~할 거예요 (계획). 下雨了: 비가 와요 (상황 변화 了).",
+    "en": "很 + adjective: very ~. 要 + verb: going to ~ (plan). 下雨了: it is raining now (change with 了)."
+   },
+   "examples": [
+    "zh-s37d2-1",
+    "zh-s37d4-1"
+   ]
+  }
+ },
+ "missions": {
+  "zh-m37": {
+   "id": "zh-m37",
+   "title": {
+    "ko": "날씨 확인하고 나들이 정하기",
+    "en": "Checking the weather and planning an outing"
+   },
+   "steps": [
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "今天",
+       "p": "jīntiān"
+      },
+      {
+       "t": "天气",
+       "p": "tiānqì"
+      },
+      {
+       "t": "怎么样",
+       "p": "zěnmeyàng"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "今天天气怎么样？",
+     "pinyin": "Jīntiān tiānqì zěnmeyàng?",
+     "meaning": {
+      "ko": "오늘 날씨 어때?",
+      "en": "How is the weather today?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "今天",
+         "p": "jīntiān"
+        },
+        {
+         "t": "天",
+         "p": "tiān"
+        },
+        {
+         "t": "晴",
+         "p": "qíng"
+        },
+        {
+         "t": "了",
+         "p": "le"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "好",
+         "p": "hǎo"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "今天天晴了，很好。",
+       "pinyin": "Jīntiān tiān qíng le, hěn hǎo.",
+       "meaning": {
+        "ko": "오늘 맑아, 좋아.",
+        "en": "It is sunny today, it is nice."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "累",
+         "p": "lèi"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我很累。",
+       "pinyin": "Wǒ hěn lèi.",
+       "meaning": {
+        "ko": "나 피곤해.",
+        "en": "I am tired."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "我们",
+       "p": "wǒmen"
+      },
+      {
+       "t": "出去",
+       "p": "chūqu"
+      },
+      {
+       "t": "散步",
+       "p": "sànbù"
+      },
+      {
+       "t": "好",
+       "p": "hǎo"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "我们出去散步好吗？",
+     "pinyin": "Wǒmen chūqu sànbù hǎo ma?",
+     "meaning": {
+      "ko": "우리 산책 나갈래?",
+      "en": "Shall we go out for a walk?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "好",
+         "p": "hǎo"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "。",
+         "p": ""
+        },
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "要",
+         "p": "yào"
+        },
+        {
+         "t": "带",
+         "p": "dài"
+        },
+        {
+         "t": "雨伞",
+         "p": "yǔsǎn"
+        },
+        {
+         "t": "吗",
+         "p": "ma"
+        },
+        {
+         "t": "？",
+         "p": ""
+        }
+       ],
+       "hanzi": "好的。我要带雨伞吗？",
+       "pinyin": "Hǎo de. wǒ yào dài yǔsǎn ma?",
+       "meaning": {
+        "ko": "좋아. 우산도 가져갈까?",
+        "en": "Sure. Should I bring an umbrella?"
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "喝",
+         "p": "hē"
+        },
+        {
+         "t": "水",
+         "p": "shuǐ"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我不喝水。",
+       "pinyin": "Wǒ bù hē shuǐ.",
+       "meaning": {
+        "ko": "나는 물을 안 마셔.",
+        "en": "I don't drink water."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d37d1": {
+   "id": "zh-d37d1",
+   "title": {
+    "ko": "오늘 날씨 확인하기",
+    "en": "Checking today's weather"
+   },
+   "steps": [
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "今天",
+       "p": "jīntiān"
+      },
+      {
+       "t": "天气",
+       "p": "tiānqì"
+      },
+      {
+       "t": "怎么样",
+       "p": "zěnmeyàng"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "今天天气怎么样？",
+     "pinyin": "Jīntiān tiānqì zěnmeyàng?",
+     "meaning": {
+      "ko": "오늘 날씨 어때요?",
+      "en": "How is the weather today?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "今天",
+         "p": "jīntiān"
+        },
+        {
+         "t": "天",
+         "p": "tiān"
+        },
+        {
+         "t": "晴",
+         "p": "qíng"
+        },
+        {
+         "t": "了",
+         "p": "le"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "好",
+         "p": "hǎo"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "今天天晴了，很好。",
+       "pinyin": "Jīntiān tiān qíng le, hěn hǎo.",
+       "meaning": {
+        "ko": "오늘은 맑고 좋아요.",
+        "en": "It is sunny today, very nice."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "累",
+         "p": "lèi"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我很累。",
+       "pinyin": "Wǒ hěn lèi.",
+       "meaning": {
+        "ko": "나 피곤해요.",
+        "en": "I am tired."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "外面",
+       "p": "wàimiàn"
+      },
+      {
+       "t": "冷",
+       "p": "lěng"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "外面冷吗？",
+     "pinyin": "Wàimiàn lěng ma?",
+     "meaning": {
+      "ko": "밖이 추워요?",
+      "en": "Is it cold outside?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "冷",
+         "p": "lěng"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "热",
+         "p": "rè"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "不冷，很热。",
+       "pinyin": "Bù lěng, hěn rè.",
+       "meaning": {
+        "ko": "안 추워요, 더워요.",
+        "en": "Not cold, it is hot."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "喝",
+         "p": "hē"
+        },
+        {
+         "t": "水",
+         "p": "shuǐ"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我不喝水。",
+       "pinyin": "Wǒ bù hē shuǐ.",
+       "meaning": {
+        "ko": "저는 물을 안 마셔요.",
+        "en": "I don't drink water."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d37d2": {
+   "id": "zh-d37d2",
+   "title": {
+    "ko": "계절 이야기하기",
+    "en": "Talking about seasons"
+   },
+   "steps": [
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "最",
+       "p": "zuì"
+      },
+      {
+       "t": "喜欢",
+       "p": "xǐhuan"
+      },
+      {
+       "t": "什么",
+       "p": "shénme"
+      },
+      {
+       "t": "季节",
+       "p": "jìjié"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "你最喜欢什么季节？",
+     "pinyin": "Nǐ zuì xǐhuan shénme jìjié?",
+     "meaning": {
+      "ko": "어떤 계절을 가장 좋아해요?",
+      "en": "Which season do you like the most?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "最",
+         "p": "zuì"
+        },
+        {
+         "t": "喜欢",
+         "p": "xǐhuan"
+        },
+        {
+         "t": "春天",
+         "p": "chūntiān"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我最喜欢春天。",
+       "pinyin": "Wǒ zuì xǐhuan chūntiān.",
+       "meaning": {
+        "ko": "저는 봄을 가장 좋아해요.",
+        "en": "I like spring the most."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "累",
+         "p": "lèi"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我很累。",
+       "pinyin": "Wǒ hěn lèi.",
+       "meaning": {
+        "ko": "나 피곤해요.",
+        "en": "I am tired."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "夏天",
+       "p": "xiàtiān"
+      },
+      {
+       "t": "热",
+       "p": "rè"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "夏天热吗？",
+     "pinyin": "Xiàtiān rè ma?",
+     "meaning": {
+      "ko": "여름은 더워요?",
+      "en": "Is summer hot?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "热",
+         "p": "rè"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "喜欢",
+         "p": "xǐhuan"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "很热，我不喜欢。",
+       "pinyin": "Hěn rè, wǒ bù xǐhuan.",
+       "meaning": {
+        "ko": "아주 더워요, 저는 좋아하지 않아요.",
+        "en": "Very hot, I do not like it."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "喝",
+         "p": "hē"
+        },
+        {
+         "t": "水",
+         "p": "shuǐ"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我不喝水。",
+       "pinyin": "Wǒ bù hē shuǐ.",
+       "meaning": {
+        "ko": "저는 물을 안 마셔요.",
+        "en": "I don't drink water."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d37d3": {
+   "id": "zh-d37d3",
+   "title": {
+    "ko": "옷차림 상의하기",
+    "en": "Deciding what to wear"
+   },
+   "steps": [
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "今天",
+       "p": "jīntiān"
+      },
+      {
+       "t": "冷",
+       "p": "lěng"
+      },
+      {
+       "t": "，",
+       "p": ""
+      },
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "要",
+       "p": "yào"
+      },
+      {
+       "t": "穿",
+       "p": "chuān"
+      },
+      {
+       "t": "外套",
+       "p": "wàitào"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "今天冷，你要穿外套吗？",
+     "pinyin": "Jīntiān lěng, nǐ yào chuān wàitào ma?",
+     "meaning": {
+      "ko": "오늘 추운데, 코트 입을 거예요?",
+      "en": "It is cold today, will you wear a coat?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "好",
+         "p": "hǎo"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "穿",
+         "p": "chuān"
+        },
+        {
+         "t": "外套",
+         "p": "wàitào"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "好的，我穿外套。",
+       "pinyin": "Hǎo de, wǒ chuān wàitào.",
+       "meaning": {
+        "ko": "네, 코트 입을게요.",
+        "en": "OK, I will wear a coat."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "累",
+         "p": "lèi"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我很累。",
+       "pinyin": "Wǒ hěn lèi.",
+       "meaning": {
+        "ko": "나 피곤해요.",
+        "en": "I am tired."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "带",
+       "p": "dài"
+      },
+      {
+       "t": "雨伞",
+       "p": "yǔsǎn"
+      },
+      {
+       "t": "了",
+       "p": "le"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "你带雨伞了吗？",
+     "pinyin": "Nǐ dài yǔsǎn le ma?",
+     "meaning": {
+      "ko": "우산 챙겼어요?",
+      "en": "Did you bring an umbrella?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "没",
+         "p": "méi"
+        },
+        {
+         "t": "带",
+         "p": "dài"
+        },
+        {
+         "t": "雨伞",
+         "p": "yǔsǎn"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我没带雨伞。",
+       "pinyin": "Wǒ méi dài yǔsǎn.",
+       "meaning": {
+        "ko": "우산은 안 가져왔어요.",
+        "en": "I did not bring an umbrella."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "喝",
+         "p": "hē"
+        },
+        {
+         "t": "水",
+         "p": "shuǐ"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我不喝水。",
+       "pinyin": "Wǒ bù hē shuǐ.",
+       "meaning": {
+        "ko": "저는 물을 안 마셔요.",
+        "en": "I don't drink water."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d37d4": {
+   "id": "zh-d37d4",
+   "title": {
+    "ko": "비 오는 날 이야기하기",
+    "en": "Talking about a rainy day"
+   },
+   "steps": [
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "下雨",
+       "p": "xiàyǔ"
+      },
+      {
+       "t": "了",
+       "p": "le"
+      },
+      {
+       "t": "，",
+       "p": ""
+      },
+      {
+       "t": "我们",
+       "p": "wǒmen"
+      },
+      {
+       "t": "去",
+       "p": "qù"
+      },
+      {
+       "t": "室内",
+       "p": "shìnèi"
+      },
+      {
+       "t": "好",
+       "p": "hǎo"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "下雨了，我们去室内好吗？",
+     "pinyin": "Xiàyǔ le, wǒmen qù shìnèi hǎo ma?",
+     "meaning": {
+      "ko": "비가 와요, 실내로 갈래요?",
+      "en": "It is raining, shall we go indoors?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "好",
+         "p": "hǎo"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "们",
+         "p": "men"
+        },
+        {
+         "t": "在",
+         "p": "zài"
+        },
+        {
+         "t": "这儿",
+         "p": "zhèr"
+        },
+        {
+         "t": "等",
+         "p": "děng"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "好的，我们在这儿等。",
+       "pinyin": "Hǎo de, wǒ men zài zhèr děng.",
+       "meaning": {
+        "ko": "좋아요, 여기서 기다려요.",
+        "en": "OK, let us wait here."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "累",
+         "p": "lèi"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我很累。",
+       "pinyin": "Wǒ hěn lèi.",
+       "meaning": {
+        "ko": "나 피곤해요.",
+        "en": "I am tired."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "雨",
+       "p": "yǔ"
+      },
+      {
+       "t": "小",
+       "p": "xiǎo"
+      },
+      {
+       "t": "了",
+       "p": "le"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "雨小了吗？",
+     "pinyin": "Yǔ xiǎo le ma?",
+     "meaning": {
+      "ko": "비가 그쳤어요?",
+      "en": "Has the rain stopped?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "没",
+         "p": "méi"
+        },
+        {
+         "t": "有",
+         "p": "yǒu"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "没有。",
+       "pinyin": "Méi yǒu.",
+       "meaning": {
+        "ko": "아직 안 그쳤어요.",
+        "en": "Not yet."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "喝",
+         "p": "hē"
+        },
+        {
+         "t": "水",
+         "p": "shuǐ"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我不喝水。",
+       "pinyin": "Wǒ bù hē shuǐ.",
+       "meaning": {
+        "ko": "저는 물을 안 마셔요.",
+        "en": "I don't drink water."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d37d5": {
+   "id": "zh-d37d5",
+   "title": {
+    "ko": "맑은 날 나들이 말하기",
+    "en": "Talking about an outing on a sunny day"
+   },
+   "steps": [
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "今天",
+       "p": "jīntiān"
+      },
+      {
+       "t": "天",
+       "p": "tiān"
+      },
+      {
+       "t": "晴",
+       "p": "qíng"
+      },
+      {
+       "t": "了",
+       "p": "le"
+      },
+      {
+       "t": "，",
+       "p": ""
+      },
+      {
+       "t": "我们",
+       "p": "wǒmen"
+      },
+      {
+       "t": "出去",
+       "p": "chūqu"
+      },
+      {
+       "t": "散步",
+       "p": "sànbù"
+      },
+      {
+       "t": "好",
+       "p": "hǎo"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "今天天晴了，我们出去散步好吗？",
+     "pinyin": "Jīntiān tiān qíng le, wǒmen chūqu sànbù hǎo ma?",
+     "meaning": {
+      "ko": "오늘 맑으니 산책 나갈래요?",
+      "en": "It is sunny today, shall we go for a walk?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "好",
+         "p": "hǎo"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "风",
+         "p": "fēng"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "好",
+         "p": "hǎo"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "好的，风很好。",
+       "pinyin": "Hǎo de, fēng hěn hǎo.",
+       "meaning": {
+        "ko": "좋아요, 바람도 좋아요.",
+        "en": "OK, the breeze is nice."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "累",
+         "p": "lèi"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我很累。",
+       "pinyin": "Wǒ hěn lèi.",
+       "meaning": {
+        "ko": "나 피곤해요.",
+        "en": "I am tired."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "天气",
+       "p": "tiānqì"
+      },
+      {
+       "t": "这么",
+       "p": "zhème"
+      },
+      {
+       "t": "好",
+       "p": "hǎo"
+      },
+      {
+       "t": "，",
+       "p": ""
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "很",
+       "p": "hěn"
+      },
+      {
+       "t": "开心",
+       "p": "kāixīn"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "hanzi": "天气这么好，我很开心。",
+     "pinyin": "Tiānqì zhème hǎo, wǒ hěn kāixīn.",
+     "meaning": {
+      "ko": "날씨가 이렇게 좋아서 기뻐요.",
+      "en": "The weather is so nice, I am happy."
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "也",
+         "p": "yě"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "开心",
+         "p": "kāixīn"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我也很开心。",
+       "pinyin": "Wǒ yě hěn kāixīn.",
+       "meaning": {
+        "ko": "저도 기뻐요.",
+        "en": "I am happy too."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "喝",
+         "p": "hē"
+        },
+        {
+         "t": "水",
+         "p": "shuǐ"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我不喝水。",
+       "pinyin": "Wǒ bù hē shuǐ.",
+       "meaning": {
+        "ko": "저는 물을 안 마셔요.",
+        "en": "I don't drink water."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "days": [
+  {
+   "week": 37,
+   "day": 1,
+   "id": "zh-w37d1",
+   "theme": {
+    "ko": "날씨와 계절",
+    "en": "Weather and seasons"
+   },
+   "newWords": [
+    "zh-w37d1-1",
+    "zh-w37d1-2",
+    "zh-w37d1-3",
+    "zh-w37d1-4"
+   ],
+   "sentences": [
+    "zh-s37d1-1",
+    "zh-s37d1-2",
+    "zh-s37d1-3",
+    "zh-s37d1-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q5201",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w37d1-1"
+     },
+     "audio": "天气",
+     "options": [
+      {
+       "meaning": {
+        "ko": "산책하다",
+        "en": "take a walk"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "날씨",
+        "en": "weather"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "실내",
+        "en": "indoors"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "여름",
+        "en": "summer"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q5202",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w37d1-2"
+     },
+     "audio": "热",
+     "options": [
+      {
+       "meaning": {
+        "ko": "가지고 가다",
+        "en": "bring"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "덥다",
+        "en": "hot"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "실내",
+        "en": "indoors"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "겉옷, 코트",
+        "en": "coat, jacket"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q5203",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w37d1-3"
+     },
+     "audio": "冷",
+     "options": [
+      {
+       "meaning": {
+        "ko": "나가다",
+        "en": "go out"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "춥다",
+        "en": "cold"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "덥다",
+        "en": "hot"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "실내",
+        "en": "indoors"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q5204",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w37d1-4"
+     },
+     "audio": "下雨",
+     "options": [
+      {
+       "meaning": {
+        "ko": "봄",
+        "en": "spring"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "비가 오다",
+        "en": "rain"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "바람",
+        "en": "wind"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "계절",
+        "en": "season"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q5205",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "날씨",
+       "en": "weather"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w37d4-4",
+       "hanzi": "等",
+       "pinyin": "děng"
+      },
+      {
+       "word": "zh-w37d1-1",
+       "hanzi": "天气",
+       "pinyin": "tiānqì"
+      },
+      {
+       "word": "zh-w37d4-3",
+       "hanzi": "回家",
+       "pinyin": "huíjiā"
+      },
+      {
+       "word": "zh-w37d3-3",
+       "hanzi": "雨伞",
+       "pinyin": "yǔsǎn"
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q5206",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "춥다",
+       "en": "cold"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w37d2-3",
+       "hanzi": "夏天",
+       "pinyin": "xiàtiān"
+      },
+      {
+       "word": "zh-w37d3-1",
+       "hanzi": "穿",
+       "pinyin": "chuān"
+      },
+      {
+       "word": "zh-w37d4-2",
+       "hanzi": "室内",
+       "pinyin": "shìnèi"
+      },
+      {
+       "word": "zh-w37d1-3",
+       "hanzi": "冷",
+       "pinyin": "lěng"
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q5207",
+     "type": "pick_tone",
+     "audio": "热",
+     "show": {
+      "hanzi": "热"
+     },
+     "syllable": "rè",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 4,
+     "xp": 10
+    },
+    {
+     "id": "zh-q5208",
+     "type": "pick_tone",
+     "audio": "下",
+     "show": {
+      "hanzi": "下"
+     },
+     "syllable": "xià",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 4,
+     "xp": 10
+    },
+    {
+     "id": "zh-q5209",
+     "type": "pinyin_dictation",
+     "audio": "天气",
+     "blocks": [
+      "chū",
+      "tiān",
+      "qì"
+     ],
+     "answer": [
+      "tiān",
+      "qì"
+     ],
+     "reveal": {
+      "hanzi": "天气",
+      "pinyin": "tiānqì"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q5210",
+     "type": "pinyin_dictation",
+     "audio": "下雨",
+     "blocks": [
+      "yǔ",
+      "xià",
+      "děng"
+     ],
+     "answer": [
+      "xià",
+      "yǔ"
+     ],
+     "reveal": {
+      "hanzi": "下雨",
+      "pinyin": "xiàyǔ"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q5211",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "오늘 날씨가 좋아요.",
+       "en": "The weather is nice today."
+      }
+     },
+     "blocks": [
+      {
+       "t": "好",
+       "p": "hǎo"
+      },
+      {
+       "t": "天气",
+       "p": "tiānqì"
+      },
+      {
+       "t": "今天",
+       "p": "jīntiān"
+      },
+      {
+       "t": "很",
+       "p": "hěn"
+      }
+     ],
+     "answer": [
+      "今天",
+      "天气",
+      "很",
+      "好"
+     ],
+     "sentence": "zh-s37d1-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q5212",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "오늘 많이 더워요.",
+       "en": "It is very hot today."
+      }
+     },
+     "blocks": [
+      {
+       "t": "热",
+       "p": "rè"
+      },
+      {
+       "t": "很",
+       "p": "hěn"
+      },
+      {
+       "t": "今天",
+       "p": "jīntiān"
+      }
+     ],
+     "answer": [
+      "今天",
+      "很",
+      "热"
+     ],
+     "sentence": "zh-s37d1-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q5213",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "今天",
+       "p": "jīntiān"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "很",
+       "p": "hěn"
+      },
+      {
+       "t": "好",
+       "p": "hǎo"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "오늘 날씨가 좋아요.",
+      "en": "The weather is nice today."
+     },
+     "options": [
+      {
+       "word": "zh-w37d1-2",
+       "hanzi": "热",
+       "pinyin": "rè"
+      },
+      {
+       "word": "zh-w37d1-3",
+       "hanzi": "冷",
+       "pinyin": "lěng"
+      },
+      {
+       "word": "zh-w37d1-1",
+       "hanzi": "天气",
+       "pinyin": "tiānqì"
+      },
+      {
+       "word": "zh-w37d1-4",
+       "hanzi": "下雨",
+       "pinyin": "xiàyǔ"
+      }
+     ],
+     "answer": 2,
+     "sentence": "zh-s37d1-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q5214",
+     "type": "listen_true_false",
+     "audio": "今天天气很好。",
+     "sentence": "zh-s37d1-1",
+     "statement": {
+      "ko": "오늘 날씨가 좋아요.",
+      "en": "The weather is nice today."
+     },
+     "answer": true,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s37d1-1",
+     "zh-s37d1-2",
+     "zh-s37d1-3",
+     "zh-s37d1-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w36d5-1",
+        "zh-w36d5-2",
+        "zh-w36d5-3",
+        "zh-w36d5-4"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w37d1-1",
+        "zh-w37d1-2",
+        "zh-w37d1-3",
+        "zh-w37d1-4"
+       ],
+       "quizzes": [
+        "zh-q5201",
+        "zh-q5202",
+        "zh-q5203",
+        "zh-q5204",
+        "zh-q5205",
+        "zh-q5206"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q5207",
+        "zh-q5208",
+        "zh-q5209",
+        "zh-q5210",
+        "zh-q5214"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q5211",
+        "zh-q5212"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q5213"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d37d1",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w36d5-1",
+        "zh-w36d5-2",
+        "zh-w36d5-3",
+        "zh-w36d5-4"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w37d1-1",
+        "zh-w37d1-2",
+        "zh-w37d1-3",
+        "zh-w37d1-4"
+       ],
+       "sentences": [
+        "zh-s37d1-1",
+        "zh-s37d1-2",
+        "zh-s37d1-3",
+        "zh-s37d1-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q5207",
+        "zh-q5208",
+        "zh-q5209",
+        "zh-q5210",
+        "zh-q5214"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q5211",
+        "zh-q5212"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q5213"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d37d1",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 37,
+   "day": 2,
+   "id": "zh-w37d2",
+   "theme": {
+    "ko": "계절 이야기하기",
+    "en": "Talking about the seasons"
+   },
+   "newWords": [
+    "zh-w37d2-1",
+    "zh-w37d2-2",
+    "zh-w37d2-3",
+    "zh-w37d2-4"
+   ],
+   "sentences": [
+    "zh-s37d2-1",
+    "zh-s37d2-2",
+    "zh-s37d2-3",
+    "zh-s37d2-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q5221",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w37d2-1"
+     },
+     "audio": "季节",
+     "options": [
+      {
+       "meaning": {
+        "ko": "봄",
+        "en": "spring"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "입다",
+        "en": "wear"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "비",
+        "en": "rain"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "계절",
+        "en": "season"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q5222",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w37d2-2"
+     },
+     "audio": "春天",
+     "options": [
+      {
+       "meaning": {
+        "ko": "가지고 가다",
+        "en": "bring"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "산책하다",
+        "en": "take a walk"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "봄",
+        "en": "spring"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "덥다",
+        "en": "hot"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q5223",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w37d2-3"
+     },
+     "audio": "夏天",
+     "options": [
+      {
+       "meaning": {
+        "ko": "춥다",
+        "en": "cold"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "여름",
+        "en": "summer"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "바람",
+        "en": "wind"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "가장",
+        "en": "most"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q5224",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w37d2-4"
+     },
+     "audio": "最",
+     "options": [
+      {
+       "meaning": {
+        "ko": "겉옷, 코트",
+        "en": "coat, jacket"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "계절",
+        "en": "season"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "가장",
+        "en": "most"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "산책하다",
+        "en": "take a walk"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q5225",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "계절",
+       "en": "season"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w37d2-1",
+       "hanzi": "季节",
+       "pinyin": "jìjié"
+      },
+      {
+       "word": "zh-w37d1-2",
+       "hanzi": "热",
+       "pinyin": "rè"
+      },
+      {
+       "word": "zh-w37d5-2",
+       "hanzi": "风",
+       "pinyin": "fēng"
+      },
+      {
+       "word": "zh-w37d2-3",
+       "hanzi": "夏天",
+       "pinyin": "xiàtiān"
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q5226",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "여름",
+       "en": "summer"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w37d3-4",
+       "hanzi": "带",
+       "pinyin": "dài"
+      },
+      {
+       "word": "zh-w37d2-3",
+       "hanzi": "夏天",
+       "pinyin": "xiàtiān"
+      },
+      {
+       "word": "zh-w37d1-1",
+       "hanzi": "天气",
+       "pinyin": "tiānqì"
+      },
+      {
+       "word": "zh-w37d2-1",
+       "hanzi": "季节",
+       "pinyin": "jìjié"
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q5227",
+     "type": "pick_tone",
+     "audio": "春",
+     "show": {
+      "hanzi": "春"
+     },
+     "syllable": "chūn",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q5228",
+     "type": "pick_tone",
+     "audio": "最",
+     "show": {
+      "hanzi": "最"
+     },
+     "syllable": "zuì",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 4,
+     "xp": 10
+    },
+    {
+     "id": "zh-q5229",
+     "type": "pinyin_dictation",
+     "audio": "季节",
+     "blocks": [
+      "jì",
+      "dài",
+      "jié"
+     ],
+     "answer": [
+      "jì",
+      "jié"
+     ],
+     "reveal": {
+      "hanzi": "季节",
+      "pinyin": "jìjié"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q5230",
+     "type": "pinyin_dictation",
+     "audio": "最",
+     "blocks": [
+      "lěng",
+      "zuì",
+      "tào"
+     ],
+     "answer": [
+      "zuì"
+     ],
+     "reveal": {
+      "hanzi": "最",
+      "pinyin": "zuì"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q5231",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "어떤 계절을 좋아해요?",
+       "en": "Which season do you like?"
+      }
+     },
+     "blocks": [
+      {
+       "t": "喜欢",
+       "p": "xǐhuan"
+      },
+      {
+       "t": "什么",
+       "p": "shénme"
+      },
+      {
+       "t": "季节",
+       "p": "jìjié"
+      },
+      {
+       "t": "你",
+       "p": "nǐ"
+      }
+     ],
+     "answer": [
+      "你",
+      "喜欢",
+      "什么",
+      "季节"
+     ],
+     "sentence": "zh-s37d2-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q5232",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "저는 봄을 가장 좋아해요.",
+       "en": "I like spring the most."
+      }
+     },
+     "blocks": [
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "喜欢",
+       "p": "xǐhuan"
+      },
+      {
+       "t": "春天",
+       "p": "chūntiān"
+      },
+      {
+       "t": "最",
+       "p": "zuì"
+      }
+     ],
+     "answer": [
+      "我",
+      "最",
+      "喜欢",
+      "春天"
+     ],
+     "sentence": "zh-s37d2-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q5233",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "喜欢",
+       "p": "xǐhuan"
+      },
+      {
+       "t": "什么",
+       "p": "shénme"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "어떤 계절을 좋아해요?",
+      "en": "Which season do you like?"
+     },
+     "options": [
+      {
+       "word": "zh-w37d2-3",
+       "hanzi": "夏天",
+       "pinyin": "xiàtiān"
+      },
+      {
+       "word": "zh-w37d2-4",
+       "hanzi": "最",
+       "pinyin": "zuì"
+      },
+      {
+       "word": "zh-w37d2-2",
+       "hanzi": "春天",
+       "pinyin": "chūntiān"
+      },
+      {
+       "word": "zh-w37d2-1",
+       "hanzi": "季节",
+       "pinyin": "jìjié"
+      }
+     ],
+     "answer": 3,
+     "sentence": "zh-s37d2-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q5234",
+     "type": "listen_true_false",
+     "audio": "我最喜欢春天。",
+     "sentence": "zh-s37d2-2",
+     "statement": {
+      "ko": "어떤 계절을 좋아해요?",
+      "en": "Which season do you like?"
+     },
+     "answer": false,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s37d1-1",
+     "zh-s37d1-2",
+     "zh-s37d1-3",
+     "zh-s37d1-4",
+     "zh-s37d2-1",
+     "zh-s37d2-2",
+     "zh-s37d2-3",
+     "zh-s37d2-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w37d1-1",
+        "zh-w37d1-2",
+        "zh-w37d1-3",
+        "zh-w37d1-4"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w37d2-1",
+        "zh-w37d2-2",
+        "zh-w37d2-3",
+        "zh-w37d2-4"
+       ],
+       "quizzes": [
+        "zh-q5221",
+        "zh-q5222",
+        "zh-q5223",
+        "zh-q5224",
+        "zh-q5225",
+        "zh-q5226"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q5227",
+        "zh-q5228",
+        "zh-q5229",
+        "zh-q5230",
+        "zh-q5234"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q5231",
+        "zh-q5232"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q5233"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d37d2",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w37d1-1",
+        "zh-w37d1-2",
+        "zh-w37d1-3",
+        "zh-w37d1-4"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w37d2-1",
+        "zh-w37d2-2",
+        "zh-w37d2-3",
+        "zh-w37d2-4"
+       ],
+       "sentences": [
+        "zh-s37d2-1",
+        "zh-s37d2-2",
+        "zh-s37d2-3",
+        "zh-s37d2-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q5227",
+        "zh-q5228",
+        "zh-q5229",
+        "zh-q5230",
+        "zh-q5234"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q5231",
+        "zh-q5232"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q5233"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d37d2",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 37,
+   "day": 3,
+   "id": "zh-w37d3",
+   "theme": {
+    "ko": "날씨에 맞는 옷 입기",
+    "en": "Dressing for the weather"
+   },
+   "newWords": [
+    "zh-w37d3-1",
+    "zh-w37d3-2",
+    "zh-w37d3-3",
+    "zh-w37d3-4"
+   ],
+   "sentences": [
+    "zh-s37d3-1",
+    "zh-s37d3-2",
+    "zh-s37d3-3",
+    "zh-s37d3-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q5241",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w37d3-1"
+     },
+     "audio": "穿",
+     "options": [
+      {
+       "meaning": {
+        "ko": "가지고 가다",
+        "en": "bring"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "비",
+        "en": "rain"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "덥다",
+        "en": "hot"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "입다",
+        "en": "wear"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q5242",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w37d3-2"
+     },
+     "audio": "外套",
+     "options": [
+      {
+       "meaning": {
+        "ko": "겉옷, 코트",
+        "en": "coat, jacket"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "여름",
+        "en": "summer"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "덥다",
+        "en": "hot"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "춥다",
+        "en": "cold"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q5243",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w37d3-3"
+     },
+     "audio": "雨伞",
+     "options": [
+      {
+       "meaning": {
+        "ko": "날씨",
+        "en": "weather"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "우산",
+        "en": "umbrella"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "집에 가다",
+        "en": "go home"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "나가다",
+        "en": "go out"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q5244",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w37d3-4"
+     },
+     "audio": "带",
+     "options": [
+      {
+       "meaning": {
+        "ko": "가지고 가다",
+        "en": "bring"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "실내",
+        "en": "indoors"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "비가 오다",
+        "en": "rain"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "맑다",
+        "en": "sunny, clear"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q5245",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "입다",
+       "en": "wear"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w37d3-1",
+       "hanzi": "穿",
+       "pinyin": "chuān"
+      },
+      {
+       "word": "zh-w37d2-3",
+       "hanzi": "夏天",
+       "pinyin": "xiàtiān"
+      },
+      {
+       "word": "zh-w37d3-3",
+       "hanzi": "雨伞",
+       "pinyin": "yǔsǎn"
+      },
+      {
+       "word": "zh-w37d4-3",
+       "hanzi": "回家",
+       "pinyin": "huíjiā"
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q5246",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "우산",
+       "en": "umbrella"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w37d5-3",
+       "hanzi": "出去",
+       "pinyin": "chūqu"
+      },
+      {
+       "word": "zh-w37d4-4",
+       "hanzi": "等",
+       "pinyin": "děng"
+      },
+      {
+       "word": "zh-w37d5-4",
+       "hanzi": "散步",
+       "pinyin": "sànbù"
+      },
+      {
+       "word": "zh-w37d3-3",
+       "hanzi": "雨伞",
+       "pinyin": "yǔsǎn"
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q5247",
+     "type": "pick_tone",
+     "audio": "外",
+     "show": {
+      "hanzi": "外"
+     },
+     "syllable": "wài",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 4,
+     "xp": 10
+    },
+    {
+     "id": "zh-q5248",
+     "type": "pick_tone",
+     "audio": "带",
+     "show": {
+      "hanzi": "带"
+     },
+     "syllable": "dài",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 4,
+     "xp": 10
+    },
+    {
+     "id": "zh-q5249",
+     "type": "pinyin_dictation",
+     "audio": "外套",
+     "blocks": [
+      "tào",
+      "yǔ",
+      "wài"
+     ],
+     "answer": [
+      "wài",
+      "tào"
+     ],
+     "reveal": {
+      "hanzi": "外套",
+      "pinyin": "wàitào"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q5250",
+     "type": "pinyin_dictation",
+     "audio": "带",
+     "blocks": [
+      "tiān",
+      "jiā",
+      "dài"
+     ],
+     "answer": [
+      "dài"
+     ],
+     "reveal": {
+      "hanzi": "带",
+      "pinyin": "dài"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q5251",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "오늘 추우니 코트를 입으세요.",
+       "en": "It is cold today, so wear a coat."
+      }
+     },
+     "blocks": [
+      {
+       "t": "冷",
+       "p": "lěng"
+      },
+      {
+       "t": "要",
+       "p": "yào"
+      },
+      {
+       "t": "今天",
+       "p": "jīntiān"
+      },
+      {
+       "t": "外套",
+       "p": "wàitào"
+      },
+      {
+       "t": "穿",
+       "p": "chuān"
+      },
+      {
+       "t": "你",
+       "p": "nǐ"
+      }
+     ],
+     "answer": [
+      "今天",
+      "冷",
+      "你",
+      "要",
+      "穿",
+      "外套"
+     ],
+     "sentence": "zh-s37d3-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q5252",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "우산 챙겼어요?",
+       "en": "Did you bring an umbrella?"
+      }
+     },
+     "blocks": [
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "了",
+       "p": "le"
+      },
+      {
+       "t": "带",
+       "p": "dài"
+      },
+      {
+       "t": "雨伞",
+       "p": "yǔsǎn"
+      }
+     ],
+     "answer": [
+      "你",
+      "带",
+      "雨伞",
+      "了",
+      "吗"
+     ],
+     "sentence": "zh-s37d3-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q5253",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "今天",
+       "p": "jīntiān"
+      },
+      {
+       "t": "冷",
+       "p": "lěng"
+      },
+      {
+       "t": "，",
+       "p": ""
+      },
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "要",
+       "p": "yào"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "外套",
+       "p": "wàitào"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "오늘 추우니 코트를 입으세요.",
+      "en": "It is cold today, so wear a coat."
+     },
+     "options": [
+      {
+       "word": "zh-w37d3-1",
+       "hanzi": "穿",
+       "pinyin": "chuān"
+      },
+      {
+       "word": "zh-w37d3-2",
+       "hanzi": "外套",
+       "pinyin": "wàitào"
+      },
+      {
+       "word": "zh-w37d3-4",
+       "hanzi": "带",
+       "pinyin": "dài"
+      },
+      {
+       "word": "zh-w37d3-3",
+       "hanzi": "雨伞",
+       "pinyin": "yǔsǎn"
+      }
+     ],
+     "answer": 0,
+     "sentence": "zh-s37d3-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q5254",
+     "type": "listen_true_false",
+     "audio": "我没带雨伞。",
+     "sentence": "zh-s37d3-3",
+     "statement": {
+      "ko": "우산을 안 가져왔어요.",
+      "en": "I did not bring an umbrella."
+     },
+     "answer": true,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s37d1-1",
+     "zh-s37d1-2",
+     "zh-s37d1-3",
+     "zh-s37d1-4",
+     "zh-s37d2-1",
+     "zh-s37d2-2",
+     "zh-s37d2-3",
+     "zh-s37d2-4",
+     "zh-s37d3-1",
+     "zh-s37d3-2",
+     "zh-s37d3-3",
+     "zh-s37d3-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w37d1-1",
+        "zh-w37d1-2",
+        "zh-w37d2-1",
+        "zh-w37d2-2"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w37d3-1",
+        "zh-w37d3-2",
+        "zh-w37d3-3",
+        "zh-w37d3-4"
+       ],
+       "quizzes": [
+        "zh-q5241",
+        "zh-q5242",
+        "zh-q5243",
+        "zh-q5244",
+        "zh-q5245",
+        "zh-q5246"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q5247",
+        "zh-q5248",
+        "zh-q5249",
+        "zh-q5250",
+        "zh-q5254"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q5251",
+        "zh-q5252"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q5253"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d37d3",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w37d1-1",
+        "zh-w37d1-2",
+        "zh-w37d2-1",
+        "zh-w37d2-2"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w37d3-1",
+        "zh-w37d3-2",
+        "zh-w37d3-3",
+        "zh-w37d3-4"
+       ],
+       "sentences": [
+        "zh-s37d3-1",
+        "zh-s37d3-2",
+        "zh-s37d3-3",
+        "zh-s37d3-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q5247",
+        "zh-q5248",
+        "zh-q5249",
+        "zh-q5250",
+        "zh-q5254"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q5251",
+        "zh-q5252"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q5253"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d37d3",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 37,
+   "day": 4,
+   "id": "zh-w37d4",
+   "theme": {
+    "ko": "비 오는 날 계획",
+    "en": "Plans for a rainy day"
+   },
+   "newWords": [
+    "zh-w37d4-1",
+    "zh-w37d4-2",
+    "zh-w37d4-3",
+    "zh-w37d4-4"
+   ],
+   "sentences": [
+    "zh-s37d4-1",
+    "zh-s37d4-2",
+    "zh-s37d4-3",
+    "zh-s37d4-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q5261",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w37d4-1"
+     },
+     "audio": "雨",
+     "options": [
+      {
+       "meaning": {
+        "ko": "비가 오다",
+        "en": "rain"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "나가다",
+        "en": "go out"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "계절",
+        "en": "season"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "비",
+        "en": "rain"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q5262",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w37d4-2"
+     },
+     "audio": "室内",
+     "options": [
+      {
+       "meaning": {
+        "ko": "집에 가다",
+        "en": "go home"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "맑다",
+        "en": "sunny, clear"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "실내",
+        "en": "indoors"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "기다리다",
+        "en": "wait"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q5263",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w37d4-3"
+     },
+     "audio": "回家",
+     "options": [
+      {
+       "meaning": {
+        "ko": "날씨",
+        "en": "weather"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "여름",
+        "en": "summer"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "계절",
+        "en": "season"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "집에 가다",
+        "en": "go home"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q5264",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w37d4-4"
+     },
+     "audio": "等",
+     "options": [
+      {
+       "meaning": {
+        "ko": "나가다",
+        "en": "go out"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "가지고 가다",
+        "en": "bring"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "기다리다",
+        "en": "wait"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "덥다",
+        "en": "hot"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q5265",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "비",
+       "en": "rain"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w37d4-1",
+       "hanzi": "雨",
+       "pinyin": "yǔ"
+      },
+      {
+       "word": "zh-w37d2-1",
+       "hanzi": "季节",
+       "pinyin": "jìjié"
+      },
+      {
+       "word": "zh-w37d5-4",
+       "hanzi": "散步",
+       "pinyin": "sànbù"
+      },
+      {
+       "word": "zh-w37d1-2",
+       "hanzi": "热",
+       "pinyin": "rè"
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q5266",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "집에 가다",
+       "en": "go home"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w37d1-4",
+       "hanzi": "下雨",
+       "pinyin": "xiàyǔ"
+      },
+      {
+       "word": "zh-w37d3-3",
+       "hanzi": "雨伞",
+       "pinyin": "yǔsǎn"
+      },
+      {
+       "word": "zh-w37d4-3",
+       "hanzi": "回家",
+       "pinyin": "huíjiā"
+      },
+      {
+       "word": "zh-w37d4-1",
+       "hanzi": "雨",
+       "pinyin": "yǔ"
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q5267",
+     "type": "pick_tone",
+     "audio": "室",
+     "show": {
+      "hanzi": "室"
+     },
+     "syllable": "shì",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 4,
+     "xp": 10
+    },
+    {
+     "id": "zh-q5268",
+     "type": "pick_tone",
+     "audio": "等",
+     "show": {
+      "hanzi": "等"
+     },
+     "syllable": "děng",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q5269",
+     "type": "pinyin_dictation",
+     "audio": "室内",
+     "blocks": [
+      "jì",
+      "shì",
+      "nèi"
+     ],
+     "answer": [
+      "shì",
+      "nèi"
+     ],
+     "reveal": {
+      "hanzi": "室内",
+      "pinyin": "shìnèi"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q5270",
+     "type": "pinyin_dictation",
+     "audio": "等",
+     "blocks": [
+      "dài",
+      "děng",
+      "huí"
+     ],
+     "answer": [
+      "děng"
+     ],
+     "reveal": {
+      "hanzi": "等",
+      "pinyin": "děng"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q5271",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "비가 와서 실내로 갈래요?",
+       "en": "It is raining, shall we go indoors?"
+      }
+     },
+     "blocks": [
+      {
+       "t": "今天",
+       "p": "jīntiān"
+      },
+      {
+       "t": "去",
+       "p": "qù"
+      },
+      {
+       "t": "我们",
+       "p": "wǒmen"
+      },
+      {
+       "t": "好",
+       "p": "hǎo"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "下雨",
+       "p": "xiàyǔ"
+      },
+      {
+       "t": "室内",
+       "p": "shìnèi"
+      }
+     ],
+     "answer": [
+      "今天",
+      "下雨",
+      "我们",
+      "去",
+      "室内",
+      "好",
+      "吗"
+     ],
+     "sentence": "zh-s37d4-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q5272",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "저는 집에 갈 거예요.",
+       "en": "I am going home."
+      }
+     },
+     "blocks": [
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "要",
+       "p": "yào"
+      },
+      {
+       "t": "回家",
+       "p": "huíjiā"
+      }
+     ],
+     "answer": [
+      "我",
+      "要",
+      "回家"
+     ],
+     "sentence": "zh-s37d4-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q5273",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "今天",
+       "p": "jīntiān"
+      },
+      {
+       "t": "下雨",
+       "p": "xiàyǔ"
+      },
+      {
+       "t": "，",
+       "p": ""
+      },
+      {
+       "t": "我们",
+       "p": "wǒmen"
+      },
+      {
+       "t": "去",
+       "p": "qù"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "好",
+       "p": "hǎo"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "비가 와서 실내로 갈래요?",
+      "en": "It is raining, shall we go indoors?"
+     },
+     "options": [
+      {
+       "word": "zh-w37d4-3",
+       "hanzi": "回家",
+       "pinyin": "huíjiā"
+      },
+      {
+       "word": "zh-w37d4-1",
+       "hanzi": "雨",
+       "pinyin": "yǔ"
+      },
+      {
+       "word": "zh-w37d4-4",
+       "hanzi": "等",
+       "pinyin": "děng"
+      },
+      {
+       "word": "zh-w37d4-2",
+       "hanzi": "室内",
+       "pinyin": "shìnèi"
+      }
+     ],
+     "answer": 3,
+     "sentence": "zh-s37d4-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q5274",
+     "type": "listen_true_false",
+     "audio": "今天下雨，我们去室内好吗？",
+     "sentence": "zh-s37d4-1",
+     "statement": {
+      "ko": "저는 집에 갈 거예요.",
+      "en": "I am going home."
+     },
+     "answer": false,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s37d2-1",
+     "zh-s37d2-2",
+     "zh-s37d2-3",
+     "zh-s37d2-4",
+     "zh-s37d3-1",
+     "zh-s37d3-2",
+     "zh-s37d3-3",
+     "zh-s37d3-4",
+     "zh-s37d4-1",
+     "zh-s37d4-2",
+     "zh-s37d4-3",
+     "zh-s37d4-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w37d2-1",
+        "zh-w37d2-2",
+        "zh-w37d3-1",
+        "zh-w37d3-2"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w37d4-1",
+        "zh-w37d4-2",
+        "zh-w37d4-3",
+        "zh-w37d4-4"
+       ],
+       "quizzes": [
+        "zh-q5261",
+        "zh-q5262",
+        "zh-q5263",
+        "zh-q5264",
+        "zh-q5265",
+        "zh-q5266"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q5267",
+        "zh-q5268",
+        "zh-q5269",
+        "zh-q5270",
+        "zh-q5274"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q5271",
+        "zh-q5272"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q5273"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d37d4",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w37d2-1",
+        "zh-w37d2-2",
+        "zh-w37d3-1",
+        "zh-w37d3-2"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w37d4-1",
+        "zh-w37d4-2",
+        "zh-w37d4-3",
+        "zh-w37d4-4"
+       ],
+       "sentences": [
+        "zh-s37d4-1",
+        "zh-s37d4-2",
+        "zh-s37d4-3",
+        "zh-s37d4-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q5267",
+        "zh-q5268",
+        "zh-q5269",
+        "zh-q5270",
+        "zh-q5274"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q5271",
+        "zh-q5272"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q5273"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d37d4",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 37,
+   "day": 5,
+   "id": "zh-w37d5",
+   "theme": {
+    "ko": "날씨 좋은 날 나들이",
+    "en": "An outing on a nice day"
+   },
+   "newWords": [
+    "zh-w37d5-1",
+    "zh-w37d5-2",
+    "zh-w37d5-3",
+    "zh-w37d5-4"
+   ],
+   "sentences": [
+    "zh-s37d5-1",
+    "zh-s37d5-2",
+    "zh-s37d5-3",
+    "zh-s37d5-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q5281",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w37d5-1"
+     },
+     "audio": "晴",
+     "options": [
+      {
+       "meaning": {
+        "ko": "맑다",
+        "en": "sunny, clear"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "입다",
+        "en": "wear"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "봄",
+        "en": "spring"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "비",
+        "en": "rain"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q5282",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w37d5-2"
+     },
+     "audio": "风",
+     "options": [
+      {
+       "meaning": {
+        "ko": "계절",
+        "en": "season"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "바람",
+        "en": "wind"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "집에 가다",
+        "en": "go home"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "봄",
+        "en": "spring"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q5283",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w37d5-3"
+     },
+     "audio": "出去",
+     "options": [
+      {
+       "meaning": {
+        "ko": "날씨",
+        "en": "weather"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "계절",
+        "en": "season"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "나가다",
+        "en": "go out"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "춥다",
+        "en": "cold"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q5284",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w37d5-4"
+     },
+     "audio": "散步",
+     "options": [
+      {
+       "meaning": {
+        "ko": "날씨",
+        "en": "weather"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "산책하다",
+        "en": "take a walk"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "맑다",
+        "en": "sunny, clear"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "비",
+        "en": "rain"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q5285",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "맑다",
+       "en": "sunny, clear"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w37d5-1",
+       "hanzi": "晴",
+       "pinyin": "qíng"
+      },
+      {
+       "word": "zh-w37d1-1",
+       "hanzi": "天气",
+       "pinyin": "tiānqì"
+      },
+      {
+       "word": "zh-w37d3-1",
+       "hanzi": "穿",
+       "pinyin": "chuān"
+      },
+      {
+       "word": "zh-w37d2-3",
+       "hanzi": "夏天",
+       "pinyin": "xiàtiān"
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q5286",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "나가다",
+       "en": "go out"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w37d1-2",
+       "hanzi": "热",
+       "pinyin": "rè"
+      },
+      {
+       "word": "zh-w37d3-4",
+       "hanzi": "带",
+       "pinyin": "dài"
+      },
+      {
+       "word": "zh-w37d5-3",
+       "hanzi": "出去",
+       "pinyin": "chūqu"
+      },
+      {
+       "word": "zh-w37d1-3",
+       "hanzi": "冷",
+       "pinyin": "lěng"
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q5287",
+     "type": "pick_tone",
+     "audio": "风",
+     "show": {
+      "hanzi": "风"
+     },
+     "syllable": "fēng",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q5288",
+     "type": "pick_tone",
+     "audio": "散",
+     "show": {
+      "hanzi": "散"
+     },
+     "syllable": "sàn",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 4,
+     "xp": 10
+    },
+    {
+     "id": "zh-q5289",
+     "type": "pinyin_dictation",
+     "audio": "出去",
+     "blocks": [
+      "qu",
+      "chū",
+      "huí"
+     ],
+     "answer": [
+      "chū",
+      "qu"
+     ],
+     "reveal": {
+      "hanzi": "出去",
+      "pinyin": "chūqu"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q5290",
+     "type": "pinyin_dictation",
+     "audio": "散步",
+     "blocks": [
+      "sàn",
+      "yǔ",
+      "bù"
+     ],
+     "answer": [
+      "sàn",
+      "bù"
+     ],
+     "reveal": {
+      "hanzi": "散步",
+      "pinyin": "sànbù"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q5291",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "오늘 날씨가 맑아요.",
+       "en": "It is sunny today."
+      }
+     },
+     "blocks": [
+      {
+       "t": "晴",
+       "p": "qíng"
+      },
+      {
+       "t": "了",
+       "p": "le"
+      },
+      {
+       "t": "天",
+       "p": "tiān"
+      },
+      {
+       "t": "今天",
+       "p": "jīntiān"
+      }
+     ],
+     "answer": [
+      "今天",
+      "天",
+      "晴",
+      "了"
+     ],
+     "sentence": "zh-s37d5-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q5292",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "바람이 시원해요.",
+       "en": "The breeze is nice."
+      }
+     },
+     "blocks": [
+      {
+       "t": "很",
+       "p": "hěn"
+      },
+      {
+       "t": "风",
+       "p": "fēng"
+      },
+      {
+       "t": "好",
+       "p": "hǎo"
+      }
+     ],
+     "answer": [
+      "风",
+      "很",
+      "好"
+     ],
+     "sentence": "zh-s37d5-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q5293",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "今天",
+       "p": "jīntiān"
+      },
+      {
+       "t": "天",
+       "p": "tiān"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "了",
+       "p": "le"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "오늘 날씨가 맑아요.",
+      "en": "It is sunny today."
+     },
+     "options": [
+      {
+       "word": "zh-w37d5-2",
+       "hanzi": "风",
+       "pinyin": "fēng"
+      },
+      {
+       "word": "zh-w37d5-1",
+       "hanzi": "晴",
+       "pinyin": "qíng"
+      },
+      {
+       "word": "zh-w37d5-4",
+       "hanzi": "散步",
+       "pinyin": "sànbù"
+      },
+      {
+       "word": "zh-w37d5-3",
+       "hanzi": "出去",
+       "pinyin": "chūqu"
+      }
+     ],
+     "answer": 1,
+     "sentence": "zh-s37d5-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q5294",
+     "type": "listen_true_false",
+     "audio": "风很好。",
+     "sentence": "zh-s37d5-2",
+     "statement": {
+      "ko": "바람이 시원해요.",
+      "en": "The breeze is nice."
+     },
+     "answer": true,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s37d3-1",
+     "zh-s37d3-2",
+     "zh-s37d3-3",
+     "zh-s37d3-4",
+     "zh-s37d4-1",
+     "zh-s37d4-2",
+     "zh-s37d4-3",
+     "zh-s37d4-4",
+     "zh-s37d5-1",
+     "zh-s37d5-2",
+     "zh-s37d5-3",
+     "zh-s37d5-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w37d3-1",
+        "zh-w37d3-2",
+        "zh-w37d4-1",
+        "zh-w37d4-2"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w37d5-1",
+        "zh-w37d5-2",
+        "zh-w37d5-3",
+        "zh-w37d5-4"
+       ],
+       "quizzes": [
+        "zh-q5281",
+        "zh-q5282",
+        "zh-q5283",
+        "zh-q5284",
+        "zh-q5285",
+        "zh-q5286"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q5287",
+        "zh-q5288",
+        "zh-q5289",
+        "zh-q5290",
+        "zh-q5294"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q5291",
+        "zh-q5292"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q5293"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d37d5",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w37d3-1",
+        "zh-w37d3-2",
+        "zh-w37d4-1",
+        "zh-w37d4-2"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w37d5-1",
+        "zh-w37d5-2",
+        "zh-w37d5-3",
+        "zh-w37d5-4"
+       ],
+       "sentences": [
+        "zh-s37d5-1",
+        "zh-s37d5-2",
+        "zh-s37d5-3",
+        "zh-s37d5-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q5287",
+        "zh-q5288",
+        "zh-q5289",
+        "zh-q5290",
+        "zh-q5294"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q5291",
+        "zh-q5292"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q5293"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d37d5",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 37,
+   "day": 6,
+   "id": "zh-w37d6",
+   "theme": {
+    "ko": "주간 모의고사와 날씨 대화",
+    "en": "Weekly mock test and a weather chat"
+   },
+   "newWords": [],
+   "sentences": [],
+   "quizzes": [
+    {
+     "id": "zh-q5301",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w37d2-3"
+     },
+     "audio": "夏天",
+     "options": [
+      {
+       "meaning": {
+        "ko": "계절",
+        "en": "season"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "나가다",
+        "en": "go out"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "여름",
+        "en": "summer"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "바람",
+        "en": "wind"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q5302",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w37d1-4"
+     },
+     "audio": "下雨",
+     "options": [
+      {
+       "meaning": {
+        "ko": "봄",
+        "en": "spring"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "비가 오다",
+        "en": "rain"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "덥다",
+        "en": "hot"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "가장",
+        "en": "most"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q5303",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "비",
+       "en": "rain"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w37d2-3",
+       "hanzi": "夏天",
+       "pinyin": "xiàtiān"
+      },
+      {
+       "word": "zh-w37d4-1",
+       "hanzi": "雨",
+       "pinyin": "yǔ"
+      },
+      {
+       "word": "zh-w37d3-2",
+       "hanzi": "外套",
+       "pinyin": "wàitào"
+      },
+      {
+       "word": "zh-w37d5-4",
+       "hanzi": "散步",
+       "pinyin": "sànbù"
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q5304",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "가지고 가다",
+       "en": "bring"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w37d5-3",
+       "hanzi": "出去",
+       "pinyin": "chūqu"
+      },
+      {
+       "word": "zh-w37d1-4",
+       "hanzi": "下雨",
+       "pinyin": "xiàyǔ"
+      },
+      {
+       "word": "zh-w37d3-4",
+       "hanzi": "带",
+       "pinyin": "dài"
+      },
+      {
+       "word": "zh-w37d1-2",
+       "hanzi": "热",
+       "pinyin": "rè"
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q5305",
+     "type": "listen_true_false",
+     "audio": "我们出去散步好吗？",
+     "sentence": "zh-s37d5-3",
+     "statement": {
+      "ko": "우리 산책하러 나갈래요?",
+      "en": "Shall we go out for a walk?"
+     },
+     "answer": true,
+     "xp": 10
+    },
+    {
+     "id": "zh-q5306",
+     "type": "listen_true_false",
+     "audio": "下雨了。",
+     "sentence": "zh-s37d1-4",
+     "statement": {
+      "ko": "오늘 날씨가 좋아요.",
+      "en": "The weather is nice today."
+     },
+     "answer": false,
+     "xp": 10
+    },
+    {
+     "id": "zh-q5307",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "我们",
+       "p": "wǒmen"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "散步",
+       "p": "sànbù"
+      },
+      {
+       "t": "好",
+       "p": "hǎo"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "우리 산책하러 나갈래요?",
+      "en": "Shall we go out for a walk?"
+     },
+     "options": [
+      {
+       "word": "zh-w37d2-3",
+       "hanzi": "夏天",
+       "pinyin": "xiàtiān"
+      },
+      {
+       "word": "zh-w37d4-1",
+       "hanzi": "雨",
+       "pinyin": "yǔ"
+      },
+      {
+       "word": "zh-w37d5-3",
+       "hanzi": "出去",
+       "pinyin": "chūqu"
+      },
+      {
+       "word": "zh-w37d4-4",
+       "hanzi": "等",
+       "pinyin": "děng"
+      }
+     ],
+     "answer": 2,
+     "sentence": "zh-s37d5-3",
+     "xp": 15
+    },
+    {
+     "id": "zh-q5308",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "了",
+       "p": "le"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "비가 와요.",
+      "en": "It is raining."
+     },
+     "options": [
+      {
+       "word": "zh-w37d2-4",
+       "hanzi": "最",
+       "pinyin": "zuì"
+      },
+      {
+       "word": "zh-w37d1-4",
+       "hanzi": "下雨",
+       "pinyin": "xiàyǔ"
+      },
+      {
+       "word": "zh-w37d4-1",
+       "hanzi": "雨",
+       "pinyin": "yǔ"
+      },
+      {
+       "word": "zh-w37d3-4",
+       "hanzi": "带",
+       "pinyin": "dài"
+      }
+     ],
+     "answer": 1,
+     "sentence": "zh-s37d1-4",
+     "xp": 15
+    },
+    {
+     "id": "zh-q5309",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "우리 산책하러 나갈래요?",
+       "en": "Shall we go out for a walk?"
+      }
+     },
+     "blocks": [
+      {
+       "t": "好",
+       "p": "hǎo"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "我们",
+       "p": "wǒmen"
+      },
+      {
+       "t": "出去",
+       "p": "chūqu"
+      },
+      {
+       "t": "散步",
+       "p": "sànbù"
+      }
+     ],
+     "answer": [
+      "我们",
+      "出去",
+      "散步",
+      "好",
+      "吗"
+     ],
+     "sentence": "zh-s37d5-3",
+     "xp": 15
+    },
+    {
+     "id": "zh-q5310",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w37d2-4"
+     },
+     "audio": "最",
+     "options": [
+      {
+       "meaning": {
+        "ko": "겉옷, 코트",
+        "en": "coat, jacket"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "가장",
+        "en": "most"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "입다",
+        "en": "wear"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "비가 오다",
+        "en": "rain"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s37d3-1",
+     "zh-s37d3-2",
+     "zh-s37d3-3",
+     "zh-s37d3-4",
+     "zh-s37d4-1",
+     "zh-s37d4-2",
+     "zh-s37d4-3",
+     "zh-s37d4-4",
+     "zh-s37d5-1",
+     "zh-s37d5-2",
+     "zh-s37d5-3",
+     "zh-s37d5-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "mini_mock",
+       "minutes": 60,
+       "quizzes": [
+        "zh-q5301",
+        "zh-q5302",
+        "zh-q5303",
+        "zh-q5304",
+        "zh-q5305",
+        "zh-q5306",
+        "zh-q5307",
+        "zh-q5308",
+        "zh-q5309",
+        "zh-q5310"
+       ]
+      },
+      {
+       "block": "mistake_review",
+       "minutes": 30,
+       "srsWords": [
+        "zh-w37d1-1",
+        "zh-w37d2-2",
+        "zh-w37d3-3",
+        "zh-w37d4-1",
+        "zh-w37d5-4",
+        "zh-w37d5-2"
+       ]
+      },
+      {
+       "block": "weak_words",
+       "minutes": 20,
+       "srsWords": [
+        "zh-w37d2-4",
+        "zh-w37d3-4",
+        "zh-w37d5-2",
+        "zh-w37d5-3"
+       ]
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "story_mission",
+       "minutes": 60,
+       "mission": "zh-m37",
+       "quizzes": []
+      },
+      {
+       "block": "review",
+       "minutes": 50,
+       "srsWords": [
+        "zh-w37d1-1",
+        "zh-w37d2-2",
+        "zh-w37d3-3",
+        "zh-w37d4-1",
+        "zh-w37d5-4",
+        "zh-w37d5-2"
+       ]
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

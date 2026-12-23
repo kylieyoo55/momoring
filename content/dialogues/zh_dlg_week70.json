@@ -1,0 +1,47 @@
+[
+ { "title": { "ko": "로그인이 안 돼", "en": "Can't log in" }, "steps": [
+  { "sp": "室友", "tok": "你/nǐ 怎么/zěnme 了/le ？ 看起来/kànqǐlái 很/hěn 着急/zháojí 。/", "ko": "왜 그래? 급해 보여.", "en": "What's up? You look stressed." },
+  { "choose": [
+   { "tok": "我/wǒ 忘/wàng 了/le 密码/mìmǎ ， 登录/dēnglù 不/bu 了/liǎo 。/", "ko": "비밀번호를 잊어서 로그인을 못 해.", "en": "I forgot my password and can't log in.", "ok": true },
+   { "tok": "她/tā 的/de 粉丝/fěnsī 非常/fēicháng 多/duō 。/", "ko": "그녀는 팔로워가 엄청 많아.", "en": "She has loads of followers.", "ok": false } ] },
+  { "sp": "室友", "tok": "那/nà 你/nǐ 再/zài 注册/zhùcè 一/yí 个/ge 新/xīn 账号/zhànghào ？/", "ko": "그럼 새 계정을 다시 만들래?", "en": "Then sign up for a new account?" },
+  { "choose": [
+   { "tok": "不/bù 行/xíng ， 我/wǒ 的/de 照片/zhàopiàn 都/dōu 在/zài 这个/zhège 账号/zhànghào 里/li 。/", "ko": "안 돼, 내 사진이 다 이 계정에 있어.", "en": "No — all my photos are on this account.", "ok": true },
+   { "tok": "我们/wǒmen 一起/yìqǐ 自拍/zìpāi 。/", "ko": "우리 같이 셀카 찍자.", "en": "Let's take a selfie.", "ok": false } ] } ] },
+ { "title": { "ko": "좋아요 눌러 줘", "en": "Give me a like" }, "steps": [
+  { "sp": "朋友", "tok": "我/wǒ 在/zài 朋友圈/péngyouquān 发/fā 了/le 新/xīn 照片/zhàopiàn ！/", "ko": "모멘트에 새 사진 올렸어!", "en": "I posted new photos on Moments!" },
+  { "choose": [
+   { "tok": "看到/kàndào 了/le ， 我/wǒ 已经/yǐjīng 点赞/diǎnzàn 了/le 。/", "ko": "봤어, 벌써 좋아요 눌렀어.", "en": "Saw them — I've already liked it.", "ok": true },
+   { "tok": "这儿/zhèr 有/yǒu 无线网/wúxiànwǎng 吗/ma ？/", "ko": "여기 와이파이 있어?", "en": "Is there Wi-Fi here?", "ok": false } ] },
+  { "sp": "朋友", "tok": "你/nǐ 怎么/zěnme 没有/méiyǒu 写/xiě 评论/pínglùn ？/", "ko": "왜 댓글은 안 달았어?", "en": "Why didn't you comment?" },
+  { "choose": [
+   { "tok": "我/wǒ 现在/xiànzài 就/jiù 写/xiě ！/", "ko": "지금 바로 쓸게!", "en": "I'll write one right now!", "ok": true },
+   { "tok": "他/tā 想/xiǎng 当/dāng 网红/wǎnghóng 。/", "ko": "그는 인플루언서가 되고 싶어 해.", "en": "He wants to be an influencer.", "ok": false } ] } ] },
+ { "title": { "ko": "인플루언서 친구", "en": "An influencer friend" }, "steps": [
+  { "sp": "同学", "tok": "你/nǐ 关注/guānzhù 小/xiǎo 李/Lǐ 了/le 吗/ma ？ 她/tā 现在/xiànzài 是/shì 网红/wǎnghóng 。/", "ko": "샤오리 팔로우했어? 걔 지금 인플루언서야.", "en": "Do you follow Xiao Li? She's an influencer now." },
+  { "choose": [
+   { "tok": "真/zhēn 的/de ？ 她/tā 有/yǒu 多少/duōshao 粉丝/fěnsī ？/", "ko": "진짜? 팔로워가 몇 명이야?", "en": "Really? How many followers does she have?", "ok": true },
+   { "tok": "我/wǒ 把/bǎ 那/nà 个/ge 帖子/tiězi 删除/shānchú 了/le 。/", "ko": "그 게시물 삭제했어.", "en": "I deleted that post.", "ok": false } ] },
+  { "sp": "同学", "tok": "非常/fēicháng 多/duō ！ 她/tā 每天/měitiān 发/fā 做/zuò 饭/fàn 的/de 视频/shìpín 。/", "ko": "엄청 많아! 매일 요리 영상을 올려.", "en": "Loads! She posts cooking videos every day." },
+  { "choose": [
+   { "tok": "那/nà 我/wǒ 也/yě 关注/guānzhù 她/tā 。/", "ko": "그럼 나도 팔로우할래.", "en": "Then I'll follow her too.", "ok": true },
+   { "tok": "手机/shǒujī 没电/méidiàn 了/le 。/", "ko": "휴대폰 배터리 다 됐어.", "en": "My phone's dead.", "ok": false } ] } ] },
+ { "title": { "ko": "엄마와 영상통화", "en": "Video call with Mum" }, "steps": [
+  { "sp": "妈妈", "tok": "喂/wéi ？ 我/wǒ 看/kàn 不/bu 到/dào 你/nǐ ！/", "ko": "여보세요? 네가 안 보여!", "en": "Hello? I can't see you!" },
+  { "choose": [
+   { "tok": "对不起/duìbuqǐ ， 这儿/zhèr 的/de 无线网/wúxiànwǎng 不/bù 好/hǎo 。/", "ko": "미안, 여기 와이파이가 안 좋아.", "en": "Sorry, the Wi-Fi here is bad.", "ok": true },
+   { "tok": "我/wǒ 关注/guānzhù 了/le 一/yí 个/ge 做/zuò 饭/fàn 的/de 账号/zhànghào 。/", "ko": "요리 계정 하나 팔로우했어.", "en": "I followed a cooking account.", "ok": false } ] },
+  { "sp": "妈妈", "tok": "现在/xiànzài 好/hǎo 了/le ！ 你/nǐ 最近/zuìjìn 怎么样/zěnmeyàng ？/", "ko": "이제 됐다! 요즘 어떻게 지내?", "en": "Now it works! How have you been?" },
+  { "choose": [
+   { "tok": "很/hěn 好/hǎo ， 就/jiù 是/shì 有点儿/yǒudiǎnr 想家/xiǎngjiā 。/", "ko": "잘 지내, 그냥 좀 집이 그리워.", "en": "Pretty good — just a bit homesick.", "ok": true },
+   { "tok": "别/bié 忘/wàng 了/le 保存/bǎocún 照片/zhàopiàn 。/", "ko": "사진 저장하는 거 잊지 마.", "en": "Don't forget to save the photos.", "ok": false } ] } ] },
+ { "title": { "ko": "이 영상 봐!", "en": "Watch this video!" }, "steps": [
+  { "sp": "同事", "tok": "这个/zhège 视频/shìpín 很/hěn 有/yǒu 意思/yìsi ， 你/nǐ 看/kàn 过/guo 吗/ma ？/", "ko": "이 영상 재밌어, 본 적 있어?", "en": "This video is fun — have you seen it?" },
+  { "choose": [
+   { "tok": "没/méi 看/kàn 过/guo ， 你/nǐ 把/bǎ 链接/liànjiē 发/fā 给/gěi 我/wǒ 。/", "ko": "안 봤어, 링크 보내 줘.", "en": "Haven't seen it — send me the link.", "ok": true },
+   { "tok": "我/wǒ 忘/wàng 了/le 密码/mìmǎ 。/", "ko": "비밀번호 잊어버렸어.", "en": "I forgot my password.", "ok": false } ] },
+  { "sp": "同事", "tok": "发/fā 了/le 。 很/hěn 有用/yǒuyòng ， 你/nǐ 可以/kěyǐ 收藏/shōucáng 。/", "ko": "보냈어. 유용하니까 저장해 둬.", "en": "Sent. It's useful — you can save it." },
+  { "choose": [
+   { "tok": "好/hǎo ， 谢谢/xièxie ， 我/wǒ 晚上/wǎnshang 看/kàn 。/", "ko": "응, 고마워, 저녁에 볼게.", "en": "OK, thanks — I'll watch it tonight.", "ok": true },
+   { "tok": "她/tā 想/xiǎng 当/dāng 网红/wǎnghóng 。/", "ko": "그녀는 인플루언서가 되고 싶어 해.", "en": "She wants to be an influencer.", "ok": false } ] } ] }
+]

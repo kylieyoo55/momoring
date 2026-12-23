@@ -1,0 +1,262 @@
+[
+ {
+  "title": {
+   "ko": "교통수단 이야기하기",
+   "en": "Talking about transport"
+  },
+  "steps": [
+   {
+    "sp": "朋友",
+    "tok": "你/nǐ 每天/měitiān 怎么/zěnme 上班/shàngbān ？/",
+    "ko": "매일 어떻게 출근해요?",
+    "en": "How do you get to work every day?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "我/wǒ 坐/zuò 公交车/gōngjiāochē 。/",
+      "ko": "버스 타고 가요.",
+      "en": "I take the bus.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 不/bù 坐/zuò 车/chē 。/",
+      "ko": "차를 안 타요.",
+      "en": "I don't take the bus.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "朋友",
+    "tok": "自行车/zìxíngchē 快/kuài 吗/ma ？/",
+    "ko": "자전거가 빨라요?",
+    "en": "Is a bicycle fast?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "飞机/fēijī 最/zuì 快/kuài 。/",
+      "ko": "비행기가 제일 빨라요.",
+      "en": "The plane is the fastest.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 很/hěn 高/gāo 。/",
+      "ko": "저는 키가 커요.",
+      "en": "I am tall.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": {
+   "ko": "물건 모양 말하기",
+   "en": "Describing shapes"
+  },
+  "steps": [
+   {
+    "sp": "朋友",
+    "tok": "你/nǐ 的/de 船/chuán 很/hěn 长/cháng 吗/ma ？/",
+    "ko": "배가 길어요?",
+    "en": "Is your boat long?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "不/bù 长/cháng ， 很/hěn 短/duǎn 。/",
+      "ko": "안 길어요, 짧아요.",
+      "en": "Not long, it is short.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 不/bù 喜/xǐ 欢/huan 。/",
+      "ko": "저는 안 좋아해요.",
+      "en": "I don't like it.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "朋友",
+    "tok": "你/nǐ 的/de 房子/fángzi 新/xīn 吗/ma ？/",
+    "ko": "집은 새집이에요?",
+    "en": "Is your house new?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "很/hěn 新/xīn ， 很/hěn 干净/gānjìng 。/",
+      "ko": "아주 새집이고 깨끗해요.",
+      "en": "It is very new and clean.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 很/hěn 好/hǎo 。/",
+      "ko": "좋아요.",
+      "en": "Good.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": {
+   "ko": "색깔 말하기",
+   "en": "Talking about colors"
+  },
+  "steps": [
+   {
+    "sp": "朋友",
+    "tok": "你/nǐ 喜欢/xǐhuan 什么/shénme 颜色/yánsè ？/",
+    "ko": "무슨 색을 좋아해요?",
+    "en": "What color do you like?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "我/wǒ 喜欢/xǐhuan 蓝/lán 色/sè 。/",
+      "ko": "파란색을 좋아해요.",
+      "en": "I like blue.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 很/hěn 饿/è 。/",
+      "ko": "배고파요.",
+      "en": "I'm hungry.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "朋友",
+    "tok": "这/zhè 个/gè 绿/lǜ 的/de 怎么样/zěnmeyàng ？/",
+    "ko": "이 초록색은 어때요?",
+    "en": "How about this green one?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "很/hěn 好看/hǎokàn ， 我/wǒ 买/mǎi 。/",
+      "ko": "예뻐요. 살게요.",
+      "en": "It is pretty, I will buy it.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 很/hěn 累/lèi 。/",
+      "ko": "피곤해요.",
+      "en": "I am tired.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": {
+   "ko": "건강과 약 이야기",
+   "en": "Talking about medicine"
+  },
+  "steps": [
+   {
+    "sp": "朋友",
+    "tok": "你/nǐ 病/bìng 了/le 吗/ma ？/",
+    "ko": "아파요?",
+    "en": "Are you sick?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "有点/yǒudiǎn 病/bìng 。/ 我/wǒ 吃/chī 药/yào 了/le 。/",
+      "ko": "조금 아파요. 약을 먹었어요.",
+      "en": "I am a bit sick. I took medicine.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 不/bù 冷/lěng 。/",
+      "ko": "저는 안 추워요.",
+      "en": "I'm not cold.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "朋友",
+    "tok": "饱/bǎo 了/le 吗/ma ？/",
+    "ko": "배 불러요?",
+    "en": "Are you full?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "饱/bǎo 了/le ， 谢谢/xièxie 。/",
+      "ko": "배불러요, 고마워요.",
+      "en": "I am full, thank you.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 没/méi 有/yǒu 书/shū 。/",
+      "ko": "책이 없어요.",
+      "en": "I don't have a book.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": {
+   "ko": "길이 비교하기",
+   "en": "Comparing lengths"
+  },
+  "steps": [
+   {
+    "sp": "朋友",
+    "tok": "这/zhè 个/gè 路/lù 长/cháng 吗/ma ？/",
+    "ko": "이 길 긴가요?",
+    "en": "Is this road long?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "很/hěn 长/cháng ， 但是/dànshì 很/hěn 干净/gānjìng 。/",
+      "ko": "길지만 깨끗해요.",
+      "en": "It is long, but very clean.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 不/bù 喝/hē 水/shuǐ 。/",
+      "ko": "물을 안 마셔요.",
+      "en": "I don't drink water.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "朋友",
+    "tok": "那/nà 座/zuò 山/shān 高/gāo 吗/ma ？/",
+    "ko": "저 산은 높아요?",
+    "en": "Is that mountain high?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "很/hěn 高/gāo ， 比/bǐ 我/wǒ 家/jiā 矮/ǎi 。/",
+      "ko": "높아요, 우리 집보다 낮아요.",
+      "en": "It is high, lower than my house.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 很/hěn 小/xiǎo 。/",
+      "ko": "저는 어려요.",
+      "en": "I am young.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ }
+]

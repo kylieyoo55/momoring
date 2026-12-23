@@ -1,0 +1,262 @@
+[
+ {
+  "title": {
+   "ko": "옷 가게에서 사기",
+   "en": "Buying clothes"
+  },
+  "steps": [
+   {
+    "sp": "店员",
+    "tok": "你/nǐ 想/xiǎng 买/mǎi 什么/shénme ？/",
+    "ko": "무엇을 찾으세요?",
+    "en": "What are you looking for?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "我/wǒ 想/xiǎng 买/mǎi 衣服/yīfu 。/",
+      "ko": "옷을 사려고요.",
+      "en": "I want to buy clothes.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 不/bù 要/yào 。/ 谢谢/xièxie 。/",
+      "ko": "필요 없어요, 고마워요.",
+      "en": "No need, thank you.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "店员",
+    "tok": "这/zhè 件/jiàn 衣服/yīfu 很/hěn 好看/hǎokàn 。/",
+    "ko": "이 옷 정말 예뻐요.",
+    "en": "This piece of clothing is very nice."
+   },
+   {
+    "choose": [
+     {
+      "tok": "我/wǒ 试/shì 一下/yíxià 。/",
+      "ko": "한번 입어 볼게요.",
+      "en": "I will try it on.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 不/bù 喜欢/xǐhuan 。/",
+      "ko": "저는 안 좋아해요.",
+      "en": "I do not like it.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": {
+   "ko": "가격 흥정하기",
+   "en": "Bargaining a price"
+  },
+  "steps": [
+   {
+    "sp": "店员",
+    "tok": "这/zhè 双/shuāng 鞋/xié 一/yī 百/bǎi 块/kuài 。/",
+    "ko": "이 신발 100위안이에요.",
+    "en": "These shoes are 100 yuan."
+   },
+   {
+    "choose": [
+     {
+      "tok": "太/tài 贵/guì 了/le ， 便宜/piányi 一点/yìdiǎn 好/hǎo 吗/ma ？/",
+      "ko": "너무 비싸요. 좀 싸게 해 주세요.",
+      "en": "Too expensive, a bit cheaper please.",
+      "ok": true
+     },
+     {
+      "tok": "这/zhè 件/jiàn 衣服/yīfu 很/hěn 贵/guì 。/",
+      "ko": "이 옷 너무 비싸요.",
+      "en": "This clothing is too expensive.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "店员",
+    "tok": "好/hǎo ， 你/nǐ 要/yào 吗/ma ？/",
+    "ko": "그럼 가져가실래요?",
+    "en": "OK, would you like it?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "好/hǎo 的/de ， 谢谢/xièxie 。/",
+      "ko": "좋아요, 고마워요.",
+      "en": "OK, thank you.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 喝/hē 水/shuǐ 。/",
+      "ko": "저는 물 마실게요.",
+      "en": "I will drink water.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": {
+   "ko": "색깔과 사이즈 고르기",
+   "en": "Choosing a color and size"
+  },
+  "steps": [
+   {
+    "sp": "店员",
+    "tok": "你/nǐ 要/yào 什么/shénme 颜色/yánsè ？/",
+    "ko": "어떤 색으로 드릴까요?",
+    "en": "Which color would you like?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "我/wǒ 要/yào 白色/báisè 的/de 。/",
+      "ko": "흰색으로 주세요.",
+      "en": "White, please.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 要/yào 大/dà 的/de 。/",
+      "ko": "큰 걸로 주세요.",
+      "en": "The big one, please.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "店员",
+    "tok": "这/zhè 个/gè 合适/héshì 吗/ma ？/",
+    "ko": "이거 맞으세요?",
+    "en": "Does this fit?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "很/hěn 合适/héshì ， 谢谢/xièxie 。/",
+      "ko": "잘 맞아요, 고마워요.",
+      "en": "It fits well, thank you.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 很/hěn 饿/è 。/",
+      "ko": "저는 배고파요.",
+      "en": "I am hungry.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": {
+   "ko": "쇼핑한 물건 말하기",
+   "en": "Talking about what you bought"
+  },
+  "steps": [
+   {
+    "sp": "朋友",
+    "tok": "你/nǐ 买/mǎi 了/le 什么/shénme ？/",
+    "ko": "뭘 샀어요?",
+    "en": "What did you buy?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "我/wǒ 买/mǎi 了/le 两/liǎng 件/jiàn 衣服/yīfu 。/",
+      "ko": "옷을 두 벌 샀어요.",
+      "en": "I bought two pieces of clothing.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 吃/chī 了/le 面包/miànbāo 。/",
+      "ko": "빵을 먹었어요.",
+      "en": "I ate bread.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "朋友",
+    "tok": "多/duō 少/shǎo 钱/qián ？/",
+    "ko": "얼마 주고 샀어요?",
+    "en": "How much was it?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "不/bù 太/tài 贵/guì ， 很/hěn 便宜/piányi 。/",
+      "ko": "별로 비싸지 않아요, 아주 싸요.",
+      "en": "Not too expensive, very cheap.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 喝/hē 了/le 茶/chá 。/",
+      "ko": "차를 마셨어요.",
+      "en": "I drank tea.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": {
+   "ko": "가게 찾기",
+   "en": "Finding a shop"
+  },
+  "steps": [
+   {
+    "sp": "朋友",
+    "tok": "你/nǐ 去/qù 哪儿/nǎr ？/",
+    "ko": "어디 가요?",
+    "en": "Where are you going?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "我/wǒ 去/qù 商店/shāngdiàn 买/mǎi 东西/dōngxi 。/",
+      "ko": "가게에 물건 사러 가요.",
+      "en": "I am going to a shop to buy things.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 去/qù 学校/xuéxiào 。/",
+      "ko": "학교에 가요.",
+      "en": "I am going to school.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "朋友",
+    "tok": "商店/shāngdiàn 很/hěn 多/duō 吗/ma ？/",
+    "ko": "가게 많아요?",
+    "en": "Are there many shops?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "多/duō 。/ 我/wǒ 们/men 一起/yìqǐ 去/qù 。/",
+      "ko": "많아요. 같이 가요.",
+      "en": "Many. Let's go together.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 们/men 去/qù 银行/yínháng 。/",
+      "ko": "우리 은행에 가요.",
+      "en": "We are going to the bank.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ }
+]

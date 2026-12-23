@@ -1,0 +1,47 @@
+[
+ { "title": { "ko": "운전할 줄 알아?", "en": "Can you drive?" }, "steps": [
+  { "sp": "朋友", "tok": "你/nǐ 会/huì 开车/kāichē 吗/ma ？/", "ko": "운전할 줄 알아?", "en": "Can you drive?" },
+  { "choose": [
+   { "tok": "会/huì ， 我/wǒ 去年/qùnián 有/yǒu 了/le 驾照/jiàzhào 。/", "ko": "응, 작년에 면허 땄어.", "en": "Yes, I got my licence last year.", "ok": true },
+   { "tok": "地铁/dìtiě 太/tài 挤/jǐ 了/le 。/", "ko": "지하철 너무 붐벼.", "en": "The subway's packed.", "ok": false } ] },
+  { "sp": "朋友", "tok": "那/nà 周末/zhōumò 你/nǐ 开车/kāichē ， 我们/wǒmen 去/qù 海边/hǎibiān 。/", "ko": "그럼 주말에 네가 운전해서 바다 가자.", "en": "Then you drive us to the beach this weekend." },
+  { "choose": [
+   { "tok": "好/hǎo ， 不过/búguò 那儿/nàr 不/bù 好/hǎo 停车/tíngchē 。/", "ko": "좋아, 근데 거기 주차하기 어려워.", "en": "OK, but parking there is hard.", "ok": true },
+   { "tok": "前面/qiánmiàn 出/chū 事故/shìgù 了/le 。/", "ko": "앞에 사고 났어.", "en": "There's an accident ahead.", "ok": false } ] } ] },
+ { "title": { "ko": "어디서 꺾어?", "en": "Where do I turn?" }, "steps": [
+  { "sp": "朋友", "tok": "导航/dǎoháng 说/shuō 怎么/zěnme 走/zǒu ？/", "ko": "내비가 어떻게 가래?", "en": "What does the sat-nav say?" },
+  { "choose": [
+   { "tok": "一/yí 到/dào 红绿灯/hónglǜdēng 就/jiù 左转/zuǒzhuǎn 。/", "ko": "신호등에 가자마자 좌회전.", "en": "Turn left as soon as you hit the lights.", "ok": true },
+   { "tok": "我/wǒ 的/de 车/chē 被/bèi 撞/zhuàng 了/le 。/", "ko": "내 차 부딪혔어.", "en": "My car got hit.", "ok": false } ] },
+  { "sp": "朋友", "tok": "然后/ránhòu 怎么/zěnme 走/zǒu ？/", "ko": "그다음엔 어떻게 가?", "en": "And then which way?" },
+  { "choose": [
+   { "tok": "然后/ránhòu 在/zài 第二/dì'èr 个/ge 路口/lùkǒu 右转/yòuzhuǎn 。/", "ko": "그다음 두 번째 사거리에서 우회전.", "en": "Then right at the second junction.", "ok": true },
+   { "tok": "请/qǐng 排队/páiduì 上/shàng 车/chē 。/", "ko": "줄 서서 타세요.", "en": "Please queue to board.", "ok": false } ] } ] },
+ { "title": { "ko": "너무 빨라!", "en": "Too fast!" }, "steps": [
+  { "sp": "朋友", "tok": "你/nǐ 开/kāi 得/de 太/tài 快/kuài 了/le ！/", "ko": "너 너무 빨리 달려!", "en": "You're driving too fast!" },
+  { "choose": [
+   { "tok": "对不起/duìbuqǐ ， 我/wǒ 慢/màn 一点儿/yìdiǎnr 。/", "ko": "미안, 천천히 갈게.", "en": "Sorry, I'll slow down.", "ok": true },
+   { "tok": "你/nǐ 会/huì 开车/kāichē 吗/ma ？/", "ko": "운전할 줄 알아?", "en": "Can you drive?", "ok": false } ] },
+  { "sp": "朋友", "tok": "开/kāi 得/de 太/tài 快/kuài 会/huì 被/bèi 罚款/fákuǎn 的/de 。/", "ko": "과속하면 벌금 물어.", "en": "You'll get fined for speeding." },
+  { "choose": [
+   { "tok": "知道/zhīdào 了/le 。 前面/qiánmiàn 有/yǒu 加油站/jiāyóuzhàn ， 我们/wǒmen 休息/xiūxi 一下/yíxià 。/", "ko": "알았어. 앞에 주유소 있으니 좀 쉬자.", "en": "Got it. Petrol station ahead — let's take a break.", "ok": true },
+   { "tok": "早上/zǎoshang 是/shì 高峰/gāofēng 。/", "ko": "아침은 러시아워야.", "en": "Mornings are rush hour.", "ok": false } ] } ] },
+ { "title": { "ko": "사고 났어요", "en": "There's been a crash" }, "steps": [
+  { "sp": "警察", "tok": "你好/nǐhǎo ， 出/chū 什么/shénme 事/shì 了/le ？/", "ko": "안녕하세요, 무슨 일이에요?", "en": "Hello, what happened?" },
+  { "choose": [
+   { "tok": "我/wǒ 的/de 车/chē 被/bèi 后面/hòumiàn 的/de 车/chē 撞/zhuàng 了/le 。/", "ko": "뒤차가 제 차를 박았어요.", "en": "The car behind hit mine.", "ok": true },
+   { "tok": "我/wǒ 用/yòng 手机/shǒujī 导航/dǎoháng 。/", "ko": "휴대폰 내비 써요.", "en": "I use my phone to navigate.", "ok": false } ] },
+  { "sp": "警察", "tok": "你/nǐ 没/méi 事/shì 吗/ma ？/", "ko": "다치진 않았어요?", "en": "Are you OK?" },
+  { "choose": [
+   { "tok": "我/wǒ 没/méi 事/shì ， 谢谢/xièxie 。/", "ko": "괜찮아요, 감사합니다.", "en": "I'm fine, thanks.", "ok": true },
+   { "tok": "红/hóng 灯/dēng 停/tíng ， 绿/lǜ 灯/dēng 走/zǒu 。/", "ko": "빨간불 멈춤, 초록불 출발.", "en": "Stop on red, go on green.", "ok": false } ] } ] },
+ { "title": { "ko": "택시 탈까?", "en": "Shall we get a taxi?" }, "steps": [
+  { "sp": "同事", "tok": "现在/xiànzài 是/shì 高峰/gāofēng ， 地铁/dìtiě 一定/yídìng 很/hěn 挤/jǐ 。/", "ko": "지금 러시아워라 지하철 엄청 붐빌 거야.", "en": "It's rush hour — the subway will be packed." },
+  { "choose": [
+   { "tok": "那/nà 我们/wǒmen 打车/dǎchē 。/", "ko": "그럼 택시 타자.", "en": "Then let's take a taxi.", "ok": true },
+   { "tok": "这儿/zhèr 不/bù 能/néng 停车/tíngchē 。/", "ko": "여기 주차 안 돼.", "en": "No parking here.", "ok": false } ] },
+  { "sp": "同事", "tok": "打车/dǎchē 也/yě 要/yào 排队/páiduì ， 而且/érqiě 会/huì 堵车/dǔchē 。/", "ko": "택시도 줄 서야 하고 막힐 거야.", "en": "Taxis have queues too, and there'll be traffic." },
+  { "choose": [
+   { "tok": "你/nǐ 说/shuō 得/de 对/duì ， 我们/wǒmen 还是/háishi 坐/zuò 地铁/dìtiě 。/", "ko": "네 말이 맞아, 그냥 지하철 타자.", "en": "You're right, let's take the subway after all.", "ok": true },
+   { "tok": "我/wǒ 的/de 车/chē 被/bèi 撞/zhuàng 了/le 。/", "ko": "내 차 부딪혔어.", "en": "My car got hit.", "ok": false } ] } ] }
+]

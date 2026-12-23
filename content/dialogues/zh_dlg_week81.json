@@ -1,0 +1,47 @@
+[
+ { "title": { "ko": "이 치마 어때?", "en": "How's this skirt?" }, "steps": [
+  { "sp": "朋友", "tok": "你/nǐ 看/kàn ， 这/zhè 条/tiáo 裙子/qúnzi 怎么样/zěnmeyàng ？/", "ko": "봐, 이 치마 어때?", "en": "Look, how's this skirt?" },
+  { "choose": [
+    { "tok": "很/hěn 漂亮/piàoliang ， 颜色/yánsè 也/yě 很/hěn 适合/shìhé 你/nǐ 。/", "ko": "예쁘다, 색도 너한테 잘 어울려.", "en": "Pretty — the colour suits you too.", "ok": true },
+    { "tok": "我/wǒ 的/de 手套/shǒutào 丢/diū 了/le 。/", "ko": "내 장갑 잃어버렸어.", "en": "I've lost my gloves.", "ok": false } ] },
+  { "sp": "朋友", "tok": "跟/gēn 什么/shénme 鞋/xié 搭配/dāpèi 好/hǎo ？/", "ko": "무슨 신발이랑 어울릴까?", "en": "What shoes go with it?" },
+  { "choose": [
+    { "tok": "白色/báisè 的/de 运动鞋/yùndòngxié 就/jiù 很/hěn 好/hǎo 。/", "ko": "흰 운동화면 딱 좋아.", "en": "White trainers would be great.", "ok": true },
+    { "tok": "我/wǒ 眼睛/yǎnjing 不/bù 好/hǎo 。/", "ko": "나 눈이 나빠.", "en": "My eyesight is poor.", "ok": false } ] } ] },
+ { "title": { "ko": "안경 새로 샀어?", "en": "New glasses?" }, "steps": [
+  { "sp": "同事", "tok": "你/nǐ 今天/jīntiān 戴/dài 眼镜/yǎnjìng 了/le ！/", "ko": "오늘 안경 썼네!", "en": "You're wearing glasses today!" },
+  { "choose": [
+    { "tok": "对/duì ， 最近/zuìjìn 看/kàn 电脑/diànnǎo 太/tài 多/duō 了/le 。/", "ko": "응, 요즘 컴퓨터를 너무 많이 봐서.", "en": "Yes, I look at screens too much lately.", "ok": true },
+    { "tok": "今年/jīnnián 流行/liúxíng 白色/báisè 。/", "ko": "올해 흰색이 유행이야.", "en": "White is in this year.", "ok": false } ] },
+  { "sp": "同事", "tok": "这个/zhège 款式/kuǎnshì 很/hěn 时尚/shíshàng 。/", "ko": "이 디자인 세련됐다.", "en": "This style looks very fashionable." },
+  { "choose": [
+    { "tok": "谢谢/xièxie ！ 是/shì 我/wǒ 女朋友/nǚpéngyou 选/xuǎn 的/de 。/", "ko": "고마워! 여자친구가 골라 줬어.", "en": "Thanks! My girlfriend chose it.", "ok": true },
+    { "tok": "多/duō 喝/hē 水/shuǐ 对/duì 皮肤/pífū 好/hǎo 。/", "ko": "물 많이 마시면 피부에 좋아.", "en": "Water is good for your skin.", "ok": false } ] } ] },
+ { "title": { "ko": "밖에 추워!", "en": "It's cold out!" }, "steps": [
+  { "sp": "妈妈", "tok": "外面/wàimiàn 很/hěn 冷/lěng ， 戴/dài 上/shang 围巾/wéijīn 。/", "ko": "밖에 추워, 목도리 해.", "en": "It's cold out — put on a scarf." },
+  { "choose": [
+    { "tok": "好/hǎo 的/de ， 我/wǒ 还/hái 要/yào 戴/dài 手套/shǒutào 。/", "ko": "네, 장갑도 낄게요.", "en": "OK, and I'll wear gloves too.", "ok": true },
+    { "tok": "她/tā 每天/měitiān 化妆/huàzhuāng 。/", "ko": "그녀는 매일 화장해.", "en": "She wears make-up every day.", "ok": false } ] },
+  { "sp": "妈妈", "tok": "袜子/wàzi 也/yě 多/duō 穿/chuān 一/yì 双/shuāng 。/", "ko": "양말도 한 켤레 더 신어.", "en": "Wear an extra pair of socks too." },
+  { "choose": [
+    { "tok": "知道/zhīdào 了/le ， 妈妈/māma 。/", "ko": "알겠어요, 엄마.", "en": "Got it, Mum.", "ok": true },
+    { "tok": "这/zhè 条/tiáo 项链/xiàngliàn 真/zhēn 贵/guì 。/", "ko": "이 목걸이 정말 비싸.", "en": "This necklace is so expensive.", "ok": false } ] } ] },
+ { "title": { "ko": "데이트 준비", "en": "Getting ready for a date" }, "steps": [
+  { "sp": "朋友", "tok": "你/nǐ 今天/jīntiān 打扮/dǎban 得/de 真/zhēn 漂亮/piàoliang ！/", "ko": "너 오늘 정말 예쁘게 꾸몄다!", "en": "You look so nice today!" },
+  { "choose": [
+    { "tok": "晚上/wǎnshang 有/yǒu 约会/yuēhuì ， 所以/suǒyǐ 化妆/huàzhuāng 了/le 。/", "ko": "저녁에 데이트가 있어서 화장했어.", "en": "I've a date tonight, so I put on make-up.", "ok": true },
+    { "tok": "去/qù 爬山/páshān 要/yào 穿/chuān 运动鞋/yùndòngxié 。/", "ko": "등산 가려면 운동화 신어야 해.", "en": "Wear trainers for hiking.", "ok": false } ] },
+  { "sp": "朋友", "tok": "这个/zhège 口红/kǒuhóng 是/shì 新/xīn 的/de 吗/ma ？/", "ko": "이 립스틱 새 거야?", "en": "Is that lipstick new?" },
+  { "choose": [
+    { "tok": "是/shì ， 现在/xiànzài 很/hěn 流行/liúxíng 这个/zhège 颜色/yánsè 。/", "ko": "응, 요즘 이 색이 유행이야.", "en": "Yes, this colour's really in now.", "ok": true },
+    { "tok": "我/wǒ 平时/píngshí 穿/chuān 牛仔裤/niúzǎikù 。/", "ko": "난 평소에 청바지 입어.", "en": "I usually wear jeans.", "ok": false } ] } ] },
+ { "title": { "ko": "내 스타일", "en": "My style" }, "steps": [
+  { "sp": "老师", "tok": "你/nǐ 喜欢/xǐhuan 什么/shénme 风格/fēnggé 的/de 衣服/yīfu ？/", "ko": "어떤 스타일의 옷을 좋아해요?", "en": "What style of clothes do you like?" },
+  { "choose": [
+    { "tok": "我/wǒ 喜欢/xǐhuan 简单/jiǎndān 舒服/shūfu 的/de 。/", "ko": "심플하고 편한 걸 좋아해요.", "en": "I like simple, comfortable ones.", "ok": true },
+    { "tok": "我/wǒ 的/de 皮肤/pífū 很/hěn 好/hǎo 。/", "ko": "제 피부는 좋아요.", "en": "My skin is good.", "ok": false } ] },
+  { "sp": "老师", "tok": "你/nǐ 穿/chuān 高跟鞋/gāogēnxié 吗/ma ？/", "ko": "하이힐 신어요?", "en": "Do you wear heels?" },
+  { "choose": [
+    { "tok": "很/hěn 少/shǎo 穿/chuān ， 走路/zǒulù 太/tài 累/lèi 了/le 。/", "ko": "거의 안 신어요, 걷기 너무 힘들어서요.", "en": "Rarely — walking in them is too tiring.", "ok": true },
+    { "tok": "我/wǒ 戴/dài 帽子/màozi 。/", "ko": "저 모자 써요.", "en": "I wear a hat.", "ok": false } ] } ] }
+]

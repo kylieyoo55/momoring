@@ -1,0 +1,6545 @@
+{
+ "meta": {
+  "app": "Momoring",
+  "language": "zh",
+  "scope": "week 69",
+  "version": "2026-12-23",
+  "nativeLanguages": [
+   "ko",
+   "en"
+  ],
+  "tracks": [
+   "exam",
+   "conversation"
+  ],
+  "rules": {
+   "romanizationUnderEveryChineseItem": true,
+   "maxShadowingSentencesPerDay": 10,
+   "speechRecognition": false,
+   "minutesPerDay": 120,
+   "answerChecking": "on-device (option index, block order)"
+  }
+ },
+ "words": {
+  "zh-w69d1-1": {
+   "id": "zh-w69d1-1",
+   "hanzi": "机票",
+   "pinyin": "jīpiào",
+   "meaning": {
+    "ko": "비행기표",
+    "en": "plane ticket"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 69,
+   "day": 1
+  },
+  "zh-w69d1-2": {
+   "id": "zh-w69d1-2",
+   "hanzi": "往返",
+   "pinyin": "wǎngfǎn",
+   "meaning": {
+    "ko": "왕복",
+    "en": "round trip"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 69,
+   "day": 1
+  },
+  "zh-w69d1-3": {
+   "id": "zh-w69d1-3",
+   "hanzi": "单程",
+   "pinyin": "dānchéng",
+   "meaning": {
+    "ko": "편도",
+    "en": "one way"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 69,
+   "day": 1
+  },
+  "zh-w69d1-4": {
+   "id": "zh-w69d1-4",
+   "hanzi": "转机",
+   "pinyin": "zhuǎnjī",
+   "meaning": {
+    "ko": "환승하다",
+    "en": "change planes"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 69,
+   "day": 1
+  },
+  "zh-w69d2-1": {
+   "id": "zh-w69d2-1",
+   "hanzi": "行李箱",
+   "pinyin": "xínglixiāng",
+   "meaning": {
+    "ko": "캐리어",
+    "en": "suitcase"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 69,
+   "day": 2
+  },
+  "zh-w69d2-2": {
+   "id": "zh-w69d2-2",
+   "hanzi": "托运",
+   "pinyin": "tuōyùn",
+   "meaning": {
+    "ko": "(짐을) 부치다",
+    "en": "check in (luggage)"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 69,
+   "day": 2
+  },
+  "zh-w69d2-3": {
+   "id": "zh-w69d2-3",
+   "hanzi": "安检",
+   "pinyin": "ānjiǎn",
+   "meaning": {
+    "ko": "보안 검색",
+    "en": "security check"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 69,
+   "day": 2
+  },
+  "zh-w69d2-4": {
+   "id": "zh-w69d2-4",
+   "hanzi": "过道",
+   "pinyin": "guòdào",
+   "meaning": {
+    "ko": "통로",
+    "en": "aisle"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 69,
+   "day": 2
+  },
+  "zh-w69d3-1": {
+   "id": "zh-w69d3-1",
+   "hanzi": "航班",
+   "pinyin": "hángbān",
+   "meaning": {
+    "ko": "항공편",
+    "en": "flight"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 69,
+   "day": 3
+  },
+  "zh-w69d3-2": {
+   "id": "zh-w69d3-2",
+   "hanzi": "起飞",
+   "pinyin": "qǐfēi",
+   "meaning": {
+    "ko": "이륙하다",
+    "en": "take off"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 69,
+   "day": 3
+  },
+  "zh-w69d3-3": {
+   "id": "zh-w69d3-3",
+   "hanzi": "降落",
+   "pinyin": "jiàngluò",
+   "meaning": {
+    "ko": "착륙하다",
+    "en": "land"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 69,
+   "day": 3
+  },
+  "zh-w69d3-4": {
+   "id": "zh-w69d3-4",
+   "hanzi": "延误",
+   "pinyin": "yánwù",
+   "meaning": {
+    "ko": "지연되다",
+    "en": "be delayed"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 69,
+   "day": 3
+  },
+  "zh-w69d4-1": {
+   "id": "zh-w69d4-1",
+   "hanzi": "海关",
+   "pinyin": "hǎiguān",
+   "meaning": {
+    "ko": "세관",
+    "en": "customs"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 69,
+   "day": 4
+  },
+  "zh-w69d4-2": {
+   "id": "zh-w69d4-2",
+   "hanzi": "入境",
+   "pinyin": "rùjìng",
+   "meaning": {
+    "ko": "입국하다",
+    "en": "enter a country"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 69,
+   "day": 4
+  },
+  "zh-w69d4-3": {
+   "id": "zh-w69d4-3",
+   "hanzi": "出境",
+   "pinyin": "chūjìng",
+   "meaning": {
+    "ko": "출국하다",
+    "en": "leave a country"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 69,
+   "day": 4
+  },
+  "zh-w69d4-4": {
+   "id": "zh-w69d4-4",
+   "hanzi": "免税店",
+   "pinyin": "miǎnshuìdiàn",
+   "meaning": {
+    "ko": "면세점",
+    "en": "duty-free shop"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 69,
+   "day": 4
+  },
+  "zh-w69d5-1": {
+   "id": "zh-w69d5-1",
+   "hanzi": "接机",
+   "pinyin": "jiējī",
+   "meaning": {
+    "ko": "공항에 마중 나가다",
+    "en": "pick up at the airport"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 69,
+   "day": 5
+  },
+  "zh-w69d5-2": {
+   "id": "zh-w69d5-2",
+   "hanzi": "送机",
+   "pinyin": "sòngjī",
+   "meaning": {
+    "ko": "공항에 배웅하다",
+    "en": "see off at the airport"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 69,
+   "day": 5
+  },
+  "zh-w69d5-3": {
+   "id": "zh-w69d5-3",
+   "hanzi": "登机",
+   "pinyin": "dēngjī",
+   "meaning": {
+    "ko": "탑승하다",
+    "en": "board a plane"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 69,
+   "day": 5
+  },
+  "zh-w69d5-4": {
+   "id": "zh-w69d5-4",
+   "hanzi": "时差",
+   "pinyin": "shíchā",
+   "meaning": {
+    "ko": "시차",
+    "en": "time difference"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 69,
+   "day": 5
+  }
+ },
+ "sentences": {
+  "zh-s69d1-1": {
+   "id": "zh-s69d1-1",
+   "tokens": [
+    {
+     "t": "从",
+     "p": "cóng"
+    },
+    {
+     "t": "首尔",
+     "p": "Shǒu'ěr"
+    },
+    {
+     "t": "到",
+     "p": "dào"
+    },
+    {
+     "t": "北京",
+     "p": "Běijīng"
+    },
+    {
+     "t": "的",
+     "p": "de"
+    },
+    {
+     "t": "机票",
+     "p": "jīpiào"
+    },
+    {
+     "t": "多少",
+     "p": "duōshao"
+    },
+    {
+     "t": "钱",
+     "p": "qián"
+    },
+    {
+     "t": "？",
+     "p": ""
+    }
+   ],
+   "hanzi": "从首尔到北京的机票多少钱？",
+   "pinyin": "Cóng Shǒu'ěr dào Běijīng de jīpiào duōshao qián?",
+   "meaning": {
+    "ko": "서울에서 베이징까지 비행기표가 얼마예요?",
+    "en": "How much is a ticket from Seoul to Beijing?"
+   },
+   "week": 69,
+   "day": 1
+  },
+  "zh-s69d1-2": {
+   "id": "zh-s69d1-2",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "要",
+     "p": "yào"
+    },
+    {
+     "t": "买",
+     "p": "mǎi"
+    },
+    {
+     "t": "往返",
+     "p": "wǎngfǎn"
+    },
+    {
+     "t": "的",
+     "p": "de"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我要买往返的。",
+   "pinyin": "Wǒ yào mǎi wǎngfǎn de.",
+   "meaning": {
+    "ko": "왕복으로 살게요.",
+    "en": "I'll take a round trip."
+   },
+   "week": 69,
+   "day": 1
+  },
+  "zh-s69d1-3": {
+   "id": "zh-s69d1-3",
+   "tokens": [
+    {
+     "t": "单程",
+     "p": "dānchéng"
+    },
+    {
+     "t": "比",
+     "p": "bǐ"
+    },
+    {
+     "t": "往返",
+     "p": "wǎngfǎn"
+    },
+    {
+     "t": "贵",
+     "p": "guì"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "单程比往返贵。",
+   "pinyin": "Dānchéng bǐ wǎngfǎn guì.",
+   "meaning": {
+    "ko": "편도가 왕복보다 비싸요.",
+    "en": "One way is pricier than a return."
+   },
+   "week": 69,
+   "day": 1
+  },
+  "zh-s69d1-4": {
+   "id": "zh-s69d1-4",
+   "tokens": [
+    {
+     "t": "这个",
+     "p": "zhège"
+    },
+    {
+     "t": "航班",
+     "p": "hángbān"
+    },
+    {
+     "t": "要",
+     "p": "yào"
+    },
+    {
+     "t": "在",
+     "p": "zài"
+    },
+    {
+     "t": "上海",
+     "p": "Shànghǎi"
+    },
+    {
+     "t": "转机",
+     "p": "zhuǎnjī"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "这个航班要在上海转机。",
+   "pinyin": "Zhège hángbān yào zài Shànghǎi zhuǎnjī.",
+   "meaning": {
+    "ko": "이 항공편은 상하이에서 환승해야 해요.",
+    "en": "This flight changes planes in Shanghai."
+   },
+   "week": 69,
+   "day": 1
+  },
+  "zh-s69d2-1": {
+   "id": "zh-s69d2-1",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "的",
+     "p": "de"
+    },
+    {
+     "t": "行李箱",
+     "p": "xínglixiāng"
+    },
+    {
+     "t": "太",
+     "p": "tài"
+    },
+    {
+     "t": "重",
+     "p": "zhòng"
+    },
+    {
+     "t": "了",
+     "p": "le"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我的行李箱太重了。",
+   "pinyin": "Wǒ de xínglixiāng tài zhòng le.",
+   "meaning": {
+    "ko": "제 캐리어가 너무 무거워요.",
+    "en": "My suitcase is too heavy."
+   },
+   "week": 69,
+   "day": 2
+  },
+  "zh-s69d2-2": {
+   "id": "zh-s69d2-2",
+   "tokens": [
+    {
+     "t": "这个",
+     "p": "zhège"
+    },
+    {
+     "t": "箱子",
+     "p": "xiāngzi"
+    },
+    {
+     "t": "要",
+     "p": "yào"
+    },
+    {
+     "t": "托运",
+     "p": "tuōyùn"
+    },
+    {
+     "t": "吗",
+     "p": "ma"
+    },
+    {
+     "t": "？",
+     "p": ""
+    }
+   ],
+   "hanzi": "这个箱子要托运吗？",
+   "pinyin": "Zhège xiāngzi yào tuōyùn ma?",
+   "meaning": {
+    "ko": "이 상자 부치실 건가요?",
+    "en": "Are you checking this box?"
+   },
+   "week": 69,
+   "day": 2
+  },
+  "zh-s69d2-3": {
+   "id": "zh-s69d2-3",
+   "tokens": [
+    {
+     "t": "过",
+     "p": "guò"
+    },
+    {
+     "t": "安检",
+     "p": "ānjiǎn"
+    },
+    {
+     "t": "的",
+     "p": "de"
+    },
+    {
+     "t": "人",
+     "p": "rén"
+    },
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "多",
+     "p": "duō"
+    },
+    {
+     "t": "，",
+     "p": ""
+    },
+    {
+     "t": "要",
+     "p": "yào"
+    },
+    {
+     "t": "排队",
+     "p": "páiduì"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "过安检的人很多，要排队。",
+   "pinyin": "Guò ānjiǎn de rén hěn duō, yào páiduì.",
+   "meaning": {
+    "ko": "보안 검색 받는 사람이 많아서 줄을 서야 해요.",
+    "en": "Lots of people at security — we have to queue."
+   },
+   "week": 69,
+   "day": 2
+  },
+  "zh-s69d2-4": {
+   "id": "zh-s69d2-4",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "想",
+     "p": "xiǎng"
+    },
+    {
+     "t": "要",
+     "p": "yào"
+    },
+    {
+     "t": "靠",
+     "p": "kào"
+    },
+    {
+     "t": "过道",
+     "p": "guòdào"
+    },
+    {
+     "t": "的",
+     "p": "de"
+    },
+    {
+     "t": "座位",
+     "p": "zuòwèi"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我想要靠过道的座位。",
+   "pinyin": "Wǒ xiǎng yào kào guòdào de zuòwèi.",
+   "meaning": {
+    "ko": "통로 쪽 자리로 주세요.",
+    "en": "I'd like an aisle seat."
+   },
+   "week": 69,
+   "day": 2
+  },
+  "zh-s69d3-1": {
+   "id": "zh-s69d3-1",
+   "tokens": [
+    {
+     "t": "你",
+     "p": "nǐ"
+    },
+    {
+     "t": "坐",
+     "p": "zuò"
+    },
+    {
+     "t": "几",
+     "p": "jǐ"
+    },
+    {
+     "t": "点",
+     "p": "diǎn"
+    },
+    {
+     "t": "的",
+     "p": "de"
+    },
+    {
+     "t": "航班",
+     "p": "hángbān"
+    },
+    {
+     "t": "？",
+     "p": ""
+    }
+   ],
+   "hanzi": "你坐几点的航班？",
+   "pinyin": "Nǐ zuò jǐ diǎn de hángbān?",
+   "meaning": {
+    "ko": "몇 시 비행기 타요?",
+    "en": "What time is your flight?"
+   },
+   "week": 69,
+   "day": 3
+  },
+  "zh-s69d3-2": {
+   "id": "zh-s69d3-2",
+   "tokens": [
+    {
+     "t": "飞机",
+     "p": "fēijī"
+    },
+    {
+     "t": "要",
+     "p": "yào"
+    },
+    {
+     "t": "起飞",
+     "p": "qǐfēi"
+    },
+    {
+     "t": "了",
+     "p": "le"
+    },
+    {
+     "t": "，",
+     "p": ""
+    },
+    {
+     "t": "请",
+     "p": "qǐng"
+    },
+    {
+     "t": "关",
+     "p": "guān"
+    },
+    {
+     "t": "手机",
+     "p": "shǒujī"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "飞机要起飞了，请关手机。",
+   "pinyin": "Fēijī yào qǐfēi le, qǐng guān shǒujī.",
+   "meaning": {
+    "ko": "비행기가 곧 이륙합니다, 휴대폰을 꺼 주세요.",
+    "en": "We're about to take off — please switch off your phone."
+   },
+   "week": 69,
+   "day": 3
+  },
+  "zh-s69d3-3": {
+   "id": "zh-s69d3-3",
+   "tokens": [
+    {
+     "t": "飞机",
+     "p": "fēijī"
+    },
+    {
+     "t": "下午",
+     "p": "xiàwǔ"
+    },
+    {
+     "t": "三",
+     "p": "sān"
+    },
+    {
+     "t": "点",
+     "p": "diǎn"
+    },
+    {
+     "t": "降落",
+     "p": "jiàngluò"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "飞机下午三点降落。",
+   "pinyin": "Fēijī xiàwǔ sān diǎn jiàngluò.",
+   "meaning": {
+    "ko": "비행기는 오후 3시에 착륙해요.",
+    "en": "The plane lands at 3 pm."
+   },
+   "week": 69,
+   "day": 3
+  },
+  "zh-s69d3-4": {
+   "id": "zh-s69d3-4",
+   "tokens": [
+    {
+     "t": "因为",
+     "p": "yīnwèi"
+    },
+    {
+     "t": "下雪",
+     "p": "xiàxuě"
+    },
+    {
+     "t": "，",
+     "p": ""
+    },
+    {
+     "t": "航班",
+     "p": "hángbān"
+    },
+    {
+     "t": "被",
+     "p": "bèi"
+    },
+    {
+     "t": "延误",
+     "p": "yánwù"
+    },
+    {
+     "t": "了",
+     "p": "le"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "因为下雪，航班被延误了。",
+   "pinyin": "Yīnwèi xiàxuě, hángbān bèi yánwù le.",
+   "meaning": {
+    "ko": "눈 때문에 항공편이 지연됐어요.",
+    "en": "The flight was delayed because of snow."
+   },
+   "week": 69,
+   "day": 3
+  },
+  "zh-s69d4-1": {
+   "id": "zh-s69d4-1",
+   "tokens": [
+    {
+     "t": "过",
+     "p": "guò"
+    },
+    {
+     "t": "海关",
+     "p": "hǎiguān"
+    },
+    {
+     "t": "的",
+     "p": "de"
+    },
+    {
+     "t": "时候",
+     "p": "shíhou"
+    },
+    {
+     "t": "要",
+     "p": "yào"
+    },
+    {
+     "t": "看",
+     "p": "kàn"
+    },
+    {
+     "t": "护照",
+     "p": "hùzhào"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "过海关的时候要看护照。",
+   "pinyin": "Guò hǎiguān de shíhou yào kàn hùzhào.",
+   "meaning": {
+    "ko": "세관을 통과할 때 여권을 봐요.",
+    "en": "They check your passport at customs."
+   },
+   "week": 69,
+   "day": 4
+  },
+  "zh-s69d4-2": {
+   "id": "zh-s69d4-2",
+   "tokens": [
+    {
+     "t": "入境",
+     "p": "rùjìng"
+    },
+    {
+     "t": "的",
+     "p": "de"
+    },
+    {
+     "t": "人",
+     "p": "rén"
+    },
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "多",
+     "p": "duō"
+    },
+    {
+     "t": "，",
+     "p": ""
+    },
+    {
+     "t": "要",
+     "p": "yào"
+    },
+    {
+     "t": "等",
+     "p": "děng"
+    },
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "长",
+     "p": "cháng"
+    },
+    {
+     "t": "时间",
+     "p": "shíjiān"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "入境的人很多，要等很长时间。",
+   "pinyin": "Rùjìng de rén hěn duō, yào děng hěn cháng shíjiān.",
+   "meaning": {
+    "ko": "입국하는 사람이 많아서 오래 기다려야 해요.",
+    "en": "Lots of people are entering — it's a long wait."
+   },
+   "week": 69,
+   "day": 4
+  },
+  "zh-s69d4-3": {
+   "id": "zh-s69d4-3",
+   "tokens": [
+    {
+     "t": "出境",
+     "p": "chūjìng"
+    },
+    {
+     "t": "以后",
+     "p": "yǐhòu"
+    },
+    {
+     "t": "就",
+     "p": "jiù"
+    },
+    {
+     "t": "可以",
+     "p": "kěyǐ"
+    },
+    {
+     "t": "去",
+     "p": "qù"
+    },
+    {
+     "t": "免税店",
+     "p": "miǎnshuìdiàn"
+    },
+    {
+     "t": "了",
+     "p": "le"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "出境以后就可以去免税店了。",
+   "pinyin": "Chūjìng yǐhòu jiù kěyǐ qù miǎnshuìdiàn le.",
+   "meaning": {
+    "ko": "출국 심사 후에 면세점에 갈 수 있어요.",
+    "en": "After passport control you can go to duty-free."
+   },
+   "week": 69,
+   "day": 4
+  },
+  "zh-s69d4-4": {
+   "id": "zh-s69d4-4",
+   "tokens": [
+    {
+     "t": "免税店",
+     "p": "miǎnshuìdiàn"
+    },
+    {
+     "t": "的",
+     "p": "de"
+    },
+    {
+     "t": "东西",
+     "p": "dōngxi"
+    },
+    {
+     "t": "便宜",
+     "p": "piányi"
+    },
+    {
+     "t": "一点儿",
+     "p": "yìdiǎnr"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "免税店的东西便宜一点儿。",
+   "pinyin": "Miǎnshuìdiàn de dōngxi piányi yìdiǎnr.",
+   "meaning": {
+    "ko": "면세점 물건이 좀 더 싸요.",
+    "en": "Things in duty-free are a bit cheaper."
+   },
+   "week": 69,
+   "day": 4
+  },
+  "zh-s69d5-1": {
+   "id": "zh-s69d5-1",
+   "tokens": [
+    {
+     "t": "明天",
+     "p": "míngtiān"
+    },
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "去",
+     "p": "qù"
+    },
+    {
+     "t": "机场",
+     "p": "jīchǎng"
+    },
+    {
+     "t": "接机",
+     "p": "jiējī"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "明天我去机场接机。",
+   "pinyin": "Míngtiān wǒ qù jīchǎng jiējī.",
+   "meaning": {
+    "ko": "내일 공항에 마중 나가요.",
+    "en": "I'm picking someone up at the airport tomorrow."
+   },
+   "week": 69,
+   "day": 5
+  },
+  "zh-s69d5-2": {
+   "id": "zh-s69d5-2",
+   "tokens": [
+    {
+     "t": "谢谢",
+     "p": "xièxie"
+    },
+    {
+     "t": "你",
+     "p": "nǐ"
+    },
+    {
+     "t": "来",
+     "p": "lái"
+    },
+    {
+     "t": "送机",
+     "p": "sòngjī"
+    },
+    {
+     "t": "！",
+     "p": ""
+    }
+   ],
+   "hanzi": "谢谢你来送机！",
+   "pinyin": "Xièxie nǐ lái sòngjī!",
+   "meaning": {
+    "ko": "공항까지 배웅 와 줘서 고마워요!",
+    "en": "Thanks for seeing me off!"
+   },
+   "week": 69,
+   "day": 5
+  },
+  "zh-s69d5-3": {
+   "id": "zh-s69d5-3",
+   "tokens": [
+    {
+     "t": "还",
+     "p": "hái"
+    },
+    {
+     "t": "有",
+     "p": "yǒu"
+    },
+    {
+     "t": "二十",
+     "p": "èrshí"
+    },
+    {
+     "t": "分钟",
+     "p": "fēnzhōng"
+    },
+    {
+     "t": "就",
+     "p": "jiù"
+    },
+    {
+     "t": "登机",
+     "p": "dēngjī"
+    },
+    {
+     "t": "了",
+     "p": "le"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "还有二十分钟就登机了。",
+   "pinyin": "Hái yǒu èrshí fēnzhōng jiù dēngjī le.",
+   "meaning": {
+    "ko": "20분 뒤면 탑승이에요.",
+    "en": "Boarding is in twenty minutes."
+   },
+   "week": 69,
+   "day": 5
+  },
+  "zh-s69d5-4": {
+   "id": "zh-s69d5-4",
+   "tokens": [
+    {
+     "t": "中国",
+     "p": "Zhōngguó"
+    },
+    {
+     "t": "和",
+     "p": "hé"
+    },
+    {
+     "t": "韩国",
+     "p": "Hánguó"
+    },
+    {
+     "t": "有",
+     "p": "yǒu"
+    },
+    {
+     "t": "一",
+     "p": "yí"
+    },
+    {
+     "t": "个",
+     "p": "ge"
+    },
+    {
+     "t": "小时",
+     "p": "xiǎoshí"
+    },
+    {
+     "t": "的",
+     "p": "de"
+    },
+    {
+     "t": "时差",
+     "p": "shíchā"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "中国和韩国有一个小时的时差。",
+   "pinyin": "Zhōngguó hé Hánguó yǒu yí ge xiǎoshí de shíchā.",
+   "meaning": {
+    "ko": "중국과 한국은 1시간 시차가 있어요.",
+    "en": "China and Korea are one hour apart."
+   },
+   "week": 69,
+   "day": 5
+  }
+ },
+ "grammar": {
+  "zh-g69-0": {
+   "week": 69,
+   "text": {
+    "ko": "被 + 원인 + 동사: ~ 때문에 …됐어요 (航班被延误了). 要 + 동사 + 了: 곧 ~해요 (要起飞了). 从 A 到 B: A에서 B까지.",
+    "en": "被 + verb: passive (航班被延误了). 要 + verb + 了: about to... (要起飞了). 从 A 到 B: from A to B."
+   },
+   "examples": [
+    "zh-s69d3-4",
+    "zh-s69d3-2",
+    "zh-s69d1-1"
+   ]
+  }
+ },
+ "missions": {
+  "zh-m69": {
+   "id": "zh-m69",
+   "title": {
+    "ko": "공항 카운터에서",
+    "en": "At the check-in desk"
+   },
+   "steps": [
+    {
+     "speaker": "工作人员",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "好",
+       "p": "hǎo"
+      },
+      {
+       "t": "，",
+       "p": ""
+      },
+      {
+       "t": "请",
+       "p": "qǐng"
+      },
+      {
+       "t": "给",
+       "p": "gěi"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "护照",
+       "p": "hùzhào"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "hanzi": "你好，请给我你的护照。",
+     "pinyin": "Nǐ hǎo, qǐng gěi wǒ nǐ de hùzhào.",
+     "meaning": {
+      "ko": "안녕하세요, 여권 주세요.",
+      "en": "Hello, your passport please."
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "给",
+         "p": "gěi"
+        },
+        {
+         "t": "你",
+         "p": "nǐ"
+        },
+        {
+         "t": "。",
+         "p": ""
+        },
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "有",
+         "p": "yǒu"
+        },
+        {
+         "t": "一",
+         "p": "yí"
+        },
+        {
+         "t": "个",
+         "p": "ge"
+        },
+        {
+         "t": "行李箱",
+         "p": "xínglixiāng"
+        },
+        {
+         "t": "要",
+         "p": "yào"
+        },
+        {
+         "t": "托运",
+         "p": "tuōyùn"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "给你。我有一个行李箱要托运。",
+       "pinyin": "Gěi nǐ. wǒ yǒu yí ge xínglixiāng yào tuōyùn.",
+       "meaning": {
+        "ko": "여기요. 부칠 캐리어가 하나 있어요.",
+        "en": "Here you go. I have one suitcase to check."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "免税店",
+         "p": "miǎnshuìdiàn"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "东西",
+         "p": "dōngxi"
+        },
+        {
+         "t": "便宜",
+         "p": "piányi"
+        },
+        {
+         "t": "一点儿",
+         "p": "yìdiǎnr"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "免税店的东西便宜一点儿。",
+       "pinyin": "Miǎnshuìdiàn de dōngxi piányi yìdiǎnr.",
+       "meaning": {
+        "ko": "면세점 물건이 좀 더 싸요.",
+        "en": "Things in duty-free are a bit cheaper."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "工作人员",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "要",
+       "p": "yào"
+      },
+      {
+       "t": "靠窗",
+       "p": "kàochuāng"
+      },
+      {
+       "t": "还是",
+       "p": "háishi"
+      },
+      {
+       "t": "靠",
+       "p": "kào"
+      },
+      {
+       "t": "过道",
+       "p": "guòdào"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "座位",
+       "p": "zuòwèi"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "你要靠窗还是靠过道的座位？",
+     "pinyin": "Nǐ yào kàochuāng háishi kào guòdào de zuòwèi?",
+     "meaning": {
+      "ko": "창가 자리와 통로 자리 중 어디로 하시겠어요?",
+      "en": "Window or aisle seat?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "靠",
+         "p": "kào"
+        },
+        {
+         "t": "过道",
+         "p": "guòdào"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "谢谢",
+         "p": "xièxie"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "靠过道的，谢谢。",
+       "pinyin": "Kào guòdào de, xièxie.",
+       "meaning": {
+        "ko": "통로 쪽이요, 감사합니다.",
+        "en": "Aisle, please."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "明天",
+         "p": "míngtiān"
+        },
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "去",
+         "p": "qù"
+        },
+        {
+         "t": "机场",
+         "p": "jīchǎng"
+        },
+        {
+         "t": "接机",
+         "p": "jiējī"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "明天我去机场接机。",
+       "pinyin": "Míngtiān wǒ qù jīchǎng jiējī.",
+       "meaning": {
+        "ko": "내일 공항에 마중 나가요.",
+        "en": "I'm picking someone up tomorrow."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d69d1": {
+   "id": "zh-d69d1",
+   "title": {
+    "ko": "표 사기",
+    "en": "Buying tickets"
+   },
+   "steps": [
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "机票",
+       "p": "jīpiào"
+      },
+      {
+       "t": "买",
+       "p": "mǎi"
+      },
+      {
+       "t": "好",
+       "p": "hǎo"
+      },
+      {
+       "t": "了",
+       "p": "le"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "你的机票买好了吗？",
+     "pinyin": "Nǐ de jīpiào mǎi hǎo le ma?",
+     "meaning": {
+      "ko": "비행기표 샀어?",
+      "en": "Have you bought your plane ticket?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "买",
+         "p": "mǎi"
+        },
+        {
+         "t": "好",
+         "p": "hǎo"
+        },
+        {
+         "t": "了",
+         "p": "le"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "买",
+         "p": "mǎi"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "是",
+         "p": "shì"
+        },
+        {
+         "t": "往返",
+         "p": "wǎngfǎn"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "买好了，我买的是往返的。",
+       "pinyin": "Mǎi hǎo le, wǒ mǎi de shì wǎngfǎn de.",
+       "meaning": {
+        "ko": "샀어, 왕복으로 샀어.",
+        "en": "Yes, I got a round trip."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "海关",
+         "p": "hǎiguān"
+        },
+        {
+         "t": "要",
+         "p": "yào"
+        },
+        {
+         "t": "看",
+         "p": "kàn"
+        },
+        {
+         "t": "护照",
+         "p": "hùzhào"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "海关要看护照。",
+       "pinyin": "Hǎiguān yào kàn hùzhào.",
+       "meaning": {
+        "ko": "세관에서 여권을 봐.",
+        "en": "Customs checks passports."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "是",
+       "p": "shì"
+      },
+      {
+       "t": "直飞",
+       "p": "zhífēi"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "是直飞吗？",
+     "pinyin": "Shì zhífēi ma?",
+     "meaning": {
+      "ko": "직항이야?",
+      "en": "Is it a direct flight?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "不",
+         "p": "bú"
+        },
+        {
+         "t": "是",
+         "p": "shì"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "要",
+         "p": "yào"
+        },
+        {
+         "t": "在",
+         "p": "zài"
+        },
+        {
+         "t": "上海",
+         "p": "Shànghǎi"
+        },
+        {
+         "t": "转机",
+         "p": "zhuǎnjī"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "不是，要在上海转机。",
+       "pinyin": "Bú shì, yào zài Shànghǎi zhuǎnjī.",
+       "meaning": {
+        "ko": "아니, 상하이에서 환승해야 해.",
+        "en": "No, I change planes in Shanghai."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "谢谢",
+         "p": "xièxie"
+        },
+        {
+         "t": "你",
+         "p": "nǐ"
+        },
+        {
+         "t": "来",
+         "p": "lái"
+        },
+        {
+         "t": "送机",
+         "p": "sòngjī"
+        },
+        {
+         "t": "！",
+         "p": ""
+        }
+       ],
+       "hanzi": "谢谢你来送机！",
+       "pinyin": "Xièxie nǐ lái sòngjī!",
+       "meaning": {
+        "ko": "배웅 와 줘서 고마워!",
+        "en": "Thanks for seeing me off!"
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d69d2": {
+   "id": "zh-d69d2",
+   "title": {
+    "ko": "보안 검색",
+    "en": "Security"
+   },
+   "steps": [
+    {
+     "speaker": "工作人员",
+     "tokens": [
+      {
+       "t": "请",
+       "p": "qǐng"
+      },
+      {
+       "t": "把",
+       "p": "bǎ"
+      },
+      {
+       "t": "包",
+       "p": "bāo"
+      },
+      {
+       "t": "放",
+       "p": "fàng"
+      },
+      {
+       "t": "在",
+       "p": "zài"
+      },
+      {
+       "t": "这儿",
+       "p": "zhèr"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "hanzi": "请把包放在这儿。",
+     "pinyin": "Qǐng bǎ bāo fàng zài zhèr.",
+     "meaning": {
+      "ko": "가방을 여기 올려 주세요.",
+      "en": "Please put your bag here."
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "好",
+         "p": "hǎo"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "。",
+         "p": ""
+        },
+        {
+         "t": "手机",
+         "p": "shǒujī"
+        },
+        {
+         "t": "也",
+         "p": "yě"
+        },
+        {
+         "t": "要",
+         "p": "yào"
+        },
+        {
+         "t": "放",
+         "p": "fàng"
+        },
+        {
+         "t": "在",
+         "p": "zài"
+        },
+        {
+         "t": "这儿",
+         "p": "zhèr"
+        },
+        {
+         "t": "吗",
+         "p": "ma"
+        },
+        {
+         "t": "？",
+         "p": ""
+        }
+       ],
+       "hanzi": "好的。手机也要放在这儿吗？",
+       "pinyin": "Hǎo de. shǒujī yě yào fàng zài zhèr ma?",
+       "meaning": {
+        "ko": "네. 휴대폰도 여기 올려야 하나요?",
+        "en": "OK. Does my phone go here too?"
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "买",
+         "p": "mǎi"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "是",
+         "p": "shì"
+        },
+        {
+         "t": "单程",
+         "p": "dānchéng"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我买的是单程。",
+       "pinyin": "Wǒ mǎi de shì dānchéng.",
+       "meaning": {
+        "ko": "편도로 샀어요.",
+        "en": "I bought one way."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "工作人员",
+     "tokens": [
+      {
+       "t": "对",
+       "p": "duì"
+      },
+      {
+       "t": "，",
+       "p": ""
+      },
+      {
+       "t": "电脑",
+       "p": "diànnǎo"
+      },
+      {
+       "t": "也",
+       "p": "yě"
+      },
+      {
+       "t": "要",
+       "p": "yào"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "hanzi": "对，电脑也要。",
+     "pinyin": "Duì, diànnǎo yě yào.",
+     "meaning": {
+      "ko": "네, 노트북도요.",
+      "en": "Yes, your laptop too."
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "明白",
+         "p": "míngbai"
+        },
+        {
+         "t": "了",
+         "p": "le"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "谢谢",
+         "p": "xièxie"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "明白了，谢谢。",
+       "pinyin": "Míngbai le, xièxie.",
+       "meaning": {
+        "ko": "알겠습니다, 감사해요.",
+        "en": "Got it, thanks."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "飞机",
+         "p": "fēijī"
+        },
+        {
+         "t": "下午",
+         "p": "xiàwǔ"
+        },
+        {
+         "t": "三",
+         "p": "sān"
+        },
+        {
+         "t": "点",
+         "p": "diǎn"
+        },
+        {
+         "t": "降落",
+         "p": "jiàngluò"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "飞机下午三点降落。",
+       "pinyin": "Fēijī xiàwǔ sān diǎn jiàngluò.",
+       "meaning": {
+        "ko": "비행기는 오후 3시에 착륙해요.",
+        "en": "The plane lands at 3 pm."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d69d3": {
+   "id": "zh-d69d3",
+   "title": {
+    "ko": "지연 안내",
+    "en": "Delay announcement"
+   },
+   "steps": [
+    {
+     "speaker": "同事",
+     "tokens": [
+      {
+       "t": "我们",
+       "p": "wǒmen"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "航班",
+       "p": "hángbān"
+      },
+      {
+       "t": "延误",
+       "p": "yánwù"
+      },
+      {
+       "t": "了",
+       "p": "le"
+      },
+      {
+       "t": "！",
+       "p": ""
+      }
+     ],
+     "hanzi": "我们的航班延误了！",
+     "pinyin": "Wǒmen de hángbān yánwù le!",
+     "meaning": {
+      "ko": "우리 항공편 지연됐대!",
+      "en": "Our flight's delayed!"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "真",
+         "p": "zhēn"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "？",
+         "p": ""
+        },
+        {
+         "t": "要",
+         "p": "yào"
+        },
+        {
+         "t": "等",
+         "p": "děng"
+        },
+        {
+         "t": "多",
+         "p": "duō"
+        },
+        {
+         "t": "长",
+         "p": "cháng"
+        },
+        {
+         "t": "时间",
+         "p": "shíjiān"
+        },
+        {
+         "t": "？",
+         "p": ""
+        }
+       ],
+       "hanzi": "真的？要等多长时间？",
+       "pinyin": "Zhēn de? yào děng duō cháng shíjiān?",
+       "meaning": {
+        "ko": "진짜? 얼마나 기다려야 해?",
+        "en": "Really? How long do we wait?"
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "想",
+         "p": "xiǎng"
+        },
+        {
+         "t": "要",
+         "p": "yào"
+        },
+        {
+         "t": "靠",
+         "p": "kào"
+        },
+        {
+         "t": "过道",
+         "p": "guòdào"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "座位",
+         "p": "zuòwèi"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我想要靠过道的座位。",
+       "pinyin": "Wǒ xiǎng yào kào guòdào de zuòwèi.",
+       "meaning": {
+        "ko": "통로 쪽 자리 주세요.",
+        "en": "I'd like an aisle seat."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "同事",
+     "tokens": [
+      {
+       "t": "听说",
+       "p": "tīngshuō"
+      },
+      {
+       "t": "两",
+       "p": "liǎng"
+      },
+      {
+       "t": "个",
+       "p": "ge"
+      },
+      {
+       "t": "小时",
+       "p": "xiǎoshí"
+      },
+      {
+       "t": "以后",
+       "p": "yǐhòu"
+      },
+      {
+       "t": "起飞",
+       "p": "qǐfēi"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "hanzi": "听说两个小时以后起飞。",
+     "pinyin": "Tīngshuō liǎng ge xiǎoshí yǐhòu qǐfēi.",
+     "meaning": {
+      "ko": "두 시간 뒤에 이륙한대.",
+      "en": "Apparently we take off in two hours."
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "那",
+         "p": "nà"
+        },
+        {
+         "t": "我们",
+         "p": "wǒmen"
+        },
+        {
+         "t": "先",
+         "p": "xiān"
+        },
+        {
+         "t": "去",
+         "p": "qù"
+        },
+        {
+         "t": "免税店",
+         "p": "miǎnshuìdiàn"
+        },
+        {
+         "t": "看看",
+         "p": "kànkan"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "那我们先去免税店看看。",
+       "pinyin": "Nà wǒmen xiān qù miǎnshuìdiàn kànkan.",
+       "meaning": {
+        "ko": "그럼 먼저 면세점 구경하자.",
+        "en": "Then let's look around duty-free first."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "中国",
+         "p": "Zhōngguó"
+        },
+        {
+         "t": "和",
+         "p": "hé"
+        },
+        {
+         "t": "韩国",
+         "p": "Hánguó"
+        },
+        {
+         "t": "有",
+         "p": "yǒu"
+        },
+        {
+         "t": "时差",
+         "p": "shíchā"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "中国和韩国有时差。",
+       "pinyin": "Zhōngguó hé Hánguó yǒu shíchā.",
+       "meaning": {
+        "ko": "중국과 한국은 시차가 있어.",
+        "en": "China and Korea have a time difference."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d69d4": {
+   "id": "zh-d69d4",
+   "title": {
+    "ko": "입국 심사대",
+    "en": "At immigration"
+   },
+   "steps": [
+    {
+     "speaker": "工作人员",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "来",
+       "p": "lái"
+      },
+      {
+       "t": "中国",
+       "p": "Zhōngguó"
+      },
+      {
+       "t": "做",
+       "p": "zuò"
+      },
+      {
+       "t": "什么",
+       "p": "shénme"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "你来中国做什么？",
+     "pinyin": "Nǐ lái Zhōngguó zuò shénme?",
+     "meaning": {
+      "ko": "중국에 무엇 하러 오셨어요?",
+      "en": "What brings you to China?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "来",
+         "p": "lái"
+        },
+        {
+         "t": "旅游",
+         "p": "lǚyóu"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "住",
+         "p": "zhù"
+        },
+        {
+         "t": "一",
+         "p": "yí"
+        },
+        {
+         "t": "个",
+         "p": "ge"
+        },
+        {
+         "t": "星期",
+         "p": "xīngqī"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我来旅游，住一个星期。",
+       "pinyin": "Wǒ lái lǚyóu, zhù yí ge xīngqī.",
+       "meaning": {
+        "ko": "여행 왔어요, 일주일 머물러요.",
+        "en": "Tourism — I'm staying a week."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "行李箱",
+         "p": "xínglixiāng"
+        },
+        {
+         "t": "太",
+         "p": "tài"
+        },
+        {
+         "t": "重",
+         "p": "zhòng"
+        },
+        {
+         "t": "了",
+         "p": "le"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我的行李箱太重了。",
+       "pinyin": "Wǒ de xínglixiāng tài zhòng le.",
+       "meaning": {
+        "ko": "제 캐리어가 너무 무거워요.",
+        "en": "My suitcase is too heavy."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "工作人员",
+     "tokens": [
+      {
+       "t": "住",
+       "p": "zhù"
+      },
+      {
+       "t": "在",
+       "p": "zài"
+      },
+      {
+       "t": "哪儿",
+       "p": "nǎr"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "住在哪儿？",
+     "pinyin": "Zhù zài nǎr?",
+     "meaning": {
+      "ko": "어디에 묵으세요?",
+      "en": "Where are you staying?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "住",
+         "p": "zhù"
+        },
+        {
+         "t": "在",
+         "p": "zài"
+        },
+        {
+         "t": "北京",
+         "p": "Běijīng"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "一",
+         "p": "yì"
+        },
+        {
+         "t": "家",
+         "p": "jiā"
+        },
+        {
+         "t": "酒店",
+         "p": "jiǔdiàn"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "住在北京的一家酒店。",
+       "pinyin": "Zhù zài Běijīng de yì jiā jiǔdiàn.",
+       "meaning": {
+        "ko": "베이징의 한 호텔에 묵어요.",
+        "en": "At a hotel in Beijing."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "还",
+         "p": "hái"
+        },
+        {
+         "t": "有",
+         "p": "yǒu"
+        },
+        {
+         "t": "二十",
+         "p": "èrshí"
+        },
+        {
+         "t": "分钟",
+         "p": "fēnzhōng"
+        },
+        {
+         "t": "就",
+         "p": "jiù"
+        },
+        {
+         "t": "登机",
+         "p": "dēngjī"
+        },
+        {
+         "t": "了",
+         "p": "le"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "还有二十分钟就登机了。",
+       "pinyin": "Hái yǒu èrshí fēnzhōng jiù dēngjī le.",
+       "meaning": {
+        "ko": "20분 뒤면 탑승이에요.",
+        "en": "Boarding is in twenty minutes."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d69d5": {
+   "id": "zh-d69d5",
+   "title": {
+    "ko": "마중 나왔어!",
+    "en": "I came to meet you!"
+   },
+   "steps": [
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "欢迎",
+       "p": "huānyíng"
+      },
+      {
+       "t": "来",
+       "p": "lái"
+      },
+      {
+       "t": "北京",
+       "p": "Běijīng"
+      },
+      {
+       "t": "！",
+       "p": ""
+      },
+      {
+       "t": "累",
+       "p": "lèi"
+      },
+      {
+       "t": "不",
+       "p": "bu"
+      },
+      {
+       "t": "累",
+       "p": "lèi"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "欢迎来北京！累不累？",
+     "pinyin": "Huānyíng lái Běijīng! lèi bu lèi?",
+     "meaning": {
+      "ko": "베이징에 온 걸 환영해! 피곤하지?",
+      "en": "Welcome to Beijing! Tired?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "有点儿",
+         "p": "yǒudiǎnr"
+        },
+        {
+         "t": "累",
+         "p": "lèi"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "谢谢",
+         "p": "xièxie"
+        },
+        {
+         "t": "你",
+         "p": "nǐ"
+        },
+        {
+         "t": "来",
+         "p": "lái"
+        },
+        {
+         "t": "接机",
+         "p": "jiējī"
+        },
+        {
+         "t": "！",
+         "p": ""
+        }
+       ],
+       "hanzi": "有点儿累，谢谢你来接机！",
+       "pinyin": "Yǒudiǎnr lèi, xièxie nǐ lái jiējī!",
+       "meaning": {
+        "ko": "좀 피곤해, 마중 나와 줘서 고마워!",
+        "en": "A bit — thanks for picking me up!"
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "买",
+         "p": "mǎi"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "是",
+         "p": "shì"
+        },
+        {
+         "t": "往返",
+         "p": "wǎngfǎn"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我买的是往返的。",
+       "pinyin": "Wǒ mǎi de shì wǎngfǎn de.",
+       "meaning": {
+        "ko": "왕복으로 샀어.",
+        "en": "I bought a round trip."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "这儿",
+       "p": "zhèr"
+      },
+      {
+       "t": "和",
+       "p": "hé"
+      },
+      {
+       "t": "韩国",
+       "p": "Hánguó"
+      },
+      {
+       "t": "有",
+       "p": "yǒu"
+      },
+      {
+       "t": "时差",
+       "p": "shíchā"
+      },
+      {
+       "t": "，",
+       "p": ""
+      },
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "习惯",
+       "p": "xíguàn"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "这儿和韩国有时差，你习惯吗？",
+     "pinyin": "Zhèr hé Hánguó yǒu shíchā, nǐ xíguàn ma?",
+     "meaning": {
+      "ko": "여기랑 한국은 시차가 있는데 괜찮아?",
+      "en": "There's a time difference — are you OK with it?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "只",
+         "p": "zhǐ"
+        },
+        {
+         "t": "差",
+         "p": "chà"
+        },
+        {
+         "t": "一",
+         "p": "yí"
+        },
+        {
+         "t": "个",
+         "p": "ge"
+        },
+        {
+         "t": "小时",
+         "p": "xiǎoshí"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "没",
+         "p": "méi"
+        },
+        {
+         "t": "问题",
+         "p": "wèntí"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "只差一个小时，没问题。",
+       "pinyin": "Zhǐ chà yí ge xiǎoshí, méi wèntí.",
+       "meaning": {
+        "ko": "한 시간 차이라 괜찮아.",
+        "en": "It's only an hour — no problem."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "过",
+         "p": "guò"
+        },
+        {
+         "t": "安检",
+         "p": "ānjiǎn"
+        },
+        {
+         "t": "要",
+         "p": "yào"
+        },
+        {
+         "t": "排队",
+         "p": "páiduì"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "过安检要排队。",
+       "pinyin": "Guò ānjiǎn yào páiduì.",
+       "meaning": {
+        "ko": "보안 검색은 줄 서야 해.",
+        "en": "You queue for security."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "days": [
+  {
+   "week": 69,
+   "day": 1,
+   "id": "zh-w69d1",
+   "theme": {
+    "ko": "비행기 타고 해외로",
+    "en": "Flying abroad"
+   },
+   "newWords": [
+    "zh-w69d1-1",
+    "zh-w69d1-2",
+    "zh-w69d1-3",
+    "zh-w69d1-4"
+   ],
+   "sentences": [
+    "zh-s69d1-1",
+    "zh-s69d1-2",
+    "zh-s69d1-3",
+    "zh-s69d1-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q9681",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w69d1-1"
+     },
+     "audio": "机票",
+     "options": [
+      {
+       "meaning": {
+        "ko": "시차",
+        "en": "time difference"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "비행기표",
+        "en": "plane ticket"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "입국하다",
+        "en": "enter a country"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "보안 검색",
+        "en": "security check"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q9682",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w69d1-2"
+     },
+     "audio": "往返",
+     "options": [
+      {
+       "meaning": {
+        "ko": "지연되다",
+        "en": "be delayed"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "왕복",
+        "en": "round trip"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "입국하다",
+        "en": "enter a country"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "이륙하다",
+        "en": "take off"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q9683",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w69d1-3"
+     },
+     "audio": "单程",
+     "options": [
+      {
+       "meaning": {
+        "ko": "탑승하다",
+        "en": "board a plane"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "편도",
+        "en": "one way"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "왕복",
+        "en": "round trip"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "입국하다",
+        "en": "enter a country"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q9684",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w69d1-4"
+     },
+     "audio": "转机",
+     "options": [
+      {
+       "meaning": {
+        "ko": "(짐을) 부치다",
+        "en": "check in (luggage)"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "환승하다",
+        "en": "change planes"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "공항에 배웅하다",
+        "en": "see off at the airport"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "캐리어",
+        "en": "suitcase"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q9685",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "비행기표",
+       "en": "plane ticket"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w69d4-4",
+       "hanzi": "免税店",
+       "pinyin": "miǎnshuìdiàn"
+      },
+      {
+       "word": "zh-w69d1-1",
+       "hanzi": "机票",
+       "pinyin": "jīpiào"
+      },
+      {
+       "word": "zh-w69d4-3",
+       "hanzi": "出境",
+       "pinyin": "chūjìng"
+      },
+      {
+       "word": "zh-w69d3-3",
+       "hanzi": "降落",
+       "pinyin": "jiàngluò"
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q9686",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "편도",
+       "en": "one way"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w69d2-3",
+       "hanzi": "安检",
+       "pinyin": "ānjiǎn"
+      },
+      {
+       "word": "zh-w69d3-1",
+       "hanzi": "航班",
+       "pinyin": "hángbān"
+      },
+      {
+       "word": "zh-w69d4-2",
+       "hanzi": "入境",
+       "pinyin": "rùjìng"
+      },
+      {
+       "word": "zh-w69d1-3",
+       "hanzi": "单程",
+       "pinyin": "dānchéng"
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q9687",
+     "type": "pick_tone",
+     "audio": "往",
+     "show": {
+      "hanzi": "往"
+     },
+     "syllable": "wǎng",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q9688",
+     "type": "pick_tone",
+     "audio": "转",
+     "show": {
+      "hanzi": "转"
+     },
+     "syllable": "zhuǎn",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q9689",
+     "type": "pinyin_dictation",
+     "audio": "机票",
+     "blocks": [
+      "jìng",
+      "piào",
+      "jī"
+     ],
+     "answer": [
+      "jī",
+      "piào"
+     ],
+     "reveal": {
+      "hanzi": "机票",
+      "pinyin": "jīpiào"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q9690",
+     "type": "pinyin_dictation",
+     "audio": "转机",
+     "blocks": [
+      "jī",
+      "zhuǎn",
+      "xíng"
+     ],
+     "answer": [
+      "zhuǎn",
+      "jī"
+     ],
+     "reveal": {
+      "hanzi": "转机",
+      "pinyin": "zhuǎnjī"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q9691",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "서울에서 베이징까지 비행기표가 얼마예요?",
+       "en": "How much is a ticket from Seoul to Beijing?"
+      }
+     },
+     "blocks": [
+      {
+       "t": "钱",
+       "p": "qián"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "首尔",
+       "p": "Shǒu'ěr"
+      },
+      {
+       "t": "机票",
+       "p": "jīpiào"
+      },
+      {
+       "t": "北京",
+       "p": "Běijīng"
+      },
+      {
+       "t": "到",
+       "p": "dào"
+      },
+      {
+       "t": "从",
+       "p": "cóng"
+      },
+      {
+       "t": "多少",
+       "p": "duōshao"
+      }
+     ],
+     "answer": [
+      "从",
+      "首尔",
+      "到",
+      "北京",
+      "的",
+      "机票",
+      "多少",
+      "钱"
+     ],
+     "sentence": "zh-s69d1-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q9692",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "왕복으로 살게요.",
+       "en": "I'll take a round trip."
+      }
+     },
+     "blocks": [
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "往返",
+       "p": "wǎngfǎn"
+      },
+      {
+       "t": "买",
+       "p": "mǎi"
+      },
+      {
+       "t": "要",
+       "p": "yào"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      }
+     ],
+     "answer": [
+      "我",
+      "要",
+      "买",
+      "往返",
+      "的"
+     ],
+     "sentence": "zh-s69d1-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q9693",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "从",
+       "p": "cóng"
+      },
+      {
+       "t": "首尔",
+       "p": "Shǒu'ěr"
+      },
+      {
+       "t": "到",
+       "p": "dào"
+      },
+      {
+       "t": "北京",
+       "p": "Běijīng"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "多少",
+       "p": "duōshao"
+      },
+      {
+       "t": "钱",
+       "p": "qián"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "서울에서 베이징까지 비행기표가 얼마예요?",
+      "en": "How much is a ticket from Seoul to Beijing?"
+     },
+     "options": [
+      {
+       "word": "zh-w69d1-2",
+       "hanzi": "往返",
+       "pinyin": "wǎngfǎn"
+      },
+      {
+       "word": "zh-w69d1-4",
+       "hanzi": "转机",
+       "pinyin": "zhuǎnjī"
+      },
+      {
+       "word": "zh-w69d1-1",
+       "hanzi": "机票",
+       "pinyin": "jīpiào"
+      },
+      {
+       "word": "zh-w69d1-3",
+       "hanzi": "单程",
+       "pinyin": "dānchéng"
+      }
+     ],
+     "answer": 2,
+     "sentence": "zh-s69d1-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q9694",
+     "type": "listen_true_false",
+     "audio": "从首尔到北京的机票多少钱？",
+     "sentence": "zh-s69d1-1",
+     "statement": {
+      "ko": "서울에서 베이징까지 비행기표가 얼마예요?",
+      "en": "How much is a ticket from Seoul to Beijing?"
+     },
+     "answer": true,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s69d1-1",
+     "zh-s69d1-2",
+     "zh-s69d1-3",
+     "zh-s69d1-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w68d5-1",
+        "zh-w68d5-2",
+        "zh-w68d5-3",
+        "zh-w68d5-4"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w69d1-1",
+        "zh-w69d1-2",
+        "zh-w69d1-3",
+        "zh-w69d1-4"
+       ],
+       "quizzes": [
+        "zh-q9681",
+        "zh-q9682",
+        "zh-q9683",
+        "zh-q9684",
+        "zh-q9685",
+        "zh-q9686"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q9687",
+        "zh-q9688",
+        "zh-q9689",
+        "zh-q9690",
+        "zh-q9694"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q9691",
+        "zh-q9692"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q9693"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d69d1",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w68d5-1",
+        "zh-w68d5-2",
+        "zh-w68d5-3",
+        "zh-w68d5-4"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w69d1-1",
+        "zh-w69d1-2",
+        "zh-w69d1-3",
+        "zh-w69d1-4"
+       ],
+       "sentences": [
+        "zh-s69d1-1",
+        "zh-s69d1-2",
+        "zh-s69d1-3",
+        "zh-s69d1-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q9687",
+        "zh-q9688",
+        "zh-q9689",
+        "zh-q9690",
+        "zh-q9694"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q9691",
+        "zh-q9692"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q9693"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d69d1",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 69,
+   "day": 2,
+   "id": "zh-w69d2",
+   "theme": {
+    "ko": "짐 부치기",
+    "en": "Checking in bags"
+   },
+   "newWords": [
+    "zh-w69d2-1",
+    "zh-w69d2-2",
+    "zh-w69d2-3",
+    "zh-w69d2-4"
+   ],
+   "sentences": [
+    "zh-s69d2-1",
+    "zh-s69d2-2",
+    "zh-s69d2-3",
+    "zh-s69d2-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q9701",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w69d2-1"
+     },
+     "audio": "行李箱",
+     "options": [
+      {
+       "meaning": {
+        "ko": "공항에 배웅하다",
+        "en": "see off at the airport"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "환승하다",
+        "en": "change planes"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "왕복",
+        "en": "round trip"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "캐리어",
+        "en": "suitcase"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q9702",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w69d2-2"
+     },
+     "audio": "托运",
+     "options": [
+      {
+       "meaning": {
+        "ko": "이륙하다",
+        "en": "take off"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "캐리어",
+        "en": "suitcase"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "(짐을) 부치다",
+        "en": "check in (luggage)"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "착륙하다",
+        "en": "land"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q9703",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w69d2-3"
+     },
+     "audio": "安检",
+     "options": [
+      {
+       "meaning": {
+        "ko": "편도",
+        "en": "one way"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "캐리어",
+        "en": "suitcase"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "통로",
+        "en": "aisle"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "보안 검색",
+        "en": "security check"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q9704",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w69d2-4"
+     },
+     "audio": "过道",
+     "options": [
+      {
+       "meaning": {
+        "ko": "통로",
+        "en": "aisle"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "지연되다",
+        "en": "be delayed"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "공항에 마중 나가다",
+        "en": "pick up at the airport"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "착륙하다",
+        "en": "land"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q9705",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "캐리어",
+       "en": "suitcase"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w69d1-2",
+       "hanzi": "往返",
+       "pinyin": "wǎngfǎn"
+      },
+      {
+       "word": "zh-w69d2-1",
+       "hanzi": "行李箱",
+       "pinyin": "xínglixiāng"
+      },
+      {
+       "word": "zh-w69d4-3",
+       "hanzi": "出境",
+       "pinyin": "chūjìng"
+      },
+      {
+       "word": "zh-w69d2-4",
+       "hanzi": "过道",
+       "pinyin": "guòdào"
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q9706",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "보안 검색",
+       "en": "security check"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w69d2-3",
+       "hanzi": "安检",
+       "pinyin": "ānjiǎn"
+      },
+      {
+       "word": "zh-w69d3-2",
+       "hanzi": "起飞",
+       "pinyin": "qǐfēi"
+      },
+      {
+       "word": "zh-w69d3-4",
+       "hanzi": "延误",
+       "pinyin": "yánwù"
+      },
+      {
+       "word": "zh-w69d3-3",
+       "hanzi": "降落",
+       "pinyin": "jiàngluò"
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q9707",
+     "type": "pick_tone",
+     "audio": "托",
+     "show": {
+      "hanzi": "托"
+     },
+     "syllable": "tuō",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q9708",
+     "type": "pick_tone",
+     "audio": "过",
+     "show": {
+      "hanzi": "过"
+     },
+     "syllable": "guò",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 4,
+     "xp": 10
+    },
+    {
+     "id": "zh-q9709",
+     "type": "pinyin_dictation",
+     "audio": "行李箱",
+     "blocks": [
+      "xiāng",
+      "háng",
+      "xíng",
+      "li"
+     ],
+     "answer": [
+      "xíng",
+      "li",
+      "xiāng"
+     ],
+     "reveal": {
+      "hanzi": "行李箱",
+      "pinyin": "xínglixiāng"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q9710",
+     "type": "pinyin_dictation",
+     "audio": "过道",
+     "blocks": [
+      "guò",
+      "dào",
+      "jī"
+     ],
+     "answer": [
+      "guò",
+      "dào"
+     ],
+     "reveal": {
+      "hanzi": "过道",
+      "pinyin": "guòdào"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q9711",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "제 캐리어가 너무 무거워요.",
+       "en": "My suitcase is too heavy."
+      }
+     },
+     "blocks": [
+      {
+       "t": "行李箱",
+       "p": "xínglixiāng"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "了",
+       "p": "le"
+      },
+      {
+       "t": "重",
+       "p": "zhòng"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "太",
+       "p": "tài"
+      }
+     ],
+     "answer": [
+      "我",
+      "的",
+      "行李箱",
+      "太",
+      "重",
+      "了"
+     ],
+     "sentence": "zh-s69d2-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q9712",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "이 상자 부치실 건가요?",
+       "en": "Are you checking this box?"
+      }
+     },
+     "blocks": [
+      {
+       "t": "托运",
+       "p": "tuōyùn"
+      },
+      {
+       "t": "这个",
+       "p": "zhège"
+      },
+      {
+       "t": "箱子",
+       "p": "xiāngzi"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "要",
+       "p": "yào"
+      }
+     ],
+     "answer": [
+      "这个",
+      "箱子",
+      "要",
+      "托运",
+      "吗"
+     ],
+     "sentence": "zh-s69d2-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q9713",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "太",
+       "p": "tài"
+      },
+      {
+       "t": "重",
+       "p": "zhòng"
+      },
+      {
+       "t": "了",
+       "p": "le"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "제 캐리어가 너무 무거워요.",
+      "en": "My suitcase is too heavy."
+     },
+     "options": [
+      {
+       "word": "zh-w69d2-1",
+       "hanzi": "行李箱",
+       "pinyin": "xínglixiāng"
+      },
+      {
+       "word": "zh-w69d2-2",
+       "hanzi": "托运",
+       "pinyin": "tuōyùn"
+      },
+      {
+       "word": "zh-w69d2-4",
+       "hanzi": "过道",
+       "pinyin": "guòdào"
+      },
+      {
+       "word": "zh-w69d2-3",
+       "hanzi": "安检",
+       "pinyin": "ānjiǎn"
+      }
+     ],
+     "answer": 0,
+     "sentence": "zh-s69d2-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q9714",
+     "type": "listen_true_false",
+     "audio": "这个箱子要托运吗？",
+     "sentence": "zh-s69d2-2",
+     "statement": {
+      "ko": "통로 쪽 자리로 주세요.",
+      "en": "I'd like an aisle seat."
+     },
+     "answer": false,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s69d1-1",
+     "zh-s69d1-2",
+     "zh-s69d1-3",
+     "zh-s69d1-4",
+     "zh-s69d2-1",
+     "zh-s69d2-2",
+     "zh-s69d2-3",
+     "zh-s69d2-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w69d1-1",
+        "zh-w69d1-2",
+        "zh-w69d1-3",
+        "zh-w69d1-4"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w69d2-1",
+        "zh-w69d2-2",
+        "zh-w69d2-3",
+        "zh-w69d2-4"
+       ],
+       "quizzes": [
+        "zh-q9701",
+        "zh-q9702",
+        "zh-q9703",
+        "zh-q9704",
+        "zh-q9705",
+        "zh-q9706"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q9707",
+        "zh-q9708",
+        "zh-q9709",
+        "zh-q9710",
+        "zh-q9714"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q9711",
+        "zh-q9712"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q9713"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d69d2",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w69d1-1",
+        "zh-w69d1-2",
+        "zh-w69d1-3",
+        "zh-w69d1-4"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w69d2-1",
+        "zh-w69d2-2",
+        "zh-w69d2-3",
+        "zh-w69d2-4"
+       ],
+       "sentences": [
+        "zh-s69d2-1",
+        "zh-s69d2-2",
+        "zh-s69d2-3",
+        "zh-s69d2-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q9707",
+        "zh-q9708",
+        "zh-q9709",
+        "zh-q9710",
+        "zh-q9714"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q9711",
+        "zh-q9712"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q9713"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d69d2",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 69,
+   "day": 3,
+   "id": "zh-w69d3",
+   "theme": {
+    "ko": "비행기가 늦어요",
+    "en": "The flight is late"
+   },
+   "newWords": [
+    "zh-w69d3-1",
+    "zh-w69d3-2",
+    "zh-w69d3-3",
+    "zh-w69d3-4"
+   ],
+   "sentences": [
+    "zh-s69d3-1",
+    "zh-s69d3-2",
+    "zh-s69d3-3",
+    "zh-s69d3-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q9721",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w69d3-1"
+     },
+     "audio": "航班",
+     "options": [
+      {
+       "meaning": {
+        "ko": "입국하다",
+        "en": "enter a country"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "항공편",
+        "en": "flight"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "통로",
+        "en": "aisle"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "세관",
+        "en": "customs"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q9722",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w69d3-2"
+     },
+     "audio": "起飞",
+     "options": [
+      {
+       "meaning": {
+        "ko": "지연되다",
+        "en": "be delayed"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "보안 검색",
+        "en": "security check"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "탑승하다",
+        "en": "board a plane"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "이륙하다",
+        "en": "take off"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q9723",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w69d3-3"
+     },
+     "audio": "降落",
+     "options": [
+      {
+       "meaning": {
+        "ko": "착륙하다",
+        "en": "land"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "시차",
+        "en": "time difference"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "공항에 마중 나가다",
+        "en": "pick up at the airport"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "편도",
+        "en": "one way"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q9724",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w69d3-4"
+     },
+     "audio": "延误",
+     "options": [
+      {
+       "meaning": {
+        "ko": "착륙하다",
+        "en": "land"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "통로",
+        "en": "aisle"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "지연되다",
+        "en": "be delayed"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "이륙하다",
+        "en": "take off"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q9725",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "항공편",
+       "en": "flight"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w69d3-4",
+       "hanzi": "延误",
+       "pinyin": "yánwù"
+      },
+      {
+       "word": "zh-w69d5-1",
+       "hanzi": "接机",
+       "pinyin": "jiējī"
+      },
+      {
+       "word": "zh-w69d2-1",
+       "hanzi": "行李箱",
+       "pinyin": "xínglixiāng"
+      },
+      {
+       "word": "zh-w69d3-1",
+       "hanzi": "航班",
+       "pinyin": "hángbān"
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q9726",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "착륙하다",
+       "en": "land"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w69d2-1",
+       "hanzi": "行李箱",
+       "pinyin": "xínglixiāng"
+      },
+      {
+       "word": "zh-w69d4-1",
+       "hanzi": "海关",
+       "pinyin": "hǎiguān"
+      },
+      {
+       "word": "zh-w69d3-3",
+       "hanzi": "降落",
+       "pinyin": "jiàngluò"
+      },
+      {
+       "word": "zh-w69d5-3",
+       "hanzi": "登机",
+       "pinyin": "dēngjī"
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q9727",
+     "type": "pick_tone",
+     "audio": "起",
+     "show": {
+      "hanzi": "起"
+     },
+     "syllable": "qǐ",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q9728",
+     "type": "pick_tone",
+     "audio": "延",
+     "show": {
+      "hanzi": "延"
+     },
+     "syllable": "yán",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q9729",
+     "type": "pinyin_dictation",
+     "audio": "航班",
+     "blocks": [
+      "jiàng",
+      "háng",
+      "bān"
+     ],
+     "answer": [
+      "háng",
+      "bān"
+     ],
+     "reveal": {
+      "hanzi": "航班",
+      "pinyin": "hángbān"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q9730",
+     "type": "pinyin_dictation",
+     "audio": "延误",
+     "blocks": [
+      "yán",
+      "tuō",
+      "wù"
+     ],
+     "answer": [
+      "yán",
+      "wù"
+     ],
+     "reveal": {
+      "hanzi": "延误",
+      "pinyin": "yánwù"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q9731",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "몇 시 비행기 타요?",
+       "en": "What time is your flight?"
+      }
+     },
+     "blocks": [
+      {
+       "t": "坐",
+       "p": "zuò"
+      },
+      {
+       "t": "点",
+       "p": "diǎn"
+      },
+      {
+       "t": "几",
+       "p": "jǐ"
+      },
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "航班",
+       "p": "hángbān"
+      }
+     ],
+     "answer": [
+      "你",
+      "坐",
+      "几",
+      "点",
+      "的",
+      "航班"
+     ],
+     "sentence": "zh-s69d3-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q9732",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "비행기가 곧 이륙합니다, 휴대폰을 꺼 주세요.",
+       "en": "We're about to take off — please switch off your phone."
+      }
+     },
+     "blocks": [
+      {
+       "t": "请",
+       "p": "qǐng"
+      },
+      {
+       "t": "了",
+       "p": "le"
+      },
+      {
+       "t": "关",
+       "p": "guān"
+      },
+      {
+       "t": "要",
+       "p": "yào"
+      },
+      {
+       "t": "手机",
+       "p": "shǒujī"
+      },
+      {
+       "t": "飞机",
+       "p": "fēijī"
+      },
+      {
+       "t": "起飞",
+       "p": "qǐfēi"
+      }
+     ],
+     "answer": [
+      "飞机",
+      "要",
+      "起飞",
+      "了",
+      "请",
+      "关",
+      "手机"
+     ],
+     "sentence": "zh-s69d3-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q9733",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "坐",
+       "p": "zuò"
+      },
+      {
+       "t": "几",
+       "p": "jǐ"
+      },
+      {
+       "t": "点",
+       "p": "diǎn"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "몇 시 비행기 타요?",
+      "en": "What time is your flight?"
+     },
+     "options": [
+      {
+       "word": "zh-w69d3-3",
+       "hanzi": "降落",
+       "pinyin": "jiàngluò"
+      },
+      {
+       "word": "zh-w69d3-1",
+       "hanzi": "航班",
+       "pinyin": "hángbān"
+      },
+      {
+       "word": "zh-w69d3-2",
+       "hanzi": "起飞",
+       "pinyin": "qǐfēi"
+      },
+      {
+       "word": "zh-w69d3-4",
+       "hanzi": "延误",
+       "pinyin": "yánwù"
+      }
+     ],
+     "answer": 1,
+     "sentence": "zh-s69d3-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q9734",
+     "type": "listen_true_false",
+     "audio": "飞机下午三点降落。",
+     "sentence": "zh-s69d3-3",
+     "statement": {
+      "ko": "비행기는 오후 3시에 착륙해요.",
+      "en": "The plane lands at 3 pm."
+     },
+     "answer": true,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s69d1-1",
+     "zh-s69d1-2",
+     "zh-s69d1-3",
+     "zh-s69d1-4",
+     "zh-s69d2-1",
+     "zh-s69d2-2",
+     "zh-s69d2-3",
+     "zh-s69d2-4",
+     "zh-s69d3-1",
+     "zh-s69d3-2",
+     "zh-s69d3-3",
+     "zh-s69d3-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w69d1-1",
+        "zh-w69d1-2",
+        "zh-w69d2-1",
+        "zh-w69d2-2"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w69d3-1",
+        "zh-w69d3-2",
+        "zh-w69d3-3",
+        "zh-w69d3-4"
+       ],
+       "quizzes": [
+        "zh-q9721",
+        "zh-q9722",
+        "zh-q9723",
+        "zh-q9724",
+        "zh-q9725",
+        "zh-q9726"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q9727",
+        "zh-q9728",
+        "zh-q9729",
+        "zh-q9730",
+        "zh-q9734"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q9731",
+        "zh-q9732"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q9733"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d69d3",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w69d1-1",
+        "zh-w69d1-2",
+        "zh-w69d2-1",
+        "zh-w69d2-2"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w69d3-1",
+        "zh-w69d3-2",
+        "zh-w69d3-3",
+        "zh-w69d3-4"
+       ],
+       "sentences": [
+        "zh-s69d3-1",
+        "zh-s69d3-2",
+        "zh-s69d3-3",
+        "zh-s69d3-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q9727",
+        "zh-q9728",
+        "zh-q9729",
+        "zh-q9730",
+        "zh-q9734"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q9731",
+        "zh-q9732"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q9733"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d69d3",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 69,
+   "day": 4,
+   "id": "zh-w69d4",
+   "theme": {
+    "ko": "입국 심사",
+    "en": "Immigration and customs"
+   },
+   "newWords": [
+    "zh-w69d4-1",
+    "zh-w69d4-2",
+    "zh-w69d4-3",
+    "zh-w69d4-4"
+   ],
+   "sentences": [
+    "zh-s69d4-1",
+    "zh-s69d4-2",
+    "zh-s69d4-3",
+    "zh-s69d4-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q9741",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w69d4-1"
+     },
+     "audio": "海关",
+     "options": [
+      {
+       "meaning": {
+        "ko": "왕복",
+        "en": "round trip"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "항공편",
+        "en": "flight"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "입국하다",
+        "en": "enter a country"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "세관",
+        "en": "customs"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q9742",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w69d4-2"
+     },
+     "audio": "入境",
+     "options": [
+      {
+       "meaning": {
+        "ko": "출국하다",
+        "en": "leave a country"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "입국하다",
+        "en": "enter a country"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "세관",
+        "en": "customs"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "착륙하다",
+        "en": "land"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q9743",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w69d4-3"
+     },
+     "audio": "出境",
+     "options": [
+      {
+       "meaning": {
+        "ko": "지연되다",
+        "en": "be delayed"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "보안 검색",
+        "en": "security check"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "입국하다",
+        "en": "enter a country"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "출국하다",
+        "en": "leave a country"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q9744",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w69d4-4"
+     },
+     "audio": "免税店",
+     "options": [
+      {
+       "meaning": {
+        "ko": "(짐을) 부치다",
+        "en": "check in (luggage)"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "세관",
+        "en": "customs"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "지연되다",
+        "en": "be delayed"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "면세점",
+        "en": "duty-free shop"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q9745",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "세관",
+       "en": "customs"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w69d1-3",
+       "hanzi": "单程",
+       "pinyin": "dānchéng"
+      },
+      {
+       "word": "zh-w69d4-4",
+       "hanzi": "免税店",
+       "pinyin": "miǎnshuìdiàn"
+      },
+      {
+       "word": "zh-w69d4-1",
+       "hanzi": "海关",
+       "pinyin": "hǎiguān"
+      },
+      {
+       "word": "zh-w69d1-4",
+       "hanzi": "转机",
+       "pinyin": "zhuǎnjī"
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q9746",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "출국하다",
+       "en": "leave a country"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w69d1-2",
+       "hanzi": "往返",
+       "pinyin": "wǎngfǎn"
+      },
+      {
+       "word": "zh-w69d4-3",
+       "hanzi": "出境",
+       "pinyin": "chūjìng"
+      },
+      {
+       "word": "zh-w69d3-2",
+       "hanzi": "起飞",
+       "pinyin": "qǐfēi"
+      },
+      {
+       "word": "zh-w69d1-1",
+       "hanzi": "机票",
+       "pinyin": "jīpiào"
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q9747",
+     "type": "pick_tone",
+     "audio": "入",
+     "show": {
+      "hanzi": "入"
+     },
+     "syllable": "rù",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 4,
+     "xp": 10
+    },
+    {
+     "id": "zh-q9748",
+     "type": "pick_tone",
+     "audio": "免",
+     "show": {
+      "hanzi": "免"
+     },
+     "syllable": "miǎn",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q9749",
+     "type": "pinyin_dictation",
+     "audio": "海关",
+     "blocks": [
+      "fǎn",
+      "hǎi",
+      "guān"
+     ],
+     "answer": [
+      "hǎi",
+      "guān"
+     ],
+     "reveal": {
+      "hanzi": "海关",
+      "pinyin": "hǎiguān"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q9750",
+     "type": "pinyin_dictation",
+     "audio": "免税店",
+     "blocks": [
+      "yùn",
+      "diàn",
+      "miǎn",
+      "shuì"
+     ],
+     "answer": [
+      "miǎn",
+      "shuì",
+      "diàn"
+     ],
+     "reveal": {
+      "hanzi": "免税店",
+      "pinyin": "miǎnshuìdiàn"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q9751",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "세관을 통과할 때 여권을 봐요.",
+       "en": "They check your passport at customs."
+      }
+     },
+     "blocks": [
+      {
+       "t": "要",
+       "p": "yào"
+      },
+      {
+       "t": "海关",
+       "p": "hǎiguān"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "过",
+       "p": "guò"
+      },
+      {
+       "t": "护照",
+       "p": "hùzhào"
+      },
+      {
+       "t": "时候",
+       "p": "shíhou"
+      },
+      {
+       "t": "看",
+       "p": "kàn"
+      }
+     ],
+     "answer": [
+      "过",
+      "海关",
+      "的",
+      "时候",
+      "要",
+      "看",
+      "护照"
+     ],
+     "sentence": "zh-s69d4-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q9752",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "입국하는 사람이 많아서 오래 기다려야 해요.",
+       "en": "Lots of people are entering — it's a long wait."
+      }
+     },
+     "blocks": [
+      {
+       "t": "时间",
+       "p": "shíjiān"
+      },
+      {
+       "t": "很",
+       "p": "hěn"
+      },
+      {
+       "t": "长",
+       "p": "cháng"
+      },
+      {
+       "t": "多",
+       "p": "duō"
+      },
+      {
+       "t": "入境",
+       "p": "rùjìng"
+      },
+      {
+       "t": "等",
+       "p": "děng"
+      },
+      {
+       "t": "很",
+       "p": "hěn"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "要",
+       "p": "yào"
+      },
+      {
+       "t": "人",
+       "p": "rén"
+      }
+     ],
+     "answer": [
+      "入境",
+      "的",
+      "人",
+      "很",
+      "多",
+      "要",
+      "等",
+      "很",
+      "长",
+      "时间"
+     ],
+     "sentence": "zh-s69d4-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q9753",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "过",
+       "p": "guò"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "时候",
+       "p": "shíhou"
+      },
+      {
+       "t": "要",
+       "p": "yào"
+      },
+      {
+       "t": "看",
+       "p": "kàn"
+      },
+      {
+       "t": "护照",
+       "p": "hùzhào"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "세관을 통과할 때 여권을 봐요.",
+      "en": "They check your passport at customs."
+     },
+     "options": [
+      {
+       "word": "zh-w69d4-1",
+       "hanzi": "海关",
+       "pinyin": "hǎiguān"
+      },
+      {
+       "word": "zh-w69d4-4",
+       "hanzi": "免税店",
+       "pinyin": "miǎnshuìdiàn"
+      },
+      {
+       "word": "zh-w69d4-3",
+       "hanzi": "出境",
+       "pinyin": "chūjìng"
+      },
+      {
+       "word": "zh-w69d4-2",
+       "hanzi": "入境",
+       "pinyin": "rùjìng"
+      }
+     ],
+     "answer": 0,
+     "sentence": "zh-s69d4-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q9754",
+     "type": "listen_true_false",
+     "audio": "过海关的时候要看护照。",
+     "sentence": "zh-s69d4-1",
+     "statement": {
+      "ko": "면세점 물건이 좀 더 싸요.",
+      "en": "Things in duty-free are a bit cheaper."
+     },
+     "answer": false,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s69d2-1",
+     "zh-s69d2-2",
+     "zh-s69d2-3",
+     "zh-s69d2-4",
+     "zh-s69d3-1",
+     "zh-s69d3-2",
+     "zh-s69d3-3",
+     "zh-s69d3-4",
+     "zh-s69d4-1",
+     "zh-s69d4-2",
+     "zh-s69d4-3",
+     "zh-s69d4-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w69d2-1",
+        "zh-w69d2-2",
+        "zh-w69d3-1",
+        "zh-w69d3-2"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w69d4-1",
+        "zh-w69d4-2",
+        "zh-w69d4-3",
+        "zh-w69d4-4"
+       ],
+       "quizzes": [
+        "zh-q9741",
+        "zh-q9742",
+        "zh-q9743",
+        "zh-q9744",
+        "zh-q9745",
+        "zh-q9746"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q9747",
+        "zh-q9748",
+        "zh-q9749",
+        "zh-q9750",
+        "zh-q9754"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q9751",
+        "zh-q9752"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q9753"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d69d4",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w69d2-1",
+        "zh-w69d2-2",
+        "zh-w69d3-1",
+        "zh-w69d3-2"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w69d4-1",
+        "zh-w69d4-2",
+        "zh-w69d4-3",
+        "zh-w69d4-4"
+       ],
+       "sentences": [
+        "zh-s69d4-1",
+        "zh-s69d4-2",
+        "zh-s69d4-3",
+        "zh-s69d4-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q9747",
+        "zh-q9748",
+        "zh-q9749",
+        "zh-q9750",
+        "zh-q9754"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q9751",
+        "zh-q9752"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q9753"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d69d4",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 69,
+   "day": 5,
+   "id": "zh-w69d5",
+   "theme": {
+    "ko": "마중과 시차",
+    "en": "Pick-ups and jet lag"
+   },
+   "newWords": [
+    "zh-w69d5-1",
+    "zh-w69d5-2",
+    "zh-w69d5-3",
+    "zh-w69d5-4"
+   ],
+   "sentences": [
+    "zh-s69d5-1",
+    "zh-s69d5-2",
+    "zh-s69d5-3",
+    "zh-s69d5-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q9761",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w69d5-1"
+     },
+     "audio": "接机",
+     "options": [
+      {
+       "meaning": {
+        "ko": "탑승하다",
+        "en": "board a plane"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "면세점",
+        "en": "duty-free shop"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "환승하다",
+        "en": "change planes"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "공항에 마중 나가다",
+        "en": "pick up at the airport"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q9762",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w69d5-2"
+     },
+     "audio": "送机",
+     "options": [
+      {
+       "meaning": {
+        "ko": "환승하다",
+        "en": "change planes"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "왕복",
+        "en": "round trip"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "공항에 배웅하다",
+        "en": "see off at the airport"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "캐리어",
+        "en": "suitcase"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q9763",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w69d5-3"
+     },
+     "audio": "登机",
+     "options": [
+      {
+       "meaning": {
+        "ko": "캐리어",
+        "en": "suitcase"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "탑승하다",
+        "en": "board a plane"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "환승하다",
+        "en": "change planes"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "비행기표",
+        "en": "plane ticket"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q9764",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w69d5-4"
+     },
+     "audio": "时差",
+     "options": [
+      {
+       "meaning": {
+        "ko": "환승하다",
+        "en": "change planes"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "이륙하다",
+        "en": "take off"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "시차",
+        "en": "time difference"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "착륙하다",
+        "en": "land"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q9765",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "공항에 마중 나가다",
+       "en": "pick up at the airport"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w69d4-1",
+       "hanzi": "海关",
+       "pinyin": "hǎiguān"
+      },
+      {
+       "word": "zh-w69d1-3",
+       "hanzi": "单程",
+       "pinyin": "dānchéng"
+      },
+      {
+       "word": "zh-w69d3-4",
+       "hanzi": "延误",
+       "pinyin": "yánwù"
+      },
+      {
+       "word": "zh-w69d5-1",
+       "hanzi": "接机",
+       "pinyin": "jiējī"
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q9766",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "탑승하다",
+       "en": "board a plane"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w69d3-2",
+       "hanzi": "起飞",
+       "pinyin": "qǐfēi"
+      },
+      {
+       "word": "zh-w69d2-2",
+       "hanzi": "托运",
+       "pinyin": "tuōyùn"
+      },
+      {
+       "word": "zh-w69d3-1",
+       "hanzi": "航班",
+       "pinyin": "hángbān"
+      },
+      {
+       "word": "zh-w69d5-3",
+       "hanzi": "登机",
+       "pinyin": "dēngjī"
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q9767",
+     "type": "pick_tone",
+     "audio": "送",
+     "show": {
+      "hanzi": "送"
+     },
+     "syllable": "sòng",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 4,
+     "xp": 10
+    },
+    {
+     "id": "zh-q9768",
+     "type": "pick_tone",
+     "audio": "时",
+     "show": {
+      "hanzi": "时"
+     },
+     "syllable": "shí",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q9769",
+     "type": "pinyin_dictation",
+     "audio": "接机",
+     "blocks": [
+      "háng",
+      "jī",
+      "jiē"
+     ],
+     "answer": [
+      "jiē",
+      "jī"
+     ],
+     "reveal": {
+      "hanzi": "接机",
+      "pinyin": "jiējī"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q9770",
+     "type": "pinyin_dictation",
+     "audio": "时差",
+     "blocks": [
+      "ān",
+      "shí",
+      "chā"
+     ],
+     "answer": [
+      "shí",
+      "chā"
+     ],
+     "reveal": {
+      "hanzi": "时差",
+      "pinyin": "shíchā"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q9771",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "내일 공항에 마중 나가요.",
+       "en": "I'm picking someone up at the airport tomorrow."
+      }
+     },
+     "blocks": [
+      {
+       "t": "明天",
+       "p": "míngtiān"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "机场",
+       "p": "jīchǎng"
+      },
+      {
+       "t": "去",
+       "p": "qù"
+      },
+      {
+       "t": "接机",
+       "p": "jiējī"
+      }
+     ],
+     "answer": [
+      "明天",
+      "我",
+      "去",
+      "机场",
+      "接机"
+     ],
+     "sentence": "zh-s69d5-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q9772",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "공항까지 배웅 와 줘서 고마워요!",
+       "en": "Thanks for seeing me off!"
+      }
+     },
+     "blocks": [
+      {
+       "t": "谢谢",
+       "p": "xièxie"
+      },
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "来",
+       "p": "lái"
+      },
+      {
+       "t": "送机",
+       "p": "sòngjī"
+      }
+     ],
+     "answer": [
+      "谢谢",
+      "你",
+      "来",
+      "送机"
+     ],
+     "sentence": "zh-s69d5-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q9773",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "明天",
+       "p": "míngtiān"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "去",
+       "p": "qù"
+      },
+      {
+       "t": "机场",
+       "p": "jīchǎng"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "내일 공항에 마중 나가요.",
+      "en": "I'm picking someone up at the airport tomorrow."
+     },
+     "options": [
+      {
+       "word": "zh-w69d5-1",
+       "hanzi": "接机",
+       "pinyin": "jiējī"
+      },
+      {
+       "word": "zh-w69d5-2",
+       "hanzi": "送机",
+       "pinyin": "sòngjī"
+      },
+      {
+       "word": "zh-w69d5-4",
+       "hanzi": "时差",
+       "pinyin": "shíchā"
+      },
+      {
+       "word": "zh-w69d5-3",
+       "hanzi": "登机",
+       "pinyin": "dēngjī"
+      }
+     ],
+     "answer": 0,
+     "sentence": "zh-s69d5-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q9774",
+     "type": "listen_true_false",
+     "audio": "谢谢你来送机！",
+     "sentence": "zh-s69d5-2",
+     "statement": {
+      "ko": "공항까지 배웅 와 줘서 고마워요!",
+      "en": "Thanks for seeing me off!"
+     },
+     "answer": true,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s69d3-1",
+     "zh-s69d3-2",
+     "zh-s69d3-3",
+     "zh-s69d3-4",
+     "zh-s69d4-1",
+     "zh-s69d4-2",
+     "zh-s69d4-3",
+     "zh-s69d4-4",
+     "zh-s69d5-1",
+     "zh-s69d5-2",
+     "zh-s69d5-3",
+     "zh-s69d5-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w69d3-1",
+        "zh-w69d3-2",
+        "zh-w69d4-1",
+        "zh-w69d4-2"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w69d5-1",
+        "zh-w69d5-2",
+        "zh-w69d5-3",
+        "zh-w69d5-4"
+       ],
+       "quizzes": [
+        "zh-q9761",
+        "zh-q9762",
+        "zh-q9763",
+        "zh-q9764",
+        "zh-q9765",
+        "zh-q9766"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q9767",
+        "zh-q9768",
+        "zh-q9769",
+        "zh-q9770",
+        "zh-q9774"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q9771",
+        "zh-q9772"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q9773"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d69d5",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w69d3-1",
+        "zh-w69d3-2",
+        "zh-w69d4-1",
+        "zh-w69d4-2"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w69d5-1",
+        "zh-w69d5-2",
+        "zh-w69d5-3",
+        "zh-w69d5-4"
+       ],
+       "sentences": [
+        "zh-s69d5-1",
+        "zh-s69d5-2",
+        "zh-s69d5-3",
+        "zh-s69d5-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q9767",
+        "zh-q9768",
+        "zh-q9769",
+        "zh-q9770",
+        "zh-q9774"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q9771",
+        "zh-q9772"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q9773"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d69d5",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 69,
+   "day": 6,
+   "id": "zh-w69d6",
+   "theme": {
+    "ko": "모의고사와 공항 대화",
+    "en": "Mock test and an airport chat"
+   },
+   "newWords": [],
+   "sentences": [],
+   "quizzes": [
+    {
+     "id": "zh-q9781",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w69d1-1"
+     },
+     "audio": "机票",
+     "options": [
+      {
+       "meaning": {
+        "ko": "공항에 마중 나가다",
+        "en": "pick up at the airport"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "지연되다",
+        "en": "be delayed"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "항공편",
+        "en": "flight"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "비행기표",
+        "en": "plane ticket"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q9782",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w69d4-4"
+     },
+     "audio": "免税店",
+     "options": [
+      {
+       "meaning": {
+        "ko": "세관",
+        "en": "customs"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "캐리어",
+        "en": "suitcase"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "비행기표",
+        "en": "plane ticket"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "면세점",
+        "en": "duty-free shop"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q9783",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "착륙하다",
+       "en": "land"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w69d4-3",
+       "hanzi": "出境",
+       "pinyin": "chūjìng"
+      },
+      {
+       "word": "zh-w69d4-1",
+       "hanzi": "海关",
+       "pinyin": "hǎiguān"
+      },
+      {
+       "word": "zh-w69d5-4",
+       "hanzi": "时差",
+       "pinyin": "shíchā"
+      },
+      {
+       "word": "zh-w69d3-3",
+       "hanzi": "降落",
+       "pinyin": "jiàngluò"
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q9784",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "보안 검색",
+       "en": "security check"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w69d1-3",
+       "hanzi": "单程",
+       "pinyin": "dānchéng"
+      },
+      {
+       "word": "zh-w69d3-3",
+       "hanzi": "降落",
+       "pinyin": "jiàngluò"
+      },
+      {
+       "word": "zh-w69d4-3",
+       "hanzi": "出境",
+       "pinyin": "chūjìng"
+      },
+      {
+       "word": "zh-w69d2-3",
+       "hanzi": "安检",
+       "pinyin": "ānjiǎn"
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q9785",
+     "type": "listen_true_false",
+     "audio": "免税店的东西便宜一点儿。",
+     "sentence": "zh-s69d4-4",
+     "statement": {
+      "ko": "면세점 물건이 좀 더 싸요.",
+      "en": "Things in duty-free are a bit cheaper."
+     },
+     "answer": true,
+     "xp": 10
+    },
+    {
+     "id": "zh-q9786",
+     "type": "listen_true_false",
+     "audio": "过安检的人很多，要排队。",
+     "sentence": "zh-s69d2-3",
+     "statement": {
+      "ko": "출국 심사 후에 면세점에 갈 수 있어요.",
+      "en": "After passport control you can go to duty-free."
+     },
+     "answer": false,
+     "xp": 10
+    },
+    {
+     "id": "zh-q9787",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "东西",
+       "p": "dōngxi"
+      },
+      {
+       "t": "便宜",
+       "p": "piányi"
+      },
+      {
+       "t": "一点儿",
+       "p": "yìdiǎnr"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "면세점 물건이 좀 더 싸요.",
+      "en": "Things in duty-free are a bit cheaper."
+     },
+     "options": [
+      {
+       "word": "zh-w69d2-3",
+       "hanzi": "安检",
+       "pinyin": "ānjiǎn"
+      },
+      {
+       "word": "zh-w69d2-2",
+       "hanzi": "托运",
+       "pinyin": "tuōyùn"
+      },
+      {
+       "word": "zh-w69d4-4",
+       "hanzi": "免税店",
+       "pinyin": "miǎnshuìdiàn"
+      },
+      {
+       "word": "zh-w69d5-1",
+       "hanzi": "接机",
+       "pinyin": "jiējī"
+      }
+     ],
+     "answer": 2,
+     "sentence": "zh-s69d4-4",
+     "xp": 15
+    },
+    {
+     "id": "zh-q9788",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "谢谢",
+       "p": "xièxie"
+      },
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "来",
+       "p": "lái"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "！",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "공항까지 배웅 와 줘서 고마워요!",
+      "en": "Thanks for seeing me off!"
+     },
+     "options": [
+      {
+       "word": "zh-w69d5-2",
+       "hanzi": "送机",
+       "pinyin": "sòngjī"
+      },
+      {
+       "word": "zh-w69d2-1",
+       "hanzi": "行李箱",
+       "pinyin": "xínglixiāng"
+      },
+      {
+       "word": "zh-w69d5-3",
+       "hanzi": "登机",
+       "pinyin": "dēngjī"
+      },
+      {
+       "word": "zh-w69d2-4",
+       "hanzi": "过道",
+       "pinyin": "guòdào"
+      }
+     ],
+     "answer": 0,
+     "sentence": "zh-s69d5-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q9789",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "면세점 물건이 좀 더 싸요.",
+       "en": "Things in duty-free are a bit cheaper."
+      }
+     },
+     "blocks": [
+      {
+       "t": "免税店",
+       "p": "miǎnshuìdiàn"
+      },
+      {
+       "t": "东西",
+       "p": "dōngxi"
+      },
+      {
+       "t": "便宜",
+       "p": "piányi"
+      },
+      {
+       "t": "一点儿",
+       "p": "yìdiǎnr"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      }
+     ],
+     "answer": [
+      "免税店",
+      "的",
+      "东西",
+      "便宜",
+      "一点儿"
+     ],
+     "sentence": "zh-s69d4-4",
+     "xp": 15
+    },
+    {
+     "id": "zh-q9790",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w69d3-1"
+     },
+     "audio": "航班",
+     "options": [
+      {
+       "meaning": {
+        "ko": "통로",
+        "en": "aisle"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "입국하다",
+        "en": "enter a country"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "시차",
+        "en": "time difference"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "항공편",
+        "en": "flight"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s69d3-1",
+     "zh-s69d3-2",
+     "zh-s69d3-3",
+     "zh-s69d3-4",
+     "zh-s69d4-1",
+     "zh-s69d4-2",
+     "zh-s69d4-3",
+     "zh-s69d4-4",
+     "zh-s69d5-1",
+     "zh-s69d5-2",
+     "zh-s69d5-3",
+     "zh-s69d5-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "mini_mock",
+       "minutes": 60,
+       "quizzes": [
+        "zh-q9781",
+        "zh-q9782",
+        "zh-q9783",
+        "zh-q9784",
+        "zh-q9785",
+        "zh-q9786",
+        "zh-q9787",
+        "zh-q9788",
+        "zh-q9789",
+        "zh-q9790"
+       ]
+      },
+      {
+       "block": "mistake_review",
+       "minutes": 30,
+       "srsWords": [
+        "zh-w69d1-1",
+        "zh-w69d2-2",
+        "zh-w69d3-3",
+        "zh-w69d4-1",
+        "zh-w69d5-4",
+        "zh-w69d5-2"
+       ]
+      },
+      {
+       "block": "weak_words",
+       "minutes": 20,
+       "srsWords": [
+        "zh-w69d2-4",
+        "zh-w69d3-4",
+        "zh-w69d5-2",
+        "zh-w69d5-3"
+       ]
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "story_mission",
+       "minutes": 60,
+       "mission": "zh-m69",
+       "quizzes": []
+      },
+      {
+       "block": "review",
+       "minutes": 50,
+       "srsWords": [
+        "zh-w69d1-1",
+        "zh-w69d2-2",
+        "zh-w69d3-3",
+        "zh-w69d4-1",
+        "zh-w69d5-4",
+        "zh-w69d5-2"
+       ]
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,262 @@
+[
+ {
+  "title": {
+   "ko": "시간 묻고 답하기",
+   "en": "Asking and telling the time"
+  },
+  "steps": [
+   {
+    "sp": "朋友",
+    "tok": "现在/xiànzài 几点/jǐ diǎn ？/",
+    "ko": "지금 몇 시예요?",
+    "en": "What time is it now?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "现在/xiànzài 三/sān 点/diǎn 半/bàn 。/",
+      "ko": "지금 세 시 반이에요.",
+      "en": "It is half past three.",
+      "ok": true
+     },
+     {
+      "tok": "现在/xiànzài 十/shí 点/diǎn 。/",
+      "ko": "지금 열 시예요.",
+      "en": "It is ten now.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "朋友",
+    "tok": "今天/jīntiān 星期/xīngqī 几/jǐ ？/",
+    "ko": "오늘 무슨 요일이에요?",
+    "en": "What day of the week is it today?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "今天/jīntiān 星期/xīngqī 五/wǔ 。/",
+      "ko": "오늘은 금요일이에요.",
+      "en": "Today is Friday.",
+      "ok": true
+     },
+     {
+      "tok": "今天/jīntiān 星期/xīngqī 天/tiān 。/",
+      "ko": "오늘은 일요일이에요.",
+      "en": "Today is Sunday.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": {
+   "ko": "약속 시간 정하기",
+   "en": "Setting a meeting time"
+  },
+  "steps": [
+   {
+    "sp": "同事",
+    "tok": "明天/míngtiān 上午/shàngwǔ 有/yǒu 时间/shíjiān 吗/ma ？/",
+    "ko": "내일 오전에 시간 있어요?",
+    "en": "Are you free tomorrow morning?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "有/yǒu 的/de ， 十/shí 点/diǎn 。/",
+      "ko": "네, 열 시요.",
+      "en": "Yes, ten o'clock is fine.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 中午/zhōngwǔ 吃饭/chīfàn 。/",
+      "ko": "점심 먹어요.",
+      "en": "I eat lunch.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "同事",
+    "tok": "好/hǎo ， 十/shí 点/diǎn 见/jiàn 。/",
+    "ko": "좋아요, 열 시에 봐요.",
+    "en": "OK, see you at ten."
+   },
+   {
+    "choose": [
+     {
+      "tok": "好/hǎo 的/de ， 到/dào 时候/shíhou 见/jiàn 。/",
+      "ko": "좋아요, 그때 봐요.",
+      "en": "OK, see you then.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 十/shí 点/diǎn 起床/qǐchuáng 。/",
+      "ko": "열 시에 일어나요.",
+      "en": "I get up at ten.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": {
+   "ko": "일주일 계획 말하기",
+   "en": "Talking about the week"
+  },
+  "steps": [
+   {
+    "sp": "朋友",
+    "tok": "这个/zhège 星期/xīngqī 你/nǐ 忙/máng 吗/ma ？/",
+    "ko": "이번 주 바빠요?",
+    "en": "Are you busy this week?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "我/wǒ 每天/měitiān 都/dōu 上班/shàngbān 。/",
+      "ko": "저는 매일 출근해요.",
+      "en": "I go to work every day.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 每天/měitiān 休息/xiūxi 。/",
+      "ko": "저는 매일 쉬어요.",
+      "en": "I rest every day.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "朋友",
+    "tok": "那/nà 周末/zhōumò 怎么样/zěnmeyàng ？/",
+    "ko": "그럼 주말은요?",
+    "en": "And the weekend?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "周末/zhōumò 我/wǒ 休息/xiūxi 。/",
+      "ko": "주말엔 쉬어요.",
+      "en": "I rest on weekends.",
+      "ok": true
+     },
+     {
+      "tok": "周末/zhōumò 我/wǒ 上班/shàngbān 。/",
+      "ko": "주말에도 출근해요.",
+      "en": "I go to work on weekends too.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": {
+   "ko": "영화 약속하기",
+   "en": "Making a movie plan"
+  },
+  "steps": [
+   {
+    "sp": "朋友",
+    "tok": "晚上/wǎnshang 我/wǒ 们/men 看/kàn 电影/diànyǐng 吗/ma ？/",
+    "ko": "저녁에 영화 볼래요?",
+    "en": "Shall we watch a movie tonight?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "好/hǎo 的/de ， 几/jǐ 点/diǎn 开始/kāishǐ ？/",
+      "ko": "좋아요, 몇 시에 시작해요?",
+      "en": "OK, what time does it start?",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 不/bù 看/kàn 电影/diànyǐng 。/",
+      "ko": "저는 영화를 안 봐요.",
+      "en": "I do not watch movies.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "朋友",
+    "tok": "七/qī 点/diǎn 开始/kāishǐ 。/",
+    "ko": "일곱 시에 시작해요.",
+    "en": "It starts at seven."
+   },
+   {
+    "choose": [
+     {
+      "tok": "好/hǎo 的/de ， 我/wǒ 等/děng 你/nǐ 。/",
+      "ko": "좋아요, 기다릴게요.",
+      "en": "OK, I will wait for you.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 十/shí 点/diǎn 结束/jiéshù 。/",
+      "ko": "저는 열 시에 끝나요.",
+      "en": "I finish at ten.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": {
+   "ko": "점심 시간 이야기",
+   "en": "Talking about lunch time"
+  },
+  "steps": [
+   {
+    "sp": "同事",
+    "tok": "中午/zhōngwǔ 你/nǐ 吃/chī 饭/fàn 了/le 吗/ma ？/",
+    "ko": "점심 먹었어요?",
+    "en": "Have you had lunch?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "没/méi 吃/chī ， 你/nǐ 吃/chī 了/le 吗/ma ？/",
+      "ko": "아직이요, 당신은요?",
+      "en": "Not yet, how about you?",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 中午/zhōngwǔ 上班/shàngbān 。/",
+      "ko": "저는 점심에 출근해요.",
+      "en": "I go to work at noon.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "同事",
+    "tok": "我/wǒ 们/men 下班/xiàbān 后/hòu 吃饭/chīfàn 好/hǎo 吗/ma ？/",
+    "ko": "퇴근 후에 같이 먹어요.",
+    "en": "Let's eat after work."
+   },
+   {
+    "choose": [
+     {
+      "tok": "好/hǎo 的/de ， 每天/měitiān 都/dōu 一起/yìqǐ 吃/chī 。/",
+      "ko": "좋아요, 매일 같이 먹어요.",
+      "en": "OK, we eat together every day.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 每天/měitiān 早上/zǎoshang 起床/qǐchuáng 。/",
+      "ko": "저는 매일 아침에 일어나요.",
+      "en": "I get up every morning.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ }
+]

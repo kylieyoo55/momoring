@@ -1,0 +1,47 @@
+[
+ { "title": { "ko": "택시에 두고 내렸어", "en": "Left it in the taxi" }, "steps": [
+  { "sp": "朋友", "tok": "你/nǐ 怎么/zěnme 这么/zhème 着急/zháojí ？/", "ko": "왜 그렇게 다급해?", "en": "Why are you so worried?" },
+  { "choose": [
+    { "tok": "我/wǒ 把/bǎ 包/bāo 落/là 在/zài 出租车/chūzūchē 上/shang 了/le ！/", "ko": "가방을 택시에 두고 내렸어!", "en": "I left my bag in the taxi!", "ok": true },
+    { "tok": "早餐/zǎocān 几/jǐ 点/diǎn 开始/kāishǐ ？/", "ko": "조식 몇 시에 시작해?", "en": "What time is breakfast?", "ok": false } ] },
+  { "sp": "朋友", "tok": "别/bié 着急/zháojí ， 你/nǐ 有/yǒu 司机/sījī 的/de 电话号码/diànhuàhàomǎ 吗/ma ？/", "ko": "걱정 마, 기사님 전화번호 있어?", "en": "Don't worry — do you have the driver's number?" },
+  { "choose": [
+    { "tok": "有/yǒu ， 我/wǒ 马上/mǎshàng 给/gěi 他/tā 打/dǎ 电话/diànhuà 。/", "ko": "있어, 바로 전화해 볼게.", "en": "Yes, I'll call him right now.", "ok": true },
+    { "tok": "这个/zhège 结局/jiéjú 太/tài 感人/gǎnrén 了/le 。/", "ko": "결말이 너무 감동적이야.", "en": "The ending's so moving.", "ok": false } ] } ] },
+ { "title": { "ko": "지갑을 도둑맞았어요", "en": "My wallet was stolen" }, "steps": [
+  { "sp": "警察", "tok": "你好/nǐhǎo ， 有/yǒu 什么/shénme 需要/xūyào 帮助/bāngzhù 的/de ？/", "ko": "안녕하세요, 무엇을 도와드릴까요?", "en": "Hello, how can I help?" },
+  { "choose": [
+    { "tok": "我/wǒ 想/xiǎng 报警/bàojǐng ， 我/wǒ 的/de 钱包/qiánbāo 被/bèi 偷/tōu 了/le 。/", "ko": "신고하려고요, 지갑을 도둑맞았어요.", "en": "I want to report a theft — my wallet was stolen.", "ok": true },
+    { "tok": "我/wǒ 想/xiǎng 续住/xùzhù 一/yí 个/ge 晚上/wǎnshang 。/", "ko": "하룻밤 더 묵고 싶어요.", "en": "I'd like to stay one more night.", "ok": false } ] },
+  { "sp": "警察", "tok": "在/zài 哪儿/nǎr 被/bèi 偷/tōu 的/de ？/", "ko": "어디서 도둑맞았어요?", "en": "Where was it stolen?" },
+  { "choose": [
+    { "tok": "在/zài 地铁/dìtiě 上/shang ， 人/rén 特别/tèbié 多/duō 。/", "ko": "지하철에서요, 사람이 정말 많았어요.", "en": "On the subway — it was really crowded.", "ok": true },
+    { "tok": "我/wǒ 喜欢/xǐhuan 看/kàn 动画片/dònghuàpiàn 。/", "ko": "애니메이션 보는 걸 좋아해요.", "en": "I like watching cartoons.", "ok": false } ] } ] },
+ { "title": { "ko": "카드부터 정지해", "en": "Block your card first" }, "steps": [
+  { "sp": "同事", "tok": "钱包/qiánbāo 里/lǐ 有/yǒu 银行卡/yínhángkǎ 吗/ma ？/", "ko": "지갑에 은행 카드 있었어?", "en": "Was your bank card in the wallet?" },
+  { "choose": [
+    { "tok": "有/yǒu ， 还/hái 有/yǒu 身份证/shēnfènzhèng 。/", "ko": "응, 신분증도 있었어.", "en": "Yes, and my ID too.", "ok": true },
+    { "tok": "隔壁/gébì 太/tài 吵/chǎo 了/le 。/", "ko": "옆방이 너무 시끄러워.", "en": "Next door's too noisy.", "ok": false } ] },
+  { "sp": "同事", "tok": "先/xiān 给/gěi 银行/yínháng 打/dǎ 电话/diànhuà 挂失/guàshī ！/", "ko": "먼저 은행에 전화해서 분실 신고해!", "en": "Call the bank and report it lost first!" },
+  { "choose": [
+    { "tok": "好/hǎo ， 然后/ránhòu 我/wǒ 再/zài 去/qù 补办/bǔbàn 身份证/shēnfènzhèng 。/", "ko": "응, 그다음에 신분증 재발급하러 갈게.", "en": "OK, then I'll get a new ID.", "ok": true },
+    { "tok": "海景/hǎijǐng 房/fáng 太/tài 贵/guì 了/le 。/", "ko": "바다 전망 방은 너무 비싸.", "en": "Sea-view rooms are too expensive.", "ok": false } ] } ] },
+ { "title": { "ko": "신고서를 써요", "en": "Making a report" }, "steps": [
+  { "sp": "警察", "tok": "请/qǐng 给/gěi 我/wǒ 看/kàn 一下/yíxià 你/nǐ 的/de 证件/zhèngjiàn 。/", "ko": "신분증 좀 보여 주세요.", "en": "Please show me your ID." },
+  { "choose": [
+    { "tok": "身份证/shēnfènzhèng 丢/diū 了/le ， 这/zhè 是/shì 我/wǒ 的/de 护照/hùzhào 。/", "ko": "신분증은 잃어버렸고, 이건 제 여권이에요.", "en": "I lost my ID — here's my passport.", "ok": true },
+    { "tok": "这个/zhège 喜剧/xǐjù 很/hěn 好笑/hǎoxiào 。/", "ko": "이 코미디 정말 웃겨요.", "en": "This comedy is so funny.", "ok": false } ] },
+  { "sp": "警察", "tok": "好/hǎo ， 我/wǒ 帮/bāng 你/nǐ 登记/dēngjì 一下/yíxià ， 请/qǐng 留/liú 电话号码/diànhuàhàomǎ 。/", "ko": "네, 접수해 드릴게요, 전화번호 남겨 주세요.", "en": "OK, I'll register it — please leave your number." },
+  { "choose": [
+    { "tok": "好/hǎo 的/de ， 找到/zhǎodào 了/le 请/qǐng 马上/mǎshàng 联系/liánxì 我/wǒ 。/", "ko": "네, 찾으면 바로 연락 주세요.", "en": "Sure — please contact me as soon as you find it.", "ok": true },
+    { "tok": "我/wǒ 要/yào 一/yí 个/ge 单人间/dānrénjiān 。/", "ko": "싱글룸 하나 주세요.", "en": "A single room, please.", "ok": false } ] } ] },
+ { "title": { "ko": "찾았대요!", "en": "They found it!" }, "steps": [
+  { "sp": "警察", "tok": "你好/nǐhǎo ， 你/nǐ 的/de 钱包/qiánbāo 找到/zhǎodào 了/le 。/", "ko": "안녕하세요, 지갑 찾았어요.", "en": "Hello — we've found your wallet." },
+  { "choose": [
+    { "tok": "真/zhēn 的/de 吗/ma ？ 太/tài 好/hǎo 了/le ！ 在/zài 哪儿/nǎr 找到/zhǎodào 的/de ？/", "ko": "정말요? 잘됐다! 어디서 찾았어요?", "en": "Really? Great! Where was it?", "ok": true },
+    { "tok": "我/wǒ 平时/píngshí 喜欢/xǐhuan 穿/chuān 牛仔裤/niúzǎikù 。/", "ko": "평소에 청바지를 즐겨 입어요.", "en": "I usually wear jeans.", "ok": false } ] },
+  { "sp": "警察", "tok": "一/yí 个/ge 好心/hǎoxīn 人/rén 捡/jiǎn 到/dào 了/le ， 交给/jiāogěi 了/le 我们/wǒmen 。/", "ko": "친절한 분이 주워서 저희한테 맡겼어요.", "en": "A kind person picked it up and handed it in." },
+  { "choose": [
+    { "tok": "我/wǒ 想/xiǎng 当面/dāngmiàn 谢谢/xièxie 他/tā ！/", "ko": "그분께 직접 감사 인사드리고 싶어요!", "en": "I want to thank them in person!", "ok": true },
+    { "tok": "小心/xiǎoxīn 小偷/xiǎotōu 。/", "ko": "도둑 조심하세요.", "en": "Watch out for thieves.", "ok": false } ] } ] }
+]

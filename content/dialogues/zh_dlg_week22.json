@@ -1,0 +1,262 @@
+[
+ {
+  "title": {
+   "ko": "병원 접수하기",
+   "en": "Registering at the hospital"
+  },
+  "steps": [
+   {
+    "sp": "医生",
+    "tok": "你/nǐ 哪儿/nǎr 不/bù 舒服/shūfu ？/",
+    "ko": "어디가 불편하세요?",
+    "en": "Where do you feel unwell?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "我/wǒ 肚子/dùzi 疼/téng 。/",
+      "ko": "배가 아파요.",
+      "en": "My stomach hurts.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 很/hěn 累/lèi 。/",
+      "ko": "나 피곤해요.",
+      "en": "I am tired.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "医生",
+    "tok": "请/qǐng 做/zuò 检查/jiǎnchá 。/",
+    "ko": "검사를 해 볼게요.",
+    "en": "Let me do an examination."
+   },
+   {
+    "choose": [
+     {
+      "tok": "好/hǎo 的/de ， 谢谢/xièxie 医生/yīshēng 。/",
+      "ko": "네, 감사합니다, 선생님.",
+      "en": "OK, thank you, doctor.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 不/bù 喝/hē 水/shuǐ 。/",
+      "ko": "저는 물을 안 마셔요.",
+      "en": "I don't drink water.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": {
+   "ko": "증상 말하기",
+   "en": "Describing symptoms"
+  },
+  "steps": [
+   {
+    "sp": "医生",
+    "tok": "你/nǐ 发烧/fāshāo 了/le 吗/ma ？/",
+    "ko": "열이 있어요?",
+    "en": "Do you have a fever?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "有/yǒu 一点/yìdiǎn 发烧/fāshāo ， 咳嗽/késou 。/",
+      "ko": "열이 조금 있고 기침도 해요.",
+      "en": "I have a slight fever and a cough.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 很/hěn 累/lèi 。/",
+      "ko": "나 피곤해요.",
+      "en": "I am tired.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "医生",
+    "tok": "腿/tuǐ 疼/téng 吗/ma ？/",
+    "ko": "다리도 아파요?",
+    "en": "Does your leg hurt?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "不/bù 疼/téng ， 眼睛/yǎnjing 有点/yǒudiǎn 疼/téng 。/",
+      "ko": "다리는 안 아프고 눈이 조금 아파요.",
+      "en": "My leg does not hurt, but my eyes hurt a bit.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 不/bù 喝/hē 水/shuǐ 。/",
+      "ko": "저는 물을 안 마셔요.",
+      "en": "I don't drink water.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": {
+   "ko": "약 받기",
+   "en": "Getting medicine"
+  },
+  "steps": [
+   {
+    "sp": "医生",
+    "tok": "每天/měitiān 吃/chī 两/liǎng 次/cì 药/yào 。/",
+    "ko": "하루에 두 번 드세요.",
+    "en": "Take the medicine twice a day."
+   },
+   {
+    "choose": [
+     {
+      "tok": "好/hǎo 的/de ， 我/wǒ 记得/jìde 了/le 。/",
+      "ko": "네, 기억할게요.",
+      "en": "OK, I will remember.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 很/hěn 累/lèi 。/",
+      "ko": "나 피곤해요.",
+      "en": "I am tired.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "医生",
+    "tok": "要/yào 多/duō 休息/xiūxi ， 多/duō 喝/hē 水/shuǐ 。/",
+    "ko": "많이 쉬고 물도 많이 드세요.",
+    "en": "Rest well and drink plenty of water."
+   },
+   {
+    "choose": [
+     {
+      "tok": "好/hǎo 的/de ， 谢谢/xièxie 。/",
+      "ko": "네, 감사합니다.",
+      "en": "OK, thank you.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 不/bù 喝/hē 水/shuǐ 。/",
+      "ko": "저는 물을 안 마셔요.",
+      "en": "I don't drink water.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": {
+   "ko": "나아졌는지 묻기",
+   "en": "Asking if someone feels better"
+  },
+  "steps": [
+   {
+    "sp": "朋友",
+    "tok": "你/nǐ 的/de 感冒/gǎnmào 好/hǎo 了/le 吗/ma ？/",
+    "ko": "감기 나았어요?",
+    "en": "Has your cold got better?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "好/hǎo 多/duō 了/le ， 谢谢/xièxie 。/",
+      "ko": "많이 좋아졌어요, 고마워요.",
+      "en": "Much better, thank you.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 很/hěn 累/lèi 。/",
+      "ko": "나 피곤해요.",
+      "en": "I am tired.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "朋友",
+    "tok": "以后/yǐhòu 早/zǎo 点/diǎn 睡觉/shuìjiào 。/",
+    "ko": "앞으로는 일찍 자요.",
+    "en": "Go to sleep earlier from now on."
+   },
+   {
+    "choose": [
+     {
+      "tok": "好/hǎo 的/de ， 我/wǒ 会/huì 小心/xiǎoxīn 。/",
+      "ko": "네, 조심할게요.",
+      "en": "OK, I will take care.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 不/bù 喝/hē 水/shuǐ 。/",
+      "ko": "저는 물을 안 마셔요.",
+      "en": "I don't drink water.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": {
+   "ko": "진료 끝내고 인사하기",
+   "en": "Saying goodbye after the visit"
+  },
+  "steps": [
+   {
+    "sp": "医生",
+    "tok": "好/hǎo 的/de ， 再见/zàijiàn 。/",
+    "ko": "네, 안녕히 가세요.",
+    "en": "OK, goodbye."
+   },
+   {
+    "choose": [
+     {
+      "tok": "谢谢/xièxie 医生/yīshēng ， 再见/zàijiàn 。/",
+      "ko": "감사합니다, 선생님. 안녕히 계세요.",
+      "en": "Thank you, doctor. Goodbye.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 很/hěn 累/lèi 。/",
+      "ko": "나 피곤해요.",
+      "en": "I am tired.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "医生",
+    "tok": "不/bù 客气/kèqi 。/ 每天/měitiān 吃/chī 药/yào 。/",
+    "ko": "천만에요. 약 매일 드세요.",
+    "en": "You are welcome. Take the medicine every day."
+   },
+   {
+    "choose": [
+     {
+      "tok": "好/hǎo 的/de ， 我/wǒ 会/huì 每天/měitiān 吃/chī 药/yào 。/",
+      "ko": "네, 매일 약 먹을게요.",
+      "en": "OK, I will take the medicine every day.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 不/bù 喝/hē 水/shuǐ 。/",
+      "ko": "저는 물을 안 마셔요.",
+      "en": "I don't drink water.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ }
+]

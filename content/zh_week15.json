@@ -1,0 +1,5954 @@
+{
+ "meta": {
+  "app": "Momoring",
+  "language": "zh",
+  "scope": "week 15",
+  "version": "2026-12-23",
+  "nativeLanguages": [
+   "ko",
+   "en"
+  ],
+  "tracks": [
+   "exam",
+   "conversation"
+  ],
+  "rules": {
+   "romanizationUnderEveryChineseItem": true,
+   "maxShadowingSentencesPerDay": 10,
+   "speechRecognition": false,
+   "minutesPerDay": 120,
+   "answerChecking": "on-device (option index, block order)"
+  }
+ },
+ "words": {
+  "zh-w15d1-1": {
+   "id": "zh-w15d1-1",
+   "hanzi": "春天",
+   "pinyin": "chūntiān",
+   "meaning": {
+    "ko": "봄",
+    "en": "spring"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 15,
+   "day": 1
+  },
+  "zh-w15d1-2": {
+   "id": "zh-w15d1-2",
+   "hanzi": "夏天",
+   "pinyin": "xiàtiān",
+   "meaning": {
+    "ko": "여름",
+    "en": "summer"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 15,
+   "day": 1
+  },
+  "zh-w15d1-3": {
+   "id": "zh-w15d1-3",
+   "hanzi": "秋天",
+   "pinyin": "qiūtiān",
+   "meaning": {
+    "ko": "가을",
+    "en": "autumn"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 15,
+   "day": 1
+  },
+  "zh-w15d1-4": {
+   "id": "zh-w15d1-4",
+   "hanzi": "冬天",
+   "pinyin": "dōngtiān",
+   "meaning": {
+    "ko": "겨울",
+    "en": "winter"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 15,
+   "day": 1
+  },
+  "zh-w15d2-1": {
+   "id": "zh-w15d2-1",
+   "hanzi": "月",
+   "pinyin": "yuè",
+   "meaning": {
+    "ko": "월, 달",
+    "en": "month"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 15,
+   "day": 2
+  },
+  "zh-w15d2-2": {
+   "id": "zh-w15d2-2",
+   "hanzi": "号",
+   "pinyin": "hào",
+   "meaning": {
+    "ko": "일(날짜)",
+    "en": "date (day of month)"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 15,
+   "day": 2
+  },
+  "zh-w15d2-3": {
+   "id": "zh-w15d2-3",
+   "hanzi": "日",
+   "pinyin": "rì",
+   "meaning": {
+    "ko": "날, 일",
+    "en": "day"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 15,
+   "day": 2
+  },
+  "zh-w15d2-4": {
+   "id": "zh-w15d2-4",
+   "hanzi": "天",
+   "pinyin": "tiān",
+   "meaning": {
+    "ko": "날, 하루",
+    "en": "day"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 15,
+   "day": 2
+  },
+  "zh-w15d3-1": {
+   "id": "zh-w15d3-1",
+   "hanzi": "冷",
+   "pinyin": "lěng",
+   "meaning": {
+    "ko": "춥다",
+    "en": "cold"
+   },
+   "pos": "adj",
+   "image": "",
+   "hsk": 1,
+   "week": 15,
+   "day": 3
+  },
+  "zh-w15d3-2": {
+   "id": "zh-w15d3-2",
+   "hanzi": "下雨",
+   "pinyin": "xiàyǔ",
+   "meaning": {
+    "ko": "비가 오다",
+    "en": "rain"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 15,
+   "day": 3
+  },
+  "zh-w15d3-3": {
+   "id": "zh-w15d3-3",
+   "hanzi": "雪",
+   "pinyin": "xuě",
+   "meaning": {
+    "ko": "눈",
+    "en": "snow"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 15,
+   "day": 3
+  },
+  "zh-w15d3-4": {
+   "id": "zh-w15d3-4",
+   "hanzi": "晴",
+   "pinyin": "qíng",
+   "meaning": {
+    "ko": "맑다",
+    "en": "sunny, clear"
+   },
+   "pos": "adj",
+   "image": "",
+   "hsk": 1,
+   "week": 15,
+   "day": 3
+  },
+  "zh-w15d4-1": {
+   "id": "zh-w15d4-1",
+   "hanzi": "前天",
+   "pinyin": "qiántiān",
+   "meaning": {
+    "ko": "그저께",
+    "en": "the day before yesterday"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 15,
+   "day": 4
+  },
+  "zh-w15d4-2": {
+   "id": "zh-w15d4-2",
+   "hanzi": "后天",
+   "pinyin": "hòutiān",
+   "meaning": {
+    "ko": "모레",
+    "en": "the day after tomorrow"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 15,
+   "day": 4
+  },
+  "zh-w15d4-3": {
+   "id": "zh-w15d4-3",
+   "hanzi": "去年",
+   "pinyin": "qùnián",
+   "meaning": {
+    "ko": "작년",
+    "en": "last year"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 15,
+   "day": 4
+  },
+  "zh-w15d4-4": {
+   "id": "zh-w15d4-4",
+   "hanzi": "来",
+   "pinyin": "lái",
+   "meaning": {
+    "ko": "오다",
+    "en": "come"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 15,
+   "day": 4
+  },
+  "zh-w15d5-1": {
+   "id": "zh-w15d5-1",
+   "hanzi": "早饭",
+   "pinyin": "zǎofàn",
+   "meaning": {
+    "ko": "아침밥",
+    "en": "breakfast"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 15,
+   "day": 5
+  },
+  "zh-w15d5-2": {
+   "id": "zh-w15d5-2",
+   "hanzi": "晚饭",
+   "pinyin": "wǎnfàn",
+   "meaning": {
+    "ko": "저녁밥",
+    "en": "dinner"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 15,
+   "day": 5
+  },
+  "zh-w15d5-3": {
+   "id": "zh-w15d5-3",
+   "hanzi": "醒",
+   "pinyin": "xǐng",
+   "meaning": {
+    "ko": "깨다",
+    "en": "wake up"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 15,
+   "day": 5
+  },
+  "zh-w15d5-4": {
+   "id": "zh-w15d5-4",
+   "hanzi": "睡",
+   "pinyin": "shuì",
+   "meaning": {
+    "ko": "자다",
+    "en": "sleep"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 15,
+   "day": 5
+  }
+ },
+ "sentences": {
+  "zh-s15d1-1": {
+   "id": "zh-s15d1-1",
+   "tokens": [
+    {
+     "t": "春天",
+     "p": "chūntiān"
+    },
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "好",
+     "p": "hǎo"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "春天很好。",
+   "pinyin": "Chūntiān hěn hǎo.",
+   "meaning": {
+    "ko": "봄은 좋아요.",
+    "en": "Spring is nice."
+   },
+   "week": 15,
+   "day": 1
+  },
+  "zh-s15d1-2": {
+   "id": "zh-s15d1-2",
+   "tokens": [
+    {
+     "t": "夏天",
+     "p": "xiàtiān"
+    },
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "热",
+     "p": "rè"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "夏天很热。",
+   "pinyin": "Xiàtiān hěn rè.",
+   "meaning": {
+    "ko": "여름은 더워요.",
+    "en": "Summer is hot."
+   },
+   "week": 15,
+   "day": 1
+  },
+  "zh-s15d1-3": {
+   "id": "zh-s15d1-3",
+   "tokens": [
+    {
+     "t": "冬天",
+     "p": "dōngtiān"
+    },
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "喜欢",
+     "p": "xǐhuan"
+    },
+    {
+     "t": "喝",
+     "p": "hē"
+    },
+    {
+     "t": "茶",
+     "p": "chá"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "冬天我喜欢喝茶。",
+   "pinyin": "Dōngtiān wǒ xǐhuan hē chá.",
+   "meaning": {
+    "ko": "겨울에는 차를 마시는 걸 좋아해요.",
+    "en": "In winter I like to drink tea."
+   },
+   "week": 15,
+   "day": 1
+  },
+  "zh-s15d1-4": {
+   "id": "zh-s15d1-4",
+   "tokens": [
+    {
+     "t": "秋天",
+     "p": "qiūtiān"
+    },
+    {
+     "t": "你",
+     "p": "nǐ"
+    },
+    {
+     "t": "在",
+     "p": "zài"
+    },
+    {
+     "t": "哪儿",
+     "p": "nǎr"
+    },
+    {
+     "t": "？",
+     "p": ""
+    }
+   ],
+   "hanzi": "秋天你在哪儿？",
+   "pinyin": "Qiūtiān nǐ zài nǎr?",
+   "meaning": {
+    "ko": "가을에 어디에 있어요?",
+    "en": "Where are you in autumn?"
+   },
+   "week": 15,
+   "day": 1
+  },
+  "zh-s15d2-1": {
+   "id": "zh-s15d2-1",
+   "tokens": [
+    {
+     "t": "今天",
+     "p": "jīntiān"
+    },
+    {
+     "t": "几",
+     "p": "jǐ"
+    },
+    {
+     "t": "月",
+     "p": "yuè"
+    },
+    {
+     "t": "？",
+     "p": ""
+    }
+   ],
+   "hanzi": "今天几月？",
+   "pinyin": "Jīntiān jǐ yuè?",
+   "meaning": {
+    "ko": "오늘은 몇 월이에요?",
+    "en": "What month is it today?"
+   },
+   "week": 15,
+   "day": 2
+  },
+  "zh-s15d2-2": {
+   "id": "zh-s15d2-2",
+   "tokens": [
+    {
+     "t": "今天",
+     "p": "jīntiān"
+    },
+    {
+     "t": "是",
+     "p": "shì"
+    },
+    {
+     "t": "一",
+     "p": "yī"
+    },
+    {
+     "t": "月",
+     "p": "yuè"
+    },
+    {
+     "t": "十",
+     "p": "shí"
+    },
+    {
+     "t": "号",
+     "p": "hào"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "今天是一月十号。",
+   "pinyin": "Jīntiān shì yī yuè shí hào.",
+   "meaning": {
+    "ko": "오늘은 1월 10일이에요.",
+    "en": "Today is January 10th."
+   },
+   "week": 15,
+   "day": 2
+  },
+  "zh-s15d2-3": {
+   "id": "zh-s15d2-3",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "每天",
+     "p": "měitiān"
+    },
+    {
+     "t": "都",
+     "p": "dōu"
+    },
+    {
+     "t": "学习",
+     "p": "xuéxí"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我每天都学习。",
+   "pinyin": "Wǒ měitiān dōu xuéxí.",
+   "meaning": {
+    "ko": "저는 매일 공부해요.",
+    "en": "I study every day."
+   },
+   "week": 15,
+   "day": 2
+  },
+  "zh-s15d2-4": {
+   "id": "zh-s15d2-4",
+   "tokens": [
+    {
+     "t": "这个",
+     "p": "zhège"
+    },
+    {
+     "t": "月",
+     "p": "yuè"
+    },
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "好",
+     "p": "hǎo"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "这个月很好。",
+   "pinyin": "Zhège yuè hěn hǎo.",
+   "meaning": {
+    "ko": "이번 달은 좋아요.",
+    "en": "This month is good."
+   },
+   "week": 15,
+   "day": 2
+  },
+  "zh-s15d3-1": {
+   "id": "zh-s15d3-1",
+   "tokens": [
+    {
+     "t": "今天",
+     "p": "jīntiān"
+    },
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "冷",
+     "p": "lěng"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "今天很冷。",
+   "pinyin": "Jīntiān hěn lěng.",
+   "meaning": {
+    "ko": "오늘은 추워요.",
+    "en": "Today is cold."
+   },
+   "week": 15,
+   "day": 3
+  },
+  "zh-s15d3-2": {
+   "id": "zh-s15d3-2",
+   "tokens": [
+    {
+     "t": "明天",
+     "p": "míngtiān"
+    },
+    {
+     "t": "下雨",
+     "p": "xiàyǔ"
+    },
+    {
+     "t": "吗",
+     "p": "ma"
+    },
+    {
+     "t": "？",
+     "p": ""
+    }
+   ],
+   "hanzi": "明天下雨吗？",
+   "pinyin": "Míngtiān xiàyǔ ma?",
+   "meaning": {
+    "ko": "내일 비 와요?",
+    "en": "Will it rain tomorrow?"
+   },
+   "week": 15,
+   "day": 3
+  },
+  "zh-s15d3-3": {
+   "id": "zh-s15d3-3",
+   "tokens": [
+    {
+     "t": "冬天",
+     "p": "dōngtiān"
+    },
+    {
+     "t": "有",
+     "p": "yǒu"
+    },
+    {
+     "t": "雪",
+     "p": "xuě"
+    },
+    {
+     "t": "吗",
+     "p": "ma"
+    },
+    {
+     "t": "？",
+     "p": ""
+    }
+   ],
+   "hanzi": "冬天有雪吗？",
+   "pinyin": "Dōngtiān yǒu xuě ma?",
+   "meaning": {
+    "ko": "겨울에 눈이 와요?",
+    "en": "Is there snow in winter?"
+   },
+   "week": 15,
+   "day": 3
+  },
+  "zh-s15d3-4": {
+   "id": "zh-s15d3-4",
+   "tokens": [
+    {
+     "t": "天气",
+     "p": "tiānqì"
+    },
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "好",
+     "p": "hǎo"
+    },
+    {
+     "t": "，",
+     "p": ""
+    },
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "晴",
+     "p": "qíng"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "天气很好，很晴。",
+   "pinyin": "Tiānqì hěn hǎo, hěn qíng.",
+   "meaning": {
+    "ko": "날씨가 좋고 맑아요.",
+    "en": "The weather is good and sunny."
+   },
+   "week": 15,
+   "day": 3
+  },
+  "zh-s15d4-1": {
+   "id": "zh-s15d4-1",
+   "tokens": [
+    {
+     "t": "前天",
+     "p": "qiántiān"
+    },
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "忙",
+     "p": "máng"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "前天我很忙。",
+   "pinyin": "Qiántiān wǒ hěn máng.",
+   "meaning": {
+    "ko": "그저께 저는 바빴어요.",
+    "en": "I was busy the day before yesterday."
+   },
+   "week": 15,
+   "day": 4
+  },
+  "zh-s15d4-2": {
+   "id": "zh-s15d4-2",
+   "tokens": [
+    {
+     "t": "后天",
+     "p": "hòutiān"
+    },
+    {
+     "t": "我们",
+     "p": "wǒmen"
+    },
+    {
+     "t": "去",
+     "p": "qù"
+    },
+    {
+     "t": "学校",
+     "p": "xuéxiào"
+    },
+    {
+     "t": "吗",
+     "p": "ma"
+    },
+    {
+     "t": "？",
+     "p": ""
+    }
+   ],
+   "hanzi": "后天我们去学校吗？",
+   "pinyin": "Hòutiān wǒmen qù xuéxiào ma?",
+   "meaning": {
+    "ko": "모레 우리 학교에 갈까요?",
+    "en": "Shall we go to school the day after tomorrow?"
+   },
+   "week": 15,
+   "day": 4
+  },
+  "zh-s15d4-3": {
+   "id": "zh-s15d4-3",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "去年",
+     "p": "qùnián"
+    },
+    {
+     "t": "来",
+     "p": "lái"
+    },
+    {
+     "t": "了",
+     "p": "le"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我去年来了。",
+   "pinyin": "Wǒ qùnián lái le.",
+   "meaning": {
+    "ko": "저는 작년에 왔어요.",
+    "en": "I came last year."
+   },
+   "week": 15,
+   "day": 4
+  },
+  "zh-s15d4-4": {
+   "id": "zh-s15d4-4",
+   "tokens": [
+    {
+     "t": "我们",
+     "p": "wǒmen"
+    },
+    {
+     "t": "去",
+     "p": "qù"
+    },
+    {
+     "t": "学校",
+     "p": "xuéxiào"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我们去学校。",
+   "pinyin": "Wǒmen qù xuéxiào.",
+   "meaning": {
+    "ko": "우리는 학교에 가요.",
+    "en": "We go to school."
+   },
+   "week": 15,
+   "day": 4
+  },
+  "zh-s15d5-1": {
+   "id": "zh-s15d5-1",
+   "tokens": [
+    {
+     "t": "早饭",
+     "p": "zǎofàn"
+    },
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "吃",
+     "p": "chī"
+    },
+    {
+     "t": "米饭",
+     "p": "mǐfàn"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "早饭我吃米饭。",
+   "pinyin": "Zǎofàn wǒ chī mǐfàn.",
+   "meaning": {
+    "ko": "아침에는 밥을 먹어요.",
+    "en": "I eat rice for breakfast."
+   },
+   "week": 15,
+   "day": 5
+  },
+  "zh-s15d5-2": {
+   "id": "zh-s15d5-2",
+   "tokens": [
+    {
+     "t": "晚饭",
+     "p": "wǎnfàn"
+    },
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "好吃",
+     "p": "hǎochī"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "晚饭很好吃。",
+   "pinyin": "Wǎnfàn hěn hǎochī.",
+   "meaning": {
+    "ko": "저녁밥이 맛있어요.",
+    "en": "Dinner is tasty."
+   },
+   "week": 15,
+   "day": 5
+  },
+  "zh-s15d5-3": {
+   "id": "zh-s15d5-3",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "每天",
+     "p": "měitiān"
+    },
+    {
+     "t": "七",
+     "p": "qī"
+    },
+    {
+     "t": "点",
+     "p": "diǎn"
+    },
+    {
+     "t": "醒",
+     "p": "xǐng"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我每天七点醒。",
+   "pinyin": "Wǒ měitiān qī diǎn xǐng.",
+   "meaning": {
+    "ko": "저는 매일 7시에 깨요.",
+    "en": "I wake up at 7 every day."
+   },
+   "week": 15,
+   "day": 5
+  },
+  "zh-s15d5-4": {
+   "id": "zh-s15d5-4",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "十",
+     "p": "shí"
+    },
+    {
+     "t": "点",
+     "p": "diǎn"
+    },
+    {
+     "t": "睡觉",
+     "p": "shuìjiào"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我十点睡觉。",
+   "pinyin": "Wǒ shí diǎn shuìjiào.",
+   "meaning": {
+    "ko": "저는 10시에 자요.",
+    "en": "I go to sleep at 10."
+   },
+   "week": 15,
+   "day": 5
+  }
+ },
+ "grammar": {
+  "zh-g15-0": {
+   "week": 15,
+   "text": {
+    "ko": "날짜는 숫자 + 月 (월) + 号 (일)로 말해요: 一月十号 (1월 10일). 계절은 春天, 夏天, 秋天, 冬天으로 말해요.",
+    "en": "Say a date with number + 月 (month) + 号 (day): 一月十号 (January 10th). Seasons are 春天, 夏天, 秋天, 冬天."
+   },
+   "examples": [
+    "zh-s15d2-1",
+    "zh-s15d1-1"
+   ]
+  }
+ },
+ "missions": {
+  "zh-m15": {
+   "id": "zh-m15",
+   "title": {
+    "ko": "주말 계획 세우기",
+    "en": "Planning the weekend"
+   },
+   "steps": [
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "周末",
+       "p": "zhōumò"
+      },
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "去",
+       "p": "qù"
+      },
+      {
+       "t": "哪儿",
+       "p": "nǎr"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "周末你去哪儿？",
+     "pinyin": "Zhōumò nǐ qù nǎr?",
+     "meaning": {
+      "ko": "주말에 어디 가요?",
+      "en": "Where are you going on the weekend?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "我们",
+         "p": "wǒmen"
+        },
+        {
+         "t": "去",
+         "p": "qù"
+        },
+        {
+         "t": "那儿",
+         "p": "nàr"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我们去那儿。",
+       "pinyin": "Wǒmen qù nàr.",
+       "meaning": {
+        "ko": "우리 거기 가요.",
+        "en": "We go there."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "是",
+         "p": "shì"
+        },
+        {
+         "t": "学生",
+         "p": "xuésheng"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我是学生。",
+       "pinyin": "Wǒ shì xuésheng.",
+       "meaning": {
+        "ko": "저는 학생이에요.",
+        "en": "I'm a student."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "好",
+       "p": "hǎo"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "。",
+       "p": ""
+      },
+      {
+       "t": "天气",
+       "p": "tiānqì"
+      },
+      {
+       "t": "好",
+       "p": "hǎo"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "好的。天气好吗？",
+     "pinyin": "Hǎo de. tiānqì hǎo ma?",
+     "meaning": {
+      "ko": "좋아요. 날씨는 어때요?",
+      "en": "OK. How is the weather?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "天气",
+         "p": "tiānqì"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "好",
+         "p": "hǎo"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "晴",
+         "p": "qíng"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "天气很好，很晴。",
+       "pinyin": "Tiānqì hěn hǎo, hěn qíng.",
+       "meaning": {
+        "ko": "날씨 좋고 맑아요.",
+        "en": "The weather is good and sunny."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "累",
+         "p": "lèi"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我很累。",
+       "pinyin": "Wǒ hěn lèi.",
+       "meaning": {
+        "ko": "저는 피곤해요.",
+        "en": "I'm tired."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "我们",
+       "p": "wǒmen"
+      },
+      {
+       "t": "几",
+       "p": "jǐ"
+      },
+      {
+       "t": "点",
+       "p": "diǎn"
+      },
+      {
+       "t": "去",
+       "p": "qù"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "我们几点去？",
+     "pinyin": "Wǒmen jǐ diǎn qù?",
+     "meaning": {
+      "ko": "몇 시에 갈까요?",
+      "en": "What time shall we go?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "七",
+         "p": "qī"
+        },
+        {
+         "t": "点",
+         "p": "diǎn"
+        },
+        {
+         "t": "半",
+         "p": "bàn"
+        },
+        {
+         "t": "去",
+         "p": "qù"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "七点半去。",
+       "pinyin": "Qī diǎn bàn qù.",
+       "meaning": {
+        "ko": "7시 반에 가요.",
+        "en": "We'll go at 7:30."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "喝",
+         "p": "hē"
+        },
+        {
+         "t": "水",
+         "p": "shuǐ"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我不喝水。",
+       "pinyin": "Wǒ bù hē shuǐ.",
+       "meaning": {
+        "ko": "저는 물을 안 마셔요.",
+        "en": "I don't drink water."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "再见",
+       "p": "zàijiàn"
+      },
+      {
+       "t": "！",
+       "p": ""
+      }
+     ],
+     "hanzi": "再见！",
+     "pinyin": "Zàijiàn!",
+     "meaning": {
+      "ko": "안녕히 가세요!",
+      "en": "Goodbye!"
+     }
+    }
+   ]
+  },
+  "zh-d15d1": {
+   "id": "zh-d15d1",
+   "title": {
+    "ko": "계절 이야기하기",
+    "en": "Talking about seasons"
+   },
+   "steps": [
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "喜欢",
+       "p": "xǐhuan"
+      },
+      {
+       "t": "什么",
+       "p": "shénme"
+      },
+      {
+       "t": "季节",
+       "p": "jìjié"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "你喜欢什么季节？",
+     "pinyin": "Nǐ xǐhuan shénme jìjié?",
+     "meaning": {
+      "ko": "어떤 계절 좋아해요?",
+      "en": "Which season do you like?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "喜欢",
+         "p": "xǐhuan"
+        },
+        {
+         "t": "春天",
+         "p": "chūntiān"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我喜欢春天。",
+       "pinyin": "Wǒ xǐhuan chūntiān.",
+       "meaning": {
+        "ko": "저는 봄을 좋아해요.",
+        "en": "I like spring."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "热",
+         "p": "rè"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我很热。",
+       "pinyin": "Wǒ hěn rè.",
+       "meaning": {
+        "ko": "저는 더워요.",
+        "en": "I am hot."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "冬天",
+       "p": "dōngtiān"
+      },
+      {
+       "t": "冷",
+       "p": "lěng"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "冬天冷吗？",
+     "pinyin": "Dōngtiān lěng ma?",
+     "meaning": {
+      "ko": "겨울은 추워요?",
+      "en": "Is winter cold?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "冷",
+         "p": "lěng"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "常",
+         "p": "cháng"
+        },
+        {
+         "t": "下雪",
+         "p": "xiàxuě"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "很冷，常下雪。",
+       "pinyin": "Hěn lěng, cháng xiàxuě.",
+       "meaning": {
+        "ko": "많이 추워요. 눈이 자주 와요.",
+        "en": "It is very cold, and it snows often."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "冷",
+         "p": "lěng"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我不冷。",
+       "pinyin": "Wǒ bù lěng.",
+       "meaning": {
+        "ko": "저는 안 추워요.",
+        "en": "I'm not cold."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d15d2": {
+   "id": "zh-d15d2",
+   "title": {
+    "ko": "날짜 묻기",
+    "en": "Asking the date"
+   },
+   "steps": [
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "今天",
+       "p": "jīntiān"
+      },
+      {
+       "t": "几",
+       "p": "jǐ"
+      },
+      {
+       "t": "号",
+       "p": "hào"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "今天几号？",
+     "pinyin": "Jīntiān jǐ hào?",
+     "meaning": {
+      "ko": "오늘 며칠이에요?",
+      "en": "What is the date today?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "今天",
+         "p": "jīntiān"
+        },
+        {
+         "t": "三",
+         "p": "sān"
+        },
+        {
+         "t": "号",
+         "p": "hào"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "今天三号。",
+       "pinyin": "Jīntiān sān hào.",
+       "meaning": {
+        "ko": "오늘은 3일이에요.",
+        "en": "Today is the third."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "今",
+         "p": "jīn"
+        },
+        {
+         "t": "天",
+         "p": "tiān"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "好",
+         "p": "hǎo"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "今天很好。",
+       "pinyin": "Jīn tiān hěn hǎo.",
+       "meaning": {
+        "ko": "오늘은 좋아요.",
+        "en": "Today is good."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "明天",
+       "p": "míngtiān"
+      },
+      {
+       "t": "天气",
+       "p": "tiānqì"
+      },
+      {
+       "t": "怎么样",
+       "p": "zěnmeyàng"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "明天天气怎么样？",
+     "pinyin": "Míngtiān tiānqì zěnmeyàng?",
+     "meaning": {
+      "ko": "내일 날씨 어때요?",
+      "en": "How will the weather be tomorrow?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "明天",
+         "p": "míngtiān"
+        },
+        {
+         "t": "晴",
+         "p": "qíng"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "好",
+         "p": "hǎo"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "明天晴，很好。",
+       "pinyin": "Míngtiān qíng, hěn hǎo.",
+       "meaning": {
+        "ko": "내일은 맑고 좋아요.",
+        "en": "Tomorrow will be sunny and nice."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "明",
+         "p": "míng"
+        },
+        {
+         "t": "天",
+         "p": "tiān"
+        },
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "忙",
+         "p": "máng"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "明天我很忙。",
+       "pinyin": "Míng tiān wǒ hěn máng.",
+       "meaning": {
+        "ko": "내일 저는 바빠요.",
+        "en": "I am busy tomorrow."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d15d3": {
+   "id": "zh-d15d3",
+   "title": {
+    "ko": "아침 식사 묻기",
+    "en": "Asking about breakfast"
+   },
+   "steps": [
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "吃",
+       "p": "chī"
+      },
+      {
+       "t": "早饭",
+       "p": "zǎofàn"
+      },
+      {
+       "t": "了",
+       "p": "le"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "你吃早饭了吗？",
+     "pinyin": "Nǐ chī zǎofàn le ma?",
+     "meaning": {
+      "ko": "아침 먹었어요?",
+      "en": "Have you had breakfast?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "吃",
+         "p": "chī"
+        },
+        {
+         "t": "了",
+         "p": "le"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "吃",
+         "p": "chī"
+        },
+        {
+         "t": "面包",
+         "p": "miànbāo"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "吃了，我吃面包。",
+       "pinyin": "Chī le, wǒ chī miànbāo.",
+       "meaning": {
+        "ko": "먹었어요. 빵을 먹었어요.",
+        "en": "Yes, I had bread."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "没",
+         "p": "méi"
+        },
+        {
+         "t": "吃",
+         "p": "chī"
+        },
+        {
+         "t": "饭",
+         "p": "fàn"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我没吃饭。",
+       "pinyin": "Wǒ méi chī fàn.",
+       "meaning": {
+        "ko": "밥을 안 먹었어요.",
+        "en": "I didn't eat."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "晚饭",
+       "p": "wǎnfàn"
+      },
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "吃",
+       "p": "chī"
+      },
+      {
+       "t": "什么",
+       "p": "shénme"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "晚饭你吃什么？",
+     "pinyin": "Wǎnfàn nǐ chī shénme?",
+     "meaning": {
+      "ko": "저녁은 뭐 먹을 거예요?",
+      "en": "What will you eat for dinner?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "吃",
+         "p": "chī"
+        },
+        {
+         "t": "米饭",
+         "p": "mǐfàn"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我吃米饭。",
+       "pinyin": "Wǒ chī mǐfàn.",
+       "meaning": {
+        "ko": "밥을 먹을 거예요.",
+        "en": "I will eat rice."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "想",
+         "p": "xiǎng"
+        },
+        {
+         "t": "睡",
+         "p": "shuì"
+        },
+        {
+         "t": "觉",
+         "p": "jiào"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我想睡觉。",
+       "pinyin": "Wǒ xiǎng shuì jiào.",
+       "meaning": {
+        "ko": "자고 싶어요.",
+        "en": "I want to sleep."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d15d4": {
+   "id": "zh-d15d4",
+   "title": {
+    "ko": "잠 이야기하기",
+    "en": "Talking about sleep"
+   },
+   "steps": [
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "昨天",
+       "p": "zuótiān"
+      },
+      {
+       "t": "睡",
+       "p": "shuì"
+      },
+      {
+       "t": "得",
+       "p": "de"
+      },
+      {
+       "t": "好",
+       "p": "hǎo"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "你昨天睡得好吗？",
+     "pinyin": "Nǐ zuótiān shuì de hǎo ma?",
+     "meaning": {
+      "ko": "어제 잘 잤어요?",
+      "en": "Did you sleep well yesterday?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "好",
+         "p": "hǎo"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "醒",
+         "p": "xǐng"
+        },
+        {
+         "t": "得",
+         "p": "de"
+        },
+        {
+         "t": "早",
+         "p": "zǎo"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "很好，我醒得早。",
+       "pinyin": "Hěn hǎo, wǒ xǐng de zǎo.",
+       "meaning": {
+        "ko": "잘 잤어요. 일찍 깼어요.",
+        "en": "Very well, I woke up early."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "累",
+         "p": "lèi"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我很累。",
+       "pinyin": "Wǒ hěn lèi.",
+       "meaning": {
+        "ko": "피곤해요.",
+        "en": "I am tired."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "去年",
+       "p": "qùnián"
+      },
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "在",
+       "p": "zài"
+      },
+      {
+       "t": "哪儿",
+       "p": "nǎr"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "去年你在哪儿？",
+     "pinyin": "Qùnián nǐ zài nǎr?",
+     "meaning": {
+      "ko": "작년에는 어디 있었어요?",
+      "en": "Where were you last year?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "在",
+         "p": "zài"
+        },
+        {
+         "t": "学校",
+         "p": "xuéxiào"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我在学校。",
+       "pinyin": "Wǒ zài xuéxiào.",
+       "meaning": {
+        "ko": "학교에 있었어요.",
+        "en": "I was at school."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "去",
+         "p": "qù"
+        },
+        {
+         "t": "学",
+         "p": "xué"
+        },
+        {
+         "t": "校",
+         "p": "xiào"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我去学校。",
+       "pinyin": "Wǒ qù xué xiào.",
+       "meaning": {
+        "ko": "학교에 가요.",
+        "en": "I go to school."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d15d5": {
+   "id": "zh-d15d5",
+   "title": {
+    "ko": "날씨 이야기 나누기",
+    "en": "Chatting about the weather"
+   },
+   "steps": [
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "下雨",
+       "p": "xiàyǔ"
+      },
+      {
+       "t": "了",
+       "p": "le"
+      },
+      {
+       "t": "，",
+       "p": ""
+      },
+      {
+       "t": "天",
+       "p": "tiān"
+      },
+      {
+       "t": "很",
+       "p": "hěn"
+      },
+      {
+       "t": "冷",
+       "p": "lěng"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "hanzi": "下雨了，天很冷。",
+     "pinyin": "Xiàyǔ le, tiān hěn lěng.",
+     "meaning": {
+      "ko": "비가 와서 날씨가 추워요.",
+      "en": "It is raining and very cold."
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "是",
+         "p": "shì"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "后天",
+         "p": "hòutiān"
+        },
+        {
+         "t": "会",
+         "p": "huì"
+        },
+        {
+         "t": "晴",
+         "p": "qíng"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "是的，后天会晴。",
+       "pinyin": "Shì de, hòutiān huì qíng.",
+       "meaning": {
+        "ko": "네, 모레는 맑을 거예요.",
+        "en": "Yes, it will be sunny the day after tomorrow."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "今",
+         "p": "jīn"
+        },
+        {
+         "t": "天",
+         "p": "tiān"
+        },
+        {
+         "t": "下",
+         "p": "xià"
+        },
+        {
+         "t": "雨",
+         "p": "yǔ"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "今天下雨。",
+       "pinyin": "Jīn tiān xià yǔ.",
+       "meaning": {
+        "ko": "오늘 비가 와요.",
+        "en": "It rains today."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "春天",
+       "p": "chūntiān"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "天气",
+       "p": "tiānqì"
+      },
+      {
+       "t": "很",
+       "p": "hěn"
+      },
+      {
+       "t": "好",
+       "p": "hǎo"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "hanzi": "春天的天气很好。",
+     "pinyin": "Chūntiān de tiānqì hěn hǎo.",
+     "meaning": {
+      "ko": "봄 날씨는 좋아요.",
+      "en": "Spring weather is nice."
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "也",
+         "p": "yě"
+        },
+        {
+         "t": "喜欢",
+         "p": "xǐhuan"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我也喜欢。",
+       "pinyin": "Wǒ yě xǐhuan.",
+       "meaning": {
+        "ko": "저도 좋아해요.",
+        "en": "I like it too."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "好",
+         "p": "hǎo"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我很好。",
+       "pinyin": "Wǒ hěn hǎo.",
+       "meaning": {
+        "ko": "저도 잘 지내요.",
+        "en": "I am doing well too."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "days": [
+  {
+   "week": 15,
+   "day": 1,
+   "id": "zh-w15d1",
+   "theme": {
+    "ko": "계절과 날짜",
+    "en": "Seasons and dates"
+   },
+   "newWords": [
+    "zh-w15d1-1",
+    "zh-w15d1-2",
+    "zh-w15d1-3",
+    "zh-w15d1-4"
+   ],
+   "sentences": [
+    "zh-s15d1-1",
+    "zh-s15d1-2",
+    "zh-s15d1-3",
+    "zh-s15d1-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q1801",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w15d1-1"
+     },
+     "audio": "春天",
+     "options": [
+      {
+       "meaning": {
+        "ko": "자다",
+        "en": "sleep"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "봄",
+        "en": "spring"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "모레",
+        "en": "the day after tomorrow"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "날, 일",
+        "en": "day"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1802",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w15d1-2"
+     },
+     "audio": "夏天",
+     "options": [
+      {
+       "meaning": {
+        "ko": "맑다",
+        "en": "sunny, clear"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "여름",
+        "en": "summer"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "모레",
+        "en": "the day after tomorrow"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "비가 오다",
+        "en": "rain"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1803",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w15d1-3"
+     },
+     "audio": "秋天",
+     "options": [
+      {
+       "meaning": {
+        "ko": "깨다",
+        "en": "wake up"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "가을",
+        "en": "autumn"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "여름",
+        "en": "summer"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "모레",
+        "en": "the day after tomorrow"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1804",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w15d1-4"
+     },
+     "audio": "冬天",
+     "options": [
+      {
+       "meaning": {
+        "ko": "일(날짜)",
+        "en": "date (day of month)"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "겨울",
+        "en": "winter"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "저녁밥",
+        "en": "dinner"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "월, 달",
+        "en": "month"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1805",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "봄",
+       "en": "spring"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w15d4-4",
+       "hanzi": "来",
+       "pinyin": "lái"
+      },
+      {
+       "word": "zh-w15d1-1",
+       "hanzi": "春天",
+       "pinyin": "chūntiān"
+      },
+      {
+       "word": "zh-w15d4-3",
+       "hanzi": "去年",
+       "pinyin": "qùnián"
+      },
+      {
+       "word": "zh-w15d3-3",
+       "hanzi": "雪",
+       "pinyin": "xuě"
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1806",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "가을",
+       "en": "autumn"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w15d2-3",
+       "hanzi": "日",
+       "pinyin": "rì"
+      },
+      {
+       "word": "zh-w15d3-1",
+       "hanzi": "冷",
+       "pinyin": "lěng"
+      },
+      {
+       "word": "zh-w15d4-2",
+       "hanzi": "后天",
+       "pinyin": "hòutiān"
+      },
+      {
+       "word": "zh-w15d1-3",
+       "hanzi": "秋天",
+       "pinyin": "qiūtiān"
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1807",
+     "type": "pick_tone",
+     "audio": "夏",
+     "show": {
+      "hanzi": "夏"
+     },
+     "syllable": "xià",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 4,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1808",
+     "type": "pick_tone",
+     "audio": "冬",
+     "show": {
+      "hanzi": "冬"
+     },
+     "syllable": "dōng",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1809",
+     "type": "pinyin_dictation",
+     "audio": "春天",
+     "blocks": [
+      "tiān",
+      "wǎn",
+      "chūn"
+     ],
+     "answer": [
+      "chūn",
+      "tiān"
+     ],
+     "reveal": {
+      "hanzi": "春天",
+      "pinyin": "chūntiān"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q1810",
+     "type": "pinyin_dictation",
+     "audio": "冬天",
+     "blocks": [
+      "dōng",
+      "hào",
+      "tiān"
+     ],
+     "answer": [
+      "dōng",
+      "tiān"
+     ],
+     "reveal": {
+      "hanzi": "冬天",
+      "pinyin": "dōngtiān"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q1811",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "봄은 좋아요.",
+       "en": "Spring is nice."
+      }
+     },
+     "blocks": [
+      {
+       "t": "好",
+       "p": "hǎo"
+      },
+      {
+       "t": "很",
+       "p": "hěn"
+      },
+      {
+       "t": "春天",
+       "p": "chūntiān"
+      }
+     ],
+     "answer": [
+      "春天",
+      "很",
+      "好"
+     ],
+     "sentence": "zh-s15d1-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q1812",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "여름은 더워요.",
+       "en": "Summer is hot."
+      }
+     },
+     "blocks": [
+      {
+       "t": "夏天",
+       "p": "xiàtiān"
+      },
+      {
+       "t": "热",
+       "p": "rè"
+      },
+      {
+       "t": "很",
+       "p": "hěn"
+      }
+     ],
+     "answer": [
+      "夏天",
+      "很",
+      "热"
+     ],
+     "sentence": "zh-s15d1-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q1813",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "很",
+       "p": "hěn"
+      },
+      {
+       "t": "好",
+       "p": "hǎo"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "봄은 좋아요.",
+      "en": "Spring is nice."
+     },
+     "options": [
+      {
+       "word": "zh-w15d1-2",
+       "hanzi": "夏天",
+       "pinyin": "xiàtiān"
+      },
+      {
+       "word": "zh-w15d1-4",
+       "hanzi": "冬天",
+       "pinyin": "dōngtiān"
+      },
+      {
+       "word": "zh-w15d1-1",
+       "hanzi": "春天",
+       "pinyin": "chūntiān"
+      },
+      {
+       "word": "zh-w15d1-3",
+       "hanzi": "秋天",
+       "pinyin": "qiūtiān"
+      }
+     ],
+     "answer": 2,
+     "sentence": "zh-s15d1-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q1814",
+     "type": "listen_true_false",
+     "audio": "春天很好。",
+     "sentence": "zh-s15d1-1",
+     "statement": {
+      "ko": "봄은 좋아요.",
+      "en": "Spring is nice."
+     },
+     "answer": true,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s15d1-1",
+     "zh-s15d1-2",
+     "zh-s15d1-3",
+     "zh-s15d1-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w14d5-1",
+        "zh-w14d5-2",
+        "zh-w14d5-3",
+        "zh-w14d5-4"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w15d1-1",
+        "zh-w15d1-2",
+        "zh-w15d1-3",
+        "zh-w15d1-4"
+       ],
+       "quizzes": [
+        "zh-q1801",
+        "zh-q1802",
+        "zh-q1803",
+        "zh-q1804",
+        "zh-q1805",
+        "zh-q1806"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q1807",
+        "zh-q1808",
+        "zh-q1809",
+        "zh-q1810",
+        "zh-q1814"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q1811",
+        "zh-q1812"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q1813"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d15d1",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w14d5-1",
+        "zh-w14d5-2",
+        "zh-w14d5-3",
+        "zh-w14d5-4"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w15d1-1",
+        "zh-w15d1-2",
+        "zh-w15d1-3",
+        "zh-w15d1-4"
+       ],
+       "sentences": [
+        "zh-s15d1-1",
+        "zh-s15d1-2",
+        "zh-s15d1-3",
+        "zh-s15d1-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q1807",
+        "zh-q1808",
+        "zh-q1809",
+        "zh-q1810",
+        "zh-q1814"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q1811",
+        "zh-q1812"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q1813"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d15d1",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 15,
+   "day": 2,
+   "id": "zh-w15d2",
+   "theme": {
+    "ko": "몇 월 며칠이에요?",
+    "en": "What is the date?"
+   },
+   "newWords": [
+    "zh-w15d2-1",
+    "zh-w15d2-2",
+    "zh-w15d2-3",
+    "zh-w15d2-4"
+   ],
+   "sentences": [
+    "zh-s15d2-1",
+    "zh-s15d2-2",
+    "zh-s15d2-3",
+    "zh-s15d2-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q1821",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w15d2-1"
+     },
+     "audio": "月",
+     "options": [
+      {
+       "meaning": {
+        "ko": "작년",
+        "en": "last year"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "월, 달",
+        "en": "month"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "깨다",
+        "en": "wake up"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "날, 하루",
+        "en": "day"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1822",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w15d2-2"
+     },
+     "audio": "号",
+     "options": [
+      {
+       "meaning": {
+        "ko": "깨다",
+        "en": "wake up"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "오다",
+        "en": "come"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "일(날짜)",
+        "en": "date (day of month)"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "그저께",
+        "en": "the day before yesterday"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1823",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w15d2-3"
+     },
+     "audio": "日",
+     "options": [
+      {
+       "meaning": {
+        "ko": "깨다",
+        "en": "wake up"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "날, 일",
+        "en": "day"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "날, 하루",
+        "en": "day"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "월, 달",
+        "en": "month"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1824",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w15d2-4"
+     },
+     "audio": "天",
+     "options": [
+      {
+       "meaning": {
+        "ko": "날, 하루",
+        "en": "day"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "깨다",
+        "en": "wake up"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "일(날짜)",
+        "en": "date (day of month)"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "저녁밥",
+        "en": "dinner"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1825",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "월, 달",
+       "en": "month"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w15d4-4",
+       "hanzi": "来",
+       "pinyin": "lái"
+      },
+      {
+       "word": "zh-w15d2-1",
+       "hanzi": "月",
+       "pinyin": "yuè"
+      },
+      {
+       "word": "zh-w15d4-3",
+       "hanzi": "去年",
+       "pinyin": "qùnián"
+      },
+      {
+       "word": "zh-w15d2-2",
+       "hanzi": "号",
+       "pinyin": "hào"
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1826",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "날, 일",
+       "en": "day"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w15d5-3",
+       "hanzi": "醒",
+       "pinyin": "xǐng"
+      },
+      {
+       "word": "zh-w15d5-2",
+       "hanzi": "晚饭",
+       "pinyin": "wǎnfàn"
+      },
+      {
+       "word": "zh-w15d4-3",
+       "hanzi": "去年",
+       "pinyin": "qùnián"
+      },
+      {
+       "word": "zh-w15d2-3",
+       "hanzi": "日",
+       "pinyin": "rì"
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1827",
+     "type": "pick_tone",
+     "audio": "号",
+     "show": {
+      "hanzi": "号"
+     },
+     "syllable": "hào",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 4,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1828",
+     "type": "pick_tone",
+     "audio": "天",
+     "show": {
+      "hanzi": "天"
+     },
+     "syllable": "tiān",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1829",
+     "type": "pinyin_dictation",
+     "audio": "月",
+     "blocks": [
+      "tiān",
+      "yuè",
+      "tiān"
+     ],
+     "answer": [
+      "yuè"
+     ],
+     "reveal": {
+      "hanzi": "月",
+      "pinyin": "yuè"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q1830",
+     "type": "pinyin_dictation",
+     "audio": "天",
+     "blocks": [
+      "hòu",
+      "tiān",
+      "lěng"
+     ],
+     "answer": [
+      "tiān"
+     ],
+     "reveal": {
+      "hanzi": "天",
+      "pinyin": "tiān"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q1831",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "오늘은 몇 월이에요?",
+       "en": "What month is it today?"
+      }
+     },
+     "blocks": [
+      {
+       "t": "月",
+       "p": "yuè"
+      },
+      {
+       "t": "几",
+       "p": "jǐ"
+      },
+      {
+       "t": "今天",
+       "p": "jīntiān"
+      }
+     ],
+     "answer": [
+      "今天",
+      "几",
+      "月"
+     ],
+     "sentence": "zh-s15d2-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q1832",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "오늘은 1월 10일이에요.",
+       "en": "Today is January 10th."
+      }
+     },
+     "blocks": [
+      {
+       "t": "今天",
+       "p": "jīntiān"
+      },
+      {
+       "t": "一",
+       "p": "yī"
+      },
+      {
+       "t": "十",
+       "p": "shí"
+      },
+      {
+       "t": "号",
+       "p": "hào"
+      },
+      {
+       "t": "是",
+       "p": "shì"
+      },
+      {
+       "t": "月",
+       "p": "yuè"
+      }
+     ],
+     "answer": [
+      "今天",
+      "是",
+      "一",
+      "月",
+      "十",
+      "号"
+     ],
+     "sentence": "zh-s15d2-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q1833",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "今天",
+       "p": "jīntiān"
+      },
+      {
+       "t": "几",
+       "p": "jǐ"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "오늘은 몇 월이에요?",
+      "en": "What month is it today?"
+     },
+     "options": [
+      {
+       "word": "zh-w15d2-4",
+       "hanzi": "天",
+       "pinyin": "tiān"
+      },
+      {
+       "word": "zh-w15d2-3",
+       "hanzi": "日",
+       "pinyin": "rì"
+      },
+      {
+       "word": "zh-w15d2-1",
+       "hanzi": "月",
+       "pinyin": "yuè"
+      },
+      {
+       "word": "zh-w15d2-2",
+       "hanzi": "号",
+       "pinyin": "hào"
+      }
+     ],
+     "answer": 2,
+     "sentence": "zh-s15d2-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q1834",
+     "type": "listen_true_false",
+     "audio": "今天是一月十号。",
+     "sentence": "zh-s15d2-2",
+     "statement": {
+      "ko": "이번 달은 좋아요.",
+      "en": "This month is good."
+     },
+     "answer": false,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s15d1-1",
+     "zh-s15d1-2",
+     "zh-s15d1-3",
+     "zh-s15d1-4",
+     "zh-s15d2-1",
+     "zh-s15d2-2",
+     "zh-s15d2-3",
+     "zh-s15d2-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w15d1-1",
+        "zh-w15d1-2",
+        "zh-w15d1-3",
+        "zh-w15d1-4"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w15d2-1",
+        "zh-w15d2-2",
+        "zh-w15d2-3",
+        "zh-w15d2-4"
+       ],
+       "quizzes": [
+        "zh-q1821",
+        "zh-q1822",
+        "zh-q1823",
+        "zh-q1824",
+        "zh-q1825",
+        "zh-q1826"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q1827",
+        "zh-q1828",
+        "zh-q1829",
+        "zh-q1830",
+        "zh-q1834"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q1831",
+        "zh-q1832"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q1833"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d15d2",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w15d1-1",
+        "zh-w15d1-2",
+        "zh-w15d1-3",
+        "zh-w15d1-4"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w15d2-1",
+        "zh-w15d2-2",
+        "zh-w15d2-3",
+        "zh-w15d2-4"
+       ],
+       "sentences": [
+        "zh-s15d2-1",
+        "zh-s15d2-2",
+        "zh-s15d2-3",
+        "zh-s15d2-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q1827",
+        "zh-q1828",
+        "zh-q1829",
+        "zh-q1830",
+        "zh-q1834"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q1831",
+        "zh-q1832"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q1833"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d15d2",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 15,
+   "day": 3,
+   "id": "zh-w15d3",
+   "theme": {
+    "ko": "추운 날, 비 오는 날",
+    "en": "Cold days and rainy days"
+   },
+   "newWords": [
+    "zh-w15d3-1",
+    "zh-w15d3-2",
+    "zh-w15d3-3",
+    "zh-w15d3-4"
+   ],
+   "sentences": [
+    "zh-s15d3-1",
+    "zh-s15d3-2",
+    "zh-s15d3-3",
+    "zh-s15d3-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q1841",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w15d3-1"
+     },
+     "audio": "冷",
+     "options": [
+      {
+       "meaning": {
+        "ko": "아침밥",
+        "en": "breakfast"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "월, 달",
+        "en": "month"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "날, 하루",
+        "en": "day"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "춥다",
+        "en": "cold"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1842",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w15d3-2"
+     },
+     "audio": "下雨",
+     "options": [
+      {
+       "meaning": {
+        "ko": "모레",
+        "en": "the day after tomorrow"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "비가 오다",
+        "en": "rain"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "여름",
+        "en": "summer"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "아침밥",
+        "en": "breakfast"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1843",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w15d3-3"
+     },
+     "audio": "雪",
+     "options": [
+      {
+       "meaning": {
+        "ko": "눈",
+        "en": "snow"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "작년",
+        "en": "last year"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "맑다",
+        "en": "sunny, clear"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "날, 하루",
+        "en": "day"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1844",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w15d3-4"
+     },
+     "audio": "晴",
+     "options": [
+      {
+       "meaning": {
+        "ko": "맑다",
+        "en": "sunny, clear"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "그저께",
+        "en": "the day before yesterday"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "춥다",
+        "en": "cold"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "눈",
+        "en": "snow"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1845",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "춥다",
+       "en": "cold"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w15d5-4",
+       "hanzi": "睡",
+       "pinyin": "shuì"
+      },
+      {
+       "word": "zh-w15d1-1",
+       "hanzi": "春天",
+       "pinyin": "chūntiān"
+      },
+      {
+       "word": "zh-w15d3-1",
+       "hanzi": "冷",
+       "pinyin": "lěng"
+      },
+      {
+       "word": "zh-w15d3-4",
+       "hanzi": "晴",
+       "pinyin": "qíng"
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1846",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "눈",
+       "en": "snow"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w15d5-2",
+       "hanzi": "晚饭",
+       "pinyin": "wǎnfàn"
+      },
+      {
+       "word": "zh-w15d3-3",
+       "hanzi": "雪",
+       "pinyin": "xuě"
+      },
+      {
+       "word": "zh-w15d4-3",
+       "hanzi": "去年",
+       "pinyin": "qùnián"
+      },
+      {
+       "word": "zh-w15d5-4",
+       "hanzi": "睡",
+       "pinyin": "shuì"
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1847",
+     "type": "pick_tone",
+     "audio": "下",
+     "show": {
+      "hanzi": "下"
+     },
+     "syllable": "xià",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 4,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1848",
+     "type": "pick_tone",
+     "audio": "晴",
+     "show": {
+      "hanzi": "晴"
+     },
+     "syllable": "qíng",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1849",
+     "type": "pinyin_dictation",
+     "audio": "下雨",
+     "blocks": [
+      "yǔ",
+      "xià",
+      "tiān"
+     ],
+     "answer": [
+      "xià",
+      "yǔ"
+     ],
+     "reveal": {
+      "hanzi": "下雨",
+      "pinyin": "xiàyǔ"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q1850",
+     "type": "pinyin_dictation",
+     "audio": "晴",
+     "blocks": [
+      "qíng",
+      "xià",
+      "shuì"
+     ],
+     "answer": [
+      "qíng"
+     ],
+     "reveal": {
+      "hanzi": "晴",
+      "pinyin": "qíng"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q1851",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "오늘은 추워요.",
+       "en": "Today is cold."
+      }
+     },
+     "blocks": [
+      {
+       "t": "冷",
+       "p": "lěng"
+      },
+      {
+       "t": "很",
+       "p": "hěn"
+      },
+      {
+       "t": "今天",
+       "p": "jīntiān"
+      }
+     ],
+     "answer": [
+      "今天",
+      "很",
+      "冷"
+     ],
+     "sentence": "zh-s15d3-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q1852",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "내일 비 와요?",
+       "en": "Will it rain tomorrow?"
+      }
+     },
+     "blocks": [
+      {
+       "t": "下雨",
+       "p": "xiàyǔ"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "明天",
+       "p": "míngtiān"
+      }
+     ],
+     "answer": [
+      "明天",
+      "下雨",
+      "吗"
+     ],
+     "sentence": "zh-s15d3-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q1853",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "今天",
+       "p": "jīntiān"
+      },
+      {
+       "t": "很",
+       "p": "hěn"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "오늘은 추워요.",
+      "en": "Today is cold."
+     },
+     "options": [
+      {
+       "word": "zh-w15d3-4",
+       "hanzi": "晴",
+       "pinyin": "qíng"
+      },
+      {
+       "word": "zh-w15d3-3",
+       "hanzi": "雪",
+       "pinyin": "xuě"
+      },
+      {
+       "word": "zh-w15d3-1",
+       "hanzi": "冷",
+       "pinyin": "lěng"
+      },
+      {
+       "word": "zh-w15d3-2",
+       "hanzi": "下雨",
+       "pinyin": "xiàyǔ"
+      }
+     ],
+     "answer": 2,
+     "sentence": "zh-s15d3-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q1854",
+     "type": "listen_true_false",
+     "audio": "冬天有雪吗？",
+     "sentence": "zh-s15d3-3",
+     "statement": {
+      "ko": "겨울에 눈이 와요?",
+      "en": "Is there snow in winter?"
+     },
+     "answer": true,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s15d1-1",
+     "zh-s15d1-2",
+     "zh-s15d1-3",
+     "zh-s15d1-4",
+     "zh-s15d2-1",
+     "zh-s15d2-2",
+     "zh-s15d2-3",
+     "zh-s15d2-4",
+     "zh-s15d3-1",
+     "zh-s15d3-2",
+     "zh-s15d3-3",
+     "zh-s15d3-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w15d1-1",
+        "zh-w15d1-2",
+        "zh-w15d2-1",
+        "zh-w15d2-2"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w15d3-1",
+        "zh-w15d3-2",
+        "zh-w15d3-3",
+        "zh-w15d3-4"
+       ],
+       "quizzes": [
+        "zh-q1841",
+        "zh-q1842",
+        "zh-q1843",
+        "zh-q1844",
+        "zh-q1845",
+        "zh-q1846"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q1847",
+        "zh-q1848",
+        "zh-q1849",
+        "zh-q1850",
+        "zh-q1854"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q1851",
+        "zh-q1852"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q1853"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d15d3",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w15d1-1",
+        "zh-w15d1-2",
+        "zh-w15d2-1",
+        "zh-w15d2-2"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w15d3-1",
+        "zh-w15d3-2",
+        "zh-w15d3-3",
+        "zh-w15d3-4"
+       ],
+       "sentences": [
+        "zh-s15d3-1",
+        "zh-s15d3-2",
+        "zh-s15d3-3",
+        "zh-s15d3-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q1847",
+        "zh-q1848",
+        "zh-q1849",
+        "zh-q1850",
+        "zh-q1854"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q1851",
+        "zh-q1852"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q1853"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d15d3",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 15,
+   "day": 4,
+   "id": "zh-w15d4",
+   "theme": {
+    "ko": "그저께, 모레",
+    "en": "Day before yesterday, day after tomorrow"
+   },
+   "newWords": [
+    "zh-w15d4-1",
+    "zh-w15d4-2",
+    "zh-w15d4-3",
+    "zh-w15d4-4"
+   ],
+   "sentences": [
+    "zh-s15d4-1",
+    "zh-s15d4-2",
+    "zh-s15d4-3",
+    "zh-s15d4-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q1861",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w15d4-1"
+     },
+     "audio": "前天",
+     "options": [
+      {
+       "meaning": {
+        "ko": "모레",
+        "en": "the day after tomorrow"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "그저께",
+        "en": "the day before yesterday"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "일(날짜)",
+        "en": "date (day of month)"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "날, 일",
+        "en": "day"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1862",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w15d4-2"
+     },
+     "audio": "后天",
+     "options": [
+      {
+       "meaning": {
+        "ko": "맑다",
+        "en": "sunny, clear"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "비가 오다",
+        "en": "rain"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "모레",
+        "en": "the day after tomorrow"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "겨울",
+        "en": "winter"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1863",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w15d4-3"
+     },
+     "audio": "去年",
+     "options": [
+      {
+       "meaning": {
+        "ko": "눈",
+        "en": "snow"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "오다",
+        "en": "come"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "맑다",
+        "en": "sunny, clear"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "작년",
+        "en": "last year"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1864",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w15d4-4"
+     },
+     "audio": "来",
+     "options": [
+      {
+       "meaning": {
+        "ko": "오다",
+        "en": "come"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "가을",
+        "en": "autumn"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "봄",
+        "en": "spring"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "날, 하루",
+        "en": "day"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1865",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "그저께",
+       "en": "the day before yesterday"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w15d4-1",
+       "hanzi": "前天",
+       "pinyin": "qiántiān"
+      },
+      {
+       "word": "zh-w15d5-2",
+       "hanzi": "晚饭",
+       "pinyin": "wǎnfàn"
+      },
+      {
+       "word": "zh-w15d5-4",
+       "hanzi": "睡",
+       "pinyin": "shuì"
+      },
+      {
+       "word": "zh-w15d3-4",
+       "hanzi": "晴",
+       "pinyin": "qíng"
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1866",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "작년",
+       "en": "last year"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w15d2-2",
+       "hanzi": "号",
+       "pinyin": "hào"
+      },
+      {
+       "word": "zh-w15d2-3",
+       "hanzi": "日",
+       "pinyin": "rì"
+      },
+      {
+       "word": "zh-w15d4-3",
+       "hanzi": "去年",
+       "pinyin": "qùnián"
+      },
+      {
+       "word": "zh-w15d1-4",
+       "hanzi": "冬天",
+       "pinyin": "dōngtiān"
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1867",
+     "type": "pick_tone",
+     "audio": "后",
+     "show": {
+      "hanzi": "后"
+     },
+     "syllable": "hòu",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 4,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1868",
+     "type": "pick_tone",
+     "audio": "来",
+     "show": {
+      "hanzi": "来"
+     },
+     "syllable": "lái",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1869",
+     "type": "pinyin_dictation",
+     "audio": "前天",
+     "blocks": [
+      "tiān",
+      "qián",
+      "dōng"
+     ],
+     "answer": [
+      "qián",
+      "tiān"
+     ],
+     "reveal": {
+      "hanzi": "前天",
+      "pinyin": "qiántiān"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q1870",
+     "type": "pinyin_dictation",
+     "audio": "来",
+     "blocks": [
+      "tiān",
+      "tiān",
+      "lái"
+     ],
+     "answer": [
+      "lái"
+     ],
+     "reveal": {
+      "hanzi": "来",
+      "pinyin": "lái"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q1871",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "그저께 저는 바빴어요.",
+       "en": "I was busy the day before yesterday."
+      }
+     },
+     "blocks": [
+      {
+       "t": "很",
+       "p": "hěn"
+      },
+      {
+       "t": "前天",
+       "p": "qiántiān"
+      },
+      {
+       "t": "忙",
+       "p": "máng"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      }
+     ],
+     "answer": [
+      "前天",
+      "我",
+      "很",
+      "忙"
+     ],
+     "sentence": "zh-s15d4-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q1872",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "모레 우리 학교에 갈까요?",
+       "en": "Shall we go to school the day after tomorrow?"
+      }
+     },
+     "blocks": [
+      {
+       "t": "后天",
+       "p": "hòutiān"
+      },
+      {
+       "t": "学校",
+       "p": "xuéxiào"
+      },
+      {
+       "t": "我们",
+       "p": "wǒmen"
+      },
+      {
+       "t": "去",
+       "p": "qù"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      }
+     ],
+     "answer": [
+      "后天",
+      "我们",
+      "去",
+      "学校",
+      "吗"
+     ],
+     "sentence": "zh-s15d4-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q1873",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "很",
+       "p": "hěn"
+      },
+      {
+       "t": "忙",
+       "p": "máng"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "그저께 저는 바빴어요.",
+      "en": "I was busy the day before yesterday."
+     },
+     "options": [
+      {
+       "word": "zh-w15d4-4",
+       "hanzi": "来",
+       "pinyin": "lái"
+      },
+      {
+       "word": "zh-w15d4-3",
+       "hanzi": "去年",
+       "pinyin": "qùnián"
+      },
+      {
+       "word": "zh-w15d4-2",
+       "hanzi": "后天",
+       "pinyin": "hòutiān"
+      },
+      {
+       "word": "zh-w15d4-1",
+       "hanzi": "前天",
+       "pinyin": "qiántiān"
+      }
+     ],
+     "answer": 3,
+     "sentence": "zh-s15d4-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q1874",
+     "type": "listen_true_false",
+     "audio": "前天我很忙。",
+     "sentence": "zh-s15d4-1",
+     "statement": {
+      "ko": "저는 작년에 왔어요.",
+      "en": "I came last year."
+     },
+     "answer": false,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s15d2-1",
+     "zh-s15d2-2",
+     "zh-s15d2-3",
+     "zh-s15d2-4",
+     "zh-s15d3-1",
+     "zh-s15d3-2",
+     "zh-s15d3-3",
+     "zh-s15d3-4",
+     "zh-s15d4-1",
+     "zh-s15d4-2",
+     "zh-s15d4-3",
+     "zh-s15d4-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w15d2-1",
+        "zh-w15d2-2",
+        "zh-w15d3-1",
+        "zh-w15d3-2"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w15d4-1",
+        "zh-w15d4-2",
+        "zh-w15d4-3",
+        "zh-w15d4-4"
+       ],
+       "quizzes": [
+        "zh-q1861",
+        "zh-q1862",
+        "zh-q1863",
+        "zh-q1864",
+        "zh-q1865",
+        "zh-q1866"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q1867",
+        "zh-q1868",
+        "zh-q1869",
+        "zh-q1870",
+        "zh-q1874"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q1871",
+        "zh-q1872"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q1873"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d15d4",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w15d2-1",
+        "zh-w15d2-2",
+        "zh-w15d3-1",
+        "zh-w15d3-2"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w15d4-1",
+        "zh-w15d4-2",
+        "zh-w15d4-3",
+        "zh-w15d4-4"
+       ],
+       "sentences": [
+        "zh-s15d4-1",
+        "zh-s15d4-2",
+        "zh-s15d4-3",
+        "zh-s15d4-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q1867",
+        "zh-q1868",
+        "zh-q1869",
+        "zh-q1870",
+        "zh-q1874"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q1871",
+        "zh-q1872"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q1873"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d15d4",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 15,
+   "day": 5,
+   "id": "zh-w15d5",
+   "theme": {
+    "ko": "아침밥과 저녁밥",
+    "en": "Breakfast and dinner"
+   },
+   "newWords": [
+    "zh-w15d5-1",
+    "zh-w15d5-2",
+    "zh-w15d5-3",
+    "zh-w15d5-4"
+   ],
+   "sentences": [
+    "zh-s15d5-1",
+    "zh-s15d5-2",
+    "zh-s15d5-3",
+    "zh-s15d5-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q1881",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w15d5-1"
+     },
+     "audio": "早饭",
+     "options": [
+      {
+       "meaning": {
+        "ko": "아침밥",
+        "en": "breakfast"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "비가 오다",
+        "en": "rain"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "자다",
+        "en": "sleep"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "모레",
+        "en": "the day after tomorrow"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1882",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w15d5-2"
+     },
+     "audio": "晚饭",
+     "options": [
+      {
+       "meaning": {
+        "ko": "춥다",
+        "en": "cold"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "저녁밥",
+        "en": "dinner"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "아침밥",
+        "en": "breakfast"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "여름",
+        "en": "summer"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1883",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w15d5-3"
+     },
+     "audio": "醒",
+     "options": [
+      {
+       "meaning": {
+        "ko": "그저께",
+        "en": "the day before yesterday"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "여름",
+        "en": "summer"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "깨다",
+        "en": "wake up"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "월, 달",
+        "en": "month"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1884",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w15d5-4"
+     },
+     "audio": "睡",
+     "options": [
+      {
+       "meaning": {
+        "ko": "자다",
+        "en": "sleep"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "봄",
+        "en": "spring"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "여름",
+        "en": "summer"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "춥다",
+        "en": "cold"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1885",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "아침밥",
+       "en": "breakfast"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w15d2-1",
+       "hanzi": "月",
+       "pinyin": "yuè"
+      },
+      {
+       "word": "zh-w15d4-2",
+       "hanzi": "后天",
+       "pinyin": "hòutiān"
+      },
+      {
+       "word": "zh-w15d5-1",
+       "hanzi": "早饭",
+       "pinyin": "zǎofàn"
+      },
+      {
+       "word": "zh-w15d3-1",
+       "hanzi": "冷",
+       "pinyin": "lěng"
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1886",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "깨다",
+       "en": "wake up"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w15d2-4",
+       "hanzi": "天",
+       "pinyin": "tiān"
+      },
+      {
+       "word": "zh-w15d4-1",
+       "hanzi": "前天",
+       "pinyin": "qiántiān"
+      },
+      {
+       "word": "zh-w15d5-3",
+       "hanzi": "醒",
+       "pinyin": "xǐng"
+      },
+      {
+       "word": "zh-w15d2-2",
+       "hanzi": "号",
+       "pinyin": "hào"
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1887",
+     "type": "pick_tone",
+     "audio": "晚",
+     "show": {
+      "hanzi": "晚"
+     },
+     "syllable": "wǎn",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1888",
+     "type": "pick_tone",
+     "audio": "睡",
+     "show": {
+      "hanzi": "睡"
+     },
+     "syllable": "shuì",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 4,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1889",
+     "type": "pinyin_dictation",
+     "audio": "早饭",
+     "blocks": [
+      "zǎo",
+      "fàn",
+      "rì"
+     ],
+     "answer": [
+      "zǎo",
+      "fàn"
+     ],
+     "reveal": {
+      "hanzi": "早饭",
+      "pinyin": "zǎofàn"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q1890",
+     "type": "pinyin_dictation",
+     "audio": "睡",
+     "blocks": [
+      "zǎo",
+      "hòu",
+      "shuì"
+     ],
+     "answer": [
+      "shuì"
+     ],
+     "reveal": {
+      "hanzi": "睡",
+      "pinyin": "shuì"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q1891",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "아침에는 밥을 먹어요.",
+       "en": "I eat rice for breakfast."
+      }
+     },
+     "blocks": [
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "早饭",
+       "p": "zǎofàn"
+      },
+      {
+       "t": "米饭",
+       "p": "mǐfàn"
+      },
+      {
+       "t": "吃",
+       "p": "chī"
+      }
+     ],
+     "answer": [
+      "早饭",
+      "我",
+      "吃",
+      "米饭"
+     ],
+     "sentence": "zh-s15d5-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q1892",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "저녁밥이 맛있어요.",
+       "en": "Dinner is tasty."
+      }
+     },
+     "blocks": [
+      {
+       "t": "很",
+       "p": "hěn"
+      },
+      {
+       "t": "晚饭",
+       "p": "wǎnfàn"
+      },
+      {
+       "t": "好吃",
+       "p": "hǎochī"
+      }
+     ],
+     "answer": [
+      "晚饭",
+      "很",
+      "好吃"
+     ],
+     "sentence": "zh-s15d5-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q1893",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "吃",
+       "p": "chī"
+      },
+      {
+       "t": "米饭",
+       "p": "mǐfàn"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "아침에는 밥을 먹어요.",
+      "en": "I eat rice for breakfast."
+     },
+     "options": [
+      {
+       "word": "zh-w15d5-4",
+       "hanzi": "睡",
+       "pinyin": "shuì"
+      },
+      {
+       "word": "zh-w15d5-1",
+       "hanzi": "早饭",
+       "pinyin": "zǎofàn"
+      },
+      {
+       "word": "zh-w15d5-2",
+       "hanzi": "晚饭",
+       "pinyin": "wǎnfàn"
+      },
+      {
+       "word": "zh-w15d5-3",
+       "hanzi": "醒",
+       "pinyin": "xǐng"
+      }
+     ],
+     "answer": 1,
+     "sentence": "zh-s15d5-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q1894",
+     "type": "listen_true_false",
+     "audio": "晚饭很好吃。",
+     "sentence": "zh-s15d5-2",
+     "statement": {
+      "ko": "저녁밥이 맛있어요.",
+      "en": "Dinner is tasty."
+     },
+     "answer": true,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s15d3-1",
+     "zh-s15d3-2",
+     "zh-s15d3-3",
+     "zh-s15d3-4",
+     "zh-s15d4-1",
+     "zh-s15d4-2",
+     "zh-s15d4-3",
+     "zh-s15d4-4",
+     "zh-s15d5-1",
+     "zh-s15d5-2",
+     "zh-s15d5-3",
+     "zh-s15d5-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w15d3-1",
+        "zh-w15d3-2",
+        "zh-w15d4-1",
+        "zh-w15d4-2"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w15d5-1",
+        "zh-w15d5-2",
+        "zh-w15d5-3",
+        "zh-w15d5-4"
+       ],
+       "quizzes": [
+        "zh-q1881",
+        "zh-q1882",
+        "zh-q1883",
+        "zh-q1884",
+        "zh-q1885",
+        "zh-q1886"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q1887",
+        "zh-q1888",
+        "zh-q1889",
+        "zh-q1890",
+        "zh-q1894"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q1891",
+        "zh-q1892"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q1893"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d15d5",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w15d3-1",
+        "zh-w15d3-2",
+        "zh-w15d4-1",
+        "zh-w15d4-2"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w15d5-1",
+        "zh-w15d5-2",
+        "zh-w15d5-3",
+        "zh-w15d5-4"
+       ],
+       "sentences": [
+        "zh-s15d5-1",
+        "zh-s15d5-2",
+        "zh-s15d5-3",
+        "zh-s15d5-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q1887",
+        "zh-q1888",
+        "zh-q1889",
+        "zh-q1890",
+        "zh-q1894"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q1891",
+        "zh-q1892"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q1893"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d15d5",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 15,
+   "day": 6,
+   "id": "zh-w15d6",
+   "theme": {
+    "ko": "주간 모의고사와 주말 대화",
+    "en": "Weekly mock test and a weekend chat"
+   },
+   "newWords": [],
+   "sentences": [],
+   "quizzes": [
+    {
+     "id": "zh-q1901",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w15d1-2"
+     },
+     "audio": "夏天",
+     "options": [
+      {
+       "meaning": {
+        "ko": "일(날짜)",
+        "en": "date (day of month)"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "자다",
+        "en": "sleep"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "맑다",
+        "en": "sunny, clear"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "여름",
+        "en": "summer"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1902",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w15d5-4"
+     },
+     "audio": "睡",
+     "options": [
+      {
+       "meaning": {
+        "ko": "자다",
+        "en": "sleep"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "월, 달",
+        "en": "month"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "눈",
+        "en": "snow"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "깨다",
+        "en": "wake up"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1903",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "맑다",
+       "en": "sunny, clear"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w15d3-4",
+       "hanzi": "晴",
+       "pinyin": "qíng"
+      },
+      {
+       "word": "zh-w15d5-2",
+       "hanzi": "晚饭",
+       "pinyin": "wǎnfàn"
+      },
+      {
+       "word": "zh-w15d2-4",
+       "hanzi": "天",
+       "pinyin": "tiān"
+      },
+      {
+       "word": "zh-w15d5-3",
+       "hanzi": "醒",
+       "pinyin": "xǐng"
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1904",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "가을",
+       "en": "autumn"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w15d3-4",
+       "hanzi": "晴",
+       "pinyin": "qíng"
+      },
+      {
+       "word": "zh-w15d2-2",
+       "hanzi": "号",
+       "pinyin": "hào"
+      },
+      {
+       "word": "zh-w15d3-3",
+       "hanzi": "雪",
+       "pinyin": "xuě"
+      },
+      {
+       "word": "zh-w15d1-3",
+       "hanzi": "秋天",
+       "pinyin": "qiūtiān"
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1905",
+     "type": "listen_true_false",
+     "audio": "夏天很热。",
+     "sentence": "zh-s15d1-2",
+     "statement": {
+      "ko": "여름은 더워요.",
+      "en": "Summer is hot."
+     },
+     "answer": true,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1906",
+     "type": "listen_true_false",
+     "audio": "今天是一月十号。",
+     "sentence": "zh-s15d2-2",
+     "statement": {
+      "ko": "모레 우리 학교에 갈까요?",
+      "en": "Shall we go to school the day after tomorrow?"
+     },
+     "answer": false,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1907",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "很",
+       "p": "hěn"
+      },
+      {
+       "t": "热",
+       "p": "rè"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "여름은 더워요.",
+      "en": "Summer is hot."
+     },
+     "options": [
+      {
+       "word": "zh-w15d1-2",
+       "hanzi": "夏天",
+       "pinyin": "xiàtiān"
+      },
+      {
+       "word": "zh-w15d2-1",
+       "hanzi": "月",
+       "pinyin": "yuè"
+      },
+      {
+       "word": "zh-w15d5-3",
+       "hanzi": "醒",
+       "pinyin": "xǐng"
+      },
+      {
+       "word": "zh-w15d1-1",
+       "hanzi": "春天",
+       "pinyin": "chūntiān"
+      }
+     ],
+     "answer": 0,
+     "sentence": "zh-s15d1-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q1908",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "今天",
+       "p": "jīntiān"
+      },
+      {
+       "t": "是",
+       "p": "shì"
+      },
+      {
+       "t": "一",
+       "p": "yī"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "十",
+       "p": "shí"
+      },
+      {
+       "t": "号",
+       "p": "hào"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "오늘은 1월 10일이에요.",
+      "en": "Today is January 10th."
+     },
+     "options": [
+      {
+       "word": "zh-w15d1-1",
+       "hanzi": "春天",
+       "pinyin": "chūntiān"
+      },
+      {
+       "word": "zh-w15d2-1",
+       "hanzi": "月",
+       "pinyin": "yuè"
+      },
+      {
+       "word": "zh-w15d1-2",
+       "hanzi": "夏天",
+       "pinyin": "xiàtiān"
+      },
+      {
+       "word": "zh-w15d4-2",
+       "hanzi": "后天",
+       "pinyin": "hòutiān"
+      }
+     ],
+     "answer": 1,
+     "sentence": "zh-s15d2-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q1909",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "오늘은 1월 10일이에요.",
+       "en": "Today is January 10th."
+      }
+     },
+     "blocks": [
+      {
+       "t": "月",
+       "p": "yuè"
+      },
+      {
+       "t": "一",
+       "p": "yī"
+      },
+      {
+       "t": "是",
+       "p": "shì"
+      },
+      {
+       "t": "号",
+       "p": "hào"
+      },
+      {
+       "t": "今天",
+       "p": "jīntiān"
+      },
+      {
+       "t": "十",
+       "p": "shí"
+      }
+     ],
+     "answer": [
+      "今天",
+      "是",
+      "一",
+      "月",
+      "十",
+      "号"
+     ],
+     "sentence": "zh-s15d2-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q1910",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w15d2-1"
+     },
+     "audio": "月",
+     "options": [
+      {
+       "meaning": {
+        "ko": "오다",
+        "en": "come"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "비가 오다",
+        "en": "rain"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "월, 달",
+        "en": "month"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "깨다",
+        "en": "wake up"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s15d3-1",
+     "zh-s15d3-2",
+     "zh-s15d3-3",
+     "zh-s15d3-4",
+     "zh-s15d4-1",
+     "zh-s15d4-2",
+     "zh-s15d4-3",
+     "zh-s15d4-4",
+     "zh-s15d5-1",
+     "zh-s15d5-2",
+     "zh-s15d5-3",
+     "zh-s15d5-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "mini_mock",
+       "minutes": 60,
+       "quizzes": [
+        "zh-q1901",
+        "zh-q1902",
+        "zh-q1903",
+        "zh-q1904",
+        "zh-q1905",
+        "zh-q1906",
+        "zh-q1907",
+        "zh-q1908",
+        "zh-q1909",
+        "zh-q1910"
+       ]
+      },
+      {
+       "block": "mistake_review",
+       "minutes": 30,
+       "srsWords": [
+        "zh-w15d1-1",
+        "zh-w15d2-2",
+        "zh-w15d3-3",
+        "zh-w15d4-1",
+        "zh-w15d5-4",
+        "zh-w15d5-2"
+       ]
+      },
+      {
+       "block": "weak_words",
+       "minutes": 20,
+       "srsWords": [
+        "zh-w15d2-4",
+        "zh-w15d3-4",
+        "zh-w15d5-2",
+        "zh-w15d5-3"
+       ]
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "story_mission",
+       "minutes": 60,
+       "mission": "zh-m15",
+       "quizzes": []
+      },
+      {
+       "block": "review",
+       "minutes": 50,
+       "srsWords": [
+        "zh-w15d1-1",
+        "zh-w15d2-2",
+        "zh-w15d3-3",
+        "zh-w15d4-1",
+        "zh-w15d5-4",
+        "zh-w15d5-2"
+       ]
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

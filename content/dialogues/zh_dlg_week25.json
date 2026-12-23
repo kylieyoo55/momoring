@@ -1,0 +1,262 @@
+[
+ {
+  "title": {
+   "ko": "처음 자기소개하기",
+   "en": "Introducing yourself"
+  },
+  "steps": [
+   {
+    "sp": "朋友",
+    "tok": "你/nǐ 叫/jiào 什么/shénme 名字/míngzi ？/",
+    "ko": "이름이 뭐예요?",
+    "en": "What is your name?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "我/wǒ 叫/jiào 朋友/péngyou 。/",
+      "ko": "저는 친구라고 해요.",
+      "en": "My name is Friend.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 很/hěn 累/lèi 。/",
+      "ko": "나 피곤해요.",
+      "en": "I am tired.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "朋友",
+    "tok": "你/nǐ 是/shì 哪/nǎ 国/guó 人/rén ？/",
+    "ko": "어느 나라 사람이에요?",
+    "en": "Which country are you from?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "我/wǒ 是/shì 韩国人/hánguórén 。/",
+      "ko": "한국 사람이에요.",
+      "en": "I am Korean.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 不/bù 喝/hē 水/shuǐ 。/",
+      "ko": "저는 물을 안 마셔요.",
+      "en": "I don't drink water.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": {
+   "ko": "직업 묻기",
+   "en": "Asking about jobs"
+  },
+  "steps": [
+   {
+    "sp": "朋友",
+    "tok": "你/nǐ 的/de 职业/zhíyè 是/shì 什么/shénme ？/",
+    "ko": "직업이 뭐예요?",
+    "en": "What is your job?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "我/wǒ 是/shì 老师/lǎoshī 。/",
+      "ko": "저는 선생님이에요.",
+      "en": "I am a teacher.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 很/hěn 累/lèi 。/",
+      "ko": "나 피곤해요.",
+      "en": "I am tired.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "朋友",
+    "tok": "你/nǐ 在/zài 哪/nǎ 个/gè 学校/xuéxiào 工作/gōngzuò ？/",
+    "ko": "어느 학교에서 일해요?",
+    "en": "Which school do you work at?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "我/wǒ 在/zài 这儿/zhèr 的/de 学校/xuéxiào 工作/gōngzuò 。/",
+      "ko": "여기 학교에서 일해요.",
+      "en": "I work at the school here.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 不/bù 喝/hē 水/shuǐ 。/",
+      "ko": "저는 물을 안 마셔요.",
+      "en": "I don't drink water.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": {
+   "ko": "국가 말하기",
+   "en": "Talking about countries"
+  },
+  "steps": [
+   {
+    "sp": "朋友",
+    "tok": "你/nǐ 会/huì 说/shuō 汉语/hànyǔ 吗/ma ？/",
+    "ko": "중국어 할 줄 알아요?",
+    "en": "Can you speak Chinese?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "我/wǒ 会/huì 说/shuō 一点/yìdiǎn 汉语/hànyǔ 。/",
+      "ko": "조금 할 줄 알아요.",
+      "en": "I can speak a little Chinese.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 很/hěn 累/lèi 。/",
+      "ko": "나 피곤해요.",
+      "en": "I am tired.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "朋友",
+    "tok": "你/nǐ 的/de 国家/guójiā 大/dà 吗/ma ？/",
+    "ko": "당신 나라는 큰가요?",
+    "en": "Is your country big?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "不/bù 大/dà ， 人/rén 不/bù 多/duō 。/",
+      "ko": "크지 않고 사람도 많지 않아요.",
+      "en": "Not big, and not many people.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 不/bù 喝/hē 水/shuǐ 。/",
+      "ko": "저는 물을 안 마셔요.",
+      "en": "I don't drink water.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": {
+   "ko": "가족 직업 말하기",
+   "en": "Talking about family jobs"
+  },
+  "steps": [
+   {
+    "sp": "朋友",
+    "tok": "你/nǐ 爸爸/bàba 做/zuò 什么/shénme 工作/gōngzuò ？/",
+    "ko": "아버지는 무슨 일 하세요?",
+    "en": "What does your father do?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "我/wǒ 爸爸/bàba 是/shì 医生/yīshēng 。/",
+      "ko": "아버지는 의사세요.",
+      "en": "My father is a doctor.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 很/hěn 累/lèi 。/",
+      "ko": "나 피곤해요.",
+      "en": "I am tired.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "朋友",
+    "tok": "你/nǐ 妈妈/māma 做/zuò 什么/shénme 工作/gōngzuò ？/",
+    "ko": "어머니는 무슨 일 하세요?",
+    "en": "What does your mother do?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "我/wǒ 妈妈/māma 也/yě 是/shì 老师/lǎoshī 。/",
+      "ko": "어머니도 선생님이세요.",
+      "en": "My mother is also a teacher.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 不/bù 喝/hē 水/shuǐ 。/",
+      "ko": "저는 물을 안 마셔요.",
+      "en": "I don't drink water.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": {
+   "ko": "학교 이야기 나누기",
+   "en": "Talking about school"
+  },
+  "steps": [
+   {
+    "sp": "朋友",
+    "tok": "你/nǐ 喜欢/xǐhuan 学校/xuéxiào 吗/ma ？/",
+    "ko": "학교 좋아해요?",
+    "en": "Do you like school?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "我/wǒ 很/hěn 喜欢/xǐhuan 学校/xuéxiào 。/",
+      "ko": "학교를 아주 좋아해요.",
+      "en": "I like school very much.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 很/hěn 累/lèi 。/",
+      "ko": "나 피곤해요.",
+      "en": "I am tired.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "朋友",
+    "tok": "你/nǐ 的/de 哥哥/gēge 也/yě 是/shì 学生/xuésheng 吗/ma ？/",
+    "ko": "형도 학생이에요?",
+    "en": "Is your older brother a student too?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "是/shì 的/de ， 他/tā 在/zài 学校/xuéxiào 。/",
+      "ko": "네, 학교에 다녀요.",
+      "en": "Yes, he goes to school.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 不/bù 喝/hē 水/shuǐ 。/",
+      "ko": "저는 물을 안 마셔요.",
+      "en": "I don't drink water.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ }
+]

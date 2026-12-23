@@ -1,0 +1,47 @@
+[
+ { "title": { "ko": "같이 한 장 찍자", "en": "Let's take one together" }, "steps": [
+  { "sp": "朋友", "tok": "这里/zhèlǐ 风景/fēngjǐng 真/zhēn 美/měi ， 我们/wǒmen 一起/yìqǐ 合影/héyǐng ！/", "ko": "여기 경치 진짜 예쁘다, 같이 찍자!", "en": "The view's gorgeous — let's take one together!" },
+  { "choose": [
+    { "tok": "好/hǎo ， 我/wǒ 去/qù 请/qǐng 别人/biérén 帮/bāng 我们/wǒmen 照相/zhàoxiàng 。/", "ko": "좋아, 다른 사람한테 찍어 달라고 할게.", "en": "Sure — I'll ask someone to take it for us.", "ok": true },
+    { "tok": "我/wǒ 的/de 钱包/qiánbāo 被/bèi 偷/tōu 了/le 。/", "ko": "지갑을 도둑맞았어.", "en": "My wallet was stolen.", "ok": false } ] },
+  { "sp": "朋友", "tok": "拍/pāi 得/de 怎么样/zěnmeyàng ？/", "ko": "잘 나왔어?", "en": "How did it come out?" },
+  { "choose": [
+    { "tok": "很/hěn 好/hǎo ， 背景/bèijǐng 也/yě 很/hěn 漂亮/piàoliang 。/", "ko": "잘 나왔어, 배경도 예뻐.", "en": "Great — the background's lovely too.", "ok": true },
+    { "tok": "请/qǐng 给/gěi 我/wǒ 看/kàn 一下/yíxià 你/nǐ 的/de 证件/zhèngjiàn 。/", "ko": "신분증 좀 보여 주세요.", "en": "Please show me your ID.", "ok": false } ] } ] },
+ { "title": { "ko": "새 카메라 샀어", "en": "A new camera" }, "steps": [
+  { "sp": "同事", "tok": "你/nǐ 买/mǎi 了/le 新/xīn 相机/xiàngjī ？/", "ko": "새 카메라 샀어?", "en": "You bought a new camera?" },
+  { "choose": [
+    { "tok": "对/duì ， 像素/xiàngsù 很/hěn 高/gāo ， 还/hái 能/néng 录像/lùxiàng 。/", "ko": "응, 화소도 높고 동영상도 찍을 수 있어.", "en": "Yes — high pixels, and it records video too.", "ok": true },
+    { "tok": "我/wǒ 把/bǎ 包/bāo 落/là 在/zài 出租车/chūzūchē 上/shang 了/le 。/", "ko": "가방을 택시에 두고 내렸어.", "en": "I left my bag in a taxi.", "ok": false } ] },
+  { "sp": "同事", "tok": "镜头/jìngtóu 贵/guì 不/bu 贵/guì ？/", "ko": "렌즈는 비싸?", "en": "Is the lens expensive?" },
+  { "choose": [
+    { "tok": "很/hěn 贵/guì ， 我/wǒ 存/cún 了/le 半/bàn 年/nián 的/de 钱/qián 。/", "ko": "아주 비싸, 반년 동안 돈 모았어.", "en": "Very — I saved for half a year.", "ok": true },
+    { "tok": "早餐/zǎocān 在/zài 二/èr 楼/lóu 。/", "ko": "조식은 2층이에요.", "en": "Breakfast is on the 2nd floor.", "ok": false } ] } ] },
+ { "title": { "ko": "포즈 좀 바꿔 봐", "en": "Try another pose" }, "steps": [
+  { "sp": "朋友", "tok": "我/wǒ 拍照/pāizhào 总是/zǒngshì 不/bù 好看/hǎokàn 。/", "ko": "난 사진 찍으면 늘 별로야.", "en": "I never look good in photos." },
+  { "choose": [
+    { "tok": "换/huàn 个/ge 姿势/zīshì 和/hé 角度/jiǎodù 试试/shìshi 。/", "ko": "포즈랑 각도를 바꿔 봐.", "en": "Try a different pose and angle.", "ok": true },
+    { "tok": "补办/bǔbàn 身份证/shēnfènzhèng 要/yào 一/yí 个/ge 月/yuè 。/", "ko": "신분증 재발급은 한 달 걸려.", "en": "A replacement ID takes a month.", "ok": false } ] },
+  { "sp": "朋友", "tok": "现在/xiànzài 光线/guāngxiàn 好/hǎo 吗/ma ？/", "ko": "지금 빛 괜찮아?", "en": "Is the light good now?" },
+  { "choose": [
+    { "tok": "不/bú 太/tài 好/hǎo ， 我们/wǒmen 去/qù 窗户/chuānghu 旁边/pángbiān 。/", "ko": "별로야, 창가로 가자.", "en": "Not great — let's go by the window.", "ok": true },
+    { "tok": "他/tā 把/bǎ 钱包/qiánbāo 交给/jiāogěi 了/le 警察/jǐngchá 。/", "ko": "그가 지갑을 경찰에 맡겼어.", "en": "He handed the wallet to the police.", "ok": false } ] } ] },
+ { "title": { "ko": "보정했어?", "en": "Did you edit it?" }, "steps": [
+  { "sp": "朋友", "tok": "你/nǐ 这/zhè 张/zhāng 照片/zhàopiàn 真/zhēn 好看/hǎokàn ， 修图/xiūtú 了/le 吗/ma ？/", "ko": "이 사진 진짜 예쁘다, 보정했어?", "en": "This photo looks great — did you edit it?" },
+  { "choose": [
+    { "tok": "只/zhǐ 加/jiā 了/le 一/yí 个/ge 滤镜/lǜjìng 。/", "ko": "필터 하나만 넣었어.", "en": "I only added a filter.", "ok": true },
+    { "tok": "附近/fùjìn 有/yǒu 派出所/pàichūsuǒ 吗/ma ？/", "ko": "근처에 파출소 있어?", "en": "Is there a police station nearby?", "ok": false } ] },
+  { "sp": "朋友", "tok": "我/wǒ 的/de 照片/zhàopiàn 都/dōu 很/hěn 模糊/móhu 。/", "ko": "내 사진은 다 흐릿해.", "en": "All my photos are blurry." },
+  { "choose": [
+    { "tok": "拍/pāi 的/de 时候/shíhou 手/shǒu 别/bié 动/dòng 。/", "ko": "찍을 때 손을 움직이지 마.", "en": "Keep your hands still when you shoot.", "ok": true },
+    { "tok": "我/wǒ 想/xiǎng 报警/bàojǐng 。/", "ko": "신고하고 싶어요.", "en": "I want to call the police.", "ok": false } ] } ] },
+ { "title": { "ko": "앨범 만들기", "en": "Making an album" }, "steps": [
+  { "sp": "妈妈", "tok": "旅行/lǚxíng 的/de 照片/zhàopiàn 给/gěi 我/wǒ 看看/kànkan 。/", "ko": "여행 사진 좀 보여 줘.", "en": "Show me your travel photos." },
+  { "choose": [
+    { "tok": "都/dōu 在/zài 手机/shǒujī 相册/xiàngcè 里/lǐ ， 你/nǐ 看/kàn 。/", "ko": "다 휴대폰 앨범에 있어요, 보세요.", "en": "They're all in my phone album — have a look.", "ok": true },
+    { "tok": "地铁/dìtiě 上/shang 小心/xiǎoxīn 小偷/xiǎotōu 。/", "ko": "지하철에서 도둑 조심해.", "en": "Watch for thieves on the subway.", "ok": false } ] },
+  { "sp": "妈妈", "tok": "我们/wǒmen 洗/xǐ 几/jǐ 张/zhāng 出来/chūlai ， 留/liú 个/ge 纪念/jìniàn 。/", "ko": "몇 장 인화하자, 기념으로 남기게.", "en": "Print a few — to keep as a memento." },
+  { "choose": [
+    { "tok": "好/hǎo ， 我/wǒ 明天/míngtiān 去/qù 洗照片/xǐzhàopiàn 。/", "ko": "네, 내일 사진 인화하러 갈게요.", "en": "OK, I'll get them printed tomorrow.", "ok": true },
+    { "tok": "钱包/qiánbāo 是/shì 黑色/hēisè 的/de 。/", "ko": "지갑은 검은색이에요.", "en": "The wallet is black.", "ok": false } ] } ] }
+]

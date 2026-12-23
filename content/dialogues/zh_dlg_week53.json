@@ -1,0 +1,47 @@
+[
+ { "title": { "ko": "에어컨이 안 돼", "en": "The AC is broken" }, "steps": [
+  { "sp": "朋友", "tok": "今天/jīntiān 太/tài 热/rè 了/le ， 开/kāi 空调/kōngtiáo 。/", "ko": "오늘 너무 덥다, 에어컨 켜자.", "en": "It's so hot — turn on the AC." },
+  { "choose": [
+   { "tok": "空调/kōngtiáo 坏/huài 了/le 。/", "ko": "에어컨 고장 났어.", "en": "The AC is broken.", "ok": true },
+   { "tok": "我/wǒ 住/zhù 在/zài 十/shí 层/céng 。/", "ko": "나 10층에 살아.", "en": "I live on the tenth floor.", "ok": false } ] },
+  { "sp": "朋友", "tok": "那/nà 冰箱/bīngxiāng 里/li 有/yǒu 冷/lěng 饮料/yǐnliào 吗/ma ？/", "ko": "그럼 냉장고에 시원한 음료 있어?", "en": "Then any cold drinks in the fridge?" },
+  { "choose": [
+   { "tok": "有/yǒu ， 你/nǐ 喝/hē 。/", "ko": "있어, 마셔.", "en": "Yes, have one.", "ok": true },
+   { "tok": "我/wǒ 遇到/yùdào 了/le 一个/yíge 问题/wèntí 。/", "ko": "문제가 하나 생겼어.", "en": "I've run into a problem.", "ok": false } ] } ] },
+ { "title": { "ko": "정전이다!", "en": "Power cut!" }, "steps": [
+  { "sp": "邻居", "tok": "你/nǐ 家/jiā 的/de 灯/dēng 亮/liàng 吗/ma ？/", "ko": "댁에 불 들어와요?", "en": "Are your lights on?" },
+  { "choose": [
+   { "tok": "不/bú 亮/liàng ， 停电/tíngdiàn 了/le 。/", "ko": "안 들어와요, 정전됐어요.", "en": "No, the power's out.", "ok": true },
+   { "tok": "洗衣机/xǐyījī 怎么/zěnme 用/yòng ？/", "ko": "세탁기 어떻게 써요?", "en": "How does the washer work?", "ok": false } ] },
+  { "sp": "邻居", "tok": "电梯/diàntī 也/yě 不/bù 能/néng 用/yòng 了/le 。/", "ko": "엘리베이터도 못 써요.", "en": "The lift is out too." },
+  { "choose": [
+   { "tok": "那/nà 我们/wǒmen 走/zǒu 下去/xiàqu 。/", "ko": "그럼 걸어서 내려가요.", "en": "Then let's walk down.", "ok": true },
+   { "tok": "牛奶/niúnǎi 在/zài 冰箱/bīngxiāng 里/li 。/", "ko": "우유는 냉장고에 있어요.", "en": "The milk is in the fridge.", "ok": false } ] } ] },
+ { "title": { "ko": "부엌에 물이 새", "en": "Kitchen leak" }, "steps": [
+  { "sp": "妈妈", "tok": "厨房/chúfáng 怎么/zěnme 有/yǒu 水/shuǐ ？/", "ko": "부엌에 왜 물이 있어?", "en": "Why is there water in the kitchen?" },
+  { "choose": [
+   { "tok": "水管/shuǐguǎn 坏/huài 了/le ， 漏水/lòushuǐ 了/le 。/", "ko": "수도관이 고장 나서 물이 새요.", "en": "The pipe broke and it's leaking.", "ok": true },
+   { "tok": "你/nǐ 来/lái 得/de 刚好/gānghǎo ！/", "ko": "딱 맞춰 왔네!", "en": "Perfect timing!", "ok": false } ] },
+  { "sp": "妈妈", "tok": "赶快/gǎnkuài 给/gěi 师傅/shīfu 打/dǎ 电话/diànhuà 。/", "ko": "얼른 기사님한테 전화해.", "en": "Call the repairman, quick." },
+  { "choose": [
+   { "tok": "好/hǎo ， 我/wǒ 马上/mǎshàng 打/dǎ 。/", "ko": "네, 바로 할게요.", "en": "OK, calling now.", "ok": true },
+   { "tok": "停电/tíngdiàn 了/le ！/", "ko": "정전됐어요!", "en": "Power cut!", "ok": false } ] } ] },
+ { "title": { "ko": "내가 고쳐 볼게", "en": "Let me fix it" }, "steps": [
+  { "sp": "朋友", "tok": "我/wǒ 的/de 自行车/zìxíngchē 坏/huài 了/le 。/", "ko": "내 자전거 고장 났어.", "en": "My bike is broken." },
+  { "choose": [
+   { "tok": "我/wǒ 有/yǒu 工具/gōngjù ， 我/wǒ 帮/bāng 你/nǐ 看/kàn 看/kan 。/", "ko": "나 도구 있어, 봐 줄게.", "en": "I've got tools, let me look.", "ok": true },
+   { "tok": "冰箱/bīngxiāng 里/li 有/yǒu 牛奶/niúnǎi 。/", "ko": "냉장고에 우유 있어.", "en": "There's milk in the fridge.", "ok": false } ] },
+  { "sp": "朋友", "tok": "你/nǐ 能/néng 解决/jiějué 吗/ma ？/", "ko": "해결할 수 있겠어?", "en": "Can you fix it?" },
+  { "choose": [
+   { "tok": "不/bù 难/nán ， 一会儿/yíhuìr 就/jiù 修/xiū 好/hǎo 。/", "ko": "안 어려워, 금방 고쳐.", "en": "It's easy, done in a moment.", "ok": true },
+   { "tok": "电梯/diàntī 坏/huài 了/le 。/", "ko": "엘리베이터 고장 났어.", "en": "The lift is broken.", "ok": false } ] } ] },
+ { "title": { "ko": "늦겠다!", "en": "We'll be late!" }, "steps": [
+  { "sp": "朋友", "tok": "电影/diànyǐng 七/qī 点/diǎn 开始/kāishǐ ， 现在/xiànzài 已经/yǐjīng 五/wǔ 点/diǎn 半/bàn 了/le 。/", "ko": "영화 일곱 시 시작인데 벌써 다섯 시 반이야.", "en": "The film starts at seven; it's already half five." },
+  { "choose": [
+   { "tok": "快/kuài 走/zǒu ， 来不及/láibují 了/le ！/", "ko": "빨리 가자, 늦겠어!", "en": "Hurry, we'll be late!", "ok": true },
+   { "tok": "水管/shuǐguǎn 坏/huài 了/le 。/", "ko": "수도관 고장 났어.", "en": "The pipe is broken.", "ok": false } ] },
+  { "sp": "朋友", "tok": "别/bié 着急/zháojí ， 坐/zuò 地铁/dìtiě 还/hái 来得及/láidejí 。/", "ko": "걱정 마, 지하철 타면 아직 시간 돼.", "en": "Relax, by subway we'll make it." },
+  { "choose": [
+   { "tok": "好/hǎo ， 我们/wǒmen 赶快/gǎnkuài 去/qù 地铁站/dìtiězhàn 。/", "ko": "좋아, 얼른 지하철역으로 가자.", "en": "OK, let's hurry to the station.", "ok": true },
+   { "tok": "你/nǐ 有/yǒu 工具/gōngjù 吗/ma ？/", "ko": "도구 있어?", "en": "Do you have tools?", "ok": false } ] } ] }
+]

@@ -1,0 +1,5251 @@
+{
+ "meta": {
+  "app": "Momoring",
+  "language": "zh",
+  "scope": "week 1",
+  "version": "2026-12-23",
+  "nativeLanguages": [
+   "ko",
+   "en"
+  ],
+  "tracks": [
+   "exam",
+   "conversation"
+  ],
+  "rules": {
+   "romanizationUnderEveryChineseItem": true,
+   "maxShadowingSentencesPerDay": 10,
+   "speechRecognition": false,
+   "minutesPerDay": 120,
+   "answerChecking": "on-device (option index, block order)"
+  }
+ },
+ "words": {
+  "zh-w1d1-1": {
+   "id": "zh-w1d1-1",
+   "hanzi": "你",
+   "pinyin": "nǐ",
+   "meaning": {
+    "ko": "너, 당신",
+    "en": "you"
+   },
+   "pos": "pron",
+   "image": "",
+   "hsk": 1,
+   "week": 1,
+   "day": 1
+  },
+  "zh-w1d1-2": {
+   "id": "zh-w1d1-2",
+   "hanzi": "好",
+   "pinyin": "hǎo",
+   "meaning": {
+    "ko": "좋다",
+    "en": "good"
+   },
+   "pos": "adj",
+   "image": "",
+   "hsk": 1,
+   "week": 1,
+   "day": 1
+  },
+  "zh-w1d1-3": {
+   "id": "zh-w1d1-3",
+   "hanzi": "你好",
+   "pinyin": "nǐhǎo",
+   "meaning": {
+    "ko": "안녕하세요",
+    "en": "hello"
+   },
+   "pos": "phrase",
+   "image": "",
+   "hsk": 1,
+   "week": 1,
+   "day": 1
+  },
+  "zh-w1d1-4": {
+   "id": "zh-w1d1-4",
+   "hanzi": "再见",
+   "pinyin": "zàijiàn",
+   "meaning": {
+    "ko": "안녕히 가세요, 또 봐요",
+    "en": "goodbye"
+   },
+   "pos": "phrase",
+   "image": "",
+   "hsk": 1,
+   "week": 1,
+   "day": 1
+  },
+  "zh-w1d2-1": {
+   "id": "zh-w1d2-1",
+   "hanzi": "我",
+   "pinyin": "wǒ",
+   "meaning": {
+    "ko": "나, 저",
+    "en": "I, me"
+   },
+   "pos": "pron",
+   "image": "",
+   "hsk": 1,
+   "week": 1,
+   "day": 2
+  },
+  "zh-w1d2-2": {
+   "id": "zh-w1d2-2",
+   "hanzi": "他",
+   "pinyin": "tā",
+   "meaning": {
+    "ko": "그 (남자)",
+    "en": "he"
+   },
+   "pos": "pron",
+   "image": "",
+   "hsk": 1,
+   "week": 1,
+   "day": 2
+  },
+  "zh-w1d2-3": {
+   "id": "zh-w1d2-3",
+   "hanzi": "她",
+   "pinyin": "tā",
+   "meaning": {
+    "ko": "그녀",
+    "en": "she"
+   },
+   "pos": "pron",
+   "image": "",
+   "hsk": 1,
+   "week": 1,
+   "day": 2
+  },
+  "zh-w1d2-4": {
+   "id": "zh-w1d2-4",
+   "hanzi": "很",
+   "pinyin": "hěn",
+   "meaning": {
+    "ko": "매우, 아주",
+    "en": "very"
+   },
+   "pos": "adv",
+   "image": "",
+   "hsk": 1,
+   "week": 1,
+   "day": 2
+  },
+  "zh-w1d3-1": {
+   "id": "zh-w1d3-1",
+   "hanzi": "谢谢",
+   "pinyin": "xièxie",
+   "meaning": {
+    "ko": "고맙습니다",
+    "en": "thank you"
+   },
+   "pos": "phrase",
+   "image": "",
+   "hsk": 1,
+   "week": 1,
+   "day": 3
+  },
+  "zh-w1d3-2": {
+   "id": "zh-w1d3-2",
+   "hanzi": "不客气",
+   "pinyin": "búkèqi",
+   "meaning": {
+    "ko": "천만에요",
+    "en": "you're welcome"
+   },
+   "pos": "phrase",
+   "image": "",
+   "hsk": 1,
+   "week": 1,
+   "day": 3
+  },
+  "zh-w1d3-3": {
+   "id": "zh-w1d3-3",
+   "hanzi": "对不起",
+   "pinyin": "duìbuqǐ",
+   "meaning": {
+    "ko": "미안합니다",
+    "en": "sorry"
+   },
+   "pos": "phrase",
+   "image": "",
+   "hsk": 1,
+   "week": 1,
+   "day": 3
+  },
+  "zh-w1d3-4": {
+   "id": "zh-w1d3-4",
+   "hanzi": "没关系",
+   "pinyin": "méiguānxi",
+   "meaning": {
+    "ko": "괜찮아요",
+    "en": "it's okay"
+   },
+   "pos": "phrase",
+   "image": "",
+   "hsk": 1,
+   "week": 1,
+   "day": 3
+  },
+  "zh-w1d4-1": {
+   "id": "zh-w1d4-1",
+   "hanzi": "们",
+   "pinyin": "men",
+   "meaning": {
+    "ko": "~들 (복수)",
+    "en": "plural suffix for people"
+   },
+   "pos": "suffix",
+   "image": "",
+   "hsk": 1,
+   "week": 1,
+   "day": 4
+  },
+  "zh-w1d4-2": {
+   "id": "zh-w1d4-2",
+   "hanzi": "老师",
+   "pinyin": "lǎoshī",
+   "meaning": {
+    "ko": "선생님",
+    "en": "teacher"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 1,
+   "day": 4
+  },
+  "zh-w1d4-3": {
+   "id": "zh-w1d4-3",
+   "hanzi": "同学",
+   "pinyin": "tóngxué",
+   "meaning": {
+    "ko": "학우, 반 친구",
+    "en": "classmate"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 1,
+   "day": 4
+  },
+  "zh-w1d4-4": {
+   "id": "zh-w1d4-4",
+   "hanzi": "早上好",
+   "pinyin": "zǎoshanhǎo",
+   "meaning": {
+    "ko": "좋은 아침이에요",
+    "en": "good morning"
+   },
+   "pos": "phrase",
+   "image": "",
+   "hsk": 1,
+   "week": 1,
+   "day": 4
+  },
+  "zh-w1d5-1": {
+   "id": "zh-w1d5-1",
+   "hanzi": "妈妈",
+   "pinyin": "māma",
+   "meaning": {
+    "ko": "엄마",
+    "en": "mom"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 1,
+   "day": 5
+  },
+  "zh-w1d5-2": {
+   "id": "zh-w1d5-2",
+   "hanzi": "爸爸",
+   "pinyin": "bàba",
+   "meaning": {
+    "ko": "아빠",
+    "en": "dad"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 1,
+   "day": 5
+  },
+  "zh-w1d5-3": {
+   "id": "zh-w1d5-3",
+   "hanzi": "马",
+   "pinyin": "mǎ",
+   "meaning": {
+    "ko": "말",
+    "en": "horse"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 1,
+   "day": 5
+  },
+  "zh-w1d5-4": {
+   "id": "zh-w1d5-4",
+   "hanzi": "大",
+   "pinyin": "dà",
+   "meaning": {
+    "ko": "크다",
+    "en": "big"
+   },
+   "pos": "adj",
+   "image": "",
+   "hsk": 1,
+   "week": 1,
+   "day": 5
+  }
+ },
+ "sentences": {
+  "zh-s1d1-1": {
+   "id": "zh-s1d1-1",
+   "tokens": [
+    {
+     "t": "你",
+     "p": "nǐ"
+    },
+    {
+     "t": "好",
+     "p": "hǎo"
+    },
+    {
+     "t": "！",
+     "p": ""
+    }
+   ],
+   "hanzi": "你好！",
+   "pinyin": "Nǐ hǎo!",
+   "meaning": {
+    "ko": "안녕하세요!",
+    "en": "Hello!"
+   },
+   "week": 1,
+   "day": 1
+  },
+  "zh-s1d1-2": {
+   "id": "zh-s1d1-2",
+   "tokens": [
+    {
+     "t": "再见",
+     "p": "zàijiàn"
+    },
+    {
+     "t": "！",
+     "p": ""
+    }
+   ],
+   "hanzi": "再见！",
+   "pinyin": "Zàijiàn!",
+   "meaning": {
+    "ko": "안녕히 가세요!",
+    "en": "Goodbye!"
+   },
+   "week": 1,
+   "day": 1
+  },
+  "zh-s1d1-3": {
+   "id": "zh-s1d1-3",
+   "tokens": [
+    {
+     "t": "好",
+     "p": "hǎo"
+    },
+    {
+     "t": "！",
+     "p": ""
+    }
+   ],
+   "hanzi": "好！",
+   "pinyin": "Hǎo!",
+   "meaning": {
+    "ko": "좋아요!",
+    "en": "Okay!"
+   },
+   "week": 1,
+   "day": 1
+  },
+  "zh-s1d2-1": {
+   "id": "zh-s1d2-1",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "好",
+     "p": "hǎo"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我很好。",
+   "pinyin": "Wǒ hěn hǎo.",
+   "meaning": {
+    "ko": "저는 잘 지내요.",
+    "en": "I'm fine."
+   },
+   "week": 1,
+   "day": 2
+  },
+  "zh-s1d2-2": {
+   "id": "zh-s1d2-2",
+   "tokens": [
+    {
+     "t": "他",
+     "p": "tā"
+    },
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "好",
+     "p": "hǎo"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "他很好。",
+   "pinyin": "Tā hěn hǎo.",
+   "meaning": {
+    "ko": "그는 잘 지내요.",
+    "en": "He is fine."
+   },
+   "week": 1,
+   "day": 2
+  },
+  "zh-s1d2-3": {
+   "id": "zh-s1d2-3",
+   "tokens": [
+    {
+     "t": "她",
+     "p": "tā"
+    },
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "好",
+     "p": "hǎo"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "她很好。",
+   "pinyin": "Tā hěn hǎo.",
+   "meaning": {
+    "ko": "그녀는 잘 지내요.",
+    "en": "She is fine."
+   },
+   "week": 1,
+   "day": 2
+  },
+  "zh-s1d3-1": {
+   "id": "zh-s1d3-1",
+   "tokens": [
+    {
+     "t": "谢谢",
+     "p": "xièxie"
+    },
+    {
+     "t": "！",
+     "p": ""
+    }
+   ],
+   "hanzi": "谢谢！",
+   "pinyin": "Xièxie!",
+   "meaning": {
+    "ko": "고맙습니다!",
+    "en": "Thank you!"
+   },
+   "week": 1,
+   "day": 3
+  },
+  "zh-s1d3-2": {
+   "id": "zh-s1d3-2",
+   "tokens": [
+    {
+     "t": "不客气",
+     "p": "búkèqi"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "不客气。",
+   "pinyin": "Búkèqi.",
+   "meaning": {
+    "ko": "천만에요.",
+    "en": "You're welcome."
+   },
+   "week": 1,
+   "day": 3
+  },
+  "zh-s1d3-3": {
+   "id": "zh-s1d3-3",
+   "tokens": [
+    {
+     "t": "对不起",
+     "p": "duìbuqǐ"
+    },
+    {
+     "t": "！",
+     "p": ""
+    }
+   ],
+   "hanzi": "对不起！",
+   "pinyin": "Duìbuqǐ!",
+   "meaning": {
+    "ko": "미안합니다!",
+    "en": "Sorry!"
+   },
+   "week": 1,
+   "day": 3
+  },
+  "zh-s1d3-4": {
+   "id": "zh-s1d3-4",
+   "tokens": [
+    {
+     "t": "没关系",
+     "p": "méiguānxi"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "没关系。",
+   "pinyin": "Méiguānxi.",
+   "meaning": {
+    "ko": "괜찮아요.",
+    "en": "It's okay."
+   },
+   "week": 1,
+   "day": 3
+  },
+  "zh-s1d4-1": {
+   "id": "zh-s1d4-1",
+   "tokens": [
+    {
+     "t": "老师",
+     "p": "lǎoshī"
+    },
+    {
+     "t": "好",
+     "p": "hǎo"
+    },
+    {
+     "t": "！",
+     "p": ""
+    }
+   ],
+   "hanzi": "老师好！",
+   "pinyin": "Lǎoshī hǎo!",
+   "meaning": {
+    "ko": "선생님, 안녕하세요!",
+    "en": "Hello, teacher!"
+   },
+   "week": 1,
+   "day": 4
+  },
+  "zh-s1d4-2": {
+   "id": "zh-s1d4-2",
+   "tokens": [
+    {
+     "t": "同学们",
+     "p": "tóngxuémen"
+    },
+    {
+     "t": "好",
+     "p": "hǎo"
+    },
+    {
+     "t": "！",
+     "p": ""
+    }
+   ],
+   "hanzi": "同学们好！",
+   "pinyin": "Tóngxuémen hǎo!",
+   "meaning": {
+    "ko": "여러분, 안녕!",
+    "en": "Hello, classmates!"
+   },
+   "week": 1,
+   "day": 4
+  },
+  "zh-s1d4-3": {
+   "id": "zh-s1d4-3",
+   "tokens": [
+    {
+     "t": "早上好",
+     "p": "zǎoshanghǎo"
+    },
+    {
+     "t": "！",
+     "p": ""
+    }
+   ],
+   "hanzi": "早上好！",
+   "pinyin": "Zǎoshanghǎo!",
+   "meaning": {
+    "ko": "좋은 아침이에요!",
+    "en": "Good morning!"
+   },
+   "week": 1,
+   "day": 4
+  },
+  "zh-s1d4-4": {
+   "id": "zh-s1d4-4",
+   "tokens": [
+    {
+     "t": "你们",
+     "p": "nǐmen"
+    },
+    {
+     "t": "好",
+     "p": "hǎo"
+    },
+    {
+     "t": "！",
+     "p": ""
+    }
+   ],
+   "hanzi": "你们好！",
+   "pinyin": "Nǐmen hǎo!",
+   "meaning": {
+    "ko": "여러분, 안녕하세요!",
+    "en": "Hello, everyone!"
+   },
+   "week": 1,
+   "day": 4
+  },
+  "zh-s1d5-1": {
+   "id": "zh-s1d5-1",
+   "tokens": [
+    {
+     "t": "妈妈",
+     "p": "māma"
+    },
+    {
+     "t": "好",
+     "p": "hǎo"
+    },
+    {
+     "t": "！",
+     "p": ""
+    }
+   ],
+   "hanzi": "妈妈好！",
+   "pinyin": "Māma hǎo!",
+   "meaning": {
+    "ko": "엄마, 안녕하세요!",
+    "en": "Hi, Mom!"
+   },
+   "week": 1,
+   "day": 5
+  },
+  "zh-s1d5-2": {
+   "id": "zh-s1d5-2",
+   "tokens": [
+    {
+     "t": "爸爸",
+     "p": "bàba"
+    },
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "好",
+     "p": "hǎo"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "爸爸很好。",
+   "pinyin": "Bàba hěn hǎo.",
+   "meaning": {
+    "ko": "아빠는 잘 지내요.",
+    "en": "Dad is fine."
+   },
+   "week": 1,
+   "day": 5
+  },
+  "zh-s1d5-3": {
+   "id": "zh-s1d5-3",
+   "tokens": [
+    {
+     "t": "马",
+     "p": "mǎ"
+    },
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "大",
+     "p": "dà"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "马很大。",
+   "pinyin": "Mǎ hěn dà.",
+   "meaning": {
+    "ko": "말이 커요.",
+    "en": "The horse is big."
+   },
+   "week": 1,
+   "day": 5
+  }
+ },
+ "grammar": {
+  "zh-g1-0": {
+   "week": 1,
+   "text": {
+    "ko": "성조 4개 + 경성: 같은 소리도 높낮이로 뜻이 바뀌어요 (妈 mā 엄마 / 马 mǎ 말).",
+    "en": "Four tones + neutral tone: pitch changes meaning (妈 mā mom / 马 mǎ horse)."
+   },
+   "examples": [
+    "zh-s1d1-3",
+    "zh-s1d2-3"
+   ]
+  }
+ },
+ "missions": {
+  "zh-m1": {
+   "id": "zh-m1",
+   "title": {
+    "ko": "교실 첫날: 선생님과 친구에게 인사하기",
+    "en": "First day in class: greet the teacher and classmates"
+   },
+   "steps": [
+    {
+     "speaker": "老师",
+     "tokens": [
+      {
+       "t": "同学们",
+       "p": "tóngxuémen"
+      },
+      {
+       "t": "好",
+       "p": "hǎo"
+      },
+      {
+       "t": "！",
+       "p": ""
+      }
+     ],
+     "hanzi": "同学们好！",
+     "pinyin": "Tóngxuémen hǎo!",
+     "meaning": {
+      "ko": "여러분, 안녕!",
+      "en": "Hello, everyone!"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "再见",
+         "p": "zàijiàn"
+        },
+        {
+         "t": "！",
+         "p": ""
+        }
+       ],
+       "hanzi": "再见！",
+       "pinyin": "Zàijiàn!",
+       "meaning": {
+        "ko": "안녕히 가세요!",
+        "en": "Goodbye!"
+       },
+       "correct": false
+      },
+      {
+       "tokens": [
+        {
+         "t": "老师",
+         "p": "lǎoshī"
+        },
+        {
+         "t": "好",
+         "p": "hǎo"
+        },
+        {
+         "t": "！",
+         "p": ""
+        }
+       ],
+       "hanzi": "老师好！",
+       "pinyin": "Lǎoshī hǎo!",
+       "meaning": {
+        "ko": "선생님, 안녕하세요!",
+        "en": "Hello, teacher!"
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "对不起",
+         "p": "duìbuqǐ"
+        },
+        {
+         "t": "！",
+         "p": ""
+        }
+       ],
+       "hanzi": "对不起！",
+       "pinyin": "Duìbuqǐ!",
+       "meaning": {
+        "ko": "미안합니다!",
+        "en": "Sorry!"
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "同学",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "好",
+       "p": "hǎo"
+      },
+      {
+       "t": "！",
+       "p": ""
+      }
+     ],
+     "hanzi": "你好！",
+     "pinyin": "Nǐ hǎo!",
+     "meaning": {
+      "ko": "안녕하세요!",
+      "en": "Hello!"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "好",
+         "p": "hǎo"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我很好。",
+       "pinyin": "Wǒ hěn hǎo.",
+       "meaning": {
+        "ko": "저는 좋아요.",
+        "en": "I am good."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "没关系",
+         "p": "méiguānxi"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "没关系。",
+       "pinyin": "Méiguānxi.",
+       "meaning": {
+        "ko": "괜찮아요.",
+        "en": "It's okay."
+       },
+       "correct": false
+      },
+      {
+       "tokens": [
+        {
+         "t": "不客气",
+         "p": "búkèqi"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "不客气。",
+       "pinyin": "Búkèqi.",
+       "meaning": {
+        "ko": "천만에요.",
+        "en": "You're welcome."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d1d1": {
+   "id": "zh-d1d1",
+   "title": {
+    "ko": "처음 인사하기",
+    "en": "First greetings"
+   },
+   "steps": [
+    {
+     "speaker": "老师",
+     "tokens": [
+      {
+       "t": "你好",
+       "p": "nǐhǎo"
+      },
+      {
+       "t": "！",
+       "p": ""
+      }
+     ],
+     "hanzi": "你好！",
+     "pinyin": "Nǐhǎo!",
+     "meaning": {
+      "ko": "안녕하세요!",
+      "en": "Hello!"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "老师",
+         "p": "lǎoshī"
+        },
+        {
+         "t": "好",
+         "p": "hǎo"
+        },
+        {
+         "t": "！",
+         "p": ""
+        }
+       ],
+       "hanzi": "老师好！",
+       "pinyin": "Lǎoshī hǎo!",
+       "meaning": {
+        "ko": "선생님, 안녕하세요!",
+        "en": "Hello, teacher!"
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "累",
+         "p": "lèi"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我很累。",
+       "pinyin": "Wǒ hěn lèi.",
+       "meaning": {
+        "ko": "나 피곤해요.",
+        "en": "I am tired."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "同学",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "好",
+       "p": "hǎo"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "你好吗？",
+     "pinyin": "Nǐ hǎo ma?",
+     "meaning": {
+      "ko": "잘 지내요?",
+      "en": "How are you?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "好",
+         "p": "hǎo"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我很好。",
+       "pinyin": "Wǒ hěn hǎo.",
+       "meaning": {
+        "ko": "저는 잘 지내요.",
+        "en": "I am fine."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "喝",
+         "p": "hē"
+        },
+        {
+         "t": "水",
+         "p": "shuǐ"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我不喝水。",
+       "pinyin": "Wǒ bù hē shuǐ.",
+       "meaning": {
+        "ko": "나는 물을 안 마셔요.",
+        "en": "I don't drink water."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d1d2": {
+   "id": "zh-d1d2",
+   "title": {
+    "ko": "고마움 주고받기",
+    "en": "Thanks and replies"
+   },
+   "steps": [
+    {
+     "speaker": "同学",
+     "tokens": [
+      {
+       "t": "谢谢",
+       "p": "xièxie"
+      },
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "！",
+       "p": ""
+      }
+     ],
+     "hanzi": "谢谢你！",
+     "pinyin": "Xièxie nǐ!",
+     "meaning": {
+      "ko": "고마워요!",
+      "en": "Thank you!"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "不客气",
+         "p": "bú"
+        },
+        {
+         "t": "kèqi",
+         "p": ""
+        },
+        {
+         "t": "！",
+         "p": ""
+        }
+       ],
+       "hanzi": "不客气kèqi！",
+       "pinyin": "Búkèqi!",
+       "meaning": {
+        "ko": "천만에요.",
+        "en": "You are welcome."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "累",
+         "p": "lèi"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我很累。",
+       "pinyin": "Wǒ hěn lèi.",
+       "meaning": {
+        "ko": "나 피곤해요.",
+        "en": "I am tired."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "同学",
+     "tokens": [
+      {
+       "t": "对不起",
+       "p": "duìbuqǐ"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "hanzi": "对不起。",
+     "pinyin": "Duìbuqǐ.",
+     "meaning": {
+      "ko": "미안해요.",
+      "en": "Sorry."
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "没关系",
+         "p": "méi"
+        },
+        {
+         "t": "guānxi",
+         "p": ""
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "没关系guānxi。",
+       "pinyin": "Méiguānxi.",
+       "meaning": {
+        "ko": "괜찮아요.",
+        "en": "It is OK."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "喝",
+         "p": "hē"
+        },
+        {
+         "t": "水",
+         "p": "shuǐ"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我不喝水。",
+       "pinyin": "Wǒ bù hē shuǐ.",
+       "meaning": {
+        "ko": "나는 물을 안 마셔요.",
+        "en": "I don't drink water."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d1d3": {
+   "id": "zh-d1d3",
+   "title": {
+    "ko": "아침 인사하기",
+    "en": "Morning greetings"
+   },
+   "steps": [
+    {
+     "speaker": "妈妈",
+     "tokens": [
+      {
+       "t": "早上好",
+       "p": "zǎoshang"
+      },
+      {
+       "t": "hǎo",
+       "p": ""
+      },
+      {
+       "t": "！",
+       "p": ""
+      }
+     ],
+     "hanzi": "早上好hǎo！",
+     "pinyin": "Zǎoshanghǎo!",
+     "meaning": {
+      "ko": "좋은 아침이구나!",
+      "en": "Good morning!"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "妈妈",
+         "p": "māma"
+        },
+        {
+         "t": "早上好",
+         "p": "zǎoshang"
+        },
+        {
+         "t": "hǎo",
+         "p": ""
+        },
+        {
+         "t": "！",
+         "p": ""
+        }
+       ],
+       "hanzi": "妈妈早上好hǎo！",
+       "pinyin": "Māma zǎoshanghǎo!",
+       "meaning": {
+        "ko": "엄마, 좋은 아침이에요!",
+        "en": "Good morning, Mom!"
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "累",
+         "p": "lèi"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我很累。",
+       "pinyin": "Wǒ hěn lèi.",
+       "meaning": {
+        "ko": "나 피곤해요.",
+        "en": "I am tired."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "妈妈",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "好",
+       "p": "hǎo"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "你好吗？",
+     "pinyin": "Nǐ hǎo ma?",
+     "meaning": {
+      "ko": "잘 잤니?",
+      "en": "How are you?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "好",
+         "p": "hǎo"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我很好。",
+       "pinyin": "Wǒ hěn hǎo.",
+       "meaning": {
+        "ko": "잘 잤어요.",
+        "en": "I am fine."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "喝",
+         "p": "hē"
+        },
+        {
+         "t": "水",
+         "p": "shuǐ"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我不喝水。",
+       "pinyin": "Wǒ bù hē shuǐ.",
+       "meaning": {
+        "ko": "나는 물을 안 마셔요.",
+        "en": "I don't drink water."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d1d4": {
+   "id": "zh-d1d4",
+   "title": {
+    "ko": "직업 묻기",
+    "en": "Asking about someone's job"
+   },
+   "steps": [
+    {
+     "speaker": "爸爸",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "是",
+       "p": "shì"
+      },
+      {
+       "t": "老师",
+       "p": "lǎoshī"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "你是老师吗？",
+     "pinyin": "Nǐ shì lǎoshī ma?",
+     "meaning": {
+      "ko": "너 선생님이니?",
+      "en": "Are you a teacher?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "是",
+         "p": "shì"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "是",
+         "p": "shì"
+        },
+        {
+         "t": "同学",
+         "p": "tóngxué"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "不是，我是同学。",
+       "pinyin": "Bù shì, wǒ shì tóngxué.",
+       "meaning": {
+        "ko": "아니요, 저는 학생이에요.",
+        "en": "No, I am a student."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "累",
+         "p": "lèi"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我很累。",
+       "pinyin": "Wǒ hěn lèi.",
+       "meaning": {
+        "ko": "나 피곤해요.",
+        "en": "I am tired."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "爸爸",
+     "tokens": [
+      {
+       "t": "你好",
+       "p": "nǐhǎo"
+      },
+      {
+       "t": "，",
+       "p": ""
+      },
+      {
+       "t": "同学",
+       "p": "tóngxué"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "hanzi": "你好，同学。",
+     "pinyin": "Nǐhǎo, tóngxué.",
+     "meaning": {
+      "ko": "안녕, 학생.",
+      "en": "Hello, student."
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "爸爸",
+         "p": "bàba"
+        },
+        {
+         "t": "好",
+         "p": "hǎo"
+        },
+        {
+         "t": "！",
+         "p": ""
+        }
+       ],
+       "hanzi": "爸爸好！",
+       "pinyin": "Bàba hǎo!",
+       "meaning": {
+        "ko": "아빠, 안녕하세요!",
+        "en": "Hello, Dad!"
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "喝",
+         "p": "hē"
+        },
+        {
+         "t": "水",
+         "p": "shuǐ"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我不喝水。",
+       "pinyin": "Wǒ bù hē shuǐ.",
+       "meaning": {
+        "ko": "나는 물을 안 마셔요.",
+        "en": "I don't drink water."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d1d5": {
+   "id": "zh-d1d5",
+   "title": {
+    "ko": "작별 인사하기",
+    "en": "Saying goodbye"
+   },
+   "steps": [
+    {
+     "speaker": "老师",
+     "tokens": [
+      {
+       "t": "你们",
+       "p": "nǐmen"
+      },
+      {
+       "t": "好",
+       "p": "hǎo"
+      },
+      {
+       "t": "！",
+       "p": ""
+      }
+     ],
+     "hanzi": "你们好！",
+     "pinyin": "Nǐmen hǎo!",
+     "meaning": {
+      "ko": "여러분, 안녕하세요!",
+      "en": "Hello, everyone!"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "老师",
+         "p": "lǎoshī"
+        },
+        {
+         "t": "好",
+         "p": "hǎo"
+        },
+        {
+         "t": "！",
+         "p": ""
+        }
+       ],
+       "hanzi": "老师好！",
+       "pinyin": "Lǎoshī hǎo!",
+       "meaning": {
+        "ko": "선생님, 안녕하세요!",
+        "en": "Hello, teacher!"
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "累",
+         "p": "lèi"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我很累。",
+       "pinyin": "Wǒ hěn lèi.",
+       "meaning": {
+        "ko": "나 피곤해요.",
+        "en": "I am tired."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "老师",
+     "tokens": [
+      {
+       "t": "再见",
+       "p": "zàijiàn"
+      },
+      {
+       "t": "！",
+       "p": ""
+      }
+     ],
+     "hanzi": "再见！",
+     "pinyin": "Zàijiàn!",
+     "meaning": {
+      "ko": "안녕히 가세요!",
+      "en": "Goodbye!"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "再见",
+         "p": "zàijiàn"
+        },
+        {
+         "t": "！",
+         "p": ""
+        }
+       ],
+       "hanzi": "再见！",
+       "pinyin": "Zàijiàn!",
+       "meaning": {
+        "ko": "안녕히 계세요!",
+        "en": "Goodbye!"
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "喝",
+         "p": "hē"
+        },
+        {
+         "t": "水",
+         "p": "shuǐ"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我不喝水。",
+       "pinyin": "Wǒ bù hē shuǐ.",
+       "meaning": {
+        "ko": "나는 물을 안 마셔요.",
+        "en": "I don't drink water."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "days": [
+  {
+   "week": 1,
+   "day": 1,
+   "id": "zh-w1d1",
+   "theme": {
+    "ko": "첫 인사와 성조",
+    "en": "First greetings and tones"
+   },
+   "newWords": [
+    "zh-w1d1-1",
+    "zh-w1d1-2",
+    "zh-w1d1-3",
+    "zh-w1d1-4"
+   ],
+   "sentences": [
+    "zh-s1d1-1",
+    "zh-s1d1-2",
+    "zh-s1d1-3"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q0001",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w1d1-1"
+     },
+     "audio": "你",
+     "options": [
+      {
+       "meaning": {
+        "ko": "크다",
+        "en": "big"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "너, 당신",
+        "en": "you"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "선생님",
+        "en": "teacher"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "그녀",
+        "en": "she"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0002",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w1d1-2"
+     },
+     "audio": "好",
+     "options": [
+      {
+       "meaning": {
+        "ko": "괜찮아요",
+        "en": "it's okay"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "좋다",
+        "en": "good"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "선생님",
+        "en": "teacher"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "천만에요",
+        "en": "you're welcome"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0003",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w1d1-3"
+     },
+     "audio": "你好",
+     "options": [
+      {
+       "meaning": {
+        "ko": "말",
+        "en": "horse"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "안녕하세요",
+        "en": "hello"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "좋다",
+        "en": "good"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "선생님",
+        "en": "teacher"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0004",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w1d1-4"
+     },
+     "audio": "再见",
+     "options": [
+      {
+       "meaning": {
+        "ko": "그 (남자)",
+        "en": "he"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "안녕히 가세요, 또 봐요",
+        "en": "goodbye"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "아빠",
+        "en": "dad"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "나, 저",
+        "en": "I, me"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0005",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "너, 당신",
+       "en": "you"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w1d4-4",
+       "hanzi": "早上好",
+       "pinyin": "zǎoshanhǎo"
+      },
+      {
+       "word": "zh-w1d1-1",
+       "hanzi": "你",
+       "pinyin": "nǐ"
+      },
+      {
+       "word": "zh-w1d4-3",
+       "hanzi": "同学",
+       "pinyin": "tóngxué"
+      },
+      {
+       "word": "zh-w1d3-3",
+       "hanzi": "对不起",
+       "pinyin": "duìbuqǐ"
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0006",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "안녕하세요",
+       "en": "hello"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w1d2-3",
+       "hanzi": "她",
+       "pinyin": "tā"
+      },
+      {
+       "word": "zh-w1d3-1",
+       "hanzi": "谢谢",
+       "pinyin": "xièxie"
+      },
+      {
+       "word": "zh-w1d4-2",
+       "hanzi": "老师",
+       "pinyin": "lǎoshī"
+      },
+      {
+       "word": "zh-w1d1-3",
+       "hanzi": "你好",
+       "pinyin": "nǐhǎo"
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0007",
+     "type": "pick_tone",
+     "audio": "好",
+     "show": {
+      "hanzi": "好"
+     },
+     "syllable": "hǎo",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0008",
+     "type": "pick_tone",
+     "audio": "再",
+     "show": {
+      "hanzi": "再"
+     },
+     "syllable": "zài",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 4,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0009",
+     "type": "pinyin_dictation",
+     "audio": "你好",
+     "blocks": [
+      "duì",
+      "nǐ",
+      "hǎo"
+     ],
+     "answer": [
+      "nǐ",
+      "hǎo"
+     ],
+     "reveal": {
+      "hanzi": "你好",
+      "pinyin": "nǐhǎo"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q0010",
+     "type": "pinyin_dictation",
+     "audio": "再见",
+     "blocks": [
+      "tā",
+      "jiàn",
+      "zài"
+     ],
+     "answer": [
+      "zài",
+      "jiàn"
+     ],
+     "reveal": {
+      "hanzi": "再见",
+      "pinyin": "zàijiàn"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q0011",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "안녕하세요!",
+       "en": "Hello!"
+      }
+     },
+     "blocks": [
+      {
+       "t": "好",
+       "p": "hǎo"
+      },
+      {
+       "t": "你",
+       "p": "nǐ"
+      }
+     ],
+     "answer": [
+      "你",
+      "好"
+     ],
+     "sentence": "zh-s1d1-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q0012",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "안녕히 가세요!",
+       "en": "Goodbye!"
+      }
+     },
+     "blocks": [
+      {
+       "t": "再见",
+       "p": "zàijiàn"
+      }
+     ],
+     "answer": [
+      "再见"
+     ],
+     "sentence": "zh-s1d1-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q0013",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "好",
+       "p": "hǎo"
+      },
+      {
+       "t": "！",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "안녕하세요!",
+      "en": "Hello!"
+     },
+     "options": [
+      {
+       "word": "zh-w1d1-1",
+       "hanzi": "你",
+       "pinyin": "nǐ"
+      },
+      {
+       "word": "zh-w1d1-4",
+       "hanzi": "再见",
+       "pinyin": "zàijiàn"
+      },
+      {
+       "word": "zh-w1d1-2",
+       "hanzi": "好",
+       "pinyin": "hǎo"
+      },
+      {
+       "word": "zh-w1d1-3",
+       "hanzi": "你好",
+       "pinyin": "nǐhǎo"
+      }
+     ],
+     "answer": 0,
+     "sentence": "zh-s1d1-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q0014",
+     "type": "listen_true_false",
+     "audio": "你好！",
+     "sentence": "zh-s1d1-1",
+     "statement": {
+      "ko": "안녕하세요!",
+      "en": "Hello!"
+     },
+     "answer": true,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s1d1-1",
+     "zh-s1d1-2",
+     "zh-s1d1-3"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w0d5-1",
+        "zh-w0d5-2",
+        "zh-w0d5-3",
+        "zh-w0d5-4"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w1d1-1",
+        "zh-w1d1-2",
+        "zh-w1d1-3",
+        "zh-w1d1-4"
+       ],
+       "quizzes": [
+        "zh-q0001",
+        "zh-q0002",
+        "zh-q0003",
+        "zh-q0004",
+        "zh-q0005",
+        "zh-q0006"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q0007",
+        "zh-q0008",
+        "zh-q0009",
+        "zh-q0010",
+        "zh-q0014"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q0011",
+        "zh-q0012"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q0013"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d1d1",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w0d5-1",
+        "zh-w0d5-2",
+        "zh-w0d5-3",
+        "zh-w0d5-4"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w1d1-1",
+        "zh-w1d1-2",
+        "zh-w1d1-3",
+        "zh-w1d1-4"
+       ],
+       "sentences": [
+        "zh-s1d1-1",
+        "zh-s1d1-2",
+        "zh-s1d1-3"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q0007",
+        "zh-q0008",
+        "zh-q0009",
+        "zh-q0010",
+        "zh-q0014"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q0011",
+        "zh-q0012"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q0013"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d1d1",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 1,
+   "day": 2,
+   "id": "zh-w1d2",
+   "theme": {
+    "ko": "나, 그, 그녀를 말해요",
+    "en": "Talking about I, he and she"
+   },
+   "newWords": [
+    "zh-w1d2-1",
+    "zh-w1d2-2",
+    "zh-w1d2-3",
+    "zh-w1d2-4"
+   ],
+   "sentences": [
+    "zh-s1d2-1",
+    "zh-s1d2-2",
+    "zh-s1d2-3"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q0021",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w1d2-1"
+     },
+     "audio": "我",
+     "options": [
+      {
+       "meaning": {
+        "ko": "괜찮아요",
+        "en": "it's okay"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "고맙습니다",
+        "en": "thank you"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "천만에요",
+        "en": "you're welcome"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "나, 저",
+        "en": "I, me"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0022",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w1d2-2"
+     },
+     "audio": "他",
+     "options": [
+      {
+       "meaning": {
+        "ko": "미안합니다",
+        "en": "sorry"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "그 (남자)",
+        "en": "he"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "크다",
+        "en": "big"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "좋은 아침이에요",
+        "en": "good morning"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0023",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w1d2-3"
+     },
+     "audio": "她",
+     "options": [
+      {
+       "meaning": {
+        "ko": "그 (남자)",
+        "en": "he"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "아빠",
+        "en": "dad"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "선생님",
+        "en": "teacher"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "그녀",
+        "en": "she"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0024",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w1d2-4"
+     },
+     "audio": "很",
+     "options": [
+      {
+       "meaning": {
+        "ko": "학우, 반 친구",
+        "en": "classmate"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "안녕히 가세요, 또 봐요",
+        "en": "goodbye"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "매우, 아주",
+        "en": "very"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "아빠",
+        "en": "dad"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0025",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "나, 저",
+       "en": "I, me"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w1d4-1",
+       "hanzi": "们",
+       "pinyin": "men"
+      },
+      {
+       "word": "zh-w1d2-1",
+       "hanzi": "我",
+       "pinyin": "wǒ"
+      },
+      {
+       "word": "zh-w1d2-2",
+       "hanzi": "他",
+       "pinyin": "tā"
+      },
+      {
+       "word": "zh-w1d4-4",
+       "hanzi": "早上好",
+       "pinyin": "zǎoshanhǎo"
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0026",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "그녀",
+       "en": "she"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w1d3-2",
+       "hanzi": "不客气",
+       "pinyin": "búkèqi"
+      },
+      {
+       "word": "zh-w1d1-4",
+       "hanzi": "再见",
+       "pinyin": "zàijiàn"
+      },
+      {
+       "word": "zh-w1d5-1",
+       "hanzi": "妈妈",
+       "pinyin": "māma"
+      },
+      {
+       "word": "zh-w1d2-3",
+       "hanzi": "她",
+       "pinyin": "tā"
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0027",
+     "type": "pick_tone",
+     "audio": "他",
+     "show": {
+      "hanzi": "他"
+     },
+     "syllable": "tā",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0028",
+     "type": "pick_tone",
+     "audio": "很",
+     "show": {
+      "hanzi": "很"
+     },
+     "syllable": "hěn",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0029",
+     "type": "pinyin_dictation",
+     "audio": "我",
+     "blocks": [
+      "jiàn",
+      "wǒ",
+      "kè"
+     ],
+     "answer": [
+      "wǒ"
+     ],
+     "reveal": {
+      "hanzi": "我",
+      "pinyin": "wǒ"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q0030",
+     "type": "pinyin_dictation",
+     "audio": "很",
+     "blocks": [
+      "mā",
+      "men",
+      "hěn"
+     ],
+     "answer": [
+      "hěn"
+     ],
+     "reveal": {
+      "hanzi": "很",
+      "pinyin": "hěn"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q0031",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "저는 잘 지내요.",
+       "en": "I'm fine."
+      }
+     },
+     "blocks": [
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "好",
+       "p": "hǎo"
+      },
+      {
+       "t": "很",
+       "p": "hěn"
+      }
+     ],
+     "answer": [
+      "我",
+      "很",
+      "好"
+     ],
+     "sentence": "zh-s1d2-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q0032",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "그는 잘 지내요.",
+       "en": "He is fine."
+      }
+     },
+     "blocks": [
+      {
+       "t": "很",
+       "p": "hěn"
+      },
+      {
+       "t": "他",
+       "p": "tā"
+      },
+      {
+       "t": "好",
+       "p": "hǎo"
+      }
+     ],
+     "answer": [
+      "他",
+      "很",
+      "好"
+     ],
+     "sentence": "zh-s1d2-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q0033",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "很",
+       "p": "hěn"
+      },
+      {
+       "t": "好",
+       "p": "hǎo"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "저는 잘 지내요.",
+      "en": "I'm fine."
+     },
+     "options": [
+      {
+       "word": "zh-w1d2-4",
+       "hanzi": "很",
+       "pinyin": "hěn"
+      },
+      {
+       "word": "zh-w1d2-1",
+       "hanzi": "我",
+       "pinyin": "wǒ"
+      },
+      {
+       "word": "zh-w1d2-2",
+       "hanzi": "他",
+       "pinyin": "tā"
+      },
+      {
+       "word": "zh-w1d2-3",
+       "hanzi": "她",
+       "pinyin": "tā"
+      }
+     ],
+     "answer": 1,
+     "sentence": "zh-s1d2-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q0034",
+     "type": "listen_true_false",
+     "audio": "他很好。",
+     "sentence": "zh-s1d2-2",
+     "statement": {
+      "ko": "그녀는 잘 지내요.",
+      "en": "She is fine."
+     },
+     "answer": false,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s1d1-1",
+     "zh-s1d1-2",
+     "zh-s1d1-3",
+     "zh-s1d2-1",
+     "zh-s1d2-2",
+     "zh-s1d2-3"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w1d1-1",
+        "zh-w1d1-2",
+        "zh-w1d1-3",
+        "zh-w1d1-4"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w1d2-1",
+        "zh-w1d2-2",
+        "zh-w1d2-3",
+        "zh-w1d2-4"
+       ],
+       "quizzes": [
+        "zh-q0021",
+        "zh-q0022",
+        "zh-q0023",
+        "zh-q0024",
+        "zh-q0025",
+        "zh-q0026"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q0027",
+        "zh-q0028",
+        "zh-q0029",
+        "zh-q0030",
+        "zh-q0034"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q0031",
+        "zh-q0032"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q0033"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d1d2",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w1d1-1",
+        "zh-w1d1-2",
+        "zh-w1d1-3",
+        "zh-w1d1-4"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w1d2-1",
+        "zh-w1d2-2",
+        "zh-w1d2-3",
+        "zh-w1d2-4"
+       ],
+       "sentences": [
+        "zh-s1d2-1",
+        "zh-s1d2-2",
+        "zh-s1d2-3"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q0027",
+        "zh-q0028",
+        "zh-q0029",
+        "zh-q0030",
+        "zh-q0034"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q0031",
+        "zh-q0032"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q0033"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d1d2",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 1,
+   "day": 3,
+   "id": "zh-w1d3",
+   "theme": {
+    "ko": "고맙고 미안할 때",
+    "en": "When to say thanks and sorry"
+   },
+   "newWords": [
+    "zh-w1d3-1",
+    "zh-w1d3-2",
+    "zh-w1d3-3",
+    "zh-w1d3-4"
+   ],
+   "sentences": [
+    "zh-s1d3-1",
+    "zh-s1d3-2",
+    "zh-s1d3-3",
+    "zh-s1d3-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q0041",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w1d3-1"
+     },
+     "audio": "谢谢",
+     "options": [
+      {
+       "meaning": {
+        "ko": "엄마",
+        "en": "mom"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "고맙습니다",
+        "en": "thank you"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "안녕하세요",
+        "en": "hello"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "그 (남자)",
+        "en": "he"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0042",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w1d3-2"
+     },
+     "audio": "不客气",
+     "options": [
+      {
+       "meaning": {
+        "ko": "그녀",
+        "en": "she"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "천만에요",
+        "en": "you're welcome"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "선생님",
+        "en": "teacher"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "좋다",
+        "en": "good"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0043",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w1d3-3"
+     },
+     "audio": "对不起",
+     "options": [
+      {
+       "meaning": {
+        "ko": "매우, 아주",
+        "en": "very"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "너, 당신",
+        "en": "you"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "미안합니다",
+        "en": "sorry"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "나, 저",
+        "en": "I, me"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0044",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w1d3-4"
+     },
+     "audio": "没关系",
+     "options": [
+      {
+       "meaning": {
+        "ko": "선생님",
+        "en": "teacher"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "안녕히 가세요, 또 봐요",
+        "en": "goodbye"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "괜찮아요",
+        "en": "it's okay"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "좋은 아침이에요",
+        "en": "good morning"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0045",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "고맙습니다",
+       "en": "thank you"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w1d3-1",
+       "hanzi": "谢谢",
+       "pinyin": "xièxie"
+      },
+      {
+       "word": "zh-w1d5-1",
+       "hanzi": "妈妈",
+       "pinyin": "māma"
+      },
+      {
+       "word": "zh-w1d3-3",
+       "hanzi": "对不起",
+       "pinyin": "duìbuqǐ"
+      },
+      {
+       "word": "zh-w1d2-4",
+       "hanzi": "很",
+       "pinyin": "hěn"
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0046",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "미안합니다",
+       "en": "sorry"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w1d4-1",
+       "hanzi": "们",
+       "pinyin": "men"
+      },
+      {
+       "word": "zh-w1d2-2",
+       "hanzi": "他",
+       "pinyin": "tā"
+      },
+      {
+       "word": "zh-w1d1-2",
+       "hanzi": "好",
+       "pinyin": "hǎo"
+      },
+      {
+       "word": "zh-w1d3-3",
+       "hanzi": "对不起",
+       "pinyin": "duìbuqǐ"
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0047",
+     "type": "pick_tone",
+     "audio": "不",
+     "show": {
+      "hanzi": "不"
+     },
+     "syllable": "bú",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0048",
+     "type": "pick_tone",
+     "audio": "没",
+     "show": {
+      "hanzi": "没"
+     },
+     "syllable": "méi",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0049",
+     "type": "pinyin_dictation",
+     "audio": "谢谢",
+     "blocks": [
+      "xie",
+      "tā",
+      "xiè"
+     ],
+     "answer": [
+      "xiè",
+      "xie"
+     ],
+     "reveal": {
+      "hanzi": "谢谢",
+      "pinyin": "xièxie"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q0050",
+     "type": "pinyin_dictation",
+     "audio": "没关系",
+     "blocks": [
+      "guān",
+      "méi",
+      "xi",
+      "nǐ"
+     ],
+     "answer": [
+      "méi",
+      "guān",
+      "xi"
+     ],
+     "reveal": {
+      "hanzi": "没关系",
+      "pinyin": "méiguānxi"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q0051",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "고맙습니다!",
+       "en": "Thank you!"
+      }
+     },
+     "blocks": [
+      {
+       "t": "谢谢",
+       "p": "xièxie"
+      }
+     ],
+     "answer": [
+      "谢谢"
+     ],
+     "sentence": "zh-s1d3-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q0052",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "천만에요.",
+       "en": "You're welcome."
+      }
+     },
+     "blocks": [
+      {
+       "t": "不客气",
+       "p": "búkèqi"
+      }
+     ],
+     "answer": [
+      "不客气"
+     ],
+     "sentence": "zh-s1d3-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q0053",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "！",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "고맙습니다!",
+      "en": "Thank you!"
+     },
+     "options": [
+      {
+       "word": "zh-w1d3-1",
+       "hanzi": "谢谢",
+       "pinyin": "xièxie"
+      },
+      {
+       "word": "zh-w1d3-2",
+       "hanzi": "不客气",
+       "pinyin": "búkèqi"
+      },
+      {
+       "word": "zh-w1d3-3",
+       "hanzi": "对不起",
+       "pinyin": "duìbuqǐ"
+      },
+      {
+       "word": "zh-w1d3-4",
+       "hanzi": "没关系",
+       "pinyin": "méiguānxi"
+      }
+     ],
+     "answer": 0,
+     "sentence": "zh-s1d3-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q0054",
+     "type": "listen_true_false",
+     "audio": "对不起！",
+     "sentence": "zh-s1d3-3",
+     "statement": {
+      "ko": "미안합니다!",
+      "en": "Sorry!"
+     },
+     "answer": true,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s1d1-1",
+     "zh-s1d1-2",
+     "zh-s1d1-3",
+     "zh-s1d2-1",
+     "zh-s1d2-2",
+     "zh-s1d2-3",
+     "zh-s1d3-1",
+     "zh-s1d3-2",
+     "zh-s1d3-3",
+     "zh-s1d3-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w1d1-1",
+        "zh-w1d1-2",
+        "zh-w1d2-1",
+        "zh-w1d2-2"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w1d3-1",
+        "zh-w1d3-2",
+        "zh-w1d3-3",
+        "zh-w1d3-4"
+       ],
+       "quizzes": [
+        "zh-q0041",
+        "zh-q0042",
+        "zh-q0043",
+        "zh-q0044",
+        "zh-q0045",
+        "zh-q0046"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q0047",
+        "zh-q0048",
+        "zh-q0049",
+        "zh-q0050",
+        "zh-q0054"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q0051",
+        "zh-q0052"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q0053"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d1d3",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w1d1-1",
+        "zh-w1d1-2",
+        "zh-w1d2-1",
+        "zh-w1d2-2"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w1d3-1",
+        "zh-w1d3-2",
+        "zh-w1d3-3",
+        "zh-w1d3-4"
+       ],
+       "sentences": [
+        "zh-s1d3-1",
+        "zh-s1d3-2",
+        "zh-s1d3-3",
+        "zh-s1d3-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q0047",
+        "zh-q0048",
+        "zh-q0049",
+        "zh-q0050",
+        "zh-q0054"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q0051",
+        "zh-q0052"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q0053"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d1d3",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 1,
+   "day": 4,
+   "id": "zh-w1d4",
+   "theme": {
+    "ko": "선생님과 반 친구",
+    "en": "Teachers and classmates"
+   },
+   "newWords": [
+    "zh-w1d4-1",
+    "zh-w1d4-2",
+    "zh-w1d4-3",
+    "zh-w1d4-4"
+   ],
+   "sentences": [
+    "zh-s1d4-1",
+    "zh-s1d4-2",
+    "zh-s1d4-3",
+    "zh-s1d4-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q0061",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w1d4-1"
+     },
+     "audio": "们",
+     "options": [
+      {
+       "meaning": {
+        "ko": "그녀",
+        "en": "she"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "~들 (복수)",
+        "en": "plural suffix for people"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "좋은 아침이에요",
+        "en": "good morning"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "그 (남자)",
+        "en": "he"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0062",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w1d4-2"
+     },
+     "audio": "老师",
+     "options": [
+      {
+       "meaning": {
+        "ko": "선생님",
+        "en": "teacher"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "너, 당신",
+        "en": "you"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "천만에요",
+        "en": "you're welcome"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "고맙습니다",
+        "en": "thank you"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0063",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w1d4-3"
+     },
+     "audio": "同学",
+     "options": [
+      {
+       "meaning": {
+        "ko": "좋다",
+        "en": "good"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "말",
+        "en": "horse"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "학우, 반 친구",
+        "en": "classmate"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "천만에요",
+        "en": "you're welcome"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0064",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w1d4-4"
+     },
+     "audio": "早上好",
+     "options": [
+      {
+       "meaning": {
+        "ko": "좋다",
+        "en": "good"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "안녕하세요",
+        "en": "hello"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "좋은 아침이에요",
+        "en": "good morning"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "나, 저",
+        "en": "I, me"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0065",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "~들 (복수)",
+       "en": "plural suffix for people"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w1d3-2",
+       "hanzi": "不客气",
+       "pinyin": "búkèqi"
+      },
+      {
+       "word": "zh-w1d4-1",
+       "hanzi": "们",
+       "pinyin": "men"
+      },
+      {
+       "word": "zh-w1d3-4",
+       "hanzi": "没关系",
+       "pinyin": "méiguānxi"
+      },
+      {
+       "word": "zh-w1d4-4",
+       "hanzi": "早上好",
+       "pinyin": "zǎoshanhǎo"
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0066",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "학우, 반 친구",
+       "en": "classmate"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w1d4-3",
+       "hanzi": "同学",
+       "pinyin": "tóngxué"
+      },
+      {
+       "word": "zh-w1d4-1",
+       "hanzi": "们",
+       "pinyin": "men"
+      },
+      {
+       "word": "zh-w1d2-4",
+       "hanzi": "很",
+       "pinyin": "hěn"
+      },
+      {
+       "word": "zh-w1d5-4",
+       "hanzi": "大",
+       "pinyin": "dà"
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0067",
+     "type": "pick_tone",
+     "audio": "老",
+     "show": {
+      "hanzi": "老"
+     },
+     "syllable": "lǎo",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0068",
+     "type": "pick_tone",
+     "audio": "早",
+     "show": {
+      "hanzi": "早"
+     },
+     "syllable": "zǎo",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0069",
+     "type": "pinyin_dictation",
+     "audio": "老师",
+     "blocks": [
+      "men",
+      "shī",
+      "lǎo"
+     ],
+     "answer": [
+      "lǎo",
+      "shī"
+     ],
+     "reveal": {
+      "hanzi": "老师",
+      "pinyin": "lǎoshī"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q0070",
+     "type": "pinyin_dictation",
+     "audio": "早上好",
+     "blocks": [
+      "zǎo",
+      "mǎ",
+      "shan",
+      "hǎo"
+     ],
+     "answer": [
+      "zǎo",
+      "shan",
+      "hǎo"
+     ],
+     "reveal": {
+      "hanzi": "早上好",
+      "pinyin": "zǎoshanhǎo"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q0071",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "선생님, 안녕하세요!",
+       "en": "Hello, teacher!"
+      }
+     },
+     "blocks": [
+      {
+       "t": "老师",
+       "p": "lǎoshī"
+      },
+      {
+       "t": "好",
+       "p": "hǎo"
+      }
+     ],
+     "answer": [
+      "老师",
+      "好"
+     ],
+     "sentence": "zh-s1d4-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q0072",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "여러분, 안녕!",
+       "en": "Hello, classmates!"
+      }
+     },
+     "blocks": [
+      {
+       "t": "好",
+       "p": "hǎo"
+      },
+      {
+       "t": "同学们",
+       "p": "tóngxuémen"
+      }
+     ],
+     "answer": [
+      "同学们",
+      "好"
+     ],
+     "sentence": "zh-s1d4-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q0073",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "好",
+       "p": "hǎo"
+      },
+      {
+       "t": "！",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "선생님, 안녕하세요!",
+      "en": "Hello, teacher!"
+     },
+     "options": [
+      {
+       "word": "zh-w1d4-1",
+       "hanzi": "们",
+       "pinyin": "men"
+      },
+      {
+       "word": "zh-w1d4-2",
+       "hanzi": "老师",
+       "pinyin": "lǎoshī"
+      },
+      {
+       "word": "zh-w1d4-4",
+       "hanzi": "早上好",
+       "pinyin": "zǎoshanhǎo"
+      },
+      {
+       "word": "zh-w1d4-3",
+       "hanzi": "同学",
+       "pinyin": "tóngxué"
+      }
+     ],
+     "answer": 1,
+     "sentence": "zh-s1d4-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q0074",
+     "type": "listen_true_false",
+     "audio": "老师好！",
+     "sentence": "zh-s1d4-1",
+     "statement": {
+      "ko": "여러분, 안녕하세요!",
+      "en": "Hello, everyone!"
+     },
+     "answer": false,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s1d2-1",
+     "zh-s1d2-2",
+     "zh-s1d2-3",
+     "zh-s1d3-1",
+     "zh-s1d3-2",
+     "zh-s1d3-3",
+     "zh-s1d3-4",
+     "zh-s1d4-1",
+     "zh-s1d4-2",
+     "zh-s1d4-3",
+     "zh-s1d4-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w1d2-1",
+        "zh-w1d2-2",
+        "zh-w1d3-1",
+        "zh-w1d3-2"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w1d4-1",
+        "zh-w1d4-2",
+        "zh-w1d4-3",
+        "zh-w1d4-4"
+       ],
+       "quizzes": [
+        "zh-q0061",
+        "zh-q0062",
+        "zh-q0063",
+        "zh-q0064",
+        "zh-q0065",
+        "zh-q0066"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q0067",
+        "zh-q0068",
+        "zh-q0069",
+        "zh-q0070",
+        "zh-q0074"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q0071",
+        "zh-q0072"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q0073"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d1d4",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w1d2-1",
+        "zh-w1d2-2",
+        "zh-w1d3-1",
+        "zh-w1d3-2"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w1d4-1",
+        "zh-w1d4-2",
+        "zh-w1d4-3",
+        "zh-w1d4-4"
+       ],
+       "sentences": [
+        "zh-s1d4-1",
+        "zh-s1d4-2",
+        "zh-s1d4-3",
+        "zh-s1d4-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q0067",
+        "zh-q0068",
+        "zh-q0069",
+        "zh-q0070",
+        "zh-q0074"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q0071",
+        "zh-q0072"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q0073"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d1d4",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 1,
+   "day": 5,
+   "id": "zh-w1d5",
+   "theme": {
+    "ko": "엄마, 아빠, 그리고 말",
+    "en": "Mom, dad and horses"
+   },
+   "newWords": [
+    "zh-w1d5-1",
+    "zh-w1d5-2",
+    "zh-w1d5-3",
+    "zh-w1d5-4"
+   ],
+   "sentences": [
+    "zh-s1d5-1",
+    "zh-s1d5-2",
+    "zh-s1d5-3"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q0081",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w1d5-1"
+     },
+     "audio": "妈妈",
+     "options": [
+      {
+       "meaning": {
+        "ko": "~들 (복수)",
+        "en": "plural suffix for people"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "좋다",
+        "en": "good"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "엄마",
+        "en": "mom"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "나, 저",
+        "en": "I, me"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0082",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w1d5-2"
+     },
+     "audio": "爸爸",
+     "options": [
+      {
+       "meaning": {
+        "ko": "아빠",
+        "en": "dad"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "너, 당신",
+        "en": "you"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "좋다",
+        "en": "good"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "고맙습니다",
+        "en": "thank you"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0083",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w1d5-3"
+     },
+     "audio": "马",
+     "options": [
+      {
+       "meaning": {
+        "ko": "나, 저",
+        "en": "I, me"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "선생님",
+        "en": "teacher"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "말",
+        "en": "horse"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "고맙습니다",
+        "en": "thank you"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0084",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w1d5-4"
+     },
+     "audio": "大",
+     "options": [
+      {
+       "meaning": {
+        "ko": "매우, 아주",
+        "en": "very"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "~들 (복수)",
+        "en": "plural suffix for people"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "크다",
+        "en": "big"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "그 (남자)",
+        "en": "he"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0085",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "엄마",
+       "en": "mom"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w1d5-1",
+       "hanzi": "妈妈",
+       "pinyin": "māma"
+      },
+      {
+       "word": "zh-w1d5-2",
+       "hanzi": "爸爸",
+       "pinyin": "bàba"
+      },
+      {
+       "word": "zh-w1d4-4",
+       "hanzi": "早上好",
+       "pinyin": "zǎoshanhǎo"
+      },
+      {
+       "word": "zh-w1d4-3",
+       "hanzi": "同学",
+       "pinyin": "tóngxué"
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0086",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "말",
+       "en": "horse"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w1d1-2",
+       "hanzi": "好",
+       "pinyin": "hǎo"
+      },
+      {
+       "word": "zh-w1d5-3",
+       "hanzi": "马",
+       "pinyin": "mǎ"
+      },
+      {
+       "word": "zh-w1d2-1",
+       "hanzi": "我",
+       "pinyin": "wǒ"
+      },
+      {
+       "word": "zh-w1d1-4",
+       "hanzi": "再见",
+       "pinyin": "zàijiàn"
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0087",
+     "type": "pick_tone",
+     "audio": "爸",
+     "show": {
+      "hanzi": "爸"
+     },
+     "syllable": "bà",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 4,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0088",
+     "type": "pick_tone",
+     "audio": "大",
+     "show": {
+      "hanzi": "大"
+     },
+     "syllable": "dà",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 4,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0089",
+     "type": "pinyin_dictation",
+     "audio": "妈妈",
+     "blocks": [
+      "shan",
+      "ma",
+      "mā"
+     ],
+     "answer": [
+      "mā",
+      "ma"
+     ],
+     "reveal": {
+      "hanzi": "妈妈",
+      "pinyin": "māma"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q0090",
+     "type": "pinyin_dictation",
+     "audio": "大",
+     "blocks": [
+      "xie",
+      "mǎ",
+      "dà"
+     ],
+     "answer": [
+      "dà"
+     ],
+     "reveal": {
+      "hanzi": "大",
+      "pinyin": "dà"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q0091",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "엄마, 안녕하세요!",
+       "en": "Hi, Mom!"
+      }
+     },
+     "blocks": [
+      {
+       "t": "好",
+       "p": "hǎo"
+      },
+      {
+       "t": "妈妈",
+       "p": "māma"
+      }
+     ],
+     "answer": [
+      "妈妈",
+      "好"
+     ],
+     "sentence": "zh-s1d5-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q0092",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "아빠는 잘 지내요.",
+       "en": "Dad is fine."
+      }
+     },
+     "blocks": [
+      {
+       "t": "好",
+       "p": "hǎo"
+      },
+      {
+       "t": "爸爸",
+       "p": "bàba"
+      },
+      {
+       "t": "很",
+       "p": "hěn"
+      }
+     ],
+     "answer": [
+      "爸爸",
+      "很",
+      "好"
+     ],
+     "sentence": "zh-s1d5-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q0093",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "好",
+       "p": "hǎo"
+      },
+      {
+       "t": "！",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "엄마, 안녕하세요!",
+      "en": "Hi, Mom!"
+     },
+     "options": [
+      {
+       "word": "zh-w1d5-4",
+       "hanzi": "大",
+       "pinyin": "dà"
+      },
+      {
+       "word": "zh-w1d5-2",
+       "hanzi": "爸爸",
+       "pinyin": "bàba"
+      },
+      {
+       "word": "zh-w1d5-1",
+       "hanzi": "妈妈",
+       "pinyin": "māma"
+      },
+      {
+       "word": "zh-w1d5-3",
+       "hanzi": "马",
+       "pinyin": "mǎ"
+      }
+     ],
+     "answer": 2,
+     "sentence": "zh-s1d5-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q0094",
+     "type": "listen_true_false",
+     "audio": "爸爸很好。",
+     "sentence": "zh-s1d5-2",
+     "statement": {
+      "ko": "아빠는 잘 지내요.",
+      "en": "Dad is fine."
+     },
+     "answer": true,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s1d3-1",
+     "zh-s1d3-2",
+     "zh-s1d3-3",
+     "zh-s1d3-4",
+     "zh-s1d4-1",
+     "zh-s1d4-2",
+     "zh-s1d4-3",
+     "zh-s1d4-4",
+     "zh-s1d5-1",
+     "zh-s1d5-2",
+     "zh-s1d5-3"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w1d3-1",
+        "zh-w1d3-2",
+        "zh-w1d4-1",
+        "zh-w1d4-2"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w1d5-1",
+        "zh-w1d5-2",
+        "zh-w1d5-3",
+        "zh-w1d5-4"
+       ],
+       "quizzes": [
+        "zh-q0081",
+        "zh-q0082",
+        "zh-q0083",
+        "zh-q0084",
+        "zh-q0085",
+        "zh-q0086"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q0087",
+        "zh-q0088",
+        "zh-q0089",
+        "zh-q0090",
+        "zh-q0094"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q0091",
+        "zh-q0092"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q0093"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d1d5",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w1d3-1",
+        "zh-w1d3-2",
+        "zh-w1d4-1",
+        "zh-w1d4-2"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w1d5-1",
+        "zh-w1d5-2",
+        "zh-w1d5-3",
+        "zh-w1d5-4"
+       ],
+       "sentences": [
+        "zh-s1d5-1",
+        "zh-s1d5-2",
+        "zh-s1d5-3"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q0087",
+        "zh-q0088",
+        "zh-q0089",
+        "zh-q0090",
+        "zh-q0094"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q0091",
+        "zh-q0092"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q0093"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d1d5",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 1,
+   "day": 6,
+   "id": "zh-w1d6",
+   "theme": {
+    "ko": "첫 인사와 성조",
+    "en": "First greetings and tones"
+   },
+   "newWords": [],
+   "sentences": [],
+   "quizzes": [
+    {
+     "id": "zh-q0101",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w1d3-3"
+     },
+     "audio": "对不起",
+     "options": [
+      {
+       "meaning": {
+        "ko": "좋다",
+        "en": "good"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "미안합니다",
+        "en": "sorry"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "안녕히 가세요, 또 봐요",
+        "en": "goodbye"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "말",
+        "en": "horse"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0102",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w1d5-4"
+     },
+     "audio": "大",
+     "options": [
+      {
+       "meaning": {
+        "ko": "안녕하세요",
+        "en": "hello"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "미안합니다",
+        "en": "sorry"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "크다",
+        "en": "big"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "매우, 아주",
+        "en": "very"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0103",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "좋은 아침이에요",
+       "en": "good morning"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w1d4-4",
+       "hanzi": "早上好",
+       "pinyin": "zǎoshanhǎo"
+      },
+      {
+       "word": "zh-w1d2-4",
+       "hanzi": "很",
+       "pinyin": "hěn"
+      },
+      {
+       "word": "zh-w1d5-1",
+       "hanzi": "妈妈",
+       "pinyin": "māma"
+      },
+      {
+       "word": "zh-w1d1-4",
+       "hanzi": "再见",
+       "pinyin": "zàijiàn"
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0104",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "선생님",
+       "en": "teacher"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w1d2-3",
+       "hanzi": "她",
+       "pinyin": "tā"
+      },
+      {
+       "word": "zh-w1d4-2",
+       "hanzi": "老师",
+       "pinyin": "lǎoshī"
+      },
+      {
+       "word": "zh-w1d2-2",
+       "hanzi": "他",
+       "pinyin": "tā"
+      },
+      {
+       "word": "zh-w1d1-1",
+       "hanzi": "你",
+       "pinyin": "nǐ"
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0105",
+     "type": "listen_true_false",
+     "audio": "同学们好！",
+     "sentence": "zh-s1d4-2",
+     "statement": {
+      "ko": "여러분, 안녕!",
+      "en": "Hello, classmates!"
+     },
+     "answer": true,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0106",
+     "type": "listen_true_false",
+     "audio": "他很好。",
+     "sentence": "zh-s1d2-2",
+     "statement": {
+      "ko": "여러분, 안녕!",
+      "en": "Hello, classmates!"
+     },
+     "answer": false,
+     "xp": 10
+    },
+    {
+     "id": "zh-q0107",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "同学们",
+       "p": "tóngxuémen"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "！",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "여러분, 안녕!",
+      "en": "Hello, classmates!"
+     },
+     "options": [
+      {
+       "word": "zh-w1d2-4",
+       "hanzi": "很",
+       "pinyin": "hěn"
+      },
+      {
+       "word": "zh-w1d1-2",
+       "hanzi": "好",
+       "pinyin": "hǎo"
+      },
+      {
+       "word": "zh-w1d5-1",
+       "hanzi": "妈妈",
+       "pinyin": "māma"
+      },
+      {
+       "word": "zh-w1d4-2",
+       "hanzi": "老师",
+       "pinyin": "lǎoshī"
+      }
+     ],
+     "answer": 1,
+     "sentence": "zh-s1d4-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q0108",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "很",
+       "p": "hěn"
+      },
+      {
+       "t": "好",
+       "p": "hǎo"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "그는 잘 지내요.",
+      "en": "He is fine."
+     },
+     "options": [
+      {
+       "word": "zh-w1d3-3",
+       "hanzi": "对不起",
+       "pinyin": "duìbuqǐ"
+      },
+      {
+       "word": "zh-w1d2-2",
+       "hanzi": "他",
+       "pinyin": "tā"
+      },
+      {
+       "word": "zh-w1d5-3",
+       "hanzi": "马",
+       "pinyin": "mǎ"
+      },
+      {
+       "word": "zh-w1d2-4",
+       "hanzi": "很",
+       "pinyin": "hěn"
+      }
+     ],
+     "answer": 1,
+     "sentence": "zh-s1d2-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q0109",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "고맙습니다!",
+       "en": "Thank you!"
+      }
+     },
+     "blocks": [
+      {
+       "t": "谢谢",
+       "p": "xièxie"
+      }
+     ],
+     "answer": [
+      "谢谢"
+     ],
+     "sentence": "zh-s1d3-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q0110",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w1d2-3"
+     },
+     "audio": "她",
+     "options": [
+      {
+       "meaning": {
+        "ko": "학우, 반 친구",
+        "en": "classmate"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "그녀",
+        "en": "she"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "아빠",
+        "en": "dad"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "매우, 아주",
+        "en": "very"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s1d3-1",
+     "zh-s1d3-2",
+     "zh-s1d3-3",
+     "zh-s1d3-4",
+     "zh-s1d4-1",
+     "zh-s1d4-2",
+     "zh-s1d4-3",
+     "zh-s1d4-4",
+     "zh-s1d5-1",
+     "zh-s1d5-2",
+     "zh-s1d5-3"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "mini_mock",
+       "minutes": 60,
+       "quizzes": [
+        "zh-q0101",
+        "zh-q0102",
+        "zh-q0103",
+        "zh-q0104",
+        "zh-q0105",
+        "zh-q0106",
+        "zh-q0107",
+        "zh-q0108",
+        "zh-q0109",
+        "zh-q0110"
+       ]
+      },
+      {
+       "block": "mistake_review",
+       "minutes": 30,
+       "srsWords": [
+        "zh-w1d1-1",
+        "zh-w1d2-2",
+        "zh-w1d3-3",
+        "zh-w1d4-1",
+        "zh-w1d5-4",
+        "zh-w1d5-2"
+       ]
+      },
+      {
+       "block": "weak_words",
+       "minutes": 20,
+       "srsWords": [
+        "zh-w1d2-4",
+        "zh-w1d3-4",
+        "zh-w1d5-2",
+        "zh-w1d5-3"
+       ]
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "story_mission",
+       "minutes": 60,
+       "mission": "zh-m1",
+       "quizzes": []
+      },
+      {
+       "block": "review",
+       "minutes": 50,
+       "srsWords": [
+        "zh-w1d1-1",
+        "zh-w1d2-2",
+        "zh-w1d3-3",
+        "zh-w1d4-1",
+        "zh-w1d5-4",
+        "zh-w1d5-2"
+       ]
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

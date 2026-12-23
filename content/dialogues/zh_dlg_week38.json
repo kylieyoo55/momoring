@@ -1,0 +1,77 @@
+[
+  {
+    "title": { "ko": "생일 축하 받기", "en": "Receiving birthday wishes" },
+    "steps": [
+      { "sp": "朋友", "tok": "今天/jīntiān 是/shì 我/wǒ 的/de 生日/shēngrì 。/", "ko": "오늘 내 생일이야.", "en": "Today is my birthday." },
+      { "choose": [
+        { "tok": "祝/zhù 你/nǐ 生日/shēngrì 快乐/kuàilè ！/", "ko": "생일 축하해!", "en": "Happy birthday!", "ok": true },
+        { "tok": "我/wǒ 很/hěn 累/lèi 。/", "ko": "나 피곤해.", "en": "I am tired." }
+      ] },
+      { "sp": "朋友", "tok": "你/nǐ 今天/jīntiān 来/lái 吗/ma ？/", "ko": "오늘 올래?", "en": "Are you coming today?" },
+      { "choose": [
+        { "tok": "我/wǒ 来/lái 。/", "ko": "갈게.", "en": "I will come.", "ok": true },
+        { "tok": "我/wǒ 不/bù 喝/hē 水/shuǐ 。/", "ko": "나는 물을 안 마셔.", "en": "I don't drink water." }
+      ] }
+    ]
+  },
+  {
+    "title": { "ko": "선물 받고 고마워하기", "en": "Receiving a gift" },
+    "steps": [
+      { "sp": "朋友", "tok": "这/zhè 是/shì 给/gěi 你/nǐ 的/de 礼物/lǐwù 。/", "ko": "이거 너한테 주는 선물이야.", "en": "This is a gift for you." },
+      { "choose": [
+        { "tok": "谢谢/xièxie 。/ 我/wǒ 很/hěn 喜欢/xǐhuan 。/", "ko": "고마워. 정말 좋아해.", "en": "Thank you. I really like it.", "ok": true },
+        { "tok": "我/wǒ 很/hěn 累/lèi 。/", "ko": "나 피곤해.", "en": "I am tired." }
+      ] },
+      { "sp": "朋友", "tok": "包装/bāozhuāng 很/hěn 好看/hǎokàn ， 你/nǐ 喜欢/xǐhuan 吗/ma ？/", "ko": "포장도 예쁘지? 마음에 들어?", "en": "The wrapping is pretty. Do you like it?" },
+      { "choose": [
+        { "tok": "我/wǒ 很/hěn 喜欢/xǐhuan 。/", "ko": "응, 정말 좋아.", "en": "Yes, I really like it.", "ok": true },
+        { "tok": "我/wǒ 不/bù 喝/hē 水/shuǐ 。/", "ko": "나는 물을 안 마셔.", "en": "I don't drink water." }
+      ] }
+    ]
+  },
+  {
+    "title": { "ko": "파티 초대에 답하기", "en": "Answering a party invitation" },
+    "steps": [
+      { "sp": "朋友", "tok": "我/wǒ 邀请/yāoqǐng 你/nǐ 来/lái 派对/pàiduì 。/", "ko": "파티에 초대할게.", "en": "I invite you to the party." },
+      { "choose": [
+        { "tok": "好/hǎo 的/de 。/ 谢谢/xièxie 你/nǐ 的/de 邀请/yāoqǐng 。/", "ko": "좋아. 초대해 줘서 고마워.", "en": "OK. Thank you for the invitation.", "ok": true },
+        { "tok": "我/wǒ 很/hěn 累/lèi 。/", "ko": "나 피곤해.", "en": "I am tired." }
+      ] },
+      { "sp": "朋友", "tok": "我/wǒ 的/de 朋友/péngyou 也/yě 来/lái ， 好/hǎo 吗/ma ？/", "ko": "내 친구도 올 거야, 괜찮지?", "en": "My friends are coming too, is that OK?" },
+      { "choose": [
+        { "tok": "好/hǎo 的/de 。/", "ko": "좋아.", "en": "OK.", "ok": true },
+        { "tok": "我/wǒ 不/bù 喝/hē 水/shuǐ 。/", "ko": "나는 물을 안 마셔.", "en": "I don't drink water." }
+      ] }
+    ]
+  },
+  {
+    "title": { "ko": "명절 음식 권하기", "en": "Offering holiday food" },
+    "steps": [
+      { "sp": "老师", "tok": "请/qǐng 多/duō 吃/chī 一点/yìdiǎn 。/", "ko": "많이 드세요.", "en": "Please eat a lot." },
+      { "choose": [
+        { "tok": "谢谢/xièxie 你/nǐ 。/ 这个/zhège 蛋糕/dàngāo 很/hěn 甜/tián 。/", "ko": "고맙습니다. 이 케이크 정말 달아요.", "en": "Thank you. This cake is very sweet.", "ok": true },
+        { "tok": "我/wǒ 很/hěn 累/lèi 。/", "ko": "저는 피곤해요.", "en": "I am tired." }
+      ] },
+      { "sp": "老师", "tok": "饺子/jiǎozi 很/hěn 好/hǎo ， 你/nǐ 吃/chī 吗/ma ？/", "ko": "만두도 맛있어요. 드실래요?", "en": "The dumplings are good. Would you like some?" },
+      { "choose": [
+        { "tok": "我/wǒ 吃/chī 。/", "ko": "먹을게요.", "en": "I will eat.", "ok": true },
+        { "tok": "我/wǒ 不/bù 喝/hē 水/shuǐ 。/", "ko": "저는 물을 안 마셔요.", "en": "I don't drink water." }
+      ] }
+    ]
+  },
+  {
+    "title": { "ko": "새해 인사하고 헤어지기", "en": "New Year wishes and saying goodbye" },
+    "steps": [
+      { "sp": "朋友", "tok": "新年/xīnnián 快乐/kuàilè ！/", "ko": "새해 복 많이 받아!", "en": "Happy New Year!" },
+      { "choose": [
+        { "tok": "新年/xīnnián 快乐/kuàilè ！/ 我/wǒ 希望/xīwàng 明年/míngnián 好/hǎo 。/", "ko": "새해 복 많이 받아! 내년도 좋기를 바라.", "en": "Happy New Year! I hope next year is good.", "ok": true },
+        { "tok": "我/wǒ 很/hěn 累/lèi 。/", "ko": "나 피곤해.", "en": "I am tired." }
+      ] },
+      { "sp": "朋友", "tok": "下次/xiàcì 见/jiàn ！/", "ko": "다음에 보자!", "en": "See you next time!" },
+      { "choose": [
+        { "tok": "下次/xiàcì 见/jiàn ！/", "ko": "다음에 보자!", "en": "See you next time!", "ok": true },
+        { "tok": "我/wǒ 不/bù 喝/hē 水/shuǐ 。/", "ko": "나는 물을 안 마셔.", "en": "I don't drink water." }
+      ] }
+    ]
+  }
+]

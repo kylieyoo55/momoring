@@ -42,7 +42,7 @@ export const ZH_BASICS: (Lesson & { id?: string })[] = [
       build('中国 (China)', '中国 (중국)', ['Zhōng', 'guó'], ['Zōng', 'kuó']),
       build('老师 (teacher)', '老师 (선생님)', ['lǎo', 'shī'], ['sī', 'nǎo']),
     ],
-    fillQ: g('Fill in the initial (curled tongue: zh / ch):', '성모를 채우세요 (혀 말기: zh / ch):'),
+    fillQ: g('Pick the first sound you hear (curled tongue: zh · ch / flat tongue: z · c):', '들리는 첫소리를 고르세요 (혀를 말면 zh · ch / 혀를 펴면 z · c):'),
     fill: fill([null, 'ī 知 · ', null, 'ī 吃'], ['zh', 'ch'], ['z', 'c']),
     bubble: P('跟我读！', 'Gēn wǒ dú!', 'Read after me!', '따라 읽으세요!'),
     dialogue: [

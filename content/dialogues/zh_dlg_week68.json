@@ -1,0 +1,47 @@
+[
+ { "title": { "ko": "전화로 예약", "en": "Booking by phone" }, "steps": [
+  { "sp": "服务员", "tok": "你/nǐ 好/hǎo ， 这/zhè 是/shì 北京/Běijīng 饭店/fàndiàn 。/", "ko": "안녕하세요, 베이징 식당입니다.", "en": "Hello, Beijing Restaurant." },
+  { "choose": [
+   { "tok": "你/nǐ 好/hǎo ， 我/wǒ 想/xiǎng 订座/dìngzuò ， 周六/zhōuliù 晚上/wǎnshang 。/", "ko": "안녕하세요, 토요일 저녁에 자리 예약하고 싶어요.", "en": "Hi, I'd like to book a table for Saturday evening.", "ok": true },
+   { "tok": "这个/zhège 菜/cài 有点儿/yǒudiǎnr 油腻/yóunì 。/", "ko": "이 요리는 좀 느끼해요.", "en": "This dish is a bit greasy.", "ok": false } ] },
+  { "sp": "服务员", "tok": "几/jǐ 位/wèi ？ 要/yào 包间/bāojiān 吗/ma ？/", "ko": "몇 분이세요? 룸 필요하세요?", "en": "How many? Do you need a private room?" },
+  { "choose": [
+   { "tok": "八/bā 个/ge 人/rén ， 要/yào 一/yí 个/ge 包间/bāojiān 。/", "ko": "여덟 명이요, 룸 하나 주세요.", "en": "Eight people — a private room, please.", "ok": true },
+   { "tok": "我/wǒ 不/bù 喝/hē 酒/jiǔ 。/", "ko": "저는 술 안 마셔요.", "en": "I don't drink.", "ok": false } ] } ] },
+ { "title": { "ko": "뭐가 맛있어요?", "en": "What's good here?" }, "steps": [
+  { "sp": "服务员", "tok": "这/zhè 是/shì 菜单/càidān ， 你们/nǐmen 看看/kànkan 。/", "ko": "메뉴 여기 있어요, 보세요.", "en": "Here's the menu, take a look." },
+  { "choose": [
+   { "tok": "你/nǐ 可以/kěyǐ 推荐/tuījiàn 一下/yíxià 吗/ma ？/", "ko": "추천 좀 해 주실래요?", "en": "Could you recommend something?", "ok": true },
+   { "tok": "菜/cài 凉/liáng 了/le 。/", "ko": "음식이 식었어요.", "en": "The food's gone cold.", "ok": false } ] },
+  { "sp": "服务员", "tok": "我们/wǒmen 的/de 招牌菜/zhāopáicài 是/shì 这个/zhège 鱼/yú 。/", "ko": "저희 대표 메뉴는 이 생선 요리예요.", "en": "Our signature dish is this fish." },
+  { "choose": [
+   { "tok": "好/hǎo ， 就/jiù 要/yào 这个/zhège 鱼/yú 。/", "ko": "좋아요, 그 생선 요리 하나 주세요.", "en": "Great, one of that fish please.", "ok": true },
+   { "tok": "你/nǐ 会/huì 用/yòng 筷子/kuàizi 吗/ma ？/", "ko": "젓가락 쓸 줄 알아요?", "en": "Can you use chopsticks?", "ok": false } ] } ] },
+ { "title": { "ko": "맛이 어때?", "en": "How does it taste?" }, "steps": [
+  { "sp": "朋友", "tok": "这个/zhège 菜/cài 怎么样/zěnmeyàng ？ 合/hé 你/nǐ 的/de 口味/kǒuwèi 吗/ma ？/", "ko": "이 요리 어때? 입맛에 맞아?", "en": "How's this dish? Suit your taste?" },
+  { "choose": [
+   { "tok": "很/hěn 香/xiāng ， 可是/kěshì 有点儿/yǒudiǎnr 油腻/yóunì 。/", "ko": "맛있는데 좀 느끼해.", "en": "Tasty, but a bit greasy.", "ok": true },
+   { "tok": "我们/wǒmen 十/shí 个/ge 人/rén 。/", "ko": "우리 열 명이야.", "en": "There are ten of us.", "ok": false } ] },
+  { "sp": "朋友", "tok": "那/nà 我们/wǒmen 再/zài 点/diǎn 一/yí 个/ge 清淡/qīngdàn 的/de 。/", "ko": "그럼 담백한 거 하나 더 시키자.", "en": "Then let's order something lighter." },
+  { "choose": [
+   { "tok": "好/hǎo 主意/zhǔyi ， 来/lái 一/yí 个/ge 蔬菜/shūcài 。/", "ko": "좋은 생각이야, 채소 요리 하나 시키자.", "en": "Good idea — let's get some greens.", "ok": true },
+   { "tok": "服务员/fúwùyuán ， 买单/mǎidān ！/", "ko": "저기요, 계산할게요!", "en": "Excuse me, the bill!", "ok": false } ] } ] },
+ { "title": { "ko": "접시 하나 더", "en": "One more plate" }, "steps": [
+  { "sp": "服务员", "tok": "请问/qǐngwèn ， 还/hái 需要/xūyào 什么/shénme ？/", "ko": "혹시 더 필요하신 거 있으세요?", "en": "Anything else you need?" },
+  { "choose": [
+   { "tok": "再/zài 给/gěi 我们/wǒmen 两/liǎng 个/ge 盘子/pánzi 和/hé 一/yí 个/ge 勺子/sháozi 。/", "ko": "접시 두 개랑 숟가락 하나 더 주세요.", "en": "Two more plates and a spoon, please.", "ok": true },
+   { "tok": "这/zhè 是/shì 我们/wǒmen 店/diàn 的/de 招牌菜/zhāopáicài 。/", "ko": "이게 저희 대표 메뉴예요.", "en": "This is our signature dish.", "ok": false } ] },
+  { "sp": "服务员", "tok": "好/hǎo 的/de 。 喝/hē 点儿/diǎnr 什么/shénme ？/", "ko": "네. 음료는 뭐 드릴까요?", "en": "Sure. Anything to drink?" },
+  { "choose": [
+   { "tok": "一/yì 杯/bēi 啤酒/píjiǔ ， 一/yì 杯/bēi 果汁/guǒzhī 。/", "ko": "맥주 한 잔, 주스 한 잔이요.", "en": "A beer and a glass of juice.", "ok": true },
+   { "tok": "对不起/duìbuqǐ ， 没有/méiyǒu 位子/wèizi 了/le 。/", "ko": "죄송해요, 자리가 없어요.", "en": "Sorry, no seats left.", "ok": false } ] } ] },
+ { "title": { "ko": "오늘은 내가 살게", "en": "It's on me" }, "steps": [
+  { "sp": "同事", "tok": "吃/chī 饱/bǎo 了/le 吗/ma ？ 我/wǒ 去/qù 买单/mǎidān 。/", "ko": "배불러? 내가 계산할게.", "en": "Full? I'll go and pay." },
+  { "choose": [
+   { "tok": "不/bù 行/xíng ， 今天/jīntiān 我/wǒ 请/qǐng 你/nǐ 。/", "ko": "안 돼, 오늘은 내가 살게.", "en": "No way — today it's on me.", "ok": true },
+   { "tok": "这个/zhège 菜/cài 有点儿/yǒudiǎnr 酸/suān 。/", "ko": "이 요리는 좀 시어.", "en": "This dish is a bit sour.", "ok": false } ] },
+  { "sp": "同事", "tok": "好/hǎo 。 菜/cài 还/hái 有/yǒu 很/hěn 多/duō ， 打包/dǎbāo 吗/ma ？/", "ko": "좋아. 음식이 많이 남았는데 포장할까?", "en": "OK then. Lots of food left — shall we pack it?" },
+  { "choose": [
+   { "tok": "打包/dǎbāo ， 别/bié 浪费/làngfèi 。/", "ko": "포장하자, 낭비하지 말고.", "en": "Let's pack it — no waste.", "ok": true },
+   { "tok": "你/nǐ 会/huì 用/yòng 筷子/kuàizi 吗/ma ？/", "ko": "젓가락 쓸 줄 알아?", "en": "Can you use chopsticks?", "ok": false } ] } ] }
+]

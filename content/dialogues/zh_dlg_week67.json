@@ -1,0 +1,47 @@
+[
+ { "title": { "ko": "위층이 너무 시끄러워", "en": "Noisy upstairs" }, "steps": [
+  { "sp": "室友", "tok": "你/nǐ 昨天/zuótiān 睡/shuì 得/de 好/hǎo 吗/ma ？/", "ko": "어제 잘 잤어?", "en": "Did you sleep well last night?" },
+  { "choose": [
+   { "tok": "不/bù 好/hǎo ， 楼上/lóushàng 太/tài 吵/chǎo 了/le 。/", "ko": "아니, 위층이 너무 시끄러웠어.", "en": "No, upstairs was too noisy.", "ok": true },
+   { "tok": "这儿/zhèr 的/de 蔬菜/shūcài 很/hěn 新鲜/xīnxiān 。/", "ko": "여기 채소 신선해.", "en": "The vegetables here are fresh.", "ok": false } ] },
+  { "sp": "室友", "tok": "我们/wǒmen 去/qù 跟/gēn 他们/tāmen 说/shuō 一下/yíxià ？/", "ko": "우리가 가서 한번 말해 볼까?", "en": "Shall we go and have a word with them?" },
+  { "choose": [
+   { "tok": "好/hǎo ， 我们/wǒmen 有/yǒu 礼貌/lǐmào 地/de 说/shuō 。/", "ko": "좋아, 예의 바르게 말하자.", "en": "OK, let's ask politely.", "ok": true },
+   { "tok": "我/wǒ 去/qù 邮局/yóujú 寄/jì 包裹/bāoguǒ 。/", "ko": "우체국에 소포 부치러 가.", "en": "I'm off to post a parcel.", "ok": false } ] } ] },
+ { "title": { "ko": "새 머리", "en": "A new haircut" }, "steps": [
+  { "sp": "同事", "tok": "你/nǐ 的/de 头发/tóufa 短/duǎn 了/le ！/", "ko": "머리 짧아졌네!", "en": "Your hair's shorter!" },
+  { "choose": [
+   { "tok": "对/duì ， 昨天/zuótiān 去/qù 理发店/lǐfàdiàn 剪/jiǎn 了/le 。/", "ko": "응, 어제 미용실에서 잘랐어.", "en": "Yes, I had it cut at the salon yesterday.", "ok": true },
+   { "tok": "便利店/biànlìdiàn 二十四/èrshísì 小时/xiǎoshí 都/dōu 开/kāi 。/", "ko": "편의점은 24시간 열어.", "en": "The convenience store is open 24 hours.", "ok": false } ] },
+  { "sp": "同事", "tok": "很/hěn 好看/hǎokàn ！ 在/zài 哪儿/nǎr 剪/jiǎn 的/de ？/", "ko": "예쁘다! 어디서 잘랐어?", "en": "Looks great! Where did you get it done?" },
+  { "choose": [
+   { "tok": "我/wǒ 家/jiā 楼下/lóuxià ， 师傅/shīfu 很/hěn 好/hǎo 。/", "ko": "우리 집 아래층, 미용사 분이 잘해.", "en": "Downstairs from me — the barber is great.", "ok": true },
+   { "tok": "我/wǒ 在/zài 路上/lùshang 捡/jiǎn 到/dào 钱包/qiánbāo 了/le 。/", "ko": "길에서 지갑 주웠어.", "en": "I found a wallet on the street.", "ok": false } ] } ] },
+ { "title": { "ko": "시장에서", "en": "At the market" }, "steps": [
+  { "sp": "老板", "tok": "要/yào 什么/shénme ？ 今天/jīntiān 的/de 菜/cài 都/dōu 很/hěn 新鲜/xīnxiān 。/", "ko": "뭐 드릴까요? 오늘 채소 다 신선해요.", "en": "What'll it be? Everything's fresh today." },
+  { "choose": [
+   { "tok": "鸡蛋/jīdàn 多少/duōshao 钱/qián 一/yì 斤/jīn ？/", "ko": "달걀 한 근에 얼마예요?", "en": "How much is a jin of eggs?", "ok": true },
+   { "tok": "帮/bāng 我/wǒ 剪/jiǎn 一下/yíxià 头发/tóufa 。/", "ko": "머리 좀 잘라 주세요.", "en": "Please cut my hair.", "ok": false } ] },
+  { "sp": "老板", "tok": "八/bā 块/kuài 钱/qián 一/yì 斤/jīn 。/", "ko": "한 근에 8위안이에요.", "en": "Eight yuan a jin." },
+  { "choose": [
+   { "tok": "好/hǎo ， 给/gěi 我/wǒ 两/liǎng 斤/jīn 。/", "ko": "네, 두 근 주세요.", "en": "OK, two jin please.", "ok": true },
+   { "tok": "楼上/lóushàng 晚上/wǎnshang 很/hěn 吵/chǎo 。/", "ko": "위층이 밤에 시끄러워요.", "en": "Upstairs is noisy at night.", "ok": false } ] } ] },
+ { "title": { "ko": "지갑 찾았어요!", "en": "Wallet found!" }, "steps": [
+  { "sp": "邻居", "tok": "我/wǒ 的/de 钱包/qiánbāo 丢/diū 了/le ， 你/nǐ 看见/kànjiàn 了/le 吗/ma ？/", "ko": "제 지갑을 잃어버렸는데 혹시 보셨어요?", "en": "I've lost my wallet — have you seen it?" },
+  { "choose": [
+   { "tok": "是/shì 这个/zhège 吗/ma ？ 我/wǒ 在/zài 门口/ménkǒu 捡/jiǎn 到/dào 的/de 。/", "ko": "이거예요? 문 앞에서 주웠어요.", "en": "Is this it? I found it by the door.", "ok": true },
+   { "tok": "我/wǒ 去/qù 健身房/jiànshēnfáng 锻炼/duànliàn 。/", "ko": "헬스장 가서 운동해요.", "en": "I'm going to the gym to work out.", "ok": false } ] },
+  { "sp": "邻居", "tok": "太/tài 好/hǎo 了/le ！ 真/zhēn 是/shì 太/tài 感谢/gǎnxiè 你/nǐ 了/le ！/", "ko": "다행이다! 정말 너무 고마워요!", "en": "Wonderful! Thank you so much!" },
+  { "choose": [
+   { "tok": "不/bú 客气/kèqi ， 下次/xiàcì 小心/xiǎoxīn 点儿/diǎnr 。/", "ko": "별말씀을요, 다음엔 조심하세요.", "en": "You're welcome — be careful next time.", "ok": true },
+   { "tok": "鸡蛋/jīdàn 八/bā 块/kuài 一/yì 斤/jīn 。/", "ko": "달걀 한 근에 8위안이에요.", "en": "Eggs are eight yuan a jin.", "ok": false } ] } ] },
+ { "title": { "ko": "저녁 산책", "en": "An evening walk" }, "steps": [
+  { "sp": "奶奶", "tok": "晚上/wǎnshang 我/wǒ 去/qù 广场/guǎngchǎng 跳舞/tiàowǔ ， 你/nǐ 去/qù 吗/ma ？/", "ko": "저녁에 광장에 춤추러 가는데 같이 갈래?", "en": "I'm going to dance in the square tonight — coming?" },
+  { "choose": [
+   { "tok": "今天/jīntiān 不/bú 去/qù 了/le ， 我/wǒ 要/yào 去/qù 健身房/jiànshēnfáng 。/", "ko": "오늘은 안 갈래요, 헬스장 가야 해요.", "en": "Not today — I'm going to the gym.", "ok": true },
+   { "tok": "先/xiān 洗头/xǐtóu ， 然后/ránhòu 剪/jiǎn 。/", "ko": "먼저 머리 감고 자를게요.", "en": "Wash first, then cut.", "ok": false } ] },
+  { "sp": "奶奶", "tok": "那/nà 你/nǐ 帮/bāng 我/wǒ 把/bǎ 衣服/yīfu 送/sòng 到/dào 洗衣店/xǐyīdiàn ， 好/hǎo 吗/ma ？/", "ko": "그럼 내 옷 세탁소에 좀 맡겨 줄래?", "en": "Then could you take my clothes to the laundry?" },
+  { "choose": [
+   { "tok": "没/méi 问题/wèntí ， 洗衣店/xǐyīdiàn 很/hěn 近/jìn 。/", "ko": "문제없어요, 세탁소 가까워요.", "en": "No problem, the laundry is close.", "ok": true },
+   { "tok": "楼下/lóuxià 住/zhù 着/zhe 一/yí 个/ge 老/lǎo 奶奶/nǎinai 。/", "ko": "아래층에 할머니가 사세요.", "en": "An old lady lives downstairs.", "ok": false } ] } ] }
+]

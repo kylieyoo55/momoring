@@ -1,0 +1,6640 @@
+{
+ "meta": {
+  "app": "Momoring",
+  "language": "zh",
+  "scope": "week 95",
+  "version": "2026-12-23",
+  "nativeLanguages": [
+   "ko",
+   "en"
+  ],
+  "tracks": [
+   "exam",
+   "conversation"
+  ],
+  "rules": {
+   "romanizationUnderEveryChineseItem": true,
+   "maxShadowingSentencesPerDay": 10,
+   "speechRecognition": false,
+   "minutesPerDay": 120,
+   "answerChecking": "on-device (option index, block order)"
+  }
+ },
+ "words": {
+  "zh-w95d1-1": {
+   "id": "zh-w95d1-1",
+   "hanzi": "信",
+   "pinyin": "xìn",
+   "meaning": {
+    "ko": "편지",
+    "en": "letter"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 95,
+   "day": 1
+  },
+  "zh-w95d1-2": {
+   "id": "zh-w95d1-2",
+   "hanzi": "信封",
+   "pinyin": "xìnfēng",
+   "meaning": {
+    "ko": "편지 봉투",
+    "en": "envelope"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 95,
+   "day": 1
+  },
+  "zh-w95d1-3": {
+   "id": "zh-w95d1-3",
+   "hanzi": "邮票",
+   "pinyin": "yóupiào",
+   "meaning": {
+    "ko": "우표",
+    "en": "stamp"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 95,
+   "day": 1
+  },
+  "zh-w95d1-4": {
+   "id": "zh-w95d1-4",
+   "hanzi": "明信片",
+   "pinyin": "míngxìnpiàn",
+   "meaning": {
+    "ko": "엽서",
+    "en": "postcard"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 95,
+   "day": 1
+  },
+  "zh-w95d2-1": {
+   "id": "zh-w95d2-1",
+   "hanzi": "国际",
+   "pinyin": "guójì",
+   "meaning": {
+    "ko": "국제",
+    "en": "international"
+   },
+   "pos": "adj",
+   "image": "",
+   "hsk": 1,
+   "week": 95,
+   "day": 2
+  },
+  "zh-w95d2-2": {
+   "id": "zh-w95d2-2",
+   "hanzi": "航空",
+   "pinyin": "hángkōng",
+   "meaning": {
+    "ko": "항공",
+    "en": "air (mail)"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 95,
+   "day": 2
+  },
+  "zh-w95d2-3": {
+   "id": "zh-w95d2-3",
+   "hanzi": "海运",
+   "pinyin": "hǎiyùn",
+   "meaning": {
+    "ko": "해운, 배편",
+    "en": "sea freight"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 95,
+   "day": 2
+  },
+  "zh-w95d2-4": {
+   "id": "zh-w95d2-4",
+   "hanzi": "重量",
+   "pinyin": "zhòngliàng",
+   "meaning": {
+    "ko": "무게",
+    "en": "weight"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 95,
+   "day": 2
+  },
+  "zh-w95d3-1": {
+   "id": "zh-w95d3-1",
+   "hanzi": "填",
+   "pinyin": "tián",
+   "meaning": {
+    "ko": "기입하다, 채우다",
+    "en": "fill in"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 95,
+   "day": 3
+  },
+  "zh-w95d3-2": {
+   "id": "zh-w95d3-2",
+   "hanzi": "单子",
+   "pinyin": "dānzi",
+   "meaning": {
+    "ko": "서류, 표",
+    "en": "form"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 95,
+   "day": 3
+  },
+  "zh-w95d3-3": {
+   "id": "zh-w95d3-3",
+   "hanzi": "收件人",
+   "pinyin": "shōujiànrén",
+   "meaning": {
+    "ko": "받는 사람",
+    "en": "recipient"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 95,
+   "day": 3
+  },
+  "zh-w95d3-4": {
+   "id": "zh-w95d3-4",
+   "hanzi": "寄件人",
+   "pinyin": "jìjiànrén",
+   "meaning": {
+    "ko": "보내는 사람",
+    "en": "sender"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 95,
+   "day": 3
+  },
+  "zh-w95d4-1": {
+   "id": "zh-w95d4-1",
+   "hanzi": "易碎",
+   "pinyin": "yìsuì",
+   "meaning": {
+    "ko": "깨지기 쉽다",
+    "en": "fragile"
+   },
+   "pos": "adj",
+   "image": "",
+   "hsk": 1,
+   "week": 95,
+   "day": 4
+  },
+  "zh-w95d4-2": {
+   "id": "zh-w95d4-2",
+   "hanzi": "胶带",
+   "pinyin": "jiāodài",
+   "meaning": {
+    "ko": "테이프",
+    "en": "tape"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 95,
+   "day": 4
+  },
+  "zh-w95d4-3": {
+   "id": "zh-w95d4-3",
+   "hanzi": "保价",
+   "pinyin": "bǎojià",
+   "meaning": {
+    "ko": "보험을 들다(가액 보장)",
+    "en": "insure (a parcel)"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 95,
+   "day": 4
+  },
+  "zh-w95d4-4": {
+   "id": "zh-w95d4-4",
+   "hanzi": "邮编",
+   "pinyin": "yóubiān",
+   "meaning": {
+    "ko": "우편번호",
+    "en": "postcode"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 95,
+   "day": 4
+  },
+  "zh-w95d5-1": {
+   "id": "zh-w95d5-1",
+   "hanzi": "签收",
+   "pinyin": "qiānshōu",
+   "meaning": {
+    "ko": "서명하고 받다",
+    "en": "sign for"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 95,
+   "day": 5
+  },
+  "zh-w95d5-2": {
+   "id": "zh-w95d5-2",
+   "hanzi": "取件",
+   "pinyin": "qǔjiàn",
+   "meaning": {
+    "ko": "택배를 찾다",
+    "en": "collect a parcel"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 95,
+   "day": 5
+  },
+  "zh-w95d5-3": {
+   "id": "zh-w95d5-3",
+   "hanzi": "快递员",
+   "pinyin": "kuàidìyuán",
+   "meaning": {
+    "ko": "택배 기사",
+    "en": "courier"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 95,
+   "day": 5
+  },
+  "zh-w95d5-4": {
+   "id": "zh-w95d5-4",
+   "hanzi": "驿站",
+   "pinyin": "yìzhàn",
+   "meaning": {
+    "ko": "택배 보관소",
+    "en": "parcel station"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 95,
+   "day": 5
+  }
+ },
+ "sentences": {
+  "zh-s95d1-1": {
+   "id": "zh-s95d1-1",
+   "tokens": [
+    {
+     "t": "现在",
+     "p": "xiànzài"
+    },
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "少",
+     "p": "shǎo"
+    },
+    {
+     "t": "有",
+     "p": "yǒu"
+    },
+    {
+     "t": "人",
+     "p": "rén"
+    },
+    {
+     "t": "写",
+     "p": "xiě"
+    },
+    {
+     "t": "信",
+     "p": "xìn"
+    },
+    {
+     "t": "了",
+     "p": "le"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "现在很少有人写信了。",
+   "pinyin": "Xiànzài hěn shǎo yǒu rén xiě xìn le.",
+   "meaning": {
+    "ko": "요즘은 편지 쓰는 사람이 드물어요.",
+    "en": "Few people write letters these days."
+   },
+   "week": 95,
+   "day": 1
+  },
+  "zh-s95d1-2": {
+   "id": "zh-s95d1-2",
+   "tokens": [
+    {
+     "t": "请",
+     "p": "qǐng"
+    },
+    {
+     "t": "给",
+     "p": "gěi"
+    },
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "一",
+     "p": "yí"
+    },
+    {
+     "t": "个",
+     "p": "ge"
+    },
+    {
+     "t": "信封",
+     "p": "xìnfēng"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "请给我一个信封。",
+   "pinyin": "Qǐng gěi wǒ yí ge xìnfēng.",
+   "meaning": {
+    "ko": "편지 봉투 하나 주세요.",
+    "en": "An envelope, please."
+   },
+   "week": 95,
+   "day": 1
+  },
+  "zh-s95d1-3": {
+   "id": "zh-s95d1-3",
+   "tokens": [
+    {
+     "t": "寄",
+     "p": "jì"
+    },
+    {
+     "t": "到",
+     "p": "dào"
+    },
+    {
+     "t": "韩国",
+     "p": "Hánguó"
+    },
+    {
+     "t": "要",
+     "p": "yào"
+    },
+    {
+     "t": "贴",
+     "p": "tiē"
+    },
+    {
+     "t": "多少",
+     "p": "duōshao"
+    },
+    {
+     "t": "钱",
+     "p": "qián"
+    },
+    {
+     "t": "的",
+     "p": "de"
+    },
+    {
+     "t": "邮票",
+     "p": "yóupiào"
+    },
+    {
+     "t": "？",
+     "p": ""
+    }
+   ],
+   "hanzi": "寄到韩国要贴多少钱的邮票？",
+   "pinyin": "Jì dào Hánguó yào tiē duōshao qián de yóupiào?",
+   "meaning": {
+    "ko": "한국으로 보내려면 우표를 얼마짜리 붙여야 해요?",
+    "en": "How much postage to Korea?"
+   },
+   "week": 95,
+   "day": 1
+  },
+  "zh-s95d1-4": {
+   "id": "zh-s95d1-4",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "在",
+     "p": "zài"
+    },
+    {
+     "t": "旅行",
+     "p": "lǚxíng"
+    },
+    {
+     "t": "的",
+     "p": "de"
+    },
+    {
+     "t": "时候",
+     "p": "shíhou"
+    },
+    {
+     "t": "给",
+     "p": "gěi"
+    },
+    {
+     "t": "朋友",
+     "p": "péngyou"
+    },
+    {
+     "t": "寄",
+     "p": "jì"
+    },
+    {
+     "t": "明信片",
+     "p": "míngxìnpiàn"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我在旅行的时候给朋友寄明信片。",
+   "pinyin": "Wǒ zài lǚxíng de shíhou gěi péngyou jì míngxìnpiàn.",
+   "meaning": {
+    "ko": "여행할 때 친구들에게 엽서를 부쳐요.",
+    "en": "I send friends postcards when I travel."
+   },
+   "week": 95,
+   "day": 1
+  },
+  "zh-s95d2-1": {
+   "id": "zh-s95d2-1",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "想",
+     "p": "xiǎng"
+    },
+    {
+     "t": "把",
+     "p": "bǎ"
+    },
+    {
+     "t": "这个",
+     "p": "zhège"
+    },
+    {
+     "t": "包裹",
+     "p": "bāoguǒ"
+    },
+    {
+     "t": "寄",
+     "p": "jì"
+    },
+    {
+     "t": "到",
+     "p": "dào"
+    },
+    {
+     "t": "韩国",
+     "p": "Hánguó"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我想把这个包裹寄到韩国。",
+   "pinyin": "Wǒ xiǎng bǎ zhège bāoguǒ jì dào Hánguó.",
+   "meaning": {
+    "ko": "이 소포를 한국으로 부치고 싶어요.",
+    "en": "I'd like to send this parcel to Korea."
+   },
+   "week": 95,
+   "day": 2
+  },
+  "zh-s95d2-2": {
+   "id": "zh-s95d2-2",
+   "tokens": [
+    {
+     "t": "国际",
+     "p": "guójì"
+    },
+    {
+     "t": "快递",
+     "p": "kuàidì"
+    },
+    {
+     "t": "比较",
+     "p": "bǐjiào"
+    },
+    {
+     "t": "贵",
+     "p": "guì"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "国际快递比较贵。",
+   "pinyin": "Guójì kuàidì bǐjiào guì.",
+   "meaning": {
+    "ko": "국제 택배는 비교적 비싸요.",
+    "en": "International courier is fairly expensive."
+   },
+   "week": 95,
+   "day": 2
+  },
+  "zh-s95d2-3": {
+   "id": "zh-s95d2-3",
+   "tokens": [
+    {
+     "t": "航空",
+     "p": "hángkōng"
+    },
+    {
+     "t": "大概",
+     "p": "dàgài"
+    },
+    {
+     "t": "要",
+     "p": "yào"
+    },
+    {
+     "t": "一",
+     "p": "yí"
+    },
+    {
+     "t": "个",
+     "p": "ge"
+    },
+    {
+     "t": "星期",
+     "p": "xīngqī"
+    },
+    {
+     "t": "，",
+     "p": ""
+    },
+    {
+     "t": "海运",
+     "p": "hǎiyùn"
+    },
+    {
+     "t": "要",
+     "p": "yào"
+    },
+    {
+     "t": "一",
+     "p": "yí"
+    },
+    {
+     "t": "个",
+     "p": "ge"
+    },
+    {
+     "t": "多",
+     "p": "duō"
+    },
+    {
+     "t": "月",
+     "p": "yuè"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "航空大概要一个星期，海运要一个多月。",
+   "pinyin": "Hángkōng dàgài yào yí ge xīngqī, hǎiyùn yào yí ge duō yuè.",
+   "meaning": {
+    "ko": "항공편은 대략 일주일, 배편은 한 달 넘게 걸려요.",
+    "en": "Airmail takes about a week; sea freight over a month."
+   },
+   "week": 95,
+   "day": 2
+  },
+  "zh-s95d2-4": {
+   "id": "zh-s95d2-4",
+   "tokens": [
+    {
+     "t": "重量",
+     "p": "zhòngliàng"
+    },
+    {
+     "t": "越",
+     "p": "yuè"
+    },
+    {
+     "t": "大",
+     "p": "dà"
+    },
+    {
+     "t": "，",
+     "p": ""
+    },
+    {
+     "t": "运费",
+     "p": "yùnfèi"
+    },
+    {
+     "t": "越",
+     "p": "yuè"
+    },
+    {
+     "t": "贵",
+     "p": "guì"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "重量越大，运费越贵。",
+   "pinyin": "Zhòngliàng yuè dà, yùnfèi yuè guì.",
+   "meaning": {
+    "ko": "무게가 무거울수록 운송비가 비싸요.",
+    "en": "The heavier it is, the higher the postage."
+   },
+   "week": 95,
+   "day": 2
+  },
+  "zh-s95d3-1": {
+   "id": "zh-s95d3-1",
+   "tokens": [
+    {
+     "t": "请",
+     "p": "qǐng"
+    },
+    {
+     "t": "先",
+     "p": "xiān"
+    },
+    {
+     "t": "填",
+     "p": "tián"
+    },
+    {
+     "t": "一下",
+     "p": "yíxià"
+    },
+    {
+     "t": "这",
+     "p": "zhè"
+    },
+    {
+     "t": "张",
+     "p": "zhāng"
+    },
+    {
+     "t": "单子",
+     "p": "dānzi"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "请先填一下这张单子。",
+   "pinyin": "Qǐng xiān tián yíxià zhè zhāng dānzi.",
+   "meaning": {
+    "ko": "먼저 이 서류를 작성해 주세요.",
+    "en": "Please fill in this form first."
+   },
+   "week": 95,
+   "day": 3
+  },
+  "zh-s95d3-2": {
+   "id": "zh-s95d3-2",
+   "tokens": [
+    {
+     "t": "这里",
+     "p": "zhèlǐ"
+    },
+    {
+     "t": "写",
+     "p": "xiě"
+    },
+    {
+     "t": "收件人",
+     "p": "shōujiànrén"
+    },
+    {
+     "t": "的",
+     "p": "de"
+    },
+    {
+     "t": "名字",
+     "p": "míngzi"
+    },
+    {
+     "t": "和",
+     "p": "hé"
+    },
+    {
+     "t": "地址",
+     "p": "dìzhǐ"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "这里写收件人的名字和地址。",
+   "pinyin": "Zhèlǐ xiě shōujiànrén de míngzi hé dìzhǐ.",
+   "meaning": {
+    "ko": "여기에 받는 사람 이름과 주소를 써요.",
+    "en": "Write the recipient's name and address here."
+   },
+   "week": 95,
+   "day": 3
+  },
+  "zh-s95d3-3": {
+   "id": "zh-s95d3-3",
+   "tokens": [
+    {
+     "t": "寄件人",
+     "p": "jìjiànrén"
+    },
+    {
+     "t": "的",
+     "p": "de"
+    },
+    {
+     "t": "电话号码",
+     "p": "diànhuàhàomǎ"
+    },
+    {
+     "t": "也",
+     "p": "yě"
+    },
+    {
+     "t": "要",
+     "p": "yào"
+    },
+    {
+     "t": "写",
+     "p": "xiě"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "寄件人的电话号码也要写。",
+   "pinyin": "Jìjiànrén de diànhuàhàomǎ yě yào xiě.",
+   "meaning": {
+    "ko": "보내는 사람 전화번호도 써야 해요.",
+    "en": "The sender's phone number is needed too."
+   },
+   "week": 95,
+   "day": 3
+  },
+  "zh-s95d3-4": {
+   "id": "zh-s95d3-4",
+   "tokens": [
+    {
+     "t": "单子",
+     "p": "dānzi"
+    },
+    {
+     "t": "填",
+     "p": "tián"
+    },
+    {
+     "t": "好",
+     "p": "hǎo"
+    },
+    {
+     "t": "了",
+     "p": "le"
+    },
+    {
+     "t": "，",
+     "p": ""
+    },
+    {
+     "t": "给",
+     "p": "gěi"
+    },
+    {
+     "t": "你",
+     "p": "nǐ"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "单子填好了，给你。",
+   "pinyin": "Dānzi tián hǎo le, gěi nǐ.",
+   "meaning": {
+    "ko": "서류 다 작성했어요, 여기요.",
+    "en": "The form's done — here you are."
+   },
+   "week": 95,
+   "day": 3
+  },
+  "zh-s95d4-1": {
+   "id": "zh-s95d4-1",
+   "tokens": [
+    {
+     "t": "里面",
+     "p": "lǐmiàn"
+    },
+    {
+     "t": "是",
+     "p": "shì"
+    },
+    {
+     "t": "杯子",
+     "p": "bēizi"
+    },
+    {
+     "t": "，",
+     "p": ""
+    },
+    {
+     "t": "是",
+     "p": "shì"
+    },
+    {
+     "t": "易碎",
+     "p": "yìsuì"
+    },
+    {
+     "t": "物品",
+     "p": "wùpǐn"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "里面是杯子，是易碎物品。",
+   "pinyin": "Lǐmiàn shì bēizi, shì yìsuì wùpǐn.",
+   "meaning": {
+    "ko": "안에 컵이 있어서 깨지기 쉬운 물건이에요.",
+    "en": "There are cups inside — it's fragile."
+   },
+   "week": 95,
+   "day": 4
+  },
+  "zh-s95d4-2": {
+   "id": "zh-s95d4-2",
+   "tokens": [
+    {
+     "t": "请",
+     "p": "qǐng"
+    },
+    {
+     "t": "用",
+     "p": "yòng"
+    },
+    {
+     "t": "胶带",
+     "p": "jiāodài"
+    },
+    {
+     "t": "包",
+     "p": "bāo"
+    },
+    {
+     "t": "好",
+     "p": "hǎo"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "请用胶带包好。",
+   "pinyin": "Qǐng yòng jiāodài bāo hǎo.",
+   "meaning": {
+    "ko": "테이프로 잘 포장해 주세요.",
+    "en": "Please seal it well with tape."
+   },
+   "week": 95,
+   "day": 4
+  },
+  "zh-s95d4-3": {
+   "id": "zh-s95d4-3",
+   "tokens": [
+    {
+     "t": "东西",
+     "p": "dōngxi"
+    },
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "贵",
+     "p": "guì"
+    },
+    {
+     "t": "，",
+     "p": ""
+    },
+    {
+     "t": "最好",
+     "p": "zuìhǎo"
+    },
+    {
+     "t": "保价",
+     "p": "bǎojià"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "东西很贵，最好保价。",
+   "pinyin": "Dōngxi hěn guì, zuìhǎo bǎojià.",
+   "meaning": {
+    "ko": "물건이 비싸니 보험을 드는 게 좋아요.",
+    "en": "It's valuable — better to insure it."
+   },
+   "week": 95,
+   "day": 4
+  },
+  "zh-s95d4-4": {
+   "id": "zh-s95d4-4",
+   "tokens": [
+    {
+     "t": "你",
+     "p": "nǐ"
+    },
+    {
+     "t": "知道",
+     "p": "zhīdào"
+    },
+    {
+     "t": "这",
+     "p": "zhè"
+    },
+    {
+     "t": "个",
+     "p": "ge"
+    },
+    {
+     "t": "地址",
+     "p": "dìzhǐ"
+    },
+    {
+     "t": "的",
+     "p": "de"
+    },
+    {
+     "t": "邮编",
+     "p": "yóubiān"
+    },
+    {
+     "t": "吗",
+     "p": "ma"
+    },
+    {
+     "t": "？",
+     "p": ""
+    }
+   ],
+   "hanzi": "你知道这个地址的邮编吗？",
+   "pinyin": "Nǐ zhīdào zhè ge dìzhǐ de yóubiān ma?",
+   "meaning": {
+    "ko": "이 주소 우편번호 알아요?",
+    "en": "Do you know this address's postcode?"
+   },
+   "week": 95,
+   "day": 4
+  },
+  "zh-s95d5-1": {
+   "id": "zh-s95d5-1",
+   "tokens": [
+    {
+     "t": "快递员",
+     "p": "kuàidìyuán"
+    },
+    {
+     "t": "说",
+     "p": "shuō"
+    },
+    {
+     "t": "要",
+     "p": "yào"
+    },
+    {
+     "t": "本人",
+     "p": "běnrén"
+    },
+    {
+     "t": "签收",
+     "p": "qiānshōu"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "快递员说要本人签收。",
+   "pinyin": "Kuàidìyuán shuō yào běnrén qiānshōu.",
+   "meaning": {
+    "ko": "택배 기사님이 본인이 서명하고 받아야 한대요.",
+    "en": "The courier says it must be signed for in person."
+   },
+   "week": 95,
+   "day": 5
+  },
+  "zh-s95d5-2": {
+   "id": "zh-s95d5-2",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "不",
+     "p": "bú"
+    },
+    {
+     "t": "在",
+     "p": "zài"
+    },
+    {
+     "t": "家",
+     "p": "jiā"
+    },
+    {
+     "t": "，",
+     "p": ""
+    },
+    {
+     "t": "包裹",
+     "p": "bāoguǒ"
+    },
+    {
+     "t": "放",
+     "p": "fàng"
+    },
+    {
+     "t": "在",
+     "p": "zài"
+    },
+    {
+     "t": "驿站",
+     "p": "yìzhàn"
+    },
+    {
+     "t": "了",
+     "p": "le"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我不在家，包裹放在驿站了。",
+   "pinyin": "Wǒ bú zài jiā, bāoguǒ fàng zài yìzhàn le.",
+   "meaning": {
+    "ko": "집에 없어서 소포를 택배 보관소에 맡겼어요.",
+    "en": "I was out, so the parcel went to the parcel station."
+   },
+   "week": 95,
+   "day": 5
+  },
+  "zh-s95d5-3": {
+   "id": "zh-s95d5-3",
+   "tokens": [
+    {
+     "t": "取件",
+     "p": "qǔjiàn"
+    },
+    {
+     "t": "的",
+     "p": "de"
+    },
+    {
+     "t": "时候",
+     "p": "shíhou"
+    },
+    {
+     "t": "要",
+     "p": "yào"
+    },
+    {
+     "t": "给",
+     "p": "gěi"
+    },
+    {
+     "t": "他们",
+     "p": "tāmen"
+    },
+    {
+     "t": "看",
+     "p": "kàn"
+    },
+    {
+     "t": "短信",
+     "p": "duǎnxìn"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "取件的时候要给他们看短信。",
+   "pinyin": "Qǔjiàn de shíhou yào gěi tāmen kàn duǎnxìn.",
+   "meaning": {
+    "ko": "택배 찾을 때 문자를 보여 줘야 해요.",
+    "en": "Show them the text message when collecting."
+   },
+   "week": 95,
+   "day": 5
+  },
+  "zh-s95d5-4": {
+   "id": "zh-s95d5-4",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "下班",
+     "p": "xiàbān"
+    },
+    {
+     "t": "以后",
+     "p": "yǐhòu"
+    },
+    {
+     "t": "去",
+     "p": "qù"
+    },
+    {
+     "t": "驿站",
+     "p": "yìzhàn"
+    },
+    {
+     "t": "取件",
+     "p": "qǔjiàn"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我下班以后去驿站取件。",
+   "pinyin": "Wǒ xiàbān yǐhòu qù yìzhàn qǔjiàn.",
+   "meaning": {
+    "ko": "퇴근 후에 보관소에 택배 찾으러 가요.",
+    "en": "I'll pick up the parcel after work."
+   },
+   "week": 95,
+   "day": 5
+  }
+ },
+ "grammar": {
+  "zh-g95-0": {
+   "week": 95,
+   "text": {
+    "ko": "把 + 물건 + 寄到 + 장소: ~을 ~로 부쳐요 (把包裹寄到韩国). 동사 + 好: 다 ~해 두다 (填好了 / 包好了). 大概 + 시간: 대략 ~걸려요 (大概要一个星期).",
+    "en": "把 + item + 寄到 + place: send something to… Verb + 好: get something done (填好了). 大概 + time: about how long."
+   },
+   "examples": [
+    "zh-s95d2-1",
+    "zh-s95d3-4",
+    "zh-s95d2-3"
+   ]
+  }
+ },
+ "missions": {
+  "zh-m95": {
+   "id": "zh-m95",
+   "title": {
+    "ko": "한국으로 소포 부치기",
+    "en": "Posting a parcel to Korea"
+   },
+   "steps": [
+    {
+     "speaker": "工作人员",
+     "tokens": [
+      {
+       "t": "你好",
+       "p": "nǐhǎo"
+      },
+      {
+       "t": "，",
+       "p": ""
+      },
+      {
+       "t": "寄",
+       "p": "jì"
+      },
+      {
+       "t": "到",
+       "p": "dào"
+      },
+      {
+       "t": "哪儿",
+       "p": "nǎr"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "你好，寄到哪儿？",
+     "pinyin": "Nǐhǎo, jì dào nǎr?",
+     "meaning": {
+      "ko": "안녕하세요, 어디로 보내세요?",
+      "en": "Hello — where's it going?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "寄",
+         "p": "jì"
+        },
+        {
+         "t": "到",
+         "p": "dào"
+        },
+        {
+         "t": "韩国",
+         "p": "Hánguó"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "里面",
+         "p": "lǐmiàn"
+        },
+        {
+         "t": "有",
+         "p": "yǒu"
+        },
+        {
+         "t": "易碎",
+         "p": "yìsuì"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "东西",
+         "p": "dōngxi"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "寄到韩国，里面有易碎的东西。",
+       "pinyin": "Jì dào Hánguó, lǐmiàn yǒu yìsuì de dōngxi.",
+       "meaning": {
+        "ko": "한국으로요, 안에 깨지기 쉬운 물건이 있어요.",
+        "en": "To Korea — there are fragile things inside."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "一定",
+         "p": "yídìng"
+        },
+        {
+         "t": "不要",
+         "p": "búyào"
+        },
+        {
+         "t": "送",
+         "p": "sòng"
+        },
+        {
+         "t": "钟",
+         "p": "zhōng"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "一定不要送钟。",
+       "pinyin": "Yídìng búyào sòng zhōng.",
+       "meaning": {
+        "ko": "시계는 절대 선물하지 마세요.",
+        "en": "Never give a clock."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "工作人员",
+     "tokens": [
+      {
+       "t": "航空",
+       "p": "hángkōng"
+      },
+      {
+       "t": "还是",
+       "p": "háishi"
+      },
+      {
+       "t": "海运",
+       "p": "hǎiyùn"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "航空还是海运？",
+     "pinyin": "Hángkōng háishi hǎiyùn?",
+     "meaning": {
+      "ko": "항공편이요, 배편이요?",
+      "en": "Air or sea?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "航空",
+         "p": "hángkōng"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "大概",
+         "p": "dàgài"
+        },
+        {
+         "t": "要",
+         "p": "yào"
+        },
+        {
+         "t": "几",
+         "p": "jǐ"
+        },
+        {
+         "t": "天",
+         "p": "tiān"
+        },
+        {
+         "t": "？",
+         "p": ""
+        }
+       ],
+       "hanzi": "航空，大概要几天？",
+       "pinyin": "Hángkōng, dàgài yào jǐ tiān?",
+       "meaning": {
+        "ko": "항공편이요, 대략 며칠 걸려요?",
+        "en": "Air — roughly how many days?"
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "这",
+         "p": "zhè"
+        },
+        {
+         "t": "是",
+         "p": "shì"
+        },
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "一点儿",
+         "p": "yìdiǎnr"
+        },
+        {
+         "t": "心意",
+         "p": "xīnyì"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "这是我的一点儿心意。",
+       "pinyin": "Zhè shì wǒ de yìdiǎnr xīnyì.",
+       "meaning": {
+        "ko": "이건 제 작은 성의예요.",
+        "en": "It's a small token."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d95d1": {
+   "id": "zh-d95d1",
+   "title": {
+    "ko": "엽서 보내고 싶어",
+    "en": "Want to send a postcard"
+   },
+   "steps": [
+    {
+     "speaker": "工作人员",
+     "tokens": [
+      {
+       "t": "你好",
+       "p": "nǐhǎo"
+      },
+      {
+       "t": "，",
+       "p": ""
+      },
+      {
+       "t": "需要",
+       "p": "xūyào"
+      },
+      {
+       "t": "什么",
+       "p": "shénme"
+      },
+      {
+       "t": "帮助",
+       "p": "bāngzhù"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "你好，需要什么帮助？",
+     "pinyin": "Nǐhǎo, xūyào shénme bāngzhù?",
+     "meaning": {
+      "ko": "안녕하세요, 무엇을 도와드릴까요?",
+      "en": "Hello — how can I help?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "想",
+         "p": "xiǎng"
+        },
+        {
+         "t": "寄",
+         "p": "jì"
+        },
+        {
+         "t": "一",
+         "p": "yì"
+        },
+        {
+         "t": "张",
+         "p": "zhāng"
+        },
+        {
+         "t": "明信片",
+         "p": "míngxìnpiàn"
+        },
+        {
+         "t": "到",
+         "p": "dào"
+        },
+        {
+         "t": "韩国",
+         "p": "Hánguó"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我想寄一张明信片到韩国。",
+       "pinyin": "Wǒ xiǎng jì yì zhāng míngxìnpiàn dào Hánguó.",
+       "meaning": {
+        "ko": "한국으로 엽서 한 장 보내고 싶어요.",
+        "en": "I'd like to send a postcard to Korea."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "手机",
+         "p": "shǒujī"
+        },
+        {
+         "t": "没",
+         "p": "méi"
+        },
+        {
+         "t": "电",
+         "p": "diàn"
+        },
+        {
+         "t": "了",
+         "p": "le"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我的手机没电了。",
+       "pinyin": "Wǒ de shǒujī méi diàn le.",
+       "meaning": {
+        "ko": "휴대폰 배터리가 나갔어요.",
+        "en": "My phone's dead."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "工作人员",
+     "tokens": [
+      {
+       "t": "好",
+       "p": "hǎo"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "，",
+       "p": ""
+      },
+      {
+       "t": "这",
+       "p": "zhè"
+      },
+      {
+       "t": "是",
+       "p": "shì"
+      },
+      {
+       "t": "邮票",
+       "p": "yóupiào"
+      },
+      {
+       "t": "，",
+       "p": ""
+      },
+      {
+       "t": "请",
+       "p": "qǐng"
+      },
+      {
+       "t": "贴",
+       "p": "tiē"
+      },
+      {
+       "t": "好",
+       "p": "hǎo"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "hanzi": "好的，这是邮票，请贴好。",
+     "pinyin": "Hǎo de, zhè shì yóupiào, qǐng tiē hǎo.",
+     "meaning": {
+      "ko": "네, 우표 여기 있어요, 붙여 주세요.",
+      "en": "OK, here's the stamp — please stick it on."
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "谢谢",
+         "p": "xièxie"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "大概",
+         "p": "dàgài"
+        },
+        {
+         "t": "要",
+         "p": "yào"
+        },
+        {
+         "t": "几",
+         "p": "jǐ"
+        },
+        {
+         "t": "天",
+         "p": "tiān"
+        },
+        {
+         "t": "到",
+         "p": "dào"
+        },
+        {
+         "t": "？",
+         "p": ""
+        }
+       ],
+       "hanzi": "谢谢，大概要几天到？",
+       "pinyin": "Xièxie, dàgài yào jǐ tiān dào?",
+       "meaning": {
+        "ko": "감사합니다, 대략 며칠 걸려요?",
+        "en": "Thanks — roughly how many days will it take?"
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "不",
+         "p": "bú"
+        },
+        {
+         "t": "喜欢",
+         "p": "xǐhuan"
+        },
+        {
+         "t": "吃",
+         "p": "chī"
+        },
+        {
+         "t": "辣",
+         "p": "là"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我不喜欢吃辣。",
+       "pinyin": "Wǒ bú xǐhuan chī là.",
+       "meaning": {
+        "ko": "저는 매운 거 안 좋아해요.",
+        "en": "I don't like spicy food."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d95d2": {
+   "id": "zh-d95d2",
+   "title": {
+    "ko": "국제 택배 보내기",
+    "en": "Sending an international parcel"
+   },
+   "steps": [
+    {
+     "speaker": "工作人员",
+     "tokens": [
+      {
+       "t": "这个",
+       "p": "zhège"
+      },
+      {
+       "t": "包裹",
+       "p": "bāoguǒ"
+      },
+      {
+       "t": "寄",
+       "p": "jì"
+      },
+      {
+       "t": "到",
+       "p": "dào"
+      },
+      {
+       "t": "哪儿",
+       "p": "nǎr"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "这个包裹寄到哪儿？",
+     "pinyin": "Zhège bāoguǒ jì dào nǎr?",
+     "meaning": {
+      "ko": "이 소포는 어디로 보내세요?",
+      "en": "Where's this parcel going?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "想",
+         "p": "xiǎng"
+        },
+        {
+         "t": "把",
+         "p": "bǎ"
+        },
+        {
+         "t": "这个",
+         "p": "zhège"
+        },
+        {
+         "t": "寄",
+         "p": "jì"
+        },
+        {
+         "t": "到",
+         "p": "dào"
+        },
+        {
+         "t": "韩国",
+         "p": "Hánguó"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我想把这个寄到韩国。",
+       "pinyin": "Wǒ xiǎng bǎ zhège jì dào Hánguó.",
+       "meaning": {
+        "ko": "이걸 한국으로 보내고 싶어요.",
+        "en": "I'd like to send it to Korea."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "想",
+         "p": "xiǎng"
+        },
+        {
+         "t": "去",
+         "p": "qù"
+        },
+        {
+         "t": "成都",
+         "p": "Chéngdū"
+        },
+        {
+         "t": "看",
+         "p": "kàn"
+        },
+        {
+         "t": "大熊猫",
+         "p": "dàxióngmāo"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我想去成都看大熊猫。",
+       "pinyin": "Wǒ xiǎng qù Chéngdū kàn dàxióngmāo.",
+       "meaning": {
+        "ko": "청두에 판다 보러 가고 싶어요.",
+        "en": "I want to see pandas in Chengdu."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "工作人员",
+     "tokens": [
+      {
+       "t": "重量",
+       "p": "zhòngliàng"
+      },
+      {
+       "t": "是",
+       "p": "shì"
+      },
+      {
+       "t": "三",
+       "p": "sān"
+      },
+      {
+       "t": "公斤",
+       "p": "gōngjīn"
+      },
+      {
+       "t": "，",
+       "p": ""
+      },
+      {
+       "t": "运费",
+       "p": "yùnfèi"
+      },
+      {
+       "t": "大概",
+       "p": "dàgài"
+      },
+      {
+       "t": "一百",
+       "p": "yìbǎi"
+      },
+      {
+       "t": "块",
+       "p": "kuài"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "hanzi": "重量是三公斤，运费大概一百块。",
+     "pinyin": "Zhòngliàng shì sān gōngjīn, yùnfèi dàgài yìbǎi kuài.",
+     "meaning": {
+      "ko": "무게는 3킬로, 운송비는 대략 100위안이에요.",
+      "en": "It's 3 kilos — about 100 yuan postage."
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "好",
+         "p": "hǎo"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "请",
+         "p": "qǐng"
+        },
+        {
+         "t": "帮",
+         "p": "bāng"
+        },
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "保价",
+         "p": "bǎojià"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "好的，请帮我保价。",
+       "pinyin": "Hǎo de, qǐng bāng wǒ bǎojià.",
+       "meaning": {
+        "ko": "네, 보험 들어 주세요.",
+        "en": "OK — please insure it."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "这",
+         "p": "zhè"
+        },
+        {
+         "t": "是",
+         "p": "shì"
+        },
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "护照",
+         "p": "hùzhào"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "这是我的护照。",
+       "pinyin": "Zhè shì wǒ de hùzhào.",
+       "meaning": {
+        "ko": "이건 제 여권이에요.",
+        "en": "Here's my passport."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d95d3": {
+   "id": "zh-d95d3",
+   "title": {
+    "ko": "이 서류 어떻게 써요?",
+    "en": "How do I fill this in?"
+   },
+   "steps": [
+    {
+     "speaker": "工作人员",
+     "tokens": [
+      {
+       "t": "请",
+       "p": "qǐng"
+      },
+      {
+       "t": "先",
+       "p": "xiān"
+      },
+      {
+       "t": "填",
+       "p": "tián"
+      },
+      {
+       "t": "这",
+       "p": "zhè"
+      },
+      {
+       "t": "张",
+       "p": "zhāng"
+      },
+      {
+       "t": "单子",
+       "p": "dānzi"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "hanzi": "请先填这张单子。",
+     "pinyin": "Qǐng xiān tián zhè zhāng dānzi.",
+     "meaning": {
+      "ko": "먼저 이 서류를 작성해 주세요.",
+      "en": "Please fill in this form first."
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "好",
+         "p": "hǎo"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "收件人",
+         "p": "shōujiànrén"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "地址",
+         "p": "dìzhǐ"
+        },
+        {
+         "t": "要",
+         "p": "yào"
+        },
+        {
+         "t": "写",
+         "p": "xiě"
+        },
+        {
+         "t": "哪儿",
+         "p": "nǎr"
+        },
+        {
+         "t": "？",
+         "p": ""
+        }
+       ],
+       "hanzi": "好的，收件人的地址要写哪儿？",
+       "pinyin": "Hǎo de, shōujiànrén de dìzhǐ yào xiě nǎr?",
+       "meaning": {
+        "ko": "네, 받는 사람 주소는 어디에 쓰나요?",
+        "en": "OK — where do I write the recipient's address?"
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "这",
+         "p": "zhè"
+        },
+        {
+         "t": "件",
+         "p": "jiàn"
+        },
+        {
+         "t": "衣服",
+         "p": "yīfu"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "好看",
+         "p": "hǎokàn"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "这件衣服很好看。",
+       "pinyin": "Zhè jiàn yīfu hěn hǎokàn.",
+       "meaning": {
+        "ko": "이 옷 정말 예쁘네요.",
+        "en": "This clothing looks lovely."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "工作人员",
+     "tokens": [
+      {
+       "t": "在",
+       "p": "zài"
+      },
+      {
+       "t": "这里",
+       "p": "zhèlǐ"
+      },
+      {
+       "t": "写",
+       "p": "xiě"
+      },
+      {
+       "t": "，",
+       "p": ""
+      },
+      {
+       "t": "还",
+       "p": "hái"
+      },
+      {
+       "t": "有",
+       "p": "yǒu"
+      },
+      {
+       "t": "邮编",
+       "p": "yóubiān"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "hanzi": "在这里写，还有邮编。",
+     "pinyin": "Zài zhèlǐ xiě, hái yǒu yóubiān.",
+     "meaning": {
+      "ko": "여기 쓰시고, 우편번호도요.",
+      "en": "Here — and the postcode too."
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "知道",
+         "p": "zhīdào"
+        },
+        {
+         "t": "邮编",
+         "p": "yóubiān"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "你",
+         "p": "nǐ"
+        },
+        {
+         "t": "能",
+         "p": "néng"
+        },
+        {
+         "t": "帮",
+         "p": "bāng"
+        },
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "查",
+         "p": "chá"
+        },
+        {
+         "t": "一下",
+         "p": "yíxià"
+        },
+        {
+         "t": "吗",
+         "p": "ma"
+        },
+        {
+         "t": "？",
+         "p": ""
+        }
+       ],
+       "hanzi": "我不知道邮编，你能帮我查一下吗？",
+       "pinyin": "Wǒ bù zhīdào yóubiān, nǐ néng bāng wǒ chá yíxià ma?",
+       "meaning": {
+        "ko": "우편번호를 몰라요, 좀 찾아 주실래요?",
+        "en": "I don't know the postcode — can you look it up?"
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "在",
+         "p": "zài"
+        },
+        {
+         "t": "驿站",
+         "p": "yìzhàn"
+        },
+        {
+         "t": "取件",
+         "p": "qǔjiàn"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我在驿站取件。",
+       "pinyin": "Wǒ zài yìzhàn qǔjiàn.",
+       "meaning": {
+        "ko": "저는 택배 보관소에서 찾아요.",
+        "en": "I collect from the parcel station."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d95d4": {
+   "id": "zh-d95d4",
+   "title": {
+    "ko": "깨지기 쉬워요",
+    "en": "It's fragile"
+   },
+   "steps": [
+    {
+     "speaker": "工作人员",
+     "tokens": [
+      {
+       "t": "里面",
+       "p": "lǐmiàn"
+      },
+      {
+       "t": "是",
+       "p": "shì"
+      },
+      {
+       "t": "什么",
+       "p": "shénme"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "里面是什么？",
+     "pinyin": "Lǐmiàn shì shénme?",
+     "meaning": {
+      "ko": "안에 뭐가 들었어요?",
+      "en": "What's inside?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "是",
+         "p": "shì"
+        },
+        {
+         "t": "杯子",
+         "p": "bēizi"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "易碎",
+         "p": "yìsuì"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "请",
+         "p": "qǐng"
+        },
+        {
+         "t": "小心",
+         "p": "xiǎoxīn"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "是杯子，很易碎，请小心。",
+       "pinyin": "Shì bēizi, hěn yìsuì, qǐng xiǎoxīn.",
+       "meaning": {
+        "ko": "컵이에요, 깨지기 쉬우니 조심해 주세요.",
+        "en": "Cups — they're fragile, please be careful."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "心意",
+         "p": "xīnyì"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "大",
+         "p": "dà"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我的心意很大。",
+       "pinyin": "Wǒ de xīnyì hěn dà.",
+       "meaning": {
+        "ko": "제 마음이 커요.",
+        "en": "My heart's very big."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "工作人员",
+     "tokens": [
+      {
+       "t": "好",
+       "p": "hǎo"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "，",
+       "p": ""
+      },
+      {
+       "t": "我们",
+       "p": "wǒmen"
+      },
+      {
+       "t": "用",
+       "p": "yòng"
+      },
+      {
+       "t": "胶带",
+       "p": "jiāodài"
+      },
+      {
+       "t": "包",
+       "p": "bāo"
+      },
+      {
+       "t": "得",
+       "p": "de"
+      },
+      {
+       "t": "很",
+       "p": "hěn"
+      },
+      {
+       "t": "好",
+       "p": "hǎo"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "hanzi": "好的，我们用胶带包得很好。",
+     "pinyin": "Hǎo de, wǒmen yòng jiāodài bāo de hěn hǎo.",
+     "meaning": {
+      "ko": "네, 테이프로 단단히 포장해 드릴게요.",
+      "en": "Certainly — we'll wrap it securely with tape."
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "谢谢",
+         "p": "xièxie"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "麻烦",
+         "p": "máfan"
+        },
+        {
+         "t": "你",
+         "p": "nǐ"
+        },
+        {
+         "t": "了",
+         "p": "le"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "谢谢，麻烦你了。",
+       "pinyin": "Xièxie, máfan nǐ le.",
+       "meaning": {
+        "ko": "감사합니다, 수고하셨어요.",
+        "en": "Thank you — sorry for the trouble."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "想",
+         "p": "xiǎng"
+        },
+        {
+         "t": "去",
+         "p": "qù"
+        },
+        {
+         "t": "西安",
+         "p": "Xī'ān"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我想去西安。",
+       "pinyin": "Wǒ xiǎng qù Xī'ān.",
+       "meaning": {
+        "ko": "시안에 가고 싶어요.",
+        "en": "I want to go to Xi'an."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d95d5": {
+   "id": "zh-d95d5",
+   "title": {
+    "ko": "택배 찾으러 왔어요",
+    "en": "Collecting my parcel"
+   },
+   "steps": [
+    {
+     "speaker": "驿站/工作人员",
+     "tokens": [
+      {
+       "t": "请",
+       "p": "qǐng"
+      },
+      {
+       "t": "出示",
+       "p": "chūshì"
+      },
+      {
+       "t": "一下",
+       "p": "yíxià"
+      },
+      {
+       "t": "短信",
+       "p": "duǎnxìn"
+      },
+      {
+       "t": "和",
+       "p": "hé"
+      },
+      {
+       "t": "证件",
+       "p": "zhèngjiàn"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "hanzi": "请出示一下短信和证件。",
+     "pinyin": "Qǐng chūshì yíxià duǎnxìn hé zhèngjiàn.",
+     "meaning": {
+      "ko": "문자나 신분증 보여 주세요.",
+      "en": "Please show the text message or your ID."
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "好",
+         "p": "hǎo"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "这",
+         "p": "zhè"
+        },
+        {
+         "t": "是",
+         "p": "shì"
+        },
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "短信",
+         "p": "duǎnxìn"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "好的，这是我的短信。",
+       "pinyin": "Hǎo de, zhè shì wǒ de duǎnxìn.",
+       "meaning": {
+        "ko": "네, 제 문자 여기 있어요.",
+        "en": "OK — here's my text message."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "要",
+         "p": "yào"
+        },
+        {
+         "t": "申请",
+         "p": "shēnqǐng"
+        },
+        {
+         "t": "退款",
+         "p": "tuìkuǎn"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我要申请退款。",
+       "pinyin": "Wǒ yào shēnqǐng tuìkuǎn.",
+       "meaning": {
+        "ko": "환불 신청하고 싶어요.",
+        "en": "I want to apply for a refund."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "驿站/工作人员",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "包裹",
+       "p": "bāoguǒ"
+      },
+      {
+       "t": "在",
+       "p": "zài"
+      },
+      {
+       "t": "这儿",
+       "p": "zhèr"
+      },
+      {
+       "t": "，",
+       "p": ""
+      },
+      {
+       "t": "请",
+       "p": "qǐng"
+      },
+      {
+       "t": "在",
+       "p": "zài"
+      },
+      {
+       "t": "这里",
+       "p": "zhèlǐ"
+      },
+      {
+       "t": "签收",
+       "p": "qiānshōu"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "hanzi": "你的包裹在这儿，请在这里签收。",
+     "pinyin": "Nǐ de bāoguǒ zài zhèr, qǐng zài zhèlǐ qiānshōu.",
+     "meaning": {
+      "ko": "소포 여기 있어요, 여기 서명해 주세요.",
+      "en": "Your parcel's here — please sign here."
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "好",
+         "p": "hǎo"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "谢谢",
+         "p": "xièxie"
+        },
+        {
+         "t": "你",
+         "p": "nǐ"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "好的，谢谢你。",
+       "pinyin": "Hǎo de, xièxie nǐ.",
+       "meaning": {
+        "ko": "네, 감사합니다.",
+        "en": "OK, thank you."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "这",
+         "p": "zhè"
+        },
+        {
+         "t": "张",
+         "p": "zhāng"
+        },
+        {
+         "t": "照片",
+         "p": "zhàopiàn"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "模糊",
+         "p": "móhu"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "这张照片很模糊。",
+       "pinyin": "Zhè zhāng zhàopiàn hěn móhu.",
+       "meaning": {
+        "ko": "이 사진은 흐릿해요.",
+        "en": "This photo is blurry."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "days": [
+  {
+   "week": 95,
+   "day": 1,
+   "id": "zh-w95d1",
+   "theme": {
+    "ko": "우체국과 택배",
+    "en": "Post office and parcels"
+   },
+   "newWords": [
+    "zh-w95d1-1",
+    "zh-w95d1-2",
+    "zh-w95d1-3",
+    "zh-w95d1-4"
+   ],
+   "sentences": [
+    "zh-s95d1-1",
+    "zh-s95d1-2",
+    "zh-s95d1-3",
+    "zh-s95d1-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q13321",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w95d1-1"
+     },
+     "audio": "信",
+     "options": [
+      {
+       "meaning": {
+        "ko": "택배 보관소",
+        "en": "parcel station"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "편지",
+        "en": "letter"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "테이프",
+        "en": "tape"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "해운, 배편",
+        "en": "sea freight"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q13322",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w95d1-2"
+     },
+     "audio": "信封",
+     "options": [
+      {
+       "meaning": {
+        "ko": "보내는 사람",
+        "en": "sender"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "편지 봉투",
+        "en": "envelope"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "테이프",
+        "en": "tape"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "서류, 표",
+        "en": "form"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q13323",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w95d1-3"
+     },
+     "audio": "邮票",
+     "options": [
+      {
+       "meaning": {
+        "ko": "택배 기사",
+        "en": "courier"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "우표",
+        "en": "stamp"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "편지 봉투",
+        "en": "envelope"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "테이프",
+        "en": "tape"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q13324",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w95d1-4"
+     },
+     "audio": "明信片",
+     "options": [
+      {
+       "meaning": {
+        "ko": "항공",
+        "en": "air (mail)"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "엽서",
+        "en": "postcard"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "택배를 찾다",
+        "en": "collect a parcel"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "국제",
+        "en": "international"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q13325",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "편지",
+       "en": "letter"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w95d4-4",
+       "hanzi": "邮编",
+       "pinyin": "yóubiān"
+      },
+      {
+       "word": "zh-w95d1-1",
+       "hanzi": "信",
+       "pinyin": "xìn"
+      },
+      {
+       "word": "zh-w95d4-3",
+       "hanzi": "保价",
+       "pinyin": "bǎojià"
+      },
+      {
+       "word": "zh-w95d3-3",
+       "hanzi": "收件人",
+       "pinyin": "shōujiànrén"
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q13326",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "우표",
+       "en": "stamp"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w95d2-3",
+       "hanzi": "海运",
+       "pinyin": "hǎiyùn"
+      },
+      {
+       "word": "zh-w95d3-1",
+       "hanzi": "填",
+       "pinyin": "tián"
+      },
+      {
+       "word": "zh-w95d4-2",
+       "hanzi": "胶带",
+       "pinyin": "jiāodài"
+      },
+      {
+       "word": "zh-w95d1-3",
+       "hanzi": "邮票",
+       "pinyin": "yóupiào"
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q13327",
+     "type": "pick_tone",
+     "audio": "信",
+     "show": {
+      "hanzi": "信"
+     },
+     "syllable": "xìn",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 4,
+     "xp": 10
+    },
+    {
+     "id": "zh-q13328",
+     "type": "pick_tone",
+     "audio": "明",
+     "show": {
+      "hanzi": "明"
+     },
+     "syllable": "míng",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q13329",
+     "type": "pinyin_dictation",
+     "audio": "信封",
+     "blocks": [
+      "shōu",
+      "xìn",
+      "fēng"
+     ],
+     "answer": [
+      "xìn",
+      "fēng"
+     ],
+     "reveal": {
+      "hanzi": "信封",
+      "pinyin": "xìnfēng"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q13330",
+     "type": "pinyin_dictation",
+     "audio": "明信片",
+     "blocks": [
+      "dì",
+      "piàn",
+      "xìn",
+      "míng"
+     ],
+     "answer": [
+      "míng",
+      "xìn",
+      "piàn"
+     ],
+     "reveal": {
+      "hanzi": "明信片",
+      "pinyin": "míngxìnpiàn"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q13331",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "요즘은 편지 쓰는 사람이 드물어요.",
+       "en": "Few people write letters these days."
+      }
+     },
+     "blocks": [
+      {
+       "t": "写",
+       "p": "xiě"
+      },
+      {
+       "t": "有",
+       "p": "yǒu"
+      },
+      {
+       "t": "信",
+       "p": "xìn"
+      },
+      {
+       "t": "很",
+       "p": "hěn"
+      },
+      {
+       "t": "现在",
+       "p": "xiànzài"
+      },
+      {
+       "t": "了",
+       "p": "le"
+      },
+      {
+       "t": "少",
+       "p": "shǎo"
+      },
+      {
+       "t": "人",
+       "p": "rén"
+      }
+     ],
+     "answer": [
+      "现在",
+      "很",
+      "少",
+      "有",
+      "人",
+      "写",
+      "信",
+      "了"
+     ],
+     "sentence": "zh-s95d1-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q13332",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "편지 봉투 하나 주세요.",
+       "en": "An envelope, please."
+      }
+     },
+     "blocks": [
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "信封",
+       "p": "xìnfēng"
+      },
+      {
+       "t": "给",
+       "p": "gěi"
+      },
+      {
+       "t": "个",
+       "p": "ge"
+      },
+      {
+       "t": "请",
+       "p": "qǐng"
+      },
+      {
+       "t": "一",
+       "p": "yí"
+      }
+     ],
+     "answer": [
+      "请",
+      "给",
+      "我",
+      "一",
+      "个",
+      "信封"
+     ],
+     "sentence": "zh-s95d1-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q13333",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "现在",
+       "p": "xiànzài"
+      },
+      {
+       "t": "很",
+       "p": "hěn"
+      },
+      {
+       "t": "少",
+       "p": "shǎo"
+      },
+      {
+       "t": "有",
+       "p": "yǒu"
+      },
+      {
+       "t": "人",
+       "p": "rén"
+      },
+      {
+       "t": "写",
+       "p": "xiě"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "了",
+       "p": "le"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "요즘은 편지 쓰는 사람이 드물어요.",
+      "en": "Few people write letters these days."
+     },
+     "options": [
+      {
+       "word": "zh-w95d1-4",
+       "hanzi": "明信片",
+       "pinyin": "míngxìnpiàn"
+      },
+      {
+       "word": "zh-w95d1-3",
+       "hanzi": "邮票",
+       "pinyin": "yóupiào"
+      },
+      {
+       "word": "zh-w95d1-2",
+       "hanzi": "信封",
+       "pinyin": "xìnfēng"
+      },
+      {
+       "word": "zh-w95d1-1",
+       "hanzi": "信",
+       "pinyin": "xìn"
+      }
+     ],
+     "answer": 3,
+     "sentence": "zh-s95d1-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q13334",
+     "type": "listen_true_false",
+     "audio": "现在很少有人写信了。",
+     "sentence": "zh-s95d1-1",
+     "statement": {
+      "ko": "요즘은 편지 쓰는 사람이 드물어요.",
+      "en": "Few people write letters these days."
+     },
+     "answer": true,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s95d1-1",
+     "zh-s95d1-2",
+     "zh-s95d1-3",
+     "zh-s95d1-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w94d5-1",
+        "zh-w94d5-2",
+        "zh-w94d5-3",
+        "zh-w94d5-4"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w95d1-1",
+        "zh-w95d1-2",
+        "zh-w95d1-3",
+        "zh-w95d1-4"
+       ],
+       "quizzes": [
+        "zh-q13321",
+        "zh-q13322",
+        "zh-q13323",
+        "zh-q13324",
+        "zh-q13325",
+        "zh-q13326"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q13327",
+        "zh-q13328",
+        "zh-q13329",
+        "zh-q13330",
+        "zh-q13334"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q13331",
+        "zh-q13332"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q13333"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d95d1",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w94d5-1",
+        "zh-w94d5-2",
+        "zh-w94d5-3",
+        "zh-w94d5-4"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w95d1-1",
+        "zh-w95d1-2",
+        "zh-w95d1-3",
+        "zh-w95d1-4"
+       ],
+       "sentences": [
+        "zh-s95d1-1",
+        "zh-s95d1-2",
+        "zh-s95d1-3",
+        "zh-s95d1-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q13327",
+        "zh-q13328",
+        "zh-q13329",
+        "zh-q13330",
+        "zh-q13334"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q13331",
+        "zh-q13332"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q13333"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d95d1",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 95,
+   "day": 2,
+   "id": "zh-w95d2",
+   "theme": {
+    "ko": "해외로 부치기",
+    "en": "Sending abroad"
+   },
+   "newWords": [
+    "zh-w95d2-1",
+    "zh-w95d2-2",
+    "zh-w95d2-3",
+    "zh-w95d2-4"
+   ],
+   "sentences": [
+    "zh-s95d2-1",
+    "zh-s95d2-2",
+    "zh-s95d2-3",
+    "zh-s95d2-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q13341",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w95d2-1"
+     },
+     "audio": "国际",
+     "options": [
+      {
+       "meaning": {
+        "ko": "해운, 배편",
+        "en": "sea freight"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "엽서",
+        "en": "postcard"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "택배 기사",
+        "en": "courier"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "국제",
+        "en": "international"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q13342",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w95d2-2"
+     },
+     "audio": "航空",
+     "options": [
+      {
+       "meaning": {
+        "ko": "택배 보관소",
+        "en": "parcel station"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "항공",
+        "en": "air (mail)"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "깨지기 쉽다",
+        "en": "fragile"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "우표",
+        "en": "stamp"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q13343",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w95d2-3"
+     },
+     "audio": "海运",
+     "options": [
+      {
+       "meaning": {
+        "ko": "테이프",
+        "en": "tape"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "받는 사람",
+        "en": "recipient"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "해운, 배편",
+        "en": "sea freight"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "깨지기 쉽다",
+        "en": "fragile"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q13344",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w95d2-4"
+     },
+     "audio": "重量",
+     "options": [
+      {
+       "meaning": {
+        "ko": "편지 봉투",
+        "en": "envelope"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "무게",
+        "en": "weight"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "우편번호",
+        "en": "postcode"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "보험을 들다(가액 보장)",
+        "en": "insure (a parcel)"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q13345",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "국제",
+       "en": "international"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w95d1-3",
+       "hanzi": "邮票",
+       "pinyin": "yóupiào"
+      },
+      {
+       "word": "zh-w95d4-1",
+       "hanzi": "易碎",
+       "pinyin": "yìsuì"
+      },
+      {
+       "word": "zh-w95d4-2",
+       "hanzi": "胶带",
+       "pinyin": "jiāodài"
+      },
+      {
+       "word": "zh-w95d2-1",
+       "hanzi": "国际",
+       "pinyin": "guójì"
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q13346",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "해운, 배편",
+       "en": "sea freight"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w95d2-3",
+       "hanzi": "海运",
+       "pinyin": "hǎiyùn"
+      },
+      {
+       "word": "zh-w95d1-2",
+       "hanzi": "信封",
+       "pinyin": "xìnfēng"
+      },
+      {
+       "word": "zh-w95d5-3",
+       "hanzi": "快递员",
+       "pinyin": "kuàidìyuán"
+      },
+      {
+       "word": "zh-w95d4-2",
+       "hanzi": "胶带",
+       "pinyin": "jiāodài"
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q13347",
+     "type": "pick_tone",
+     "audio": "航",
+     "show": {
+      "hanzi": "航"
+     },
+     "syllable": "háng",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q13348",
+     "type": "pick_tone",
+     "audio": "重",
+     "show": {
+      "hanzi": "重"
+     },
+     "syllable": "zhòng",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 4,
+     "xp": 10
+    },
+    {
+     "id": "zh-q13349",
+     "type": "pinyin_dictation",
+     "audio": "国际",
+     "blocks": [
+      "hǎi",
+      "guó",
+      "jì"
+     ],
+     "answer": [
+      "guó",
+      "jì"
+     ],
+     "reveal": {
+      "hanzi": "国际",
+      "pinyin": "guójì"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q13350",
+     "type": "pinyin_dictation",
+     "audio": "重量",
+     "blocks": [
+      "liàng",
+      "jiàn",
+      "zhòng"
+     ],
+     "answer": [
+      "zhòng",
+      "liàng"
+     ],
+     "reveal": {
+      "hanzi": "重量",
+      "pinyin": "zhòngliàng"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q13351",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "이 소포를 한국으로 부치고 싶어요.",
+       "en": "I'd like to send this parcel to Korea."
+      }
+     },
+     "blocks": [
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "包裹",
+       "p": "bāoguǒ"
+      },
+      {
+       "t": "韩国",
+       "p": "Hánguó"
+      },
+      {
+       "t": "想",
+       "p": "xiǎng"
+      },
+      {
+       "t": "把",
+       "p": "bǎ"
+      },
+      {
+       "t": "到",
+       "p": "dào"
+      },
+      {
+       "t": "这个",
+       "p": "zhège"
+      },
+      {
+       "t": "寄",
+       "p": "jì"
+      }
+     ],
+     "answer": [
+      "我",
+      "想",
+      "把",
+      "这个",
+      "包裹",
+      "寄",
+      "到",
+      "韩国"
+     ],
+     "sentence": "zh-s95d2-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q13352",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "국제 택배는 비교적 비싸요.",
+       "en": "International courier is fairly expensive."
+      }
+     },
+     "blocks": [
+      {
+       "t": "比较",
+       "p": "bǐjiào"
+      },
+      {
+       "t": "快递",
+       "p": "kuàidì"
+      },
+      {
+       "t": "国际",
+       "p": "guójì"
+      },
+      {
+       "t": "贵",
+       "p": "guì"
+      }
+     ],
+     "answer": [
+      "国际",
+      "快递",
+      "比较",
+      "贵"
+     ],
+     "sentence": "zh-s95d2-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q13353",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "快递",
+       "p": "kuàidì"
+      },
+      {
+       "t": "比较",
+       "p": "bǐjiào"
+      },
+      {
+       "t": "贵",
+       "p": "guì"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "국제 택배는 비교적 비싸요.",
+      "en": "International courier is fairly expensive."
+     },
+     "options": [
+      {
+       "word": "zh-w95d2-1",
+       "hanzi": "国际",
+       "pinyin": "guójì"
+      },
+      {
+       "word": "zh-w95d2-4",
+       "hanzi": "重量",
+       "pinyin": "zhòngliàng"
+      },
+      {
+       "word": "zh-w95d2-2",
+       "hanzi": "航空",
+       "pinyin": "hángkōng"
+      },
+      {
+       "word": "zh-w95d2-3",
+       "hanzi": "海运",
+       "pinyin": "hǎiyùn"
+      }
+     ],
+     "answer": 0,
+     "sentence": "zh-s95d2-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q13354",
+     "type": "listen_true_false",
+     "audio": "国际快递比较贵。",
+     "sentence": "zh-s95d2-2",
+     "statement": {
+      "ko": "무게가 무거울수록 운송비가 비싸요.",
+      "en": "The heavier it is, the higher the postage."
+     },
+     "answer": false,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s95d1-1",
+     "zh-s95d1-2",
+     "zh-s95d1-3",
+     "zh-s95d1-4",
+     "zh-s95d2-1",
+     "zh-s95d2-2",
+     "zh-s95d2-3",
+     "zh-s95d2-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w95d1-1",
+        "zh-w95d1-2",
+        "zh-w95d1-3",
+        "zh-w95d1-4"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w95d2-1",
+        "zh-w95d2-2",
+        "zh-w95d2-3",
+        "zh-w95d2-4"
+       ],
+       "quizzes": [
+        "zh-q13341",
+        "zh-q13342",
+        "zh-q13343",
+        "zh-q13344",
+        "zh-q13345",
+        "zh-q13346"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q13347",
+        "zh-q13348",
+        "zh-q13349",
+        "zh-q13350",
+        "zh-q13354"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q13351",
+        "zh-q13352"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q13353"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d95d2",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w95d1-1",
+        "zh-w95d1-2",
+        "zh-w95d1-3",
+        "zh-w95d1-4"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w95d2-1",
+        "zh-w95d2-2",
+        "zh-w95d2-3",
+        "zh-w95d2-4"
+       ],
+       "sentences": [
+        "zh-s95d2-1",
+        "zh-s95d2-2",
+        "zh-s95d2-3",
+        "zh-s95d2-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q13347",
+        "zh-q13348",
+        "zh-q13349",
+        "zh-q13350",
+        "zh-q13354"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q13351",
+        "zh-q13352"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q13353"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d95d2",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 95,
+   "day": 3,
+   "id": "zh-w95d3",
+   "theme": {
+    "ko": "송장 쓰기",
+    "en": "Filling in the form"
+   },
+   "newWords": [
+    "zh-w95d3-1",
+    "zh-w95d3-2",
+    "zh-w95d3-3",
+    "zh-w95d3-4"
+   ],
+   "sentences": [
+    "zh-s95d3-1",
+    "zh-s95d3-2",
+    "zh-s95d3-3",
+    "zh-s95d3-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q13361",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w95d3-1"
+     },
+     "audio": "填",
+     "options": [
+      {
+       "meaning": {
+        "ko": "무게",
+        "en": "weight"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "편지",
+        "en": "letter"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "기입하다, 채우다",
+        "en": "fill in"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "국제",
+        "en": "international"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q13362",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w95d3-2"
+     },
+     "audio": "单子",
+     "options": [
+      {
+       "meaning": {
+        "ko": "테이프",
+        "en": "tape"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "엽서",
+        "en": "postcard"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "서류, 표",
+        "en": "form"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "우편번호",
+        "en": "postcode"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q13363",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w95d3-3"
+     },
+     "audio": "收件人",
+     "options": [
+      {
+       "meaning": {
+        "ko": "받는 사람",
+        "en": "recipient"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "서명하고 받다",
+        "en": "sign for"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "서류, 표",
+        "en": "form"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "무게",
+        "en": "weight"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q13364",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w95d3-4"
+     },
+     "audio": "寄件人",
+     "options": [
+      {
+       "meaning": {
+        "ko": "깨지기 쉽다",
+        "en": "fragile"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "항공",
+        "en": "air (mail)"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "편지 봉투",
+        "en": "envelope"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "보내는 사람",
+        "en": "sender"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q13365",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "기입하다, 채우다",
+       "en": "fill in"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w95d3-3",
+       "hanzi": "收件人",
+       "pinyin": "shōujiànrén"
+      },
+      {
+       "word": "zh-w95d3-1",
+       "hanzi": "填",
+       "pinyin": "tián"
+      },
+      {
+       "word": "zh-w95d3-2",
+       "hanzi": "单子",
+       "pinyin": "dānzi"
+      },
+      {
+       "word": "zh-w95d4-1",
+       "hanzi": "易碎",
+       "pinyin": "yìsuì"
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q13366",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "받는 사람",
+       "en": "recipient"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w95d5-1",
+       "hanzi": "签收",
+       "pinyin": "qiānshōu"
+      },
+      {
+       "word": "zh-w95d3-3",
+       "hanzi": "收件人",
+       "pinyin": "shōujiànrén"
+      },
+      {
+       "word": "zh-w95d1-4",
+       "hanzi": "明信片",
+       "pinyin": "míngxìnpiàn"
+      },
+      {
+       "word": "zh-w95d3-4",
+       "hanzi": "寄件人",
+       "pinyin": "jìjiànrén"
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q13367",
+     "type": "pick_tone",
+     "audio": "单",
+     "show": {
+      "hanzi": "单"
+     },
+     "syllable": "dān",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q13368",
+     "type": "pick_tone",
+     "audio": "寄",
+     "show": {
+      "hanzi": "寄"
+     },
+     "syllable": "jì",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 4,
+     "xp": 10
+    },
+    {
+     "id": "zh-q13369",
+     "type": "pinyin_dictation",
+     "audio": "单子",
+     "blocks": [
+      "xìn",
+      "dān",
+      "zi"
+     ],
+     "answer": [
+      "dān",
+      "zi"
+     ],
+     "reveal": {
+      "hanzi": "单子",
+      "pinyin": "dānzi"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q13370",
+     "type": "pinyin_dictation",
+     "audio": "寄件人",
+     "blocks": [
+      "jì",
+      "hǎi",
+      "rén",
+      "jiàn"
+     ],
+     "answer": [
+      "jì",
+      "jiàn",
+      "rén"
+     ],
+     "reveal": {
+      "hanzi": "寄件人",
+      "pinyin": "jìjiànrén"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q13371",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "먼저 이 서류를 작성해 주세요.",
+       "en": "Please fill in this form first."
+      }
+     },
+     "blocks": [
+      {
+       "t": "填",
+       "p": "tián"
+      },
+      {
+       "t": "张",
+       "p": "zhāng"
+      },
+      {
+       "t": "一下",
+       "p": "yíxià"
+      },
+      {
+       "t": "先",
+       "p": "xiān"
+      },
+      {
+       "t": "这",
+       "p": "zhè"
+      },
+      {
+       "t": "请",
+       "p": "qǐng"
+      },
+      {
+       "t": "单子",
+       "p": "dānzi"
+      }
+     ],
+     "answer": [
+      "请",
+      "先",
+      "填",
+      "一下",
+      "这",
+      "张",
+      "单子"
+     ],
+     "sentence": "zh-s95d3-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q13372",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "여기에 받는 사람 이름과 주소를 써요.",
+       "en": "Write the recipient's name and address here."
+      }
+     },
+     "blocks": [
+      {
+       "t": "这里",
+       "p": "zhèlǐ"
+      },
+      {
+       "t": "名字",
+       "p": "míngzi"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "和",
+       "p": "hé"
+      },
+      {
+       "t": "写",
+       "p": "xiě"
+      },
+      {
+       "t": "地址",
+       "p": "dìzhǐ"
+      },
+      {
+       "t": "收件人",
+       "p": "shōujiànrén"
+      }
+     ],
+     "answer": [
+      "这里",
+      "写",
+      "收件人",
+      "的",
+      "名字",
+      "和",
+      "地址"
+     ],
+     "sentence": "zh-s95d3-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q13373",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "请",
+       "p": "qǐng"
+      },
+      {
+       "t": "先",
+       "p": "xiān"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "一下",
+       "p": "yíxià"
+      },
+      {
+       "t": "这",
+       "p": "zhè"
+      },
+      {
+       "t": "张",
+       "p": "zhāng"
+      },
+      {
+       "t": "单子",
+       "p": "dānzi"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "먼저 이 서류를 작성해 주세요.",
+      "en": "Please fill in this form first."
+     },
+     "options": [
+      {
+       "word": "zh-w95d3-4",
+       "hanzi": "寄件人",
+       "pinyin": "jìjiànrén"
+      },
+      {
+       "word": "zh-w95d3-2",
+       "hanzi": "单子",
+       "pinyin": "dānzi"
+      },
+      {
+       "word": "zh-w95d3-3",
+       "hanzi": "收件人",
+       "pinyin": "shōujiànrén"
+      },
+      {
+       "word": "zh-w95d3-1",
+       "hanzi": "填",
+       "pinyin": "tián"
+      }
+     ],
+     "answer": 3,
+     "sentence": "zh-s95d3-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q13374",
+     "type": "listen_true_false",
+     "audio": "寄件人的电话号码也要写。",
+     "sentence": "zh-s95d3-3",
+     "statement": {
+      "ko": "보내는 사람 전화번호도 써야 해요.",
+      "en": "The sender's phone number is needed too."
+     },
+     "answer": true,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s95d1-1",
+     "zh-s95d1-2",
+     "zh-s95d1-3",
+     "zh-s95d1-4",
+     "zh-s95d2-1",
+     "zh-s95d2-2",
+     "zh-s95d2-3",
+     "zh-s95d2-4",
+     "zh-s95d3-1",
+     "zh-s95d3-2",
+     "zh-s95d3-3",
+     "zh-s95d3-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w95d1-1",
+        "zh-w95d1-2",
+        "zh-w95d2-1",
+        "zh-w95d2-2"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w95d3-1",
+        "zh-w95d3-2",
+        "zh-w95d3-3",
+        "zh-w95d3-4"
+       ],
+       "quizzes": [
+        "zh-q13361",
+        "zh-q13362",
+        "zh-q13363",
+        "zh-q13364",
+        "zh-q13365",
+        "zh-q13366"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q13367",
+        "zh-q13368",
+        "zh-q13369",
+        "zh-q13370",
+        "zh-q13374"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q13371",
+        "zh-q13372"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q13373"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d95d3",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w95d1-1",
+        "zh-w95d1-2",
+        "zh-w95d2-1",
+        "zh-w95d2-2"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w95d3-1",
+        "zh-w95d3-2",
+        "zh-w95d3-3",
+        "zh-w95d3-4"
+       ],
+       "sentences": [
+        "zh-s95d3-1",
+        "zh-s95d3-2",
+        "zh-s95d3-3",
+        "zh-s95d3-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q13367",
+        "zh-q13368",
+        "zh-q13369",
+        "zh-q13370",
+        "zh-q13374"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q13371",
+        "zh-q13372"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q13373"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d95d3",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 95,
+   "day": 4,
+   "id": "zh-w95d4",
+   "theme": {
+    "ko": "깨지기 쉬운 물건",
+    "en": "Fragile items"
+   },
+   "newWords": [
+    "zh-w95d4-1",
+    "zh-w95d4-2",
+    "zh-w95d4-3",
+    "zh-w95d4-4"
+   ],
+   "sentences": [
+    "zh-s95d4-1",
+    "zh-s95d4-2",
+    "zh-s95d4-3",
+    "zh-s95d4-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q13381",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w95d4-1"
+     },
+     "audio": "易碎",
+     "options": [
+      {
+       "meaning": {
+        "ko": "기입하다, 채우다",
+        "en": "fill in"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "편지 봉투",
+        "en": "envelope"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "깨지기 쉽다",
+        "en": "fragile"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "항공",
+        "en": "air (mail)"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q13382",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w95d4-2"
+     },
+     "audio": "胶带",
+     "options": [
+      {
+       "meaning": {
+        "ko": "받는 사람",
+        "en": "recipient"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "서명하고 받다",
+        "en": "sign for"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "테이프",
+        "en": "tape"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "택배를 찾다",
+        "en": "collect a parcel"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q13383",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w95d4-3"
+     },
+     "audio": "保价",
+     "options": [
+      {
+       "meaning": {
+        "ko": "보험을 들다(가액 보장)",
+        "en": "insure (a parcel)"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "해운, 배편",
+        "en": "sea freight"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "기입하다, 채우다",
+        "en": "fill in"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "서명하고 받다",
+        "en": "sign for"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q13384",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w95d4-4"
+     },
+     "audio": "邮编",
+     "options": [
+      {
+       "meaning": {
+        "ko": "편지 봉투",
+        "en": "envelope"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "우편번호",
+        "en": "postcode"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "테이프",
+        "en": "tape"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "보험을 들다(가액 보장)",
+        "en": "insure (a parcel)"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q13385",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "깨지기 쉽다",
+       "en": "fragile"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w95d1-4",
+       "hanzi": "明信片",
+       "pinyin": "míngxìnpiàn"
+      },
+      {
+       "word": "zh-w95d4-2",
+       "hanzi": "胶带",
+       "pinyin": "jiāodài"
+      },
+      {
+       "word": "zh-w95d2-1",
+       "hanzi": "国际",
+       "pinyin": "guójì"
+      },
+      {
+       "word": "zh-w95d4-1",
+       "hanzi": "易碎",
+       "pinyin": "yìsuì"
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q13386",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "보험을 들다(가액 보장)",
+       "en": "insure (a parcel)"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w95d4-3",
+       "hanzi": "保价",
+       "pinyin": "bǎojià"
+      },
+      {
+       "word": "zh-w95d1-1",
+       "hanzi": "信",
+       "pinyin": "xìn"
+      },
+      {
+       "word": "zh-w95d5-2",
+       "hanzi": "取件",
+       "pinyin": "qǔjiàn"
+      },
+      {
+       "word": "zh-w95d1-2",
+       "hanzi": "信封",
+       "pinyin": "xìnfēng"
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q13387",
+     "type": "pick_tone",
+     "audio": "胶",
+     "show": {
+      "hanzi": "胶"
+     },
+     "syllable": "jiāo",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q13388",
+     "type": "pick_tone",
+     "audio": "邮",
+     "show": {
+      "hanzi": "邮"
+     },
+     "syllable": "yóu",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q13389",
+     "type": "pinyin_dictation",
+     "audio": "易碎",
+     "blocks": [
+      "rén",
+      "suì",
+      "yì"
+     ],
+     "answer": [
+      "yì",
+      "suì"
+     ],
+     "reveal": {
+      "hanzi": "易碎",
+      "pinyin": "yìsuì"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q13390",
+     "type": "pinyin_dictation",
+     "audio": "邮编",
+     "blocks": [
+      "biān",
+      "guó",
+      "yóu"
+     ],
+     "answer": [
+      "yóu",
+      "biān"
+     ],
+     "reveal": {
+      "hanzi": "邮编",
+      "pinyin": "yóubiān"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q13391",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "안에 컵이 있어서 깨지기 쉬운 물건이에요.",
+       "en": "There are cups inside — it's fragile."
+      }
+     },
+     "blocks": [
+      {
+       "t": "物品",
+       "p": "wùpǐn"
+      },
+      {
+       "t": "是",
+       "p": "shì"
+      },
+      {
+       "t": "里面",
+       "p": "lǐmiàn"
+      },
+      {
+       "t": "杯子",
+       "p": "bēizi"
+      },
+      {
+       "t": "是",
+       "p": "shì"
+      },
+      {
+       "t": "易碎",
+       "p": "yìsuì"
+      }
+     ],
+     "answer": [
+      "里面",
+      "是",
+      "杯子",
+      "是",
+      "易碎",
+      "物品"
+     ],
+     "sentence": "zh-s95d4-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q13392",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "테이프로 잘 포장해 주세요.",
+       "en": "Please seal it well with tape."
+      }
+     },
+     "blocks": [
+      {
+       "t": "胶带",
+       "p": "jiāodài"
+      },
+      {
+       "t": "包",
+       "p": "bāo"
+      },
+      {
+       "t": "用",
+       "p": "yòng"
+      },
+      {
+       "t": "请",
+       "p": "qǐng"
+      },
+      {
+       "t": "好",
+       "p": "hǎo"
+      }
+     ],
+     "answer": [
+      "请",
+      "用",
+      "胶带",
+      "包",
+      "好"
+     ],
+     "sentence": "zh-s95d4-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q13393",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "里面",
+       "p": "lǐmiàn"
+      },
+      {
+       "t": "是",
+       "p": "shì"
+      },
+      {
+       "t": "杯子",
+       "p": "bēizi"
+      },
+      {
+       "t": "，",
+       "p": ""
+      },
+      {
+       "t": "是",
+       "p": "shì"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "物品",
+       "p": "wùpǐn"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "안에 컵이 있어서 깨지기 쉬운 물건이에요.",
+      "en": "There are cups inside — it's fragile."
+     },
+     "options": [
+      {
+       "word": "zh-w95d4-2",
+       "hanzi": "胶带",
+       "pinyin": "jiāodài"
+      },
+      {
+       "word": "zh-w95d4-3",
+       "hanzi": "保价",
+       "pinyin": "bǎojià"
+      },
+      {
+       "word": "zh-w95d4-4",
+       "hanzi": "邮编",
+       "pinyin": "yóubiān"
+      },
+      {
+       "word": "zh-w95d4-1",
+       "hanzi": "易碎",
+       "pinyin": "yìsuì"
+      }
+     ],
+     "answer": 3,
+     "sentence": "zh-s95d4-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q13394",
+     "type": "listen_true_false",
+     "audio": "里面是杯子，是易碎物品。",
+     "sentence": "zh-s95d4-1",
+     "statement": {
+      "ko": "이 주소 우편번호 알아요?",
+      "en": "Do you know this address's postcode?"
+     },
+     "answer": false,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s95d2-1",
+     "zh-s95d2-2",
+     "zh-s95d2-3",
+     "zh-s95d2-4",
+     "zh-s95d3-1",
+     "zh-s95d3-2",
+     "zh-s95d3-3",
+     "zh-s95d3-4",
+     "zh-s95d4-1",
+     "zh-s95d4-2",
+     "zh-s95d4-3",
+     "zh-s95d4-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w95d2-1",
+        "zh-w95d2-2",
+        "zh-w95d3-1",
+        "zh-w95d3-2"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w95d4-1",
+        "zh-w95d4-2",
+        "zh-w95d4-3",
+        "zh-w95d4-4"
+       ],
+       "quizzes": [
+        "zh-q13381",
+        "zh-q13382",
+        "zh-q13383",
+        "zh-q13384",
+        "zh-q13385",
+        "zh-q13386"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q13387",
+        "zh-q13388",
+        "zh-q13389",
+        "zh-q13390",
+        "zh-q13394"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q13391",
+        "zh-q13392"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q13393"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d95d4",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w95d2-1",
+        "zh-w95d2-2",
+        "zh-w95d3-1",
+        "zh-w95d3-2"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w95d4-1",
+        "zh-w95d4-2",
+        "zh-w95d4-3",
+        "zh-w95d4-4"
+       ],
+       "sentences": [
+        "zh-s95d4-1",
+        "zh-s95d4-2",
+        "zh-s95d4-3",
+        "zh-s95d4-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q13387",
+        "zh-q13388",
+        "zh-q13389",
+        "zh-q13390",
+        "zh-q13394"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q13391",
+        "zh-q13392"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q13393"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d95d4",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 95,
+   "day": 5,
+   "id": "zh-w95d5",
+   "theme": {
+    "ko": "택배 찾기",
+    "en": "Collecting a parcel"
+   },
+   "newWords": [
+    "zh-w95d5-1",
+    "zh-w95d5-2",
+    "zh-w95d5-3",
+    "zh-w95d5-4"
+   ],
+   "sentences": [
+    "zh-s95d5-1",
+    "zh-s95d5-2",
+    "zh-s95d5-3",
+    "zh-s95d5-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q13401",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w95d5-1"
+     },
+     "audio": "签收",
+     "options": [
+      {
+       "meaning": {
+        "ko": "해운, 배편",
+        "en": "sea freight"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "서명하고 받다",
+        "en": "sign for"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "택배를 찾다",
+        "en": "collect a parcel"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "엽서",
+        "en": "postcard"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q13402",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w95d5-2"
+     },
+     "audio": "取件",
+     "options": [
+      {
+       "meaning": {
+        "ko": "국제",
+        "en": "international"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "보내는 사람",
+        "en": "sender"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "택배를 찾다",
+        "en": "collect a parcel"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "항공",
+        "en": "air (mail)"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q13403",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w95d5-3"
+     },
+     "audio": "快递员",
+     "options": [
+      {
+       "meaning": {
+        "ko": "택배 기사",
+        "en": "courier"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "서명하고 받다",
+        "en": "sign for"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "기입하다, 채우다",
+        "en": "fill in"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "해운, 배편",
+        "en": "sea freight"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q13404",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w95d5-4"
+     },
+     "audio": "驿站",
+     "options": [
+      {
+       "meaning": {
+        "ko": "택배를 찾다",
+        "en": "collect a parcel"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "택배 보관소",
+        "en": "parcel station"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "편지 봉투",
+        "en": "envelope"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "보내는 사람",
+        "en": "sender"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q13405",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "서명하고 받다",
+       "en": "sign for"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w95d3-4",
+       "hanzi": "寄件人",
+       "pinyin": "jìjiànrén"
+      },
+      {
+       "word": "zh-w95d5-1",
+       "hanzi": "签收",
+       "pinyin": "qiānshōu"
+      },
+      {
+       "word": "zh-w95d1-2",
+       "hanzi": "信封",
+       "pinyin": "xìnfēng"
+      },
+      {
+       "word": "zh-w95d3-1",
+       "hanzi": "填",
+       "pinyin": "tián"
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q13406",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "택배 기사",
+       "en": "courier"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w95d2-2",
+       "hanzi": "航空",
+       "pinyin": "hángkōng"
+      },
+      {
+       "word": "zh-w95d3-3",
+       "hanzi": "收件人",
+       "pinyin": "shōujiànrén"
+      },
+      {
+       "word": "zh-w95d4-2",
+       "hanzi": "胶带",
+       "pinyin": "jiāodài"
+      },
+      {
+       "word": "zh-w95d5-3",
+       "hanzi": "快递员",
+       "pinyin": "kuàidìyuán"
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q13407",
+     "type": "pick_tone",
+     "audio": "取",
+     "show": {
+      "hanzi": "取"
+     },
+     "syllable": "qǔ",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q13408",
+     "type": "pick_tone",
+     "audio": "驿",
+     "show": {
+      "hanzi": "驿"
+     },
+     "syllable": "yì",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 4,
+     "xp": 10
+    },
+    {
+     "id": "zh-q13409",
+     "type": "pinyin_dictation",
+     "audio": "签收",
+     "blocks": [
+      "qiān",
+      "shōu",
+      "jì"
+     ],
+     "answer": [
+      "qiān",
+      "shōu"
+     ],
+     "reveal": {
+      "hanzi": "签收",
+      "pinyin": "qiānshōu"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q13410",
+     "type": "pinyin_dictation",
+     "audio": "驿站",
+     "blocks": [
+      "liàng",
+      "zhàn",
+      "yì"
+     ],
+     "answer": [
+      "yì",
+      "zhàn"
+     ],
+     "reveal": {
+      "hanzi": "驿站",
+      "pinyin": "yìzhàn"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q13411",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "택배 기사님이 본인이 서명하고 받아야 한대요.",
+       "en": "The courier says it must be signed for in person."
+      }
+     },
+     "blocks": [
+      {
+       "t": "要",
+       "p": "yào"
+      },
+      {
+       "t": "签收",
+       "p": "qiānshōu"
+      },
+      {
+       "t": "说",
+       "p": "shuō"
+      },
+      {
+       "t": "本人",
+       "p": "běnrén"
+      },
+      {
+       "t": "快递员",
+       "p": "kuàidìyuán"
+      }
+     ],
+     "answer": [
+      "快递员",
+      "说",
+      "要",
+      "本人",
+      "签收"
+     ],
+     "sentence": "zh-s95d5-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q13412",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "집에 없어서 소포를 택배 보관소에 맡겼어요.",
+       "en": "I was out, so the parcel went to the parcel station."
+      }
+     },
+     "blocks": [
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "在",
+       "p": "zài"
+      },
+      {
+       "t": "不",
+       "p": "bú"
+      },
+      {
+       "t": "在",
+       "p": "zài"
+      },
+      {
+       "t": "驿站",
+       "p": "yìzhàn"
+      },
+      {
+       "t": "家",
+       "p": "jiā"
+      },
+      {
+       "t": "放",
+       "p": "fàng"
+      },
+      {
+       "t": "包裹",
+       "p": "bāoguǒ"
+      },
+      {
+       "t": "了",
+       "p": "le"
+      }
+     ],
+     "answer": [
+      "我",
+      "不",
+      "在",
+      "家",
+      "包裹",
+      "放",
+      "在",
+      "驿站",
+      "了"
+     ],
+     "sentence": "zh-s95d5-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q13413",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "说",
+       "p": "shuō"
+      },
+      {
+       "t": "要",
+       "p": "yào"
+      },
+      {
+       "t": "本人",
+       "p": "běnrén"
+      },
+      {
+       "t": "签收",
+       "p": "qiānshōu"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "택배 기사님이 본인이 서명하고 받아야 한대요.",
+      "en": "The courier says it must be signed for in person."
+     },
+     "options": [
+      {
+       "word": "zh-w95d5-2",
+       "hanzi": "取件",
+       "pinyin": "qǔjiàn"
+      },
+      {
+       "word": "zh-w95d5-1",
+       "hanzi": "签收",
+       "pinyin": "qiānshōu"
+      },
+      {
+       "word": "zh-w95d5-3",
+       "hanzi": "快递员",
+       "pinyin": "kuàidìyuán"
+      },
+      {
+       "word": "zh-w95d5-4",
+       "hanzi": "驿站",
+       "pinyin": "yìzhàn"
+      }
+     ],
+     "answer": 2,
+     "sentence": "zh-s95d5-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q13414",
+     "type": "listen_true_false",
+     "audio": "我不在家，包裹放在驿站了。",
+     "sentence": "zh-s95d5-2",
+     "statement": {
+      "ko": "집에 없어서 소포를 택배 보관소에 맡겼어요.",
+      "en": "I was out, so the parcel went to the parcel station."
+     },
+     "answer": true,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s95d3-1",
+     "zh-s95d3-2",
+     "zh-s95d3-3",
+     "zh-s95d3-4",
+     "zh-s95d4-1",
+     "zh-s95d4-2",
+     "zh-s95d4-3",
+     "zh-s95d4-4",
+     "zh-s95d5-1",
+     "zh-s95d5-2",
+     "zh-s95d5-3",
+     "zh-s95d5-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w95d3-1",
+        "zh-w95d3-2",
+        "zh-w95d4-1",
+        "zh-w95d4-2"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w95d5-1",
+        "zh-w95d5-2",
+        "zh-w95d5-3",
+        "zh-w95d5-4"
+       ],
+       "quizzes": [
+        "zh-q13401",
+        "zh-q13402",
+        "zh-q13403",
+        "zh-q13404",
+        "zh-q13405",
+        "zh-q13406"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q13407",
+        "zh-q13408",
+        "zh-q13409",
+        "zh-q13410",
+        "zh-q13414"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q13411",
+        "zh-q13412"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q13413"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d95d5",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w95d3-1",
+        "zh-w95d3-2",
+        "zh-w95d4-1",
+        "zh-w95d4-2"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w95d5-1",
+        "zh-w95d5-2",
+        "zh-w95d5-3",
+        "zh-w95d5-4"
+       ],
+       "sentences": [
+        "zh-s95d5-1",
+        "zh-s95d5-2",
+        "zh-s95d5-3",
+        "zh-s95d5-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q13407",
+        "zh-q13408",
+        "zh-q13409",
+        "zh-q13410",
+        "zh-q13414"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q13411",
+        "zh-q13412"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q13413"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d95d5",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 95,
+   "day": 6,
+   "id": "zh-w95d6",
+   "theme": {
+    "ko": "모의고사와 우체국 대화",
+    "en": "Mock test and a post-office chat"
+   },
+   "newWords": [],
+   "sentences": [],
+   "quizzes": [
+    {
+     "id": "zh-q13421",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w95d1-1"
+     },
+     "audio": "信",
+     "options": [
+      {
+       "meaning": {
+        "ko": "서류, 표",
+        "en": "form"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "택배를 찾다",
+        "en": "collect a parcel"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "편지",
+        "en": "letter"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "서명하고 받다",
+        "en": "sign for"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q13422",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w95d2-3"
+     },
+     "audio": "海运",
+     "options": [
+      {
+       "meaning": {
+        "ko": "보험을 들다(가액 보장)",
+        "en": "insure (a parcel)"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "해운, 배편",
+        "en": "sea freight"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "택배 보관소",
+        "en": "parcel station"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "편지",
+        "en": "letter"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q13423",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "국제",
+       "en": "international"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w95d2-1",
+       "hanzi": "国际",
+       "pinyin": "guójì"
+      },
+      {
+       "word": "zh-w95d3-4",
+       "hanzi": "寄件人",
+       "pinyin": "jìjiànrén"
+      },
+      {
+       "word": "zh-w95d5-2",
+       "hanzi": "取件",
+       "pinyin": "qǔjiàn"
+      },
+      {
+       "word": "zh-w95d3-1",
+       "hanzi": "填",
+       "pinyin": "tián"
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q13424",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "보험을 들다(가액 보장)",
+       "en": "insure (a parcel)"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w95d1-4",
+       "hanzi": "明信片",
+       "pinyin": "míngxìnpiàn"
+      },
+      {
+       "word": "zh-w95d4-4",
+       "hanzi": "邮编",
+       "pinyin": "yóubiān"
+      },
+      {
+       "word": "zh-w95d4-3",
+       "hanzi": "保价",
+       "pinyin": "bǎojià"
+      },
+      {
+       "word": "zh-w95d1-3",
+       "hanzi": "邮票",
+       "pinyin": "yóupiào"
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q13425",
+     "type": "listen_true_false",
+     "audio": "重量越大，运费越贵。",
+     "sentence": "zh-s95d2-4",
+     "statement": {
+      "ko": "무게가 무거울수록 운송비가 비싸요.",
+      "en": "The heavier it is, the higher the postage."
+     },
+     "answer": true,
+     "xp": 10
+    },
+    {
+     "id": "zh-q13426",
+     "type": "listen_true_false",
+     "audio": "请用胶带包好。",
+     "sentence": "zh-s95d4-2",
+     "statement": {
+      "ko": "이 주소 우편번호 알아요?",
+      "en": "Do you know this address's postcode?"
+     },
+     "answer": false,
+     "xp": 10
+    },
+    {
+     "id": "zh-q13427",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "越",
+       "p": "yuè"
+      },
+      {
+       "t": "大",
+       "p": "dà"
+      },
+      {
+       "t": "，",
+       "p": ""
+      },
+      {
+       "t": "运费",
+       "p": "yùnfèi"
+      },
+      {
+       "t": "越",
+       "p": "yuè"
+      },
+      {
+       "t": "贵",
+       "p": "guì"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "무게가 무거울수록 운송비가 비싸요.",
+      "en": "The heavier it is, the higher the postage."
+     },
+     "options": [
+      {
+       "word": "zh-w95d2-2",
+       "hanzi": "航空",
+       "pinyin": "hángkōng"
+      },
+      {
+       "word": "zh-w95d2-4",
+       "hanzi": "重量",
+       "pinyin": "zhòngliàng"
+      },
+      {
+       "word": "zh-w95d3-3",
+       "hanzi": "收件人",
+       "pinyin": "shōujiànrén"
+      },
+      {
+       "word": "zh-w95d3-4",
+       "hanzi": "寄件人",
+       "pinyin": "jìjiànrén"
+      }
+     ],
+     "answer": 1,
+     "sentence": "zh-s95d2-4",
+     "xp": 15
+    },
+    {
+     "id": "zh-q13428",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "请",
+       "p": "qǐng"
+      },
+      {
+       "t": "用",
+       "p": "yòng"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "包",
+       "p": "bāo"
+      },
+      {
+       "t": "好",
+       "p": "hǎo"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "테이프로 잘 포장해 주세요.",
+      "en": "Please seal it well with tape."
+     },
+     "options": [
+      {
+       "word": "zh-w95d2-2",
+       "hanzi": "航空",
+       "pinyin": "hángkōng"
+      },
+      {
+       "word": "zh-w95d4-2",
+       "hanzi": "胶带",
+       "pinyin": "jiāodài"
+      },
+      {
+       "word": "zh-w95d4-4",
+       "hanzi": "邮编",
+       "pinyin": "yóubiān"
+      },
+      {
+       "word": "zh-w95d3-1",
+       "hanzi": "填",
+       "pinyin": "tián"
+      }
+     ],
+     "answer": 1,
+     "sentence": "zh-s95d4-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q13429",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "무게가 무거울수록 운송비가 비싸요.",
+       "en": "The heavier it is, the higher the postage."
+      }
+     },
+     "blocks": [
+      {
+       "t": "重量",
+       "p": "zhòngliàng"
+      },
+      {
+       "t": "运费",
+       "p": "yùnfèi"
+      },
+      {
+       "t": "越",
+       "p": "yuè"
+      },
+      {
+       "t": "越",
+       "p": "yuè"
+      },
+      {
+       "t": "贵",
+       "p": "guì"
+      },
+      {
+       "t": "大",
+       "p": "dà"
+      }
+     ],
+     "answer": [
+      "重量",
+      "越",
+      "大",
+      "运费",
+      "越",
+      "贵"
+     ],
+     "sentence": "zh-s95d2-4",
+     "xp": 15
+    },
+    {
+     "id": "zh-q13430",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w95d1-2"
+     },
+     "audio": "信封",
+     "options": [
+      {
+       "meaning": {
+        "ko": "편지 봉투",
+        "en": "envelope"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "무게",
+        "en": "weight"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "받는 사람",
+        "en": "recipient"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "기입하다, 채우다",
+        "en": "fill in"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s95d3-1",
+     "zh-s95d3-2",
+     "zh-s95d3-3",
+     "zh-s95d3-4",
+     "zh-s95d4-1",
+     "zh-s95d4-2",
+     "zh-s95d4-3",
+     "zh-s95d4-4",
+     "zh-s95d5-1",
+     "zh-s95d5-2",
+     "zh-s95d5-3",
+     "zh-s95d5-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "mini_mock",
+       "minutes": 60,
+       "quizzes": [
+        "zh-q13421",
+        "zh-q13422",
+        "zh-q13423",
+        "zh-q13424",
+        "zh-q13425",
+        "zh-q13426",
+        "zh-q13427",
+        "zh-q13428",
+        "zh-q13429",
+        "zh-q13430"
+       ]
+      },
+      {
+       "block": "mistake_review",
+       "minutes": 30,
+       "srsWords": [
+        "zh-w95d1-1",
+        "zh-w95d2-2",
+        "zh-w95d3-3",
+        "zh-w95d4-1",
+        "zh-w95d5-4",
+        "zh-w95d5-2"
+       ]
+      },
+      {
+       "block": "weak_words",
+       "minutes": 20,
+       "srsWords": [
+        "zh-w95d2-4",
+        "zh-w95d3-4",
+        "zh-w95d5-2",
+        "zh-w95d5-3"
+       ]
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "story_mission",
+       "minutes": 60,
+       "mission": "zh-m95",
+       "quizzes": []
+      },
+      {
+       "block": "review",
+       "minutes": 50,
+       "srsWords": [
+        "zh-w95d1-1",
+        "zh-w95d2-2",
+        "zh-w95d3-3",
+        "zh-w95d4-1",
+        "zh-w95d5-4",
+        "zh-w95d5-2"
+       ]
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

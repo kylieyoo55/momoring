@@ -1,0 +1,47 @@
+[
+ { "title": { "ko": "오늘 경기 보러 갈래?", "en": "Going to the match?" }, "steps": [
+  { "sp": "朋友", "tok": "今天/jīntiān 晚上/wǎnshang 有/yǒu 比赛/bǐsài ， 你/nǐ 去/qù 看/kàn 吗/ma ？/", "ko": "오늘 저녁에 경기 있는데 보러 갈래?", "en": "There's a match tonight — are you going?" },
+  { "choose": [
+    { "tok": "去/qù ！ 是/shì 什么/shénme 比赛/bǐsài ？/", "ko": "갈래! 무슨 경기야?", "en": "Yes! What match is it?", "ok": true },
+    { "tok": "我/wǒ 的/de 行李/xíngli 很/hěn 重/zhòng 。/", "ko": "내 짐이 무거워.", "en": "My luggage is heavy.", "ok": false } ] },
+  { "sp": "朋友", "tok": "是/shì 足球/zúqiú 决赛/juésài ， 观众/guānzhòng 特别/tèbié 多/duō 。/", "ko": "축구 결승전이야, 관중이 엄청 많을 거야.", "en": "It's the football final — the crowd will be huge." },
+  { "choose": [
+    { "tok": "太/tài 好/hǎo 了/le ， 我们/wǒmen 早点/zǎodiǎn 去/qù 。/", "ko": "좋아, 일찍 가자.", "en": "Great — let's go early.", "ok": true },
+    { "tok": "我/wǒ 不/bù 喜欢/xǐhuan 看/kàn 书/shū 。/", "ko": "나는 책 보는 거 안 좋아해.", "en": "I don't like reading books.", "ok": false } ] } ] },
+ { "title": { "ko": "선수가 대단해", "en": "The athlete is amazing" }, "steps": [
+  { "sp": "朋友", "tok": "这/zhè 位/wèi 选手/xuǎnshǒu 怎么样/zěnmeyàng ？/", "ko": "이 선수 어때?", "en": "How's this athlete?" },
+  { "choose": [
+    { "tok": "非常/fēicháng 努力/nǔlì ， 每天/měitiān 都/dōu 训练/xùnliàn 。/", "ko": "아주 열심히 해, 매일 훈련해.", "en": "Works extremely hard, trains every day.", "ok": true },
+    { "tok": "我/wǒ 喜欢/xǐhuan 吃/chī 面/miàn 。/", "ko": "나는 면 요리 좋아해.", "en": "I like noodles.", "ok": false } ] },
+  { "sp": "朋友", "tok": "教练/jiàoliàn 也/yě 很/hěn 厉害/lìhai ？/", "ko": "코치도 대단하지?", "en": "The coach is great too, right?" },
+  { "choose": [
+    { "tok": "是/shì 的/de ， 他/tā 让/ràng 大家/dàjiā 的/de 体能/tǐnéng 越来越/yuèláiyuè 好/hǎo 。/", "ko": "맞아, 코치 덕분에 다들 체력이 점점 좋아졌어.", "en": "Yes — he's helped everyone's fitness keep improving.", "ok": true },
+    { "tok": "我/wǒ 的/de 护照/hùzhào 不见/bújiàn 了/le 。/", "ko": "내 여권이 없어졌어.", "en": "My passport's missing.", "ok": false } ] } ] },
+ { "title": { "ko": "다리를 다쳤어", "en": "I hurt my leg" }, "steps": [
+  { "sp": "朋友", "tok": "你/nǐ 的/de 腿/tuǐ 怎么/zěnme 了/le ？/", "ko": "다리 왜 그래?", "en": "What's wrong with your leg?" },
+  { "choose": [
+    { "tok": "踢/tī 球/qiú 的/de 时候/shíhou 扭伤/niǔshāng 了/le 膝盖/xīgài 。/", "ko": "공 차다가 무릎을 삐었어.", "en": "I sprained my knee while kicking a ball.", "ok": true },
+    { "tok": "我/wǒ 喜欢/xǐhuan 看/kàn 动画片/dònghuàpiàn 。/", "ko": "나는 애니메이션 보는 걸 좋아해.", "en": "I like watching cartoons.", "ok": false } ] },
+  { "sp": "朋友", "tok": "受伤/shòushāng 了/le 就/jiù 好好/hǎohǎo 休息/xiūxi 。/", "ko": "다쳤으면 푹 쉬어.", "en": "If you're hurt, rest properly." },
+  { "choose": [
+    { "tok": "好/hǎo 的/de ， 医生/yīshēng 说/shuō 要/yào 休息/xiūxi 一/yì 个/ge 星期/xīngqī 。/", "ko": "알았어, 의사가 일주일은 쉬래.", "en": "OK — the doctor says a week's rest.", "ok": true },
+    { "tok": "我/wǒ 的/de 猫/māo 在/zài 桌子/zhuōzi 上/shang 。/", "ko": "내 고양이가 탁자 위에 있어.", "en": "My cat's on the table.", "ok": false } ] } ] },
+ { "title": { "ko": "운동 전 준비", "en": "Before exercise" }, "steps": [
+  { "sp": "同事", "tok": "我们/wǒmen 要/yào 去/qù 跑步/pǎobù 了/le ， 你/nǐ 做/zuò 好/hǎo 准备/zhǔnbèi 了/le 吗/ma ？/", "ko": "이제 달리러 갈 건데, 준비 됐어?", "en": "We're going running — are you ready?" },
+  { "choose": [
+    { "tok": "还/hái 没/méi ， 我/wǒ 先/xiān 热身/rèshēn 和/hé 拉伸/lāshēn 。/", "ko": "아직, 먼저 준비 운동이랑 스트레칭 할게.", "en": "Not yet — I'll warm up and stretch first.", "ok": true },
+    { "tok": "我/wǒ 的/de 护照/hùzhào 在/zài 哪儿/nǎr ？/", "ko": "내 여권 어디 있지?", "en": "Where's my passport?", "ok": false } ] },
+  { "sp": "同事", "tok": "天气/tiānqì 越来越/yuèláiyuè 热/rè 了/le ， 流/liú 了/le 很多/hěnduō 汗/hàn 。/", "ko": "날씨가 점점 더워져서 땀이 많이 나.", "en": "It's getting hotter and hotter — I'm sweating a lot." },
+  { "choose": [
+    { "tok": "那/nà 我们/wǒmen 喝/hē 点/diǎn 水/shuǐ 再/zài 走/zǒu 。/", "ko": "그럼 물 좀 마시고 가자.", "en": "Then let's have some water before we go.", "ok": true },
+    { "tok": "这/zhè 张/zhāng 海报/hǎibào 很/hěn 好看/hǎokàn 。/", "ko": "이 포스터 예쁘네.", "en": "This poster looks nice.", "ok": false } ] } ] },
+ { "title": { "ko": "우승 축하해!", "en": "Congrats on the win!" }, "steps": [
+  { "sp": "朋友", "tok": "他们/tāmen 赢/yíng 了/le ！ 得到/dédào 冠军/guànjūn 了/le ！/", "ko": "그들이 이겼어! 우승했어!", "en": "They won! They got the title!" },
+  { "choose": [
+    { "tok": "太/tài 好/hǎo 了/le ！ 为/wèi 选手/xuǎnshǒu 们/men 加油/jiāyóu ！/", "ko": "정말 대단하다! 선수들 최고!", "en": "Amazing! Hooray for the athletes!", "ok": true },
+    { "tok": "我/wǒ 的/de 手机/shǒujī 没/méi 电/diàn 了/le 。/", "ko": "휴대폰 배터리가 나갔어.", "en": "My phone's dead.", "ok": false } ] },
+  { "sp": "朋友", "tok": "他/tā 还/hái 获奖/huòjiǎng 了/le ， 会/huì 有/yǒu 奖杯/jiǎngbēi 。/", "ko": "그는 상도 받았대, 트로피도 받을 거야.", "en": "He also won an award — there'll be a trophy." },
+  { "choose": [
+    { "tok": "真/zhēn 的/de 吗/ma ？ 太/tài 感动/gǎndòng 了/le ！/", "ko": "정말? 너무 감동이다!", "en": "Really? I'm so moved!", "ok": true },
+    { "tok": "我/wǒ 不/bù 会/huì 游泳/yóuyǒng 。/", "ko": "나는 수영 못 해.", "en": "I can't swim.", "ok": false } ] } ] }
+]

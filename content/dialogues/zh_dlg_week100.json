@@ -1,0 +1,48 @@
+[
+ { "title": { "ko": "처음 왔을 때", "en": "When we first arrived" }, "steps": [
+  { "sp": "朋友", "tok": "你/nǐ 刚/gāng 来/lái 中国/Zhōngguó 的/de 时候/shíhou ， 适应/shìyìng 吗/ma ？/", "ko": "처음 중국 왔을 때 적응 잘 했어?", "en": "When you first came to China, did you adapt?" },
+  { "choose": [
+    { "tok": "刚/gāng 来/lái 不/bú 太/tài 适应/shìyìng ， 现在/xiànzài 已经/yǐjīng 很/hěn 熟悉/shúxī 了/le 。/", "ko": "처음엔 적응이 힘들었는데, 이제는 아주 익숙해.", "en": "Not at first, but now I'm quite familiar.", "ok": true },
+    { "tok": "我/wǒ 的/de 猫/māo 很/hěn 可爱/kě'ài 。/", "ko": "내 고양이는 귀여워.", "en": "My cat is cute.", "ok": false } ] },
+  { "sp": "朋友", "tok": "那/nà 现在/xiànzài 最/zuì 喜欢/xǐhuan 这里/zhèlǐ 的/de 什么/shénme ？/", "ko": "그럼 지금은 여기서 뭐가 제일 좋아?", "en": "So what do you love most here now?" },
+  { "choose": [
+    { "tok": "越/yuè 了解/liǎojiě 文化/wénhuà ， 越/yuè 喜欢/xǐhuan 。/", "ko": "문화를 알수록 더 좋아해.", "en": "The more I learn the culture, the more I love it.", "ok": true },
+    { "tok": "我/wǒ 不/bù 会/huì 开车/kāichē 。/", "ko": "나는 운전 못 해.", "en": "I can't drive.", "ok": false } ] } ] },
+ { "title": { "ko": "가장 잊지 못할 일", "en": "Most unforgettable" }, "steps": [
+  { "sp": "朋友", "tok": "来/lái 中国/Zhōngguó 以后/yǐhòu ， 最/zuì 难忘/nánwàng 的/de 是/shì 什么/shénme ？/", "ko": "중국에 와서 가장 잊지 못할 게 뭐야?", "en": "What's been most unforgettable since coming to China?" },
+  { "choose": [
+    { "tok": "和/hé 你/nǐ 一起/yìqǐ 学/xué 中文/Zhōngwén 的/de 时间/shíjiān ， 很/hěn 美好/měihǎo 。/", "ko": "너랑 같이 중국어 공부한 시간이야, 정말 좋았어.", "en": "Studying Chinese with you — it was wonderful.", "ok": true },
+    { "tok": "我/wǒ 的/de 钱包/qiánbāo 被/bèi 偷/tōu 了/le 。/", "ko": "내 지갑 도둑맞았어.", "en": "My wallet was stolen.", "ok": false } ] },
+  { "sp": "朋友", "tok": "我/wǒ 也/yě 是/shì ！ 对/duì 我/wǒ 来说/láishuō ， 你/nǐ 是/shì 最/zuì 好/hǎo 的/de 朋友/péngyou 。/", "ko": "나도야! 나한테 너는 제일 좋은 친구야.", "en": "Me too! To me, you're the best friend." },
+  { "choose": [
+    { "tok": "谢谢/xièxie ！ 我/wǒ 很/hěn 感动/gǎndòng 。/", "ko": "고마워! 정말 감동이야.", "en": "Thanks! I'm really touched.", "ok": true },
+    { "tok": "这个/zhège 东西/dōngxi 不/bù 好用/hǎoyòng 。/", "ko": "이건 잘 안 써져.", "en": "This doesn't work well.", "ok": false } ] } ] },
+ { "title": { "ko": "떠나기 전에", "en": "Before leaving" }, "steps": [
+  { "sp": "老师", "tok": "你/nǐ 回国/huíguó 以后/yǐhòu 有/yǒu 什么/shénme 打算/dǎsuan ？/", "ko": "귀국하면 무슨 계획이 있어요?", "en": "What are your plans after you go home?" },
+  { "choose": [
+    { "tok": "我/wǒ 希望/xīwàng 用/yòng 中文/Zhōngwén 工作/gōngzuò ， 继续/jìxù 学习/xuéxí 。/", "ko": "중국어로 일하면서 계속 공부하고 싶어요.", "en": "I hope to work in Chinese and keep learning.", "ok": true },
+    { "tok": "我/wǒ 想/xiǎng 去/qù 长城/Chángchéng 。/", "ko": "만리장성에 가고 싶어요.", "en": "I want to go to the Great Wall.", "ok": false } ] },
+  { "sp": "老师", "tok": "很/hěn 好/hǎo ！ 你/nǐ 的/de 进步/jìnbù 我们/wǒmen 都/dōu 看/kàn 到/dào 了/le 。/", "ko": "좋아요! 당신의 발전을 우리 모두 봤어요.", "en": "Excellent — we all saw your progress." },
+  { "choose": [
+    { "tok": "谢谢/xièxie 老师/lǎoshī ， 这/zhè 次/cì 经历/jīnglì 对/duì 我/wǒ 很/hěn 珍贵/zhēnguì 。/", "ko": "감사합니다, 이 경험은 제게 정말 소중해요.", "en": "Thank you — this experience is precious to me.", "ok": true },
+    { "tok": "我/wǒ 不/bù 喜欢/xǐhuan 吃/chī 辣/là 。/", "ko": "저는 매운 거 안 좋아해요.", "en": "I don't like spicy food.", "ok": false } ] } ] },
+ { "title": { "ko": "그리울 거야", "en": "I'll miss you" }, "steps": [
+  { "sp": "朋友", "tok": "你/nǐ 走/zǒu 了/le 以后/yǐhòu ， 我/wǒ 会/huì 很/hěn 想念/xiǎngniàn 你/nǐ 。/", "ko": "네가 떠나면 정말 그리울 거야.", "en": "I'll miss you a lot after you leave." },
+  { "choose": [
+    { "tok": "我/wǒ 也/yě 会/huì 想念/xiǎngniàn 你/nǐ ， 我们/wǒmen 要/yào 继续/jìxù 联系/liánxì 。/", "ko": "나도 그리울 거야, 계속 연락하자.", "en": "I'll miss you too — let's keep in touch.", "ok": true },
+    { "tok": "我/wǒ 的/de 手机/shǒujī 没/méi 电/diàn 了/le 。/", "ko": "휴대폰 배터리 나갔어.", "en": "My phone's dead.", "ok": false } ] },
+  { "sp": "朋友", "tok": "一定/yídìng 要/yào 再/zài 来/lái 中国/Zhōngguó ！/", "ko": "꼭 다시 중국에 와!", "en": "You must come back to China!" },
+  { "choose": [
+    { "tok": "一定/yídìng 会/huì 的/de ！ 我/wǒ 祝福/zhùfú 你/nǐ 。/", "ko": "꼭 올게! 행복하기를 바라.", "en": "I definitely will! I wish you well.", "ok": true },
+    { "tok": "猫/māo 很/hěn 可爱/kě'ài 。/", "ko": "고양이는 귀여워.", "en": "Cats are cute.", "ok": false } ] } ] },
+ { "title": { "ko": "100주차 축하해!", "en": "Congrats on week 100!" }, "steps": [
+  { "sp": "朋友", "tok": "我们/wǒmen 学/xué 了/le 一百/yìbǎi 周/zhōu 的/de 中文/Zhōngwén ！/", "ko": "우리 중국어를 100주나 배웠어!", "en": "We've studied Chinese for a hundred weeks!" },
+  { "choose": [
+    { "tok": "真/zhēn 的/de ！ 这/zhè 次/cì 时间/shíjiān 很/hěn 珍贵/zhēnguì 。/", "ko": "정말! 이 시간이 아주 소중해.", "en": "Really! This time is precious.", "ok": true },
+    { "tok": "我/wǒ 的/de 护照/hùzhào 在/zài 哪儿/nǎr ？/", "ko": "내 여권 어디 있지?", "en": "Where's my passport?", "ok": false } ] },
+  { "sp": "朋友", "tok": "谢谢/xièxie 你/nǐ 陪/péi 我/wǒ 走/zǒu 到/dào 现在/xiànzài 。/", "ko": "지금까지 같이 와 줘서 고마워.", "en": "Thanks for walking with me until now." },
+  { "choose": [
+    { "tok": "我/wǒ 也/yě 要/yào 谢谢/xièxie 你/nǐ ！ 希望/xīwàng 我们/wǒmen 的/de 未来/wèilái 更/gèng 美好/měihǎo 。/", "ko": "나도 고마워! 우리 미래가 더 아름답기를.", "en": "Thank you too! I hope our future is even brighter.", "ok": true },
+    { "tok": "这/zhè 张/zhāng 照片/zhàopiàn 很/hěn 模糊/móhu 。/", "ko": "이 사진은 흐릿해.", "en": "This photo is blurry.", "ok": false } ] }
+] }
+]

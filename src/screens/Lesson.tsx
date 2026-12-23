@@ -344,7 +344,7 @@ function Listen({ L, nl, chrome, a, opts, ok, report, next, footer }: P & { a: n
           {opts.map((o, k) => {
             const ph = L.listen[o];
             return (
-              <Option key={o} n={k + 1} title={ph.t} sub={L.kana && picked === null ? undefined : `${ph.r ? ph.r + ' · ' : ''}${ph.m[nl]}`}
+              <Option key={o} n={k + 1} title={ph.t} sub={picked === null ? (L.kana ? undefined : ph.r) : `${ph.r ? ph.r + ' · ' : ''}${ph.m[nl]}`}
                 state={picked === null ? 'idle' : o === a ? 'correct' : picked === o ? 'wrong' : 'dim'}
                 right={<SpeakerBtn onPress={() => say(ph.t, L.tts)} />}
                 onPress={() => { if (picked !== null) return; setPicked(o); report(o === a, L.listen[a].t); }} />
@@ -404,7 +404,7 @@ function Dialogue({ L, nl, chrome, opts, ok, report, next, footer }: P & { opts:
           {opts.map((o, k) => (
             <Option key={o} n={k + 1}
               title={L.kana ? L.words[o].t : L.words[o].m[nl]}
-              sub={L.kana ? (picked === null ? undefined : L.words[o].m[nl]) : L.code === 'zh' && L.words[o].r ? `${L.words[o].t} · ${L.words[o].r}` : L.words[o].t}
+              sub={picked === null ? undefined : L.kana ? L.words[o].m[nl] : L.code === 'zh' && L.words[o].r ? `${L.words[o].t} · ${L.words[o].r}` : L.words[o].t}
               state={picked === null ? 'idle' : o === 0 ? 'correct' : picked === o ? 'wrong' : 'dim'}
               onPress={() => { if (picked !== null) return; setPicked(o); report(o === 0, L.words[0].m[nl]); }} />
           ))}
@@ -438,6 +438,11 @@ function FillBlank({ L, nl, chrome, ok, report, next, footer }: P) {
     });
   }
   const live = rows.filter((r) => r.length);
+  // Chinese: read only the characters (the pinyin letters in the template are what is being asked, and a voice garbles them).
+  const zh = L.code === 'zh';
+  const hanOf = (s: string) => (s.match(/[\u4e00-\u9fff]/g) ?? []).join('');
+  const rowHan = live.map((row) => hanOf(row.map((pc) => ('text' in pc ? pc.text : '')).join('')));
+  const allHan = rowHan.filter(Boolean).join('，');
   const nextBlank = sel.length; // the blank the next chip goes into
   return (
     <>
@@ -445,9 +450,9 @@ function FillBlank({ L, nl, chrome, ok, report, next, footer }: P) {
       <Body>
         <Scene L={L} nl={nl} />
         <Text style={{ marginHorizontal: 18, marginTop: 16, fontSize: 16.5, fontWeight: '700', color: C.text }}>{L.fillQ ? L.fillQ[nl] : tr('completeOrder', nl)}</Text>
-        <Pressable onPress={() => say(sentence(f.ans), L.tts)} style={{ flexDirection: 'row', alignItems: 'center', marginHorizontal: 18, marginTop: 6 }}>
+        <Pressable onPress={() => say(zh && allHan ? allHan : sentence(f.ans), L.tts)} style={{ flexDirection: 'row', alignItems: 'center', marginHorizontal: 18, marginTop: 6 }}>
           <Ionicons name="volume-high" size={18} color={C.coral} />
-          <Text style={{ marginLeft: 6, fontSize: 14, color: C.sub }}>{nl === 'ko' ? '소리를 듣고 빈칸에 알맞은 조각을 골라요' : 'Listen, then tap the piece that fits each blank'}</Text>
+          <Text style={{ marginLeft: 6, fontSize: 14, color: C.sub }}>{zh && allHan ? (nl === 'ko' ? '각 줄의 🔊를 눌러 단어를 듣고, 들린 소리에 맞는 조각을 빈칸에 골라요' : 'Tap 🔊 on each line to hear the word, then pick the piece that fits the blank') : nl === 'ko' ? '소리를 듣고 빈칸에 알맞은 조각을 골라요' : 'Listen, then tap the piece that fits each blank'}</Text>
         </Pressable>
         <View style={{ paddingHorizontal: 18, marginTop: 12 }}>
           {live.map((row, r) => (
@@ -455,7 +460,8 @@ function FillBlank({ L, nl, chrome, ok, report, next, footer }: P) {
               {row.map((pc, k) => {
                 if ('text' in pc) {
                   const t = pc.text;
-                  const py = L.code === 'zh' && !/[a-zA-Zāáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜü]/.test(t) ? pinyin(t) : '';
+                  // Rows with a blank ask how it is read, so their Chinese shows no pinyin: it would give the answer away.
+                  const py = L.code === 'zh' && !row.some((x) => 'blank' in x) && !/[a-zA-Zāáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜü]/.test(t) ? pinyin(t) : '';
                   return (
                     <View key={k} style={{ marginLeft: /^\s/.test(t) ? 8 : 0, marginRight: /\s$/.test(t) ? 8 : 0, alignItems: 'center' }}>
                       {py ? <Text style={{ fontSize: 11.5, color: C.sub }}>{py}</Text> : null}
@@ -473,6 +479,11 @@ function FillBlank({ L, nl, chrome, ok, report, next, footer }: P) {
                   </Pressable>
                 );
               })}
+              {zh && rowHan[r] ? (
+                <Pressable onPress={() => say(rowHan[r], L.tts)} hitSlop={10} style={{ marginLeft: 'auto', padding: 4 }}>
+                  <Ionicons name="volume-high" size={24} color={C.coral} />
+                </Pressable>
+              ) : null}
             </Card>
           ))}
         </View>

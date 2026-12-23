@@ -1,0 +1,47 @@
+[
+ { "title": { "ko": "무슨 일 하세요?", "en": "What do you do?" }, "steps": [
+  { "sp": "新朋友", "tok": "你/nǐ 是/shì 做/zuò 什么/shénme 工作/gōngzuò 的/de ？/", "ko": "무슨 일 하세요?", "en": "What do you do for work?" },
+  { "choose": [
+   { "tok": "我/wǒ 是/shì 程序员/chéngxùyuán ， 在/zài 一/yì 家/jiā 网络/wǎngluò 公司/gōngsī 工作/gōngzuò 。/", "ko": "프로그래머예요, 인터넷 회사에서 일해요.", "en": "I'm a programmer at an internet company.", "ok": true },
+   { "tok": "那/nà 个/ge 画家/huàjiā 很/hěn 喜欢/xǐhuan 画/huà 山/shān 。/", "ko": "그 화가는 산 그리는 걸 좋아해요.", "en": "That painter loves painting mountains.", "ok": false } ] },
+  { "sp": "新朋友", "tok": "听说/tīngshuō 程序员/chéngxùyuán 常常/chángcháng 加班/jiābān ？/", "ko": "프로그래머는 자주 야근한다던데요?", "en": "I hear programmers often work late?" },
+  { "choose": [
+   { "tok": "对/duì ， 很/hěn 辛苦/xīnkǔ ， 不过/búguò 收入/shōurù 不错/búcuò 。/", "ko": "네, 힘들지만 수입은 괜찮아요.", "en": "Yes, it's hard, but the pay is good.", "ok": true },
+   { "tok": "售货员/shòuhuòyuán 很/hěn 热情/rèqíng 。/", "ko": "판매원이 친절해요.", "en": "The shop assistant is friendly.", "ok": false } ] } ] },
+ { "title": { "ko": "꿈이 뭐야?", "en": "What's your dream?" }, "steps": [
+  { "sp": "同学", "tok": "你/nǐ 小时候/xiǎoshíhou 的/de 理想/lǐxiǎng 是/shì 什么/shénme ？/", "ko": "어릴 때 꿈이 뭐였어?", "en": "What was your dream as a kid?" },
+  { "choose": [
+   { "tok": "我/wǒ 想/xiǎng 当/dāng 歌手/gēshǒu ， 每天/měitiān 都/dōu 唱歌/chànggē 。/", "ko": "가수가 되고 싶어서 매일 노래했어.", "en": "I wanted to be a singer — I sang every day.", "ok": true },
+   { "tok": "会计/kuàijì 要/yào 非常/fēicháng 仔细/zǐxì 。/", "ko": "회계사는 꼼꼼해야 해.", "en": "Accountants must be careful.", "ok": false } ] },
+  { "sp": "同学", "tok": "现在/xiànzài 的/de 理想/lǐxiǎng 是/shì 什么/shénme ？/", "ko": "지금 꿈은 뭐야?", "en": "And your dream now?" },
+  { "choose": [
+   { "tok": "现在/xiànzài 我/wǒ 想/xiǎng 找/zhǎo 一/yí 个/ge 稳定/wěndìng 的/de 工作/gōngzuò 。/", "ko": "지금은 안정적인 일을 찾고 싶어.", "en": "Now I want a stable job.", "ok": true },
+   { "tok": "这个/zhège 电影/diànyǐng 的/de 导演/dǎoyǎn 是/shì 谁/shéi ？/", "ko": "이 영화 감독이 누구야?", "en": "Who directed this film?", "ok": false } ] } ] },
+ { "title": { "ko": "영화 이야기", "en": "Talking about a film" }, "steps": [
+  { "sp": "朋友", "tok": "昨天/zuótiān 的/de 电影/diànyǐng 你/nǐ 觉得/juéde 怎么样/zěnmeyàng ？/", "ko": "어제 영화 어땠어?", "en": "What did you think of yesterday's film?" },
+  { "choose": [
+   { "tok": "很/hěn 好看/hǎokàn ， 那/nà 个/ge 演员/yǎnyuán 演/yǎn 得/de 特别/tèbié 好/hǎo 。/", "ko": "재밌었어, 그 배우 연기가 정말 좋았어.", "en": "Great — that actor was brilliant.", "ok": true },
+   { "tok": "我/wǒ 爸爸/bàba 是/shì 工程师/gōngchéngshī 。/", "ko": "우리 아빠는 엔지니어야.", "en": "My dad's an engineer.", "ok": false } ] },
+  { "sp": "朋友", "tok": "导演/dǎoyǎn 也/yě 很/hěn 有名/yǒumíng 。/", "ko": "감독도 유명해.", "en": "The director is famous too." },
+  { "choose": [
+   { "tok": "怪不得/guàibude 这么/zhème 精彩/jīngcǎi ！/", "ko": "어쩐지 그렇게 재밌더라!", "en": "No wonder it was so good!", "ok": true },
+   { "tok": "我/wǒ 爷爷/yéye 以前/yǐqián 是/shì 农民/nóngmín 。/", "ko": "우리 할아버지는 농부셨어.", "en": "My grandpa was a farmer.", "ok": false } ] } ] },
+ { "title": { "ko": "통역 부탁", "en": "Asking for a translator" }, "steps": [
+  { "sp": "经理", "tok": "明天/míngtiān 有/yǒu 中国/Zhōngguó 客户/kèhù 来/lái ， 我们/wǒmen 需要/xūyào 翻译/fānyì 。/", "ko": "내일 중국 고객이 오는데 통역이 필요해요.", "en": "Chinese clients come tomorrow — we need a translator." },
+  { "choose": [
+   { "tok": "我/wǒ 可以/kěyǐ 试试/shìshi ， 我/wǒ 学/xué 了/le 三/sān 年/nián 中文/Zhōngwén 。/", "ko": "제가 해 볼게요, 중국어를 3년 공부했어요.", "en": "I can try — I've studied Chinese for three years.", "ok": true },
+   { "tok": "她/tā 是/shì 我/wǒ 最/zuì 喜欢/xǐhuan 的/de 歌手/gēshǒu 。/", "ko": "그녀는 제가 제일 좋아하는 가수예요.", "en": "She's my favourite singer.", "ok": false } ] },
+  { "sp": "经理", "tok": "太/tài 好/hǎo 了/le ！ 让/ràng 秘书/mìshū 给/gěi 你/nǐ 材料/cáiliào 。/", "ko": "잘됐다! 비서한테 자료 받으세요.", "en": "Great! I'll have my secretary give you the materials." },
+  { "choose": [
+   { "tok": "好/hǎo 的/de ， 我/wǒ 今天/jīntiān 晚上/wǎnshang 准备/zhǔnbèi 。/", "ko": "네, 오늘 저녁에 준비할게요.", "en": "OK, I'll prepare tonight.", "ok": true },
+   { "tok": "这个/zhège 演员/yǎnyuán 演/yǎn 得/de 很/hěn 好/hǎo 。/", "ko": "이 배우 연기 잘해요.", "en": "This actor is good.", "ok": false } ] } ] },
+ { "title": { "ko": "요리사가 되고 싶어", "en": "I want to be a chef" }, "steps": [
+  { "sp": "妈妈", "tok": "你/nǐ 真/zhēn 的/de 想/xiǎng 当/dāng 厨师/chúshī 吗/ma ？/", "ko": "너 진짜 요리사가 되고 싶어?", "en": "Do you really want to be a chef?" },
+  { "choose": [
+   { "tok": "对/duì ， 我/wǒ 对/duì 做/zuò 饭/fàn 特别/tèbié 感兴趣/gǎnxìngqù 。/", "ko": "응, 요리에 정말 관심 있어.", "en": "Yes, I'm really into cooking.", "ok": true },
+   { "tok": "记者/jìzhě 每天/měitiān 写/xiě 新闻/xīnwén 。/", "ko": "기자는 매일 기사를 써.", "en": "Journalists write news daily.", "ok": false } ] },
+  { "sp": "妈妈", "tok": "厨师/chúshī 很/hěn 辛苦/xīnkǔ ， 你/nǐ 想/xiǎng 好/hǎo 了/le 吗/ma ？/", "ko": "요리사는 힘든데 잘 생각해 봤어?", "en": "Chefs work hard — have you thought it through?" },
+  { "choose": [
+   { "tok": "想/xiǎng 好/hǎo 了/le ， 我/wǒ 觉得/juéde 这个/zhège 工作/gōngzuò 很/hěn 适合/shìhé 我/wǒ 。/", "ko": "생각했어, 이 일이 나한테 잘 맞는 것 같아.", "en": "Yes — I think this job suits me.", "ok": true },
+   { "tok": "经理/jīnglǐ 的/de 秘书/mìshū 很/hěn 忙/máng 。/", "ko": "사장님 비서는 바빠.", "en": "The manager's secretary is busy.", "ok": false } ] } ] }
+]

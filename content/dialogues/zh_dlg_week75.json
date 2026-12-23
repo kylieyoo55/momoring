@@ -1,0 +1,47 @@
+[
+ { "title": { "ko": "누구 생겼어?", "en": "Seeing someone?" }, "steps": [
+  { "sp": "朋友", "tok": "你/nǐ 最近/zuìjìn 每天/měitiān 都/dōu 很/hěn 开心/kāixīn ， 是不是/shìbushì 谈恋爱/tánliàn'ài 了/le ？/", "ko": "요즘 매일 기분 좋아 보이는데, 연애하는 거 아니야?", "en": "You're always so happy lately — are you seeing someone?" },
+  { "choose": [
+   { "tok": "被/bèi 你/nǐ 发现/fāxiàn 了/le ！ 我/wǒ 有/yǒu 女朋友/nǚpéngyou 了/le 。/", "ko": "들켰네! 나 여자친구 생겼어.", "en": "You caught me! I've got a girlfriend.", "ok": true },
+   { "tok": "这个/zhège 戒指/jièzhi 真/zhēn 漂亮/piàoliang 。/", "ko": "이 반지 정말 예쁘다.", "en": "This ring is so pretty.", "ok": false } ] },
+  { "sp": "朋友", "tok": "你们/nǐmen 怎么/zěnme 认识/rènshi 的/de ？/", "ko": "어떻게 만났어?", "en": "How did you meet?" },
+  { "choose": [
+   { "tok": "在/zài 朋友/péngyou 的/de 生日/shēngrì 会/huì 上/shang ， 我/wǒ 对/duì 她/tā 一见钟情/yíjiànzhōngqíng 。/", "ko": "친구 생일 파티에서, 첫눈에 반했어.", "en": "At a friend's birthday party — love at first sight.", "ok": true },
+   { "tok": "听说/tīngshuō 他们/tāmen 分手/fēnshǒu 了/le 。/", "ko": "그들 헤어졌대.", "en": "I hear they broke up.", "ok": false } ] } ] },
+ { "title": { "ko": "고백 작전", "en": "The confession plan" }, "steps": [
+  { "sp": "同学", "tok": "我/wǒ 喜欢/xǐhuan 她/tā 很/hěn 长/cháng 时间/shíjiān 了/le ， 怎么/zěnme 表白/biǎobái ？/", "ko": "그녀를 오래 좋아했는데 어떻게 고백하지?", "en": "I've liked her for ages — how do I tell her?" },
+  { "choose": [
+   { "tok": "约/yuē 她/tā 去/qù 海边/hǎibiān 看/kàn 日落/rìluò ， 很/hěn 浪漫/làngmàn 。/", "ko": "바닷가에 해넘이 보러 가자고 해, 낭만적이잖아.", "en": "Ask her to watch the sunset by the sea — romantic.", "ok": true },
+   { "tok": "他/tā 跟/gēn 别的/biéde 女孩/nǚhái 说话/shuōhuà 。/", "ko": "그가 다른 여자랑 얘기해.", "en": "He's talking to another girl.", "ok": false } ] },
+  { "sp": "同学", "tok": "如果/rúguǒ 她/tā 不/bù 喜欢/xǐhuan 我/wǒ 怎么/zěnme 办/bàn ？/", "ko": "그녀가 날 안 좋아하면 어떡해?", "en": "What if she doesn't like me?" },
+  { "choose": [
+   { "tok": "别/bié 担心/dānxīn ， 你/nǐ 这么/zhème 体贴/tǐtiē ， 她/tā 一定/yídìng 会/huì 喜欢/xǐhuan 。/", "ko": "걱정 마, 넌 이렇게 자상하니까 분명 좋아할 거야.", "en": "Don't worry — you're so considerate, she'll like you.", "ok": true },
+   { "tok": "她/tā 给/gěi 我/wǒ 做/zuò 了/le 巧克力/qiǎokèlì 。/", "ko": "그녀가 초콜릿을 만들어 줬어.", "en": "She made me chocolates.", "ok": false } ] } ] },
+ { "title": { "ko": "밸런타인데이 계획", "en": "Valentine's plans" }, "steps": [
+  { "sp": "女朋友", "tok": "情人节/Qíngrénjié 我们/wǒmen 做/zuò 什么/shénme ？/", "ko": "밸런타인데이에 우리 뭐 해?", "en": "What shall we do on Valentine's?" },
+  { "choose": [
+   { "tok": "我/wǒ 订/dìng 了/le 一/yì 家/jiā 很/hěn 浪漫/làngmàn 的/de 饭店/fàndiàn 。/", "ko": "아주 낭만적인 식당을 예약했어.", "en": "I've booked a really romantic restaurant.", "ok": true },
+   { "tok": "我们/wǒmen 去/qù 湖边/húbiān 钓鱼/diàoyú 。/", "ko": "호숫가에 낚시하러 가자.", "en": "Let's go fishing by the lake.", "ok": false } ] },
+  { "sp": "女朋友", "tok": "太/tài 好/hǎo 了/le ！ 那/nà 天/tiān 也/yě 是/shì 我们/wǒmen 的/de 纪念日/jìniànrì 。/", "ko": "너무 좋다! 그날 우리 기념일이기도 해.", "en": "Lovely! That day's also our anniversary." },
+  { "choose": [
+   { "tok": "我/wǒ 知道/zhīdào ， 我/wǒ 还/hái 准备/zhǔnbèi 了/le 一/yí 个/ge 惊喜/jīngxǐ 。/", "ko": "알지, 서프라이즈도 준비했어.", "en": "I know — I've got a surprise ready too.", "ok": true },
+   { "tok": "我/wǒ 昨天/zuótiān 跟/gēn 他/tā 吵架/chǎojià 了/le 。/", "ko": "어제 그 사람이랑 싸웠어.", "en": "I argued with him yesterday.", "ok": false } ] } ] },
+ { "title": { "ko": "질투", "en": "Jealousy" }, "steps": [
+  { "sp": "女朋友", "tok": "刚才/gāngcái 那/nà 个/ge 女孩/nǚhái 是/shì 谁/shéi ？/", "ko": "아까 그 여자 누구야?", "en": "Who was that girl just now?" },
+  { "choose": [
+   { "tok": "是/shì 我/wǒ 同事/tóngshì ， 你/nǐ 吃醋/chīcù 了/le ？/", "ko": "회사 동료야, 질투해?", "en": "A colleague — are you jealous?", "ok": true },
+   { "tok": "今天/jīntiān 是/shì 我们/wǒmen 的/de 纪念日/jìniànrì 。/", "ko": "오늘 우리 기념일이야.", "en": "Today's our anniversary.", "ok": false } ] },
+  { "sp": "女朋友", "tok": "有/yǒu 一点儿/yìdiǎnr 。/", "ko": "조금.", "en": "A little." },
+  { "choose": [
+   { "tok": "别/bié 担心/dānxīn ， 我/wǒ 只/zhǐ 爱/ài 你/nǐ 一/yí 个/ge 人/rén 。/", "ko": "걱정 마, 난 너만 사랑해.", "en": "Don't worry — you're the only one I love.", "ok": true },
+   { "tok": "我/wǒ 对/duì 她/tā 一见钟情/yíjiànzhōngqíng 。/", "ko": "그녀한테 첫눈에 반했어.", "en": "I fell for her at first sight.", "ok": false } ] } ] },
+ { "title": { "ko": "결혼해 줄래?", "en": "Will you marry me?" }, "steps": [
+  { "sp": "朋友", "tok": "你们/nǐmen 在一起/zàiyìqǐ 五/wǔ 年/nián 了/le ， 什么/shénme 时候/shíhou 结婚/jiéhūn ？/", "ko": "너희 사귄 지 5년인데 언제 결혼해?", "en": "You've been together five years — when's the wedding?" },
+  { "choose": [
+   { "tok": "我/wǒ 打算/dǎsuàn 下/xià 个/ge 月/yuè 跟/gēn 她/tā 求婚/qiúhūn 。/", "ko": "다음 달에 청혼할 생각이야.", "en": "I'm planning to propose next month.", "ok": true },
+   { "tok": "她/tā 一/yí 生气/shēngqì 就/jiù 不/bù 理/lǐ 我/wǒ 。/", "ko": "그녀는 화나면 날 상대도 안 해.", "en": "When she's angry she ignores me.", "ok": false } ] },
+  { "sp": "朋友", "tok": "戒指/jièzhi 买/mǎi 好/hǎo 了/le 吗/ma ？/", "ko": "반지는 샀어?", "en": "Have you bought the ring?" },
+  { "choose": [
+   { "tok": "买/mǎi 好/hǎo 了/le ， 你/nǐ 看/kàn ， 漂亮/piàoliang 吗/ma ？/", "ko": "샀지, 봐 봐, 예뻐?", "en": "Yes — look, is it pretty?", "ok": true },
+   { "tok": "我们/wǒmen 相处/xiāngchǔ 得/de 不/bù 好/hǎo 。/", "ko": "우리 사이가 안 좋아.", "en": "We don't get along.", "ok": false } ] } ] }
+]

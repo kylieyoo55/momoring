@@ -1,0 +1,47 @@
+[
+ { "title": { "ko": "중국어 잘하시네요", "en": "Your Chinese is good" }, "steps": [
+  { "sp": "朋友", "tok": "你/nǐ 的/de 中文/Zhōngwén 水平/shuǐpíng 很/hěn 高/gāo ！/", "ko": "중국어 실력 좋다!", "en": "Your Chinese is really good!" },
+  { "choose": [
+   { "tok": "哪里/nǎli ， 我/wǒ 还/hái 要/yào 提高/tígāo 。/", "ko": "아니야, 아직 더 늘어야 해.", "en": "Not at all, I still need to improve.", "ok": true },
+   { "tok": "爷爷/yéye 喜欢/xǐhuan 看/kàn 报纸/bàozhǐ 。/", "ko": "할아버지는 신문 보는 걸 좋아해.", "en": "Grandpa likes newspapers.", "ok": false } ] },
+  { "sp": "朋友", "tok": "你/nǐ 学/xué 了/le 多/duō 长/cháng 时间/shíjiān ？/", "ko": "얼마나 배웠어?", "en": "How long have you studied?" },
+  { "choose": [
+   { "tok": "大概/dàgài 一/yì 年/nián 。/", "ko": "대략 1년.", "en": "About a year.", "ok": true },
+   { "tok": "这个/zhège 节目/jiémù 很/hěn 好看/hǎokàn 。/", "ko": "이 프로그램 재밌어.", "en": "This show is great.", "ok": false } ] } ] },
+ { "title": { "ko": "이 글자 뜻이 뭐야?", "en": "What does it mean?" }, "steps": [
+  { "sp": "同学", "tok": "这个/zhège 字/zì 是/shì 什么/shénme 意思/yìsi ？/", "ko": "이 글자 무슨 뜻이야?", "en": "What does this character mean?" },
+  { "choose": [
+   { "tok": "我/wǒ 也/yě 不/bù 知道/zhīdào ， 查/chá 一下/yíxià 词典/cídiǎn 。/", "ko": "나도 몰라, 사전 찾아보자.", "en": "I don't know either — let's check the dictionary.", "ok": true },
+   { "tok": "明天/míngtiān 可能/kěnéng 下雨/xiàyǔ 。/", "ko": "내일 비 올지도 몰라.", "en": "It might rain tomorrow.", "ok": false } ] },
+  { "sp": "同学", "tok": "中文/Zhōngwén 语法/yǔfǎ 难/nán 吗/ma ？/", "ko": "중국어 문법 어려워?", "en": "Is Chinese grammar hard?" },
+  { "choose": [
+   { "tok": "语法/yǔfǎ 不/bù 难/nán ， 汉字/Hànzì 有/yǒu 一点儿/yìdiǎnr 难/nán 。/", "ko": "문법은 안 어려운데 한자가 좀 어려워.", "en": "Grammar's not hard; characters are a bit hard.", "ok": true },
+   { "tok": "我/wǒ 对/duì 中国/Zhōngguó 文化/wénhuà 很/hěn 感兴趣/gǎnxìngqù 。/", "ko": "중국 문화에 관심 많아.", "en": "I'm into Chinese culture.", "ok": false } ] } ] },
+ { "title": { "ko": "뉴스 봤어?", "en": "Seen the news?" }, "steps": [
+  { "sp": "同事", "tok": "你/nǐ 看/kàn 今天/jīntiān 的/de 新闻/xīnwén 了/le 吗/ma ？/", "ko": "오늘 뉴스 봤어요?", "en": "Did you see today's news?" },
+  { "choose": [
+   { "tok": "还/hái 没/méi 看/kàn ， 有/yǒu 什么/shénme 新闻/xīnwén ？/", "ko": "아직요, 무슨 뉴스 있어요?", "en": "Not yet — what's the news?", "ok": true },
+   { "tok": "请/qǐng 你/nǐ 说话/shuōhuà 慢/màn 一点儿/yìdiǎnr 。/", "ko": "좀 천천히 말해 주세요.", "en": "Please speak slower.", "ok": false } ] },
+  { "sp": "同事", "tok": "明天/míngtiān 可能/kěnéng 下/xià 大/dà 雪/xuě 。/", "ko": "내일 눈이 많이 올 수도 있대요.", "en": "There might be heavy snow tomorrow." },
+  { "choose": [
+   { "tok": "如果/rúguǒ 下雪/xiàxuě ， 我/wǒ 就/jiù 坐/zuò 地铁/dìtiě 。/", "ko": "눈 오면 지하철 탈게요.", "en": "If it snows, I'll take the subway.", "ok": true },
+   { "tok": "这/zhè 本/běn 杂志/zázhì 很/hěn 有意思/yǒuyìsi 。/", "ko": "이 잡지 재밌어요.", "en": "This magazine is interesting.", "ok": false } ] } ] },
+ { "title": { "ko": "어떻게 공부해?", "en": "How do you study?" }, "steps": [
+  { "sp": "朋友", "tok": "怎么样/zěnmeyàng 才/cái 能/néng 提高/tígāo 中文/Zhōngwén ？/", "ko": "어떻게 해야 중국어가 늘어?", "en": "How can I improve my Chinese?" },
+  { "choose": [
+   { "tok": "只要/zhǐyào 每天/měitiān 练习/liànxí ， 就/jiù 能/néng 提高/tígāo 。/", "ko": "매일 연습만 하면 늘어.", "en": "Just practise every day and you'll improve.", "ok": true },
+   { "tok": "这个/zhège 字/zì 很/hěn 奇怪/qíguài 。/", "ko": "이 글자 이상해.", "en": "This character is odd.", "ok": false } ] },
+  { "sp": "朋友", "tok": "你/nǐ 每天/měitiān 做/zuò 什么/shénme ？/", "ko": "너는 매일 뭐 해?", "en": "What do you do every day?" },
+  { "choose": [
+   { "tok": "我/wǒ 每天/měitiān 读/dú 一个/yíge 中文/Zhōngwén 故事/gùshi 。/", "ko": "매일 중국어 이야기를 하나 읽어.", "en": "I read a Chinese story every day.", "ok": true },
+   { "tok": "我/wǒ 查/chá 一下/yíxià 词典/cídiǎn 。/", "ko": "사전 찾아볼게.", "en": "Let me check the dictionary.", "ok": false } ] } ] },
+ { "title": { "ko": "중국 드라마 좋아해?", "en": "Like Chinese dramas?" }, "steps": [
+  { "sp": "朋友", "tok": "你/nǐ 对/duì 什么/shénme 感兴趣/gǎnxìngqù ？/", "ko": "너 뭐에 관심 있어?", "en": "What are you interested in?" },
+  { "choose": [
+   { "tok": "我/wǒ 对/duì 中国/Zhōngguó 电影/diànyǐng 很/hěn 感兴趣/gǎnxìngqù 。/", "ko": "중국 영화에 관심 많아.", "en": "I'm really into Chinese films.", "ok": true },
+   { "tok": "大概/dàgài 一/yì 年/nián 。/", "ko": "대략 1년.", "en": "About a year.", "ok": false } ] },
+  { "sp": "朋友", "tok": "我/wǒ 知道/zhīdào 一个/yíge 很/hěn 好看/hǎokàn 的/de 节目/jiémù 。/", "ko": "나 진짜 재밌는 프로그램 알아.", "en": "I know a really good show." },
+  { "choose": [
+   { "tok": "真/zhēn 的/de 吗/ma ？ 叫/jiào 什么/shénme 名字/míngzi ？/", "ko": "정말? 이름이 뭐야?", "en": "Really? What's it called?", "ok": true },
+   { "tok": "中文/Zhōngwén 语法/yǔfǎ 不/bù 难/nán 。/", "ko": "중국어 문법 안 어려워.", "en": "Chinese grammar isn't hard.", "ok": false } ] } ] }
+]

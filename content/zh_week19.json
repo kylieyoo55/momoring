@@ -1,0 +1,5891 @@
+{
+ "meta": {
+  "app": "Momoring",
+  "language": "zh",
+  "scope": "week 19",
+  "version": "2026-12-23",
+  "nativeLanguages": [
+   "ko",
+   "en"
+  ],
+  "tracks": [
+   "exam",
+   "conversation"
+  ],
+  "rules": {
+   "romanizationUnderEveryChineseItem": true,
+   "maxShadowingSentencesPerDay": 10,
+   "speechRecognition": false,
+   "minutesPerDay": 120,
+   "answerChecking": "on-device (option index, block order)"
+  }
+ },
+ "words": {
+  "zh-w19d1-1": {
+   "id": "zh-w19d1-1",
+   "hanzi": "公交车",
+   "pinyin": "gōngjiāochē",
+   "meaning": {
+    "ko": "버스",
+    "en": "bus"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 19,
+   "day": 1
+  },
+  "zh-w19d1-2": {
+   "id": "zh-w19d1-2",
+   "hanzi": "自行车",
+   "pinyin": "zìxíngchē",
+   "meaning": {
+    "ko": "자전거",
+    "en": "bicycle"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 19,
+   "day": 1
+  },
+  "zh-w19d1-3": {
+   "id": "zh-w19d1-3",
+   "hanzi": "飞机",
+   "pinyin": "fēijī",
+   "meaning": {
+    "ko": "비행기",
+    "en": "plane"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 19,
+   "day": 1
+  },
+  "zh-w19d1-4": {
+   "id": "zh-w19d1-4",
+   "hanzi": "船",
+   "pinyin": "chuán",
+   "meaning": {
+    "ko": "배",
+    "en": "boat"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 19,
+   "day": 1
+  },
+  "zh-w19d2-1": {
+   "id": "zh-w19d2-1",
+   "hanzi": "长",
+   "pinyin": "cháng",
+   "meaning": {
+    "ko": "길다",
+    "en": "long"
+   },
+   "pos": "adj",
+   "image": "",
+   "hsk": 1,
+   "week": 19,
+   "day": 2
+  },
+  "zh-w19d2-2": {
+   "id": "zh-w19d2-2",
+   "hanzi": "短",
+   "pinyin": "duǎn",
+   "meaning": {
+    "ko": "짧다",
+    "en": "short"
+   },
+   "pos": "adj",
+   "image": "",
+   "hsk": 1,
+   "week": 19,
+   "day": 2
+  },
+  "zh-w19d2-3": {
+   "id": "zh-w19d2-3",
+   "hanzi": "高",
+   "pinyin": "gāo",
+   "meaning": {
+    "ko": "높다",
+    "en": "high, tall"
+   },
+   "pos": "adj",
+   "image": "",
+   "hsk": 1,
+   "week": 19,
+   "day": 2
+  },
+  "zh-w19d2-4": {
+   "id": "zh-w19d2-4",
+   "hanzi": "矮",
+   "pinyin": "ǎi",
+   "meaning": {
+    "ko": "낮다, 작다",
+    "en": "low, short"
+   },
+   "pos": "adj",
+   "image": "",
+   "hsk": 1,
+   "week": 19,
+   "day": 2
+  },
+  "zh-w19d3-1": {
+   "id": "zh-w19d3-1",
+   "hanzi": "红",
+   "pinyin": "hóng",
+   "meaning": {
+    "ko": "빨갛다",
+    "en": "red"
+   },
+   "pos": "adj",
+   "image": "",
+   "hsk": 1,
+   "week": 19,
+   "day": 3
+  },
+  "zh-w19d3-2": {
+   "id": "zh-w19d3-2",
+   "hanzi": "绿",
+   "pinyin": "lǜ",
+   "meaning": {
+    "ko": "초록이다",
+    "en": "green"
+   },
+   "pos": "adj",
+   "image": "",
+   "hsk": 1,
+   "week": 19,
+   "day": 3
+  },
+  "zh-w19d3-3": {
+   "id": "zh-w19d3-3",
+   "hanzi": "黄",
+   "pinyin": "huáng",
+   "meaning": {
+    "ko": "노랗다",
+    "en": "yellow"
+   },
+   "pos": "adj",
+   "image": "",
+   "hsk": 1,
+   "week": 19,
+   "day": 3
+  },
+  "zh-w19d3-4": {
+   "id": "zh-w19d3-4",
+   "hanzi": "蓝",
+   "pinyin": "lán",
+   "meaning": {
+    "ko": "파랗다",
+    "en": "blue"
+   },
+   "pos": "adj",
+   "image": "",
+   "hsk": 1,
+   "week": 19,
+   "day": 3
+  },
+  "zh-w19d4-1": {
+   "id": "zh-w19d4-1",
+   "hanzi": "干净",
+   "pinyin": "gānjìng",
+   "meaning": {
+    "ko": "깨끗하다",
+    "en": "clean"
+   },
+   "pos": "adj",
+   "image": "",
+   "hsk": 1,
+   "week": 19,
+   "day": 4
+  },
+  "zh-w19d4-2": {
+   "id": "zh-w19d4-2",
+   "hanzi": "脏",
+   "pinyin": "zāng",
+   "meaning": {
+    "ko": "더럽다",
+    "en": "dirty"
+   },
+   "pos": "adj",
+   "image": "",
+   "hsk": 1,
+   "week": 19,
+   "day": 4
+  },
+  "zh-w19d4-3": {
+   "id": "zh-w19d4-3",
+   "hanzi": "新",
+   "pinyin": "xīn",
+   "meaning": {
+    "ko": "새것이다",
+    "en": "new"
+   },
+   "pos": "adj",
+   "image": "",
+   "hsk": 1,
+   "week": 19,
+   "day": 4
+  },
+  "zh-w19d4-4": {
+   "id": "zh-w19d4-4",
+   "hanzi": "旧",
+   "pinyin": "jiù",
+   "meaning": {
+    "ko": "낡다, 오래되다",
+    "en": "old (not new)"
+   },
+   "pos": "adj",
+   "image": "",
+   "hsk": 1,
+   "week": 19,
+   "day": 4
+  },
+  "zh-w19d5-1": {
+   "id": "zh-w19d5-1",
+   "hanzi": "药",
+   "pinyin": "yào",
+   "meaning": {
+    "ko": "약",
+    "en": "medicine"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 19,
+   "day": 5
+  },
+  "zh-w19d5-2": {
+   "id": "zh-w19d5-2",
+   "hanzi": "病",
+   "pinyin": "bìng",
+   "meaning": {
+    "ko": "병",
+    "en": "illness"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 19,
+   "day": 5
+  },
+  "zh-w19d5-3": {
+   "id": "zh-w19d5-3",
+   "hanzi": "饱",
+   "pinyin": "bǎo",
+   "meaning": {
+    "ko": "배부르다",
+    "en": "full (after eating)"
+   },
+   "pos": "adj",
+   "image": "",
+   "hsk": 1,
+   "week": 19,
+   "day": 5
+  },
+  "zh-w19d5-4": {
+   "id": "zh-w19d5-4",
+   "hanzi": "吃药",
+   "pinyin": "chīyào",
+   "meaning": {
+    "ko": "약을 먹다",
+    "en": "take medicine"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 19,
+   "day": 5
+  }
+ },
+ "sentences": {
+  "zh-s19d1-1": {
+   "id": "zh-s19d1-1",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "坐",
+     "p": "zuò"
+    },
+    {
+     "t": "公交车",
+     "p": "gōngjiāochē"
+    },
+    {
+     "t": "去",
+     "p": "qù"
+    },
+    {
+     "t": "学校",
+     "p": "xuéxiào"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我坐公交车去学校。",
+   "pinyin": "Wǒ zuò gōngjiāochē qù xuéxiào.",
+   "meaning": {
+    "ko": "저는 버스를 타고 학교에 가요.",
+    "en": "I take the bus to school."
+   },
+   "week": 19,
+   "day": 1
+  },
+  "zh-s19d1-2": {
+   "id": "zh-s19d1-2",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "的",
+     "p": "de"
+    },
+    {
+     "t": "自行车",
+     "p": "zìxíngchē"
+    },
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "快",
+     "p": "kuài"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我的自行车很快。",
+   "pinyin": "Wǒ de zìxíngchē hěn kuài.",
+   "meaning": {
+    "ko": "제 자전거는 빨라요.",
+    "en": "My bicycle is fast."
+   },
+   "week": 19,
+   "day": 1
+  },
+  "zh-s19d1-3": {
+   "id": "zh-s19d1-3",
+   "tokens": [
+    {
+     "t": "飞机",
+     "p": "fēijī"
+    },
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "快",
+     "p": "kuài"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "飞机很快。",
+   "pinyin": "Fēijī hěn kuài.",
+   "meaning": {
+    "ko": "비행기는 빨라요.",
+    "en": "Planes are fast."
+   },
+   "week": 19,
+   "day": 1
+  },
+  "zh-s19d1-4": {
+   "id": "zh-s19d1-4",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "坐",
+     "p": "zuò"
+    },
+    {
+     "t": "船",
+     "p": "chuán"
+    },
+    {
+     "t": "去",
+     "p": "qù"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我坐船去。",
+   "pinyin": "Wǒ zuò chuán qù.",
+   "meaning": {
+    "ko": "저는 배를 타고 가요.",
+    "en": "I go by boat."
+   },
+   "week": 19,
+   "day": 1
+  },
+  "zh-s19d2-1": {
+   "id": "zh-s19d2-1",
+   "tokens": [
+    {
+     "t": "这个",
+     "p": "zhège"
+    },
+    {
+     "t": "桌子",
+     "p": "zhuōzi"
+    },
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "长",
+     "p": "cháng"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "这个桌子很长。",
+   "pinyin": "Zhège zhuōzi hěn cháng.",
+   "meaning": {
+    "ko": "이 탁자는 길어요.",
+    "en": "This table is long."
+   },
+   "week": 19,
+   "day": 2
+  },
+  "zh-s19d2-2": {
+   "id": "zh-s19d2-2",
+   "tokens": [
+    {
+     "t": "树",
+     "p": "shù"
+    },
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "高",
+     "p": "gāo"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "树很高。",
+   "pinyin": "Shù hěn gāo.",
+   "meaning": {
+    "ko": "나무는 높아요.",
+    "en": "The tree is tall."
+   },
+   "week": 19,
+   "day": 2
+  },
+  "zh-s19d2-3": {
+   "id": "zh-s19d2-3",
+   "tokens": [
+    {
+     "t": "椅子",
+     "p": "yǐzi"
+    },
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "矮",
+     "p": "ǎi"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "椅子很矮。",
+   "pinyin": "Yǐzi hěn ǎi.",
+   "meaning": {
+    "ko": "의자는 낮아요.",
+    "en": "The chair is low."
+   },
+   "week": 19,
+   "day": 2
+  },
+  "zh-s19d2-4": {
+   "id": "zh-s19d2-4",
+   "tokens": [
+    {
+     "t": "这个",
+     "p": "zhège"
+    },
+    {
+     "t": "句子",
+     "p": "jùzi"
+    },
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "短",
+     "p": "duǎn"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "这个句子很短。",
+   "pinyin": "Zhège jùzi hěn duǎn.",
+   "meaning": {
+    "ko": "이 문장은 짧아요.",
+    "en": "This sentence is short."
+   },
+   "week": 19,
+   "day": 2
+  },
+  "zh-s19d3-1": {
+   "id": "zh-s19d3-1",
+   "tokens": [
+    {
+     "t": "苹果",
+     "p": "píngguǒ"
+    },
+    {
+     "t": "是",
+     "p": "shì"
+    },
+    {
+     "t": "红",
+     "p": "hóng"
+    },
+    {
+     "t": "的",
+     "p": "de"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "苹果是红的。",
+   "pinyin": "Píngguǒ shì hóng de.",
+   "meaning": {
+    "ko": "사과는 빨개요.",
+    "en": "The apple is red."
+   },
+   "week": 19,
+   "day": 3
+  },
+  "zh-s19d3-2": {
+   "id": "zh-s19d3-2",
+   "tokens": [
+    {
+     "t": "树",
+     "p": "shù"
+    },
+    {
+     "t": "是",
+     "p": "shì"
+    },
+    {
+     "t": "绿",
+     "p": "lǜ"
+    },
+    {
+     "t": "的",
+     "p": "de"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "树是绿的。",
+   "pinyin": "Shù shì lǜ de.",
+   "meaning": {
+    "ko": "나무는 초록색이에요.",
+    "en": "The tree is green."
+   },
+   "week": 19,
+   "day": 3
+  },
+  "zh-s19d3-3": {
+   "id": "zh-s19d3-3",
+   "tokens": [
+    {
+     "t": "天空",
+     "p": "tiānkōng"
+    },
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "蓝",
+     "p": "lán"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "天空很蓝。",
+   "pinyin": "Tiānkōng hěn lán.",
+   "meaning": {
+    "ko": "하늘은 파래요.",
+    "en": "The sky is blue."
+   },
+   "week": 19,
+   "day": 3
+  },
+  "zh-s19d3-4": {
+   "id": "zh-s19d3-4",
+   "tokens": [
+    {
+     "t": "红色",
+     "p": "hóngsè"
+    },
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "好看",
+     "p": "hǎokàn"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "红色很好看。",
+   "pinyin": "Hóngsè hěn hǎokàn.",
+   "meaning": {
+    "ko": "빨간색이 예뻐요.",
+    "en": "Red looks nice."
+   },
+   "week": 19,
+   "day": 3
+  },
+  "zh-s19d4-1": {
+   "id": "zh-s19d4-1",
+   "tokens": [
+    {
+     "t": "房间",
+     "p": "fángjiān"
+    },
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "干净",
+     "p": "gānjìng"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "房间很干净。",
+   "pinyin": "Fángjiān hěn gānjìng.",
+   "meaning": {
+    "ko": "방이 깨끗해요.",
+    "en": "The room is clean."
+   },
+   "week": 19,
+   "day": 4
+  },
+  "zh-s19d4-2": {
+   "id": "zh-s19d4-2",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "的",
+     "p": "de"
+    },
+    {
+     "t": "衣服",
+     "p": "yīfu"
+    },
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "脏",
+     "p": "zāng"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我的衣服很脏。",
+   "pinyin": "Wǒ de yīfu hěn zāng.",
+   "meaning": {
+    "ko": "제 옷은 더러워요.",
+    "en": "My clothes are dirty."
+   },
+   "week": 19,
+   "day": 4
+  },
+  "zh-s19d4-3": {
+   "id": "zh-s19d4-3",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "的",
+     "p": "de"
+    },
+    {
+     "t": "手机",
+     "p": "shǒujī"
+    },
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "新",
+     "p": "xīn"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我的手机很新。",
+   "pinyin": "Wǒ de shǒujī hěn xīn.",
+   "meaning": {
+    "ko": "제 휴대폰은 새것이에요.",
+    "en": "My phone is new."
+   },
+   "week": 19,
+   "day": 4
+  },
+  "zh-s19d4-4": {
+   "id": "zh-s19d4-4",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "的",
+     "p": "de"
+    },
+    {
+     "t": "自行车",
+     "p": "zìxíngchē"
+    },
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "旧",
+     "p": "jiù"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我的自行车很旧。",
+   "pinyin": "Wǒ de zìxíngchē hěn jiù.",
+   "meaning": {
+    "ko": "제 자전거는 낡았어요.",
+    "en": "My bicycle is old."
+   },
+   "week": 19,
+   "day": 4
+  },
+  "zh-s19d5-1": {
+   "id": "zh-s19d5-1",
+   "tokens": [
+    {
+     "t": "你",
+     "p": "nǐ"
+    },
+    {
+     "t": "吃",
+     "p": "chī"
+    },
+    {
+     "t": "药",
+     "p": "yào"
+    },
+    {
+     "t": "了",
+     "p": "le"
+    },
+    {
+     "t": "吗",
+     "p": "ma"
+    },
+    {
+     "t": "？",
+     "p": ""
+    }
+   ],
+   "hanzi": "你吃药了吗？",
+   "pinyin": "Nǐ chī yào le ma?",
+   "meaning": {
+    "ko": "약 드셨어요?",
+    "en": "Have you taken your medicine?"
+   },
+   "week": 19,
+   "day": 5
+  },
+  "zh-s19d5-2": {
+   "id": "zh-s19d5-2",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "饱",
+     "p": "bǎo"
+    },
+    {
+     "t": "了",
+     "p": "le"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我饱了。",
+   "pinyin": "Wǒ bǎo le.",
+   "meaning": {
+    "ko": "배불러요.",
+    "en": "I'm full."
+   },
+   "week": 19,
+   "day": 5
+  },
+  "zh-s19d5-3": {
+   "id": "zh-s19d5-3",
+   "tokens": [
+    {
+     "t": "他",
+     "p": "tā"
+    },
+    {
+     "t": "的",
+     "p": "de"
+    },
+    {
+     "t": "病",
+     "p": "bìng"
+    },
+    {
+     "t": "好",
+     "p": "hǎo"
+    },
+    {
+     "t": "了",
+     "p": "le"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "他的病好了。",
+   "pinyin": "Tā de bìng hǎo le.",
+   "meaning": {
+    "ko": "그의 병이 나았어요.",
+    "en": "His illness has got better."
+   },
+   "week": 19,
+   "day": 5
+  },
+  "zh-s19d5-4": {
+   "id": "zh-s19d5-4",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "不",
+     "p": "bù"
+    },
+    {
+     "t": "舒服",
+     "p": "shūfu"
+    },
+    {
+     "t": "，",
+     "p": ""
+    },
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "要",
+     "p": "yào"
+    },
+    {
+     "t": "吃药",
+     "p": "chīyào"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我不舒服，我要吃药。",
+   "pinyin": "Wǒ bù shūfu, wǒ yào chīyào.",
+   "meaning": {
+    "ko": "몸이 안 좋아서 약을 먹을 거예요.",
+    "en": "I don't feel well, so I'll take medicine."
+   },
+   "week": 19,
+   "day": 5
+  }
+ },
+ "grammar": {
+  "zh-g19-0": {
+   "week": 19,
+   "text": {
+    "ko": "무엇을 타고 가는지는 坐 + 교통수단으로 말해요: 我坐船去 (저는 배를 타고 가요). 모양은 A + 的 + 는 색이나 모양: 苹果是红的 (사과는 빨개요).",
+    "en": "Say how you travel with 坐 + vehicle: 我坐船去 (I go by boat). Describe something with 是 + adjective + 的: 苹果是红的 (the apple is red)."
+   },
+   "examples": [
+    "zh-s19d1-2",
+    "zh-s19d3-2"
+   ]
+  }
+ },
+ "missions": {
+  "zh-m19": {
+   "id": "zh-m19",
+   "title": {
+    "ko": "어떻게 갈까요?",
+    "en": "How shall we go?"
+   },
+   "steps": [
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "我们",
+       "p": "wǒmen"
+      },
+      {
+       "t": "怎么",
+       "p": "zěnme"
+      },
+      {
+       "t": "去",
+       "p": "qù"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "我们怎么去？",
+     "pinyin": "Wǒmen zěnme qù?",
+     "meaning": {
+      "ko": "우리 어떻게 갈까요?",
+      "en": "How shall we go?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "坐",
+         "p": "zuò"
+        },
+        {
+         "t": "公交车",
+         "p": "gōngjiāochē"
+        },
+        {
+         "t": "去",
+         "p": "qù"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我坐公交车去。",
+       "pinyin": "Wǒ zuò gōngjiāochē qù.",
+       "meaning": {
+        "ko": "버스 타고 가요.",
+        "en": "Let us take the bus."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "饱",
+         "p": "bǎo"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我很饱。",
+       "pinyin": "Wǒ hěn bǎo.",
+       "meaning": {
+        "ko": "저는 배불러요.",
+        "en": "I'm full."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "好",
+       "p": "hǎo"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "。",
+       "p": ""
+      },
+      {
+       "t": "那",
+       "p": "nà"
+      },
+      {
+       "t": "很",
+       "p": "hěn"
+      },
+      {
+       "t": "快",
+       "p": "kuài"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "好的。那很快吗？",
+     "pinyin": "Hǎo de. nà hěn kuài ma?",
+     "meaning": {
+      "ko": "좋아요. 그럼 빨라요?",
+      "en": "OK. Is that fast?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "快",
+         "p": "kuài"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "很快。",
+       "pinyin": "Hěn kuài.",
+       "meaning": {
+        "ko": "빨라요.",
+        "en": "Yes, it is fast."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "脏",
+         "p": "zāng"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "很脏。",
+       "pinyin": "Hěn zāng.",
+       "meaning": {
+        "ko": "더러워요.",
+        "en": "It is dirty."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "再见",
+       "p": "zàijiàn"
+      },
+      {
+       "t": "！",
+       "p": ""
+      }
+     ],
+     "hanzi": "再见！",
+     "pinyin": "Zàijiàn!",
+     "meaning": {
+      "ko": "안녕히 가세요!",
+      "en": "Goodbye!"
+     }
+    }
+   ]
+  },
+  "zh-d19d1": {
+   "id": "zh-d19d1",
+   "title": {
+    "ko": "교통수단 이야기하기",
+    "en": "Talking about transport"
+   },
+   "steps": [
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "每天",
+       "p": "měitiān"
+      },
+      {
+       "t": "怎么",
+       "p": "zěnme"
+      },
+      {
+       "t": "上班",
+       "p": "shàngbān"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "你每天怎么上班？",
+     "pinyin": "Nǐ měitiān zěnme shàngbān?",
+     "meaning": {
+      "ko": "매일 어떻게 출근해요?",
+      "en": "How do you get to work every day?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "坐",
+         "p": "zuò"
+        },
+        {
+         "t": "公交车",
+         "p": "gōngjiāochē"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我坐公交车。",
+       "pinyin": "Wǒ zuò gōngjiāochē.",
+       "meaning": {
+        "ko": "버스 타고 가요.",
+        "en": "I take the bus."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "坐",
+         "p": "zuò"
+        },
+        {
+         "t": "车",
+         "p": "chē"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我不坐车。",
+       "pinyin": "Wǒ bù zuò chē.",
+       "meaning": {
+        "ko": "차를 안 타요.",
+        "en": "I don't take the bus."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "自行车",
+       "p": "zìxíngchē"
+      },
+      {
+       "t": "快",
+       "p": "kuài"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "自行车快吗？",
+     "pinyin": "Zìxíngchē kuài ma?",
+     "meaning": {
+      "ko": "자전거가 빨라요?",
+      "en": "Is a bicycle fast?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "飞机",
+         "p": "fēijī"
+        },
+        {
+         "t": "最",
+         "p": "zuì"
+        },
+        {
+         "t": "快",
+         "p": "kuài"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "飞机最快。",
+       "pinyin": "Fēijī zuì kuài.",
+       "meaning": {
+        "ko": "비행기가 제일 빨라요.",
+        "en": "The plane is the fastest."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "高",
+         "p": "gāo"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我很高。",
+       "pinyin": "Wǒ hěn gāo.",
+       "meaning": {
+        "ko": "저는 키가 커요.",
+        "en": "I am tall."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d19d2": {
+   "id": "zh-d19d2",
+   "title": {
+    "ko": "물건 모양 말하기",
+    "en": "Describing shapes"
+   },
+   "steps": [
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "船",
+       "p": "chuán"
+      },
+      {
+       "t": "很",
+       "p": "hěn"
+      },
+      {
+       "t": "长",
+       "p": "cháng"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "你的船很长吗？",
+     "pinyin": "Nǐ de chuán hěn cháng ma?",
+     "meaning": {
+      "ko": "배가 길어요?",
+      "en": "Is your boat long?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "长",
+         "p": "cháng"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "短",
+         "p": "duǎn"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "不长，很短。",
+       "pinyin": "Bù cháng, hěn duǎn.",
+       "meaning": {
+        "ko": "안 길어요, 짧아요.",
+        "en": "Not long, it is short."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "喜",
+         "p": "xǐ"
+        },
+        {
+         "t": "欢",
+         "p": "huan"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我不喜欢。",
+       "pinyin": "Wǒ bù xǐ huan.",
+       "meaning": {
+        "ko": "저는 안 좋아해요.",
+        "en": "I don't like it."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "房子",
+       "p": "fángzi"
+      },
+      {
+       "t": "新",
+       "p": "xīn"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "你的房子新吗？",
+     "pinyin": "Nǐ de fángzi xīn ma?",
+     "meaning": {
+      "ko": "집은 새집이에요?",
+      "en": "Is your house new?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "新",
+         "p": "xīn"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "干净",
+         "p": "gānjìng"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "很新，很干净。",
+       "pinyin": "Hěn xīn, hěn gānjìng.",
+       "meaning": {
+        "ko": "아주 새집이고 깨끗해요.",
+        "en": "It is very new and clean."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "好",
+         "p": "hǎo"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我很好。",
+       "pinyin": "Wǒ hěn hǎo.",
+       "meaning": {
+        "ko": "좋아요.",
+        "en": "Good."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d19d3": {
+   "id": "zh-d19d3",
+   "title": {
+    "ko": "색깔 말하기",
+    "en": "Talking about colors"
+   },
+   "steps": [
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "喜欢",
+       "p": "xǐhuan"
+      },
+      {
+       "t": "什么",
+       "p": "shénme"
+      },
+      {
+       "t": "颜色",
+       "p": "yánsè"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "你喜欢什么颜色？",
+     "pinyin": "Nǐ xǐhuan shénme yánsè?",
+     "meaning": {
+      "ko": "무슨 색을 좋아해요?",
+      "en": "What color do you like?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "喜欢",
+         "p": "xǐhuan"
+        },
+        {
+         "t": "蓝",
+         "p": "lán"
+        },
+        {
+         "t": "色",
+         "p": "sè"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我喜欢蓝色。",
+       "pinyin": "Wǒ xǐhuan lán sè.",
+       "meaning": {
+        "ko": "파란색을 좋아해요.",
+        "en": "I like blue."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "饿",
+         "p": "è"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我很饿。",
+       "pinyin": "Wǒ hěn è.",
+       "meaning": {
+        "ko": "배고파요.",
+        "en": "I'm hungry."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "这",
+       "p": "zhè"
+      },
+      {
+       "t": "个",
+       "p": "gè"
+      },
+      {
+       "t": "绿",
+       "p": "lǜ"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "怎么样",
+       "p": "zěnmeyàng"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "这个绿的怎么样？",
+     "pinyin": "Zhè gè lǜ de zěnmeyàng?",
+     "meaning": {
+      "ko": "이 초록색은 어때요?",
+      "en": "How about this green one?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "好看",
+         "p": "hǎokàn"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "买",
+         "p": "mǎi"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "很好看，我买。",
+       "pinyin": "Hěn hǎokàn, wǒ mǎi.",
+       "meaning": {
+        "ko": "예뻐요. 살게요.",
+        "en": "It is pretty, I will buy it."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "累",
+         "p": "lèi"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我很累。",
+       "pinyin": "Wǒ hěn lèi.",
+       "meaning": {
+        "ko": "피곤해요.",
+        "en": "I am tired."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d19d4": {
+   "id": "zh-d19d4",
+   "title": {
+    "ko": "건강과 약 이야기",
+    "en": "Talking about medicine"
+   },
+   "steps": [
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "病",
+       "p": "bìng"
+      },
+      {
+       "t": "了",
+       "p": "le"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "你病了吗？",
+     "pinyin": "Nǐ bìng le ma?",
+     "meaning": {
+      "ko": "아파요?",
+      "en": "Are you sick?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "有点",
+         "p": "yǒudiǎn"
+        },
+        {
+         "t": "病",
+         "p": "bìng"
+        },
+        {
+         "t": "。",
+         "p": ""
+        },
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "吃",
+         "p": "chī"
+        },
+        {
+         "t": "药",
+         "p": "yào"
+        },
+        {
+         "t": "了",
+         "p": "le"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "有点病。我吃药了。",
+       "pinyin": "Yǒudiǎn bìng. wǒ chī yào le.",
+       "meaning": {
+        "ko": "조금 아파요. 약을 먹었어요.",
+        "en": "I am a bit sick. I took medicine."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "冷",
+         "p": "lěng"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我不冷。",
+       "pinyin": "Wǒ bù lěng.",
+       "meaning": {
+        "ko": "저는 안 추워요.",
+        "en": "I'm not cold."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "饱",
+       "p": "bǎo"
+      },
+      {
+       "t": "了",
+       "p": "le"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "饱了吗？",
+     "pinyin": "Bǎo le ma?",
+     "meaning": {
+      "ko": "배 불러요?",
+      "en": "Are you full?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "饱",
+         "p": "bǎo"
+        },
+        {
+         "t": "了",
+         "p": "le"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "谢谢",
+         "p": "xièxie"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "饱了，谢谢。",
+       "pinyin": "Bǎo le, xièxie.",
+       "meaning": {
+        "ko": "배불러요, 고마워요.",
+        "en": "I am full, thank you."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "没",
+         "p": "méi"
+        },
+        {
+         "t": "有",
+         "p": "yǒu"
+        },
+        {
+         "t": "书",
+         "p": "shū"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我没有书。",
+       "pinyin": "Wǒ méi yǒu shū.",
+       "meaning": {
+        "ko": "책이 없어요.",
+        "en": "I don't have a book."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d19d5": {
+   "id": "zh-d19d5",
+   "title": {
+    "ko": "길이 비교하기",
+    "en": "Comparing lengths"
+   },
+   "steps": [
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "这",
+       "p": "zhè"
+      },
+      {
+       "t": "个",
+       "p": "gè"
+      },
+      {
+       "t": "路",
+       "p": "lù"
+      },
+      {
+       "t": "长",
+       "p": "cháng"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "这个路长吗？",
+     "pinyin": "Zhè gè lù cháng ma?",
+     "meaning": {
+      "ko": "이 길 긴가요?",
+      "en": "Is this road long?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "长",
+         "p": "cháng"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "但是",
+         "p": "dànshì"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "干净",
+         "p": "gānjìng"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "很长，但是很干净。",
+       "pinyin": "Hěn cháng, dànshì hěn gānjìng.",
+       "meaning": {
+        "ko": "길지만 깨끗해요.",
+        "en": "It is long, but very clean."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "喝",
+         "p": "hē"
+        },
+        {
+         "t": "水",
+         "p": "shuǐ"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我不喝水。",
+       "pinyin": "Wǒ bù hē shuǐ.",
+       "meaning": {
+        "ko": "물을 안 마셔요.",
+        "en": "I don't drink water."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "那",
+       "p": "nà"
+      },
+      {
+       "t": "座",
+       "p": "zuò"
+      },
+      {
+       "t": "山",
+       "p": "shān"
+      },
+      {
+       "t": "高",
+       "p": "gāo"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "那座山高吗？",
+     "pinyin": "Nà zuò shān gāo ma?",
+     "meaning": {
+      "ko": "저 산은 높아요?",
+      "en": "Is that mountain high?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "高",
+         "p": "gāo"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "比",
+         "p": "bǐ"
+        },
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "家",
+         "p": "jiā"
+        },
+        {
+         "t": "矮",
+         "p": "ǎi"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "很高，比我家矮。",
+       "pinyin": "Hěn gāo, bǐ wǒ jiā ǎi.",
+       "meaning": {
+        "ko": "높아요, 우리 집보다 낮아요.",
+        "en": "It is high, lower than my house."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "小",
+         "p": "xiǎo"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我很小。",
+       "pinyin": "Wǒ hěn xiǎo.",
+       "meaning": {
+        "ko": "저는 어려요.",
+        "en": "I am young."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "days": [
+  {
+   "week": 19,
+   "day": 1,
+   "id": "zh-w19d1",
+   "theme": {
+    "ko": "교통수단과 모양",
+    "en": "Vehicles and shapes"
+   },
+   "newWords": [
+    "zh-w19d1-1",
+    "zh-w19d1-2",
+    "zh-w19d1-3",
+    "zh-w19d1-4"
+   ],
+   "sentences": [
+    "zh-s19d1-1",
+    "zh-s19d1-2",
+    "zh-s19d1-3",
+    "zh-s19d1-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q2201",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w19d1-1"
+     },
+     "audio": "公交车",
+     "options": [
+      {
+       "meaning": {
+        "ko": "약을 먹다",
+        "en": "take medicine"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "버스",
+        "en": "bus"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "더럽다",
+        "en": "dirty"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "높다",
+        "en": "high, tall"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2202",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w19d1-2"
+     },
+     "audio": "自行车",
+     "options": [
+      {
+       "meaning": {
+        "ko": "파랗다",
+        "en": "blue"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "자전거",
+        "en": "bicycle"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "더럽다",
+        "en": "dirty"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "초록이다",
+        "en": "green"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2203",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w19d1-3"
+     },
+     "audio": "飞机",
+     "options": [
+      {
+       "meaning": {
+        "ko": "배부르다",
+        "en": "full (after eating)"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "비행기",
+        "en": "plane"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "자전거",
+        "en": "bicycle"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "더럽다",
+        "en": "dirty"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2204",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w19d1-4"
+     },
+     "audio": "船",
+     "options": [
+      {
+       "meaning": {
+        "ko": "짧다",
+        "en": "short"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "배",
+        "en": "boat"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "병",
+        "en": "illness"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "길다",
+        "en": "long"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2205",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "버스",
+       "en": "bus"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w19d4-4",
+       "hanzi": "旧",
+       "pinyin": "jiù"
+      },
+      {
+       "word": "zh-w19d1-1",
+       "hanzi": "公交车",
+       "pinyin": "gōngjiāochē"
+      },
+      {
+       "word": "zh-w19d4-3",
+       "hanzi": "新",
+       "pinyin": "xīn"
+      },
+      {
+       "word": "zh-w19d3-3",
+       "hanzi": "黄",
+       "pinyin": "huáng"
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2206",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "비행기",
+       "en": "plane"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w19d2-3",
+       "hanzi": "高",
+       "pinyin": "gāo"
+      },
+      {
+       "word": "zh-w19d3-1",
+       "hanzi": "红",
+       "pinyin": "hóng"
+      },
+      {
+       "word": "zh-w19d4-2",
+       "hanzi": "脏",
+       "pinyin": "zāng"
+      },
+      {
+       "word": "zh-w19d1-3",
+       "hanzi": "飞机",
+       "pinyin": "fēijī"
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2207",
+     "type": "pick_tone",
+     "audio": "自",
+     "show": {
+      "hanzi": "自"
+     },
+     "syllable": "zì",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 4,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2208",
+     "type": "pick_tone",
+     "audio": "船",
+     "show": {
+      "hanzi": "船"
+     },
+     "syllable": "chuán",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2209",
+     "type": "pinyin_dictation",
+     "audio": "公交车",
+     "blocks": [
+      "jiāo",
+      "bìng",
+      "chē",
+      "gōng"
+     ],
+     "answer": [
+      "gōng",
+      "jiāo",
+      "chē"
+     ],
+     "reveal": {
+      "hanzi": "公交车",
+      "pinyin": "gōngjiāochē"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q2210",
+     "type": "pinyin_dictation",
+     "audio": "船",
+     "blocks": [
+      "fēi",
+      "chuán",
+      "xīn"
+     ],
+     "answer": [
+      "chuán"
+     ],
+     "reveal": {
+      "hanzi": "船",
+      "pinyin": "chuán"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q2211",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "저는 버스를 타고 학교에 가요.",
+       "en": "I take the bus to school."
+      }
+     },
+     "blocks": [
+      {
+       "t": "公交车",
+       "p": "gōngjiāochē"
+      },
+      {
+       "t": "坐",
+       "p": "zuò"
+      },
+      {
+       "t": "学校",
+       "p": "xuéxiào"
+      },
+      {
+       "t": "去",
+       "p": "qù"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      }
+     ],
+     "answer": [
+      "我",
+      "坐",
+      "公交车",
+      "去",
+      "学校"
+     ],
+     "sentence": "zh-s19d1-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q2212",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "제 자전거는 빨라요.",
+       "en": "My bicycle is fast."
+      }
+     },
+     "blocks": [
+      {
+       "t": "很",
+       "p": "hěn"
+      },
+      {
+       "t": "快",
+       "p": "kuài"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "自行车",
+       "p": "zìxíngchē"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      }
+     ],
+     "answer": [
+      "我",
+      "的",
+      "自行车",
+      "很",
+      "快"
+     ],
+     "sentence": "zh-s19d1-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q2213",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "坐",
+       "p": "zuò"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "去",
+       "p": "qù"
+      },
+      {
+       "t": "学校",
+       "p": "xuéxiào"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "저는 버스를 타고 학교에 가요.",
+      "en": "I take the bus to school."
+     },
+     "options": [
+      {
+       "word": "zh-w19d1-2",
+       "hanzi": "自行车",
+       "pinyin": "zìxíngchē"
+      },
+      {
+       "word": "zh-w19d1-3",
+       "hanzi": "飞机",
+       "pinyin": "fēijī"
+      },
+      {
+       "word": "zh-w19d1-1",
+       "hanzi": "公交车",
+       "pinyin": "gōngjiāochē"
+      },
+      {
+       "word": "zh-w19d1-4",
+       "hanzi": "船",
+       "pinyin": "chuán"
+      }
+     ],
+     "answer": 2,
+     "sentence": "zh-s19d1-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q2214",
+     "type": "listen_true_false",
+     "audio": "我坐公交车去学校。",
+     "sentence": "zh-s19d1-1",
+     "statement": {
+      "ko": "저는 버스를 타고 학교에 가요.",
+      "en": "I take the bus to school."
+     },
+     "answer": true,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s19d1-1",
+     "zh-s19d1-2",
+     "zh-s19d1-3",
+     "zh-s19d1-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w18d5-1",
+        "zh-w18d5-2",
+        "zh-w18d5-3",
+        "zh-w18d5-4"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w19d1-1",
+        "zh-w19d1-2",
+        "zh-w19d1-3",
+        "zh-w19d1-4"
+       ],
+       "quizzes": [
+        "zh-q2201",
+        "zh-q2202",
+        "zh-q2203",
+        "zh-q2204",
+        "zh-q2205",
+        "zh-q2206"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q2207",
+        "zh-q2208",
+        "zh-q2209",
+        "zh-q2210",
+        "zh-q2214"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q2211",
+        "zh-q2212"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q2213"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d19d1",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w18d5-1",
+        "zh-w18d5-2",
+        "zh-w18d5-3",
+        "zh-w18d5-4"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w19d1-1",
+        "zh-w19d1-2",
+        "zh-w19d1-3",
+        "zh-w19d1-4"
+       ],
+       "sentences": [
+        "zh-s19d1-1",
+        "zh-s19d1-2",
+        "zh-s19d1-3",
+        "zh-s19d1-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q2207",
+        "zh-q2208",
+        "zh-q2209",
+        "zh-q2210",
+        "zh-q2214"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q2211",
+        "zh-q2212"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q2213"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d19d1",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 19,
+   "day": 2,
+   "id": "zh-w19d2",
+   "theme": {
+    "ko": "길다, 짧다, 높다, 낮다",
+    "en": "Long, short, tall, short height"
+   },
+   "newWords": [
+    "zh-w19d2-1",
+    "zh-w19d2-2",
+    "zh-w19d2-3",
+    "zh-w19d2-4"
+   ],
+   "sentences": [
+    "zh-s19d2-1",
+    "zh-s19d2-2",
+    "zh-s19d2-3",
+    "zh-s19d2-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q2221",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w19d2-1"
+     },
+     "audio": "长",
+     "options": [
+      {
+       "meaning": {
+        "ko": "짧다",
+        "en": "short"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "빨갛다",
+        "en": "red"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "깨끗하다",
+        "en": "clean"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "길다",
+        "en": "long"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2222",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w19d2-2"
+     },
+     "audio": "短",
+     "options": [
+      {
+       "meaning": {
+        "ko": "파랗다",
+        "en": "blue"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "약을 먹다",
+        "en": "take medicine"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "짧다",
+        "en": "short"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "자전거",
+        "en": "bicycle"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2223",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w19d2-3"
+     },
+     "audio": "高",
+     "options": [
+      {
+       "meaning": {
+        "ko": "비행기",
+        "en": "plane"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "높다",
+        "en": "high, tall"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "병",
+        "en": "illness"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "낮다, 작다",
+        "en": "low, short"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2224",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w19d2-4"
+     },
+     "audio": "矮",
+     "options": [
+      {
+       "meaning": {
+        "ko": "초록이다",
+        "en": "green"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "길다",
+        "en": "long"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "낮다, 작다",
+        "en": "low, short"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "약을 먹다",
+        "en": "take medicine"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2225",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "길다",
+       "en": "long"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w19d2-1",
+       "hanzi": "长",
+       "pinyin": "cháng"
+      },
+      {
+       "word": "zh-w19d1-2",
+       "hanzi": "自行车",
+       "pinyin": "zìxíngchē"
+      },
+      {
+       "word": "zh-w19d5-2",
+       "hanzi": "病",
+       "pinyin": "bìng"
+      },
+      {
+       "word": "zh-w19d2-3",
+       "hanzi": "高",
+       "pinyin": "gāo"
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2226",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "높다",
+       "en": "high, tall"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w19d3-4",
+       "hanzi": "蓝",
+       "pinyin": "lán"
+      },
+      {
+       "word": "zh-w19d2-3",
+       "hanzi": "高",
+       "pinyin": "gāo"
+      },
+      {
+       "word": "zh-w19d1-1",
+       "hanzi": "公交车",
+       "pinyin": "gōngjiāochē"
+      },
+      {
+       "word": "zh-w19d2-1",
+       "hanzi": "长",
+       "pinyin": "cháng"
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2227",
+     "type": "pick_tone",
+     "audio": "短",
+     "show": {
+      "hanzi": "短"
+     },
+     "syllable": "duǎn",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2228",
+     "type": "pick_tone",
+     "audio": "矮",
+     "show": {
+      "hanzi": "矮"
+     },
+     "syllable": "ǎi",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2229",
+     "type": "pinyin_dictation",
+     "audio": "长",
+     "blocks": [
+      "duǎn",
+      "cháng",
+      "fēi"
+     ],
+     "answer": [
+      "cháng"
+     ],
+     "reveal": {
+      "hanzi": "长",
+      "pinyin": "cháng"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q2230",
+     "type": "pinyin_dictation",
+     "audio": "矮",
+     "blocks": [
+      "bǎo",
+      "yào",
+      "ǎi"
+     ],
+     "answer": [
+      "ǎi"
+     ],
+     "reveal": {
+      "hanzi": "矮",
+      "pinyin": "ǎi"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q2231",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "이 탁자는 길어요.",
+       "en": "This table is long."
+      }
+     },
+     "blocks": [
+      {
+       "t": "很",
+       "p": "hěn"
+      },
+      {
+       "t": "长",
+       "p": "cháng"
+      },
+      {
+       "t": "桌子",
+       "p": "zhuōzi"
+      },
+      {
+       "t": "这个",
+       "p": "zhège"
+      }
+     ],
+     "answer": [
+      "这个",
+      "桌子",
+      "很",
+      "长"
+     ],
+     "sentence": "zh-s19d2-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q2232",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "나무는 높아요.",
+       "en": "The tree is tall."
+      }
+     },
+     "blocks": [
+      {
+       "t": "高",
+       "p": "gāo"
+      },
+      {
+       "t": "树",
+       "p": "shù"
+      },
+      {
+       "t": "很",
+       "p": "hěn"
+      }
+     ],
+     "answer": [
+      "树",
+      "很",
+      "高"
+     ],
+     "sentence": "zh-s19d2-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q2233",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "这个",
+       "p": "zhège"
+      },
+      {
+       "t": "桌子",
+       "p": "zhuōzi"
+      },
+      {
+       "t": "很",
+       "p": "hěn"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "이 탁자는 길어요.",
+      "en": "This table is long."
+     },
+     "options": [
+      {
+       "word": "zh-w19d2-2",
+       "hanzi": "短",
+       "pinyin": "duǎn"
+      },
+      {
+       "word": "zh-w19d2-4",
+       "hanzi": "矮",
+       "pinyin": "ǎi"
+      },
+      {
+       "word": "zh-w19d2-1",
+       "hanzi": "长",
+       "pinyin": "cháng"
+      },
+      {
+       "word": "zh-w19d2-3",
+       "hanzi": "高",
+       "pinyin": "gāo"
+      }
+     ],
+     "answer": 2,
+     "sentence": "zh-s19d2-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q2234",
+     "type": "listen_true_false",
+     "audio": "树很高。",
+     "sentence": "zh-s19d2-2",
+     "statement": {
+      "ko": "의자는 낮아요.",
+      "en": "The chair is low."
+     },
+     "answer": false,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s19d1-1",
+     "zh-s19d1-2",
+     "zh-s19d1-3",
+     "zh-s19d1-4",
+     "zh-s19d2-1",
+     "zh-s19d2-2",
+     "zh-s19d2-3",
+     "zh-s19d2-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w19d1-1",
+        "zh-w19d1-2",
+        "zh-w19d1-3",
+        "zh-w19d1-4"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w19d2-1",
+        "zh-w19d2-2",
+        "zh-w19d2-3",
+        "zh-w19d2-4"
+       ],
+       "quizzes": [
+        "zh-q2221",
+        "zh-q2222",
+        "zh-q2223",
+        "zh-q2224",
+        "zh-q2225",
+        "zh-q2226"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q2227",
+        "zh-q2228",
+        "zh-q2229",
+        "zh-q2230",
+        "zh-q2234"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q2231",
+        "zh-q2232"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q2233"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d19d2",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w19d1-1",
+        "zh-w19d1-2",
+        "zh-w19d1-3",
+        "zh-w19d1-4"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w19d2-1",
+        "zh-w19d2-2",
+        "zh-w19d2-3",
+        "zh-w19d2-4"
+       ],
+       "sentences": [
+        "zh-s19d2-1",
+        "zh-s19d2-2",
+        "zh-s19d2-3",
+        "zh-s19d2-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q2227",
+        "zh-q2228",
+        "zh-q2229",
+        "zh-q2230",
+        "zh-q2234"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q2231",
+        "zh-q2232"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q2233"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d19d2",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 19,
+   "day": 3,
+   "id": "zh-w19d3",
+   "theme": {
+    "ko": "무슨 색이에요?",
+    "en": "What colour is it?"
+   },
+   "newWords": [
+    "zh-w19d3-1",
+    "zh-w19d3-2",
+    "zh-w19d3-3",
+    "zh-w19d3-4"
+   ],
+   "sentences": [
+    "zh-s19d3-1",
+    "zh-s19d3-2",
+    "zh-s19d3-3",
+    "zh-s19d3-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q2241",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w19d3-1"
+     },
+     "audio": "红",
+     "options": [
+      {
+       "meaning": {
+        "ko": "배부르다",
+        "en": "full (after eating)"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "빨갛다",
+        "en": "red"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "낡다, 오래되다",
+        "en": "old (not new)"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "초록이다",
+        "en": "green"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2242",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w19d3-2"
+     },
+     "audio": "绿",
+     "options": [
+      {
+       "meaning": {
+        "ko": "초록이다",
+        "en": "green"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "비행기",
+        "en": "plane"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "더럽다",
+        "en": "dirty"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "짧다",
+        "en": "short"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2243",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w19d3-3"
+     },
+     "audio": "黄",
+     "options": [
+      {
+       "meaning": {
+        "ko": "자전거",
+        "en": "bicycle"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "노랗다",
+        "en": "yellow"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "낮다, 작다",
+        "en": "low, short"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "초록이다",
+        "en": "green"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2244",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w19d3-4"
+     },
+     "audio": "蓝",
+     "options": [
+      {
+       "meaning": {
+        "ko": "버스",
+        "en": "bus"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "빨갛다",
+        "en": "red"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "길다",
+        "en": "long"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "파랗다",
+        "en": "blue"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2245",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "빨갛다",
+       "en": "red"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w19d4-3",
+       "hanzi": "新",
+       "pinyin": "xīn"
+      },
+      {
+       "word": "zh-w19d3-1",
+       "hanzi": "红",
+       "pinyin": "hóng"
+      },
+      {
+       "word": "zh-w19d4-4",
+       "hanzi": "旧",
+       "pinyin": "jiù"
+      },
+      {
+       "word": "zh-w19d5-1",
+       "hanzi": "药",
+       "pinyin": "yào"
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2246",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "노랗다",
+       "en": "yellow"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w19d3-3",
+       "hanzi": "黄",
+       "pinyin": "huáng"
+      },
+      {
+       "word": "zh-w19d5-2",
+       "hanzi": "病",
+       "pinyin": "bìng"
+      },
+      {
+       "word": "zh-w19d1-4",
+       "hanzi": "船",
+       "pinyin": "chuán"
+      },
+      {
+       "word": "zh-w19d3-4",
+       "hanzi": "蓝",
+       "pinyin": "lán"
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2247",
+     "type": "pick_tone",
+     "audio": "绿",
+     "show": {
+      "hanzi": "绿"
+     },
+     "syllable": "lǜ",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 4,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2248",
+     "type": "pick_tone",
+     "audio": "蓝",
+     "show": {
+      "hanzi": "蓝"
+     },
+     "syllable": "lán",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2249",
+     "type": "pinyin_dictation",
+     "audio": "红",
+     "blocks": [
+      "xīn",
+      "hóng",
+      "fēi"
+     ],
+     "answer": [
+      "hóng"
+     ],
+     "reveal": {
+      "hanzi": "红",
+      "pinyin": "hóng"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q2250",
+     "type": "pinyin_dictation",
+     "audio": "蓝",
+     "blocks": [
+      "chuán",
+      "gāo",
+      "lán"
+     ],
+     "answer": [
+      "lán"
+     ],
+     "reveal": {
+      "hanzi": "蓝",
+      "pinyin": "lán"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q2251",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "사과는 빨개요.",
+       "en": "The apple is red."
+      }
+     },
+     "blocks": [
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "红",
+       "p": "hóng"
+      },
+      {
+       "t": "苹果",
+       "p": "píngguǒ"
+      },
+      {
+       "t": "是",
+       "p": "shì"
+      }
+     ],
+     "answer": [
+      "苹果",
+      "是",
+      "红",
+      "的"
+     ],
+     "sentence": "zh-s19d3-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q2252",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "나무는 초록색이에요.",
+       "en": "The tree is green."
+      }
+     },
+     "blocks": [
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "绿",
+       "p": "lǜ"
+      },
+      {
+       "t": "是",
+       "p": "shì"
+      },
+      {
+       "t": "树",
+       "p": "shù"
+      }
+     ],
+     "answer": [
+      "树",
+      "是",
+      "绿",
+      "的"
+     ],
+     "sentence": "zh-s19d3-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q2253",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "苹果",
+       "p": "píngguǒ"
+      },
+      {
+       "t": "是",
+       "p": "shì"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "사과는 빨개요.",
+      "en": "The apple is red."
+     },
+     "options": [
+      {
+       "word": "zh-w19d3-3",
+       "hanzi": "黄",
+       "pinyin": "huáng"
+      },
+      {
+       "word": "zh-w19d3-2",
+       "hanzi": "绿",
+       "pinyin": "lǜ"
+      },
+      {
+       "word": "zh-w19d3-1",
+       "hanzi": "红",
+       "pinyin": "hóng"
+      },
+      {
+       "word": "zh-w19d3-4",
+       "hanzi": "蓝",
+       "pinyin": "lán"
+      }
+     ],
+     "answer": 2,
+     "sentence": "zh-s19d3-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q2254",
+     "type": "listen_true_false",
+     "audio": "天空很蓝。",
+     "sentence": "zh-s19d3-3",
+     "statement": {
+      "ko": "하늘은 파래요.",
+      "en": "The sky is blue."
+     },
+     "answer": true,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s19d1-1",
+     "zh-s19d1-2",
+     "zh-s19d1-3",
+     "zh-s19d1-4",
+     "zh-s19d2-1",
+     "zh-s19d2-2",
+     "zh-s19d2-3",
+     "zh-s19d2-4",
+     "zh-s19d3-1",
+     "zh-s19d3-2",
+     "zh-s19d3-3",
+     "zh-s19d3-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w19d1-1",
+        "zh-w19d1-2",
+        "zh-w19d2-1",
+        "zh-w19d2-2"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w19d3-1",
+        "zh-w19d3-2",
+        "zh-w19d3-3",
+        "zh-w19d3-4"
+       ],
+       "quizzes": [
+        "zh-q2241",
+        "zh-q2242",
+        "zh-q2243",
+        "zh-q2244",
+        "zh-q2245",
+        "zh-q2246"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q2247",
+        "zh-q2248",
+        "zh-q2249",
+        "zh-q2250",
+        "zh-q2254"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q2251",
+        "zh-q2252"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q2253"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d19d3",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w19d1-1",
+        "zh-w19d1-2",
+        "zh-w19d2-1",
+        "zh-w19d2-2"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w19d3-1",
+        "zh-w19d3-2",
+        "zh-w19d3-3",
+        "zh-w19d3-4"
+       ],
+       "sentences": [
+        "zh-s19d3-1",
+        "zh-s19d3-2",
+        "zh-s19d3-3",
+        "zh-s19d3-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q2247",
+        "zh-q2248",
+        "zh-q2249",
+        "zh-q2250",
+        "zh-q2254"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q2251",
+        "zh-q2252"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q2253"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d19d3",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 19,
+   "day": 4,
+   "id": "zh-w19d4",
+   "theme": {
+    "ko": "깨끗해요, 더러워요",
+    "en": "Clean and dirty"
+   },
+   "newWords": [
+    "zh-w19d4-1",
+    "zh-w19d4-2",
+    "zh-w19d4-3",
+    "zh-w19d4-4"
+   ],
+   "sentences": [
+    "zh-s19d4-1",
+    "zh-s19d4-2",
+    "zh-s19d4-3",
+    "zh-s19d4-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q2261",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w19d4-1"
+     },
+     "audio": "干净",
+     "options": [
+      {
+       "meaning": {
+        "ko": "낡다, 오래되다",
+        "en": "old (not new)"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "더럽다",
+        "en": "dirty"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "새것이다",
+        "en": "new"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "깨끗하다",
+        "en": "clean"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2262",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w19d4-2"
+     },
+     "audio": "脏",
+     "options": [
+      {
+       "meaning": {
+        "ko": "깨끗하다",
+        "en": "clean"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "높다",
+        "en": "high, tall"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "더럽다",
+        "en": "dirty"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "낮다, 작다",
+        "en": "low, short"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2263",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w19d4-3"
+     },
+     "audio": "新",
+     "options": [
+      {
+       "meaning": {
+        "ko": "낡다, 오래되다",
+        "en": "old (not new)"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "새것이다",
+        "en": "new"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "낮다, 작다",
+        "en": "low, short"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "짧다",
+        "en": "short"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2264",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w19d4-4"
+     },
+     "audio": "旧",
+     "options": [
+      {
+       "meaning": {
+        "ko": "새것이다",
+        "en": "new"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "파랗다",
+        "en": "blue"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "낡다, 오래되다",
+        "en": "old (not new)"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "자전거",
+        "en": "bicycle"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2265",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "깨끗하다",
+       "en": "clean"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w19d4-1",
+       "hanzi": "干净",
+       "pinyin": "gānjìng"
+      },
+      {
+       "word": "zh-w19d3-2",
+       "hanzi": "绿",
+       "pinyin": "lǜ"
+      },
+      {
+       "word": "zh-w19d1-2",
+       "hanzi": "自行车",
+       "pinyin": "zìxíngchē"
+      },
+      {
+       "word": "zh-w19d1-4",
+       "hanzi": "船",
+       "pinyin": "chuán"
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2266",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "새것이다",
+       "en": "new"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w19d3-1",
+       "hanzi": "红",
+       "pinyin": "hóng"
+      },
+      {
+       "word": "zh-w19d4-3",
+       "hanzi": "新",
+       "pinyin": "xīn"
+      },
+      {
+       "word": "zh-w19d2-2",
+       "hanzi": "短",
+       "pinyin": "duǎn"
+      },
+      {
+       "word": "zh-w19d5-2",
+       "hanzi": "病",
+       "pinyin": "bìng"
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2267",
+     "type": "pick_tone",
+     "audio": "脏",
+     "show": {
+      "hanzi": "脏"
+     },
+     "syllable": "zāng",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2268",
+     "type": "pick_tone",
+     "audio": "旧",
+     "show": {
+      "hanzi": "旧"
+     },
+     "syllable": "jiù",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 4,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2269",
+     "type": "pinyin_dictation",
+     "audio": "干净",
+     "blocks": [
+      "gāo",
+      "jìng",
+      "gān"
+     ],
+     "answer": [
+      "gān",
+      "jìng"
+     ],
+     "reveal": {
+      "hanzi": "干净",
+      "pinyin": "gānjìng"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q2270",
+     "type": "pinyin_dictation",
+     "audio": "旧",
+     "blocks": [
+      "chē",
+      "jiù",
+      "lǜ"
+     ],
+     "answer": [
+      "jiù"
+     ],
+     "reveal": {
+      "hanzi": "旧",
+      "pinyin": "jiù"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q2271",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "방이 깨끗해요.",
+       "en": "The room is clean."
+      }
+     },
+     "blocks": [
+      {
+       "t": "很",
+       "p": "hěn"
+      },
+      {
+       "t": "房间",
+       "p": "fángjiān"
+      },
+      {
+       "t": "干净",
+       "p": "gānjìng"
+      }
+     ],
+     "answer": [
+      "房间",
+      "很",
+      "干净"
+     ],
+     "sentence": "zh-s19d4-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q2272",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "제 옷은 더러워요.",
+       "en": "My clothes are dirty."
+      }
+     },
+     "blocks": [
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "脏",
+       "p": "zāng"
+      },
+      {
+       "t": "很",
+       "p": "hěn"
+      },
+      {
+       "t": "衣服",
+       "p": "yīfu"
+      }
+     ],
+     "answer": [
+      "我",
+      "的",
+      "衣服",
+      "很",
+      "脏"
+     ],
+     "sentence": "zh-s19d4-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q2273",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "房间",
+       "p": "fángjiān"
+      },
+      {
+       "t": "很",
+       "p": "hěn"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "방이 깨끗해요.",
+      "en": "The room is clean."
+     },
+     "options": [
+      {
+       "word": "zh-w19d4-4",
+       "hanzi": "旧",
+       "pinyin": "jiù"
+      },
+      {
+       "word": "zh-w19d4-2",
+       "hanzi": "脏",
+       "pinyin": "zāng"
+      },
+      {
+       "word": "zh-w19d4-1",
+       "hanzi": "干净",
+       "pinyin": "gānjìng"
+      },
+      {
+       "word": "zh-w19d4-3",
+       "hanzi": "新",
+       "pinyin": "xīn"
+      }
+     ],
+     "answer": 2,
+     "sentence": "zh-s19d4-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q2274",
+     "type": "listen_true_false",
+     "audio": "房间很干净。",
+     "sentence": "zh-s19d4-1",
+     "statement": {
+      "ko": "제 휴대폰은 새것이에요.",
+      "en": "My phone is new."
+     },
+     "answer": false,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s19d2-1",
+     "zh-s19d2-2",
+     "zh-s19d2-3",
+     "zh-s19d2-4",
+     "zh-s19d3-1",
+     "zh-s19d3-2",
+     "zh-s19d3-3",
+     "zh-s19d3-4",
+     "zh-s19d4-1",
+     "zh-s19d4-2",
+     "zh-s19d4-3",
+     "zh-s19d4-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w19d2-1",
+        "zh-w19d2-2",
+        "zh-w19d3-1",
+        "zh-w19d3-2"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w19d4-1",
+        "zh-w19d4-2",
+        "zh-w19d4-3",
+        "zh-w19d4-4"
+       ],
+       "quizzes": [
+        "zh-q2261",
+        "zh-q2262",
+        "zh-q2263",
+        "zh-q2264",
+        "zh-q2265",
+        "zh-q2266"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q2267",
+        "zh-q2268",
+        "zh-q2269",
+        "zh-q2270",
+        "zh-q2274"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q2271",
+        "zh-q2272"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q2273"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d19d4",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w19d2-1",
+        "zh-w19d2-2",
+        "zh-w19d3-1",
+        "zh-w19d3-2"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w19d4-1",
+        "zh-w19d4-2",
+        "zh-w19d4-3",
+        "zh-w19d4-4"
+       ],
+       "sentences": [
+        "zh-s19d4-1",
+        "zh-s19d4-2",
+        "zh-s19d4-3",
+        "zh-s19d4-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q2267",
+        "zh-q2268",
+        "zh-q2269",
+        "zh-q2270",
+        "zh-q2274"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q2271",
+        "zh-q2272"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q2273"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d19d4",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 19,
+   "day": 5,
+   "id": "zh-w19d5",
+   "theme": {
+    "ko": "약을 먹어요",
+    "en": "Taking medicine"
+   },
+   "newWords": [
+    "zh-w19d5-1",
+    "zh-w19d5-2",
+    "zh-w19d5-3",
+    "zh-w19d5-4"
+   ],
+   "sentences": [
+    "zh-s19d5-1",
+    "zh-s19d5-2",
+    "zh-s19d5-3",
+    "zh-s19d5-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q2281",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w19d5-1"
+     },
+     "audio": "药",
+     "options": [
+      {
+       "meaning": {
+        "ko": "약",
+        "en": "medicine"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "새것이다",
+        "en": "new"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "노랗다",
+        "en": "yellow"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "배",
+        "en": "boat"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2282",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w19d5-2"
+     },
+     "audio": "病",
+     "options": [
+      {
+       "meaning": {
+        "ko": "배",
+        "en": "boat"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "낮다, 작다",
+        "en": "low, short"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "병",
+        "en": "illness"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "비행기",
+        "en": "plane"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2283",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w19d5-3"
+     },
+     "audio": "饱",
+     "options": [
+      {
+       "meaning": {
+        "ko": "높다",
+        "en": "high, tall"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "비행기",
+        "en": "plane"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "배부르다",
+        "en": "full (after eating)"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "병",
+        "en": "illness"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2284",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w19d5-4"
+     },
+     "audio": "吃药",
+     "options": [
+      {
+       "meaning": {
+        "ko": "비행기",
+        "en": "plane"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "약을 먹다",
+        "en": "take medicine"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "버스",
+        "en": "bus"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "자전거",
+        "en": "bicycle"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2285",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "약",
+       "en": "medicine"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w19d5-1",
+       "hanzi": "药",
+       "pinyin": "yào"
+      },
+      {
+       "word": "zh-w19d3-3",
+       "hanzi": "黄",
+       "pinyin": "huáng"
+      },
+      {
+       "word": "zh-w19d2-3",
+       "hanzi": "高",
+       "pinyin": "gāo"
+      },
+      {
+       "word": "zh-w19d5-4",
+       "hanzi": "吃药",
+       "pinyin": "chīyào"
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2286",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "배부르다",
+       "en": "full (after eating)"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w19d5-3",
+       "hanzi": "饱",
+       "pinyin": "bǎo"
+      },
+      {
+       "word": "zh-w19d4-4",
+       "hanzi": "旧",
+       "pinyin": "jiù"
+      },
+      {
+       "word": "zh-w19d1-4",
+       "hanzi": "船",
+       "pinyin": "chuán"
+      },
+      {
+       "word": "zh-w19d4-2",
+       "hanzi": "脏",
+       "pinyin": "zāng"
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2287",
+     "type": "pick_tone",
+     "audio": "病",
+     "show": {
+      "hanzi": "病"
+     },
+     "syllable": "bìng",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 4,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2288",
+     "type": "pick_tone",
+     "audio": "吃",
+     "show": {
+      "hanzi": "吃"
+     },
+     "syllable": "chī",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2289",
+     "type": "pinyin_dictation",
+     "audio": "吃药",
+     "blocks": [
+      "chī",
+      "yào",
+      "gāo"
+     ],
+     "answer": [
+      "chī",
+      "yào"
+     ],
+     "reveal": {
+      "hanzi": "吃药",
+      "pinyin": "chīyào"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q2290",
+     "type": "pinyin_dictation",
+     "audio": "药",
+     "blocks": [
+      "chē",
+      "cháng",
+      "yào"
+     ],
+     "answer": [
+      "yào"
+     ],
+     "reveal": {
+      "hanzi": "药",
+      "pinyin": "yào"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q2291",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "약 드셨어요?",
+       "en": "Have you taken your medicine?"
+      }
+     },
+     "blocks": [
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "了",
+       "p": "le"
+      },
+      {
+       "t": "吃",
+       "p": "chī"
+      },
+      {
+       "t": "药",
+       "p": "yào"
+      },
+      {
+       "t": "你",
+       "p": "nǐ"
+      }
+     ],
+     "answer": [
+      "你",
+      "吃",
+      "药",
+      "了",
+      "吗"
+     ],
+     "sentence": "zh-s19d5-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q2292",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "배불러요.",
+       "en": "I'm full."
+      }
+     },
+     "blocks": [
+      {
+       "t": "了",
+       "p": "le"
+      },
+      {
+       "t": "饱",
+       "p": "bǎo"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      }
+     ],
+     "answer": [
+      "我",
+      "饱",
+      "了"
+     ],
+     "sentence": "zh-s19d5-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q2293",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "吃",
+       "p": "chī"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "了",
+       "p": "le"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "약 드셨어요?",
+      "en": "Have you taken your medicine?"
+     },
+     "options": [
+      {
+       "word": "zh-w19d5-3",
+       "hanzi": "饱",
+       "pinyin": "bǎo"
+      },
+      {
+       "word": "zh-w19d5-1",
+       "hanzi": "药",
+       "pinyin": "yào"
+      },
+      {
+       "word": "zh-w19d5-4",
+       "hanzi": "吃药",
+       "pinyin": "chīyào"
+      },
+      {
+       "word": "zh-w19d5-2",
+       "hanzi": "病",
+       "pinyin": "bìng"
+      }
+     ],
+     "answer": 1,
+     "sentence": "zh-s19d5-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q2294",
+     "type": "listen_true_false",
+     "audio": "我饱了。",
+     "sentence": "zh-s19d5-2",
+     "statement": {
+      "ko": "배불러요.",
+      "en": "I'm full."
+     },
+     "answer": true,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s19d3-1",
+     "zh-s19d3-2",
+     "zh-s19d3-3",
+     "zh-s19d3-4",
+     "zh-s19d4-1",
+     "zh-s19d4-2",
+     "zh-s19d4-3",
+     "zh-s19d4-4",
+     "zh-s19d5-1",
+     "zh-s19d5-2",
+     "zh-s19d5-3",
+     "zh-s19d5-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w19d3-1",
+        "zh-w19d3-2",
+        "zh-w19d4-1",
+        "zh-w19d4-2"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w19d5-1",
+        "zh-w19d5-2",
+        "zh-w19d5-3",
+        "zh-w19d5-4"
+       ],
+       "quizzes": [
+        "zh-q2281",
+        "zh-q2282",
+        "zh-q2283",
+        "zh-q2284",
+        "zh-q2285",
+        "zh-q2286"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q2287",
+        "zh-q2288",
+        "zh-q2289",
+        "zh-q2290",
+        "zh-q2294"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q2291",
+        "zh-q2292"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q2293"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d19d5",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w19d3-1",
+        "zh-w19d3-2",
+        "zh-w19d4-1",
+        "zh-w19d4-2"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w19d5-1",
+        "zh-w19d5-2",
+        "zh-w19d5-3",
+        "zh-w19d5-4"
+       ],
+       "sentences": [
+        "zh-s19d5-1",
+        "zh-s19d5-2",
+        "zh-s19d5-3",
+        "zh-s19d5-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q2287",
+        "zh-q2288",
+        "zh-q2289",
+        "zh-q2290",
+        "zh-q2294"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q2291",
+        "zh-q2292"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q2293"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d19d5",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 19,
+   "day": 6,
+   "id": "zh-w19d6",
+   "theme": {
+    "ko": "주간 모의고사와 주말 대화",
+    "en": "Weekly mock test and a weekend chat"
+   },
+   "newWords": [],
+   "sentences": [],
+   "quizzes": [
+    {
+     "id": "zh-q2301",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w19d2-2"
+     },
+     "audio": "短",
+     "options": [
+      {
+       "meaning": {
+        "ko": "빨갛다",
+        "en": "red"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "비행기",
+        "en": "plane"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "파랗다",
+        "en": "blue"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "짧다",
+        "en": "short"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2302",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w19d1-2"
+     },
+     "audio": "自行车",
+     "options": [
+      {
+       "meaning": {
+        "ko": "높다",
+        "en": "high, tall"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "파랗다",
+        "en": "blue"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "더럽다",
+        "en": "dirty"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "자전거",
+        "en": "bicycle"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2303",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "비행기",
+       "en": "plane"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w19d1-3",
+       "hanzi": "飞机",
+       "pinyin": "fēijī"
+      },
+      {
+       "word": "zh-w19d5-1",
+       "hanzi": "药",
+       "pinyin": "yào"
+      },
+      {
+       "word": "zh-w19d3-2",
+       "hanzi": "绿",
+       "pinyin": "lǜ"
+      },
+      {
+       "word": "zh-w19d5-2",
+       "hanzi": "病",
+       "pinyin": "bìng"
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2304",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "더럽다",
+       "en": "dirty"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w19d3-2",
+       "hanzi": "绿",
+       "pinyin": "lǜ"
+      },
+      {
+       "word": "zh-w19d2-4",
+       "hanzi": "矮",
+       "pinyin": "ǎi"
+      },
+      {
+       "word": "zh-w19d4-2",
+       "hanzi": "脏",
+       "pinyin": "zāng"
+      },
+      {
+       "word": "zh-w19d1-4",
+       "hanzi": "船",
+       "pinyin": "chuán"
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2305",
+     "type": "listen_true_false",
+     "audio": "苹果是红的。",
+     "sentence": "zh-s19d3-1",
+     "statement": {
+      "ko": "사과는 빨개요.",
+      "en": "The apple is red."
+     },
+     "answer": true,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2306",
+     "type": "listen_true_false",
+     "audio": "我的自行车很快。",
+     "sentence": "zh-s19d1-2",
+     "statement": {
+      "ko": "약 드셨어요?",
+      "en": "Have you taken your medicine?"
+     },
+     "answer": false,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2307",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "苹果",
+       "p": "píngguǒ"
+      },
+      {
+       "t": "是",
+       "p": "shì"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "사과는 빨개요.",
+      "en": "The apple is red."
+     },
+     "options": [
+      {
+       "word": "zh-w19d4-3",
+       "hanzi": "新",
+       "pinyin": "xīn"
+      },
+      {
+       "word": "zh-w19d1-2",
+       "hanzi": "自行车",
+       "pinyin": "zìxíngchē"
+      },
+      {
+       "word": "zh-w19d5-2",
+       "hanzi": "病",
+       "pinyin": "bìng"
+      },
+      {
+       "word": "zh-w19d3-1",
+       "hanzi": "红",
+       "pinyin": "hóng"
+      }
+     ],
+     "answer": 3,
+     "sentence": "zh-s19d3-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q2308",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "很",
+       "p": "hěn"
+      },
+      {
+       "t": "快",
+       "p": "kuài"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "제 자전거는 빨라요.",
+      "en": "My bicycle is fast."
+     },
+     "options": [
+      {
+       "word": "zh-w19d1-2",
+       "hanzi": "自行车",
+       "pinyin": "zìxíngchē"
+      },
+      {
+       "word": "zh-w19d1-1",
+       "hanzi": "公交车",
+       "pinyin": "gōngjiāochē"
+      },
+      {
+       "word": "zh-w19d3-3",
+       "hanzi": "黄",
+       "pinyin": "huáng"
+      },
+      {
+       "word": "zh-w19d1-3",
+       "hanzi": "飞机",
+       "pinyin": "fēijī"
+      }
+     ],
+     "answer": 0,
+     "sentence": "zh-s19d1-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q2309",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "사과는 빨개요.",
+       "en": "The apple is red."
+      }
+     },
+     "blocks": [
+      {
+       "t": "是",
+       "p": "shì"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "红",
+       "p": "hóng"
+      },
+      {
+       "t": "苹果",
+       "p": "píngguǒ"
+      }
+     ],
+     "answer": [
+      "苹果",
+      "是",
+      "红",
+      "的"
+     ],
+     "sentence": "zh-s19d3-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q2310",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w19d3-3"
+     },
+     "audio": "黄",
+     "options": [
+      {
+       "meaning": {
+        "ko": "높다",
+        "en": "high, tall"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "병",
+        "en": "illness"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "낮다, 작다",
+        "en": "low, short"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "노랗다",
+        "en": "yellow"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s19d3-1",
+     "zh-s19d3-2",
+     "zh-s19d3-3",
+     "zh-s19d3-4",
+     "zh-s19d4-1",
+     "zh-s19d4-2",
+     "zh-s19d4-3",
+     "zh-s19d4-4",
+     "zh-s19d5-1",
+     "zh-s19d5-2",
+     "zh-s19d5-3",
+     "zh-s19d5-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "mini_mock",
+       "minutes": 60,
+       "quizzes": [
+        "zh-q2301",
+        "zh-q2302",
+        "zh-q2303",
+        "zh-q2304",
+        "zh-q2305",
+        "zh-q2306",
+        "zh-q2307",
+        "zh-q2308",
+        "zh-q2309",
+        "zh-q2310"
+       ]
+      },
+      {
+       "block": "mistake_review",
+       "minutes": 30,
+       "srsWords": [
+        "zh-w19d1-1",
+        "zh-w19d2-2",
+        "zh-w19d3-3",
+        "zh-w19d4-1",
+        "zh-w19d5-4",
+        "zh-w19d5-2"
+       ]
+      },
+      {
+       "block": "weak_words",
+       "minutes": 20,
+       "srsWords": [
+        "zh-w19d2-4",
+        "zh-w19d3-4",
+        "zh-w19d5-2",
+        "zh-w19d5-3"
+       ]
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "story_mission",
+       "minutes": 60,
+       "mission": "zh-m19",
+       "quizzes": []
+      },
+      {
+       "block": "review",
+       "minutes": 50,
+       "srsWords": [
+        "zh-w19d1-1",
+        "zh-w19d2-2",
+        "zh-w19d3-3",
+        "zh-w19d4-1",
+        "zh-w19d5-4",
+        "zh-w19d5-2"
+       ]
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,6038 @@
+{
+ "meta": {
+  "app": "Momoring",
+  "language": "zh",
+  "scope": "week 27",
+  "version": "2026-12-23",
+  "nativeLanguages": [
+   "ko",
+   "en"
+  ],
+  "tracks": [
+   "exam",
+   "conversation"
+  ],
+  "rules": {
+   "romanizationUnderEveryChineseItem": true,
+   "maxShadowingSentencesPerDay": 10,
+   "speechRecognition": false,
+   "minutesPerDay": 120,
+   "answerChecking": "on-device (option index, block order)"
+  }
+ },
+ "words": {
+  "zh-w27d1-1": {
+   "id": "zh-w27d1-1",
+   "hanzi": "电话",
+   "pinyin": "diànhuà",
+   "meaning": {
+    "ko": "전화",
+    "en": "phone call"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 27,
+   "day": 1
+  },
+  "zh-w27d1-2": {
+   "id": "zh-w27d1-2",
+   "hanzi": "打",
+   "pinyin": "dǎ",
+   "meaning": {
+    "ko": "(전화를) 걸다",
+    "en": "make (a call)"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 27,
+   "day": 1
+  },
+  "zh-w27d1-3": {
+   "id": "zh-w27d1-3",
+   "hanzi": "号码",
+   "pinyin": "hàomǎ",
+   "meaning": {
+    "ko": "번호",
+    "en": "number"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 27,
+   "day": 1
+  },
+  "zh-w27d1-4": {
+   "id": "zh-w27d1-4",
+   "hanzi": "喂",
+   "pinyin": "wéi",
+   "meaning": {
+    "ko": "여보세요",
+    "en": "hello (on the phone)"
+   },
+   "pos": "interj",
+   "image": "",
+   "hsk": 1,
+   "week": 27,
+   "day": 1
+  },
+  "zh-w27d2-1": {
+   "id": "zh-w27d2-1",
+   "hanzi": "短信",
+   "pinyin": "duǎnxìn",
+   "meaning": {
+    "ko": "문자 메시지",
+    "en": "text message"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 27,
+   "day": 2
+  },
+  "zh-w27d2-2": {
+   "id": "zh-w27d2-2",
+   "hanzi": "发",
+   "pinyin": "fā",
+   "meaning": {
+    "ko": "보내다",
+    "en": "send"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 27,
+   "day": 2
+  },
+  "zh-w27d2-3": {
+   "id": "zh-w27d2-3",
+   "hanzi": "回",
+   "pinyin": "huí",
+   "meaning": {
+    "ko": "답하다, 돌아가다",
+    "en": "reply"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 27,
+   "day": 2
+  },
+  "zh-w27d2-4": {
+   "id": "zh-w27d2-4",
+   "hanzi": "马上",
+   "pinyin": "mǎshàng",
+   "meaning": {
+    "ko": "곧",
+    "en": "right away"
+   },
+   "pos": "adv",
+   "image": "",
+   "hsk": 1,
+   "week": 27,
+   "day": 2
+  },
+  "zh-w27d3-1": {
+   "id": "zh-w27d3-1",
+   "hanzi": "约",
+   "pinyin": "yuē",
+   "meaning": {
+    "ko": "약속하다",
+    "en": "make an appointment"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 27,
+   "day": 3
+  },
+  "zh-w27d3-2": {
+   "id": "zh-w27d3-2",
+   "hanzi": "见面",
+   "pinyin": "jiànmiàn",
+   "meaning": {
+    "ko": "만나다",
+    "en": "meet"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 27,
+   "day": 3
+  },
+  "zh-w27d3-3": {
+   "id": "zh-w27d3-3",
+   "hanzi": "迟到",
+   "pinyin": "chídào",
+   "meaning": {
+    "ko": "지각하다",
+    "en": "be late"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 27,
+   "day": 3
+  },
+  "zh-w27d3-4": {
+   "id": "zh-w27d3-4",
+   "hanzi": "下午",
+   "pinyin": "xiàwǔ",
+   "meaning": {
+    "ko": "오후",
+    "en": "afternoon"
+   },
+   "pos": "time",
+   "image": "",
+   "hsk": 1,
+   "week": 27,
+   "day": 3
+  },
+  "zh-w27d4-1": {
+   "id": "zh-w27d4-1",
+   "hanzi": "到",
+   "pinyin": "dào",
+   "meaning": {
+    "ko": "도착하다",
+    "en": "arrive"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 27,
+   "day": 4
+  },
+  "zh-w27d4-2": {
+   "id": "zh-w27d4-2",
+   "hanzi": "路上",
+   "pinyin": "lùshang",
+   "meaning": {
+    "ko": "길 위, 가는 길",
+    "en": "on the way"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 27,
+   "day": 4
+  },
+  "zh-w27d4-3": {
+   "id": "zh-w27d4-3",
+   "hanzi": "堵车",
+   "pinyin": "dǔchē",
+   "meaning": {
+    "ko": "차가 막히다",
+    "en": "be stuck in traffic"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 27,
+   "day": 4
+  },
+  "zh-w27d4-4": {
+   "id": "zh-w27d4-4",
+   "hanzi": "晚",
+   "pinyin": "wǎn",
+   "meaning": {
+    "ko": "늦다",
+    "en": "late"
+   },
+   "pos": "adj",
+   "image": "",
+   "hsk": 1,
+   "week": 27,
+   "day": 4
+  },
+  "zh-w27d5-1": {
+   "id": "zh-w27d5-1",
+   "hanzi": "改",
+   "pinyin": "gǎi",
+   "meaning": {
+    "ko": "바꾸다",
+    "en": "change"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 27,
+   "day": 5
+  },
+  "zh-w27d5-2": {
+   "id": "zh-w27d5-2",
+   "hanzi": "没关系",
+   "pinyin": "méiguānxi",
+   "meaning": {
+    "ko": "괜찮아요",
+    "en": "that's OK"
+   },
+   "pos": "phrase",
+   "image": "",
+   "hsk": 1,
+   "week": 27,
+   "day": 5
+  },
+  "zh-w27d5-3": {
+   "id": "zh-w27d5-3",
+   "hanzi": "下次",
+   "pinyin": "xiàcì",
+   "meaning": {
+    "ko": "다음 번",
+    "en": "next time"
+   },
+   "pos": "time",
+   "image": "",
+   "hsk": 1,
+   "week": 27,
+   "day": 5
+  },
+  "zh-w27d5-4": {
+   "id": "zh-w27d5-4",
+   "hanzi": "再",
+   "pinyin": "zài",
+   "meaning": {
+    "ko": "다시",
+    "en": "again"
+   },
+   "pos": "adv",
+   "image": "",
+   "hsk": 1,
+   "week": 27,
+   "day": 5
+  }
+ },
+ "sentences": {
+  "zh-s27d1-1": {
+   "id": "zh-s27d1-1",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "给",
+     "p": "gěi"
+    },
+    {
+     "t": "你",
+     "p": "nǐ"
+    },
+    {
+     "t": "打",
+     "p": "dǎ"
+    },
+    {
+     "t": "电话",
+     "p": "diànhuà"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我给你打电话。",
+   "pinyin": "Wǒ gěi nǐ dǎ diànhuà.",
+   "meaning": {
+    "ko": "너에게 전화할게요.",
+    "en": "I'll call you."
+   },
+   "week": 27,
+   "day": 1
+  },
+  "zh-s27d1-2": {
+   "id": "zh-s27d1-2",
+   "tokens": [
+    {
+     "t": "你",
+     "p": "nǐ"
+    },
+    {
+     "t": "的",
+     "p": "de"
+    },
+    {
+     "t": "电话",
+     "p": "diànhuà"
+    },
+    {
+     "t": "号码",
+     "p": "hàomǎ"
+    },
+    {
+     "t": "是",
+     "p": "shì"
+    },
+    {
+     "t": "多少",
+     "p": "duōshao"
+    },
+    {
+     "t": "？",
+     "p": ""
+    }
+   ],
+   "hanzi": "你的电话号码是多少？",
+   "pinyin": "Nǐ de diànhuà hàomǎ shì duōshao?",
+   "meaning": {
+    "ko": "전화번호가 뭐예요?",
+    "en": "What is your phone number?"
+   },
+   "week": 27,
+   "day": 1
+  },
+  "zh-s27d1-3": {
+   "id": "zh-s27d1-3",
+   "tokens": [
+    {
+     "t": "喂",
+     "p": "wéi"
+    },
+    {
+     "t": "！",
+     "p": ""
+    },
+    {
+     "t": "你",
+     "p": "nǐ"
+    },
+    {
+     "t": "好",
+     "p": "hǎo"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "喂！你好。",
+   "pinyin": "Wéi! nǐ hǎo.",
+   "meaning": {
+    "ko": "여보세요! 안녕하세요.",
+    "en": "Hello! Hi."
+   },
+   "week": 27,
+   "day": 1
+  },
+  "zh-s27d1-4": {
+   "id": "zh-s27d1-4",
+   "tokens": [
+    {
+     "t": "请",
+     "p": "qǐng"
+    },
+    {
+     "t": "等",
+     "p": "děng"
+    },
+    {
+     "t": "一下",
+     "p": "yíxià"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "请等一下。",
+   "pinyin": "Qǐng děng yíxià.",
+   "meaning": {
+    "ko": "잠깐만 기다려 주세요.",
+    "en": "Please wait a moment."
+   },
+   "week": 27,
+   "day": 1
+  },
+  "zh-s27d2-1": {
+   "id": "zh-s27d2-1",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "给",
+     "p": "gěi"
+    },
+    {
+     "t": "你",
+     "p": "nǐ"
+    },
+    {
+     "t": "发",
+     "p": "fā"
+    },
+    {
+     "t": "短信",
+     "p": "duǎnxìn"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我给你发短信。",
+   "pinyin": "Wǒ gěi nǐ fā duǎnxìn.",
+   "meaning": {
+    "ko": "너에게 문자를 보낼게요.",
+    "en": "I'll send you a text."
+   },
+   "week": 27,
+   "day": 2
+  },
+  "zh-s27d2-2": {
+   "id": "zh-s27d2-2",
+   "tokens": [
+    {
+     "t": "你",
+     "p": "nǐ"
+    },
+    {
+     "t": "回",
+     "p": "huí"
+    },
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "吗",
+     "p": "ma"
+    },
+    {
+     "t": "？",
+     "p": ""
+    }
+   ],
+   "hanzi": "你回我吗？",
+   "pinyin": "Nǐ huí wǒ ma?",
+   "meaning": {
+    "ko": "나에게 답해 줄래요?",
+    "en": "Will you reply to me?"
+   },
+   "week": 27,
+   "day": 2
+  },
+  "zh-s27d2-3": {
+   "id": "zh-s27d2-3",
+   "tokens": [
+    {
+     "t": "好",
+     "p": "hǎo"
+    },
+    {
+     "t": "的",
+     "p": "de"
+    },
+    {
+     "t": "，",
+     "p": ""
+    },
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "马上",
+     "p": "mǎshàng"
+    },
+    {
+     "t": "回",
+     "p": "huí"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "好的，我马上回。",
+   "pinyin": "Hǎo de, wǒ mǎshàng huí.",
+   "meaning": {
+    "ko": "좋아요, 곧 답할게요.",
+    "en": "OK, I'll reply right away."
+   },
+   "week": 27,
+   "day": 2
+  },
+  "zh-s27d2-4": {
+   "id": "zh-s27d2-4",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "等",
+     "p": "děng"
+    },
+    {
+     "t": "你",
+     "p": "nǐ"
+    },
+    {
+     "t": "的",
+     "p": "de"
+    },
+    {
+     "t": "短信",
+     "p": "duǎnxìn"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我等你的短信。",
+   "pinyin": "Wǒ děng nǐ de duǎnxìn.",
+   "meaning": {
+    "ko": "당신의 문자를 기다릴게요.",
+    "en": "I'll wait for your text."
+   },
+   "week": 27,
+   "day": 2
+  },
+  "zh-s27d3-1": {
+   "id": "zh-s27d3-1",
+   "tokens": [
+    {
+     "t": "我们",
+     "p": "wǒmen"
+    },
+    {
+     "t": "约",
+     "p": "yuē"
+    },
+    {
+     "t": "几点",
+     "p": "jǐdiǎn"
+    },
+    {
+     "t": "见面",
+     "p": "jiànmiàn"
+    },
+    {
+     "t": "？",
+     "p": ""
+    }
+   ],
+   "hanzi": "我们约几点见面？",
+   "pinyin": "Wǒmen yuē jǐdiǎn jiànmiàn?",
+   "meaning": {
+    "ko": "몇 시에 만날까요?",
+    "en": "What time shall we meet?"
+   },
+   "week": 27,
+   "day": 3
+  },
+  "zh-s27d3-2": {
+   "id": "zh-s27d3-2",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "约",
+     "p": "yuē"
+    },
+    {
+     "t": "你",
+     "p": "nǐ"
+    },
+    {
+     "t": "明天",
+     "p": "míngtiān"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我约你明天。",
+   "pinyin": "Wǒ yuē nǐ míngtiān.",
+   "meaning": {
+    "ko": "내일 약속해요.",
+    "en": "Let's meet tomorrow."
+   },
+   "week": 27,
+   "day": 3
+  },
+  "zh-s27d3-3": {
+   "id": "zh-s27d3-3",
+   "tokens": [
+    {
+     "t": "好",
+     "p": "hǎo"
+    },
+    {
+     "t": "，",
+     "p": ""
+    },
+    {
+     "t": "下午",
+     "p": "xiàwǔ"
+    },
+    {
+     "t": "见",
+     "p": "jiàn"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "好，下午见。",
+   "pinyin": "Hǎo, xiàwǔ jiàn.",
+   "meaning": {
+    "ko": "좋아요, 오후에 봐요.",
+    "en": "OK, see you in the afternoon."
+   },
+   "week": 27,
+   "day": 3
+  },
+  "zh-s27d3-4": {
+   "id": "zh-s27d3-4",
+   "tokens": [
+    {
+     "t": "对不起",
+     "p": "duìbuqǐ"
+    },
+    {
+     "t": "，",
+     "p": ""
+    },
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "迟到",
+     "p": "chídào"
+    },
+    {
+     "t": "了",
+     "p": "le"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "对不起，我迟到了。",
+   "pinyin": "Duìbuqǐ, wǒ chídào le.",
+   "meaning": {
+    "ko": "미안해요, 제가 늦었어요.",
+    "en": "Sorry, I am late."
+   },
+   "week": 27,
+   "day": 3
+  },
+  "zh-s27d4-1": {
+   "id": "zh-s27d4-1",
+   "tokens": [
+    {
+     "t": "你",
+     "p": "nǐ"
+    },
+    {
+     "t": "到",
+     "p": "dào"
+    },
+    {
+     "t": "了",
+     "p": "le"
+    },
+    {
+     "t": "吗",
+     "p": "ma"
+    },
+    {
+     "t": "？",
+     "p": ""
+    }
+   ],
+   "hanzi": "你到了吗？",
+   "pinyin": "Nǐ dào le ma?",
+   "meaning": {
+    "ko": "도착했어요?",
+    "en": "Have you arrived?"
+   },
+   "week": 27,
+   "day": 4
+  },
+  "zh-s27d4-2": {
+   "id": "zh-s27d4-2",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "在",
+     "p": "zài"
+    },
+    {
+     "t": "路上",
+     "p": "lùshang"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我在路上。",
+   "pinyin": "Wǒ zài lùshang.",
+   "meaning": {
+    "ko": "저는 가는 길이에요.",
+    "en": "I am on the way."
+   },
+   "week": 27,
+   "day": 4
+  },
+  "zh-s27d4-3": {
+   "id": "zh-s27d4-3",
+   "tokens": [
+    {
+     "t": "今天",
+     "p": "jīntiān"
+    },
+    {
+     "t": "堵车",
+     "p": "dǔchē"
+    },
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "晚",
+     "p": "wǎn"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "今天堵车很晚。",
+   "pinyin": "Jīntiān dǔchē hěn wǎn.",
+   "meaning": {
+    "ko": "오늘은 차가 막혀서 늦어요.",
+    "en": "Today the traffic is bad, so I am late."
+   },
+   "week": 27,
+   "day": 4
+  },
+  "zh-s27d4-4": {
+   "id": "zh-s27d4-4",
+   "tokens": [
+    {
+     "t": "对不起",
+     "p": "duìbuqǐ"
+    },
+    {
+     "t": "，",
+     "p": ""
+    },
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "晚",
+     "p": "wǎn"
+    },
+    {
+     "t": "了",
+     "p": "le"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "对不起，我晚了。",
+   "pinyin": "Duìbuqǐ, wǒ wǎn le.",
+   "meaning": {
+    "ko": "미안해요, 제가 늦었어요.",
+    "en": "Sorry, I am late."
+   },
+   "week": 27,
+   "day": 4
+  },
+  "zh-s27d5-1": {
+   "id": "zh-s27d5-1",
+   "tokens": [
+    {
+     "t": "没关系",
+     "p": "méiguānxi"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "没关系。",
+   "pinyin": "Méiguānxi.",
+   "meaning": {
+    "ko": "괜찮아요.",
+    "en": "That's OK."
+   },
+   "week": 27,
+   "day": 5
+  },
+  "zh-s27d5-2": {
+   "id": "zh-s27d5-2",
+   "tokens": [
+    {
+     "t": "我们",
+     "p": "wǒmen"
+    },
+    {
+     "t": "改",
+     "p": "gǎi"
+    },
+    {
+     "t": "时间",
+     "p": "shíjiān"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我们改时间。",
+   "pinyin": "Wǒmen gǎi shíjiān.",
+   "meaning": {
+    "ko": "시간을 바꿔요.",
+    "en": "Let's change the time."
+   },
+   "week": 27,
+   "day": 5
+  },
+  "zh-s27d5-3": {
+   "id": "zh-s27d5-3",
+   "tokens": [
+    {
+     "t": "下次",
+     "p": "xiàcì"
+    },
+    {
+     "t": "见",
+     "p": "jiàn"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "下次见。",
+   "pinyin": "Xiàcì jiàn.",
+   "meaning": {
+    "ko": "다음에 봐요.",
+    "en": "See you next time."
+   },
+   "week": 27,
+   "day": 5
+  },
+  "zh-s27d5-4": {
+   "id": "zh-s27d5-4",
+   "tokens": [
+    {
+     "t": "再",
+     "p": "zài"
+    },
+    {
+     "t": "见",
+     "p": "jiàn"
+    },
+    {
+     "t": "！",
+     "p": ""
+    }
+   ],
+   "hanzi": "再见！",
+   "pinyin": "Zài jiàn!",
+   "meaning": {
+    "ko": "다시 만나요!",
+    "en": "See you again!"
+   },
+   "week": 27,
+   "day": 5
+  }
+ },
+ "grammar": {
+  "zh-g27-0": {
+   "week": 27,
+   "text": {
+    "ko": "给 + 사람 + 동사: ~에게 ~해 주다. 我给你打电话 (너에게 전화할게요).",
+    "en": "给 + person + verb: do something for someone. 我给你打电话 (I'll call you)."
+   },
+   "examples": [
+    "zh-s27d1-1",
+    "zh-s27d2-1"
+   ]
+  }
+ },
+ "missions": {
+  "zh-m27": {
+   "id": "zh-m27",
+   "title": {
+    "ko": "전화로 약속 잡기",
+    "en": "Making plans by phone"
+   },
+   "steps": [
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "喂",
+       "p": "wéi"
+      },
+      {
+       "t": "！",
+       "p": ""
+      },
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "好",
+       "p": "hǎo"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "hanzi": "喂！你好。",
+     "pinyin": "Wéi! nǐ hǎo.",
+     "meaning": {
+      "ko": "여보세요! 안녕하세요.",
+      "en": "Hello! Hi."
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "喂",
+         "p": "wéi"
+        },
+        {
+         "t": "！",
+         "p": ""
+        },
+        {
+         "t": "你",
+         "p": "nǐ"
+        },
+        {
+         "t": "好",
+         "p": "hǎo"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "喂！你好。",
+       "pinyin": "Wéi! nǐ hǎo.",
+       "meaning": {
+        "ko": "여보세요! 안녕하세요.",
+        "en": "Hello! Hi."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "忙",
+         "p": "máng"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我很忙。",
+       "pinyin": "Wǒ hěn máng.",
+       "meaning": {
+        "ko": "저는 바빠요.",
+        "en": "I am busy."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "我们",
+       "p": "wǒmen"
+      },
+      {
+       "t": "约",
+       "p": "yuē"
+      },
+      {
+       "t": "几点",
+       "p": "jǐdiǎn"
+      },
+      {
+       "t": "见面",
+       "p": "jiànmiàn"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "我们约几点见面？",
+     "pinyin": "Wǒmen yuē jǐdiǎn jiànmiàn?",
+     "meaning": {
+      "ko": "우리 몇 시에 만날까요?",
+      "en": "What time shall we meet?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "下午",
+         "p": "xiàwǔ"
+        },
+        {
+         "t": "见",
+         "p": "jiàn"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "下午见。",
+       "pinyin": "Xiàwǔ jiàn.",
+       "meaning": {
+        "ko": "오후에 봐요.",
+        "en": "See you in the afternoon."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "喝",
+         "p": "hē"
+        },
+        {
+         "t": "水",
+         "p": "shuǐ"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我不喝水。",
+       "pinyin": "Wǒ bù hē shuǐ.",
+       "meaning": {
+        "ko": "저는 물을 안 마셔요.",
+        "en": "I don't drink water."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "到",
+       "p": "dào"
+      },
+      {
+       "t": "了",
+       "p": "le"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "你到了吗？",
+     "pinyin": "Nǐ dào le ma?",
+     "meaning": {
+      "ko": "도착했어요?",
+      "en": "Have you arrived?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "在",
+         "p": "zài"
+        },
+        {
+         "t": "路上",
+         "p": "lùshang"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我在路上。",
+       "pinyin": "Wǒ zài lùshang.",
+       "meaning": {
+        "ko": "저는 가는 길이에요.",
+        "en": "I am on the way."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "好",
+         "p": "hǎo"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我很好。",
+       "pinyin": "Wǒ hěn hǎo.",
+       "meaning": {
+        "ko": "저는 잘 지내요.",
+        "en": "I am fine."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "再见",
+       "p": "zàijiàn"
+      },
+      {
+       "t": "！",
+       "p": ""
+      }
+     ],
+     "hanzi": "再见！",
+     "pinyin": "Zàijiàn!",
+     "meaning": {
+      "ko": "다시 만나요!",
+      "en": "See you!"
+     }
+    }
+   ]
+  },
+  "zh-d27d1": {
+   "id": "zh-d27d1",
+   "title": {
+    "ko": "전화 걸기",
+    "en": "Making a phone call"
+   },
+   "steps": [
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "喂",
+       "p": "wéi"
+      },
+      {
+       "t": "，",
+       "p": ""
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "打",
+       "p": "dǎ"
+      },
+      {
+       "t": "电话",
+       "p": "diànhuà"
+      },
+      {
+       "t": "给",
+       "p": "gěi"
+      },
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "hanzi": "喂，我打电话给你。",
+     "pinyin": "Wéi, wǒ dǎ diànhuà gěi nǐ.",
+     "meaning": {
+      "ko": "여보세요, 전화 드렸어요.",
+      "en": "Hello, I am calling you."
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "好",
+         "p": "hǎo"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "有",
+         "p": "yǒu"
+        },
+        {
+         "t": "什么",
+         "p": "shénme"
+        },
+        {
+         "t": "事",
+         "p": "shì"
+        },
+        {
+         "t": "？",
+         "p": ""
+        }
+       ],
+       "hanzi": "好的，有什么事？",
+       "pinyin": "Hǎo de, yǒu shénme shì?",
+       "meaning": {
+        "ko": "네, 무슨 일이에요?",
+        "en": "OK, what is it?"
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "累",
+         "p": "lèi"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我很累。",
+       "pinyin": "Wǒ hěn lèi.",
+       "meaning": {
+        "ko": "나 피곤해요.",
+        "en": "I am tired."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "号码",
+       "p": "hàomǎ"
+      },
+      {
+       "t": "是",
+       "p": "shì"
+      },
+      {
+       "t": "多少",
+       "p": "duōshǎo"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "你的号码是多少？",
+     "pinyin": "Nǐ de hàomǎ shì duōshǎo?",
+     "meaning": {
+      "ko": "번호가 뭐예요?",
+      "en": "What is your number?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "号码",
+         "p": "hàomǎ"
+        },
+        {
+         "t": "是",
+         "p": "shì"
+        },
+        {
+         "t": "五",
+         "p": "wǔ"
+        },
+        {
+         "t": "三",
+         "p": "sān"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我的号码是五三。",
+       "pinyin": "Wǒ de hàomǎ shì wǔ sān.",
+       "meaning": {
+        "ko": "제 번호는 53이에요.",
+        "en": "My number is five three."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "喝",
+         "p": "hē"
+        },
+        {
+         "t": "水",
+         "p": "shuǐ"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我不喝水。",
+       "pinyin": "Wǒ bù hē shuǐ.",
+       "meaning": {
+        "ko": "저는 물을 안 마셔요.",
+        "en": "I don't drink water."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d27d2": {
+   "id": "zh-d27d2",
+   "title": {
+    "ko": "문자 보내기",
+    "en": "Sending a text message"
+   },
+   "steps": [
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "收到",
+       "p": "shōudào"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "短信",
+       "p": "duǎnxìn"
+      },
+      {
+       "t": "了",
+       "p": "le"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "你收到我的短信了吗？",
+     "pinyin": "Nǐ shōudào wǒ de duǎnxìn le ma?",
+     "meaning": {
+      "ko": "제 문자 받았어요?",
+      "en": "Did you get my text message?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "收到",
+         "p": "shōudào"
+        },
+        {
+         "t": "了",
+         "p": "le"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "马上",
+         "p": "mǎshàng"
+        },
+        {
+         "t": "回",
+         "p": "huí"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "收到了，我马上回。",
+       "pinyin": "Shōudào le, wǒ mǎshàng huí.",
+       "meaning": {
+        "ko": "받았어요. 바로 답장할게요.",
+        "en": "I got it, I will reply right away."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "累",
+         "p": "lèi"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我很累。",
+       "pinyin": "Wǒ hěn lèi.",
+       "meaning": {
+        "ko": "나 피곤해요.",
+        "en": "I am tired."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "发",
+       "p": "fā"
+      },
+      {
+       "t": "了",
+       "p": "le"
+      },
+      {
+       "t": "一",
+       "p": "yī"
+      },
+      {
+       "t": "个",
+       "p": "gè"
+      },
+      {
+       "t": "照片",
+       "p": "zhàopiàn"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "hanzi": "我发了一个照片。",
+     "pinyin": "Wǒ fā le yī gè zhàopiàn.",
+     "meaning": {
+      "ko": "사진을 하나 보냈어요.",
+      "en": "I sent a photo."
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "好",
+         "p": "hǎo"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "谢谢",
+         "p": "xièxie"
+        },
+        {
+         "t": "你",
+         "p": "nǐ"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "好的，谢谢你。",
+       "pinyin": "Hǎo de, xièxie nǐ.",
+       "meaning": {
+        "ko": "네, 고마워요.",
+        "en": "OK, thank you."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "喝",
+         "p": "hē"
+        },
+        {
+         "t": "水",
+         "p": "shuǐ"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我不喝水。",
+       "pinyin": "Wǒ bù hē shuǐ.",
+       "meaning": {
+        "ko": "저는 물을 안 마셔요.",
+        "en": "I don't drink water."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d27d3": {
+   "id": "zh-d27d3",
+   "title": {
+    "ko": "약속 시간 바꾸기",
+    "en": "Changing a meeting time"
+   },
+   "steps": [
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "下午",
+       "p": "xiàwǔ"
+      },
+      {
+       "t": "三",
+       "p": "sān"
+      },
+      {
+       "t": "点",
+       "p": "diǎn"
+      },
+      {
+       "t": "见",
+       "p": "jiàn"
+      },
+      {
+       "t": "面",
+       "p": "miàn"
+      },
+      {
+       "t": "好",
+       "p": "hǎo"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "下午三点见面好吗？",
+     "pinyin": "Xiàwǔ sān diǎn jiàn miàn hǎo ma?",
+     "meaning": {
+      "ko": "오후 세 시에 만날래요?",
+      "en": "Shall we meet at three in the afternoon?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "好",
+         "p": "hǎo"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "到",
+         "p": "dào"
+        },
+        {
+         "t": "了",
+         "p": "le"
+        },
+        {
+         "t": "再",
+         "p": "zài"
+        },
+        {
+         "t": "说",
+         "p": "shuō"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "好的，我到了再说。",
+       "pinyin": "Hǎo de, wǒ dào le zài shuō.",
+       "meaning": {
+        "ko": "좋아요, 도착하면 말할게요.",
+        "en": "OK, I will tell you when I arrive."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "累",
+         "p": "lèi"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我很累。",
+       "pinyin": "Wǒ hěn lèi.",
+       "meaning": {
+        "ko": "나 피곤해요.",
+        "en": "I am tired."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "对不起",
+       "p": "duìbuqǐ"
+      },
+      {
+       "t": "，",
+       "p": ""
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "迟到",
+       "p": "chídào"
+      },
+      {
+       "t": "了",
+       "p": "le"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "hanzi": "对不起，我迟到了。",
+     "pinyin": "Duìbuqǐ, wǒ chídào le.",
+     "meaning": {
+      "ko": "미안해요, 늦었어요.",
+      "en": "Sorry, I am late."
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "没关系",
+         "p": "méi"
+        },
+        {
+         "t": "guānxi",
+         "p": ""
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "下次",
+         "p": "xiàcì"
+        },
+        {
+         "t": "再",
+         "p": "zài"
+        },
+        {
+         "t": "见",
+         "p": "jiàn"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "没关系guānxi，下次再见。",
+       "pinyin": "Méiguānxi, xiàcì zài jiàn.",
+       "meaning": {
+        "ko": "괜찮아요, 다음에 봐요.",
+        "en": "It is OK, see you next time."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "喝",
+         "p": "hē"
+        },
+        {
+         "t": "水",
+         "p": "shuǐ"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我不喝水。",
+       "pinyin": "Wǒ bù hē shuǐ.",
+       "meaning": {
+        "ko": "저는 물을 안 마셔요.",
+        "en": "I don't drink water."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d27d4": {
+   "id": "zh-d27d4",
+   "title": {
+    "ko": "길에서 늦은 이유 말하기",
+    "en": "Explaining why you are late"
+   },
+   "steps": [
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "怎么",
+       "p": "zěnme"
+      },
+      {
+       "t": "晚",
+       "p": "wǎn"
+      },
+      {
+       "t": "了",
+       "p": "le"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "你怎么晚了？",
+     "pinyin": "Nǐ zěnme wǎn le?",
+     "meaning": {
+      "ko": "왜 늦었어요?",
+      "en": "Why are you late?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "路上",
+         "p": "lùshang"
+        },
+        {
+         "t": "堵车",
+         "p": "dǔchē"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "所以",
+         "p": "suǒyǐ"
+        },
+        {
+         "t": "晚",
+         "p": "wǎn"
+        },
+        {
+         "t": "了",
+         "p": "le"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "路上堵车，所以晚了。",
+       "pinyin": "Lùshang dǔchē, suǒyǐ wǎn le.",
+       "meaning": {
+        "ko": "길이 막혀서 늦었어요.",
+        "en": "The road was blocked, so I was late."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "累",
+         "p": "lèi"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我很累。",
+       "pinyin": "Wǒ hěn lèi.",
+       "meaning": {
+        "ko": "나 피곤해요.",
+        "en": "I am tired."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "那",
+       "p": "nà"
+      },
+      {
+       "t": "我们",
+       "p": "wǒmen"
+      },
+      {
+       "t": "改",
+       "p": "gǎi"
+      },
+      {
+       "t": "时间",
+       "p": "shíjiān"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "那我们改时间吗？",
+     "pinyin": "Nà wǒmen gǎi shíjiān ma?",
+     "meaning": {
+      "ko": "그럼 시간을 바꿀까요?",
+      "en": "Then shall we change the time?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "好",
+         "p": "hǎo"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "再",
+         "p": "zài"
+        },
+        {
+         "t": "说",
+         "p": "shuō"
+        },
+        {
+         "t": "一下",
+         "p": "yíxià"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "好的，再说一下。",
+       "pinyin": "Hǎo de, zài shuō yíxià.",
+       "meaning": {
+        "ko": "좋아요, 다시 말해 봐요.",
+        "en": "OK, let us talk again."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "喝",
+         "p": "hē"
+        },
+        {
+         "t": "水",
+         "p": "shuǐ"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我不喝水。",
+       "pinyin": "Wǒ bù hē shuǐ.",
+       "meaning": {
+        "ko": "저는 물을 안 마셔요.",
+        "en": "I don't drink water."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d27d5": {
+   "id": "zh-d27d5",
+   "title": {
+    "ko": "다음에 약속하기",
+    "en": "Making a plan for next time"
+   },
+   "steps": [
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "下次",
+       "p": "xiàcì"
+      },
+      {
+       "t": "我们",
+       "p": "wǒmen"
+      },
+      {
+       "t": "约",
+       "p": "yuē"
+      },
+      {
+       "t": "一",
+       "p": "yī"
+      },
+      {
+       "t": "起",
+       "p": "qǐ"
+      },
+      {
+       "t": "吃饭",
+       "p": "chīfàn"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "下次我们约一起吃饭吗？",
+     "pinyin": "Xiàcì wǒmen yuē yī qǐ chīfàn ma?",
+     "meaning": {
+      "ko": "다음에 같이 밥 먹을래요?",
+      "en": "Shall we have a meal together next time?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "好",
+         "p": "hǎo"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "想",
+         "p": "xiǎng"
+        },
+        {
+         "t": "去",
+         "p": "qù"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "好的，我很想去。",
+       "pinyin": "Hǎo de, wǒ hěn xiǎng qù.",
+       "meaning": {
+        "ko": "좋아요, 가고 싶어요.",
+        "en": "OK, I would like to go."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "累",
+         "p": "lèi"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我很累。",
+       "pinyin": "Wǒ hěn lèi.",
+       "meaning": {
+        "ko": "나 피곤해요.",
+        "en": "I am tired."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "马上",
+       "p": "mǎshàng"
+      },
+      {
+       "t": "回家",
+       "p": "huíjiā"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "hanzi": "我马上回家。",
+     "pinyin": "Wǒ mǎshàng huíjiā.",
+     "meaning": {
+      "ko": "저는 바로 집에 가요.",
+      "en": "I am going home right away."
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "好",
+         "p": "hǎo"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "路上",
+         "p": "lùshang"
+        },
+        {
+         "t": "小心",
+         "p": "xiǎoxīn"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "好的，路上小心。",
+       "pinyin": "Hǎo de, lùshang xiǎoxīn.",
+       "meaning": {
+        "ko": "네, 가는 길 조심하세요.",
+        "en": "OK, be careful on the way."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "喝",
+         "p": "hē"
+        },
+        {
+         "t": "水",
+         "p": "shuǐ"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我不喝水。",
+       "pinyin": "Wǒ bù hē shuǐ.",
+       "meaning": {
+        "ko": "저는 물을 안 마셔요.",
+        "en": "I don't drink water."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "days": [
+  {
+   "week": 27,
+   "day": 1,
+   "id": "zh-w27d1",
+   "theme": {
+    "ko": "전화와 메시지",
+    "en": "Phone calls and messages"
+   },
+   "newWords": [
+    "zh-w27d1-1",
+    "zh-w27d1-2",
+    "zh-w27d1-3",
+    "zh-w27d1-4"
+   ],
+   "sentences": [
+    "zh-s27d1-1",
+    "zh-s27d1-2",
+    "zh-s27d1-3",
+    "zh-s27d1-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q3801",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w27d1-1"
+     },
+     "audio": "电话",
+     "options": [
+      {
+       "meaning": {
+        "ko": "다시",
+        "en": "again"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "전화",
+        "en": "phone call"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "길 위, 가는 길",
+        "en": "on the way"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "답하다, 돌아가다",
+        "en": "reply"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q3802",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w27d1-2"
+     },
+     "audio": "打",
+     "options": [
+      {
+       "meaning": {
+        "ko": "오후",
+        "en": "afternoon"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "(전화를) 걸다",
+        "en": "make (a call)"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "길 위, 가는 길",
+        "en": "on the way"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "만나다",
+        "en": "meet"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q3803",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w27d1-3"
+     },
+     "audio": "号码",
+     "options": [
+      {
+       "meaning": {
+        "ko": "다음 번",
+        "en": "next time"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "번호",
+        "en": "number"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "(전화를) 걸다",
+        "en": "make (a call)"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "길 위, 가는 길",
+        "en": "on the way"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q3804",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w27d1-4"
+     },
+     "audio": "喂",
+     "options": [
+      {
+       "meaning": {
+        "ko": "보내다",
+        "en": "send"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "여보세요",
+        "en": "hello (on the phone)"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "괜찮아요",
+        "en": "that's OK"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "문자 메시지",
+        "en": "text message"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q3805",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "전화",
+       "en": "phone call"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w27d4-4",
+       "hanzi": "晚",
+       "pinyin": "wǎn"
+      },
+      {
+       "word": "zh-w27d1-1",
+       "hanzi": "电话",
+       "pinyin": "diànhuà"
+      },
+      {
+       "word": "zh-w27d4-3",
+       "hanzi": "堵车",
+       "pinyin": "dǔchē"
+      },
+      {
+       "word": "zh-w27d3-3",
+       "hanzi": "迟到",
+       "pinyin": "chídào"
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q3806",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "번호",
+       "en": "number"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w27d2-3",
+       "hanzi": "回",
+       "pinyin": "huí"
+      },
+      {
+       "word": "zh-w27d3-1",
+       "hanzi": "约",
+       "pinyin": "yuē"
+      },
+      {
+       "word": "zh-w27d4-2",
+       "hanzi": "路上",
+       "pinyin": "lùshang"
+      },
+      {
+       "word": "zh-w27d1-3",
+       "hanzi": "号码",
+       "pinyin": "hàomǎ"
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q3807",
+     "type": "pick_tone",
+     "audio": "打",
+     "show": {
+      "hanzi": "打"
+     },
+     "syllable": "dǎ",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q3808",
+     "type": "pick_tone",
+     "audio": "喂",
+     "show": {
+      "hanzi": "喂"
+     },
+     "syllable": "wéi",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q3809",
+     "type": "pinyin_dictation",
+     "audio": "电话",
+     "blocks": [
+      "jiàn",
+      "diàn",
+      "huà"
+     ],
+     "answer": [
+      "diàn",
+      "huà"
+     ],
+     "reveal": {
+      "hanzi": "电话",
+      "pinyin": "diànhuà"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q3810",
+     "type": "pinyin_dictation",
+     "audio": "喂",
+     "blocks": [
+      "dǔ",
+      "dǎ",
+      "wéi"
+     ],
+     "answer": [
+      "wéi"
+     ],
+     "reveal": {
+      "hanzi": "喂",
+      "pinyin": "wéi"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q3811",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "너에게 전화할게요.",
+       "en": "I'll call you."
+      }
+     },
+     "blocks": [
+      {
+       "t": "打",
+       "p": "dǎ"
+      },
+      {
+       "t": "给",
+       "p": "gěi"
+      },
+      {
+       "t": "电话",
+       "p": "diànhuà"
+      },
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      }
+     ],
+     "answer": [
+      "我",
+      "给",
+      "你",
+      "打",
+      "电话"
+     ],
+     "sentence": "zh-s27d1-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q3812",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "전화번호가 뭐예요?",
+       "en": "What is your phone number?"
+      }
+     },
+     "blocks": [
+      {
+       "t": "多少",
+       "p": "duōshao"
+      },
+      {
+       "t": "是",
+       "p": "shì"
+      },
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "号码",
+       "p": "hàomǎ"
+      },
+      {
+       "t": "电话",
+       "p": "diànhuà"
+      }
+     ],
+     "answer": [
+      "你",
+      "的",
+      "电话",
+      "号码",
+      "是",
+      "多少"
+     ],
+     "sentence": "zh-s27d1-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q3813",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "给",
+       "p": "gěi"
+      },
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "电话",
+       "p": "diànhuà"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "너에게 전화할게요.",
+      "en": "I'll call you."
+     },
+     "options": [
+      {
+       "word": "zh-w27d1-3",
+       "hanzi": "号码",
+       "pinyin": "hàomǎ"
+      },
+      {
+       "word": "zh-w27d1-2",
+       "hanzi": "打",
+       "pinyin": "dǎ"
+      },
+      {
+       "word": "zh-w27d1-1",
+       "hanzi": "电话",
+       "pinyin": "diànhuà"
+      },
+      {
+       "word": "zh-w27d1-4",
+       "hanzi": "喂",
+       "pinyin": "wéi"
+      }
+     ],
+     "answer": 1,
+     "sentence": "zh-s27d1-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q3814",
+     "type": "listen_true_false",
+     "audio": "我给你打电话。",
+     "sentence": "zh-s27d1-1",
+     "statement": {
+      "ko": "너에게 전화할게요.",
+      "en": "I'll call you."
+     },
+     "answer": true,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s27d1-1",
+     "zh-s27d1-2",
+     "zh-s27d1-3",
+     "zh-s27d1-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w26d5-1",
+        "zh-w26d5-2",
+        "zh-w26d5-3",
+        "zh-w26d5-4"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w27d1-1",
+        "zh-w27d1-2",
+        "zh-w27d1-3",
+        "zh-w27d1-4"
+       ],
+       "quizzes": [
+        "zh-q3801",
+        "zh-q3802",
+        "zh-q3803",
+        "zh-q3804",
+        "zh-q3805",
+        "zh-q3806"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q3807",
+        "zh-q3808",
+        "zh-q3809",
+        "zh-q3810",
+        "zh-q3814"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q3811",
+        "zh-q3812"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q3813"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d27d1",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w26d5-1",
+        "zh-w26d5-2",
+        "zh-w26d5-3",
+        "zh-w26d5-4"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w27d1-1",
+        "zh-w27d1-2",
+        "zh-w27d1-3",
+        "zh-w27d1-4"
+       ],
+       "sentences": [
+        "zh-s27d1-1",
+        "zh-s27d1-2",
+        "zh-s27d1-3",
+        "zh-s27d1-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q3807",
+        "zh-q3808",
+        "zh-q3809",
+        "zh-q3810",
+        "zh-q3814"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q3811",
+        "zh-q3812"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q3813"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d27d1",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 27,
+   "day": 2,
+   "id": "zh-w27d2",
+   "theme": {
+    "ko": "메시지 보내기",
+    "en": "Sending messages"
+   },
+   "newWords": [
+    "zh-w27d2-1",
+    "zh-w27d2-2",
+    "zh-w27d2-3",
+    "zh-w27d2-4"
+   ],
+   "sentences": [
+    "zh-s27d2-1",
+    "zh-s27d2-2",
+    "zh-s27d2-3",
+    "zh-s27d2-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q3821",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w27d2-1"
+     },
+     "audio": "短信",
+     "options": [
+      {
+       "meaning": {
+        "ko": "늦다",
+        "en": "late"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "다시",
+        "en": "again"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "바꾸다",
+        "en": "change"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "문자 메시지",
+        "en": "text message"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q3822",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w27d2-2"
+     },
+     "audio": "发",
+     "options": [
+      {
+       "meaning": {
+        "ko": "문자 메시지",
+        "en": "text message"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "답하다, 돌아가다",
+        "en": "reply"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "보내다",
+        "en": "send"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "번호",
+        "en": "number"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q3823",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w27d2-3"
+     },
+     "audio": "回",
+     "options": [
+      {
+       "meaning": {
+        "ko": "답하다, 돌아가다",
+        "en": "reply"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "곧",
+        "en": "right away"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "다음 번",
+        "en": "next time"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "다시",
+        "en": "again"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q3824",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w27d2-4"
+     },
+     "audio": "马上",
+     "options": [
+      {
+       "meaning": {
+        "ko": "문자 메시지",
+        "en": "text message"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "곧",
+        "en": "right away"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "늦다",
+        "en": "late"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "바꾸다",
+        "en": "change"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q3825",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "문자 메시지",
+       "en": "text message"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w27d5-4",
+       "hanzi": "再",
+       "pinyin": "zài"
+      },
+      {
+       "word": "zh-w27d4-4",
+       "hanzi": "晚",
+       "pinyin": "wǎn"
+      },
+      {
+       "word": "zh-w27d5-3",
+       "hanzi": "下次",
+       "pinyin": "xiàcì"
+      },
+      {
+       "word": "zh-w27d2-1",
+       "hanzi": "短信",
+       "pinyin": "duǎnxìn"
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q3826",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "답하다, 돌아가다",
+       "en": "reply"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w27d2-1",
+       "hanzi": "短信",
+       "pinyin": "duǎnxìn"
+      },
+      {
+       "word": "zh-w27d2-3",
+       "hanzi": "回",
+       "pinyin": "huí"
+      },
+      {
+       "word": "zh-w27d1-3",
+       "hanzi": "号码",
+       "pinyin": "hàomǎ"
+      },
+      {
+       "word": "zh-w27d2-2",
+       "hanzi": "发",
+       "pinyin": "fā"
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q3827",
+     "type": "pick_tone",
+     "audio": "发",
+     "show": {
+      "hanzi": "发"
+     },
+     "syllable": "fā",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q3828",
+     "type": "pick_tone",
+     "audio": "马",
+     "show": {
+      "hanzi": "马"
+     },
+     "syllable": "mǎ",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q3829",
+     "type": "pinyin_dictation",
+     "audio": "短信",
+     "blocks": [
+      "duǎn",
+      "xìn",
+      "zài"
+     ],
+     "answer": [
+      "duǎn",
+      "xìn"
+     ],
+     "reveal": {
+      "hanzi": "短信",
+      "pinyin": "duǎnxìn"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q3830",
+     "type": "pinyin_dictation",
+     "audio": "马上",
+     "blocks": [
+      "zài",
+      "mǎ",
+      "shàng"
+     ],
+     "answer": [
+      "mǎ",
+      "shàng"
+     ],
+     "reveal": {
+      "hanzi": "马上",
+      "pinyin": "mǎshàng"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q3831",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "너에게 문자를 보낼게요.",
+       "en": "I'll send you a text."
+      }
+     },
+     "blocks": [
+      {
+       "t": "给",
+       "p": "gěi"
+      },
+      {
+       "t": "短信",
+       "p": "duǎnxìn"
+      },
+      {
+       "t": "发",
+       "p": "fā"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "你",
+       "p": "nǐ"
+      }
+     ],
+     "answer": [
+      "我",
+      "给",
+      "你",
+      "发",
+      "短信"
+     ],
+     "sentence": "zh-s27d2-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q3832",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "나에게 답해 줄래요?",
+       "en": "Will you reply to me?"
+      }
+     },
+     "blocks": [
+      {
+       "t": "回",
+       "p": "huí"
+      },
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      }
+     ],
+     "answer": [
+      "你",
+      "回",
+      "我",
+      "吗"
+     ],
+     "sentence": "zh-s27d2-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q3833",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "给",
+       "p": "gěi"
+      },
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "短信",
+       "p": "duǎnxìn"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "너에게 문자를 보낼게요.",
+      "en": "I'll send you a text."
+     },
+     "options": [
+      {
+       "word": "zh-w27d2-4",
+       "hanzi": "马上",
+       "pinyin": "mǎshàng"
+      },
+      {
+       "word": "zh-w27d2-1",
+       "hanzi": "短信",
+       "pinyin": "duǎnxìn"
+      },
+      {
+       "word": "zh-w27d2-2",
+       "hanzi": "发",
+       "pinyin": "fā"
+      },
+      {
+       "word": "zh-w27d2-3",
+       "hanzi": "回",
+       "pinyin": "huí"
+      }
+     ],
+     "answer": 2,
+     "sentence": "zh-s27d2-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q3834",
+     "type": "listen_true_false",
+     "audio": "你回我吗？",
+     "sentence": "zh-s27d2-2",
+     "statement": {
+      "ko": "당신의 문자를 기다릴게요.",
+      "en": "I'll wait for your text."
+     },
+     "answer": false,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s27d1-1",
+     "zh-s27d1-2",
+     "zh-s27d1-3",
+     "zh-s27d1-4",
+     "zh-s27d2-1",
+     "zh-s27d2-2",
+     "zh-s27d2-3",
+     "zh-s27d2-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w27d1-1",
+        "zh-w27d1-2",
+        "zh-w27d1-3",
+        "zh-w27d1-4"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w27d2-1",
+        "zh-w27d2-2",
+        "zh-w27d2-3",
+        "zh-w27d2-4"
+       ],
+       "quizzes": [
+        "zh-q3821",
+        "zh-q3822",
+        "zh-q3823",
+        "zh-q3824",
+        "zh-q3825",
+        "zh-q3826"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q3827",
+        "zh-q3828",
+        "zh-q3829",
+        "zh-q3830",
+        "zh-q3834"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q3831",
+        "zh-q3832"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q3833"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d27d2",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w27d1-1",
+        "zh-w27d1-2",
+        "zh-w27d1-3",
+        "zh-w27d1-4"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w27d2-1",
+        "zh-w27d2-2",
+        "zh-w27d2-3",
+        "zh-w27d2-4"
+       ],
+       "sentences": [
+        "zh-s27d2-1",
+        "zh-s27d2-2",
+        "zh-s27d2-3",
+        "zh-s27d2-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q3827",
+        "zh-q3828",
+        "zh-q3829",
+        "zh-q3830",
+        "zh-q3834"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q3831",
+        "zh-q3832"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q3833"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d27d2",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 27,
+   "day": 3,
+   "id": "zh-w27d3",
+   "theme": {
+    "ko": "약속 정하기",
+    "en": "Setting a time"
+   },
+   "newWords": [
+    "zh-w27d3-1",
+    "zh-w27d3-2",
+    "zh-w27d3-3",
+    "zh-w27d3-4"
+   ],
+   "sentences": [
+    "zh-s27d3-1",
+    "zh-s27d3-2",
+    "zh-s27d3-3",
+    "zh-s27d3-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q3841",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w27d3-1"
+     },
+     "audio": "约",
+     "options": [
+      {
+       "meaning": {
+        "ko": "약속하다",
+        "en": "make an appointment"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "번호",
+        "en": "number"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "길 위, 가는 길",
+        "en": "on the way"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "보내다",
+        "en": "send"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q3842",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w27d3-2"
+     },
+     "audio": "见面",
+     "options": [
+      {
+       "meaning": {
+        "ko": "(전화를) 걸다",
+        "en": "make (a call)"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "만나다",
+        "en": "meet"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "곧",
+        "en": "right away"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "지각하다",
+        "en": "be late"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q3843",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w27d3-3"
+     },
+     "audio": "迟到",
+     "options": [
+      {
+       "meaning": {
+        "ko": "전화",
+        "en": "phone call"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "약속하다",
+        "en": "make an appointment"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "문자 메시지",
+        "en": "text message"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "지각하다",
+        "en": "be late"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q3844",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w27d3-4"
+     },
+     "audio": "下午",
+     "options": [
+      {
+       "meaning": {
+        "ko": "차가 막히다",
+        "en": "be stuck in traffic"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "오후",
+        "en": "afternoon"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "늦다",
+        "en": "late"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "바꾸다",
+        "en": "change"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q3845",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "약속하다",
+       "en": "make an appointment"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w27d3-1",
+       "hanzi": "约",
+       "pinyin": "yuē"
+      },
+      {
+       "word": "zh-w27d5-2",
+       "hanzi": "没关系",
+       "pinyin": "méiguānxi"
+      },
+      {
+       "word": "zh-w27d1-4",
+       "hanzi": "喂",
+       "pinyin": "wéi"
+      },
+      {
+       "word": "zh-w27d3-4",
+       "hanzi": "下午",
+       "pinyin": "xiàwǔ"
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q3846",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "지각하다",
+       "en": "be late"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w27d5-1",
+       "hanzi": "改",
+       "pinyin": "gǎi"
+      },
+      {
+       "word": "zh-w27d4-2",
+       "hanzi": "路上",
+       "pinyin": "lùshang"
+      },
+      {
+       "word": "zh-w27d3-3",
+       "hanzi": "迟到",
+       "pinyin": "chídào"
+      },
+      {
+       "word": "zh-w27d1-3",
+       "hanzi": "号码",
+       "pinyin": "hàomǎ"
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q3847",
+     "type": "pick_tone",
+     "audio": "见",
+     "show": {
+      "hanzi": "见"
+     },
+     "syllable": "jiàn",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 4,
+     "xp": 10
+    },
+    {
+     "id": "zh-q3848",
+     "type": "pick_tone",
+     "audio": "下",
+     "show": {
+      "hanzi": "下"
+     },
+     "syllable": "xià",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 4,
+     "xp": 10
+    },
+    {
+     "id": "zh-q3849",
+     "type": "pinyin_dictation",
+     "audio": "见面",
+     "blocks": [
+      "dào",
+      "miàn",
+      "jiàn"
+     ],
+     "answer": [
+      "jiàn",
+      "miàn"
+     ],
+     "reveal": {
+      "hanzi": "见面",
+      "pinyin": "jiànmiàn"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q3850",
+     "type": "pinyin_dictation",
+     "audio": "下午",
+     "blocks": [
+      "wǔ",
+      "xià",
+      "yuē"
+     ],
+     "answer": [
+      "xià",
+      "wǔ"
+     ],
+     "reveal": {
+      "hanzi": "下午",
+      "pinyin": "xiàwǔ"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q3851",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "몇 시에 만날까요?",
+       "en": "What time shall we meet?"
+      }
+     },
+     "blocks": [
+      {
+       "t": "几点",
+       "p": "jǐdiǎn"
+      },
+      {
+       "t": "我们",
+       "p": "wǒmen"
+      },
+      {
+       "t": "见面",
+       "p": "jiànmiàn"
+      },
+      {
+       "t": "约",
+       "p": "yuē"
+      }
+     ],
+     "answer": [
+      "我们",
+      "约",
+      "几点",
+      "见面"
+     ],
+     "sentence": "zh-s27d3-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q3852",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "내일 약속해요.",
+       "en": "Let's meet tomorrow."
+      }
+     },
+     "blocks": [
+      {
+       "t": "约",
+       "p": "yuē"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "明天",
+       "p": "míngtiān"
+      }
+     ],
+     "answer": [
+      "我",
+      "约",
+      "你",
+      "明天"
+     ],
+     "sentence": "zh-s27d3-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q3853",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "我们",
+       "p": "wǒmen"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "几点",
+       "p": "jǐdiǎn"
+      },
+      {
+       "t": "见面",
+       "p": "jiànmiàn"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "몇 시에 만날까요?",
+      "en": "What time shall we meet?"
+     },
+     "options": [
+      {
+       "word": "zh-w27d3-1",
+       "hanzi": "约",
+       "pinyin": "yuē"
+      },
+      {
+       "word": "zh-w27d3-2",
+       "hanzi": "见面",
+       "pinyin": "jiànmiàn"
+      },
+      {
+       "word": "zh-w27d3-3",
+       "hanzi": "迟到",
+       "pinyin": "chídào"
+      },
+      {
+       "word": "zh-w27d3-4",
+       "hanzi": "下午",
+       "pinyin": "xiàwǔ"
+      }
+     ],
+     "answer": 0,
+     "sentence": "zh-s27d3-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q3854",
+     "type": "listen_true_false",
+     "audio": "好，下午见。",
+     "sentence": "zh-s27d3-3",
+     "statement": {
+      "ko": "좋아요, 오후에 봐요.",
+      "en": "OK, see you in the afternoon."
+     },
+     "answer": true,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s27d1-1",
+     "zh-s27d1-2",
+     "zh-s27d1-3",
+     "zh-s27d1-4",
+     "zh-s27d2-1",
+     "zh-s27d2-2",
+     "zh-s27d2-3",
+     "zh-s27d2-4",
+     "zh-s27d3-1",
+     "zh-s27d3-2",
+     "zh-s27d3-3",
+     "zh-s27d3-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w27d1-1",
+        "zh-w27d1-2",
+        "zh-w27d2-1",
+        "zh-w27d2-2"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w27d3-1",
+        "zh-w27d3-2",
+        "zh-w27d3-3",
+        "zh-w27d3-4"
+       ],
+       "quizzes": [
+        "zh-q3841",
+        "zh-q3842",
+        "zh-q3843",
+        "zh-q3844",
+        "zh-q3845",
+        "zh-q3846"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q3847",
+        "zh-q3848",
+        "zh-q3849",
+        "zh-q3850",
+        "zh-q3854"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q3851",
+        "zh-q3852"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q3853"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d27d3",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w27d1-1",
+        "zh-w27d1-2",
+        "zh-w27d2-1",
+        "zh-w27d2-2"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w27d3-1",
+        "zh-w27d3-2",
+        "zh-w27d3-3",
+        "zh-w27d3-4"
+       ],
+       "sentences": [
+        "zh-s27d3-1",
+        "zh-s27d3-2",
+        "zh-s27d3-3",
+        "zh-s27d3-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q3847",
+        "zh-q3848",
+        "zh-q3849",
+        "zh-q3850",
+        "zh-q3854"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q3851",
+        "zh-q3852"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q3853"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d27d3",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 27,
+   "day": 4,
+   "id": "zh-w27d4",
+   "theme": {
+    "ko": "지금 어디예요?",
+    "en": "Where are you now?"
+   },
+   "newWords": [
+    "zh-w27d4-1",
+    "zh-w27d4-2",
+    "zh-w27d4-3",
+    "zh-w27d4-4"
+   ],
+   "sentences": [
+    "zh-s27d4-1",
+    "zh-s27d4-2",
+    "zh-s27d4-3",
+    "zh-s27d4-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q3861",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w27d4-1"
+     },
+     "audio": "到",
+     "options": [
+      {
+       "meaning": {
+        "ko": "답하다, 돌아가다",
+        "en": "reply"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "도착하다",
+        "en": "arrive"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "늦다",
+        "en": "late"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "보내다",
+        "en": "send"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q3862",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w27d4-2"
+     },
+     "audio": "路上",
+     "options": [
+      {
+       "meaning": {
+        "ko": "길 위, 가는 길",
+        "en": "on the way"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "전화",
+        "en": "phone call"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "만나다",
+        "en": "meet"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "약속하다",
+        "en": "make an appointment"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q3863",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w27d4-3"
+     },
+     "audio": "堵车",
+     "options": [
+      {
+       "meaning": {
+        "ko": "(전화를) 걸다",
+        "en": "make (a call)"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "다음 번",
+        "en": "next time"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "차가 막히다",
+        "en": "be stuck in traffic"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "만나다",
+        "en": "meet"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q3864",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w27d4-4"
+     },
+     "audio": "晚",
+     "options": [
+      {
+       "meaning": {
+        "ko": "(전화를) 걸다",
+        "en": "make (a call)"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "번호",
+        "en": "number"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "늦다",
+        "en": "late"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "문자 메시지",
+        "en": "text message"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q3865",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "도착하다",
+       "en": "arrive"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w27d3-2",
+       "hanzi": "见面",
+       "pinyin": "jiànmiàn"
+      },
+      {
+       "word": "zh-w27d4-1",
+       "hanzi": "到",
+       "pinyin": "dào"
+      },
+      {
+       "word": "zh-w27d3-4",
+       "hanzi": "下午",
+       "pinyin": "xiàwǔ"
+      },
+      {
+       "word": "zh-w27d4-4",
+       "hanzi": "晚",
+       "pinyin": "wǎn"
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q3866",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "차가 막히다",
+       "en": "be stuck in traffic"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w27d4-3",
+       "hanzi": "堵车",
+       "pinyin": "dǔchē"
+      },
+      {
+       "word": "zh-w27d4-1",
+       "hanzi": "到",
+       "pinyin": "dào"
+      },
+      {
+       "word": "zh-w27d2-4",
+       "hanzi": "马上",
+       "pinyin": "mǎshàng"
+      },
+      {
+       "word": "zh-w27d5-4",
+       "hanzi": "再",
+       "pinyin": "zài"
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q3867",
+     "type": "pick_tone",
+     "audio": "路",
+     "show": {
+      "hanzi": "路"
+     },
+     "syllable": "lù",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 4,
+     "xp": 10
+    },
+    {
+     "id": "zh-q3868",
+     "type": "pick_tone",
+     "audio": "晚",
+     "show": {
+      "hanzi": "晚"
+     },
+     "syllable": "wǎn",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q3869",
+     "type": "pinyin_dictation",
+     "audio": "路上",
+     "blocks": [
+      "shang",
+      "lù",
+      "dào"
+     ],
+     "answer": [
+      "lù",
+      "shang"
+     ],
+     "reveal": {
+      "hanzi": "路上",
+      "pinyin": "lùshang"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q3870",
+     "type": "pinyin_dictation",
+     "audio": "晚",
+     "blocks": [
+      "dào",
+      "huà",
+      "wǎn"
+     ],
+     "answer": [
+      "wǎn"
+     ],
+     "reveal": {
+      "hanzi": "晚",
+      "pinyin": "wǎn"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q3871",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "도착했어요?",
+       "en": "Have you arrived?"
+      }
+     },
+     "blocks": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "到",
+       "p": "dào"
+      },
+      {
+       "t": "了",
+       "p": "le"
+      }
+     ],
+     "answer": [
+      "你",
+      "到",
+      "了",
+      "吗"
+     ],
+     "sentence": "zh-s27d4-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q3872",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "저는 가는 길이에요.",
+       "en": "I am on the way."
+      }
+     },
+     "blocks": [
+      {
+       "t": "在",
+       "p": "zài"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "路上",
+       "p": "lùshang"
+      }
+     ],
+     "answer": [
+      "我",
+      "在",
+      "路上"
+     ],
+     "sentence": "zh-s27d4-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q3873",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "了",
+       "p": "le"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "도착했어요?",
+      "en": "Have you arrived?"
+     },
+     "options": [
+      {
+       "word": "zh-w27d4-1",
+       "hanzi": "到",
+       "pinyin": "dào"
+      },
+      {
+       "word": "zh-w27d4-2",
+       "hanzi": "路上",
+       "pinyin": "lùshang"
+      },
+      {
+       "word": "zh-w27d4-4",
+       "hanzi": "晚",
+       "pinyin": "wǎn"
+      },
+      {
+       "word": "zh-w27d4-3",
+       "hanzi": "堵车",
+       "pinyin": "dǔchē"
+      }
+     ],
+     "answer": 0,
+     "sentence": "zh-s27d4-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q3874",
+     "type": "listen_true_false",
+     "audio": "你到了吗？",
+     "sentence": "zh-s27d4-1",
+     "statement": {
+      "ko": "미안해요, 제가 늦었어요.",
+      "en": "Sorry, I am late."
+     },
+     "answer": false,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s27d2-1",
+     "zh-s27d2-2",
+     "zh-s27d2-3",
+     "zh-s27d2-4",
+     "zh-s27d3-1",
+     "zh-s27d3-2",
+     "zh-s27d3-3",
+     "zh-s27d3-4",
+     "zh-s27d4-1",
+     "zh-s27d4-2",
+     "zh-s27d4-3",
+     "zh-s27d4-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w27d2-1",
+        "zh-w27d2-2",
+        "zh-w27d3-1",
+        "zh-w27d3-2"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w27d4-1",
+        "zh-w27d4-2",
+        "zh-w27d4-3",
+        "zh-w27d4-4"
+       ],
+       "quizzes": [
+        "zh-q3861",
+        "zh-q3862",
+        "zh-q3863",
+        "zh-q3864",
+        "zh-q3865",
+        "zh-q3866"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q3867",
+        "zh-q3868",
+        "zh-q3869",
+        "zh-q3870",
+        "zh-q3874"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q3871",
+        "zh-q3872"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q3873"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d27d4",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w27d2-1",
+        "zh-w27d2-2",
+        "zh-w27d3-1",
+        "zh-w27d3-2"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w27d4-1",
+        "zh-w27d4-2",
+        "zh-w27d4-3",
+        "zh-w27d4-4"
+       ],
+       "sentences": [
+        "zh-s27d4-1",
+        "zh-s27d4-2",
+        "zh-s27d4-3",
+        "zh-s27d4-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q3867",
+        "zh-q3868",
+        "zh-q3869",
+        "zh-q3870",
+        "zh-q3874"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q3871",
+        "zh-q3872"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q3873"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d27d4",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 27,
+   "day": 5,
+   "id": "zh-w27d5",
+   "theme": {
+    "ko": "약속 바꾸기",
+    "en": "Changing the plan"
+   },
+   "newWords": [
+    "zh-w27d5-1",
+    "zh-w27d5-2",
+    "zh-w27d5-3",
+    "zh-w27d5-4"
+   ],
+   "sentences": [
+    "zh-s27d5-1",
+    "zh-s27d5-2",
+    "zh-s27d5-3",
+    "zh-s27d5-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q3881",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w27d5-1"
+     },
+     "audio": "改",
+     "options": [
+      {
+       "meaning": {
+        "ko": "도착하다",
+        "en": "arrive"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "(전화를) 걸다",
+        "en": "make (a call)"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "바꾸다",
+        "en": "change"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "문자 메시지",
+        "en": "text message"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q3882",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w27d5-2"
+     },
+     "audio": "没关系",
+     "options": [
+      {
+       "meaning": {
+        "ko": "괜찮아요",
+        "en": "that's OK"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "전화",
+        "en": "phone call"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "(전화를) 걸다",
+        "en": "make (a call)"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "약속하다",
+        "en": "make an appointment"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q3883",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w27d5-3"
+     },
+     "audio": "下次",
+     "options": [
+      {
+       "meaning": {
+        "ko": "문자 메시지",
+        "en": "text message"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "길 위, 가는 길",
+        "en": "on the way"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "다음 번",
+        "en": "next time"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "약속하다",
+        "en": "make an appointment"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q3884",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w27d5-4"
+     },
+     "audio": "再",
+     "options": [
+      {
+       "meaning": {
+        "ko": "곧",
+        "en": "right away"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "도착하다",
+        "en": "arrive"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "다시",
+        "en": "again"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "보내다",
+        "en": "send"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q3885",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "바꾸다",
+       "en": "change"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w27d5-1",
+       "hanzi": "改",
+       "pinyin": "gǎi"
+      },
+      {
+       "word": "zh-w27d5-2",
+       "hanzi": "没关系",
+       "pinyin": "méiguānxi"
+      },
+      {
+       "word": "zh-w27d4-4",
+       "hanzi": "晚",
+       "pinyin": "wǎn"
+      },
+      {
+       "word": "zh-w27d4-3",
+       "hanzi": "堵车",
+       "pinyin": "dǔchē"
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q3886",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "다음 번",
+       "en": "next time"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w27d1-2",
+       "hanzi": "打",
+       "pinyin": "dǎ"
+      },
+      {
+       "word": "zh-w27d5-3",
+       "hanzi": "下次",
+       "pinyin": "xiàcì"
+      },
+      {
+       "word": "zh-w27d2-1",
+       "hanzi": "短信",
+       "pinyin": "duǎnxìn"
+      },
+      {
+       "word": "zh-w27d1-4",
+       "hanzi": "喂",
+       "pinyin": "wéi"
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q3887",
+     "type": "pick_tone",
+     "audio": "没",
+     "show": {
+      "hanzi": "没"
+     },
+     "syllable": "méi",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q3888",
+     "type": "pick_tone",
+     "audio": "再",
+     "show": {
+      "hanzi": "再"
+     },
+     "syllable": "zài",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 4,
+     "xp": 10
+    },
+    {
+     "id": "zh-q3889",
+     "type": "pinyin_dictation",
+     "audio": "没关系",
+     "blocks": [
+      "méi",
+      "guān",
+      "xi",
+      "wéi"
+     ],
+     "answer": [
+      "méi",
+      "guān",
+      "xi"
+     ],
+     "reveal": {
+      "hanzi": "没关系",
+      "pinyin": "méiguānxi"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q3890",
+     "type": "pinyin_dictation",
+     "audio": "再",
+     "blocks": [
+      "zài",
+      "huà",
+      "fā"
+     ],
+     "answer": [
+      "zài"
+     ],
+     "reveal": {
+      "hanzi": "再",
+      "pinyin": "zài"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q3891",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "괜찮아요.",
+       "en": "That's OK."
+      }
+     },
+     "blocks": [
+      {
+       "t": "没关系",
+       "p": "méiguānxi"
+      }
+     ],
+     "answer": [
+      "没关系"
+     ],
+     "sentence": "zh-s27d5-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q3892",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "시간을 바꿔요.",
+       "en": "Let's change the time."
+      }
+     },
+     "blocks": [
+      {
+       "t": "改",
+       "p": "gǎi"
+      },
+      {
+       "t": "时间",
+       "p": "shíjiān"
+      },
+      {
+       "t": "我们",
+       "p": "wǒmen"
+      }
+     ],
+     "answer": [
+      "我们",
+      "改",
+      "时间"
+     ],
+     "sentence": "zh-s27d5-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q3893",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "괜찮아요.",
+      "en": "That's OK."
+     },
+     "options": [
+      {
+       "word": "zh-w27d5-2",
+       "hanzi": "没关系",
+       "pinyin": "méiguānxi"
+      },
+      {
+       "word": "zh-w27d5-1",
+       "hanzi": "改",
+       "pinyin": "gǎi"
+      },
+      {
+       "word": "zh-w27d5-3",
+       "hanzi": "下次",
+       "pinyin": "xiàcì"
+      },
+      {
+       "word": "zh-w27d5-4",
+       "hanzi": "再",
+       "pinyin": "zài"
+      }
+     ],
+     "answer": 0,
+     "sentence": "zh-s27d5-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q3894",
+     "type": "listen_true_false",
+     "audio": "我们改时间。",
+     "sentence": "zh-s27d5-2",
+     "statement": {
+      "ko": "시간을 바꿔요.",
+      "en": "Let's change the time."
+     },
+     "answer": true,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s27d3-1",
+     "zh-s27d3-2",
+     "zh-s27d3-3",
+     "zh-s27d3-4",
+     "zh-s27d4-1",
+     "zh-s27d4-2",
+     "zh-s27d4-3",
+     "zh-s27d4-4",
+     "zh-s27d5-1",
+     "zh-s27d5-2",
+     "zh-s27d5-3",
+     "zh-s27d5-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w27d3-1",
+        "zh-w27d3-2",
+        "zh-w27d4-1",
+        "zh-w27d4-2"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w27d5-1",
+        "zh-w27d5-2",
+        "zh-w27d5-3",
+        "zh-w27d5-4"
+       ],
+       "quizzes": [
+        "zh-q3881",
+        "zh-q3882",
+        "zh-q3883",
+        "zh-q3884",
+        "zh-q3885",
+        "zh-q3886"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q3887",
+        "zh-q3888",
+        "zh-q3889",
+        "zh-q3890",
+        "zh-q3894"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q3891",
+        "zh-q3892"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q3893"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d27d5",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w27d3-1",
+        "zh-w27d3-2",
+        "zh-w27d4-1",
+        "zh-w27d4-2"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w27d5-1",
+        "zh-w27d5-2",
+        "zh-w27d5-3",
+        "zh-w27d5-4"
+       ],
+       "sentences": [
+        "zh-s27d5-1",
+        "zh-s27d5-2",
+        "zh-s27d5-3",
+        "zh-s27d5-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q3887",
+        "zh-q3888",
+        "zh-q3889",
+        "zh-q3890",
+        "zh-q3894"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q3891",
+        "zh-q3892"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q3893"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d27d5",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 27,
+   "day": 6,
+   "id": "zh-w27d6",
+   "theme": {
+    "ko": "주간 모의고사와 전화 대화",
+    "en": "Weekly mock test and a phone chat"
+   },
+   "newWords": [],
+   "sentences": [],
+   "quizzes": [
+    {
+     "id": "zh-q3901",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w27d4-2"
+     },
+     "audio": "路上",
+     "options": [
+      {
+       "meaning": {
+        "ko": "차가 막히다",
+        "en": "be stuck in traffic"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "길 위, 가는 길",
+        "en": "on the way"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "곧",
+        "en": "right away"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "보내다",
+        "en": "send"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q3902",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w27d5-3"
+     },
+     "audio": "下次",
+     "options": [
+      {
+       "meaning": {
+        "ko": "곧",
+        "en": "right away"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "(전화를) 걸다",
+        "en": "make (a call)"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "도착하다",
+        "en": "arrive"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "다음 번",
+        "en": "next time"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q3903",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "차가 막히다",
+       "en": "be stuck in traffic"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w27d1-1",
+       "hanzi": "电话",
+       "pinyin": "diànhuà"
+      },
+      {
+       "word": "zh-w27d4-3",
+       "hanzi": "堵车",
+       "pinyin": "dǔchē"
+      },
+      {
+       "word": "zh-w27d4-4",
+       "hanzi": "晚",
+       "pinyin": "wǎn"
+      },
+      {
+       "word": "zh-w27d5-3",
+       "hanzi": "下次",
+       "pinyin": "xiàcì"
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q3904",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "도착하다",
+       "en": "arrive"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w27d4-1",
+       "hanzi": "到",
+       "pinyin": "dào"
+      },
+      {
+       "word": "zh-w27d3-4",
+       "hanzi": "下午",
+       "pinyin": "xiàwǔ"
+      },
+      {
+       "word": "zh-w27d1-4",
+       "hanzi": "喂",
+       "pinyin": "wéi"
+      },
+      {
+       "word": "zh-w27d2-3",
+       "hanzi": "回",
+       "pinyin": "huí"
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q3905",
+     "type": "listen_true_false",
+     "audio": "好，下午见。",
+     "sentence": "zh-s27d3-3",
+     "statement": {
+      "ko": "좋아요, 오후에 봐요.",
+      "en": "OK, see you in the afternoon."
+     },
+     "answer": true,
+     "xp": 10
+    },
+    {
+     "id": "zh-q3906",
+     "type": "listen_true_false",
+     "audio": "再见！",
+     "sentence": "zh-s27d5-4",
+     "statement": {
+      "ko": "전화번호가 뭐예요?",
+      "en": "What is your phone number?"
+     },
+     "answer": false,
+     "xp": 10
+    },
+    {
+     "id": "zh-q3907",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "好",
+       "p": "hǎo"
+      },
+      {
+       "t": "，",
+       "p": ""
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "见",
+       "p": "jiàn"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "좋아요, 오후에 봐요.",
+      "en": "OK, see you in the afternoon."
+     },
+     "options": [
+      {
+       "word": "zh-w27d2-3",
+       "hanzi": "回",
+       "pinyin": "huí"
+      },
+      {
+       "word": "zh-w27d5-2",
+       "hanzi": "没关系",
+       "pinyin": "méiguānxi"
+      },
+      {
+       "word": "zh-w27d2-4",
+       "hanzi": "马上",
+       "pinyin": "mǎshàng"
+      },
+      {
+       "word": "zh-w27d3-4",
+       "hanzi": "下午",
+       "pinyin": "xiàwǔ"
+      }
+     ],
+     "answer": 3,
+     "sentence": "zh-s27d3-3",
+     "xp": 15
+    },
+    {
+     "id": "zh-q3908",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "见",
+       "p": "jiàn"
+      },
+      {
+       "t": "！",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "다시 만나요!",
+      "en": "See you again!"
+     },
+     "options": [
+      {
+       "word": "zh-w27d5-1",
+       "hanzi": "改",
+       "pinyin": "gǎi"
+      },
+      {
+       "word": "zh-w27d5-4",
+       "hanzi": "再",
+       "pinyin": "zài"
+      },
+      {
+       "word": "zh-w27d2-1",
+       "hanzi": "短信",
+       "pinyin": "duǎnxìn"
+      },
+      {
+       "word": "zh-w27d2-3",
+       "hanzi": "回",
+       "pinyin": "huí"
+      }
+     ],
+     "answer": 1,
+     "sentence": "zh-s27d5-4",
+     "xp": 15
+    },
+    {
+     "id": "zh-q3909",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "미안해요, 제가 늦었어요.",
+       "en": "Sorry, I am late."
+      }
+     },
+     "blocks": [
+      {
+       "t": "了",
+       "p": "le"
+      },
+      {
+       "t": "对不起",
+       "p": "duìbuqǐ"
+      },
+      {
+       "t": "迟到",
+       "p": "chídào"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      }
+     ],
+     "answer": [
+      "对不起",
+      "我",
+      "迟到",
+      "了"
+     ],
+     "sentence": "zh-s27d3-4",
+     "xp": 15
+    },
+    {
+     "id": "zh-q3910",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w27d2-3"
+     },
+     "audio": "回",
+     "options": [
+      {
+       "meaning": {
+        "ko": "다시",
+        "en": "again"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "만나다",
+        "en": "meet"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "다음 번",
+        "en": "next time"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "답하다, 돌아가다",
+        "en": "reply"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s27d3-1",
+     "zh-s27d3-2",
+     "zh-s27d3-3",
+     "zh-s27d3-4",
+     "zh-s27d4-1",
+     "zh-s27d4-2",
+     "zh-s27d4-3",
+     "zh-s27d4-4",
+     "zh-s27d5-1",
+     "zh-s27d5-2",
+     "zh-s27d5-3",
+     "zh-s27d5-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "mini_mock",
+       "minutes": 60,
+       "quizzes": [
+        "zh-q3901",
+        "zh-q3902",
+        "zh-q3903",
+        "zh-q3904",
+        "zh-q3905",
+        "zh-q3906",
+        "zh-q3907",
+        "zh-q3908",
+        "zh-q3909",
+        "zh-q3910"
+       ]
+      },
+      {
+       "block": "mistake_review",
+       "minutes": 30,
+       "srsWords": [
+        "zh-w27d1-1",
+        "zh-w27d2-2",
+        "zh-w27d3-3",
+        "zh-w27d4-1",
+        "zh-w27d5-4",
+        "zh-w27d5-2"
+       ]
+      },
+      {
+       "block": "weak_words",
+       "minutes": 20,
+       "srsWords": [
+        "zh-w27d2-4",
+        "zh-w27d3-4",
+        "zh-w27d5-2",
+        "zh-w27d5-3"
+       ]
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "story_mission",
+       "minutes": 60,
+       "mission": "zh-m27",
+       "quizzes": []
+      },
+      {
+       "block": "review",
+       "minutes": 50,
+       "srsWords": [
+        "zh-w27d1-1",
+        "zh-w27d2-2",
+        "zh-w27d3-3",
+        "zh-w27d4-1",
+        "zh-w27d5-4",
+        "zh-w27d5-2"
+       ]
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

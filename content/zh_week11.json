@@ -1,0 +1,6119 @@
+{
+ "meta": {
+  "app": "Momoring",
+  "language": "zh",
+  "scope": "week 11",
+  "version": "2026-12-23",
+  "nativeLanguages": [
+   "ko",
+   "en"
+  ],
+  "tracks": [
+   "exam",
+   "conversation"
+  ],
+  "rules": {
+   "romanizationUnderEveryChineseItem": true,
+   "maxShadowingSentencesPerDay": 10,
+   "speechRecognition": false,
+   "minutesPerDay": 120,
+   "answerChecking": "on-device (option index, block order)"
+  }
+ },
+ "words": {
+  "zh-w11d1-1": {
+   "id": "zh-w11d1-1",
+   "hanzi": "米饭",
+   "pinyin": "mǐfàn",
+   "meaning": {
+    "ko": "쌀밥",
+    "en": "cooked rice"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 11,
+   "day": 1
+  },
+  "zh-w11d1-2": {
+   "id": "zh-w11d1-2",
+   "hanzi": "鸡蛋",
+   "pinyin": "jīdàn",
+   "meaning": {
+    "ko": "달걀",
+    "en": "egg"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 11,
+   "day": 1
+  },
+  "zh-w11d1-3": {
+   "id": "zh-w11d1-3",
+   "hanzi": "鱼",
+   "pinyin": "yú",
+   "meaning": {
+    "ko": "생선",
+    "en": "fish"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 11,
+   "day": 1
+  },
+  "zh-w11d1-4": {
+   "id": "zh-w11d1-4",
+   "hanzi": "肉",
+   "pinyin": "ròu",
+   "meaning": {
+    "ko": "고기",
+    "en": "meat"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 11,
+   "day": 1
+  },
+  "zh-w11d2-1": {
+   "id": "zh-w11d2-1",
+   "hanzi": "点菜",
+   "pinyin": "diǎncài",
+   "meaning": {
+    "ko": "요리를 주문하다",
+    "en": "order dishes"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 11,
+   "day": 2
+  },
+  "zh-w11d2-2": {
+   "id": "zh-w11d2-2",
+   "hanzi": "菜",
+   "pinyin": "cài",
+   "meaning": {
+    "ko": "요리, 채소",
+    "en": "dish, vegetable"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 11,
+   "day": 2
+  },
+  "zh-w11d2-3": {
+   "id": "zh-w11d2-3",
+   "hanzi": "饿",
+   "pinyin": "è",
+   "meaning": {
+    "ko": "배고프다",
+    "en": "hungry"
+   },
+   "pos": "adj",
+   "image": "",
+   "hsk": 1,
+   "week": 11,
+   "day": 2
+  },
+  "zh-w11d2-4": {
+   "id": "zh-w11d2-4",
+   "hanzi": "渴",
+   "pinyin": "kě",
+   "meaning": {
+    "ko": "목마르다",
+    "en": "thirsty"
+   },
+   "pos": "adj",
+   "image": "",
+   "hsk": 1,
+   "week": 11,
+   "day": 2
+  },
+  "zh-w11d3-1": {
+   "id": "zh-w11d3-1",
+   "hanzi": "辣",
+   "pinyin": "là",
+   "meaning": {
+    "ko": "맵다",
+    "en": "spicy"
+   },
+   "pos": "adj",
+   "image": "",
+   "hsk": 1,
+   "week": 11,
+   "day": 3
+  },
+  "zh-w11d3-2": {
+   "id": "zh-w11d3-2",
+   "hanzi": "甜",
+   "pinyin": "tián",
+   "meaning": {
+    "ko": "달다",
+    "en": "sweet"
+   },
+   "pos": "adj",
+   "image": "",
+   "hsk": 1,
+   "week": 11,
+   "day": 3
+  },
+  "zh-w11d3-3": {
+   "id": "zh-w11d3-3",
+   "hanzi": "咸",
+   "pinyin": "xián",
+   "meaning": {
+    "ko": "짜다",
+    "en": "salty"
+   },
+   "pos": "adj",
+   "image": "",
+   "hsk": 1,
+   "week": 11,
+   "day": 3
+  },
+  "zh-w11d3-4": {
+   "id": "zh-w11d3-4",
+   "hanzi": "苦",
+   "pinyin": "kǔ",
+   "meaning": {
+    "ko": "쓰다",
+    "en": "bitter"
+   },
+   "pos": "adj",
+   "image": "",
+   "hsk": 1,
+   "week": 11,
+   "day": 3
+  },
+  "zh-w11d4-1": {
+   "id": "zh-w11d4-1",
+   "hanzi": "多少",
+   "pinyin": "duōshao",
+   "meaning": {
+    "ko": "얼마, 몇",
+    "en": "how much, how many"
+   },
+   "pos": "pron",
+   "image": "",
+   "hsk": 1,
+   "week": 11,
+   "day": 4
+  },
+  "zh-w11d4-2": {
+   "id": "zh-w11d4-2",
+   "hanzi": "付",
+   "pinyin": "fù",
+   "meaning": {
+    "ko": "지불하다",
+    "en": "pay"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 11,
+   "day": 4
+  },
+  "zh-w11d4-3": {
+   "id": "zh-w11d4-3",
+   "hanzi": "结账",
+   "pinyin": "jiézhàng",
+   "meaning": {
+    "ko": "계산하다",
+    "en": "settle the bill"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 11,
+   "day": 4
+  },
+  "zh-w11d4-4": {
+   "id": "zh-w11d4-4",
+   "hanzi": "刷卡",
+   "pinyin": "shuākǎ",
+   "meaning": {
+    "ko": "카드로 결제하다",
+    "en": "pay by card"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 11,
+   "day": 4
+  },
+  "zh-w11d5-1": {
+   "id": "zh-w11d5-1",
+   "hanzi": "经常",
+   "pinyin": "jīngcháng",
+   "meaning": {
+    "ko": "자주, 늘",
+    "en": "often"
+   },
+   "pos": "adv",
+   "image": "",
+   "hsk": 1,
+   "week": 11,
+   "day": 5
+  },
+  "zh-w11d5-2": {
+   "id": "zh-w11d5-2",
+   "hanzi": "以前",
+   "pinyin": "yǐqián",
+   "meaning": {
+    "ko": "예전에",
+    "en": "before, in the past"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 11,
+   "day": 5
+  },
+  "zh-w11d5-3": {
+   "id": "zh-w11d5-3",
+   "hanzi": "最近",
+   "pinyin": "zuìjìn",
+   "meaning": {
+    "ko": "요즘, 최근",
+    "en": "recently"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 11,
+   "day": 5
+  },
+  "zh-w11d5-4": {
+   "id": "zh-w11d5-4",
+   "hanzi": "有时候",
+   "pinyin": "yǒushíhou",
+   "meaning": {
+    "ko": "가끔, 때때로",
+    "en": "sometimes"
+   },
+   "pos": "adv",
+   "image": "",
+   "hsk": 1,
+   "week": 11,
+   "day": 5
+  }
+ },
+ "sentences": {
+  "zh-s11d1-1": {
+   "id": "zh-s11d1-1",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "喜欢",
+     "p": "xǐhuan"
+    },
+    {
+     "t": "吃",
+     "p": "chī"
+    },
+    {
+     "t": "米饭",
+     "p": "mǐfàn"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我喜欢吃米饭。",
+   "pinyin": "Wǒ xǐhuan chī mǐfàn.",
+   "meaning": {
+    "ko": "저는 밥을 좋아해요.",
+    "en": "I like eating rice."
+   },
+   "week": 11,
+   "day": 1
+  },
+  "zh-s11d1-2": {
+   "id": "zh-s11d1-2",
+   "tokens": [
+    {
+     "t": "鸡蛋",
+     "p": "jīdàn"
+    },
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "好吃",
+     "p": "hǎochī"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "鸡蛋很好吃。",
+   "pinyin": "Jīdàn hěn hǎochī.",
+   "meaning": {
+    "ko": "달걀이 맛있어요.",
+    "en": "The eggs are tasty."
+   },
+   "week": 11,
+   "day": 1
+  },
+  "zh-s11d1-3": {
+   "id": "zh-s11d1-3",
+   "tokens": [
+    {
+     "t": "你",
+     "p": "nǐ"
+    },
+    {
+     "t": "喜欢",
+     "p": "xǐhuan"
+    },
+    {
+     "t": "吃",
+     "p": "chī"
+    },
+    {
+     "t": "鱼",
+     "p": "yú"
+    },
+    {
+     "t": "吗",
+     "p": "ma"
+    },
+    {
+     "t": "？",
+     "p": ""
+    }
+   ],
+   "hanzi": "你喜欢吃鱼吗？",
+   "pinyin": "Nǐ xǐhuan chī yú ma?",
+   "meaning": {
+    "ko": "생선 좋아해요?",
+    "en": "Do you like fish?"
+   },
+   "week": 11,
+   "day": 1
+  },
+  "zh-s11d1-4": {
+   "id": "zh-s11d1-4",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "不",
+     "p": "bù"
+    },
+    {
+     "t": "吃",
+     "p": "chī"
+    },
+    {
+     "t": "肉",
+     "p": "ròu"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我不吃肉。",
+   "pinyin": "Wǒ bù chī ròu.",
+   "meaning": {
+    "ko": "저는 고기를 안 먹어요.",
+    "en": "I don't eat meat."
+   },
+   "week": 11,
+   "day": 1
+  },
+  "zh-s11d2-1": {
+   "id": "zh-s11d2-1",
+   "tokens": [
+    {
+     "t": "我们",
+     "p": "wǒmen"
+    },
+    {
+     "t": "点",
+     "p": "diǎn"
+    },
+    {
+     "t": "菜",
+     "p": "cài"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我们点菜。",
+   "pinyin": "Wǒmen diǎn cài.",
+   "meaning": {
+    "ko": "우리 요리를 시켜요.",
+    "en": "Let's order the food."
+   },
+   "week": 11,
+   "day": 2
+  },
+  "zh-s11d2-2": {
+   "id": "zh-s11d2-2",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "饿",
+     "p": "è"
+    },
+    {
+     "t": "了",
+     "p": "le"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我饿了。",
+   "pinyin": "Wǒ è le.",
+   "meaning": {
+    "ko": "배가 고파요.",
+    "en": "I'm hungry."
+   },
+   "week": 11,
+   "day": 2
+  },
+  "zh-s11d2-3": {
+   "id": "zh-s11d2-3",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "渴",
+     "p": "kě"
+    },
+    {
+     "t": "了",
+     "p": "le"
+    },
+    {
+     "t": "，",
+     "p": ""
+    },
+    {
+     "t": "我要",
+     "p": "wǒyào"
+    },
+    {
+     "t": "一",
+     "p": "yī"
+    },
+    {
+     "t": "杯",
+     "p": "bēi"
+    },
+    {
+     "t": "水",
+     "p": "shuǐ"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我渴了，我要一杯水。",
+   "pinyin": "Wǒ kě le, wǒyào yī bēi shuǐ.",
+   "meaning": {
+    "ko": "목이 말라요. 물 한 잔 주세요.",
+    "en": "I'm thirsty. I'd like a glass of water."
+   },
+   "week": 11,
+   "day": 2
+  },
+  "zh-s11d2-4": {
+   "id": "zh-s11d2-4",
+   "tokens": [
+    {
+     "t": "这个",
+     "p": "zhège"
+    },
+    {
+     "t": "菜",
+     "p": "cài"
+    },
+    {
+     "t": "贵",
+     "p": "guì"
+    },
+    {
+     "t": "吗",
+     "p": "ma"
+    },
+    {
+     "t": "？",
+     "p": ""
+    }
+   ],
+   "hanzi": "这个菜贵吗？",
+   "pinyin": "Zhège cài guì ma?",
+   "meaning": {
+    "ko": "이 요리는 비싸요?",
+    "en": "Is this dish expensive?"
+   },
+   "week": 11,
+   "day": 2
+  },
+  "zh-s11d3-1": {
+   "id": "zh-s11d3-1",
+   "tokens": [
+    {
+     "t": "这个",
+     "p": "zhège"
+    },
+    {
+     "t": "菜",
+     "p": "cài"
+    },
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "辣",
+     "p": "là"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "这个菜很辣。",
+   "pinyin": "Zhège cài hěn là.",
+   "meaning": {
+    "ko": "이 요리는 매워요.",
+    "en": "This dish is spicy."
+   },
+   "week": 11,
+   "day": 3
+  },
+  "zh-s11d3-2": {
+   "id": "zh-s11d3-2",
+   "tokens": [
+    {
+     "t": "苹果",
+     "p": "píngguǒ"
+    },
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "甜",
+     "p": "tián"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "苹果很甜。",
+   "pinyin": "Píngguǒ hěn tián.",
+   "meaning": {
+    "ko": "사과가 달아요.",
+    "en": "The apple is sweet."
+   },
+   "week": 11,
+   "day": 3
+  },
+  "zh-s11d3-3": {
+   "id": "zh-s11d3-3",
+   "tokens": [
+    {
+     "t": "太",
+     "p": "tài"
+    },
+    {
+     "t": "咸",
+     "p": "xián"
+    },
+    {
+     "t": "了",
+     "p": "le"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "太咸了。",
+   "pinyin": "Tài xián le.",
+   "meaning": {
+    "ko": "너무 짜요.",
+    "en": "It's too salty."
+   },
+   "week": 11,
+   "day": 3
+  },
+  "zh-s11d3-4": {
+   "id": "zh-s11d3-4",
+   "tokens": [
+    {
+     "t": "咖啡",
+     "p": "kāfēi"
+    },
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "苦",
+     "p": "kǔ"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "咖啡很苦。",
+   "pinyin": "Kāfēi hěn kǔ.",
+   "meaning": {
+    "ko": "커피가 써요.",
+    "en": "The coffee is bitter."
+   },
+   "week": 11,
+   "day": 3
+  },
+  "zh-s11d4-1": {
+   "id": "zh-s11d4-1",
+   "tokens": [
+    {
+     "t": "多少",
+     "p": "duōshao"
+    },
+    {
+     "t": "钱",
+     "p": "qián"
+    },
+    {
+     "t": "？",
+     "p": ""
+    }
+   ],
+   "hanzi": "多少钱？",
+   "pinyin": "Duōshao qián?",
+   "meaning": {
+    "ko": "얼마예요?",
+    "en": "How much is it?"
+   },
+   "week": 11,
+   "day": 4
+  },
+  "zh-s11d4-2": {
+   "id": "zh-s11d4-2",
+   "tokens": [
+    {
+     "t": "请",
+     "p": "qǐng"
+    },
+    {
+     "t": "结账",
+     "p": "jiézhàng"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "请结账。",
+   "pinyin": "Qǐng jiézhàng.",
+   "meaning": {
+    "ko": "계산해 주세요.",
+    "en": "Please settle the bill."
+   },
+   "week": 11,
+   "day": 4
+  },
+  "zh-s11d4-3": {
+   "id": "zh-s11d4-3",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "来",
+     "p": "lái"
+    },
+    {
+     "t": "付",
+     "p": "fù"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我来付。",
+   "pinyin": "Wǒ lái fù.",
+   "meaning": {
+    "ko": "제가 낼게요.",
+    "en": "I'll pay."
+   },
+   "week": 11,
+   "day": 4
+  },
+  "zh-s11d4-4": {
+   "id": "zh-s11d4-4",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "刷卡",
+     "p": "shuākǎ"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我刷卡。",
+   "pinyin": "Wǒ shuākǎ.",
+   "meaning": {
+    "ko": "카드로 결제할게요.",
+    "en": "I'll pay by card."
+   },
+   "week": 11,
+   "day": 4
+  },
+  "zh-s11d5-1": {
+   "id": "zh-s11d5-1",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "经常",
+     "p": "jīngcháng"
+    },
+    {
+     "t": "吃",
+     "p": "chī"
+    },
+    {
+     "t": "米饭",
+     "p": "mǐfàn"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我经常吃米饭。",
+   "pinyin": "Wǒ jīngcháng chī mǐfàn.",
+   "meaning": {
+    "ko": "저는 자주 밥을 먹어요.",
+    "en": "I often eat rice."
+   },
+   "week": 11,
+   "day": 5
+  },
+  "zh-s11d5-2": {
+   "id": "zh-s11d5-2",
+   "tokens": [
+    {
+     "t": "以前",
+     "p": "yǐqián"
+    },
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "不",
+     "p": "bù"
+    },
+    {
+     "t": "喜欢",
+     "p": "xǐhuan"
+    },
+    {
+     "t": "吃",
+     "p": "chī"
+    },
+    {
+     "t": "鱼",
+     "p": "yú"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "以前我不喜欢吃鱼。",
+   "pinyin": "Yǐqián wǒ bù xǐhuan chī yú.",
+   "meaning": {
+    "ko": "예전에는 생선을 안 좋아했어요.",
+    "en": "I did not like fish before."
+   },
+   "week": 11,
+   "day": 5
+  },
+  "zh-s11d5-3": {
+   "id": "zh-s11d5-3",
+   "tokens": [
+    {
+     "t": "最近",
+     "p": "zuìjìn"
+    },
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "忙",
+     "p": "máng"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "最近我很忙。",
+   "pinyin": "Zuìjìn wǒ hěn máng.",
+   "meaning": {
+    "ko": "요즘 저는 바빠요.",
+    "en": "I'm busy lately."
+   },
+   "week": 11,
+   "day": 5
+  },
+  "zh-s11d5-4": {
+   "id": "zh-s11d5-4",
+   "tokens": [
+    {
+     "t": "有时候",
+     "p": "yǒushíhou"
+    },
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "喝",
+     "p": "hē"
+    },
+    {
+     "t": "咖啡",
+     "p": "kāfēi"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "有时候我喝咖啡。",
+   "pinyin": "Yǒushíhou wǒ hē kāfēi.",
+   "meaning": {
+    "ko": "가끔 커피를 마셔요.",
+    "en": "Sometimes I drink coffee."
+   },
+   "week": 11,
+   "day": 5
+  }
+ },
+ "grammar": {
+  "zh-g11-0": {
+   "week": 11,
+   "text": {
+    "ko": "먹고 싶은 것은 我要 + 음식으로 말해요: 我要一杯水 (물 한 잔 주세요). 음식 맛은 太 + 형용사 + 了 (너무 ~해요)로 말해요: 太咸了 (너무 짜요).",
+    "en": "Order with 我要 + item: 我要一杯水 (I would like a glass of water). Say a taste is too much with 太 + adjective + 了: 太咸了 (too salty)."
+   },
+   "examples": [
+    "zh-s11d2-3",
+    "zh-s11d3-2"
+   ]
+  }
+ },
+ "missions": {
+  "zh-m11": {
+   "id": "zh-m11",
+   "title": {
+    "ko": "식당에서 주문하기",
+    "en": "Ordering at a restaurant"
+   },
+   "steps": [
+    {
+     "speaker": "服务员",
+     "tokens": [
+      {
+       "t": "你们",
+       "p": "nǐmen"
+      },
+      {
+       "t": "要",
+       "p": "yào"
+      },
+      {
+       "t": "点",
+       "p": "diǎn"
+      },
+      {
+       "t": "什么",
+       "p": "shénme"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "你们要点什么？",
+     "pinyin": "Nǐmen yào diǎn shénme?",
+     "meaning": {
+      "ko": "무엇으로 드릴까요?",
+      "en": "What would you like to order?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "我要",
+         "p": "wǒyào"
+        },
+        {
+         "t": "一",
+         "p": "yī"
+        },
+        {
+         "t": "个",
+         "p": "gè"
+        },
+        {
+         "t": "菜",
+         "p": "cài"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "米饭",
+         "p": "mǐfàn"
+        },
+        {
+         "t": "也",
+         "p": "yě"
+        },
+        {
+         "t": "要",
+         "p": "yào"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我要一个菜，米饭也要。",
+       "pinyin": "Wǒyào yī gè cài, mǐfàn yě yào.",
+       "meaning": {
+        "ko": "요리 하나랑 밥 주세요.",
+        "en": "One dish and some rice, please."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "是",
+         "p": "shì"
+        },
+        {
+         "t": "学生",
+         "p": "xuésheng"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我是学生。",
+       "pinyin": "Wǒ shì xuésheng.",
+       "meaning": {
+        "ko": "저는 학생이에요.",
+        "en": "I'm a student."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "服务员",
+     "tokens": [
+      {
+       "t": "好",
+       "p": "hǎo"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "。",
+       "p": ""
+      },
+      {
+       "t": "要",
+       "p": "yào"
+      },
+      {
+       "t": "喝",
+       "p": "hē"
+      },
+      {
+       "t": "什么",
+       "p": "shénme"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "好的。要喝什么？",
+     "pinyin": "Hǎo de. yào hē shénme?",
+     "meaning": {
+      "ko": "네. 무엇을 드시겠어요?",
+      "en": "OK. What would you like to drink?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "渴",
+         "p": "kě"
+        },
+        {
+         "t": "了",
+         "p": "le"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "我要",
+         "p": "wǒyào"
+        },
+        {
+         "t": "一",
+         "p": "yī"
+        },
+        {
+         "t": "杯",
+         "p": "bēi"
+        },
+        {
+         "t": "水",
+         "p": "shuǐ"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我渴了，我要一杯水。",
+       "pinyin": "Wǒ kě le, wǒyào yī bēi shuǐ.",
+       "meaning": {
+        "ko": "목말라요. 물 한 잔 주세요.",
+        "en": "I'm thirsty. A glass of water, please."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "好",
+         "p": "hǎo"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我很好。",
+       "pinyin": "Wǒ hěn hǎo.",
+       "meaning": {
+        "ko": "저는 잘 있어요.",
+        "en": "I am fine."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "服务员",
+     "tokens": [
+      {
+       "t": "这个",
+       "p": "zhège"
+      },
+      {
+       "t": "菜",
+       "p": "cài"
+      },
+      {
+       "t": "很",
+       "p": "hěn"
+      },
+      {
+       "t": "辣",
+       "p": "là"
+      },
+      {
+       "t": "，",
+       "p": ""
+      },
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "吃",
+       "p": "chī"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "这个菜很辣，你吃吗？",
+     "pinyin": "Zhège cài hěn là, nǐ chī ma?",
+     "meaning": {
+      "ko": "이 요리는 매운데 드실 수 있어요?",
+      "en": "This dish is spicy. Can you eat it?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "太",
+         "p": "tài"
+        },
+        {
+         "t": "辣",
+         "p": "là"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "吃",
+         "p": "chī"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "不太辣，我吃。",
+       "pinyin": "Bù tài là, wǒ chī.",
+       "meaning": {
+        "ko": "많이 맵지 않아서 먹어요.",
+        "en": "It is not too spicy, so I will eat it."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "吃",
+         "p": "chī"
+        },
+        {
+         "t": "肉",
+         "p": "ròu"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我不吃肉。",
+       "pinyin": "Wǒ bù chī ròu.",
+       "meaning": {
+        "ko": "저는 고기를 안 먹어요.",
+        "en": "I don't eat meat."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "服务员",
+     "tokens": [
+      {
+       "t": "请",
+       "p": "qǐng"
+      },
+      {
+       "t": "等",
+       "p": "děng"
+      },
+      {
+       "t": "一下",
+       "p": "yíxià"
+      },
+      {
+       "t": "。",
+       "p": ""
+      },
+      {
+       "t": "一共",
+       "p": "yígòng"
+      },
+      {
+       "t": "十",
+       "p": "shí"
+      },
+      {
+       "t": "块",
+       "p": "kuài"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "hanzi": "请等一下。一共十块。",
+     "pinyin": "Qǐng děng yíxià. yígòng shí kuài.",
+     "meaning": {
+      "ko": "잠시만 기다리세요. 모두 50위안입니다.",
+      "en": "Please wait. That is 50 yuan in total."
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "好",
+         "p": "hǎo"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "刷卡",
+         "p": "shuākǎ"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "好的，我刷卡。",
+       "pinyin": "Hǎo de, wǒ shuākǎ.",
+       "meaning": {
+        "ko": "네, 카드로 할게요.",
+        "en": "OK, I will pay by card."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "今天",
+         "p": "jīntiān"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "忙",
+         "p": "máng"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我今天很忙。",
+       "pinyin": "Wǒ jīntiān hěn máng.",
+       "meaning": {
+        "ko": "오늘 저는 바빠요.",
+        "en": "I'm busy today."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "服务员",
+     "tokens": [
+      {
+       "t": "谢谢",
+       "p": "xièxie"
+      },
+      {
+       "t": "！",
+       "p": ""
+      },
+      {
+       "t": "再见",
+       "p": "zàijiàn"
+      },
+      {
+       "t": "！",
+       "p": ""
+      }
+     ],
+     "hanzi": "谢谢！再见！",
+     "pinyin": "Xièxie! zàijiàn!",
+     "meaning": {
+      "ko": "감사합니다! 안녕히 가세요!",
+      "en": "Thank you! Take care!"
+     }
+    }
+   ]
+  },
+  "zh-d11d1": {
+   "id": "zh-d11d1",
+   "title": {
+    "ko": "밥 먹자고 하기",
+    "en": "Inviting someone to eat"
+   },
+   "steps": [
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "饿",
+       "p": "è"
+      },
+      {
+       "t": "了",
+       "p": "le"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "饿了吗？",
+     "pinyin": "È le ma?",
+     "meaning": {
+      "ko": "배고파요?",
+      "en": "Are you hungry?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "饿",
+         "p": "è"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "很饿。",
+       "pinyin": "Hěn è.",
+       "meaning": {
+        "ko": "많이 고파요.",
+        "en": "I am very hungry."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "累",
+         "p": "lèi"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我很累。",
+       "pinyin": "Wǒ hěn lèi.",
+       "meaning": {
+        "ko": "나 피곤해요.",
+        "en": "I am tired."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "我们",
+       "p": "wǒmen"
+      },
+      {
+       "t": "去",
+       "p": "qù"
+      },
+      {
+       "t": "吃",
+       "p": "chī"
+      },
+      {
+       "t": "米饭",
+       "p": "mǐfàn"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "我们去吃米饭吗？",
+     "pinyin": "Wǒmen qù chī mǐfàn ma?",
+     "meaning": {
+      "ko": "우리 밥 먹으러 갈래요?",
+      "en": "Shall we go eat rice?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "好",
+         "p": "hǎo"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "走",
+         "p": "zǒu"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "好的，走。",
+       "pinyin": "Hǎo de, zǒu.",
+       "meaning": {
+        "ko": "좋아요, 갑시다.",
+        "en": "OK, let's go."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "喝",
+         "p": "hē"
+        },
+        {
+         "t": "水",
+         "p": "shuǐ"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我不喝水。",
+       "pinyin": "Wǒ bù hē shuǐ.",
+       "meaning": {
+        "ko": "저는 물을 안 마셔요.",
+        "en": "I don't drink water."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d11d2": {
+   "id": "zh-d11d2",
+   "title": {
+    "ko": "음식 주문하기",
+    "en": "Ordering food"
+   },
+   "steps": [
+    {
+     "speaker": "服务员/fúwùyuán",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "们",
+       "p": "men"
+      },
+      {
+       "t": "点",
+       "p": "diǎn"
+      },
+      {
+       "t": "菜",
+       "p": "cài"
+      },
+      {
+       "t": "了",
+       "p": "le"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "你们点菜了吗？",
+     "pinyin": "Nǐ men diǎn cài le ma?",
+     "meaning": {
+      "ko": "주문하셨어요?",
+      "en": "Have you ordered?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "们",
+         "p": "men"
+        },
+        {
+         "t": "点",
+         "p": "diǎn"
+        },
+        {
+         "t": "鸡蛋",
+         "p": "jīdàn"
+        },
+        {
+         "t": "和",
+         "p": "hé"
+        },
+        {
+         "t": "鱼",
+         "p": "yú"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我们点鸡蛋和鱼。",
+       "pinyin": "Wǒ men diǎn jīdàn hé yú.",
+       "meaning": {
+        "ko": "계란이랑 생선 주세요.",
+        "en": "We would like eggs and fish."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "累",
+         "p": "lèi"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我很累。",
+       "pinyin": "Wǒ hěn lèi.",
+       "meaning": {
+        "ko": "나 피곤해요.",
+        "en": "I am tired."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "服务员/fúwùyuán",
+     "tokens": [
+      {
+       "t": "要",
+       "p": "yào"
+      },
+      {
+       "t": "辣",
+       "p": "là"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "要辣的吗？",
+     "pinyin": "Yào là de ma?",
+     "meaning": {
+      "ko": "매운 거 드릴까요?",
+      "en": "Would you like it spicy?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "要",
+         "p": "yào"
+        },
+        {
+         "t": "辣",
+         "p": "là"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "谢谢",
+         "p": "xièxie"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "不要辣的，谢谢。",
+       "pinyin": "Bù yào là de, xièxie.",
+       "meaning": {
+        "ko": "안 매운 걸로 주세요, 고마워요.",
+        "en": "Not spicy, thank you."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "喝",
+         "p": "hē"
+        },
+        {
+         "t": "水",
+         "p": "shuǐ"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我不喝水。",
+       "pinyin": "Wǒ bù hē shuǐ.",
+       "meaning": {
+        "ko": "저는 물을 안 마셔요.",
+        "en": "I don't drink water."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d11d3": {
+   "id": "zh-d11d3",
+   "title": {
+    "ko": "맛 표현하기",
+    "en": "Describing the taste"
+   },
+   "steps": [
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "这个",
+       "p": "zhège"
+      },
+      {
+       "t": "菜",
+       "p": "cài"
+      },
+      {
+       "t": "怎么样",
+       "p": "zěnmeyàng"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "这个菜怎么样？",
+     "pinyin": "Zhège cài zěnmeyàng?",
+     "meaning": {
+      "ko": "이 음식 어때요?",
+      "en": "How is this dish?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "好吃",
+         "p": "hǎochī"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "有点",
+         "p": "yǒudiǎn"
+        },
+        {
+         "t": "咸",
+         "p": "xián"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "很好吃，有点咸。",
+       "pinyin": "Hěn hǎochī, yǒudiǎn xián.",
+       "meaning": {
+        "ko": "맛있어요. 조금 짜요.",
+        "en": "It is delicious, a bit salty."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "累",
+         "p": "lèi"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我很累。",
+       "pinyin": "Wǒ hěn lèi.",
+       "meaning": {
+        "ko": "나 피곤해요.",
+        "en": "I am tired."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "那",
+       "p": "nà"
+      },
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "要",
+       "p": "yào"
+      },
+      {
+       "t": "水",
+       "p": "shuǐ"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "那你要水吗？",
+     "pinyin": "Nà nǐ yào shuǐ ma?",
+     "meaning": {
+      "ko": "그럼 물 마실래요?",
+      "en": "Then would you like water?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "好",
+         "p": "hǎo"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "渴",
+         "p": "kě"
+        },
+        {
+         "t": "了",
+         "p": "le"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "好的，我渴了。",
+       "pinyin": "Hǎo de, wǒ kě le.",
+       "meaning": {
+        "ko": "좋아요, 목이 말라요.",
+        "en": "OK, I am thirsty."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "喝",
+         "p": "hē"
+        },
+        {
+         "t": "水",
+         "p": "shuǐ"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我不喝水。",
+       "pinyin": "Wǒ bù hē shuǐ.",
+       "meaning": {
+        "ko": "저는 물을 안 마셔요.",
+        "en": "I don't drink water."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d11d4": {
+   "id": "zh-d11d4",
+   "title": {
+    "ko": "계산하기",
+    "en": "Paying the bill"
+   },
+   "steps": [
+    {
+     "speaker": "服务员/fúwùyuán",
+     "tokens": [
+      {
+       "t": "一共",
+       "p": "yígòng"
+      },
+      {
+       "t": "多少",
+       "p": "duōshǎo"
+      },
+      {
+       "t": "钱",
+       "p": "qián"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "一共多少钱？",
+     "pinyin": "Yígòng duōshǎo qián?",
+     "meaning": {
+      "ko": "모두 얼마예요?",
+      "en": "How much in total?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "多少",
+         "p": "duōshǎo"
+        },
+        {
+         "t": "钱",
+         "p": "qián"
+        },
+        {
+         "t": "？",
+         "p": ""
+        },
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "刷卡",
+         "p": "shuākǎ"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "多少钱？我刷卡。",
+       "pinyin": "Duōshǎo qián? wǒ shuākǎ.",
+       "meaning": {
+        "ko": "얼마예요? 카드로 할게요.",
+        "en": "How much? I will pay by card."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "累",
+         "p": "lèi"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我很累。",
+       "pinyin": "Wǒ hěn lèi.",
+       "meaning": {
+        "ko": "나 피곤해요.",
+        "en": "I am tired."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "服务员/fúwùyuán",
+     "tokens": [
+      {
+       "t": "好",
+       "p": "hǎo"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "，",
+       "p": ""
+      },
+      {
+       "t": "请",
+       "p": "qǐng"
+      },
+      {
+       "t": "等",
+       "p": "děng"
+      },
+      {
+       "t": "一下",
+       "p": "yíxià"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "hanzi": "好的，请等一下。",
+     "pinyin": "Hǎo de, qǐng děng yíxià.",
+     "meaning": {
+      "ko": "네, 잠시만 기다려 주세요.",
+      "en": "OK, please wait a moment."
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "好",
+         "p": "hǎo"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "谢谢",
+         "p": "xièxie"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "好的，谢谢。",
+       "pinyin": "Hǎo de, xièxie.",
+       "meaning": {
+        "ko": "네, 고마워요.",
+        "en": "OK, thank you."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "喝",
+         "p": "hē"
+        },
+        {
+         "t": "水",
+         "p": "shuǐ"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我不喝水。",
+       "pinyin": "Wǒ bù hē shuǐ.",
+       "meaning": {
+        "ko": "저는 물을 안 마셔요.",
+        "en": "I don't drink water."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d11d5": {
+   "id": "zh-d11d5",
+   "title": {
+    "ko": "자주 먹는 음식 말하기",
+    "en": "Talking about usual food"
+   },
+   "steps": [
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "经常",
+       "p": "jīngcháng"
+      },
+      {
+       "t": "吃",
+       "p": "chī"
+      },
+      {
+       "t": "什么",
+       "p": "shénme"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "你经常吃什么？",
+     "pinyin": "Nǐ jīngcháng chī shénme?",
+     "meaning": {
+      "ko": "보통 뭘 먹어요?",
+      "en": "What do you usually eat?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "经常",
+         "p": "jīngcháng"
+        },
+        {
+         "t": "吃",
+         "p": "chī"
+        },
+        {
+         "t": "米饭",
+         "p": "mǐfàn"
+        },
+        {
+         "t": "和",
+         "p": "hé"
+        },
+        {
+         "t": "肉",
+         "p": "ròu"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我经常吃米饭和肉。",
+       "pinyin": "Wǒ jīngcháng chī mǐfàn hé ròu.",
+       "meaning": {
+        "ko": "저는 보통 밥이랑 고기를 먹어요.",
+        "en": "I usually eat rice and meat."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "累",
+         "p": "lèi"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我很累。",
+       "pinyin": "Wǒ hěn lèi.",
+       "meaning": {
+        "ko": "나 피곤해요.",
+        "en": "I am tired."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "以前",
+       "p": "yǐqián"
+      },
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "吃",
+       "p": "chī"
+      },
+      {
+       "t": "鱼",
+       "p": "yú"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "以前你吃鱼吗？",
+     "pinyin": "Yǐqián nǐ chī yú ma?",
+     "meaning": {
+      "ko": "예전에는 생선 먹었어요?",
+      "en": "Did you eat fish before?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "以前",
+         "p": "yǐqián"
+        },
+        {
+         "t": "吃",
+         "p": "chī"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "最近",
+         "p": "zuìjìn"
+        },
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "吃",
+         "p": "chī"
+        },
+        {
+         "t": "了",
+         "p": "le"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "以前吃，最近不吃了。",
+       "pinyin": "Yǐqián chī, zuìjìn bù chī le.",
+       "meaning": {
+        "ko": "예전엔 먹었는데 요즘은 안 먹어요.",
+        "en": "I did before, but not lately."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "喝",
+         "p": "hē"
+        },
+        {
+         "t": "水",
+         "p": "shuǐ"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我不喝水。",
+       "pinyin": "Wǒ bù hē shuǐ.",
+       "meaning": {
+        "ko": "저는 물을 안 마셔요.",
+        "en": "I don't drink water."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "days": [
+  {
+   "week": 11,
+   "day": 1,
+   "id": "zh-w11d1",
+   "theme": {
+    "ko": "음식과 주문",
+    "en": "Food and ordering"
+   },
+   "newWords": [
+    "zh-w11d1-1",
+    "zh-w11d1-2",
+    "zh-w11d1-3",
+    "zh-w11d1-4"
+   ],
+   "sentences": [
+    "zh-s11d1-1",
+    "zh-s11d1-2",
+    "zh-s11d1-3",
+    "zh-s11d1-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q1401",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w11d1-1"
+     },
+     "audio": "米饭",
+     "options": [
+      {
+       "meaning": {
+        "ko": "가끔, 때때로",
+        "en": "sometimes"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "쌀밥",
+        "en": "cooked rice"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "지불하다",
+        "en": "pay"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "배고프다",
+        "en": "hungry"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1402",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w11d1-2"
+     },
+     "audio": "鸡蛋",
+     "options": [
+      {
+       "meaning": {
+        "ko": "쓰다",
+        "en": "bitter"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "달걀",
+        "en": "egg"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "지불하다",
+        "en": "pay"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "달다",
+        "en": "sweet"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1403",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w11d1-3"
+     },
+     "audio": "鱼",
+     "options": [
+      {
+       "meaning": {
+        "ko": "요즘, 최근",
+        "en": "recently"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "생선",
+        "en": "fish"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "달걀",
+        "en": "egg"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "지불하다",
+        "en": "pay"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1404",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w11d1-4"
+     },
+     "audio": "肉",
+     "options": [
+      {
+       "meaning": {
+        "ko": "요리, 채소",
+        "en": "dish, vegetable"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "고기",
+        "en": "meat"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "예전에",
+        "en": "before, in the past"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "요리를 주문하다",
+        "en": "order dishes"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1405",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "쌀밥",
+       "en": "cooked rice"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w11d4-4",
+       "hanzi": "刷卡",
+       "pinyin": "shuākǎ"
+      },
+      {
+       "word": "zh-w11d1-1",
+       "hanzi": "米饭",
+       "pinyin": "mǐfàn"
+      },
+      {
+       "word": "zh-w11d4-3",
+       "hanzi": "结账",
+       "pinyin": "jiézhàng"
+      },
+      {
+       "word": "zh-w11d3-3",
+       "hanzi": "咸",
+       "pinyin": "xián"
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1406",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "생선",
+       "en": "fish"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w11d2-3",
+       "hanzi": "饿",
+       "pinyin": "è"
+      },
+      {
+       "word": "zh-w11d3-1",
+       "hanzi": "辣",
+       "pinyin": "là"
+      },
+      {
+       "word": "zh-w11d4-2",
+       "hanzi": "付",
+       "pinyin": "fù"
+      },
+      {
+       "word": "zh-w11d1-3",
+       "hanzi": "鱼",
+       "pinyin": "yú"
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1407",
+     "type": "pick_tone",
+     "audio": "鸡",
+     "show": {
+      "hanzi": "鸡"
+     },
+     "syllable": "jī",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1408",
+     "type": "pick_tone",
+     "audio": "肉",
+     "show": {
+      "hanzi": "肉"
+     },
+     "syllable": "ròu",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 4,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1409",
+     "type": "pinyin_dictation",
+     "audio": "米饭",
+     "blocks": [
+      "fàn",
+      "mǐ",
+      "duō"
+     ],
+     "answer": [
+      "mǐ",
+      "fàn"
+     ],
+     "reveal": {
+      "hanzi": "米饭",
+      "pinyin": "mǐfàn"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q1410",
+     "type": "pinyin_dictation",
+     "audio": "肉",
+     "blocks": [
+      "ròu",
+      "cháng",
+      "jī"
+     ],
+     "answer": [
+      "ròu"
+     ],
+     "reveal": {
+      "hanzi": "肉",
+      "pinyin": "ròu"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q1411",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "저는 밥을 좋아해요.",
+       "en": "I like eating rice."
+      }
+     },
+     "blocks": [
+      {
+       "t": "喜欢",
+       "p": "xǐhuan"
+      },
+      {
+       "t": "吃",
+       "p": "chī"
+      },
+      {
+       "t": "米饭",
+       "p": "mǐfàn"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      }
+     ],
+     "answer": [
+      "我",
+      "喜欢",
+      "吃",
+      "米饭"
+     ],
+     "sentence": "zh-s11d1-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q1412",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "달걀이 맛있어요.",
+       "en": "The eggs are tasty."
+      }
+     },
+     "blocks": [
+      {
+       "t": "很",
+       "p": "hěn"
+      },
+      {
+       "t": "鸡蛋",
+       "p": "jīdàn"
+      },
+      {
+       "t": "好吃",
+       "p": "hǎochī"
+      }
+     ],
+     "answer": [
+      "鸡蛋",
+      "很",
+      "好吃"
+     ],
+     "sentence": "zh-s11d1-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q1413",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "喜欢",
+       "p": "xǐhuan"
+      },
+      {
+       "t": "吃",
+       "p": "chī"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "저는 밥을 좋아해요.",
+      "en": "I like eating rice."
+     },
+     "options": [
+      {
+       "word": "zh-w11d1-1",
+       "hanzi": "米饭",
+       "pinyin": "mǐfàn"
+      },
+      {
+       "word": "zh-w11d1-4",
+       "hanzi": "肉",
+       "pinyin": "ròu"
+      },
+      {
+       "word": "zh-w11d1-2",
+       "hanzi": "鸡蛋",
+       "pinyin": "jīdàn"
+      },
+      {
+       "word": "zh-w11d1-3",
+       "hanzi": "鱼",
+       "pinyin": "yú"
+      }
+     ],
+     "answer": 0,
+     "sentence": "zh-s11d1-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q1414",
+     "type": "listen_true_false",
+     "audio": "我喜欢吃米饭。",
+     "sentence": "zh-s11d1-1",
+     "statement": {
+      "ko": "저는 밥을 좋아해요.",
+      "en": "I like eating rice."
+     },
+     "answer": true,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s11d1-1",
+     "zh-s11d1-2",
+     "zh-s11d1-3",
+     "zh-s11d1-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w10d5-1",
+        "zh-w10d5-2",
+        "zh-w10d5-3",
+        "zh-w10d5-4"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w11d1-1",
+        "zh-w11d1-2",
+        "zh-w11d1-3",
+        "zh-w11d1-4"
+       ],
+       "quizzes": [
+        "zh-q1401",
+        "zh-q1402",
+        "zh-q1403",
+        "zh-q1404",
+        "zh-q1405",
+        "zh-q1406"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q1407",
+        "zh-q1408",
+        "zh-q1409",
+        "zh-q1410",
+        "zh-q1414"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q1411",
+        "zh-q1412"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q1413"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d11d1",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w10d5-1",
+        "zh-w10d5-2",
+        "zh-w10d5-3",
+        "zh-w10d5-4"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w11d1-1",
+        "zh-w11d1-2",
+        "zh-w11d1-3",
+        "zh-w11d1-4"
+       ],
+       "sentences": [
+        "zh-s11d1-1",
+        "zh-s11d1-2",
+        "zh-s11d1-3",
+        "zh-s11d1-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q1407",
+        "zh-q1408",
+        "zh-q1409",
+        "zh-q1410",
+        "zh-q1414"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q1411",
+        "zh-q1412"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q1413"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d11d1",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 11,
+   "day": 2,
+   "id": "zh-w11d2",
+   "theme": {
+    "ko": "식당에서 주문해요",
+    "en": "Ordering at a restaurant"
+   },
+   "newWords": [
+    "zh-w11d2-1",
+    "zh-w11d2-2",
+    "zh-w11d2-3",
+    "zh-w11d2-4"
+   ],
+   "sentences": [
+    "zh-s11d2-1",
+    "zh-s11d2-2",
+    "zh-s11d2-3",
+    "zh-s11d2-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q1421",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w11d2-1"
+     },
+     "audio": "点菜",
+     "options": [
+      {
+       "meaning": {
+        "ko": "쓰다",
+        "en": "bitter"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "맵다",
+        "en": "spicy"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "달다",
+        "en": "sweet"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "요리를 주문하다",
+        "en": "order dishes"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1422",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w11d2-2"
+     },
+     "audio": "菜",
+     "options": [
+      {
+       "meaning": {
+        "ko": "짜다",
+        "en": "salty"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "요리, 채소",
+        "en": "dish, vegetable"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "가끔, 때때로",
+        "en": "sometimes"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "카드로 결제하다",
+        "en": "pay by card"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1423",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w11d2-3"
+     },
+     "audio": "饿",
+     "options": [
+      {
+       "meaning": {
+        "ko": "요리, 채소",
+        "en": "dish, vegetable"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "예전에",
+        "en": "before, in the past"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "지불하다",
+        "en": "pay"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "배고프다",
+        "en": "hungry"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1424",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w11d2-4"
+     },
+     "audio": "渴",
+     "options": [
+      {
+       "meaning": {
+        "ko": "계산하다",
+        "en": "settle the bill"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "고기",
+        "en": "meat"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "목마르다",
+        "en": "thirsty"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "예전에",
+        "en": "before, in the past"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1425",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "요리를 주문하다",
+       "en": "order dishes"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w11d4-1",
+       "hanzi": "多少",
+       "pinyin": "duōshao"
+      },
+      {
+       "word": "zh-w11d2-1",
+       "hanzi": "点菜",
+       "pinyin": "diǎncài"
+      },
+      {
+       "word": "zh-w11d2-2",
+       "hanzi": "菜",
+       "pinyin": "cài"
+      },
+      {
+       "word": "zh-w11d4-4",
+       "hanzi": "刷卡",
+       "pinyin": "shuākǎ"
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1426",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "배고프다",
+       "en": "hungry"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w11d3-2",
+       "hanzi": "甜",
+       "pinyin": "tián"
+      },
+      {
+       "word": "zh-w11d1-4",
+       "hanzi": "肉",
+       "pinyin": "ròu"
+      },
+      {
+       "word": "zh-w11d5-1",
+       "hanzi": "经常",
+       "pinyin": "jīngcháng"
+      },
+      {
+       "word": "zh-w11d2-3",
+       "hanzi": "饿",
+       "pinyin": "è"
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1427",
+     "type": "pick_tone",
+     "audio": "菜",
+     "show": {
+      "hanzi": "菜"
+     },
+     "syllable": "cài",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 4,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1428",
+     "type": "pick_tone",
+     "audio": "渴",
+     "show": {
+      "hanzi": "渴"
+     },
+     "syllable": "kě",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1429",
+     "type": "pinyin_dictation",
+     "audio": "点菜",
+     "blocks": [
+      "cài",
+      "hou",
+      "diǎn"
+     ],
+     "answer": [
+      "diǎn",
+      "cài"
+     ],
+     "reveal": {
+      "hanzi": "点菜",
+      "pinyin": "diǎncài"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q1430",
+     "type": "pinyin_dictation",
+     "audio": "渴",
+     "blocks": [
+      "kǔ",
+      "yǒu",
+      "kě"
+     ],
+     "answer": [
+      "kě"
+     ],
+     "reveal": {
+      "hanzi": "渴",
+      "pinyin": "kě"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q1431",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "우리 요리를 시켜요.",
+       "en": "Let's order the food."
+      }
+     },
+     "blocks": [
+      {
+       "t": "菜",
+       "p": "cài"
+      },
+      {
+       "t": "我们",
+       "p": "wǒmen"
+      },
+      {
+       "t": "点",
+       "p": "diǎn"
+      }
+     ],
+     "answer": [
+      "我们",
+      "点",
+      "菜"
+     ],
+     "sentence": "zh-s11d2-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q1432",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "배가 고파요.",
+       "en": "I'm hungry."
+      }
+     },
+     "blocks": [
+      {
+       "t": "了",
+       "p": "le"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "饿",
+       "p": "è"
+      }
+     ],
+     "answer": [
+      "我",
+      "饿",
+      "了"
+     ],
+     "sentence": "zh-s11d2-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q1433",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "我们",
+       "p": "wǒmen"
+      },
+      {
+       "t": "点",
+       "p": "diǎn"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "우리 요리를 시켜요.",
+      "en": "Let's order the food."
+     },
+     "options": [
+      {
+       "word": "zh-w11d2-3",
+       "hanzi": "饿",
+       "pinyin": "è"
+      },
+      {
+       "word": "zh-w11d2-1",
+       "hanzi": "点菜",
+       "pinyin": "diǎncài"
+      },
+      {
+       "word": "zh-w11d2-2",
+       "hanzi": "菜",
+       "pinyin": "cài"
+      },
+      {
+       "word": "zh-w11d2-4",
+       "hanzi": "渴",
+       "pinyin": "kě"
+      }
+     ],
+     "answer": 2,
+     "sentence": "zh-s11d2-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q1434",
+     "type": "listen_true_false",
+     "audio": "我饿了。",
+     "sentence": "zh-s11d2-2",
+     "statement": {
+      "ko": "이 요리는 비싸요?",
+      "en": "Is this dish expensive?"
+     },
+     "answer": false,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s11d1-1",
+     "zh-s11d1-2",
+     "zh-s11d1-3",
+     "zh-s11d1-4",
+     "zh-s11d2-1",
+     "zh-s11d2-2",
+     "zh-s11d2-3",
+     "zh-s11d2-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w11d1-1",
+        "zh-w11d1-2",
+        "zh-w11d1-3",
+        "zh-w11d1-4"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w11d2-1",
+        "zh-w11d2-2",
+        "zh-w11d2-3",
+        "zh-w11d2-4"
+       ],
+       "quizzes": [
+        "zh-q1421",
+        "zh-q1422",
+        "zh-q1423",
+        "zh-q1424",
+        "zh-q1425",
+        "zh-q1426"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q1427",
+        "zh-q1428",
+        "zh-q1429",
+        "zh-q1430",
+        "zh-q1434"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q1431",
+        "zh-q1432"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q1433"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d11d2",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w11d1-1",
+        "zh-w11d1-2",
+        "zh-w11d1-3",
+        "zh-w11d1-4"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w11d2-1",
+        "zh-w11d2-2",
+        "zh-w11d2-3",
+        "zh-w11d2-4"
+       ],
+       "sentences": [
+        "zh-s11d2-1",
+        "zh-s11d2-2",
+        "zh-s11d2-3",
+        "zh-s11d2-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q1427",
+        "zh-q1428",
+        "zh-q1429",
+        "zh-q1430",
+        "zh-q1434"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q1431",
+        "zh-q1432"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q1433"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d11d2",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 11,
+   "day": 3,
+   "id": "zh-w11d3",
+   "theme": {
+    "ko": "맛이 어때요?",
+    "en": "How does it taste?"
+   },
+   "newWords": [
+    "zh-w11d3-1",
+    "zh-w11d3-2",
+    "zh-w11d3-3",
+    "zh-w11d3-4"
+   ],
+   "sentences": [
+    "zh-s11d3-1",
+    "zh-s11d3-2",
+    "zh-s11d3-3",
+    "zh-s11d3-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q1441",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w11d3-1"
+     },
+     "audio": "辣",
+     "options": [
+      {
+       "meaning": {
+        "ko": "맵다",
+        "en": "spicy"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "가끔, 때때로",
+        "en": "sometimes"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "지불하다",
+        "en": "pay"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "쓰다",
+        "en": "bitter"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1442",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w11d3-2"
+     },
+     "audio": "甜",
+     "options": [
+      {
+       "meaning": {
+        "ko": "고기",
+        "en": "meat"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "배고프다",
+        "en": "hungry"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "달다",
+        "en": "sweet"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "맵다",
+        "en": "spicy"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1443",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w11d3-3"
+     },
+     "audio": "咸",
+     "options": [
+      {
+       "meaning": {
+        "ko": "쌀밥",
+        "en": "cooked rice"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "생선",
+        "en": "fish"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "짜다",
+        "en": "salty"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "달다",
+        "en": "sweet"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1444",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w11d3-4"
+     },
+     "audio": "苦",
+     "options": [
+      {
+       "meaning": {
+        "ko": "맵다",
+        "en": "spicy"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "가끔, 때때로",
+        "en": "sometimes"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "쓰다",
+        "en": "bitter"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "예전에",
+        "en": "before, in the past"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1445",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "맵다",
+       "en": "spicy"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w11d2-3",
+       "hanzi": "饿",
+       "pinyin": "è"
+      },
+      {
+       "word": "zh-w11d3-2",
+       "hanzi": "甜",
+       "pinyin": "tián"
+      },
+      {
+       "word": "zh-w11d3-1",
+       "hanzi": "辣",
+       "pinyin": "là"
+      },
+      {
+       "word": "zh-w11d5-2",
+       "hanzi": "以前",
+       "pinyin": "yǐqián"
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1446",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "짜다",
+       "en": "salty"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w11d1-3",
+       "hanzi": "鱼",
+       "pinyin": "yú"
+      },
+      {
+       "word": "zh-w11d3-3",
+       "hanzi": "咸",
+       "pinyin": "xián"
+      },
+      {
+       "word": "zh-w11d5-3",
+       "hanzi": "最近",
+       "pinyin": "zuìjìn"
+      },
+      {
+       "word": "zh-w11d5-4",
+       "hanzi": "有时候",
+       "pinyin": "yǒushíhou"
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1447",
+     "type": "pick_tone",
+     "audio": "甜",
+     "show": {
+      "hanzi": "甜"
+     },
+     "syllable": "tián",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1448",
+     "type": "pick_tone",
+     "audio": "苦",
+     "show": {
+      "hanzi": "苦"
+     },
+     "syllable": "kǔ",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1449",
+     "type": "pinyin_dictation",
+     "audio": "辣",
+     "blocks": [
+      "kě",
+      "è",
+      "là"
+     ],
+     "answer": [
+      "là"
+     ],
+     "reveal": {
+      "hanzi": "辣",
+      "pinyin": "là"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q1450",
+     "type": "pinyin_dictation",
+     "audio": "苦",
+     "blocks": [
+      "yǒu",
+      "kǔ",
+      "shí"
+     ],
+     "answer": [
+      "kǔ"
+     ],
+     "reveal": {
+      "hanzi": "苦",
+      "pinyin": "kǔ"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q1451",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "이 요리는 매워요.",
+       "en": "This dish is spicy."
+      }
+     },
+     "blocks": [
+      {
+       "t": "很",
+       "p": "hěn"
+      },
+      {
+       "t": "这个",
+       "p": "zhège"
+      },
+      {
+       "t": "辣",
+       "p": "là"
+      },
+      {
+       "t": "菜",
+       "p": "cài"
+      }
+     ],
+     "answer": [
+      "这个",
+      "菜",
+      "很",
+      "辣"
+     ],
+     "sentence": "zh-s11d3-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q1452",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "사과가 달아요.",
+       "en": "The apple is sweet."
+      }
+     },
+     "blocks": [
+      {
+       "t": "甜",
+       "p": "tián"
+      },
+      {
+       "t": "苹果",
+       "p": "píngguǒ"
+      },
+      {
+       "t": "很",
+       "p": "hěn"
+      }
+     ],
+     "answer": [
+      "苹果",
+      "很",
+      "甜"
+     ],
+     "sentence": "zh-s11d3-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q1453",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "这个",
+       "p": "zhège"
+      },
+      {
+       "t": "菜",
+       "p": "cài"
+      },
+      {
+       "t": "很",
+       "p": "hěn"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "이 요리는 매워요.",
+      "en": "This dish is spicy."
+     },
+     "options": [
+      {
+       "word": "zh-w11d3-1",
+       "hanzi": "辣",
+       "pinyin": "là"
+      },
+      {
+       "word": "zh-w11d3-2",
+       "hanzi": "甜",
+       "pinyin": "tián"
+      },
+      {
+       "word": "zh-w11d3-4",
+       "hanzi": "苦",
+       "pinyin": "kǔ"
+      },
+      {
+       "word": "zh-w11d3-3",
+       "hanzi": "咸",
+       "pinyin": "xián"
+      }
+     ],
+     "answer": 0,
+     "sentence": "zh-s11d3-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q1454",
+     "type": "listen_true_false",
+     "audio": "太咸了。",
+     "sentence": "zh-s11d3-3",
+     "statement": {
+      "ko": "너무 짜요.",
+      "en": "It's too salty."
+     },
+     "answer": true,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s11d1-1",
+     "zh-s11d1-2",
+     "zh-s11d1-3",
+     "zh-s11d1-4",
+     "zh-s11d2-1",
+     "zh-s11d2-2",
+     "zh-s11d2-3",
+     "zh-s11d2-4",
+     "zh-s11d3-1",
+     "zh-s11d3-2",
+     "zh-s11d3-3",
+     "zh-s11d3-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w11d1-1",
+        "zh-w11d1-2",
+        "zh-w11d2-1",
+        "zh-w11d2-2"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w11d3-1",
+        "zh-w11d3-2",
+        "zh-w11d3-3",
+        "zh-w11d3-4"
+       ],
+       "quizzes": [
+        "zh-q1441",
+        "zh-q1442",
+        "zh-q1443",
+        "zh-q1444",
+        "zh-q1445",
+        "zh-q1446"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q1447",
+        "zh-q1448",
+        "zh-q1449",
+        "zh-q1450",
+        "zh-q1454"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q1451",
+        "zh-q1452"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q1453"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d11d3",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w11d1-1",
+        "zh-w11d1-2",
+        "zh-w11d2-1",
+        "zh-w11d2-2"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w11d3-1",
+        "zh-w11d3-2",
+        "zh-w11d3-3",
+        "zh-w11d3-4"
+       ],
+       "sentences": [
+        "zh-s11d3-1",
+        "zh-s11d3-2",
+        "zh-s11d3-3",
+        "zh-s11d3-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q1447",
+        "zh-q1448",
+        "zh-q1449",
+        "zh-q1450",
+        "zh-q1454"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q1451",
+        "zh-q1452"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q1453"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d11d3",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 11,
+   "day": 4,
+   "id": "zh-w11d4",
+   "theme": {
+    "ko": "계산해 주세요",
+    "en": "Can I pay, please?"
+   },
+   "newWords": [
+    "zh-w11d4-1",
+    "zh-w11d4-2",
+    "zh-w11d4-3",
+    "zh-w11d4-4"
+   ],
+   "sentences": [
+    "zh-s11d4-1",
+    "zh-s11d4-2",
+    "zh-s11d4-3",
+    "zh-s11d4-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q1461",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w11d4-1"
+     },
+     "audio": "多少",
+     "options": [
+      {
+       "meaning": {
+        "ko": "고기",
+        "en": "meat"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "요즘, 최근",
+        "en": "recently"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "요리를 주문하다",
+        "en": "order dishes"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "얼마, 몇",
+        "en": "how much, how many"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1462",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w11d4-2"
+     },
+     "audio": "付",
+     "options": [
+      {
+       "meaning": {
+        "ko": "계산하다",
+        "en": "settle the bill"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "자주, 늘",
+        "en": "often"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "지불하다",
+        "en": "pay"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "카드로 결제하다",
+        "en": "pay by card"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1463",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w11d4-3"
+     },
+     "audio": "结账",
+     "options": [
+      {
+       "meaning": {
+        "ko": "쌀밥",
+        "en": "cooked rice"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "배고프다",
+        "en": "hungry"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "요리를 주문하다",
+        "en": "order dishes"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "계산하다",
+        "en": "settle the bill"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1464",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w11d4-4"
+     },
+     "audio": "刷卡",
+     "options": [
+      {
+       "meaning": {
+        "ko": "요즘, 최근",
+        "en": "recently"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "쓰다",
+        "en": "bitter"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "카드로 결제하다",
+        "en": "pay by card"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "달걀",
+        "en": "egg"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1465",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "얼마, 몇",
+       "en": "how much, how many"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w11d4-1",
+       "hanzi": "多少",
+       "pinyin": "duōshao"
+      },
+      {
+       "word": "zh-w11d2-1",
+       "hanzi": "点菜",
+       "pinyin": "diǎncài"
+      },
+      {
+       "word": "zh-w11d5-4",
+       "hanzi": "有时候",
+       "pinyin": "yǒushíhou"
+      },
+      {
+       "word": "zh-w11d1-2",
+       "hanzi": "鸡蛋",
+       "pinyin": "jīdàn"
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1466",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "계산하다",
+       "en": "settle the bill"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w11d1-4",
+       "hanzi": "肉",
+       "pinyin": "ròu"
+      },
+      {
+       "word": "zh-w11d3-3",
+       "hanzi": "咸",
+       "pinyin": "xián"
+      },
+      {
+       "word": "zh-w11d4-3",
+       "hanzi": "结账",
+       "pinyin": "jiézhàng"
+      },
+      {
+       "word": "zh-w11d4-1",
+       "hanzi": "多少",
+       "pinyin": "duōshao"
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1467",
+     "type": "pick_tone",
+     "audio": "付",
+     "show": {
+      "hanzi": "付"
+     },
+     "syllable": "fù",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 4,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1468",
+     "type": "pick_tone",
+     "audio": "刷",
+     "show": {
+      "hanzi": "刷"
+     },
+     "syllable": "shuā",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1469",
+     "type": "pinyin_dictation",
+     "audio": "多少",
+     "blocks": [
+      "diǎn",
+      "duō",
+      "shao"
+     ],
+     "answer": [
+      "duō",
+      "shao"
+     ],
+     "reveal": {
+      "hanzi": "多少",
+      "pinyin": "duōshao"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q1470",
+     "type": "pinyin_dictation",
+     "audio": "刷卡",
+     "blocks": [
+      "cháng",
+      "kǎ",
+      "shuā"
+     ],
+     "answer": [
+      "shuā",
+      "kǎ"
+     ],
+     "reveal": {
+      "hanzi": "刷卡",
+      "pinyin": "shuākǎ"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q1471",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "얼마예요?",
+       "en": "How much is it?"
+      }
+     },
+     "blocks": [
+      {
+       "t": "钱",
+       "p": "qián"
+      },
+      {
+       "t": "多少",
+       "p": "duōshao"
+      }
+     ],
+     "answer": [
+      "多少",
+      "钱"
+     ],
+     "sentence": "zh-s11d4-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q1472",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "계산해 주세요.",
+       "en": "Please settle the bill."
+      }
+     },
+     "blocks": [
+      {
+       "t": "请",
+       "p": "qǐng"
+      },
+      {
+       "t": "结账",
+       "p": "jiézhàng"
+      }
+     ],
+     "answer": [
+      "请",
+      "结账"
+     ],
+     "sentence": "zh-s11d4-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q1473",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "钱",
+       "p": "qián"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "얼마예요?",
+      "en": "How much is it?"
+     },
+     "options": [
+      {
+       "word": "zh-w11d4-4",
+       "hanzi": "刷卡",
+       "pinyin": "shuākǎ"
+      },
+      {
+       "word": "zh-w11d4-1",
+       "hanzi": "多少",
+       "pinyin": "duōshao"
+      },
+      {
+       "word": "zh-w11d4-3",
+       "hanzi": "结账",
+       "pinyin": "jiézhàng"
+      },
+      {
+       "word": "zh-w11d4-2",
+       "hanzi": "付",
+       "pinyin": "fù"
+      }
+     ],
+     "answer": 1,
+     "sentence": "zh-s11d4-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q1474",
+     "type": "listen_true_false",
+     "audio": "多少钱？",
+     "sentence": "zh-s11d4-1",
+     "statement": {
+      "ko": "계산해 주세요.",
+      "en": "Please settle the bill."
+     },
+     "answer": false,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s11d2-1",
+     "zh-s11d2-2",
+     "zh-s11d2-3",
+     "zh-s11d2-4",
+     "zh-s11d3-1",
+     "zh-s11d3-2",
+     "zh-s11d3-3",
+     "zh-s11d3-4",
+     "zh-s11d4-1",
+     "zh-s11d4-2",
+     "zh-s11d4-3",
+     "zh-s11d4-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w11d2-1",
+        "zh-w11d2-2",
+        "zh-w11d3-1",
+        "zh-w11d3-2"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w11d4-1",
+        "zh-w11d4-2",
+        "zh-w11d4-3",
+        "zh-w11d4-4"
+       ],
+       "quizzes": [
+        "zh-q1461",
+        "zh-q1462",
+        "zh-q1463",
+        "zh-q1464",
+        "zh-q1465",
+        "zh-q1466"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q1467",
+        "zh-q1468",
+        "zh-q1469",
+        "zh-q1470",
+        "zh-q1474"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q1471",
+        "zh-q1472"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q1473"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d11d4",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w11d2-1",
+        "zh-w11d2-2",
+        "zh-w11d3-1",
+        "zh-w11d3-2"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w11d4-1",
+        "zh-w11d4-2",
+        "zh-w11d4-3",
+        "zh-w11d4-4"
+       ],
+       "sentences": [
+        "zh-s11d4-1",
+        "zh-s11d4-2",
+        "zh-s11d4-3",
+        "zh-s11d4-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q1467",
+        "zh-q1468",
+        "zh-q1469",
+        "zh-q1470",
+        "zh-q1474"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q1471",
+        "zh-q1472"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q1473"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d11d4",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 11,
+   "day": 5,
+   "id": "zh-w11d5",
+   "theme": {
+    "ko": "평소에는",
+    "en": "Usually, before, lately"
+   },
+   "newWords": [
+    "zh-w11d5-1",
+    "zh-w11d5-2",
+    "zh-w11d5-3",
+    "zh-w11d5-4"
+   ],
+   "sentences": [
+    "zh-s11d5-1",
+    "zh-s11d5-2",
+    "zh-s11d5-3",
+    "zh-s11d5-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q1481",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w11d5-1"
+     },
+     "audio": "经常",
+     "options": [
+      {
+       "meaning": {
+        "ko": "고기",
+        "en": "meat"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "목마르다",
+        "en": "thirsty"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "자주, 늘",
+        "en": "often"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "생선",
+        "en": "fish"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1482",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w11d5-2"
+     },
+     "audio": "以前",
+     "options": [
+      {
+       "meaning": {
+        "ko": "배고프다",
+        "en": "hungry"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "생선",
+        "en": "fish"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "예전에",
+        "en": "before, in the past"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "요즘, 최근",
+        "en": "recently"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1483",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w11d5-3"
+     },
+     "audio": "最近",
+     "options": [
+      {
+       "meaning": {
+        "ko": "생선",
+        "en": "fish"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "요즘, 최근",
+        "en": "recently"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "쌀밥",
+        "en": "cooked rice"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "달걀",
+        "en": "egg"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1484",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w11d5-4"
+     },
+     "audio": "有时候",
+     "options": [
+      {
+       "meaning": {
+        "ko": "가끔, 때때로",
+        "en": "sometimes"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "짜다",
+        "en": "salty"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "배고프다",
+        "en": "hungry"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "요즘, 최근",
+        "en": "recently"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1485",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "자주, 늘",
+       "en": "often"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w11d5-1",
+       "hanzi": "经常",
+       "pinyin": "jīngcháng"
+      },
+      {
+       "word": "zh-w11d4-4",
+       "hanzi": "刷卡",
+       "pinyin": "shuākǎ"
+      },
+      {
+       "word": "zh-w11d1-4",
+       "hanzi": "肉",
+       "pinyin": "ròu"
+      },
+      {
+       "word": "zh-w11d4-2",
+       "hanzi": "付",
+       "pinyin": "fù"
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1486",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "요즘, 최근",
+       "en": "recently"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w11d1-2",
+       "hanzi": "鸡蛋",
+       "pinyin": "jīdàn"
+      },
+      {
+       "word": "zh-w11d3-2",
+       "hanzi": "甜",
+       "pinyin": "tián"
+      },
+      {
+       "word": "zh-w11d5-3",
+       "hanzi": "最近",
+       "pinyin": "zuìjìn"
+      },
+      {
+       "word": "zh-w11d4-1",
+       "hanzi": "多少",
+       "pinyin": "duōshao"
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1487",
+     "type": "pick_tone",
+     "audio": "以",
+     "show": {
+      "hanzi": "以"
+     },
+     "syllable": "yǐ",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1488",
+     "type": "pick_tone",
+     "audio": "有",
+     "show": {
+      "hanzi": "有"
+     },
+     "syllable": "yǒu",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1489",
+     "type": "pinyin_dictation",
+     "audio": "经常",
+     "blocks": [
+      "è",
+      "cháng",
+      "jīng"
+     ],
+     "answer": [
+      "jīng",
+      "cháng"
+     ],
+     "reveal": {
+      "hanzi": "经常",
+      "pinyin": "jīngcháng"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q1490",
+     "type": "pinyin_dictation",
+     "audio": "有时候",
+     "blocks": [
+      "yǒu",
+      "tián",
+      "shí",
+      "hou"
+     ],
+     "answer": [
+      "yǒu",
+      "shí",
+      "hou"
+     ],
+     "reveal": {
+      "hanzi": "有时候",
+      "pinyin": "yǒushíhou"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q1491",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "저는 자주 밥을 먹어요.",
+       "en": "I often eat rice."
+      }
+     },
+     "blocks": [
+      {
+       "t": "吃",
+       "p": "chī"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "经常",
+       "p": "jīngcháng"
+      },
+      {
+       "t": "米饭",
+       "p": "mǐfàn"
+      }
+     ],
+     "answer": [
+      "我",
+      "经常",
+      "吃",
+      "米饭"
+     ],
+     "sentence": "zh-s11d5-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q1492",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "예전에는 생선을 안 좋아했어요.",
+       "en": "I did not like fish before."
+      }
+     },
+     "blocks": [
+      {
+       "t": "喜欢",
+       "p": "xǐhuan"
+      },
+      {
+       "t": "以前",
+       "p": "yǐqián"
+      },
+      {
+       "t": "鱼",
+       "p": "yú"
+      },
+      {
+       "t": "吃",
+       "p": "chī"
+      },
+      {
+       "t": "不",
+       "p": "bù"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      }
+     ],
+     "answer": [
+      "以前",
+      "我",
+      "不",
+      "喜欢",
+      "吃",
+      "鱼"
+     ],
+     "sentence": "zh-s11d5-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q1493",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "吃",
+       "p": "chī"
+      },
+      {
+       "t": "米饭",
+       "p": "mǐfàn"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "저는 자주 밥을 먹어요.",
+      "en": "I often eat rice."
+     },
+     "options": [
+      {
+       "word": "zh-w11d5-1",
+       "hanzi": "经常",
+       "pinyin": "jīngcháng"
+      },
+      {
+       "word": "zh-w11d5-3",
+       "hanzi": "最近",
+       "pinyin": "zuìjìn"
+      },
+      {
+       "word": "zh-w11d5-4",
+       "hanzi": "有时候",
+       "pinyin": "yǒushíhou"
+      },
+      {
+       "word": "zh-w11d5-2",
+       "hanzi": "以前",
+       "pinyin": "yǐqián"
+      }
+     ],
+     "answer": 0,
+     "sentence": "zh-s11d5-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q1494",
+     "type": "listen_true_false",
+     "audio": "以前我不喜欢吃鱼。",
+     "sentence": "zh-s11d5-2",
+     "statement": {
+      "ko": "예전에는 생선을 안 좋아했어요.",
+      "en": "I did not like fish before."
+     },
+     "answer": true,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s11d3-1",
+     "zh-s11d3-2",
+     "zh-s11d3-3",
+     "zh-s11d3-4",
+     "zh-s11d4-1",
+     "zh-s11d4-2",
+     "zh-s11d4-3",
+     "zh-s11d4-4",
+     "zh-s11d5-1",
+     "zh-s11d5-2",
+     "zh-s11d5-3",
+     "zh-s11d5-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w11d3-1",
+        "zh-w11d3-2",
+        "zh-w11d4-1",
+        "zh-w11d4-2"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w11d5-1",
+        "zh-w11d5-2",
+        "zh-w11d5-3",
+        "zh-w11d5-4"
+       ],
+       "quizzes": [
+        "zh-q1481",
+        "zh-q1482",
+        "zh-q1483",
+        "zh-q1484",
+        "zh-q1485",
+        "zh-q1486"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q1487",
+        "zh-q1488",
+        "zh-q1489",
+        "zh-q1490",
+        "zh-q1494"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q1491",
+        "zh-q1492"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q1493"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d11d5",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w11d3-1",
+        "zh-w11d3-2",
+        "zh-w11d4-1",
+        "zh-w11d4-2"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w11d5-1",
+        "zh-w11d5-2",
+        "zh-w11d5-3",
+        "zh-w11d5-4"
+       ],
+       "sentences": [
+        "zh-s11d5-1",
+        "zh-s11d5-2",
+        "zh-s11d5-3",
+        "zh-s11d5-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q1487",
+        "zh-q1488",
+        "zh-q1489",
+        "zh-q1490",
+        "zh-q1494"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q1491",
+        "zh-q1492"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q1493"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d11d5",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 11,
+   "day": 6,
+   "id": "zh-w11d6",
+   "theme": {
+    "ko": "주간 모의고사와 주말 대화",
+    "en": "Weekly mock test and a weekend chat"
+   },
+   "newWords": [],
+   "sentences": [],
+   "quizzes": [
+    {
+     "id": "zh-q1501",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w11d4-3"
+     },
+     "audio": "结账",
+     "options": [
+      {
+       "meaning": {
+        "ko": "얼마, 몇",
+        "en": "how much, how many"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "요리를 주문하다",
+        "en": "order dishes"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "요즘, 최근",
+        "en": "recently"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "계산하다",
+        "en": "settle the bill"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1502",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w11d2-1"
+     },
+     "audio": "点菜",
+     "options": [
+      {
+       "meaning": {
+        "ko": "자주, 늘",
+        "en": "often"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "생선",
+        "en": "fish"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "요리를 주문하다",
+        "en": "order dishes"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "목마르다",
+        "en": "thirsty"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1503",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "예전에",
+       "en": "before, in the past"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w11d3-2",
+       "hanzi": "甜",
+       "pinyin": "tián"
+      },
+      {
+       "word": "zh-w11d5-3",
+       "hanzi": "最近",
+       "pinyin": "zuìjìn"
+      },
+      {
+       "word": "zh-w11d5-2",
+       "hanzi": "以前",
+       "pinyin": "yǐqián"
+      },
+      {
+       "word": "zh-w11d1-4",
+       "hanzi": "肉",
+       "pinyin": "ròu"
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1504",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "요즘, 최근",
+       "en": "recently"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w11d5-3",
+       "hanzi": "最近",
+       "pinyin": "zuìjìn"
+      },
+      {
+       "word": "zh-w11d5-4",
+       "hanzi": "有时候",
+       "pinyin": "yǒushíhou"
+      },
+      {
+       "word": "zh-w11d3-3",
+       "hanzi": "咸",
+       "pinyin": "xián"
+      },
+      {
+       "word": "zh-w11d3-2",
+       "hanzi": "甜",
+       "pinyin": "tián"
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1505",
+     "type": "listen_true_false",
+     "audio": "以前我不喜欢吃鱼。",
+     "sentence": "zh-s11d5-2",
+     "statement": {
+      "ko": "예전에는 생선을 안 좋아했어요.",
+      "en": "I did not like fish before."
+     },
+     "answer": true,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1506",
+     "type": "listen_true_false",
+     "audio": "最近我很忙。",
+     "sentence": "zh-s11d5-3",
+     "statement": {
+      "ko": "목이 말라요. 물 한 잔 주세요.",
+      "en": "I'm thirsty. I'd like a glass of water."
+     },
+     "answer": false,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1507",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "不",
+       "p": "bù"
+      },
+      {
+       "t": "喜欢",
+       "p": "xǐhuan"
+      },
+      {
+       "t": "吃",
+       "p": "chī"
+      },
+      {
+       "t": "鱼",
+       "p": "yú"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "예전에는 생선을 안 좋아했어요.",
+      "en": "I did not like fish before."
+     },
+     "options": [
+      {
+       "word": "zh-w11d4-3",
+       "hanzi": "结账",
+       "pinyin": "jiézhàng"
+      },
+      {
+       "word": "zh-w11d3-1",
+       "hanzi": "辣",
+       "pinyin": "là"
+      },
+      {
+       "word": "zh-w11d5-2",
+       "hanzi": "以前",
+       "pinyin": "yǐqián"
+      },
+      {
+       "word": "zh-w11d2-2",
+       "hanzi": "菜",
+       "pinyin": "cài"
+      }
+     ],
+     "answer": 2,
+     "sentence": "zh-s11d5-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q1508",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "很",
+       "p": "hěn"
+      },
+      {
+       "t": "忙",
+       "p": "máng"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "요즘 저는 바빠요.",
+      "en": "I'm busy lately."
+     },
+     "options": [
+      {
+       "word": "zh-w11d5-1",
+       "hanzi": "经常",
+       "pinyin": "jīngcháng"
+      },
+      {
+       "word": "zh-w11d4-4",
+       "hanzi": "刷卡",
+       "pinyin": "shuākǎ"
+      },
+      {
+       "word": "zh-w11d5-3",
+       "hanzi": "最近",
+       "pinyin": "zuìjìn"
+      },
+      {
+       "word": "zh-w11d5-2",
+       "hanzi": "以前",
+       "pinyin": "yǐqián"
+      }
+     ],
+     "answer": 2,
+     "sentence": "zh-s11d5-3",
+     "xp": 15
+    },
+    {
+     "id": "zh-q1509",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "예전에는 생선을 안 좋아했어요.",
+       "en": "I did not like fish before."
+      }
+     },
+     "blocks": [
+      {
+       "t": "喜欢",
+       "p": "xǐhuan"
+      },
+      {
+       "t": "不",
+       "p": "bù"
+      },
+      {
+       "t": "鱼",
+       "p": "yú"
+      },
+      {
+       "t": "吃",
+       "p": "chī"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "以前",
+       "p": "yǐqián"
+      }
+     ],
+     "answer": [
+      "以前",
+      "我",
+      "不",
+      "喜欢",
+      "吃",
+      "鱼"
+     ],
+     "sentence": "zh-s11d5-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q1510",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w11d3-1"
+     },
+     "audio": "辣",
+     "options": [
+      {
+       "meaning": {
+        "ko": "쓰다",
+        "en": "bitter"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "가끔, 때때로",
+        "en": "sometimes"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "맵다",
+        "en": "spicy"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "쌀밥",
+        "en": "cooked rice"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s11d3-1",
+     "zh-s11d3-2",
+     "zh-s11d3-3",
+     "zh-s11d3-4",
+     "zh-s11d4-1",
+     "zh-s11d4-2",
+     "zh-s11d4-3",
+     "zh-s11d4-4",
+     "zh-s11d5-1",
+     "zh-s11d5-2",
+     "zh-s11d5-3",
+     "zh-s11d5-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "mini_mock",
+       "minutes": 60,
+       "quizzes": [
+        "zh-q1501",
+        "zh-q1502",
+        "zh-q1503",
+        "zh-q1504",
+        "zh-q1505",
+        "zh-q1506",
+        "zh-q1507",
+        "zh-q1508",
+        "zh-q1509",
+        "zh-q1510"
+       ]
+      },
+      {
+       "block": "mistake_review",
+       "minutes": 30,
+       "srsWords": [
+        "zh-w11d1-1",
+        "zh-w11d2-2",
+        "zh-w11d3-3",
+        "zh-w11d4-1",
+        "zh-w11d5-4",
+        "zh-w11d5-2"
+       ]
+      },
+      {
+       "block": "weak_words",
+       "minutes": 20,
+       "srsWords": [
+        "zh-w11d2-4",
+        "zh-w11d3-4",
+        "zh-w11d5-2",
+        "zh-w11d5-3"
+       ]
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "story_mission",
+       "minutes": 60,
+       "mission": "zh-m11",
+       "quizzes": []
+      },
+      {
+       "block": "review",
+       "minutes": 50,
+       "srsWords": [
+        "zh-w11d1-1",
+        "zh-w11d2-2",
+        "zh-w11d3-3",
+        "zh-w11d4-1",
+        "zh-w11d5-4",
+        "zh-w11d5-2"
+       ]
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

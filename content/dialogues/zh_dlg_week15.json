@@ -1,0 +1,262 @@
+[
+ {
+  "title": {
+   "ko": "계절 이야기하기",
+   "en": "Talking about seasons"
+  },
+  "steps": [
+   {
+    "sp": "朋友",
+    "tok": "你/nǐ 喜欢/xǐhuan 什么/shénme 季节/jìjié ？/",
+    "ko": "어떤 계절 좋아해요?",
+    "en": "Which season do you like?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "我/wǒ 喜欢/xǐhuan 春天/chūntiān 。/",
+      "ko": "저는 봄을 좋아해요.",
+      "en": "I like spring.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 很/hěn 热/rè 。/",
+      "ko": "저는 더워요.",
+      "en": "I am hot.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "朋友",
+    "tok": "冬天/dōngtiān 冷/lěng 吗/ma ？/",
+    "ko": "겨울은 추워요?",
+    "en": "Is winter cold?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "很/hěn 冷/lěng ， 常/cháng 下雪/xiàxuě 。/",
+      "ko": "많이 추워요. 눈이 자주 와요.",
+      "en": "It is very cold, and it snows often.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 不/bù 冷/lěng 。/",
+      "ko": "저는 안 추워요.",
+      "en": "I'm not cold.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": {
+   "ko": "날짜 묻기",
+   "en": "Asking the date"
+  },
+  "steps": [
+   {
+    "sp": "朋友",
+    "tok": "今天/jīntiān 几/jǐ 号/hào ？/",
+    "ko": "오늘 며칠이에요?",
+    "en": "What is the date today?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "今天/jīntiān 三/sān 号/hào 。/",
+      "ko": "오늘은 3일이에요.",
+      "en": "Today is the third.",
+      "ok": true
+     },
+     {
+      "tok": "今/jīn 天/tiān 很/hěn 好/hǎo 。/",
+      "ko": "오늘은 좋아요.",
+      "en": "Today is good.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "朋友",
+    "tok": "明天/míngtiān 天气/tiānqì 怎么样/zěnmeyàng ？/",
+    "ko": "내일 날씨 어때요?",
+    "en": "How will the weather be tomorrow?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "明天/míngtiān 晴/qíng ， 很/hěn 好/hǎo 。/",
+      "ko": "내일은 맑고 좋아요.",
+      "en": "Tomorrow will be sunny and nice.",
+      "ok": true
+     },
+     {
+      "tok": "明/míng 天/tiān 我/wǒ 很/hěn 忙/máng 。/",
+      "ko": "내일 저는 바빠요.",
+      "en": "I am busy tomorrow.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": {
+   "ko": "아침 식사 묻기",
+   "en": "Asking about breakfast"
+  },
+  "steps": [
+   {
+    "sp": "朋友",
+    "tok": "你/nǐ 吃/chī 早饭/zǎofàn 了/le 吗/ma ？/",
+    "ko": "아침 먹었어요?",
+    "en": "Have you had breakfast?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "吃/chī 了/le ， 我/wǒ 吃/chī 面包/miànbāo 。/",
+      "ko": "먹었어요. 빵을 먹었어요.",
+      "en": "Yes, I had bread.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 没/méi 吃/chī 饭/fàn 。/",
+      "ko": "밥을 안 먹었어요.",
+      "en": "I didn't eat.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "朋友",
+    "tok": "晚饭/wǎnfàn 你/nǐ 吃/chī 什么/shénme ？/",
+    "ko": "저녁은 뭐 먹을 거예요?",
+    "en": "What will you eat for dinner?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "我/wǒ 吃/chī 米饭/mǐfàn 。/",
+      "ko": "밥을 먹을 거예요.",
+      "en": "I will eat rice.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 想/xiǎng 睡/shuì 觉/jiào 。/",
+      "ko": "자고 싶어요.",
+      "en": "I want to sleep.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": {
+   "ko": "잠 이야기하기",
+   "en": "Talking about sleep"
+  },
+  "steps": [
+   {
+    "sp": "朋友",
+    "tok": "你/nǐ 昨天/zuótiān 睡/shuì 得/de 好/hǎo 吗/ma ？/",
+    "ko": "어제 잘 잤어요?",
+    "en": "Did you sleep well yesterday?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "很/hěn 好/hǎo ， 我/wǒ 醒/xǐng 得/de 早/zǎo 。/",
+      "ko": "잘 잤어요. 일찍 깼어요.",
+      "en": "Very well, I woke up early.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 很/hěn 累/lèi 。/",
+      "ko": "피곤해요.",
+      "en": "I am tired.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "朋友",
+    "tok": "去年/qùnián 你/nǐ 在/zài 哪儿/nǎr ？/",
+    "ko": "작년에는 어디 있었어요?",
+    "en": "Where were you last year?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "我/wǒ 在/zài 学校/xuéxiào 。/",
+      "ko": "학교에 있었어요.",
+      "en": "I was at school.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 去/qù 学/xué 校/xiào 。/",
+      "ko": "학교에 가요.",
+      "en": "I go to school.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": {
+   "ko": "날씨 이야기 나누기",
+   "en": "Chatting about the weather"
+  },
+  "steps": [
+   {
+    "sp": "朋友",
+    "tok": "下雨/xiàyǔ 了/le ， 天/tiān 很/hěn 冷/lěng 。/",
+    "ko": "비가 와서 날씨가 추워요.",
+    "en": "It is raining and very cold."
+   },
+   {
+    "choose": [
+     {
+      "tok": "是/shì 的/de ， 后天/hòutiān 会/huì 晴/qíng 。/",
+      "ko": "네, 모레는 맑을 거예요.",
+      "en": "Yes, it will be sunny the day after tomorrow.",
+      "ok": true
+     },
+     {
+      "tok": "今/jīn 天/tiān 下/xià 雨/yǔ 。/",
+      "ko": "오늘 비가 와요.",
+      "en": "It rains today.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "朋友",
+    "tok": "春天/chūntiān 的/de 天气/tiānqì 很/hěn 好/hǎo 。/",
+    "ko": "봄 날씨는 좋아요.",
+    "en": "Spring weather is nice."
+   },
+   {
+    "choose": [
+     {
+      "tok": "我/wǒ 也/yě 喜欢/xǐhuan 。/",
+      "ko": "저도 좋아해요.",
+      "en": "I like it too.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 很/hěn 好/hǎo 。/",
+      "ko": "저도 잘 지내요.",
+      "en": "I am doing well too.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ }
+]

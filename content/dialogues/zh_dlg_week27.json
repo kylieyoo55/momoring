@@ -1,0 +1,262 @@
+[
+ {
+  "title": {
+   "ko": "전화 걸기",
+   "en": "Making a phone call"
+  },
+  "steps": [
+   {
+    "sp": "朋友",
+    "tok": "喂/wéi ， 我/wǒ 打/dǎ 电话/diànhuà 给/gěi 你/nǐ 。/",
+    "ko": "여보세요, 전화 드렸어요.",
+    "en": "Hello, I am calling you."
+   },
+   {
+    "choose": [
+     {
+      "tok": "好/hǎo 的/de ， 有/yǒu 什么/shénme 事/shì ？/",
+      "ko": "네, 무슨 일이에요?",
+      "en": "OK, what is it?",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 很/hěn 累/lèi 。/",
+      "ko": "나 피곤해요.",
+      "en": "I am tired.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "朋友",
+    "tok": "你/nǐ 的/de 号码/hàomǎ 是/shì 多少/duōshǎo ？/",
+    "ko": "번호가 뭐예요?",
+    "en": "What is your number?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "我/wǒ 的/de 号码/hàomǎ 是/shì 五/wǔ 三/sān 。/",
+      "ko": "제 번호는 53이에요.",
+      "en": "My number is five three.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 不/bù 喝/hē 水/shuǐ 。/",
+      "ko": "저는 물을 안 마셔요.",
+      "en": "I don't drink water.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": {
+   "ko": "문자 보내기",
+   "en": "Sending a text message"
+  },
+  "steps": [
+   {
+    "sp": "朋友",
+    "tok": "你/nǐ 收到/shōudào 我/wǒ 的/de 短信/duǎnxìn 了/le 吗/ma ？/",
+    "ko": "제 문자 받았어요?",
+    "en": "Did you get my text message?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "收到/shōudào 了/le ， 我/wǒ 马上/mǎshàng 回/huí 。/",
+      "ko": "받았어요. 바로 답장할게요.",
+      "en": "I got it, I will reply right away.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 很/hěn 累/lèi 。/",
+      "ko": "나 피곤해요.",
+      "en": "I am tired.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "朋友",
+    "tok": "我/wǒ 发/fā 了/le 一/yī 个/gè 照片/zhàopiàn 。/",
+    "ko": "사진을 하나 보냈어요.",
+    "en": "I sent a photo."
+   },
+   {
+    "choose": [
+     {
+      "tok": "好/hǎo 的/de ， 谢谢/xièxie 你/nǐ 。/",
+      "ko": "네, 고마워요.",
+      "en": "OK, thank you.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 不/bù 喝/hē 水/shuǐ 。/",
+      "ko": "저는 물을 안 마셔요.",
+      "en": "I don't drink water.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": {
+   "ko": "약속 시간 바꾸기",
+   "en": "Changing a meeting time"
+  },
+  "steps": [
+   {
+    "sp": "朋友",
+    "tok": "下午/xiàwǔ 三/sān 点/diǎn 见/jiàn 面/miàn 好/hǎo 吗/ma ？/",
+    "ko": "오후 세 시에 만날래요?",
+    "en": "Shall we meet at three in the afternoon?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "好/hǎo 的/de ， 我/wǒ 到/dào 了/le 再/zài 说/shuō 。/",
+      "ko": "좋아요, 도착하면 말할게요.",
+      "en": "OK, I will tell you when I arrive.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 很/hěn 累/lèi 。/",
+      "ko": "나 피곤해요.",
+      "en": "I am tired.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "朋友",
+    "tok": "对不起/duìbuqǐ ， 我/wǒ 迟到/chídào 了/le 。/",
+    "ko": "미안해요, 늦었어요.",
+    "en": "Sorry, I am late."
+   },
+   {
+    "choose": [
+     {
+      "tok": "没关系/méi guānxi ， 下次/xiàcì 再/zài 见/jiàn 。/",
+      "ko": "괜찮아요, 다음에 봐요.",
+      "en": "It is OK, see you next time.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 不/bù 喝/hē 水/shuǐ 。/",
+      "ko": "저는 물을 안 마셔요.",
+      "en": "I don't drink water.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": {
+   "ko": "길에서 늦은 이유 말하기",
+   "en": "Explaining why you are late"
+  },
+  "steps": [
+   {
+    "sp": "朋友",
+    "tok": "你/nǐ 怎么/zěnme 晚/wǎn 了/le ？/",
+    "ko": "왜 늦었어요?",
+    "en": "Why are you late?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "路上/lùshang 堵车/dǔchē ， 所以/suǒyǐ 晚/wǎn 了/le 。/",
+      "ko": "길이 막혀서 늦었어요.",
+      "en": "The road was blocked, so I was late.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 很/hěn 累/lèi 。/",
+      "ko": "나 피곤해요.",
+      "en": "I am tired.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "朋友",
+    "tok": "那/nà 我们/wǒmen 改/gǎi 时间/shíjiān 吗/ma ？/",
+    "ko": "그럼 시간을 바꿀까요?",
+    "en": "Then shall we change the time?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "好/hǎo 的/de ， 再/zài 说/shuō 一下/yíxià 。/",
+      "ko": "좋아요, 다시 말해 봐요.",
+      "en": "OK, let us talk again.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 不/bù 喝/hē 水/shuǐ 。/",
+      "ko": "저는 물을 안 마셔요.",
+      "en": "I don't drink water.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": {
+   "ko": "다음에 약속하기",
+   "en": "Making a plan for next time"
+  },
+  "steps": [
+   {
+    "sp": "朋友",
+    "tok": "下次/xiàcì 我们/wǒmen 约/yuē 一/yī 起/qǐ 吃饭/chīfàn 吗/ma ？/",
+    "ko": "다음에 같이 밥 먹을래요?",
+    "en": "Shall we have a meal together next time?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "好/hǎo 的/de ， 我/wǒ 很/hěn 想/xiǎng 去/qù 。/",
+      "ko": "좋아요, 가고 싶어요.",
+      "en": "OK, I would like to go.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 很/hěn 累/lèi 。/",
+      "ko": "나 피곤해요.",
+      "en": "I am tired.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "朋友",
+    "tok": "我/wǒ 马上/mǎshàng 回家/huíjiā 。/",
+    "ko": "저는 바로 집에 가요.",
+    "en": "I am going home right away."
+   },
+   {
+    "choose": [
+     {
+      "tok": "好/hǎo 的/de ， 路上/lùshang 小心/xiǎoxīn 。/",
+      "ko": "네, 가는 길 조심하세요.",
+      "en": "OK, be careful on the way.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 不/bù 喝/hē 水/shuǐ 。/",
+      "ko": "저는 물을 안 마셔요.",
+      "en": "I don't drink water.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ }
+]

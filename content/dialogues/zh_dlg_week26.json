@@ -1,0 +1,262 @@
+[
+ {
+  "title": {
+   "ko": "처음 만나 인사하기",
+   "en": "Greeting for the first time"
+  },
+  "steps": [
+   {
+    "sp": "朋友",
+    "tok": "你好/nǐhǎo ！/ 你/nǐ 叫/jiào 什么/shénme 名字/míngzi ？/",
+    "ko": "안녕하세요! 이름이 뭐예요?",
+    "en": "Hello! What is your name?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "我/wǒ 叫/jiào 朋友/péngyou 。/ 谢谢/xièxie 。/",
+      "ko": "저는 친구예요. 고마워요.",
+      "en": "My name is Friend. Thank you.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 很/hěn 累/lèi 。/",
+      "ko": "나 피곤해요.",
+      "en": "I am tired.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "朋友",
+    "tok": "再见/zàijiàn ， 明天/míngtiān 见/jiàn 。/",
+    "ko": "잘 가요, 내일 봐요.",
+    "en": "Goodbye, see you tomorrow."
+   },
+   {
+    "choose": [
+     {
+      "tok": "好/hǎo 的/de ， 再见/zàijiàn 。/",
+      "ko": "네, 안녕히 가세요.",
+      "en": "OK, goodbye.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 不/bù 喝/hē 水/shuǐ 。/",
+      "ko": "저는 물을 안 마셔요.",
+      "en": "I don't drink water.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": {
+   "ko": "장소 묻기",
+   "en": "Asking where a place is"
+  },
+  "steps": [
+   {
+    "sp": "朋友",
+    "tok": "银行/yínháng 在/zài 哪儿/nǎr ？/",
+    "ko": "은행이 어디예요?",
+    "en": "Where is the bank?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "在/zài 学校/xuéxiào 前面/qiánmiàn 。/",
+      "ko": "학교 앞에 있어요.",
+      "en": "It is in front of the school.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 很/hěn 累/lèi 。/",
+      "ko": "나 피곤해요.",
+      "en": "I am tired.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "朋友",
+    "tok": "那/nà 我们/wǒmen 去/qù 吃饭/chīfàn 好/hǎo 吗/ma ？/",
+    "ko": "그럼 우리 밥 먹으러 갈래요?",
+    "en": "Then shall we go eat?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "好/hǎo 的/de ， 我/wǒ 们/men 去/qù 。/",
+      "ko": "좋아요, 가요.",
+      "en": "OK, let's go.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 不/bù 喝/hē 水/shuǐ 。/",
+      "ko": "저는 물을 안 마셔요.",
+      "en": "I don't drink water.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": {
+   "ko": "가격과 물건 사기",
+   "en": "Buying things"
+  },
+  "steps": [
+   {
+    "sp": "朋友",
+    "tok": "这/zhè 个/gè 多少钱/duōshǎo qián ？/",
+    "ko": "이거 얼마예요?",
+    "en": "How much is this?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "我/wǒ 买/mǎi 一/yī 个/gè 。/",
+      "ko": "하나 살게요.",
+      "en": "I will buy one.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 很/hěn 累/lèi 。/",
+      "ko": "나 피곤해요.",
+      "en": "I am tired.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "朋友",
+    "tok": "今天/jīntiān 天气/tiānqì 好/hǎo ， 我/wǒ 们/men 买/mǎi 吗/ma ？/",
+    "ko": "오늘 날씨 좋으니 사요.",
+    "en": "The weather is nice today, let's buy it."
+   },
+   {
+    "choose": [
+     {
+      "tok": "好/hǎo 的/de 。/ 我/wǒ 很/hěn 想/xiǎng 去/qù 。/",
+      "ko": "좋아요, 가고 싶어요.",
+      "en": "OK, I would like to go.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 不/bù 喝/hē 水/shuǐ 。/",
+      "ko": "저는 물을 안 마셔요.",
+      "en": "I don't drink water.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": {
+   "ko": "약속 시간 묻기",
+   "en": "Asking about a meeting time"
+  },
+  "steps": [
+   {
+    "sp": "朋友",
+    "tok": "明天/míngtiān 你/nǐ 有/yǒu 时间/shíjiān 吗/ma ？/",
+    "ko": "내일 시간 있어요?",
+    "en": "Do you have time tomorrow?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "有/yǒu 的/de ， 我/wǒ 会/huì 来/lái 。/",
+      "ko": "네, 갈 수 있어요.",
+      "en": "Yes, I can come.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 很/hěn 累/lèi 。/",
+      "ko": "나 피곤해요.",
+      "en": "I am tired.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "朋友",
+    "tok": "那/nà 我们/wǒmen 一起/yìqǐ 喝/hē 咖啡/kāfēi 好/hǎo 吗/ma ？/",
+    "ko": "그럼 같이 커피 마실래요?",
+    "en": "Then shall we have coffee together?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "好/hǎo 的/de ， 我/wǒ 喜欢/xǐhuan 。/",
+      "ko": "좋아요, 저 좋아해요.",
+      "en": "OK, I like it.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 不/bù 喝/hē 水/shuǐ 。/",
+      "ko": "저는 물을 안 마셔요.",
+      "en": "I don't drink water.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": {
+   "ko": "날씨 이야기 하기",
+   "en": "Talking about weather"
+  },
+  "steps": [
+   {
+    "sp": "朋友",
+    "tok": "今天/jīntiān 的/de 天气/tiānqì 怎么样/zěnmeyàng ？/",
+    "ko": "오늘 날씨 어때요?",
+    "en": "How is today's weather?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "天气/tiānqì 很/hěn 好/hǎo 。/",
+      "ko": "날씨가 좋아요.",
+      "en": "The weather is nice.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 很/hěn 累/lèi 。/",
+      "ko": "나 피곤해요.",
+      "en": "I am tired.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "朋友",
+    "tok": "明天/míngtiān 会/huì 下雨/xiàyǔ 吗/ma ？/",
+    "ko": "내일 비 올까요?",
+    "en": "Will it rain tomorrow?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "不/bù 会/huì ， 明天/míngtiān 很/hěn 好/hǎo 。/",
+      "ko": "안 올 거예요, 내일도 좋아요.",
+      "en": "No, tomorrow is nice too.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 不/bù 喝/hē 水/shuǐ 。/",
+      "ko": "저는 물을 안 마셔요.",
+      "en": "I don't drink water.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ }
+]

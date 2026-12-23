@@ -1,0 +1,47 @@
+[
+ { "title": { "ko": "무슨 과목 들어?", "en": "Which courses?" }, "steps": [
+  { "sp": "同学", "tok": "这个/zhège 学期/xuéqī 你/nǐ 选/xuǎn 了/le 几/jǐ 门/mén 课/kè ？/", "ko": "이번 학기에 몇 과목 들어?", "en": "How many courses this semester?" },
+  { "choose": [
+   { "tok": "五/wǔ 门/mén ， 有/yǒu 一点儿/yìdiǎnr 多/duō 。/", "ko": "다섯 과목, 좀 많아.", "en": "Five — a bit much.", "ok": true },
+   { "tok": "我/wǒ 住/zhù 在/zài 学校/xuéxiào 宿舍/sùshè 。/", "ko": "나 학교 기숙사 살아.", "en": "I live in the dorm.", "ok": false } ] },
+  { "sp": "同学", "tok": "你/nǐ 的/de 专业/zhuānyè 是/shì 中文/Zhōngwén 吗/ma ？/", "ko": "전공이 중국어야?", "en": "Is your major Chinese?" },
+  { "choose": [
+   { "tok": "不/bú 是/shì 中文/Zhōngwén ， 而是/érshì 历史/lìshǐ 。/", "ko": "중국어가 아니라 역사야.", "en": "Not Chinese — history.", "ok": true },
+   { "tok": "我/wǒ 周末/zhōumò 在/zài 咖啡馆/kāfēiguǎn 打工/dǎgōng 。/", "ko": "주말에 카페에서 알바해.", "en": "I work at a café on weekends.", "ok": false } ] } ] },
+ { "title": { "ko": "식당 밥 어때?", "en": "How's the canteen?" }, "steps": [
+  { "sp": "室友", "tok": "食堂/shítáng 的/de 饭/fàn 怎么样/zěnmeyàng ？/", "ko": "식당 밥 어때?", "en": "How's the canteen food?" },
+  { "choose": [
+   { "tok": "又/yòu 便宜/piányi 又/yòu 好吃/hǎochī 。/", "ko": "싸고 맛있어.", "en": "Cheap and tasty.", "ok": true },
+   { "tok": "我/wǒ 想/xiǎng 报名/bàomíng 参加/cānjiā 比赛/bǐsài 。/", "ko": "대회 신청하고 싶어.", "en": "I want to enter the contest.", "ok": false } ] },
+  { "sp": "室友", "tok": "吃/chī 完/wán 饭/fàn 去/qù 图书馆/túshūguǎn 吗/ma ？/", "ko": "밥 먹고 도서관 갈래?", "en": "Library after we eat?" },
+  { "choose": [
+   { "tok": "去/qù ， 我/wǒ 的/de 论文/lùnwén 还/hái 没/méi 写/xiě 完/wán 。/", "ko": "가자, 나 논문 아직 다 못 썼어.", "en": "Yes, my paper isn't finished.", "ok": true },
+   { "tok": "我/wǒ 的/de 室友/shìyǒu 是/shì 北京人/Běijīngrén 。/", "ko": "내 룸메이트는 베이징 사람이야.", "en": "My roommate's from Beijing.", "ok": false } ] } ] },
+ { "title": { "ko": "시험 걱정", "en": "Exam worries" }, "steps": [
+  { "sp": "同学", "tok": "下/xià 个/ge 星期/xīngqī 考试/kǎoshì ， 我/wǒ 怕/pà 不/bù 及格/jígé 。/", "ko": "다음 주 시험인데 통과 못 할까 봐 걱정돼.", "en": "Exam next week — I'm afraid I'll fail." },
+  { "choose": [
+   { "tok": "别/bié 担心/dānxīn ， 只有/zhǐyǒu 认真/rènzhēn 复习/fùxí ， 才/cái 能/néng 及格/jígé 。/", "ko": "걱정 마, 열심히 복습하면 통과할 수 있어.", "en": "Don't worry — revise properly and you'll pass.", "ok": true },
+   { "tok": "这个/zhège 周末/zhōumò 社团/shètuán 有/yǒu 活动/huódòng 。/", "ko": "이번 주말에 동아리 행사 있어.", "en": "The club has an event this weekend.", "ok": false } ] },
+  { "sp": "同学", "tok": "我们/wǒmen 一起/yìqǐ 复习/fùxí ， 好/hǎo 吗/ma ？/", "ko": "우리 같이 복습할래?", "en": "Shall we revise together?" },
+  { "choose": [
+   { "tok": "好/hǎo ， 明天/míngtiān 在/zài 图书馆/túshūguǎn 见/jiàn 。/", "ko": "좋아, 내일 도서관에서 보자.", "en": "OK, see you at the library tomorrow.", "ok": true },
+   { "tok": "你/nǐ 将来/jiānglái 想/xiǎng 做/zuò 什么/shénme ？/", "ko": "나중에 뭐 하고 싶어?", "en": "What do you want to do later on?", "ok": false } ] } ] },
+ { "title": { "ko": "동아리 들래?", "en": "Join a club?" }, "steps": [
+  { "sp": "学长", "tok": "你/nǐ 想/xiǎng 参加/cānjiā 我们/wǒmen 的/de 社团/shètuán 吗/ma ？/", "ko": "우리 동아리 들어올래?", "en": "Want to join our club?" },
+  { "choose": [
+   { "tok": "你们/nǐmen 有/yǒu 什么/shénme 活动/huódòng ？/", "ko": "어떤 활동 해요?", "en": "What do you do?", "ok": true },
+   { "tok": "我/wǒ 的/de 专业/zhuānyè 是/shì 历史/lìshǐ 。/", "ko": "제 전공은 역사예요.", "en": "My major is history.", "ok": false } ] },
+  { "sp": "学长", "tok": "我们/wǒmen 每/měi 个/ge 周末/zhōumò 都/dōu 去/qù 爬山/páshān 。/", "ko": "매주 주말에 등산 가.", "en": "We go hiking every weekend." },
+  { "choose": [
+   { "tok": "不/bù 好意思/hǎoyìsi ， 周末/zhōumò 我/wǒ 要/yào 打工/dǎgōng 。/", "ko": "죄송해요, 주말엔 알바해야 해요.", "en": "Sorry, I work part-time on weekends.", "ok": true },
+   { "tok": "李/Lǐ 教授/jiàoshòu 的/de 课/kè 很/hěn 有意思/yǒuyìsi 。/", "ko": "리 교수님 수업 재밌어요.", "en": "Professor Li's class is fun.", "ok": false } ] } ] },
+ { "title": { "ko": "졸업하면 뭐 해?", "en": "After graduation?" }, "steps": [
+  { "sp": "朋友", "tok": "你/nǐ 明年/míngnián 毕业/bìyè ， 将来/jiānglái 想/xiǎng 做/zuò 什么/shénme ？/", "ko": "내년에 졸업하는데, 나중에 뭐 하고 싶어?", "en": "You graduate next year — what's next?" },
+  { "choose": [
+   { "tok": "我/wǒ 的/de 梦想/mèngxiǎng 是/shì 当/dāng 中文/Zhōngwén 老师/lǎoshī 。/", "ko": "내 꿈은 중국어 선생님이 되는 거야.", "en": "My dream is to teach Chinese.", "ok": true },
+   { "tok": "食堂/shítáng 的/de 饭/fàn 很/hěn 好吃/hǎochī 。/", "ko": "식당 밥 맛있어.", "en": "Canteen food is tasty.", "ok": false } ] },
+  { "sp": "朋友", "tok": "这个/zhège 夏天/xiàtiān 你/nǐ 做/zuò 什么/shénme ？/", "ko": "이번 여름엔 뭐 해?", "en": "What are you doing this summer?" },
+  { "choose": [
+   { "tok": "我/wǒ 在/zài 一/yì 家/jiā 学校/xuéxiào 实习/shíxí 。/", "ko": "한 학교에서 실습해.", "en": "I'm interning at a school.", "ok": true },
+   { "tok": "我/wǒ 选/xuǎn 了/le 五/wǔ 门/mén 课/kè 。/", "ko": "다섯 과목 신청했어.", "en": "I picked five courses.", "ok": false } ] } ] }
+]

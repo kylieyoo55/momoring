@@ -6,6 +6,7 @@ import { Animated, Easing, Image, ImageStyle, Platform, Pressable, StyleProp, St
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { IMG, ImgKey } from './images';
 import { initAudio, playSfx } from './sfx';
+import { cancelGoogleTts, googleTtsOn, speakGoogle } from './googleTts';
 import { playClip, stopIdClip } from './idAudio';
 import { useStore } from './store';
 import { C, R, examChip, shadow } from './theme';
@@ -58,7 +59,7 @@ if (Platform.OS === 'web' && typeof window !== 'undefined' && window.speechSynth
   window.addEventListener('touchend', unlock, true);
 }
 
-function sayWeb(text: string, lang: string, rate = 0.85) {
+function sayWeb(text: string, lang: string, rate = 0.85, pitch = 1) {
   const ss = window.speechSynthesis;
   if (!ss) return;
   // Speak right away, without waiting for the voice list: waiting moves the call out of the tap,
@@ -69,6 +70,7 @@ function sayWeb(text: string, lang: string, rate = 0.85) {
   u.lang = v?.lang ?? lang;
   if (v) u.voice = v;
   u.rate = rate;
+  u.pitch = pitch;
   u.onerror = (e) => {
     if (e.error === 'language-unavailable' || e.error === 'voice-unavailable' || e.error === 'synthesis-unavailable') warnMissing(lang);
   };
@@ -87,7 +89,7 @@ function sayWeb(text: string, lang: string, rate = 0.85) {
 let nativeVoices: Speech.Voice[] | null = null;
 let nativeSeq = 0;
 
-function sayNative(text: string, lang: string, rate = 0.85) {
+function sayNative(text: string, lang: string, rate = 0.85, pitch = 1) {
   initAudio(); // let speech play with the silent switch on, from the very first word
   const want = lang.toLowerCase();
   const base = want.slice(0, 2);
@@ -101,7 +103,7 @@ function sayNative(text: string, lang: string, rate = 0.85) {
     // iOS: prefer an Enhanced voice of the exact locale, else let iOS choose by language.
     const exact = same.filter((x) => x.language.toLowerCase().replace('_', '-') === want);
     const voice = Platform.OS === 'ios' ? (exact.find((x) => x.quality === Speech.VoiceQuality.Enhanced) ?? exact[0])?.identifier : undefined;
-    Speech.speak(text, { language: lang, voice, rate, onError: () => warnMissing(lang) });
+    Speech.speak(text, { language: lang, voice, rate, pitch, onError: () => warnMissing(lang) });
   };
   const start = () => Speech.isSpeakingAsync().then((busy) => {
     if (!busy) return go();
@@ -113,17 +115,25 @@ function sayNative(text: string, lang: string, rate = 0.85) {
 }
 
 /** `rate` below the normal 0.85 is the "slower" button: it always uses the phone voice, recorded clips have one speed. */
-export const say = (text: string, lang: string, rate = 0.85) => {
-  if (!text.trim()) return;
+const sayDevice = (text: string, lang: string, rate: number, pitch = 1) => {
   // Indonesian has recorded clips (see src/idAudio.ts); anything without one uses the phone voice.
-  if (rate === 0.85 && playClip(lang, text, () => Platform.OS === 'web' ? sayWeb(text, lang) : sayNative(text, lang))) return;
-  if (Platform.OS === 'web') sayWeb(text, lang, rate);
-  else sayNative(text, lang, rate);
+  if (pitch === 1 && rate === 0.85 && playClip(lang, text, () => Platform.OS === 'web' ? sayWeb(text, lang) : sayNative(text, lang))) return;
+  if (Platform.OS === 'web') sayWeb(text, lang, rate, pitch);
+  else sayNative(text, lang, rate, pitch);
+};
+
+/** Google Text-to-Speech when EXPO_PUBLIC_GOOGLE_TTS_API_KEY is set; otherwise (or if Google fails) recorded clips, then the phone voice. */
+export const say = (text: string, lang: string, rate = 0.85, alt = false) => {
+  if (!text.trim()) return;
+  const pitch = alt ? 0.7 : 1; // the phone voice has no second speaker: a lower pitch stands in for one
+  if (googleTtsOn) { stopAllSpeech(); speakGoogle(text, lang, rate, () => sayDevice(text, lang, rate, pitch), alt); return; }
+  sayDevice(text, lang, rate, pitch);
 };
 
 /** Stops any speech or recorded clip still playing, e.g. when the screen changes. */
 export function stopAllSpeech() {
   nativeSeq++; // cancel a native speech that is waiting to start
+  cancelGoogleTts();
   stopIdClip();
   if (Platform.OS === 'web') window.speechSynthesis?.cancel();
   else Speech.stop().catch(() => {});

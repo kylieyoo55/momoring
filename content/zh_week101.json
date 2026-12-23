@@ -1,0 +1,6593 @@
+{
+ "meta": {
+  "app": "Momoring",
+  "language": "zh",
+  "scope": "week 101",
+  "version": "2026-12-23",
+  "nativeLanguages": [
+   "ko",
+   "en"
+  ],
+  "tracks": [
+   "exam",
+   "conversation"
+  ],
+  "rules": {
+   "romanizationUnderEveryChineseItem": true,
+   "maxShadowingSentencesPerDay": 10,
+   "speechRecognition": false,
+   "minutesPerDay": 120,
+   "answerChecking": "on-device (option index, block order)"
+  }
+ },
+ "words": {
+  "zh-w101d1-1": {
+   "id": "zh-w101d1-1",
+   "hanzi": "比赛",
+   "pinyin": "bǐsài",
+   "meaning": {
+    "ko": "경기",
+    "en": "match, competition"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 101,
+   "day": 1
+  },
+  "zh-w101d1-2": {
+   "id": "zh-w101d1-2",
+   "hanzi": "决赛",
+   "pinyin": "juésài",
+   "meaning": {
+    "ko": "결승전",
+    "en": "final"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 101,
+   "day": 1
+  },
+  "zh-w101d1-3": {
+   "id": "zh-w101d1-3",
+   "hanzi": "冠军",
+   "pinyin": "guànjūn",
+   "meaning": {
+    "ko": "우승",
+    "en": "champion"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 101,
+   "day": 1
+  },
+  "zh-w101d1-4": {
+   "id": "zh-w101d1-4",
+   "hanzi": "观众",
+   "pinyin": "guānzhòng",
+   "meaning": {
+    "ko": "관중",
+    "en": "audience"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 101,
+   "day": 1
+  },
+  "zh-w101d2-1": {
+   "id": "zh-w101d2-1",
+   "hanzi": "选手",
+   "pinyin": "xuǎnshǒu",
+   "meaning": {
+    "ko": "선수",
+    "en": "athlete"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 101,
+   "day": 2
+  },
+  "zh-w101d2-2": {
+   "id": "zh-w101d2-2",
+   "hanzi": "教练",
+   "pinyin": "jiàoliàn",
+   "meaning": {
+    "ko": "코치",
+    "en": "coach"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 101,
+   "day": 2
+  },
+  "zh-w101d2-3": {
+   "id": "zh-w101d2-3",
+   "hanzi": "训练",
+   "pinyin": "xùnliàn",
+   "meaning": {
+    "ko": "훈련하다",
+    "en": "train"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 101,
+   "day": 2
+  },
+  "zh-w101d2-4": {
+   "id": "zh-w101d2-4",
+   "hanzi": "体能",
+   "pinyin": "tǐnéng",
+   "meaning": {
+    "ko": "체력",
+    "en": "physical fitness"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 101,
+   "day": 2
+  },
+  "zh-w101d3-1": {
+   "id": "zh-w101d3-1",
+   "hanzi": "热身",
+   "pinyin": "rèshēn",
+   "meaning": {
+    "ko": "준비 운동, 워밍업",
+    "en": "warm up"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 101,
+   "day": 3
+  },
+  "zh-w101d3-2": {
+   "id": "zh-w101d3-2",
+   "hanzi": "拉伸",
+   "pinyin": "lāshēn",
+   "meaning": {
+    "ko": "스트레칭",
+    "en": "stretch"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 101,
+   "day": 3
+  },
+  "zh-w101d3-3": {
+   "id": "zh-w101d3-3",
+   "hanzi": "越来越",
+   "pinyin": "yuèláiyuè",
+   "meaning": {
+    "ko": "점점 더",
+    "en": "more and more"
+   },
+   "pos": "adv",
+   "image": "",
+   "hsk": 1,
+   "week": 101,
+   "day": 3
+  },
+  "zh-w101d3-4": {
+   "id": "zh-w101d3-4",
+   "hanzi": "汗",
+   "pinyin": "hàn",
+   "meaning": {
+    "ko": "땀",
+    "en": "sweat"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 101,
+   "day": 3
+  },
+  "zh-w101d4-1": {
+   "id": "zh-w101d4-1",
+   "hanzi": "膝盖",
+   "pinyin": "xīgài",
+   "meaning": {
+    "ko": "무릎",
+    "en": "knee"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 101,
+   "day": 4
+  },
+  "zh-w101d4-2": {
+   "id": "zh-w101d4-2",
+   "hanzi": "扭伤",
+   "pinyin": "niǔshāng",
+   "meaning": {
+    "ko": "삐다",
+    "en": "sprain"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 101,
+   "day": 4
+  },
+  "zh-w101d4-3": {
+   "id": "zh-w101d4-3",
+   "hanzi": "受伤",
+   "pinyin": "shòushāng",
+   "meaning": {
+    "ko": "다치다",
+    "en": "get hurt"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 101,
+   "day": 4
+  },
+  "zh-w101d4-4": {
+   "id": "zh-w101d4-4",
+   "hanzi": "休息",
+   "pinyin": "xiūxi",
+   "meaning": {
+    "ko": "쉬다",
+    "en": "rest"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 101,
+   "day": 4
+  },
+  "zh-w101d5-1": {
+   "id": "zh-w101d5-1",
+   "hanzi": "加油",
+   "pinyin": "jiāyóu",
+   "meaning": {
+    "ko": "힘내다, 응원하다",
+    "en": "come on!"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 101,
+   "day": 5
+  },
+  "zh-w101d5-2": {
+   "id": "zh-w101d5-2",
+   "hanzi": "海报",
+   "pinyin": "hǎibào",
+   "meaning": {
+    "ko": "포스터",
+    "en": "poster"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 101,
+   "day": 5
+  },
+  "zh-w101d5-3": {
+   "id": "zh-w101d5-3",
+   "hanzi": "获奖",
+   "pinyin": "huòjiǎng",
+   "meaning": {
+    "ko": "수상하다",
+    "en": "win an award"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 101,
+   "day": 5
+  },
+  "zh-w101d5-4": {
+   "id": "zh-w101d5-4",
+   "hanzi": "奖杯",
+   "pinyin": "jiǎngbēi",
+   "meaning": {
+    "ko": "트로피",
+    "en": "trophy"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 101,
+   "day": 5
+  }
+ },
+ "sentences": {
+  "zh-s101d1-1": {
+   "id": "zh-s101d1-1",
+   "tokens": [
+    {
+     "t": "今晚",
+     "p": "jīnwǎn"
+    },
+    {
+     "t": "有",
+     "p": "yǒu"
+    },
+    {
+     "t": "一场",
+     "p": "yìchǎng"
+    },
+    {
+     "t": "足球",
+     "p": "zúqiú"
+    },
+    {
+     "t": "比赛",
+     "p": "bǐsài"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "今晚有一场足球比赛。",
+   "pinyin": "Jīnwǎn yǒu yìchǎng zúqiú bǐsài.",
+   "meaning": {
+    "ko": "오늘 밤 축구 경기가 있어요.",
+    "en": "There's a football match tonight."
+   },
+   "week": 101,
+   "day": 1
+  },
+  "zh-s101d1-2": {
+   "id": "zh-s101d1-2",
+   "tokens": [
+    {
+     "t": "决赛",
+     "p": "juésài"
+    },
+    {
+     "t": "的",
+     "p": "de"
+    },
+    {
+     "t": "时候",
+     "p": "shíhou"
+    },
+    {
+     "t": "观众",
+     "p": "guānzhòng"
+    },
+    {
+     "t": "特别",
+     "p": "tèbié"
+    },
+    {
+     "t": "多",
+     "p": "duō"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "决赛的时候观众特别多。",
+   "pinyin": "Juésài de shíhou guānzhòng tèbié duō.",
+   "meaning": {
+    "ko": "결승전 때는 관중이 아주 많아요.",
+    "en": "The final draws a huge crowd."
+   },
+   "week": 101,
+   "day": 1
+  },
+  "zh-s101d1-3": {
+   "id": "zh-s101d1-3",
+   "tokens": [
+    {
+     "t": "他们",
+     "p": "tāmen"
+    },
+    {
+     "t": "终于",
+     "p": "zhōngyú"
+    },
+    {
+     "t": "得到",
+     "p": "dédào"
+    },
+    {
+     "t": "了",
+     "p": "le"
+    },
+    {
+     "t": "冠军",
+     "p": "guànjūn"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "他们终于得到了冠军。",
+   "pinyin": "Tāmen zhōngyú dédào le guànjūn.",
+   "meaning": {
+    "ko": "그들은 마침내 우승을 차지했어요.",
+    "en": "They finally won the championship."
+   },
+   "week": 101,
+   "day": 1
+  },
+  "zh-s101d1-4": {
+   "id": "zh-s101d1-4",
+   "tokens": [
+    {
+     "t": "比赛",
+     "p": "bǐsài"
+    },
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "精彩",
+     "p": "jīngcǎi"
+    },
+    {
+     "t": "，",
+     "p": ""
+    },
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "一直",
+     "p": "yìzhí"
+    },
+    {
+     "t": "在",
+     "p": "zài"
+    },
+    {
+     "t": "看",
+     "p": "kàn"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "比赛很精彩，我一直在看。",
+   "pinyin": "Bǐsài hěn jīngcǎi, wǒ yìzhí zài kàn.",
+   "meaning": {
+    "ko": "경기가 아주 재미있어서 계속 봤어요.",
+    "en": "The match was thrilling — I watched the whole time."
+   },
+   "week": 101,
+   "day": 1
+  },
+  "zh-s101d2-1": {
+   "id": "zh-s101d2-1",
+   "tokens": [
+    {
+     "t": "这",
+     "p": "zhè"
+    },
+    {
+     "t": "位",
+     "p": "wèi"
+    },
+    {
+     "t": "选手",
+     "p": "xuǎnshǒu"
+    },
+    {
+     "t": "非常",
+     "p": "fēicháng"
+    },
+    {
+     "t": "努力",
+     "p": "nǔlì"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "这位选手非常努力。",
+   "pinyin": "Zhè wèi xuǎnshǒu fēicháng nǔlì.",
+   "meaning": {
+    "ko": "이 선수는 아주 열심히 해요.",
+    "en": "This athlete works extremely hard."
+   },
+   "week": 101,
+   "day": 2
+  },
+  "zh-s101d2-2": {
+   "id": "zh-s101d2-2",
+   "tokens": [
+    {
+     "t": "教练",
+     "p": "jiàoliàn"
+    },
+    {
+     "t": "每天",
+     "p": "měitiān"
+    },
+    {
+     "t": "带",
+     "p": "dài"
+    },
+    {
+     "t": "大家",
+     "p": "dàjiā"
+    },
+    {
+     "t": "训练",
+     "p": "xùnliàn"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "教练每天带大家训练。",
+   "pinyin": "Jiàoliàn měitiān dài dàjiā xùnliàn.",
+   "meaning": {
+    "ko": "코치는 매일 모두를 데리고 훈련해요.",
+    "en": "The coach trains everyone every day."
+   },
+   "week": 101,
+   "day": 2
+  },
+  "zh-s101d2-3": {
+   "id": "zh-s101d2-3",
+   "tokens": [
+    {
+     "t": "为了",
+     "p": "wèile"
+    },
+    {
+     "t": "比赛",
+     "p": "bǐsài"
+    },
+    {
+     "t": "，",
+     "p": ""
+    },
+    {
+     "t": "他们",
+     "p": "tāmen"
+    },
+    {
+     "t": "每天",
+     "p": "měitiān"
+    },
+    {
+     "t": "练习",
+     "p": "liànxí"
+    },
+    {
+     "t": "好",
+     "p": "hǎo"
+    },
+    {
+     "t": "几",
+     "p": "jǐ"
+    },
+    {
+     "t": "个",
+     "p": "ge"
+    },
+    {
+     "t": "小时",
+     "p": "xiǎoshí"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "为了比赛，他们每天练习好几个小时。",
+   "pinyin": "Wèile bǐsài, tāmen měitiān liànxí hǎo jǐ ge xiǎoshí.",
+   "meaning": {
+    "ko": "경기를 위해서 그들은 매일 오래 연습해요.",
+    "en": "To prepare for the match, they practise for hours every day."
+   },
+   "week": 101,
+   "day": 2
+  },
+  "zh-s101d2-4": {
+   "id": "zh-s101d2-4",
+   "tokens": [
+    {
+     "t": "提高",
+     "p": "tígāo"
+    },
+    {
+     "t": "体能",
+     "p": "tǐnéng"
+    },
+    {
+     "t": "，",
+     "p": ""
+    },
+    {
+     "t": "比赛",
+     "p": "bǐsài"
+    },
+    {
+     "t": "时",
+     "p": "shí"
+    },
+    {
+     "t": "就",
+     "p": "jiù"
+    },
+    {
+     "t": "不",
+     "p": "bú"
+    },
+    {
+     "t": "容易",
+     "p": "róngyì"
+    },
+    {
+     "t": "累",
+     "p": "lèi"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "提高体能，比赛时就不容易累。",
+   "pinyin": "Tígāo tǐnéng, bǐsài shí jiù bú róngyì lèi.",
+   "meaning": {
+    "ko": "체력을 키우면 경기 중에 쉽게 지치지 않아요.",
+    "en": "Better fitness means you tire less during a match."
+   },
+   "week": 101,
+   "day": 2
+  },
+  "zh-s101d3-1": {
+   "id": "zh-s101d3-1",
+   "tokens": [
+    {
+     "t": "运动",
+     "p": "yùndòng"
+    },
+    {
+     "t": "前",
+     "p": "qián"
+    },
+    {
+     "t": "要",
+     "p": "yào"
+    },
+    {
+     "t": "先",
+     "p": "xiān"
+    },
+    {
+     "t": "热身",
+     "p": "rèshēn"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "运动前要先热身。",
+   "pinyin": "Yùndòng qián yào xiān rèshēn.",
+   "meaning": {
+    "ko": "운동 전에 먼저 준비 운동을 해야 해요.",
+    "en": "Warm up before exercising."
+   },
+   "week": 101,
+   "day": 3
+  },
+  "zh-s101d3-2": {
+   "id": "zh-s101d3-2",
+   "tokens": [
+    {
+     "t": "每次",
+     "p": "měicì"
+    },
+    {
+     "t": "跑步",
+     "p": "pǎobù"
+    },
+    {
+     "t": "前",
+     "p": "qián"
+    },
+    {
+     "t": "，",
+     "p": ""
+    },
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "都",
+     "p": "dōu"
+    },
+    {
+     "t": "做",
+     "p": "zuò"
+    },
+    {
+     "t": "拉伸",
+     "p": "lāshēn"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "每次跑步前，我都做拉伸。",
+   "pinyin": "Měicì pǎobù qián, wǒ dōu zuò lāshēn.",
+   "meaning": {
+    "ko": "달리기 전에는 항상 스트레칭을 해요.",
+    "en": "I always stretch before running."
+   },
+   "week": 101,
+   "day": 3
+  },
+  "zh-s101d3-3": {
+   "id": "zh-s101d3-3",
+   "tokens": [
+    {
+     "t": "天气",
+     "p": "tiānqì"
+    },
+    {
+     "t": "越来越",
+     "p": "yuèláiyuè"
+    },
+    {
+     "t": "热",
+     "p": "rè"
+    },
+    {
+     "t": "，",
+     "p": ""
+    },
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "流",
+     "p": "liú"
+    },
+    {
+     "t": "了",
+     "p": "le"
+    },
+    {
+     "t": "很多",
+     "p": "hěnduō"
+    },
+    {
+     "t": "汗",
+     "p": "hàn"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "天气越来越热，我流了很多汗。",
+   "pinyin": "Tiānqì yuèláiyuè rè, wǒ liú le hěnduō hàn.",
+   "meaning": {
+    "ko": "날씨가 점점 더워져서 땀을 많이 흘렸어요.",
+    "en": "It's getting hotter and hotter — I sweated a lot."
+   },
+   "week": 101,
+   "day": 3
+  },
+  "zh-s101d3-4": {
+   "id": "zh-s101d3-4",
+   "tokens": [
+    {
+     "t": "他",
+     "p": "tā"
+    },
+    {
+     "t": "的",
+     "p": "de"
+    },
+    {
+     "t": "体能",
+     "p": "tǐnéng"
+    },
+    {
+     "t": "越来越",
+     "p": "yuèláiyuè"
+    },
+    {
+     "t": "好",
+     "p": "hǎo"
+    },
+    {
+     "t": "了",
+     "p": "le"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "他的体能越来越好了。",
+   "pinyin": "Tā de tǐnéng yuèláiyuè hǎo le.",
+   "meaning": {
+    "ko": "그의 체력은 점점 좋아지고 있어요.",
+    "en": "His fitness keeps getting better."
+   },
+   "week": 101,
+   "day": 3
+  },
+  "zh-s101d4-1": {
+   "id": "zh-s101d4-1",
+   "tokens": [
+    {
+     "t": "他",
+     "p": "tā"
+    },
+    {
+     "t": "踢",
+     "p": "tī"
+    },
+    {
+     "t": "球",
+     "p": "qiú"
+    },
+    {
+     "t": "的",
+     "p": "de"
+    },
+    {
+     "t": "时候",
+     "p": "shíhou"
+    },
+    {
+     "t": "扭伤",
+     "p": "niǔshāng"
+    },
+    {
+     "t": "了",
+     "p": "le"
+    },
+    {
+     "t": "膝盖",
+     "p": "xīgài"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "他踢球的时候扭伤了膝盖。",
+   "pinyin": "Tā tī qiú de shíhou niǔshāng le xīgài.",
+   "meaning": {
+    "ko": "그는 공을 차다가 무릎을 삐었어요.",
+    "en": "He sprained his knee while kicking the ball."
+   },
+   "week": 101,
+   "day": 4
+  },
+  "zh-s101d4-2": {
+   "id": "zh-s101d4-2",
+   "tokens": [
+    {
+     "t": "他",
+     "p": "tā"
+    },
+    {
+     "t": "被",
+     "p": "bèi"
+    },
+    {
+     "t": "对方",
+     "p": "duìfāng"
+    },
+    {
+     "t": "踢",
+     "p": "tī"
+    },
+    {
+     "t": "伤",
+     "p": "shāng"
+    },
+    {
+     "t": "了",
+     "p": "le"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "他被对方踢伤了。",
+   "pinyin": "Tā bèi duìfāng tī shāng le.",
+   "meaning": {
+    "ko": "그는 상대편에게 차여서 다쳤어요.",
+    "en": "He was kicked by the opposing player and got hurt."
+   },
+   "week": 101,
+   "day": 4
+  },
+  "zh-s101d4-3": {
+   "id": "zh-s101d4-3",
+   "tokens": [
+    {
+     "t": "受伤",
+     "p": "shòushāng"
+    },
+    {
+     "t": "以后",
+     "p": "yǐhòu"
+    },
+    {
+     "t": "，",
+     "p": ""
+    },
+    {
+     "t": "一定",
+     "p": "yídìng"
+    },
+    {
+     "t": "要",
+     "p": "yào"
+    },
+    {
+     "t": "好好",
+     "p": "hǎohǎo"
+    },
+    {
+     "t": "休息",
+     "p": "xiūxi"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "受伤以后，一定要好好休息。",
+   "pinyin": "Shòushāng yǐhòu, yídìng yào hǎohǎo xiūxi.",
+   "meaning": {
+    "ko": "다친 후에는 꼭 푹 쉬어야 해요.",
+    "en": "After an injury, you must rest properly."
+   },
+   "week": 101,
+   "day": 4
+  },
+  "zh-s101d4-4": {
+   "id": "zh-s101d4-4",
+   "tokens": [
+    {
+     "t": "医生",
+     "p": "yīshēng"
+    },
+    {
+     "t": "说",
+     "p": "shuō"
+    },
+    {
+     "t": "他",
+     "p": "tā"
+    },
+    {
+     "t": "还",
+     "p": "hái"
+    },
+    {
+     "t": "需要",
+     "p": "xūyào"
+    },
+    {
+     "t": "一",
+     "p": "yì"
+    },
+    {
+     "t": "个",
+     "p": "ge"
+    },
+    {
+     "t": "月",
+     "p": "yuè"
+    },
+    {
+     "t": "才",
+     "p": "cái"
+    },
+    {
+     "t": "能",
+     "p": "néng"
+    },
+    {
+     "t": "比赛",
+     "p": "bǐsài"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "医生说他还需要一个月才能比赛。",
+   "pinyin": "Yīshēng shuō tā hái xūyào yì ge yuè cái néng bǐsài.",
+   "meaning": {
+    "ko": "의사가 그는 한 달은 쉬어야 경기에 나갈 수 있대요.",
+    "en": "The doctor says he needs a month before he can play again."
+   },
+   "week": 101,
+   "day": 4
+  },
+  "zh-s101d5-1": {
+   "id": "zh-s101d5-1",
+   "tokens": [
+    {
+     "t": "大家",
+     "p": "dàjiā"
+    },
+    {
+     "t": "一起",
+     "p": "yìqǐ"
+    },
+    {
+     "t": "为",
+     "p": "wèi"
+    },
+    {
+     "t": "选手",
+     "p": "xuǎnshǒu"
+    },
+    {
+     "t": "加油",
+     "p": "jiāyóu"
+    },
+    {
+     "t": "！",
+     "p": ""
+    }
+   ],
+   "hanzi": "大家一起为选手加油！",
+   "pinyin": "Dàjiā yìqǐ wèi xuǎnshǒu jiāyóu!",
+   "meaning": {
+    "ko": "다 같이 선수들을 응원해요!",
+    "en": "Let's all cheer for the athletes together!"
+   },
+   "week": 101,
+   "day": 5
+  },
+  "zh-s101d5-2": {
+   "id": "zh-s101d5-2",
+   "tokens": [
+    {
+     "t": "他",
+     "p": "tā"
+    },
+    {
+     "t": "的",
+     "p": "de"
+    },
+    {
+     "t": "海报",
+     "p": "hǎibào"
+    },
+    {
+     "t": "贴",
+     "p": "tiē"
+    },
+    {
+     "t": "在",
+     "p": "zài"
+    },
+    {
+     "t": "房间",
+     "p": "fángjiān"
+    },
+    {
+     "t": "里",
+     "p": "lǐ"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "他的海报贴在房间里。",
+   "pinyin": "Tā de hǎibào tiē zài fángjiān lǐ.",
+   "meaning": {
+    "ko": "그의 포스터가 벽에 붙어 있어요.",
+    "en": "His poster is up on the wall."
+   },
+   "week": 101,
+   "day": 5
+  },
+  "zh-s101d5-3": {
+   "id": "zh-s101d5-3",
+   "tokens": [
+    {
+     "t": "他",
+     "p": "tā"
+    },
+    {
+     "t": "这",
+     "p": "zhè"
+    },
+    {
+     "t": "次",
+     "p": "cì"
+    },
+    {
+     "t": "获奖",
+     "p": "huòjiǎng"
+    },
+    {
+     "t": "了",
+     "p": "le"
+    },
+    {
+     "t": "，",
+     "p": ""
+    },
+    {
+     "t": "得到",
+     "p": "dédào"
+    },
+    {
+     "t": "一个",
+     "p": "yí"
+    },
+    {
+     "t": "ge",
+     "p": ""
+    },
+    {
+     "t": "奖杯",
+     "p": "jiǎngbēi"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "他这次获奖了，得到一个ge奖杯。",
+   "pinyin": "Tā zhè cì huòjiǎng le, dédào yíge jiǎngbēi.",
+   "meaning": {
+    "ko": "그는 이번에 수상해서 트로피를 받았어요.",
+    "en": "He won an award this time and got a trophy."
+   },
+   "week": 101,
+   "day": 5
+  },
+  "zh-s101d5-4": {
+   "id": "zh-s101d5-4",
+   "tokens": [
+    {
+     "t": "选手",
+     "p": "xuǎnshǒu"
+    },
+    {
+     "t": "们",
+     "p": "men"
+    },
+    {
+     "t": "都",
+     "p": "dōu"
+    },
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "感动",
+     "p": "gǎndòng"
+    },
+    {
+     "t": "，",
+     "p": ""
+    },
+    {
+     "t": "观众",
+     "p": "guānzhòng"
+    },
+    {
+     "t": "也",
+     "p": "yě"
+    },
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "激动",
+     "p": "jīdòng"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "选手们都很感动，观众也很激动。",
+   "pinyin": "Xuǎnshǒu men dōu hěn gǎndòng, guānzhòng yě hěn jīdòng.",
+   "meaning": {
+    "ko": "선수들도 감동했고, 관중도 흥분했어요.",
+    "en": "The athletes were moved, and the crowd was thrilled too."
+   },
+   "week": 101,
+   "day": 5
+  }
+ },
+ "grammar": {
+  "zh-g101-0": {
+   "week": 101,
+   "text": {
+    "ko": "为了…而…: ~을 위해 ~하다 (为了比赛而训练). 越来越 + 동사/형용사: 점점 더 ~해요. 被 + 사람 + 동사: ~에게 ~당하다 (被对方踢伤了).",
+    "en": "为了…而…: do… in order to… 越来越: more and more. 被 + person + verb: passive (被对方踢伤了)."
+   },
+   "examples": [
+    "zh-s101d2-2",
+    "zh-s101d4-2",
+    "zh-s101d3-3"
+   ]
+  }
+ },
+ "missions": {
+  "zh-m101": {
+   "id": "zh-m101",
+   "title": {
+    "ko": "친구와 경기 응원하기",
+    "en": "Cheering at a match with a friend"
+   },
+   "steps": [
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "今晚",
+       "p": "jīnwǎn"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "决赛",
+       "p": "juésài"
+      },
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "看",
+       "p": "kàn"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "今晚的决赛你看吗？",
+     "pinyin": "Jīnwǎn de juésài nǐ kàn ma?",
+     "meaning": {
+      "ko": "오늘 밤 결승전 볼 거야?",
+      "en": "Are you watching the final tonight?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "当然",
+         "p": "dāngrán"
+        },
+        {
+         "t": "看",
+         "p": "kàn"
+        },
+        {
+         "t": "！",
+         "p": ""
+        },
+        {
+         "t": "我们",
+         "p": "wǒmen"
+        },
+        {
+         "t": "一起",
+         "p": "yìqǐ"
+        },
+        {
+         "t": "为",
+         "p": "wèi"
+        },
+        {
+         "t": "选手",
+         "p": "xuǎnshǒu"
+        },
+        {
+         "t": "加油",
+         "p": "jiāyóu"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "当然看！我们一起为选手加油。",
+       "pinyin": "Dāngrán kàn! wǒmen yìqǐ wèi xuǎnshǒu jiāyóu.",
+       "meaning": {
+        "ko": "당연히 보지! 같이 선수들 응원하자.",
+        "en": "Of course! Let's cheer for the athletes together."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "房间",
+         "p": "fángjiān"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "安静",
+         "p": "ānjìng"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我的房间很安静。",
+       "pinyin": "Wǒ de fángjiān hěn ānjìng.",
+       "meaning": {
+        "ko": "내 방은 아주 조용해.",
+        "en": "My room is very quiet."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "他们",
+       "p": "tāmen"
+      },
+      {
+       "t": "训练",
+       "p": "xùnliàn"
+      },
+      {
+       "t": "得",
+       "p": "de"
+      },
+      {
+       "t": "越来越",
+       "p": "yuèláiyuè"
+      },
+      {
+       "t": "好",
+       "p": "hǎo"
+      },
+      {
+       "t": "了",
+       "p": "le"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "hanzi": "他们训练得越来越好了。",
+     "pinyin": "Tāmen xùnliàn de yuèláiyuè hǎo le.",
+     "meaning": {
+      "ko": "그들 훈련 점점 잘하고 있어.",
+      "en": "They're training better and better."
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "是",
+         "p": "shì"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "为了",
+         "p": "wèile"
+        },
+        {
+         "t": "冠军",
+         "p": "guànjūn"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "他们",
+         "p": "tāmen"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "努力",
+         "p": "nǔlì"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "是，为了冠军，他们很努力。",
+       "pinyin": "Shì, wèile guànjūn, tāmen hěn nǔlì.",
+       "meaning": {
+        "ko": "맞아, 우승을 위해 정말 열심히 하더라고.",
+        "en": "Yes — they're working hard for the title."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "会",
+         "p": "huì"
+        },
+        {
+         "t": "游泳",
+         "p": "yóuyǒng"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我不会游泳。",
+       "pinyin": "Wǒ bù huì yóuyǒng.",
+       "meaning": {
+        "ko": "나는 수영 못 해.",
+        "en": "I can't swim."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d101d1": {
+   "id": "zh-d101d1",
+   "title": {
+    "ko": "오늘 경기 보러 갈래?",
+    "en": "Going to the match?"
+   },
+   "steps": [
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "今天",
+       "p": "jīntiān"
+      },
+      {
+       "t": "晚上",
+       "p": "wǎnshang"
+      },
+      {
+       "t": "有",
+       "p": "yǒu"
+      },
+      {
+       "t": "比赛",
+       "p": "bǐsài"
+      },
+      {
+       "t": "，",
+       "p": ""
+      },
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "去",
+       "p": "qù"
+      },
+      {
+       "t": "看",
+       "p": "kàn"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "今天晚上有比赛，你去看吗？",
+     "pinyin": "Jīntiān wǎnshang yǒu bǐsài, nǐ qù kàn ma?",
+     "meaning": {
+      "ko": "오늘 저녁에 경기 있는데 보러 갈래?",
+      "en": "There's a match tonight — are you going?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "去",
+         "p": "qù"
+        },
+        {
+         "t": "！",
+         "p": ""
+        },
+        {
+         "t": "是",
+         "p": "shì"
+        },
+        {
+         "t": "什么",
+         "p": "shénme"
+        },
+        {
+         "t": "比赛",
+         "p": "bǐsài"
+        },
+        {
+         "t": "？",
+         "p": ""
+        }
+       ],
+       "hanzi": "去！是什么比赛？",
+       "pinyin": "Qù! shì shénme bǐsài?",
+       "meaning": {
+        "ko": "갈래! 무슨 경기야?",
+        "en": "Yes! What match is it?"
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "行李",
+         "p": "xíngli"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "重",
+         "p": "zhòng"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我的行李很重。",
+       "pinyin": "Wǒ de xíngli hěn zhòng.",
+       "meaning": {
+        "ko": "내 짐이 무거워.",
+        "en": "My luggage is heavy."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "是",
+       "p": "shì"
+      },
+      {
+       "t": "足球",
+       "p": "zúqiú"
+      },
+      {
+       "t": "决赛",
+       "p": "juésài"
+      },
+      {
+       "t": "，",
+       "p": ""
+      },
+      {
+       "t": "观众",
+       "p": "guānzhòng"
+      },
+      {
+       "t": "特别",
+       "p": "tèbié"
+      },
+      {
+       "t": "多",
+       "p": "duō"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "hanzi": "是足球决赛，观众特别多。",
+     "pinyin": "Shì zúqiú juésài, guānzhòng tèbié duō.",
+     "meaning": {
+      "ko": "축구 결승전이야, 관중이 엄청 많을 거야.",
+      "en": "It's the football final — the crowd will be huge."
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "太",
+         "p": "tài"
+        },
+        {
+         "t": "好",
+         "p": "hǎo"
+        },
+        {
+         "t": "了",
+         "p": "le"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "我们",
+         "p": "wǒmen"
+        },
+        {
+         "t": "早点",
+         "p": "zǎodiǎn"
+        },
+        {
+         "t": "去",
+         "p": "qù"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "太好了，我们早点去。",
+       "pinyin": "Tài hǎo le, wǒmen zǎodiǎn qù.",
+       "meaning": {
+        "ko": "좋아, 일찍 가자.",
+        "en": "Great — let's go early."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "喜欢",
+         "p": "xǐhuan"
+        },
+        {
+         "t": "看",
+         "p": "kàn"
+        },
+        {
+         "t": "书",
+         "p": "shū"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我不喜欢看书。",
+       "pinyin": "Wǒ bù xǐhuan kàn shū.",
+       "meaning": {
+        "ko": "나는 책 보는 거 안 좋아해.",
+        "en": "I don't like reading books."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d101d2": {
+   "id": "zh-d101d2",
+   "title": {
+    "ko": "선수가 대단해",
+    "en": "The athlete is amazing"
+   },
+   "steps": [
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "这",
+       "p": "zhè"
+      },
+      {
+       "t": "位",
+       "p": "wèi"
+      },
+      {
+       "t": "选手",
+       "p": "xuǎnshǒu"
+      },
+      {
+       "t": "怎么样",
+       "p": "zěnmeyàng"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "这位选手怎么样？",
+     "pinyin": "Zhè wèi xuǎnshǒu zěnmeyàng?",
+     "meaning": {
+      "ko": "이 선수 어때?",
+      "en": "How's this athlete?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "非常",
+         "p": "fēicháng"
+        },
+        {
+         "t": "努力",
+         "p": "nǔlì"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "每天",
+         "p": "měitiān"
+        },
+        {
+         "t": "都",
+         "p": "dōu"
+        },
+        {
+         "t": "训练",
+         "p": "xùnliàn"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "非常努力，每天都训练。",
+       "pinyin": "Fēicháng nǔlì, měitiān dōu xùnliàn.",
+       "meaning": {
+        "ko": "아주 열심히 해, 매일 훈련해.",
+        "en": "Works extremely hard, trains every day."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "喜欢",
+         "p": "xǐhuan"
+        },
+        {
+         "t": "吃",
+         "p": "chī"
+        },
+        {
+         "t": "面",
+         "p": "miàn"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我喜欢吃面。",
+       "pinyin": "Wǒ xǐhuan chī miàn.",
+       "meaning": {
+        "ko": "나는 면 요리 좋아해.",
+        "en": "I like noodles."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "教练",
+       "p": "jiàoliàn"
+      },
+      {
+       "t": "也",
+       "p": "yě"
+      },
+      {
+       "t": "很",
+       "p": "hěn"
+      },
+      {
+       "t": "厉害",
+       "p": "lìhai"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "教练也很厉害？",
+     "pinyin": "Jiàoliàn yě hěn lìhai?",
+     "meaning": {
+      "ko": "코치도 대단하지?",
+      "en": "The coach is great too, right?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "是",
+         "p": "shì"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "他",
+         "p": "tā"
+        },
+        {
+         "t": "让",
+         "p": "ràng"
+        },
+        {
+         "t": "大家",
+         "p": "dàjiā"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "体能",
+         "p": "tǐnéng"
+        },
+        {
+         "t": "越来越",
+         "p": "yuèláiyuè"
+        },
+        {
+         "t": "好",
+         "p": "hǎo"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "是的，他让大家的体能越来越好。",
+       "pinyin": "Shì de, tā ràng dàjiā de tǐnéng yuèláiyuè hǎo.",
+       "meaning": {
+        "ko": "맞아, 코치 덕분에 다들 체력이 점점 좋아졌어.",
+        "en": "Yes — he's helped everyone's fitness keep improving."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "护照",
+         "p": "hùzhào"
+        },
+        {
+         "t": "不见",
+         "p": "bújiàn"
+        },
+        {
+         "t": "了",
+         "p": "le"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我的护照不见了。",
+       "pinyin": "Wǒ de hùzhào bújiàn le.",
+       "meaning": {
+        "ko": "내 여권이 없어졌어.",
+        "en": "My passport's missing."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d101d3": {
+   "id": "zh-d101d3",
+   "title": {
+    "ko": "다리를 다쳤어",
+    "en": "I hurt my leg"
+   },
+   "steps": [
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "腿",
+       "p": "tuǐ"
+      },
+      {
+       "t": "怎么",
+       "p": "zěnme"
+      },
+      {
+       "t": "了",
+       "p": "le"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "你的腿怎么了？",
+     "pinyin": "Nǐ de tuǐ zěnme le?",
+     "meaning": {
+      "ko": "다리 왜 그래?",
+      "en": "What's wrong with your leg?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "踢",
+         "p": "tī"
+        },
+        {
+         "t": "球",
+         "p": "qiú"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "时候",
+         "p": "shíhou"
+        },
+        {
+         "t": "扭伤",
+         "p": "niǔshāng"
+        },
+        {
+         "t": "了",
+         "p": "le"
+        },
+        {
+         "t": "膝盖",
+         "p": "xīgài"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "踢球的时候扭伤了膝盖。",
+       "pinyin": "Tī qiú de shíhou niǔshāng le xīgài.",
+       "meaning": {
+        "ko": "공 차다가 무릎을 삐었어.",
+        "en": "I sprained my knee while kicking a ball."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "喜欢",
+         "p": "xǐhuan"
+        },
+        {
+         "t": "看",
+         "p": "kàn"
+        },
+        {
+         "t": "动画片",
+         "p": "dònghuàpiàn"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我喜欢看动画片。",
+       "pinyin": "Wǒ xǐhuan kàn dònghuàpiàn.",
+       "meaning": {
+        "ko": "나는 애니메이션 보는 걸 좋아해.",
+        "en": "I like watching cartoons."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "受伤",
+       "p": "shòushāng"
+      },
+      {
+       "t": "了",
+       "p": "le"
+      },
+      {
+       "t": "就",
+       "p": "jiù"
+      },
+      {
+       "t": "好好",
+       "p": "hǎohǎo"
+      },
+      {
+       "t": "休息",
+       "p": "xiūxi"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "hanzi": "受伤了就好好休息。",
+     "pinyin": "Shòushāng le jiù hǎohǎo xiūxi.",
+     "meaning": {
+      "ko": "다쳤으면 푹 쉬어.",
+      "en": "If you're hurt, rest properly."
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "好",
+         "p": "hǎo"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "医生",
+         "p": "yīshēng"
+        },
+        {
+         "t": "说",
+         "p": "shuō"
+        },
+        {
+         "t": "要",
+         "p": "yào"
+        },
+        {
+         "t": "休息",
+         "p": "xiūxi"
+        },
+        {
+         "t": "一",
+         "p": "yì"
+        },
+        {
+         "t": "个",
+         "p": "ge"
+        },
+        {
+         "t": "星期",
+         "p": "xīngqī"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "好的，医生说要休息一个星期。",
+       "pinyin": "Hǎo de, yīshēng shuō yào xiūxi yì ge xīngqī.",
+       "meaning": {
+        "ko": "알았어, 의사가 일주일은 쉬래.",
+        "en": "OK — the doctor says a week's rest."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "猫",
+         "p": "māo"
+        },
+        {
+         "t": "在",
+         "p": "zài"
+        },
+        {
+         "t": "桌子",
+         "p": "zhuōzi"
+        },
+        {
+         "t": "上",
+         "p": "shang"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我的猫在桌子上。",
+       "pinyin": "Wǒ de māo zài zhuōzi shang.",
+       "meaning": {
+        "ko": "내 고양이가 탁자 위에 있어.",
+        "en": "My cat's on the table."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d101d4": {
+   "id": "zh-d101d4",
+   "title": {
+    "ko": "운동 전 준비",
+    "en": "Before exercise"
+   },
+   "steps": [
+    {
+     "speaker": "同事",
+     "tokens": [
+      {
+       "t": "我们",
+       "p": "wǒmen"
+      },
+      {
+       "t": "要",
+       "p": "yào"
+      },
+      {
+       "t": "去",
+       "p": "qù"
+      },
+      {
+       "t": "跑步",
+       "p": "pǎobù"
+      },
+      {
+       "t": "了",
+       "p": "le"
+      },
+      {
+       "t": "，",
+       "p": ""
+      },
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "做",
+       "p": "zuò"
+      },
+      {
+       "t": "好",
+       "p": "hǎo"
+      },
+      {
+       "t": "准备",
+       "p": "zhǔnbèi"
+      },
+      {
+       "t": "了",
+       "p": "le"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "我们要去跑步了，你做好准备了吗？",
+     "pinyin": "Wǒmen yào qù pǎobù le, nǐ zuò hǎo zhǔnbèi le ma?",
+     "meaning": {
+      "ko": "이제 달리러 갈 건데, 준비 됐어?",
+      "en": "We're going running — are you ready?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "还",
+         "p": "hái"
+        },
+        {
+         "t": "没",
+         "p": "méi"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "先",
+         "p": "xiān"
+        },
+        {
+         "t": "热身",
+         "p": "rèshēn"
+        },
+        {
+         "t": "和",
+         "p": "hé"
+        },
+        {
+         "t": "拉伸",
+         "p": "lāshēn"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "还没，我先热身和拉伸。",
+       "pinyin": "Hái méi, wǒ xiān rèshēn hé lāshēn.",
+       "meaning": {
+        "ko": "아직, 먼저 준비 운동이랑 스트레칭 할게.",
+        "en": "Not yet — I'll warm up and stretch first."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "护照",
+         "p": "hùzhào"
+        },
+        {
+         "t": "在",
+         "p": "zài"
+        },
+        {
+         "t": "哪儿",
+         "p": "nǎr"
+        },
+        {
+         "t": "？",
+         "p": ""
+        }
+       ],
+       "hanzi": "我的护照在哪儿？",
+       "pinyin": "Wǒ de hùzhào zài nǎr?",
+       "meaning": {
+        "ko": "내 여권 어디 있지?",
+        "en": "Where's my passport?"
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "同事",
+     "tokens": [
+      {
+       "t": "天气",
+       "p": "tiānqì"
+      },
+      {
+       "t": "越来越",
+       "p": "yuèláiyuè"
+      },
+      {
+       "t": "热",
+       "p": "rè"
+      },
+      {
+       "t": "了",
+       "p": "le"
+      },
+      {
+       "t": "，",
+       "p": ""
+      },
+      {
+       "t": "流",
+       "p": "liú"
+      },
+      {
+       "t": "了",
+       "p": "le"
+      },
+      {
+       "t": "很多",
+       "p": "hěnduō"
+      },
+      {
+       "t": "汗",
+       "p": "hàn"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "hanzi": "天气越来越热了，流了很多汗。",
+     "pinyin": "Tiānqì yuèláiyuè rè le, liú le hěnduō hàn.",
+     "meaning": {
+      "ko": "날씨가 점점 더워져서 땀이 많이 나.",
+      "en": "It's getting hotter and hotter — I'm sweating a lot."
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "那",
+         "p": "nà"
+        },
+        {
+         "t": "我们",
+         "p": "wǒmen"
+        },
+        {
+         "t": "喝",
+         "p": "hē"
+        },
+        {
+         "t": "点",
+         "p": "diǎn"
+        },
+        {
+         "t": "水",
+         "p": "shuǐ"
+        },
+        {
+         "t": "再",
+         "p": "zài"
+        },
+        {
+         "t": "走",
+         "p": "zǒu"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "那我们喝点水再走。",
+       "pinyin": "Nà wǒmen hē diǎn shuǐ zài zǒu.",
+       "meaning": {
+        "ko": "그럼 물 좀 마시고 가자.",
+        "en": "Then let's have some water before we go."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "这",
+         "p": "zhè"
+        },
+        {
+         "t": "张",
+         "p": "zhāng"
+        },
+        {
+         "t": "海报",
+         "p": "hǎibào"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "好看",
+         "p": "hǎokàn"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "这张海报很好看。",
+       "pinyin": "Zhè zhāng hǎibào hěn hǎokàn.",
+       "meaning": {
+        "ko": "이 포스터 예쁘네.",
+        "en": "This poster looks nice."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d101d5": {
+   "id": "zh-d101d5",
+   "title": {
+    "ko": "우승 축하해!",
+    "en": "Congrats on the win!"
+   },
+   "steps": [
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "他们",
+       "p": "tāmen"
+      },
+      {
+       "t": "赢",
+       "p": "yíng"
+      },
+      {
+       "t": "了",
+       "p": "le"
+      },
+      {
+       "t": "！",
+       "p": ""
+      },
+      {
+       "t": "得到",
+       "p": "dédào"
+      },
+      {
+       "t": "冠军",
+       "p": "guànjūn"
+      },
+      {
+       "t": "了",
+       "p": "le"
+      },
+      {
+       "t": "！",
+       "p": ""
+      }
+     ],
+     "hanzi": "他们赢了！得到冠军了！",
+     "pinyin": "Tāmen yíng le! dédào guànjūn le!",
+     "meaning": {
+      "ko": "그들이 이겼어! 우승했어!",
+      "en": "They won! They got the title!"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "太",
+         "p": "tài"
+        },
+        {
+         "t": "好",
+         "p": "hǎo"
+        },
+        {
+         "t": "了",
+         "p": "le"
+        },
+        {
+         "t": "！",
+         "p": ""
+        },
+        {
+         "t": "为",
+         "p": "wèi"
+        },
+        {
+         "t": "选手",
+         "p": "xuǎnshǒu"
+        },
+        {
+         "t": "们",
+         "p": "men"
+        },
+        {
+         "t": "加油",
+         "p": "jiāyóu"
+        },
+        {
+         "t": "！",
+         "p": ""
+        }
+       ],
+       "hanzi": "太好了！为选手们加油！",
+       "pinyin": "Tài hǎo le! wèi xuǎnshǒu men jiāyóu!",
+       "meaning": {
+        "ko": "정말 대단하다! 선수들 최고!",
+        "en": "Amazing! Hooray for the athletes!"
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "手机",
+         "p": "shǒujī"
+        },
+        {
+         "t": "没",
+         "p": "méi"
+        },
+        {
+         "t": "电",
+         "p": "diàn"
+        },
+        {
+         "t": "了",
+         "p": "le"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我的手机没电了。",
+       "pinyin": "Wǒ de shǒujī méi diàn le.",
+       "meaning": {
+        "ko": "휴대폰 배터리가 나갔어.",
+        "en": "My phone's dead."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "他",
+       "p": "tā"
+      },
+      {
+       "t": "还",
+       "p": "hái"
+      },
+      {
+       "t": "获奖",
+       "p": "huòjiǎng"
+      },
+      {
+       "t": "了",
+       "p": "le"
+      },
+      {
+       "t": "，",
+       "p": ""
+      },
+      {
+       "t": "会",
+       "p": "huì"
+      },
+      {
+       "t": "有",
+       "p": "yǒu"
+      },
+      {
+       "t": "奖杯",
+       "p": "jiǎngbēi"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "hanzi": "他还获奖了，会有奖杯。",
+     "pinyin": "Tā hái huòjiǎng le, huì yǒu jiǎngbēi.",
+     "meaning": {
+      "ko": "그는 상도 받았대, 트로피도 받을 거야.",
+      "en": "He also won an award — there'll be a trophy."
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "真",
+         "p": "zhēn"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "吗",
+         "p": "ma"
+        },
+        {
+         "t": "？",
+         "p": ""
+        },
+        {
+         "t": "太",
+         "p": "tài"
+        },
+        {
+         "t": "感动",
+         "p": "gǎndòng"
+        },
+        {
+         "t": "了",
+         "p": "le"
+        },
+        {
+         "t": "！",
+         "p": ""
+        }
+       ],
+       "hanzi": "真的吗？太感动了！",
+       "pinyin": "Zhēn de ma? tài gǎndòng le!",
+       "meaning": {
+        "ko": "정말? 너무 감동이다!",
+        "en": "Really? I'm so moved!"
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "会",
+         "p": "huì"
+        },
+        {
+         "t": "游泳",
+         "p": "yóuyǒng"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我不会游泳。",
+       "pinyin": "Wǒ bù huì yóuyǒng.",
+       "meaning": {
+        "ko": "나는 수영 못 해.",
+        "en": "I can't swim."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "days": [
+  {
+   "week": 101,
+   "day": 1,
+   "id": "zh-w101d1",
+   "theme": {
+    "ko": "스포츠 경기",
+    "en": "Sports competitions"
+   },
+   "newWords": [
+    "zh-w101d1-1",
+    "zh-w101d1-2",
+    "zh-w101d1-3",
+    "zh-w101d1-4"
+   ],
+   "sentences": [
+    "zh-s101d1-1",
+    "zh-s101d1-2",
+    "zh-s101d1-3",
+    "zh-s101d1-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q14161",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w101d1-1"
+     },
+     "audio": "比赛",
+     "options": [
+      {
+       "meaning": {
+        "ko": "트로피",
+        "en": "trophy"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "경기",
+        "en": "match, competition"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "삐다",
+        "en": "sprain"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "훈련하다",
+        "en": "train"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q14162",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w101d1-2"
+     },
+     "audio": "决赛",
+     "options": [
+      {
+       "meaning": {
+        "ko": "땀",
+        "en": "sweat"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "결승전",
+        "en": "final"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "삐다",
+        "en": "sprain"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "스트레칭",
+        "en": "stretch"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q14163",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w101d1-3"
+     },
+     "audio": "冠军",
+     "options": [
+      {
+       "meaning": {
+        "ko": "수상하다",
+        "en": "win an award"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "우승",
+        "en": "champion"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "결승전",
+        "en": "final"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "삐다",
+        "en": "sprain"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q14164",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w101d1-4"
+     },
+     "audio": "观众",
+     "options": [
+      {
+       "meaning": {
+        "ko": "코치",
+        "en": "coach"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "관중",
+        "en": "audience"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "포스터",
+        "en": "poster"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "선수",
+        "en": "athlete"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q14165",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "경기",
+       "en": "match, competition"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w101d4-4",
+       "hanzi": "休息",
+       "pinyin": "xiūxi"
+      },
+      {
+       "word": "zh-w101d1-1",
+       "hanzi": "比赛",
+       "pinyin": "bǐsài"
+      },
+      {
+       "word": "zh-w101d4-3",
+       "hanzi": "受伤",
+       "pinyin": "shòushāng"
+      },
+      {
+       "word": "zh-w101d3-3",
+       "hanzi": "越来越",
+       "pinyin": "yuèláiyuè"
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q14166",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "우승",
+       "en": "champion"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w101d2-3",
+       "hanzi": "训练",
+       "pinyin": "xùnliàn"
+      },
+      {
+       "word": "zh-w101d3-1",
+       "hanzi": "热身",
+       "pinyin": "rèshēn"
+      },
+      {
+       "word": "zh-w101d4-2",
+       "hanzi": "扭伤",
+       "pinyin": "niǔshāng"
+      },
+      {
+       "word": "zh-w101d1-3",
+       "hanzi": "冠军",
+       "pinyin": "guànjūn"
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q14167",
+     "type": "pick_tone",
+     "audio": "决",
+     "show": {
+      "hanzi": "决"
+     },
+     "syllable": "jué",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q14168",
+     "type": "pick_tone",
+     "audio": "观",
+     "show": {
+      "hanzi": "观"
+     },
+     "syllable": "guān",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q14169",
+     "type": "pinyin_dictation",
+     "audio": "比赛",
+     "blocks": [
+      "bǐ",
+      "shāng",
+      "sài"
+     ],
+     "answer": [
+      "bǐ",
+      "sài"
+     ],
+     "reveal": {
+      "hanzi": "比赛",
+      "pinyin": "bǐsài"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q14170",
+     "type": "pinyin_dictation",
+     "audio": "观众",
+     "blocks": [
+      "zhòng",
+      "bào",
+      "guān"
+     ],
+     "answer": [
+      "guān",
+      "zhòng"
+     ],
+     "reveal": {
+      "hanzi": "观众",
+      "pinyin": "guānzhòng"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q14171",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "오늘 밤 축구 경기가 있어요.",
+       "en": "There's a football match tonight."
+      }
+     },
+     "blocks": [
+      {
+       "t": "今晚",
+       "p": "jīnwǎn"
+      },
+      {
+       "t": "比赛",
+       "p": "bǐsài"
+      },
+      {
+       "t": "有",
+       "p": "yǒu"
+      },
+      {
+       "t": "一场",
+       "p": "yìchǎng"
+      },
+      {
+       "t": "足球",
+       "p": "zúqiú"
+      }
+     ],
+     "answer": [
+      "今晚",
+      "有",
+      "一场",
+      "足球",
+      "比赛"
+     ],
+     "sentence": "zh-s101d1-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q14172",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "결승전 때는 관중이 아주 많아요.",
+       "en": "The final draws a huge crowd."
+      }
+     },
+     "blocks": [
+      {
+       "t": "多",
+       "p": "duō"
+      },
+      {
+       "t": "时候",
+       "p": "shíhou"
+      },
+      {
+       "t": "特别",
+       "p": "tèbié"
+      },
+      {
+       "t": "观众",
+       "p": "guānzhòng"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "决赛",
+       "p": "juésài"
+      }
+     ],
+     "answer": [
+      "决赛",
+      "的",
+      "时候",
+      "观众",
+      "特别",
+      "多"
+     ],
+     "sentence": "zh-s101d1-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q14173",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "今晚",
+       "p": "jīnwǎn"
+      },
+      {
+       "t": "有",
+       "p": "yǒu"
+      },
+      {
+       "t": "一场",
+       "p": "yìchǎng"
+      },
+      {
+       "t": "足球",
+       "p": "zúqiú"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "오늘 밤 축구 경기가 있어요.",
+      "en": "There's a football match tonight."
+     },
+     "options": [
+      {
+       "word": "zh-w101d1-3",
+       "hanzi": "冠军",
+       "pinyin": "guànjūn"
+      },
+      {
+       "word": "zh-w101d1-2",
+       "hanzi": "决赛",
+       "pinyin": "juésài"
+      },
+      {
+       "word": "zh-w101d1-4",
+       "hanzi": "观众",
+       "pinyin": "guānzhòng"
+      },
+      {
+       "word": "zh-w101d1-1",
+       "hanzi": "比赛",
+       "pinyin": "bǐsài"
+      }
+     ],
+     "answer": 3,
+     "sentence": "zh-s101d1-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q14174",
+     "type": "listen_true_false",
+     "audio": "今晚有一场足球比赛。",
+     "sentence": "zh-s101d1-1",
+     "statement": {
+      "ko": "오늘 밤 축구 경기가 있어요.",
+      "en": "There's a football match tonight."
+     },
+     "answer": true,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s101d1-1",
+     "zh-s101d1-2",
+     "zh-s101d1-3",
+     "zh-s101d1-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w100d5-1",
+        "zh-w100d5-2",
+        "zh-w100d5-3",
+        "zh-w100d5-4"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w101d1-1",
+        "zh-w101d1-2",
+        "zh-w101d1-3",
+        "zh-w101d1-4"
+       ],
+       "quizzes": [
+        "zh-q14161",
+        "zh-q14162",
+        "zh-q14163",
+        "zh-q14164",
+        "zh-q14165",
+        "zh-q14166"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q14167",
+        "zh-q14168",
+        "zh-q14169",
+        "zh-q14170",
+        "zh-q14174"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q14171",
+        "zh-q14172"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q14173"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d101d1",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w100d5-1",
+        "zh-w100d5-2",
+        "zh-w100d5-3",
+        "zh-w100d5-4"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w101d1-1",
+        "zh-w101d1-2",
+        "zh-w101d1-3",
+        "zh-w101d1-4"
+       ],
+       "sentences": [
+        "zh-s101d1-1",
+        "zh-s101d1-2",
+        "zh-s101d1-3",
+        "zh-s101d1-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q14167",
+        "zh-q14168",
+        "zh-q14169",
+        "zh-q14170",
+        "zh-q14174"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q14171",
+        "zh-q14172"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q14173"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d101d1",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 101,
+   "day": 2,
+   "id": "zh-w101d2",
+   "theme": {
+    "ko": "선수와 코치",
+    "en": "Athletes and coaches"
+   },
+   "newWords": [
+    "zh-w101d2-1",
+    "zh-w101d2-2",
+    "zh-w101d2-3",
+    "zh-w101d2-4"
+   ],
+   "sentences": [
+    "zh-s101d2-1",
+    "zh-s101d2-2",
+    "zh-s101d2-3",
+    "zh-s101d2-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q14181",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w101d2-1"
+     },
+     "audio": "选手",
+     "options": [
+      {
+       "meaning": {
+        "ko": "선수",
+        "en": "athlete"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "힘내다, 응원하다",
+        "en": "come on!"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "결승전",
+        "en": "final"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "수상하다",
+        "en": "win an award"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q14182",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w101d2-2"
+     },
+     "audio": "教练",
+     "options": [
+      {
+       "meaning": {
+        "ko": "포스터",
+        "en": "poster"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "점점 더",
+        "en": "more and more"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "쉬다",
+        "en": "rest"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "코치",
+        "en": "coach"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q14183",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w101d2-3"
+     },
+     "audio": "训练",
+     "options": [
+      {
+       "meaning": {
+        "ko": "수상하다",
+        "en": "win an award"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "준비 운동, 워밍업",
+        "en": "warm up"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "점점 더",
+        "en": "more and more"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "훈련하다",
+        "en": "train"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q14184",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w101d2-4"
+     },
+     "audio": "体能",
+     "options": [
+      {
+       "meaning": {
+        "ko": "체력",
+        "en": "physical fitness"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "땀",
+        "en": "sweat"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "쉬다",
+        "en": "rest"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "관중",
+        "en": "audience"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q14185",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "선수",
+       "en": "athlete"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w101d4-4",
+       "hanzi": "休息",
+       "pinyin": "xiūxi"
+      },
+      {
+       "word": "zh-w101d1-2",
+       "hanzi": "决赛",
+       "pinyin": "juésài"
+      },
+      {
+       "word": "zh-w101d2-1",
+       "hanzi": "选手",
+       "pinyin": "xuǎnshǒu"
+      },
+      {
+       "word": "zh-w101d2-2",
+       "hanzi": "教练",
+       "pinyin": "jiàoliàn"
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q14186",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "훈련하다",
+       "en": "train"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w101d2-3",
+       "hanzi": "训练",
+       "pinyin": "xùnliàn"
+      },
+      {
+       "word": "zh-w101d5-2",
+       "hanzi": "海报",
+       "pinyin": "hǎibào"
+      },
+      {
+       "word": "zh-w101d3-4",
+       "hanzi": "汗",
+       "pinyin": "hàn"
+      },
+      {
+       "word": "zh-w101d3-2",
+       "hanzi": "拉伸",
+       "pinyin": "lāshēn"
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q14187",
+     "type": "pick_tone",
+     "audio": "教",
+     "show": {
+      "hanzi": "教"
+     },
+     "syllable": "jiào",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 4,
+     "xp": 10
+    },
+    {
+     "id": "zh-q14188",
+     "type": "pick_tone",
+     "audio": "体",
+     "show": {
+      "hanzi": "体"
+     },
+     "syllable": "tǐ",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q14189",
+     "type": "pinyin_dictation",
+     "audio": "选手",
+     "blocks": [
+      "shǒu",
+      "rè",
+      "xuǎn"
+     ],
+     "answer": [
+      "xuǎn",
+      "shǒu"
+     ],
+     "reveal": {
+      "hanzi": "选手",
+      "pinyin": "xuǎnshǒu"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q14190",
+     "type": "pinyin_dictation",
+     "audio": "体能",
+     "blocks": [
+      "tǐ",
+      "néng",
+      "hǎi"
+     ],
+     "answer": [
+      "tǐ",
+      "néng"
+     ],
+     "reveal": {
+      "hanzi": "体能",
+      "pinyin": "tǐnéng"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q14191",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "이 선수는 아주 열심히 해요.",
+       "en": "This athlete works extremely hard."
+      }
+     },
+     "blocks": [
+      {
+       "t": "这",
+       "p": "zhè"
+      },
+      {
+       "t": "努力",
+       "p": "nǔlì"
+      },
+      {
+       "t": "选手",
+       "p": "xuǎnshǒu"
+      },
+      {
+       "t": "非常",
+       "p": "fēicháng"
+      },
+      {
+       "t": "位",
+       "p": "wèi"
+      }
+     ],
+     "answer": [
+      "这",
+      "位",
+      "选手",
+      "非常",
+      "努力"
+     ],
+     "sentence": "zh-s101d2-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q14192",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "코치는 매일 모두를 데리고 훈련해요.",
+       "en": "The coach trains everyone every day."
+      }
+     },
+     "blocks": [
+      {
+       "t": "带",
+       "p": "dài"
+      },
+      {
+       "t": "每天",
+       "p": "měitiān"
+      },
+      {
+       "t": "大家",
+       "p": "dàjiā"
+      },
+      {
+       "t": "训练",
+       "p": "xùnliàn"
+      },
+      {
+       "t": "教练",
+       "p": "jiàoliàn"
+      }
+     ],
+     "answer": [
+      "教练",
+      "每天",
+      "带",
+      "大家",
+      "训练"
+     ],
+     "sentence": "zh-s101d2-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q14193",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "这",
+       "p": "zhè"
+      },
+      {
+       "t": "位",
+       "p": "wèi"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "非常",
+       "p": "fēicháng"
+      },
+      {
+       "t": "努力",
+       "p": "nǔlì"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "이 선수는 아주 열심히 해요.",
+      "en": "This athlete works extremely hard."
+     },
+     "options": [
+      {
+       "word": "zh-w101d2-3",
+       "hanzi": "训练",
+       "pinyin": "xùnliàn"
+      },
+      {
+       "word": "zh-w101d2-1",
+       "hanzi": "选手",
+       "pinyin": "xuǎnshǒu"
+      },
+      {
+       "word": "zh-w101d2-4",
+       "hanzi": "体能",
+       "pinyin": "tǐnéng"
+      },
+      {
+       "word": "zh-w101d2-2",
+       "hanzi": "教练",
+       "pinyin": "jiàoliàn"
+      }
+     ],
+     "answer": 1,
+     "sentence": "zh-s101d2-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q14194",
+     "type": "listen_true_false",
+     "audio": "教练每天带大家训练。",
+     "sentence": "zh-s101d2-2",
+     "statement": {
+      "ko": "체력을 키우면 경기 중에 쉽게 지치지 않아요.",
+      "en": "Better fitness means you tire less during a match."
+     },
+     "answer": false,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s101d1-1",
+     "zh-s101d1-2",
+     "zh-s101d1-3",
+     "zh-s101d1-4",
+     "zh-s101d2-1",
+     "zh-s101d2-2",
+     "zh-s101d2-3",
+     "zh-s101d2-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w101d1-1",
+        "zh-w101d1-2",
+        "zh-w101d1-3",
+        "zh-w101d1-4"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w101d2-1",
+        "zh-w101d2-2",
+        "zh-w101d2-3",
+        "zh-w101d2-4"
+       ],
+       "quizzes": [
+        "zh-q14181",
+        "zh-q14182",
+        "zh-q14183",
+        "zh-q14184",
+        "zh-q14185",
+        "zh-q14186"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q14187",
+        "zh-q14188",
+        "zh-q14189",
+        "zh-q14190",
+        "zh-q14194"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q14191",
+        "zh-q14192"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q14193"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d101d2",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w101d1-1",
+        "zh-w101d1-2",
+        "zh-w101d1-3",
+        "zh-w101d1-4"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w101d2-1",
+        "zh-w101d2-2",
+        "zh-w101d2-3",
+        "zh-w101d2-4"
+       ],
+       "sentences": [
+        "zh-s101d2-1",
+        "zh-s101d2-2",
+        "zh-s101d2-3",
+        "zh-s101d2-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q14187",
+        "zh-q14188",
+        "zh-q14189",
+        "zh-q14190",
+        "zh-q14194"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q14191",
+        "zh-q14192"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q14193"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d101d2",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 101,
+   "day": 3,
+   "id": "zh-w101d3",
+   "theme": {
+    "ko": "준비 운동",
+    "en": "Warming up"
+   },
+   "newWords": [
+    "zh-w101d3-1",
+    "zh-w101d3-2",
+    "zh-w101d3-3",
+    "zh-w101d3-4"
+   ],
+   "sentences": [
+    "zh-s101d3-1",
+    "zh-s101d3-2",
+    "zh-s101d3-3",
+    "zh-s101d3-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q14201",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w101d3-1"
+     },
+     "audio": "热身",
+     "options": [
+      {
+       "meaning": {
+        "ko": "경기",
+        "en": "match, competition"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "우승",
+        "en": "champion"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "준비 운동, 워밍업",
+        "en": "warm up"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "점점 더",
+        "en": "more and more"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q14202",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w101d3-2"
+     },
+     "audio": "拉伸",
+     "options": [
+      {
+       "meaning": {
+        "ko": "준비 운동, 워밍업",
+        "en": "warm up"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "트로피",
+        "en": "trophy"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "스트레칭",
+        "en": "stretch"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "포스터",
+        "en": "poster"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q14203",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w101d3-3"
+     },
+     "audio": "越来越",
+     "options": [
+      {
+       "meaning": {
+        "ko": "훈련하다",
+        "en": "train"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "준비 운동, 워밍업",
+        "en": "warm up"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "점점 더",
+        "en": "more and more"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "포스터",
+        "en": "poster"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q14204",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w101d3-4"
+     },
+     "audio": "汗",
+     "options": [
+      {
+       "meaning": {
+        "ko": "우승",
+        "en": "champion"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "땀",
+        "en": "sweat"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "수상하다",
+        "en": "win an award"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "트로피",
+        "en": "trophy"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q14205",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "준비 운동, 워밍업",
+       "en": "warm up"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w101d3-3",
+       "hanzi": "越来越",
+       "pinyin": "yuèláiyuè"
+      },
+      {
+       "word": "zh-w101d4-1",
+       "hanzi": "膝盖",
+       "pinyin": "xīgài"
+      },
+      {
+       "word": "zh-w101d3-1",
+       "hanzi": "热身",
+       "pinyin": "rèshēn"
+      },
+      {
+       "word": "zh-w101d1-2",
+       "hanzi": "决赛",
+       "pinyin": "juésài"
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q14206",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "점점 더",
+       "en": "more and more"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w101d5-3",
+       "hanzi": "获奖",
+       "pinyin": "huòjiǎng"
+      },
+      {
+       "word": "zh-w101d5-2",
+       "hanzi": "海报",
+       "pinyin": "hǎibào"
+      },
+      {
+       "word": "zh-w101d2-3",
+       "hanzi": "训练",
+       "pinyin": "xùnliàn"
+      },
+      {
+       "word": "zh-w101d3-3",
+       "hanzi": "越来越",
+       "pinyin": "yuèláiyuè"
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q14207",
+     "type": "pick_tone",
+     "audio": "拉",
+     "show": {
+      "hanzi": "拉"
+     },
+     "syllable": "lā",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q14208",
+     "type": "pick_tone",
+     "audio": "汗",
+     "show": {
+      "hanzi": "汗"
+     },
+     "syllable": "hàn",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 4,
+     "xp": 10
+    },
+    {
+     "id": "zh-q14209",
+     "type": "pinyin_dictation",
+     "audio": "热身",
+     "blocks": [
+      "rè",
+      "shēn",
+      "shǒu"
+     ],
+     "answer": [
+      "rè",
+      "shēn"
+     ],
+     "reveal": {
+      "hanzi": "热身",
+      "pinyin": "rèshēn"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q14210",
+     "type": "pinyin_dictation",
+     "audio": "汗",
+     "blocks": [
+      "hàn",
+      "lā",
+      "xuǎn"
+     ],
+     "answer": [
+      "hàn"
+     ],
+     "reveal": {
+      "hanzi": "汗",
+      "pinyin": "hàn"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q14211",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "운동 전에 먼저 준비 운동을 해야 해요.",
+       "en": "Warm up before exercising."
+      }
+     },
+     "blocks": [
+      {
+       "t": "热身",
+       "p": "rèshēn"
+      },
+      {
+       "t": "前",
+       "p": "qián"
+      },
+      {
+       "t": "运动",
+       "p": "yùndòng"
+      },
+      {
+       "t": "要",
+       "p": "yào"
+      },
+      {
+       "t": "先",
+       "p": "xiān"
+      }
+     ],
+     "answer": [
+      "运动",
+      "前",
+      "要",
+      "先",
+      "热身"
+     ],
+     "sentence": "zh-s101d3-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q14212",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "달리기 전에는 항상 스트레칭을 해요.",
+       "en": "I always stretch before running."
+      }
+     },
+     "blocks": [
+      {
+       "t": "每次",
+       "p": "měicì"
+      },
+      {
+       "t": "都",
+       "p": "dōu"
+      },
+      {
+       "t": "拉伸",
+       "p": "lāshēn"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "跑步",
+       "p": "pǎobù"
+      },
+      {
+       "t": "前",
+       "p": "qián"
+      },
+      {
+       "t": "做",
+       "p": "zuò"
+      }
+     ],
+     "answer": [
+      "每次",
+      "跑步",
+      "前",
+      "我",
+      "都",
+      "做",
+      "拉伸"
+     ],
+     "sentence": "zh-s101d3-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q14213",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "运动",
+       "p": "yùndòng"
+      },
+      {
+       "t": "前",
+       "p": "qián"
+      },
+      {
+       "t": "要",
+       "p": "yào"
+      },
+      {
+       "t": "先",
+       "p": "xiān"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "운동 전에 먼저 준비 운동을 해야 해요.",
+      "en": "Warm up before exercising."
+     },
+     "options": [
+      {
+       "word": "zh-w101d3-2",
+       "hanzi": "拉伸",
+       "pinyin": "lāshēn"
+      },
+      {
+       "word": "zh-w101d3-4",
+       "hanzi": "汗",
+       "pinyin": "hàn"
+      },
+      {
+       "word": "zh-w101d3-3",
+       "hanzi": "越来越",
+       "pinyin": "yuèláiyuè"
+      },
+      {
+       "word": "zh-w101d3-1",
+       "hanzi": "热身",
+       "pinyin": "rèshēn"
+      }
+     ],
+     "answer": 3,
+     "sentence": "zh-s101d3-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q14214",
+     "type": "listen_true_false",
+     "audio": "天气越来越热，我流了很多汗。",
+     "sentence": "zh-s101d3-3",
+     "statement": {
+      "ko": "날씨가 점점 더워져서 땀을 많이 흘렸어요.",
+      "en": "It's getting hotter and hotter — I sweated a lot."
+     },
+     "answer": true,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s101d1-1",
+     "zh-s101d1-2",
+     "zh-s101d1-3",
+     "zh-s101d1-4",
+     "zh-s101d2-1",
+     "zh-s101d2-2",
+     "zh-s101d2-3",
+     "zh-s101d2-4",
+     "zh-s101d3-1",
+     "zh-s101d3-2",
+     "zh-s101d3-3",
+     "zh-s101d3-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w101d1-1",
+        "zh-w101d1-2",
+        "zh-w101d2-1",
+        "zh-w101d2-2"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w101d3-1",
+        "zh-w101d3-2",
+        "zh-w101d3-3",
+        "zh-w101d3-4"
+       ],
+       "quizzes": [
+        "zh-q14201",
+        "zh-q14202",
+        "zh-q14203",
+        "zh-q14204",
+        "zh-q14205",
+        "zh-q14206"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q14207",
+        "zh-q14208",
+        "zh-q14209",
+        "zh-q14210",
+        "zh-q14214"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q14211",
+        "zh-q14212"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q14213"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d101d3",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w101d1-1",
+        "zh-w101d1-2",
+        "zh-w101d2-1",
+        "zh-w101d2-2"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w101d3-1",
+        "zh-w101d3-2",
+        "zh-w101d3-3",
+        "zh-w101d3-4"
+       ],
+       "sentences": [
+        "zh-s101d3-1",
+        "zh-s101d3-2",
+        "zh-s101d3-3",
+        "zh-s101d3-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q14207",
+        "zh-q14208",
+        "zh-q14209",
+        "zh-q14210",
+        "zh-q14214"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q14211",
+        "zh-q14212"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q14213"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d101d3",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 101,
+   "day": 4,
+   "id": "zh-w101d4",
+   "theme": {
+    "ko": "부상과 회복",
+    "en": "Injuries and recovery"
+   },
+   "newWords": [
+    "zh-w101d4-1",
+    "zh-w101d4-2",
+    "zh-w101d4-3",
+    "zh-w101d4-4"
+   ],
+   "sentences": [
+    "zh-s101d4-1",
+    "zh-s101d4-2",
+    "zh-s101d4-3",
+    "zh-s101d4-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q14221",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w101d4-1"
+     },
+     "audio": "膝盖",
+     "options": [
+      {
+       "meaning": {
+        "ko": "수상하다",
+        "en": "win an award"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "땀",
+        "en": "sweat"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "무릎",
+        "en": "knee"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "결승전",
+        "en": "final"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q14222",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w101d4-2"
+     },
+     "audio": "扭伤",
+     "options": [
+      {
+       "meaning": {
+        "ko": "삐다",
+        "en": "sprain"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "선수",
+        "en": "athlete"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "트로피",
+        "en": "trophy"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "결승전",
+        "en": "final"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q14223",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w101d4-3"
+     },
+     "audio": "受伤",
+     "options": [
+      {
+       "meaning": {
+        "ko": "관중",
+        "en": "audience"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "점점 더",
+        "en": "more and more"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "다치다",
+        "en": "get hurt"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "무릎",
+        "en": "knee"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q14224",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w101d4-4"
+     },
+     "audio": "休息",
+     "options": [
+      {
+       "meaning": {
+        "ko": "삐다",
+        "en": "sprain"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "쉬다",
+        "en": "rest"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "선수",
+        "en": "athlete"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "경기",
+        "en": "match, competition"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q14225",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "무릎",
+       "en": "knee"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w101d5-2",
+       "hanzi": "海报",
+       "pinyin": "hǎibào"
+      },
+      {
+       "word": "zh-w101d2-3",
+       "hanzi": "训练",
+       "pinyin": "xùnliàn"
+      },
+      {
+       "word": "zh-w101d4-1",
+       "hanzi": "膝盖",
+       "pinyin": "xīgài"
+      },
+      {
+       "word": "zh-w101d5-4",
+       "hanzi": "奖杯",
+       "pinyin": "jiǎngbēi"
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q14226",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "다치다",
+       "en": "get hurt"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w101d4-2",
+       "hanzi": "扭伤",
+       "pinyin": "niǔshāng"
+      },
+      {
+       "word": "zh-w101d4-3",
+       "hanzi": "受伤",
+       "pinyin": "shòushāng"
+      },
+      {
+       "word": "zh-w101d3-3",
+       "hanzi": "越来越",
+       "pinyin": "yuèláiyuè"
+      },
+      {
+       "word": "zh-w101d5-2",
+       "hanzi": "海报",
+       "pinyin": "hǎibào"
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q14227",
+     "type": "pick_tone",
+     "audio": "扭",
+     "show": {
+      "hanzi": "扭"
+     },
+     "syllable": "niǔ",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q14228",
+     "type": "pick_tone",
+     "audio": "休",
+     "show": {
+      "hanzi": "休"
+     },
+     "syllable": "xiū",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q14229",
+     "type": "pinyin_dictation",
+     "audio": "膝盖",
+     "blocks": [
+      "guān",
+      "gài",
+      "xī"
+     ],
+     "answer": [
+      "xī",
+      "gài"
+     ],
+     "reveal": {
+      "hanzi": "膝盖",
+      "pinyin": "xīgài"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q14230",
+     "type": "pinyin_dictation",
+     "audio": "休息",
+     "blocks": [
+      "yóu",
+      "xiū",
+      "xi"
+     ],
+     "answer": [
+      "xiū",
+      "xi"
+     ],
+     "reveal": {
+      "hanzi": "休息",
+      "pinyin": "xiūxi"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q14231",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "그는 공을 차다가 무릎을 삐었어요.",
+       "en": "He sprained his knee while kicking the ball."
+      }
+     },
+     "blocks": [
+      {
+       "t": "了",
+       "p": "le"
+      },
+      {
+       "t": "时候",
+       "p": "shíhou"
+      },
+      {
+       "t": "扭伤",
+       "p": "niǔshāng"
+      },
+      {
+       "t": "球",
+       "p": "qiú"
+      },
+      {
+       "t": "他",
+       "p": "tā"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "踢",
+       "p": "tī"
+      },
+      {
+       "t": "膝盖",
+       "p": "xīgài"
+      }
+     ],
+     "answer": [
+      "他",
+      "踢",
+      "球",
+      "的",
+      "时候",
+      "扭伤",
+      "了",
+      "膝盖"
+     ],
+     "sentence": "zh-s101d4-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q14232",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "그는 상대편에게 차여서 다쳤어요.",
+       "en": "He was kicked by the opposing player and got hurt."
+      }
+     },
+     "blocks": [
+      {
+       "t": "被",
+       "p": "bèi"
+      },
+      {
+       "t": "了",
+       "p": "le"
+      },
+      {
+       "t": "他",
+       "p": "tā"
+      },
+      {
+       "t": "踢",
+       "p": "tī"
+      },
+      {
+       "t": "对方",
+       "p": "duìfāng"
+      },
+      {
+       "t": "伤",
+       "p": "shāng"
+      }
+     ],
+     "answer": [
+      "他",
+      "被",
+      "对方",
+      "踢",
+      "伤",
+      "了"
+     ],
+     "sentence": "zh-s101d4-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q14233",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "他",
+       "p": "tā"
+      },
+      {
+       "t": "踢",
+       "p": "tī"
+      },
+      {
+       "t": "球",
+       "p": "qiú"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "时候",
+       "p": "shíhou"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "了",
+       "p": "le"
+      },
+      {
+       "t": "膝盖",
+       "p": "xīgài"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "그는 공을 차다가 무릎을 삐었어요.",
+      "en": "He sprained his knee while kicking the ball."
+     },
+     "options": [
+      {
+       "word": "zh-w101d4-1",
+       "hanzi": "膝盖",
+       "pinyin": "xīgài"
+      },
+      {
+       "word": "zh-w101d4-4",
+       "hanzi": "休息",
+       "pinyin": "xiūxi"
+      },
+      {
+       "word": "zh-w101d4-3",
+       "hanzi": "受伤",
+       "pinyin": "shòushāng"
+      },
+      {
+       "word": "zh-w101d4-2",
+       "hanzi": "扭伤",
+       "pinyin": "niǔshāng"
+      }
+     ],
+     "answer": 3,
+     "sentence": "zh-s101d4-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q14234",
+     "type": "listen_true_false",
+     "audio": "他踢球的时候扭伤了膝盖。",
+     "sentence": "zh-s101d4-1",
+     "statement": {
+      "ko": "다친 후에는 꼭 푹 쉬어야 해요.",
+      "en": "After an injury, you must rest properly."
+     },
+     "answer": false,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s101d2-1",
+     "zh-s101d2-2",
+     "zh-s101d2-3",
+     "zh-s101d2-4",
+     "zh-s101d3-1",
+     "zh-s101d3-2",
+     "zh-s101d3-3",
+     "zh-s101d3-4",
+     "zh-s101d4-1",
+     "zh-s101d4-2",
+     "zh-s101d4-3",
+     "zh-s101d4-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w101d2-1",
+        "zh-w101d2-2",
+        "zh-w101d3-1",
+        "zh-w101d3-2"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w101d4-1",
+        "zh-w101d4-2",
+        "zh-w101d4-3",
+        "zh-w101d4-4"
+       ],
+       "quizzes": [
+        "zh-q14221",
+        "zh-q14222",
+        "zh-q14223",
+        "zh-q14224",
+        "zh-q14225",
+        "zh-q14226"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q14227",
+        "zh-q14228",
+        "zh-q14229",
+        "zh-q14230",
+        "zh-q14234"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q14231",
+        "zh-q14232"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q14233"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d101d4",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w101d2-1",
+        "zh-w101d2-2",
+        "zh-w101d3-1",
+        "zh-w101d3-2"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w101d4-1",
+        "zh-w101d4-2",
+        "zh-w101d4-3",
+        "zh-w101d4-4"
+       ],
+       "sentences": [
+        "zh-s101d4-1",
+        "zh-s101d4-2",
+        "zh-s101d4-3",
+        "zh-s101d4-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q14227",
+        "zh-q14228",
+        "zh-q14229",
+        "zh-q14230",
+        "zh-q14234"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q14231",
+        "zh-q14232"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q14233"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d101d4",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 101,
+   "day": 5,
+   "id": "zh-w101d5",
+   "theme": {
+    "ko": "응원하기",
+    "en": "Cheering"
+   },
+   "newWords": [
+    "zh-w101d5-1",
+    "zh-w101d5-2",
+    "zh-w101d5-3",
+    "zh-w101d5-4"
+   ],
+   "sentences": [
+    "zh-s101d5-1",
+    "zh-s101d5-2",
+    "zh-s101d5-3",
+    "zh-s101d5-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q14241",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w101d5-1"
+     },
+     "audio": "加油",
+     "options": [
+      {
+       "meaning": {
+        "ko": "힘내다, 응원하다",
+        "en": "come on!"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "경기",
+        "en": "match, competition"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "준비 운동, 워밍업",
+        "en": "warm up"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "훈련하다",
+        "en": "train"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q14242",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w101d5-2"
+     },
+     "audio": "海报",
+     "options": [
+      {
+       "meaning": {
+        "ko": "결승전",
+        "en": "final"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "땀",
+        "en": "sweat"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "포스터",
+        "en": "poster"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "우승",
+        "en": "champion"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q14243",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w101d5-3"
+     },
+     "audio": "获奖",
+     "options": [
+      {
+       "meaning": {
+        "ko": "쉬다",
+        "en": "rest"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "점점 더",
+        "en": "more and more"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "수상하다",
+        "en": "win an award"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "훈련하다",
+        "en": "train"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q14244",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w101d5-4"
+     },
+     "audio": "奖杯",
+     "options": [
+      {
+       "meaning": {
+        "ko": "경기",
+        "en": "match, competition"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "트로피",
+        "en": "trophy"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "선수",
+        "en": "athlete"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "다치다",
+        "en": "get hurt"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q14245",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "힘내다, 응원하다",
+       "en": "come on!"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w101d5-2",
+       "hanzi": "海报",
+       "pinyin": "hǎibào"
+      },
+      {
+       "word": "zh-w101d1-4",
+       "hanzi": "观众",
+       "pinyin": "guānzhòng"
+      },
+      {
+       "word": "zh-w101d4-2",
+       "hanzi": "扭伤",
+       "pinyin": "niǔshāng"
+      },
+      {
+       "word": "zh-w101d5-1",
+       "hanzi": "加油",
+       "pinyin": "jiāyóu"
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q14246",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "수상하다",
+       "en": "win an award"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w101d2-1",
+       "hanzi": "选手",
+       "pinyin": "xuǎnshǒu"
+      },
+      {
+       "word": "zh-w101d1-3",
+       "hanzi": "冠军",
+       "pinyin": "guànjūn"
+      },
+      {
+       "word": "zh-w101d5-3",
+       "hanzi": "获奖",
+       "pinyin": "huòjiǎng"
+      },
+      {
+       "word": "zh-w101d5-1",
+       "hanzi": "加油",
+       "pinyin": "jiāyóu"
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q14247",
+     "type": "pick_tone",
+     "audio": "海",
+     "show": {
+      "hanzi": "海"
+     },
+     "syllable": "hǎi",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q14248",
+     "type": "pick_tone",
+     "audio": "奖",
+     "show": {
+      "hanzi": "奖"
+     },
+     "syllable": "jiǎng",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q14249",
+     "type": "pinyin_dictation",
+     "audio": "加油",
+     "blocks": [
+      "yóu",
+      "jiā",
+      "gài"
+     ],
+     "answer": [
+      "jiā",
+      "yóu"
+     ],
+     "reveal": {
+      "hanzi": "加油",
+      "pinyin": "jiāyóu"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q14250",
+     "type": "pinyin_dictation",
+     "audio": "奖杯",
+     "blocks": [
+      "bēi",
+      "yuè",
+      "jiǎng"
+     ],
+     "answer": [
+      "jiǎng",
+      "bēi"
+     ],
+     "reveal": {
+      "hanzi": "奖杯",
+      "pinyin": "jiǎngbēi"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q14251",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "다 같이 선수들을 응원해요!",
+       "en": "Let's all cheer for the athletes together!"
+      }
+     },
+     "blocks": [
+      {
+       "t": "为",
+       "p": "wèi"
+      },
+      {
+       "t": "一起",
+       "p": "yìqǐ"
+      },
+      {
+       "t": "加油",
+       "p": "jiāyóu"
+      },
+      {
+       "t": "选手",
+       "p": "xuǎnshǒu"
+      },
+      {
+       "t": "大家",
+       "p": "dàjiā"
+      }
+     ],
+     "answer": [
+      "大家",
+      "一起",
+      "为",
+      "选手",
+      "加油"
+     ],
+     "sentence": "zh-s101d5-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q14252",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "그의 포스터가 벽에 붙어 있어요.",
+       "en": "His poster is up on the wall."
+      }
+     },
+     "blocks": [
+      {
+       "t": "在",
+       "p": "zài"
+      },
+      {
+       "t": "房间",
+       "p": "fángjiān"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "他",
+       "p": "tā"
+      },
+      {
+       "t": "贴",
+       "p": "tiē"
+      },
+      {
+       "t": "海报",
+       "p": "hǎibào"
+      },
+      {
+       "t": "里",
+       "p": "lǐ"
+      }
+     ],
+     "answer": [
+      "他",
+      "的",
+      "海报",
+      "贴",
+      "在",
+      "房间",
+      "里"
+     ],
+     "sentence": "zh-s101d5-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q14253",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "大家",
+       "p": "dàjiā"
+      },
+      {
+       "t": "一起",
+       "p": "yìqǐ"
+      },
+      {
+       "t": "为",
+       "p": "wèi"
+      },
+      {
+       "t": "选手",
+       "p": "xuǎnshǒu"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "！",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "다 같이 선수들을 응원해요!",
+      "en": "Let's all cheer for the athletes together!"
+     },
+     "options": [
+      {
+       "word": "zh-w101d5-3",
+       "hanzi": "获奖",
+       "pinyin": "huòjiǎng"
+      },
+      {
+       "word": "zh-w101d5-2",
+       "hanzi": "海报",
+       "pinyin": "hǎibào"
+      },
+      {
+       "word": "zh-w101d5-1",
+       "hanzi": "加油",
+       "pinyin": "jiāyóu"
+      },
+      {
+       "word": "zh-w101d5-4",
+       "hanzi": "奖杯",
+       "pinyin": "jiǎngbēi"
+      }
+     ],
+     "answer": 2,
+     "sentence": "zh-s101d5-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q14254",
+     "type": "listen_true_false",
+     "audio": "他的海报贴在房间里。",
+     "sentence": "zh-s101d5-2",
+     "statement": {
+      "ko": "그의 포스터가 벽에 붙어 있어요.",
+      "en": "His poster is up on the wall."
+     },
+     "answer": true,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s101d3-1",
+     "zh-s101d3-2",
+     "zh-s101d3-3",
+     "zh-s101d3-4",
+     "zh-s101d4-1",
+     "zh-s101d4-2",
+     "zh-s101d4-3",
+     "zh-s101d4-4",
+     "zh-s101d5-1",
+     "zh-s101d5-2",
+     "zh-s101d5-3",
+     "zh-s101d5-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w101d3-1",
+        "zh-w101d3-2",
+        "zh-w101d4-1",
+        "zh-w101d4-2"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w101d5-1",
+        "zh-w101d5-2",
+        "zh-w101d5-3",
+        "zh-w101d5-4"
+       ],
+       "quizzes": [
+        "zh-q14241",
+        "zh-q14242",
+        "zh-q14243",
+        "zh-q14244",
+        "zh-q14245",
+        "zh-q14246"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q14247",
+        "zh-q14248",
+        "zh-q14249",
+        "zh-q14250",
+        "zh-q14254"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q14251",
+        "zh-q14252"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q14253"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d101d5",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w101d3-1",
+        "zh-w101d3-2",
+        "zh-w101d4-1",
+        "zh-w101d4-2"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w101d5-1",
+        "zh-w101d5-2",
+        "zh-w101d5-3",
+        "zh-w101d5-4"
+       ],
+       "sentences": [
+        "zh-s101d5-1",
+        "zh-s101d5-2",
+        "zh-s101d5-3",
+        "zh-s101d5-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q14247",
+        "zh-q14248",
+        "zh-q14249",
+        "zh-q14250",
+        "zh-q14254"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q14251",
+        "zh-q14252"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q14253"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d101d5",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 101,
+   "day": 6,
+   "id": "zh-w101d6",
+   "theme": {
+    "ko": "모의고사와 경기 대화",
+    "en": "Mock test and a match chat"
+   },
+   "newWords": [],
+   "sentences": [],
+   "quizzes": [
+    {
+     "id": "zh-q14261",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w101d5-4"
+     },
+     "audio": "奖杯",
+     "options": [
+      {
+       "meaning": {
+        "ko": "트로피",
+        "en": "trophy"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "점점 더",
+        "en": "more and more"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "힘내다, 응원하다",
+        "en": "come on!"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "선수",
+        "en": "athlete"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q14262",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w101d4-1"
+     },
+     "audio": "膝盖",
+     "options": [
+      {
+       "meaning": {
+        "ko": "코치",
+        "en": "coach"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "준비 운동, 워밍업",
+        "en": "warm up"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "무릎",
+        "en": "knee"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "쉬다",
+        "en": "rest"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q14263",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "선수",
+       "en": "athlete"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w101d3-2",
+       "hanzi": "拉伸",
+       "pinyin": "lāshēn"
+      },
+      {
+       "word": "zh-w101d2-1",
+       "hanzi": "选手",
+       "pinyin": "xuǎnshǒu"
+      },
+      {
+       "word": "zh-w101d3-1",
+       "hanzi": "热身",
+       "pinyin": "rèshēn"
+      },
+      {
+       "word": "zh-w101d1-4",
+       "hanzi": "观众",
+       "pinyin": "guānzhòng"
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q14264",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "경기",
+       "en": "match, competition"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w101d5-2",
+       "hanzi": "海报",
+       "pinyin": "hǎibào"
+      },
+      {
+       "word": "zh-w101d3-2",
+       "hanzi": "拉伸",
+       "pinyin": "lāshēn"
+      },
+      {
+       "word": "zh-w101d1-1",
+       "hanzi": "比赛",
+       "pinyin": "bǐsài"
+      },
+      {
+       "word": "zh-w101d1-2",
+       "hanzi": "决赛",
+       "pinyin": "juésài"
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q14265",
+     "type": "listen_true_false",
+     "audio": "选手们都很感动，观众也很激动。",
+     "sentence": "zh-s101d5-4",
+     "statement": {
+      "ko": "선수들도 감동했고, 관중도 흥분했어요.",
+      "en": "The athletes were moved, and the crowd was thrilled too."
+     },
+     "answer": true,
+     "xp": 10
+    },
+    {
+     "id": "zh-q14266",
+     "type": "listen_true_false",
+     "audio": "决赛的时候观众特别多。",
+     "sentence": "zh-s101d1-2",
+     "statement": {
+      "ko": "체력을 키우면 경기 중에 쉽게 지치지 않아요.",
+      "en": "Better fitness means you tire less during a match."
+     },
+     "answer": false,
+     "xp": 10
+    },
+    {
+     "id": "zh-q14267",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "时候",
+       "p": "shíhou"
+      },
+      {
+       "t": "观众",
+       "p": "guānzhòng"
+      },
+      {
+       "t": "特别",
+       "p": "tèbié"
+      },
+      {
+       "t": "多",
+       "p": "duō"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "결승전 때는 관중이 아주 많아요.",
+      "en": "The final draws a huge crowd."
+     },
+     "options": [
+      {
+       "word": "zh-w101d1-3",
+       "hanzi": "冠军",
+       "pinyin": "guànjūn"
+      },
+      {
+       "word": "zh-w101d3-4",
+       "hanzi": "汗",
+       "pinyin": "hàn"
+      },
+      {
+       "word": "zh-w101d1-2",
+       "hanzi": "决赛",
+       "pinyin": "juésài"
+      },
+      {
+       "word": "zh-w101d4-1",
+       "hanzi": "膝盖",
+       "pinyin": "xīgài"
+      }
+     ],
+     "answer": 2,
+     "sentence": "zh-s101d1-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q14268",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "今晚",
+       "p": "jīnwǎn"
+      },
+      {
+       "t": "有",
+       "p": "yǒu"
+      },
+      {
+       "t": "一场",
+       "p": "yìchǎng"
+      },
+      {
+       "t": "足球",
+       "p": "zúqiú"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "오늘 밤 축구 경기가 있어요.",
+      "en": "There's a football match tonight."
+     },
+     "options": [
+      {
+       "word": "zh-w101d1-3",
+       "hanzi": "冠军",
+       "pinyin": "guànjūn"
+      },
+      {
+       "word": "zh-w101d5-2",
+       "hanzi": "海报",
+       "pinyin": "hǎibào"
+      },
+      {
+       "word": "zh-w101d4-1",
+       "hanzi": "膝盖",
+       "pinyin": "xīgài"
+      },
+      {
+       "word": "zh-w101d1-1",
+       "hanzi": "比赛",
+       "pinyin": "bǐsài"
+      }
+     ],
+     "answer": 3,
+     "sentence": "zh-s101d1-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q14269",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "결승전 때는 관중이 아주 많아요.",
+       "en": "The final draws a huge crowd."
+      }
+     },
+     "blocks": [
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "时候",
+       "p": "shíhou"
+      },
+      {
+       "t": "决赛",
+       "p": "juésài"
+      },
+      {
+       "t": "特别",
+       "p": "tèbié"
+      },
+      {
+       "t": "观众",
+       "p": "guānzhòng"
+      },
+      {
+       "t": "多",
+       "p": "duō"
+      }
+     ],
+     "answer": [
+      "决赛",
+      "的",
+      "时候",
+      "观众",
+      "特别",
+      "多"
+     ],
+     "sentence": "zh-s101d1-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q14270",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w101d1-3"
+     },
+     "audio": "冠军",
+     "options": [
+      {
+       "meaning": {
+        "ko": "경기",
+        "en": "match, competition"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "우승",
+        "en": "champion"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "준비 운동, 워밍업",
+        "en": "warm up"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "힘내다, 응원하다",
+        "en": "come on!"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s101d3-1",
+     "zh-s101d3-2",
+     "zh-s101d3-3",
+     "zh-s101d3-4",
+     "zh-s101d4-1",
+     "zh-s101d4-2",
+     "zh-s101d4-3",
+     "zh-s101d4-4",
+     "zh-s101d5-1",
+     "zh-s101d5-2",
+     "zh-s101d5-3",
+     "zh-s101d5-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "mini_mock",
+       "minutes": 60,
+       "quizzes": [
+        "zh-q14261",
+        "zh-q14262",
+        "zh-q14263",
+        "zh-q14264",
+        "zh-q14265",
+        "zh-q14266",
+        "zh-q14267",
+        "zh-q14268",
+        "zh-q14269",
+        "zh-q14270"
+       ]
+      },
+      {
+       "block": "mistake_review",
+       "minutes": 30,
+       "srsWords": [
+        "zh-w101d1-1",
+        "zh-w101d2-2",
+        "zh-w101d3-3",
+        "zh-w101d4-1",
+        "zh-w101d5-4",
+        "zh-w101d5-2"
+       ]
+      },
+      {
+       "block": "weak_words",
+       "minutes": 20,
+       "srsWords": [
+        "zh-w101d2-4",
+        "zh-w101d3-4",
+        "zh-w101d5-2",
+        "zh-w101d5-3"
+       ]
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "story_mission",
+       "minutes": 60,
+       "mission": "zh-m101",
+       "quizzes": []
+      },
+      {
+       "block": "review",
+       "minutes": 50,
+       "srsWords": [
+        "zh-w101d1-1",
+        "zh-w101d2-2",
+        "zh-w101d3-3",
+        "zh-w101d4-1",
+        "zh-w101d5-4",
+        "zh-w101d5-2"
+       ]
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

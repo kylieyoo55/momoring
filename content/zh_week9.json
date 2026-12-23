@@ -1,0 +1,5960 @@
+{
+ "meta": {
+  "app": "Momoring",
+  "language": "zh",
+  "scope": "week 9",
+  "version": "2026-12-23",
+  "nativeLanguages": [
+   "ko",
+   "en"
+  ],
+  "tracks": [
+   "exam",
+   "conversation"
+  ],
+  "rules": {
+   "romanizationUnderEveryChineseItem": true,
+   "maxShadowingSentencesPerDay": 10,
+   "speechRecognition": false,
+   "minutesPerDay": 120,
+   "answerChecking": "on-device (option index, block order)"
+  }
+ },
+ "words": {
+  "zh-w9d1-1": {
+   "id": "zh-w9d1-1",
+   "hanzi": "喜欢",
+   "pinyin": "xǐhuan",
+   "meaning": {
+    "ko": "좋아하다",
+    "en": "like"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 9,
+   "day": 1
+  },
+  "zh-w9d1-2": {
+   "id": "zh-w9d1-2",
+   "hanzi": "看",
+   "pinyin": "kàn",
+   "meaning": {
+    "ko": "보다, 읽다",
+    "en": "look at, read"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 9,
+   "day": 1
+  },
+  "zh-w9d1-3": {
+   "id": "zh-w9d1-3",
+   "hanzi": "听",
+   "pinyin": "tīng",
+   "meaning": {
+    "ko": "듣다",
+    "en": "listen"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 9,
+   "day": 1
+  },
+  "zh-w9d1-4": {
+   "id": "zh-w9d1-4",
+   "hanzi": "音乐",
+   "pinyin": "yīnyuè",
+   "meaning": {
+    "ko": "음악",
+    "en": "music"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 9,
+   "day": 1
+  },
+  "zh-w9d2-1": {
+   "id": "zh-w9d2-1",
+   "hanzi": "运动",
+   "pinyin": "yùndòng",
+   "meaning": {
+    "ko": "운동, 운동하다",
+    "en": "sport, exercise"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 9,
+   "day": 2
+  },
+  "zh-w9d2-2": {
+   "id": "zh-w9d2-2",
+   "hanzi": "跑步",
+   "pinyin": "pǎobù",
+   "meaning": {
+    "ko": "달리기",
+    "en": "running"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 9,
+   "day": 2
+  },
+  "zh-w9d2-3": {
+   "id": "zh-w9d2-3",
+   "hanzi": "游戏",
+   "pinyin": "yóuxì",
+   "meaning": {
+    "ko": "게임",
+    "en": "game"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 9,
+   "day": 2
+  },
+  "zh-w9d2-4": {
+   "id": "zh-w9d2-4",
+   "hanzi": "玩",
+   "pinyin": "wán",
+   "meaning": {
+    "ko": "놀다",
+    "en": "play"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 9,
+   "day": 2
+  },
+  "zh-w9d3-1": {
+   "id": "zh-w9d3-1",
+   "hanzi": "电视",
+   "pinyin": "diànshì",
+   "meaning": {
+    "ko": "텔레비전",
+    "en": "TV"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 9,
+   "day": 3
+  },
+  "zh-w9d3-2": {
+   "id": "zh-w9d3-2",
+   "hanzi": "和",
+   "pinyin": "hé",
+   "meaning": {
+    "ko": "~와, ~과",
+    "en": "and, with"
+   },
+   "pos": "conj",
+   "image": "",
+   "hsk": 1,
+   "week": 9,
+   "day": 3
+  },
+  "zh-w9d3-3": {
+   "id": "zh-w9d3-3",
+   "hanzi": "没有",
+   "pinyin": "méiyǒu",
+   "meaning": {
+    "ko": "없다, 않았다",
+    "en": "do not have, did not"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 9,
+   "day": 3
+  },
+  "zh-w9d3-4": {
+   "id": "zh-w9d3-4",
+   "hanzi": "唱歌",
+   "pinyin": "chànggē",
+   "meaning": {
+    "ko": "노래하다",
+    "en": "sing"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 9,
+   "day": 3
+  },
+  "zh-w9d4-1": {
+   "id": "zh-w9d4-1",
+   "hanzi": "为什么",
+   "pinyin": "wèishénme",
+   "meaning": {
+    "ko": "왜, 어째서",
+    "en": "why"
+   },
+   "pos": "adv",
+   "image": "",
+   "hsk": 1,
+   "week": 9,
+   "day": 4
+  },
+  "zh-w9d4-2": {
+   "id": "zh-w9d4-2",
+   "hanzi": "因为",
+   "pinyin": "yīnwèi",
+   "meaning": {
+    "ko": "~때문에",
+    "en": "because"
+   },
+   "pos": "conj",
+   "image": "",
+   "hsk": 1,
+   "week": 9,
+   "day": 4
+  },
+  "zh-w9d4-3": {
+   "id": "zh-w9d4-3",
+   "hanzi": "所以",
+   "pinyin": "suǒyǐ",
+   "meaning": {
+    "ko": "그래서",
+    "en": "so, therefore"
+   },
+   "pos": "conj",
+   "image": "",
+   "hsk": 1,
+   "week": 9,
+   "day": 4
+  },
+  "zh-w9d4-4": {
+   "id": "zh-w9d4-4",
+   "hanzi": "但是",
+   "pinyin": "dànshì",
+   "meaning": {
+    "ko": "하지만",
+    "en": "but"
+   },
+   "pos": "conj",
+   "image": "",
+   "hsk": 1,
+   "week": 9,
+   "day": 4
+  },
+  "zh-w9d5-1": {
+   "id": "zh-w9d5-1",
+   "hanzi": "能",
+   "pinyin": "néng",
+   "meaning": {
+    "ko": "~할 수 있다",
+    "en": "can, be able to"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 9,
+   "day": 5
+  },
+  "zh-w9d5-2": {
+   "id": "zh-w9d5-2",
+   "hanzi": "读",
+   "pinyin": "dú",
+   "meaning": {
+    "ko": "읽다",
+    "en": "read"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 9,
+   "day": 5
+  },
+  "zh-w9d5-3": {
+   "id": "zh-w9d5-3",
+   "hanzi": "跟",
+   "pinyin": "gēn",
+   "meaning": {
+    "ko": "~와 함께",
+    "en": "with"
+   },
+   "pos": "prep",
+   "image": "",
+   "hsk": 1,
+   "week": 9,
+   "day": 5
+  },
+  "zh-w9d5-4": {
+   "id": "zh-w9d5-4",
+   "hanzi": "写",
+   "pinyin": "xiě",
+   "meaning": {
+    "ko": "쓰다",
+    "en": "write"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 9,
+   "day": 5
+  }
+ },
+ "sentences": {
+  "zh-s9d1-1": {
+   "id": "zh-s9d1-1",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "喜欢",
+     "p": "xǐhuan"
+    },
+    {
+     "t": "音乐",
+     "p": "yīnyuè"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我喜欢音乐。",
+   "pinyin": "Wǒ xǐhuan yīnyuè.",
+   "meaning": {
+    "ko": "저는 음악을 좋아해요.",
+    "en": "I like music."
+   },
+   "week": 9,
+   "day": 1
+  },
+  "zh-s9d1-2": {
+   "id": "zh-s9d1-2",
+   "tokens": [
+    {
+     "t": "你",
+     "p": "nǐ"
+    },
+    {
+     "t": "喜欢",
+     "p": "xǐhuan"
+    },
+    {
+     "t": "什么",
+     "p": "shénme"
+    },
+    {
+     "t": "？",
+     "p": ""
+    }
+   ],
+   "hanzi": "你喜欢什么？",
+   "pinyin": "Nǐ xǐhuan shénme?",
+   "meaning": {
+    "ko": "당신은 무엇을 좋아해요?",
+    "en": "What do you like?"
+   },
+   "week": 9,
+   "day": 1
+  },
+  "zh-s9d1-3": {
+   "id": "zh-s9d1-3",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "每天",
+     "p": "měitiān"
+    },
+    {
+     "t": "听",
+     "p": "tīng"
+    },
+    {
+     "t": "音乐",
+     "p": "yīnyuè"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我每天听音乐。",
+   "pinyin": "Wǒ měitiān tīng yīnyuè.",
+   "meaning": {
+    "ko": "저는 매일 음악을 들어요.",
+    "en": "I listen to music every day."
+   },
+   "week": 9,
+   "day": 1
+  },
+  "zh-s9d1-4": {
+   "id": "zh-s9d1-4",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "喜欢",
+     "p": "xǐhuan"
+    },
+    {
+     "t": "看",
+     "p": "kàn"
+    },
+    {
+     "t": "书",
+     "p": "shū"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我喜欢看书。",
+   "pinyin": "Wǒ xǐhuan kàn shū.",
+   "meaning": {
+    "ko": "저는 책 읽기를 좋아해요.",
+    "en": "I like reading books."
+   },
+   "week": 9,
+   "day": 1
+  },
+  "zh-s9d2-1": {
+   "id": "zh-s9d2-1",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "喜欢",
+     "p": "xǐhuan"
+    },
+    {
+     "t": "运动",
+     "p": "yùndòng"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我喜欢运动。",
+   "pinyin": "Wǒ xǐhuan yùndòng.",
+   "meaning": {
+    "ko": "저는 운동을 좋아해요.",
+    "en": "I like sports."
+   },
+   "week": 9,
+   "day": 2
+  },
+  "zh-s9d2-2": {
+   "id": "zh-s9d2-2",
+   "tokens": [
+    {
+     "t": "今天",
+     "p": "jīntiān"
+    },
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "跑步",
+     "p": "pǎobù"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "今天我跑步。",
+   "pinyin": "Jīntiān wǒ pǎobù.",
+   "meaning": {
+    "ko": "오늘 달리기를 해요.",
+    "en": "I go running today."
+   },
+   "week": 9,
+   "day": 2
+  },
+  "zh-s9d2-3": {
+   "id": "zh-s9d2-3",
+   "tokens": [
+    {
+     "t": "他",
+     "p": "tā"
+    },
+    {
+     "t": "喜欢",
+     "p": "xǐhuan"
+    },
+    {
+     "t": "玩",
+     "p": "wán"
+    },
+    {
+     "t": "游戏",
+     "p": "yóuxì"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "他喜欢玩游戏。",
+   "pinyin": "Tā xǐhuan wán yóuxì.",
+   "meaning": {
+    "ko": "그는 게임하는 것을 좋아해요.",
+    "en": "He likes playing games."
+   },
+   "week": 9,
+   "day": 2
+  },
+  "zh-s9d2-4": {
+   "id": "zh-s9d2-4",
+   "tokens": [
+    {
+     "t": "你",
+     "p": "nǐ"
+    },
+    {
+     "t": "玩",
+     "p": "wán"
+    },
+    {
+     "t": "游戏",
+     "p": "yóuxì"
+    },
+    {
+     "t": "吗",
+     "p": "ma"
+    },
+    {
+     "t": "？",
+     "p": ""
+    }
+   ],
+   "hanzi": "你玩游戏吗？",
+   "pinyin": "Nǐ wán yóuxì ma?",
+   "meaning": {
+    "ko": "게임 해요?",
+    "en": "Do you play games?"
+   },
+   "week": 9,
+   "day": 2
+  },
+  "zh-s9d3-1": {
+   "id": "zh-s9d3-1",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "和",
+     "p": "hé"
+    },
+    {
+     "t": "朋友",
+     "p": "péngyou"
+    },
+    {
+     "t": "一起",
+     "p": "yìqǐ"
+    },
+    {
+     "t": "看",
+     "p": "kàn"
+    },
+    {
+     "t": "电视",
+     "p": "diànshì"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我和朋友一起看电视。",
+   "pinyin": "Wǒ hé péngyou yìqǐ kàn diànshì.",
+   "meaning": {
+    "ko": "저는 친구와 함께 텔레비전을 봐요.",
+    "en": "I watch TV with my friend."
+   },
+   "week": 9,
+   "day": 3
+  },
+  "zh-s9d3-2": {
+   "id": "zh-s9d3-2",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "看",
+     "p": "kàn"
+    },
+    {
+     "t": "电视",
+     "p": "diànshì"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我看电视。",
+   "pinyin": "Wǒ kàn diànshì.",
+   "meaning": {
+    "ko": "저는 텔레비전을 봐요.",
+    "en": "I watch TV."
+   },
+   "week": 9,
+   "day": 3
+  },
+  "zh-s9d3-3": {
+   "id": "zh-s9d3-3",
+   "tokens": [
+    {
+     "t": "他",
+     "p": "tā"
+    },
+    {
+     "t": "喜欢",
+     "p": "xǐhuan"
+    },
+    {
+     "t": "唱歌",
+     "p": "chànggē"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "他喜欢唱歌。",
+   "pinyin": "Tā xǐhuan chànggē.",
+   "meaning": {
+    "ko": "그는 노래하는 것을 좋아해요.",
+    "en": "He likes singing."
+   },
+   "week": 9,
+   "day": 3
+  },
+  "zh-s9d4-1": {
+   "id": "zh-s9d4-1",
+   "tokens": [
+    {
+     "t": "你",
+     "p": "nǐ"
+    },
+    {
+     "t": "为什么",
+     "p": "wèishénme"
+    },
+    {
+     "t": "喜欢",
+     "p": "xǐhuan"
+    },
+    {
+     "t": "音乐",
+     "p": "yīnyuè"
+    },
+    {
+     "t": "？",
+     "p": ""
+    }
+   ],
+   "hanzi": "你为什么喜欢音乐？",
+   "pinyin": "Nǐ wèishénme xǐhuan yīnyuè?",
+   "meaning": {
+    "ko": "왜 음악을 좋아해요?",
+    "en": "Why do you like music?"
+   },
+   "week": 9,
+   "day": 4
+  },
+  "zh-s9d4-2": {
+   "id": "zh-s9d4-2",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "喜欢",
+     "p": "xǐhuan"
+    },
+    {
+     "t": "运动",
+     "p": "yùndòng"
+    },
+    {
+     "t": "，",
+     "p": ""
+    },
+    {
+     "t": "但是",
+     "p": "dànshì"
+    },
+    {
+     "t": "不",
+     "p": "bù"
+    },
+    {
+     "t": "喜欢",
+     "p": "xǐhuan"
+    },
+    {
+     "t": "跑步",
+     "p": "pǎobù"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我喜欢运动，但是不喜欢跑步。",
+   "pinyin": "Wǒ xǐhuan yùndòng, dànshì bù xǐhuan pǎobù.",
+   "meaning": {
+    "ko": "저는 운동을 좋아하지만 달리기는 좋아하지 않아요.",
+    "en": "I like sports, but I do not like running."
+   },
+   "week": 9,
+   "day": 4
+  },
+  "zh-s9d4-3": {
+   "id": "zh-s9d4-3",
+   "tokens": [
+    {
+     "t": "因为",
+     "p": "yīnwèi"
+    },
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "好",
+     "p": "hǎo"
+    },
+    {
+     "t": "，",
+     "p": ""
+    },
+    {
+     "t": "所以",
+     "p": "suǒyǐ"
+    },
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "去",
+     "p": "qù"
+    },
+    {
+     "t": "运动",
+     "p": "yùndòng"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "因为我很好，所以我去运动。",
+   "pinyin": "Yīnwèi wǒ hěn hǎo, suǒyǐ wǒ qù yùndòng.",
+   "meaning": {
+    "ko": "기분이 좋아서 운동하러 가요.",
+    "en": "I am in a good mood, so I go exercise."
+   },
+   "week": 9,
+   "day": 4
+  },
+  "zh-s9d5-1": {
+   "id": "zh-s9d5-1",
+   "tokens": [
+    {
+     "t": "你",
+     "p": "nǐ"
+    },
+    {
+     "t": "能",
+     "p": "néng"
+    },
+    {
+     "t": "说",
+     "p": "shuō"
+    },
+    {
+     "t": "汉语",
+     "p": "hànyǔ"
+    },
+    {
+     "t": "吗",
+     "p": "ma"
+    },
+    {
+     "t": "？",
+     "p": ""
+    }
+   ],
+   "hanzi": "你能说汉语吗？",
+   "pinyin": "Nǐ néng shuō hànyǔ ma?",
+   "meaning": {
+    "ko": "중국어를 할 수 있어요?",
+    "en": "Can you speak Chinese?"
+   },
+   "week": 9,
+   "day": 5
+  },
+  "zh-s9d5-2": {
+   "id": "zh-s9d5-2",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "喜欢",
+     "p": "xǐhuan"
+    },
+    {
+     "t": "读",
+     "p": "dú"
+    },
+    {
+     "t": "书",
+     "p": "shū"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我喜欢读书。",
+   "pinyin": "Wǒ xǐhuan dú shū.",
+   "meaning": {
+    "ko": "저는 책 읽기를 좋아해요.",
+    "en": "I like reading books."
+   },
+   "week": 9,
+   "day": 5
+  },
+  "zh-s9d5-3": {
+   "id": "zh-s9d5-3",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "跟",
+     "p": "gēn"
+    },
+    {
+     "t": "朋友",
+     "p": "péngyou"
+    },
+    {
+     "t": "去",
+     "p": "qù"
+    },
+    {
+     "t": "运动",
+     "p": "yùndòng"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我跟朋友去运动。",
+   "pinyin": "Wǒ gēn péngyou qù yùndòng.",
+   "meaning": {
+    "ko": "저는 친구와 함께 운동하러 가요.",
+    "en": "I go exercising with my friend."
+   },
+   "week": 9,
+   "day": 5
+  },
+  "zh-s9d5-4": {
+   "id": "zh-s9d5-4",
+   "tokens": [
+    {
+     "t": "你",
+     "p": "nǐ"
+    },
+    {
+     "t": "喜欢",
+     "p": "xǐhuan"
+    },
+    {
+     "t": "唱歌",
+     "p": "chànggē"
+    },
+    {
+     "t": "吗",
+     "p": "ma"
+    },
+    {
+     "t": "？",
+     "p": ""
+    }
+   ],
+   "hanzi": "你喜欢唱歌吗？",
+   "pinyin": "Nǐ xǐhuan chànggē ma?",
+   "meaning": {
+    "ko": "노래 좋아해요?",
+    "en": "Do you like singing?"
+   },
+   "week": 9,
+   "day": 5
+  }
+ },
+ "grammar": {
+  "zh-g9-0": {
+   "week": 9,
+   "text": {
+    "ko": "좋아하는 일은 喜欢 + 동사로 말해요: 我喜欢看书 (나는 책 읽기를 좋아해요). 이유는 因为 (~때문에)로 말하고, 所以 (그래서)로 이어요.",
+    "en": "Say what you like with 喜欢 + verb: 我喜欢看书 (I like reading books). Give a reason with 因为 (because) and continue with 所以 (so)."
+   },
+   "examples": [
+    "zh-s9d1-4",
+    "zh-s9d4-3"
+   ]
+  }
+ },
+ "missions": {
+  "zh-m9": {
+   "id": "zh-m9",
+   "title": {
+    "ko": "취미 이야기하기",
+    "en": "Talking about hobbies"
+   },
+   "steps": [
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "喜欢",
+       "p": "xǐhuan"
+      },
+      {
+       "t": "什么",
+       "p": "shénme"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "你喜欢什么？",
+     "pinyin": "Nǐ xǐhuan shénme?",
+     "meaning": {
+      "ko": "무엇을 좋아해요?",
+      "en": "What do you like?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "喜欢",
+         "p": "xǐhuan"
+        },
+        {
+         "t": "音乐",
+         "p": "yīnyuè"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我喜欢音乐。",
+       "pinyin": "Wǒ xǐhuan yīnyuè.",
+       "meaning": {
+        "ko": "저는 음악을 좋아해요.",
+        "en": "I like music."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "去",
+         "p": "qù"
+        },
+        {
+         "t": "学校",
+         "p": "xuéxiào"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我去学校。",
+       "pinyin": "Wǒ qù xuéxiào.",
+       "meaning": {
+        "ko": "저는 학교에 가요.",
+        "en": "I go to school."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "为什么",
+       "p": "wèishénme"
+      },
+      {
+       "t": "喜欢",
+       "p": "xǐhuan"
+      },
+      {
+       "t": "音乐",
+       "p": "yīnyuè"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "你为什么喜欢音乐？",
+     "pinyin": "Nǐ wèishénme xǐhuan yīnyuè?",
+     "meaning": {
+      "ko": "왜 음악을 좋아해요?",
+      "en": "Why do you like music?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "因为",
+         "p": "yīnwèi"
+        },
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "每天",
+         "p": "měitiān"
+        },
+        {
+         "t": "听",
+         "p": "tīng"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "因为我每天听。",
+       "pinyin": "Yīnwèi wǒ měitiān tīng.",
+       "meaning": {
+        "ko": "매일 듣기 때문이에요.",
+        "en": "Because I listen every day."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "七",
+         "p": "qī"
+        },
+        {
+         "t": "点",
+         "p": "diǎn"
+        },
+        {
+         "t": "起床",
+         "p": "qǐchuáng"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我七点起床。",
+       "pinyin": "Wǒ qī diǎn qǐchuáng.",
+       "meaning": {
+        "ko": "저는 7시에 일어나요.",
+        "en": "I get up at 7."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "好",
+       "p": "hǎo"
+      },
+      {
+       "t": "，",
+       "p": ""
+      },
+      {
+       "t": "今天",
+       "p": "jīntiān"
+      },
+      {
+       "t": "我们",
+       "p": "wǒmen"
+      },
+      {
+       "t": "一起",
+       "p": "yìqǐ"
+      },
+      {
+       "t": "听",
+       "p": "tīng"
+      },
+      {
+       "t": "音乐",
+       "p": "yīnyuè"
+      },
+      {
+       "t": "！",
+       "p": ""
+      }
+     ],
+     "hanzi": "好，今天我们一起听音乐！",
+     "pinyin": "Hǎo, jīntiān wǒmen yìqǐ tīng yīnyuè!",
+     "meaning": {
+      "ko": "좋아요, 오늘 같이 음악 들어요!",
+      "en": "OK, let's listen to music together today!"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "好",
+         "p": "hǎo"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "！",
+         "p": ""
+        }
+       ],
+       "hanzi": "好的！",
+       "pinyin": "Hǎo de!",
+       "meaning": {
+        "ko": "좋아요!",
+        "en": "Sounds good!"
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "喜欢",
+         "p": "xǐhuan"
+        },
+        {
+         "t": "唱歌",
+         "p": "chànggē"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我不喜欢唱歌。",
+       "pinyin": "Wǒ bù xǐhuan chànggē.",
+       "meaning": {
+        "ko": "저는 노래를 안 좋아해요.",
+        "en": "I don't like singing."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "再见",
+       "p": "zàijiàn"
+      },
+      {
+       "t": "！",
+       "p": ""
+      }
+     ],
+     "hanzi": "再见！",
+     "pinyin": "Zàijiàn!",
+     "meaning": {
+      "ko": "안녕히 가세요!",
+      "en": "Goodbye!"
+     }
+    }
+   ]
+  },
+  "zh-d9d1": {
+   "id": "zh-d9d1",
+   "title": {
+    "ko": "취미 묻기",
+    "en": "Asking about hobbies"
+   },
+   "steps": [
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "喜欢",
+       "p": "xǐhuan"
+      },
+      {
+       "t": "做",
+       "p": "zuò"
+      },
+      {
+       "t": "什么",
+       "p": "shénme"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "你喜欢做什么？",
+     "pinyin": "Nǐ xǐhuan zuò shénme?",
+     "meaning": {
+      "ko": "무슨 걸 좋아해요?",
+      "en": "What do you like to do?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "喜欢",
+         "p": "xǐhuan"
+        },
+        {
+         "t": "听",
+         "p": "tīng"
+        },
+        {
+         "t": "音乐",
+         "p": "yīnyuè"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我喜欢听音乐。",
+       "pinyin": "Wǒ xǐhuan tīng yīnyuè.",
+       "meaning": {
+        "ko": "음악 듣는 걸 좋아해요.",
+        "en": "I like listening to music."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "累",
+         "p": "lèi"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我很累。",
+       "pinyin": "Wǒ hěn lèi.",
+       "meaning": {
+        "ko": "나 피곤해요.",
+        "en": "I am tired."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "会",
+       "p": "huì"
+      },
+      {
+       "t": "唱歌",
+       "p": "chànggē"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "你会唱歌吗？",
+     "pinyin": "Nǐ huì chànggē ma?",
+     "meaning": {
+      "ko": "노래할 줄 알아요?",
+      "en": "Can you sing?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "会",
+         "p": "huì"
+        },
+        {
+         "t": "唱歌",
+         "p": "chànggē"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "但是",
+         "p": "dànshì"
+        },
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "好",
+         "p": "hǎo"
+        },
+        {
+         "t": "听",
+         "p": "tīng"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我会唱歌，但是不好听。",
+       "pinyin": "Wǒ huì chànggē, dànshì bù hǎo tīng.",
+       "meaning": {
+        "ko": "노래는 할 줄 알지만 잘하지는 못해요.",
+        "en": "I can sing, but not well."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "喝",
+         "p": "hē"
+        },
+        {
+         "t": "水",
+         "p": "shuǐ"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我不喝水。",
+       "pinyin": "Wǒ bù hē shuǐ.",
+       "meaning": {
+        "ko": "저는 물을 안 마셔요.",
+        "en": "I don't drink water."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d9d2": {
+   "id": "zh-d9d2",
+   "title": {
+    "ko": "주말에 뭐 할지 묻기",
+    "en": "What to do on the weekend"
+   },
+   "steps": [
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "周末",
+       "p": "zhōumò"
+      },
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "看",
+       "p": "kàn"
+      },
+      {
+       "t": "电视",
+       "p": "diànshì"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "周末你看电视吗？",
+     "pinyin": "Zhōumò nǐ kàn diànshì ma?",
+     "meaning": {
+      "ko": "주말에 TV 봐요?",
+      "en": "Do you watch TV on weekends?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "有时候",
+         "p": "yǒushíhou"
+        },
+        {
+         "t": "看",
+         "p": "kàn"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "因为",
+         "p": "yīnwèi"
+        },
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "喜欢",
+         "p": "xǐhuan"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "有时候看，因为我喜欢。",
+       "pinyin": "Yǒushíhou kàn, yīnwèi wǒ xǐhuan.",
+       "meaning": {
+        "ko": "가끔 봐요. 좋아하거든요.",
+        "en": "Sometimes, because I like it."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "累",
+         "p": "lèi"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我很累。",
+       "pinyin": "Wǒ hěn lèi.",
+       "meaning": {
+        "ko": "나 피곤해요.",
+        "en": "I am tired."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "那",
+       "p": "nà"
+      },
+      {
+       "t": "我们",
+       "p": "wǒmen"
+      },
+      {
+       "t": "一起",
+       "p": "yìqǐ"
+      },
+      {
+       "t": "玩",
+       "p": "wán"
+      },
+      {
+       "t": "游戏",
+       "p": "yóuxì"
+      },
+      {
+       "t": "好",
+       "p": "hǎo"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "那我们一起玩游戏好吗？",
+     "pinyin": "Nà wǒmen yìqǐ wán yóuxì hǎo ma?",
+     "meaning": {
+      "ko": "그럼 같이 게임할래요?",
+      "en": "Then shall we play a game together?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "好",
+         "p": "hǎo"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "们",
+         "p": "men"
+        },
+        {
+         "t": "玩",
+         "p": "wán"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "好的，我们玩。",
+       "pinyin": "Hǎo de, wǒ men wán.",
+       "meaning": {
+        "ko": "좋아요, 같이 해요.",
+        "en": "OK, let's play."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "喝",
+         "p": "hē"
+        },
+        {
+         "t": "水",
+         "p": "shuǐ"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我不喝水。",
+       "pinyin": "Wǒ bù hē shuǐ.",
+       "meaning": {
+        "ko": "저는 물을 안 마셔요.",
+        "en": "I don't drink water."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d9d3": {
+   "id": "zh-d9d3",
+   "title": {
+    "ko": "운동 좋아하는지 묻기",
+    "en": "Asking about exercise"
+   },
+   "steps": [
+    {
+     "speaker": "同事",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "喜欢",
+       "p": "xǐhuan"
+      },
+      {
+       "t": "运动",
+       "p": "yùndòng"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "你喜欢运动吗？",
+     "pinyin": "Nǐ xǐhuan yùndòng ma?",
+     "meaning": {
+      "ko": "운동 좋아해요?",
+      "en": "Do you like exercise?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "喜欢",
+         "p": "xǐhuan"
+        },
+        {
+         "t": "跑步",
+         "p": "pǎobù"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "好",
+         "p": "hǎo"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我喜欢跑步，很好。",
+       "pinyin": "Wǒ xǐhuan pǎobù, hěn hǎo.",
+       "meaning": {
+        "ko": "달리기를 좋아해요. 좋아요.",
+        "en": "I like running, it is good."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "累",
+         "p": "lèi"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我很累。",
+       "pinyin": "Wǒ hěn lèi.",
+       "meaning": {
+        "ko": "나 피곤해요.",
+        "en": "I am tired."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "同事",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "能",
+       "p": "néng"
+      },
+      {
+       "t": "游泳",
+       "p": "yóuyǒng"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "你能游泳吗？",
+     "pinyin": "Nǐ néng yóuyǒng ma?",
+     "meaning": {
+      "ko": "수영할 수 있어요?",
+      "en": "Can you swim?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "能",
+         "p": "néng"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "们",
+         "p": "men"
+        },
+        {
+         "t": "一起",
+         "p": "yìqǐ"
+        },
+        {
+         "t": "去",
+         "p": "qù"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "能，我们一起去。",
+       "pinyin": "Néng, wǒ men yìqǐ qù.",
+       "meaning": {
+        "ko": "할 수 있어요. 같이 가요.",
+        "en": "Yes, let's go together."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "喝",
+         "p": "hē"
+        },
+        {
+         "t": "水",
+         "p": "shuǐ"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我不喝水。",
+       "pinyin": "Wǒ bù hē shuǐ.",
+       "meaning": {
+        "ko": "저는 물을 안 마셔요.",
+        "en": "I don't drink water."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d9d4": {
+   "id": "zh-d9d4",
+   "title": {
+    "ko": "노래 듣고 말하기",
+    "en": "Talking about songs"
+   },
+   "steps": [
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "听",
+       "p": "tīng"
+      },
+      {
+       "t": "什么",
+       "p": "shénme"
+      },
+      {
+       "t": "音乐",
+       "p": "yīnyuè"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "你听什么音乐？",
+     "pinyin": "Nǐ tīng shénme yīnyuè?",
+     "meaning": {
+      "ko": "무슨 음악 들어요?",
+      "en": "What music do you listen to?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "听",
+         "p": "tīng"
+        },
+        {
+         "t": "中文",
+         "p": "zhōngwén"
+        },
+        {
+         "t": "歌",
+         "p": "gē"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我听中文歌。",
+       "pinyin": "Wǒ tīng zhōngwén gē.",
+       "meaning": {
+        "ko": "중국 노래를 들어요.",
+        "en": "I listen to Chinese songs."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "累",
+         "p": "lèi"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我很累。",
+       "pinyin": "Wǒ hěn lèi.",
+       "meaning": {
+        "ko": "나 피곤해요.",
+        "en": "I am tired."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "为什么",
+       "p": "wèishénme"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "为什么？",
+     "pinyin": "Wèishénme?",
+     "meaning": {
+      "ko": "왜요?",
+      "en": "Why?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "因为",
+         "p": "yīnwèi"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "好听",
+         "p": "hǎotīng"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "因为很好听。",
+       "pinyin": "Yīnwèi hěn hǎotīng.",
+       "meaning": {
+        "ko": "듣기 좋거든요.",
+        "en": "Because it sounds nice."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "喝",
+         "p": "hē"
+        },
+        {
+         "t": "水",
+         "p": "shuǐ"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我不喝水。",
+       "pinyin": "Wǒ bù hē shuǐ.",
+       "meaning": {
+        "ko": "저는 물을 안 마셔요.",
+        "en": "I don't drink water."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d9d5": {
+   "id": "zh-d9d5",
+   "title": {
+    "ko": "게임과 독서 이야기",
+    "en": "Games and reading"
+   },
+   "steps": [
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "会",
+       "p": "huì"
+      },
+      {
+       "t": "读",
+       "p": "dú"
+      },
+      {
+       "t": "中文",
+       "p": "zhōngwén"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "你会读中文吗？",
+     "pinyin": "Nǐ huì dú zhōngwén ma?",
+     "meaning": {
+      "ko": "중국어 읽을 줄 알아요?",
+      "en": "Can you read Chinese?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "会",
+         "p": "huì"
+        },
+        {
+         "t": "读",
+         "p": "dú"
+        },
+        {
+         "t": "一点",
+         "p": "yìdiǎn"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我会读一点。",
+       "pinyin": "Wǒ huì dú yìdiǎn.",
+       "meaning": {
+        "ko": "조금 읽을 줄 알아요.",
+        "en": "I can read a little."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "累",
+         "p": "lèi"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我很累。",
+       "pinyin": "Wǒ hěn lèi.",
+       "meaning": {
+        "ko": "나 피곤해요.",
+        "en": "I am tired."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "会",
+       "p": "huì"
+      },
+      {
+       "t": "写",
+       "p": "xiě"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "你会写吗？",
+     "pinyin": "Nǐ huì xiě ma?",
+     "meaning": {
+      "ko": "쓸 줄도 알아요?",
+      "en": "Can you also write?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "写",
+         "p": "xiě"
+        },
+        {
+         "t": "得",
+         "p": "de"
+        },
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "好",
+         "p": "hǎo"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "但是",
+         "p": "dànshì"
+        },
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "练习",
+         "p": "liànxí"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "写得不好，但是我练习。",
+       "pinyin": "Xiě de bù hǎo, dànshì wǒ liànxí.",
+       "meaning": {
+        "ko": "잘 못 쓰지만 연습하고 있어요.",
+        "en": "I write not so well, but I am practising."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "喝",
+         "p": "hē"
+        },
+        {
+         "t": "水",
+         "p": "shuǐ"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我不喝水。",
+       "pinyin": "Wǒ bù hē shuǐ.",
+       "meaning": {
+        "ko": "저는 물을 안 마셔요.",
+        "en": "I don't drink water."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "days": [
+  {
+   "week": 9,
+   "day": 1,
+   "id": "zh-w9d1",
+   "theme": {
+    "ko": "취미 이야기",
+    "en": "Talking about hobbies"
+   },
+   "newWords": [
+    "zh-w9d1-1",
+    "zh-w9d1-2",
+    "zh-w9d1-3",
+    "zh-w9d1-4"
+   ],
+   "sentences": [
+    "zh-s9d1-1",
+    "zh-s9d1-2",
+    "zh-s9d1-3",
+    "zh-s9d1-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q1201",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w9d1-1"
+     },
+     "audio": "喜欢",
+     "options": [
+      {
+       "meaning": {
+        "ko": "쓰다",
+        "en": "write"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "좋아하다",
+        "en": "like"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "~때문에",
+        "en": "because"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "게임",
+        "en": "game"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1202",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w9d1-2"
+     },
+     "audio": "看",
+     "options": [
+      {
+       "meaning": {
+        "ko": "노래하다",
+        "en": "sing"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "보다, 읽다",
+        "en": "look at, read"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "~때문에",
+        "en": "because"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "~와, ~과",
+        "en": "and, with"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1203",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w9d1-3"
+     },
+     "audio": "听",
+     "options": [
+      {
+       "meaning": {
+        "ko": "~와 함께",
+        "en": "with"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "듣다",
+        "en": "listen"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "보다, 읽다",
+        "en": "look at, read"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "~때문에",
+        "en": "because"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1204",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w9d1-4"
+     },
+     "audio": "音乐",
+     "options": [
+      {
+       "meaning": {
+        "ko": "달리기",
+        "en": "running"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "음악",
+        "en": "music"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "읽다",
+        "en": "read"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "운동, 운동하다",
+        "en": "sport, exercise"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1205",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "좋아하다",
+       "en": "like"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w9d4-4",
+       "hanzi": "但是",
+       "pinyin": "dànshì"
+      },
+      {
+       "word": "zh-w9d1-1",
+       "hanzi": "喜欢",
+       "pinyin": "xǐhuan"
+      },
+      {
+       "word": "zh-w9d4-3",
+       "hanzi": "所以",
+       "pinyin": "suǒyǐ"
+      },
+      {
+       "word": "zh-w9d3-3",
+       "hanzi": "没有",
+       "pinyin": "méiyǒu"
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1206",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "듣다",
+       "en": "listen"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w9d2-3",
+       "hanzi": "游戏",
+       "pinyin": "yóuxì"
+      },
+      {
+       "word": "zh-w9d3-1",
+       "hanzi": "电视",
+       "pinyin": "diànshì"
+      },
+      {
+       "word": "zh-w9d4-2",
+       "hanzi": "因为",
+       "pinyin": "yīnwèi"
+      },
+      {
+       "word": "zh-w9d1-3",
+       "hanzi": "听",
+       "pinyin": "tīng"
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1207",
+     "type": "pick_tone",
+     "audio": "看",
+     "show": {
+      "hanzi": "看"
+     },
+     "syllable": "kàn",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 4,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1208",
+     "type": "pick_tone",
+     "audio": "音",
+     "show": {
+      "hanzi": "音"
+     },
+     "syllable": "yīn",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1209",
+     "type": "pinyin_dictation",
+     "audio": "喜欢",
+     "blocks": [
+      "yuè",
+      "huan",
+      "xǐ"
+     ],
+     "answer": [
+      "xǐ",
+      "huan"
+     ],
+     "reveal": {
+      "hanzi": "喜欢",
+      "pinyin": "xǐhuan"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q1210",
+     "type": "pinyin_dictation",
+     "audio": "音乐",
+     "blocks": [
+      "yuè",
+      "wèi",
+      "yīn"
+     ],
+     "answer": [
+      "yīn",
+      "yuè"
+     ],
+     "reveal": {
+      "hanzi": "音乐",
+      "pinyin": "yīnyuè"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q1211",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "저는 음악을 좋아해요.",
+       "en": "I like music."
+      }
+     },
+     "blocks": [
+      {
+       "t": "音乐",
+       "p": "yīnyuè"
+      },
+      {
+       "t": "喜欢",
+       "p": "xǐhuan"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      }
+     ],
+     "answer": [
+      "我",
+      "喜欢",
+      "音乐"
+     ],
+     "sentence": "zh-s9d1-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q1212",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "당신은 무엇을 좋아해요?",
+       "en": "What do you like?"
+      }
+     },
+     "blocks": [
+      {
+       "t": "什么",
+       "p": "shénme"
+      },
+      {
+       "t": "喜欢",
+       "p": "xǐhuan"
+      },
+      {
+       "t": "你",
+       "p": "nǐ"
+      }
+     ],
+     "answer": [
+      "你",
+      "喜欢",
+      "什么"
+     ],
+     "sentence": "zh-s9d1-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q1213",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "音乐",
+       "p": "yīnyuè"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "저는 음악을 좋아해요.",
+      "en": "I like music."
+     },
+     "options": [
+      {
+       "word": "zh-w9d1-4",
+       "hanzi": "音乐",
+       "pinyin": "yīnyuè"
+      },
+      {
+       "word": "zh-w9d1-1",
+       "hanzi": "喜欢",
+       "pinyin": "xǐhuan"
+      },
+      {
+       "word": "zh-w9d1-3",
+       "hanzi": "听",
+       "pinyin": "tīng"
+      },
+      {
+       "word": "zh-w9d1-2",
+       "hanzi": "看",
+       "pinyin": "kàn"
+      }
+     ],
+     "answer": 1,
+     "sentence": "zh-s9d1-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q1214",
+     "type": "listen_true_false",
+     "audio": "我喜欢音乐。",
+     "sentence": "zh-s9d1-1",
+     "statement": {
+      "ko": "저는 음악을 좋아해요.",
+      "en": "I like music."
+     },
+     "answer": true,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s9d1-1",
+     "zh-s9d1-2",
+     "zh-s9d1-3",
+     "zh-s9d1-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w8d5-1",
+        "zh-w8d5-2",
+        "zh-w8d5-3",
+        "zh-w8d5-4"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w9d1-1",
+        "zh-w9d1-2",
+        "zh-w9d1-3",
+        "zh-w9d1-4"
+       ],
+       "quizzes": [
+        "zh-q1201",
+        "zh-q1202",
+        "zh-q1203",
+        "zh-q1204",
+        "zh-q1205",
+        "zh-q1206"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q1207",
+        "zh-q1208",
+        "zh-q1209",
+        "zh-q1210",
+        "zh-q1214"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q1211",
+        "zh-q1212"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q1213"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d9d1",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w8d5-1",
+        "zh-w8d5-2",
+        "zh-w8d5-3",
+        "zh-w8d5-4"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w9d1-1",
+        "zh-w9d1-2",
+        "zh-w9d1-3",
+        "zh-w9d1-4"
+       ],
+       "sentences": [
+        "zh-s9d1-1",
+        "zh-s9d1-2",
+        "zh-s9d1-3",
+        "zh-s9d1-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q1207",
+        "zh-q1208",
+        "zh-q1209",
+        "zh-q1210",
+        "zh-q1214"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q1211",
+        "zh-q1212"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q1213"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d9d1",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 9,
+   "day": 2,
+   "id": "zh-w9d2",
+   "theme": {
+    "ko": "운동과 게임",
+    "en": "Sports and games"
+   },
+   "newWords": [
+    "zh-w9d2-1",
+    "zh-w9d2-2",
+    "zh-w9d2-3",
+    "zh-w9d2-4"
+   ],
+   "sentences": [
+    "zh-s9d2-1",
+    "zh-s9d2-2",
+    "zh-s9d2-3",
+    "zh-s9d2-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q1221",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w9d2-1"
+     },
+     "audio": "运动",
+     "options": [
+      {
+       "meaning": {
+        "ko": "~와, ~과",
+        "en": "and, with"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "~할 수 있다",
+        "en": "can, be able to"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "운동, 운동하다",
+        "en": "sport, exercise"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "달리기",
+        "en": "running"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1222",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w9d2-2"
+     },
+     "audio": "跑步",
+     "options": [
+      {
+       "meaning": {
+        "ko": "듣다",
+        "en": "listen"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "달리기",
+        "en": "running"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "음악",
+        "en": "music"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "~할 수 있다",
+        "en": "can, be able to"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1223",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w9d2-3"
+     },
+     "audio": "游戏",
+     "options": [
+      {
+       "meaning": {
+        "ko": "~와 함께",
+        "en": "with"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "읽다",
+        "en": "read"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "게임",
+        "en": "game"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "듣다",
+        "en": "listen"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1224",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w9d2-4"
+     },
+     "audio": "玩",
+     "options": [
+      {
+       "meaning": {
+        "ko": "~때문에",
+        "en": "because"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "하지만",
+        "en": "but"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "놀다",
+        "en": "play"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "운동, 운동하다",
+        "en": "sport, exercise"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1225",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "운동, 운동하다",
+       "en": "sport, exercise"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w9d2-1",
+       "hanzi": "运动",
+       "pinyin": "yùndòng"
+      },
+      {
+       "word": "zh-w9d4-3",
+       "hanzi": "所以",
+       "pinyin": "suǒyǐ"
+      },
+      {
+       "word": "zh-w9d4-2",
+       "hanzi": "因为",
+       "pinyin": "yīnwèi"
+      },
+      {
+       "word": "zh-w9d4-1",
+       "hanzi": "为什么",
+       "pinyin": "wèishénme"
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1226",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "게임",
+       "en": "game"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w9d5-2",
+       "hanzi": "读",
+       "pinyin": "dú"
+      },
+      {
+       "word": "zh-w9d2-3",
+       "hanzi": "游戏",
+       "pinyin": "yóuxì"
+      },
+      {
+       "word": "zh-w9d3-4",
+       "hanzi": "唱歌",
+       "pinyin": "chànggē"
+      },
+      {
+       "word": "zh-w9d3-3",
+       "hanzi": "没有",
+       "pinyin": "méiyǒu"
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1227",
+     "type": "pick_tone",
+     "audio": "跑",
+     "show": {
+      "hanzi": "跑"
+     },
+     "syllable": "pǎo",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1228",
+     "type": "pick_tone",
+     "audio": "玩",
+     "show": {
+      "hanzi": "玩"
+     },
+     "syllable": "wán",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1229",
+     "type": "pinyin_dictation",
+     "audio": "运动",
+     "blocks": [
+      "suǒ",
+      "yùn",
+      "dòng"
+     ],
+     "answer": [
+      "yùn",
+      "dòng"
+     ],
+     "reveal": {
+      "hanzi": "运动",
+      "pinyin": "yùndòng"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q1230",
+     "type": "pinyin_dictation",
+     "audio": "玩",
+     "blocks": [
+      "wán",
+      "diàn",
+      "néng"
+     ],
+     "answer": [
+      "wán"
+     ],
+     "reveal": {
+      "hanzi": "玩",
+      "pinyin": "wán"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q1231",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "저는 운동을 좋아해요.",
+       "en": "I like sports."
+      }
+     },
+     "blocks": [
+      {
+       "t": "喜欢",
+       "p": "xǐhuan"
+      },
+      {
+       "t": "运动",
+       "p": "yùndòng"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      }
+     ],
+     "answer": [
+      "我",
+      "喜欢",
+      "运动"
+     ],
+     "sentence": "zh-s9d2-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q1232",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "오늘 달리기를 해요.",
+       "en": "I go running today."
+      }
+     },
+     "blocks": [
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "跑步",
+       "p": "pǎobù"
+      },
+      {
+       "t": "今天",
+       "p": "jīntiān"
+      }
+     ],
+     "answer": [
+      "今天",
+      "我",
+      "跑步"
+     ],
+     "sentence": "zh-s9d2-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q1233",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "喜欢",
+       "p": "xǐhuan"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "저는 운동을 좋아해요.",
+      "en": "I like sports."
+     },
+     "options": [
+      {
+       "word": "zh-w9d2-1",
+       "hanzi": "运动",
+       "pinyin": "yùndòng"
+      },
+      {
+       "word": "zh-w9d2-3",
+       "hanzi": "游戏",
+       "pinyin": "yóuxì"
+      },
+      {
+       "word": "zh-w9d2-4",
+       "hanzi": "玩",
+       "pinyin": "wán"
+      },
+      {
+       "word": "zh-w9d2-2",
+       "hanzi": "跑步",
+       "pinyin": "pǎobù"
+      }
+     ],
+     "answer": 0,
+     "sentence": "zh-s9d2-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q1234",
+     "type": "listen_true_false",
+     "audio": "今天我跑步。",
+     "sentence": "zh-s9d2-2",
+     "statement": {
+      "ko": "저는 운동을 좋아해요.",
+      "en": "I like sports."
+     },
+     "answer": false,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s9d1-1",
+     "zh-s9d1-2",
+     "zh-s9d1-3",
+     "zh-s9d1-4",
+     "zh-s9d2-1",
+     "zh-s9d2-2",
+     "zh-s9d2-3",
+     "zh-s9d2-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w9d1-1",
+        "zh-w9d1-2",
+        "zh-w9d1-3",
+        "zh-w9d1-4"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w9d2-1",
+        "zh-w9d2-2",
+        "zh-w9d2-3",
+        "zh-w9d2-4"
+       ],
+       "quizzes": [
+        "zh-q1221",
+        "zh-q1222",
+        "zh-q1223",
+        "zh-q1224",
+        "zh-q1225",
+        "zh-q1226"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q1227",
+        "zh-q1228",
+        "zh-q1229",
+        "zh-q1230",
+        "zh-q1234"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q1231",
+        "zh-q1232"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q1233"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d9d2",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w9d1-1",
+        "zh-w9d1-2",
+        "zh-w9d1-3",
+        "zh-w9d1-4"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w9d2-1",
+        "zh-w9d2-2",
+        "zh-w9d2-3",
+        "zh-w9d2-4"
+       ],
+       "sentences": [
+        "zh-s9d2-1",
+        "zh-s9d2-2",
+        "zh-s9d2-3",
+        "zh-s9d2-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q1227",
+        "zh-q1228",
+        "zh-q1229",
+        "zh-q1230",
+        "zh-q1234"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q1231",
+        "zh-q1232"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q1233"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d9d2",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 9,
+   "day": 3,
+   "id": "zh-w9d3",
+   "theme": {
+    "ko": "노래와 텔레비전",
+    "en": "Singing and TV"
+   },
+   "newWords": [
+    "zh-w9d3-1",
+    "zh-w9d3-2",
+    "zh-w9d3-3",
+    "zh-w9d3-4"
+   ],
+   "sentences": [
+    "zh-s9d3-1",
+    "zh-s9d3-2",
+    "zh-s9d3-3"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q1241",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w9d3-1"
+     },
+     "audio": "电视",
+     "options": [
+      {
+       "meaning": {
+        "ko": "운동, 운동하다",
+        "en": "sport, exercise"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "~와, ~과",
+        "en": "and, with"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "텔레비전",
+        "en": "TV"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "그래서",
+        "en": "so, therefore"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1242",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w9d3-2"
+     },
+     "audio": "和",
+     "options": [
+      {
+       "meaning": {
+        "ko": "왜, 어째서",
+        "en": "why"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "~와, ~과",
+        "en": "and, with"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "달리기",
+        "en": "running"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "하지만",
+        "en": "but"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1243",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w9d3-3"
+     },
+     "audio": "没有",
+     "options": [
+      {
+       "meaning": {
+        "ko": "없다, 않았다",
+        "en": "do not have, did not"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "노래하다",
+        "en": "sing"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "좋아하다",
+        "en": "like"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "텔레비전",
+        "en": "TV"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1244",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w9d3-4"
+     },
+     "audio": "唱歌",
+     "options": [
+      {
+       "meaning": {
+        "ko": "듣다",
+        "en": "listen"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "~와, ~과",
+        "en": "and, with"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "~때문에",
+        "en": "because"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "노래하다",
+        "en": "sing"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1245",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "텔레비전",
+       "en": "TV"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w9d3-1",
+       "hanzi": "电视",
+       "pinyin": "diànshì"
+      },
+      {
+       "word": "zh-w9d2-3",
+       "hanzi": "游戏",
+       "pinyin": "yóuxì"
+      },
+      {
+       "word": "zh-w9d1-3",
+       "hanzi": "听",
+       "pinyin": "tīng"
+      },
+      {
+       "word": "zh-w9d5-3",
+       "hanzi": "跟",
+       "pinyin": "gēn"
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1246",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "없다, 않았다",
+       "en": "do not have, did not"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w9d5-1",
+       "hanzi": "能",
+       "pinyin": "néng"
+      },
+      {
+       "word": "zh-w9d1-4",
+       "hanzi": "音乐",
+       "pinyin": "yīnyuè"
+      },
+      {
+       "word": "zh-w9d1-2",
+       "hanzi": "看",
+       "pinyin": "kàn"
+      },
+      {
+       "word": "zh-w9d3-3",
+       "hanzi": "没有",
+       "pinyin": "méiyǒu"
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1247",
+     "type": "pick_tone",
+     "audio": "和",
+     "show": {
+      "hanzi": "和"
+     },
+     "syllable": "hé",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1248",
+     "type": "pick_tone",
+     "audio": "唱",
+     "show": {
+      "hanzi": "唱"
+     },
+     "syllable": "chàng",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 4,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1249",
+     "type": "pinyin_dictation",
+     "audio": "电视",
+     "blocks": [
+      "shì",
+      "gē",
+      "diàn"
+     ],
+     "answer": [
+      "diàn",
+      "shì"
+     ],
+     "reveal": {
+      "hanzi": "电视",
+      "pinyin": "diànshì"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q1250",
+     "type": "pinyin_dictation",
+     "audio": "唱歌",
+     "blocks": [
+      "chàng",
+      "gē",
+      "yǒu"
+     ],
+     "answer": [
+      "chàng",
+      "gē"
+     ],
+     "reveal": {
+      "hanzi": "唱歌",
+      "pinyin": "chànggē"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q1251",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "저는 친구와 함께 텔레비전을 봐요.",
+       "en": "I watch TV with my friend."
+      }
+     },
+     "blocks": [
+      {
+       "t": "朋友",
+       "p": "péngyou"
+      },
+      {
+       "t": "电视",
+       "p": "diànshì"
+      },
+      {
+       "t": "一起",
+       "p": "yìqǐ"
+      },
+      {
+       "t": "和",
+       "p": "hé"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "看",
+       "p": "kàn"
+      }
+     ],
+     "answer": [
+      "我",
+      "和",
+      "朋友",
+      "一起",
+      "看",
+      "电视"
+     ],
+     "sentence": "zh-s9d3-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q1252",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "저는 텔레비전을 봐요.",
+       "en": "I watch TV."
+      }
+     },
+     "blocks": [
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "看",
+       "p": "kàn"
+      },
+      {
+       "t": "电视",
+       "p": "diànshì"
+      }
+     ],
+     "answer": [
+      "我",
+      "看",
+      "电视"
+     ],
+     "sentence": "zh-s9d3-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q1253",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "朋友",
+       "p": "péngyou"
+      },
+      {
+       "t": "一起",
+       "p": "yìqǐ"
+      },
+      {
+       "t": "看",
+       "p": "kàn"
+      },
+      {
+       "t": "电视",
+       "p": "diànshì"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "저는 친구와 함께 텔레비전을 봐요.",
+      "en": "I watch TV with my friend."
+     },
+     "options": [
+      {
+       "word": "zh-w9d3-4",
+       "hanzi": "唱歌",
+       "pinyin": "chànggē"
+      },
+      {
+       "word": "zh-w9d3-2",
+       "hanzi": "和",
+       "pinyin": "hé"
+      },
+      {
+       "word": "zh-w9d3-3",
+       "hanzi": "没有",
+       "pinyin": "méiyǒu"
+      },
+      {
+       "word": "zh-w9d3-1",
+       "hanzi": "电视",
+       "pinyin": "diànshì"
+      }
+     ],
+     "answer": 1,
+     "sentence": "zh-s9d3-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q1254",
+     "type": "listen_true_false",
+     "audio": "他喜欢唱歌。",
+     "sentence": "zh-s9d3-3",
+     "statement": {
+      "ko": "그는 노래하는 것을 좋아해요.",
+      "en": "He likes singing."
+     },
+     "answer": true,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s9d1-1",
+     "zh-s9d1-2",
+     "zh-s9d1-3",
+     "zh-s9d1-4",
+     "zh-s9d2-1",
+     "zh-s9d2-2",
+     "zh-s9d2-3",
+     "zh-s9d2-4",
+     "zh-s9d3-1",
+     "zh-s9d3-2",
+     "zh-s9d3-3"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w9d1-1",
+        "zh-w9d1-2",
+        "zh-w9d2-1",
+        "zh-w9d2-2"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w9d3-1",
+        "zh-w9d3-2",
+        "zh-w9d3-3",
+        "zh-w9d3-4"
+       ],
+       "quizzes": [
+        "zh-q1241",
+        "zh-q1242",
+        "zh-q1243",
+        "zh-q1244",
+        "zh-q1245",
+        "zh-q1246"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q1247",
+        "zh-q1248",
+        "zh-q1249",
+        "zh-q1250",
+        "zh-q1254"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q1251",
+        "zh-q1252"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q1253"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d9d3",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w9d1-1",
+        "zh-w9d1-2",
+        "zh-w9d2-1",
+        "zh-w9d2-2"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w9d3-1",
+        "zh-w9d3-2",
+        "zh-w9d3-3",
+        "zh-w9d3-4"
+       ],
+       "sentences": [
+        "zh-s9d3-1",
+        "zh-s9d3-2",
+        "zh-s9d3-3"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q1247",
+        "zh-q1248",
+        "zh-q1249",
+        "zh-q1250",
+        "zh-q1254"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q1251",
+        "zh-q1252"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q1253"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d9d3",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 9,
+   "day": 4,
+   "id": "zh-w9d4",
+   "theme": {
+    "ko": "왜 좋아해요?",
+    "en": "Why do you like it?"
+   },
+   "newWords": [
+    "zh-w9d4-1",
+    "zh-w9d4-2",
+    "zh-w9d4-3",
+    "zh-w9d4-4"
+   ],
+   "sentences": [
+    "zh-s9d4-1",
+    "zh-s9d4-2",
+    "zh-s9d4-3"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q1261",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w9d4-1"
+     },
+     "audio": "为什么",
+     "options": [
+      {
+       "meaning": {
+        "ko": "달리기",
+        "en": "running"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "왜, 어째서",
+        "en": "why"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "운동, 운동하다",
+        "en": "sport, exercise"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "하지만",
+        "en": "but"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1262",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w9d4-2"
+     },
+     "audio": "因为",
+     "options": [
+      {
+       "meaning": {
+        "ko": "~때문에",
+        "en": "because"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "텔레비전",
+        "en": "TV"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "음악",
+        "en": "music"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "쓰다",
+        "en": "write"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1263",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w9d4-3"
+     },
+     "audio": "所以",
+     "options": [
+      {
+       "meaning": {
+        "ko": "텔레비전",
+        "en": "TV"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "그래서",
+        "en": "so, therefore"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "~때문에",
+        "en": "because"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "~와 함께",
+        "en": "with"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1264",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w9d4-4"
+     },
+     "audio": "但是",
+     "options": [
+      {
+       "meaning": {
+        "ko": "보다, 읽다",
+        "en": "look at, read"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "텔레비전",
+        "en": "TV"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "왜, 어째서",
+        "en": "why"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "하지만",
+        "en": "but"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1265",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "왜, 어째서",
+       "en": "why"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w9d4-3",
+       "hanzi": "所以",
+       "pinyin": "suǒyǐ"
+      },
+      {
+       "word": "zh-w9d4-1",
+       "hanzi": "为什么",
+       "pinyin": "wèishénme"
+      },
+      {
+       "word": "zh-w9d4-2",
+       "hanzi": "因为",
+       "pinyin": "yīnwèi"
+      },
+      {
+       "word": "zh-w9d3-3",
+       "hanzi": "没有",
+       "pinyin": "méiyǒu"
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1266",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "그래서",
+       "en": "so, therefore"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w9d3-4",
+       "hanzi": "唱歌",
+       "pinyin": "chànggē"
+      },
+      {
+       "word": "zh-w9d2-3",
+       "hanzi": "游戏",
+       "pinyin": "yóuxì"
+      },
+      {
+       "word": "zh-w9d4-2",
+       "hanzi": "因为",
+       "pinyin": "yīnwèi"
+      },
+      {
+       "word": "zh-w9d4-3",
+       "hanzi": "所以",
+       "pinyin": "suǒyǐ"
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1267",
+     "type": "pick_tone",
+     "audio": "因",
+     "show": {
+      "hanzi": "因"
+     },
+     "syllable": "yīn",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1268",
+     "type": "pick_tone",
+     "audio": "但",
+     "show": {
+      "hanzi": "但"
+     },
+     "syllable": "dàn",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 4,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1269",
+     "type": "pinyin_dictation",
+     "audio": "为什么",
+     "blocks": [
+      "wèi",
+      "dòng",
+      "me",
+      "shén"
+     ],
+     "answer": [
+      "wèi",
+      "shén",
+      "me"
+     ],
+     "reveal": {
+      "hanzi": "为什么",
+      "pinyin": "wèishénme"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q1270",
+     "type": "pinyin_dictation",
+     "audio": "但是",
+     "blocks": [
+      "shì",
+      "wèi",
+      "dàn"
+     ],
+     "answer": [
+      "dàn",
+      "shì"
+     ],
+     "reveal": {
+      "hanzi": "但是",
+      "pinyin": "dànshì"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q1271",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "왜 음악을 좋아해요?",
+       "en": "Why do you like music?"
+      }
+     },
+     "blocks": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "音乐",
+       "p": "yīnyuè"
+      },
+      {
+       "t": "喜欢",
+       "p": "xǐhuan"
+      },
+      {
+       "t": "为什么",
+       "p": "wèishénme"
+      }
+     ],
+     "answer": [
+      "你",
+      "为什么",
+      "喜欢",
+      "音乐"
+     ],
+     "sentence": "zh-s9d4-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q1272",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "저는 운동을 좋아하지만 달리기는 좋아하지 않아요.",
+       "en": "I like sports, but I do not like running."
+      }
+     },
+     "blocks": [
+      {
+       "t": "喜欢",
+       "p": "xǐhuan"
+      },
+      {
+       "t": "喜欢",
+       "p": "xǐhuan"
+      },
+      {
+       "t": "跑步",
+       "p": "pǎobù"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "但是",
+       "p": "dànshì"
+      },
+      {
+       "t": "不",
+       "p": "bù"
+      },
+      {
+       "t": "运动",
+       "p": "yùndòng"
+      }
+     ],
+     "answer": [
+      "我",
+      "喜欢",
+      "运动",
+      "但是",
+      "不",
+      "喜欢",
+      "跑步"
+     ],
+     "sentence": "zh-s9d4-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q1273",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "喜欢",
+       "p": "xǐhuan"
+      },
+      {
+       "t": "音乐",
+       "p": "yīnyuè"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "왜 음악을 좋아해요?",
+      "en": "Why do you like music?"
+     },
+     "options": [
+      {
+       "word": "zh-w9d4-4",
+       "hanzi": "但是",
+       "pinyin": "dànshì"
+      },
+      {
+       "word": "zh-w9d4-1",
+       "hanzi": "为什么",
+       "pinyin": "wèishénme"
+      },
+      {
+       "word": "zh-w9d4-2",
+       "hanzi": "因为",
+       "pinyin": "yīnwèi"
+      },
+      {
+       "word": "zh-w9d4-3",
+       "hanzi": "所以",
+       "pinyin": "suǒyǐ"
+      }
+     ],
+     "answer": 1,
+     "sentence": "zh-s9d4-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q1274",
+     "type": "listen_true_false",
+     "audio": "你为什么喜欢音乐？",
+     "sentence": "zh-s9d4-1",
+     "statement": {
+      "ko": "저는 운동을 좋아하지만 달리기는 좋아하지 않아요.",
+      "en": "I like sports, but I do not like running."
+     },
+     "answer": false,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s9d2-1",
+     "zh-s9d2-2",
+     "zh-s9d2-3",
+     "zh-s9d2-4",
+     "zh-s9d3-1",
+     "zh-s9d3-2",
+     "zh-s9d3-3",
+     "zh-s9d4-1",
+     "zh-s9d4-2",
+     "zh-s9d4-3"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w9d2-1",
+        "zh-w9d2-2",
+        "zh-w9d3-1",
+        "zh-w9d3-2"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w9d4-1",
+        "zh-w9d4-2",
+        "zh-w9d4-3",
+        "zh-w9d4-4"
+       ],
+       "quizzes": [
+        "zh-q1261",
+        "zh-q1262",
+        "zh-q1263",
+        "zh-q1264",
+        "zh-q1265",
+        "zh-q1266"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q1267",
+        "zh-q1268",
+        "zh-q1269",
+        "zh-q1270",
+        "zh-q1274"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q1271",
+        "zh-q1272"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q1273"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d9d4",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w9d2-1",
+        "zh-w9d2-2",
+        "zh-w9d3-1",
+        "zh-w9d3-2"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w9d4-1",
+        "zh-w9d4-2",
+        "zh-w9d4-3",
+        "zh-w9d4-4"
+       ],
+       "sentences": [
+        "zh-s9d4-1",
+        "zh-s9d4-2",
+        "zh-s9d4-3"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q1267",
+        "zh-q1268",
+        "zh-q1269",
+        "zh-q1270",
+        "zh-q1274"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q1271",
+        "zh-q1272"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q1273"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d9d4",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 9,
+   "day": 5,
+   "id": "zh-w9d5",
+   "theme": {
+    "ko": "같이 해요",
+    "en": "Let us do it together"
+   },
+   "newWords": [
+    "zh-w9d5-1",
+    "zh-w9d5-2",
+    "zh-w9d5-3",
+    "zh-w9d5-4"
+   ],
+   "sentences": [
+    "zh-s9d5-1",
+    "zh-s9d5-2",
+    "zh-s9d5-3",
+    "zh-s9d5-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q1281",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w9d5-1"
+     },
+     "audio": "能",
+     "options": [
+      {
+       "meaning": {
+        "ko": "놀다",
+        "en": "play"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "텔레비전",
+        "en": "TV"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "~때문에",
+        "en": "because"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "~할 수 있다",
+        "en": "can, be able to"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1282",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w9d5-2"
+     },
+     "audio": "读",
+     "options": [
+      {
+       "meaning": {
+        "ko": "읽다",
+        "en": "read"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "좋아하다",
+        "en": "like"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "보다, 읽다",
+        "en": "look at, read"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "~와, ~과",
+        "en": "and, with"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1283",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w9d5-3"
+     },
+     "audio": "跟",
+     "options": [
+      {
+       "meaning": {
+        "ko": "~와, ~과",
+        "en": "and, with"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "~때문에",
+        "en": "because"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "운동, 운동하다",
+        "en": "sport, exercise"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "~와 함께",
+        "en": "with"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1284",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w9d5-4"
+     },
+     "audio": "写",
+     "options": [
+      {
+       "meaning": {
+        "ko": "듣다",
+        "en": "listen"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "~할 수 있다",
+        "en": "can, be able to"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "읽다",
+        "en": "read"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "쓰다",
+        "en": "write"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1285",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "~할 수 있다",
+       "en": "can, be able to"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w9d2-3",
+       "hanzi": "游戏",
+       "pinyin": "yóuxì"
+      },
+      {
+       "word": "zh-w9d5-1",
+       "hanzi": "能",
+       "pinyin": "néng"
+      },
+      {
+       "word": "zh-w9d5-2",
+       "hanzi": "读",
+       "pinyin": "dú"
+      },
+      {
+       "word": "zh-w9d1-4",
+       "hanzi": "音乐",
+       "pinyin": "yīnyuè"
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1286",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "~와 함께",
+       "en": "with"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w9d2-1",
+       "hanzi": "运动",
+       "pinyin": "yùndòng"
+      },
+      {
+       "word": "zh-w9d3-4",
+       "hanzi": "唱歌",
+       "pinyin": "chànggē"
+      },
+      {
+       "word": "zh-w9d5-3",
+       "hanzi": "跟",
+       "pinyin": "gēn"
+      },
+      {
+       "word": "zh-w9d2-2",
+       "hanzi": "跑步",
+       "pinyin": "pǎobù"
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1287",
+     "type": "pick_tone",
+     "audio": "读",
+     "show": {
+      "hanzi": "读"
+     },
+     "syllable": "dú",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1288",
+     "type": "pick_tone",
+     "audio": "写",
+     "show": {
+      "hanzi": "写"
+     },
+     "syllable": "xiě",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1289",
+     "type": "pinyin_dictation",
+     "audio": "能",
+     "blocks": [
+      "gēn",
+      "dàn",
+      "néng"
+     ],
+     "answer": [
+      "néng"
+     ],
+     "reveal": {
+      "hanzi": "能",
+      "pinyin": "néng"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q1290",
+     "type": "pinyin_dictation",
+     "audio": "写",
+     "blocks": [
+      "xiě",
+      "huan",
+      "yīn"
+     ],
+     "answer": [
+      "xiě"
+     ],
+     "reveal": {
+      "hanzi": "写",
+      "pinyin": "xiě"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q1291",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "중국어를 할 수 있어요?",
+       "en": "Can you speak Chinese?"
+      }
+     },
+     "blocks": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "说",
+       "p": "shuō"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "汉语",
+       "p": "hànyǔ"
+      },
+      {
+       "t": "能",
+       "p": "néng"
+      }
+     ],
+     "answer": [
+      "你",
+      "能",
+      "说",
+      "汉语",
+      "吗"
+     ],
+     "sentence": "zh-s9d5-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q1292",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "저는 책 읽기를 좋아해요.",
+       "en": "I like reading books."
+      }
+     },
+     "blocks": [
+      {
+       "t": "读",
+       "p": "dú"
+      },
+      {
+       "t": "书",
+       "p": "shū"
+      },
+      {
+       "t": "喜欢",
+       "p": "xǐhuan"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      }
+     ],
+     "answer": [
+      "我",
+      "喜欢",
+      "读",
+      "书"
+     ],
+     "sentence": "zh-s9d5-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q1293",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "说",
+       "p": "shuō"
+      },
+      {
+       "t": "汉语",
+       "p": "hànyǔ"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "중국어를 할 수 있어요?",
+      "en": "Can you speak Chinese?"
+     },
+     "options": [
+      {
+       "word": "zh-w9d5-2",
+       "hanzi": "读",
+       "pinyin": "dú"
+      },
+      {
+       "word": "zh-w9d5-4",
+       "hanzi": "写",
+       "pinyin": "xiě"
+      },
+      {
+       "word": "zh-w9d5-1",
+       "hanzi": "能",
+       "pinyin": "néng"
+      },
+      {
+       "word": "zh-w9d5-3",
+       "hanzi": "跟",
+       "pinyin": "gēn"
+      }
+     ],
+     "answer": 2,
+     "sentence": "zh-s9d5-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q1294",
+     "type": "listen_true_false",
+     "audio": "我喜欢读书。",
+     "sentence": "zh-s9d5-2",
+     "statement": {
+      "ko": "저는 책 읽기를 좋아해요.",
+      "en": "I like reading books."
+     },
+     "answer": true,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s9d3-1",
+     "zh-s9d3-2",
+     "zh-s9d3-3",
+     "zh-s9d4-1",
+     "zh-s9d4-2",
+     "zh-s9d4-3",
+     "zh-s9d5-1",
+     "zh-s9d5-2",
+     "zh-s9d5-3",
+     "zh-s9d5-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w9d3-1",
+        "zh-w9d3-2",
+        "zh-w9d4-1",
+        "zh-w9d4-2"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w9d5-1",
+        "zh-w9d5-2",
+        "zh-w9d5-3",
+        "zh-w9d5-4"
+       ],
+       "quizzes": [
+        "zh-q1281",
+        "zh-q1282",
+        "zh-q1283",
+        "zh-q1284",
+        "zh-q1285",
+        "zh-q1286"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q1287",
+        "zh-q1288",
+        "zh-q1289",
+        "zh-q1290",
+        "zh-q1294"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q1291",
+        "zh-q1292"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q1293"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d9d5",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w9d3-1",
+        "zh-w9d3-2",
+        "zh-w9d4-1",
+        "zh-w9d4-2"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w9d5-1",
+        "zh-w9d5-2",
+        "zh-w9d5-3",
+        "zh-w9d5-4"
+       ],
+       "sentences": [
+        "zh-s9d5-1",
+        "zh-s9d5-2",
+        "zh-s9d5-3",
+        "zh-s9d5-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q1287",
+        "zh-q1288",
+        "zh-q1289",
+        "zh-q1290",
+        "zh-q1294"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q1291",
+        "zh-q1292"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q1293"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d9d5",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 9,
+   "day": 6,
+   "id": "zh-w9d6",
+   "theme": {
+    "ko": "주간 모의고사와 주말 대화",
+    "en": "Weekly mock test and a weekend chat"
+   },
+   "newWords": [],
+   "sentences": [],
+   "quizzes": [
+    {
+     "id": "zh-q1301",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w9d1-4"
+     },
+     "audio": "音乐",
+     "options": [
+      {
+       "meaning": {
+        "ko": "듣다",
+        "en": "listen"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "보다, 읽다",
+        "en": "look at, read"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "~때문에",
+        "en": "because"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "음악",
+        "en": "music"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1302",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w9d3-1"
+     },
+     "audio": "电视",
+     "options": [
+      {
+       "meaning": {
+        "ko": "음악",
+        "en": "music"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "하지만",
+        "en": "but"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "없다, 않았다",
+        "en": "do not have, did not"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "텔레비전",
+        "en": "TV"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1303",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "게임",
+       "en": "game"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w9d2-3",
+       "hanzi": "游戏",
+       "pinyin": "yóuxì"
+      },
+      {
+       "word": "zh-w9d2-2",
+       "hanzi": "跑步",
+       "pinyin": "pǎobù"
+      },
+      {
+       "word": "zh-w9d3-2",
+       "hanzi": "和",
+       "pinyin": "hé"
+      },
+      {
+       "word": "zh-w9d3-3",
+       "hanzi": "没有",
+       "pinyin": "méiyǒu"
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1304",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "노래하다",
+       "en": "sing"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w9d3-4",
+       "hanzi": "唱歌",
+       "pinyin": "chànggē"
+      },
+      {
+       "word": "zh-w9d3-1",
+       "hanzi": "电视",
+       "pinyin": "diànshì"
+      },
+      {
+       "word": "zh-w9d5-4",
+       "hanzi": "写",
+       "pinyin": "xiě"
+      },
+      {
+       "word": "zh-w9d1-1",
+       "hanzi": "喜欢",
+       "pinyin": "xǐhuan"
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1305",
+     "type": "listen_true_false",
+     "audio": "你能说汉语吗？",
+     "sentence": "zh-s9d5-1",
+     "statement": {
+      "ko": "중국어를 할 수 있어요?",
+      "en": "Can you speak Chinese?"
+     },
+     "answer": true,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1306",
+     "type": "listen_true_false",
+     "audio": "你为什么喜欢音乐？",
+     "sentence": "zh-s9d4-1",
+     "statement": {
+      "ko": "저는 책 읽기를 좋아해요.",
+      "en": "I like reading books."
+     },
+     "answer": false,
+     "xp": 10
+    },
+    {
+     "id": "zh-q1307",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "说",
+       "p": "shuō"
+      },
+      {
+       "t": "汉语",
+       "p": "hànyǔ"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "중국어를 할 수 있어요?",
+      "en": "Can you speak Chinese?"
+     },
+     "options": [
+      {
+       "word": "zh-w9d5-1",
+       "hanzi": "能",
+       "pinyin": "néng"
+      },
+      {
+       "word": "zh-w9d5-3",
+       "hanzi": "跟",
+       "pinyin": "gēn"
+      },
+      {
+       "word": "zh-w9d1-3",
+       "hanzi": "听",
+       "pinyin": "tīng"
+      },
+      {
+       "word": "zh-w9d4-1",
+       "hanzi": "为什么",
+       "pinyin": "wèishénme"
+      }
+     ],
+     "answer": 0,
+     "sentence": "zh-s9d5-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q1308",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "喜欢",
+       "p": "xǐhuan"
+      },
+      {
+       "t": "音乐",
+       "p": "yīnyuè"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "왜 음악을 좋아해요?",
+      "en": "Why do you like music?"
+     },
+     "options": [
+      {
+       "word": "zh-w9d4-1",
+       "hanzi": "为什么",
+       "pinyin": "wèishénme"
+      },
+      {
+       "word": "zh-w9d1-4",
+       "hanzi": "音乐",
+       "pinyin": "yīnyuè"
+      },
+      {
+       "word": "zh-w9d3-4",
+       "hanzi": "唱歌",
+       "pinyin": "chànggē"
+      },
+      {
+       "word": "zh-w9d1-1",
+       "hanzi": "喜欢",
+       "pinyin": "xǐhuan"
+      }
+     ],
+     "answer": 0,
+     "sentence": "zh-s9d4-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q1309",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "중국어를 할 수 있어요?",
+       "en": "Can you speak Chinese?"
+      }
+     },
+     "blocks": [
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "说",
+       "p": "shuō"
+      },
+      {
+       "t": "能",
+       "p": "néng"
+      },
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "汉语",
+       "p": "hànyǔ"
+      }
+     ],
+     "answer": [
+      "你",
+      "能",
+      "说",
+      "汉语",
+      "吗"
+     ],
+     "sentence": "zh-s9d5-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q1310",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w9d2-4"
+     },
+     "audio": "玩",
+     "options": [
+      {
+       "meaning": {
+        "ko": "그래서",
+        "en": "so, therefore"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "왜, 어째서",
+        "en": "why"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "쓰다",
+        "en": "write"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "놀다",
+        "en": "play"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s9d3-1",
+     "zh-s9d3-2",
+     "zh-s9d3-3",
+     "zh-s9d4-1",
+     "zh-s9d4-2",
+     "zh-s9d4-3",
+     "zh-s9d5-1",
+     "zh-s9d5-2",
+     "zh-s9d5-3",
+     "zh-s9d5-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "mini_mock",
+       "minutes": 60,
+       "quizzes": [
+        "zh-q1301",
+        "zh-q1302",
+        "zh-q1303",
+        "zh-q1304",
+        "zh-q1305",
+        "zh-q1306",
+        "zh-q1307",
+        "zh-q1308",
+        "zh-q1309",
+        "zh-q1310"
+       ]
+      },
+      {
+       "block": "mistake_review",
+       "minutes": 30,
+       "srsWords": [
+        "zh-w9d1-1",
+        "zh-w9d2-2",
+        "zh-w9d3-3",
+        "zh-w9d4-1",
+        "zh-w9d5-4",
+        "zh-w9d5-2"
+       ]
+      },
+      {
+       "block": "weak_words",
+       "minutes": 20,
+       "srsWords": [
+        "zh-w9d2-4",
+        "zh-w9d3-4",
+        "zh-w9d5-2",
+        "zh-w9d5-3"
+       ]
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "story_mission",
+       "minutes": 60,
+       "mission": "zh-m9",
+       "quizzes": []
+      },
+      {
+       "block": "review",
+       "minutes": 50,
+       "srsWords": [
+        "zh-w9d1-1",
+        "zh-w9d2-2",
+        "zh-w9d3-3",
+        "zh-w9d4-1",
+        "zh-w9d5-4",
+        "zh-w9d5-2"
+       ]
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

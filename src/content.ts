@@ -86,7 +86,7 @@ export const LANGS: Record<TL, Lang> = {
     bubble: P('你好！', 'Nǐ hǎo!', 'Hello!', '안녕하세요!'),
     dialogue: [staffQ('你好！你要喝什么？', 'Nǐ hǎo! Nǐ yào hē shénme?'), youA('请给我一杯咖啡。', 'Qǐng gěi wǒ yì bēi kāfēi.'), staffB('好的，请稍等。', 'Hǎo de, qǐng shāo děng.')],
     speaks: [{ tokens: ['你好！', '请', '给我', '一杯', '咖啡。'], r: 'Nǐ hǎo! Qǐng gěi wǒ yì bēi kāfēi.', m: helloCoffee, sep: '' }, { tokens: ['我', '想', '喝', '水。'], r: 'Wǒ xiǎng hē shuǐ.', m: wantWater, sep: '' }],
-    img: { card: 'card_zh', chapter: 'zh_chapter', listen: 'listen_zh', peek: 'study_zh', speak: 'mic_zh', wave: 'wave_zh', flag: 'flag_cn', home: 'zh_home', done: 'zh_done' },
+    img: { card: 'card_zh', chapter: 'zh_chapter', listen: 'listen_zh', peek: 'study_zh', speak: 'mic_zh', wave: 'wave_zh', flag: 'flag_cn', home: 'zh_home_3d', done: 'zh_done' },
   },
   ja: {
     tint: '#FFF0DC', code: 'ja', country: 'Japan', flag: '🇯🇵', sub: 'Japanese · 日本語', mascot: { en: 'White Shiba Inu', ko: '시바견' }, tts: 'ja-JP',

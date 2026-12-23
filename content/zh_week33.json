@@ -1,0 +1,6043 @@
+{
+ "meta": {
+  "app": "Momoring",
+  "language": "zh",
+  "scope": "week 33",
+  "version": "2026-12-23",
+  "nativeLanguages": [
+   "ko",
+   "en"
+  ],
+  "tracks": [
+   "exam",
+   "conversation"
+  ],
+  "rules": {
+   "romanizationUnderEveryChineseItem": true,
+   "maxShadowingSentencesPerDay": 10,
+   "speechRecognition": false,
+   "minutesPerDay": 120,
+   "answerChecking": "on-device (option index, block order)"
+  }
+ },
+ "words": {
+  "zh-w33d1-1": {
+   "id": "zh-w33d1-1",
+   "hanzi": "照片",
+   "pinyin": "zhàopiàn",
+   "meaning": {
+    "ko": "사진",
+    "en": "photo"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 33,
+   "day": 1
+  },
+  "zh-w33d1-2": {
+   "id": "zh-w33d1-2",
+   "hanzi": "拍",
+   "pinyin": "pāi",
+   "meaning": {
+    "ko": "찍다",
+    "en": "take (a photo)"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 33,
+   "day": 1
+  },
+  "zh-w33d1-3": {
+   "id": "zh-w33d1-3",
+   "hanzi": "张",
+   "pinyin": "zhāng",
+   "meaning": {
+    "ko": "장 (사진 세는 단위)",
+    "en": "piece (measure)"
+   },
+   "pos": "measure",
+   "image": "",
+   "hsk": 1,
+   "week": 33,
+   "day": 1
+  },
+  "zh-w33d1-4": {
+   "id": "zh-w33d1-4",
+   "hanzi": "相机",
+   "pinyin": "xiàngjī",
+   "meaning": {
+    "ko": "카메라",
+    "en": "camera"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 33,
+   "day": 1
+  },
+  "zh-w33d2-1": {
+   "id": "zh-w33d2-1",
+   "hanzi": "记得",
+   "pinyin": "jìde",
+   "meaning": {
+    "ko": "기억하다",
+    "en": "remember"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 33,
+   "day": 2
+  },
+  "zh-w33d2-2": {
+   "id": "zh-w33d2-2",
+   "hanzi": "忘记",
+   "pinyin": "wàngjì",
+   "meaning": {
+    "ko": "잊다",
+    "en": "forget"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 33,
+   "day": 2
+  },
+  "zh-w33d2-3": {
+   "id": "zh-w33d2-3",
+   "hanzi": "想起来",
+   "pinyin": "xiǎngqǐlai",
+   "meaning": {
+    "ko": "떠올리다",
+    "en": "recall"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 33,
+   "day": 2
+  },
+  "zh-w33d2-4": {
+   "id": "zh-w33d2-4",
+   "hanzi": "事情",
+   "pinyin": "shìqing",
+   "meaning": {
+    "ko": "일",
+    "en": "thing, matter"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 33,
+   "day": 2
+  },
+  "zh-w33d3-1": {
+   "id": "zh-w33d3-1",
+   "hanzi": "去年",
+   "pinyin": "qùnián",
+   "meaning": {
+    "ko": "작년",
+    "en": "last year"
+   },
+   "pos": "time",
+   "image": "",
+   "hsk": 1,
+   "week": 33,
+   "day": 3
+  },
+  "zh-w33d3-2": {
+   "id": "zh-w33d3-2",
+   "hanzi": "那时候",
+   "pinyin": "nàshíhou",
+   "meaning": {
+    "ko": "그때",
+    "en": "back then"
+   },
+   "pos": "time",
+   "image": "",
+   "hsk": 1,
+   "week": 33,
+   "day": 3
+  },
+  "zh-w33d3-3": {
+   "id": "zh-w33d3-3",
+   "hanzi": "有意思",
+   "pinyin": "yǒuyìsi",
+   "meaning": {
+    "ko": "재미있다",
+    "en": "interesting"
+   },
+   "pos": "adj",
+   "image": "",
+   "hsk": 1,
+   "week": 33,
+   "day": 3
+  },
+  "zh-w33d3-4": {
+   "id": "zh-w33d3-4",
+   "hanzi": "风景",
+   "pinyin": "fēngjǐng",
+   "meaning": {
+    "ko": "풍경",
+    "en": "scenery"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 33,
+   "day": 3
+  },
+  "zh-w33d4-1": {
+   "id": "zh-w33d4-1",
+   "hanzi": "分享",
+   "pinyin": "fēnxiǎng",
+   "meaning": {
+    "ko": "나누다",
+    "en": "share"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 33,
+   "day": 4
+  },
+  "zh-w33d4-2": {
+   "id": "zh-w33d4-2",
+   "hanzi": "收到",
+   "pinyin": "shōudào",
+   "meaning": {
+    "ko": "받다",
+    "en": "receive"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 33,
+   "day": 4
+  },
+  "zh-w33d4-3": {
+   "id": "zh-w33d4-3",
+   "hanzi": "群",
+   "pinyin": "qún",
+   "meaning": {
+    "ko": "단체방",
+    "en": "group chat"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 33,
+   "day": 4
+  },
+  "zh-w33d4-4": {
+   "id": "zh-w33d4-4",
+   "hanzi": "跟",
+   "pinyin": "gēn",
+   "meaning": {
+    "ko": "~에게",
+    "en": "with, to"
+   },
+   "pos": "prep",
+   "image": "",
+   "hsk": 1,
+   "week": 33,
+   "day": 4
+  },
+  "zh-w33d5-1": {
+   "id": "zh-w33d5-1",
+   "hanzi": "以后",
+   "pinyin": "yǐhòu",
+   "meaning": {
+    "ko": "앞으로, 나중에",
+    "en": "from now on"
+   },
+   "pos": "time",
+   "image": "",
+   "hsk": 1,
+   "week": 33,
+   "day": 5
+  },
+  "zh-w33d5-2": {
+   "id": "zh-w33d5-2",
+   "hanzi": "希望",
+   "pinyin": "xīwàng",
+   "meaning": {
+    "ko": "바라다",
+    "en": "hope"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 33,
+   "day": 5
+  },
+  "zh-w33d5-3": {
+   "id": "zh-w33d5-3",
+   "hanzi": "回忆",
+   "pinyin": "huíyì",
+   "meaning": {
+    "ko": "추억",
+    "en": "memory"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 33,
+   "day": 5
+  },
+  "zh-w33d5-4": {
+   "id": "zh-w33d5-4",
+   "hanzi": "美丽",
+   "pinyin": "měilì",
+   "meaning": {
+    "ko": "아름답다",
+    "en": "beautiful"
+   },
+   "pos": "adj",
+   "image": "",
+   "hsk": 1,
+   "week": 33,
+   "day": 5
+  }
+ },
+ "sentences": {
+  "zh-s33d1-1": {
+   "id": "zh-s33d1-1",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "拍",
+     "p": "pāi"
+    },
+    {
+     "t": "一",
+     "p": "yī"
+    },
+    {
+     "t": "张",
+     "p": "zhāng"
+    },
+    {
+     "t": "照片",
+     "p": "zhàopiàn"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我拍一张照片。",
+   "pinyin": "Wǒ pāi yī zhāng zhàopiàn.",
+   "meaning": {
+    "ko": "사진을 한 장 찍을게요.",
+    "en": "I'll take one photo."
+   },
+   "week": 33,
+   "day": 1
+  },
+  "zh-s33d1-2": {
+   "id": "zh-s33d1-2",
+   "tokens": [
+    {
+     "t": "请",
+     "p": "qǐng"
+    },
+    {
+     "t": "给",
+     "p": "gěi"
+    },
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "拍",
+     "p": "pāi"
+    },
+    {
+     "t": "一下",
+     "p": "yíxià"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "请给我拍一下。",
+   "pinyin": "Qǐng gěi wǒ pāi yíxià.",
+   "meaning": {
+    "ko": "저를 좀 찍어 주세요.",
+    "en": "Please take a photo of me."
+   },
+   "week": 33,
+   "day": 1
+  },
+  "zh-s33d1-3": {
+   "id": "zh-s33d1-3",
+   "tokens": [
+    {
+     "t": "这",
+     "p": "zhè"
+    },
+    {
+     "t": "是",
+     "p": "shì"
+    },
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "的",
+     "p": "de"
+    },
+    {
+     "t": "相机",
+     "p": "xiàngjī"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "这是我的相机。",
+   "pinyin": "Zhè shì wǒ de xiàngjī.",
+   "meaning": {
+    "ko": "이건 제 카메라예요.",
+    "en": "This is my camera."
+   },
+   "week": 33,
+   "day": 1
+  },
+  "zh-s33d1-4": {
+   "id": "zh-s33d1-4",
+   "tokens": [
+    {
+     "t": "照片",
+     "p": "zhàopiàn"
+    },
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "漂亮",
+     "p": "piàoliang"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "照片很漂亮。",
+   "pinyin": "Zhàopiàn hěn piàoliang.",
+   "meaning": {
+    "ko": "사진이 아주 예뻐요.",
+    "en": "The photo is very pretty."
+   },
+   "week": 33,
+   "day": 1
+  },
+  "zh-s33d2-1": {
+   "id": "zh-s33d2-1",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "记得",
+     "p": "jìde"
+    },
+    {
+     "t": "这儿",
+     "p": "zhèr"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我记得这儿。",
+   "pinyin": "Wǒ jìde zhèr.",
+   "meaning": {
+    "ko": "여기 기억나요.",
+    "en": "I remember this place."
+   },
+   "week": 33,
+   "day": 2
+  },
+  "zh-s33d2-2": {
+   "id": "zh-s33d2-2",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "忘记",
+     "p": "wàngjì"
+    },
+    {
+     "t": "了",
+     "p": "le"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我忘记了。",
+   "pinyin": "Wǒ wàngjì le.",
+   "meaning": {
+    "ko": "잊어버렸어요.",
+    "en": "I forgot."
+   },
+   "week": 33,
+   "day": 2
+  },
+  "zh-s33d2-3": {
+   "id": "zh-s33d2-3",
+   "tokens": [
+    {
+     "t": "你",
+     "p": "nǐ"
+    },
+    {
+     "t": "记得",
+     "p": "jìde"
+    },
+    {
+     "t": "吗",
+     "p": "ma"
+    },
+    {
+     "t": "？",
+     "p": ""
+    }
+   ],
+   "hanzi": "你记得吗？",
+   "pinyin": "Nǐ jìde ma?",
+   "meaning": {
+    "ko": "기억나요?",
+    "en": "Do you remember?"
+   },
+   "week": 33,
+   "day": 2
+  },
+  "zh-s33d2-4": {
+   "id": "zh-s33d2-4",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "想",
+     "p": "xiǎng"
+    },
+    {
+     "t": "起来",
+     "p": "qǐlai"
+    },
+    {
+     "t": "了",
+     "p": "le"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我想起来了。",
+   "pinyin": "Wǒ xiǎng qǐlai le.",
+   "meaning": {
+    "ko": "이제 생각났어요.",
+    "en": "I remember now."
+   },
+   "week": 33,
+   "day": 2
+  },
+  "zh-s33d3-1": {
+   "id": "zh-s33d3-1",
+   "tokens": [
+    {
+     "t": "去年",
+     "p": "qùnián"
+    },
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "去",
+     "p": "qù"
+    },
+    {
+     "t": "北京",
+     "p": "Běijīng"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "去年我去北京。",
+   "pinyin": "Qùnián wǒ qù Běijīng.",
+   "meaning": {
+    "ko": "작년에 베이징에 갔어요.",
+    "en": "I went to Beijing last year."
+   },
+   "week": 33,
+   "day": 3
+  },
+  "zh-s33d3-2": {
+   "id": "zh-s33d3-2",
+   "tokens": [
+    {
+     "t": "那时候",
+     "p": "nàshíhou"
+    },
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "有意思",
+     "p": "yǒuyìsi"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "那时候很有意思。",
+   "pinyin": "Nàshíhou hěn yǒuyìsi.",
+   "meaning": {
+    "ko": "그때는 아주 재미있었어요.",
+    "en": "Back then it was very fun."
+   },
+   "week": 33,
+   "day": 3
+  },
+  "zh-s33d3-3": {
+   "id": "zh-s33d3-3",
+   "tokens": [
+    {
+     "t": "北京",
+     "p": "Běijīng"
+    },
+    {
+     "t": "的",
+     "p": "de"
+    },
+    {
+     "t": "风景",
+     "p": "fēngjǐng"
+    },
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "美丽",
+     "p": "měilì"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "北京的风景很美丽。",
+   "pinyin": "Běijīng de fēngjǐng hěn měilì.",
+   "meaning": {
+    "ko": "베이징의 풍경이 아름다워요.",
+    "en": "The scenery in Beijing is beautiful."
+   },
+   "week": 33,
+   "day": 3
+  },
+  "zh-s33d3-4": {
+   "id": "zh-s33d3-4",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "想",
+     "p": "xiǎng"
+    },
+    {
+     "t": "再",
+     "p": "zài"
+    },
+    {
+     "t": "去",
+     "p": "qù"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我想再去。",
+   "pinyin": "Wǒ xiǎng zài qù.",
+   "meaning": {
+    "ko": "다시 가고 싶어요.",
+    "en": "I want to go again."
+   },
+   "week": 33,
+   "day": 3
+  },
+  "zh-s33d4-1": {
+   "id": "zh-s33d4-1",
+   "tokens": [
+    {
+     "t": "请",
+     "p": "qǐng"
+    },
+    {
+     "t": "跟",
+     "p": "gēn"
+    },
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "分享",
+     "p": "fēnxiǎng"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "请跟我分享。",
+   "pinyin": "Qǐng gēn wǒ fēnxiǎng.",
+   "meaning": {
+    "ko": "저한테도 보내 주세요.",
+    "en": "Please share them with me."
+   },
+   "week": 33,
+   "day": 4
+  },
+  "zh-s33d4-2": {
+   "id": "zh-s33d4-2",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "收到",
+     "p": "shōudào"
+    },
+    {
+     "t": "了",
+     "p": "le"
+    },
+    {
+     "t": "照片",
+     "p": "zhàopiàn"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我收到了照片。",
+   "pinyin": "Wǒ shōudào le zhàopiàn.",
+   "meaning": {
+    "ko": "사진 받았어요.",
+    "en": "I received the photos."
+   },
+   "week": 33,
+   "day": 4
+  },
+  "zh-s33d4-3": {
+   "id": "zh-s33d4-3",
+   "tokens": [
+    {
+     "t": "我们",
+     "p": "wǒmen"
+    },
+    {
+     "t": "的",
+     "p": "de"
+    },
+    {
+     "t": "群",
+     "p": "qún"
+    },
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "好",
+     "p": "hǎo"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我们的群很好。",
+   "pinyin": "Wǒmen de qún hěn hǎo.",
+   "meaning": {
+    "ko": "우리 단체방은 좋아요.",
+    "en": "Our group chat is nice."
+   },
+   "week": 33,
+   "day": 4
+  },
+  "zh-s33d4-4": {
+   "id": "zh-s33d4-4",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "发",
+     "p": "fā"
+    },
+    {
+     "t": "给",
+     "p": "gěi"
+    },
+    {
+     "t": "你",
+     "p": "nǐ"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我发给你。",
+   "pinyin": "Wǒ fā gěi nǐ.",
+   "meaning": {
+    "ko": "보내 드릴게요.",
+    "en": "I'll send it to you."
+   },
+   "week": 33,
+   "day": 4
+  },
+  "zh-s33d5-1": {
+   "id": "zh-s33d5-1",
+   "tokens": [
+    {
+     "t": "以后",
+     "p": "yǐhòu"
+    },
+    {
+     "t": "我们",
+     "p": "wǒmen"
+    },
+    {
+     "t": "一起",
+     "p": "yìqǐ"
+    },
+    {
+     "t": "去",
+     "p": "qù"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "以后我们一起去。",
+   "pinyin": "Yǐhòu wǒmen yìqǐ qù.",
+   "meaning": {
+    "ko": "앞으로 우리 같이 가요.",
+    "en": "Let's go together from now on."
+   },
+   "week": 33,
+   "day": 5
+  },
+  "zh-s33d5-2": {
+   "id": "zh-s33d5-2",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "希望",
+     "p": "xīwàng"
+    },
+    {
+     "t": "再",
+     "p": "zài"
+    },
+    {
+     "t": "见",
+     "p": "jiàn"
+    },
+    {
+     "t": "你",
+     "p": "nǐ"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我希望再见你。",
+   "pinyin": "Wǒ xīwàng zài jiàn nǐ.",
+   "meaning": {
+    "ko": "다시 만나기를 바라요.",
+    "en": "I hope to see you again."
+   },
+   "week": 33,
+   "day": 5
+  },
+  "zh-s33d5-3": {
+   "id": "zh-s33d5-3",
+   "tokens": [
+    {
+     "t": "这",
+     "p": "zhè"
+    },
+    {
+     "t": "是",
+     "p": "shì"
+    },
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "好",
+     "p": "hǎo"
+    },
+    {
+     "t": "的",
+     "p": "de"
+    },
+    {
+     "t": "回忆",
+     "p": "huíyì"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "这是很好的回忆。",
+   "pinyin": "Zhè shì hěn hǎo de huíyì.",
+   "meaning": {
+    "ko": "아주 좋은 추억이에요.",
+    "en": "This is a very good memory."
+   },
+   "week": 33,
+   "day": 5
+  },
+  "zh-s33d5-4": {
+   "id": "zh-s33d5-4",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "想",
+     "p": "xiǎng"
+    },
+    {
+     "t": "你",
+     "p": "nǐ"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我很想你。",
+   "pinyin": "Wǒ hěn xiǎng nǐ.",
+   "meaning": {
+    "ko": "보고 싶어요.",
+    "en": "I miss you."
+   },
+   "week": 33,
+   "day": 5
+  }
+ },
+ "grammar": {
+  "zh-g33-0": {
+   "week": 33,
+   "text": {
+    "ko": "记得 / 忘记 + 내용: ~을 기억하다 / 잊다. 我记得这儿 (여기를 기억해요). 想起来 (떠올리다).",
+    "en": "记得 / 忘记 + thing: remember / forget ~. 我记得这儿 (I remember here). 想起来 (to recall)."
+   },
+   "examples": [
+    "zh-s33d2-1",
+    "zh-s33d3-1"
+   ]
+  }
+ },
+ "missions": {
+  "zh-m33": {
+   "id": "zh-m33",
+   "title": {
+    "ko": "함께 사진 보기",
+    "en": "Looking at photos together"
+   },
+   "steps": [
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "记得",
+       "p": "jìde"
+      },
+      {
+       "t": "这儿",
+       "p": "zhèr"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "你记得这儿吗？",
+     "pinyin": "Nǐ jìde zhèr ma?",
+     "meaning": {
+      "ko": "여기 기억나?",
+      "en": "Do you remember this place?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "记得",
+         "p": "jìde"
+        },
+        {
+         "t": "。",
+         "p": ""
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "美丽",
+         "p": "měilì"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我记得。很美丽。",
+       "pinyin": "Wǒ jìde. hěn měilì.",
+       "meaning": {
+        "ko": "기억나. 아름다웠어.",
+        "en": "I remember. It was beautiful."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "累",
+         "p": "lèi"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我很累。",
+       "pinyin": "Wǒ hěn lèi.",
+       "meaning": {
+        "ko": "저는 피곤해요.",
+        "en": "I am tired."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "发",
+       "p": "fā"
+      },
+      {
+       "t": "照片",
+       "p": "zhàopiàn"
+      },
+      {
+       "t": "给",
+       "p": "gěi"
+      },
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "hanzi": "我发照片给你。",
+     "pinyin": "Wǒ fā zhàopiàn gěi nǐ.",
+     "meaning": {
+      "ko": "사진 보내 줄게.",
+      "en": "I'll send you the photos."
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "谢谢",
+         "p": "xièxie"
+        },
+        {
+         "t": "你",
+         "p": "nǐ"
+        },
+        {
+         "t": "。",
+         "p": ""
+        },
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "收到",
+         "p": "shōudào"
+        },
+        {
+         "t": "了",
+         "p": "le"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "谢谢你。我收到了。",
+       "pinyin": "Xièxie nǐ. wǒ shōudào le.",
+       "meaning": {
+        "ko": "고마워. 받았어.",
+        "en": "Thank you. I got them."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "喝",
+         "p": "hē"
+        },
+        {
+         "t": "水",
+         "p": "shuǐ"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我不喝水。",
+       "pinyin": "Wǒ bù hē shuǐ.",
+       "meaning": {
+        "ko": "저는 물을 안 마셔요.",
+        "en": "I don't drink water."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "再见",
+       "p": "zàijiàn"
+      },
+      {
+       "t": "！",
+       "p": ""
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "希望",
+       "p": "xīwàng"
+      },
+      {
+       "t": "再",
+       "p": "zài"
+      },
+      {
+       "t": "见",
+       "p": "jiàn"
+      },
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "hanzi": "再见！我希望再见你。",
+     "pinyin": "Zàijiàn! wǒ xīwàng zài jiàn nǐ.",
+     "meaning": {
+      "ko": "잘 가! 다시 만나고 싶어.",
+      "en": "Bye! I hope to see you again."
+     }
+    }
+   ]
+  },
+  "zh-d33d1": {
+   "id": "zh-d33d1",
+   "title": {
+    "ko": "사진 찍기",
+    "en": "Taking photos"
+   },
+   "steps": [
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "们",
+       "p": "men"
+      },
+      {
+       "t": "拍",
+       "p": "pāi"
+      },
+      {
+       "t": "照片",
+       "p": "zhàopiàn"
+      },
+      {
+       "t": "好",
+       "p": "hǎo"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "我们拍照片好吗？",
+     "pinyin": "Wǒ men pāi zhàopiàn hǎo ma?",
+     "meaning": {
+      "ko": "우리 사진 찍을까요?",
+      "en": "Shall we take a photo?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "好",
+         "p": "hǎo"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "拍",
+         "p": "pāi"
+        },
+        {
+         "t": "一",
+         "p": "yī"
+        },
+        {
+         "t": "张",
+         "p": "zhāng"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "好的，我拍一张。",
+       "pinyin": "Hǎo de, wǒ pāi yī zhāng.",
+       "meaning": {
+        "ko": "좋아요, 한 장 찍을게요.",
+        "en": "OK, I will take one."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "累",
+         "p": "lèi"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我很累。",
+       "pinyin": "Wǒ hěn lèi.",
+       "meaning": {
+        "ko": "나 피곤해요.",
+        "en": "I am tired."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "相机",
+       "p": "xiàngjī"
+      },
+      {
+       "t": "在",
+       "p": "zài"
+      },
+      {
+       "t": "哪儿",
+       "p": "nǎr"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "你的相机在哪儿？",
+     "pinyin": "Nǐ de xiàngjī zài nǎr?",
+     "meaning": {
+      "ko": "카메라는 어디 있어요?",
+      "en": "Where is your camera?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "在",
+         "p": "zài"
+        },
+        {
+         "t": "这儿",
+         "p": "zhèr"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "在这儿。",
+       "pinyin": "Zài zhèr.",
+       "meaning": {
+        "ko": "여기 있어요.",
+        "en": "It is here."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "喝",
+         "p": "hē"
+        },
+        {
+         "t": "水",
+         "p": "shuǐ"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我不喝水。",
+       "pinyin": "Wǒ bù hē shuǐ.",
+       "meaning": {
+        "ko": "저는 물을 안 마셔요.",
+        "en": "I don't drink water."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d33d2": {
+   "id": "zh-d33d2",
+   "title": {
+    "ko": "옛날 기억 나누기",
+    "en": "Sharing old memories"
+   },
+   "steps": [
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "记得",
+       "p": "jìde"
+      },
+      {
+       "t": "去年",
+       "p": "qùnián"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "事情",
+       "p": "shìqing"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "你记得去年的事情吗？",
+     "pinyin": "Nǐ jìde qùnián de shìqing ma?",
+     "meaning": {
+      "ko": "작년 일 기억나요?",
+      "en": "Do you remember what happened last year?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "记得",
+         "p": "jìde"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "那",
+         "p": "nà"
+        },
+        {
+         "t": "时候",
+         "p": "shíhou"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "有",
+         "p": "yǒu"
+        },
+        {
+         "t": "意思",
+         "p": "yìsi"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "记得，那时候很有意思。",
+       "pinyin": "Jìde, nà shíhou hěn yǒu yìsi.",
+       "meaning": {
+        "ko": "기억나요, 그때 정말 재밌었어요.",
+        "en": "I remember, it was very fun back then."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "累",
+         "p": "lèi"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我很累。",
+       "pinyin": "Wǒ hěn lèi.",
+       "meaning": {
+        "ko": "나 피곤해요.",
+        "en": "I am tired."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "忘记",
+       "p": "wàngjì"
+      },
+      {
+       "t": "了",
+       "p": "le"
+      },
+      {
+       "t": "那",
+       "p": "nà"
+      },
+      {
+       "t": "个",
+       "p": "gè"
+      },
+      {
+       "t": "地方",
+       "p": "dìfang"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "hanzi": "我忘记了那个地方。",
+     "pinyin": "Wǒ wàngjì le nà gè dìfang.",
+     "meaning": {
+      "ko": "그 장소를 잊어버렸어요.",
+      "en": "I forgot that place."
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "没",
+         "p": "méi"
+        },
+        {
+         "t": "关系",
+         "p": "guānxi"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "想起来",
+         "p": "xiǎngqilai"
+        },
+        {
+         "t": "了",
+         "p": "le"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "没关系，我想起来了。",
+       "pinyin": "Méi guānxi, wǒ xiǎngqilai le.",
+       "meaning": {
+        "ko": "괜찮아요, 생각났어요.",
+        "en": "It is OK, I remember now."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "喝",
+         "p": "hē"
+        },
+        {
+         "t": "水",
+         "p": "shuǐ"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我不喝水。",
+       "pinyin": "Wǒ bù hē shuǐ.",
+       "meaning": {
+        "ko": "저는 물을 안 마셔요.",
+        "en": "I don't drink water."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d33d3": {
+   "id": "zh-d33d3",
+   "title": {
+    "ko": "풍경 이야기하기",
+    "en": "Talking about scenery"
+   },
+   "steps": [
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "这",
+       "p": "zhè"
+      },
+      {
+       "t": "里",
+       "p": "lǐ"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "风景",
+       "p": "fēngjǐng"
+      },
+      {
+       "t": "美丽",
+       "p": "měilì"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "这里的风景美丽吗？",
+     "pinyin": "Zhè lǐ de fēngjǐng měilì ma?",
+     "meaning": {
+      "ko": "여기 풍경 아름다워요?",
+      "en": "Is the scenery here beautiful?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "美丽",
+         "p": "měilì"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "喜欢",
+         "p": "xǐhuan"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "很美丽，我喜欢。",
+       "pinyin": "Hěn měilì, wǒ xǐhuan.",
+       "meaning": {
+        "ko": "아주 아름다워요, 좋아해요.",
+        "en": "Very beautiful, I like it."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "累",
+         "p": "lèi"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我很累。",
+       "pinyin": "Wǒ hěn lèi.",
+       "meaning": {
+        "ko": "나 피곤해요.",
+        "en": "I am tired."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "想",
+       "p": "xiǎng"
+      },
+      {
+       "t": "分享",
+       "p": "fēnxiǎng"
+      },
+      {
+       "t": "给",
+       "p": "gěi"
+      },
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "hanzi": "我想分享给你。",
+     "pinyin": "Wǒ xiǎng fēnxiǎng gěi nǐ.",
+     "meaning": {
+      "ko": "당신과 나누고 싶어요.",
+      "en": "I want to share it with you."
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "好",
+         "p": "hǎo"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "谢谢",
+         "p": "xièxie"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "好的，谢谢。",
+       "pinyin": "Hǎo de, xièxie.",
+       "meaning": {
+        "ko": "네, 고마워요.",
+        "en": "OK, thank you."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "喝",
+         "p": "hē"
+        },
+        {
+         "t": "水",
+         "p": "shuǐ"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我不喝水。",
+       "pinyin": "Wǒ bù hē shuǐ.",
+       "meaning": {
+        "ko": "저는 물을 안 마셔요.",
+        "en": "I don't drink water."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d33d4": {
+   "id": "zh-d33d4",
+   "title": {
+    "ko": "사진 공유하기",
+    "en": "Sharing photos"
+   },
+   "steps": [
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "照片",
+       "p": "zhàopiàn"
+      },
+      {
+       "t": "收到",
+       "p": "shōudào"
+      },
+      {
+       "t": "了",
+       "p": "le"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "照片收到了吗？",
+     "pinyin": "Zhàopiàn shōudào le ma?",
+     "meaning": {
+      "ko": "사진 받았어요?",
+      "en": "Did you get the photos?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "收到",
+         "p": "shōudào"
+        },
+        {
+         "t": "了",
+         "p": "le"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "好看",
+         "p": "hǎokàn"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "收到了，很好看。",
+       "pinyin": "Shōudào le, hěn hǎokàn.",
+       "meaning": {
+        "ko": "받았어요, 예뻐요.",
+        "en": "I got them, they are nice."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "累",
+         "p": "lèi"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我很累。",
+       "pinyin": "Wǒ hěn lèi.",
+       "meaning": {
+        "ko": "나 피곤해요.",
+        "en": "I am tired."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "我们",
+       "p": "wǒmen"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "群",
+       "p": "qún"
+      },
+      {
+       "t": "里",
+       "p": "lǐ"
+      },
+      {
+       "t": "有",
+       "p": "yǒu"
+      },
+      {
+       "t": "很",
+       "p": "hěn"
+      },
+      {
+       "t": "多",
+       "p": "duō"
+      },
+      {
+       "t": "照片",
+       "p": "zhàopiàn"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "hanzi": "我们的群里有很多照片。",
+     "pinyin": "Wǒmen de qún lǐ yǒu hěn duō zhàopiàn.",
+     "meaning": {
+      "ko": "우리 단체방에 사진이 많아요.",
+      "en": "There are many photos in our group."
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "好",
+         "p": "hǎo"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "跟",
+         "p": "gēn"
+        },
+        {
+         "t": "你",
+         "p": "nǐ"
+        },
+        {
+         "t": "一起",
+         "p": "yìqǐ"
+        },
+        {
+         "t": "看",
+         "p": "kàn"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "好的，我跟你一起看。",
+       "pinyin": "Hǎo de, wǒ gēn nǐ yìqǐ kàn.",
+       "meaning": {
+        "ko": "좋아요, 같이 봐요.",
+        "en": "OK, let us look together."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "喝",
+         "p": "hē"
+        },
+        {
+         "t": "水",
+         "p": "shuǐ"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我不喝水。",
+       "pinyin": "Wǒ bù hē shuǐ.",
+       "meaning": {
+        "ko": "저는 물을 안 마셔요.",
+        "en": "I don't drink water."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d33d5": {
+   "id": "zh-d33d5",
+   "title": {
+    "ko": "추억 이야기하기",
+    "en": "Talking about memories"
+   },
+   "steps": [
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "那",
+       "p": "nà"
+      },
+      {
+       "t": "时候",
+       "p": "shíhou"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "回忆",
+       "p": "huíyì"
+      },
+      {
+       "t": "很",
+       "p": "hěn"
+      },
+      {
+       "t": "美丽",
+       "p": "měilì"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "hanzi": "那时候的回忆很美丽。",
+     "pinyin": "Nà shíhou de huíyì hěn měilì.",
+     "meaning": {
+      "ko": "그때의 추억은 아름다웠어요.",
+      "en": "The memories from that time are beautiful."
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "是",
+         "p": "shì"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "希望",
+         "p": "xīwàng"
+        },
+        {
+         "t": "以后",
+         "p": "yǐhòu"
+        },
+        {
+         "t": "也",
+         "p": "yě"
+        },
+        {
+         "t": "有",
+         "p": "yǒu"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "是的，我希望以后也有。",
+       "pinyin": "Shì de, wǒ xīwàng yǐhòu yě yǒu.",
+       "meaning": {
+        "ko": "맞아요, 앞으로도 그러길 바라요.",
+        "en": "Yes, I hope we will have more in the future."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "累",
+         "p": "lèi"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我很累。",
+       "pinyin": "Wǒ hěn lèi.",
+       "meaning": {
+        "ko": "나 피곤해요.",
+        "en": "I am tired."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "忘记",
+       "p": "wàngjì"
+      },
+      {
+       "t": "了",
+       "p": "le"
+      },
+      {
+       "t": "很",
+       "p": "hěn"
+      },
+      {
+       "t": "多",
+       "p": "duō"
+      },
+      {
+       "t": "事情",
+       "p": "shìqing"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "hanzi": "我忘记了很多事情。",
+     "pinyin": "Wǒ wàngjì le hěn duō shìqing.",
+     "meaning": {
+      "ko": "많은 일을 잊어버렸어요.",
+      "en": "I forgot many things."
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "没",
+         "p": "méi"
+        },
+        {
+         "t": "关系",
+         "p": "guānxi"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "们",
+         "p": "men"
+        },
+        {
+         "t": "一起",
+         "p": "yìqǐ"
+        },
+        {
+         "t": "记得",
+         "p": "jìde"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "没关系，我们一起记得。",
+       "pinyin": "Méi guānxi, wǒ men yìqǐ jìde.",
+       "meaning": {
+        "ko": "괜찮아요, 우리 같이 기억해요.",
+        "en": "It is OK, let us remember together."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "喝",
+         "p": "hē"
+        },
+        {
+         "t": "水",
+         "p": "shuǐ"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我不喝水。",
+       "pinyin": "Wǒ bù hē shuǐ.",
+       "meaning": {
+        "ko": "저는 물을 안 마셔요.",
+        "en": "I don't drink water."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "days": [
+  {
+   "week": 33,
+   "day": 1,
+   "id": "zh-w33d1",
+   "theme": {
+    "ko": "사진과 추억",
+    "en": "Photos and memories"
+   },
+   "newWords": [
+    "zh-w33d1-1",
+    "zh-w33d1-2",
+    "zh-w33d1-3",
+    "zh-w33d1-4"
+   ],
+   "sentences": [
+    "zh-s33d1-1",
+    "zh-s33d1-2",
+    "zh-s33d1-3",
+    "zh-s33d1-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q4641",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w33d1-1"
+     },
+     "audio": "照片",
+     "options": [
+      {
+       "meaning": {
+        "ko": "아름답다",
+        "en": "beautiful"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "사진",
+        "en": "photo"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "받다",
+        "en": "receive"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "떠올리다",
+        "en": "recall"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q4642",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w33d1-2"
+     },
+     "audio": "拍",
+     "options": [
+      {
+       "meaning": {
+        "ko": "풍경",
+        "en": "scenery"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "찍다",
+        "en": "take (a photo)"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "받다",
+        "en": "receive"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "그때",
+        "en": "back then"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q4643",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w33d1-3"
+     },
+     "audio": "张",
+     "options": [
+      {
+       "meaning": {
+        "ko": "추억",
+        "en": "memory"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "장 (사진 세는 단위)",
+        "en": "piece (measure)"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "찍다",
+        "en": "take (a photo)"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "받다",
+        "en": "receive"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q4644",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w33d1-4"
+     },
+     "audio": "相机",
+     "options": [
+      {
+       "meaning": {
+        "ko": "잊다",
+        "en": "forget"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "카메라",
+        "en": "camera"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "바라다",
+        "en": "hope"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "기억하다",
+        "en": "remember"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q4645",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "사진",
+       "en": "photo"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w33d4-4",
+       "hanzi": "跟",
+       "pinyin": "gēn"
+      },
+      {
+       "word": "zh-w33d1-1",
+       "hanzi": "照片",
+       "pinyin": "zhàopiàn"
+      },
+      {
+       "word": "zh-w33d4-3",
+       "hanzi": "群",
+       "pinyin": "qún"
+      },
+      {
+       "word": "zh-w33d3-3",
+       "hanzi": "有意思",
+       "pinyin": "yǒuyìsi"
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q4646",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "장 (사진 세는 단위)",
+       "en": "piece (measure)"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w33d2-3",
+       "hanzi": "想起来",
+       "pinyin": "xiǎngqǐlai"
+      },
+      {
+       "word": "zh-w33d3-1",
+       "hanzi": "去年",
+       "pinyin": "qùnián"
+      },
+      {
+       "word": "zh-w33d4-2",
+       "hanzi": "收到",
+       "pinyin": "shōudào"
+      },
+      {
+       "word": "zh-w33d1-3",
+       "hanzi": "张",
+       "pinyin": "zhāng"
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q4647",
+     "type": "pick_tone",
+     "audio": "拍",
+     "show": {
+      "hanzi": "拍"
+     },
+     "syllable": "pāi",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q4648",
+     "type": "pick_tone",
+     "audio": "相",
+     "show": {
+      "hanzi": "相"
+     },
+     "syllable": "xiàng",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 4,
+     "xp": 10
+    },
+    {
+     "id": "zh-q4649",
+     "type": "pinyin_dictation",
+     "audio": "照片",
+     "blocks": [
+      "zhào",
+      "dào",
+      "piàn"
+     ],
+     "answer": [
+      "zhào",
+      "piàn"
+     ],
+     "reveal": {
+      "hanzi": "照片",
+      "pinyin": "zhàopiàn"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q4650",
+     "type": "pinyin_dictation",
+     "audio": "相机",
+     "blocks": [
+      "jī",
+      "xiàng",
+      "wàng"
+     ],
+     "answer": [
+      "xiàng",
+      "jī"
+     ],
+     "reveal": {
+      "hanzi": "相机",
+      "pinyin": "xiàngjī"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q4651",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "사진을 한 장 찍을게요.",
+       "en": "I'll take one photo."
+      }
+     },
+     "blocks": [
+      {
+       "t": "张",
+       "p": "zhāng"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "照片",
+       "p": "zhàopiàn"
+      },
+      {
+       "t": "一",
+       "p": "yī"
+      },
+      {
+       "t": "拍",
+       "p": "pāi"
+      }
+     ],
+     "answer": [
+      "我",
+      "拍",
+      "一",
+      "张",
+      "照片"
+     ],
+     "sentence": "zh-s33d1-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q4652",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "저를 좀 찍어 주세요.",
+       "en": "Please take a photo of me."
+      }
+     },
+     "blocks": [
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "给",
+       "p": "gěi"
+      },
+      {
+       "t": "一下",
+       "p": "yíxià"
+      },
+      {
+       "t": "请",
+       "p": "qǐng"
+      },
+      {
+       "t": "拍",
+       "p": "pāi"
+      }
+     ],
+     "answer": [
+      "请",
+      "给",
+      "我",
+      "拍",
+      "一下"
+     ],
+     "sentence": "zh-s33d1-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q4653",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "一",
+       "p": "yī"
+      },
+      {
+       "t": "张",
+       "p": "zhāng"
+      },
+      {
+       "t": "照片",
+       "p": "zhàopiàn"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "사진을 한 장 찍을게요.",
+      "en": "I'll take one photo."
+     },
+     "options": [
+      {
+       "word": "zh-w33d1-4",
+       "hanzi": "相机",
+       "pinyin": "xiàngjī"
+      },
+      {
+       "word": "zh-w33d1-1",
+       "hanzi": "照片",
+       "pinyin": "zhàopiàn"
+      },
+      {
+       "word": "zh-w33d1-2",
+       "hanzi": "拍",
+       "pinyin": "pāi"
+      },
+      {
+       "word": "zh-w33d1-3",
+       "hanzi": "张",
+       "pinyin": "zhāng"
+      }
+     ],
+     "answer": 2,
+     "sentence": "zh-s33d1-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q4654",
+     "type": "listen_true_false",
+     "audio": "我拍一张照片。",
+     "sentence": "zh-s33d1-1",
+     "statement": {
+      "ko": "사진을 한 장 찍을게요.",
+      "en": "I'll take one photo."
+     },
+     "answer": true,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s33d1-1",
+     "zh-s33d1-2",
+     "zh-s33d1-3",
+     "zh-s33d1-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w32d5-1",
+        "zh-w32d5-2",
+        "zh-w32d5-3",
+        "zh-w32d5-4"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w33d1-1",
+        "zh-w33d1-2",
+        "zh-w33d1-3",
+        "zh-w33d1-4"
+       ],
+       "quizzes": [
+        "zh-q4641",
+        "zh-q4642",
+        "zh-q4643",
+        "zh-q4644",
+        "zh-q4645",
+        "zh-q4646"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q4647",
+        "zh-q4648",
+        "zh-q4649",
+        "zh-q4650",
+        "zh-q4654"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q4651",
+        "zh-q4652"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q4653"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d33d1",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w32d5-1",
+        "zh-w32d5-2",
+        "zh-w32d5-3",
+        "zh-w32d5-4"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w33d1-1",
+        "zh-w33d1-2",
+        "zh-w33d1-3",
+        "zh-w33d1-4"
+       ],
+       "sentences": [
+        "zh-s33d1-1",
+        "zh-s33d1-2",
+        "zh-s33d1-3",
+        "zh-s33d1-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q4647",
+        "zh-q4648",
+        "zh-q4649",
+        "zh-q4650",
+        "zh-q4654"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q4651",
+        "zh-q4652"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q4653"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d33d1",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 33,
+   "day": 2,
+   "id": "zh-w33d2",
+   "theme": {
+    "ko": "기억하기",
+    "en": "Remembering"
+   },
+   "newWords": [
+    "zh-w33d2-1",
+    "zh-w33d2-2",
+    "zh-w33d2-3",
+    "zh-w33d2-4"
+   ],
+   "sentences": [
+    "zh-s33d2-1",
+    "zh-s33d2-2",
+    "zh-s33d2-3",
+    "zh-s33d2-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q4661",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w33d2-1"
+     },
+     "audio": "记得",
+     "options": [
+      {
+       "meaning": {
+        "ko": "찍다",
+        "en": "take (a photo)"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "앞으로, 나중에",
+        "en": "from now on"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "기억하다",
+        "en": "remember"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "풍경",
+        "en": "scenery"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q4662",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w33d2-2"
+     },
+     "audio": "忘记",
+     "options": [
+      {
+       "meaning": {
+        "ko": "작년",
+        "en": "last year"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "잊다",
+        "en": "forget"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "단체방",
+        "en": "group chat"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "장 (사진 세는 단위)",
+        "en": "piece (measure)"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q4663",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w33d2-3"
+     },
+     "audio": "想起来",
+     "options": [
+      {
+       "meaning": {
+        "ko": "작년",
+        "en": "last year"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "그때",
+        "en": "back then"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "떠올리다",
+        "en": "recall"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "앞으로, 나중에",
+        "en": "from now on"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q4664",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w33d2-4"
+     },
+     "audio": "事情",
+     "options": [
+      {
+       "meaning": {
+        "ko": "일",
+        "en": "thing, matter"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "장 (사진 세는 단위)",
+        "en": "piece (measure)"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "나누다",
+        "en": "share"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "받다",
+        "en": "receive"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q4665",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "기억하다",
+       "en": "remember"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w33d3-2",
+       "hanzi": "那时候",
+       "pinyin": "nàshíhou"
+      },
+      {
+       "word": "zh-w33d1-2",
+       "hanzi": "拍",
+       "pinyin": "pāi"
+      },
+      {
+       "word": "zh-w33d3-1",
+       "hanzi": "去年",
+       "pinyin": "qùnián"
+      },
+      {
+       "word": "zh-w33d2-1",
+       "hanzi": "记得",
+       "pinyin": "jìde"
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q4666",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "떠올리다",
+       "en": "recall"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w33d2-3",
+       "hanzi": "想起来",
+       "pinyin": "xiǎngqǐlai"
+      },
+      {
+       "word": "zh-w33d1-3",
+       "hanzi": "张",
+       "pinyin": "zhāng"
+      },
+      {
+       "word": "zh-w33d5-3",
+       "hanzi": "回忆",
+       "pinyin": "huíyì"
+      },
+      {
+       "word": "zh-w33d4-3",
+       "hanzi": "群",
+       "pinyin": "qún"
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q4667",
+     "type": "pick_tone",
+     "audio": "忘",
+     "show": {
+      "hanzi": "忘"
+     },
+     "syllable": "wàng",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 4,
+     "xp": 10
+    },
+    {
+     "id": "zh-q4668",
+     "type": "pick_tone",
+     "audio": "事",
+     "show": {
+      "hanzi": "事"
+     },
+     "syllable": "shì",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 4,
+     "xp": 10
+    },
+    {
+     "id": "zh-q4669",
+     "type": "pinyin_dictation",
+     "audio": "记得",
+     "blocks": [
+      "nà",
+      "jì",
+      "de"
+     ],
+     "answer": [
+      "jì",
+      "de"
+     ],
+     "reveal": {
+      "hanzi": "记得",
+      "pinyin": "jìde"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q4670",
+     "type": "pinyin_dictation",
+     "audio": "事情",
+     "blocks": [
+      "qing",
+      "jǐng",
+      "shì"
+     ],
+     "answer": [
+      "shì",
+      "qing"
+     ],
+     "reveal": {
+      "hanzi": "事情",
+      "pinyin": "shìqing"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q4671",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "여기 기억나요.",
+       "en": "I remember this place."
+      }
+     },
+     "blocks": [
+      {
+       "t": "记得",
+       "p": "jìde"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "这儿",
+       "p": "zhèr"
+      }
+     ],
+     "answer": [
+      "我",
+      "记得",
+      "这儿"
+     ],
+     "sentence": "zh-s33d2-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q4672",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "잊어버렸어요.",
+       "en": "I forgot."
+      }
+     },
+     "blocks": [
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "了",
+       "p": "le"
+      },
+      {
+       "t": "忘记",
+       "p": "wàngjì"
+      }
+     ],
+     "answer": [
+      "我",
+      "忘记",
+      "了"
+     ],
+     "sentence": "zh-s33d2-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q4673",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "这儿",
+       "p": "zhèr"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "여기 기억나요.",
+      "en": "I remember this place."
+     },
+     "options": [
+      {
+       "word": "zh-w33d2-1",
+       "hanzi": "记得",
+       "pinyin": "jìde"
+      },
+      {
+       "word": "zh-w33d2-3",
+       "hanzi": "想起来",
+       "pinyin": "xiǎngqǐlai"
+      },
+      {
+       "word": "zh-w33d2-2",
+       "hanzi": "忘记",
+       "pinyin": "wàngjì"
+      },
+      {
+       "word": "zh-w33d2-4",
+       "hanzi": "事情",
+       "pinyin": "shìqing"
+      }
+     ],
+     "answer": 0,
+     "sentence": "zh-s33d2-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q4674",
+     "type": "listen_true_false",
+     "audio": "我忘记了。",
+     "sentence": "zh-s33d2-2",
+     "statement": {
+      "ko": "여기 기억나요.",
+      "en": "I remember this place."
+     },
+     "answer": false,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s33d1-1",
+     "zh-s33d1-2",
+     "zh-s33d1-3",
+     "zh-s33d1-4",
+     "zh-s33d2-1",
+     "zh-s33d2-2",
+     "zh-s33d2-3",
+     "zh-s33d2-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w33d1-1",
+        "zh-w33d1-2",
+        "zh-w33d1-3",
+        "zh-w33d1-4"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w33d2-1",
+        "zh-w33d2-2",
+        "zh-w33d2-3",
+        "zh-w33d2-4"
+       ],
+       "quizzes": [
+        "zh-q4661",
+        "zh-q4662",
+        "zh-q4663",
+        "zh-q4664",
+        "zh-q4665",
+        "zh-q4666"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q4667",
+        "zh-q4668",
+        "zh-q4669",
+        "zh-q4670",
+        "zh-q4674"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q4671",
+        "zh-q4672"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q4673"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d33d2",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w33d1-1",
+        "zh-w33d1-2",
+        "zh-w33d1-3",
+        "zh-w33d1-4"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w33d2-1",
+        "zh-w33d2-2",
+        "zh-w33d2-3",
+        "zh-w33d2-4"
+       ],
+       "sentences": [
+        "zh-s33d2-1",
+        "zh-s33d2-2",
+        "zh-s33d2-3",
+        "zh-s33d2-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q4667",
+        "zh-q4668",
+        "zh-q4669",
+        "zh-q4670",
+        "zh-q4674"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q4671",
+        "zh-q4672"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q4673"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d33d2",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 33,
+   "day": 3,
+   "id": "zh-w33d3",
+   "theme": {
+    "ko": "지난 여행 이야기",
+    "en": "Talking about a past trip"
+   },
+   "newWords": [
+    "zh-w33d3-1",
+    "zh-w33d3-2",
+    "zh-w33d3-3",
+    "zh-w33d3-4"
+   ],
+   "sentences": [
+    "zh-s33d3-1",
+    "zh-s33d3-2",
+    "zh-s33d3-3",
+    "zh-s33d3-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q4681",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w33d3-1"
+     },
+     "audio": "去年",
+     "options": [
+      {
+       "meaning": {
+        "ko": "작년",
+        "en": "last year"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "기억하다",
+        "en": "remember"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "그때",
+        "en": "back then"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "장 (사진 세는 단위)",
+        "en": "piece (measure)"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q4682",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w33d3-2"
+     },
+     "audio": "那时候",
+     "options": [
+      {
+       "meaning": {
+        "ko": "사진",
+        "en": "photo"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "단체방",
+        "en": "group chat"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "그때",
+        "en": "back then"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "아름답다",
+        "en": "beautiful"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q4683",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w33d3-3"
+     },
+     "audio": "有意思",
+     "options": [
+      {
+       "meaning": {
+        "ko": "~에게",
+        "en": "with, to"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "단체방",
+        "en": "group chat"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "앞으로, 나중에",
+        "en": "from now on"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "재미있다",
+        "en": "interesting"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q4684",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w33d3-4"
+     },
+     "audio": "风景",
+     "options": [
+      {
+       "meaning": {
+        "ko": "찍다",
+        "en": "take (a photo)"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "풍경",
+        "en": "scenery"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "나누다",
+        "en": "share"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "잊다",
+        "en": "forget"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q4685",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "작년",
+       "en": "last year"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w33d5-4",
+       "hanzi": "美丽",
+       "pinyin": "měilì"
+      },
+      {
+       "word": "zh-w33d1-3",
+       "hanzi": "张",
+       "pinyin": "zhāng"
+      },
+      {
+       "word": "zh-w33d3-1",
+       "hanzi": "去年",
+       "pinyin": "qùnián"
+      },
+      {
+       "word": "zh-w33d4-3",
+       "hanzi": "群",
+       "pinyin": "qún"
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q4686",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "재미있다",
+       "en": "interesting"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w33d3-4",
+       "hanzi": "风景",
+       "pinyin": "fēngjǐng"
+      },
+      {
+       "word": "zh-w33d2-4",
+       "hanzi": "事情",
+       "pinyin": "shìqing"
+      },
+      {
+       "word": "zh-w33d3-3",
+       "hanzi": "有意思",
+       "pinyin": "yǒuyìsi"
+      },
+      {
+       "word": "zh-w33d2-1",
+       "hanzi": "记得",
+       "pinyin": "jìde"
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q4687",
+     "type": "pick_tone",
+     "audio": "那",
+     "show": {
+      "hanzi": "那"
+     },
+     "syllable": "nà",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 4,
+     "xp": 10
+    },
+    {
+     "id": "zh-q4688",
+     "type": "pick_tone",
+     "audio": "风",
+     "show": {
+      "hanzi": "风"
+     },
+     "syllable": "fēng",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q4689",
+     "type": "pinyin_dictation",
+     "audio": "去年",
+     "blocks": [
+      "nián",
+      "qù",
+      "lai"
+     ],
+     "answer": [
+      "qù",
+      "nián"
+     ],
+     "reveal": {
+      "hanzi": "去年",
+      "pinyin": "qùnián"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q4690",
+     "type": "pinyin_dictation",
+     "audio": "风景",
+     "blocks": [
+      "fēng",
+      "yǒu",
+      "jǐng"
+     ],
+     "answer": [
+      "fēng",
+      "jǐng"
+     ],
+     "reveal": {
+      "hanzi": "风景",
+      "pinyin": "fēngjǐng"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q4691",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "작년에 베이징에 갔어요.",
+       "en": "I went to Beijing last year."
+      }
+     },
+     "blocks": [
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "北京",
+       "p": "Běijīng"
+      },
+      {
+       "t": "去年",
+       "p": "qùnián"
+      },
+      {
+       "t": "去",
+       "p": "qù"
+      }
+     ],
+     "answer": [
+      "去年",
+      "我",
+      "去",
+      "北京"
+     ],
+     "sentence": "zh-s33d3-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q4692",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "그때는 아주 재미있었어요.",
+       "en": "Back then it was very fun."
+      }
+     },
+     "blocks": [
+      {
+       "t": "那时候",
+       "p": "nàshíhou"
+      },
+      {
+       "t": "有意思",
+       "p": "yǒuyìsi"
+      },
+      {
+       "t": "很",
+       "p": "hěn"
+      }
+     ],
+     "answer": [
+      "那时候",
+      "很",
+      "有意思"
+     ],
+     "sentence": "zh-s33d3-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q4693",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "去",
+       "p": "qù"
+      },
+      {
+       "t": "北京",
+       "p": "Běijīng"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "작년에 베이징에 갔어요.",
+      "en": "I went to Beijing last year."
+     },
+     "options": [
+      {
+       "word": "zh-w33d3-1",
+       "hanzi": "去年",
+       "pinyin": "qùnián"
+      },
+      {
+       "word": "zh-w33d3-3",
+       "hanzi": "有意思",
+       "pinyin": "yǒuyìsi"
+      },
+      {
+       "word": "zh-w33d3-4",
+       "hanzi": "风景",
+       "pinyin": "fēngjǐng"
+      },
+      {
+       "word": "zh-w33d3-2",
+       "hanzi": "那时候",
+       "pinyin": "nàshíhou"
+      }
+     ],
+     "answer": 0,
+     "sentence": "zh-s33d3-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q4694",
+     "type": "listen_true_false",
+     "audio": "北京的风景很美丽。",
+     "sentence": "zh-s33d3-3",
+     "statement": {
+      "ko": "베이징의 풍경이 아름다워요.",
+      "en": "The scenery in Beijing is beautiful."
+     },
+     "answer": true,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s33d1-1",
+     "zh-s33d1-2",
+     "zh-s33d1-3",
+     "zh-s33d1-4",
+     "zh-s33d2-1",
+     "zh-s33d2-2",
+     "zh-s33d2-3",
+     "zh-s33d2-4",
+     "zh-s33d3-1",
+     "zh-s33d3-2",
+     "zh-s33d3-3",
+     "zh-s33d3-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w33d1-1",
+        "zh-w33d1-2",
+        "zh-w33d2-1",
+        "zh-w33d2-2"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w33d3-1",
+        "zh-w33d3-2",
+        "zh-w33d3-3",
+        "zh-w33d3-4"
+       ],
+       "quizzes": [
+        "zh-q4681",
+        "zh-q4682",
+        "zh-q4683",
+        "zh-q4684",
+        "zh-q4685",
+        "zh-q4686"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q4687",
+        "zh-q4688",
+        "zh-q4689",
+        "zh-q4690",
+        "zh-q4694"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q4691",
+        "zh-q4692"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q4693"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d33d3",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w33d1-1",
+        "zh-w33d1-2",
+        "zh-w33d2-1",
+        "zh-w33d2-2"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w33d3-1",
+        "zh-w33d3-2",
+        "zh-w33d3-3",
+        "zh-w33d3-4"
+       ],
+       "sentences": [
+        "zh-s33d3-1",
+        "zh-s33d3-2",
+        "zh-s33d3-3",
+        "zh-s33d3-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q4687",
+        "zh-q4688",
+        "zh-q4689",
+        "zh-q4690",
+        "zh-q4694"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q4691",
+        "zh-q4692"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q4693"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d33d3",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 33,
+   "day": 4,
+   "id": "zh-w33d4",
+   "theme": {
+    "ko": "사진 나눠 보기",
+    "en": "Sharing photos"
+   },
+   "newWords": [
+    "zh-w33d4-1",
+    "zh-w33d4-2",
+    "zh-w33d4-3",
+    "zh-w33d4-4"
+   ],
+   "sentences": [
+    "zh-s33d4-1",
+    "zh-s33d4-2",
+    "zh-s33d4-3",
+    "zh-s33d4-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q4701",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w33d4-1"
+     },
+     "audio": "分享",
+     "options": [
+      {
+       "meaning": {
+        "ko": "재미있다",
+        "en": "interesting"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "나누다",
+        "en": "share"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "바라다",
+        "en": "hope"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "장 (사진 세는 단위)",
+        "en": "piece (measure)"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q4702",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w33d4-2"
+     },
+     "audio": "收到",
+     "options": [
+      {
+       "meaning": {
+        "ko": "찍다",
+        "en": "take (a photo)"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "받다",
+        "en": "receive"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "기억하다",
+        "en": "remember"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "잊다",
+        "en": "forget"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q4703",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w33d4-3"
+     },
+     "audio": "群",
+     "options": [
+      {
+       "meaning": {
+        "ko": "그때",
+        "en": "back then"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "단체방",
+        "en": "group chat"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "아름답다",
+        "en": "beautiful"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "일",
+        "en": "thing, matter"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q4704",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w33d4-4"
+     },
+     "audio": "跟",
+     "options": [
+      {
+       "meaning": {
+        "ko": "나누다",
+        "en": "share"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "추억",
+        "en": "memory"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "받다",
+        "en": "receive"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "~에게",
+        "en": "with, to"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q4705",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "나누다",
+       "en": "share"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w33d4-1",
+       "hanzi": "分享",
+       "pinyin": "fēnxiǎng"
+      },
+      {
+       "word": "zh-w33d5-3",
+       "hanzi": "回忆",
+       "pinyin": "huíyì"
+      },
+      {
+       "word": "zh-w33d4-3",
+       "hanzi": "群",
+       "pinyin": "qún"
+      },
+      {
+       "word": "zh-w33d2-4",
+       "hanzi": "事情",
+       "pinyin": "shìqing"
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q4706",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "단체방",
+       "en": "group chat"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w33d5-3",
+       "hanzi": "回忆",
+       "pinyin": "huíyì"
+      },
+      {
+       "word": "zh-w33d4-4",
+       "hanzi": "跟",
+       "pinyin": "gēn"
+      },
+      {
+       "word": "zh-w33d3-3",
+       "hanzi": "有意思",
+       "pinyin": "yǒuyìsi"
+      },
+      {
+       "word": "zh-w33d4-3",
+       "hanzi": "群",
+       "pinyin": "qún"
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q4707",
+     "type": "pick_tone",
+     "audio": "收",
+     "show": {
+      "hanzi": "收"
+     },
+     "syllable": "shōu",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q4708",
+     "type": "pick_tone",
+     "audio": "跟",
+     "show": {
+      "hanzi": "跟"
+     },
+     "syllable": "gēn",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q4709",
+     "type": "pinyin_dictation",
+     "audio": "分享",
+     "blocks": [
+      "piàn",
+      "xiǎng",
+      "fēn"
+     ],
+     "answer": [
+      "fēn",
+      "xiǎng"
+     ],
+     "reveal": {
+      "hanzi": "分享",
+      "pinyin": "fēnxiǎng"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q4710",
+     "type": "pinyin_dictation",
+     "audio": "跟",
+     "blocks": [
+      "gēn",
+      "hòu",
+      "xī"
+     ],
+     "answer": [
+      "gēn"
+     ],
+     "reveal": {
+      "hanzi": "跟",
+      "pinyin": "gēn"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q4711",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "저한테도 보내 주세요.",
+       "en": "Please share them with me."
+      }
+     },
+     "blocks": [
+      {
+       "t": "请",
+       "p": "qǐng"
+      },
+      {
+       "t": "跟",
+       "p": "gēn"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "分享",
+       "p": "fēnxiǎng"
+      }
+     ],
+     "answer": [
+      "请",
+      "跟",
+      "我",
+      "分享"
+     ],
+     "sentence": "zh-s33d4-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q4712",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "사진 받았어요.",
+       "en": "I received the photos."
+      }
+     },
+     "blocks": [
+      {
+       "t": "收到",
+       "p": "shōudào"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "了",
+       "p": "le"
+      },
+      {
+       "t": "照片",
+       "p": "zhàopiàn"
+      }
+     ],
+     "answer": [
+      "我",
+      "收到",
+      "了",
+      "照片"
+     ],
+     "sentence": "zh-s33d4-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q4713",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "请",
+       "p": "qǐng"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "分享",
+       "p": "fēnxiǎng"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "저한테도 보내 주세요.",
+      "en": "Please share them with me."
+     },
+     "options": [
+      {
+       "word": "zh-w33d4-3",
+       "hanzi": "群",
+       "pinyin": "qún"
+      },
+      {
+       "word": "zh-w33d4-2",
+       "hanzi": "收到",
+       "pinyin": "shōudào"
+      },
+      {
+       "word": "zh-w33d4-4",
+       "hanzi": "跟",
+       "pinyin": "gēn"
+      },
+      {
+       "word": "zh-w33d4-1",
+       "hanzi": "分享",
+       "pinyin": "fēnxiǎng"
+      }
+     ],
+     "answer": 2,
+     "sentence": "zh-s33d4-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q4714",
+     "type": "listen_true_false",
+     "audio": "请跟我分享。",
+     "sentence": "zh-s33d4-1",
+     "statement": {
+      "ko": "우리 단체방은 좋아요.",
+      "en": "Our group chat is nice."
+     },
+     "answer": false,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s33d2-1",
+     "zh-s33d2-2",
+     "zh-s33d2-3",
+     "zh-s33d2-4",
+     "zh-s33d3-1",
+     "zh-s33d3-2",
+     "zh-s33d3-3",
+     "zh-s33d3-4",
+     "zh-s33d4-1",
+     "zh-s33d4-2",
+     "zh-s33d4-3",
+     "zh-s33d4-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w33d2-1",
+        "zh-w33d2-2",
+        "zh-w33d3-1",
+        "zh-w33d3-2"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w33d4-1",
+        "zh-w33d4-2",
+        "zh-w33d4-3",
+        "zh-w33d4-4"
+       ],
+       "quizzes": [
+        "zh-q4701",
+        "zh-q4702",
+        "zh-q4703",
+        "zh-q4704",
+        "zh-q4705",
+        "zh-q4706"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q4707",
+        "zh-q4708",
+        "zh-q4709",
+        "zh-q4710",
+        "zh-q4714"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q4711",
+        "zh-q4712"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q4713"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d33d4",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w33d2-1",
+        "zh-w33d2-2",
+        "zh-w33d3-1",
+        "zh-w33d3-2"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w33d4-1",
+        "zh-w33d4-2",
+        "zh-w33d4-3",
+        "zh-w33d4-4"
+       ],
+       "sentences": [
+        "zh-s33d4-1",
+        "zh-s33d4-2",
+        "zh-s33d4-3",
+        "zh-s33d4-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q4707",
+        "zh-q4708",
+        "zh-q4709",
+        "zh-q4710",
+        "zh-q4714"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q4711",
+        "zh-q4712"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q4713"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d33d4",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 33,
+   "day": 5,
+   "id": "zh-w33d5",
+   "theme": {
+    "ko": "함께한 날들",
+    "en": "Days we shared"
+   },
+   "newWords": [
+    "zh-w33d5-1",
+    "zh-w33d5-2",
+    "zh-w33d5-3",
+    "zh-w33d5-4"
+   ],
+   "sentences": [
+    "zh-s33d5-1",
+    "zh-s33d5-2",
+    "zh-s33d5-3",
+    "zh-s33d5-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q4721",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w33d5-1"
+     },
+     "audio": "以后",
+     "options": [
+      {
+       "meaning": {
+        "ko": "앞으로, 나중에",
+        "en": "from now on"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "받다",
+        "en": "receive"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "그때",
+        "en": "back then"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "일",
+        "en": "thing, matter"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q4722",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w33d5-2"
+     },
+     "audio": "希望",
+     "options": [
+      {
+       "meaning": {
+        "ko": "작년",
+        "en": "last year"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "바라다",
+        "en": "hope"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "떠올리다",
+        "en": "recall"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "그때",
+        "en": "back then"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q4723",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w33d5-3"
+     },
+     "audio": "回忆",
+     "options": [
+      {
+       "meaning": {
+        "ko": "추억",
+        "en": "memory"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "단체방",
+        "en": "group chat"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "찍다",
+        "en": "take (a photo)"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "나누다",
+        "en": "share"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q4724",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w33d5-4"
+     },
+     "audio": "美丽",
+     "options": [
+      {
+       "meaning": {
+        "ko": "아름답다",
+        "en": "beautiful"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "기억하다",
+        "en": "remember"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "찍다",
+        "en": "take (a photo)"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "풍경",
+        "en": "scenery"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q4725",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "앞으로, 나중에",
+       "en": "from now on"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w33d5-1",
+       "hanzi": "以后",
+       "pinyin": "yǐhòu"
+      },
+      {
+       "word": "zh-w33d2-1",
+       "hanzi": "记得",
+       "pinyin": "jìde"
+      },
+      {
+       "word": "zh-w33d1-1",
+       "hanzi": "照片",
+       "pinyin": "zhàopiàn"
+      },
+      {
+       "word": "zh-w33d2-2",
+       "hanzi": "忘记",
+       "pinyin": "wàngjì"
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q4726",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "추억",
+       "en": "memory"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w33d5-3",
+       "hanzi": "回忆",
+       "pinyin": "huíyì"
+      },
+      {
+       "word": "zh-w33d3-4",
+       "hanzi": "风景",
+       "pinyin": "fēngjǐng"
+      },
+      {
+       "word": "zh-w33d4-4",
+       "hanzi": "跟",
+       "pinyin": "gēn"
+      },
+      {
+       "word": "zh-w33d1-3",
+       "hanzi": "张",
+       "pinyin": "zhāng"
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q4727",
+     "type": "pick_tone",
+     "audio": "希",
+     "show": {
+      "hanzi": "希"
+     },
+     "syllable": "xī",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q4728",
+     "type": "pick_tone",
+     "audio": "美",
+     "show": {
+      "hanzi": "美"
+     },
+     "syllable": "měi",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q4729",
+     "type": "pinyin_dictation",
+     "audio": "以后",
+     "blocks": [
+      "hòu",
+      "yǐ",
+      "xiǎng"
+     ],
+     "answer": [
+      "yǐ",
+      "hòu"
+     ],
+     "reveal": {
+      "hanzi": "以后",
+      "pinyin": "yǐhòu"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q4730",
+     "type": "pinyin_dictation",
+     "audio": "美丽",
+     "blocks": [
+      "lì",
+      "měi",
+      "qing"
+     ],
+     "answer": [
+      "měi",
+      "lì"
+     ],
+     "reveal": {
+      "hanzi": "美丽",
+      "pinyin": "měilì"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q4731",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "앞으로 우리 같이 가요.",
+       "en": "Let's go together from now on."
+      }
+     },
+     "blocks": [
+      {
+       "t": "我们",
+       "p": "wǒmen"
+      },
+      {
+       "t": "以后",
+       "p": "yǐhòu"
+      },
+      {
+       "t": "一起",
+       "p": "yìqǐ"
+      },
+      {
+       "t": "去",
+       "p": "qù"
+      }
+     ],
+     "answer": [
+      "以后",
+      "我们",
+      "一起",
+      "去"
+     ],
+     "sentence": "zh-s33d5-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q4732",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "다시 만나기를 바라요.",
+       "en": "I hope to see you again."
+      }
+     },
+     "blocks": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "见",
+       "p": "jiàn"
+      },
+      {
+       "t": "再",
+       "p": "zài"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "希望",
+       "p": "xīwàng"
+      }
+     ],
+     "answer": [
+      "我",
+      "希望",
+      "再",
+      "见",
+      "你"
+     ],
+     "sentence": "zh-s33d5-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q4733",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "我们",
+       "p": "wǒmen"
+      },
+      {
+       "t": "一起",
+       "p": "yìqǐ"
+      },
+      {
+       "t": "去",
+       "p": "qù"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "앞으로 우리 같이 가요.",
+      "en": "Let's go together from now on."
+     },
+     "options": [
+      {
+       "word": "zh-w33d5-1",
+       "hanzi": "以后",
+       "pinyin": "yǐhòu"
+      },
+      {
+       "word": "zh-w33d5-2",
+       "hanzi": "希望",
+       "pinyin": "xīwàng"
+      },
+      {
+       "word": "zh-w33d5-4",
+       "hanzi": "美丽",
+       "pinyin": "měilì"
+      },
+      {
+       "word": "zh-w33d5-3",
+       "hanzi": "回忆",
+       "pinyin": "huíyì"
+      }
+     ],
+     "answer": 0,
+     "sentence": "zh-s33d5-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q4734",
+     "type": "listen_true_false",
+     "audio": "我希望再见你。",
+     "sentence": "zh-s33d5-2",
+     "statement": {
+      "ko": "다시 만나기를 바라요.",
+      "en": "I hope to see you again."
+     },
+     "answer": true,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s33d3-1",
+     "zh-s33d3-2",
+     "zh-s33d3-3",
+     "zh-s33d3-4",
+     "zh-s33d4-1",
+     "zh-s33d4-2",
+     "zh-s33d4-3",
+     "zh-s33d4-4",
+     "zh-s33d5-1",
+     "zh-s33d5-2",
+     "zh-s33d5-3",
+     "zh-s33d5-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w33d3-1",
+        "zh-w33d3-2",
+        "zh-w33d4-1",
+        "zh-w33d4-2"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w33d5-1",
+        "zh-w33d5-2",
+        "zh-w33d5-3",
+        "zh-w33d5-4"
+       ],
+       "quizzes": [
+        "zh-q4721",
+        "zh-q4722",
+        "zh-q4723",
+        "zh-q4724",
+        "zh-q4725",
+        "zh-q4726"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q4727",
+        "zh-q4728",
+        "zh-q4729",
+        "zh-q4730",
+        "zh-q4734"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q4731",
+        "zh-q4732"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q4733"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d33d5",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w33d3-1",
+        "zh-w33d3-2",
+        "zh-w33d4-1",
+        "zh-w33d4-2"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w33d5-1",
+        "zh-w33d5-2",
+        "zh-w33d5-3",
+        "zh-w33d5-4"
+       ],
+       "sentences": [
+        "zh-s33d5-1",
+        "zh-s33d5-2",
+        "zh-s33d5-3",
+        "zh-s33d5-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q4727",
+        "zh-q4728",
+        "zh-q4729",
+        "zh-q4730",
+        "zh-q4734"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q4731",
+        "zh-q4732"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q4733"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d33d5",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 33,
+   "day": 6,
+   "id": "zh-w33d6",
+   "theme": {
+    "ko": "주간 모의고사와 사진 대화",
+    "en": "Weekly mock test and a photo chat"
+   },
+   "newWords": [],
+   "sentences": [],
+   "quizzes": [
+    {
+     "id": "zh-q4741",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w33d5-3"
+     },
+     "audio": "回忆",
+     "options": [
+      {
+       "meaning": {
+        "ko": "추억",
+        "en": "memory"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "사진",
+        "en": "photo"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "일",
+        "en": "thing, matter"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "잊다",
+        "en": "forget"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q4742",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w33d5-2"
+     },
+     "audio": "希望",
+     "options": [
+      {
+       "meaning": {
+        "ko": "장 (사진 세는 단위)",
+        "en": "piece (measure)"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "~에게",
+        "en": "with, to"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "바라다",
+        "en": "hope"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "단체방",
+        "en": "group chat"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q4743",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "받다",
+       "en": "receive"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w33d5-1",
+       "hanzi": "以后",
+       "pinyin": "yǐhòu"
+      },
+      {
+       "word": "zh-w33d3-3",
+       "hanzi": "有意思",
+       "pinyin": "yǒuyìsi"
+      },
+      {
+       "word": "zh-w33d2-4",
+       "hanzi": "事情",
+       "pinyin": "shìqing"
+      },
+      {
+       "word": "zh-w33d4-2",
+       "hanzi": "收到",
+       "pinyin": "shōudào"
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q4744",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "재미있다",
+       "en": "interesting"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w33d4-2",
+       "hanzi": "收到",
+       "pinyin": "shōudào"
+      },
+      {
+       "word": "zh-w33d2-1",
+       "hanzi": "记得",
+       "pinyin": "jìde"
+      },
+      {
+       "word": "zh-w33d1-1",
+       "hanzi": "照片",
+       "pinyin": "zhàopiàn"
+      },
+      {
+       "word": "zh-w33d3-3",
+       "hanzi": "有意思",
+       "pinyin": "yǒuyìsi"
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q4745",
+     "type": "listen_true_false",
+     "audio": "我想再去。",
+     "sentence": "zh-s33d3-4",
+     "statement": {
+      "ko": "다시 가고 싶어요.",
+      "en": "I want to go again."
+     },
+     "answer": true,
+     "xp": 10
+    },
+    {
+     "id": "zh-q4746",
+     "type": "listen_true_false",
+     "audio": "北京的风景很美丽。",
+     "sentence": "zh-s33d3-3",
+     "statement": {
+      "ko": "보고 싶어요.",
+      "en": "I miss you."
+     },
+     "answer": false,
+     "xp": 10
+    },
+    {
+     "id": "zh-q4747",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "北京",
+       "p": "Běijīng"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "很",
+       "p": "hěn"
+      },
+      {
+       "t": "美丽",
+       "p": "měilì"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "베이징의 풍경이 아름다워요.",
+      "en": "The scenery in Beijing is beautiful."
+     },
+     "options": [
+      {
+       "word": "zh-w33d2-4",
+       "hanzi": "事情",
+       "pinyin": "shìqing"
+      },
+      {
+       "word": "zh-w33d1-2",
+       "hanzi": "拍",
+       "pinyin": "pāi"
+      },
+      {
+       "word": "zh-w33d4-1",
+       "hanzi": "分享",
+       "pinyin": "fēnxiǎng"
+      },
+      {
+       "word": "zh-w33d3-4",
+       "hanzi": "风景",
+       "pinyin": "fēngjǐng"
+      }
+     ],
+     "answer": 3,
+     "sentence": "zh-s33d3-3",
+     "xp": 15
+    },
+    {
+     "id": "zh-q4748",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "我们",
+       "p": "wǒmen"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "很",
+       "p": "hěn"
+      },
+      {
+       "t": "好",
+       "p": "hǎo"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "우리 단체방은 좋아요.",
+      "en": "Our group chat is nice."
+     },
+     "options": [
+      {
+       "word": "zh-w33d5-2",
+       "hanzi": "希望",
+       "pinyin": "xīwàng"
+      },
+      {
+       "word": "zh-w33d4-3",
+       "hanzi": "群",
+       "pinyin": "qún"
+      },
+      {
+       "word": "zh-w33d4-2",
+       "hanzi": "收到",
+       "pinyin": "shōudào"
+      },
+      {
+       "word": "zh-w33d1-1",
+       "hanzi": "照片",
+       "pinyin": "zhàopiàn"
+      }
+     ],
+     "answer": 1,
+     "sentence": "zh-s33d4-3",
+     "xp": 15
+    },
+    {
+     "id": "zh-q4749",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "베이징의 풍경이 아름다워요.",
+       "en": "The scenery in Beijing is beautiful."
+      }
+     },
+     "blocks": [
+      {
+       "t": "北京",
+       "p": "Běijīng"
+      },
+      {
+       "t": "美丽",
+       "p": "měilì"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "很",
+       "p": "hěn"
+      },
+      {
+       "t": "风景",
+       "p": "fēngjǐng"
+      }
+     ],
+     "answer": [
+      "北京",
+      "的",
+      "风景",
+      "很",
+      "美丽"
+     ],
+     "sentence": "zh-s33d3-3",
+     "xp": 15
+    },
+    {
+     "id": "zh-q4750",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w33d2-1"
+     },
+     "audio": "记得",
+     "options": [
+      {
+       "meaning": {
+        "ko": "단체방",
+        "en": "group chat"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "기억하다",
+        "en": "remember"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "풍경",
+        "en": "scenery"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "그때",
+        "en": "back then"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s33d3-1",
+     "zh-s33d3-2",
+     "zh-s33d3-3",
+     "zh-s33d3-4",
+     "zh-s33d4-1",
+     "zh-s33d4-2",
+     "zh-s33d4-3",
+     "zh-s33d4-4",
+     "zh-s33d5-1",
+     "zh-s33d5-2",
+     "zh-s33d5-3",
+     "zh-s33d5-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "mini_mock",
+       "minutes": 60,
+       "quizzes": [
+        "zh-q4741",
+        "zh-q4742",
+        "zh-q4743",
+        "zh-q4744",
+        "zh-q4745",
+        "zh-q4746",
+        "zh-q4747",
+        "zh-q4748",
+        "zh-q4749",
+        "zh-q4750"
+       ]
+      },
+      {
+       "block": "mistake_review",
+       "minutes": 30,
+       "srsWords": [
+        "zh-w33d1-1",
+        "zh-w33d2-2",
+        "zh-w33d3-3",
+        "zh-w33d4-1",
+        "zh-w33d5-4",
+        "zh-w33d5-2"
+       ]
+      },
+      {
+       "block": "weak_words",
+       "minutes": 20,
+       "srsWords": [
+        "zh-w33d2-4",
+        "zh-w33d3-4",
+        "zh-w33d5-2",
+        "zh-w33d5-3"
+       ]
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "story_mission",
+       "minutes": 60,
+       "mission": "zh-m33",
+       "quizzes": []
+      },
+      {
+       "block": "review",
+       "minutes": 50,
+       "srsWords": [
+        "zh-w33d1-1",
+        "zh-w33d2-2",
+        "zh-w33d3-3",
+        "zh-w33d4-1",
+        "zh-w33d5-4",
+        "zh-w33d5-2"
+       ]
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,5686 @@
+{
+ "meta": {
+  "app": "Momoring",
+  "language": "zh",
+  "scope": "week 23",
+  "version": "2026-12-23",
+  "nativeLanguages": [
+   "ko",
+   "en"
+  ],
+  "tracks": [
+   "exam",
+   "conversation"
+  ],
+  "rules": {
+   "romanizationUnderEveryChineseItem": true,
+   "maxShadowingSentencesPerDay": 10,
+   "speechRecognition": false,
+   "minutesPerDay": 120,
+   "answerChecking": "on-device (option index, block order)"
+  }
+ },
+ "words": {
+  "zh-w23d1-1": {
+   "id": "zh-w23d1-1",
+   "hanzi": "钱",
+   "pinyin": "qián",
+   "meaning": {
+    "ko": "돈",
+    "en": "money"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 23,
+   "day": 1
+  },
+  "zh-w23d1-2": {
+   "id": "zh-w23d1-2",
+   "hanzi": "块",
+   "pinyin": "kuài",
+   "meaning": {
+    "ko": "위안 (중국 화폐 단위)",
+    "en": "yuan (unit)"
+   },
+   "pos": "measure",
+   "image": "",
+   "hsk": 1,
+   "week": 23,
+   "day": 1
+  },
+  "zh-w23d1-3": {
+   "id": "zh-w23d1-3",
+   "hanzi": "多少",
+   "pinyin": "duōshao",
+   "meaning": {
+    "ko": "얼마",
+    "en": "how much"
+   },
+   "pos": "pron",
+   "image": "",
+   "hsk": 1,
+   "week": 23,
+   "day": 1
+  },
+  "zh-w23d1-4": {
+   "id": "zh-w23d1-4",
+   "hanzi": "贵",
+   "pinyin": "guì",
+   "meaning": {
+    "ko": "비싸다",
+    "en": "expensive"
+   },
+   "pos": "adj",
+   "image": "",
+   "hsk": 1,
+   "week": 23,
+   "day": 1
+  },
+  "zh-w23d2-1": {
+   "id": "zh-w23d2-1",
+   "hanzi": "结账",
+   "pinyin": "jiézhàng",
+   "meaning": {
+    "ko": "계산하다",
+    "en": "pay the bill"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 23,
+   "day": 2
+  },
+  "zh-w23d2-2": {
+   "id": "zh-w23d2-2",
+   "hanzi": "付",
+   "pinyin": "fù",
+   "meaning": {
+    "ko": "지불하다",
+    "en": "pay"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 23,
+   "day": 2
+  },
+  "zh-w23d2-3": {
+   "id": "zh-w23d2-3",
+   "hanzi": "刷卡",
+   "pinyin": "shuākǎ",
+   "meaning": {
+    "ko": "카드로 결제하다",
+    "en": "pay by card"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 23,
+   "day": 2
+  },
+  "zh-w23d2-4": {
+   "id": "zh-w23d2-4",
+   "hanzi": "现金",
+   "pinyin": "xiànjīn",
+   "meaning": {
+    "ko": "현금",
+    "en": "cash"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 23,
+   "day": 2
+  },
+  "zh-w23d3-1": {
+   "id": "zh-w23d3-1",
+   "hanzi": "找",
+   "pinyin": "zhǎo",
+   "meaning": {
+    "ko": "거스름돈을 주다",
+    "en": "give change"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 23,
+   "day": 3
+  },
+  "zh-w23d3-2": {
+   "id": "zh-w23d3-2",
+   "hanzi": "零钱",
+   "pinyin": "língqián",
+   "meaning": {
+    "ko": "잔돈",
+    "en": "small change"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 23,
+   "day": 3
+  },
+  "zh-w23d3-3": {
+   "id": "zh-w23d3-3",
+   "hanzi": "一共",
+   "pinyin": "yígòng",
+   "meaning": {
+    "ko": "모두",
+    "en": "in total"
+   },
+   "pos": "adv",
+   "image": "",
+   "hsk": 1,
+   "week": 23,
+   "day": 3
+  },
+  "zh-w23d3-4": {
+   "id": "zh-w23d3-4",
+   "hanzi": "便宜",
+   "pinyin": "piányi",
+   "meaning": {
+    "ko": "싸다",
+    "en": "cheap"
+   },
+   "pos": "adj",
+   "image": "",
+   "hsk": 1,
+   "week": 23,
+   "day": 3
+  },
+  "zh-w23d4-1": {
+   "id": "zh-w23d4-1",
+   "hanzi": "买",
+   "pinyin": "mǎi",
+   "meaning": {
+    "ko": "사다",
+    "en": "buy"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 23,
+   "day": 4
+  },
+  "zh-w23d4-2": {
+   "id": "zh-w23d4-2",
+   "hanzi": "卖",
+   "pinyin": "mài",
+   "meaning": {
+    "ko": "팔다",
+    "en": "sell"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 23,
+   "day": 4
+  },
+  "zh-w23d4-3": {
+   "id": "zh-w23d4-3",
+   "hanzi": "太",
+   "pinyin": "tài",
+   "meaning": {
+    "ko": "너무",
+    "en": "too"
+   },
+   "pos": "adv",
+   "image": "",
+   "hsk": 1,
+   "week": 23,
+   "day": 4
+  },
+  "zh-w23d4-4": {
+   "id": "zh-w23d4-4",
+   "hanzi": "好",
+   "pinyin": "hǎo",
+   "meaning": {
+    "ko": "좋다",
+    "en": "good"
+   },
+   "pos": "adj",
+   "image": "",
+   "hsk": 1,
+   "week": 23,
+   "day": 4
+  },
+  "zh-w23d5-1": {
+   "id": "zh-w23d5-1",
+   "hanzi": "经常",
+   "pinyin": "jīngcháng",
+   "meaning": {
+    "ko": "자주",
+    "en": "often"
+   },
+   "pos": "adv",
+   "image": "",
+   "hsk": 1,
+   "week": 23,
+   "day": 5
+  },
+  "zh-w23d5-2": {
+   "id": "zh-w23d5-2",
+   "hanzi": "有时候",
+   "pinyin": "yǒushíhou",
+   "meaning": {
+    "ko": "가끔",
+    "en": "sometimes"
+   },
+   "pos": "adv",
+   "image": "",
+   "hsk": 1,
+   "week": 23,
+   "day": 5
+  },
+  "zh-w23d5-3": {
+   "id": "zh-w23d5-3",
+   "hanzi": "最近",
+   "pinyin": "zuìjìn",
+   "meaning": {
+    "ko": "요즘",
+    "en": "recently"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 23,
+   "day": 5
+  },
+  "zh-w23d5-4": {
+   "id": "zh-w23d5-4",
+   "hanzi": "以前",
+   "pinyin": "yǐqián",
+   "meaning": {
+    "ko": "예전에",
+    "en": "before"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 23,
+   "day": 5
+  }
+ },
+ "sentences": {
+  "zh-s23d1-1": {
+   "id": "zh-s23d1-1",
+   "tokens": [
+    {
+     "t": "多少",
+     "p": "duōshao"
+    },
+    {
+     "t": "钱",
+     "p": "qián"
+    },
+    {
+     "t": "？",
+     "p": ""
+    }
+   ],
+   "hanzi": "多少钱？",
+   "pinyin": "Duōshao qián?",
+   "meaning": {
+    "ko": "얼마예요?",
+    "en": "How much is it?"
+   },
+   "week": 23,
+   "day": 1
+  },
+  "zh-s23d1-2": {
+   "id": "zh-s23d1-2",
+   "tokens": [
+    {
+     "t": "十",
+     "p": "shí"
+    },
+    {
+     "t": "块",
+     "p": "kuài"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "十块。",
+   "pinyin": "Shí kuài.",
+   "meaning": {
+    "ko": "10위안이에요.",
+    "en": "It is 10 yuan."
+   },
+   "week": 23,
+   "day": 1
+  },
+  "zh-s23d1-3": {
+   "id": "zh-s23d1-3",
+   "tokens": [
+    {
+     "t": "这个",
+     "p": "zhège"
+    },
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "贵",
+     "p": "guì"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "这个很贵。",
+   "pinyin": "Zhège hěn guì.",
+   "meaning": {
+    "ko": "이건 비싸요.",
+    "en": "This is expensive."
+   },
+   "week": 23,
+   "day": 1
+  },
+  "zh-s23d1-4": {
+   "id": "zh-s23d1-4",
+   "tokens": [
+    {
+     "t": "这",
+     "p": "zhè"
+    },
+    {
+     "t": "件",
+     "p": "jiàn"
+    },
+    {
+     "t": "衣服",
+     "p": "yīfu"
+    },
+    {
+     "t": "多少",
+     "p": "duōshao"
+    },
+    {
+     "t": "钱",
+     "p": "qián"
+    },
+    {
+     "t": "？",
+     "p": ""
+    }
+   ],
+   "hanzi": "这件衣服多少钱？",
+   "pinyin": "Zhè jiàn yīfu duōshao qián?",
+   "meaning": {
+    "ko": "이 옷은 얼마예요?",
+    "en": "How much is this piece of clothing?"
+   },
+   "week": 23,
+   "day": 1
+  },
+  "zh-s23d2-1": {
+   "id": "zh-s23d2-1",
+   "tokens": [
+    {
+     "t": "请",
+     "p": "qǐng"
+    },
+    {
+     "t": "结账",
+     "p": "jiézhàng"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "请结账。",
+   "pinyin": "Qǐng jiézhàng.",
+   "meaning": {
+    "ko": "계산해 주세요.",
+    "en": "Please check out."
+   },
+   "week": 23,
+   "day": 2
+  },
+  "zh-s23d2-2": {
+   "id": "zh-s23d2-2",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "来",
+     "p": "lái"
+    },
+    {
+     "t": "付",
+     "p": "fù"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我来付。",
+   "pinyin": "Wǒ lái fù.",
+   "meaning": {
+    "ko": "제가 낼게요.",
+    "en": "I'll pay."
+   },
+   "week": 23,
+   "day": 2
+  },
+  "zh-s23d2-3": {
+   "id": "zh-s23d2-3",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "刷卡",
+     "p": "shuākǎ"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我刷卡。",
+   "pinyin": "Wǒ shuākǎ.",
+   "meaning": {
+    "ko": "카드로 낼게요.",
+    "en": "I'll pay by card."
+   },
+   "week": 23,
+   "day": 2
+  },
+  "zh-s23d2-4": {
+   "id": "zh-s23d2-4",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "付",
+     "p": "fù"
+    },
+    {
+     "t": "现金",
+     "p": "xiànjīn"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我付现金。",
+   "pinyin": "Wǒ fù xiànjīn.",
+   "meaning": {
+    "ko": "현금으로 낼게요.",
+    "en": "I'll pay in cash."
+   },
+   "week": 23,
+   "day": 2
+  },
+  "zh-s23d3-1": {
+   "id": "zh-s23d3-1",
+   "tokens": [
+    {
+     "t": "一共",
+     "p": "yígòng"
+    },
+    {
+     "t": "十",
+     "p": "shí"
+    },
+    {
+     "t": "块",
+     "p": "kuài"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "一共十块。",
+   "pinyin": "Yígòng shí kuài.",
+   "meaning": {
+    "ko": "모두 5위안이에요.",
+    "en": "That is 5 yuan in total."
+   },
+   "week": 23,
+   "day": 3
+  },
+  "zh-s23d3-2": {
+   "id": "zh-s23d3-2",
+   "tokens": [
+    {
+     "t": "请",
+     "p": "qǐng"
+    },
+    {
+     "t": "找",
+     "p": "zhǎo"
+    },
+    {
+     "t": "钱",
+     "p": "qián"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "请找钱。",
+   "pinyin": "Qǐng zhǎo qián.",
+   "meaning": {
+    "ko": "거스름돈 주세요.",
+    "en": "Please give me the change."
+   },
+   "week": 23,
+   "day": 3
+  },
+  "zh-s23d3-3": {
+   "id": "zh-s23d3-3",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "没有",
+     "p": "méiyǒu"
+    },
+    {
+     "t": "零钱",
+     "p": "língqián"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我没有零钱。",
+   "pinyin": "Wǒ méiyǒu língqián.",
+   "meaning": {
+    "ko": "잔돈이 없어요.",
+    "en": "I don't have small change."
+   },
+   "week": 23,
+   "day": 3
+  },
+  "zh-s23d3-4": {
+   "id": "zh-s23d3-4",
+   "tokens": [
+    {
+     "t": "这个",
+     "p": "zhège"
+    },
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "便宜",
+     "p": "piányi"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "这个很便宜。",
+   "pinyin": "Zhège hěn piányi.",
+   "meaning": {
+    "ko": "이건 싸요.",
+    "en": "This is cheap."
+   },
+   "week": 23,
+   "day": 3
+  },
+  "zh-s23d4-1": {
+   "id": "zh-s23d4-1",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "想",
+     "p": "xiǎng"
+    },
+    {
+     "t": "买",
+     "p": "mǎi"
+    },
+    {
+     "t": "这",
+     "p": "zhè"
+    },
+    {
+     "t": "个",
+     "p": "gè"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我想买这个。",
+   "pinyin": "Wǒ xiǎng mǎi zhè gè.",
+   "meaning": {
+    "ko": "이걸 사고 싶어요.",
+    "en": "I want to buy this."
+   },
+   "week": 23,
+   "day": 4
+  },
+  "zh-s23d4-2": {
+   "id": "zh-s23d4-2",
+   "tokens": [
+    {
+     "t": "太",
+     "p": "tài"
+    },
+    {
+     "t": "贵",
+     "p": "guì"
+    },
+    {
+     "t": "了",
+     "p": "le"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "太贵了。",
+   "pinyin": "Tài guì le.",
+   "meaning": {
+    "ko": "너무 비싸요.",
+    "en": "It is too expensive."
+   },
+   "week": 23,
+   "day": 4
+  },
+  "zh-s23d4-3": {
+   "id": "zh-s23d4-3",
+   "tokens": [
+    {
+     "t": "便宜",
+     "p": "piányi"
+    },
+    {
+     "t": "吗",
+     "p": "ma"
+    },
+    {
+     "t": "？",
+     "p": ""
+    }
+   ],
+   "hanzi": "便宜吗？",
+   "pinyin": "Piányi ma?",
+   "meaning": {
+    "ko": "좀 싸게 해 주실래요?",
+    "en": "Can it be a little cheaper?"
+   },
+   "week": 23,
+   "day": 4
+  },
+  "zh-s23d4-4": {
+   "id": "zh-s23d4-4",
+   "tokens": [
+    {
+     "t": "这个",
+     "p": "zhège"
+    },
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "好",
+     "p": "hǎo"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "这个很好。",
+   "pinyin": "Zhège hěn hǎo.",
+   "meaning": {
+    "ko": "이건 좋아요.",
+    "en": "This is good."
+   },
+   "week": 23,
+   "day": 4
+  },
+  "zh-s23d5-1": {
+   "id": "zh-s23d5-1",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "经常",
+     "p": "jīngcháng"
+    },
+    {
+     "t": "买",
+     "p": "mǎi"
+    },
+    {
+     "t": "东西",
+     "p": "dōngxi"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我经常买东西。",
+   "pinyin": "Wǒ jīngcháng mǎi dōngxi.",
+   "meaning": {
+    "ko": "저는 자주 물건을 사요.",
+    "en": "I often buy things."
+   },
+   "week": 23,
+   "day": 5
+  },
+  "zh-s23d5-2": {
+   "id": "zh-s23d5-2",
+   "tokens": [
+    {
+     "t": "有时候",
+     "p": "yǒushíhou"
+    },
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "刷卡",
+     "p": "shuākǎ"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "有时候我刷卡。",
+   "pinyin": "Yǒushíhou wǒ shuākǎ.",
+   "meaning": {
+    "ko": "가끔 카드로 계산해요.",
+    "en": "Sometimes I pay by card."
+   },
+   "week": 23,
+   "day": 5
+  },
+  "zh-s23d5-3": {
+   "id": "zh-s23d5-3",
+   "tokens": [
+    {
+     "t": "以前",
+     "p": "yǐqián"
+    },
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "便宜",
+     "p": "piányi"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "以前很便宜。",
+   "pinyin": "Yǐqián hěn piányi.",
+   "meaning": {
+    "ko": "예전에는 쌌어요.",
+    "en": "It used to be cheap."
+   },
+   "week": 23,
+   "day": 5
+  },
+  "zh-s23d5-4": {
+   "id": "zh-s23d5-4",
+   "tokens": [
+    {
+     "t": "最近",
+     "p": "zuìjìn"
+    },
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "贵",
+     "p": "guì"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "最近很贵。",
+   "pinyin": "Zuìjìn hěn guì.",
+   "meaning": {
+    "ko": "요즘은 비싸요.",
+    "en": "Lately it has been expensive."
+   },
+   "week": 23,
+   "day": 5
+  }
+ },
+ "grammar": {
+  "zh-g23-0": {
+   "week": 23,
+   "text": {
+    "ko": "가격은 多少钱? (얼마예요?)으로 물어요. 대답은 숫자 + 块 (위안)로 해요: 十块 (10위안). 잔돈은 找钱으로 말해요.",
+    "en": "Ask the price with 多少钱? (how much?). Answer with number + 块 (yuan): 十块 (10 yuan). Change is 找钱."
+   },
+   "examples": [
+    "zh-s23d1-1",
+    "zh-s23d2-2"
+   ]
+  }
+ },
+ "missions": {
+  "zh-m23": {
+   "id": "zh-m23",
+   "title": {
+    "ko": "가게에서 계산하기",
+    "en": "Paying at a shop"
+   },
+   "steps": [
+    {
+     "speaker": "店员",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "要",
+       "p": "yào"
+      },
+      {
+       "t": "什么",
+       "p": "shénme"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "你要什么？",
+     "pinyin": "Nǐ yào shénme?",
+     "meaning": {
+      "ko": "무엇을 드릴까요?",
+      "en": "What would you like?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "要",
+         "p": "yào"
+        },
+        {
+         "t": "这",
+         "p": "zhè"
+        },
+        {
+         "t": "个",
+         "p": "gè"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我要这个。",
+       "pinyin": "Wǒ yào zhè gè.",
+       "meaning": {
+        "ko": "이걸 주세요.",
+        "en": "I'll take this one."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "累",
+         "p": "lèi"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我很累。",
+       "pinyin": "Wǒ hěn lèi.",
+       "meaning": {
+        "ko": "저는 피곤해요.",
+        "en": "I'm tired."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "店员",
+     "tokens": [
+      {
+       "t": "一共",
+       "p": "yígòng"
+      },
+      {
+       "t": "十",
+       "p": "shí"
+      },
+      {
+       "t": "块",
+       "p": "kuài"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "hanzi": "一共十块。",
+     "pinyin": "Yígòng shí kuài.",
+     "meaning": {
+      "ko": "모두 10위안이에요.",
+      "en": "That is 10 yuan in total."
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "刷卡",
+         "p": "shuākǎ"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我刷卡。",
+       "pinyin": "Wǒ shuākǎ.",
+       "meaning": {
+        "ko": "카드로 낼게요.",
+        "en": "I'll pay by card."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "喝",
+         "p": "hē"
+        },
+        {
+         "t": "水",
+         "p": "shuǐ"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我不喝水。",
+       "pinyin": "Wǒ bù hē shuǐ.",
+       "meaning": {
+        "ko": "저는 물을 안 마셔요.",
+        "en": "I don't drink water."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "店员",
+     "tokens": [
+      {
+       "t": "谢谢",
+       "p": "xièxie"
+      },
+      {
+       "t": "！",
+       "p": ""
+      },
+      {
+       "t": "再见",
+       "p": "zàijiàn"
+      },
+      {
+       "t": "！",
+       "p": ""
+      }
+     ],
+     "hanzi": "谢谢！再见！",
+     "pinyin": "Xièxie! zàijiàn!",
+     "meaning": {
+      "ko": "감사합니다! 안녕히 가세요!",
+      "en": "Thank you! Goodbye!"
+     }
+    }
+   ]
+  },
+  "zh-d23d1": {
+   "id": "zh-d23d1",
+   "title": {
+    "ko": "값 묻기",
+    "en": "Asking the price"
+   },
+   "steps": [
+    {
+     "speaker": "店员",
+     "tokens": [
+      {
+       "t": "这",
+       "p": "zhè"
+      },
+      {
+       "t": "个",
+       "p": "gè"
+      },
+      {
+       "t": "多少",
+       "p": "duōshǎo"
+      },
+      {
+       "t": "钱",
+       "p": "qián"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "这个多少钱？",
+     "pinyin": "Zhè gè duōshǎo qián?",
+     "meaning": {
+      "ko": "이건 얼마예요?",
+      "en": "How much is this?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "一",
+         "p": "yī"
+        },
+        {
+         "t": "块",
+         "p": "kuài"
+        },
+        {
+         "t": "钱",
+         "p": "qián"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "便宜",
+         "p": "piányi"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "一块钱，很便宜。",
+       "pinyin": "Yī kuài qián, hěn piányi.",
+       "meaning": {
+        "ko": "1위안이고 아주 싸요.",
+        "en": "One yuan, very cheap."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "累",
+         "p": "lèi"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我很累。",
+       "pinyin": "Wǒ hěn lèi.",
+       "meaning": {
+        "ko": "나 피곤해요.",
+        "en": "I am tired."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "店员",
+     "tokens": [
+      {
+       "t": "一共",
+       "p": "yígòng"
+      },
+      {
+       "t": "五",
+       "p": "wǔ"
+      },
+      {
+       "t": "块",
+       "p": "kuài"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "hanzi": "一共五块。",
+     "pinyin": "Yígòng wǔ kuài.",
+     "meaning": {
+      "ko": "모두 5위안이에요.",
+      "en": "Five yuan in total."
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "好",
+         "p": "hǎo"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "给",
+         "p": "gěi"
+        },
+        {
+         "t": "你",
+         "p": "nǐ"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "好的，给你。",
+       "pinyin": "Hǎo de, gěi nǐ.",
+       "meaning": {
+        "ko": "네, 여기 있어요.",
+        "en": "OK, here you are."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "喝",
+         "p": "hē"
+        },
+        {
+         "t": "水",
+         "p": "shuǐ"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我不喝水。",
+       "pinyin": "Wǒ bù hē shuǐ.",
+       "meaning": {
+        "ko": "저는 물을 안 마셔요.",
+        "en": "I don't drink water."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d23d2": {
+   "id": "zh-d23d2",
+   "title": {
+    "ko": "결제 방법 고르기",
+    "en": "Choosing how to pay"
+   },
+   "steps": [
+    {
+     "speaker": "店员",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "怎么",
+       "p": "zěnme"
+      },
+      {
+       "t": "付",
+       "p": "fù"
+      },
+      {
+       "t": "钱",
+       "p": "qián"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "你怎么付钱？",
+     "pinyin": "Nǐ zěnme fù qián?",
+     "meaning": {
+      "ko": "어떻게 결제하시겠어요?",
+      "en": "How would you like to pay?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "刷卡",
+         "p": "shuākǎ"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我刷卡。",
+       "pinyin": "Wǒ shuākǎ.",
+       "meaning": {
+        "ko": "카드로 할게요.",
+        "en": "I will pay by card."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "累",
+         "p": "lèi"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我很累。",
+       "pinyin": "Wǒ hěn lèi.",
+       "meaning": {
+        "ko": "나 피곤해요.",
+        "en": "I am tired."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "店员",
+     "tokens": [
+      {
+       "t": "请",
+       "p": "qǐng"
+      },
+      {
+       "t": "等",
+       "p": "děng"
+      },
+      {
+       "t": "一下",
+       "p": "yíxià"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "hanzi": "请等一下。",
+     "pinyin": "Qǐng děng yíxià.",
+     "meaning": {
+      "ko": "잠시만 기다려 주세요.",
+      "en": "Please wait a moment."
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "好",
+         "p": "hǎo"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "谢谢",
+         "p": "xièxie"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "好的，谢谢。",
+       "pinyin": "Hǎo de, xièxie.",
+       "meaning": {
+        "ko": "네, 감사합니다.",
+        "en": "OK, thank you."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "喝",
+         "p": "hē"
+        },
+        {
+         "t": "水",
+         "p": "shuǐ"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我不喝水。",
+       "pinyin": "Wǒ bù hē shuǐ.",
+       "meaning": {
+        "ko": "저는 물을 안 마셔요.",
+        "en": "I don't drink water."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d23d3": {
+   "id": "zh-d23d3",
+   "title": {
+    "ko": "잔돈 받기",
+    "en": "Receiving change"
+   },
+   "steps": [
+    {
+     "speaker": "店员",
+     "tokens": [
+      {
+       "t": "找",
+       "p": "zhǎo"
+      },
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "零钱",
+       "p": "língqián"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "hanzi": "找你零钱。",
+     "pinyin": "Zhǎo nǐ língqián.",
+     "meaning": {
+      "ko": "잔돈 드릴게요.",
+      "en": "Here is your change."
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "谢谢",
+         "p": "xièxie"
+        },
+        {
+         "t": "！",
+         "p": ""
+        },
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "钱",
+         "p": "qián"
+        },
+        {
+         "t": "够",
+         "p": "gòu"
+        },
+        {
+         "t": "了",
+         "p": "le"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "谢谢！我的钱够了。",
+       "pinyin": "Xièxie! wǒ de qián gòu le.",
+       "meaning": {
+        "ko": "고마워요! 돈이 충분해요.",
+        "en": "Thank you! I have enough money."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "累",
+         "p": "lèi"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我很累。",
+       "pinyin": "Wǒ hěn lèi.",
+       "meaning": {
+        "ko": "나 피곤해요.",
+        "en": "I am tired."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "店员",
+     "tokens": [
+      {
+       "t": "请",
+       "p": "qǐng"
+      },
+      {
+       "t": "收",
+       "p": "shōu"
+      },
+      {
+       "t": "好",
+       "p": "hǎo"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "hanzi": "请收好。",
+     "pinyin": "Qǐng shōu hǎo.",
+     "meaning": {
+      "ko": "잘 챙기세요.",
+      "en": "Please take it."
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "好",
+         "p": "hǎo"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "再见",
+         "p": "zàijiàn"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "好的，再见。",
+       "pinyin": "Hǎo de, zàijiàn.",
+       "meaning": {
+        "ko": "네, 안녕히 계세요.",
+        "en": "OK, goodbye."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "喝",
+         "p": "hē"
+        },
+        {
+         "t": "水",
+         "p": "shuǐ"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我不喝水。",
+       "pinyin": "Wǒ bù hē shuǐ.",
+       "meaning": {
+        "ko": "저는 물을 안 마셔요.",
+        "en": "I don't drink water."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d23d4": {
+   "id": "zh-d23d4",
+   "title": {
+    "ko": "가격 비교하기",
+    "en": "Comparing prices"
+   },
+   "steps": [
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "这",
+       "p": "zhè"
+      },
+      {
+       "t": "个",
+       "p": "gè"
+      },
+      {
+       "t": "太",
+       "p": "tài"
+      },
+      {
+       "t": "贵",
+       "p": "guì"
+      },
+      {
+       "t": "了",
+       "p": "le"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "hanzi": "这个太贵了。",
+     "pinyin": "Zhè gè tài guì le.",
+     "meaning": {
+      "ko": "이거 너무 비싸요.",
+      "en": "This is too expensive."
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "那",
+         "p": "nà"
+        },
+        {
+         "t": "个",
+         "p": "gè"
+        },
+        {
+         "t": "便宜",
+         "p": "piányi"
+        },
+        {
+         "t": "一点",
+         "p": "yìdiǎn"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "那个便宜一点。",
+       "pinyin": "Nà gè piányi yìdiǎn.",
+       "meaning": {
+        "ko": "그건 좀 싸요.",
+        "en": "That one is a bit cheaper."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "累",
+         "p": "lèi"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我很累。",
+       "pinyin": "Wǒ hěn lèi.",
+       "meaning": {
+        "ko": "나 피곤해요.",
+        "en": "I am tired."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "经常",
+       "p": "jīngcháng"
+      },
+      {
+       "t": "买",
+       "p": "mǎi"
+      },
+      {
+       "t": "这",
+       "p": "zhè"
+      },
+      {
+       "t": "个",
+       "p": "gè"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "你经常买这个吗？",
+     "pinyin": "Nǐ jīngcháng mǎi zhè gè ma?",
+     "meaning": {
+      "ko": "이거 자주 사요?",
+      "en": "Do you often buy this?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "有时候",
+         "p": "yǒushíhou"
+        },
+        {
+         "t": "买",
+         "p": "mǎi"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "最近",
+         "p": "zuìjìn"
+        },
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "买",
+         "p": "mǎi"
+        },
+        {
+         "t": "了",
+         "p": "le"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "有时候买，最近不买了。",
+       "pinyin": "Yǒushíhou mǎi, zuìjìn bù mǎi le.",
+       "meaning": {
+        "ko": "가끔 사는데 요즘은 안 사요.",
+        "en": "Sometimes, but not lately."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "喝",
+         "p": "hē"
+        },
+        {
+         "t": "水",
+         "p": "shuǐ"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我不喝水。",
+       "pinyin": "Wǒ bù hē shuǐ.",
+       "meaning": {
+        "ko": "저는 물을 안 마셔요.",
+        "en": "I don't drink water."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d23d5": {
+   "id": "zh-d23d5",
+   "title": {
+    "ko": "예전 습관 말하기",
+    "en": "Talking about past habits"
+   },
+   "steps": [
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "以前",
+       "p": "yǐqián"
+      },
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "做",
+       "p": "zuò"
+      },
+      {
+       "t": "饭",
+       "p": "fàn"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "以前你做饭吗？",
+     "pinyin": "Yǐqián nǐ zuò fàn ma?",
+     "meaning": {
+      "ko": "예전에 요리했어요?",
+      "en": "Did you cook before?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "以前",
+         "p": "yǐqián"
+        },
+        {
+         "t": "经常",
+         "p": "jīngcháng"
+        },
+        {
+         "t": "做",
+         "p": "zuò"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "以前经常做。",
+       "pinyin": "Yǐqián jīngcháng zuò.",
+       "meaning": {
+        "ko": "예전엔 자주 했어요.",
+        "en": "I often did before."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "累",
+         "p": "lèi"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我很累。",
+       "pinyin": "Wǒ hěn lèi.",
+       "meaning": {
+        "ko": "나 피곤해요.",
+        "en": "I am tired."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "现在",
+       "p": "xiànzài"
+      },
+      {
+       "t": "怎么样",
+       "p": "zěnmeyàng"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "现在怎么样？",
+     "pinyin": "Xiànzài zěnmeyàng?",
+     "meaning": {
+      "ko": "지금은 어때요?",
+      "en": "How about now?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "现在",
+         "p": "xiànzài"
+        },
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "太",
+         "p": "tài"
+        },
+        {
+         "t": "做",
+         "p": "zuò"
+        },
+        {
+         "t": "了",
+         "p": "le"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "现在不太做了。",
+       "pinyin": "Xiànzài bù tài zuò le.",
+       "meaning": {
+        "ko": "지금은 별로 안 해요.",
+        "en": "Not much now."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "喝",
+         "p": "hē"
+        },
+        {
+         "t": "水",
+         "p": "shuǐ"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我不喝水。",
+       "pinyin": "Wǒ bù hē shuǐ.",
+       "meaning": {
+        "ko": "저는 물을 안 마셔요.",
+        "en": "I don't drink water."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "days": [
+  {
+   "week": 23,
+   "day": 1,
+   "id": "zh-w23d1",
+   "theme": {
+    "ko": "돈과 계산",
+    "en": "Money and paying"
+   },
+   "newWords": [
+    "zh-w23d1-1",
+    "zh-w23d1-2",
+    "zh-w23d1-3",
+    "zh-w23d1-4"
+   ],
+   "sentences": [
+    "zh-s23d1-1",
+    "zh-s23d1-2",
+    "zh-s23d1-3",
+    "zh-s23d1-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q2601",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w23d1-1"
+     },
+     "audio": "钱",
+     "options": [
+      {
+       "meaning": {
+        "ko": "예전에",
+        "en": "before"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "돈",
+        "en": "money"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "팔다",
+        "en": "sell"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "카드로 결제하다",
+        "en": "pay by card"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2602",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w23d1-2"
+     },
+     "audio": "块",
+     "options": [
+      {
+       "meaning": {
+        "ko": "싸다",
+        "en": "cheap"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "위안 (중국 화폐 단위)",
+        "en": "yuan (unit)"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "팔다",
+        "en": "sell"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "잔돈",
+        "en": "small change"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2603",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w23d1-3"
+     },
+     "audio": "多少",
+     "options": [
+      {
+       "meaning": {
+        "ko": "요즘",
+        "en": "recently"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "얼마",
+        "en": "how much"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "위안 (중국 화폐 단위)",
+        "en": "yuan (unit)"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "팔다",
+        "en": "sell"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2604",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w23d1-4"
+     },
+     "audio": "贵",
+     "options": [
+      {
+       "meaning": {
+        "ko": "지불하다",
+        "en": "pay"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "비싸다",
+        "en": "expensive"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "가끔",
+        "en": "sometimes"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "계산하다",
+        "en": "pay the bill"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2605",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "돈",
+       "en": "money"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w23d4-4",
+       "hanzi": "好",
+       "pinyin": "hǎo"
+      },
+      {
+       "word": "zh-w23d1-1",
+       "hanzi": "钱",
+       "pinyin": "qián"
+      },
+      {
+       "word": "zh-w23d4-3",
+       "hanzi": "太",
+       "pinyin": "tài"
+      },
+      {
+       "word": "zh-w23d3-3",
+       "hanzi": "一共",
+       "pinyin": "yígòng"
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2606",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "얼마",
+       "en": "how much"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w23d2-3",
+       "hanzi": "刷卡",
+       "pinyin": "shuākǎ"
+      },
+      {
+       "word": "zh-w23d3-1",
+       "hanzi": "找",
+       "pinyin": "zhǎo"
+      },
+      {
+       "word": "zh-w23d4-2",
+       "hanzi": "卖",
+       "pinyin": "mài"
+      },
+      {
+       "word": "zh-w23d1-3",
+       "hanzi": "多少",
+       "pinyin": "duōshao"
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2607",
+     "type": "pick_tone",
+     "audio": "块",
+     "show": {
+      "hanzi": "块"
+     },
+     "syllable": "kuài",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 4,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2608",
+     "type": "pick_tone",
+     "audio": "贵",
+     "show": {
+      "hanzi": "贵"
+     },
+     "syllable": "guì",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 4,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2609",
+     "type": "pinyin_dictation",
+     "audio": "多少",
+     "blocks": [
+      "líng",
+      "duō",
+      "shao"
+     ],
+     "answer": [
+      "duō",
+      "shao"
+     ],
+     "reveal": {
+      "hanzi": "多少",
+      "pinyin": "duōshao"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q2610",
+     "type": "pinyin_dictation",
+     "audio": "贵",
+     "blocks": [
+      "hǎo",
+      "duō",
+      "guì"
+     ],
+     "answer": [
+      "guì"
+     ],
+     "reveal": {
+      "hanzi": "贵",
+      "pinyin": "guì"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q2611",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "얼마예요?",
+       "en": "How much is it?"
+      }
+     },
+     "blocks": [
+      {
+       "t": "钱",
+       "p": "qián"
+      },
+      {
+       "t": "多少",
+       "p": "duōshao"
+      }
+     ],
+     "answer": [
+      "多少",
+      "钱"
+     ],
+     "sentence": "zh-s23d1-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q2612",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "10위안이에요.",
+       "en": "It is 10 yuan."
+      }
+     },
+     "blocks": [
+      {
+       "t": "十",
+       "p": "shí"
+      },
+      {
+       "t": "块",
+       "p": "kuài"
+      }
+     ],
+     "answer": [
+      "十",
+      "块"
+     ],
+     "sentence": "zh-s23d1-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q2613",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "钱",
+       "p": "qián"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "얼마예요?",
+      "en": "How much is it?"
+     },
+     "options": [
+      {
+       "word": "zh-w23d1-3",
+       "hanzi": "多少",
+       "pinyin": "duōshao"
+      },
+      {
+       "word": "zh-w23d1-4",
+       "hanzi": "贵",
+       "pinyin": "guì"
+      },
+      {
+       "word": "zh-w23d1-2",
+       "hanzi": "块",
+       "pinyin": "kuài"
+      },
+      {
+       "word": "zh-w23d1-1",
+       "hanzi": "钱",
+       "pinyin": "qián"
+      }
+     ],
+     "answer": 0,
+     "sentence": "zh-s23d1-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q2614",
+     "type": "listen_true_false",
+     "audio": "多少钱？",
+     "sentence": "zh-s23d1-1",
+     "statement": {
+      "ko": "얼마예요?",
+      "en": "How much is it?"
+     },
+     "answer": true,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s23d1-1",
+     "zh-s23d1-2",
+     "zh-s23d1-3",
+     "zh-s23d1-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w22d5-1",
+        "zh-w22d5-2",
+        "zh-w22d5-3",
+        "zh-w22d5-4"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w23d1-1",
+        "zh-w23d1-2",
+        "zh-w23d1-3",
+        "zh-w23d1-4"
+       ],
+       "quizzes": [
+        "zh-q2601",
+        "zh-q2602",
+        "zh-q2603",
+        "zh-q2604",
+        "zh-q2605",
+        "zh-q2606"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q2607",
+        "zh-q2608",
+        "zh-q2609",
+        "zh-q2610",
+        "zh-q2614"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q2611",
+        "zh-q2612"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q2613"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d23d1",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w22d5-1",
+        "zh-w22d5-2",
+        "zh-w22d5-3",
+        "zh-w22d5-4"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w23d1-1",
+        "zh-w23d1-2",
+        "zh-w23d1-3",
+        "zh-w23d1-4"
+       ],
+       "sentences": [
+        "zh-s23d1-1",
+        "zh-s23d1-2",
+        "zh-s23d1-3",
+        "zh-s23d1-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q2607",
+        "zh-q2608",
+        "zh-q2609",
+        "zh-q2610",
+        "zh-q2614"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q2611",
+        "zh-q2612"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q2613"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d23d1",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 23,
+   "day": 2,
+   "id": "zh-w23d2",
+   "theme": {
+    "ko": "계산해 주세요",
+    "en": "Please check out"
+   },
+   "newWords": [
+    "zh-w23d2-1",
+    "zh-w23d2-2",
+    "zh-w23d2-3",
+    "zh-w23d2-4"
+   ],
+   "sentences": [
+    "zh-s23d2-1",
+    "zh-s23d2-2",
+    "zh-s23d2-3",
+    "zh-s23d2-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q2621",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w23d2-1"
+     },
+     "audio": "结账",
+     "options": [
+      {
+       "meaning": {
+        "ko": "얼마",
+        "en": "how much"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "카드로 결제하다",
+        "en": "pay by card"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "모두",
+        "en": "in total"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "계산하다",
+        "en": "pay the bill"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2622",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w23d2-2"
+     },
+     "audio": "付",
+     "options": [
+      {
+       "meaning": {
+        "ko": "지불하다",
+        "en": "pay"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "자주",
+        "en": "often"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "위안 (중국 화폐 단위)",
+        "en": "yuan (unit)"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "요즘",
+        "en": "recently"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2623",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w23d2-3"
+     },
+     "audio": "刷卡",
+     "options": [
+      {
+       "meaning": {
+        "ko": "가끔",
+        "en": "sometimes"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "모두",
+        "en": "in total"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "좋다",
+        "en": "good"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "카드로 결제하다",
+        "en": "pay by card"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2624",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w23d2-4"
+     },
+     "audio": "现金",
+     "options": [
+      {
+       "meaning": {
+        "ko": "요즘",
+        "en": "recently"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "거스름돈을 주다",
+        "en": "give change"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "모두",
+        "en": "in total"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "현금",
+        "en": "cash"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2625",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "계산하다",
+       "en": "pay the bill"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w23d2-1",
+       "hanzi": "结账",
+       "pinyin": "jiézhàng"
+      },
+      {
+       "word": "zh-w23d3-4",
+       "hanzi": "便宜",
+       "pinyin": "piányi"
+      },
+      {
+       "word": "zh-w23d4-4",
+       "hanzi": "好",
+       "pinyin": "hǎo"
+      },
+      {
+       "word": "zh-w23d1-4",
+       "hanzi": "贵",
+       "pinyin": "guì"
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2626",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "카드로 결제하다",
+       "en": "pay by card"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w23d4-4",
+       "hanzi": "好",
+       "pinyin": "hǎo"
+      },
+      {
+       "word": "zh-w23d1-2",
+       "hanzi": "块",
+       "pinyin": "kuài"
+      },
+      {
+       "word": "zh-w23d2-3",
+       "hanzi": "刷卡",
+       "pinyin": "shuākǎ"
+      },
+      {
+       "word": "zh-w23d2-1",
+       "hanzi": "结账",
+       "pinyin": "jiézhàng"
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2627",
+     "type": "pick_tone",
+     "audio": "付",
+     "show": {
+      "hanzi": "付"
+     },
+     "syllable": "fù",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 4,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2628",
+     "type": "pick_tone",
+     "audio": "现",
+     "show": {
+      "hanzi": "现"
+     },
+     "syllable": "xiàn",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 4,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2629",
+     "type": "pinyin_dictation",
+     "audio": "结账",
+     "blocks": [
+      "yi",
+      "jié",
+      "zhàng"
+     ],
+     "answer": [
+      "jié",
+      "zhàng"
+     ],
+     "reveal": {
+      "hanzi": "结账",
+      "pinyin": "jiézhàng"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q2630",
+     "type": "pinyin_dictation",
+     "audio": "现金",
+     "blocks": [
+      "xiàn",
+      "tài",
+      "jīn"
+     ],
+     "answer": [
+      "xiàn",
+      "jīn"
+     ],
+     "reveal": {
+      "hanzi": "现金",
+      "pinyin": "xiànjīn"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q2631",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "계산해 주세요.",
+       "en": "Please check out."
+      }
+     },
+     "blocks": [
+      {
+       "t": "结账",
+       "p": "jiézhàng"
+      },
+      {
+       "t": "请",
+       "p": "qǐng"
+      }
+     ],
+     "answer": [
+      "请",
+      "结账"
+     ],
+     "sentence": "zh-s23d2-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q2632",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "제가 낼게요.",
+       "en": "I'll pay."
+      }
+     },
+     "blocks": [
+      {
+       "t": "付",
+       "p": "fù"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "来",
+       "p": "lái"
+      }
+     ],
+     "answer": [
+      "我",
+      "来",
+      "付"
+     ],
+     "sentence": "zh-s23d2-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q2633",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "请",
+       "p": "qǐng"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "계산해 주세요.",
+      "en": "Please check out."
+     },
+     "options": [
+      {
+       "word": "zh-w23d2-3",
+       "hanzi": "刷卡",
+       "pinyin": "shuākǎ"
+      },
+      {
+       "word": "zh-w23d2-1",
+       "hanzi": "结账",
+       "pinyin": "jiézhàng"
+      },
+      {
+       "word": "zh-w23d2-2",
+       "hanzi": "付",
+       "pinyin": "fù"
+      },
+      {
+       "word": "zh-w23d2-4",
+       "hanzi": "现金",
+       "pinyin": "xiànjīn"
+      }
+     ],
+     "answer": 1,
+     "sentence": "zh-s23d2-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q2634",
+     "type": "listen_true_false",
+     "audio": "我来付。",
+     "sentence": "zh-s23d2-2",
+     "statement": {
+      "ko": "현금으로 낼게요.",
+      "en": "I'll pay in cash."
+     },
+     "answer": false,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s23d1-1",
+     "zh-s23d1-2",
+     "zh-s23d1-3",
+     "zh-s23d1-4",
+     "zh-s23d2-1",
+     "zh-s23d2-2",
+     "zh-s23d2-3",
+     "zh-s23d2-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w23d1-1",
+        "zh-w23d1-2",
+        "zh-w23d1-3",
+        "zh-w23d1-4"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w23d2-1",
+        "zh-w23d2-2",
+        "zh-w23d2-3",
+        "zh-w23d2-4"
+       ],
+       "quizzes": [
+        "zh-q2621",
+        "zh-q2622",
+        "zh-q2623",
+        "zh-q2624",
+        "zh-q2625",
+        "zh-q2626"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q2627",
+        "zh-q2628",
+        "zh-q2629",
+        "zh-q2630",
+        "zh-q2634"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q2631",
+        "zh-q2632"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q2633"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d23d2",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w23d1-1",
+        "zh-w23d1-2",
+        "zh-w23d1-3",
+        "zh-w23d1-4"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w23d2-1",
+        "zh-w23d2-2",
+        "zh-w23d2-3",
+        "zh-w23d2-4"
+       ],
+       "sentences": [
+        "zh-s23d2-1",
+        "zh-s23d2-2",
+        "zh-s23d2-3",
+        "zh-s23d2-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q2627",
+        "zh-q2628",
+        "zh-q2629",
+        "zh-q2630",
+        "zh-q2634"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q2631",
+        "zh-q2632"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q2633"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d23d2",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 23,
+   "day": 3,
+   "id": "zh-w23d3",
+   "theme": {
+    "ko": "거스름돈 받아요",
+    "en": "Getting change"
+   },
+   "newWords": [
+    "zh-w23d3-1",
+    "zh-w23d3-2",
+    "zh-w23d3-3",
+    "zh-w23d3-4"
+   ],
+   "sentences": [
+    "zh-s23d3-1",
+    "zh-s23d3-2",
+    "zh-s23d3-3",
+    "zh-s23d3-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q2641",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w23d3-1"
+     },
+     "audio": "找",
+     "options": [
+      {
+       "meaning": {
+        "ko": "거스름돈을 주다",
+        "en": "give change"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "예전에",
+        "en": "before"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "팔다",
+        "en": "sell"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "싸다",
+        "en": "cheap"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2642",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w23d3-2"
+     },
+     "audio": "零钱",
+     "options": [
+      {
+       "meaning": {
+        "ko": "비싸다",
+        "en": "expensive"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "카드로 결제하다",
+        "en": "pay by card"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "잔돈",
+        "en": "small change"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "거스름돈을 주다",
+        "en": "give change"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2643",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w23d3-3"
+     },
+     "audio": "一共",
+     "options": [
+      {
+       "meaning": {
+        "ko": "돈",
+        "en": "money"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "얼마",
+        "en": "how much"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "모두",
+        "en": "in total"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "잔돈",
+        "en": "small change"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2644",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w23d3-4"
+     },
+     "audio": "便宜",
+     "options": [
+      {
+       "meaning": {
+        "ko": "거스름돈을 주다",
+        "en": "give change"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "예전에",
+        "en": "before"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "싸다",
+        "en": "cheap"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "가끔",
+        "en": "sometimes"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2645",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "거스름돈을 주다",
+       "en": "give change"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w23d2-3",
+       "hanzi": "刷卡",
+       "pinyin": "shuākǎ"
+      },
+      {
+       "word": "zh-w23d3-2",
+       "hanzi": "零钱",
+       "pinyin": "língqián"
+      },
+      {
+       "word": "zh-w23d3-1",
+       "hanzi": "找",
+       "pinyin": "zhǎo"
+      },
+      {
+       "word": "zh-w23d5-2",
+       "hanzi": "有时候",
+       "pinyin": "yǒushíhou"
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2646",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "모두",
+       "en": "in total"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w23d1-3",
+       "hanzi": "多少",
+       "pinyin": "duōshao"
+      },
+      {
+       "word": "zh-w23d3-3",
+       "hanzi": "一共",
+       "pinyin": "yígòng"
+      },
+      {
+       "word": "zh-w23d5-3",
+       "hanzi": "最近",
+       "pinyin": "zuìjìn"
+      },
+      {
+       "word": "zh-w23d5-4",
+       "hanzi": "以前",
+       "pinyin": "yǐqián"
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2647",
+     "type": "pick_tone",
+     "audio": "零",
+     "show": {
+      "hanzi": "零"
+     },
+     "syllable": "líng",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2648",
+     "type": "pick_tone",
+     "audio": "便",
+     "show": {
+      "hanzi": "便"
+     },
+     "syllable": "pián",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2649",
+     "type": "pinyin_dictation",
+     "audio": "零钱",
+     "blocks": [
+      "líng",
+      "qián",
+      "xiàn"
+     ],
+     "answer": [
+      "líng",
+      "qián"
+     ],
+     "reveal": {
+      "hanzi": "零钱",
+      "pinyin": "língqián"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q2650",
+     "type": "pinyin_dictation",
+     "audio": "便宜",
+     "blocks": [
+      "pián",
+      "mài",
+      "yi"
+     ],
+     "answer": [
+      "pián",
+      "yi"
+     ],
+     "reveal": {
+      "hanzi": "便宜",
+      "pinyin": "piányi"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q2651",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "모두 5위안이에요.",
+       "en": "That is 5 yuan in total."
+      }
+     },
+     "blocks": [
+      {
+       "t": "块",
+       "p": "kuài"
+      },
+      {
+       "t": "一共",
+       "p": "yígòng"
+      },
+      {
+       "t": "十",
+       "p": "shí"
+      }
+     ],
+     "answer": [
+      "一共",
+      "十",
+      "块"
+     ],
+     "sentence": "zh-s23d3-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q2652",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "거스름돈 주세요.",
+       "en": "Please give me the change."
+      }
+     },
+     "blocks": [
+      {
+       "t": "钱",
+       "p": "qián"
+      },
+      {
+       "t": "请",
+       "p": "qǐng"
+      },
+      {
+       "t": "找",
+       "p": "zhǎo"
+      }
+     ],
+     "answer": [
+      "请",
+      "找",
+      "钱"
+     ],
+     "sentence": "zh-s23d3-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q2653",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "十",
+       "p": "shí"
+      },
+      {
+       "t": "块",
+       "p": "kuài"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "모두 5위안이에요.",
+      "en": "That is 5 yuan in total."
+     },
+     "options": [
+      {
+       "word": "zh-w23d3-3",
+       "hanzi": "一共",
+       "pinyin": "yígòng"
+      },
+      {
+       "word": "zh-w23d3-1",
+       "hanzi": "找",
+       "pinyin": "zhǎo"
+      },
+      {
+       "word": "zh-w23d3-4",
+       "hanzi": "便宜",
+       "pinyin": "piányi"
+      },
+      {
+       "word": "zh-w23d3-2",
+       "hanzi": "零钱",
+       "pinyin": "língqián"
+      }
+     ],
+     "answer": 0,
+     "sentence": "zh-s23d3-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q2654",
+     "type": "listen_true_false",
+     "audio": "我没有零钱。",
+     "sentence": "zh-s23d3-3",
+     "statement": {
+      "ko": "잔돈이 없어요.",
+      "en": "I don't have small change."
+     },
+     "answer": true,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s23d1-1",
+     "zh-s23d1-2",
+     "zh-s23d1-3",
+     "zh-s23d1-4",
+     "zh-s23d2-1",
+     "zh-s23d2-2",
+     "zh-s23d2-3",
+     "zh-s23d2-4",
+     "zh-s23d3-1",
+     "zh-s23d3-2",
+     "zh-s23d3-3",
+     "zh-s23d3-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w23d1-1",
+        "zh-w23d1-2",
+        "zh-w23d2-1",
+        "zh-w23d2-2"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w23d3-1",
+        "zh-w23d3-2",
+        "zh-w23d3-3",
+        "zh-w23d3-4"
+       ],
+       "quizzes": [
+        "zh-q2641",
+        "zh-q2642",
+        "zh-q2643",
+        "zh-q2644",
+        "zh-q2645",
+        "zh-q2646"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q2647",
+        "zh-q2648",
+        "zh-q2649",
+        "zh-q2650",
+        "zh-q2654"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q2651",
+        "zh-q2652"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q2653"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d23d3",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w23d1-1",
+        "zh-w23d1-2",
+        "zh-w23d2-1",
+        "zh-w23d2-2"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w23d3-1",
+        "zh-w23d3-2",
+        "zh-w23d3-3",
+        "zh-w23d3-4"
+       ],
+       "sentences": [
+        "zh-s23d3-1",
+        "zh-s23d3-2",
+        "zh-s23d3-3",
+        "zh-s23d3-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q2647",
+        "zh-q2648",
+        "zh-q2649",
+        "zh-q2650",
+        "zh-q2654"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q2651",
+        "zh-q2652"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q2653"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d23d3",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 23,
+   "day": 4,
+   "id": "zh-w23d4",
+   "theme": {
+    "ko": "싸게 살래요",
+    "en": "Buying a bargain"
+   },
+   "newWords": [
+    "zh-w23d4-1",
+    "zh-w23d4-2",
+    "zh-w23d4-3",
+    "zh-w23d4-4"
+   ],
+   "sentences": [
+    "zh-s23d4-1",
+    "zh-s23d4-2",
+    "zh-s23d4-3",
+    "zh-s23d4-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q2661",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w23d4-1"
+     },
+     "audio": "买",
+     "options": [
+      {
+       "meaning": {
+        "ko": "싸다",
+        "en": "cheap"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "잔돈",
+        "en": "small change"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "사다",
+        "en": "buy"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "비싸다",
+        "en": "expensive"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2662",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w23d4-2"
+     },
+     "audio": "卖",
+     "options": [
+      {
+       "meaning": {
+        "ko": "모두",
+        "en": "in total"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "좋다",
+        "en": "good"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "싸다",
+        "en": "cheap"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "팔다",
+        "en": "sell"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2663",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w23d4-3"
+     },
+     "audio": "太",
+     "options": [
+      {
+       "meaning": {
+        "ko": "너무",
+        "en": "too"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "얼마",
+        "en": "how much"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "돈",
+        "en": "money"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "현금",
+        "en": "cash"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2664",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w23d4-4"
+     },
+     "audio": "好",
+     "options": [
+      {
+       "meaning": {
+        "ko": "좋다",
+        "en": "good"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "가끔",
+        "en": "sometimes"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "예전에",
+        "en": "before"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "싸다",
+        "en": "cheap"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2665",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "사다",
+       "en": "buy"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w23d2-2",
+       "hanzi": "付",
+       "pinyin": "fù"
+      },
+      {
+       "word": "zh-w23d2-3",
+       "hanzi": "刷卡",
+       "pinyin": "shuākǎ"
+      },
+      {
+       "word": "zh-w23d4-1",
+       "hanzi": "买",
+       "pinyin": "mǎi"
+      },
+      {
+       "word": "zh-w23d1-4",
+       "hanzi": "贵",
+       "pinyin": "guì"
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2666",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "너무",
+       "en": "too"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w23d2-4",
+       "hanzi": "现金",
+       "pinyin": "xiànjīn"
+      },
+      {
+       "word": "zh-w23d4-3",
+       "hanzi": "太",
+       "pinyin": "tài"
+      },
+      {
+       "word": "zh-w23d5-2",
+       "hanzi": "有时候",
+       "pinyin": "yǒushíhou"
+      },
+      {
+       "word": "zh-w23d5-4",
+       "hanzi": "以前",
+       "pinyin": "yǐqián"
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2667",
+     "type": "pick_tone",
+     "audio": "卖",
+     "show": {
+      "hanzi": "卖"
+     },
+     "syllable": "mài",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 4,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2668",
+     "type": "pick_tone",
+     "audio": "好",
+     "show": {
+      "hanzi": "好"
+     },
+     "syllable": "hǎo",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2669",
+     "type": "pinyin_dictation",
+     "audio": "买",
+     "blocks": [
+      "jié",
+      "jīn",
+      "mǎi"
+     ],
+     "answer": [
+      "mǎi"
+     ],
+     "reveal": {
+      "hanzi": "买",
+      "pinyin": "mǎi"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q2670",
+     "type": "pinyin_dictation",
+     "audio": "好",
+     "blocks": [
+      "yi",
+      "hǎo",
+      "jīng"
+     ],
+     "answer": [
+      "hǎo"
+     ],
+     "reveal": {
+      "hanzi": "好",
+      "pinyin": "hǎo"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q2671",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "이걸 사고 싶어요.",
+       "en": "I want to buy this."
+      }
+     },
+     "blocks": [
+      {
+       "t": "个",
+       "p": "gè"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "买",
+       "p": "mǎi"
+      },
+      {
+       "t": "想",
+       "p": "xiǎng"
+      },
+      {
+       "t": "这",
+       "p": "zhè"
+      }
+     ],
+     "answer": [
+      "我",
+      "想",
+      "买",
+      "这",
+      "个"
+     ],
+     "sentence": "zh-s23d4-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q2672",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "너무 비싸요.",
+       "en": "It is too expensive."
+      }
+     },
+     "blocks": [
+      {
+       "t": "太",
+       "p": "tài"
+      },
+      {
+       "t": "贵",
+       "p": "guì"
+      },
+      {
+       "t": "了",
+       "p": "le"
+      }
+     ],
+     "answer": [
+      "太",
+      "贵",
+      "了"
+     ],
+     "sentence": "zh-s23d4-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q2673",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "想",
+       "p": "xiǎng"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "这",
+       "p": "zhè"
+      },
+      {
+       "t": "个",
+       "p": "gè"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "이걸 사고 싶어요.",
+      "en": "I want to buy this."
+     },
+     "options": [
+      {
+       "word": "zh-w23d4-2",
+       "hanzi": "卖",
+       "pinyin": "mài"
+      },
+      {
+       "word": "zh-w23d4-1",
+       "hanzi": "买",
+       "pinyin": "mǎi"
+      },
+      {
+       "word": "zh-w23d4-4",
+       "hanzi": "好",
+       "pinyin": "hǎo"
+      },
+      {
+       "word": "zh-w23d4-3",
+       "hanzi": "太",
+       "pinyin": "tài"
+      }
+     ],
+     "answer": 1,
+     "sentence": "zh-s23d4-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q2674",
+     "type": "listen_true_false",
+     "audio": "我想买这个。",
+     "sentence": "zh-s23d4-1",
+     "statement": {
+      "ko": "이건 좋아요.",
+      "en": "This is good."
+     },
+     "answer": false,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s23d2-1",
+     "zh-s23d2-2",
+     "zh-s23d2-3",
+     "zh-s23d2-4",
+     "zh-s23d3-1",
+     "zh-s23d3-2",
+     "zh-s23d3-3",
+     "zh-s23d3-4",
+     "zh-s23d4-1",
+     "zh-s23d4-2",
+     "zh-s23d4-3",
+     "zh-s23d4-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w23d2-1",
+        "zh-w23d2-2",
+        "zh-w23d3-1",
+        "zh-w23d3-2"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w23d4-1",
+        "zh-w23d4-2",
+        "zh-w23d4-3",
+        "zh-w23d4-4"
+       ],
+       "quizzes": [
+        "zh-q2661",
+        "zh-q2662",
+        "zh-q2663",
+        "zh-q2664",
+        "zh-q2665",
+        "zh-q2666"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q2667",
+        "zh-q2668",
+        "zh-q2669",
+        "zh-q2670",
+        "zh-q2674"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q2671",
+        "zh-q2672"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q2673"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d23d4",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w23d2-1",
+        "zh-w23d2-2",
+        "zh-w23d3-1",
+        "zh-w23d3-2"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w23d4-1",
+        "zh-w23d4-2",
+        "zh-w23d4-3",
+        "zh-w23d4-4"
+       ],
+       "sentences": [
+        "zh-s23d4-1",
+        "zh-s23d4-2",
+        "zh-s23d4-3",
+        "zh-s23d4-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q2667",
+        "zh-q2668",
+        "zh-q2669",
+        "zh-q2670",
+        "zh-q2674"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q2671",
+        "zh-q2672"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q2673"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d23d4",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 23,
+   "day": 5,
+   "id": "zh-w23d5",
+   "theme": {
+    "ko": "매번 똑같아요",
+    "en": "Always the same"
+   },
+   "newWords": [
+    "zh-w23d5-1",
+    "zh-w23d5-2",
+    "zh-w23d5-3",
+    "zh-w23d5-4"
+   ],
+   "sentences": [
+    "zh-s23d5-1",
+    "zh-s23d5-2",
+    "zh-s23d5-3",
+    "zh-s23d5-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q2681",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w23d5-1"
+     },
+     "audio": "经常",
+     "options": [
+      {
+       "meaning": {
+        "ko": "지불하다",
+        "en": "pay"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "팔다",
+        "en": "sell"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "예전에",
+        "en": "before"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "자주",
+        "en": "often"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2682",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w23d5-2"
+     },
+     "audio": "有时候",
+     "options": [
+      {
+       "meaning": {
+        "ko": "계산하다",
+        "en": "pay the bill"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "비싸다",
+        "en": "expensive"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "가끔",
+        "en": "sometimes"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "싸다",
+        "en": "cheap"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2683",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w23d5-3"
+     },
+     "audio": "最近",
+     "options": [
+      {
+       "meaning": {
+        "ko": "위안 (중국 화폐 단위)",
+        "en": "yuan (unit)"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "지불하다",
+        "en": "pay"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "비싸다",
+        "en": "expensive"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "요즘",
+        "en": "recently"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2684",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w23d5-4"
+     },
+     "audio": "以前",
+     "options": [
+      {
+       "meaning": {
+        "ko": "예전에",
+        "en": "before"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "잔돈",
+        "en": "small change"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "모두",
+        "en": "in total"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "너무",
+        "en": "too"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2685",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "자주",
+       "en": "often"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w23d5-1",
+       "hanzi": "经常",
+       "pinyin": "jīngcháng"
+      },
+      {
+       "word": "zh-w23d2-3",
+       "hanzi": "刷卡",
+       "pinyin": "shuākǎ"
+      },
+      {
+       "word": "zh-w23d3-2",
+       "hanzi": "零钱",
+       "pinyin": "língqián"
+      },
+      {
+       "word": "zh-w23d2-2",
+       "hanzi": "付",
+       "pinyin": "fù"
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2686",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "요즘",
+       "en": "recently"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w23d5-3",
+       "hanzi": "最近",
+       "pinyin": "zuìjìn"
+      },
+      {
+       "word": "zh-w23d1-2",
+       "hanzi": "块",
+       "pinyin": "kuài"
+      },
+      {
+       "word": "zh-w23d3-4",
+       "hanzi": "便宜",
+       "pinyin": "piányi"
+      },
+      {
+       "word": "zh-w23d5-4",
+       "hanzi": "以前",
+       "pinyin": "yǐqián"
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2687",
+     "type": "pick_tone",
+     "audio": "有",
+     "show": {
+      "hanzi": "有"
+     },
+     "syllable": "yǒu",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2688",
+     "type": "pick_tone",
+     "audio": "以",
+     "show": {
+      "hanzi": "以"
+     },
+     "syllable": "yǐ",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2689",
+     "type": "pinyin_dictation",
+     "audio": "经常",
+     "blocks": [
+      "yí",
+      "cháng",
+      "jīng"
+     ],
+     "answer": [
+      "jīng",
+      "cháng"
+     ],
+     "reveal": {
+      "hanzi": "经常",
+      "pinyin": "jīngcháng"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q2690",
+     "type": "pinyin_dictation",
+     "audio": "以前",
+     "blocks": [
+      "qián",
+      "mài",
+      "yǐ"
+     ],
+     "answer": [
+      "yǐ",
+      "qián"
+     ],
+     "reveal": {
+      "hanzi": "以前",
+      "pinyin": "yǐqián"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q2691",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "저는 자주 물건을 사요.",
+       "en": "I often buy things."
+      }
+     },
+     "blocks": [
+      {
+       "t": "东西",
+       "p": "dōngxi"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "经常",
+       "p": "jīngcháng"
+      },
+      {
+       "t": "买",
+       "p": "mǎi"
+      }
+     ],
+     "answer": [
+      "我",
+      "经常",
+      "买",
+      "东西"
+     ],
+     "sentence": "zh-s23d5-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q2692",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "가끔 카드로 계산해요.",
+       "en": "Sometimes I pay by card."
+      }
+     },
+     "blocks": [
+      {
+       "t": "刷卡",
+       "p": "shuākǎ"
+      },
+      {
+       "t": "有时候",
+       "p": "yǒushíhou"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      }
+     ],
+     "answer": [
+      "有时候",
+      "我",
+      "刷卡"
+     ],
+     "sentence": "zh-s23d5-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q2693",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "买",
+       "p": "mǎi"
+      },
+      {
+       "t": "东西",
+       "p": "dōngxi"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "저는 자주 물건을 사요.",
+      "en": "I often buy things."
+     },
+     "options": [
+      {
+       "word": "zh-w23d5-3",
+       "hanzi": "最近",
+       "pinyin": "zuìjìn"
+      },
+      {
+       "word": "zh-w23d5-2",
+       "hanzi": "有时候",
+       "pinyin": "yǒushíhou"
+      },
+      {
+       "word": "zh-w23d5-1",
+       "hanzi": "经常",
+       "pinyin": "jīngcháng"
+      },
+      {
+       "word": "zh-w23d5-4",
+       "hanzi": "以前",
+       "pinyin": "yǐqián"
+      }
+     ],
+     "answer": 2,
+     "sentence": "zh-s23d5-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q2694",
+     "type": "listen_true_false",
+     "audio": "有时候我刷卡。",
+     "sentence": "zh-s23d5-2",
+     "statement": {
+      "ko": "가끔 카드로 계산해요.",
+      "en": "Sometimes I pay by card."
+     },
+     "answer": true,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s23d3-1",
+     "zh-s23d3-2",
+     "zh-s23d3-3",
+     "zh-s23d3-4",
+     "zh-s23d4-1",
+     "zh-s23d4-2",
+     "zh-s23d4-3",
+     "zh-s23d4-4",
+     "zh-s23d5-1",
+     "zh-s23d5-2",
+     "zh-s23d5-3",
+     "zh-s23d5-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w23d3-1",
+        "zh-w23d3-2",
+        "zh-w23d4-1",
+        "zh-w23d4-2"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w23d5-1",
+        "zh-w23d5-2",
+        "zh-w23d5-3",
+        "zh-w23d5-4"
+       ],
+       "quizzes": [
+        "zh-q2681",
+        "zh-q2682",
+        "zh-q2683",
+        "zh-q2684",
+        "zh-q2685",
+        "zh-q2686"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q2687",
+        "zh-q2688",
+        "zh-q2689",
+        "zh-q2690",
+        "zh-q2694"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q2691",
+        "zh-q2692"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q2693"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d23d5",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w23d3-1",
+        "zh-w23d3-2",
+        "zh-w23d4-1",
+        "zh-w23d4-2"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w23d5-1",
+        "zh-w23d5-2",
+        "zh-w23d5-3",
+        "zh-w23d5-4"
+       ],
+       "sentences": [
+        "zh-s23d5-1",
+        "zh-s23d5-2",
+        "zh-s23d5-3",
+        "zh-s23d5-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q2687",
+        "zh-q2688",
+        "zh-q2689",
+        "zh-q2690",
+        "zh-q2694"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q2691",
+        "zh-q2692"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q2693"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d23d5",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 23,
+   "day": 6,
+   "id": "zh-w23d6",
+   "theme": {
+    "ko": "주간 모의고사와 주말 대화",
+    "en": "Weekly mock test and a weekend chat"
+   },
+   "newWords": [],
+   "sentences": [],
+   "quizzes": [
+    {
+     "id": "zh-q2701",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w23d3-3"
+     },
+     "audio": "一共",
+     "options": [
+      {
+       "meaning": {
+        "ko": "모두",
+        "en": "in total"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "가끔",
+        "en": "sometimes"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "사다",
+        "en": "buy"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "좋다",
+        "en": "good"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2702",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w23d2-2"
+     },
+     "audio": "付",
+     "options": [
+      {
+       "meaning": {
+        "ko": "지불하다",
+        "en": "pay"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "요즘",
+        "en": "recently"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "카드로 결제하다",
+        "en": "pay by card"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "비싸다",
+        "en": "expensive"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2703",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "요즘",
+       "en": "recently"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w23d2-1",
+       "hanzi": "结账",
+       "pinyin": "jiézhàng"
+      },
+      {
+       "word": "zh-w23d5-3",
+       "hanzi": "最近",
+       "pinyin": "zuìjìn"
+      },
+      {
+       "word": "zh-w23d4-1",
+       "hanzi": "买",
+       "pinyin": "mǎi"
+      },
+      {
+       "word": "zh-w23d2-3",
+       "hanzi": "刷卡",
+       "pinyin": "shuākǎ"
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2704",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "자주",
+       "en": "often"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w23d5-1",
+       "hanzi": "经常",
+       "pinyin": "jīngcháng"
+      },
+      {
+       "word": "zh-w23d4-1",
+       "hanzi": "买",
+       "pinyin": "mǎi"
+      },
+      {
+       "word": "zh-w23d5-3",
+       "hanzi": "最近",
+       "pinyin": "zuìjìn"
+      },
+      {
+       "word": "zh-w23d3-4",
+       "hanzi": "便宜",
+       "pinyin": "piányi"
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2705",
+     "type": "listen_true_false",
+     "audio": "这个很便宜。",
+     "sentence": "zh-s23d3-4",
+     "statement": {
+      "ko": "이건 싸요.",
+      "en": "This is cheap."
+     },
+     "answer": true,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2706",
+     "type": "listen_true_false",
+     "audio": "我付现金。",
+     "sentence": "zh-s23d2-4",
+     "statement": {
+      "ko": "얼마예요?",
+      "en": "How much is it?"
+     },
+     "answer": false,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2707",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "这个",
+       "p": "zhège"
+      },
+      {
+       "t": "很",
+       "p": "hěn"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "이건 싸요.",
+      "en": "This is cheap."
+     },
+     "options": [
+      {
+       "word": "zh-w23d5-1",
+       "hanzi": "经常",
+       "pinyin": "jīngcháng"
+      },
+      {
+       "word": "zh-w23d3-4",
+       "hanzi": "便宜",
+       "pinyin": "piányi"
+      },
+      {
+       "word": "zh-w23d4-3",
+       "hanzi": "太",
+       "pinyin": "tài"
+      },
+      {
+       "word": "zh-w23d2-2",
+       "hanzi": "付",
+       "pinyin": "fù"
+      }
+     ],
+     "answer": 1,
+     "sentence": "zh-s23d3-4",
+     "xp": 15
+    },
+    {
+     "id": "zh-q2708",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "现金",
+       "p": "xiànjīn"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "현금으로 낼게요.",
+      "en": "I'll pay in cash."
+     },
+     "options": [
+      {
+       "word": "zh-w23d3-2",
+       "hanzi": "零钱",
+       "pinyin": "língqián"
+      },
+      {
+       "word": "zh-w23d5-2",
+       "hanzi": "有时候",
+       "pinyin": "yǒushíhou"
+      },
+      {
+       "word": "zh-w23d2-2",
+       "hanzi": "付",
+       "pinyin": "fù"
+      },
+      {
+       "word": "zh-w23d5-1",
+       "hanzi": "经常",
+       "pinyin": "jīngcháng"
+      }
+     ],
+     "answer": 2,
+     "sentence": "zh-s23d2-4",
+     "xp": 15
+    },
+    {
+     "id": "zh-q2709",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "저는 자주 물건을 사요.",
+       "en": "I often buy things."
+      }
+     },
+     "blocks": [
+      {
+       "t": "东西",
+       "p": "dōngxi"
+      },
+      {
+       "t": "买",
+       "p": "mǎi"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "经常",
+       "p": "jīngcháng"
+      }
+     ],
+     "answer": [
+      "我",
+      "经常",
+      "买",
+      "东西"
+     ],
+     "sentence": "zh-s23d5-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q2710",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w23d3-1"
+     },
+     "audio": "找",
+     "options": [
+      {
+       "meaning": {
+        "ko": "싸다",
+        "en": "cheap"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "예전에",
+        "en": "before"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "거스름돈을 주다",
+        "en": "give change"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "돈",
+        "en": "money"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s23d3-1",
+     "zh-s23d3-2",
+     "zh-s23d3-3",
+     "zh-s23d3-4",
+     "zh-s23d4-1",
+     "zh-s23d4-2",
+     "zh-s23d4-3",
+     "zh-s23d4-4",
+     "zh-s23d5-1",
+     "zh-s23d5-2",
+     "zh-s23d5-3",
+     "zh-s23d5-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "mini_mock",
+       "minutes": 60,
+       "quizzes": [
+        "zh-q2701",
+        "zh-q2702",
+        "zh-q2703",
+        "zh-q2704",
+        "zh-q2705",
+        "zh-q2706",
+        "zh-q2707",
+        "zh-q2708",
+        "zh-q2709",
+        "zh-q2710"
+       ]
+      },
+      {
+       "block": "mistake_review",
+       "minutes": 30,
+       "srsWords": [
+        "zh-w23d1-1",
+        "zh-w23d2-2",
+        "zh-w23d3-3",
+        "zh-w23d4-1",
+        "zh-w23d5-4",
+        "zh-w23d5-2"
+       ]
+      },
+      {
+       "block": "weak_words",
+       "minutes": 20,
+       "srsWords": [
+        "zh-w23d2-4",
+        "zh-w23d3-4",
+        "zh-w23d5-2",
+        "zh-w23d5-3"
+       ]
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "story_mission",
+       "minutes": 60,
+       "mission": "zh-m23",
+       "quizzes": []
+      },
+      {
+       "block": "review",
+       "minutes": 50,
+       "srsWords": [
+        "zh-w23d1-1",
+        "zh-w23d2-2",
+        "zh-w23d3-3",
+        "zh-w23d4-1",
+        "zh-w23d5-4",
+        "zh-w23d5-2"
+       ]
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

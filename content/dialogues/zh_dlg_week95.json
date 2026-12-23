@@ -1,0 +1,47 @@
+[
+ { "title": { "ko": "엽서 보내고 싶어", "en": "Want to send a postcard" }, "steps": [
+  { "sp": "工作人员", "tok": "你好/nǐhǎo ， 需要/xūyào 什么/shénme 帮助/bāngzhù ？/", "ko": "안녕하세요, 무엇을 도와드릴까요?", "en": "Hello — how can I help?" },
+  { "choose": [
+    { "tok": "我/wǒ 想/xiǎng 寄/jì 一/yì 张/zhāng 明信片/míngxìnpiàn 到/dào 韩国/Hánguó 。/", "ko": "한국으로 엽서 한 장 보내고 싶어요.", "en": "I'd like to send a postcard to Korea.", "ok": true },
+    { "tok": "我/wǒ 的/de 手机/shǒujī 没/méi 电/diàn 了/le 。/", "ko": "휴대폰 배터리가 나갔어요.", "en": "My phone's dead.", "ok": false } ] },
+  { "sp": "工作人员", "tok": "好/hǎo 的/de ， 这/zhè 是/shì 邮票/yóupiào ， 请/qǐng 贴/tiē 好/hǎo 。/", "ko": "네, 우표 여기 있어요, 붙여 주세요.", "en": "OK, here's the stamp — please stick it on." },
+  { "choose": [
+    { "tok": "谢谢/xièxie ， 大概/dàgài 要/yào 几/jǐ 天/tiān 到/dào ？/", "ko": "감사합니다, 대략 며칠 걸려요?", "en": "Thanks — roughly how many days will it take?", "ok": true },
+    { "tok": "我/wǒ 不/bú 喜欢/xǐhuan 吃/chī 辣/là 。/", "ko": "저는 매운 거 안 좋아해요.", "en": "I don't like spicy food.", "ok": false } ] } ] },
+ { "title": { "ko": "국제 택배 보내기", "en": "Sending an international parcel" }, "steps": [
+  { "sp": "工作人员", "tok": "这个/zhège 包裹/bāoguǒ 寄/jì 到/dào 哪儿/nǎr ？/", "ko": "이 소포는 어디로 보내세요?", "en": "Where's this parcel going?" },
+  { "choose": [
+    { "tok": "我/wǒ 想/xiǎng 把/bǎ 这个/zhège 寄/jì 到/dào 韩国/Hánguó 。/", "ko": "이걸 한국으로 보내고 싶어요.", "en": "I'd like to send it to Korea.", "ok": true },
+    { "tok": "我/wǒ 想/xiǎng 去/qù 成都/Chéngdū 看/kàn 大熊猫/dàxióngmāo 。/", "ko": "청두에 판다 보러 가고 싶어요.", "en": "I want to see pandas in Chengdu.", "ok": false } ] },
+  { "sp": "工作人员", "tok": "重量/zhòngliàng 是/shì 三/sān 公斤/gōngjīn ， 运费/yùnfèi 大概/dàgài 一百/yìbǎi 块/kuài 。/", "ko": "무게는 3킬로, 운송비는 대략 100위안이에요.", "en": "It's 3 kilos — about 100 yuan postage." },
+  { "choose": [
+    { "tok": "好/hǎo 的/de ， 请/qǐng 帮/bāng 我/wǒ 保价/bǎojià 。/", "ko": "네, 보험 들어 주세요.", "en": "OK — please insure it.", "ok": true },
+    { "tok": "这/zhè 是/shì 我/wǒ 的/de 护照/hùzhào 。/", "ko": "이건 제 여권이에요.", "en": "Here's my passport.", "ok": false } ] } ] },
+ { "title": { "ko": "이 서류 어떻게 써요?", "en": "How do I fill this in?" }, "steps": [
+  { "sp": "工作人员", "tok": "请/qǐng 先/xiān 填/tián 这/zhè 张/zhāng 单子/dānzi 。/", "ko": "먼저 이 서류를 작성해 주세요.", "en": "Please fill in this form first." },
+  { "choose": [
+    { "tok": "好/hǎo 的/de ， 收件人/shōujiànrén 的/de 地址/dìzhǐ 要/yào 写/xiě 哪儿/nǎr ？/", "ko": "네, 받는 사람 주소는 어디에 쓰나요?", "en": "OK — where do I write the recipient's address?", "ok": true },
+    { "tok": "这/zhè 件/jiàn 衣服/yīfu 很/hěn 好看/hǎokàn 。/", "ko": "이 옷 정말 예쁘네요.", "en": "This clothing looks lovely.", "ok": false } ] },
+  { "sp": "工作人员", "tok": "在/zài 这里/zhèlǐ 写/xiě ， 还/hái 有/yǒu 邮编/yóubiān 。/", "ko": "여기 쓰시고, 우편번호도요.", "en": "Here — and the postcode too." },
+  { "choose": [
+    { "tok": "我/wǒ 不/bù 知道/zhīdào 邮编/yóubiān ， 你/nǐ 能/néng 帮/bāng 我/wǒ 查/chá 一下/yíxià 吗/ma ？/", "ko": "우편번호를 몰라요, 좀 찾아 주실래요?", "en": "I don't know the postcode — can you look it up?", "ok": true },
+    { "tok": "我/wǒ 在/zài 驿站/yìzhàn 取件/qǔjiàn 。/", "ko": "저는 택배 보관소에서 찾아요.", "en": "I collect from the parcel station.", "ok": false } ] } ] },
+ { "title": { "ko": "깨지기 쉬워요", "en": "It's fragile" }, "steps": [
+  { "sp": "工作人员", "tok": "里面/lǐmiàn 是/shì 什么/shénme ？/", "ko": "안에 뭐가 들었어요?", "en": "What's inside?" },
+  { "choose": [
+    { "tok": "是/shì 杯子/bēizi ， 很/hěn 易碎/yìsuì ， 请/qǐng 小心/xiǎoxīn 。/", "ko": "컵이에요, 깨지기 쉬우니 조심해 주세요.", "en": "Cups — they're fragile, please be careful.", "ok": true },
+    { "tok": "我/wǒ 的/de 心意/xīnyì 很/hěn 大/dà 。/", "ko": "제 마음이 커요.", "en": "My heart's very big.", "ok": false } ] },
+  { "sp": "工作人员", "tok": "好/hǎo 的/de ， 我们/wǒmen 用/yòng 胶带/jiāodài 包/bāo 得/de 很/hěn 好/hǎo 。/", "ko": "네, 테이프로 단단히 포장해 드릴게요.", "en": "Certainly — we'll wrap it securely with tape." },
+  { "choose": [
+    { "tok": "谢谢/xièxie ， 麻烦/máfan 你/nǐ 了/le 。/", "ko": "감사합니다, 수고하셨어요.", "en": "Thank you — sorry for the trouble.", "ok": true },
+    { "tok": "我/wǒ 想/xiǎng 去/qù 西安/Xī'ān 。/", "ko": "시안에 가고 싶어요.", "en": "I want to go to Xi'an.", "ok": false } ] } ] },
+ { "title": { "ko": "택배 찾으러 왔어요", "en": "Collecting my parcel" }, "steps": [
+  { "sp": "驿站/工作人员", "tok": "请/qǐng 出示/chūshì 一下/yíxià 短信/duǎnxìn 和/hé 证件/zhèngjiàn 。/", "ko": "문자나 신분증 보여 주세요.", "en": "Please show the text message or your ID." },
+  { "choose": [
+    { "tok": "好/hǎo 的/de ， 这/zhè 是/shì 我/wǒ 的/de 短信/duǎnxìn 。/", "ko": "네, 제 문자 여기 있어요.", "en": "OK — here's my text message.", "ok": true },
+    { "tok": "我/wǒ 要/yào 申请/shēnqǐng 退款/tuìkuǎn 。/", "ko": "환불 신청하고 싶어요.", "en": "I want to apply for a refund.", "ok": false } ] },
+  { "sp": "驿站/工作人员", "tok": "你/nǐ 的/de 包裹/bāoguǒ 在/zài 这儿/zhèr ， 请/qǐng 在/zài 这里/zhèlǐ 签收/qiānshōu 。/", "ko": "소포 여기 있어요, 여기 서명해 주세요.", "en": "Your parcel's here — please sign here." },
+  { "choose": [
+    { "tok": "好/hǎo 的/de ， 谢谢/xièxie 你/nǐ 。/", "ko": "네, 감사합니다.", "en": "OK, thank you.", "ok": true },
+    { "tok": "这/zhè 张/zhāng 照片/zhàopiàn 很/hěn 模糊/móhu 。/", "ko": "이 사진은 흐릿해요.", "en": "This photo is blurry.", "ok": false } ] } ] }
+]

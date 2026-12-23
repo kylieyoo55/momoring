@@ -1,0 +1,210 @@
+[
+ {
+  "title": {
+   "ko": "현금으로 낼게요",
+   "en": "I'll pay in cash"
+  },
+  "steps": [
+   {
+    "sp": "收银员",
+    "tok": "你好/nǐhǎo ， 一共/yígòng 一百/yìbǎi 块/kuài 。/",
+    "ko": "안녕하세요, 모두 100위안이에요.",
+    "en": "Hello — that's 100 yuan in total."
+   },
+   {
+    "choose": [
+     {
+      "tok": "可以/kěyǐ 用/yòng 现金/xiànjīn 吗/ma ？/",
+      "ko": "현금으로 낼 수 있어요?",
+      "en": "Can I pay in cash?",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 的/de 猫/māo 很/hěn 可爱/kě'ài 。/",
+      "ko": "제 고양이는 귀여워요.",
+      "en": "My cat is cute.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "收银员",
+    "tok": "好/hǎo 的/de ， 这/zhè 是/shì 找零/zhǎolíng 。/",
+    "ko": "네, 거스름돈 여기 있어요.",
+    "en": "OK — here's your change."
+   },
+   {
+    "choose": [
+     {
+      "tok": "谢谢/xièxie ！ 能/néng 开/kāi 发票/fāpiào 吗/ma ？/",
+      "ko": "감사합니다! 영수증 발행해 주실래요?",
+      "en": "Thanks! Could I have a receipt?",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 不/bú 敢/gǎn 开口/kāikǒu 。/",
+      "ko": "말을 꺼내기가 무서워요.",
+      "en": "I don't dare speak up.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": {
+   "ko": "보증 되는 거예요?",
+   "en": "Is it under warranty?"
+  },
+  "steps": [
+   {
+    "sp": "朋友",
+    "tok": "你/nǐ 这/zhè 台/tái 电脑/diànnǎo 买/mǎi 了/le 多长时间/duōcháng shíjiān ？/",
+    "ko": "이 컴퓨터 산 지 얼마나 됐어?",
+    "en": "How long have you had this laptop?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "一/yì 年/nián 了/le ， 还/hái 在/zài 包修/bāoxiū 期/qī 内/nèi 。/",
+      "ko": "1년 됐어, 아직 보증 기간 안이야.",
+      "en": "A year — it's still under warranty.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 喜欢/xǐhuan 看/kàn 喜剧/xǐjù 。/",
+      "ko": "나는 코미디 보는 걸 좋아해.",
+      "en": "I like watching comedies.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "朋友",
+    "tok": "说明书/shuōmíngshū 在/zài 哪儿/nǎr ？/",
+    "ko": "설명서 어디 있어?",
+    "en": "Where's the manual?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "在/zài 盒子/hézi 里/lǐ ， 我/wǒ 找/zhǎo 给/gěi 你/nǐ 。/",
+      "ko": "상자 안에 있어, 찾아 줄게.",
+      "en": "In the box — I'll find it for you.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 的/de 手机/shǒujī 没/méi 电/diàn 了/le 。/",
+      "ko": "휴대폰 배터리가 나갔어.",
+      "en": "My phone's dead.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": {
+   "ko": "고장이 났어요",
+   "en": "It's broken"
+  },
+  "steps": [
+   {
+    "sp": "店员",
+    "tok": "你好/nǐhǎo ， 有/yǒu 什么/shénme 问题/wèntí ？/",
+    "ko": "안녕하세요, 무슨 문제 있으세요?",
+    "en": "Hello — what's wrong?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "我/wǒ 的/de 空调/kōngtiáo 出/chū 故障/gùzhàng 了/le ， 不/bù 太/tài 凉/liáng 。/",
+      "ko": "에어컨이 고장 났어요, 시원하지 않아요.",
+      "en": "My air con's broken — it's not cooling.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 想/xiǎng 去/qù 成都/Chéngdū 。/",
+      "ko": "청두에 가고 싶어요.",
+      "en": "I want to go to Chengdu.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "店员",
+    "tok": "我们/wǒmen 可以/kěyǐ 派/pài 师傅/shīfu 来/lái 维修/wéixiū 。/",
+    "ko": "저희가 기사님을 보내서 수리해 드릴 수 있어요.",
+    "en": "We can send a technician to repair it."
+   },
+   {
+    "choose": [
+     {
+      "tok": "太/tài 好/hǎo 了/le ， 什么/shénme 时候/shíhou 能/néng 来/lái ？/",
+      "ko": "잘됐네요, 언제 오실 수 있어요?",
+      "en": "Great — when can they come?",
+      "ok": true
+     },
+     {
+      "tok": "这/zhè 个/ge 水果/shuǐguǒ 很/hěn 甜/tián 。/",
+      "ko": "이 과일 아주 달아요.",
+      "en": "This fruit is sweet.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": {
+   "ko": "반품하고 싶어요",
+   "en": "I want to return it"
+  },
+  "steps": [
+   {
+    "sp": "店员",
+    "tok": "请/qǐng 问/wèn 有/yǒu 什么/shénme 需要/xūyào ？/",
+    "ko": "무엇이 필요하세요?",
+    "en": "What do you need?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "这个/zhège 东西/dōngxi 不/bù 好用/hǎoyòng ， 我/wǒ 想/xiǎng 退货/tuìhuò 。/",
+      "ko": "이건 잘 안 써져서 반품하고 싶어요.",
+      "en": "This doesn't work well — I'd like to return it.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 的/de 朋友/péngyou 很/hěn 善良/shànliáng 。/",
+      "ko": "제 친구는 아주 착해요.",
+      "en": "My friend is very kind.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "店员",
+    "tok": "是/shì 坏/huài 了/le 吗/ma ？ 没/méi 坏/huài 的/de 话/huà ， 不/bù 能/néng 退货/tuìhuò 。/",
+    "ko": "고장 났나요? 고장 난 게 아니면 반품은 안 돼요.",
+    "en": "Is it broken? If it isn't, we can't accept a return."
+   },
+   {
+    "choose": [
+     {
+      "tok": "坏/huài 了/le ， 能/néng 换货/huànhuò 吗/ma ？/",
+      "ko": "고장 났어요, 교환할 수 있어요?",
+      "en": "It's broken — can I exchange it?",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 喜欢/xǐhuan 跑步/pǎobù 。/",
+      "ko": "나는 달리기를 좋아해요.",
+      "en": "I like running.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ }
+]

@@ -1,0 +1,6986 @@
+{
+ "meta": {
+  "app": "Momoring",
+  "language": "zh",
+  "scope": "week 100",
+  "version": "2026-12-23",
+  "nativeLanguages": [
+   "ko",
+   "en"
+  ],
+  "tracks": [
+   "exam",
+   "conversation"
+  ],
+  "rules": {
+   "romanizationUnderEveryChineseItem": true,
+   "maxShadowingSentencesPerDay": 10,
+   "speechRecognition": false,
+   "minutesPerDay": 120,
+   "answerChecking": "on-device (option index, block order)"
+  }
+ },
+ "words": {
+  "zh-w100d1-1": {
+   "id": "zh-w100d1-1",
+   "hanzi": "经历",
+   "pinyin": "jīnglì",
+   "meaning": {
+    "ko": "경험",
+    "en": "experience"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 100,
+   "day": 1
+  },
+  "zh-w100d1-2": {
+   "id": "zh-w100d1-2",
+   "hanzi": "回忆",
+   "pinyin": "huíyì",
+   "meaning": {
+    "ko": "추억",
+    "en": "memory"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 100,
+   "day": 1
+  },
+  "zh-w100d1-3": {
+   "id": "zh-w100d1-3",
+   "hanzi": "难忘",
+   "pinyin": "nánwàng",
+   "meaning": {
+    "ko": "잊을 수 없다",
+    "en": "unforgettable"
+   },
+   "pos": "adj",
+   "image": "",
+   "hsk": 1,
+   "week": 100,
+   "day": 1
+  },
+  "zh-w100d1-4": {
+   "id": "zh-w100d1-4",
+   "hanzi": "美好",
+   "pinyin": "měihǎo",
+   "meaning": {
+    "ko": "아름답다",
+    "en": "wonderful"
+   },
+   "pos": "adj",
+   "image": "",
+   "hsk": 1,
+   "week": 100,
+   "day": 1
+  },
+  "zh-w100d2-1": {
+   "id": "zh-w100d2-1",
+   "hanzi": "适应",
+   "pinyin": "shìyìng",
+   "meaning": {
+    "ko": "적응하다",
+    "en": "adapt"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 100,
+   "day": 2
+  },
+  "zh-w100d2-2": {
+   "id": "zh-w100d2-2",
+   "hanzi": "文化",
+   "pinyin": "wénhuà",
+   "meaning": {
+    "ko": "문화",
+    "en": "culture"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 100,
+   "day": 2
+  },
+  "zh-w100d2-3": {
+   "id": "zh-w100d2-3",
+   "hanzi": "熟悉",
+   "pinyin": "shúxī",
+   "meaning": {
+    "ko": "익숙하다",
+    "en": "familiar"
+   },
+   "pos": "adj",
+   "image": "",
+   "hsk": 1,
+   "week": 100,
+   "day": 2
+  },
+  "zh-w100d2-4": {
+   "id": "zh-w100d2-4",
+   "hanzi": "差异",
+   "pinyin": "chāyì",
+   "meaning": {
+    "ko": "차이",
+    "en": "difference"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 100,
+   "day": 2
+  },
+  "zh-w100d3-1": {
+   "id": "zh-w100d3-1",
+   "hanzi": "结交",
+   "pinyin": "jiéjiāo",
+   "meaning": {
+    "ko": "사귀다",
+    "en": "make friends with"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 100,
+   "day": 3
+  },
+  "zh-w100d3-2": {
+   "id": "zh-w100d3-2",
+   "hanzi": "感受",
+   "pinyin": "gǎnshòu",
+   "meaning": {
+    "ko": "느낌, 느끼다",
+    "en": "feeling, feel"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 100,
+   "day": 3
+  },
+  "zh-w100d3-3": {
+   "id": "zh-w100d3-3",
+   "hanzi": "想念",
+   "pinyin": "xiǎngniàn",
+   "meaning": {
+    "ko": "그리워하다",
+    "en": "miss"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 100,
+   "day": 3
+  },
+  "zh-w100d3-4": {
+   "id": "zh-w100d3-4",
+   "hanzi": "继续",
+   "pinyin": "jìxù",
+   "meaning": {
+    "ko": "계속하다",
+    "en": "continue"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 100,
+   "day": 3
+  },
+  "zh-w100d4-1": {
+   "id": "zh-w100d4-1",
+   "hanzi": "希望",
+   "pinyin": "xīwàng",
+   "meaning": {
+    "ko": "희망하다",
+    "en": "hope"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 100,
+   "day": 4
+  },
+  "zh-w100d4-2": {
+   "id": "zh-w100d4-2",
+   "hanzi": "未来",
+   "pinyin": "wèilái",
+   "meaning": {
+    "ko": "미래",
+    "en": "future"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 100,
+   "day": 4
+  },
+  "zh-w100d4-3": {
+   "id": "zh-w100d4-3",
+   "hanzi": "离开",
+   "pinyin": "líkāi",
+   "meaning": {
+    "ko": "떠나다",
+    "en": "leave"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 100,
+   "day": 4
+  },
+  "zh-w100d4-4": {
+   "id": "zh-w100d4-4",
+   "hanzi": "收获",
+   "pinyin": "shōuhuò",
+   "meaning": {
+    "ko": "얻은 것",
+    "en": "what you gained"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 100,
+   "day": 4
+  },
+  "zh-w100d5-1": {
+   "id": "zh-w100d5-1",
+   "hanzi": "珍贵",
+   "pinyin": "zhēnguì",
+   "meaning": {
+    "ko": "귀중하다",
+    "en": "precious"
+   },
+   "pos": "adj",
+   "image": "",
+   "hsk": 1,
+   "week": 100,
+   "day": 5
+  },
+  "zh-w100d5-2": {
+   "id": "zh-w100d5-2",
+   "hanzi": "思念",
+   "pinyin": "sīniàn",
+   "meaning": {
+    "ko": "그리움",
+    "en": "longing"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 100,
+   "day": 5
+  },
+  "zh-w100d5-3": {
+   "id": "zh-w100d5-3",
+   "hanzi": "一定",
+   "pinyin": "yídìng",
+   "meaning": {
+    "ko": "반드시",
+    "en": "definitely"
+   },
+   "pos": "adv",
+   "image": "",
+   "hsk": 1,
+   "week": 100,
+   "day": 5
+  },
+  "zh-w100d5-4": {
+   "id": "zh-w100d5-4",
+   "hanzi": "祝福",
+   "pinyin": "zhùfú",
+   "meaning": {
+    "ko": "축복하다",
+    "en": "bless, wish well"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 100,
+   "day": 5
+  }
+ },
+ "sentences": {
+  "zh-s100d1-1": {
+   "id": "zh-s100d1-1",
+   "tokens": [
+    {
+     "t": "来",
+     "p": "lái"
+    },
+    {
+     "t": "中国",
+     "p": "Zhōngguó"
+    },
+    {
+     "t": "以后",
+     "p": "yǐhòu"
+    },
+    {
+     "t": "，",
+     "p": ""
+    },
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "有",
+     "p": "yǒu"
+    },
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "多",
+     "p": "duō"
+    },
+    {
+     "t": "难忘",
+     "p": "nánwàng"
+    },
+    {
+     "t": "的",
+     "p": "de"
+    },
+    {
+     "t": "经历",
+     "p": "jīnglì"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "来中国以后，我有很多难忘的经历。",
+   "pinyin": "Lái Zhōngguó yǐhòu, wǒ yǒu hěn duō nánwàng de jīnglì.",
+   "meaning": {
+    "ko": "중국에 온 뒤로 잊지 못할 경험이 많아요.",
+    "en": "Since coming to China I've had many unforgettable experiences."
+   },
+   "week": 100,
+   "day": 1
+  },
+  "zh-s100d1-2": {
+   "id": "zh-s100d1-2",
+   "tokens": [
+    {
+     "t": "这",
+     "p": "zhè"
+    },
+    {
+     "t": "时期",
+     "p": "shíqī"
+    },
+    {
+     "t": "的",
+     "p": "de"
+    },
+    {
+     "t": "回忆",
+     "p": "huíyì"
+    },
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "美好",
+     "p": "měihǎo"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "这时期的回忆很美好。",
+   "pinyin": "Zhè shíqī de huíyì hěn měihǎo.",
+   "meaning": {
+    "ko": "이 시절의 추억은 아름다워요.",
+    "en": "The memories of this time are wonderful."
+   },
+   "week": 100,
+   "day": 1
+  },
+  "zh-s100d1-3": {
+   "id": "zh-s100d1-3",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "一直",
+     "p": "yìzhí"
+    },
+    {
+     "t": "记得",
+     "p": "jìde"
+    },
+    {
+     "t": "第一次",
+     "p": "dìyīcì"
+    },
+    {
+     "t": "来",
+     "p": "lái"
+    },
+    {
+     "t": "北京",
+     "p": "Běijīng"
+    },
+    {
+     "t": "的",
+     "p": "de"
+    },
+    {
+     "t": "那",
+     "p": "nà"
+    },
+    {
+     "t": "天",
+     "p": "tiān"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我一直记得第一次来北京的那天。",
+   "pinyin": "Wǒ yìzhí jìde dìyīcì lái Běijīng de nà tiān.",
+   "meaning": {
+    "ko": "처음 베이징에 왔던 날을 계속 기억해요.",
+    "en": "I still remember the day I first came to Beijing."
+   },
+   "week": 100,
+   "day": 1
+  },
+  "zh-s100d1-4": {
+   "id": "zh-s100d1-4",
+   "tokens": [
+    {
+     "t": "学",
+     "p": "xué"
+    },
+    {
+     "t": "中文",
+     "p": "Zhōngwén"
+    },
+    {
+     "t": "的",
+     "p": "de"
+    },
+    {
+     "t": "路上",
+     "p": "lùshang"
+    },
+    {
+     "t": "有",
+     "p": "yǒu"
+    },
+    {
+     "t": "很多",
+     "p": "hěnduō"
+    },
+    {
+     "t": "美好",
+     "p": "měihǎo"
+    },
+    {
+     "t": "的",
+     "p": "de"
+    },
+    {
+     "t": "日子",
+     "p": "rìzi"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "学中文的路上有很多美好的日子。",
+   "pinyin": "Xué Zhōngwén de lùshang yǒu hěnduō měihǎo de rìzi.",
+   "meaning": {
+    "ko": "중국어를 배우는 길에는 아름다운 순간이 많았어요.",
+    "en": "Along the way of learning Chinese, there were many lovely moments."
+   },
+   "week": 100,
+   "day": 1
+  },
+  "zh-s100d2-1": {
+   "id": "zh-s100d2-1",
+   "tokens": [
+    {
+     "t": "刚",
+     "p": "gāng"
+    },
+    {
+     "t": "来",
+     "p": "lái"
+    },
+    {
+     "t": "的",
+     "p": "de"
+    },
+    {
+     "t": "时候",
+     "p": "shíhou"
+    },
+    {
+     "t": "，",
+     "p": ""
+    },
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "不",
+     "p": "bú"
+    },
+    {
+     "t": "太",
+     "p": "tài"
+    },
+    {
+     "t": "适应",
+     "p": "shìyìng"
+    },
+    {
+     "t": "这里",
+     "p": "zhèlǐ"
+    },
+    {
+     "t": "的",
+     "p": "de"
+    },
+    {
+     "t": "生活",
+     "p": "shēnghuó"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "刚来的时候，我不太适应这里的生活。",
+   "pinyin": "Gāng lái de shíhou, wǒ bú tài shìyìng zhèlǐ de shēnghuó.",
+   "meaning": {
+    "ko": "처음 왔을 땐 이곳 생활에 잘 적응하지 못했어요.",
+    "en": "When I first arrived I didn't really adapt to life here."
+   },
+   "week": 100,
+   "day": 2
+  },
+  "zh-s100d2-2": {
+   "id": "zh-s100d2-2",
+   "tokens": [
+    {
+     "t": "中韩",
+     "p": "Zhōnghán"
+    },
+    {
+     "t": "文化",
+     "p": "wénhuà"
+    },
+    {
+     "t": "有",
+     "p": "yǒu"
+    },
+    {
+     "t": "差异",
+     "p": "chāyì"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "中韩文化有差异。",
+   "pinyin": "Zhōnghán wénhuà yǒu chāyì.",
+   "meaning": {
+    "ko": "한중 문화에는 몇 가지 차이가 있어요.",
+    "en": "Chinese and Korean cultures have some differences."
+   },
+   "week": 100,
+   "day": 2
+  },
+  "zh-s100d2-3": {
+   "id": "zh-s100d2-3",
+   "tokens": [
+    {
+     "t": "现在",
+     "p": "xiànzài"
+    },
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "对",
+     "p": "duì"
+    },
+    {
+     "t": "这里",
+     "p": "zhèlǐ"
+    },
+    {
+     "t": "已经",
+     "p": "yǐjīng"
+    },
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "熟悉",
+     "p": "shúxī"
+    },
+    {
+     "t": "了",
+     "p": "le"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "现在我对这里已经很熟悉了。",
+   "pinyin": "Xiànzài wǒ duì zhèlǐ yǐjīng hěn shúxī le.",
+   "meaning": {
+    "ko": "이제는 이곳이 꽤 익숙해요.",
+    "en": "Now I'm quite familiar with this place."
+   },
+   "week": 100,
+   "day": 2
+  },
+  "zh-s100d2-4": {
+   "id": "zh-s100d2-4",
+   "tokens": [
+    {
+     "t": "越",
+     "p": "yuè"
+    },
+    {
+     "t": "了解",
+     "p": "liǎojiě"
+    },
+    {
+     "t": "文化",
+     "p": "wénhuà"
+    },
+    {
+     "t": "，",
+     "p": ""
+    },
+    {
+     "t": "越",
+     "p": "yuè"
+    },
+    {
+     "t": "喜欢",
+     "p": "xǐhuan"
+    },
+    {
+     "t": "这",
+     "p": "zhè"
+    },
+    {
+     "t": "个",
+     "p": "ge"
+    },
+    {
+     "t": "国家",
+     "p": "guójiā"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "越了解文化，越喜欢这个国家。",
+   "pinyin": "Yuè liǎojiě wénhuà, yuè xǐhuan zhè ge guójiā.",
+   "meaning": {
+    "ko": "문화를 알수록 이 나라가 더 좋아져요.",
+    "en": "The more I understand the culture, the more I like this country."
+   },
+   "week": 100,
+   "day": 2
+  },
+  "zh-s100d3-1": {
+   "id": "zh-s100d3-1",
+   "tokens": [
+    {
+     "t": "在",
+     "p": "zài"
+    },
+    {
+     "t": "这里",
+     "p": "zhèlǐ"
+    },
+    {
+     "t": "，",
+     "p": ""
+    },
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "结交",
+     "p": "jiéjiāo"
+    },
+    {
+     "t": "了",
+     "p": "le"
+    },
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "多",
+     "p": "duō"
+    },
+    {
+     "t": "朋友",
+     "p": "péngyou"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "在这里，我结交了很多朋友。",
+   "pinyin": "Zài zhèlǐ, wǒ jiéjiāo le hěn duō péngyou.",
+   "meaning": {
+    "ko": "여기서 많은 친구를 사귀었어요.",
+    "en": "Here I've made many friends."
+   },
+   "week": 100,
+   "day": 3
+  },
+  "zh-s100d3-2": {
+   "id": "zh-s100d3-2",
+   "tokens": [
+    {
+     "t": "有",
+     "p": "yǒu"
+    },
+    {
+     "t": "的",
+     "p": "de"
+    },
+    {
+     "t": "感受",
+     "p": "gǎnshòu"
+    },
+    {
+     "t": "，",
+     "p": ""
+    },
+    {
+     "t": "只",
+     "p": "zhǐ"
+    },
+    {
+     "t": "有",
+     "p": "yǒu"
+    },
+    {
+     "t": "经历",
+     "p": "jīnglì"
+    },
+    {
+     "t": "过",
+     "p": "guo"
+    },
+    {
+     "t": "才",
+     "p": "cái"
+    },
+    {
+     "t": "懂",
+     "p": "dǒng"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "有的感受，只有经历过才懂。",
+   "pinyin": "Yǒu de gǎnshòu, zhǐ yǒu jīnglì guo cái dǒng.",
+   "meaning": {
+    "ko": "어떤 느낌은 직접 겪어 봐야 알 수 있어요.",
+    "en": "Some feelings you only understand by living them."
+   },
+   "week": 100,
+   "day": 3
+  },
+  "zh-s100d3-3": {
+   "id": "zh-s100d3-3",
+   "tokens": [
+    {
+     "t": "回国",
+     "p": "huíguó"
+    },
+    {
+     "t": "以后",
+     "p": "yǐhòu"
+    },
+    {
+     "t": "，",
+     "p": ""
+    },
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "会",
+     "p": "huì"
+    },
+    {
+     "t": "想念",
+     "p": "xiǎngniàn"
+    },
+    {
+     "t": "这里",
+     "p": "zhèlǐ"
+    },
+    {
+     "t": "的",
+     "p": "de"
+    },
+    {
+     "t": "朋友",
+     "p": "péngyou"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "回国以后，我会想念这里的朋友。",
+   "pinyin": "Huíguó yǐhòu, wǒ huì xiǎngniàn zhèlǐ de péngyou.",
+   "meaning": {
+    "ko": "귀국하면 이곳 친구들이 그리울 거예요.",
+    "en": "After I go home, I'll miss my friends here."
+   },
+   "week": 100,
+   "day": 3
+  },
+  "zh-s100d3-4": {
+   "id": "zh-s100d3-4",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "们",
+     "p": "men"
+    },
+    {
+     "t": "要",
+     "p": "yào"
+    },
+    {
+     "t": "继续",
+     "p": "jìxù"
+    },
+    {
+     "t": "联系",
+     "p": "liánxì"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我们要继续联系。",
+   "pinyin": "Wǒ men yào jìxù liánxì.",
+   "meaning": {
+    "ko": "우리 계속 연락해요.",
+    "en": "Let's keep in touch."
+   },
+   "week": 100,
+   "day": 3
+  },
+  "zh-s100d4-1": {
+   "id": "zh-s100d4-1",
+   "tokens": [
+    {
+     "t": "对",
+     "p": "duì"
+    },
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "来说",
+     "p": "láishuō"
+    },
+    {
+     "t": "，",
+     "p": ""
+    },
+    {
+     "t": "学习",
+     "p": "xuéxí"
+    },
+    {
+     "t": "中文",
+     "p": "Zhōngwén"
+    },
+    {
+     "t": "的",
+     "p": "de"
+    },
+    {
+     "t": "收获",
+     "p": "shōuhuò"
+    },
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "大",
+     "p": "dà"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "对我来说，学习中文的收获很大。",
+   "pinyin": "Duì wǒ láishuō, xuéxí Zhōngwén de shōuhuò hěn dà.",
+   "meaning": {
+    "ko": "제게 중국어 공부의 수확은 아주 커요.",
+    "en": "For me, learning Chinese has brought great rewards."
+   },
+   "week": 100,
+   "day": 4
+  },
+  "zh-s100d4-2": {
+   "id": "zh-s100d4-2",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "希望",
+     "p": "xīwàng"
+    },
+    {
+     "t": "未来",
+     "p": "wèilái"
+    },
+    {
+     "t": "能",
+     "p": "néng"
+    },
+    {
+     "t": "用",
+     "p": "yòng"
+    },
+    {
+     "t": "中文",
+     "p": "Zhōngwén"
+    },
+    {
+     "t": "工作",
+     "p": "gōngzuò"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我希望未来能用中文工作。",
+   "pinyin": "Wǒ xīwàng wèilái néng yòng Zhōngwén gōngzuò.",
+   "meaning": {
+    "ko": "미래에는 중국어로 일하고 싶어요.",
+    "en": "I hope to work using Chinese in the future."
+   },
+   "week": 100,
+   "day": 4
+  },
+  "zh-s100d4-3": {
+   "id": "zh-s100d4-3",
+   "tokens": [
+    {
+     "t": "虽然",
+     "p": "suīrán"
+    },
+    {
+     "t": "要",
+     "p": "yào"
+    },
+    {
+     "t": "离开",
+     "p": "líkāi"
+    },
+    {
+     "t": "，",
+     "p": ""
+    },
+    {
+     "t": "但是",
+     "p": "dànshì"
+    },
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "会",
+     "p": "huì"
+    },
+    {
+     "t": "一直",
+     "p": "yìzhí"
+    },
+    {
+     "t": "记得",
+     "p": "jìde"
+    },
+    {
+     "t": "这里",
+     "p": "zhèlǐ"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "虽然要离开，但是我会一直记得这里。",
+   "pinyin": "Suīrán yào líkāi, dànshì wǒ huì yìzhí jìde zhèlǐ.",
+   "meaning": {
+    "ko": "떠나야 하지만, 이곳은 계속 기억할 거예요.",
+    "en": "Though I must leave, I'll always remember this place."
+   },
+   "week": 100,
+   "day": 4
+  },
+  "zh-s100d4-4": {
+   "id": "zh-s100d4-4",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "从",
+     "p": "cóng"
+    },
+    {
+     "t": "刚",
+     "p": "gāng"
+    },
+    {
+     "t": "开始",
+     "p": "kāishǐ"
+    },
+    {
+     "t": "到",
+     "p": "dào"
+    },
+    {
+     "t": "现在",
+     "p": "xiànzài"
+    },
+    {
+     "t": "，",
+     "p": ""
+    },
+    {
+     "t": "进步",
+     "p": "jìnbù"
+    },
+    {
+     "t": "了",
+     "p": "le"
+    },
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "多",
+     "p": "duō"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我从刚开始到现在，进步了很多。",
+   "pinyin": "Wǒ cóng gāng kāishǐ dào xiànzài, jìnbù le hěn duō.",
+   "meaning": {
+    "ko": "처음 시작할 때부터 지금까지 많이 발전했어요.",
+    "en": "From when I started until now, I've improved a lot."
+   },
+   "week": 100,
+   "day": 4
+  },
+  "zh-s100d5-1": {
+   "id": "zh-s100d5-1",
+   "tokens": [
+    {
+     "t": "这",
+     "p": "zhè"
+    },
+    {
+     "t": "次",
+     "p": "cì"
+    },
+    {
+     "t": "经历",
+     "p": "jīnglì"
+    },
+    {
+     "t": "对",
+     "p": "duì"
+    },
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "珍贵",
+     "p": "zhēnguì"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "这次经历对我很珍贵。",
+   "pinyin": "Zhè cì jīnglì duì wǒ hěn zhēnguì.",
+   "meaning": {
+    "ko": "이 경험은 제게 아주 소중해요.",
+    "en": "This experience is precious to me."
+   },
+   "week": 100,
+   "day": 5
+  },
+  "zh-s100d5-2": {
+   "id": "zh-s100d5-2",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "对",
+     "p": "duì"
+    },
+    {
+     "t": "这",
+     "p": "zhè"
+    },
+    {
+     "t": "里",
+     "p": "lǐ"
+    },
+    {
+     "t": "充满",
+     "p": "chōngmǎn"
+    },
+    {
+     "t": "思念",
+     "p": "sīniàn"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我对这里充满思念。",
+   "pinyin": "Wǒ duì zhè lǐ chōngmǎn sīniàn.",
+   "meaning": {
+    "ko": "이곳에 대한 그리움이 가득해요.",
+    "en": "I'm full of longing for this place."
+   },
+   "week": 100,
+   "day": 5
+  },
+  "zh-s100d5-3": {
+   "id": "zh-s100d5-3",
+   "tokens": [
+    {
+     "t": "你",
+     "p": "nǐ"
+    },
+    {
+     "t": "一定",
+     "p": "yídìng"
+    },
+    {
+     "t": "会",
+     "p": "huì"
+    },
+    {
+     "t": "成功",
+     "p": "chénggōng"
+    },
+    {
+     "t": "的",
+     "p": "de"
+    },
+    {
+     "t": "，",
+     "p": ""
+    },
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "祝福",
+     "p": "zhùfú"
+    },
+    {
+     "t": "你",
+     "p": "nǐ"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "你一定会成功的，我祝福你。",
+   "pinyin": "Nǐ yídìng huì chénggōng de, wǒ zhùfú nǐ.",
+   "meaning": {
+    "ko": "당신은 반드시 성공할 거예요, 축복해요.",
+    "en": "You will definitely succeed — I wish you well."
+   },
+   "week": 100,
+   "day": 5
+  },
+  "zh-s100d5-4": {
+   "id": "zh-s100d5-4",
+   "tokens": [
+    {
+     "t": "谢谢",
+     "p": "xièxie"
+    },
+    {
+     "t": "你",
+     "p": "nǐ"
+    },
+    {
+     "t": "陪",
+     "p": "péi"
+    },
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "学",
+     "p": "xué"
+    },
+    {
+     "t": "到",
+     "p": "dào"
+    },
+    {
+     "t": "现在",
+     "p": "xiànzài"
+    },
+    {
+     "t": "！",
+     "p": ""
+    }
+   ],
+   "hanzi": "谢谢你陪我学到现在！",
+   "pinyin": "Xièxie nǐ péi wǒ xué dào xiànzài!",
+   "meaning": {
+    "ko": "지금까지 함께해 줘서 고마워요!",
+    "en": "Thank you for learning with me until now!"
+   },
+   "week": 100,
+   "day": 5
+  }
+ },
+ "grammar": {
+  "zh-g100-0": {
+   "week": 100,
+   "text": {
+    "ko": "越…越…: ~할수록 ~해요 (越学越有意思). 对…来说: ~에게 있어서 (对我来说). 从…到…: ~부터 ~까지 (从刚来到现在).",
+    "en": "越…越…: the more… the more… 对…来说: for me… 从…到…: from… to…"
+   },
+   "examples": [
+    "zh-s100d1-1",
+    "zh-s100d2-2",
+    "zh-s100d4-3"
+   ]
+  }
+ },
+ "missions": {
+  "zh-m100": {
+   "id": "zh-m100",
+   "title": {
+    "ko": "친구와 중국 생활 얘기하기",
+    "en": "Talking about life in China with a friend"
+   },
+   "steps": [
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "来",
+       "p": "lái"
+      },
+      {
+       "t": "中国",
+       "p": "Zhōngguó"
+      },
+      {
+       "t": "以后",
+       "p": "yǐhòu"
+      },
+      {
+       "t": "，",
+       "p": ""
+      },
+      {
+       "t": "最",
+       "p": "zuì"
+      },
+      {
+       "t": "难忘",
+       "p": "nánwàng"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "是",
+       "p": "shì"
+      },
+      {
+       "t": "什么",
+       "p": "shénme"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "你来中国以后，最难忘的是什么？",
+     "pinyin": "Nǐ lái Zhōngguó yǐhòu, zuì nánwàng de shì shénme?",
+     "meaning": {
+      "ko": "중국에 와서 가장 잊지 못할 게 뭐야?",
+      "en": "What's been most unforgettable since you came to China?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "和",
+         "p": "hé"
+        },
+        {
+         "t": "你",
+         "p": "nǐ"
+        },
+        {
+         "t": "一起",
+         "p": "yìqǐ"
+        },
+        {
+         "t": "学",
+         "p": "xué"
+        },
+        {
+         "t": "中文",
+         "p": "Zhōngwén"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "时间",
+         "p": "shíjiān"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "美好",
+         "p": "měihǎo"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "和你一起学中文的时间，很美好。",
+       "pinyin": "Hé nǐ yìqǐ xué Zhōngwén de shíjiān, hěn měihǎo.",
+       "meaning": {
+        "ko": "너랑 같이 중국어 공부한 시간이 정말 좋았어.",
+        "en": "The time we spent studying Chinese together — it was wonderful."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "钱包",
+         "p": "qiánbāo"
+        },
+        {
+         "t": "被",
+         "p": "bèi"
+        },
+        {
+         "t": "偷",
+         "p": "tōu"
+        },
+        {
+         "t": "了",
+         "p": "le"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我的钱包被偷了。",
+       "pinyin": "Wǒ de qiánbāo bèi tōu le.",
+       "meaning": {
+        "ko": "내 지갑 도둑맞았어.",
+        "en": "My wallet was stolen."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "也",
+       "p": "yě"
+      },
+      {
+       "t": "是",
+       "p": "shì"
+      },
+      {
+       "t": "！",
+       "p": ""
+      },
+      {
+       "t": "越",
+       "p": "yuè"
+      },
+      {
+       "t": "学",
+       "p": "xué"
+      },
+      {
+       "t": "越",
+       "p": "yuè"
+      },
+      {
+       "t": "喜欢",
+       "p": "xǐhuan"
+      },
+      {
+       "t": "中国",
+       "p": "Zhōngguó"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "hanzi": "我也是！越学越喜欢中国。",
+     "pinyin": "Wǒ yě shì! yuè xué yuè xǐhuan Zhōngguó.",
+     "meaning": {
+      "ko": "나도야! 배울수록 중국이 좋아.",
+      "en": "Me too! The more I learn, the more I love China."
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "对",
+         "p": "duì"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "们",
+         "p": "men"
+        },
+        {
+         "t": "要",
+         "p": "yào"
+        },
+        {
+         "t": "继续",
+         "p": "jìxù"
+        },
+        {
+         "t": "一起",
+         "p": "yìqǐ"
+        },
+        {
+         "t": "学习",
+         "p": "xuéxí"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "对，我们要继续一起学习。",
+       "pinyin": "Duì, wǒ men yào jìxù yìqǐ xuéxí.",
+       "meaning": {
+        "ko": "맞아, 우리 계속 같이 공부하자.",
+        "en": "Right — let's keep studying together."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "敢",
+         "p": "gǎn"
+        },
+        {
+         "t": "开口",
+         "p": "kāikǒu"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我不敢开口。",
+       "pinyin": "Wǒ bù gǎn kāikǒu.",
+       "meaning": {
+        "ko": "말을 꺼내기가 무서워.",
+        "en": "I don't dare speak up."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d100d1": {
+   "id": "zh-d100d1",
+   "title": {
+    "ko": "처음 왔을 때",
+    "en": "When we first arrived"
+   },
+   "steps": [
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "刚",
+       "p": "gāng"
+      },
+      {
+       "t": "来",
+       "p": "lái"
+      },
+      {
+       "t": "中国",
+       "p": "Zhōngguó"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "时候",
+       "p": "shíhou"
+      },
+      {
+       "t": "，",
+       "p": ""
+      },
+      {
+       "t": "适应",
+       "p": "shìyìng"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "你刚来中国的时候，适应吗？",
+     "pinyin": "Nǐ gāng lái Zhōngguó de shíhou, shìyìng ma?",
+     "meaning": {
+      "ko": "처음 중국 왔을 때 적응 잘 했어?",
+      "en": "When you first came to China, did you adapt?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "刚",
+         "p": "gāng"
+        },
+        {
+         "t": "来",
+         "p": "lái"
+        },
+        {
+         "t": "不",
+         "p": "bú"
+        },
+        {
+         "t": "太",
+         "p": "tài"
+        },
+        {
+         "t": "适应",
+         "p": "shìyìng"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "现在",
+         "p": "xiànzài"
+        },
+        {
+         "t": "已经",
+         "p": "yǐjīng"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "熟悉",
+         "p": "shúxī"
+        },
+        {
+         "t": "了",
+         "p": "le"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "刚来不太适应，现在已经很熟悉了。",
+       "pinyin": "Gāng lái bú tài shìyìng, xiànzài yǐjīng hěn shúxī le.",
+       "meaning": {
+        "ko": "처음엔 적응이 힘들었는데, 이제는 아주 익숙해.",
+        "en": "Not at first, but now I'm quite familiar."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "猫",
+         "p": "māo"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "可爱",
+         "p": "kě'ài"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我的猫很可爱。",
+       "pinyin": "Wǒ de māo hěn kě'ài.",
+       "meaning": {
+        "ko": "내 고양이는 귀여워.",
+        "en": "My cat is cute."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "那",
+       "p": "nà"
+      },
+      {
+       "t": "现在",
+       "p": "xiànzài"
+      },
+      {
+       "t": "最",
+       "p": "zuì"
+      },
+      {
+       "t": "喜欢",
+       "p": "xǐhuan"
+      },
+      {
+       "t": "这里",
+       "p": "zhèlǐ"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "什么",
+       "p": "shénme"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "那现在最喜欢这里的什么？",
+     "pinyin": "Nà xiànzài zuì xǐhuan zhèlǐ de shénme?",
+     "meaning": {
+      "ko": "그럼 지금은 여기서 뭐가 제일 좋아?",
+      "en": "So what do you love most here now?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "越",
+         "p": "yuè"
+        },
+        {
+         "t": "了解",
+         "p": "liǎojiě"
+        },
+        {
+         "t": "文化",
+         "p": "wénhuà"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "越",
+         "p": "yuè"
+        },
+        {
+         "t": "喜欢",
+         "p": "xǐhuan"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "越了解文化，越喜欢。",
+       "pinyin": "Yuè liǎojiě wénhuà, yuè xǐhuan.",
+       "meaning": {
+        "ko": "문화를 알수록 더 좋아해.",
+        "en": "The more I learn the culture, the more I love it."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "会",
+         "p": "huì"
+        },
+        {
+         "t": "开车",
+         "p": "kāichē"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我不会开车。",
+       "pinyin": "Wǒ bù huì kāichē.",
+       "meaning": {
+        "ko": "나는 운전 못 해.",
+        "en": "I can't drive."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d100d2": {
+   "id": "zh-d100d2",
+   "title": {
+    "ko": "가장 잊지 못할 일",
+    "en": "Most unforgettable"
+   },
+   "steps": [
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "来",
+       "p": "lái"
+      },
+      {
+       "t": "中国",
+       "p": "Zhōngguó"
+      },
+      {
+       "t": "以后",
+       "p": "yǐhòu"
+      },
+      {
+       "t": "，",
+       "p": ""
+      },
+      {
+       "t": "最",
+       "p": "zuì"
+      },
+      {
+       "t": "难忘",
+       "p": "nánwàng"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "是",
+       "p": "shì"
+      },
+      {
+       "t": "什么",
+       "p": "shénme"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "来中国以后，最难忘的是什么？",
+     "pinyin": "Lái Zhōngguó yǐhòu, zuì nánwàng de shì shénme?",
+     "meaning": {
+      "ko": "중국에 와서 가장 잊지 못할 게 뭐야?",
+      "en": "What's been most unforgettable since coming to China?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "和",
+         "p": "hé"
+        },
+        {
+         "t": "你",
+         "p": "nǐ"
+        },
+        {
+         "t": "一起",
+         "p": "yìqǐ"
+        },
+        {
+         "t": "学",
+         "p": "xué"
+        },
+        {
+         "t": "中文",
+         "p": "Zhōngwén"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "时间",
+         "p": "shíjiān"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "美好",
+         "p": "měihǎo"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "和你一起学中文的时间，很美好。",
+       "pinyin": "Hé nǐ yìqǐ xué Zhōngwén de shíjiān, hěn měihǎo.",
+       "meaning": {
+        "ko": "너랑 같이 중국어 공부한 시간이야, 정말 좋았어.",
+        "en": "Studying Chinese with you — it was wonderful."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "钱包",
+         "p": "qiánbāo"
+        },
+        {
+         "t": "被",
+         "p": "bèi"
+        },
+        {
+         "t": "偷",
+         "p": "tōu"
+        },
+        {
+         "t": "了",
+         "p": "le"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我的钱包被偷了。",
+       "pinyin": "Wǒ de qiánbāo bèi tōu le.",
+       "meaning": {
+        "ko": "내 지갑 도둑맞았어.",
+        "en": "My wallet was stolen."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "也",
+       "p": "yě"
+      },
+      {
+       "t": "是",
+       "p": "shì"
+      },
+      {
+       "t": "！",
+       "p": ""
+      },
+      {
+       "t": "对",
+       "p": "duì"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "来说",
+       "p": "láishuō"
+      },
+      {
+       "t": "，",
+       "p": ""
+      },
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "是",
+       "p": "shì"
+      },
+      {
+       "t": "最",
+       "p": "zuì"
+      },
+      {
+       "t": "好",
+       "p": "hǎo"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "朋友",
+       "p": "péngyou"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "hanzi": "我也是！对我来说，你是最好的朋友。",
+     "pinyin": "Wǒ yě shì! duì wǒ láishuō, nǐ shì zuì hǎo de péngyou.",
+     "meaning": {
+      "ko": "나도야! 나한테 너는 제일 좋은 친구야.",
+      "en": "Me too! To me, you're the best friend."
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "谢谢",
+         "p": "xièxie"
+        },
+        {
+         "t": "！",
+         "p": ""
+        },
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "感动",
+         "p": "gǎndòng"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "谢谢！我很感动。",
+       "pinyin": "Xièxie! wǒ hěn gǎndòng.",
+       "meaning": {
+        "ko": "고마워! 정말 감동이야.",
+        "en": "Thanks! I'm really touched."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "这个",
+         "p": "zhège"
+        },
+        {
+         "t": "东西",
+         "p": "dōngxi"
+        },
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "好用",
+         "p": "hǎoyòng"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "这个东西不好用。",
+       "pinyin": "Zhège dōngxi bù hǎoyòng.",
+       "meaning": {
+        "ko": "이건 잘 안 써져.",
+        "en": "This doesn't work well."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d100d3": {
+   "id": "zh-d100d3",
+   "title": {
+    "ko": "떠나기 전에",
+    "en": "Before leaving"
+   },
+   "steps": [
+    {
+     "speaker": "老师",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "回国",
+       "p": "huíguó"
+      },
+      {
+       "t": "以后",
+       "p": "yǐhòu"
+      },
+      {
+       "t": "有",
+       "p": "yǒu"
+      },
+      {
+       "t": "什么",
+       "p": "shénme"
+      },
+      {
+       "t": "打算",
+       "p": "dǎsuan"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "你回国以后有什么打算？",
+     "pinyin": "Nǐ huíguó yǐhòu yǒu shénme dǎsuan?",
+     "meaning": {
+      "ko": "귀국하면 무슨 계획이 있어요?",
+      "en": "What are your plans after you go home?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "希望",
+         "p": "xīwàng"
+        },
+        {
+         "t": "用",
+         "p": "yòng"
+        },
+        {
+         "t": "中文",
+         "p": "Zhōngwén"
+        },
+        {
+         "t": "工作",
+         "p": "gōngzuò"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "继续",
+         "p": "jìxù"
+        },
+        {
+         "t": "学习",
+         "p": "xuéxí"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我希望用中文工作，继续学习。",
+       "pinyin": "Wǒ xīwàng yòng Zhōngwén gōngzuò, jìxù xuéxí.",
+       "meaning": {
+        "ko": "중국어로 일하면서 계속 공부하고 싶어요.",
+        "en": "I hope to work in Chinese and keep learning."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "想",
+         "p": "xiǎng"
+        },
+        {
+         "t": "去",
+         "p": "qù"
+        },
+        {
+         "t": "长城",
+         "p": "Chángchéng"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我想去长城。",
+       "pinyin": "Wǒ xiǎng qù Chángchéng.",
+       "meaning": {
+        "ko": "만리장성에 가고 싶어요.",
+        "en": "I want to go to the Great Wall."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "老师",
+     "tokens": [
+      {
+       "t": "很",
+       "p": "hěn"
+      },
+      {
+       "t": "好",
+       "p": "hǎo"
+      },
+      {
+       "t": "！",
+       "p": ""
+      },
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "进步",
+       "p": "jìnbù"
+      },
+      {
+       "t": "我们",
+       "p": "wǒmen"
+      },
+      {
+       "t": "都",
+       "p": "dōu"
+      },
+      {
+       "t": "看",
+       "p": "kàn"
+      },
+      {
+       "t": "到",
+       "p": "dào"
+      },
+      {
+       "t": "了",
+       "p": "le"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "hanzi": "很好！你的进步我们都看到了。",
+     "pinyin": "Hěn hǎo! nǐ de jìnbù wǒmen dōu kàn dào le.",
+     "meaning": {
+      "ko": "좋아요! 당신의 발전을 우리 모두 봤어요.",
+      "en": "Excellent — we all saw your progress."
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "谢谢",
+         "p": "xièxie"
+        },
+        {
+         "t": "老师",
+         "p": "lǎoshī"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "这",
+         "p": "zhè"
+        },
+        {
+         "t": "次",
+         "p": "cì"
+        },
+        {
+         "t": "经历",
+         "p": "jīnglì"
+        },
+        {
+         "t": "对",
+         "p": "duì"
+        },
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "珍贵",
+         "p": "zhēnguì"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "谢谢老师，这次经历对我很珍贵。",
+       "pinyin": "Xièxie lǎoshī, zhè cì jīnglì duì wǒ hěn zhēnguì.",
+       "meaning": {
+        "ko": "감사합니다, 이 경험은 제게 정말 소중해요.",
+        "en": "Thank you — this experience is precious to me."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "喜欢",
+         "p": "xǐhuan"
+        },
+        {
+         "t": "吃",
+         "p": "chī"
+        },
+        {
+         "t": "辣",
+         "p": "là"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我不喜欢吃辣。",
+       "pinyin": "Wǒ bù xǐhuan chī là.",
+       "meaning": {
+        "ko": "저는 매운 거 안 좋아해요.",
+        "en": "I don't like spicy food."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d100d4": {
+   "id": "zh-d100d4",
+   "title": {
+    "ko": "그리울 거야",
+    "en": "I'll miss you"
+   },
+   "steps": [
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "走",
+       "p": "zǒu"
+      },
+      {
+       "t": "了",
+       "p": "le"
+      },
+      {
+       "t": "以后",
+       "p": "yǐhòu"
+      },
+      {
+       "t": "，",
+       "p": ""
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "会",
+       "p": "huì"
+      },
+      {
+       "t": "很",
+       "p": "hěn"
+      },
+      {
+       "t": "想念",
+       "p": "xiǎngniàn"
+      },
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "hanzi": "你走了以后，我会很想念你。",
+     "pinyin": "Nǐ zǒu le yǐhòu, wǒ huì hěn xiǎngniàn nǐ.",
+     "meaning": {
+      "ko": "네가 떠나면 정말 그리울 거야.",
+      "en": "I'll miss you a lot after you leave."
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "也",
+         "p": "yě"
+        },
+        {
+         "t": "会",
+         "p": "huì"
+        },
+        {
+         "t": "想念",
+         "p": "xiǎngniàn"
+        },
+        {
+         "t": "你",
+         "p": "nǐ"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "我们",
+         "p": "wǒmen"
+        },
+        {
+         "t": "要",
+         "p": "yào"
+        },
+        {
+         "t": "继续",
+         "p": "jìxù"
+        },
+        {
+         "t": "联系",
+         "p": "liánxì"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我也会想念你，我们要继续联系。",
+       "pinyin": "Wǒ yě huì xiǎngniàn nǐ, wǒmen yào jìxù liánxì.",
+       "meaning": {
+        "ko": "나도 그리울 거야, 계속 연락하자.",
+        "en": "I'll miss you too — let's keep in touch."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "手机",
+         "p": "shǒujī"
+        },
+        {
+         "t": "没",
+         "p": "méi"
+        },
+        {
+         "t": "电",
+         "p": "diàn"
+        },
+        {
+         "t": "了",
+         "p": "le"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我的手机没电了。",
+       "pinyin": "Wǒ de shǒujī méi diàn le.",
+       "meaning": {
+        "ko": "휴대폰 배터리 나갔어.",
+        "en": "My phone's dead."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "一定",
+       "p": "yídìng"
+      },
+      {
+       "t": "要",
+       "p": "yào"
+      },
+      {
+       "t": "再",
+       "p": "zài"
+      },
+      {
+       "t": "来",
+       "p": "lái"
+      },
+      {
+       "t": "中国",
+       "p": "Zhōngguó"
+      },
+      {
+       "t": "！",
+       "p": ""
+      }
+     ],
+     "hanzi": "一定要再来中国！",
+     "pinyin": "Yídìng yào zài lái Zhōngguó!",
+     "meaning": {
+      "ko": "꼭 다시 중국에 와!",
+      "en": "You must come back to China!"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "一定",
+         "p": "yídìng"
+        },
+        {
+         "t": "会",
+         "p": "huì"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "！",
+         "p": ""
+        },
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "祝福",
+         "p": "zhùfú"
+        },
+        {
+         "t": "你",
+         "p": "nǐ"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "一定会的！我祝福你。",
+       "pinyin": "Yídìng huì de! wǒ zhùfú nǐ.",
+       "meaning": {
+        "ko": "꼭 올게! 행복하기를 바라.",
+        "en": "I definitely will! I wish you well."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "猫",
+         "p": "māo"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "可爱",
+         "p": "kě'ài"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "猫很可爱。",
+       "pinyin": "Māo hěn kě'ài.",
+       "meaning": {
+        "ko": "고양이는 귀여워.",
+        "en": "Cats are cute."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d100d5": {
+   "id": "zh-d100d5",
+   "title": {
+    "ko": "100주차 축하해!",
+    "en": "Congrats on week 100!"
+   },
+   "steps": [
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "我们",
+       "p": "wǒmen"
+      },
+      {
+       "t": "学",
+       "p": "xué"
+      },
+      {
+       "t": "了",
+       "p": "le"
+      },
+      {
+       "t": "一百",
+       "p": "yìbǎi"
+      },
+      {
+       "t": "周",
+       "p": "zhōu"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "中文",
+       "p": "Zhōngwén"
+      },
+      {
+       "t": "！",
+       "p": ""
+      }
+     ],
+     "hanzi": "我们学了一百周的中文！",
+     "pinyin": "Wǒmen xué le yìbǎi zhōu de Zhōngwén!",
+     "meaning": {
+      "ko": "우리 중국어를 100주나 배웠어!",
+      "en": "We've studied Chinese for a hundred weeks!"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "真",
+         "p": "zhēn"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "！",
+         "p": ""
+        },
+        {
+         "t": "这",
+         "p": "zhè"
+        },
+        {
+         "t": "次",
+         "p": "cì"
+        },
+        {
+         "t": "时间",
+         "p": "shíjiān"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "珍贵",
+         "p": "zhēnguì"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "真的！这次时间很珍贵。",
+       "pinyin": "Zhēn de! zhè cì shíjiān hěn zhēnguì.",
+       "meaning": {
+        "ko": "정말! 이 시간이 아주 소중해.",
+        "en": "Really! This time is precious."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "护照",
+         "p": "hùzhào"
+        },
+        {
+         "t": "在",
+         "p": "zài"
+        },
+        {
+         "t": "哪儿",
+         "p": "nǎr"
+        },
+        {
+         "t": "？",
+         "p": ""
+        }
+       ],
+       "hanzi": "我的护照在哪儿？",
+       "pinyin": "Wǒ de hùzhào zài nǎr?",
+       "meaning": {
+        "ko": "내 여권 어디 있지?",
+        "en": "Where's my passport?"
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "谢谢",
+       "p": "xièxie"
+      },
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "陪",
+       "p": "péi"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "走",
+       "p": "zǒu"
+      },
+      {
+       "t": "到",
+       "p": "dào"
+      },
+      {
+       "t": "现在",
+       "p": "xiànzài"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "hanzi": "谢谢你陪我走到现在。",
+     "pinyin": "Xièxie nǐ péi wǒ zǒu dào xiànzài.",
+     "meaning": {
+      "ko": "지금까지 같이 와 줘서 고마워.",
+      "en": "Thanks for walking with me until now."
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "也",
+         "p": "yě"
+        },
+        {
+         "t": "要",
+         "p": "yào"
+        },
+        {
+         "t": "谢谢",
+         "p": "xièxie"
+        },
+        {
+         "t": "你",
+         "p": "nǐ"
+        },
+        {
+         "t": "！",
+         "p": ""
+        },
+        {
+         "t": "希望",
+         "p": "xīwàng"
+        },
+        {
+         "t": "我们",
+         "p": "wǒmen"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "未来",
+         "p": "wèilái"
+        },
+        {
+         "t": "更",
+         "p": "gèng"
+        },
+        {
+         "t": "美好",
+         "p": "měihǎo"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我也要谢谢你！希望我们的未来更美好。",
+       "pinyin": "Wǒ yě yào xièxie nǐ! xīwàng wǒmen de wèilái gèng měihǎo.",
+       "meaning": {
+        "ko": "나도 고마워! 우리 미래가 더 아름답기를.",
+        "en": "Thank you too! I hope our future is even brighter."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "这",
+         "p": "zhè"
+        },
+        {
+         "t": "张",
+         "p": "zhāng"
+        },
+        {
+         "t": "照片",
+         "p": "zhàopiàn"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "模糊",
+         "p": "móhu"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "这张照片很模糊。",
+       "pinyin": "Zhè zhāng zhàopiàn hěn móhu.",
+       "meaning": {
+        "ko": "이 사진은 흐릿해.",
+        "en": "This photo is blurry."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "days": [
+  {
+   "week": 100,
+   "day": 1,
+   "id": "zh-w100d1",
+   "theme": {
+    "ko": "중국 생활 돌아보기",
+    "en": "Looking back on life in China"
+   },
+   "newWords": [
+    "zh-w100d1-1",
+    "zh-w100d1-2",
+    "zh-w100d1-3",
+    "zh-w100d1-4"
+   ],
+   "sentences": [
+    "zh-s100d1-1",
+    "zh-s100d1-2",
+    "zh-s100d1-3",
+    "zh-s100d1-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q14021",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w100d1-1"
+     },
+     "audio": "经历",
+     "options": [
+      {
+       "meaning": {
+        "ko": "축복하다",
+        "en": "bless, wish well"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "경험",
+        "en": "experience"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "미래",
+        "en": "future"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "익숙하다",
+        "en": "familiar"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q14022",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w100d1-2"
+     },
+     "audio": "回忆",
+     "options": [
+      {
+       "meaning": {
+        "ko": "계속하다",
+        "en": "continue"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "추억",
+        "en": "memory"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "미래",
+        "en": "future"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "느낌, 느끼다",
+        "en": "feeling, feel"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q14023",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w100d1-3"
+     },
+     "audio": "难忘",
+     "options": [
+      {
+       "meaning": {
+        "ko": "반드시",
+        "en": "definitely"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "잊을 수 없다",
+        "en": "unforgettable"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "추억",
+        "en": "memory"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "미래",
+        "en": "future"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q14024",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w100d1-4"
+     },
+     "audio": "美好",
+     "options": [
+      {
+       "meaning": {
+        "ko": "문화",
+        "en": "culture"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "아름답다",
+        "en": "wonderful"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "그리움",
+        "en": "longing"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "적응하다",
+        "en": "adapt"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q14025",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "경험",
+       "en": "experience"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w100d4-4",
+       "hanzi": "收获",
+       "pinyin": "shōuhuò"
+      },
+      {
+       "word": "zh-w100d1-1",
+       "hanzi": "经历",
+       "pinyin": "jīnglì"
+      },
+      {
+       "word": "zh-w100d4-3",
+       "hanzi": "离开",
+       "pinyin": "líkāi"
+      },
+      {
+       "word": "zh-w100d3-3",
+       "hanzi": "想念",
+       "pinyin": "xiǎngniàn"
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q14026",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "잊을 수 없다",
+       "en": "unforgettable"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w100d2-3",
+       "hanzi": "熟悉",
+       "pinyin": "shúxī"
+      },
+      {
+       "word": "zh-w100d3-1",
+       "hanzi": "结交",
+       "pinyin": "jiéjiāo"
+      },
+      {
+       "word": "zh-w100d4-2",
+       "hanzi": "未来",
+       "pinyin": "wèilái"
+      },
+      {
+       "word": "zh-w100d1-3",
+       "hanzi": "难忘",
+       "pinyin": "nánwàng"
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q14027",
+     "type": "pick_tone",
+     "audio": "回",
+     "show": {
+      "hanzi": "回"
+     },
+     "syllable": "huí",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q14028",
+     "type": "pick_tone",
+     "audio": "美",
+     "show": {
+      "hanzi": "美"
+     },
+     "syllable": "měi",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q14029",
+     "type": "pinyin_dictation",
+     "audio": "经历",
+     "blocks": [
+      "jiāo",
+      "jīng",
+      "lì"
+     ],
+     "answer": [
+      "jīng",
+      "lì"
+     ],
+     "reveal": {
+      "hanzi": "经历",
+      "pinyin": "jīnglì"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q14030",
+     "type": "pinyin_dictation",
+     "audio": "美好",
+     "blocks": [
+      "měi",
+      "jié",
+      "hǎo"
+     ],
+     "answer": [
+      "měi",
+      "hǎo"
+     ],
+     "reveal": {
+      "hanzi": "美好",
+      "pinyin": "měihǎo"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q14031",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "중국에 온 뒤로 잊지 못할 경험이 많아요.",
+       "en": "Since coming to China I've had many unforgettable experiences."
+      }
+     },
+     "blocks": [
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "多",
+       "p": "duō"
+      },
+      {
+       "t": "难忘",
+       "p": "nánwàng"
+      },
+      {
+       "t": "以后",
+       "p": "yǐhòu"
+      },
+      {
+       "t": "有",
+       "p": "yǒu"
+      },
+      {
+       "t": "中国",
+       "p": "Zhōngguó"
+      },
+      {
+       "t": "来",
+       "p": "lái"
+      },
+      {
+       "t": "经历",
+       "p": "jīnglì"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "很",
+       "p": "hěn"
+      }
+     ],
+     "answer": [
+      "来",
+      "中国",
+      "以后",
+      "我",
+      "有",
+      "很",
+      "多",
+      "难忘",
+      "的",
+      "经历"
+     ],
+     "sentence": "zh-s100d1-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q14032",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "이 시절의 추억은 아름다워요.",
+       "en": "The memories of this time are wonderful."
+      }
+     },
+     "blocks": [
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "时期",
+       "p": "shíqī"
+      },
+      {
+       "t": "很",
+       "p": "hěn"
+      },
+      {
+       "t": "美好",
+       "p": "měihǎo"
+      },
+      {
+       "t": "回忆",
+       "p": "huíyì"
+      },
+      {
+       "t": "这",
+       "p": "zhè"
+      }
+     ],
+     "answer": [
+      "这",
+      "时期",
+      "的",
+      "回忆",
+      "很",
+      "美好"
+     ],
+     "sentence": "zh-s100d1-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q14033",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "来",
+       "p": "lái"
+      },
+      {
+       "t": "中国",
+       "p": "Zhōngguó"
+      },
+      {
+       "t": "以后",
+       "p": "yǐhòu"
+      },
+      {
+       "t": "，",
+       "p": ""
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "有",
+       "p": "yǒu"
+      },
+      {
+       "t": "很",
+       "p": "hěn"
+      },
+      {
+       "t": "多",
+       "p": "duō"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "经历",
+       "p": "jīnglì"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "중국에 온 뒤로 잊지 못할 경험이 많아요.",
+      "en": "Since coming to China I've had many unforgettable experiences."
+     },
+     "options": [
+      {
+       "word": "zh-w100d1-2",
+       "hanzi": "回忆",
+       "pinyin": "huíyì"
+      },
+      {
+       "word": "zh-w100d1-4",
+       "hanzi": "美好",
+       "pinyin": "měihǎo"
+      },
+      {
+       "word": "zh-w100d1-1",
+       "hanzi": "经历",
+       "pinyin": "jīnglì"
+      },
+      {
+       "word": "zh-w100d1-3",
+       "hanzi": "难忘",
+       "pinyin": "nánwàng"
+      }
+     ],
+     "answer": 3,
+     "sentence": "zh-s100d1-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q14034",
+     "type": "listen_true_false",
+     "audio": "来中国以后，我有很多难忘的经历。",
+     "sentence": "zh-s100d1-1",
+     "statement": {
+      "ko": "중국에 온 뒤로 잊지 못할 경험이 많아요.",
+      "en": "Since coming to China I've had many unforgettable experiences."
+     },
+     "answer": true,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s100d1-1",
+     "zh-s100d1-2",
+     "zh-s100d1-3",
+     "zh-s100d1-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w99d5-1",
+        "zh-w99d5-2",
+        "zh-w99d5-3",
+        "zh-w99d5-4"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w100d1-1",
+        "zh-w100d1-2",
+        "zh-w100d1-3",
+        "zh-w100d1-4"
+       ],
+       "quizzes": [
+        "zh-q14021",
+        "zh-q14022",
+        "zh-q14023",
+        "zh-q14024",
+        "zh-q14025",
+        "zh-q14026"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q14027",
+        "zh-q14028",
+        "zh-q14029",
+        "zh-q14030",
+        "zh-q14034"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q14031",
+        "zh-q14032"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q14033"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d100d1",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w99d5-1",
+        "zh-w99d5-2",
+        "zh-w99d5-3",
+        "zh-w99d5-4"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w100d1-1",
+        "zh-w100d1-2",
+        "zh-w100d1-3",
+        "zh-w100d1-4"
+       ],
+       "sentences": [
+        "zh-s100d1-1",
+        "zh-s100d1-2",
+        "zh-s100d1-3",
+        "zh-s100d1-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q14027",
+        "zh-q14028",
+        "zh-q14029",
+        "zh-q14030",
+        "zh-q14034"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q14031",
+        "zh-q14032"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q14033"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d100d1",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 100,
+   "day": 2,
+   "id": "zh-w100d2",
+   "theme": {
+    "ko": "다름을 받아들이며",
+    "en": "Accepting differences"
+   },
+   "newWords": [
+    "zh-w100d2-1",
+    "zh-w100d2-2",
+    "zh-w100d2-3",
+    "zh-w100d2-4"
+   ],
+   "sentences": [
+    "zh-s100d2-1",
+    "zh-s100d2-2",
+    "zh-s100d2-3",
+    "zh-s100d2-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q14041",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w100d2-1"
+     },
+     "audio": "适应",
+     "options": [
+      {
+       "meaning": {
+        "ko": "반드시",
+        "en": "definitely"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "적응하다",
+        "en": "adapt"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "차이",
+        "en": "difference"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "문화",
+        "en": "culture"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q14042",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w100d2-2"
+     },
+     "audio": "文化",
+     "options": [
+      {
+       "meaning": {
+        "ko": "문화",
+        "en": "culture"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "반드시",
+        "en": "definitely"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "익숙하다",
+        "en": "familiar"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "그리움",
+        "en": "longing"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q14043",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w100d2-3"
+     },
+     "audio": "熟悉",
+     "options": [
+      {
+       "meaning": {
+        "ko": "얻은 것",
+        "en": "what you gained"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "익숙하다",
+        "en": "familiar"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "떠나다",
+        "en": "leave"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "적응하다",
+        "en": "adapt"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q14044",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w100d2-4"
+     },
+     "audio": "差异",
+     "options": [
+      {
+       "meaning": {
+        "ko": "반드시",
+        "en": "definitely"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "그리움",
+        "en": "longing"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "떠나다",
+        "en": "leave"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "차이",
+        "en": "difference"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q14045",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "적응하다",
+       "en": "adapt"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w100d1-4",
+       "hanzi": "美好",
+       "pinyin": "měihǎo"
+      },
+      {
+       "word": "zh-w100d2-2",
+       "hanzi": "文化",
+       "pinyin": "wénhuà"
+      },
+      {
+       "word": "zh-w100d5-1",
+       "hanzi": "珍贵",
+       "pinyin": "zhēnguì"
+      },
+      {
+       "word": "zh-w100d2-1",
+       "hanzi": "适应",
+       "pinyin": "shìyìng"
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q14046",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "익숙하다",
+       "en": "familiar"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w100d4-4",
+       "hanzi": "收获",
+       "pinyin": "shōuhuò"
+      },
+      {
+       "word": "zh-w100d2-3",
+       "hanzi": "熟悉",
+       "pinyin": "shúxī"
+      },
+      {
+       "word": "zh-w100d3-4",
+       "hanzi": "继续",
+       "pinyin": "jìxù"
+      },
+      {
+       "word": "zh-w100d5-1",
+       "hanzi": "珍贵",
+       "pinyin": "zhēnguì"
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q14047",
+     "type": "pick_tone",
+     "audio": "文",
+     "show": {
+      "hanzi": "文"
+     },
+     "syllable": "wén",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q14048",
+     "type": "pick_tone",
+     "audio": "差",
+     "show": {
+      "hanzi": "差"
+     },
+     "syllable": "chā",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q14049",
+     "type": "pinyin_dictation",
+     "audio": "适应",
+     "blocks": [
+      "wàng",
+      "yìng",
+      "shì"
+     ],
+     "answer": [
+      "shì",
+      "yìng"
+     ],
+     "reveal": {
+      "hanzi": "适应",
+      "pinyin": "shìyìng"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q14050",
+     "type": "pinyin_dictation",
+     "audio": "差异",
+     "blocks": [
+      "zhù",
+      "chā",
+      "yì"
+     ],
+     "answer": [
+      "chā",
+      "yì"
+     ],
+     "reveal": {
+      "hanzi": "差异",
+      "pinyin": "chāyì"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q14051",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "처음 왔을 땐 이곳 생활에 잘 적응하지 못했어요.",
+       "en": "When I first arrived I didn't really adapt to life here."
+      }
+     },
+     "blocks": [
+      {
+       "t": "生活",
+       "p": "shēnghuó"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "太",
+       "p": "tài"
+      },
+      {
+       "t": "这里",
+       "p": "zhèlǐ"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "适应",
+       "p": "shìyìng"
+      },
+      {
+       "t": "时候",
+       "p": "shíhou"
+      },
+      {
+       "t": "不",
+       "p": "bú"
+      },
+      {
+       "t": "来",
+       "p": "lái"
+      },
+      {
+       "t": "刚",
+       "p": "gāng"
+      }
+     ],
+     "answer": [
+      "刚",
+      "来",
+      "的",
+      "时候",
+      "我",
+      "不",
+      "太",
+      "适应",
+      "这里",
+      "的",
+      "生活"
+     ],
+     "sentence": "zh-s100d2-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q14052",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "한중 문화에는 몇 가지 차이가 있어요.",
+       "en": "Chinese and Korean cultures have some differences."
+      }
+     },
+     "blocks": [
+      {
+       "t": "差异",
+       "p": "chāyì"
+      },
+      {
+       "t": "文化",
+       "p": "wénhuà"
+      },
+      {
+       "t": "有",
+       "p": "yǒu"
+      },
+      {
+       "t": "中韩",
+       "p": "Zhōnghán"
+      }
+     ],
+     "answer": [
+      "中韩",
+      "文化",
+      "有",
+      "差异"
+     ],
+     "sentence": "zh-s100d2-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q14053",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "刚",
+       "p": "gāng"
+      },
+      {
+       "t": "来",
+       "p": "lái"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "时候",
+       "p": "shíhou"
+      },
+      {
+       "t": "，",
+       "p": ""
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "不",
+       "p": "bú"
+      },
+      {
+       "t": "太",
+       "p": "tài"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "这里",
+       "p": "zhèlǐ"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "生活",
+       "p": "shēnghuó"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "처음 왔을 땐 이곳 생활에 잘 적응하지 못했어요.",
+      "en": "When I first arrived I didn't really adapt to life here."
+     },
+     "options": [
+      {
+       "word": "zh-w100d2-1",
+       "hanzi": "适应",
+       "pinyin": "shìyìng"
+      },
+      {
+       "word": "zh-w100d2-4",
+       "hanzi": "差异",
+       "pinyin": "chāyì"
+      },
+      {
+       "word": "zh-w100d2-3",
+       "hanzi": "熟悉",
+       "pinyin": "shúxī"
+      },
+      {
+       "word": "zh-w100d2-2",
+       "hanzi": "文化",
+       "pinyin": "wénhuà"
+      }
+     ],
+     "answer": 0,
+     "sentence": "zh-s100d2-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q14054",
+     "type": "listen_true_false",
+     "audio": "中韩文化有差异。",
+     "sentence": "zh-s100d2-2",
+     "statement": {
+      "ko": "문화를 알수록 이 나라가 더 좋아져요.",
+      "en": "The more I understand the culture, the more I like this country."
+     },
+     "answer": false,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s100d1-1",
+     "zh-s100d1-2",
+     "zh-s100d1-3",
+     "zh-s100d1-4",
+     "zh-s100d2-1",
+     "zh-s100d2-2",
+     "zh-s100d2-3",
+     "zh-s100d2-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w100d1-1",
+        "zh-w100d1-2",
+        "zh-w100d1-3",
+        "zh-w100d1-4"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w100d2-1",
+        "zh-w100d2-2",
+        "zh-w100d2-3",
+        "zh-w100d2-4"
+       ],
+       "quizzes": [
+        "zh-q14041",
+        "zh-q14042",
+        "zh-q14043",
+        "zh-q14044",
+        "zh-q14045",
+        "zh-q14046"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q14047",
+        "zh-q14048",
+        "zh-q14049",
+        "zh-q14050",
+        "zh-q14054"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q14051",
+        "zh-q14052"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q14053"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d100d2",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w100d1-1",
+        "zh-w100d1-2",
+        "zh-w100d1-3",
+        "zh-w100d1-4"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w100d2-1",
+        "zh-w100d2-2",
+        "zh-w100d2-3",
+        "zh-w100d2-4"
+       ],
+       "sentences": [
+        "zh-s100d2-1",
+        "zh-s100d2-2",
+        "zh-s100d2-3",
+        "zh-s100d2-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q14047",
+        "zh-q14048",
+        "zh-q14049",
+        "zh-q14050",
+        "zh-q14054"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q14051",
+        "zh-q14052"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q14053"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d100d2",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 100,
+   "day": 3,
+   "id": "zh-w100d3",
+   "theme": {
+    "ko": "친구들과 함께",
+    "en": "With friends"
+   },
+   "newWords": [
+    "zh-w100d3-1",
+    "zh-w100d3-2",
+    "zh-w100d3-3",
+    "zh-w100d3-4"
+   ],
+   "sentences": [
+    "zh-s100d3-1",
+    "zh-s100d3-2",
+    "zh-s100d3-3",
+    "zh-s100d3-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q14061",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w100d3-1"
+     },
+     "audio": "结交",
+     "options": [
+      {
+       "meaning": {
+        "ko": "경험",
+        "en": "experience"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "느낌, 느끼다",
+        "en": "feeling, feel"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "적응하다",
+        "en": "adapt"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "사귀다",
+        "en": "make friends with"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q14062",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w100d3-2"
+     },
+     "audio": "感受",
+     "options": [
+      {
+       "meaning": {
+        "ko": "떠나다",
+        "en": "leave"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "느낌, 느끼다",
+        "en": "feeling, feel"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "얻은 것",
+        "en": "what you gained"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "귀중하다",
+        "en": "precious"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q14063",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w100d3-3"
+     },
+     "audio": "想念",
+     "options": [
+      {
+       "meaning": {
+        "ko": "그리워하다",
+        "en": "miss"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "그리움",
+        "en": "longing"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "아름답다",
+        "en": "wonderful"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "계속하다",
+        "en": "continue"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q14064",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w100d3-4"
+     },
+     "audio": "继续",
+     "options": [
+      {
+       "meaning": {
+        "ko": "귀중하다",
+        "en": "precious"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "미래",
+        "en": "future"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "계속하다",
+        "en": "continue"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "잊을 수 없다",
+        "en": "unforgettable"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q14065",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "사귀다",
+       "en": "make friends with"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w100d1-3",
+       "hanzi": "难忘",
+       "pinyin": "nánwàng"
+      },
+      {
+       "word": "zh-w100d3-2",
+       "hanzi": "感受",
+       "pinyin": "gǎnshòu"
+      },
+      {
+       "word": "zh-w100d3-1",
+       "hanzi": "结交",
+       "pinyin": "jiéjiāo"
+      },
+      {
+       "word": "zh-w100d3-3",
+       "hanzi": "想念",
+       "pinyin": "xiǎngniàn"
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q14066",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "그리워하다",
+       "en": "miss"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w100d3-1",
+       "hanzi": "结交",
+       "pinyin": "jiéjiāo"
+      },
+      {
+       "word": "zh-w100d4-1",
+       "hanzi": "希望",
+       "pinyin": "xīwàng"
+      },
+      {
+       "word": "zh-w100d3-3",
+       "hanzi": "想念",
+       "pinyin": "xiǎngniàn"
+      },
+      {
+       "word": "zh-w100d2-1",
+       "hanzi": "适应",
+       "pinyin": "shìyìng"
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q14067",
+     "type": "pick_tone",
+     "audio": "感",
+     "show": {
+      "hanzi": "感"
+     },
+     "syllable": "gǎn",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q14068",
+     "type": "pick_tone",
+     "audio": "继",
+     "show": {
+      "hanzi": "继"
+     },
+     "syllable": "jì",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 4,
+     "xp": 10
+    },
+    {
+     "id": "zh-q14069",
+     "type": "pinyin_dictation",
+     "audio": "结交",
+     "blocks": [
+      "jiāo",
+      "fú",
+      "jié"
+     ],
+     "answer": [
+      "jié",
+      "jiāo"
+     ],
+     "reveal": {
+      "hanzi": "结交",
+      "pinyin": "jiéjiāo"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q14070",
+     "type": "pinyin_dictation",
+     "audio": "继续",
+     "blocks": [
+      "jì",
+      "xù",
+      "jīng"
+     ],
+     "answer": [
+      "jì",
+      "xù"
+     ],
+     "reveal": {
+      "hanzi": "继续",
+      "pinyin": "jìxù"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q14071",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "여기서 많은 친구를 사귀었어요.",
+       "en": "Here I've made many friends."
+      }
+     },
+     "blocks": [
+      {
+       "t": "多",
+       "p": "duō"
+      },
+      {
+       "t": "结交",
+       "p": "jiéjiāo"
+      },
+      {
+       "t": "了",
+       "p": "le"
+      },
+      {
+       "t": "朋友",
+       "p": "péngyou"
+      },
+      {
+       "t": "这里",
+       "p": "zhèlǐ"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "很",
+       "p": "hěn"
+      },
+      {
+       "t": "在",
+       "p": "zài"
+      }
+     ],
+     "answer": [
+      "在",
+      "这里",
+      "我",
+      "结交",
+      "了",
+      "很",
+      "多",
+      "朋友"
+     ],
+     "sentence": "zh-s100d3-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q14072",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "어떤 느낌은 직접 겪어 봐야 알 수 있어요.",
+       "en": "Some feelings you only understand by living them."
+      }
+     },
+     "blocks": [
+      {
+       "t": "才",
+       "p": "cái"
+      },
+      {
+       "t": "懂",
+       "p": "dǒng"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "经历",
+       "p": "jīnglì"
+      },
+      {
+       "t": "有",
+       "p": "yǒu"
+      },
+      {
+       "t": "只",
+       "p": "zhǐ"
+      },
+      {
+       "t": "过",
+       "p": "guo"
+      },
+      {
+       "t": "有",
+       "p": "yǒu"
+      },
+      {
+       "t": "感受",
+       "p": "gǎnshòu"
+      }
+     ],
+     "answer": [
+      "有",
+      "的",
+      "感受",
+      "只",
+      "有",
+      "经历",
+      "过",
+      "才",
+      "懂"
+     ],
+     "sentence": "zh-s100d3-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q14073",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "在",
+       "p": "zài"
+      },
+      {
+       "t": "这里",
+       "p": "zhèlǐ"
+      },
+      {
+       "t": "，",
+       "p": ""
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "了",
+       "p": "le"
+      },
+      {
+       "t": "很",
+       "p": "hěn"
+      },
+      {
+       "t": "多",
+       "p": "duō"
+      },
+      {
+       "t": "朋友",
+       "p": "péngyou"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "여기서 많은 친구를 사귀었어요.",
+      "en": "Here I've made many friends."
+     },
+     "options": [
+      {
+       "word": "zh-w100d3-4",
+       "hanzi": "继续",
+       "pinyin": "jìxù"
+      },
+      {
+       "word": "zh-w100d3-2",
+       "hanzi": "感受",
+       "pinyin": "gǎnshòu"
+      },
+      {
+       "word": "zh-w100d3-3",
+       "hanzi": "想念",
+       "pinyin": "xiǎngniàn"
+      },
+      {
+       "word": "zh-w100d3-1",
+       "hanzi": "结交",
+       "pinyin": "jiéjiāo"
+      }
+     ],
+     "answer": 3,
+     "sentence": "zh-s100d3-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q14074",
+     "type": "listen_true_false",
+     "audio": "回国以后，我会想念这里的朋友。",
+     "sentence": "zh-s100d3-3",
+     "statement": {
+      "ko": "귀국하면 이곳 친구들이 그리울 거예요.",
+      "en": "After I go home, I'll miss my friends here."
+     },
+     "answer": true,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s100d1-1",
+     "zh-s100d1-2",
+     "zh-s100d1-3",
+     "zh-s100d1-4",
+     "zh-s100d2-1",
+     "zh-s100d2-2",
+     "zh-s100d2-3",
+     "zh-s100d2-4",
+     "zh-s100d3-1",
+     "zh-s100d3-2",
+     "zh-s100d3-3",
+     "zh-s100d3-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w100d1-1",
+        "zh-w100d1-2",
+        "zh-w100d2-1",
+        "zh-w100d2-2"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w100d3-1",
+        "zh-w100d3-2",
+        "zh-w100d3-3",
+        "zh-w100d3-4"
+       ],
+       "quizzes": [
+        "zh-q14061",
+        "zh-q14062",
+        "zh-q14063",
+        "zh-q14064",
+        "zh-q14065",
+        "zh-q14066"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q14067",
+        "zh-q14068",
+        "zh-q14069",
+        "zh-q14070",
+        "zh-q14074"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q14071",
+        "zh-q14072"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q14073"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d100d3",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w100d1-1",
+        "zh-w100d1-2",
+        "zh-w100d2-1",
+        "zh-w100d2-2"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w100d3-1",
+        "zh-w100d3-2",
+        "zh-w100d3-3",
+        "zh-w100d3-4"
+       ],
+       "sentences": [
+        "zh-s100d3-1",
+        "zh-s100d3-2",
+        "zh-s100d3-3",
+        "zh-s100d3-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q14067",
+        "zh-q14068",
+        "zh-q14069",
+        "zh-q14070",
+        "zh-q14074"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q14071",
+        "zh-q14072"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q14073"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d100d3",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 100,
+   "day": 4,
+   "id": "zh-w100d4",
+   "theme": {
+    "ko": "앞으로의 나",
+    "en": "The road ahead"
+   },
+   "newWords": [
+    "zh-w100d4-1",
+    "zh-w100d4-2",
+    "zh-w100d4-3",
+    "zh-w100d4-4"
+   ],
+   "sentences": [
+    "zh-s100d4-1",
+    "zh-s100d4-2",
+    "zh-s100d4-3",
+    "zh-s100d4-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q14081",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w100d4-1"
+     },
+     "audio": "希望",
+     "options": [
+      {
+       "meaning": {
+        "ko": "차이",
+        "en": "difference"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "적응하다",
+        "en": "adapt"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "잊을 수 없다",
+        "en": "unforgettable"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "희망하다",
+        "en": "hope"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q14082",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w100d4-2"
+     },
+     "audio": "未来",
+     "options": [
+      {
+       "meaning": {
+        "ko": "익숙하다",
+        "en": "familiar"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "추억",
+        "en": "memory"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "떠나다",
+        "en": "leave"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "미래",
+        "en": "future"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q14083",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w100d4-3"
+     },
+     "audio": "离开",
+     "options": [
+      {
+       "meaning": {
+        "ko": "희망하다",
+        "en": "hope"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "귀중하다",
+        "en": "precious"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "떠나다",
+        "en": "leave"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "느낌, 느끼다",
+        "en": "feeling, feel"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q14084",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w100d4-4"
+     },
+     "audio": "收获",
+     "options": [
+      {
+       "meaning": {
+        "ko": "얻은 것",
+        "en": "what you gained"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "느낌, 느끼다",
+        "en": "feeling, feel"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "떠나다",
+        "en": "leave"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "잊을 수 없다",
+        "en": "unforgettable"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q14085",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "희망하다",
+       "en": "hope"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w100d4-1",
+       "hanzi": "希望",
+       "pinyin": "xīwàng"
+      },
+      {
+       "word": "zh-w100d1-3",
+       "hanzi": "难忘",
+       "pinyin": "nánwàng"
+      },
+      {
+       "word": "zh-w100d2-3",
+       "hanzi": "熟悉",
+       "pinyin": "shúxī"
+      },
+      {
+       "word": "zh-w100d4-2",
+       "hanzi": "未来",
+       "pinyin": "wèilái"
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q14086",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "떠나다",
+       "en": "leave"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w100d1-4",
+       "hanzi": "美好",
+       "pinyin": "měihǎo"
+      },
+      {
+       "word": "zh-w100d4-3",
+       "hanzi": "离开",
+       "pinyin": "líkāi"
+      },
+      {
+       "word": "zh-w100d1-1",
+       "hanzi": "经历",
+       "pinyin": "jīnglì"
+      },
+      {
+       "word": "zh-w100d4-2",
+       "hanzi": "未来",
+       "pinyin": "wèilái"
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q14087",
+     "type": "pick_tone",
+     "audio": "未",
+     "show": {
+      "hanzi": "未"
+     },
+     "syllable": "wèi",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 4,
+     "xp": 10
+    },
+    {
+     "id": "zh-q14088",
+     "type": "pick_tone",
+     "audio": "收",
+     "show": {
+      "hanzi": "收"
+     },
+     "syllable": "shōu",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q14089",
+     "type": "pinyin_dictation",
+     "audio": "希望",
+     "blocks": [
+      "xī",
+      "niàn",
+      "wàng"
+     ],
+     "answer": [
+      "xī",
+      "wàng"
+     ],
+     "reveal": {
+      "hanzi": "希望",
+      "pinyin": "xīwàng"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q14090",
+     "type": "pinyin_dictation",
+     "audio": "收获",
+     "blocks": [
+      "huò",
+      "hǎo",
+      "shōu"
+     ],
+     "answer": [
+      "shōu",
+      "huò"
+     ],
+     "reveal": {
+      "hanzi": "收获",
+      "pinyin": "shōuhuò"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q14091",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "제게 중국어 공부의 수확은 아주 커요.",
+       "en": "For me, learning Chinese has brought great rewards."
+      }
+     },
+     "blocks": [
+      {
+       "t": "来说",
+       "p": "láishuō"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "很",
+       "p": "hěn"
+      },
+      {
+       "t": "学习",
+       "p": "xuéxí"
+      },
+      {
+       "t": "大",
+       "p": "dà"
+      },
+      {
+       "t": "对",
+       "p": "duì"
+      },
+      {
+       "t": "中文",
+       "p": "Zhōngwén"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "收获",
+       "p": "shōuhuò"
+      }
+     ],
+     "answer": [
+      "对",
+      "我",
+      "来说",
+      "学习",
+      "中文",
+      "的",
+      "收获",
+      "很",
+      "大"
+     ],
+     "sentence": "zh-s100d4-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q14092",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "미래에는 중국어로 일하고 싶어요.",
+       "en": "I hope to work using Chinese in the future."
+      }
+     },
+     "blocks": [
+      {
+       "t": "未来",
+       "p": "wèilái"
+      },
+      {
+       "t": "用",
+       "p": "yòng"
+      },
+      {
+       "t": "能",
+       "p": "néng"
+      },
+      {
+       "t": "中文",
+       "p": "Zhōngwén"
+      },
+      {
+       "t": "工作",
+       "p": "gōngzuò"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "希望",
+       "p": "xīwàng"
+      }
+     ],
+     "answer": [
+      "我",
+      "希望",
+      "未来",
+      "能",
+      "用",
+      "中文",
+      "工作"
+     ],
+     "sentence": "zh-s100d4-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q14093",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "对",
+       "p": "duì"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "来说",
+       "p": "láishuō"
+      },
+      {
+       "t": "，",
+       "p": ""
+      },
+      {
+       "t": "学习",
+       "p": "xuéxí"
+      },
+      {
+       "t": "中文",
+       "p": "Zhōngwén"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "很",
+       "p": "hěn"
+      },
+      {
+       "t": "大",
+       "p": "dà"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "제게 중국어 공부의 수확은 아주 커요.",
+      "en": "For me, learning Chinese has brought great rewards."
+     },
+     "options": [
+      {
+       "word": "zh-w100d4-1",
+       "hanzi": "希望",
+       "pinyin": "xīwàng"
+      },
+      {
+       "word": "zh-w100d4-3",
+       "hanzi": "离开",
+       "pinyin": "líkāi"
+      },
+      {
+       "word": "zh-w100d4-4",
+       "hanzi": "收获",
+       "pinyin": "shōuhuò"
+      },
+      {
+       "word": "zh-w100d4-2",
+       "hanzi": "未来",
+       "pinyin": "wèilái"
+      }
+     ],
+     "answer": 2,
+     "sentence": "zh-s100d4-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q14094",
+     "type": "listen_true_false",
+     "audio": "对我来说，学习中文的收获很大。",
+     "sentence": "zh-s100d4-1",
+     "statement": {
+      "ko": "떠나야 하지만, 이곳은 계속 기억할 거예요.",
+      "en": "Though I must leave, I'll always remember this place."
+     },
+     "answer": false,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s100d2-1",
+     "zh-s100d2-2",
+     "zh-s100d2-3",
+     "zh-s100d2-4",
+     "zh-s100d3-1",
+     "zh-s100d3-2",
+     "zh-s100d3-3",
+     "zh-s100d3-4",
+     "zh-s100d4-1",
+     "zh-s100d4-2",
+     "zh-s100d4-3",
+     "zh-s100d4-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w100d2-1",
+        "zh-w100d2-2",
+        "zh-w100d3-1",
+        "zh-w100d3-2"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w100d4-1",
+        "zh-w100d4-2",
+        "zh-w100d4-3",
+        "zh-w100d4-4"
+       ],
+       "quizzes": [
+        "zh-q14081",
+        "zh-q14082",
+        "zh-q14083",
+        "zh-q14084",
+        "zh-q14085",
+        "zh-q14086"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q14087",
+        "zh-q14088",
+        "zh-q14089",
+        "zh-q14090",
+        "zh-q14094"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q14091",
+        "zh-q14092"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q14093"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d100d4",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w100d2-1",
+        "zh-w100d2-2",
+        "zh-w100d3-1",
+        "zh-w100d3-2"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w100d4-1",
+        "zh-w100d4-2",
+        "zh-w100d4-3",
+        "zh-w100d4-4"
+       ],
+       "sentences": [
+        "zh-s100d4-1",
+        "zh-s100d4-2",
+        "zh-s100d4-3",
+        "zh-s100d4-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q14087",
+        "zh-q14088",
+        "zh-q14089",
+        "zh-q14090",
+        "zh-q14094"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q14091",
+        "zh-q14092"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q14093"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d100d4",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 100,
+   "day": 5,
+   "id": "zh-w100d5",
+   "theme": {
+    "ko": "100주차 축하",
+    "en": "Celebrating week 100"
+   },
+   "newWords": [
+    "zh-w100d5-1",
+    "zh-w100d5-2",
+    "zh-w100d5-3",
+    "zh-w100d5-4"
+   ],
+   "sentences": [
+    "zh-s100d5-1",
+    "zh-s100d5-2",
+    "zh-s100d5-3",
+    "zh-s100d5-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q14101",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w100d5-1"
+     },
+     "audio": "珍贵",
+     "options": [
+      {
+       "meaning": {
+        "ko": "문화",
+        "en": "culture"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "차이",
+        "en": "difference"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "그리워하다",
+        "en": "miss"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "귀중하다",
+        "en": "precious"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q14102",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w100d5-2"
+     },
+     "audio": "思念",
+     "options": [
+      {
+       "meaning": {
+        "ko": "축복하다",
+        "en": "bless, wish well"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "그리움",
+        "en": "longing"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "아름답다",
+        "en": "wonderful"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "차이",
+        "en": "difference"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q14103",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w100d5-3"
+     },
+     "audio": "一定",
+     "options": [
+      {
+       "meaning": {
+        "ko": "희망하다",
+        "en": "hope"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "반드시",
+        "en": "definitely"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "아름답다",
+        "en": "wonderful"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "느낌, 느끼다",
+        "en": "feeling, feel"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q14104",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w100d5-4"
+     },
+     "audio": "祝福",
+     "options": [
+      {
+       "meaning": {
+        "ko": "잊을 수 없다",
+        "en": "unforgettable"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "축복하다",
+        "en": "bless, wish well"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "문화",
+        "en": "culture"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "사귀다",
+        "en": "make friends with"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q14105",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "귀중하다",
+       "en": "precious"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w100d4-3",
+       "hanzi": "离开",
+       "pinyin": "líkāi"
+      },
+      {
+       "word": "zh-w100d3-4",
+       "hanzi": "继续",
+       "pinyin": "jìxù"
+      },
+      {
+       "word": "zh-w100d5-1",
+       "hanzi": "珍贵",
+       "pinyin": "zhēnguì"
+      },
+      {
+       "word": "zh-w100d1-2",
+       "hanzi": "回忆",
+       "pinyin": "huíyì"
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q14106",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "반드시",
+       "en": "definitely"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w100d5-4",
+       "hanzi": "祝福",
+       "pinyin": "zhùfú"
+      },
+      {
+       "word": "zh-w100d4-2",
+       "hanzi": "未来",
+       "pinyin": "wèilái"
+      },
+      {
+       "word": "zh-w100d5-3",
+       "hanzi": "一定",
+       "pinyin": "yídìng"
+      },
+      {
+       "word": "zh-w100d2-3",
+       "hanzi": "熟悉",
+       "pinyin": "shúxī"
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q14107",
+     "type": "pick_tone",
+     "audio": "思",
+     "show": {
+      "hanzi": "思"
+     },
+     "syllable": "sī",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q14108",
+     "type": "pick_tone",
+     "audio": "祝",
+     "show": {
+      "hanzi": "祝"
+     },
+     "syllable": "zhù",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 4,
+     "xp": 10
+    },
+    {
+     "id": "zh-q14109",
+     "type": "pinyin_dictation",
+     "audio": "珍贵",
+     "blocks": [
+      "zhēn",
+      "guì",
+      "lì"
+     ],
+     "answer": [
+      "zhēn",
+      "guì"
+     ],
+     "reveal": {
+      "hanzi": "珍贵",
+      "pinyin": "zhēnguì"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q14110",
+     "type": "pinyin_dictation",
+     "audio": "祝福",
+     "blocks": [
+      "fú",
+      "zhù",
+      "yí"
+     ],
+     "answer": [
+      "zhù",
+      "fú"
+     ],
+     "reveal": {
+      "hanzi": "祝福",
+      "pinyin": "zhùfú"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q14111",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "이 경험은 제게 아주 소중해요.",
+       "en": "This experience is precious to me."
+      }
+     },
+     "blocks": [
+      {
+       "t": "珍贵",
+       "p": "zhēnguì"
+      },
+      {
+       "t": "对",
+       "p": "duì"
+      },
+      {
+       "t": "次",
+       "p": "cì"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "经历",
+       "p": "jīnglì"
+      },
+      {
+       "t": "很",
+       "p": "hěn"
+      },
+      {
+       "t": "这",
+       "p": "zhè"
+      }
+     ],
+     "answer": [
+      "这",
+      "次",
+      "经历",
+      "对",
+      "我",
+      "很",
+      "珍贵"
+     ],
+     "sentence": "zh-s100d5-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q14112",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "이곳에 대한 그리움이 가득해요.",
+       "en": "I'm full of longing for this place."
+      }
+     },
+     "blocks": [
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "对",
+       "p": "duì"
+      },
+      {
+       "t": "充满",
+       "p": "chōngmǎn"
+      },
+      {
+       "t": "这",
+       "p": "zhè"
+      },
+      {
+       "t": "里",
+       "p": "lǐ"
+      },
+      {
+       "t": "思念",
+       "p": "sīniàn"
+      }
+     ],
+     "answer": [
+      "我",
+      "对",
+      "这",
+      "里",
+      "充满",
+      "思念"
+     ],
+     "sentence": "zh-s100d5-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q14113",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "这",
+       "p": "zhè"
+      },
+      {
+       "t": "次",
+       "p": "cì"
+      },
+      {
+       "t": "经历",
+       "p": "jīnglì"
+      },
+      {
+       "t": "对",
+       "p": "duì"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "很",
+       "p": "hěn"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "이 경험은 제게 아주 소중해요.",
+      "en": "This experience is precious to me."
+     },
+     "options": [
+      {
+       "word": "zh-w100d5-4",
+       "hanzi": "祝福",
+       "pinyin": "zhùfú"
+      },
+      {
+       "word": "zh-w100d5-3",
+       "hanzi": "一定",
+       "pinyin": "yídìng"
+      },
+      {
+       "word": "zh-w100d5-1",
+       "hanzi": "珍贵",
+       "pinyin": "zhēnguì"
+      },
+      {
+       "word": "zh-w100d5-2",
+       "hanzi": "思念",
+       "pinyin": "sīniàn"
+      }
+     ],
+     "answer": 2,
+     "sentence": "zh-s100d5-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q14114",
+     "type": "listen_true_false",
+     "audio": "我对这里充满思念。",
+     "sentence": "zh-s100d5-2",
+     "statement": {
+      "ko": "이곳에 대한 그리움이 가득해요.",
+      "en": "I'm full of longing for this place."
+     },
+     "answer": true,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s100d3-1",
+     "zh-s100d3-2",
+     "zh-s100d3-3",
+     "zh-s100d3-4",
+     "zh-s100d4-1",
+     "zh-s100d4-2",
+     "zh-s100d4-3",
+     "zh-s100d4-4",
+     "zh-s100d5-1",
+     "zh-s100d5-2",
+     "zh-s100d5-3",
+     "zh-s100d5-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w100d3-1",
+        "zh-w100d3-2",
+        "zh-w100d4-1",
+        "zh-w100d4-2"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w100d5-1",
+        "zh-w100d5-2",
+        "zh-w100d5-3",
+        "zh-w100d5-4"
+       ],
+       "quizzes": [
+        "zh-q14101",
+        "zh-q14102",
+        "zh-q14103",
+        "zh-q14104",
+        "zh-q14105",
+        "zh-q14106"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q14107",
+        "zh-q14108",
+        "zh-q14109",
+        "zh-q14110",
+        "zh-q14114"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q14111",
+        "zh-q14112"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q14113"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d100d5",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w100d3-1",
+        "zh-w100d3-2",
+        "zh-w100d4-1",
+        "zh-w100d4-2"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w100d5-1",
+        "zh-w100d5-2",
+        "zh-w100d5-3",
+        "zh-w100d5-4"
+       ],
+       "sentences": [
+        "zh-s100d5-1",
+        "zh-s100d5-2",
+        "zh-s100d5-3",
+        "zh-s100d5-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q14107",
+        "zh-q14108",
+        "zh-q14109",
+        "zh-q14110",
+        "zh-q14114"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q14111",
+        "zh-q14112"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q14113"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d100d5",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 100,
+   "day": 6,
+   "id": "zh-w100d6",
+   "theme": {
+    "ko": "모의고사와 돌아보기 대화",
+    "en": "Mock test and a reflection chat"
+   },
+   "newWords": [],
+   "sentences": [],
+   "quizzes": [
+    {
+     "id": "zh-q14121",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w100d1-1"
+     },
+     "audio": "经历",
+     "options": [
+      {
+       "meaning": {
+        "ko": "차이",
+        "en": "difference"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "경험",
+        "en": "experience"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "희망하다",
+        "en": "hope"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "계속하다",
+        "en": "continue"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q14122",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w100d1-2"
+     },
+     "audio": "回忆",
+     "options": [
+      {
+       "meaning": {
+        "ko": "귀중하다",
+        "en": "precious"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "잊을 수 없다",
+        "en": "unforgettable"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "축복하다",
+        "en": "bless, wish well"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "추억",
+        "en": "memory"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q14123",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "떠나다",
+       "en": "leave"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w100d5-3",
+       "hanzi": "一定",
+       "pinyin": "yídìng"
+      },
+      {
+       "word": "zh-w100d2-1",
+       "hanzi": "适应",
+       "pinyin": "shìyìng"
+      },
+      {
+       "word": "zh-w100d4-3",
+       "hanzi": "离开",
+       "pinyin": "líkāi"
+      },
+      {
+       "word": "zh-w100d4-4",
+       "hanzi": "收获",
+       "pinyin": "shōuhuò"
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q14124",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "아름답다",
+       "en": "wonderful"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w100d1-3",
+       "hanzi": "难忘",
+       "pinyin": "nánwàng"
+      },
+      {
+       "word": "zh-w100d1-4",
+       "hanzi": "美好",
+       "pinyin": "měihǎo"
+      },
+      {
+       "word": "zh-w100d5-3",
+       "hanzi": "一定",
+       "pinyin": "yídìng"
+      },
+      {
+       "word": "zh-w100d2-1",
+       "hanzi": "适应",
+       "pinyin": "shìyìng"
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q14125",
+     "type": "listen_true_false",
+     "audio": "越了解文化，越喜欢这个国家。",
+     "sentence": "zh-s100d2-4",
+     "statement": {
+      "ko": "문화를 알수록 이 나라가 더 좋아져요.",
+      "en": "The more I understand the culture, the more I like this country."
+     },
+     "answer": true,
+     "xp": 10
+    },
+    {
+     "id": "zh-q14126",
+     "type": "listen_true_false",
+     "audio": "有的感受，只有经历过才懂。",
+     "sentence": "zh-s100d3-2",
+     "statement": {
+      "ko": "중국어를 배우는 길에는 아름다운 순간이 많았어요.",
+      "en": "Along the way of learning Chinese, there were many lovely moments."
+     },
+     "answer": false,
+     "xp": 10
+    },
+    {
+     "id": "zh-q14127",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "中韩",
+       "p": "Zhōnghán"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "有",
+       "p": "yǒu"
+      },
+      {
+       "t": "差异",
+       "p": "chāyì"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "한중 문화에는 몇 가지 차이가 있어요.",
+      "en": "Chinese and Korean cultures have some differences."
+     },
+     "options": [
+      {
+       "word": "zh-w100d2-2",
+       "hanzi": "文化",
+       "pinyin": "wénhuà"
+      },
+      {
+       "word": "zh-w100d3-2",
+       "hanzi": "感受",
+       "pinyin": "gǎnshòu"
+      },
+      {
+       "word": "zh-w100d3-1",
+       "hanzi": "结交",
+       "pinyin": "jiéjiāo"
+      },
+      {
+       "word": "zh-w100d4-3",
+       "hanzi": "离开",
+       "pinyin": "líkāi"
+      }
+     ],
+     "answer": 0,
+     "sentence": "zh-s100d2-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q14128",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "这",
+       "p": "zhè"
+      },
+      {
+       "t": "时期",
+       "p": "shíqī"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "很",
+       "p": "hěn"
+      },
+      {
+       "t": "美好",
+       "p": "měihǎo"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "이 시절의 추억은 아름다워요.",
+      "en": "The memories of this time are wonderful."
+     },
+     "options": [
+      {
+       "word": "zh-w100d1-2",
+       "hanzi": "回忆",
+       "pinyin": "huíyì"
+      },
+      {
+       "word": "zh-w100d3-1",
+       "hanzi": "结交",
+       "pinyin": "jiéjiāo"
+      },
+      {
+       "word": "zh-w100d5-4",
+       "hanzi": "祝福",
+       "pinyin": "zhùfú"
+      },
+      {
+       "word": "zh-w100d2-4",
+       "hanzi": "差异",
+       "pinyin": "chāyì"
+      }
+     ],
+     "answer": 0,
+     "sentence": "zh-s100d1-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q14129",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "한중 문화에는 몇 가지 차이가 있어요.",
+       "en": "Chinese and Korean cultures have some differences."
+      }
+     },
+     "blocks": [
+      {
+       "t": "中韩",
+       "p": "Zhōnghán"
+      },
+      {
+       "t": "差异",
+       "p": "chāyì"
+      },
+      {
+       "t": "文化",
+       "p": "wénhuà"
+      },
+      {
+       "t": "有",
+       "p": "yǒu"
+      }
+     ],
+     "answer": [
+      "中韩",
+      "文化",
+      "有",
+      "差异"
+     ],
+     "sentence": "zh-s100d2-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q14130",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w100d3-1"
+     },
+     "audio": "结交",
+     "options": [
+      {
+       "meaning": {
+        "ko": "사귀다",
+        "en": "make friends with"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "익숙하다",
+        "en": "familiar"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "그리워하다",
+        "en": "miss"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "차이",
+        "en": "difference"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s100d3-1",
+     "zh-s100d3-2",
+     "zh-s100d3-3",
+     "zh-s100d3-4",
+     "zh-s100d4-1",
+     "zh-s100d4-2",
+     "zh-s100d4-3",
+     "zh-s100d4-4",
+     "zh-s100d5-1",
+     "zh-s100d5-2",
+     "zh-s100d5-3",
+     "zh-s100d5-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "mini_mock",
+       "minutes": 60,
+       "quizzes": [
+        "zh-q14121",
+        "zh-q14122",
+        "zh-q14123",
+        "zh-q14124",
+        "zh-q14125",
+        "zh-q14126",
+        "zh-q14127",
+        "zh-q14128",
+        "zh-q14129",
+        "zh-q14130"
+       ]
+      },
+      {
+       "block": "mistake_review",
+       "minutes": 30,
+       "srsWords": [
+        "zh-w100d1-1",
+        "zh-w100d2-2",
+        "zh-w100d3-3",
+        "zh-w100d4-1",
+        "zh-w100d5-4",
+        "zh-w100d5-2"
+       ]
+      },
+      {
+       "block": "weak_words",
+       "minutes": 20,
+       "srsWords": [
+        "zh-w100d2-4",
+        "zh-w100d3-4",
+        "zh-w100d5-2",
+        "zh-w100d5-3"
+       ]
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "story_mission",
+       "minutes": 60,
+       "mission": "zh-m100",
+       "quizzes": []
+      },
+      {
+       "block": "review",
+       "minutes": 50,
+       "srsWords": [
+        "zh-w100d1-1",
+        "zh-w100d2-2",
+        "zh-w100d3-3",
+        "zh-w100d4-1",
+        "zh-w100d5-4",
+        "zh-w100d5-2"
+       ]
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

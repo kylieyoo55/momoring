@@ -1,0 +1,47 @@
+[
+ { "title": { "ko": "오늘 공기 어때?", "en": "How's the air?" }, "steps": [
+  { "sp": "朋友", "tok": "今天/jīntiān 空气/kōngqì 怎么样/zěnmeyàng ？/", "ko": "오늘 공기 어때?", "en": "How's the air today?" },
+  { "choose": [
+   { "tok": "不/bù 太/tài 好/hǎo ， 污染/wūrǎn 很/hěn 大/dà 。/", "ko": "별로야, 오염이 심해.", "en": "Not great, lots of pollution.", "ok": true },
+   { "tok": "我/wǒ 养/yǎng 了/le 一/yì 只/zhī 猫/māo 。/", "ko": "고양이 한 마리 키워.", "en": "I have a cat.", "ok": false } ] },
+  { "sp": "朋友", "tok": "那/nà 我们/wǒmen 别/bié 去/qù 公园/gōngyuán 了/le 。/", "ko": "그럼 공원 가지 말자.", "en": "Then let's skip the park." },
+  { "choose": [
+   { "tok": "好/hǎo ， 在/zài 家/jiā 看/kàn 电影/diànyǐng 。/", "ko": "좋아, 집에서 영화 보자.", "en": "OK, let's watch a film at home.", "ok": true },
+   { "tok": "垃圾/lājī 要/yào 分类/fēnlèi 。/", "ko": "쓰레기는 분리해야 해.", "en": "Rubbish must be sorted.", "ok": false } ] } ] },
+ { "title": { "ko": "쓰레기 좀 버려 줘", "en": "Take out the rubbish" }, "steps": [
+  { "sp": "妈妈", "tok": "请/qǐng 把/bǎ 垃圾/lājī 扔/rēng 了/le 。/", "ko": "쓰레기 좀 버려 줘.", "en": "Please take out the rubbish." },
+  { "choose": [
+   { "tok": "好/hǎo 的/de ， 我/wǒ 马上/mǎshàng 去/qù 。/", "ko": "네, 바로 갈게요.", "en": "OK, going now.", "ok": true },
+   { "tok": "我/wǒ 每天/měitiān 晚上/wǎnshang 遛/liù 狗/gǒu 。/", "ko": "매일 저녁 강아지 산책시켜요.", "en": "I walk the dog every evening.", "ok": false } ] },
+  { "sp": "妈妈", "tok": "别/bié 忘/wàng 了/le ， 垃圾/lājī 要/yào 分类/fēnlèi 。/", "ko": "잊지 마, 쓰레기는 분리해야 해.", "en": "Don't forget, sort the rubbish." },
+  { "choose": [
+   { "tok": "知道/zhīdào 了/le 。/", "ko": "알겠어요.", "en": "Got it.", "ok": true },
+   { "tok": "地球/dìqiú 是/shì 我们/wǒmen 的/de 家/jiā 。/", "ko": "지구는 우리 집이에요.", "en": "The Earth is our home.", "ok": false } ] } ] },
+ { "title": { "ko": "물 아껴 써", "en": "Save water" }, "steps": [
+  { "sp": "朋友", "tok": "你/nǐ 的/de 水/shuǐ 开/kāi 了/le 一/yí 个/ge 小时/xiǎoshí ！/", "ko": "너 물을 한 시간이나 틀어 놨어!", "en": "You left the water running for an hour!" },
+  { "choose": [
+   { "tok": "对不起/duìbuqǐ ， 我/wǒ 浪费/làngfèi 水/shuǐ 了/le 。/", "ko": "미안, 물 낭비했네.", "en": "Sorry, I wasted water.", "ok": true },
+   { "tok": "我们/wǒmen 去/qù 动物园/dòngwùyuán 。/", "ko": "동물원 가자.", "en": "Let's go to the zoo.", "ok": false } ] },
+  { "sp": "朋友", "tok": "我们/wǒmen 要/yào 节约/jiéyuē 水/shuǐ 。/", "ko": "물을 아껴야 해.", "en": "We need to save water." },
+  { "choose": [
+   { "tok": "你/nǐ 说/shuō 得/de 对/duì ， 下次/xiàcì 我/wǒ 注意/zhùyì 。/", "ko": "네 말이 맞아, 다음엔 조심할게.", "en": "You're right, I'll be careful next time.", "ok": true },
+   { "tok": "这/zhè 只/zhī 小/xiǎo 狗/gǒu 真/zhēn 可怜/kělián 。/", "ko": "이 강아지 정말 불쌍해.", "en": "This puppy is so pitiful.", "ok": false } ] } ] },
+ { "title": { "ko": "강아지 키워?", "en": "Got a dog?" }, "steps": [
+  { "sp": "邻居", "tok": "你/nǐ 养/yǎng 宠物/chǒngwù 吗/ma ？/", "ko": "반려동물 키워요?", "en": "Do you have a pet?" },
+  { "choose": [
+   { "tok": "养/yǎng ， 我/wǒ 养/yǎng 了/le 一/yì 只/zhī 狗/gǒu 。/", "ko": "네, 강아지 한 마리 키워요.", "en": "Yes, I have a dog.", "ok": true },
+   { "tok": "今天/jīntiān 空气/kōngqì 不/bù 好/hǎo 。/", "ko": "오늘 공기 안 좋아요.", "en": "The air is bad today.", "ok": false } ] },
+  { "sp": "邻居", "tok": "你/nǐ 每天/měitiān 遛/liù 狗/gǒu 吗/ma ？/", "ko": "매일 산책시켜요?", "en": "Do you walk it every day?" },
+  { "choose": [
+   { "tok": "每天/měitiān 晚上/wǎnshang 遛/liù 三十/sānshí 分钟/fēnzhōng 。/", "ko": "매일 저녁 30분씩 산책시켜요.", "en": "Thirty minutes every evening.", "ok": true },
+   { "tok": "你/nǐ 要/yào 塑料袋/sùliàodài 吗/ma ？/", "ko": "비닐봉지 필요해요?", "en": "Need a plastic bag?", "ok": false } ] } ] },
+ { "title": { "ko": "판다 보러 가자", "en": "Let's see the pandas" }, "steps": [
+  { "sp": "朋友", "tok": "你/nǐ 最/zuì 喜欢/xǐhuan 什么/shénme 动物/dòngwù ？/", "ko": "어떤 동물 제일 좋아해?", "en": "What's your favourite animal?" },
+  { "choose": [
+   { "tok": "我/wǒ 最/zuì 喜欢/xǐhuan 熊猫/xióngmāo ！/", "ko": "판다가 제일 좋아!", "en": "Pandas, definitely!", "ok": true },
+   { "tok": "请/qǐng 把/bǎ 垃圾/lājī 扔/rēng 了/le 。/", "ko": "쓰레기 좀 버려 줘.", "en": "Take out the rubbish.", "ok": false } ] },
+  { "sp": "朋友", "tok": "周末/zhōumò 我们/wǒmen 去/qù 动物园/dòngwùyuán ， 怎么样/zěnmeyàng ？/", "ko": "주말에 동물원 갈래?", "en": "How about the zoo this weekend?" },
+  { "choose": [
+   { "tok": "太/tài 好/hǎo 了/le ， 我/wǒ 想/xiǎng 去/qù ！/", "ko": "좋아, 가고 싶어!", "en": "Great, I'd love to!", "ok": true },
+   { "tok": "我们/wǒmen 要/yào 节约/jiéyuē 水/shuǐ 。/", "ko": "물을 아껴야 해.", "en": "We need to save water.", "ok": false } ] } ] }
+]

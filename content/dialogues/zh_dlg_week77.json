@@ -1,0 +1,47 @@
+[
+ { "title": { "ko": "좋은 소식", "en": "Good news" }, "steps": [
+  { "sp": "同事", "tok": "我/wǒ 有/yǒu 一/yí 个/ge 好/hǎo 消息/xiāoxi ， 我/wǒ 怀孕/huáiyùn 了/le ！/", "ko": "좋은 소식이 있어, 나 임신했어!", "en": "Big news — I'm pregnant!" },
+  { "choose": [
+   { "tok": "恭喜/gōngxǐ 恭喜/gōngxǐ ！ 宝宝/bǎobao 什么/shénme 时候/shíhou 出生/chūshēng ？/", "ko": "축하해! 아기는 언제 태어나?", "en": "Congratulations! When's the baby due?", "ok": true },
+   { "tok": "很/hěn 多/duō 孩子/háizi 周末/zhōumò 要/yào 上/shàng 补习班/bǔxíbān 。/", "ko": "많은 아이들이 주말에 학원 가.", "en": "Lots of kids go to cram school at weekends.", "ok": false } ] },
+  { "sp": "同事", "tok": "明年/míngnián 三月/sānyuè 。/", "ko": "내년 3월이야.", "en": "Next March." },
+  { "choose": [
+   { "tok": "太/tài 好/hǎo 了/le ， 你/nǐ 要/yào 多/duō 休息/xiūxi ！/", "ko": "잘됐다, 많이 쉬어야 해!", "en": "Wonderful — make sure you rest a lot!", "ok": true },
+   { "tok": "孩子/háizi 的/de 玩具/wánjù 到处/dàochù 都/dōu 是/shì 。/", "ko": "아이 장난감이 사방에 있어.", "en": "Toys everywhere.", "ok": false } ] } ] },
+ { "title": { "ko": "유치원 첫날", "en": "First day of kindergarten" }, "steps": [
+  { "sp": "妈妈", "tok": "今天/jīntiān 第一/dì-yī 天/tiān 上/shàng 幼儿园/yòu'éryuán ， 你/nǐ 害怕/hàipà 吗/ma ？/", "ko": "오늘 유치원 첫날인데 무서워?", "en": "First day at kindergarten — are you scared?" },
+  { "choose": [
+   { "tok": "有点儿/yǒudiǎnr ， 妈妈/māma 你/nǐ 陪/péi 我/wǒ 进去/jìnqù ， 好/hǎo 吗/ma ？/", "ko": "조금요, 엄마가 같이 들어가 줄래요?", "en": "A bit — will you come in with me, Mum?", "ok": true },
+   { "tok": "中学/zhōngxué 的/de 作业/zuòyè 很/hěn 多/duō 。/", "ko": "중학교 숙제 많아요.", "en": "Secondary school has lots of homework.", "ok": false } ] },
+  { "sp": "妈妈", "tok": "好/hǎo ， 下午/xiàwǔ 我/wǒ 来/lái 接/jiē 你/nǐ 。/", "ko": "그래, 오후에 데리러 올게.", "en": "OK — I'll pick you up this afternoon." },
+  { "choose": [
+   { "tok": "好/hǎo ， 我/wǒ 会/huì 很/hěn 听话/tīnghuà 的/de 。/", "ko": "네, 말 잘 들을게요.", "en": "OK — I'll be good.", "ok": true },
+   { "tok": "我/wǒ 父母/fùmǔ 身体/shēntǐ 很/hěn 好/hǎo 。/", "ko": "우리 부모님은 건강하세요.", "en": "My parents are healthy.", "ok": false } ] } ] },
+ { "title": { "ko": "장난꾸러기 아들", "en": "A naughty son" }, "steps": [
+  { "sp": "邻居", "tok": "你/nǐ 儿子/érzi 又/yòu 在/zài 楼下/lóuxià 踢/tī 球/qiú 了/le 。/", "ko": "아드님이 또 아래층에서 공 차고 있어요.", "en": "Your son's kicking a ball downstairs again." },
+  { "choose": [
+   { "tok": "对不起/duìbuqǐ ， 他/tā 太/tài 调皮/tiáopí 了/le ， 我/wǒ 去/qù 叫/jiào 他/tā 回来/huílái 。/", "ko": "죄송해요, 너무 장난꾸러기라서요, 불러올게요.", "en": "Sorry — he's so naughty. I'll call him back.", "ok": true },
+   { "tok": "她/tā 打算/dǎsuàn 明年/míngnián 生孩子/shēngháizi 。/", "ko": "그녀는 내년에 아이를 낳을 계획이에요.", "en": "She plans to have a baby next year.", "ok": false } ] },
+  { "sp": "邻居", "tok": "没关系/méiguānxi ， 男孩子/nánháizi 都/dōu 这样/zhèyàng 。/", "ko": "괜찮아요, 남자애들은 다 그래요.", "en": "No problem — boys are like that." },
+  { "choose": [
+   { "tok": "谢谢/xièxie 你/nǐ 的/de 理解/lǐjiě 。/", "ko": "이해해 주셔서 감사해요.", "en": "Thanks for understanding.", "ok": true },
+   { "tok": "婴儿/yīng'ér 越/yuè 长/zhǎng 越/yuè 胖/pàng 。/", "ko": "아기가 클수록 통통해져요.", "en": "Babies get chubbier as they grow.", "ok": false } ] } ] },
+ { "title": { "ko": "학부모 회의", "en": "The parents' meeting" }, "steps": [
+  { "sp": "老师", "tok": "你/nǐ 女儿/nǚ'ér 学习/xuéxí 很/hěn 认真/rènzhēn ， 也/yě 很/hěn 懂事/dǒngshì 。/", "ko": "따님이 공부도 열심히 하고 철도 들었어요.", "en": "Your daughter studies hard and is very sensible." },
+  { "choose": [
+   { "tok": "谢谢/xièxie 老师/lǎoshī ！ 她/tā 数学/shùxué 怎么样/zěnmeyàng ？/", "ko": "감사합니다, 선생님! 수학은 어때요?", "en": "Thank you! How's her maths?", "ok": true },
+   { "tok": "妈妈/māma 哄/hǒng 着/zhe 宝宝/bǎobao 睡觉/shuìjiào 。/", "ko": "엄마가 아기를 달래며 재워요.", "en": "Mum soothes the baby to sleep.", "ok": false } ] },
+  { "sp": "老师", "tok": "数学/shùxué 还/hái 可以/kěyǐ 再/zài 提高/tígāo 。/", "ko": "수학은 좀 더 올릴 수 있어요.", "en": "Her maths could still improve." },
+  { "choose": [
+   { "tok": "好/hǎo 的/de ， 我/wǒ 回家/huíjiā 多/duō 辅导/fǔdǎo 她/tā 。/", "ko": "알겠습니다, 집에서 더 봐 줄게요.", "en": "OK — I'll help her more at home.", "ok": true },
+   { "tok": "我/wǒ 弟弟/dìdi 小时候/xiǎoshíhou 很/hěn 调皮/tiáopí 。/", "ko": "남동생이 어릴 때 장난꾸러기였어요.", "en": "My brother was naughty as a kid.", "ok": false } ] } ] },
+ { "title": { "ko": "부모님 생신", "en": "Mum's birthday" }, "steps": [
+  { "sp": "朋友", "tok": "这个/zhège 周末/zhōumò 你/nǐ 忙/máng 吗/ma ？/", "ko": "이번 주말에 바빠?", "en": "Are you busy this weekend?" },
+  { "choose": [
+   { "tok": "很/hěn 忙/máng ， 我/wǒ 要/yào 回家/huíjiā 陪/péi 妈妈/māma 过/guò 生日/shēngrì 。/", "ko": "바빠, 집에 가서 엄마 생신 같이 보내야 해.", "en": "Yes — I'm going home for Mum's birthday.", "ok": true },
+   { "tok": "明天/míngtiān 学校/xuéxiào 开/kāi 家长会/jiāzhǎnghuì 。/", "ko": "내일 학교에서 학부모 회의해.", "en": "There's a parents' meeting tomorrow.", "ok": false } ] },
+  { "sp": "朋友", "tok": "你/nǐ 真/zhēn 孝顺/xiàoshùn ！ 买/mǎi 礼物/lǐwù 了/le 吗/ma ？/", "ko": "진짜 효자다! 선물 샀어?", "en": "You're such a good child! Got a present?" },
+  { "choose": [
+   { "tok": "买/mǎi 了/le ， 一/yí 件/jiàn 漂亮/piàoliang 的/de 外套/wàitào 。/", "ko": "샀어, 예쁜 외투 한 벌.", "en": "Yes — a pretty coat.", "ok": true },
+   { "tok": "宝宝/bǎobao 什么/shénme 时候/shíhou 出生/chūshēng ？/", "ko": "아기 언제 태어나?", "en": "When's the baby due?", "ok": false } ] } ] }
+]

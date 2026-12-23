@@ -1,0 +1,262 @@
+[
+ {
+  "title": {
+   "ko": "아픈 곳 말하기",
+   "en": "Describing where it hurts"
+  },
+  "steps": [
+   {
+    "sp": "医生",
+    "tok": "你/nǐ 哪儿/nǎr 疼/téng ？/",
+    "ko": "어디가 아프세요?",
+    "en": "Where does it hurt?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "我/wǒ 头/tóu 疼/téng ， 肚子/dùzi 也/yě 疼/téng 。/",
+      "ko": "머리도 아프고 배도 아파요.",
+      "en": "My head and stomach hurt too.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 很/hěn 累/lèi 。/",
+      "ko": "나 피곤해요.",
+      "en": "I am tired.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "医生",
+    "tok": "发烧/fāshāo 了/le 吗/ma ？/",
+    "ko": "열이 있어요?",
+    "en": "Do you have a fever?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "有/yǒu 一点/yìdiǎn 发烧/fāshāo 。/",
+      "ko": "열이 조금 있어요.",
+      "en": "I have a slight fever.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 不/bù 喝/hē 水/shuǐ 。/",
+      "ko": "저는 물을 안 마셔요.",
+      "en": "I don't drink water.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": {
+   "ko": "약 먹는 법 묻기",
+   "en": "Asking how to take medicine"
+  },
+  "steps": [
+   {
+    "sp": "医生",
+    "tok": "这/zhè 个/gè 药/yào 一/yī 天/tiān 吃/chī 几/jǐ 片/piàn ？/",
+    "ko": "이 약은 하루에 몇 알 먹어요?",
+    "en": "How many tablets a day should I take?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "一/yī 天/tiān 吃/chī 两/liǎng 片/piàn 。/",
+      "ko": "하루에 두 알 드세요.",
+      "en": "Take two tablets a day.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 很/hěn 累/lèi 。/",
+      "ko": "나 피곤해요.",
+      "en": "I am tired.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "医生",
+    "tok": "饭后/fànhòu 吃/chī ， 要/yào 多/duō 喝/hē 水/shuǐ 。/",
+    "ko": "식후에 드시고 물도 많이 드세요.",
+    "en": "Take it after meals and drink plenty of water."
+   },
+   {
+    "choose": [
+     {
+      "tok": "好/hǎo 的/de ， 我/wǒ 记得/jìde 了/le 。/",
+      "ko": "네, 기억할게요.",
+      "en": "OK, I will remember.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 不/bù 喝/hē 水/shuǐ 。/",
+      "ko": "저는 물을 안 마셔요.",
+      "en": "I don't drink water.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": {
+   "ko": "약국 가기",
+   "en": "Going to the pharmacy"
+  },
+  "steps": [
+   {
+    "sp": "朋友",
+    "tok": "药房/yàofáng 在/zài 哪儿/nǎr ？/",
+    "ko": "약국이 어디예요?",
+    "en": "Where is the pharmacy?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "在/zài 医院/yīyuàn 下面/xiàmian 。/",
+      "ko": "병원 아래층에 있어요.",
+      "en": "It is downstairs in the hospital.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 很/hěn 累/lèi 。/",
+      "ko": "나 피곤해요.",
+      "en": "I am tired.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "朋友",
+    "tok": "好多了/hǎoduō le 吗/ma ？/",
+    "ko": "많이 나았어요?",
+    "en": "Are you much better?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "好多了/hǎoduō le ， 谢谢/xièxie 。/",
+      "ko": "많이 나았어요, 고마워요.",
+      "en": "Much better, thank you.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 不/bù 喝/hē 水/shuǐ 。/",
+      "ko": "저는 물을 안 마셔요.",
+      "en": "I don't drink water.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": {
+   "ko": "건강 걱정하기",
+   "en": "Worrying about health"
+  },
+  "steps": [
+   {
+    "sp": "朋友",
+    "tok": "你/nǐ 生病/shēngbìng 了/le ？/ 我/wǒ 很/hěn 担心/dānxīn 。/",
+    "ko": "아파요? 걱정했어요.",
+    "en": "Are you sick? I was worried."
+   },
+   {
+    "choose": [
+     {
+      "tok": "谢谢/xièxie ， 我/wǒ 没/méi 事/shì 。/",
+      "ko": "고마워요, 괜찮아요.",
+      "en": "Thank you, I am fine.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 很/hěn 累/lèi 。/",
+      "ko": "나 피곤해요.",
+      "en": "I am tired.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "朋友",
+    "tok": "要/yào 小心/xiǎoxīn 身体/shēntǐ 。/",
+    "ko": "몸 조심하세요.",
+    "en": "Take care of your health."
+   },
+   {
+    "choose": [
+     {
+      "tok": "好/hǎo 的/de ， 我/wǒ 会/huì 小心/xiǎoxīn 。/",
+      "ko": "네, 조심할게요.",
+      "en": "OK, I will take care.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 不/bù 喝/hē 水/shuǐ 。/",
+      "ko": "저는 물을 안 마셔요.",
+      "en": "I don't drink water.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": {
+   "ko": "건강한 생활 말하기",
+   "en": "Talking about a healthy life"
+  },
+  "steps": [
+   {
+    "sp": "朋友",
+    "tok": "你/nǐ 每天/měitiān 早睡/zǎoshuì 早起/zǎoqǐ 吗/ma ？/",
+    "ko": "매일 일찍 자고 일찍 일어나요?",
+    "en": "Do you go to bed and get up early every day?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "是/shì 的/de ， 我/wǒ 经常/jīngcháng 锻炼/duànliàn 。/",
+      "ko": "네, 자주 운동해요.",
+      "en": "Yes, I often exercise.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 很/hěn 累/lèi 。/",
+      "ko": "나 피곤해요.",
+      "en": "I am tired.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "朋友",
+    "tok": "你/nǐ 很/hěn 健康/jiànkāng 。/",
+    "ko": "건강해 보여요.",
+    "en": "You look healthy."
+   },
+   {
+    "choose": [
+     {
+      "tok": "谢谢/xièxie ， 我/wǒ 会/huì 努力/nǔlì 。/",
+      "ko": "고마워요, 노력할게요.",
+      "en": "Thank you, I will work hard.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 不/bù 喝/hē 水/shuǐ 。/",
+      "ko": "저는 물을 안 마셔요.",
+      "en": "I don't drink water.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ }
+]

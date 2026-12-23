@@ -1,0 +1,47 @@
+[
+ { "title": { "ko": "내일 날씨", "en": "Tomorrow's weather" }, "steps": [
+  { "sp": "室友", "tok": "你/nǐ 看/kàn 天气预报/tiānqìyùbào 了/le 吗/ma ？/", "ko": "일기예보 봤어?", "en": "Did you check the forecast?" },
+  { "choose": [
+   { "tok": "看/kàn 了/le ， 明天/míngtiān 零下/língxià 五/wǔ 度/dù ， 很/hěn 冷/lěng 。/", "ko": "봤어, 내일 영하 5도래, 엄청 추워.", "en": "Yes — minus five tomorrow, really cold.", "ok": true },
+   { "tok": "警察/jǐngchá 救/jiù 了/le 很/hěn 多/duō 人/rén 。/", "ko": "경찰이 많은 사람을 구했어.", "en": "The police rescued many people.", "ok": false } ] },
+  { "sp": "室友", "tok": "路/lù 上/shang 会/huì 结冰/jiébīng 吗/ma ？/", "ko": "길이 얼까?", "en": "Will the roads freeze?" },
+  { "choose": [
+   { "tok": "可能/kěnéng 会/huì ， 走路/zǒulù 要/yào 小心/xiǎoxīn 。/", "ko": "아마 그럴 거야, 걸을 때 조심해.", "en": "Probably — be careful walking.", "ok": true },
+   { "tok": "你/nǐ 看/kàn ， 天上/tiānshang 有/yǒu 闪电/shǎndiàn ！/", "ko": "봐, 하늘에 번개 쳐!", "en": "Look, lightning!", "ok": false } ] } ] },
+ { "title": { "ko": "천둥이 무서워", "en": "Scared of thunder" }, "steps": [
+  { "sp": "孩子", "tok": "妈妈/māma ， 打雷/dǎléi 了/le ， 我/wǒ 害怕/hàipà ！/", "ko": "엄마, 천둥 쳐, 무서워!", "en": "Mum, it's thundering — I'm scared!" },
+  { "choose": [
+   { "tok": "别/bié 害怕/hàipà ， 我们/wǒmen 在/zài 家/jiā 里/li ， 很/hěn 安全/ānquán 。/", "ko": "무서워하지 마, 우리 집 안에 있으니 안전해.", "en": "Don't be scared — we're safe at home.", "ok": true },
+   { "tok": "这儿/zhèr 的/de 夏天/xiàtiān 非常/fēicháng 炎热/yánrè 。/", "ko": "여기 여름은 엄청 더워.", "en": "Summers here are scorching.", "ok": false } ] },
+  { "sp": "孩子", "tok": "外面/wàimiàn 还/hái 在/zài 下/xià 暴雨/bàoyǔ 吗/ma ？/", "ko": "밖에 아직 폭우 와?", "en": "Is it still pouring outside?" },
+  { "choose": [
+   { "tok": "对/duì ， 等/děng 雨/yǔ 停/tíng 了/le 再/zài 出去/chūqù 玩/wán 。/", "ko": "응, 비 그치면 나가서 놀자.", "en": "Yes — we'll go out to play when it stops.", "ok": true },
+   { "tok": "我/wǒ 想/xiǎng 吃/chī 水果/shuǐguǒ 。/", "ko": "과일 먹고 싶어.", "en": "I want some fruit.", "ok": false } ] } ] },
+ { "title": { "ko": "휴교 소식", "en": "School's off" }, "steps": [
+  { "sp": "同学", "tok": "你/nǐ 听说/tīngshuō 了/le 吗/ma ？ 明天/míngtiān 停课/tíngkè ！/", "ko": "들었어? 내일 휴교래!", "en": "Have you heard? No classes tomorrow!" },
+  { "choose": [
+   { "tok": "为什么/wèishénme ？ 是/shì 因为/yīnwèi 台风/táifēng 吗/ma ？/", "ko": "왜? 태풍 때문이야?", "en": "Why? Because of the typhoon?", "ok": true },
+   { "tok": "湖/hú 上/shang 结冰/jiébīng 了/le 。/", "ko": "호수가 얼었어.", "en": "The lake's frozen.", "ok": false } ] },
+  { "sp": "同学", "tok": "对/duì ， 台风/táifēng 很/hěn 大/dà ， 出门/chūmén 太/tài 危险/wēixiǎn 了/le 。/", "ko": "응, 태풍이 커서 나가면 너무 위험해.", "en": "Yes — it's a big one, too dangerous to go out." },
+  { "choose": [
+   { "tok": "那/nà 我/wǒ 今天/jīntiān 去/qù 超市/chāoshì 多/duō 买/mǎi 点儿/diǎnr 吃/chī 的/de 。/", "ko": "그럼 오늘 마트 가서 먹을 거 많이 사 둘게.", "en": "Then I'll stock up on food at the supermarket today.", "ok": true },
+   { "tok": "她/tā 中暑/zhòngshǔ 了/le 。/", "ko": "그녀가 더위 먹었어.", "en": "She's got heatstroke.", "ok": false } ] } ] },
+ { "title": { "ko": "지진 뉴스", "en": "Earthquake news" }, "steps": [
+  { "sp": "同事", "tok": "你/nǐ 看/kàn 新闻/xīnwén 了/le 吗/ma ？ 那儿/nàr 发生/fāshēng 了/le 地震/dìzhèn 。/", "ko": "뉴스 봤어? 거기 지진 났대.", "en": "Seen the news? There's been an earthquake there." },
+  { "choose": [
+   { "tok": "看/kàn 了/le ， 有/yǒu 人/rén 受伤/shòushāng 吗/ma ？/", "ko": "봤어, 다친 사람 있어?", "en": "Yes — was anyone hurt?", "ok": true },
+   { "tok": "明天/míngtiān 零下/língxià 五/wǔ 度/dù 。/", "ko": "내일 영하 5도야.", "en": "Minus five tomorrow.", "ok": false } ] },
+  { "sp": "同事", "tok": "有/yǒu 几/jǐ 个/ge ， 很多/hěnduō 人/rén 在/zài 帮忙/bāngmáng 救/jiù 人/rén 。/", "ko": "몇 명 있대, 많은 사람이 구조를 돕고 있어.", "en": "A few — lots of people are helping with the rescue." },
+  { "choose": [
+   { "tok": "希望/xīwàng 大家/dàjiā 都/dōu 平安/píng'ān 。/", "ko": "다들 무사하길 바라.", "en": "I hope everyone's safe.", "ok": true },
+   { "tok": "外面/wàimiàn 刮/guā 起/qǐ 风/fēng 来/lái 了/le 。/", "ko": "밖에 바람이 불기 시작했어.", "en": "It's getting windy.", "ok": false } ] } ] },
+ { "title": { "ko": "더위 조심", "en": "Mind the heat" }, "steps": [
+  { "sp": "朋友", "tok": "今天/jīntiān 三十八/sānshíbā 度/dù ， 太/tài 热/rè 了/le ！/", "ko": "오늘 38도야, 너무 덥다!", "en": "It's 38 degrees today — so hot!" },
+  { "choose": [
+   { "tok": "多/duō 喝/hē 水/shuǐ ， 小心/xiǎoxīn 别/bié 中暑/zhòngshǔ 。/", "ko": "물 많이 마셔, 더위 먹지 않게 조심해.", "en": "Drink lots of water — don't get heatstroke.", "ok": true },
+   { "tok": "这个/zhège 地方/dìfang 发生/fāshēng 了/le 洪水/hóngshuǐ 。/", "ko": "이 지역에 홍수가 났어.", "en": "This area has flooded.", "ok": false } ] },
+  { "sp": "朋友", "tok": "可是/kěshì 房间/fángjiān 里/li 空调/kōngtiáo 太/tài 冷/lěng 了/le 。/", "ko": "근데 방 안은 에어컨 때문에 너무 추워.", "en": "But the air-con indoors is freezing." },
+  { "choose": [
+   { "tok": "那/nà 你/nǐ 多/duō 穿/chuān 一/yí 件/jiàn ， 别/bié 着凉/zháoliáng 。/", "ko": "그럼 하나 더 입어, 감기 들지 말고.", "en": "Then put on another layer — don't catch a chill.", "ok": true },
+   { "tok": "打雷/dǎléi 了/le ， 我/wǒ 害怕/hàipà 。/", "ko": "천둥 쳐, 무서워.", "en": "It's thundering — I'm scared.", "ok": false } ] } ] }
+]

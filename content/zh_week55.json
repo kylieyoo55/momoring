@@ -1,0 +1,6408 @@
+{
+ "meta": {
+  "app": "Momoring",
+  "language": "zh",
+  "scope": "week 55",
+  "version": "2026-12-23",
+  "nativeLanguages": [
+   "ko",
+   "en"
+  ],
+  "tracks": [
+   "exam",
+   "conversation"
+  ],
+  "rules": {
+   "romanizationUnderEveryChineseItem": true,
+   "maxShadowingSentencesPerDay": 10,
+   "speechRecognition": false,
+   "minutesPerDay": 120,
+   "answerChecking": "on-device (option index, block order)"
+  }
+ },
+ "words": {
+  "zh-w55d1-1": {
+   "id": "zh-w55d1-1",
+   "hanzi": "网上",
+   "pinyin": "wǎngshàng",
+   "meaning": {
+    "ko": "인터넷에서",
+    "en": "online"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 55,
+   "day": 1
+  },
+  "zh-w55d1-2": {
+   "id": "zh-w55d1-2",
+   "hanzi": "购物",
+   "pinyin": "gòuwù",
+   "meaning": {
+    "ko": "쇼핑하다",
+    "en": "shop"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 55,
+   "day": 1
+  },
+  "zh-w55d1-3": {
+   "id": "zh-w55d1-3",
+   "hanzi": "订单",
+   "pinyin": "dìngdān",
+   "meaning": {
+    "ko": "주문서, 주문",
+    "en": "order"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 55,
+   "day": 1
+  },
+  "zh-w55d1-4": {
+   "id": "zh-w55d1-4",
+   "hanzi": "付款",
+   "pinyin": "fùkuǎn",
+   "meaning": {
+    "ko": "결제하다",
+    "en": "pay"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 55,
+   "day": 1
+  },
+  "zh-w55d2-1": {
+   "id": "zh-w55d2-1",
+   "hanzi": "快递",
+   "pinyin": "kuàidì",
+   "meaning": {
+    "ko": "택배",
+    "en": "express delivery"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 55,
+   "day": 2
+  },
+  "zh-w55d2-2": {
+   "id": "zh-w55d2-2",
+   "hanzi": "包裹",
+   "pinyin": "bāoguǒ",
+   "meaning": {
+    "ko": "소포",
+    "en": "parcel"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 55,
+   "day": 2
+  },
+  "zh-w55d2-3": {
+   "id": "zh-w55d2-3",
+   "hanzi": "寄",
+   "pinyin": "jì",
+   "meaning": {
+    "ko": "부치다, 보내다",
+    "en": "send (by post)"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 55,
+   "day": 2
+  },
+  "zh-w55d2-4": {
+   "id": "zh-w55d2-4",
+   "hanzi": "盒子",
+   "pinyin": "hézi",
+   "meaning": {
+    "ko": "상자",
+    "en": "box"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 55,
+   "day": 2
+  },
+  "zh-w55d3-1": {
+   "id": "zh-w55d3-1",
+   "hanzi": "优惠",
+   "pinyin": "yōuhuì",
+   "meaning": {
+    "ko": "할인, 혜택",
+    "en": "discount, deal"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 55,
+   "day": 3
+  },
+  "zh-w55d3-2": {
+   "id": "zh-w55d3-2",
+   "hanzi": "运费",
+   "pinyin": "yùnfèi",
+   "meaning": {
+    "ko": "배송비",
+    "en": "shipping fee"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 55,
+   "day": 3
+  },
+  "zh-w55d3-3": {
+   "id": "zh-w55d3-3",
+   "hanzi": "价钱",
+   "pinyin": "jiàqián",
+   "meaning": {
+    "ko": "가격",
+    "en": "price"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 55,
+   "day": 3
+  },
+  "zh-w55d3-4": {
+   "id": "zh-w55d3-4",
+   "hanzi": "品牌",
+   "pinyin": "pǐnpái",
+   "meaning": {
+    "ko": "브랜드",
+    "en": "brand"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 55,
+   "day": 3
+  },
+  "zh-w55d4-1": {
+   "id": "zh-w55d4-1",
+   "hanzi": "退货",
+   "pinyin": "tuìhuò",
+   "meaning": {
+    "ko": "반품하다",
+    "en": "return goods"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 55,
+   "day": 4
+  },
+  "zh-w55d4-2": {
+   "id": "zh-w55d4-2",
+   "hanzi": "换货",
+   "pinyin": "huànhuò",
+   "meaning": {
+    "ko": "교환하다",
+    "en": "exchange goods"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 55,
+   "day": 4
+  },
+  "zh-w55d4-3": {
+   "id": "zh-w55d4-3",
+   "hanzi": "尺寸",
+   "pinyin": "chǐcùn",
+   "meaning": {
+    "ko": "사이즈",
+    "en": "size"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 55,
+   "day": 4
+  },
+  "zh-w55d4-4": {
+   "id": "zh-w55d4-4",
+   "hanzi": "联系",
+   "pinyin": "liánxì",
+   "meaning": {
+    "ko": "연락하다",
+    "en": "contact"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 55,
+   "day": 4
+  },
+  "zh-w55d5-1": {
+   "id": "zh-w55d5-1",
+   "hanzi": "评价",
+   "pinyin": "píngjià",
+   "meaning": {
+    "ko": "평가, 후기",
+    "en": "review, rating"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 55,
+   "day": 5
+  },
+  "zh-w55d5-2": {
+   "id": "zh-w55d5-2",
+   "hanzi": "客服",
+   "pinyin": "kèfú",
+   "meaning": {
+    "ko": "고객 센터",
+    "en": "customer service"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 55,
+   "day": 5
+  },
+  "zh-w55d5-3": {
+   "id": "zh-w55d5-3",
+   "hanzi": "商品",
+   "pinyin": "shāngpǐn",
+   "meaning": {
+    "ko": "상품",
+    "en": "goods, product"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 55,
+   "day": 5
+  },
+  "zh-w55d5-4": {
+   "id": "zh-w55d5-4",
+   "hanzi": "假",
+   "pinyin": "jiǎ",
+   "meaning": {
+    "ko": "가짜이다",
+    "en": "fake"
+   },
+   "pos": "adj",
+   "image": "",
+   "hsk": 1,
+   "week": 55,
+   "day": 5
+  }
+ },
+ "sentences": {
+  "zh-s55d1-1": {
+   "id": "zh-s55d1-1",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "喜欢",
+     "p": "xǐhuan"
+    },
+    {
+     "t": "在",
+     "p": "zài"
+    },
+    {
+     "t": "网上",
+     "p": "wǎngshàng"
+    },
+    {
+     "t": "购物",
+     "p": "gòuwù"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我喜欢在网上购物。",
+   "pinyin": "Wǒ xǐhuan zài wǎngshàng gòuwù.",
+   "meaning": {
+    "ko": "저는 인터넷 쇼핑을 좋아해요.",
+    "en": "I like shopping online."
+   },
+   "week": 55,
+   "day": 1
+  },
+  "zh-s55d1-2": {
+   "id": "zh-s55d1-2",
+   "tokens": [
+    {
+     "t": "这",
+     "p": "zhè"
+    },
+    {
+     "t": "件",
+     "p": "jiàn"
+    },
+    {
+     "t": "衣服",
+     "p": "yīfu"
+    },
+    {
+     "t": "是",
+     "p": "shì"
+    },
+    {
+     "t": "在",
+     "p": "zài"
+    },
+    {
+     "t": "网上",
+     "p": "wǎngshàng"
+    },
+    {
+     "t": "买",
+     "p": "mǎi"
+    },
+    {
+     "t": "的",
+     "p": "de"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "这件衣服是在网上买的。",
+   "pinyin": "Zhè jiàn yīfu shì zài wǎngshàng mǎi de.",
+   "meaning": {
+    "ko": "이 옷은 인터넷에서 산 거예요.",
+    "en": "I bought this top online."
+   },
+   "week": 55,
+   "day": 1
+  },
+  "zh-s55d1-3": {
+   "id": "zh-s55d1-3",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "的",
+     "p": "de"
+    },
+    {
+     "t": "订单",
+     "p": "dìngdān"
+    },
+    {
+     "t": "还",
+     "p": "hái"
+    },
+    {
+     "t": "没",
+     "p": "méi"
+    },
+    {
+     "t": "到",
+     "p": "dào"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我的订单还没到。",
+   "pinyin": "Wǒ de dìngdān hái méi dào.",
+   "meaning": {
+    "ko": "제 주문이 아직 안 왔어요.",
+    "en": "My order hasn't arrived yet."
+   },
+   "week": 55,
+   "day": 1
+  },
+  "zh-s55d1-4": {
+   "id": "zh-s55d1-4",
+   "tokens": [
+    {
+     "t": "可以",
+     "p": "kěyǐ"
+    },
+    {
+     "t": "用",
+     "p": "yòng"
+    },
+    {
+     "t": "微信",
+     "p": "Wēixìn"
+    },
+    {
+     "t": "付款",
+     "p": "fùkuǎn"
+    },
+    {
+     "t": "吗",
+     "p": "ma"
+    },
+    {
+     "t": "？",
+     "p": ""
+    }
+   ],
+   "hanzi": "可以用微信付款吗？",
+   "pinyin": "Kěyǐ yòng Wēixìn fùkuǎn ma?",
+   "meaning": {
+    "ko": "위챗으로 결제할 수 있어요?",
+    "en": "Can I pay with WeChat?"
+   },
+   "week": 55,
+   "day": 1
+  },
+  "zh-s55d2-1": {
+   "id": "zh-s55d2-1",
+   "tokens": [
+    {
+     "t": "你",
+     "p": "nǐ"
+    },
+    {
+     "t": "的",
+     "p": "de"
+    },
+    {
+     "t": "快递",
+     "p": "kuàidì"
+    },
+    {
+     "t": "到",
+     "p": "dào"
+    },
+    {
+     "t": "了",
+     "p": "le"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "你的快递到了。",
+   "pinyin": "Nǐ de kuàidì dào le.",
+   "meaning": {
+    "ko": "택배 왔어요.",
+    "en": "Your delivery is here."
+   },
+   "week": 55,
+   "day": 2
+  },
+  "zh-s55d2-2": {
+   "id": "zh-s55d2-2",
+   "tokens": [
+    {
+     "t": "这个",
+     "p": "zhège"
+    },
+    {
+     "t": "包裹",
+     "p": "bāoguǒ"
+    },
+    {
+     "t": "是",
+     "p": "shì"
+    },
+    {
+     "t": "谁",
+     "p": "shéi"
+    },
+    {
+     "t": "寄",
+     "p": "jì"
+    },
+    {
+     "t": "的",
+     "p": "de"
+    },
+    {
+     "t": "？",
+     "p": ""
+    }
+   ],
+   "hanzi": "这个包裹是谁寄的？",
+   "pinyin": "Zhège bāoguǒ shì shéi jì de?",
+   "meaning": {
+    "ko": "이 소포는 누가 보낸 거예요?",
+    "en": "Who sent this parcel?"
+   },
+   "week": 55,
+   "day": 2
+  },
+  "zh-s55d2-3": {
+   "id": "zh-s55d2-3",
+   "tokens": [
+    {
+     "t": "妈妈",
+     "p": "māma"
+    },
+    {
+     "t": "给",
+     "p": "gěi"
+    },
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "寄",
+     "p": "jì"
+    },
+    {
+     "t": "了",
+     "p": "le"
+    },
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "多",
+     "p": "duō"
+    },
+    {
+     "t": "吃",
+     "p": "chī"
+    },
+    {
+     "t": "的",
+     "p": "de"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "妈妈给我寄了很多吃的。",
+   "pinyin": "Māma gěi wǒ jì le hěn duō chī de.",
+   "meaning": {
+    "ko": "엄마가 먹을 걸 잔뜩 보내 주셨어요.",
+    "en": "Mum sent me lots of food."
+   },
+   "week": 55,
+   "day": 2
+  },
+  "zh-s55d2-4": {
+   "id": "zh-s55d2-4",
+   "tokens": [
+    {
+     "t": "盒子",
+     "p": "hézi"
+    },
+    {
+     "t": "里",
+     "p": "li"
+    },
+    {
+     "t": "是",
+     "p": "shì"
+    },
+    {
+     "t": "什么",
+     "p": "shénme"
+    },
+    {
+     "t": "？",
+     "p": ""
+    }
+   ],
+   "hanzi": "盒子里是什么？",
+   "pinyin": "Hézi li shì shénme?",
+   "meaning": {
+    "ko": "상자 안에 뭐가 있어요?",
+    "en": "What's in the box?"
+   },
+   "week": 55,
+   "day": 2
+  },
+  "zh-s55d3-1": {
+   "id": "zh-s55d3-1",
+   "tokens": [
+    {
+     "t": "今天",
+     "p": "jīntiān"
+    },
+    {
+     "t": "有",
+     "p": "yǒu"
+    },
+    {
+     "t": "优惠",
+     "p": "yōuhuì"
+    },
+    {
+     "t": "吗",
+     "p": "ma"
+    },
+    {
+     "t": "？",
+     "p": ""
+    }
+   ],
+   "hanzi": "今天有优惠吗？",
+   "pinyin": "Jīntiān yǒu yōuhuì ma?",
+   "meaning": {
+    "ko": "오늘 할인 있어요?",
+    "en": "Any deals today?"
+   },
+   "week": 55,
+   "day": 3
+  },
+  "zh-s55d3-2": {
+   "id": "zh-s55d3-2",
+   "tokens": [
+    {
+     "t": "运费",
+     "p": "yùnfèi"
+    },
+    {
+     "t": "是",
+     "p": "shì"
+    },
+    {
+     "t": "免费",
+     "p": "miǎnfèi"
+    },
+    {
+     "t": "的",
+     "p": "de"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "运费是免费的。",
+   "pinyin": "Yùnfèi shì miǎnfèi de.",
+   "meaning": {
+    "ko": "배송비는 무료예요.",
+    "en": "Shipping is free."
+   },
+   "week": 55,
+   "day": 3
+  },
+  "zh-s55d3-3": {
+   "id": "zh-s55d3-3",
+   "tokens": [
+    {
+     "t": "网上",
+     "p": "wǎngshàng"
+    },
+    {
+     "t": "的",
+     "p": "de"
+    },
+    {
+     "t": "价钱",
+     "p": "jiàqián"
+    },
+    {
+     "t": "比较",
+     "p": "bǐjiào"
+    },
+    {
+     "t": "便宜",
+     "p": "piányi"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "网上的价钱比较便宜。",
+   "pinyin": "Wǎngshàng de jiàqián bǐjiào piányi.",
+   "meaning": {
+    "ko": "인터넷 가격이 비교적 싸요.",
+    "en": "Prices online are cheaper."
+   },
+   "week": 55,
+   "day": 3
+  },
+  "zh-s55d3-4": {
+   "id": "zh-s55d3-4",
+   "tokens": [
+    {
+     "t": "这个",
+     "p": "zhège"
+    },
+    {
+     "t": "品牌",
+     "p": "pǐnpái"
+    },
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "有名",
+     "p": "yǒumíng"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "这个品牌很有名。",
+   "pinyin": "Zhège pǐnpái hěn yǒumíng.",
+   "meaning": {
+    "ko": "이 브랜드는 유명해요.",
+    "en": "This brand is famous."
+   },
+   "week": 55,
+   "day": 3
+  },
+  "zh-s55d4-1": {
+   "id": "zh-s55d4-1",
+   "tokens": [
+    {
+     "t": "衣服",
+     "p": "yīfu"
+    },
+    {
+     "t": "的",
+     "p": "de"
+    },
+    {
+     "t": "尺寸",
+     "p": "chǐcùn"
+    },
+    {
+     "t": "不",
+     "p": "bù"
+    },
+    {
+     "t": "合适",
+     "p": "héshì"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "衣服的尺寸不合适。",
+   "pinyin": "Yīfu de chǐcùn bù héshì.",
+   "meaning": {
+    "ko": "옷 사이즈가 안 맞아요.",
+    "en": "The size doesn't fit."
+   },
+   "week": 55,
+   "day": 4
+  },
+  "zh-s55d4-2": {
+   "id": "zh-s55d4-2",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "想",
+     "p": "xiǎng"
+    },
+    {
+     "t": "换货",
+     "p": "huànhuò"
+    },
+    {
+     "t": "，",
+     "p": ""
+    },
+    {
+     "t": "换",
+     "p": "huàn"
+    },
+    {
+     "t": "一个",
+     "p": "yíge"
+    },
+    {
+     "t": "大",
+     "p": "dà"
+    },
+    {
+     "t": "号",
+     "p": "hào"
+    },
+    {
+     "t": "的",
+     "p": "de"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我想换货，换一个大号的。",
+   "pinyin": "Wǒ xiǎng huànhuò, huàn yíge dà hào de.",
+   "meaning": {
+    "ko": "큰 사이즈로 교환하고 싶어요.",
+    "en": "I'd like to exchange it for a bigger size."
+   },
+   "week": 55,
+   "day": 4
+  },
+  "zh-s55d4-3": {
+   "id": "zh-s55d4-3",
+   "tokens": [
+    {
+     "t": "东西",
+     "p": "dōngxi"
+    },
+    {
+     "t": "坏",
+     "p": "huài"
+    },
+    {
+     "t": "了",
+     "p": "le"
+    },
+    {
+     "t": "，",
+     "p": ""
+    },
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "要",
+     "p": "yào"
+    },
+    {
+     "t": "退货",
+     "p": "tuìhuò"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "东西坏了，我要退货。",
+   "pinyin": "Dōngxi huài le, wǒ yào tuìhuò.",
+   "meaning": {
+    "ko": "물건이 망가져서 반품할래요.",
+    "en": "It's broken, I want to return it."
+   },
+   "week": 55,
+   "day": 4
+  },
+  "zh-s55d4-4": {
+   "id": "zh-s55d4-4",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "怎么",
+     "p": "zěnme"
+    },
+    {
+     "t": "联系",
+     "p": "liánxì"
+    },
+    {
+     "t": "你们",
+     "p": "nǐmen"
+    },
+    {
+     "t": "？",
+     "p": ""
+    }
+   ],
+   "hanzi": "我怎么联系你们？",
+   "pinyin": "Wǒ zěnme liánxì nǐmen?",
+   "meaning": {
+    "ko": "어떻게 연락하면 돼요?",
+    "en": "How can I contact you?"
+   },
+   "week": 55,
+   "day": 4
+  },
+  "zh-s55d5-1": {
+   "id": "zh-s55d5-1",
+   "tokens": [
+    {
+     "t": "买",
+     "p": "mǎi"
+    },
+    {
+     "t": "以前",
+     "p": "yǐqián"
+    },
+    {
+     "t": "先",
+     "p": "xiān"
+    },
+    {
+     "t": "看",
+     "p": "kàn"
+    },
+    {
+     "t": "评价",
+     "p": "píngjià"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "买以前先看评价。",
+   "pinyin": "Mǎi yǐqián xiān kàn píngjià.",
+   "meaning": {
+    "ko": "사기 전에 먼저 후기를 봐요.",
+    "en": "Read the reviews before you buy."
+   },
+   "week": 55,
+   "day": 5
+  },
+  "zh-s55d5-2": {
+   "id": "zh-s55d5-2",
+   "tokens": [
+    {
+     "t": "这个",
+     "p": "zhège"
+    },
+    {
+     "t": "商品",
+     "p": "shāngpǐn"
+    },
+    {
+     "t": "的",
+     "p": "de"
+    },
+    {
+     "t": "评价",
+     "p": "píngjià"
+    },
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "好",
+     "p": "hǎo"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "这个商品的评价很好。",
+   "pinyin": "Zhège shāngpǐn de píngjià hěn hǎo.",
+   "meaning": {
+    "ko": "이 상품은 후기가 좋아요.",
+    "en": "This product has good reviews."
+   },
+   "week": 55,
+   "day": 5
+  },
+  "zh-s55d5-3": {
+   "id": "zh-s55d5-3",
+   "tokens": [
+    {
+     "t": "有",
+     "p": "yǒu"
+    },
+    {
+     "t": "问题",
+     "p": "wèntí"
+    },
+    {
+     "t": "可以",
+     "p": "kěyǐ"
+    },
+    {
+     "t": "问",
+     "p": "wèn"
+    },
+    {
+     "t": "客服",
+     "p": "kèfú"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "有问题可以问客服。",
+   "pinyin": "Yǒu wèntí kěyǐ wèn kèfú.",
+   "meaning": {
+    "ko": "문제가 있으면 고객 센터에 물어보세요.",
+    "en": "Ask customer service if there's a problem."
+   },
+   "week": 55,
+   "day": 5
+  },
+  "zh-s55d5-4": {
+   "id": "zh-s55d5-4",
+   "tokens": [
+    {
+     "t": "这",
+     "p": "zhè"
+    },
+    {
+     "t": "是",
+     "p": "shì"
+    },
+    {
+     "t": "真",
+     "p": "zhēn"
+    },
+    {
+     "t": "的",
+     "p": "de"
+    },
+    {
+     "t": "还是",
+     "p": "háishi"
+    },
+    {
+     "t": "假",
+     "p": "jiǎ"
+    },
+    {
+     "t": "的",
+     "p": "de"
+    },
+    {
+     "t": "？",
+     "p": ""
+    }
+   ],
+   "hanzi": "这是真的还是假的？",
+   "pinyin": "Zhè shì zhēn de háishi jiǎ de?",
+   "meaning": {
+    "ko": "이거 진짜예요, 가짜예요?",
+    "en": "Is this real or fake?"
+   },
+   "week": 55,
+   "day": 5
+  }
+ },
+ "grammar": {
+  "zh-g55-0": {
+   "week": 55,
+   "text": {
+    "ko": "是 + 언제/어디서/어떻게 + 동사 + 的: 이미 한 일을 강조해요(我是在网上买的). 给 + 사람 + 동사: ~에게 ~해 주다.",
+    "en": "是 + when/where/how + verb + 的: stresses details of something already done (我是在网上买的). 给 + person + verb: do something for someone."
+   },
+   "examples": [
+    "zh-s55d1-2",
+    "zh-s55d2-3"
+   ]
+  }
+ },
+ "missions": {
+  "zh-m55": {
+   "id": "zh-m55",
+   "title": {
+    "ko": "고객 센터에 교환 요청하기",
+    "en": "Asking customer service for an exchange"
+   },
+   "steps": [
+    {
+     "speaker": "客服",
+     "tokens": [
+      {
+       "t": "你好",
+       "p": "nǐhǎo"
+      },
+      {
+       "t": "，",
+       "p": ""
+      },
+      {
+       "t": "有",
+       "p": "yǒu"
+      },
+      {
+       "t": "什么",
+       "p": "shénme"
+      },
+      {
+       "t": "可以",
+       "p": "kěyǐ"
+      },
+      {
+       "t": "帮",
+       "p": "bāng"
+      },
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "你好，有什么可以帮你？",
+     "pinyin": "Nǐhǎo, yǒu shénme kěyǐ bāng nǐ?",
+     "meaning": {
+      "ko": "안녕하세요, 무엇을 도와드릴까요?",
+      "en": "Hello, how can I help?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "衣服",
+         "p": "yīfu"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "尺寸",
+         "p": "chǐcùn"
+        },
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "合适",
+         "p": "héshì"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "想",
+         "p": "xiǎng"
+        },
+        {
+         "t": "换货",
+         "p": "huànhuò"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "衣服的尺寸不合适，我想换货。",
+       "pinyin": "Yīfu de chǐcùn bù héshì, wǒ xiǎng huànhuò.",
+       "meaning": {
+        "ko": "옷 사이즈가 안 맞아서 교환하고 싶어요.",
+        "en": "The size doesn't fit; I'd like an exchange."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "这个",
+         "p": "zhège"
+        },
+        {
+         "t": "品牌",
+         "p": "pǐnpái"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "有名",
+         "p": "yǒumíng"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "这个品牌很有名。",
+       "pinyin": "Zhège pǐnpái hěn yǒumíng.",
+       "meaning": {
+        "ko": "이 브랜드 유명해요.",
+        "en": "This brand is famous."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "客服",
+     "tokens": [
+      {
+       "t": "好",
+       "p": "hǎo"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "，",
+       "p": ""
+      },
+      {
+       "t": "请",
+       "p": "qǐng"
+      },
+      {
+       "t": "把",
+       "p": "bǎ"
+      },
+      {
+       "t": "衣服",
+       "p": "yīfu"
+      },
+      {
+       "t": "寄",
+       "p": "jì"
+      },
+      {
+       "t": "回来",
+       "p": "huílái"
+      },
+      {
+       "t": "。",
+       "p": ""
+      },
+      {
+       "t": "运费",
+       "p": "yùnfèi"
+      },
+      {
+       "t": "是",
+       "p": "shì"
+      },
+      {
+       "t": "免费",
+       "p": "miǎnfèi"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "hanzi": "好的，请把衣服寄回来。运费是免费的。",
+     "pinyin": "Hǎo de, qǐng bǎ yīfu jì huílái. yùnfèi shì miǎnfèi de.",
+     "meaning": {
+      "ko": "네, 옷을 다시 보내 주세요. 배송비는 무료예요.",
+      "en": "OK, please send it back. Shipping is free."
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "太",
+         "p": "tài"
+        },
+        {
+         "t": "好",
+         "p": "hǎo"
+        },
+        {
+         "t": "了",
+         "p": "le"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "谢谢",
+         "p": "xièxie"
+        },
+        {
+         "t": "！",
+         "p": ""
+        }
+       ],
+       "hanzi": "太好了，谢谢！",
+       "pinyin": "Tài hǎo le, xièxie!",
+       "meaning": {
+        "ko": "잘됐네요, 감사해요!",
+        "en": "Great, thank you!"
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "盒子",
+         "p": "hézi"
+        },
+        {
+         "t": "里",
+         "p": "li"
+        },
+        {
+         "t": "是",
+         "p": "shì"
+        },
+        {
+         "t": "什么",
+         "p": "shénme"
+        },
+        {
+         "t": "？",
+         "p": ""
+        }
+       ],
+       "hanzi": "盒子里是什么？",
+       "pinyin": "Hézi li shì shénme?",
+       "meaning": {
+        "ko": "상자 안에 뭐가 있어요?",
+        "en": "What's in the box?"
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d55d1": {
+   "id": "zh-d55d1",
+   "title": {
+    "ko": "어디서 샀어?",
+    "en": "Where did you buy it?"
+   },
+   "steps": [
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "衣服",
+       "p": "yīfu"
+      },
+      {
+       "t": "真",
+       "p": "zhēn"
+      },
+      {
+       "t": "漂亮",
+       "p": "piàoliang"
+      },
+      {
+       "t": "！",
+       "p": ""
+      },
+      {
+       "t": "在",
+       "p": "zài"
+      },
+      {
+       "t": "哪儿",
+       "p": "nǎr"
+      },
+      {
+       "t": "买",
+       "p": "mǎi"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "你的衣服真漂亮！在哪儿买的？",
+     "pinyin": "Nǐ de yīfu zhēn piàoliang! zài nǎr mǎi de?",
+     "meaning": {
+      "ko": "옷 예쁘다! 어디서 샀어?",
+      "en": "Nice top! Where did you get it?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "是",
+         "p": "shì"
+        },
+        {
+         "t": "在",
+         "p": "zài"
+        },
+        {
+         "t": "网上",
+         "p": "wǎngshàng"
+        },
+        {
+         "t": "买",
+         "p": "mǎi"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "是在网上买的。",
+       "pinyin": "Shì zài wǎngshàng mǎi de.",
+       "meaning": {
+        "ko": "인터넷에서 샀어.",
+        "en": "I bought it online."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "怎么",
+         "p": "zěnme"
+        },
+        {
+         "t": "联系",
+         "p": "liánxì"
+        },
+        {
+         "t": "你们",
+         "p": "nǐmen"
+        },
+        {
+         "t": "？",
+         "p": ""
+        }
+       ],
+       "hanzi": "我怎么联系你们？",
+       "pinyin": "Wǒ zěnme liánxì nǐmen?",
+       "meaning": {
+        "ko": "어떻게 연락하면 돼요?",
+        "en": "How can I contact you?"
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "网上",
+       "p": "wǎngshàng"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "价钱",
+       "p": "jiàqián"
+      },
+      {
+       "t": "贵",
+       "p": "guì"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "网上的价钱贵吗？",
+     "pinyin": "Wǎngshàng de jiàqián guì ma?",
+     "meaning": {
+      "ko": "인터넷 가격 비싸?",
+      "en": "Is it expensive online?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "不",
+         "p": "bú"
+        },
+        {
+         "t": "贵",
+         "p": "guì"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "比",
+         "p": "bǐ"
+        },
+        {
+         "t": "商店",
+         "p": "shāngdiàn"
+        },
+        {
+         "t": "便宜",
+         "p": "piányi"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "不贵，比商店便宜。",
+       "pinyin": "Bú guì, bǐ shāngdiàn piányi.",
+       "meaning": {
+        "ko": "안 비싸, 가게보다 싸.",
+        "en": "No, cheaper than shops."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "你",
+         "p": "nǐ"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "快递",
+         "p": "kuàidì"
+        },
+        {
+         "t": "到",
+         "p": "dào"
+        },
+        {
+         "t": "了",
+         "p": "le"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "你的快递到了。",
+       "pinyin": "Nǐ de kuàidì dào le.",
+       "meaning": {
+        "ko": "택배 왔어.",
+        "en": "Your parcel's here."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d55d2": {
+   "id": "zh-d55d2",
+   "title": {
+    "ko": "택배 왔어!",
+    "en": "Parcel's here!"
+   },
+   "steps": [
+    {
+     "speaker": "室友",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "快递",
+       "p": "kuàidì"
+      },
+      {
+       "t": "到",
+       "p": "dào"
+      },
+      {
+       "t": "了",
+       "p": "le"
+      },
+      {
+       "t": "，",
+       "p": ""
+      },
+      {
+       "t": "一个",
+       "p": "yíge"
+      },
+      {
+       "t": "大",
+       "p": "dà"
+      },
+      {
+       "t": "盒子",
+       "p": "hézi"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "hanzi": "你的快递到了，一个大盒子。",
+     "pinyin": "Nǐ de kuàidì dào le, yíge dà hézi.",
+     "meaning": {
+      "ko": "네 택배 왔어, 큰 상자야.",
+      "en": "Your delivery came — a big box."
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "太",
+         "p": "tài"
+        },
+        {
+         "t": "好",
+         "p": "hǎo"
+        },
+        {
+         "t": "了",
+         "p": "le"
+        },
+        {
+         "t": "！",
+         "p": ""
+        },
+        {
+         "t": "是",
+         "p": "shì"
+        },
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "妈妈",
+         "p": "māma"
+        },
+        {
+         "t": "寄",
+         "p": "jì"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "太好了！是我妈妈寄的。",
+       "pinyin": "Tài hǎo le! shì wǒ māma jì de.",
+       "meaning": {
+        "ko": "잘됐다! 엄마가 보낸 거야.",
+        "en": "Great! My mum sent it."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "运费",
+         "p": "yùnfèi"
+        },
+        {
+         "t": "是",
+         "p": "shì"
+        },
+        {
+         "t": "免费",
+         "p": "miǎnfèi"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "运费是免费的。",
+       "pinyin": "Yùnfèi shì miǎnfèi de.",
+       "meaning": {
+        "ko": "배송비는 무료야.",
+        "en": "Shipping is free."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "室友",
+     "tokens": [
+      {
+       "t": "盒子",
+       "p": "hézi"
+      },
+      {
+       "t": "里",
+       "p": "li"
+      },
+      {
+       "t": "是",
+       "p": "shì"
+      },
+      {
+       "t": "什么",
+       "p": "shénme"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "盒子里是什么？",
+     "pinyin": "Hézi li shì shénme?",
+     "meaning": {
+      "ko": "상자 안에 뭐 있어?",
+      "en": "What's in the box?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "都",
+         "p": "dōu"
+        },
+        {
+         "t": "是",
+         "p": "shì"
+        },
+        {
+         "t": "吃",
+         "p": "chī"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "我们",
+         "p": "wǒmen"
+        },
+        {
+         "t": "一起",
+         "p": "yìqǐ"
+        },
+        {
+         "t": "吃",
+         "p": "chī"
+        },
+        {
+         "t": "！",
+         "p": ""
+        }
+       ],
+       "hanzi": "都是吃的，我们一起吃！",
+       "pinyin": "Dōu shì chī de, wǒmen yìqǐ chī!",
+       "meaning": {
+        "ko": "다 먹을 거야, 같이 먹자!",
+        "en": "All food — let's eat together!"
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "这个",
+         "p": "zhège"
+        },
+        {
+         "t": "品牌",
+         "p": "pǐnpái"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "有名",
+         "p": "yǒumíng"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "这个品牌很有名。",
+       "pinyin": "Zhège pǐnpái hěn yǒumíng.",
+       "meaning": {
+        "ko": "이 브랜드 유명해.",
+        "en": "This brand is famous."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d55d3": {
+   "id": "zh-d55d3",
+   "title": {
+    "ko": "할인 중이야",
+    "en": "It's on sale"
+   },
+   "steps": [
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "今天",
+       "p": "jīntiān"
+      },
+      {
+       "t": "网上",
+       "p": "wǎngshàng"
+      },
+      {
+       "t": "有",
+       "p": "yǒu"
+      },
+      {
+       "t": "很",
+       "p": "hěn"
+      },
+      {
+       "t": "多",
+       "p": "duō"
+      },
+      {
+       "t": "优惠",
+       "p": "yōuhuì"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "hanzi": "今天网上有很多优惠。",
+     "pinyin": "Jīntiān wǎngshàng yǒu hěn duō yōuhuì.",
+     "meaning": {
+      "ko": "오늘 인터넷에 할인 많이 해.",
+      "en": "Lots of deals online today."
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "真",
+         "p": "zhēn"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "？",
+         "p": ""
+        },
+        {
+         "t": "运费",
+         "p": "yùnfèi"
+        },
+        {
+         "t": "免费",
+         "p": "miǎnfèi"
+        },
+        {
+         "t": "吗",
+         "p": "ma"
+        },
+        {
+         "t": "？",
+         "p": ""
+        }
+       ],
+       "hanzi": "真的？运费免费吗？",
+       "pinyin": "Zhēn de? yùnfèi miǎnfèi ma?",
+       "meaning": {
+        "ko": "진짜? 배송비 무료야?",
+        "en": "Really? Is shipping free?"
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "衣服",
+         "p": "yīfu"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "尺寸",
+         "p": "chǐcùn"
+        },
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "合适",
+         "p": "héshì"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "衣服的尺寸不合适。",
+       "pinyin": "Yīfu de chǐcùn bù héshì.",
+       "meaning": {
+        "ko": "옷 사이즈가 안 맞아.",
+        "en": "The size doesn't fit."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "免费",
+       "p": "miǎnfèi"
+      },
+      {
+       "t": "，",
+       "p": ""
+      },
+      {
+       "t": "而且",
+       "p": "érqiě"
+      },
+      {
+       "t": "这个",
+       "p": "zhège"
+      },
+      {
+       "t": "品牌",
+       "p": "pǐnpái"
+      },
+      {
+       "t": "打",
+       "p": "dǎ"
+      },
+      {
+       "t": "五",
+       "p": "wǔ"
+      },
+      {
+       "t": "折",
+       "p": "zhé"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "hanzi": "免费，而且这个品牌打五折。",
+     "pinyin": "Miǎnfèi, érqiě zhège pǐnpái dǎ wǔ zhé.",
+     "meaning": {
+      "ko": "무료야, 게다가 이 브랜드 50% 할인해.",
+      "en": "Free, and this brand is half price."
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "那",
+         "p": "nà"
+        },
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "也",
+         "p": "yě"
+        },
+        {
+         "t": "买",
+         "p": "mǎi"
+        },
+        {
+         "t": "一",
+         "p": "yí"
+        },
+        {
+         "t": "件",
+         "p": "jiàn"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "那我也买一件。",
+       "pinyin": "Nà wǒ yě mǎi yí jiàn.",
+       "meaning": {
+        "ko": "그럼 나도 하나 살래.",
+        "en": "Then I'll buy one too."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "订单",
+         "p": "dìngdān"
+        },
+        {
+         "t": "还",
+         "p": "hái"
+        },
+        {
+         "t": "没",
+         "p": "méi"
+        },
+        {
+         "t": "到",
+         "p": "dào"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我的订单还没到。",
+       "pinyin": "Wǒ de dìngdān hái méi dào.",
+       "meaning": {
+        "ko": "내 주문 아직 안 왔어.",
+        "en": "My order hasn't come."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d55d4": {
+   "id": "zh-d55d4",
+   "title": {
+    "ko": "사이즈가 안 맞아",
+    "en": "Wrong size"
+   },
+   "steps": [
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "新",
+       "p": "xīn"
+      },
+      {
+       "t": "鞋",
+       "p": "xié"
+      },
+      {
+       "t": "怎么样",
+       "p": "zěnmeyàng"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "新鞋怎么样？",
+     "pinyin": "Xīn xié zěnmeyàng?",
+     "meaning": {
+      "ko": "새 신발 어때?",
+      "en": "How are the new shoes?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "尺寸",
+         "p": "chǐcùn"
+        },
+        {
+         "t": "太",
+         "p": "tài"
+        },
+        {
+         "t": "小",
+         "p": "xiǎo"
+        },
+        {
+         "t": "了",
+         "p": "le"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "想",
+         "p": "xiǎng"
+        },
+        {
+         "t": "换货",
+         "p": "huànhuò"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "尺寸太小了，我想换货。",
+       "pinyin": "Chǐcùn tài xiǎo le, wǒ xiǎng huànhuò.",
+       "meaning": {
+        "ko": "사이즈가 너무 작아서 교환하려고.",
+        "en": "Too small, I want to exchange them."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "今天",
+         "p": "jīntiān"
+        },
+        {
+         "t": "有",
+         "p": "yǒu"
+        },
+        {
+         "t": "优惠",
+         "p": "yōuhuì"
+        },
+        {
+         "t": "吗",
+         "p": "ma"
+        },
+        {
+         "t": "？",
+         "p": ""
+        }
+       ],
+       "hanzi": "今天有优惠吗？",
+       "pinyin": "Jīntiān yǒu yōuhuì ma?",
+       "meaning": {
+        "ko": "오늘 할인 있어?",
+        "en": "Any deals today?"
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "联系",
+       "p": "liánxì"
+      },
+      {
+       "t": "客服",
+       "p": "kèfú"
+      },
+      {
+       "t": "了",
+       "p": "le"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "你联系客服了吗？",
+     "pinyin": "Nǐ liánxì kèfú le ma?",
+     "meaning": {
+      "ko": "고객 센터에 연락했어?",
+      "en": "Did you contact customer service?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "联系",
+         "p": "liánxì"
+        },
+        {
+         "t": "了",
+         "p": "le"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "他们",
+         "p": "tāmen"
+        },
+        {
+         "t": "说",
+         "p": "shuō"
+        },
+        {
+         "t": "可以",
+         "p": "kěyǐ"
+        },
+        {
+         "t": "换",
+         "p": "huàn"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "联系了，他们说可以换。",
+       "pinyin": "Liánxì le, tāmen shuō kěyǐ huàn.",
+       "meaning": {
+        "ko": "했어, 교환된대.",
+        "en": "Yes, they said I can exchange."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "盒子",
+         "p": "hézi"
+        },
+        {
+         "t": "里",
+         "p": "li"
+        },
+        {
+         "t": "是",
+         "p": "shì"
+        },
+        {
+         "t": "什么",
+         "p": "shénme"
+        },
+        {
+         "t": "？",
+         "p": ""
+        }
+       ],
+       "hanzi": "盒子里是什么？",
+       "pinyin": "Hézi li shì shénme?",
+       "meaning": {
+        "ko": "상자 안에 뭐야?",
+        "en": "What's in the box?"
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d55d5": {
+   "id": "zh-d55d5",
+   "title": {
+    "ko": "이거 진짜야?",
+    "en": "Is it real?"
+   },
+   "steps": [
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "这个",
+       "p": "zhège"
+      },
+      {
+       "t": "包",
+       "p": "bāo"
+      },
+      {
+       "t": "这么",
+       "p": "zhème"
+      },
+      {
+       "t": "便宜",
+       "p": "piányi"
+      },
+      {
+       "t": "，",
+       "p": ""
+      },
+      {
+       "t": "是",
+       "p": "shì"
+      },
+      {
+       "t": "真",
+       "p": "zhēn"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "这个包这么便宜，是真的吗？",
+     "pinyin": "Zhège bāo zhème piányi, shì zhēn de ma?",
+     "meaning": {
+      "ko": "이 가방 이렇게 싼데 진짜야?",
+      "en": "This bag is so cheap — is it real?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "也",
+         "p": "yě"
+        },
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "知道",
+         "p": "zhīdào"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "可能",
+         "p": "kěnéng"
+        },
+        {
+         "t": "是",
+         "p": "shì"
+        },
+        {
+         "t": "假",
+         "p": "jiǎ"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我也不知道，可能是假的。",
+       "pinyin": "Wǒ yě bù zhīdào, kěnéng shì jiǎ de.",
+       "meaning": {
+        "ko": "나도 몰라, 가짜일 수도 있어.",
+        "en": "No idea, it might be fake."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "妈妈",
+         "p": "māma"
+        },
+        {
+         "t": "给",
+         "p": "gěi"
+        },
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "寄",
+         "p": "jì"
+        },
+        {
+         "t": "了",
+         "p": "le"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "多",
+         "p": "duō"
+        },
+        {
+         "t": "吃",
+         "p": "chī"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "妈妈给我寄了很多吃的。",
+       "pinyin": "Māma gěi wǒ jì le hěn duō chī de.",
+       "meaning": {
+        "ko": "엄마가 먹을 걸 많이 보내 줬어.",
+        "en": "Mum sent me lots of food."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "看",
+       "p": "kàn"
+      },
+      {
+       "t": "一下",
+       "p": "yíxià"
+      },
+      {
+       "t": "评价",
+       "p": "píngjià"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "hanzi": "你看一下评价。",
+     "pinyin": "Nǐ kàn yíxià píngjià.",
+     "meaning": {
+      "ko": "후기 좀 봐 봐.",
+      "en": "Check the reviews."
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "评价",
+         "p": "píngjià"
+        },
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "太",
+         "p": "tài"
+        },
+        {
+         "t": "好",
+         "p": "hǎo"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "买",
+         "p": "mǎi"
+        },
+        {
+         "t": "了",
+         "p": "le"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "评价不太好，我不买了。",
+       "pinyin": "Píngjià bù tài hǎo, wǒ bù mǎi le.",
+       "meaning": {
+        "ko": "후기가 별로네, 안 살래.",
+        "en": "The reviews aren't good; I won't buy it."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "喜欢",
+         "p": "xǐhuan"
+        },
+        {
+         "t": "在",
+         "p": "zài"
+        },
+        {
+         "t": "网上",
+         "p": "wǎngshàng"
+        },
+        {
+         "t": "购物",
+         "p": "gòuwù"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我喜欢在网上购物。",
+       "pinyin": "Wǒ xǐhuan zài wǎngshàng gòuwù.",
+       "meaning": {
+        "ko": "나 인터넷 쇼핑 좋아해.",
+        "en": "I like shopping online."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "days": [
+  {
+   "week": 55,
+   "day": 1,
+   "id": "zh-w55d1",
+   "theme": {
+    "ko": "온라인 쇼핑",
+    "en": "Shopping online"
+   },
+   "newWords": [
+    "zh-w55d1-1",
+    "zh-w55d1-2",
+    "zh-w55d1-3",
+    "zh-w55d1-4"
+   ],
+   "sentences": [
+    "zh-s55d1-1",
+    "zh-s55d1-2",
+    "zh-s55d1-3",
+    "zh-s55d1-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q7721",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w55d1-1"
+     },
+     "audio": "网上",
+     "options": [
+      {
+       "meaning": {
+        "ko": "가짜이다",
+        "en": "fake"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "인터넷에서",
+        "en": "online"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "교환하다",
+        "en": "exchange goods"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "부치다, 보내다",
+        "en": "send (by post)"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q7722",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w55d1-2"
+     },
+     "audio": "购物",
+     "options": [
+      {
+       "meaning": {
+        "ko": "브랜드",
+        "en": "brand"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "쇼핑하다",
+        "en": "shop"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "교환하다",
+        "en": "exchange goods"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "배송비",
+        "en": "shipping fee"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q7723",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w55d1-3"
+     },
+     "audio": "订单",
+     "options": [
+      {
+       "meaning": {
+        "ko": "상품",
+        "en": "goods, product"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "주문서, 주문",
+        "en": "order"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "쇼핑하다",
+        "en": "shop"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "교환하다",
+        "en": "exchange goods"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q7724",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w55d1-4"
+     },
+     "audio": "付款",
+     "options": [
+      {
+       "meaning": {
+        "ko": "소포",
+        "en": "parcel"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "결제하다",
+        "en": "pay"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "고객 센터",
+        "en": "customer service"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "택배",
+        "en": "express delivery"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q7725",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "인터넷에서",
+       "en": "online"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w55d4-4",
+       "hanzi": "联系",
+       "pinyin": "liánxì"
+      },
+      {
+       "word": "zh-w55d1-1",
+       "hanzi": "网上",
+       "pinyin": "wǎngshàng"
+      },
+      {
+       "word": "zh-w55d4-3",
+       "hanzi": "尺寸",
+       "pinyin": "chǐcùn"
+      },
+      {
+       "word": "zh-w55d3-3",
+       "hanzi": "价钱",
+       "pinyin": "jiàqián"
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q7726",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "주문서, 주문",
+       "en": "order"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w55d2-3",
+       "hanzi": "寄",
+       "pinyin": "jì"
+      },
+      {
+       "word": "zh-w55d3-1",
+       "hanzi": "优惠",
+       "pinyin": "yōuhuì"
+      },
+      {
+       "word": "zh-w55d4-2",
+       "hanzi": "换货",
+       "pinyin": "huànhuò"
+      },
+      {
+       "word": "zh-w55d1-3",
+       "hanzi": "订单",
+       "pinyin": "dìngdān"
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q7727",
+     "type": "pick_tone",
+     "audio": "购",
+     "show": {
+      "hanzi": "购"
+     },
+     "syllable": "gòu",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 4,
+     "xp": 10
+    },
+    {
+     "id": "zh-q7728",
+     "type": "pick_tone",
+     "audio": "付",
+     "show": {
+      "hanzi": "付"
+     },
+     "syllable": "fù",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 4,
+     "xp": 10
+    },
+    {
+     "id": "zh-q7729",
+     "type": "pinyin_dictation",
+     "audio": "网上",
+     "blocks": [
+      "chǐ",
+      "shàng",
+      "wǎng"
+     ],
+     "answer": [
+      "wǎng",
+      "shàng"
+     ],
+     "reveal": {
+      "hanzi": "网上",
+      "pinyin": "wǎngshàng"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q7730",
+     "type": "pinyin_dictation",
+     "audio": "付款",
+     "blocks": [
+      "kuǎn",
+      "fù",
+      "dān"
+     ],
+     "answer": [
+      "fù",
+      "kuǎn"
+     ],
+     "reveal": {
+      "hanzi": "付款",
+      "pinyin": "fùkuǎn"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q7731",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "저는 인터넷 쇼핑을 좋아해요.",
+       "en": "I like shopping online."
+      }
+     },
+     "blocks": [
+      {
+       "t": "网上",
+       "p": "wǎngshàng"
+      },
+      {
+       "t": "在",
+       "p": "zài"
+      },
+      {
+       "t": "喜欢",
+       "p": "xǐhuan"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "购物",
+       "p": "gòuwù"
+      }
+     ],
+     "answer": [
+      "我",
+      "喜欢",
+      "在",
+      "网上",
+      "购物"
+     ],
+     "sentence": "zh-s55d1-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q7732",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "이 옷은 인터넷에서 산 거예요.",
+       "en": "I bought this top online."
+      }
+     },
+     "blocks": [
+      {
+       "t": "网上",
+       "p": "wǎngshàng"
+      },
+      {
+       "t": "是",
+       "p": "shì"
+      },
+      {
+       "t": "买",
+       "p": "mǎi"
+      },
+      {
+       "t": "件",
+       "p": "jiàn"
+      },
+      {
+       "t": "这",
+       "p": "zhè"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "衣服",
+       "p": "yīfu"
+      },
+      {
+       "t": "在",
+       "p": "zài"
+      }
+     ],
+     "answer": [
+      "这",
+      "件",
+      "衣服",
+      "是",
+      "在",
+      "网上",
+      "买",
+      "的"
+     ],
+     "sentence": "zh-s55d1-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q7733",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "喜欢",
+       "p": "xǐhuan"
+      },
+      {
+       "t": "在",
+       "p": "zài"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "购物",
+       "p": "gòuwù"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "저는 인터넷 쇼핑을 좋아해요.",
+      "en": "I like shopping online."
+     },
+     "options": [
+      {
+       "word": "zh-w55d1-2",
+       "hanzi": "购物",
+       "pinyin": "gòuwù"
+      },
+      {
+       "word": "zh-w55d1-4",
+       "hanzi": "付款",
+       "pinyin": "fùkuǎn"
+      },
+      {
+       "word": "zh-w55d1-1",
+       "hanzi": "网上",
+       "pinyin": "wǎngshàng"
+      },
+      {
+       "word": "zh-w55d1-3",
+       "hanzi": "订单",
+       "pinyin": "dìngdān"
+      }
+     ],
+     "answer": 2,
+     "sentence": "zh-s55d1-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q7734",
+     "type": "listen_true_false",
+     "audio": "我喜欢在网上购物。",
+     "sentence": "zh-s55d1-1",
+     "statement": {
+      "ko": "저는 인터넷 쇼핑을 좋아해요.",
+      "en": "I like shopping online."
+     },
+     "answer": true,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s55d1-1",
+     "zh-s55d1-2",
+     "zh-s55d1-3",
+     "zh-s55d1-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w54d5-1",
+        "zh-w54d5-2",
+        "zh-w54d5-3",
+        "zh-w54d5-4"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w55d1-1",
+        "zh-w55d1-2",
+        "zh-w55d1-3",
+        "zh-w55d1-4"
+       ],
+       "quizzes": [
+        "zh-q7721",
+        "zh-q7722",
+        "zh-q7723",
+        "zh-q7724",
+        "zh-q7725",
+        "zh-q7726"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q7727",
+        "zh-q7728",
+        "zh-q7729",
+        "zh-q7730",
+        "zh-q7734"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q7731",
+        "zh-q7732"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q7733"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d55d1",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w54d5-1",
+        "zh-w54d5-2",
+        "zh-w54d5-3",
+        "zh-w54d5-4"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w55d1-1",
+        "zh-w55d1-2",
+        "zh-w55d1-3",
+        "zh-w55d1-4"
+       ],
+       "sentences": [
+        "zh-s55d1-1",
+        "zh-s55d1-2",
+        "zh-s55d1-3",
+        "zh-s55d1-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q7727",
+        "zh-q7728",
+        "zh-q7729",
+        "zh-q7730",
+        "zh-q7734"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q7731",
+        "zh-q7732"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q7733"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d55d1",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 55,
+   "day": 2,
+   "id": "zh-w55d2",
+   "theme": {
+    "ko": "택배 왔어요",
+    "en": "A parcel has come"
+   },
+   "newWords": [
+    "zh-w55d2-1",
+    "zh-w55d2-2",
+    "zh-w55d2-3",
+    "zh-w55d2-4"
+   ],
+   "sentences": [
+    "zh-s55d2-1",
+    "zh-s55d2-2",
+    "zh-s55d2-3",
+    "zh-s55d2-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q7741",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w55d2-1"
+     },
+     "audio": "快递",
+     "options": [
+      {
+       "meaning": {
+        "ko": "고객 센터",
+        "en": "customer service"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "결제하다",
+        "en": "pay"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "쇼핑하다",
+        "en": "shop"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "택배",
+        "en": "express delivery"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q7742",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w55d2-2"
+     },
+     "audio": "包裹",
+     "options": [
+      {
+       "meaning": {
+        "ko": "배송비",
+        "en": "shipping fee"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "택배",
+        "en": "express delivery"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "소포",
+        "en": "parcel"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "가격",
+        "en": "price"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q7743",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w55d2-3"
+     },
+     "audio": "寄",
+     "options": [
+      {
+       "meaning": {
+        "ko": "주문서, 주문",
+        "en": "order"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "택배",
+        "en": "express delivery"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "상자",
+        "en": "box"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "부치다, 보내다",
+        "en": "send (by post)"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q7744",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w55d2-4"
+     },
+     "audio": "盒子",
+     "options": [
+      {
+       "meaning": {
+        "ko": "상자",
+        "en": "box"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "브랜드",
+        "en": "brand"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "평가, 후기",
+        "en": "review, rating"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "가격",
+        "en": "price"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q7745",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "택배",
+       "en": "express delivery"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w55d1-2",
+       "hanzi": "购物",
+       "pinyin": "gòuwù"
+      },
+      {
+       "word": "zh-w55d2-1",
+       "hanzi": "快递",
+       "pinyin": "kuàidì"
+      },
+      {
+       "word": "zh-w55d4-3",
+       "hanzi": "尺寸",
+       "pinyin": "chǐcùn"
+      },
+      {
+       "word": "zh-w55d2-4",
+       "hanzi": "盒子",
+       "pinyin": "hézi"
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q7746",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "부치다, 보내다",
+       "en": "send (by post)"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w55d2-3",
+       "hanzi": "寄",
+       "pinyin": "jì"
+      },
+      {
+       "word": "zh-w55d3-2",
+       "hanzi": "运费",
+       "pinyin": "yùnfèi"
+      },
+      {
+       "word": "zh-w55d3-4",
+       "hanzi": "品牌",
+       "pinyin": "pǐnpái"
+      },
+      {
+       "word": "zh-w55d3-3",
+       "hanzi": "价钱",
+       "pinyin": "jiàqián"
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q7747",
+     "type": "pick_tone",
+     "audio": "包",
+     "show": {
+      "hanzi": "包"
+     },
+     "syllable": "bāo",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q7748",
+     "type": "pick_tone",
+     "audio": "盒",
+     "show": {
+      "hanzi": "盒"
+     },
+     "syllable": "hé",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q7749",
+     "type": "pinyin_dictation",
+     "audio": "快递",
+     "blocks": [
+      "dì",
+      "guǒ",
+      "kuài"
+     ],
+     "answer": [
+      "kuài",
+      "dì"
+     ],
+     "reveal": {
+      "hanzi": "快递",
+      "pinyin": "kuàidì"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q7750",
+     "type": "pinyin_dictation",
+     "audio": "盒子",
+     "blocks": [
+      "zi",
+      "huò",
+      "hé"
+     ],
+     "answer": [
+      "hé",
+      "zi"
+     ],
+     "reveal": {
+      "hanzi": "盒子",
+      "pinyin": "hézi"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q7751",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "택배 왔어요.",
+       "en": "Your delivery is here."
+      }
+     },
+     "blocks": [
+      {
+       "t": "到",
+       "p": "dào"
+      },
+      {
+       "t": "快递",
+       "p": "kuàidì"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "了",
+       "p": "le"
+      }
+     ],
+     "answer": [
+      "你",
+      "的",
+      "快递",
+      "到",
+      "了"
+     ],
+     "sentence": "zh-s55d2-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q7752",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "이 소포는 누가 보낸 거예요?",
+       "en": "Who sent this parcel?"
+      }
+     },
+     "blocks": [
+      {
+       "t": "这个",
+       "p": "zhège"
+      },
+      {
+       "t": "寄",
+       "p": "jì"
+      },
+      {
+       "t": "是",
+       "p": "shì"
+      },
+      {
+       "t": "谁",
+       "p": "shéi"
+      },
+      {
+       "t": "包裹",
+       "p": "bāoguǒ"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      }
+     ],
+     "answer": [
+      "这个",
+      "包裹",
+      "是",
+      "谁",
+      "寄",
+      "的"
+     ],
+     "sentence": "zh-s55d2-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q7753",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "到",
+       "p": "dào"
+      },
+      {
+       "t": "了",
+       "p": "le"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "택배 왔어요.",
+      "en": "Your delivery is here."
+     },
+     "options": [
+      {
+       "word": "zh-w55d2-2",
+       "hanzi": "包裹",
+       "pinyin": "bāoguǒ"
+      },
+      {
+       "word": "zh-w55d2-3",
+       "hanzi": "寄",
+       "pinyin": "jì"
+      },
+      {
+       "word": "zh-w55d2-4",
+       "hanzi": "盒子",
+       "pinyin": "hézi"
+      },
+      {
+       "word": "zh-w55d2-1",
+       "hanzi": "快递",
+       "pinyin": "kuàidì"
+      }
+     ],
+     "answer": 3,
+     "sentence": "zh-s55d2-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q7754",
+     "type": "listen_true_false",
+     "audio": "这个包裹是谁寄的？",
+     "sentence": "zh-s55d2-2",
+     "statement": {
+      "ko": "상자 안에 뭐가 있어요?",
+      "en": "What's in the box?"
+     },
+     "answer": false,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s55d1-1",
+     "zh-s55d1-2",
+     "zh-s55d1-3",
+     "zh-s55d1-4",
+     "zh-s55d2-1",
+     "zh-s55d2-2",
+     "zh-s55d2-3",
+     "zh-s55d2-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w55d1-1",
+        "zh-w55d1-2",
+        "zh-w55d1-3",
+        "zh-w55d1-4"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w55d2-1",
+        "zh-w55d2-2",
+        "zh-w55d2-3",
+        "zh-w55d2-4"
+       ],
+       "quizzes": [
+        "zh-q7741",
+        "zh-q7742",
+        "zh-q7743",
+        "zh-q7744",
+        "zh-q7745",
+        "zh-q7746"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q7747",
+        "zh-q7748",
+        "zh-q7749",
+        "zh-q7750",
+        "zh-q7754"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q7751",
+        "zh-q7752"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q7753"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d55d2",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w55d1-1",
+        "zh-w55d1-2",
+        "zh-w55d1-3",
+        "zh-w55d1-4"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w55d2-1",
+        "zh-w55d2-2",
+        "zh-w55d2-3",
+        "zh-w55d2-4"
+       ],
+       "sentences": [
+        "zh-s55d2-1",
+        "zh-s55d2-2",
+        "zh-s55d2-3",
+        "zh-s55d2-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q7747",
+        "zh-q7748",
+        "zh-q7749",
+        "zh-q7750",
+        "zh-q7754"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q7751",
+        "zh-q7752"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q7753"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d55d2",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 55,
+   "day": 3,
+   "id": "zh-w55d3",
+   "theme": {
+    "ko": "할인 받기",
+    "en": "Getting a deal"
+   },
+   "newWords": [
+    "zh-w55d3-1",
+    "zh-w55d3-2",
+    "zh-w55d3-3",
+    "zh-w55d3-4"
+   ],
+   "sentences": [
+    "zh-s55d3-1",
+    "zh-s55d3-2",
+    "zh-s55d3-3",
+    "zh-s55d3-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q7761",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w55d3-1"
+     },
+     "audio": "优惠",
+     "options": [
+      {
+       "meaning": {
+        "ko": "할인, 혜택",
+        "en": "discount, deal"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "인터넷에서",
+        "en": "online"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "교환하다",
+        "en": "exchange goods"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "가짜이다",
+        "en": "fake"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q7762",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w55d3-2"
+     },
+     "audio": "运费",
+     "options": [
+      {
+       "meaning": {
+        "ko": "배송비",
+        "en": "shipping fee"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "결제하다",
+        "en": "pay"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "가짜이다",
+        "en": "fake"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "평가, 후기",
+        "en": "review, rating"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q7763",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w55d3-3"
+     },
+     "audio": "价钱",
+     "options": [
+      {
+       "meaning": {
+        "ko": "할인, 혜택",
+        "en": "discount, deal"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "가격",
+        "en": "price"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "교환하다",
+        "en": "exchange goods"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "평가, 후기",
+        "en": "review, rating"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q7764",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w55d3-4"
+     },
+     "audio": "品牌",
+     "options": [
+      {
+       "meaning": {
+        "ko": "부치다, 보내다",
+        "en": "send (by post)"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "인터넷에서",
+        "en": "online"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "브랜드",
+        "en": "brand"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "상품",
+        "en": "goods, product"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q7765",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "할인, 혜택",
+       "en": "discount, deal"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w55d2-3",
+       "hanzi": "寄",
+       "pinyin": "jì"
+      },
+      {
+       "word": "zh-w55d2-1",
+       "hanzi": "快递",
+       "pinyin": "kuàidì"
+      },
+      {
+       "word": "zh-w55d3-1",
+       "hanzi": "优惠",
+       "pinyin": "yōuhuì"
+      },
+      {
+       "word": "zh-w55d1-4",
+       "hanzi": "付款",
+       "pinyin": "fùkuǎn"
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q7766",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "가격",
+       "en": "price"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w55d5-3",
+       "hanzi": "商品",
+       "pinyin": "shāngpǐn"
+      },
+      {
+       "word": "zh-w55d5-2",
+       "hanzi": "客服",
+       "pinyin": "kèfú"
+      },
+      {
+       "word": "zh-w55d1-2",
+       "hanzi": "购物",
+       "pinyin": "gòuwù"
+      },
+      {
+       "word": "zh-w55d3-3",
+       "hanzi": "价钱",
+       "pinyin": "jiàqián"
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q7767",
+     "type": "pick_tone",
+     "audio": "运",
+     "show": {
+      "hanzi": "运"
+     },
+     "syllable": "yùn",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 4,
+     "xp": 10
+    },
+    {
+     "id": "zh-q7768",
+     "type": "pick_tone",
+     "audio": "品",
+     "show": {
+      "hanzi": "品"
+     },
+     "syllable": "pǐn",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q7769",
+     "type": "pinyin_dictation",
+     "audio": "优惠",
+     "blocks": [
+      "yōu",
+      "gòu",
+      "huì"
+     ],
+     "answer": [
+      "yōu",
+      "huì"
+     ],
+     "reveal": {
+      "hanzi": "优惠",
+      "pinyin": "yōuhuì"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q7770",
+     "type": "pinyin_dictation",
+     "audio": "品牌",
+     "blocks": [
+      "hé",
+      "pǐn",
+      "pái"
+     ],
+     "answer": [
+      "pǐn",
+      "pái"
+     ],
+     "reveal": {
+      "hanzi": "品牌",
+      "pinyin": "pǐnpái"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q7771",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "오늘 할인 있어요?",
+       "en": "Any deals today?"
+      }
+     },
+     "blocks": [
+      {
+       "t": "今天",
+       "p": "jīntiān"
+      },
+      {
+       "t": "优惠",
+       "p": "yōuhuì"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "有",
+       "p": "yǒu"
+      }
+     ],
+     "answer": [
+      "今天",
+      "有",
+      "优惠",
+      "吗"
+     ],
+     "sentence": "zh-s55d3-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q7772",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "배송비는 무료예요.",
+       "en": "Shipping is free."
+      }
+     },
+     "blocks": [
+      {
+       "t": "运费",
+       "p": "yùnfèi"
+      },
+      {
+       "t": "免费",
+       "p": "miǎnfèi"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "是",
+       "p": "shì"
+      }
+     ],
+     "answer": [
+      "运费",
+      "是",
+      "免费",
+      "的"
+     ],
+     "sentence": "zh-s55d3-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q7773",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "今天",
+       "p": "jīntiān"
+      },
+      {
+       "t": "有",
+       "p": "yǒu"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "오늘 할인 있어요?",
+      "en": "Any deals today?"
+     },
+     "options": [
+      {
+       "word": "zh-w55d3-1",
+       "hanzi": "优惠",
+       "pinyin": "yōuhuì"
+      },
+      {
+       "word": "zh-w55d3-3",
+       "hanzi": "价钱",
+       "pinyin": "jiàqián"
+      },
+      {
+       "word": "zh-w55d3-2",
+       "hanzi": "运费",
+       "pinyin": "yùnfèi"
+      },
+      {
+       "word": "zh-w55d3-4",
+       "hanzi": "品牌",
+       "pinyin": "pǐnpái"
+      }
+     ],
+     "answer": 0,
+     "sentence": "zh-s55d3-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q7774",
+     "type": "listen_true_false",
+     "audio": "网上的价钱比较便宜。",
+     "sentence": "zh-s55d3-3",
+     "statement": {
+      "ko": "인터넷 가격이 비교적 싸요.",
+      "en": "Prices online are cheaper."
+     },
+     "answer": true,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s55d1-1",
+     "zh-s55d1-2",
+     "zh-s55d1-3",
+     "zh-s55d1-4",
+     "zh-s55d2-1",
+     "zh-s55d2-2",
+     "zh-s55d2-3",
+     "zh-s55d2-4",
+     "zh-s55d3-1",
+     "zh-s55d3-2",
+     "zh-s55d3-3",
+     "zh-s55d3-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w55d1-1",
+        "zh-w55d1-2",
+        "zh-w55d2-1",
+        "zh-w55d2-2"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w55d3-1",
+        "zh-w55d3-2",
+        "zh-w55d3-3",
+        "zh-w55d3-4"
+       ],
+       "quizzes": [
+        "zh-q7761",
+        "zh-q7762",
+        "zh-q7763",
+        "zh-q7764",
+        "zh-q7765",
+        "zh-q7766"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q7767",
+        "zh-q7768",
+        "zh-q7769",
+        "zh-q7770",
+        "zh-q7774"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q7771",
+        "zh-q7772"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q7773"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d55d3",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w55d1-1",
+        "zh-w55d1-2",
+        "zh-w55d2-1",
+        "zh-w55d2-2"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w55d3-1",
+        "zh-w55d3-2",
+        "zh-w55d3-3",
+        "zh-w55d3-4"
+       ],
+       "sentences": [
+        "zh-s55d3-1",
+        "zh-s55d3-2",
+        "zh-s55d3-3",
+        "zh-s55d3-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q7767",
+        "zh-q7768",
+        "zh-q7769",
+        "zh-q7770",
+        "zh-q7774"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q7771",
+        "zh-q7772"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q7773"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d55d3",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 55,
+   "day": 4,
+   "id": "zh-w55d4",
+   "theme": {
+    "ko": "반품하기",
+    "en": "Returns"
+   },
+   "newWords": [
+    "zh-w55d4-1",
+    "zh-w55d4-2",
+    "zh-w55d4-3",
+    "zh-w55d4-4"
+   ],
+   "sentences": [
+    "zh-s55d4-1",
+    "zh-s55d4-2",
+    "zh-s55d4-3",
+    "zh-s55d4-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q7781",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w55d4-1"
+     },
+     "audio": "退货",
+     "options": [
+      {
+       "meaning": {
+        "ko": "반품하다",
+        "en": "return goods"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "고객 센터",
+        "en": "customer service"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "상자",
+        "en": "box"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "교환하다",
+        "en": "exchange goods"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q7782",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w55d4-2"
+     },
+     "audio": "换货",
+     "options": [
+      {
+       "meaning": {
+        "ko": "쇼핑하다",
+        "en": "shop"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "결제하다",
+        "en": "pay"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "교환하다",
+        "en": "exchange goods"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "상자",
+        "en": "box"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q7783",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w55d4-3"
+     },
+     "audio": "尺寸",
+     "options": [
+      {
+       "meaning": {
+        "ko": "반품하다",
+        "en": "return goods"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "사이즈",
+        "en": "size"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "브랜드",
+        "en": "brand"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "배송비",
+        "en": "shipping fee"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q7784",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w55d4-4"
+     },
+     "audio": "联系",
+     "options": [
+      {
+       "meaning": {
+        "ko": "교환하다",
+        "en": "exchange goods"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "가격",
+        "en": "price"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "연락하다",
+        "en": "contact"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "쇼핑하다",
+        "en": "shop"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q7785",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "반품하다",
+       "en": "return goods"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w55d5-4",
+       "hanzi": "假",
+       "pinyin": "jiǎ"
+      },
+      {
+       "word": "zh-w55d3-3",
+       "hanzi": "价钱",
+       "pinyin": "jiàqián"
+      },
+      {
+       "word": "zh-w55d4-1",
+       "hanzi": "退货",
+       "pinyin": "tuìhuò"
+      },
+      {
+       "word": "zh-w55d2-2",
+       "hanzi": "包裹",
+       "pinyin": "bāoguǒ"
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q7786",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "사이즈",
+       "en": "size"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w55d4-2",
+       "hanzi": "换货",
+       "pinyin": "huànhuò"
+      },
+      {
+       "word": "zh-w55d1-4",
+       "hanzi": "付款",
+       "pinyin": "fùkuǎn"
+      },
+      {
+       "word": "zh-w55d1-3",
+       "hanzi": "订单",
+       "pinyin": "dìngdān"
+      },
+      {
+       "word": "zh-w55d4-3",
+       "hanzi": "尺寸",
+       "pinyin": "chǐcùn"
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q7787",
+     "type": "pick_tone",
+     "audio": "换",
+     "show": {
+      "hanzi": "换"
+     },
+     "syllable": "huàn",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 4,
+     "xp": 10
+    },
+    {
+     "id": "zh-q7788",
+     "type": "pick_tone",
+     "audio": "联",
+     "show": {
+      "hanzi": "联"
+     },
+     "syllable": "lián",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q7789",
+     "type": "pinyin_dictation",
+     "audio": "退货",
+     "blocks": [
+      "tuì",
+      "gòu",
+      "huò"
+     ],
+     "answer": [
+      "tuì",
+      "huò"
+     ],
+     "reveal": {
+      "hanzi": "退货",
+      "pinyin": "tuìhuò"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q7790",
+     "type": "pinyin_dictation",
+     "audio": "联系",
+     "blocks": [
+      "lián",
+      "xì",
+      "kè"
+     ],
+     "answer": [
+      "lián",
+      "xì"
+     ],
+     "reveal": {
+      "hanzi": "联系",
+      "pinyin": "liánxì"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q7791",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "옷 사이즈가 안 맞아요.",
+       "en": "The size doesn't fit."
+      }
+     },
+     "blocks": [
+      {
+       "t": "衣服",
+       "p": "yīfu"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "尺寸",
+       "p": "chǐcùn"
+      },
+      {
+       "t": "不",
+       "p": "bù"
+      },
+      {
+       "t": "合适",
+       "p": "héshì"
+      }
+     ],
+     "answer": [
+      "衣服",
+      "的",
+      "尺寸",
+      "不",
+      "合适"
+     ],
+     "sentence": "zh-s55d4-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q7792",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "큰 사이즈로 교환하고 싶어요.",
+       "en": "I'd like to exchange it for a bigger size."
+      }
+     },
+     "blocks": [
+      {
+       "t": "一个",
+       "p": "yíge"
+      },
+      {
+       "t": "换货",
+       "p": "huànhuò"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "号",
+       "p": "hào"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "想",
+       "p": "xiǎng"
+      },
+      {
+       "t": "换",
+       "p": "huàn"
+      },
+      {
+       "t": "大",
+       "p": "dà"
+      }
+     ],
+     "answer": [
+      "我",
+      "想",
+      "换货",
+      "换",
+      "一个",
+      "大",
+      "号",
+      "的"
+     ],
+     "sentence": "zh-s55d4-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q7793",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "衣服",
+       "p": "yīfu"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "不",
+       "p": "bù"
+      },
+      {
+       "t": "合适",
+       "p": "héshì"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "옷 사이즈가 안 맞아요.",
+      "en": "The size doesn't fit."
+     },
+     "options": [
+      {
+       "word": "zh-w55d4-4",
+       "hanzi": "联系",
+       "pinyin": "liánxì"
+      },
+      {
+       "word": "zh-w55d4-2",
+       "hanzi": "换货",
+       "pinyin": "huànhuò"
+      },
+      {
+       "word": "zh-w55d4-1",
+       "hanzi": "退货",
+       "pinyin": "tuìhuò"
+      },
+      {
+       "word": "zh-w55d4-3",
+       "hanzi": "尺寸",
+       "pinyin": "chǐcùn"
+      }
+     ],
+     "answer": 3,
+     "sentence": "zh-s55d4-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q7794",
+     "type": "listen_true_false",
+     "audio": "衣服的尺寸不合适。",
+     "sentence": "zh-s55d4-1",
+     "statement": {
+      "ko": "큰 사이즈로 교환하고 싶어요.",
+      "en": "I'd like to exchange it for a bigger size."
+     },
+     "answer": false,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s55d2-1",
+     "zh-s55d2-2",
+     "zh-s55d2-3",
+     "zh-s55d2-4",
+     "zh-s55d3-1",
+     "zh-s55d3-2",
+     "zh-s55d3-3",
+     "zh-s55d3-4",
+     "zh-s55d4-1",
+     "zh-s55d4-2",
+     "zh-s55d4-3",
+     "zh-s55d4-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w55d2-1",
+        "zh-w55d2-2",
+        "zh-w55d3-1",
+        "zh-w55d3-2"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w55d4-1",
+        "zh-w55d4-2",
+        "zh-w55d4-3",
+        "zh-w55d4-4"
+       ],
+       "quizzes": [
+        "zh-q7781",
+        "zh-q7782",
+        "zh-q7783",
+        "zh-q7784",
+        "zh-q7785",
+        "zh-q7786"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q7787",
+        "zh-q7788",
+        "zh-q7789",
+        "zh-q7790",
+        "zh-q7794"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q7791",
+        "zh-q7792"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q7793"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d55d4",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w55d2-1",
+        "zh-w55d2-2",
+        "zh-w55d3-1",
+        "zh-w55d3-2"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w55d4-1",
+        "zh-w55d4-2",
+        "zh-w55d4-3",
+        "zh-w55d4-4"
+       ],
+       "sentences": [
+        "zh-s55d4-1",
+        "zh-s55d4-2",
+        "zh-s55d4-3",
+        "zh-s55d4-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q7787",
+        "zh-q7788",
+        "zh-q7789",
+        "zh-q7790",
+        "zh-q7794"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q7791",
+        "zh-q7792"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q7793"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d55d4",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 55,
+   "day": 5,
+   "id": "zh-w55d5",
+   "theme": {
+    "ko": "후기 남기기",
+    "en": "Leaving a review"
+   },
+   "newWords": [
+    "zh-w55d5-1",
+    "zh-w55d5-2",
+    "zh-w55d5-3",
+    "zh-w55d5-4"
+   ],
+   "sentences": [
+    "zh-s55d5-1",
+    "zh-s55d5-2",
+    "zh-s55d5-3",
+    "zh-s55d5-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q7801",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w55d5-1"
+     },
+     "audio": "评价",
+     "options": [
+      {
+       "meaning": {
+        "ko": "택배",
+        "en": "express delivery"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "인터넷에서",
+        "en": "online"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "고객 센터",
+        "en": "customer service"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "평가, 후기",
+        "en": "review, rating"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q7802",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w55d5-2"
+     },
+     "audio": "客服",
+     "options": [
+      {
+       "meaning": {
+        "ko": "인터넷에서",
+        "en": "online"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "고객 센터",
+        "en": "customer service"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "배송비",
+        "en": "shipping fee"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "사이즈",
+        "en": "size"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q7803",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w55d5-3"
+     },
+     "audio": "商品",
+     "options": [
+      {
+       "meaning": {
+        "ko": "배송비",
+        "en": "shipping fee"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "브랜드",
+        "en": "brand"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "상품",
+        "en": "goods, product"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "교환하다",
+        "en": "exchange goods"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q7804",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w55d5-4"
+     },
+     "audio": "假",
+     "options": [
+      {
+       "meaning": {
+        "ko": "평가, 후기",
+        "en": "review, rating"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "상자",
+        "en": "box"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "반품하다",
+        "en": "return goods"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "가짜이다",
+        "en": "fake"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q7805",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "평가, 후기",
+       "en": "review, rating"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w55d5-1",
+       "hanzi": "评价",
+       "pinyin": "píngjià"
+      },
+      {
+       "word": "zh-w55d2-2",
+       "hanzi": "包裹",
+       "pinyin": "bāoguǒ"
+      },
+      {
+       "word": "zh-w55d1-2",
+       "hanzi": "购物",
+       "pinyin": "gòuwù"
+      },
+      {
+       "word": "zh-w55d1-1",
+       "hanzi": "网上",
+       "pinyin": "wǎngshàng"
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q7806",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "상품",
+       "en": "goods, product"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w55d5-1",
+       "hanzi": "评价",
+       "pinyin": "píngjià"
+      },
+      {
+       "word": "zh-w55d5-3",
+       "hanzi": "商品",
+       "pinyin": "shāngpǐn"
+      },
+      {
+       "word": "zh-w55d2-4",
+       "hanzi": "盒子",
+       "pinyin": "hézi"
+      },
+      {
+       "word": "zh-w55d3-3",
+       "hanzi": "价钱",
+       "pinyin": "jiàqián"
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q7807",
+     "type": "pick_tone",
+     "audio": "客",
+     "show": {
+      "hanzi": "客"
+     },
+     "syllable": "kè",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 4,
+     "xp": 10
+    },
+    {
+     "id": "zh-q7808",
+     "type": "pick_tone",
+     "audio": "假",
+     "show": {
+      "hanzi": "假"
+     },
+     "syllable": "jiǎ",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q7809",
+     "type": "pinyin_dictation",
+     "audio": "评价",
+     "blocks": [
+      "guǒ",
+      "jià",
+      "píng"
+     ],
+     "answer": [
+      "píng",
+      "jià"
+     ],
+     "reveal": {
+      "hanzi": "评价",
+      "pinyin": "píngjià"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q7810",
+     "type": "pinyin_dictation",
+     "audio": "假",
+     "blocks": [
+      "pǐn",
+      "jiǎ",
+      "shàng"
+     ],
+     "answer": [
+      "jiǎ"
+     ],
+     "reveal": {
+      "hanzi": "假",
+      "pinyin": "jiǎ"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q7811",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "사기 전에 먼저 후기를 봐요.",
+       "en": "Read the reviews before you buy."
+      }
+     },
+     "blocks": [
+      {
+       "t": "评价",
+       "p": "píngjià"
+      },
+      {
+       "t": "看",
+       "p": "kàn"
+      },
+      {
+       "t": "先",
+       "p": "xiān"
+      },
+      {
+       "t": "买",
+       "p": "mǎi"
+      },
+      {
+       "t": "以前",
+       "p": "yǐqián"
+      }
+     ],
+     "answer": [
+      "买",
+      "以前",
+      "先",
+      "看",
+      "评价"
+     ],
+     "sentence": "zh-s55d5-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q7812",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "이 상품은 후기가 좋아요.",
+       "en": "This product has good reviews."
+      }
+     },
+     "blocks": [
+      {
+       "t": "商品",
+       "p": "shāngpǐn"
+      },
+      {
+       "t": "这个",
+       "p": "zhège"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "好",
+       "p": "hǎo"
+      },
+      {
+       "t": "评价",
+       "p": "píngjià"
+      },
+      {
+       "t": "很",
+       "p": "hěn"
+      }
+     ],
+     "answer": [
+      "这个",
+      "商品",
+      "的",
+      "评价",
+      "很",
+      "好"
+     ],
+     "sentence": "zh-s55d5-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q7813",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "买",
+       "p": "mǎi"
+      },
+      {
+       "t": "以前",
+       "p": "yǐqián"
+      },
+      {
+       "t": "先",
+       "p": "xiān"
+      },
+      {
+       "t": "看",
+       "p": "kàn"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "사기 전에 먼저 후기를 봐요.",
+      "en": "Read the reviews before you buy."
+     },
+     "options": [
+      {
+       "word": "zh-w55d5-1",
+       "hanzi": "评价",
+       "pinyin": "píngjià"
+      },
+      {
+       "word": "zh-w55d5-4",
+       "hanzi": "假",
+       "pinyin": "jiǎ"
+      },
+      {
+       "word": "zh-w55d5-3",
+       "hanzi": "商品",
+       "pinyin": "shāngpǐn"
+      },
+      {
+       "word": "zh-w55d5-2",
+       "hanzi": "客服",
+       "pinyin": "kèfú"
+      }
+     ],
+     "answer": 0,
+     "sentence": "zh-s55d5-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q7814",
+     "type": "listen_true_false",
+     "audio": "这个商品的评价很好。",
+     "sentence": "zh-s55d5-2",
+     "statement": {
+      "ko": "이 상품은 후기가 좋아요.",
+      "en": "This product has good reviews."
+     },
+     "answer": true,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s55d3-1",
+     "zh-s55d3-2",
+     "zh-s55d3-3",
+     "zh-s55d3-4",
+     "zh-s55d4-1",
+     "zh-s55d4-2",
+     "zh-s55d4-3",
+     "zh-s55d4-4",
+     "zh-s55d5-1",
+     "zh-s55d5-2",
+     "zh-s55d5-3",
+     "zh-s55d5-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w55d3-1",
+        "zh-w55d3-2",
+        "zh-w55d4-1",
+        "zh-w55d4-2"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w55d5-1",
+        "zh-w55d5-2",
+        "zh-w55d5-3",
+        "zh-w55d5-4"
+       ],
+       "quizzes": [
+        "zh-q7801",
+        "zh-q7802",
+        "zh-q7803",
+        "zh-q7804",
+        "zh-q7805",
+        "zh-q7806"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q7807",
+        "zh-q7808",
+        "zh-q7809",
+        "zh-q7810",
+        "zh-q7814"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q7811",
+        "zh-q7812"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q7813"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d55d5",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w55d3-1",
+        "zh-w55d3-2",
+        "zh-w55d4-1",
+        "zh-w55d4-2"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w55d5-1",
+        "zh-w55d5-2",
+        "zh-w55d5-3",
+        "zh-w55d5-4"
+       ],
+       "sentences": [
+        "zh-s55d5-1",
+        "zh-s55d5-2",
+        "zh-s55d5-3",
+        "zh-s55d5-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q7807",
+        "zh-q7808",
+        "zh-q7809",
+        "zh-q7810",
+        "zh-q7814"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q7811",
+        "zh-q7812"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q7813"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d55d5",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 55,
+   "day": 6,
+   "id": "zh-w55d6",
+   "theme": {
+    "ko": "모의고사와 고객 센터 대화",
+    "en": "Mock test and a customer-service chat"
+   },
+   "newWords": [],
+   "sentences": [],
+   "quizzes": [
+    {
+     "id": "zh-q7821",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w55d3-1"
+     },
+     "audio": "优惠",
+     "options": [
+      {
+       "meaning": {
+        "ko": "할인, 혜택",
+        "en": "discount, deal"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "인터넷에서",
+        "en": "online"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "평가, 후기",
+        "en": "review, rating"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "배송비",
+        "en": "shipping fee"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q7822",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w55d4-1"
+     },
+     "audio": "退货",
+     "options": [
+      {
+       "meaning": {
+        "ko": "할인, 혜택",
+        "en": "discount, deal"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "결제하다",
+        "en": "pay"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "반품하다",
+        "en": "return goods"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "연락하다",
+        "en": "contact"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q7823",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "가격",
+       "en": "price"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w55d3-1",
+       "hanzi": "优惠",
+       "pinyin": "yōuhuì"
+      },
+      {
+       "word": "zh-w55d5-1",
+       "hanzi": "评价",
+       "pinyin": "píngjià"
+      },
+      {
+       "word": "zh-w55d5-2",
+       "hanzi": "客服",
+       "pinyin": "kèfú"
+      },
+      {
+       "word": "zh-w55d3-3",
+       "hanzi": "价钱",
+       "pinyin": "jiàqián"
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q7824",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "배송비",
+       "en": "shipping fee"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w55d4-1",
+       "hanzi": "退货",
+       "pinyin": "tuìhuò"
+      },
+      {
+       "word": "zh-w55d5-3",
+       "hanzi": "商品",
+       "pinyin": "shāngpǐn"
+      },
+      {
+       "word": "zh-w55d1-1",
+       "hanzi": "网上",
+       "pinyin": "wǎngshàng"
+      },
+      {
+       "word": "zh-w55d3-2",
+       "hanzi": "运费",
+       "pinyin": "yùnfèi"
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q7825",
+     "type": "listen_true_false",
+     "audio": "这件衣服是在网上买的。",
+     "sentence": "zh-s55d1-2",
+     "statement": {
+      "ko": "이 옷은 인터넷에서 산 거예요.",
+      "en": "I bought this top online."
+     },
+     "answer": true,
+     "xp": 10
+    },
+    {
+     "id": "zh-q7826",
+     "type": "listen_true_false",
+     "audio": "衣服的尺寸不合适。",
+     "sentence": "zh-s55d4-1",
+     "statement": {
+      "ko": "엄마가 먹을 걸 잔뜩 보내 주셨어요.",
+      "en": "Mum sent me lots of food."
+     },
+     "answer": false,
+     "xp": 10
+    },
+    {
+     "id": "zh-q7827",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "衣服",
+       "p": "yīfu"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "不",
+       "p": "bù"
+      },
+      {
+       "t": "合适",
+       "p": "héshì"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "옷 사이즈가 안 맞아요.",
+      "en": "The size doesn't fit."
+     },
+     "options": [
+      {
+       "word": "zh-w55d1-4",
+       "hanzi": "付款",
+       "pinyin": "fùkuǎn"
+      },
+      {
+       "word": "zh-w55d5-1",
+       "hanzi": "评价",
+       "pinyin": "píngjià"
+      },
+      {
+       "word": "zh-w55d1-3",
+       "hanzi": "订单",
+       "pinyin": "dìngdān"
+      },
+      {
+       "word": "zh-w55d4-3",
+       "hanzi": "尺寸",
+       "pinyin": "chǐcùn"
+      }
+     ],
+     "answer": 3,
+     "sentence": "zh-s55d4-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q7828",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "怎么",
+       "p": "zěnme"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "你们",
+       "p": "nǐmen"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "어떻게 연락하면 돼요?",
+      "en": "How can I contact you?"
+     },
+     "options": [
+      {
+       "word": "zh-w55d4-3",
+       "hanzi": "尺寸",
+       "pinyin": "chǐcùn"
+      },
+      {
+       "word": "zh-w55d4-4",
+       "hanzi": "联系",
+       "pinyin": "liánxì"
+      },
+      {
+       "word": "zh-w55d5-1",
+       "hanzi": "评价",
+       "pinyin": "píngjià"
+      },
+      {
+       "word": "zh-w55d3-2",
+       "hanzi": "运费",
+       "pinyin": "yùnfèi"
+      }
+     ],
+     "answer": 1,
+     "sentence": "zh-s55d4-4",
+     "xp": 15
+    },
+    {
+     "id": "zh-q7829",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "옷 사이즈가 안 맞아요.",
+       "en": "The size doesn't fit."
+      }
+     },
+     "blocks": [
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "尺寸",
+       "p": "chǐcùn"
+      },
+      {
+       "t": "不",
+       "p": "bù"
+      },
+      {
+       "t": "合适",
+       "p": "héshì"
+      },
+      {
+       "t": "衣服",
+       "p": "yīfu"
+      }
+     ],
+     "answer": [
+      "衣服",
+      "的",
+      "尺寸",
+      "不",
+      "合适"
+     ],
+     "sentence": "zh-s55d4-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q7830",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w55d4-4"
+     },
+     "audio": "联系",
+     "options": [
+      {
+       "meaning": {
+        "ko": "연락하다",
+        "en": "contact"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "택배",
+        "en": "express delivery"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "배송비",
+        "en": "shipping fee"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "쇼핑하다",
+        "en": "shop"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s55d3-1",
+     "zh-s55d3-2",
+     "zh-s55d3-3",
+     "zh-s55d3-4",
+     "zh-s55d4-1",
+     "zh-s55d4-2",
+     "zh-s55d4-3",
+     "zh-s55d4-4",
+     "zh-s55d5-1",
+     "zh-s55d5-2",
+     "zh-s55d5-3",
+     "zh-s55d5-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "mini_mock",
+       "minutes": 60,
+       "quizzes": [
+        "zh-q7821",
+        "zh-q7822",
+        "zh-q7823",
+        "zh-q7824",
+        "zh-q7825",
+        "zh-q7826",
+        "zh-q7827",
+        "zh-q7828",
+        "zh-q7829",
+        "zh-q7830"
+       ]
+      },
+      {
+       "block": "mistake_review",
+       "minutes": 30,
+       "srsWords": [
+        "zh-w55d1-1",
+        "zh-w55d2-2",
+        "zh-w55d3-3",
+        "zh-w55d4-1",
+        "zh-w55d5-4",
+        "zh-w55d5-2"
+       ]
+      },
+      {
+       "block": "weak_words",
+       "minutes": 20,
+       "srsWords": [
+        "zh-w55d2-4",
+        "zh-w55d3-4",
+        "zh-w55d5-2",
+        "zh-w55d5-3"
+       ]
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "story_mission",
+       "minutes": 60,
+       "mission": "zh-m55",
+       "quizzes": []
+      },
+      {
+       "block": "review",
+       "minutes": 50,
+       "srsWords": [
+        "zh-w55d1-1",
+        "zh-w55d2-2",
+        "zh-w55d3-3",
+        "zh-w55d4-1",
+        "zh-w55d5-4",
+        "zh-w55d5-2"
+       ]
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

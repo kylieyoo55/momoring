@@ -1,0 +1,6513 @@
+{
+ "meta": {
+  "app": "Momoring",
+  "language": "zh",
+  "scope": "week 60",
+  "version": "2026-12-23",
+  "nativeLanguages": [
+   "ko",
+   "en"
+  ],
+  "tracks": [
+   "exam",
+   "conversation"
+  ],
+  "rules": {
+   "romanizationUnderEveryChineseItem": true,
+   "maxShadowingSentencesPerDay": 10,
+   "speechRecognition": false,
+   "minutesPerDay": 120,
+   "answerChecking": "on-device (option index, block order)"
+  }
+ },
+ "words": {
+  "zh-w60d1-1": {
+   "id": "zh-w60d1-1",
+   "hanzi": "租",
+   "pinyin": "zū",
+   "meaning": {
+    "ko": "빌리다, 임대하다",
+    "en": "rent"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 60,
+   "day": 1
+  },
+  "zh-w60d1-2": {
+   "id": "zh-w60d1-2",
+   "hanzi": "房租",
+   "pinyin": "fángzū",
+   "meaning": {
+    "ko": "집세, 월세",
+    "en": "rent (money)"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 60,
+   "day": 1
+  },
+  "zh-w60d1-3": {
+   "id": "zh-w60d1-3",
+   "hanzi": "房东",
+   "pinyin": "fángdōng",
+   "meaning": {
+    "ko": "집주인",
+    "en": "landlord"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 60,
+   "day": 1
+  },
+  "zh-w60d1-4": {
+   "id": "zh-w60d1-4",
+   "hanzi": "合租",
+   "pinyin": "hézū",
+   "meaning": {
+    "ko": "함께 세 들다",
+    "en": "share a flat"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 60,
+   "day": 1
+  },
+  "zh-w60d2-1": {
+   "id": "zh-w60d2-1",
+   "hanzi": "面积",
+   "pinyin": "miànjī",
+   "meaning": {
+    "ko": "면적",
+    "en": "floor area"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 60,
+   "day": 2
+  },
+  "zh-w60d2-2": {
+   "id": "zh-w60d2-2",
+   "hanzi": "平方米",
+   "pinyin": "píngfāngmǐ",
+   "meaning": {
+    "ko": "제곱미터",
+    "en": "square metre"
+   },
+   "pos": "measure",
+   "image": "",
+   "hsk": 1,
+   "week": 60,
+   "day": 2
+  },
+  "zh-w60d2-3": {
+   "id": "zh-w60d2-3",
+   "hanzi": "阳台",
+   "pinyin": "yángtái",
+   "meaning": {
+    "ko": "베란다",
+    "en": "balcony"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 60,
+   "day": 2
+  },
+  "zh-w60d2-4": {
+   "id": "zh-w60d2-4",
+   "hanzi": "装修",
+   "pinyin": "zhuāngxiū",
+   "meaning": {
+    "ko": "인테리어, 리모델링",
+    "en": "decorate, renovation"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 60,
+   "day": 2
+  },
+  "zh-w60d3-1": {
+   "id": "zh-w60d3-1",
+   "hanzi": "家具",
+   "pinyin": "jiājù",
+   "meaning": {
+    "ko": "가구",
+    "en": "furniture"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 60,
+   "day": 3
+  },
+  "zh-w60d3-2": {
+   "id": "zh-w60d3-2",
+   "hanzi": "沙发",
+   "pinyin": "shāfā",
+   "meaning": {
+    "ko": "소파",
+    "en": "sofa"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 60,
+   "day": 3
+  },
+  "zh-w60d3-3": {
+   "id": "zh-w60d3-3",
+   "hanzi": "衣柜",
+   "pinyin": "yīguì",
+   "meaning": {
+    "ko": "옷장",
+    "en": "wardrobe"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 60,
+   "day": 3
+  },
+  "zh-w60d3-4": {
+   "id": "zh-w60d3-4",
+   "hanzi": "书架",
+   "pinyin": "shūjià",
+   "meaning": {
+    "ko": "책장",
+    "en": "bookshelf"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 60,
+   "day": 3
+  },
+  "zh-w60d4-1": {
+   "id": "zh-w60d4-1",
+   "hanzi": "押金",
+   "pinyin": "yājīn",
+   "meaning": {
+    "ko": "보증금",
+    "en": "deposit"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 60,
+   "day": 4
+  },
+  "zh-w60d4-2": {
+   "id": "zh-w60d4-2",
+   "hanzi": "交",
+   "pinyin": "jiāo",
+   "meaning": {
+    "ko": "내다, 제출하다",
+    "en": "pay, hand in"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 60,
+   "day": 4
+  },
+  "zh-w60d4-3": {
+   "id": "zh-w60d4-3",
+   "hanzi": "水电费",
+   "pinyin": "shuǐdiànfèi",
+   "meaning": {
+    "ko": "수도·전기 요금",
+    "en": "water and electricity bills"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 60,
+   "day": 4
+  },
+  "zh-w60d4-4": {
+   "id": "zh-w60d4-4",
+   "hanzi": "空",
+   "pinyin": "kōng",
+   "meaning": {
+    "ko": "비다",
+    "en": "empty"
+   },
+   "pos": "adj",
+   "image": "",
+   "hsk": 1,
+   "week": 60,
+   "day": 4
+  },
+  "zh-w60d5-1": {
+   "id": "zh-w60d5-1",
+   "hanzi": "附近",
+   "pinyin": "fùjìn",
+   "meaning": {
+    "ko": "근처",
+    "en": "nearby"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 60,
+   "day": 5
+  },
+  "zh-w60d5-2": {
+   "id": "zh-w60d5-2",
+   "hanzi": "交通",
+   "pinyin": "jiāotōng",
+   "meaning": {
+    "ko": "교통",
+    "en": "transport"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 60,
+   "day": 5
+  },
+  "zh-w60d5-3": {
+   "id": "zh-w60d5-3",
+   "hanzi": "超市",
+   "pinyin": "chāoshì",
+   "meaning": {
+    "ko": "슈퍼마켓",
+    "en": "supermarket"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 60,
+   "day": 5
+  },
+  "zh-w60d5-4": {
+   "id": "zh-w60d5-4",
+   "hanzi": "小区",
+   "pinyin": "xiǎoqū",
+   "meaning": {
+    "ko": "아파트 단지",
+    "en": "housing estate"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 60,
+   "day": 5
+  }
+ },
+ "sentences": {
+  "zh-s60d1-1": {
+   "id": "zh-s60d1-1",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "想",
+     "p": "xiǎng"
+    },
+    {
+     "t": "租",
+     "p": "zū"
+    },
+    {
+     "t": "一",
+     "p": "yí"
+    },
+    {
+     "t": "套",
+     "p": "tào"
+    },
+    {
+     "t": "房子",
+     "p": "fángzi"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我想租一套房子。",
+   "pinyin": "Wǒ xiǎng zū yí tào fángzi.",
+   "meaning": {
+    "ko": "집을 하나 빌리고 싶어요.",
+    "en": "I want to rent a flat."
+   },
+   "week": 60,
+   "day": 1
+  },
+  "zh-s60d1-2": {
+   "id": "zh-s60d1-2",
+   "tokens": [
+    {
+     "t": "房租",
+     "p": "fángzū"
+    },
+    {
+     "t": "一",
+     "p": "yí"
+    },
+    {
+     "t": "个",
+     "p": "ge"
+    },
+    {
+     "t": "月",
+     "p": "yuè"
+    },
+    {
+     "t": "多少",
+     "p": "duōshao"
+    },
+    {
+     "t": "钱",
+     "p": "qián"
+    },
+    {
+     "t": "？",
+     "p": ""
+    }
+   ],
+   "hanzi": "房租一个月多少钱？",
+   "pinyin": "Fángzū yí ge yuè duōshao qián?",
+   "meaning": {
+    "ko": "월세가 한 달에 얼마예요?",
+    "en": "How much is the rent a month?"
+   },
+   "week": 60,
+   "day": 1
+  },
+  "zh-s60d1-3": {
+   "id": "zh-s60d1-3",
+   "tokens": [
+    {
+     "t": "太",
+     "p": "tài"
+    },
+    {
+     "t": "贵",
+     "p": "guì"
+    },
+    {
+     "t": "了",
+     "p": "le"
+    },
+    {
+     "t": "，",
+     "p": ""
+    },
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "租",
+     "p": "zū"
+    },
+    {
+     "t": "不",
+     "p": "bu"
+    },
+    {
+     "t": "起",
+     "p": "qǐ"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "太贵了，我租不起。",
+   "pinyin": "Tài guì le, wǒ zū bu qǐ.",
+   "meaning": {
+    "ko": "너무 비싸서 빌릴 여유가 없어요.",
+    "en": "Too expensive, I can't afford it."
+   },
+   "week": 60,
+   "day": 1
+  },
+  "zh-s60d1-4": {
+   "id": "zh-s60d1-4",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "跟",
+     "p": "gēn"
+    },
+    {
+     "t": "朋友",
+     "p": "péngyou"
+    },
+    {
+     "t": "合租",
+     "p": "hézū"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我跟朋友合租。",
+   "pinyin": "Wǒ gēn péngyou hézū.",
+   "meaning": {
+    "ko": "친구랑 같이 세 들어 살아요.",
+    "en": "I share a flat with a friend."
+   },
+   "week": 60,
+   "day": 1
+  },
+  "zh-s60d2-1": {
+   "id": "zh-s60d2-1",
+   "tokens": [
+    {
+     "t": "房子",
+     "p": "fángzi"
+    },
+    {
+     "t": "的",
+     "p": "de"
+    },
+    {
+     "t": "面积",
+     "p": "miànjī"
+    },
+    {
+     "t": "是",
+     "p": "shì"
+    },
+    {
+     "t": "多少",
+     "p": "duōshao"
+    },
+    {
+     "t": "？",
+     "p": ""
+    }
+   ],
+   "hanzi": "房子的面积是多少？",
+   "pinyin": "Fángzi de miànjī shì duōshao?",
+   "meaning": {
+    "ko": "집 면적이 얼마예요?",
+    "en": "How big is the flat?"
+   },
+   "week": 60,
+   "day": 2
+  },
+  "zh-s60d2-2": {
+   "id": "zh-s60d2-2",
+   "tokens": [
+    {
+     "t": "大概",
+     "p": "dàgài"
+    },
+    {
+     "t": "五十",
+     "p": "wǔshí"
+    },
+    {
+     "t": "平方米",
+     "p": "píngfāngmǐ"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "大概五十平方米。",
+   "pinyin": "Dàgài wǔshí píngfāngmǐ.",
+   "meaning": {
+    "ko": "대략 50제곱미터예요.",
+    "en": "About fifty square metres."
+   },
+   "week": 60,
+   "day": 2
+  },
+  "zh-s60d2-3": {
+   "id": "zh-s60d2-3",
+   "tokens": [
+    {
+     "t": "阳台",
+     "p": "yángtái"
+    },
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "大",
+     "p": "dà"
+    },
+    {
+     "t": "，",
+     "p": ""
+    },
+    {
+     "t": "可以",
+     "p": "kěyǐ"
+    },
+    {
+     "t": "在",
+     "p": "zài"
+    },
+    {
+     "t": "那儿",
+     "p": "nàr"
+    },
+    {
+     "t": "喝",
+     "p": "hē"
+    },
+    {
+     "t": "茶",
+     "p": "chá"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "阳台很大，可以在那儿喝茶。",
+   "pinyin": "Yángtái hěn dà, kěyǐ zài nàr hē chá.",
+   "meaning": {
+    "ko": "베란다가 커서 거기서 차를 마실 수 있어요.",
+    "en": "The balcony's big enough to have tea out there."
+   },
+   "week": 60,
+   "day": 2
+  },
+  "zh-s60d2-4": {
+   "id": "zh-s60d2-4",
+   "tokens": [
+    {
+     "t": "这",
+     "p": "zhè"
+    },
+    {
+     "t": "套",
+     "p": "tào"
+    },
+    {
+     "t": "房子",
+     "p": "fángzi"
+    },
+    {
+     "t": "刚",
+     "p": "gāng"
+    },
+    {
+     "t": "装修",
+     "p": "zhuāngxiū"
+    },
+    {
+     "t": "好",
+     "p": "hǎo"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "这套房子刚装修好。",
+   "pinyin": "Zhè tào fángzi gāng zhuāngxiū hǎo.",
+   "meaning": {
+    "ko": "이 집은 막 인테리어를 끝냈어요.",
+    "en": "This flat was just done up."
+   },
+   "week": 60,
+   "day": 2
+  },
+  "zh-s60d3-1": {
+   "id": "zh-s60d3-1",
+   "tokens": [
+    {
+     "t": "房子",
+     "p": "fángzi"
+    },
+    {
+     "t": "里",
+     "p": "li"
+    },
+    {
+     "t": "有",
+     "p": "yǒu"
+    },
+    {
+     "t": "家具",
+     "p": "jiājù"
+    },
+    {
+     "t": "吗",
+     "p": "ma"
+    },
+    {
+     "t": "？",
+     "p": ""
+    }
+   ],
+   "hanzi": "房子里有家具吗？",
+   "pinyin": "Fángzi li yǒu jiājù ma?",
+   "meaning": {
+    "ko": "집에 가구가 있어요?",
+    "en": "Is the flat furnished?"
+   },
+   "week": 60,
+   "day": 3
+  },
+  "zh-s60d3-2": {
+   "id": "zh-s60d3-2",
+   "tokens": [
+    {
+     "t": "客厅",
+     "p": "kètīng"
+    },
+    {
+     "t": "里",
+     "p": "li"
+    },
+    {
+     "t": "有",
+     "p": "yǒu"
+    },
+    {
+     "t": "一个",
+     "p": "yíge"
+    },
+    {
+     "t": "大",
+     "p": "dà"
+    },
+    {
+     "t": "沙发",
+     "p": "shāfā"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "客厅里有一个大沙发。",
+   "pinyin": "Kètīng li yǒu yíge dà shāfā.",
+   "meaning": {
+    "ko": "거실에 큰 소파가 있어요.",
+    "en": "There's a big sofa in the living room."
+   },
+   "week": 60,
+   "day": 3
+  },
+  "zh-s60d3-3": {
+   "id": "zh-s60d3-3",
+   "tokens": [
+    {
+     "t": "卧室",
+     "p": "wòshì"
+    },
+    {
+     "t": "的",
+     "p": "de"
+    },
+    {
+     "t": "衣柜",
+     "p": "yīguì"
+    },
+    {
+     "t": "有",
+     "p": "yǒu"
+    },
+    {
+     "t": "一点儿",
+     "p": "yìdiǎnr"
+    },
+    {
+     "t": "小",
+     "p": "xiǎo"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "卧室的衣柜有一点儿小。",
+   "pinyin": "Wòshì de yīguì yǒu yìdiǎnr xiǎo.",
+   "meaning": {
+    "ko": "침실 옷장이 좀 작아요.",
+    "en": "The bedroom wardrobe is a bit small."
+   },
+   "week": 60,
+   "day": 3
+  },
+  "zh-s60d3-4": {
+   "id": "zh-s60d3-4",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "想",
+     "p": "xiǎng"
+    },
+    {
+     "t": "买",
+     "p": "mǎi"
+    },
+    {
+     "t": "一个",
+     "p": "yíge"
+    },
+    {
+     "t": "书架",
+     "p": "shūjià"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我想买一个书架。",
+   "pinyin": "Wǒ xiǎng mǎi yíge shūjià.",
+   "meaning": {
+    "ko": "책장을 하나 사고 싶어요.",
+    "en": "I want to buy a bookshelf."
+   },
+   "week": 60,
+   "day": 3
+  },
+  "zh-s60d4-1": {
+   "id": "zh-s60d4-1",
+   "tokens": [
+    {
+     "t": "押金",
+     "p": "yājīn"
+    },
+    {
+     "t": "是",
+     "p": "shì"
+    },
+    {
+     "t": "一",
+     "p": "yí"
+    },
+    {
+     "t": "个",
+     "p": "ge"
+    },
+    {
+     "t": "月",
+     "p": "yuè"
+    },
+    {
+     "t": "的",
+     "p": "de"
+    },
+    {
+     "t": "房租",
+     "p": "fángzū"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "押金是一个月的房租。",
+   "pinyin": "Yājīn shì yí ge yuè de fángzū.",
+   "meaning": {
+    "ko": "보증금은 한 달 치 월세예요.",
+    "en": "The deposit is one month's rent."
+   },
+   "week": 60,
+   "day": 4
+  },
+  "zh-s60d4-2": {
+   "id": "zh-s60d4-2",
+   "tokens": [
+    {
+     "t": "房租",
+     "p": "fángzū"
+    },
+    {
+     "t": "每",
+     "p": "měi"
+    },
+    {
+     "t": "个",
+     "p": "ge"
+    },
+    {
+     "t": "月",
+     "p": "yuè"
+    },
+    {
+     "t": "一",
+     "p": "yī"
+    },
+    {
+     "t": "号",
+     "p": "hào"
+    },
+    {
+     "t": "交",
+     "p": "jiāo"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "房租每个月一号交。",
+   "pinyin": "Fángzū měi ge yuè yī hào jiāo.",
+   "meaning": {
+    "ko": "월세는 매달 1일에 내요.",
+    "en": "Rent is due on the 1st of each month."
+   },
+   "week": 60,
+   "day": 4
+  },
+  "zh-s60d4-3": {
+   "id": "zh-s60d4-3",
+   "tokens": [
+    {
+     "t": "房租",
+     "p": "fángzū"
+    },
+    {
+     "t": "里",
+     "p": "li"
+    },
+    {
+     "t": "有",
+     "p": "yǒu"
+    },
+    {
+     "t": "水电费",
+     "p": "shuǐdiànfèi"
+    },
+    {
+     "t": "吗",
+     "p": "ma"
+    },
+    {
+     "t": "？",
+     "p": ""
+    }
+   ],
+   "hanzi": "房租里有水电费吗？",
+   "pinyin": "Fángzū li yǒu shuǐdiànfèi ma?",
+   "meaning": {
+    "ko": "수도·전기 요금이 월세에 포함돼요?",
+    "en": "Are bills included in the rent?"
+   },
+   "week": 60,
+   "day": 4
+  },
+  "zh-s60d4-4": {
+   "id": "zh-s60d4-4",
+   "tokens": [
+    {
+     "t": "这个",
+     "p": "zhège"
+    },
+    {
+     "t": "房间",
+     "p": "fángjiān"
+    },
+    {
+     "t": "还",
+     "p": "hái"
+    },
+    {
+     "t": "是",
+     "p": "shì"
+    },
+    {
+     "t": "空",
+     "p": "kōng"
+    },
+    {
+     "t": "的",
+     "p": "de"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "这个房间还是空的。",
+   "pinyin": "Zhège fángjiān hái shì kōng de.",
+   "meaning": {
+    "ko": "이 방은 아직 비어 있어요.",
+    "en": "This room is still empty."
+   },
+   "week": 60,
+   "day": 4
+  },
+  "zh-s60d5-1": {
+   "id": "zh-s60d5-1",
+   "tokens": [
+    {
+     "t": "附近",
+     "p": "fùjìn"
+    },
+    {
+     "t": "有",
+     "p": "yǒu"
+    },
+    {
+     "t": "超市",
+     "p": "chāoshì"
+    },
+    {
+     "t": "吗",
+     "p": "ma"
+    },
+    {
+     "t": "？",
+     "p": ""
+    }
+   ],
+   "hanzi": "附近有超市吗？",
+   "pinyin": "Fùjìn yǒu chāoshì ma?",
+   "meaning": {
+    "ko": "근처에 슈퍼마켓 있어요?",
+    "en": "Is there a supermarket nearby?"
+   },
+   "week": 60,
+   "day": 5
+  },
+  "zh-s60d5-2": {
+   "id": "zh-s60d5-2",
+   "tokens": [
+    {
+     "t": "这儿",
+     "p": "zhèr"
+    },
+    {
+     "t": "离",
+     "p": "lí"
+    },
+    {
+     "t": "地铁站",
+     "p": "dìtiězhàn"
+    },
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "近",
+     "p": "jìn"
+    },
+    {
+     "t": "，",
+     "p": ""
+    },
+    {
+     "t": "交通",
+     "p": "jiāotōng"
+    },
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "方便",
+     "p": "fāngbiàn"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "这儿离地铁站很近，交通很方便。",
+   "pinyin": "Zhèr lí dìtiězhàn hěn jìn, jiāotōng hěn fāngbiàn.",
+   "meaning": {
+    "ko": "여기는 지하철역이 가까워서 교통이 편해요.",
+    "en": "It's close to the subway — very handy for transport."
+   },
+   "week": 60,
+   "day": 5
+  },
+  "zh-s60d5-3": {
+   "id": "zh-s60d5-3",
+   "tokens": [
+    {
+     "t": "这个",
+     "p": "zhège"
+    },
+    {
+     "t": "小区",
+     "p": "xiǎoqū"
+    },
+    {
+     "t": "又",
+     "p": "yòu"
+    },
+    {
+     "t": "安静",
+     "p": "ānjìng"
+    },
+    {
+     "t": "又",
+     "p": "yòu"
+    },
+    {
+     "t": "干净",
+     "p": "gānjìng"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "这个小区又安静又干净。",
+   "pinyin": "Zhège xiǎoqū yòu ānjìng yòu gānjìng.",
+   "meaning": {
+    "ko": "이 단지는 조용하고 깨끗해요.",
+    "en": "This estate is quiet and clean."
+   },
+   "week": 60,
+   "day": 5
+  },
+  "zh-s60d5-4": {
+   "id": "zh-s60d5-4",
+   "tokens": [
+    {
+     "t": "小区",
+     "p": "xiǎoqū"
+    },
+    {
+     "t": "里",
+     "p": "li"
+    },
+    {
+     "t": "有",
+     "p": "yǒu"
+    },
+    {
+     "t": "一个",
+     "p": "yíge"
+    },
+    {
+     "t": "小",
+     "p": "xiǎo"
+    },
+    {
+     "t": "公园",
+     "p": "gōngyuán"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "小区里有一个小公园。",
+   "pinyin": "Xiǎoqū li yǒu yíge xiǎo gōngyuán.",
+   "meaning": {
+    "ko": "단지 안에 작은 공원이 있어요.",
+    "en": "There's a little park in the estate."
+   },
+   "week": 60,
+   "day": 5
+  }
+ },
+ "grammar": {
+  "zh-g60-0": {
+   "week": 60,
+   "text": {
+    "ko": "离 + 장소 + 远/近: ~에서 멀어요/가까워요. 동사 + 得 + 起 / 不起: ~할 여유가 있어요/없어요(租得起). 又 A 又 B: A하면서 B해요.",
+    "en": "离 + place + 远/近: far from / near. verb + 得起 / 不起: can / can't afford to (租得起). 又 A 又 B: both A and B."
+   },
+   "examples": [
+    "zh-s60d5-2",
+    "zh-s60d1-3"
+   ]
+  }
+ },
+ "missions": {
+  "zh-m60": {
+   "id": "zh-m60",
+   "title": {
+    "ko": "집주인과 집 보기",
+    "en": "Viewing a flat with the landlord"
+   },
+   "steps": [
+    {
+     "speaker": "房东",
+     "tokens": [
+      {
+       "t": "你好",
+       "p": "nǐhǎo"
+      },
+      {
+       "t": "，",
+       "p": ""
+      },
+      {
+       "t": "这",
+       "p": "zhè"
+      },
+      {
+       "t": "就",
+       "p": "jiù"
+      },
+      {
+       "t": "是",
+       "p": "shì"
+      },
+      {
+       "t": "房子",
+       "p": "fángzi"
+      },
+      {
+       "t": "，",
+       "p": ""
+      },
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "看",
+       "p": "kàn"
+      },
+      {
+       "t": "看",
+       "p": "kan"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "hanzi": "你好，这就是房子，你看看。",
+     "pinyin": "Nǐhǎo, zhè jiù shì fángzi, nǐ kàn kan.",
+     "meaning": {
+      "ko": "안녕하세요, 이 집이에요, 둘러보세요.",
+      "en": "Hello, here's the flat — have a look."
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "房子",
+         "p": "fángzi"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "好",
+         "p": "hǎo"
+        },
+        {
+         "t": "。",
+         "p": ""
+        },
+        {
+         "t": "房租",
+         "p": "fángzū"
+        },
+        {
+         "t": "一",
+         "p": "yí"
+        },
+        {
+         "t": "个",
+         "p": "ge"
+        },
+        {
+         "t": "月",
+         "p": "yuè"
+        },
+        {
+         "t": "多少",
+         "p": "duōshao"
+        },
+        {
+         "t": "钱",
+         "p": "qián"
+        },
+        {
+         "t": "？",
+         "p": ""
+        }
+       ],
+       "hanzi": "房子很好。房租一个月多少钱？",
+       "pinyin": "Fángzi hěn hǎo. fángzū yí ge yuè duōshao qián?",
+       "meaning": {
+        "ko": "집 좋네요. 월세가 한 달에 얼마예요?",
+        "en": "Nice place. How much is the rent?"
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "想",
+         "p": "xiǎng"
+        },
+        {
+         "t": "买",
+         "p": "mǎi"
+        },
+        {
+         "t": "一个",
+         "p": "yíge"
+        },
+        {
+         "t": "书架",
+         "p": "shūjià"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我想买一个书架。",
+       "pinyin": "Wǒ xiǎng mǎi yíge shūjià.",
+       "meaning": {
+        "ko": "책장 하나 사고 싶어요.",
+        "en": "I want a bookshelf."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "房东",
+     "tokens": [
+      {
+       "t": "房租",
+       "p": "fángzū"
+      },
+      {
+       "t": "不",
+       "p": "bú"
+      },
+      {
+       "t": "贵",
+       "p": "guì"
+      },
+      {
+       "t": "，",
+       "p": ""
+      },
+      {
+       "t": "押金",
+       "p": "yājīn"
+      },
+      {
+       "t": "是",
+       "p": "shì"
+      },
+      {
+       "t": "一",
+       "p": "yí"
+      },
+      {
+       "t": "个",
+       "p": "ge"
+      },
+      {
+       "t": "月",
+       "p": "yuè"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "房租",
+       "p": "fángzū"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "hanzi": "房租不贵，押金是一个月的房租。",
+     "pinyin": "Fángzū bú guì, yājīn shì yí ge yuè de fángzū.",
+     "meaning": {
+      "ko": "월세는 안 비싸요, 보증금은 한 달 치 월세예요.",
+      "en": "The rent isn't high; the deposit is a month's rent."
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "房租",
+         "p": "fángzū"
+        },
+        {
+         "t": "里",
+         "p": "li"
+        },
+        {
+         "t": "有",
+         "p": "yǒu"
+        },
+        {
+         "t": "水电费",
+         "p": "shuǐdiànfèi"
+        },
+        {
+         "t": "吗",
+         "p": "ma"
+        },
+        {
+         "t": "？",
+         "p": ""
+        }
+       ],
+       "hanzi": "房租里有水电费吗？",
+       "pinyin": "Fángzū li yǒu shuǐdiànfèi ma?",
+       "meaning": {
+        "ko": "수도·전기 요금이 월세에 포함돼요?",
+        "en": "Are bills included?"
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "阳台",
+         "p": "yángtái"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "大",
+         "p": "dà"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "可以",
+         "p": "kěyǐ"
+        },
+        {
+         "t": "在",
+         "p": "zài"
+        },
+        {
+         "t": "那儿",
+         "p": "nàr"
+        },
+        {
+         "t": "喝",
+         "p": "hē"
+        },
+        {
+         "t": "茶",
+         "p": "chá"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "阳台很大，可以在那儿喝茶。",
+       "pinyin": "Yángtái hěn dà, kěyǐ zài nàr hē chá.",
+       "meaning": {
+        "ko": "베란다 커서 거기서 차 마시면 좋겠어요.",
+        "en": "Big balcony — nice for tea."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d60d1": {
+   "id": "zh-d60d1",
+   "title": {
+    "ko": "같이 살래?",
+    "en": "Want to flat-share?"
+   },
+   "steps": [
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "想",
+       "p": "xiǎng"
+      },
+      {
+       "t": "租",
+       "p": "zū"
+      },
+      {
+       "t": "房子",
+       "p": "fángzi"
+      },
+      {
+       "t": "，",
+       "p": ""
+      },
+      {
+       "t": "可是",
+       "p": "kěshì"
+      },
+      {
+       "t": "房租",
+       "p": "fángzū"
+      },
+      {
+       "t": "太",
+       "p": "tài"
+      },
+      {
+       "t": "贵",
+       "p": "guì"
+      },
+      {
+       "t": "了",
+       "p": "le"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "hanzi": "我想租房子，可是房租太贵了。",
+     "pinyin": "Wǒ xiǎng zū fángzi, kěshì fángzū tài guì le.",
+     "meaning": {
+      "ko": "집 구하고 싶은데 월세가 너무 비싸.",
+      "en": "I want to rent, but rents are so high."
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "我们",
+         "p": "wǒmen"
+        },
+        {
+         "t": "合租",
+         "p": "hézū"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "怎么样",
+         "p": "zěnmeyàng"
+        },
+        {
+         "t": "？",
+         "p": ""
+        }
+       ],
+       "hanzi": "我们合租，怎么样？",
+       "pinyin": "Wǒmen hézū, zěnmeyàng?",
+       "meaning": {
+        "ko": "우리 같이 살면 어때?",
+        "en": "How about we share?"
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "客厅",
+         "p": "kètīng"
+        },
+        {
+         "t": "里",
+         "p": "li"
+        },
+        {
+         "t": "有",
+         "p": "yǒu"
+        },
+        {
+         "t": "一个",
+         "p": "yíge"
+        },
+        {
+         "t": "大",
+         "p": "dà"
+        },
+        {
+         "t": "沙发",
+         "p": "shāfā"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "客厅里有一个大沙发。",
+       "pinyin": "Kètīng li yǒu yíge dà shāfā.",
+       "meaning": {
+        "ko": "거실에 큰 소파 있어.",
+        "en": "There's a big sofa in the lounge."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "好",
+       "p": "hǎo"
+      },
+      {
+       "t": "主意",
+       "p": "zhǔyi"
+      },
+      {
+       "t": "！",
+       "p": ""
+      },
+      {
+       "t": "一个人",
+       "p": "yígerén"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "租",
+       "p": "zū"
+      },
+      {
+       "t": "不",
+       "p": "bu"
+      },
+      {
+       "t": "起",
+       "p": "qǐ"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "hanzi": "好主意！一个人我租不起。",
+     "pinyin": "Hǎo zhǔyi! yígerén wǒ zū bu qǐ.",
+     "meaning": {
+      "ko": "좋은 생각! 혼자서는 감당이 안 돼.",
+      "en": "Good idea! I can't afford it alone."
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "那",
+         "p": "nà"
+        },
+        {
+         "t": "我们",
+         "p": "wǒmen"
+        },
+        {
+         "t": "周末",
+         "p": "zhōumò"
+        },
+        {
+         "t": "一起",
+         "p": "yìqǐ"
+        },
+        {
+         "t": "去",
+         "p": "qù"
+        },
+        {
+         "t": "看",
+         "p": "kàn"
+        },
+        {
+         "t": "房子",
+         "p": "fángzi"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "那我们周末一起去看房子。",
+       "pinyin": "Nà wǒmen zhōumò yìqǐ qù kàn fángzi.",
+       "meaning": {
+        "ko": "그럼 주말에 같이 집 보러 가자.",
+        "en": "Then let's go flat-hunting this weekend."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "押金",
+         "p": "yājīn"
+        },
+        {
+         "t": "是",
+         "p": "shì"
+        },
+        {
+         "t": "一",
+         "p": "yí"
+        },
+        {
+         "t": "个",
+         "p": "ge"
+        },
+        {
+         "t": "月",
+         "p": "yuè"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "房租",
+         "p": "fángzū"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "押金是一个月的房租。",
+       "pinyin": "Yājīn shì yí ge yuè de fángzū.",
+       "meaning": {
+        "ko": "보증금은 한 달 치 월세야.",
+        "en": "The deposit is a month's rent."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d60d2": {
+   "id": "zh-d60d2",
+   "title": {
+    "ko": "집이 넓어?",
+    "en": "Is it big?"
+   },
+   "steps": [
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "看",
+       "p": "kàn"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "房子",
+       "p": "fángzi"
+      },
+      {
+       "t": "大",
+       "p": "dà"
+      },
+      {
+       "t": "不",
+       "p": "bu"
+      },
+      {
+       "t": "大",
+       "p": "dà"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "你看的房子大不大？",
+     "pinyin": "Nǐ kàn de fángzi dà bu dà?",
+     "meaning": {
+      "ko": "네가 본 집 넓어?",
+      "en": "Is the flat you saw big?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "小",
+         "p": "xiǎo"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "大概",
+         "p": "dàgài"
+        },
+        {
+         "t": "六十",
+         "p": "liùshí"
+        },
+        {
+         "t": "平方米",
+         "p": "píngfāngmǐ"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "不小，大概六十平方米。",
+       "pinyin": "Bù xiǎo, dàgài liùshí píngfāngmǐ.",
+       "meaning": {
+        "ko": "안 작아, 대략 60제곱미터야.",
+        "en": "Not small, about sixty square metres."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "附近",
+         "p": "fùjìn"
+        },
+        {
+         "t": "有",
+         "p": "yǒu"
+        },
+        {
+         "t": "超市",
+         "p": "chāoshì"
+        },
+        {
+         "t": "吗",
+         "p": "ma"
+        },
+        {
+         "t": "？",
+         "p": ""
+        }
+       ],
+       "hanzi": "附近有超市吗？",
+       "pinyin": "Fùjìn yǒu chāoshì ma?",
+       "meaning": {
+        "ko": "근처에 마트 있어?",
+        "en": "Any supermarket nearby?"
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "有",
+       "p": "yǒu"
+      },
+      {
+       "t": "阳台",
+       "p": "yángtái"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "有阳台吗？",
+     "pinyin": "Yǒu yángtái ma?",
+     "meaning": {
+      "ko": "베란다 있어?",
+      "en": "Is there a balcony?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "有",
+         "p": "yǒu"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "而且",
+         "p": "érqiě"
+        },
+        {
+         "t": "刚",
+         "p": "gāng"
+        },
+        {
+         "t": "装修",
+         "p": "zhuāngxiū"
+        },
+        {
+         "t": "好",
+         "p": "hǎo"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "有，而且刚装修好。",
+       "pinyin": "Yǒu, érqiě gāng zhuāngxiū hǎo.",
+       "meaning": {
+        "ko": "있어, 게다가 인테리어도 막 끝났어.",
+        "en": "Yes, and it's just been done up."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "跟",
+         "p": "gēn"
+        },
+        {
+         "t": "朋友",
+         "p": "péngyou"
+        },
+        {
+         "t": "合租",
+         "p": "hézū"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我跟朋友合租。",
+       "pinyin": "Wǒ gēn péngyou hézū.",
+       "meaning": {
+        "ko": "친구랑 같이 살아.",
+        "en": "I share with a friend."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d60d3": {
+   "id": "zh-d60d3",
+   "title": {
+    "ko": "가구 있어요?",
+    "en": "Furnished?"
+   },
+   "steps": [
+    {
+     "speaker": "房东",
+     "tokens": [
+      {
+       "t": "房子",
+       "p": "fángzi"
+      },
+      {
+       "t": "里",
+       "p": "li"
+      },
+      {
+       "t": "有",
+       "p": "yǒu"
+      },
+      {
+       "t": "家具",
+       "p": "jiājù"
+      },
+      {
+       "t": "，",
+       "p": ""
+      },
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "看",
+       "p": "kàn"
+      },
+      {
+       "t": "一下",
+       "p": "yíxià"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "hanzi": "房子里有家具，你看一下。",
+     "pinyin": "Fángzi li yǒu jiājù, nǐ kàn yíxià.",
+     "meaning": {
+      "ko": "집에 가구 있어요, 한번 보세요.",
+      "en": "It's furnished — take a look."
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "沙发",
+         "p": "shāfā"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "舒服",
+         "p": "shūfu"
+        },
+        {
+         "t": "。",
+         "p": ""
+        },
+        {
+         "t": "衣柜",
+         "p": "yīguì"
+        },
+        {
+         "t": "有",
+         "p": "yǒu"
+        },
+        {
+         "t": "一点儿",
+         "p": "yìdiǎnr"
+        },
+        {
+         "t": "小",
+         "p": "xiǎo"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "沙发很舒服。衣柜有一点儿小。",
+       "pinyin": "Shāfā hěn shūfu. yīguì yǒu yìdiǎnr xiǎo.",
+       "meaning": {
+        "ko": "소파가 편하네요. 옷장은 좀 작아요.",
+        "en": "Comfy sofa. The wardrobe's a bit small."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "大概",
+         "p": "dàgài"
+        },
+        {
+         "t": "五十",
+         "p": "wǔshí"
+        },
+        {
+         "t": "平方米",
+         "p": "píngfāngmǐ"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "大概五十平方米。",
+       "pinyin": "Dàgài wǔshí píngfāngmǐ.",
+       "meaning": {
+        "ko": "대략 50제곱미터예요.",
+        "en": "About fifty square metres."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "房东",
+     "tokens": [
+      {
+       "t": "没",
+       "p": "méi"
+      },
+      {
+       "t": "关系",
+       "p": "guānxi"
+      },
+      {
+       "t": "，",
+       "p": ""
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "可以",
+       "p": "kěyǐ"
+      },
+      {
+       "t": "换",
+       "p": "huàn"
+      },
+      {
+       "t": "一个",
+       "p": "yíge"
+      },
+      {
+       "t": "大",
+       "p": "dà"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "hanzi": "没关系，我可以换一个大的。",
+     "pinyin": "Méi guānxi, wǒ kěyǐ huàn yíge dà de.",
+     "meaning": {
+      "ko": "괜찮아요, 큰 걸로 바꿔 드릴게요.",
+      "en": "No problem, I can swap in a bigger one."
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "太",
+         "p": "tài"
+        },
+        {
+         "t": "好",
+         "p": "hǎo"
+        },
+        {
+         "t": "了",
+         "p": "le"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "谢谢",
+         "p": "xièxie"
+        },
+        {
+         "t": "！",
+         "p": ""
+        }
+       ],
+       "hanzi": "太好了，谢谢！",
+       "pinyin": "Tài hǎo le, xièxie!",
+       "meaning": {
+        "ko": "잘됐다, 감사해요!",
+        "en": "Great, thanks!"
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "这",
+         "p": "zhè"
+        },
+        {
+         "t": "儿",
+         "p": "r"
+        },
+        {
+         "t": "离",
+         "p": "lí"
+        },
+        {
+         "t": "地铁站",
+         "p": "dìtiězhàn"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "近",
+         "p": "jìn"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "这儿离地铁站很近。",
+       "pinyin": "Zhè r lí dìtiězhàn hěn jìn.",
+       "meaning": {
+        "ko": "여기 지하철역이 가까워요.",
+        "en": "It's close to the subway."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d60d4": {
+   "id": "zh-d60d4",
+   "title": {
+    "ko": "보증금은요?",
+    "en": "What about the deposit?"
+   },
+   "steps": [
+    {
+     "speaker": "房东",
+     "tokens": [
+      {
+       "t": "房租",
+       "p": "fángzū"
+      },
+      {
+       "t": "每",
+       "p": "měi"
+      },
+      {
+       "t": "个",
+       "p": "ge"
+      },
+      {
+       "t": "月",
+       "p": "yuè"
+      },
+      {
+       "t": "一",
+       "p": "yī"
+      },
+      {
+       "t": "号",
+       "p": "hào"
+      },
+      {
+       "t": "交",
+       "p": "jiāo"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "hanzi": "房租每个月一号交。",
+     "pinyin": "Fángzū měi ge yuè yī hào jiāo.",
+     "meaning": {
+      "ko": "월세는 매달 1일에 내요.",
+      "en": "Rent is due on the 1st."
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "好",
+         "p": "hǎo"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "。",
+         "p": ""
+        },
+        {
+         "t": "押金",
+         "p": "yājīn"
+        },
+        {
+         "t": "是",
+         "p": "shì"
+        },
+        {
+         "t": "多少",
+         "p": "duōshao"
+        },
+        {
+         "t": "？",
+         "p": ""
+        }
+       ],
+       "hanzi": "好的。押金是多少？",
+       "pinyin": "Hǎo de. yājīn shì duōshao?",
+       "meaning": {
+        "ko": "네. 보증금은 얼마예요?",
+        "en": "OK. How much is the deposit?"
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "卧室",
+         "p": "wòshì"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "衣柜",
+         "p": "yīguì"
+        },
+        {
+         "t": "有",
+         "p": "yǒu"
+        },
+        {
+         "t": "一点儿",
+         "p": "yìdiǎnr"
+        },
+        {
+         "t": "小",
+         "p": "xiǎo"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "卧室的衣柜有一点儿小。",
+       "pinyin": "Wòshì de yīguì yǒu yìdiǎnr xiǎo.",
+       "meaning": {
+        "ko": "침실 옷장이 좀 작아요.",
+        "en": "The wardrobe's a bit small."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "房东",
+     "tokens": [
+      {
+       "t": "押金",
+       "p": "yājīn"
+      },
+      {
+       "t": "是",
+       "p": "shì"
+      },
+      {
+       "t": "一",
+       "p": "yí"
+      },
+      {
+       "t": "个",
+       "p": "ge"
+      },
+      {
+       "t": "月",
+       "p": "yuè"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "房租",
+       "p": "fángzū"
+      },
+      {
+       "t": "。",
+       "p": ""
+      },
+      {
+       "t": "水电费",
+       "p": "shuǐdiànfèi"
+      },
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "来",
+       "p": "lái"
+      },
+      {
+       "t": "交",
+       "p": "jiāo"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "hanzi": "押金是一个月的房租。水电费你来交。",
+     "pinyin": "Yājīn shì yí ge yuè de fángzū. shuǐdiànfèi nǐ lái jiāo.",
+     "meaning": {
+      "ko": "보증금은 한 달 치 월세예요. 공과금은 직접 내세요.",
+      "en": "One month's rent. You pay the bills."
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "明白",
+         "p": "míngbai"
+        },
+        {
+         "t": "了",
+         "p": "le"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "们",
+         "p": "men"
+        },
+        {
+         "t": "签",
+         "p": "qiān"
+        },
+        {
+         "t": "合同",
+         "p": "hétong"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "明白了，我们签合同。",
+       "pinyin": "Míngbai le, wǒ men qiān hétong.",
+       "meaning": {
+        "ko": "알겠어요, 계약해요.",
+        "en": "Understood — let's sign."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "这个",
+         "p": "zhège"
+        },
+        {
+         "t": "小区",
+         "p": "xiǎoqū"
+        },
+        {
+         "t": "又",
+         "p": "yòu"
+        },
+        {
+         "t": "安静",
+         "p": "ānjìng"
+        },
+        {
+         "t": "又",
+         "p": "yòu"
+        },
+        {
+         "t": "干净",
+         "p": "gānjìng"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "这个小区又安静又干净。",
+       "pinyin": "Zhège xiǎoqū yòu ānjìng yòu gānjìng.",
+       "meaning": {
+        "ko": "이 단지는 조용하고 깨끗해요.",
+        "en": "This estate is quiet and clean."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d60d5": {
+   "id": "zh-d60d5",
+   "title": {
+    "ko": "동네 어때?",
+    "en": "How's the area?"
+   },
+   "steps": [
+    {
+     "speaker": "妈妈",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "新",
+       "p": "xīn"
+      },
+      {
+       "t": "家",
+       "p": "jiā"
+      },
+      {
+       "t": "附近",
+       "p": "fùjìn"
+      },
+      {
+       "t": "怎么样",
+       "p": "zěnmeyàng"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "你的新家附近怎么样？",
+     "pinyin": "Nǐ de xīn jiā fùjìn zěnmeyàng?",
+     "meaning": {
+      "ko": "새집 근처는 어때?",
+      "en": "What's it like around your new place?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "离",
+         "p": "lí"
+        },
+        {
+         "t": "地铁站",
+         "p": "dìtiězhàn"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "近",
+         "p": "jìn"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "交通",
+         "p": "jiāotōng"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "方便",
+         "p": "fāngbiàn"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "离地铁站很近，交通很方便。",
+       "pinyin": "Lí dìtiězhàn hěn jìn, jiāotōng hěn fāngbiàn.",
+       "meaning": {
+        "ko": "지하철역이 가까워서 교통이 편해요.",
+        "en": "Close to the subway, very convenient."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "房租",
+         "p": "fángzū"
+        },
+        {
+         "t": "每",
+         "p": "měi"
+        },
+        {
+         "t": "个",
+         "p": "ge"
+        },
+        {
+         "t": "月",
+         "p": "yuè"
+        },
+        {
+         "t": "一",
+         "p": "yī"
+        },
+        {
+         "t": "号",
+         "p": "hào"
+        },
+        {
+         "t": "交",
+         "p": "jiāo"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "房租每个月一号交。",
+       "pinyin": "Fángzū měi ge yuè yī hào jiāo.",
+       "meaning": {
+        "ko": "월세는 매달 1일에 내요.",
+        "en": "Rent's due on the 1st."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "妈妈",
+     "tokens": [
+      {
+       "t": "附近",
+       "p": "fùjìn"
+      },
+      {
+       "t": "有",
+       "p": "yǒu"
+      },
+      {
+       "t": "超市",
+       "p": "chāoshì"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "附近有超市吗？",
+     "pinyin": "Fùjìn yǒu chāoshì ma?",
+     "meaning": {
+      "ko": "근처에 마트 있어?",
+      "en": "Any supermarket nearby?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "有",
+         "p": "yǒu"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "小区",
+         "p": "xiǎoqū"
+        },
+        {
+         "t": "门口",
+         "p": "ménkǒu"
+        },
+        {
+         "t": "就",
+         "p": "jiù"
+        },
+        {
+         "t": "有",
+         "p": "yǒu"
+        },
+        {
+         "t": "一个",
+         "p": "yíge"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "有，小区门口就有一个。",
+       "pinyin": "Yǒu, xiǎoqū ménkǒu jiù yǒu yíge.",
+       "meaning": {
+        "ko": "있어요, 단지 입구에 바로 하나 있어요.",
+        "en": "Yes, there's one right at the estate gate."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "想",
+         "p": "xiǎng"
+        },
+        {
+         "t": "买",
+         "p": "mǎi"
+        },
+        {
+         "t": "一个",
+         "p": "yíge"
+        },
+        {
+         "t": "书架",
+         "p": "shūjià"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我想买一个书架。",
+       "pinyin": "Wǒ xiǎng mǎi yíge shūjià.",
+       "meaning": {
+        "ko": "책장 하나 사고 싶어요.",
+        "en": "I want to buy a bookshelf."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "days": [
+  {
+   "week": 60,
+   "day": 1,
+   "id": "zh-w60d1",
+   "theme": {
+    "ko": "집 구하기",
+    "en": "Finding a flat"
+   },
+   "newWords": [
+    "zh-w60d1-1",
+    "zh-w60d1-2",
+    "zh-w60d1-3",
+    "zh-w60d1-4"
+   ],
+   "sentences": [
+    "zh-s60d1-1",
+    "zh-s60d1-2",
+    "zh-s60d1-3",
+    "zh-s60d1-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q8421",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w60d1-1"
+     },
+     "audio": "租",
+     "options": [
+      {
+       "meaning": {
+        "ko": "아파트 단지",
+        "en": "housing estate"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "빌리다, 임대하다",
+        "en": "rent"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "내다, 제출하다",
+        "en": "pay, hand in"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "베란다",
+        "en": "balcony"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q8422",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w60d1-2"
+     },
+     "audio": "房租",
+     "options": [
+      {
+       "meaning": {
+        "ko": "책장",
+        "en": "bookshelf"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "집세, 월세",
+        "en": "rent (money)"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "내다, 제출하다",
+        "en": "pay, hand in"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "소파",
+        "en": "sofa"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q8423",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w60d1-3"
+     },
+     "audio": "房东",
+     "options": [
+      {
+       "meaning": {
+        "ko": "슈퍼마켓",
+        "en": "supermarket"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "집주인",
+        "en": "landlord"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "집세, 월세",
+        "en": "rent (money)"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "내다, 제출하다",
+        "en": "pay, hand in"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q8424",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w60d1-4"
+     },
+     "audio": "合租",
+     "options": [
+      {
+       "meaning": {
+        "ko": "제곱미터",
+        "en": "square metre"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "함께 세 들다",
+        "en": "share a flat"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "교통",
+        "en": "transport"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "면적",
+        "en": "floor area"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q8425",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "빌리다, 임대하다",
+       "en": "rent"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w60d4-4",
+       "hanzi": "空",
+       "pinyin": "kōng"
+      },
+      {
+       "word": "zh-w60d1-1",
+       "hanzi": "租",
+       "pinyin": "zū"
+      },
+      {
+       "word": "zh-w60d4-3",
+       "hanzi": "水电费",
+       "pinyin": "shuǐdiànfèi"
+      },
+      {
+       "word": "zh-w60d3-3",
+       "hanzi": "衣柜",
+       "pinyin": "yīguì"
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q8426",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "집주인",
+       "en": "landlord"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w60d2-3",
+       "hanzi": "阳台",
+       "pinyin": "yángtái"
+      },
+      {
+       "word": "zh-w60d3-1",
+       "hanzi": "家具",
+       "pinyin": "jiājù"
+      },
+      {
+       "word": "zh-w60d4-2",
+       "hanzi": "交",
+       "pinyin": "jiāo"
+      },
+      {
+       "word": "zh-w60d1-3",
+       "hanzi": "房东",
+       "pinyin": "fángdōng"
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q8427",
+     "type": "pick_tone",
+     "audio": "房",
+     "show": {
+      "hanzi": "房"
+     },
+     "syllable": "fáng",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q8428",
+     "type": "pick_tone",
+     "audio": "合",
+     "show": {
+      "hanzi": "合"
+     },
+     "syllable": "hé",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q8429",
+     "type": "pinyin_dictation",
+     "audio": "房租",
+     "blocks": [
+      "zū",
+      "fáng",
+      "xiū"
+     ],
+     "answer": [
+      "fáng",
+      "zū"
+     ],
+     "reveal": {
+      "hanzi": "房租",
+      "pinyin": "fángzū"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q8430",
+     "type": "pinyin_dictation",
+     "audio": "合租",
+     "blocks": [
+      "zū",
+      "píng",
+      "hé"
+     ],
+     "answer": [
+      "hé",
+      "zū"
+     ],
+     "reveal": {
+      "hanzi": "合租",
+      "pinyin": "hézū"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q8431",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "집을 하나 빌리고 싶어요.",
+       "en": "I want to rent a flat."
+      }
+     },
+     "blocks": [
+      {
+       "t": "想",
+       "p": "xiǎng"
+      },
+      {
+       "t": "一",
+       "p": "yí"
+      },
+      {
+       "t": "租",
+       "p": "zū"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "套",
+       "p": "tào"
+      },
+      {
+       "t": "房子",
+       "p": "fángzi"
+      }
+     ],
+     "answer": [
+      "我",
+      "想",
+      "租",
+      "一",
+      "套",
+      "房子"
+     ],
+     "sentence": "zh-s60d1-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q8432",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "월세가 한 달에 얼마예요?",
+       "en": "How much is the rent a month?"
+      }
+     },
+     "blocks": [
+      {
+       "t": "房租",
+       "p": "fángzū"
+      },
+      {
+       "t": "多少",
+       "p": "duōshao"
+      },
+      {
+       "t": "一",
+       "p": "yí"
+      },
+      {
+       "t": "钱",
+       "p": "qián"
+      },
+      {
+       "t": "月",
+       "p": "yuè"
+      },
+      {
+       "t": "个",
+       "p": "ge"
+      }
+     ],
+     "answer": [
+      "房租",
+      "一",
+      "个",
+      "月",
+      "多少",
+      "钱"
+     ],
+     "sentence": "zh-s60d1-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q8433",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "想",
+       "p": "xiǎng"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "一",
+       "p": "yí"
+      },
+      {
+       "t": "套",
+       "p": "tào"
+      },
+      {
+       "t": "房子",
+       "p": "fángzi"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "집을 하나 빌리고 싶어요.",
+      "en": "I want to rent a flat."
+     },
+     "options": [
+      {
+       "word": "zh-w60d1-3",
+       "hanzi": "房东",
+       "pinyin": "fángdōng"
+      },
+      {
+       "word": "zh-w60d1-2",
+       "hanzi": "房租",
+       "pinyin": "fángzū"
+      },
+      {
+       "word": "zh-w60d1-4",
+       "hanzi": "合租",
+       "pinyin": "hézū"
+      },
+      {
+       "word": "zh-w60d1-1",
+       "hanzi": "租",
+       "pinyin": "zū"
+      }
+     ],
+     "answer": 3,
+     "sentence": "zh-s60d1-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q8434",
+     "type": "listen_true_false",
+     "audio": "我想租一套房子。",
+     "sentence": "zh-s60d1-1",
+     "statement": {
+      "ko": "집을 하나 빌리고 싶어요.",
+      "en": "I want to rent a flat."
+     },
+     "answer": true,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s60d1-1",
+     "zh-s60d1-2",
+     "zh-s60d1-3",
+     "zh-s60d1-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w59d5-1",
+        "zh-w59d5-2",
+        "zh-w59d5-3",
+        "zh-w59d5-4"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w60d1-1",
+        "zh-w60d1-2",
+        "zh-w60d1-3",
+        "zh-w60d1-4"
+       ],
+       "quizzes": [
+        "zh-q8421",
+        "zh-q8422",
+        "zh-q8423",
+        "zh-q8424",
+        "zh-q8425",
+        "zh-q8426"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q8427",
+        "zh-q8428",
+        "zh-q8429",
+        "zh-q8430",
+        "zh-q8434"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q8431",
+        "zh-q8432"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q8433"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d60d1",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w59d5-1",
+        "zh-w59d5-2",
+        "zh-w59d5-3",
+        "zh-w59d5-4"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w60d1-1",
+        "zh-w60d1-2",
+        "zh-w60d1-3",
+        "zh-w60d1-4"
+       ],
+       "sentences": [
+        "zh-s60d1-1",
+        "zh-s60d1-2",
+        "zh-s60d1-3",
+        "zh-s60d1-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q8427",
+        "zh-q8428",
+        "zh-q8429",
+        "zh-q8430",
+        "zh-q8434"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q8431",
+        "zh-q8432"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q8433"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d60d1",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 60,
+   "day": 2,
+   "id": "zh-w60d2",
+   "theme": {
+    "ko": "집 보러 가기",
+    "en": "Viewing the flat"
+   },
+   "newWords": [
+    "zh-w60d2-1",
+    "zh-w60d2-2",
+    "zh-w60d2-3",
+    "zh-w60d2-4"
+   ],
+   "sentences": [
+    "zh-s60d2-1",
+    "zh-s60d2-2",
+    "zh-s60d2-3",
+    "zh-s60d2-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q8441",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w60d2-1"
+     },
+     "audio": "面积",
+     "options": [
+      {
+       "meaning": {
+        "ko": "책장",
+        "en": "bookshelf"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "아파트 단지",
+        "en": "housing estate"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "면적",
+        "en": "floor area"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "집세, 월세",
+        "en": "rent (money)"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q8442",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w60d2-2"
+     },
+     "audio": "平方米",
+     "options": [
+      {
+       "meaning": {
+        "ko": "집주인",
+        "en": "landlord"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "제곱미터",
+        "en": "square metre"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "교통",
+        "en": "transport"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "인테리어, 리모델링",
+        "en": "decorate, renovation"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q8443",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w60d2-3"
+     },
+     "audio": "阳台",
+     "options": [
+      {
+       "meaning": {
+        "ko": "소파",
+        "en": "sofa"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "면적",
+        "en": "floor area"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "베란다",
+        "en": "balcony"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "아파트 단지",
+        "en": "housing estate"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q8444",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w60d2-4"
+     },
+     "audio": "装修",
+     "options": [
+      {
+       "meaning": {
+        "ko": "인테리어, 리모델링",
+        "en": "decorate, renovation"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "집세, 월세",
+        "en": "rent (money)"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "교통",
+        "en": "transport"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "제곱미터",
+        "en": "square metre"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q8445",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "면적",
+       "en": "floor area"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w60d3-4",
+       "hanzi": "书架",
+       "pinyin": "shūjià"
+      },
+      {
+       "word": "zh-w60d2-1",
+       "hanzi": "面积",
+       "pinyin": "miànjī"
+      },
+      {
+       "word": "zh-w60d1-1",
+       "hanzi": "租",
+       "pinyin": "zū"
+      },
+      {
+       "word": "zh-w60d2-2",
+       "hanzi": "平方米",
+       "pinyin": "píngfāngmǐ"
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q8446",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "베란다",
+       "en": "balcony"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w60d3-3",
+       "hanzi": "衣柜",
+       "pinyin": "yīguì"
+      },
+      {
+       "word": "zh-w60d1-2",
+       "hanzi": "房租",
+       "pinyin": "fángzū"
+      },
+      {
+       "word": "zh-w60d2-3",
+       "hanzi": "阳台",
+       "pinyin": "yángtái"
+      },
+      {
+       "word": "zh-w60d2-2",
+       "hanzi": "平方米",
+       "pinyin": "píngfāngmǐ"
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q8447",
+     "type": "pick_tone",
+     "audio": "平",
+     "show": {
+      "hanzi": "平"
+     },
+     "syllable": "píng",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q8448",
+     "type": "pick_tone",
+     "audio": "装",
+     "show": {
+      "hanzi": "装"
+     },
+     "syllable": "zhuāng",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q8449",
+     "type": "pinyin_dictation",
+     "audio": "面积",
+     "blocks": [
+      "zhuāng",
+      "miàn",
+      "jī"
+     ],
+     "answer": [
+      "miàn",
+      "jī"
+     ],
+     "reveal": {
+      "hanzi": "面积",
+      "pinyin": "miànjī"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q8450",
+     "type": "pinyin_dictation",
+     "audio": "装修",
+     "blocks": [
+      "xiū",
+      "zhuāng",
+      "fáng"
+     ],
+     "answer": [
+      "zhuāng",
+      "xiū"
+     ],
+     "reveal": {
+      "hanzi": "装修",
+      "pinyin": "zhuāngxiū"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q8451",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "집 면적이 얼마예요?",
+       "en": "How big is the flat?"
+      }
+     },
+     "blocks": [
+      {
+       "t": "是",
+       "p": "shì"
+      },
+      {
+       "t": "多少",
+       "p": "duōshao"
+      },
+      {
+       "t": "面积",
+       "p": "miànjī"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "房子",
+       "p": "fángzi"
+      }
+     ],
+     "answer": [
+      "房子",
+      "的",
+      "面积",
+      "是",
+      "多少"
+     ],
+     "sentence": "zh-s60d2-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q8452",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "대략 50제곱미터예요.",
+       "en": "About fifty square metres."
+      }
+     },
+     "blocks": [
+      {
+       "t": "大概",
+       "p": "dàgài"
+      },
+      {
+       "t": "平方米",
+       "p": "píngfāngmǐ"
+      },
+      {
+       "t": "五十",
+       "p": "wǔshí"
+      }
+     ],
+     "answer": [
+      "大概",
+      "五十",
+      "平方米"
+     ],
+     "sentence": "zh-s60d2-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q8453",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "房子",
+       "p": "fángzi"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "是",
+       "p": "shì"
+      },
+      {
+       "t": "多少",
+       "p": "duōshao"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "집 면적이 얼마예요?",
+      "en": "How big is the flat?"
+     },
+     "options": [
+      {
+       "word": "zh-w60d2-1",
+       "hanzi": "面积",
+       "pinyin": "miànjī"
+      },
+      {
+       "word": "zh-w60d2-3",
+       "hanzi": "阳台",
+       "pinyin": "yángtái"
+      },
+      {
+       "word": "zh-w60d2-2",
+       "hanzi": "平方米",
+       "pinyin": "píngfāngmǐ"
+      },
+      {
+       "word": "zh-w60d2-4",
+       "hanzi": "装修",
+       "pinyin": "zhuāngxiū"
+      }
+     ],
+     "answer": 0,
+     "sentence": "zh-s60d2-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q8454",
+     "type": "listen_true_false",
+     "audio": "大概五十平方米。",
+     "sentence": "zh-s60d2-2",
+     "statement": {
+      "ko": "집 면적이 얼마예요?",
+      "en": "How big is the flat?"
+     },
+     "answer": false,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s60d1-1",
+     "zh-s60d1-2",
+     "zh-s60d1-3",
+     "zh-s60d1-4",
+     "zh-s60d2-1",
+     "zh-s60d2-2",
+     "zh-s60d2-3",
+     "zh-s60d2-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w60d1-1",
+        "zh-w60d1-2",
+        "zh-w60d1-3",
+        "zh-w60d1-4"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w60d2-1",
+        "zh-w60d2-2",
+        "zh-w60d2-3",
+        "zh-w60d2-4"
+       ],
+       "quizzes": [
+        "zh-q8441",
+        "zh-q8442",
+        "zh-q8443",
+        "zh-q8444",
+        "zh-q8445",
+        "zh-q8446"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q8447",
+        "zh-q8448",
+        "zh-q8449",
+        "zh-q8450",
+        "zh-q8454"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q8451",
+        "zh-q8452"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q8453"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d60d2",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w60d1-1",
+        "zh-w60d1-2",
+        "zh-w60d1-3",
+        "zh-w60d1-4"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w60d2-1",
+        "zh-w60d2-2",
+        "zh-w60d2-3",
+        "zh-w60d2-4"
+       ],
+       "sentences": [
+        "zh-s60d2-1",
+        "zh-s60d2-2",
+        "zh-s60d2-3",
+        "zh-s60d2-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q8447",
+        "zh-q8448",
+        "zh-q8449",
+        "zh-q8450",
+        "zh-q8454"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q8451",
+        "zh-q8452"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q8453"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d60d2",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 60,
+   "day": 3,
+   "id": "zh-w60d3",
+   "theme": {
+    "ko": "가구",
+    "en": "Furniture"
+   },
+   "newWords": [
+    "zh-w60d3-1",
+    "zh-w60d3-2",
+    "zh-w60d3-3",
+    "zh-w60d3-4"
+   ],
+   "sentences": [
+    "zh-s60d3-1",
+    "zh-s60d3-2",
+    "zh-s60d3-3",
+    "zh-s60d3-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q8461",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w60d3-1"
+     },
+     "audio": "家具",
+     "options": [
+      {
+       "meaning": {
+        "ko": "가구",
+        "en": "furniture"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "면적",
+        "en": "floor area"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "소파",
+        "en": "sofa"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "집주인",
+        "en": "landlord"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q8462",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w60d3-2"
+     },
+     "audio": "沙发",
+     "options": [
+      {
+       "meaning": {
+        "ko": "빌리다, 임대하다",
+        "en": "rent"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "수도·전기 요금",
+        "en": "water and electricity bills"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "소파",
+        "en": "sofa"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "아파트 단지",
+        "en": "housing estate"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q8463",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w60d3-3"
+     },
+     "audio": "衣柜",
+     "options": [
+      {
+       "meaning": {
+        "ko": "비다",
+        "en": "empty"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "수도·전기 요금",
+        "en": "water and electricity bills"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "근처",
+        "en": "nearby"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "옷장",
+        "en": "wardrobe"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q8464",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w60d3-4"
+     },
+     "audio": "书架",
+     "options": [
+      {
+       "meaning": {
+        "ko": "집세, 월세",
+        "en": "rent (money)"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "책장",
+        "en": "bookshelf"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "보증금",
+        "en": "deposit"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "제곱미터",
+        "en": "square metre"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q8465",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "가구",
+       "en": "furniture"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w60d5-4",
+       "hanzi": "小区",
+       "pinyin": "xiǎoqū"
+      },
+      {
+       "word": "zh-w60d1-3",
+       "hanzi": "房东",
+       "pinyin": "fángdōng"
+      },
+      {
+       "word": "zh-w60d3-1",
+       "hanzi": "家具",
+       "pinyin": "jiājù"
+      },
+      {
+       "word": "zh-w60d4-3",
+       "hanzi": "水电费",
+       "pinyin": "shuǐdiànfèi"
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q8466",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "옷장",
+       "en": "wardrobe"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w60d3-4",
+       "hanzi": "书架",
+       "pinyin": "shūjià"
+      },
+      {
+       "word": "zh-w60d2-4",
+       "hanzi": "装修",
+       "pinyin": "zhuāngxiū"
+      },
+      {
+       "word": "zh-w60d3-3",
+       "hanzi": "衣柜",
+       "pinyin": "yīguì"
+      },
+      {
+       "word": "zh-w60d2-1",
+       "hanzi": "面积",
+       "pinyin": "miànjī"
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q8467",
+     "type": "pick_tone",
+     "audio": "沙",
+     "show": {
+      "hanzi": "沙"
+     },
+     "syllable": "shā",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q8468",
+     "type": "pick_tone",
+     "audio": "书",
+     "show": {
+      "hanzi": "书"
+     },
+     "syllable": "shū",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q8469",
+     "type": "pinyin_dictation",
+     "audio": "家具",
+     "blocks": [
+      "jù",
+      "jiā",
+      "yáng"
+     ],
+     "answer": [
+      "jiā",
+      "jù"
+     ],
+     "reveal": {
+      "hanzi": "家具",
+      "pinyin": "jiājù"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q8470",
+     "type": "pinyin_dictation",
+     "audio": "书架",
+     "blocks": [
+      "shū",
+      "yī",
+      "jià"
+     ],
+     "answer": [
+      "shū",
+      "jià"
+     ],
+     "reveal": {
+      "hanzi": "书架",
+      "pinyin": "shūjià"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q8471",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "집에 가구가 있어요?",
+       "en": "Is the flat furnished?"
+      }
+     },
+     "blocks": [
+      {
+       "t": "家具",
+       "p": "jiājù"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "里",
+       "p": "li"
+      },
+      {
+       "t": "房子",
+       "p": "fángzi"
+      },
+      {
+       "t": "有",
+       "p": "yǒu"
+      }
+     ],
+     "answer": [
+      "房子",
+      "里",
+      "有",
+      "家具",
+      "吗"
+     ],
+     "sentence": "zh-s60d3-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q8472",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "거실에 큰 소파가 있어요.",
+       "en": "There's a big sofa in the living room."
+      }
+     },
+     "blocks": [
+      {
+       "t": "客厅",
+       "p": "kètīng"
+      },
+      {
+       "t": "沙发",
+       "p": "shāfā"
+      },
+      {
+       "t": "一个",
+       "p": "yíge"
+      },
+      {
+       "t": "有",
+       "p": "yǒu"
+      },
+      {
+       "t": "里",
+       "p": "li"
+      },
+      {
+       "t": "大",
+       "p": "dà"
+      }
+     ],
+     "answer": [
+      "客厅",
+      "里",
+      "有",
+      "一个",
+      "大",
+      "沙发"
+     ],
+     "sentence": "zh-s60d3-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q8473",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "房子",
+       "p": "fángzi"
+      },
+      {
+       "t": "里",
+       "p": "li"
+      },
+      {
+       "t": "有",
+       "p": "yǒu"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "집에 가구가 있어요?",
+      "en": "Is the flat furnished?"
+     },
+     "options": [
+      {
+       "word": "zh-w60d3-1",
+       "hanzi": "家具",
+       "pinyin": "jiājù"
+      },
+      {
+       "word": "zh-w60d3-2",
+       "hanzi": "沙发",
+       "pinyin": "shāfā"
+      },
+      {
+       "word": "zh-w60d3-4",
+       "hanzi": "书架",
+       "pinyin": "shūjià"
+      },
+      {
+       "word": "zh-w60d3-3",
+       "hanzi": "衣柜",
+       "pinyin": "yīguì"
+      }
+     ],
+     "answer": 0,
+     "sentence": "zh-s60d3-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q8474",
+     "type": "listen_true_false",
+     "audio": "卧室的衣柜有一点儿小。",
+     "sentence": "zh-s60d3-3",
+     "statement": {
+      "ko": "침실 옷장이 좀 작아요.",
+      "en": "The bedroom wardrobe is a bit small."
+     },
+     "answer": true,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s60d1-1",
+     "zh-s60d1-2",
+     "zh-s60d1-3",
+     "zh-s60d1-4",
+     "zh-s60d2-1",
+     "zh-s60d2-2",
+     "zh-s60d2-3",
+     "zh-s60d2-4",
+     "zh-s60d3-1",
+     "zh-s60d3-2",
+     "zh-s60d3-3",
+     "zh-s60d3-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w60d1-1",
+        "zh-w60d1-2",
+        "zh-w60d2-1",
+        "zh-w60d2-2"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w60d3-1",
+        "zh-w60d3-2",
+        "zh-w60d3-3",
+        "zh-w60d3-4"
+       ],
+       "quizzes": [
+        "zh-q8461",
+        "zh-q8462",
+        "zh-q8463",
+        "zh-q8464",
+        "zh-q8465",
+        "zh-q8466"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q8467",
+        "zh-q8468",
+        "zh-q8469",
+        "zh-q8470",
+        "zh-q8474"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q8471",
+        "zh-q8472"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q8473"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d60d3",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w60d1-1",
+        "zh-w60d1-2",
+        "zh-w60d2-1",
+        "zh-w60d2-2"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w60d3-1",
+        "zh-w60d3-2",
+        "zh-w60d3-3",
+        "zh-w60d3-4"
+       ],
+       "sentences": [
+        "zh-s60d3-1",
+        "zh-s60d3-2",
+        "zh-s60d3-3",
+        "zh-s60d3-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q8467",
+        "zh-q8468",
+        "zh-q8469",
+        "zh-q8470",
+        "zh-q8474"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q8471",
+        "zh-q8472"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q8473"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d60d3",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 60,
+   "day": 4,
+   "id": "zh-w60d4",
+   "theme": {
+    "ko": "계약하기",
+    "en": "Signing the lease"
+   },
+   "newWords": [
+    "zh-w60d4-1",
+    "zh-w60d4-2",
+    "zh-w60d4-3",
+    "zh-w60d4-4"
+   ],
+   "sentences": [
+    "zh-s60d4-1",
+    "zh-s60d4-2",
+    "zh-s60d4-3",
+    "zh-s60d4-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q8481",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w60d4-1"
+     },
+     "audio": "押金",
+     "options": [
+      {
+       "meaning": {
+        "ko": "가구",
+        "en": "furniture"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "보증금",
+        "en": "deposit"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "수도·전기 요금",
+        "en": "water and electricity bills"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "슈퍼마켓",
+        "en": "supermarket"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q8482",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w60d4-2"
+     },
+     "audio": "交",
+     "options": [
+      {
+       "meaning": {
+        "ko": "집세, 월세",
+        "en": "rent (money)"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "가구",
+        "en": "furniture"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "보증금",
+        "en": "deposit"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "내다, 제출하다",
+        "en": "pay, hand in"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q8483",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w60d4-3"
+     },
+     "audio": "水电费",
+     "options": [
+      {
+       "meaning": {
+        "ko": "내다, 제출하다",
+        "en": "pay, hand in"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "수도·전기 요금",
+        "en": "water and electricity bills"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "보증금",
+        "en": "deposit"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "옷장",
+        "en": "wardrobe"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q8484",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w60d4-4"
+     },
+     "audio": "空",
+     "options": [
+      {
+       "meaning": {
+        "ko": "책장",
+        "en": "bookshelf"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "베란다",
+        "en": "balcony"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "내다, 제출하다",
+        "en": "pay, hand in"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "비다",
+        "en": "empty"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q8485",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "보증금",
+       "en": "deposit"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w60d2-2",
+       "hanzi": "平方米",
+       "pinyin": "píngfāngmǐ"
+      },
+      {
+       "word": "zh-w60d4-2",
+       "hanzi": "交",
+       "pinyin": "jiāo"
+      },
+      {
+       "word": "zh-w60d3-4",
+       "hanzi": "书架",
+       "pinyin": "shūjià"
+      },
+      {
+       "word": "zh-w60d4-1",
+       "hanzi": "押金",
+       "pinyin": "yājīn"
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q8486",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "수도·전기 요금",
+       "en": "water and electricity bills"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w60d1-3",
+       "hanzi": "房东",
+       "pinyin": "fángdōng"
+      },
+      {
+       "word": "zh-w60d4-4",
+       "hanzi": "空",
+       "pinyin": "kōng"
+      },
+      {
+       "word": "zh-w60d4-3",
+       "hanzi": "水电费",
+       "pinyin": "shuǐdiànfèi"
+      },
+      {
+       "word": "zh-w60d1-4",
+       "hanzi": "合租",
+       "pinyin": "hézū"
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q8487",
+     "type": "pick_tone",
+     "audio": "交",
+     "show": {
+      "hanzi": "交"
+     },
+     "syllable": "jiāo",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q8488",
+     "type": "pick_tone",
+     "audio": "空",
+     "show": {
+      "hanzi": "空"
+     },
+     "syllable": "kōng",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q8489",
+     "type": "pinyin_dictation",
+     "audio": "押金",
+     "blocks": [
+      "jīn",
+      "yā",
+      "dōng"
+     ],
+     "answer": [
+      "yā",
+      "jīn"
+     ],
+     "reveal": {
+      "hanzi": "押金",
+      "pinyin": "yājīn"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q8490",
+     "type": "pinyin_dictation",
+     "audio": "空",
+     "blocks": [
+      "kōng",
+      "xiǎo",
+      "fáng"
+     ],
+     "answer": [
+      "kōng"
+     ],
+     "reveal": {
+      "hanzi": "空",
+      "pinyin": "kōng"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q8491",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "보증금은 한 달 치 월세예요.",
+       "en": "The deposit is one month's rent."
+      }
+     },
+     "blocks": [
+      {
+       "t": "月",
+       "p": "yuè"
+      },
+      {
+       "t": "一",
+       "p": "yí"
+      },
+      {
+       "t": "押金",
+       "p": "yājīn"
+      },
+      {
+       "t": "房租",
+       "p": "fángzū"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "是",
+       "p": "shì"
+      },
+      {
+       "t": "个",
+       "p": "ge"
+      }
+     ],
+     "answer": [
+      "押金",
+      "是",
+      "一",
+      "个",
+      "月",
+      "的",
+      "房租"
+     ],
+     "sentence": "zh-s60d4-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q8492",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "월세는 매달 1일에 내요.",
+       "en": "Rent is due on the 1st of each month."
+      }
+     },
+     "blocks": [
+      {
+       "t": "号",
+       "p": "hào"
+      },
+      {
+       "t": "每",
+       "p": "měi"
+      },
+      {
+       "t": "个",
+       "p": "ge"
+      },
+      {
+       "t": "月",
+       "p": "yuè"
+      },
+      {
+       "t": "交",
+       "p": "jiāo"
+      },
+      {
+       "t": "房租",
+       "p": "fángzū"
+      },
+      {
+       "t": "一",
+       "p": "yī"
+      }
+     ],
+     "answer": [
+      "房租",
+      "每",
+      "个",
+      "月",
+      "一",
+      "号",
+      "交"
+     ],
+     "sentence": "zh-s60d4-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q8493",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "是",
+       "p": "shì"
+      },
+      {
+       "t": "一",
+       "p": "yí"
+      },
+      {
+       "t": "个",
+       "p": "ge"
+      },
+      {
+       "t": "月",
+       "p": "yuè"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "房租",
+       "p": "fángzū"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "보증금은 한 달 치 월세예요.",
+      "en": "The deposit is one month's rent."
+     },
+     "options": [
+      {
+       "word": "zh-w60d4-4",
+       "hanzi": "空",
+       "pinyin": "kōng"
+      },
+      {
+       "word": "zh-w60d4-1",
+       "hanzi": "押金",
+       "pinyin": "yājīn"
+      },
+      {
+       "word": "zh-w60d4-3",
+       "hanzi": "水电费",
+       "pinyin": "shuǐdiànfèi"
+      },
+      {
+       "word": "zh-w60d4-2",
+       "hanzi": "交",
+       "pinyin": "jiāo"
+      }
+     ],
+     "answer": 1,
+     "sentence": "zh-s60d4-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q8494",
+     "type": "listen_true_false",
+     "audio": "押金是一个月的房租。",
+     "sentence": "zh-s60d4-1",
+     "statement": {
+      "ko": "이 방은 아직 비어 있어요.",
+      "en": "This room is still empty."
+     },
+     "answer": false,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s60d2-1",
+     "zh-s60d2-2",
+     "zh-s60d2-3",
+     "zh-s60d2-4",
+     "zh-s60d3-1",
+     "zh-s60d3-2",
+     "zh-s60d3-3",
+     "zh-s60d3-4",
+     "zh-s60d4-1",
+     "zh-s60d4-2",
+     "zh-s60d4-3",
+     "zh-s60d4-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w60d2-1",
+        "zh-w60d2-2",
+        "zh-w60d3-1",
+        "zh-w60d3-2"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w60d4-1",
+        "zh-w60d4-2",
+        "zh-w60d4-3",
+        "zh-w60d4-4"
+       ],
+       "quizzes": [
+        "zh-q8481",
+        "zh-q8482",
+        "zh-q8483",
+        "zh-q8484",
+        "zh-q8485",
+        "zh-q8486"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q8487",
+        "zh-q8488",
+        "zh-q8489",
+        "zh-q8490",
+        "zh-q8494"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q8491",
+        "zh-q8492"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q8493"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d60d4",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w60d2-1",
+        "zh-w60d2-2",
+        "zh-w60d3-1",
+        "zh-w60d3-2"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w60d4-1",
+        "zh-w60d4-2",
+        "zh-w60d4-3",
+        "zh-w60d4-4"
+       ],
+       "sentences": [
+        "zh-s60d4-1",
+        "zh-s60d4-2",
+        "zh-s60d4-3",
+        "zh-s60d4-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q8487",
+        "zh-q8488",
+        "zh-q8489",
+        "zh-q8490",
+        "zh-q8494"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q8491",
+        "zh-q8492"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q8493"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d60d4",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 60,
+   "day": 5,
+   "id": "zh-w60d5",
+   "theme": {
+    "ko": "동네 살펴보기",
+    "en": "The neighbourhood"
+   },
+   "newWords": [
+    "zh-w60d5-1",
+    "zh-w60d5-2",
+    "zh-w60d5-3",
+    "zh-w60d5-4"
+   ],
+   "sentences": [
+    "zh-s60d5-1",
+    "zh-s60d5-2",
+    "zh-s60d5-3",
+    "zh-s60d5-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q8501",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w60d5-1"
+     },
+     "audio": "附近",
+     "options": [
+      {
+       "meaning": {
+        "ko": "집주인",
+        "en": "landlord"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "옷장",
+        "en": "wardrobe"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "집세, 월세",
+        "en": "rent (money)"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "근처",
+        "en": "nearby"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q8502",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w60d5-2"
+     },
+     "audio": "交通",
+     "options": [
+      {
+       "meaning": {
+        "ko": "교통",
+        "en": "transport"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "제곱미터",
+        "en": "square metre"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "집세, 월세",
+        "en": "rent (money)"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "소파",
+        "en": "sofa"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q8503",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w60d5-3"
+     },
+     "audio": "超市",
+     "options": [
+      {
+       "meaning": {
+        "ko": "슈퍼마켓",
+        "en": "supermarket"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "집세, 월세",
+        "en": "rent (money)"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "함께 세 들다",
+        "en": "share a flat"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "면적",
+        "en": "floor area"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q8504",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w60d5-4"
+     },
+     "audio": "小区",
+     "options": [
+      {
+       "meaning": {
+        "ko": "비다",
+        "en": "empty"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "함께 세 들다",
+        "en": "share a flat"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "아파트 단지",
+        "en": "housing estate"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "책장",
+        "en": "bookshelf"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q8505",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "근처",
+       "en": "nearby"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w60d5-1",
+       "hanzi": "附近",
+       "pinyin": "fùjìn"
+      },
+      {
+       "word": "zh-w60d1-4",
+       "hanzi": "合租",
+       "pinyin": "hézū"
+      },
+      {
+       "word": "zh-w60d1-2",
+       "hanzi": "房租",
+       "pinyin": "fángzū"
+      },
+      {
+       "word": "zh-w60d1-1",
+       "hanzi": "租",
+       "pinyin": "zū"
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q8506",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "슈퍼마켓",
+       "en": "supermarket"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w60d2-1",
+       "hanzi": "面积",
+       "pinyin": "miànjī"
+      },
+      {
+       "word": "zh-w60d5-3",
+       "hanzi": "超市",
+       "pinyin": "chāoshì"
+      },
+      {
+       "word": "zh-w60d1-1",
+       "hanzi": "租",
+       "pinyin": "zū"
+      },
+      {
+       "word": "zh-w60d5-4",
+       "hanzi": "小区",
+       "pinyin": "xiǎoqū"
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q8507",
+     "type": "pick_tone",
+     "audio": "交",
+     "show": {
+      "hanzi": "交"
+     },
+     "syllable": "jiāo",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q8508",
+     "type": "pick_tone",
+     "audio": "小",
+     "show": {
+      "hanzi": "小"
+     },
+     "syllable": "xiǎo",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q8509",
+     "type": "pinyin_dictation",
+     "audio": "附近",
+     "blocks": [
+      "fāng",
+      "fù",
+      "jìn"
+     ],
+     "answer": [
+      "fù",
+      "jìn"
+     ],
+     "reveal": {
+      "hanzi": "附近",
+      "pinyin": "fùjìn"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q8510",
+     "type": "pinyin_dictation",
+     "audio": "小区",
+     "blocks": [
+      "xiǎo",
+      "qū",
+      "yā"
+     ],
+     "answer": [
+      "xiǎo",
+      "qū"
+     ],
+     "reveal": {
+      "hanzi": "小区",
+      "pinyin": "xiǎoqū"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q8511",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "근처에 슈퍼마켓 있어요?",
+       "en": "Is there a supermarket nearby?"
+      }
+     },
+     "blocks": [
+      {
+       "t": "超市",
+       "p": "chāoshì"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "附近",
+       "p": "fùjìn"
+      },
+      {
+       "t": "有",
+       "p": "yǒu"
+      }
+     ],
+     "answer": [
+      "附近",
+      "有",
+      "超市",
+      "吗"
+     ],
+     "sentence": "zh-s60d5-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q8512",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "여기는 지하철역이 가까워서 교통이 편해요.",
+       "en": "It's close to the subway — very handy for transport."
+      }
+     },
+     "blocks": [
+      {
+       "t": "地铁站",
+       "p": "dìtiězhàn"
+      },
+      {
+       "t": "近",
+       "p": "jìn"
+      },
+      {
+       "t": "很",
+       "p": "hěn"
+      },
+      {
+       "t": "这儿",
+       "p": "zhèr"
+      },
+      {
+       "t": "很",
+       "p": "hěn"
+      },
+      {
+       "t": "离",
+       "p": "lí"
+      },
+      {
+       "t": "交通",
+       "p": "jiāotōng"
+      },
+      {
+       "t": "方便",
+       "p": "fāngbiàn"
+      }
+     ],
+     "answer": [
+      "这儿",
+      "离",
+      "地铁站",
+      "很",
+      "近",
+      "交通",
+      "很",
+      "方便"
+     ],
+     "sentence": "zh-s60d5-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q8513",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "有",
+       "p": "yǒu"
+      },
+      {
+       "t": "超市",
+       "p": "chāoshì"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "근처에 슈퍼마켓 있어요?",
+      "en": "Is there a supermarket nearby?"
+     },
+     "options": [
+      {
+       "word": "zh-w60d5-4",
+       "hanzi": "小区",
+       "pinyin": "xiǎoqū"
+      },
+      {
+       "word": "zh-w60d5-3",
+       "hanzi": "超市",
+       "pinyin": "chāoshì"
+      },
+      {
+       "word": "zh-w60d5-1",
+       "hanzi": "附近",
+       "pinyin": "fùjìn"
+      },
+      {
+       "word": "zh-w60d5-2",
+       "hanzi": "交通",
+       "pinyin": "jiāotōng"
+      }
+     ],
+     "answer": 2,
+     "sentence": "zh-s60d5-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q8514",
+     "type": "listen_true_false",
+     "audio": "这儿离地铁站很近，交通很方便。",
+     "sentence": "zh-s60d5-2",
+     "statement": {
+      "ko": "여기는 지하철역이 가까워서 교통이 편해요.",
+      "en": "It's close to the subway — very handy for transport."
+     },
+     "answer": true,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s60d3-1",
+     "zh-s60d3-2",
+     "zh-s60d3-3",
+     "zh-s60d3-4",
+     "zh-s60d4-1",
+     "zh-s60d4-2",
+     "zh-s60d4-3",
+     "zh-s60d4-4",
+     "zh-s60d5-1",
+     "zh-s60d5-2",
+     "zh-s60d5-3",
+     "zh-s60d5-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w60d3-1",
+        "zh-w60d3-2",
+        "zh-w60d4-1",
+        "zh-w60d4-2"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w60d5-1",
+        "zh-w60d5-2",
+        "zh-w60d5-3",
+        "zh-w60d5-4"
+       ],
+       "quizzes": [
+        "zh-q8501",
+        "zh-q8502",
+        "zh-q8503",
+        "zh-q8504",
+        "zh-q8505",
+        "zh-q8506"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q8507",
+        "zh-q8508",
+        "zh-q8509",
+        "zh-q8510",
+        "zh-q8514"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q8511",
+        "zh-q8512"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q8513"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d60d5",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w60d3-1",
+        "zh-w60d3-2",
+        "zh-w60d4-1",
+        "zh-w60d4-2"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w60d5-1",
+        "zh-w60d5-2",
+        "zh-w60d5-3",
+        "zh-w60d5-4"
+       ],
+       "sentences": [
+        "zh-s60d5-1",
+        "zh-s60d5-2",
+        "zh-s60d5-3",
+        "zh-s60d5-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q8507",
+        "zh-q8508",
+        "zh-q8509",
+        "zh-q8510",
+        "zh-q8514"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q8511",
+        "zh-q8512"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q8513"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d60d5",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 60,
+   "day": 6,
+   "id": "zh-w60d6",
+   "theme": {
+    "ko": "모의고사와 집주인 대화",
+    "en": "Mock test and a landlord chat"
+   },
+   "newWords": [],
+   "sentences": [],
+   "quizzes": [
+    {
+     "id": "zh-q8521",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w60d2-4"
+     },
+     "audio": "装修",
+     "options": [
+      {
+       "meaning": {
+        "ko": "아파트 단지",
+        "en": "housing estate"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "집주인",
+        "en": "landlord"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "옷장",
+        "en": "wardrobe"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "인테리어, 리모델링",
+        "en": "decorate, renovation"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q8522",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w60d1-4"
+     },
+     "audio": "合租",
+     "options": [
+      {
+       "meaning": {
+        "ko": "근처",
+        "en": "nearby"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "함께 세 들다",
+        "en": "share a flat"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "가구",
+        "en": "furniture"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "교통",
+        "en": "transport"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q8523",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "책장",
+       "en": "bookshelf"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w60d3-4",
+       "hanzi": "书架",
+       "pinyin": "shūjià"
+      },
+      {
+       "word": "zh-w60d2-4",
+       "hanzi": "装修",
+       "pinyin": "zhuāngxiū"
+      },
+      {
+       "word": "zh-w60d5-4",
+       "hanzi": "小区",
+       "pinyin": "xiǎoqū"
+      },
+      {
+       "word": "zh-w60d2-2",
+       "hanzi": "平方米",
+       "pinyin": "píngfāngmǐ"
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q8524",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "아파트 단지",
+       "en": "housing estate"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w60d2-1",
+       "hanzi": "面积",
+       "pinyin": "miànjī"
+      },
+      {
+       "word": "zh-w60d5-1",
+       "hanzi": "附近",
+       "pinyin": "fùjìn"
+      },
+      {
+       "word": "zh-w60d5-4",
+       "hanzi": "小区",
+       "pinyin": "xiǎoqū"
+      },
+      {
+       "word": "zh-w60d2-4",
+       "hanzi": "装修",
+       "pinyin": "zhuāngxiū"
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q8525",
+     "type": "listen_true_false",
+     "audio": "房子的面积是多少？",
+     "sentence": "zh-s60d2-1",
+     "statement": {
+      "ko": "집 면적이 얼마예요?",
+      "en": "How big is the flat?"
+     },
+     "answer": true,
+     "xp": 10
+    },
+    {
+     "id": "zh-q8526",
+     "type": "listen_true_false",
+     "audio": "我想租一套房子。",
+     "sentence": "zh-s60d1-1",
+     "statement": {
+      "ko": "단지 안에 작은 공원이 있어요.",
+      "en": "There's a little park in the estate."
+     },
+     "answer": false,
+     "xp": 10
+    },
+    {
+     "id": "zh-q8527",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "房子",
+       "p": "fángzi"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "是",
+       "p": "shì"
+      },
+      {
+       "t": "多少",
+       "p": "duōshao"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "집 면적이 얼마예요?",
+      "en": "How big is the flat?"
+     },
+     "options": [
+      {
+       "word": "zh-w60d2-1",
+       "hanzi": "面积",
+       "pinyin": "miànjī"
+      },
+      {
+       "word": "zh-w60d3-2",
+       "hanzi": "沙发",
+       "pinyin": "shāfā"
+      },
+      {
+       "word": "zh-w60d2-2",
+       "hanzi": "平方米",
+       "pinyin": "píngfāngmǐ"
+      },
+      {
+       "word": "zh-w60d3-3",
+       "hanzi": "衣柜",
+       "pinyin": "yīguì"
+      }
+     ],
+     "answer": 0,
+     "sentence": "zh-s60d2-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q8528",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "想",
+       "p": "xiǎng"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "一",
+       "p": "yí"
+      },
+      {
+       "t": "套",
+       "p": "tào"
+      },
+      {
+       "t": "房子",
+       "p": "fángzi"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "집을 하나 빌리고 싶어요.",
+      "en": "I want to rent a flat."
+     },
+     "options": [
+      {
+       "word": "zh-w60d1-1",
+       "hanzi": "租",
+       "pinyin": "zū"
+      },
+      {
+       "word": "zh-w60d1-3",
+       "hanzi": "房东",
+       "pinyin": "fángdōng"
+      },
+      {
+       "word": "zh-w60d2-1",
+       "hanzi": "面积",
+       "pinyin": "miànjī"
+      },
+      {
+       "word": "zh-w60d5-3",
+       "hanzi": "超市",
+       "pinyin": "chāoshì"
+      }
+     ],
+     "answer": 0,
+     "sentence": "zh-s60d1-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q8529",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "집 면적이 얼마예요?",
+       "en": "How big is the flat?"
+      }
+     },
+     "blocks": [
+      {
+       "t": "是",
+       "p": "shì"
+      },
+      {
+       "t": "多少",
+       "p": "duōshao"
+      },
+      {
+       "t": "面积",
+       "p": "miànjī"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "房子",
+       "p": "fángzi"
+      }
+     ],
+     "answer": [
+      "房子",
+      "的",
+      "面积",
+      "是",
+      "多少"
+     ],
+     "sentence": "zh-s60d2-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q8530",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w60d4-4"
+     },
+     "audio": "空",
+     "options": [
+      {
+       "meaning": {
+        "ko": "면적",
+        "en": "floor area"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "책장",
+        "en": "bookshelf"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "함께 세 들다",
+        "en": "share a flat"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "비다",
+        "en": "empty"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s60d3-1",
+     "zh-s60d3-2",
+     "zh-s60d3-3",
+     "zh-s60d3-4",
+     "zh-s60d4-1",
+     "zh-s60d4-2",
+     "zh-s60d4-3",
+     "zh-s60d4-4",
+     "zh-s60d5-1",
+     "zh-s60d5-2",
+     "zh-s60d5-3",
+     "zh-s60d5-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "mini_mock",
+       "minutes": 60,
+       "quizzes": [
+        "zh-q8521",
+        "zh-q8522",
+        "zh-q8523",
+        "zh-q8524",
+        "zh-q8525",
+        "zh-q8526",
+        "zh-q8527",
+        "zh-q8528",
+        "zh-q8529",
+        "zh-q8530"
+       ]
+      },
+      {
+       "block": "mistake_review",
+       "minutes": 30,
+       "srsWords": [
+        "zh-w60d1-1",
+        "zh-w60d2-2",
+        "zh-w60d3-3",
+        "zh-w60d4-1",
+        "zh-w60d5-4",
+        "zh-w60d5-2"
+       ]
+      },
+      {
+       "block": "weak_words",
+       "minutes": 20,
+       "srsWords": [
+        "zh-w60d2-4",
+        "zh-w60d3-4",
+        "zh-w60d5-2",
+        "zh-w60d5-3"
+       ]
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "story_mission",
+       "minutes": 60,
+       "mission": "zh-m60",
+       "quizzes": []
+      },
+      {
+       "block": "review",
+       "minutes": 50,
+       "srsWords": [
+        "zh-w60d1-1",
+        "zh-w60d2-2",
+        "zh-w60d3-3",
+        "zh-w60d4-1",
+        "zh-w60d5-4",
+        "zh-w60d5-2"
+       ]
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

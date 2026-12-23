@@ -1,0 +1,47 @@
+[
+ { "title": { "ko": "같이 살래?", "en": "Want to flat-share?" }, "steps": [
+  { "sp": "朋友", "tok": "我/wǒ 想/xiǎng 租/zū 房子/fángzi ， 可是/kěshì 房租/fángzū 太/tài 贵/guì 了/le 。/", "ko": "집 구하고 싶은데 월세가 너무 비싸.", "en": "I want to rent, but rents are so high." },
+  { "choose": [
+   { "tok": "我们/wǒmen 合租/hézū ， 怎么样/zěnmeyàng ？/", "ko": "우리 같이 살면 어때?", "en": "How about we share?", "ok": true },
+   { "tok": "客厅/kètīng 里/li 有/yǒu 一个/yíge 大/dà 沙发/shāfā 。/", "ko": "거실에 큰 소파 있어.", "en": "There's a big sofa in the lounge.", "ok": false } ] },
+  { "sp": "朋友", "tok": "好/hǎo 主意/zhǔyi ！ 一个人/yígerén 我/wǒ 租/zū 不/bu 起/qǐ 。/", "ko": "좋은 생각! 혼자서는 감당이 안 돼.", "en": "Good idea! I can't afford it alone." },
+  { "choose": [
+   { "tok": "那/nà 我们/wǒmen 周末/zhōumò 一起/yìqǐ 去/qù 看/kàn 房子/fángzi 。/", "ko": "그럼 주말에 같이 집 보러 가자.", "en": "Then let's go flat-hunting this weekend.", "ok": true },
+   { "tok": "押金/yājīn 是/shì 一/yí 个/ge 月/yuè 的/de 房租/fángzū 。/", "ko": "보증금은 한 달 치 월세야.", "en": "The deposit is a month's rent.", "ok": false } ] } ] },
+ { "title": { "ko": "집이 넓어?", "en": "Is it big?" }, "steps": [
+  { "sp": "朋友", "tok": "你/nǐ 看/kàn 的/de 房子/fángzi 大/dà 不/bu 大/dà ？/", "ko": "네가 본 집 넓어?", "en": "Is the flat you saw big?" },
+  { "choose": [
+   { "tok": "不/bù 小/xiǎo ， 大概/dàgài 六十/liùshí 平方米/píngfāngmǐ 。/", "ko": "안 작아, 대략 60제곱미터야.", "en": "Not small, about sixty square metres.", "ok": true },
+   { "tok": "附近/fùjìn 有/yǒu 超市/chāoshì 吗/ma ？/", "ko": "근처에 마트 있어?", "en": "Any supermarket nearby?", "ok": false } ] },
+  { "sp": "朋友", "tok": "有/yǒu 阳台/yángtái 吗/ma ？/", "ko": "베란다 있어?", "en": "Is there a balcony?" },
+  { "choose": [
+   { "tok": "有/yǒu ， 而且/érqiě 刚/gāng 装修/zhuāngxiū 好/hǎo 。/", "ko": "있어, 게다가 인테리어도 막 끝났어.", "en": "Yes, and it's just been done up.", "ok": true },
+   { "tok": "我/wǒ 跟/gēn 朋友/péngyou 合租/hézū 。/", "ko": "친구랑 같이 살아.", "en": "I share with a friend.", "ok": false } ] } ] },
+ { "title": { "ko": "가구 있어요?", "en": "Furnished?" }, "steps": [
+  { "sp": "房东", "tok": "房子/fángzi 里/li 有/yǒu 家具/jiājù ， 你/nǐ 看/kàn 一下/yíxià 。/", "ko": "집에 가구 있어요, 한번 보세요.", "en": "It's furnished — take a look." },
+  { "choose": [
+   { "tok": "沙发/shāfā 很/hěn 舒服/shūfu 。 衣柜/yīguì 有/yǒu 一点儿/yìdiǎnr 小/xiǎo 。/", "ko": "소파가 편하네요. 옷장은 좀 작아요.", "en": "Comfy sofa. The wardrobe's a bit small.", "ok": true },
+   { "tok": "大概/dàgài 五十/wǔshí 平方米/píngfāngmǐ 。/", "ko": "대략 50제곱미터예요.", "en": "About fifty square metres.", "ok": false } ] },
+  { "sp": "房东", "tok": "没/méi 关系/guānxi ， 我/wǒ 可以/kěyǐ 换/huàn 一个/yíge 大/dà 的/de 。/", "ko": "괜찮아요, 큰 걸로 바꿔 드릴게요.", "en": "No problem, I can swap in a bigger one." },
+  { "choose": [
+   { "tok": "太/tài 好/hǎo 了/le ， 谢谢/xièxie ！/", "ko": "잘됐다, 감사해요!", "en": "Great, thanks!", "ok": true },
+   { "tok": "这/zhè 儿/r 离/lí 地铁站/dìtiězhàn 很/hěn 近/jìn 。/", "ko": "여기 지하철역이 가까워요.", "en": "It's close to the subway.", "ok": false } ] } ] },
+ { "title": { "ko": "보증금은요?", "en": "What about the deposit?" }, "steps": [
+  { "sp": "房东", "tok": "房租/fángzū 每/měi 个/ge 月/yuè 一/yī 号/hào 交/jiāo 。/", "ko": "월세는 매달 1일에 내요.", "en": "Rent is due on the 1st." },
+  { "choose": [
+   { "tok": "好/hǎo 的/de 。 押金/yājīn 是/shì 多少/duōshao ？/", "ko": "네. 보증금은 얼마예요?", "en": "OK. How much is the deposit?", "ok": true },
+   { "tok": "卧室/wòshì 的/de 衣柜/yīguì 有/yǒu 一点儿/yìdiǎnr 小/xiǎo 。/", "ko": "침실 옷장이 좀 작아요.", "en": "The wardrobe's a bit small.", "ok": false } ] },
+  { "sp": "房东", "tok": "押金/yājīn 是/shì 一/yí 个/ge 月/yuè 的/de 房租/fángzū 。 水电费/shuǐdiànfèi 你/nǐ 来/lái 交/jiāo 。/", "ko": "보증금은 한 달 치 월세예요. 공과금은 직접 내세요.", "en": "One month's rent. You pay the bills." },
+  { "choose": [
+   { "tok": "明白/míngbai 了/le ， 我/wǒ 们/men 签/qiān 合同/hétong 。/", "ko": "알겠어요, 계약해요.", "en": "Understood — let's sign.", "ok": true },
+   { "tok": "这个/zhège 小区/xiǎoqū 又/yòu 安静/ānjìng 又/yòu 干净/gānjìng 。/", "ko": "이 단지는 조용하고 깨끗해요.", "en": "This estate is quiet and clean.", "ok": false } ] } ] },
+ { "title": { "ko": "동네 어때?", "en": "How's the area?" }, "steps": [
+  { "sp": "妈妈", "tok": "你/nǐ 的/de 新/xīn 家/jiā 附近/fùjìn 怎么样/zěnmeyàng ？/", "ko": "새집 근처는 어때?", "en": "What's it like around your new place?" },
+  { "choose": [
+   { "tok": "离/lí 地铁站/dìtiězhàn 很/hěn 近/jìn ， 交通/jiāotōng 很/hěn 方便/fāngbiàn 。/", "ko": "지하철역이 가까워서 교통이 편해요.", "en": "Close to the subway, very convenient.", "ok": true },
+   { "tok": "房租/fángzū 每/měi 个/ge 月/yuè 一/yī 号/hào 交/jiāo 。/", "ko": "월세는 매달 1일에 내요.", "en": "Rent's due on the 1st.", "ok": false } ] },
+  { "sp": "妈妈", "tok": "附近/fùjìn 有/yǒu 超市/chāoshì 吗/ma ？/", "ko": "근처에 마트 있어?", "en": "Any supermarket nearby?" },
+  { "choose": [
+   { "tok": "有/yǒu ， 小区/xiǎoqū 门口/ménkǒu 就/jiù 有/yǒu 一个/yíge 。/", "ko": "있어요, 단지 입구에 바로 하나 있어요.", "en": "Yes, there's one right at the estate gate.", "ok": true },
+   { "tok": "我/wǒ 想/xiǎng 买/mǎi 一个/yíge 书架/shūjià 。/", "ko": "책장 하나 사고 싶어요.", "en": "I want to buy a bookshelf.", "ok": false } ] } ] }
+]

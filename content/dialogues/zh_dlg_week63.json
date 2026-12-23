@@ -1,0 +1,47 @@
+[
+ { "title": { "ko": "왜 중국어 배워?", "en": "Why learn Chinese?" }, "steps": [
+  { "sp": "朋友", "tok": "你/nǐ 为什么/wèishénme 每天/měitiān 学习/xuéxí 中文/Zhōngwén ？/", "ko": "왜 매일 중국어 공부해?", "en": "Why do you study Chinese every day?" },
+  { "choose": [
+   { "tok": "为了/wèile 去/qù 中国/Zhōngguó 留学/liúxué 。/", "ko": "중국 유학 가려고.", "en": "So I can study in China.", "ok": true },
+   { "tok": "九月/jiǔyuè 入学/rùxué 。/", "ko": "9월에 입학해.", "en": "Term starts in September.", "ok": false } ] },
+  { "sp": "朋友", "tok": "你/nǐ 的/de 目标/mùbiāo 是/shì 什么/shénme ？/", "ko": "목표가 뭐야?", "en": "What's your goal?" },
+  { "choose": [
+   { "tok": "我/wǒ 想/xiǎng 考上/kǎoshàng 北京/Běijīng 大学/dàxué 的/de 研究生/yánjiūshēng 。/", "ko": "베이징대 대학원에 붙고 싶어.", "en": "I want to get into grad school at Peking University.", "ok": true },
+   { "tok": "一个人/yígerén 在/zài 国外/guówài 很/hěn 孤独/gūdú 。/", "ko": "혼자 외국에 있으면 외로워.", "en": "It's lonely abroad alone.", "ok": false } ] } ] },
+ { "title": { "ko": "서류 준비", "en": "Getting papers ready" }, "steps": [
+  { "sp": "老师", "tok": "申请/shēnqǐng 材料/cáiliào 准备/zhǔnbèi 好/hǎo 了/le 吗/ma ？/", "ko": "지원 서류 준비됐어요?", "en": "Are your application papers ready?" },
+  { "choose": [
+   { "tok": "还/hái 差/chà 一点儿/yìdiǎnr ， 下/xià 个/ge 星期/xīngqī 能/néng 准备/zhǔnbèi 好/hǎo 。/", "ko": "조금 남았어요, 다음 주면 다 돼요.", "en": "Almost — ready next week.", "ok": true },
+   { "tok": "我/wǒ 终于/zhōngyú 实现/shíxiàn 了/le 我/wǒ 的/de 梦想/mèngxiǎng 。/", "ko": "드디어 꿈을 이뤘어요.", "en": "I finally achieved my dream.", "ok": false } ] },
+  { "sp": "老师", "tok": "这个/zhège 大学/dàxué 的/de 要求/yāoqiú 很/hěn 高/gāo ， 你/nǐ 要/yào 加油/jiāyóu 。/", "ko": "이 대학은 요구 조건이 높으니 힘내요.", "en": "This university's bar is high — go for it." },
+  { "choose": [
+   { "tok": "我/wǒ 知道/zhīdào ， 我/wǒ 会/huì 努力/nǔlì 的/de 。/", "ko": "알아요, 열심히 할게요.", "en": "I know, I'll work hard.", "ok": true },
+   { "tok": "我们/wǒmen 学校/xuéxiào 有/yǒu 很/hěn 多/duō 留学生/liúxuéshēng 。/", "ko": "우리 학교엔 유학생이 많아요.", "en": "Our school has many international students.", "ok": false } ] } ] },
+ { "title": { "ko": "학비가 걱정이야", "en": "Worried about fees" }, "steps": [
+  { "sp": "朋友", "tok": "留学/liúxué 的/de 学费/xuéfèi 贵/guì 不/bu 贵/guì ？/", "ko": "유학 학비 비싸?", "en": "Are fees abroad expensive?" },
+  { "choose": [
+   { "tok": "很/hěn 贵/guì ， 所以/suǒyǐ 我/wǒ 想/xiǎng 申请/shēnqǐng 奖学金/jiǎngxuéjīn 。/", "ko": "비싸, 그래서 장학금 신청하려고.", "en": "Very — so I'm applying for a scholarship.", "ok": true },
+   { "tok": "我/wǒ 申请/shēnqǐng 了/le 三/sān 个/ge 大学/dàxué 。/", "ko": "대학 세 곳에 지원했어.", "en": "I applied to three universities.", "ok": false } ] },
+  { "sp": "朋友", "tok": "生活费/shēnghuófèi 怎么/zěnme 办/bàn ？/", "ko": "생활비는 어떻게 해?", "en": "What about living costs?" },
+  { "choose": [
+   { "tok": "我/wǒ 不但/búdàn 打工/dǎgōng ， 而且/érqiě 每/měi 个/ge 月/yuè 存钱/cúnqián 。/", "ko": "알바도 하고 매달 저축도 해.", "en": "I work part-time and save every month.", "ok": true },
+   { "tok": "你/nǐ 的/de 条件/tiáojiàn 很/hěn 好/hǎo 。/", "ko": "네 조건 좋다.", "en": "Your profile is strong.", "ok": false } ] } ] },
+ { "title": { "ko": "합격 소식", "en": "Acceptance news" }, "steps": [
+  { "sp": "妈妈", "tok": "怎么样/zěnmeyàng ？ 有/yǒu 消息/xiāoxi 了/le 吗/ma ？/", "ko": "어떻게 됐어? 소식 왔어?", "en": "Well? Any news?" },
+  { "choose": [
+   { "tok": "我/wǒ 考上/kǎoshàng 了/le ！ 九月/jiǔyuè 入学/rùxué 。/", "ko": "합격했어요! 9월에 입학해요.", "en": "I got in! I start in September.", "ok": true },
+   { "tok": "一/yí 个/ge 月/yuè 的/de 生活费/shēnghuófèi 是/shì 多少/duōshao ？/", "ko": "한 달 생활비 얼마예요?", "en": "How much are monthly living costs?", "ok": false } ] },
+  { "sp": "妈妈", "tok": "太/tài 好/hǎo 了/le ！ 你/nǐ 终于/zhōngyú 实现/shíxiàn 了/le 梦想/mèngxiǎng 。/", "ko": "잘됐다! 드디어 꿈을 이뤘구나.", "en": "Wonderful! You finally made your dream come true." },
+  { "choose": [
+   { "tok": "谢谢/xièxie 妈妈/māma 一直/yìzhí 支持/zhīchí 我/wǒ 。/", "ko": "늘 응원해 줘서 고마워요, 엄마.", "en": "Thanks for always supporting me, Mum.", "ok": true },
+   { "tok": "这个/zhège 大学/dàxué 的/de 要求/yāoqiú 很/hěn 高/gāo 。/", "ko": "이 대학 요구 조건 높아요.", "en": "This university's bar is high.", "ok": false } ] } ] },
+ { "title": { "ko": "적응 잘하고 있어?", "en": "Settling in?" }, "steps": [
+  { "sp": "朋友", "tok": "你/nǐ 适应/shìyìng 中国/Zhōngguó 的/de 生活/shēnghuó 了/le 吗/ma ？/", "ko": "중국 생활 적응했어?", "en": "Have you settled into life in China?" },
+  { "choose": [
+   { "tok": "刚/gāng 来/lái 的/de 时候/shíhou 很/hěn 想家/xiǎngjiā ， 现在/xiànzài 好/hǎo 多/duō 了/le 。/", "ko": "처음엔 집이 많이 그리웠는데 지금은 훨씬 나아.", "en": "I was homesick at first, but it's much better now.", "ok": true },
+   { "tok": "我/wǒ 想/xiǎng 申请/shēnqǐng 奖学金/jiǎngxuéjīn 。/", "ko": "장학금 신청하고 싶어.", "en": "I want a scholarship.", "ok": false } ] },
+  { "sp": "朋友", "tok": "一个人/yígerén 不/bù 孤独/gūdú 吗/ma ？/", "ko": "혼자서 외롭지 않아?", "en": "Isn't it lonely on your own?" },
+  { "choose": [
+   { "tok": "有时候/yǒushíhou 孤独/gūdú ， 不过/búguò 我/wǒ 变/biàn 得/de 更/gèng 独立/dúlì 了/le 。/", "ko": "가끔 외롭지만 더 독립적이 됐어.", "en": "Sometimes, but I've become more independent.", "ok": true },
+   { "tok": "九月/jiǔyuè 入学/rùxué 。/", "ko": "9월에 입학해.", "en": "Term starts in September.", "ok": false } ] } ] }
+]

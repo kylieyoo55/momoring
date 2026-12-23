@@ -1,0 +1,47 @@
+[
+ { "title": { "ko": "섬 여행", "en": "An island trip" }, "steps": [
+  { "sp": "朋友", "tok": "放假/fàngjià 你/nǐ 想/xiǎng 去/qù 哪儿/nǎr ？/", "ko": "방학에 어디 가고 싶어?", "en": "Where do you want to go on holiday?" },
+  { "choose": [
+   { "tok": "我/wǒ 想/xiǎng 去/qù 一/yí 个/ge 小/xiǎo 岛/dǎo ， 看看/kànkan 海/hǎi 。/", "ko": "작은 섬에 가서 바다를 보고 싶어.", "en": "A little island — I want to see the sea.", "ok": true },
+   { "tok": "城市/chéngshì 里/li 看/kàn 不/bu 到/dào 星星/xīngxing 。/", "ko": "도시에선 별이 안 보여.", "en": "You can't see stars in the city.", "ok": false } ] },
+  { "sp": "朋友", "tok": "怎么/zěnme 去/qù ？ 有/yǒu 桥/qiáo 吗/ma ？/", "ko": "어떻게 가? 다리 있어?", "en": "How do you get there? Is there a bridge?" },
+  { "choose": [
+   { "tok": "没有/méiyǒu 桥/qiáo ， 要/yào 坐/zuò 船/chuán 。/", "ko": "다리는 없고 배를 타야 해.", "en": "No bridge — you take a boat.", "ok": true },
+   { "tok": "爸爸/bàba 喜欢/xǐhuan 钓鱼/diàoyú 。/", "ko": "아빠는 낚시를 좋아해.", "en": "Dad likes fishing.", "ok": false } ] } ] },
+ { "title": { "ko": "사막에 가 봤어?", "en": "Been to a desert?" }, "steps": [
+  { "sp": "同学", "tok": "你/nǐ 去/qù 过/guo 沙漠/shāmò 吗/ma ？/", "ko": "사막에 가 본 적 있어?", "en": "Have you ever been to a desert?" },
+  { "choose": [
+   { "tok": "没/méi 去/qù 过/guo ， 可是/kěshì 我/wǒ 去/qù 过/guo 草原/cǎoyuán 。/", "ko": "안 가 봤어, 근데 초원은 가 봤어.", "en": "No, but I've been to the grasslands.", "ok": true },
+   { "tok": "古镇/gǔzhèn 里/li 有/yǒu 很/hěn 多/duō 老/lǎo 房子/fángzi 。/", "ko": "옛 마을엔 오래된 집이 많아.", "en": "Old towns have lots of old houses.", "ok": false } ] },
+  { "sp": "同学", "tok": "草原/cǎoyuán 怎么样/zěnmeyàng ？/", "ko": "초원은 어땠어?", "en": "What were the grasslands like?" },
+  { "choose": [
+   { "tok": "太/tài 美/měi 了/le ， 天/tiān 很/hěn 蓝/lán ， 空气/kōngqì 也/yě 很/hěn 好/hǎo 。/", "ko": "너무 아름다웠어, 하늘도 파랗고 공기도 좋았어.", "en": "Gorgeous — blue sky and great air.", "ok": true },
+   { "tok": "你/nǐ 家/jiā 有/yǒu 帐篷/zhàngpeng 吗/ma ？/", "ko": "집에 텐트 있어?", "en": "Do you have a tent?", "ok": false } ] } ] },
+ { "title": { "ko": "해돋이 보러 가자", "en": "Let's see the sunrise" }, "steps": [
+  { "sp": "朋友", "tok": "明天/míngtiān 早上/zǎoshang 四/sì 点/diǎn 起床/qǐchuáng ， 去/qù 山顶/shāndǐng 看/kàn 日出/rìchū ！/", "ko": "내일 새벽 4시에 일어나서 산꼭대기에 해돋이 보러 가자!", "en": "Up at 4 tomorrow — let's watch the sunrise from the top!" },
+  { "choose": [
+   { "tok": "四/sì 点/diǎn ？ 太/tài 早/zǎo 了/le ！ 可是/kěshì 我/wǒ 想/xiǎng 去/qù 。/", "ko": "4시? 너무 이르다! 그래도 가고 싶어.", "en": "Four? So early! But I want to go.", "ok": true },
+   { "tok": "上海/Shànghǎi 的/de 夜景/yèjǐng 很/hěn 漂亮/piàoliang 。/", "ko": "상하이 야경 예뻐.", "en": "Shanghai's night view is pretty.", "ok": false } ] },
+  { "sp": "朋友", "tok": "山上/shānshang 很/hěn 冷/lěng ， 多/duō 穿/chuān 点儿/diǎnr 衣服/yīfu 。/", "ko": "산 위는 추우니까 옷 많이 입어.", "en": "It's cold up there — wear extra layers." },
+  { "choose": [
+   { "tok": "好/hǎo ， 我/wǒ 多/duō 带/dài 一/yí 件/jiàn 外套/wàitào 。/", "ko": "응, 외투 하나 더 챙길게.", "en": "OK, I'll bring an extra coat.", "ok": true },
+   { "tok": "我们/wǒmen 坐/zuò 船/chuán 去/qù 岛/dǎo 上/shang 。/", "ko": "배 타고 섬에 가.", "en": "We take a boat to the island.", "ok": false } ] } ] },
+ { "title": { "ko": "캠핑장에서", "en": "At the campsite" }, "steps": [
+  { "sp": "朋友", "tok": "帐篷/zhàngpeng 放/fàng 在/zài 哪儿/nǎr 好/hǎo ？/", "ko": "텐트를 어디에 치면 좋을까?", "en": "Where should we put the tent?" },
+  { "choose": [
+   { "tok": "放/fàng 在/zài 湖边/húbiān ， 风景/fēngjǐng 最/zuì 好/hǎo 。/", "ko": "호숫가에 치자, 경치가 제일 좋아.", "en": "By the lake — best view.", "ok": true },
+   { "tok": "长城/Chángchéng 真/zhēn 壮观/zhuàngguān 。/", "ko": "만리장성 정말 장관이야.", "en": "The Great Wall is spectacular.", "ok": false } ] },
+  { "sp": "朋友", "tok": "好/hǎo ！ 下午/xiàwǔ 我们/wǒmen 去/qù 钓鱼/diàoyú ？/", "ko": "좋아! 오후에 낚시 갈까?", "en": "Great! Fishing this afternoon?" },
+  { "choose": [
+   { "tok": "好/hǎo ， 钓/diào 到/dào 鱼/yú 晚上/wǎnshang 就/jiù 吃/chī 鱼/yú ！/", "ko": "좋아, 물고기 잡으면 저녁에 먹자!", "en": "Sure — if we catch any, it's fish for dinner!", "ok": true },
+   { "tok": "这个/zhège 瀑布/pùbù 又/yòu 高/gāo 又/yòu 大/dà 。/", "ko": "이 폭포 높고 크다.", "en": "This waterfall is tall and huge.", "ok": false } ] } ] },
+ { "title": { "ko": "옛 마을 산책", "en": "A walk in the old town" }, "steps": [
+  { "sp": "导游", "tok": "这个/zhège 古镇/gǔzhèn 有/yǒu 八百/bābǎi 年/nián 的/de 历史/lìshǐ 。/", "ko": "이 옛 마을은 800년 역사가 있어요.", "en": "This old town is 800 years old." },
+  { "choose": [
+   { "tok": "这么/zhème 老/lǎo ！ 那/nà 个/ge 寺庙/sìmiào 也/yě 很/hěn 老/lǎo 吗/ma ？/", "ko": "그렇게 오래됐어요? 저 절도 오래됐어요?", "en": "That old! Is that temple old too?", "ok": true },
+   { "tok": "我们/wǒmen 一边/yìbiān 野餐/yěcān 一边/yìbiān 聊天/liáotiān 。/", "ko": "피크닉하면서 이야기해요.", "en": "We chat while picnicking.", "ok": false } ] },
+  { "sp": "导游", "tok": "对/duì 。 晚上/wǎnshang 这儿/zhèr 的/de 夜景/yèjǐng 也/yě 很/hěn 漂亮/piàoliang 。/", "ko": "네. 밤에는 여기 야경도 예뻐요.", "en": "Yes. The night view here is lovely too." },
+  { "choose": [
+   { "tok": "那/nà 我们/wǒmen 晚上/wǎnshang 再/zài 来/lái 。/", "ko": "그럼 저녁에 다시 올게요.", "en": "Then we'll come back tonight.", "ok": true },
+   { "tok": "森林/sēnlín 里/li 空气/kōngqì 很/hěn 好/hǎo 。/", "ko": "숲속 공기가 좋아요.", "en": "The forest air is great.", "ok": false } ] } ] }
+]

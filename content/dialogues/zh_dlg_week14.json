@@ -1,0 +1,262 @@
+[
+ {
+  "title": {
+   "ko": "나이 묻기",
+   "en": "Asking about age"
+  },
+  "steps": [
+   {
+    "sp": "朋友",
+    "tok": "你/nǐ 今年/jīnnián 多大/duōdà ？/",
+    "ko": "올해 몇 살이에요?",
+    "en": "How old are you this year?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "我/wǒ 今年/jīnnián 三/sān 十/shí 岁/suì 。/",
+      "ko": "올해 서른 살이에요.",
+      "en": "I am thirty this year.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 是/shì 学/xué 生/shēng 。/",
+      "ko": "저는 학생이에요.",
+      "en": "I am a student.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "朋友",
+    "tok": "你/nǐ 有/yǒu 女儿/nǚ'ér 吗/ma ？/",
+    "ko": "딸이 있어요?",
+    "en": "Do you have a daughter?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "我/wǒ 没有/méiyǒu 女儿/nǚ'ér ， 有/yǒu 儿子/érzi 。/",
+      "ko": "딸은 없고 아들이 있어요.",
+      "en": "I do not have a daughter, I have a son.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 有/yǒu 两/liǎng 个/gè 哥/gē 哥/gē 。/",
+      "ko": "오빠가 두 명 있어요.",
+      "en": "I have two older brothers.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": {
+   "ko": "생일 축하하기",
+   "en": "Celebrating a birthday"
+  },
+  "steps": [
+   {
+    "sp": "朋友",
+    "tok": "今天/jīntiān 是/shì 我/wǒ 的/de 生日/shēngrì 。/",
+    "ko": "오늘 제 생일이에요.",
+    "en": "Today is my birthday."
+   },
+   {
+    "choose": [
+     {
+      "tok": "生日/shēngrì 快乐/kuàilè ！/",
+      "ko": "생일 축하해요!",
+      "en": "Happy birthday!",
+      "ok": true
+     },
+     {
+      "tok": "今/jīn 天/tiān 很/hěn 热/rè 。/",
+      "ko": "오늘 더워요.",
+      "en": "It is hot today.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "朋友",
+    "tok": "我们/wǒmen 一起/yìqǐ 吃/chī 蛋糕/dàngāo 好/hǎo 吗/ma ？/",
+    "ko": "우리 같이 케이크 먹을래요?",
+    "en": "Shall we eat cake together?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "好/hǎo 的/de ， 我/wǒ 很/hěn 喜欢/xǐhuan 。/",
+      "ko": "좋아요, 저 케이크 좋아해요.",
+      "en": "OK, I like cake.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 不/bù 吃/chī 饭/fàn 。/",
+      "ko": "밥 안 먹어요.",
+      "en": "I don't eat rice.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": {
+   "ko": "가족 소개하기",
+   "en": "Introducing family"
+  },
+  "steps": [
+   {
+    "sp": "朋友",
+    "tok": "这/zhè 是/shì 我/wǒ 的/de 爷爷/yéye 。/",
+    "ko": "이분은 제 할아버지예요.",
+    "en": "This is my grandpa."
+   },
+   {
+    "choose": [
+     {
+      "tok": "你/nǐ 好/hǎo ， 爷爷/yéye 。/",
+      "ko": "안녕하세요, 할아버지.",
+      "en": "Hello, grandpa.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 很/hěn 小/xiǎo 。/",
+      "ko": "저는 어려요.",
+      "en": "I am young.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "朋友",
+    "tok": "他/tā 老/lǎo 吗/ma ？/",
+    "ko": "할아버지는 나이가 많으세요?",
+    "en": "Is he old?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "不/bù 老/lǎo ， 很/hěn 年轻/niánqīng 。/",
+      "ko": "안 늙으셨어요, 젊으세요.",
+      "en": "He is not old, he is young.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 很/hěn 高/gāo 。/",
+      "ko": "저는 키가 커요.",
+      "en": "I am tall.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": {
+   "ko": "가족 관계 말하기",
+   "en": "Talking about family roles"
+  },
+  "steps": [
+   {
+    "sp": "朋友",
+    "tok": "你/nǐ 的/de 丈夫/zhàngfu 怎么样/zěnmeyàng ？/",
+    "ko": "남편분은 어떠세요?",
+    "en": "How about your husband?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "我/wǒ 没有/méiyǒu 丈夫/zhàngfu 。/",
+      "ko": "저는 남편이 없어요.",
+      "en": "I do not have a husband.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 很/hěn 忙/máng 。/",
+      "ko": "저는 바빠요.",
+      "en": "I am busy.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "朋友",
+    "tok": "那/nà 你/nǐ 的/de 孩子/háizi 有/yǒu 几/jǐ 个/gè ？/",
+    "ko": "그럼 아이는 몇 명이에요?",
+    "en": "Then how many children do you have?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "我/wǒ 有/yǒu 一/yī 个/gè 儿子/érzi 。/",
+      "ko": "아들이 한 명 있어요.",
+      "en": "I have one son.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 很/hěn 饿/è 。/",
+      "ko": "배고파요.",
+      "en": "I'm hungry.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": {
+   "ko": "나이 많은 사람 대하기",
+   "en": "Speaking to elders"
+  },
+  "steps": [
+   {
+    "sp": "朋友",
+    "tok": "你/nǐ 奶奶/nǎinai 多大/duōdà 了/le ？/",
+    "ko": "할머니 연세가 어떻게 되세요?",
+    "en": "How old is your grandma?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "奶奶/nǎinai 很/hěn 老/lǎo 了/le 。/",
+      "ko": "할머니는 많이 연세가 드셨어요.",
+      "en": "Grandma is very old.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 很/hěn 累/lèi 。/",
+      "ko": "피곤해요.",
+      "en": "I am tired.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "朋友",
+    "tok": "是/shì 男/nán 的/de 吗/ma ？/",
+    "ko": "남자 분이에요?",
+    "en": "Is it a man?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "不/bù 是/shì ， 是/shì 女/nǚ 的/de 。/",
+      "ko": "아니요, 여자 분이에요.",
+      "en": "No, a woman.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 很/hěn 好/hǎo 。/",
+      "ko": "잘 지내요.",
+      "en": "I am doing well.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ }
+]

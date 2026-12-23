@@ -1,0 +1,262 @@
+[
+ {
+  "title": {
+   "ko": "오늘 날씨 확인하기",
+   "en": "Checking today's weather"
+  },
+  "steps": [
+   {
+    "sp": "朋友",
+    "tok": "今天/jīntiān 天气/tiānqì 怎么样/zěnmeyàng ？/",
+    "ko": "오늘 날씨 어때요?",
+    "en": "How is the weather today?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "今天/jīntiān 天/tiān 晴/qíng 了/le ， 很/hěn 好/hǎo 。/",
+      "ko": "오늘은 맑고 좋아요.",
+      "en": "It is sunny today, very nice.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 很/hěn 累/lèi 。/",
+      "ko": "나 피곤해요.",
+      "en": "I am tired.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "朋友",
+    "tok": "外面/wàimiàn 冷/lěng 吗/ma ？/",
+    "ko": "밖이 추워요?",
+    "en": "Is it cold outside?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "不/bù 冷/lěng ， 很/hěn 热/rè 。/",
+      "ko": "안 추워요, 더워요.",
+      "en": "Not cold, it is hot.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 不/bù 喝/hē 水/shuǐ 。/",
+      "ko": "저는 물을 안 마셔요.",
+      "en": "I don't drink water.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": {
+   "ko": "계절 이야기하기",
+   "en": "Talking about seasons"
+  },
+  "steps": [
+   {
+    "sp": "朋友",
+    "tok": "你/nǐ 最/zuì 喜欢/xǐhuan 什么/shénme 季节/jìjié ？/",
+    "ko": "어떤 계절을 가장 좋아해요?",
+    "en": "Which season do you like the most?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "我/wǒ 最/zuì 喜欢/xǐhuan 春天/chūntiān 。/",
+      "ko": "저는 봄을 가장 좋아해요.",
+      "en": "I like spring the most.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 很/hěn 累/lèi 。/",
+      "ko": "나 피곤해요.",
+      "en": "I am tired.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "朋友",
+    "tok": "夏天/xiàtiān 热/rè 吗/ma ？/",
+    "ko": "여름은 더워요?",
+    "en": "Is summer hot?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "很/hěn 热/rè ， 我/wǒ 不/bù 喜欢/xǐhuan 。/",
+      "ko": "아주 더워요, 저는 좋아하지 않아요.",
+      "en": "Very hot, I do not like it.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 不/bù 喝/hē 水/shuǐ 。/",
+      "ko": "저는 물을 안 마셔요.",
+      "en": "I don't drink water.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": {
+   "ko": "옷차림 상의하기",
+   "en": "Deciding what to wear"
+  },
+  "steps": [
+   {
+    "sp": "朋友",
+    "tok": "今天/jīntiān 冷/lěng ， 你/nǐ 要/yào 穿/chuān 外套/wàitào 吗/ma ？/",
+    "ko": "오늘 추운데, 코트 입을 거예요?",
+    "en": "It is cold today, will you wear a coat?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "好/hǎo 的/de ， 我/wǒ 穿/chuān 外套/wàitào 。/",
+      "ko": "네, 코트 입을게요.",
+      "en": "OK, I will wear a coat.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 很/hěn 累/lèi 。/",
+      "ko": "나 피곤해요.",
+      "en": "I am tired.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "朋友",
+    "tok": "你/nǐ 带/dài 雨伞/yǔsǎn 了/le 吗/ma ？/",
+    "ko": "우산 챙겼어요?",
+    "en": "Did you bring an umbrella?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "我/wǒ 没/méi 带/dài 雨伞/yǔsǎn 。/",
+      "ko": "우산은 안 가져왔어요.",
+      "en": "I did not bring an umbrella.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 不/bù 喝/hē 水/shuǐ 。/",
+      "ko": "저는 물을 안 마셔요.",
+      "en": "I don't drink water.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": {
+   "ko": "비 오는 날 이야기하기",
+   "en": "Talking about a rainy day"
+  },
+  "steps": [
+   {
+    "sp": "朋友",
+    "tok": "下雨/xiàyǔ 了/le ， 我们/wǒmen 去/qù 室内/shìnèi 好/hǎo 吗/ma ？/",
+    "ko": "비가 와요, 실내로 갈래요?",
+    "en": "It is raining, shall we go indoors?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "好/hǎo 的/de ， 我/wǒ 们/men 在/zài 这儿/zhèr 等/děng 。/",
+      "ko": "좋아요, 여기서 기다려요.",
+      "en": "OK, let us wait here.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 很/hěn 累/lèi 。/",
+      "ko": "나 피곤해요.",
+      "en": "I am tired.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "朋友",
+    "tok": "雨/yǔ 小/xiǎo 了/le 吗/ma ？/",
+    "ko": "비가 그쳤어요?",
+    "en": "Has the rain stopped?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "没/méi 有/yǒu 。/",
+      "ko": "아직 안 그쳤어요.",
+      "en": "Not yet.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 不/bù 喝/hē 水/shuǐ 。/",
+      "ko": "저는 물을 안 마셔요.",
+      "en": "I don't drink water.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": {
+   "ko": "맑은 날 나들이 말하기",
+   "en": "Talking about an outing on a sunny day"
+  },
+  "steps": [
+   {
+    "sp": "朋友",
+    "tok": "今天/jīntiān 天/tiān 晴/qíng 了/le ， 我们/wǒmen 出去/chūqu 散步/sànbù 好/hǎo 吗/ma ？/",
+    "ko": "오늘 맑으니 산책 나갈래요?",
+    "en": "It is sunny today, shall we go for a walk?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "好/hǎo 的/de ， 风/fēng 很/hěn 好/hǎo 。/",
+      "ko": "좋아요, 바람도 좋아요.",
+      "en": "OK, the breeze is nice.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 很/hěn 累/lèi 。/",
+      "ko": "나 피곤해요.",
+      "en": "I am tired.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "朋友",
+    "tok": "天气/tiānqì 这么/zhème 好/hǎo ， 我/wǒ 很/hěn 开心/kāixīn 。/",
+    "ko": "날씨가 이렇게 좋아서 기뻐요.",
+    "en": "The weather is so nice, I am happy."
+   },
+   {
+    "choose": [
+     {
+      "tok": "我/wǒ 也/yě 很/hěn 开心/kāixīn 。/",
+      "ko": "저도 기뻐요.",
+      "en": "I am happy too.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 不/bù 喝/hē 水/shuǐ 。/",
+      "ko": "저는 물을 안 마셔요.",
+      "en": "I don't drink water.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ }
+]

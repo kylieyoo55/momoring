@@ -1,0 +1,210 @@
+[
+ {
+  "title": {
+   "ko": "계좌 하나 만들래요",
+   "en": "Opening an account"
+  },
+  "steps": [
+   {
+    "sp": "银行职员",
+    "tok": "你好/nǐhǎo ， 请/qǐng 问/wèn 要/yào 办/bàn 什么/shénme ？/",
+    "ko": "안녕하세요, 무슨 업무 보시겠어요?",
+    "en": "Hello, what can I do for you?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "我/wǒ 想/xiǎng 开/kāi 一/yì 个/ge 账户/zhànghù 。/",
+      "ko": "계좌를 하나 개설하고 싶어요.",
+      "en": "I'd like to open an account.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 想/xiǎng 去/qù 长城/Chángchéng 。/",
+      "ko": "만리장성에 가고 싶어요.",
+      "en": "I want to go to the Great Wall.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "银行职员",
+    "tok": "好/hǎo 的/de ， 请/qǐng 出示/chūshì 身份证/shēnfènzhèng 。/",
+    "ko": "네, 신분증 보여 주세요.",
+    "en": "OK, please show your ID."
+   },
+   {
+    "choose": [
+     {
+      "tok": "这/zhè 是/shì 我/wǒ 的/de 身份证/shēnfènzhèng 。/",
+      "ko": "여기 제 신분증이에요.",
+      "en": "Here's my ID.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 的/de 猫/māo 很/hěn 可爱/kě'ài 。/",
+      "ko": "제 고양이는 귀여워요.",
+      "en": "My cat is cute.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": {
+   "ko": "이자가 붙어요",
+   "en": "Interest on savings"
+  },
+  "steps": [
+   {
+    "sp": "朋友",
+    "tok": "你/nǐ 把/bǎ 钱/qián 存/cún 在/zài 哪儿/nǎr ？/",
+    "ko": "돈은 어디에 넣어 둬?",
+    "en": "Where do you keep your money?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "存/cún 在/zài 银行/yínháng ， 可以/kěyǐ 慢慢/mànmàn 赚/zhuàn 利息/lìxī 。/",
+      "ko": "은행에 넣어 두면 이자가 천천히 붙어.",
+      "en": "In the bank — it earns interest slowly.",
+      "ok": true
+     },
+     {
+      "tok": "这/zhè 条/tiáo 裙子/qúnzi 很/hěn 贵/guì 。/",
+      "ko": "이 치마 비싸.",
+      "en": "This skirt's expensive.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "朋友",
+    "tok": "除了/chúle 工资/gōngzī ， 还/hái 有/yǒu 别的/biéde 收入/shōurù 吗/ma ？/",
+    "ko": "월급 말고 다른 수입도 있어?",
+    "en": "Besides salary, do you have other income?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "有/yǒu ， 利息/lìxī 也/yě 是/shì 一/yí 份/fèn 收入/shōurù 。/",
+      "ko": "있어, 이자도 수입이야.",
+      "en": "Yes — interest is income too.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 的/de 鞋/xié 很/hěn 旧/jiù 。/",
+      "ko": "내 신발 낡았어.",
+      "en": "My shoes are old.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": {
+   "ko": "돈 보내 줄게",
+   "en": "I'll send you money"
+  },
+  "steps": [
+   {
+    "sp": "朋友",
+    "tok": "我/wǒ 忘/wàng 带/dài 钱/qián 了/le ， 你/nǐ 能/néng 帮/bāng 我/wǒ 付款/fùkuǎn 吗/ma ？/",
+    "ko": "돈을 안 가져왔는데 결제 좀 해 줄 수 있어?",
+    "en": "I forgot my money — can you pay for me?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "好/hǎo 的/de ， 我/wǒ 给/gěi 你/nǐ 转账/zhuǎnzhàng 。 钱/qián 马上/mǎshàng 到/dào 。/",
+      "ko": "좋아, 바로 송금해 줄게. 금방 갈 거야.",
+      "en": "OK — I'll transfer it now. It'll arrive shortly.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 的/de 护照/hùzhào 很/hěn 重要/zhòngyào 。/",
+      "ko": "내 여권은 아주 중요해.",
+      "en": "My passport is very important.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "朋友",
+    "tok": "账单/zhàngdān 我/wǒ 已经/yǐjīng 看/kàn 了/le ， 很/hěn 贵/guì 。/",
+    "ko": "청구서 봤는데 비싸더라.",
+    "en": "I've looked at the bill — it's expensive."
+   },
+   {
+    "choose": [
+     {
+      "tok": "下次/xiàcì 我/wǒ 请/qǐng 你/nǐ 吃/chī 饭/fàn ， 谢谢/xièxie 你/nǐ ！/",
+      "ko": "다음엔 내가 밥 살게, 고마워!",
+      "en": "Next time I'll treat you — thanks!",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 的/de 手机/shǒujī 没/méi 电/diàn 了/le 。/",
+      "ko": "휴대폰 배터리 나갔어.",
+      "en": "My phone's dead.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": {
+   "ko": "투자 어때?",
+   "en": "What about investing?"
+  },
+  "steps": [
+   {
+    "sp": "同事",
+    "tok": "你/nǐ 想/xiǎng 投资/tóuzī 吗/ma ？/",
+    "ko": "투자할 생각 있어?",
+    "en": "Are you thinking of investing?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "想/xiǎng ， 不过/búguò 我/wǒ 怕/pà 有/yǒu 风险/fēngxiǎn 。/",
+      "ko": "생각은 있는데, 위험할까 봐 걱정이야.",
+      "en": "I am, but I'm worried about risk.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 的/de 行李/xíngli 很/hěn 重/zhòng 。/",
+      "ko": "내 짐이 아주 무거워.",
+      "en": "My luggage is very heavy.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "同事",
+    "tok": "是/shì 的/de ， 收益/shōuyì 高/gāo 的/de 时候/shíhou ， 风险/fēngxiǎn 也/yě 高/gāo 。/",
+    "ko": "맞아, 수익이 높을 땐 위험도 높아.",
+    "en": "True — high returns come with high risk."
+   },
+   {
+    "choose": [
+     {
+      "tok": "所以/suǒyǐ 我/wǒ 先/xiān 把/bǎ 钱/qián 存/cún 进/jìn 银行/yínháng 。/",
+      "ko": "그래서 일단 돈은 은행에 넣어 둘게.",
+      "en": "So I'll put my money in the bank first.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 喜欢/xǐhuan 跑步/pǎobù 。/",
+      "ko": "나는 달리기를 좋아해.",
+      "en": "I like running.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ }
+]

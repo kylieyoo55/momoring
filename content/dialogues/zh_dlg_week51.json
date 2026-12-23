@@ -1,0 +1,47 @@
+[
+ { "title": { "ko": "무슨 운동 해?", "en": "What sport do you play?" }, "steps": [
+  { "sp": "朋友", "tok": "你/nǐ 喜欢/xǐhuan 什么/shénme 运动/yùndòng ？/", "ko": "무슨 운동 좋아해?", "en": "What sport do you like?" },
+  { "choose": [
+   { "tok": "我/wǒ 喜欢/xǐhuan 打/dǎ 篮球/lánqiú 。/", "ko": "농구하는 거 좋아해.", "en": "I like basketball.", "ok": true },
+   { "tok": "比赛/bǐsài 结果/jiéguǒ 怎么样/zěnmeyàng ？/", "ko": "경기 결과 어땠어?", "en": "How did the match end?", "ok": false } ] },
+  { "sp": "朋友", "tok": "周末/zhōumò 一起/yìqǐ 打/dǎ 网球/wǎngqiú ， 好/hǎo 吗/ma ？/", "ko": "주말에 같이 테니스 칠래?", "en": "Play tennis together this weekend?" },
+  { "choose": [
+   { "tok": "好/hǎo ， 可是/kěshì 我/wǒ 打/dǎ 得/de 不/bù 好/hǎo 。/", "ko": "좋아, 근데 나 잘 못 쳐.", "en": "Sure, but I'm not good.", "ok": true },
+   { "tok": "今天/jīntiān 观众/guānzhòng 很/hěn 多/duō 。/", "ko": "오늘 관중 많다.", "en": "Big crowd today.", "ok": false } ] } ] },
+ { "title": { "ko": "어느 팀 응원해?", "en": "Which team?" }, "steps": [
+  { "sp": "朋友", "tok": "你/nǐ 喜欢/xǐhuan 哪个/nǎge 队/duì ？/", "ko": "어느 팀 좋아해?", "en": "Which team do you like?" },
+  { "choose": [
+   { "tok": "我/wǒ 是/shì 北京/Běijīng 队/duì 的/de 球迷/qiúmí 。/", "ko": "나 베이징 팀 팬이야.", "en": "I'm a Beijing team fan.", "ok": true },
+   { "tok": "这/zhè 是/shì 我/wǒ 第一/dìyī 次/cì 踢/tī 足球/zúqiú 。/", "ko": "축구는 처음 해봐.", "en": "It's my first time playing football.", "ok": false } ] },
+  { "sp": "朋友", "tok": "今天/jīntiān 晚上/wǎnshang 他们/tāmen 有/yǒu 一/yì 场/chǎng 比赛/bǐsài 。/", "ko": "오늘 저녁에 그 팀 경기 있어.", "en": "They have a match tonight." },
+  { "choose": [
+   { "tok": "我们/wǒmen 一起/yìqǐ 去/qù 看/kàn ！/", "ko": "같이 보러 가자!", "en": "Let's go watch together!", "ok": true },
+   { "tok": "我/wǒ 喜欢/xǐhuan 打/dǎ 羽毛球/yǔmáoqiú 。/", "ko": "배드민턴 좋아해.", "en": "I like badminton.", "ok": false } ] } ] },
+ { "title": { "ko": "골이다!", "en": "Goal!" }, "steps": [
+  { "sp": "朋友", "tok": "进/jìn 了/le ！ 这个/zhège 运动员/yùndòngyuán 真/zhēn 厉害/lìhai ！/", "ko": "골인! 이 선수 진짜 대단해!", "en": "Goal! This player is amazing!" },
+  { "choose": [
+   { "tok": "太/tài 精彩/jīngcǎi 了/le ！ 加油/jiāyóu ！/", "ko": "진짜 멋지다! 힘내라!", "en": "Brilliant! Go!", "ok": true },
+   { "tok": "你/nǐ 懂/dǒng 足球/zúqiú 的/de 规则/guīzé 吗/ma ？/", "ko": "축구 규칙 알아?", "en": "Do you know the rules?", "ok": false } ] },
+  { "sp": "朋友", "tok": "他们/tāmen 是/shì 去年/qùnián 的/de 冠军/guànjūn 。/", "ko": "그 팀 작년 우승팀이야.", "en": "They were last year's champions." },
+  { "choose": [
+   { "tok": "难怪/nánguài 这么/zhème 厉害/lìhai ！/", "ko": "어쩐지 대단하더라!", "en": "No wonder they're so good!", "ok": true },
+   { "tok": "周末/zhōumò 我们/wǒmen 去/qù 打/dǎ 网球/wǎngqiú 。/", "ko": "주말에 테니스 치러 가자.", "en": "Let's play tennis this weekend.", "ok": false } ] } ] },
+ { "title": { "ko": "축구 해 봤어?", "en": "Ever played football?" }, "steps": [
+  { "sp": "同学", "tok": "你/nǐ 常常/chángcháng 踢/tī 足球/zúqiú 吗/ma ？/", "ko": "축구 자주 해?", "en": "Do you often play football?" },
+  { "choose": [
+   { "tok": "一/yí 个/ge 星期/xīngqī 踢/tī 两/liǎng 次/cì 。/", "ko": "일주일에 두 번 해.", "en": "Twice a week.", "ok": true },
+   { "tok": "他们/tāmen 是/shì 去年/qùnián 的/de 冠军/guànjūn 。/", "ko": "그 팀이 작년 우승팀이야.", "en": "They were last year's champions.", "ok": false } ] },
+  { "sp": "同学", "tok": "我/wǒ 不/bù 懂/dǒng 足球/zúqiú 的/de 规则/guīzé 。/", "ko": "나 축구 규칙 몰라.", "en": "I don't know the rules of football." },
+  { "choose": [
+   { "tok": "没/méi 关系/guānxi ， 我/wǒ 教/jiāo 你/nǐ 。/", "ko": "괜찮아, 내가 가르쳐 줄게.", "en": "No problem, I'll teach you.", "ok": true },
+   { "tok": "今天/jīntiān 观众/guānzhòng 很/hěn 多/duō 。/", "ko": "오늘 관중이 많아.", "en": "Big crowd today.", "ok": false } ] } ] },
+ { "title": { "ko": "아깝게 졌어", "en": "So close" }, "steps": [
+  { "sp": "朋友", "tok": "昨天/zuótiān 的/de 比赛/bǐsài 结果/jiéguǒ 怎么样/zěnmeyàng ？/", "ko": "어제 경기 결과 어땠어?", "en": "How did yesterday's match go?" },
+  { "choose": [
+   { "tok": "太/tài 可惜/kěxī 了/le ， 我们/wǒmen 输/shū 了/le 。/", "ko": "너무 아까워, 우리 졌어.", "en": "Such a pity, we lost.", "ok": true },
+   { "tok": "我/wǒ 喜欢/xǐhuan 打/dǎ 篮球/lánqiú 。/", "ko": "나 농구 좋아해.", "en": "I like basketball.", "ok": false } ] },
+  { "sp": "朋友", "tok": "没/méi 关系/guānxi ， 下次/xiàcì 一定/yídìng 赢/yíng 。/", "ko": "괜찮아, 다음엔 꼭 이길 거야.", "en": "It's OK, we'll win next time." },
+  { "choose": [
+   { "tok": "对/duì ， 下次/xiàcì 加油/jiāyóu ！/", "ko": "맞아, 다음엔 힘내자!", "en": "Right, next time!", "ok": true },
+   { "tok": "我/wǒ 是/shì 他们/tāmen 的/de 球迷/qiúmí 。/", "ko": "나 그 팀 팬이야.", "en": "I'm their fan.", "ok": false } ] } ] }
+]

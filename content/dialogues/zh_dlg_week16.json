@@ -1,0 +1,262 @@
+[
+ {
+  "title": {
+   "ko": "수업 시작하기",
+   "en": "Starting class"
+  },
+  "steps": [
+   {
+    "sp": "老师",
+    "tok": "大家/dàjiā 上课/shàngkè 。/",
+    "ko": "여러분, 수업 시작합니다.",
+    "en": "Everyone, class begins."
+   },
+   {
+    "choose": [
+     {
+      "tok": "老师/lǎoshī 好/hǎo ！/",
+      "ko": "선생님, 안녕하세요!",
+      "en": "Hello, teacher!",
+      "ok": true
+     },
+     {
+      "tok": "老/lǎo 师/shī 再/zài 见/jiàn 。/",
+      "ko": "선생님, 안녕히 계세요.",
+      "en": "Goodbye, teacher.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "老师",
+    "tok": "今天/jīntiān 学/xué 汉字/hànzì 。/",
+    "ko": "오늘은 한자를 배웁니다.",
+    "en": "Today we study Chinese characters."
+   },
+   {
+    "choose": [
+     {
+      "tok": "好/hǎo 的/de 。/",
+      "ko": "네.",
+      "en": "OK.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 不/bù 知/zhī 道/dào 。/",
+      "ko": "잘 모르겠어요.",
+      "en": "I don't know.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": {
+   "ko": "시험 준비 묻기",
+   "en": "Asking about exam prep"
+  },
+  "steps": [
+   {
+    "sp": "朋友",
+    "tok": "明天/míngtiān 考试/kǎoshì 你/nǐ 准备/zhǔnbèi 好/hǎo 了/le 吗/ma ？/",
+    "ko": "내일 시험 준비 다 했어요?",
+    "en": "Are you ready for tomorrow's exam?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "没/méi 准备/zhǔnbèi 好/hǎo 。/",
+      "ko": "아직 다 못 했어요.",
+      "en": "Not quite ready yet.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 没/méi 做/zuò 完/wán 。/",
+      "ko": "다 못 했어요.",
+      "en": "I did not finish.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "朋友",
+    "tok": "成绩/chéngjì 怎么样/zěnmeyàng ？/",
+    "ko": "성적은 어때요?",
+    "en": "How are your grades?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "我/wǒ 的/de 成绩/chéngjì 很/hěn 好/hǎo 。/",
+      "ko": "성적이 좋아요.",
+      "en": "My grades are good.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 很/hěn 好/hǎo 。/",
+      "ko": "잘 지내요.",
+      "en": "I am doing well.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": {
+   "ko": "숙제 묻기",
+   "en": "Asking about homework"
+  },
+  "steps": [
+   {
+    "sp": "朋友",
+    "tok": "今天/jīntiān 的/de 作业/zuòyè 你/nǐ 做/zuò 了/le 吗/ma ？/",
+    "ko": "오늘 숙제 했어요?",
+    "en": "Did you do today's homework?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "做/zuò 了/le ， 我/wǒ 很/hěn 好/hǎo 。/",
+      "ko": "했어요. 잘했어요.",
+      "en": "Yes, I did well.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 不/bù 是/shì 学/xué 生/shēng 。/",
+      "ko": "저는 학생이 아니에요.",
+      "en": "I'm not a student.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "朋友",
+    "tok": "书包/shūbāo 里/lǐ 有/yǒu 本子/běnzi 吗/ma ？/",
+    "ko": "가방 안에 공책 있어요?",
+    "en": "Is there a notebook in your bag?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "有/yǒu 的/de ， 在/zài 这儿/zhèr 。/",
+      "ko": "있어요, 여기 있어요.",
+      "en": "Yes, it is here.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 没/méi 有/yǒu 书/shū 。/",
+      "ko": "책이 없어요.",
+      "en": "I don't have a book.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": {
+   "ko": "문제 이해하기",
+   "en": "Understanding a question"
+  },
+  "steps": [
+   {
+    "sp": "朋友",
+    "tok": "这/zhè 个/gè 问题/wèntí 你/nǐ 知道/zhīdao 吗/ma ？/",
+    "ko": "이 문제 알아요?",
+    "en": "Do you know this question?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "我/wǒ 不/bù 知道/zhīdao ， 请/qǐng 说/shuō 一下/yíxià 。/",
+      "ko": "모르겠어요. 다시 설명해 주세요.",
+      "en": "I don't know, please explain.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 很/hěn 饿/è 。/",
+      "ko": "배고파요.",
+      "en": "I'm hungry.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "朋友",
+    "tok": "我/wǒ 明白/míngbai 了/le 。/",
+    "ko": "이제 알겠어요.",
+    "en": "I understand now."
+   },
+   {
+    "choose": [
+     {
+      "tok": "好/hǎo 的/de ， 很/hěn 好/hǎo 。/",
+      "ko": "좋아요, 잘됐어요.",
+      "en": "Good, that is great.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 很/hěn 累/lèi 。/",
+      "ko": "피곤해요.",
+      "en": "I am tired.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": {
+   "ko": "교실 이야기하기",
+   "en": "Talking about the classroom"
+  },
+  "steps": [
+   {
+    "sp": "朋友",
+    "tok": "你/nǐ 们/men 的/de 教室/jiàoshì 在/zài 哪儿/nǎr ？/",
+    "ko": "너희 교실은 어디에 있어요?",
+    "en": "Where is your classroom?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "在/zài 三/sān 楼/lóu 。/",
+      "ko": "3층에 있어요.",
+      "en": "It is on the third floor.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 在/zài 家/jiā 。/",
+      "ko": "저는 집에 있어요.",
+      "en": "I am at home.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "朋友",
+    "tok": "下课/xiàkè 以后/yǐhòu 你/nǐ 做/zuò 什么/shénme ？/",
+    "ko": "수업 끝나고 뭐 해요?",
+    "en": "What do you do after class?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "下课/xiàkè 以后/yǐhòu 我/wǒ 回家/huíjiā 。/",
+      "ko": "수업 끝나고 집에 가요.",
+      "en": "After class I go home.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 不/bù 喝/hē 水/shuǐ 。/",
+      "ko": "물을 안 마셔요.",
+      "en": "I don't drink water.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ }
+]

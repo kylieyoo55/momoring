@@ -1,0 +1,5798 @@
+{
+ "meta": {
+  "app": "Momoring",
+  "language": "zh",
+  "scope": "week 22",
+  "version": "2026-12-23",
+  "nativeLanguages": [
+   "ko",
+   "en"
+  ],
+  "tracks": [
+   "exam",
+   "conversation"
+  ],
+  "rules": {
+   "romanizationUnderEveryChineseItem": true,
+   "maxShadowingSentencesPerDay": 10,
+   "speechRecognition": false,
+   "minutesPerDay": 120,
+   "answerChecking": "on-device (option index, block order)"
+  }
+ },
+ "words": {
+  "zh-w22d1-1": {
+   "id": "zh-w22d1-1",
+   "hanzi": "医院",
+   "pinyin": "yīyuàn",
+   "meaning": {
+    "ko": "병원",
+    "en": "hospital"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 22,
+   "day": 1
+  },
+  "zh-w22d1-2": {
+   "id": "zh-w22d1-2",
+   "hanzi": "医生",
+   "pinyin": "yīshēng",
+   "meaning": {
+    "ko": "의사",
+    "en": "doctor"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 22,
+   "day": 1
+  },
+  "zh-w22d1-3": {
+   "id": "zh-w22d1-3",
+   "hanzi": "挂号",
+   "pinyin": "guàhào",
+   "meaning": {
+    "ko": "접수하다",
+    "en": "register at a hospital"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 22,
+   "day": 1
+  },
+  "zh-w22d1-4": {
+   "id": "zh-w22d1-4",
+   "hanzi": "检查",
+   "pinyin": "jiǎnchá",
+   "meaning": {
+    "ko": "검사하다",
+    "en": "examine"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 22,
+   "day": 1
+  },
+  "zh-w22d2-1": {
+   "id": "zh-w22d2-1",
+   "hanzi": "疼",
+   "pinyin": "téng",
+   "meaning": {
+    "ko": "아프다",
+    "en": "hurt"
+   },
+   "pos": "adj",
+   "image": "",
+   "hsk": 1,
+   "week": 22,
+   "day": 2
+  },
+  "zh-w22d2-2": {
+   "id": "zh-w22d2-2",
+   "hanzi": "肚子",
+   "pinyin": "dùzi",
+   "meaning": {
+    "ko": "배",
+    "en": "stomach"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 22,
+   "day": 2
+  },
+  "zh-w22d2-3": {
+   "id": "zh-w22d2-3",
+   "hanzi": "腿",
+   "pinyin": "tuǐ",
+   "meaning": {
+    "ko": "다리",
+    "en": "leg"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 22,
+   "day": 2
+  },
+  "zh-w22d2-4": {
+   "id": "zh-w22d2-4",
+   "hanzi": "眼睛",
+   "pinyin": "yǎnjing",
+   "meaning": {
+    "ko": "눈",
+    "en": "eyes"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 22,
+   "day": 2
+  },
+  "zh-w22d3-1": {
+   "id": "zh-w22d3-1",
+   "hanzi": "感冒",
+   "pinyin": "gǎnmào",
+   "meaning": {
+    "ko": "감기",
+    "en": "cold"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 22,
+   "day": 3
+  },
+  "zh-w22d3-2": {
+   "id": "zh-w22d3-2",
+   "hanzi": "发烧",
+   "pinyin": "fāshāo",
+   "meaning": {
+    "ko": "열이 나다",
+    "en": "have a fever"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 22,
+   "day": 3
+  },
+  "zh-w22d3-3": {
+   "id": "zh-w22d3-3",
+   "hanzi": "咳嗽",
+   "pinyin": "késou",
+   "meaning": {
+    "ko": "기침하다",
+    "en": "cough"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 22,
+   "day": 3
+  },
+  "zh-w22d3-4": {
+   "id": "zh-w22d3-4",
+   "hanzi": "休息",
+   "pinyin": "xiūxi",
+   "meaning": {
+    "ko": "쉬다",
+    "en": "rest"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 22,
+   "day": 3
+  },
+  "zh-w22d4-1": {
+   "id": "zh-w22d4-1",
+   "hanzi": "药",
+   "pinyin": "yào",
+   "meaning": {
+    "ko": "약",
+    "en": "medicine"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 22,
+   "day": 4
+  },
+  "zh-w22d4-2": {
+   "id": "zh-w22d4-2",
+   "hanzi": "水",
+   "pinyin": "shuǐ",
+   "meaning": {
+    "ko": "물",
+    "en": "water"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 22,
+   "day": 4
+  },
+  "zh-w22d4-3": {
+   "id": "zh-w22d4-3",
+   "hanzi": "吃药",
+   "pinyin": "chīyào",
+   "meaning": {
+    "ko": "약을 먹다",
+    "en": "take medicine"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 22,
+   "day": 4
+  },
+  "zh-w22d4-4": {
+   "id": "zh-w22d4-4",
+   "hanzi": "每天",
+   "pinyin": "měitiān",
+   "meaning": {
+    "ko": "매일",
+    "en": "every day"
+   },
+   "pos": "adv",
+   "image": "",
+   "hsk": 1,
+   "week": 22,
+   "day": 4
+  },
+  "zh-w22d5-1": {
+   "id": "zh-w22d5-1",
+   "hanzi": "好",
+   "pinyin": "hǎo",
+   "meaning": {
+    "ko": "좋아지다",
+    "en": "well, better"
+   },
+   "pos": "adj",
+   "image": "",
+   "hsk": 1,
+   "week": 22,
+   "day": 5
+  },
+  "zh-w22d5-2": {
+   "id": "zh-w22d5-2",
+   "hanzi": "以后",
+   "pinyin": "yǐhòu",
+   "meaning": {
+    "ko": "이후에",
+    "en": "after"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 22,
+   "day": 5
+  },
+  "zh-w22d5-3": {
+   "id": "zh-w22d5-3",
+   "hanzi": "舒服",
+   "pinyin": "shūfu",
+   "meaning": {
+    "ko": "편하다",
+    "en": "comfortable"
+   },
+   "pos": "adj",
+   "image": "",
+   "hsk": 1,
+   "week": 22,
+   "day": 5
+  },
+  "zh-w22d5-4": {
+   "id": "zh-w22d5-4",
+   "hanzi": "生病",
+   "pinyin": "shēngbìng",
+   "meaning": {
+    "ko": "병이 나다",
+    "en": "be sick"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 22,
+   "day": 5
+  }
+ },
+ "sentences": {
+  "zh-s22d1-1": {
+   "id": "zh-s22d1-1",
+   "tokens": [
+    {
+     "t": "医院",
+     "p": "yīyuàn"
+    },
+    {
+     "t": "在",
+     "p": "zài"
+    },
+    {
+     "t": "哪儿",
+     "p": "nǎr"
+    },
+    {
+     "t": "？",
+     "p": ""
+    }
+   ],
+   "hanzi": "医院在哪儿？",
+   "pinyin": "Yīyuàn zài nǎr?",
+   "meaning": {
+    "ko": "병원은 어디예요?",
+    "en": "Where is the hospital?"
+   },
+   "week": 22,
+   "day": 1
+  },
+  "zh-s22d1-2": {
+   "id": "zh-s22d1-2",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "要",
+     "p": "yào"
+    },
+    {
+     "t": "挂号",
+     "p": "guàhào"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我要挂号。",
+   "pinyin": "Wǒ yào guàhào.",
+   "meaning": {
+    "ko": "접수를 해야 해요.",
+    "en": "I need to register."
+   },
+   "week": 22,
+   "day": 1
+  },
+  "zh-s22d1-3": {
+   "id": "zh-s22d1-3",
+   "tokens": [
+    {
+     "t": "医生",
+     "p": "yīshēng"
+    },
+    {
+     "t": "在",
+     "p": "zài"
+    },
+    {
+     "t": "哪儿",
+     "p": "nǎr"
+    },
+    {
+     "t": "？",
+     "p": ""
+    }
+   ],
+   "hanzi": "医生在哪儿？",
+   "pinyin": "Yīshēng zài nǎr?",
+   "meaning": {
+    "ko": "의사 선생님은 거기 있어요?",
+    "en": "Is the doctor over there?"
+   },
+   "week": 22,
+   "day": 1
+  },
+  "zh-s22d1-4": {
+   "id": "zh-s22d1-4",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "要",
+     "p": "yào"
+    },
+    {
+     "t": "检查",
+     "p": "jiǎnchá"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我要检查。",
+   "pinyin": "Wǒ yào jiǎnchá.",
+   "meaning": {
+    "ko": "검사를 받아야 해요.",
+    "en": "I need to get checked."
+   },
+   "week": 22,
+   "day": 1
+  },
+  "zh-s22d2-1": {
+   "id": "zh-s22d2-1",
+   "tokens": [
+    {
+     "t": "你",
+     "p": "nǐ"
+    },
+    {
+     "t": "哪儿",
+     "p": "nǎr"
+    },
+    {
+     "t": "疼",
+     "p": "téng"
+    },
+    {
+     "t": "？",
+     "p": ""
+    }
+   ],
+   "hanzi": "你哪儿疼？",
+   "pinyin": "Nǐ nǎr téng?",
+   "meaning": {
+    "ko": "어디가 아파요?",
+    "en": "Where does it hurt?"
+   },
+   "week": 22,
+   "day": 2
+  },
+  "zh-s22d2-2": {
+   "id": "zh-s22d2-2",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "肚子",
+     "p": "dùzi"
+    },
+    {
+     "t": "疼",
+     "p": "téng"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我肚子疼。",
+   "pinyin": "Wǒ dùzi téng.",
+   "meaning": {
+    "ko": "배가 아파요.",
+    "en": "My stomach hurts."
+   },
+   "week": 22,
+   "day": 2
+  },
+  "zh-s22d2-3": {
+   "id": "zh-s22d2-3",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "的",
+     "p": "de"
+    },
+    {
+     "t": "腿",
+     "p": "tuǐ"
+    },
+    {
+     "t": "疼",
+     "p": "téng"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我的腿疼。",
+   "pinyin": "Wǒ de tuǐ téng.",
+   "meaning": {
+    "ko": "다리가 아파요.",
+    "en": "My leg hurts."
+   },
+   "week": 22,
+   "day": 2
+  },
+  "zh-s22d2-4": {
+   "id": "zh-s22d2-4",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "的",
+     "p": "de"
+    },
+    {
+     "t": "眼睛",
+     "p": "yǎnjing"
+    },
+    {
+     "t": "不",
+     "p": "bù"
+    },
+    {
+     "t": "舒服",
+     "p": "shūfu"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我的眼睛不舒服。",
+   "pinyin": "Wǒ de yǎnjing bù shūfu.",
+   "meaning": {
+    "ko": "눈이 불편해요.",
+    "en": "My eyes feel uncomfortable."
+   },
+   "week": 22,
+   "day": 2
+  },
+  "zh-s22d3-1": {
+   "id": "zh-s22d3-1",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "感冒",
+     "p": "gǎnmào"
+    },
+    {
+     "t": "了",
+     "p": "le"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我感冒了。",
+   "pinyin": "Wǒ gǎnmào le.",
+   "meaning": {
+    "ko": "감기에 걸렸어요.",
+    "en": "I have a cold."
+   },
+   "week": 22,
+   "day": 3
+  },
+  "zh-s22d3-2": {
+   "id": "zh-s22d3-2",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "发烧",
+     "p": "fāshāo"
+    },
+    {
+     "t": "了",
+     "p": "le"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我发烧了。",
+   "pinyin": "Wǒ fāshāo le.",
+   "meaning": {
+    "ko": "열이 나요.",
+    "en": "I have a fever."
+   },
+   "week": 22,
+   "day": 3
+  },
+  "zh-s22d3-3": {
+   "id": "zh-s22d3-3",
+   "tokens": [
+    {
+     "t": "你",
+     "p": "nǐ"
+    },
+    {
+     "t": "咳嗽",
+     "p": "késou"
+    },
+    {
+     "t": "吗",
+     "p": "ma"
+    },
+    {
+     "t": "？",
+     "p": ""
+    }
+   ],
+   "hanzi": "你咳嗽吗？",
+   "pinyin": "Nǐ késou ma?",
+   "meaning": {
+    "ko": "기침해요?",
+    "en": "Are you coughing?"
+   },
+   "week": 22,
+   "day": 3
+  },
+  "zh-s22d3-4": {
+   "id": "zh-s22d3-4",
+   "tokens": [
+    {
+     "t": "你",
+     "p": "nǐ"
+    },
+    {
+     "t": "应该",
+     "p": "yīnggāi"
+    },
+    {
+     "t": "休息",
+     "p": "xiūxi"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "你应该休息。",
+   "pinyin": "Nǐ yīnggāi xiūxi.",
+   "meaning": {
+    "ko": "쉬어야 해요.",
+    "en": "You should rest."
+   },
+   "week": 22,
+   "day": 3
+  },
+  "zh-s22d4-1": {
+   "id": "zh-s22d4-1",
+   "tokens": [
+    {
+     "t": "这个",
+     "p": "zhège"
+    },
+    {
+     "t": "药",
+     "p": "yào"
+    },
+    {
+     "t": "怎么",
+     "p": "zěnme"
+    },
+    {
+     "t": "吃",
+     "p": "chī"
+    },
+    {
+     "t": "？",
+     "p": ""
+    }
+   ],
+   "hanzi": "这个药怎么吃？",
+   "pinyin": "Zhège yào zěnme chī?",
+   "meaning": {
+    "ko": "이 약은 어떻게 먹어요?",
+    "en": "How do I take this medicine?"
+   },
+   "week": 22,
+   "day": 4
+  },
+  "zh-s22d4-2": {
+   "id": "zh-s22d4-2",
+   "tokens": [
+    {
+     "t": "请",
+     "p": "qǐng"
+    },
+    {
+     "t": "吃",
+     "p": "chī"
+    },
+    {
+     "t": "药",
+     "p": "yào"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "请吃药。",
+   "pinyin": "Qǐng chī yào.",
+   "meaning": {
+    "ko": "약을 드세요.",
+    "en": "Please take the medicine."
+   },
+   "week": 22,
+   "day": 4
+  },
+  "zh-s22d4-3": {
+   "id": "zh-s22d4-3",
+   "tokens": [
+    {
+     "t": "请",
+     "p": "qǐng"
+    },
+    {
+     "t": "喝",
+     "p": "hē"
+    },
+    {
+     "t": "水",
+     "p": "shuǐ"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "请喝水。",
+   "pinyin": "Qǐng hē shuǐ.",
+   "meaning": {
+    "ko": "물을 드세요.",
+    "en": "Please drink water."
+   },
+   "week": 22,
+   "day": 4
+  },
+  "zh-s22d4-4": {
+   "id": "zh-s22d4-4",
+   "tokens": [
+    {
+     "t": "吃药",
+     "p": "chīyào"
+    },
+    {
+     "t": "以后",
+     "p": "yǐhòu"
+    },
+    {
+     "t": "休息",
+     "p": "xiūxi"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "吃药以后休息。",
+   "pinyin": "Chīyào yǐhòu xiūxi.",
+   "meaning": {
+    "ko": "약을 먹고 나서 쉬세요.",
+    "en": "Rest after taking medicine."
+   },
+   "week": 22,
+   "day": 4
+  },
+  "zh-s22d5-1": {
+   "id": "zh-s22d5-1",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "好",
+     "p": "hǎo"
+    },
+    {
+     "t": "了",
+     "p": "le"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我好了。",
+   "pinyin": "Wǒ hǎo le.",
+   "meaning": {
+    "ko": "다 나았어요.",
+    "en": "I feel better now."
+   },
+   "week": 22,
+   "day": 5
+  },
+  "zh-s22d5-2": {
+   "id": "zh-s22d5-2",
+   "tokens": [
+    {
+     "t": "现在",
+     "p": "xiànzài"
+    },
+    {
+     "t": "舒服",
+     "p": "shūfu"
+    },
+    {
+     "t": "吗",
+     "p": "ma"
+    },
+    {
+     "t": "？",
+     "p": ""
+    }
+   ],
+   "hanzi": "现在舒服吗？",
+   "pinyin": "Xiànzài shūfu ma?",
+   "meaning": {
+    "ko": "지금은 괜찮아요?",
+    "en": "Do you feel better now?"
+   },
+   "week": 22,
+   "day": 5
+  },
+  "zh-s22d5-3": {
+   "id": "zh-s22d5-3",
+   "tokens": [
+    {
+     "t": "他",
+     "p": "tā"
+    },
+    {
+     "t": "生病",
+     "p": "shēngbìng"
+    },
+    {
+     "t": "了",
+     "p": "le"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "他生病了。",
+   "pinyin": "Tā shēngbìng le.",
+   "meaning": {
+    "ko": "그는 아팠어요.",
+    "en": "He was sick."
+   },
+   "week": 22,
+   "day": 5
+  },
+  "zh-s22d5-4": {
+   "id": "zh-s22d5-4",
+   "tokens": [
+    {
+     "t": "以后",
+     "p": "yǐhòu"
+    },
+    {
+     "t": "要",
+     "p": "yào"
+    },
+    {
+     "t": "多",
+     "p": "duō"
+    },
+    {
+     "t": "休息",
+     "p": "xiūxi"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "以后要多休息。",
+   "pinyin": "Yǐhòu yào duō xiūxi.",
+   "meaning": {
+    "ko": "앞으로 많이 쉬세요.",
+    "en": "Rest more from now on."
+   },
+   "week": 22,
+   "day": 5
+  }
+ },
+ "grammar": {
+  "zh-g22-0": {
+   "week": 22,
+   "text": {
+    "ko": "어디가 아픈지는 哪儿 + 疼? (어디가 아파요?), 아프다고 말할 때는 身体 부위 + 疼로 말해요: 我肚子疼 (배가 아파요).",
+    "en": "Ask where it hurts with 哪儿疼? and say a body part hurts with body part + 疼: 我肚子疼 (my stomach hurts)."
+   },
+   "examples": [
+    "zh-s22d2-1",
+    "zh-s22d1-2"
+   ]
+  }
+ },
+ "missions": {
+  "zh-m22": {
+   "id": "zh-m22",
+   "title": {
+    "ko": "병원에서 증상 말하기",
+    "en": "Telling the doctor your symptoms"
+   },
+   "steps": [
+    {
+     "speaker": "医生",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "哪儿",
+       "p": "nǎr"
+      },
+      {
+       "t": "不",
+       "p": "bù"
+      },
+      {
+       "t": "舒服",
+       "p": "shūfu"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "你哪儿不舒服？",
+     "pinyin": "Nǐ nǎr bù shūfu?",
+     "meaning": {
+      "ko": "어디가 불편하세요?",
+      "en": "Where do you feel unwell?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "头",
+         "p": "tóu"
+        },
+        {
+         "t": "疼",
+         "p": "téng"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "也",
+         "p": "yě"
+        },
+        {
+         "t": "发烧",
+         "p": "fāshāo"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我头疼，也发烧。",
+       "pinyin": "Wǒ tóu téng, yě fāshāo.",
+       "meaning": {
+        "ko": "머리가 아프고 열도 나요.",
+        "en": "My head hurts and I have a fever."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "贵",
+         "p": "guì"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我很贵。",
+       "pinyin": "Wǒ hěn guì.",
+       "meaning": {
+        "ko": "저는 비싸요.",
+        "en": "I'm expensive."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "医生",
+     "tokens": [
+      {
+       "t": "好",
+       "p": "hǎo"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "。",
+       "p": ""
+      },
+      {
+       "t": "每天",
+       "p": "měitiān"
+      },
+      {
+       "t": "吃",
+       "p": "chī"
+      },
+      {
+       "t": "药",
+       "p": "yào"
+      },
+      {
+       "t": "，",
+       "p": ""
+      },
+      {
+       "t": "多",
+       "p": "duō"
+      },
+      {
+       "t": "休息",
+       "p": "xiūxi"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "hanzi": "好的。每天吃药，多休息。",
+     "pinyin": "Hǎo de. měitiān chī yào, duō xiūxi.",
+     "meaning": {
+      "ko": "네. 매일 약 드시고 많이 쉬세요.",
+      "en": "OK. Take the medicine every day and rest a lot."
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "谢谢",
+         "p": "xièxie"
+        },
+        {
+         "t": "医生",
+         "p": "yīshēng"
+        },
+        {
+         "t": "！",
+         "p": ""
+        }
+       ],
+       "hanzi": "谢谢医生！",
+       "pinyin": "Xièxie yīshēng!",
+       "meaning": {
+        "ko": "감사합니다, 선생님!",
+        "en": "Thank you, doctor!"
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "喝",
+         "p": "hē"
+        },
+        {
+         "t": "水",
+         "p": "shuǐ"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我不喝水。",
+       "pinyin": "Wǒ bù hē shuǐ.",
+       "meaning": {
+        "ko": "저는 물을 안 마셔요.",
+        "en": "I don't drink water."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "医生",
+     "tokens": [
+      {
+       "t": "再见",
+       "p": "zàijiàn"
+      },
+      {
+       "t": "！",
+       "p": ""
+      }
+     ],
+     "hanzi": "再见！",
+     "pinyin": "Zàijiàn!",
+     "meaning": {
+      "ko": "안녕히 가세요!",
+      "en": "Goodbye!"
+     }
+    }
+   ]
+  },
+  "zh-d22d1": {
+   "id": "zh-d22d1",
+   "title": {
+    "ko": "병원 접수하기",
+    "en": "Registering at the hospital"
+   },
+   "steps": [
+    {
+     "speaker": "医生",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "哪儿",
+       "p": "nǎr"
+      },
+      {
+       "t": "不",
+       "p": "bù"
+      },
+      {
+       "t": "舒服",
+       "p": "shūfu"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "你哪儿不舒服？",
+     "pinyin": "Nǐ nǎr bù shūfu?",
+     "meaning": {
+      "ko": "어디가 불편하세요?",
+      "en": "Where do you feel unwell?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "肚子",
+         "p": "dùzi"
+        },
+        {
+         "t": "疼",
+         "p": "téng"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我肚子疼。",
+       "pinyin": "Wǒ dùzi téng.",
+       "meaning": {
+        "ko": "배가 아파요.",
+        "en": "My stomach hurts."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "累",
+         "p": "lèi"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我很累。",
+       "pinyin": "Wǒ hěn lèi.",
+       "meaning": {
+        "ko": "나 피곤해요.",
+        "en": "I am tired."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "医生",
+     "tokens": [
+      {
+       "t": "请",
+       "p": "qǐng"
+      },
+      {
+       "t": "做",
+       "p": "zuò"
+      },
+      {
+       "t": "检查",
+       "p": "jiǎnchá"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "hanzi": "请做检查。",
+     "pinyin": "Qǐng zuò jiǎnchá.",
+     "meaning": {
+      "ko": "검사를 해 볼게요.",
+      "en": "Let me do an examination."
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "好",
+         "p": "hǎo"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "谢谢",
+         "p": "xièxie"
+        },
+        {
+         "t": "医生",
+         "p": "yīshēng"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "好的，谢谢医生。",
+       "pinyin": "Hǎo de, xièxie yīshēng.",
+       "meaning": {
+        "ko": "네, 감사합니다, 선생님.",
+        "en": "OK, thank you, doctor."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "喝",
+         "p": "hē"
+        },
+        {
+         "t": "水",
+         "p": "shuǐ"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我不喝水。",
+       "pinyin": "Wǒ bù hē shuǐ.",
+       "meaning": {
+        "ko": "저는 물을 안 마셔요.",
+        "en": "I don't drink water."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d22d2": {
+   "id": "zh-d22d2",
+   "title": {
+    "ko": "증상 말하기",
+    "en": "Describing symptoms"
+   },
+   "steps": [
+    {
+     "speaker": "医生",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "发烧",
+       "p": "fāshāo"
+      },
+      {
+       "t": "了",
+       "p": "le"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "你发烧了吗？",
+     "pinyin": "Nǐ fāshāo le ma?",
+     "meaning": {
+      "ko": "열이 있어요?",
+      "en": "Do you have a fever?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "有",
+         "p": "yǒu"
+        },
+        {
+         "t": "一点",
+         "p": "yìdiǎn"
+        },
+        {
+         "t": "发烧",
+         "p": "fāshāo"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "咳嗽",
+         "p": "késou"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "有一点发烧，咳嗽。",
+       "pinyin": "Yǒu yìdiǎn fāshāo, késou.",
+       "meaning": {
+        "ko": "열이 조금 있고 기침도 해요.",
+        "en": "I have a slight fever and a cough."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "累",
+         "p": "lèi"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我很累。",
+       "pinyin": "Wǒ hěn lèi.",
+       "meaning": {
+        "ko": "나 피곤해요.",
+        "en": "I am tired."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "医生",
+     "tokens": [
+      {
+       "t": "腿",
+       "p": "tuǐ"
+      },
+      {
+       "t": "疼",
+       "p": "téng"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "腿疼吗？",
+     "pinyin": "Tuǐ téng ma?",
+     "meaning": {
+      "ko": "다리도 아파요?",
+      "en": "Does your leg hurt?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "疼",
+         "p": "téng"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "眼睛",
+         "p": "yǎnjing"
+        },
+        {
+         "t": "有点",
+         "p": "yǒudiǎn"
+        },
+        {
+         "t": "疼",
+         "p": "téng"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "不疼，眼睛有点疼。",
+       "pinyin": "Bù téng, yǎnjing yǒudiǎn téng.",
+       "meaning": {
+        "ko": "다리는 안 아프고 눈이 조금 아파요.",
+        "en": "My leg does not hurt, but my eyes hurt a bit."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "喝",
+         "p": "hē"
+        },
+        {
+         "t": "水",
+         "p": "shuǐ"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我不喝水。",
+       "pinyin": "Wǒ bù hē shuǐ.",
+       "meaning": {
+        "ko": "저는 물을 안 마셔요.",
+        "en": "I don't drink water."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d22d3": {
+   "id": "zh-d22d3",
+   "title": {
+    "ko": "약 받기",
+    "en": "Getting medicine"
+   },
+   "steps": [
+    {
+     "speaker": "医生",
+     "tokens": [
+      {
+       "t": "每天",
+       "p": "měitiān"
+      },
+      {
+       "t": "吃",
+       "p": "chī"
+      },
+      {
+       "t": "两",
+       "p": "liǎng"
+      },
+      {
+       "t": "次",
+       "p": "cì"
+      },
+      {
+       "t": "药",
+       "p": "yào"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "hanzi": "每天吃两次药。",
+     "pinyin": "Měitiān chī liǎng cì yào.",
+     "meaning": {
+      "ko": "하루에 두 번 드세요.",
+      "en": "Take the medicine twice a day."
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "好",
+         "p": "hǎo"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "记得",
+         "p": "jìde"
+        },
+        {
+         "t": "了",
+         "p": "le"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "好的，我记得了。",
+       "pinyin": "Hǎo de, wǒ jìde le.",
+       "meaning": {
+        "ko": "네, 기억할게요.",
+        "en": "OK, I will remember."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "累",
+         "p": "lèi"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我很累。",
+       "pinyin": "Wǒ hěn lèi.",
+       "meaning": {
+        "ko": "나 피곤해요.",
+        "en": "I am tired."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "医生",
+     "tokens": [
+      {
+       "t": "要",
+       "p": "yào"
+      },
+      {
+       "t": "多",
+       "p": "duō"
+      },
+      {
+       "t": "休息",
+       "p": "xiūxi"
+      },
+      {
+       "t": "，",
+       "p": ""
+      },
+      {
+       "t": "多",
+       "p": "duō"
+      },
+      {
+       "t": "喝",
+       "p": "hē"
+      },
+      {
+       "t": "水",
+       "p": "shuǐ"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "hanzi": "要多休息，多喝水。",
+     "pinyin": "Yào duō xiūxi, duō hē shuǐ.",
+     "meaning": {
+      "ko": "많이 쉬고 물도 많이 드세요.",
+      "en": "Rest well and drink plenty of water."
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "好",
+         "p": "hǎo"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "谢谢",
+         "p": "xièxie"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "好的，谢谢。",
+       "pinyin": "Hǎo de, xièxie.",
+       "meaning": {
+        "ko": "네, 감사합니다.",
+        "en": "OK, thank you."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "喝",
+         "p": "hē"
+        },
+        {
+         "t": "水",
+         "p": "shuǐ"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我不喝水。",
+       "pinyin": "Wǒ bù hē shuǐ.",
+       "meaning": {
+        "ko": "저는 물을 안 마셔요.",
+        "en": "I don't drink water."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d22d4": {
+   "id": "zh-d22d4",
+   "title": {
+    "ko": "나아졌는지 묻기",
+    "en": "Asking if someone feels better"
+   },
+   "steps": [
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "感冒",
+       "p": "gǎnmào"
+      },
+      {
+       "t": "好",
+       "p": "hǎo"
+      },
+      {
+       "t": "了",
+       "p": "le"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "你的感冒好了吗？",
+     "pinyin": "Nǐ de gǎnmào hǎo le ma?",
+     "meaning": {
+      "ko": "감기 나았어요?",
+      "en": "Has your cold got better?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "好",
+         "p": "hǎo"
+        },
+        {
+         "t": "多",
+         "p": "duō"
+        },
+        {
+         "t": "了",
+         "p": "le"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "谢谢",
+         "p": "xièxie"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "好多了，谢谢。",
+       "pinyin": "Hǎo duō le, xièxie.",
+       "meaning": {
+        "ko": "많이 좋아졌어요, 고마워요.",
+        "en": "Much better, thank you."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "累",
+         "p": "lèi"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我很累。",
+       "pinyin": "Wǒ hěn lèi.",
+       "meaning": {
+        "ko": "나 피곤해요.",
+        "en": "I am tired."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "以后",
+       "p": "yǐhòu"
+      },
+      {
+       "t": "早",
+       "p": "zǎo"
+      },
+      {
+       "t": "点",
+       "p": "diǎn"
+      },
+      {
+       "t": "睡觉",
+       "p": "shuìjiào"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "hanzi": "以后早点睡觉。",
+     "pinyin": "Yǐhòu zǎo diǎn shuìjiào.",
+     "meaning": {
+      "ko": "앞으로는 일찍 자요.",
+      "en": "Go to sleep earlier from now on."
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "好",
+         "p": "hǎo"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "会",
+         "p": "huì"
+        },
+        {
+         "t": "小心",
+         "p": "xiǎoxīn"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "好的，我会小心。",
+       "pinyin": "Hǎo de, wǒ huì xiǎoxīn.",
+       "meaning": {
+        "ko": "네, 조심할게요.",
+        "en": "OK, I will take care."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "喝",
+         "p": "hē"
+        },
+        {
+         "t": "水",
+         "p": "shuǐ"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我不喝水。",
+       "pinyin": "Wǒ bù hē shuǐ.",
+       "meaning": {
+        "ko": "저는 물을 안 마셔요.",
+        "en": "I don't drink water."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d22d5": {
+   "id": "zh-d22d5",
+   "title": {
+    "ko": "진료 끝내고 인사하기",
+    "en": "Saying goodbye after the visit"
+   },
+   "steps": [
+    {
+     "speaker": "医生",
+     "tokens": [
+      {
+       "t": "好",
+       "p": "hǎo"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "，",
+       "p": ""
+      },
+      {
+       "t": "再见",
+       "p": "zàijiàn"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "hanzi": "好的，再见。",
+     "pinyin": "Hǎo de, zàijiàn.",
+     "meaning": {
+      "ko": "네, 안녕히 가세요.",
+      "en": "OK, goodbye."
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "谢谢",
+         "p": "xièxie"
+        },
+        {
+         "t": "医生",
+         "p": "yīshēng"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "再见",
+         "p": "zàijiàn"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "谢谢医生，再见。",
+       "pinyin": "Xièxie yīshēng, zàijiàn.",
+       "meaning": {
+        "ko": "감사합니다, 선생님. 안녕히 계세요.",
+        "en": "Thank you, doctor. Goodbye."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "累",
+         "p": "lèi"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我很累。",
+       "pinyin": "Wǒ hěn lèi.",
+       "meaning": {
+        "ko": "나 피곤해요.",
+        "en": "I am tired."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "医生",
+     "tokens": [
+      {
+       "t": "不",
+       "p": "bù"
+      },
+      {
+       "t": "客气",
+       "p": "kèqi"
+      },
+      {
+       "t": "。",
+       "p": ""
+      },
+      {
+       "t": "每天",
+       "p": "měitiān"
+      },
+      {
+       "t": "吃",
+       "p": "chī"
+      },
+      {
+       "t": "药",
+       "p": "yào"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "hanzi": "不客气。每天吃药。",
+     "pinyin": "Bù kèqi. měitiān chī yào.",
+     "meaning": {
+      "ko": "천만에요. 약 매일 드세요.",
+      "en": "You are welcome. Take the medicine every day."
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "好",
+         "p": "hǎo"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "会",
+         "p": "huì"
+        },
+        {
+         "t": "每天",
+         "p": "měitiān"
+        },
+        {
+         "t": "吃",
+         "p": "chī"
+        },
+        {
+         "t": "药",
+         "p": "yào"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "好的，我会每天吃药。",
+       "pinyin": "Hǎo de, wǒ huì měitiān chī yào.",
+       "meaning": {
+        "ko": "네, 매일 약 먹을게요.",
+        "en": "OK, I will take the medicine every day."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "喝",
+         "p": "hē"
+        },
+        {
+         "t": "水",
+         "p": "shuǐ"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我不喝水。",
+       "pinyin": "Wǒ bù hē shuǐ.",
+       "meaning": {
+        "ko": "저는 물을 안 마셔요.",
+        "en": "I don't drink water."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "days": [
+  {
+   "week": 22,
+   "day": 1,
+   "id": "zh-w22d1",
+   "theme": {
+    "ko": "병원에서",
+    "en": "At the doctor"
+   },
+   "newWords": [
+    "zh-w22d1-1",
+    "zh-w22d1-2",
+    "zh-w22d1-3",
+    "zh-w22d1-4"
+   ],
+   "sentences": [
+    "zh-s22d1-1",
+    "zh-s22d1-2",
+    "zh-s22d1-3",
+    "zh-s22d1-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q2501",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w22d1-1"
+     },
+     "audio": "医院",
+     "options": [
+      {
+       "meaning": {
+        "ko": "병이 나다",
+        "en": "be sick"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "병원",
+        "en": "hospital"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "물",
+        "en": "water"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "다리",
+        "en": "leg"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2502",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w22d1-2"
+     },
+     "audio": "医生",
+     "options": [
+      {
+       "meaning": {
+        "ko": "쉬다",
+        "en": "rest"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "의사",
+        "en": "doctor"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "물",
+        "en": "water"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "열이 나다",
+        "en": "have a fever"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2503",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w22d1-3"
+     },
+     "audio": "挂号",
+     "options": [
+      {
+       "meaning": {
+        "ko": "편하다",
+        "en": "comfortable"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "접수하다",
+        "en": "register at a hospital"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "의사",
+        "en": "doctor"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "물",
+        "en": "water"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2504",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w22d1-4"
+     },
+     "audio": "检查",
+     "options": [
+      {
+       "meaning": {
+        "ko": "배",
+        "en": "stomach"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "검사하다",
+        "en": "examine"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "이후에",
+        "en": "after"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "아프다",
+        "en": "hurt"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2505",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "병원",
+       "en": "hospital"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w22d4-4",
+       "hanzi": "每天",
+       "pinyin": "měitiān"
+      },
+      {
+       "word": "zh-w22d1-1",
+       "hanzi": "医院",
+       "pinyin": "yīyuàn"
+      },
+      {
+       "word": "zh-w22d4-3",
+       "hanzi": "吃药",
+       "pinyin": "chīyào"
+      },
+      {
+       "word": "zh-w22d3-3",
+       "hanzi": "咳嗽",
+       "pinyin": "késou"
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2506",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "접수하다",
+       "en": "register at a hospital"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w22d2-3",
+       "hanzi": "腿",
+       "pinyin": "tuǐ"
+      },
+      {
+       "word": "zh-w22d3-1",
+       "hanzi": "感冒",
+       "pinyin": "gǎnmào"
+      },
+      {
+       "word": "zh-w22d4-2",
+       "hanzi": "水",
+       "pinyin": "shuǐ"
+      },
+      {
+       "word": "zh-w22d1-3",
+       "hanzi": "挂号",
+       "pinyin": "guàhào"
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2507",
+     "type": "pick_tone",
+     "audio": "医",
+     "show": {
+      "hanzi": "医"
+     },
+     "syllable": "yī",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2508",
+     "type": "pick_tone",
+     "audio": "检",
+     "show": {
+      "hanzi": "检"
+     },
+     "syllable": "jiǎn",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2509",
+     "type": "pinyin_dictation",
+     "audio": "医院",
+     "blocks": [
+      "yī",
+      "ké",
+      "yuàn"
+     ],
+     "answer": [
+      "yī",
+      "yuàn"
+     ],
+     "reveal": {
+      "hanzi": "医院",
+      "pinyin": "yīyuàn"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q2510",
+     "type": "pinyin_dictation",
+     "audio": "检查",
+     "blocks": [
+      "yào",
+      "chá",
+      "jiǎn"
+     ],
+     "answer": [
+      "jiǎn",
+      "chá"
+     ],
+     "reveal": {
+      "hanzi": "检查",
+      "pinyin": "jiǎnchá"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q2511",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "병원은 어디예요?",
+       "en": "Where is the hospital?"
+      }
+     },
+     "blocks": [
+      {
+       "t": "医院",
+       "p": "yīyuàn"
+      },
+      {
+       "t": "哪儿",
+       "p": "nǎr"
+      },
+      {
+       "t": "在",
+       "p": "zài"
+      }
+     ],
+     "answer": [
+      "医院",
+      "在",
+      "哪儿"
+     ],
+     "sentence": "zh-s22d1-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q2512",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "접수를 해야 해요.",
+       "en": "I need to register."
+      }
+     },
+     "blocks": [
+      {
+       "t": "要",
+       "p": "yào"
+      },
+      {
+       "t": "挂号",
+       "p": "guàhào"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      }
+     ],
+     "answer": [
+      "我",
+      "要",
+      "挂号"
+     ],
+     "sentence": "zh-s22d1-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q2513",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "在",
+       "p": "zài"
+      },
+      {
+       "t": "哪儿",
+       "p": "nǎr"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "병원은 어디예요?",
+      "en": "Where is the hospital?"
+     },
+     "options": [
+      {
+       "word": "zh-w22d1-2",
+       "hanzi": "医生",
+       "pinyin": "yīshēng"
+      },
+      {
+       "word": "zh-w22d1-1",
+       "hanzi": "医院",
+       "pinyin": "yīyuàn"
+      },
+      {
+       "word": "zh-w22d1-3",
+       "hanzi": "挂号",
+       "pinyin": "guàhào"
+      },
+      {
+       "word": "zh-w22d1-4",
+       "hanzi": "检查",
+       "pinyin": "jiǎnchá"
+      }
+     ],
+     "answer": 1,
+     "sentence": "zh-s22d1-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q2514",
+     "type": "listen_true_false",
+     "audio": "医院在哪儿？",
+     "sentence": "zh-s22d1-1",
+     "statement": {
+      "ko": "병원은 어디예요?",
+      "en": "Where is the hospital?"
+     },
+     "answer": true,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s22d1-1",
+     "zh-s22d1-2",
+     "zh-s22d1-3",
+     "zh-s22d1-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w21d5-1",
+        "zh-w21d5-2",
+        "zh-w21d5-3",
+        "zh-w21d5-4"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w22d1-1",
+        "zh-w22d1-2",
+        "zh-w22d1-3",
+        "zh-w22d1-4"
+       ],
+       "quizzes": [
+        "zh-q2501",
+        "zh-q2502",
+        "zh-q2503",
+        "zh-q2504",
+        "zh-q2505",
+        "zh-q2506"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q2507",
+        "zh-q2508",
+        "zh-q2509",
+        "zh-q2510",
+        "zh-q2514"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q2511",
+        "zh-q2512"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q2513"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d22d1",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w21d5-1",
+        "zh-w21d5-2",
+        "zh-w21d5-3",
+        "zh-w21d5-4"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w22d1-1",
+        "zh-w22d1-2",
+        "zh-w22d1-3",
+        "zh-w22d1-4"
+       ],
+       "sentences": [
+        "zh-s22d1-1",
+        "zh-s22d1-2",
+        "zh-s22d1-3",
+        "zh-s22d1-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q2507",
+        "zh-q2508",
+        "zh-q2509",
+        "zh-q2510",
+        "zh-q2514"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q2511",
+        "zh-q2512"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q2513"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d22d1",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 22,
+   "day": 2,
+   "id": "zh-w22d2",
+   "theme": {
+    "ko": "어디가 아파요?",
+    "en": "Where does it hurt?"
+   },
+   "newWords": [
+    "zh-w22d2-1",
+    "zh-w22d2-2",
+    "zh-w22d2-3",
+    "zh-w22d2-4"
+   ],
+   "sentences": [
+    "zh-s22d2-1",
+    "zh-s22d2-2",
+    "zh-s22d2-3",
+    "zh-s22d2-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q2521",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w22d2-1"
+     },
+     "audio": "疼",
+     "options": [
+      {
+       "meaning": {
+        "ko": "편하다",
+        "en": "comfortable"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "매일",
+        "en": "every day"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "아프다",
+        "en": "hurt"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "약",
+        "en": "medicine"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2522",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w22d2-2"
+     },
+     "audio": "肚子",
+     "options": [
+      {
+       "meaning": {
+        "ko": "편하다",
+        "en": "comfortable"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "배",
+        "en": "stomach"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "눈",
+        "en": "eyes"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "아프다",
+        "en": "hurt"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2523",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w22d2-3"
+     },
+     "audio": "腿",
+     "options": [
+      {
+       "meaning": {
+        "ko": "다리",
+        "en": "leg"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "편하다",
+        "en": "comfortable"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "배",
+        "en": "stomach"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "이후에",
+        "en": "after"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2524",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w22d2-4"
+     },
+     "audio": "眼睛",
+     "options": [
+      {
+       "meaning": {
+        "ko": "매일",
+        "en": "every day"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "눈",
+        "en": "eyes"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "약을 먹다",
+        "en": "take medicine"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "아프다",
+        "en": "hurt"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2525",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "아프다",
+       "en": "hurt"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w22d5-3",
+       "hanzi": "舒服",
+       "pinyin": "shūfu"
+      },
+      {
+       "word": "zh-w22d5-2",
+       "hanzi": "以后",
+       "pinyin": "yǐhòu"
+      },
+      {
+       "word": "zh-w22d4-3",
+       "hanzi": "吃药",
+       "pinyin": "chīyào"
+      },
+      {
+       "word": "zh-w22d2-1",
+       "hanzi": "疼",
+       "pinyin": "téng"
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2526",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "다리",
+       "en": "leg"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w22d1-4",
+       "hanzi": "检查",
+       "pinyin": "jiǎnchá"
+      },
+      {
+       "word": "zh-w22d2-1",
+       "hanzi": "疼",
+       "pinyin": "téng"
+      },
+      {
+       "word": "zh-w22d5-1",
+       "hanzi": "好",
+       "pinyin": "hǎo"
+      },
+      {
+       "word": "zh-w22d2-3",
+       "hanzi": "腿",
+       "pinyin": "tuǐ"
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2527",
+     "type": "pick_tone",
+     "audio": "肚",
+     "show": {
+      "hanzi": "肚"
+     },
+     "syllable": "dù",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 4,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2528",
+     "type": "pick_tone",
+     "audio": "眼",
+     "show": {
+      "hanzi": "眼"
+     },
+     "syllable": "yǎn",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2529",
+     "type": "pinyin_dictation",
+     "audio": "肚子",
+     "blocks": [
+      "chá",
+      "dù",
+      "zi"
+     ],
+     "answer": [
+      "dù",
+      "zi"
+     ],
+     "reveal": {
+      "hanzi": "肚子",
+      "pinyin": "dùzi"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q2530",
+     "type": "pinyin_dictation",
+     "audio": "眼睛",
+     "blocks": [
+      "yǎn",
+      "hào",
+      "jing"
+     ],
+     "answer": [
+      "yǎn",
+      "jing"
+     ],
+     "reveal": {
+      "hanzi": "眼睛",
+      "pinyin": "yǎnjing"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q2531",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "어디가 아파요?",
+       "en": "Where does it hurt?"
+      }
+     },
+     "blocks": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "疼",
+       "p": "téng"
+      },
+      {
+       "t": "哪儿",
+       "p": "nǎr"
+      }
+     ],
+     "answer": [
+      "你",
+      "哪儿",
+      "疼"
+     ],
+     "sentence": "zh-s22d2-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q2532",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "배가 아파요.",
+       "en": "My stomach hurts."
+      }
+     },
+     "blocks": [
+      {
+       "t": "疼",
+       "p": "téng"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "肚子",
+       "p": "dùzi"
+      }
+     ],
+     "answer": [
+      "我",
+      "肚子",
+      "疼"
+     ],
+     "sentence": "zh-s22d2-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q2533",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "哪儿",
+       "p": "nǎr"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "어디가 아파요?",
+      "en": "Where does it hurt?"
+     },
+     "options": [
+      {
+       "word": "zh-w22d2-3",
+       "hanzi": "腿",
+       "pinyin": "tuǐ"
+      },
+      {
+       "word": "zh-w22d2-4",
+       "hanzi": "眼睛",
+       "pinyin": "yǎnjing"
+      },
+      {
+       "word": "zh-w22d2-1",
+       "hanzi": "疼",
+       "pinyin": "téng"
+      },
+      {
+       "word": "zh-w22d2-2",
+       "hanzi": "肚子",
+       "pinyin": "dùzi"
+      }
+     ],
+     "answer": 2,
+     "sentence": "zh-s22d2-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q2534",
+     "type": "listen_true_false",
+     "audio": "我肚子疼。",
+     "sentence": "zh-s22d2-2",
+     "statement": {
+      "ko": "어디가 아파요?",
+      "en": "Where does it hurt?"
+     },
+     "answer": false,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s22d1-1",
+     "zh-s22d1-2",
+     "zh-s22d1-3",
+     "zh-s22d1-4",
+     "zh-s22d2-1",
+     "zh-s22d2-2",
+     "zh-s22d2-3",
+     "zh-s22d2-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w22d1-1",
+        "zh-w22d1-2",
+        "zh-w22d1-3",
+        "zh-w22d1-4"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w22d2-1",
+        "zh-w22d2-2",
+        "zh-w22d2-3",
+        "zh-w22d2-4"
+       ],
+       "quizzes": [
+        "zh-q2521",
+        "zh-q2522",
+        "zh-q2523",
+        "zh-q2524",
+        "zh-q2525",
+        "zh-q2526"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q2527",
+        "zh-q2528",
+        "zh-q2529",
+        "zh-q2530",
+        "zh-q2534"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q2531",
+        "zh-q2532"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q2533"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d22d2",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w22d1-1",
+        "zh-w22d1-2",
+        "zh-w22d1-3",
+        "zh-w22d1-4"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w22d2-1",
+        "zh-w22d2-2",
+        "zh-w22d2-3",
+        "zh-w22d2-4"
+       ],
+       "sentences": [
+        "zh-s22d2-1",
+        "zh-s22d2-2",
+        "zh-s22d2-3",
+        "zh-s22d2-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q2527",
+        "zh-q2528",
+        "zh-q2529",
+        "zh-q2530",
+        "zh-q2534"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q2531",
+        "zh-q2532"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q2533"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d22d2",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 22,
+   "day": 3,
+   "id": "zh-w22d3",
+   "theme": {
+    "ko": "감기 걸렸어요",
+    "en": "I caught a cold"
+   },
+   "newWords": [
+    "zh-w22d3-1",
+    "zh-w22d3-2",
+    "zh-w22d3-3",
+    "zh-w22d3-4"
+   ],
+   "sentences": [
+    "zh-s22d3-1",
+    "zh-s22d3-2",
+    "zh-s22d3-3",
+    "zh-s22d3-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q2541",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w22d3-1"
+     },
+     "audio": "感冒",
+     "options": [
+      {
+       "meaning": {
+        "ko": "좋아지다",
+        "en": "well, better"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "감기",
+        "en": "cold"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "약을 먹다",
+        "en": "take medicine"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "이후에",
+        "en": "after"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2542",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w22d3-2"
+     },
+     "audio": "发烧",
+     "options": [
+      {
+       "meaning": {
+        "ko": "열이 나다",
+        "en": "have a fever"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "기침하다",
+        "en": "cough"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "약을 먹다",
+        "en": "take medicine"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "병이 나다",
+        "en": "be sick"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2543",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w22d3-3"
+     },
+     "audio": "咳嗽",
+     "options": [
+      {
+       "meaning": {
+        "ko": "편하다",
+        "en": "comfortable"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "검사하다",
+        "en": "examine"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "매일",
+        "en": "every day"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "기침하다",
+        "en": "cough"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2544",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w22d3-4"
+     },
+     "audio": "休息",
+     "options": [
+      {
+       "meaning": {
+        "ko": "감기",
+        "en": "cold"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "이후에",
+        "en": "after"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "매일",
+        "en": "every day"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "쉬다",
+        "en": "rest"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2545",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "감기",
+       "en": "cold"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w22d1-2",
+       "hanzi": "医生",
+       "pinyin": "yīshēng"
+      },
+      {
+       "word": "zh-w22d3-1",
+       "hanzi": "感冒",
+       "pinyin": "gǎnmào"
+      },
+      {
+       "word": "zh-w22d5-3",
+       "hanzi": "舒服",
+       "pinyin": "shūfu"
+      },
+      {
+       "word": "zh-w22d4-2",
+       "hanzi": "水",
+       "pinyin": "shuǐ"
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2546",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "기침하다",
+       "en": "cough"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w22d4-4",
+       "hanzi": "每天",
+       "pinyin": "měitiān"
+      },
+      {
+       "word": "zh-w22d1-3",
+       "hanzi": "挂号",
+       "pinyin": "guàhào"
+      },
+      {
+       "word": "zh-w22d3-4",
+       "hanzi": "休息",
+       "pinyin": "xiūxi"
+      },
+      {
+       "word": "zh-w22d3-3",
+       "hanzi": "咳嗽",
+       "pinyin": "késou"
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2547",
+     "type": "pick_tone",
+     "audio": "发",
+     "show": {
+      "hanzi": "发"
+     },
+     "syllable": "fā",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2548",
+     "type": "pick_tone",
+     "audio": "休",
+     "show": {
+      "hanzi": "休"
+     },
+     "syllable": "xiū",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2549",
+     "type": "pinyin_dictation",
+     "audio": "感冒",
+     "blocks": [
+      "ké",
+      "gǎn",
+      "mào"
+     ],
+     "answer": [
+      "gǎn",
+      "mào"
+     ],
+     "reveal": {
+      "hanzi": "感冒",
+      "pinyin": "gǎnmào"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q2550",
+     "type": "pinyin_dictation",
+     "audio": "休息",
+     "blocks": [
+      "xi",
+      "xiū",
+      "tuǐ"
+     ],
+     "answer": [
+      "xiū",
+      "xi"
+     ],
+     "reveal": {
+      "hanzi": "休息",
+      "pinyin": "xiūxi"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q2551",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "감기에 걸렸어요.",
+       "en": "I have a cold."
+      }
+     },
+     "blocks": [
+      {
+       "t": "感冒",
+       "p": "gǎnmào"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "了",
+       "p": "le"
+      }
+     ],
+     "answer": [
+      "我",
+      "感冒",
+      "了"
+     ],
+     "sentence": "zh-s22d3-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q2552",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "열이 나요.",
+       "en": "I have a fever."
+      }
+     },
+     "blocks": [
+      {
+       "t": "了",
+       "p": "le"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "发烧",
+       "p": "fāshāo"
+      }
+     ],
+     "answer": [
+      "我",
+      "发烧",
+      "了"
+     ],
+     "sentence": "zh-s22d3-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q2553",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "了",
+       "p": "le"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "감기에 걸렸어요.",
+      "en": "I have a cold."
+     },
+     "options": [
+      {
+       "word": "zh-w22d3-4",
+       "hanzi": "休息",
+       "pinyin": "xiūxi"
+      },
+      {
+       "word": "zh-w22d3-2",
+       "hanzi": "发烧",
+       "pinyin": "fāshāo"
+      },
+      {
+       "word": "zh-w22d3-1",
+       "hanzi": "感冒",
+       "pinyin": "gǎnmào"
+      },
+      {
+       "word": "zh-w22d3-3",
+       "hanzi": "咳嗽",
+       "pinyin": "késou"
+      }
+     ],
+     "answer": 2,
+     "sentence": "zh-s22d3-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q2554",
+     "type": "listen_true_false",
+     "audio": "你咳嗽吗？",
+     "sentence": "zh-s22d3-3",
+     "statement": {
+      "ko": "기침해요?",
+      "en": "Are you coughing?"
+     },
+     "answer": true,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s22d1-1",
+     "zh-s22d1-2",
+     "zh-s22d1-3",
+     "zh-s22d1-4",
+     "zh-s22d2-1",
+     "zh-s22d2-2",
+     "zh-s22d2-3",
+     "zh-s22d2-4",
+     "zh-s22d3-1",
+     "zh-s22d3-2",
+     "zh-s22d3-3",
+     "zh-s22d3-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w22d1-1",
+        "zh-w22d1-2",
+        "zh-w22d2-1",
+        "zh-w22d2-2"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w22d3-1",
+        "zh-w22d3-2",
+        "zh-w22d3-3",
+        "zh-w22d3-4"
+       ],
+       "quizzes": [
+        "zh-q2541",
+        "zh-q2542",
+        "zh-q2543",
+        "zh-q2544",
+        "zh-q2545",
+        "zh-q2546"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q2547",
+        "zh-q2548",
+        "zh-q2549",
+        "zh-q2550",
+        "zh-q2554"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q2551",
+        "zh-q2552"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q2553"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d22d3",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w22d1-1",
+        "zh-w22d1-2",
+        "zh-w22d2-1",
+        "zh-w22d2-2"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w22d3-1",
+        "zh-w22d3-2",
+        "zh-w22d3-3",
+        "zh-w22d3-4"
+       ],
+       "sentences": [
+        "zh-s22d3-1",
+        "zh-s22d3-2",
+        "zh-s22d3-3",
+        "zh-s22d3-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q2547",
+        "zh-q2548",
+        "zh-q2549",
+        "zh-q2550",
+        "zh-q2554"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q2551",
+        "zh-q2552"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q2553"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d22d3",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 22,
+   "day": 4,
+   "id": "zh-w22d4",
+   "theme": {
+    "ko": "약을 받아요",
+    "en": "Getting medicine"
+   },
+   "newWords": [
+    "zh-w22d4-1",
+    "zh-w22d4-2",
+    "zh-w22d4-3",
+    "zh-w22d4-4"
+   ],
+   "sentences": [
+    "zh-s22d4-1",
+    "zh-s22d4-2",
+    "zh-s22d4-3",
+    "zh-s22d4-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q2561",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w22d4-1"
+     },
+     "audio": "药",
+     "options": [
+      {
+       "meaning": {
+        "ko": "기침하다",
+        "en": "cough"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "매일",
+        "en": "every day"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "쉬다",
+        "en": "rest"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "약",
+        "en": "medicine"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2562",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w22d4-2"
+     },
+     "audio": "水",
+     "options": [
+      {
+       "meaning": {
+        "ko": "물",
+        "en": "water"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "접수하다",
+        "en": "register at a hospital"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "병원",
+        "en": "hospital"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "눈",
+        "en": "eyes"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2563",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w22d4-3"
+     },
+     "audio": "吃药",
+     "options": [
+      {
+       "meaning": {
+        "ko": "약을 먹다",
+        "en": "take medicine"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "이후에",
+        "en": "after"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "병이 나다",
+        "en": "be sick"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "쉬다",
+        "en": "rest"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2564",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w22d4-4"
+     },
+     "audio": "每天",
+     "options": [
+      {
+       "meaning": {
+        "ko": "배",
+        "en": "stomach"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "다리",
+        "en": "leg"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "매일",
+        "en": "every day"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "검사하다",
+        "en": "examine"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2565",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "약",
+       "en": "medicine"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w22d2-4",
+       "hanzi": "眼睛",
+       "pinyin": "yǎnjing"
+      },
+      {
+       "word": "zh-w22d4-1",
+       "hanzi": "药",
+       "pinyin": "yào"
+      },
+      {
+       "word": "zh-w22d5-2",
+       "hanzi": "以后",
+       "pinyin": "yǐhòu"
+      },
+      {
+       "word": "zh-w22d5-4",
+       "hanzi": "生病",
+       "pinyin": "shēngbìng"
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2566",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "약을 먹다",
+       "en": "take medicine"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w22d1-4",
+       "hanzi": "检查",
+       "pinyin": "jiǎnchá"
+      },
+      {
+       "word": "zh-w22d5-4",
+       "hanzi": "生病",
+       "pinyin": "shēngbìng"
+      },
+      {
+       "word": "zh-w22d4-3",
+       "hanzi": "吃药",
+       "pinyin": "chīyào"
+      },
+      {
+       "word": "zh-w22d3-4",
+       "hanzi": "休息",
+       "pinyin": "xiūxi"
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2567",
+     "type": "pick_tone",
+     "audio": "水",
+     "show": {
+      "hanzi": "水"
+     },
+     "syllable": "shuǐ",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2568",
+     "type": "pick_tone",
+     "audio": "每",
+     "show": {
+      "hanzi": "每"
+     },
+     "syllable": "měi",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2569",
+     "type": "pinyin_dictation",
+     "audio": "吃药",
+     "blocks": [
+      "yào",
+      "shēng",
+      "chī"
+     ],
+     "answer": [
+      "chī",
+      "yào"
+     ],
+     "reveal": {
+      "hanzi": "吃药",
+      "pinyin": "chīyào"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q2570",
+     "type": "pinyin_dictation",
+     "audio": "每天",
+     "blocks": [
+      "tiān",
+      "měi",
+      "sou"
+     ],
+     "answer": [
+      "měi",
+      "tiān"
+     ],
+     "reveal": {
+      "hanzi": "每天",
+      "pinyin": "měitiān"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q2571",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "이 약은 어떻게 먹어요?",
+       "en": "How do I take this medicine?"
+      }
+     },
+     "blocks": [
+      {
+       "t": "怎么",
+       "p": "zěnme"
+      },
+      {
+       "t": "药",
+       "p": "yào"
+      },
+      {
+       "t": "这个",
+       "p": "zhège"
+      },
+      {
+       "t": "吃",
+       "p": "chī"
+      }
+     ],
+     "answer": [
+      "这个",
+      "药",
+      "怎么",
+      "吃"
+     ],
+     "sentence": "zh-s22d4-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q2572",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "약을 드세요.",
+       "en": "Please take the medicine."
+      }
+     },
+     "blocks": [
+      {
+       "t": "药",
+       "p": "yào"
+      },
+      {
+       "t": "吃",
+       "p": "chī"
+      },
+      {
+       "t": "请",
+       "p": "qǐng"
+      }
+     ],
+     "answer": [
+      "请",
+      "吃",
+      "药"
+     ],
+     "sentence": "zh-s22d4-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q2573",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "这个",
+       "p": "zhège"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "怎么",
+       "p": "zěnme"
+      },
+      {
+       "t": "吃",
+       "p": "chī"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "이 약은 어떻게 먹어요?",
+      "en": "How do I take this medicine?"
+     },
+     "options": [
+      {
+       "word": "zh-w22d4-3",
+       "hanzi": "吃药",
+       "pinyin": "chīyào"
+      },
+      {
+       "word": "zh-w22d4-4",
+       "hanzi": "每天",
+       "pinyin": "měitiān"
+      },
+      {
+       "word": "zh-w22d4-2",
+       "hanzi": "水",
+       "pinyin": "shuǐ"
+      },
+      {
+       "word": "zh-w22d4-1",
+       "hanzi": "药",
+       "pinyin": "yào"
+      }
+     ],
+     "answer": 3,
+     "sentence": "zh-s22d4-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q2574",
+     "type": "listen_true_false",
+     "audio": "这个药怎么吃？",
+     "sentence": "zh-s22d4-1",
+     "statement": {
+      "ko": "약을 드세요.",
+      "en": "Please take the medicine."
+     },
+     "answer": false,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s22d2-1",
+     "zh-s22d2-2",
+     "zh-s22d2-3",
+     "zh-s22d2-4",
+     "zh-s22d3-1",
+     "zh-s22d3-2",
+     "zh-s22d3-3",
+     "zh-s22d3-4",
+     "zh-s22d4-1",
+     "zh-s22d4-2",
+     "zh-s22d4-3",
+     "zh-s22d4-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w22d2-1",
+        "zh-w22d2-2",
+        "zh-w22d3-1",
+        "zh-w22d3-2"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w22d4-1",
+        "zh-w22d4-2",
+        "zh-w22d4-3",
+        "zh-w22d4-4"
+       ],
+       "quizzes": [
+        "zh-q2561",
+        "zh-q2562",
+        "zh-q2563",
+        "zh-q2564",
+        "zh-q2565",
+        "zh-q2566"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q2567",
+        "zh-q2568",
+        "zh-q2569",
+        "zh-q2570",
+        "zh-q2574"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q2571",
+        "zh-q2572"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q2573"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d22d4",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w22d2-1",
+        "zh-w22d2-2",
+        "zh-w22d3-1",
+        "zh-w22d3-2"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w22d4-1",
+        "zh-w22d4-2",
+        "zh-w22d4-3",
+        "zh-w22d4-4"
+       ],
+       "sentences": [
+        "zh-s22d4-1",
+        "zh-s22d4-2",
+        "zh-s22d4-3",
+        "zh-s22d4-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q2567",
+        "zh-q2568",
+        "zh-q2569",
+        "zh-q2570",
+        "zh-q2574"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q2571",
+        "zh-q2572"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q2573"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d22d4",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 22,
+   "day": 5,
+   "id": "zh-w22d5",
+   "theme": {
+    "ko": "잘 나았어요",
+    "en": "I feel better"
+   },
+   "newWords": [
+    "zh-w22d5-1",
+    "zh-w22d5-2",
+    "zh-w22d5-3",
+    "zh-w22d5-4"
+   ],
+   "sentences": [
+    "zh-s22d5-1",
+    "zh-s22d5-2",
+    "zh-s22d5-3",
+    "zh-s22d5-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q2581",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w22d5-1"
+     },
+     "audio": "好",
+     "options": [
+      {
+       "meaning": {
+        "ko": "아프다",
+        "en": "hurt"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "좋아지다",
+        "en": "well, better"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "약을 먹다",
+        "en": "take medicine"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "배",
+        "en": "stomach"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2582",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w22d5-2"
+     },
+     "audio": "以后",
+     "options": [
+      {
+       "meaning": {
+        "ko": "병원",
+        "en": "hospital"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "아프다",
+        "en": "hurt"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "이후에",
+        "en": "after"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "접수하다",
+        "en": "register at a hospital"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2583",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w22d5-3"
+     },
+     "audio": "舒服",
+     "options": [
+      {
+       "meaning": {
+        "ko": "병원",
+        "en": "hospital"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "편하다",
+        "en": "comfortable"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "좋아지다",
+        "en": "well, better"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "약",
+        "en": "medicine"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2584",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w22d5-4"
+     },
+     "audio": "生病",
+     "options": [
+      {
+       "meaning": {
+        "ko": "병이 나다",
+        "en": "be sick"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "병원",
+        "en": "hospital"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "감기",
+        "en": "cold"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "다리",
+        "en": "leg"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2585",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "좋아지다",
+       "en": "well, better"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w22d1-2",
+       "hanzi": "医生",
+       "pinyin": "yīshēng"
+      },
+      {
+       "word": "zh-w22d3-4",
+       "hanzi": "休息",
+       "pinyin": "xiūxi"
+      },
+      {
+       "word": "zh-w22d5-1",
+       "hanzi": "好",
+       "pinyin": "hǎo"
+      },
+      {
+       "word": "zh-w22d1-3",
+       "hanzi": "挂号",
+       "pinyin": "guàhào"
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2586",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "편하다",
+       "en": "comfortable"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w22d4-4",
+       "hanzi": "每天",
+       "pinyin": "měitiān"
+      },
+      {
+       "word": "zh-w22d3-3",
+       "hanzi": "咳嗽",
+       "pinyin": "késou"
+      },
+      {
+       "word": "zh-w22d5-3",
+       "hanzi": "舒服",
+       "pinyin": "shūfu"
+      },
+      {
+       "word": "zh-w22d2-3",
+       "hanzi": "腿",
+       "pinyin": "tuǐ"
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2587",
+     "type": "pick_tone",
+     "audio": "以",
+     "show": {
+      "hanzi": "以"
+     },
+     "syllable": "yǐ",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2588",
+     "type": "pick_tone",
+     "audio": "生",
+     "show": {
+      "hanzi": "生"
+     },
+     "syllable": "shēng",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2589",
+     "type": "pinyin_dictation",
+     "audio": "以后",
+     "blocks": [
+      "hòu",
+      "yǐ",
+      "yào"
+     ],
+     "answer": [
+      "yǐ",
+      "hòu"
+     ],
+     "reveal": {
+      "hanzi": "以后",
+      "pinyin": "yǐhòu"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q2590",
+     "type": "pinyin_dictation",
+     "audio": "生病",
+     "blocks": [
+      "yào",
+      "shēng",
+      "bìng"
+     ],
+     "answer": [
+      "shēng",
+      "bìng"
+     ],
+     "reveal": {
+      "hanzi": "生病",
+      "pinyin": "shēngbìng"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q2591",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "다 나았어요.",
+       "en": "I feel better now."
+      }
+     },
+     "blocks": [
+      {
+       "t": "好",
+       "p": "hǎo"
+      },
+      {
+       "t": "了",
+       "p": "le"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      }
+     ],
+     "answer": [
+      "我",
+      "好",
+      "了"
+     ],
+     "sentence": "zh-s22d5-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q2592",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "지금은 괜찮아요?",
+       "en": "Do you feel better now?"
+      }
+     },
+     "blocks": [
+      {
+       "t": "舒服",
+       "p": "shūfu"
+      },
+      {
+       "t": "现在",
+       "p": "xiànzài"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      }
+     ],
+     "answer": [
+      "现在",
+      "舒服",
+      "吗"
+     ],
+     "sentence": "zh-s22d5-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q2593",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "了",
+       "p": "le"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "다 나았어요.",
+      "en": "I feel better now."
+     },
+     "options": [
+      {
+       "word": "zh-w22d5-2",
+       "hanzi": "以后",
+       "pinyin": "yǐhòu"
+      },
+      {
+       "word": "zh-w22d5-1",
+       "hanzi": "好",
+       "pinyin": "hǎo"
+      },
+      {
+       "word": "zh-w22d5-3",
+       "hanzi": "舒服",
+       "pinyin": "shūfu"
+      },
+      {
+       "word": "zh-w22d5-4",
+       "hanzi": "生病",
+       "pinyin": "shēngbìng"
+      }
+     ],
+     "answer": 1,
+     "sentence": "zh-s22d5-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q2594",
+     "type": "listen_true_false",
+     "audio": "现在舒服吗？",
+     "sentence": "zh-s22d5-2",
+     "statement": {
+      "ko": "지금은 괜찮아요?",
+      "en": "Do you feel better now?"
+     },
+     "answer": true,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s22d3-1",
+     "zh-s22d3-2",
+     "zh-s22d3-3",
+     "zh-s22d3-4",
+     "zh-s22d4-1",
+     "zh-s22d4-2",
+     "zh-s22d4-3",
+     "zh-s22d4-4",
+     "zh-s22d5-1",
+     "zh-s22d5-2",
+     "zh-s22d5-3",
+     "zh-s22d5-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w22d3-1",
+        "zh-w22d3-2",
+        "zh-w22d4-1",
+        "zh-w22d4-2"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w22d5-1",
+        "zh-w22d5-2",
+        "zh-w22d5-3",
+        "zh-w22d5-4"
+       ],
+       "quizzes": [
+        "zh-q2581",
+        "zh-q2582",
+        "zh-q2583",
+        "zh-q2584",
+        "zh-q2585",
+        "zh-q2586"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q2587",
+        "zh-q2588",
+        "zh-q2589",
+        "zh-q2590",
+        "zh-q2594"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q2591",
+        "zh-q2592"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q2593"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d22d5",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w22d3-1",
+        "zh-w22d3-2",
+        "zh-w22d4-1",
+        "zh-w22d4-2"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w22d5-1",
+        "zh-w22d5-2",
+        "zh-w22d5-3",
+        "zh-w22d5-4"
+       ],
+       "sentences": [
+        "zh-s22d5-1",
+        "zh-s22d5-2",
+        "zh-s22d5-3",
+        "zh-s22d5-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q2587",
+        "zh-q2588",
+        "zh-q2589",
+        "zh-q2590",
+        "zh-q2594"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q2591",
+        "zh-q2592"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q2593"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d22d5",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 22,
+   "day": 6,
+   "id": "zh-w22d6",
+   "theme": {
+    "ko": "주간 모의고사와 주말 대화",
+    "en": "Weekly mock test and a weekend chat"
+   },
+   "newWords": [],
+   "sentences": [],
+   "quizzes": [
+    {
+     "id": "zh-q2601",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w22d5-3"
+     },
+     "audio": "舒服",
+     "options": [
+      {
+       "meaning": {
+        "ko": "열이 나다",
+        "en": "have a fever"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "눈",
+        "en": "eyes"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "편하다",
+        "en": "comfortable"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "검사하다",
+        "en": "examine"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2602",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w22d3-2"
+     },
+     "audio": "发烧",
+     "options": [
+      {
+       "meaning": {
+        "ko": "물",
+        "en": "water"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "열이 나다",
+        "en": "have a fever"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "약",
+        "en": "medicine"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "좋아지다",
+        "en": "well, better"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2603",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "접수하다",
+       "en": "register at a hospital"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w22d1-3",
+       "hanzi": "挂号",
+       "pinyin": "guàhào"
+      },
+      {
+       "word": "zh-w22d2-1",
+       "hanzi": "疼",
+       "pinyin": "téng"
+      },
+      {
+       "word": "zh-w22d1-4",
+       "hanzi": "检查",
+       "pinyin": "jiǎnchá"
+      },
+      {
+       "word": "zh-w22d4-2",
+       "hanzi": "水",
+       "pinyin": "shuǐ"
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2604",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "감기",
+       "en": "cold"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w22d2-1",
+       "hanzi": "疼",
+       "pinyin": "téng"
+      },
+      {
+       "word": "zh-w22d1-2",
+       "hanzi": "医生",
+       "pinyin": "yīshēng"
+      },
+      {
+       "word": "zh-w22d1-3",
+       "hanzi": "挂号",
+       "pinyin": "guàhào"
+      },
+      {
+       "word": "zh-w22d3-1",
+       "hanzi": "感冒",
+       "pinyin": "gǎnmào"
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2605",
+     "type": "listen_true_false",
+     "audio": "请吃药。",
+     "sentence": "zh-s22d4-2",
+     "statement": {
+      "ko": "약을 드세요.",
+      "en": "Please take the medicine."
+     },
+     "answer": true,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2606",
+     "type": "listen_true_false",
+     "audio": "以后要多休息。",
+     "sentence": "zh-s22d5-4",
+     "statement": {
+      "ko": "다 나았어요.",
+      "en": "I feel better now."
+     },
+     "answer": false,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2607",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "请",
+       "p": "qǐng"
+      },
+      {
+       "t": "吃",
+       "p": "chī"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "약을 드세요.",
+      "en": "Please take the medicine."
+     },
+     "options": [
+      {
+       "word": "zh-w22d1-4",
+       "hanzi": "检查",
+       "pinyin": "jiǎnchá"
+      },
+      {
+       "word": "zh-w22d2-2",
+       "hanzi": "肚子",
+       "pinyin": "dùzi"
+      },
+      {
+       "word": "zh-w22d5-2",
+       "hanzi": "以后",
+       "pinyin": "yǐhòu"
+      },
+      {
+       "word": "zh-w22d4-1",
+       "hanzi": "药",
+       "pinyin": "yào"
+      }
+     ],
+     "answer": 3,
+     "sentence": "zh-s22d4-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q2608",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "要",
+       "p": "yào"
+      },
+      {
+       "t": "多",
+       "p": "duō"
+      },
+      {
+       "t": "休息",
+       "p": "xiūxi"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "앞으로 많이 쉬세요.",
+      "en": "Rest more from now on."
+     },
+     "options": [
+      {
+       "word": "zh-w22d2-1",
+       "hanzi": "疼",
+       "pinyin": "téng"
+      },
+      {
+       "word": "zh-w22d3-2",
+       "hanzi": "发烧",
+       "pinyin": "fāshāo"
+      },
+      {
+       "word": "zh-w22d3-1",
+       "hanzi": "感冒",
+       "pinyin": "gǎnmào"
+      },
+      {
+       "word": "zh-w22d5-2",
+       "hanzi": "以后",
+       "pinyin": "yǐhòu"
+      }
+     ],
+     "answer": 3,
+     "sentence": "zh-s22d5-4",
+     "xp": 15
+    },
+    {
+     "id": "zh-q2609",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "앞으로 많이 쉬세요.",
+       "en": "Rest more from now on."
+      }
+     },
+     "blocks": [
+      {
+       "t": "以后",
+       "p": "yǐhòu"
+      },
+      {
+       "t": "多",
+       "p": "duō"
+      },
+      {
+       "t": "休息",
+       "p": "xiūxi"
+      },
+      {
+       "t": "要",
+       "p": "yào"
+      }
+     ],
+     "answer": [
+      "以后",
+      "要",
+      "多",
+      "休息"
+     ],
+     "sentence": "zh-s22d5-4",
+     "xp": 15
+    },
+    {
+     "id": "zh-q2610",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w22d5-1"
+     },
+     "audio": "好",
+     "options": [
+      {
+       "meaning": {
+        "ko": "의사",
+        "en": "doctor"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "좋아지다",
+        "en": "well, better"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "편하다",
+        "en": "comfortable"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "매일",
+        "en": "every day"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s22d3-1",
+     "zh-s22d3-2",
+     "zh-s22d3-3",
+     "zh-s22d3-4",
+     "zh-s22d4-1",
+     "zh-s22d4-2",
+     "zh-s22d4-3",
+     "zh-s22d4-4",
+     "zh-s22d5-1",
+     "zh-s22d5-2",
+     "zh-s22d5-3",
+     "zh-s22d5-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "mini_mock",
+       "minutes": 60,
+       "quizzes": [
+        "zh-q2601",
+        "zh-q2602",
+        "zh-q2603",
+        "zh-q2604",
+        "zh-q2605",
+        "zh-q2606",
+        "zh-q2607",
+        "zh-q2608",
+        "zh-q2609",
+        "zh-q2610"
+       ]
+      },
+      {
+       "block": "mistake_review",
+       "minutes": 30,
+       "srsWords": [
+        "zh-w22d1-1",
+        "zh-w22d2-2",
+        "zh-w22d3-3",
+        "zh-w22d4-1",
+        "zh-w22d5-4",
+        "zh-w22d5-2"
+       ]
+      },
+      {
+       "block": "weak_words",
+       "minutes": 20,
+       "srsWords": [
+        "zh-w22d2-4",
+        "zh-w22d3-4",
+        "zh-w22d5-2",
+        "zh-w22d5-3"
+       ]
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "story_mission",
+       "minutes": 60,
+       "mission": "zh-m22",
+       "quizzes": []
+      },
+      {
+       "block": "review",
+       "minutes": 50,
+       "srsWords": [
+        "zh-w22d1-1",
+        "zh-w22d2-2",
+        "zh-w22d3-3",
+        "zh-w22d4-1",
+        "zh-w22d5-4",
+        "zh-w22d5-2"
+       ]
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

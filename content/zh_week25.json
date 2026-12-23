@@ -1,0 +1,6013 @@
+{
+ "meta": {
+  "app": "Momoring",
+  "language": "zh",
+  "scope": "week 25",
+  "version": "2026-12-23",
+  "nativeLanguages": [
+   "ko",
+   "en"
+  ],
+  "tracks": [
+   "exam",
+   "conversation"
+  ],
+  "rules": {
+   "romanizationUnderEveryChineseItem": true,
+   "maxShadowingSentencesPerDay": 10,
+   "speechRecognition": false,
+   "minutesPerDay": 120,
+   "answerChecking": "on-device (option index, block order)"
+  }
+ },
+ "words": {
+  "zh-w25d1-1": {
+   "id": "zh-w25d1-1",
+   "hanzi": "名字",
+   "pinyin": "míngzi",
+   "meaning": {
+    "ko": "이름",
+    "en": "name"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 25,
+   "day": 1
+  },
+  "zh-w25d1-2": {
+   "id": "zh-w25d1-2",
+   "hanzi": "国家",
+   "pinyin": "guójiā",
+   "meaning": {
+    "ko": "나라",
+    "en": "country"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 25,
+   "day": 1
+  },
+  "zh-w25d1-3": {
+   "id": "zh-w25d1-3",
+   "hanzi": "叫",
+   "pinyin": "jiào",
+   "meaning": {
+    "ko": "~라고 부르다",
+    "en": "be called"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 25,
+   "day": 1
+  },
+  "zh-w25d1-4": {
+   "id": "zh-w25d1-4",
+   "hanzi": "人",
+   "pinyin": "rén",
+   "meaning": {
+    "ko": "사람",
+    "en": "person"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 25,
+   "day": 1
+  },
+  "zh-w25d2-1": {
+   "id": "zh-w25d2-1",
+   "hanzi": "工作",
+   "pinyin": "gōngzuò",
+   "meaning": {
+    "ko": "일, 일하다",
+    "en": "work"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 25,
+   "day": 2
+  },
+  "zh-w25d2-2": {
+   "id": "zh-w25d2-2",
+   "hanzi": "职业",
+   "pinyin": "zhíyè",
+   "meaning": {
+    "ko": "직업",
+    "en": "job"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 25,
+   "day": 2
+  },
+  "zh-w25d2-3": {
+   "id": "zh-w25d2-3",
+   "hanzi": "老师",
+   "pinyin": "lǎoshī",
+   "meaning": {
+    "ko": "선생님",
+    "en": "teacher"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 25,
+   "day": 2
+  },
+  "zh-w25d2-4": {
+   "id": "zh-w25d2-4",
+   "hanzi": "学生",
+   "pinyin": "xuésheng",
+   "meaning": {
+    "ko": "학생",
+    "en": "student"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 25,
+   "day": 2
+  },
+  "zh-w25d3-1": {
+   "id": "zh-w25d3-1",
+   "hanzi": "学校",
+   "pinyin": "xuéxiào",
+   "meaning": {
+    "ko": "학교",
+    "en": "school"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 25,
+   "day": 3
+  },
+  "zh-w25d3-2": {
+   "id": "zh-w25d3-2",
+   "hanzi": "医生",
+   "pinyin": "yīshēng",
+   "meaning": {
+    "ko": "의사",
+    "en": "doctor"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 25,
+   "day": 3
+  },
+  "zh-w25d3-3": {
+   "id": "zh-w25d3-3",
+   "hanzi": "在",
+   "pinyin": "zài",
+   "meaning": {
+    "ko": "~에 있다, ~에서",
+    "en": "at, in"
+   },
+   "pos": "prep",
+   "image": "",
+   "hsk": 1,
+   "week": 25,
+   "day": 3
+  },
+  "zh-w25d3-4": {
+   "id": "zh-w25d3-4",
+   "hanzi": "这儿",
+   "pinyin": "zhèr",
+   "meaning": {
+    "ko": "여기",
+    "en": "here"
+   },
+   "pos": "pron",
+   "image": "",
+   "hsk": 1,
+   "week": 25,
+   "day": 3
+  },
+  "zh-w25d4-1": {
+   "id": "zh-w25d4-1",
+   "hanzi": "会",
+   "pinyin": "huì",
+   "meaning": {
+    "ko": "할 줄 알다",
+    "en": "can, know how"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 25,
+   "day": 4
+  },
+  "zh-w25d4-2": {
+   "id": "zh-w25d4-2",
+   "hanzi": "说",
+   "pinyin": "shuō",
+   "meaning": {
+    "ko": "말하다",
+    "en": "speak"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 25,
+   "day": 4
+  },
+  "zh-w25d4-3": {
+   "id": "zh-w25d4-3",
+   "hanzi": "汉语",
+   "pinyin": "Hànyǔ",
+   "meaning": {
+    "ko": "중국어",
+    "en": "Chinese language"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 25,
+   "day": 4
+  },
+  "zh-w25d4-4": {
+   "id": "zh-w25d4-4",
+   "hanzi": "点",
+   "pinyin": "diǎn",
+   "meaning": {
+    "ko": "조금",
+    "en": "a little"
+   },
+   "pos": "measure",
+   "image": "",
+   "hsk": 1,
+   "week": 25,
+   "day": 4
+  },
+  "zh-w25d5-1": {
+   "id": "zh-w25d5-1",
+   "hanzi": "爸爸",
+   "pinyin": "bàba",
+   "meaning": {
+    "ko": "아빠",
+    "en": "dad"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 25,
+   "day": 5
+  },
+  "zh-w25d5-2": {
+   "id": "zh-w25d5-2",
+   "hanzi": "妈妈",
+   "pinyin": "māma",
+   "meaning": {
+    "ko": "엄마",
+    "en": "mom"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 25,
+   "day": 5
+  },
+  "zh-w25d5-3": {
+   "id": "zh-w25d5-3",
+   "hanzi": "哥哥",
+   "pinyin": "gēge",
+   "meaning": {
+    "ko": "오빠, 형",
+    "en": "older brother"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 25,
+   "day": 5
+  },
+  "zh-w25d5-4": {
+   "id": "zh-w25d5-4",
+   "hanzi": "喜欢",
+   "pinyin": "xǐhuan",
+   "meaning": {
+    "ko": "좋아하다",
+    "en": "like"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 25,
+   "day": 5
+  }
+ },
+ "sentences": {
+  "zh-s25d1-1": {
+   "id": "zh-s25d1-1",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "叫",
+     "p": "jiào"
+    },
+    {
+     "t": "小",
+     "p": "xiǎo"
+    },
+    {
+     "t": "李",
+     "p": "Lǐ"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我叫小李。",
+   "pinyin": "Wǒ jiào xiǎo Lǐ.",
+   "meaning": {
+    "ko": "저는 샤오리라고 해요.",
+    "en": "My name is Xiao Li."
+   },
+   "week": 25,
+   "day": 1
+  },
+  "zh-s25d1-2": {
+   "id": "zh-s25d1-2",
+   "tokens": [
+    {
+     "t": "你",
+     "p": "nǐ"
+    },
+    {
+     "t": "叫",
+     "p": "jiào"
+    },
+    {
+     "t": "什么",
+     "p": "shénme"
+    },
+    {
+     "t": "名字",
+     "p": "míngzi"
+    },
+    {
+     "t": "？",
+     "p": ""
+    }
+   ],
+   "hanzi": "你叫什么名字？",
+   "pinyin": "Nǐ jiào shénme míngzi?",
+   "meaning": {
+    "ko": "이름이 뭐예요?",
+    "en": "What is your name?"
+   },
+   "week": 25,
+   "day": 1
+  },
+  "zh-s25d1-3": {
+   "id": "zh-s25d1-3",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "是",
+     "p": "shì"
+    },
+    {
+     "t": "韩国人",
+     "p": "Hánguórén"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我是韩国人。",
+   "pinyin": "Wǒ shì Hánguórén.",
+   "meaning": {
+    "ko": "저는 한국 사람이에요.",
+    "en": "I am Korean."
+   },
+   "week": 25,
+   "day": 1
+  },
+  "zh-s25d1-4": {
+   "id": "zh-s25d1-4",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "的",
+     "p": "de"
+    },
+    {
+     "t": "国家",
+     "p": "guójiā"
+    },
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "大",
+     "p": "dà"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我的国家很大。",
+   "pinyin": "Wǒ de guójiā hěn dà.",
+   "meaning": {
+    "ko": "제 나라는 커요.",
+    "en": "My country is big."
+   },
+   "week": 25,
+   "day": 1
+  },
+  "zh-s25d2-1": {
+   "id": "zh-s25d2-1",
+   "tokens": [
+    {
+     "t": "你",
+     "p": "nǐ"
+    },
+    {
+     "t": "的",
+     "p": "de"
+    },
+    {
+     "t": "职业",
+     "p": "zhíyè"
+    },
+    {
+     "t": "是",
+     "p": "shì"
+    },
+    {
+     "t": "什么",
+     "p": "shénme"
+    },
+    {
+     "t": "？",
+     "p": ""
+    }
+   ],
+   "hanzi": "你的职业是什么？",
+   "pinyin": "Nǐ de zhíyè shì shénme?",
+   "meaning": {
+    "ko": "직업이 뭐예요?",
+    "en": "What is your job?"
+   },
+   "week": 25,
+   "day": 2
+  },
+  "zh-s25d2-2": {
+   "id": "zh-s25d2-2",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "是",
+     "p": "shì"
+    },
+    {
+     "t": "老师",
+     "p": "lǎoshī"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我是老师。",
+   "pinyin": "Wǒ shì lǎoshī.",
+   "meaning": {
+    "ko": "저는 선생님이에요.",
+    "en": "I am a teacher."
+   },
+   "week": 25,
+   "day": 2
+  },
+  "zh-s25d2-3": {
+   "id": "zh-s25d2-3",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "是",
+     "p": "shì"
+    },
+    {
+     "t": "学生",
+     "p": "xuésheng"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我是学生。",
+   "pinyin": "Wǒ shì xuésheng.",
+   "meaning": {
+    "ko": "저는 학생이에요.",
+    "en": "I am a student."
+   },
+   "week": 25,
+   "day": 2
+  },
+  "zh-s25d2-4": {
+   "id": "zh-s25d2-4",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "的",
+     "p": "de"
+    },
+    {
+     "t": "工作",
+     "p": "gōngzuò"
+    },
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "忙",
+     "p": "máng"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我的工作很忙。",
+   "pinyin": "Wǒ de gōngzuò hěn máng.",
+   "meaning": {
+    "ko": "제 일은 바빠요.",
+    "en": "My work is busy."
+   },
+   "week": 25,
+   "day": 2
+  },
+  "zh-s25d3-1": {
+   "id": "zh-s25d3-1",
+   "tokens": [
+    {
+     "t": "你",
+     "p": "nǐ"
+    },
+    {
+     "t": "在",
+     "p": "zài"
+    },
+    {
+     "t": "哪儿",
+     "p": "nǎr"
+    },
+    {
+     "t": "工作",
+     "p": "gōngzuò"
+    },
+    {
+     "t": "？",
+     "p": ""
+    }
+   ],
+   "hanzi": "你在哪儿工作？",
+   "pinyin": "Nǐ zài nǎr gōngzuò?",
+   "meaning": {
+    "ko": "어디에서 일해요?",
+    "en": "Where do you work?"
+   },
+   "week": 25,
+   "day": 3
+  },
+  "zh-s25d3-2": {
+   "id": "zh-s25d3-2",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "在",
+     "p": "zài"
+    },
+    {
+     "t": "学校",
+     "p": "xuéxiào"
+    },
+    {
+     "t": "工作",
+     "p": "gōngzuò"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我在学校工作。",
+   "pinyin": "Wǒ zài xuéxiào gōngzuò.",
+   "meaning": {
+    "ko": "저는 학교에서 일해요.",
+    "en": "I work at a school."
+   },
+   "week": 25,
+   "day": 3
+  },
+  "zh-s25d3-3": {
+   "id": "zh-s25d3-3",
+   "tokens": [
+    {
+     "t": "她",
+     "p": "tā"
+    },
+    {
+     "t": "是",
+     "p": "shì"
+    },
+    {
+     "t": "医生",
+     "p": "yīshēng"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "她是医生。",
+   "pinyin": "Tā shì yīshēng.",
+   "meaning": {
+    "ko": "그녀는 의사예요.",
+    "en": "She is a doctor."
+   },
+   "week": 25,
+   "day": 3
+  },
+  "zh-s25d3-4": {
+   "id": "zh-s25d3-4",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "在",
+     "p": "zài"
+    },
+    {
+     "t": "这儿",
+     "p": "zhèr"
+    },
+    {
+     "t": "学习",
+     "p": "xuéxí"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我在这儿学习。",
+   "pinyin": "Wǒ zài zhèr xuéxí.",
+   "meaning": {
+    "ko": "저는 여기서 공부해요.",
+    "en": "I study here."
+   },
+   "week": 25,
+   "day": 3
+  },
+  "zh-s25d4-1": {
+   "id": "zh-s25d4-1",
+   "tokens": [
+    {
+     "t": "你",
+     "p": "nǐ"
+    },
+    {
+     "t": "会",
+     "p": "huì"
+    },
+    {
+     "t": "说",
+     "p": "shuō"
+    },
+    {
+     "t": "汉语",
+     "p": "Hànyǔ"
+    },
+    {
+     "t": "吗",
+     "p": "ma"
+    },
+    {
+     "t": "？",
+     "p": ""
+    }
+   ],
+   "hanzi": "你会说汉语吗？",
+   "pinyin": "Nǐ huì shuō Hànyǔ ma?",
+   "meaning": {
+    "ko": "중국어 할 줄 알아요?",
+    "en": "Can you speak Chinese?"
+   },
+   "week": 25,
+   "day": 4
+  },
+  "zh-s25d4-2": {
+   "id": "zh-s25d4-2",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "会",
+     "p": "huì"
+    },
+    {
+     "t": "说",
+     "p": "shuō"
+    },
+    {
+     "t": "一点",
+     "p": "yìdiǎn"
+    },
+    {
+     "t": "汉语",
+     "p": "Hànyǔ"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我会说一点汉语。",
+   "pinyin": "Wǒ huì shuō yìdiǎn Hànyǔ.",
+   "meaning": {
+    "ko": "중국어를 조금 할 줄 알아요.",
+    "en": "I can speak a little Chinese."
+   },
+   "week": 25,
+   "day": 4
+  },
+  "zh-s25d4-3": {
+   "id": "zh-s25d4-3",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "不",
+     "p": "bù"
+    },
+    {
+     "t": "会",
+     "p": "huì"
+    },
+    {
+     "t": "说",
+     "p": "shuō"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我不会说。",
+   "pinyin": "Wǒ bù huì shuō.",
+   "meaning": {
+    "ko": "저는 못 해요.",
+    "en": "I can't do it."
+   },
+   "week": 25,
+   "day": 4
+  },
+  "zh-s25d4-4": {
+   "id": "zh-s25d4-4",
+   "tokens": [
+    {
+     "t": "你",
+     "p": "nǐ"
+    },
+    {
+     "t": "说",
+     "p": "shuō"
+    },
+    {
+     "t": "得",
+     "p": "de"
+    },
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "好",
+     "p": "hǎo"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "你说得很好。",
+   "pinyin": "Nǐ shuō de hěn hǎo.",
+   "meaning": {
+    "ko": "잘하시네요.",
+    "en": "You speak very well."
+   },
+   "week": 25,
+   "day": 4
+  },
+  "zh-s25d5-1": {
+   "id": "zh-s25d5-1",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "爸爸",
+     "p": "bàba"
+    },
+    {
+     "t": "是",
+     "p": "shì"
+    },
+    {
+     "t": "老师",
+     "p": "lǎoshī"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我爸爸是老师。",
+   "pinyin": "Wǒ bàba shì lǎoshī.",
+   "meaning": {
+    "ko": "우리 아빠는 선생님이에요.",
+    "en": "My dad is a teacher."
+   },
+   "week": 25,
+   "day": 5
+  },
+  "zh-s25d5-2": {
+   "id": "zh-s25d5-2",
+   "tokens": [
+    {
+     "t": "妈妈",
+     "p": "māma"
+    },
+    {
+     "t": "的",
+     "p": "de"
+    },
+    {
+     "t": "工作",
+     "p": "gōngzuò"
+    },
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "好",
+     "p": "hǎo"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "妈妈的工作很好。",
+   "pinyin": "Māma de gōngzuò hěn hǎo.",
+   "meaning": {
+    "ko": "엄마의 일은 좋아요.",
+    "en": "Mom's work is good."
+   },
+   "week": 25,
+   "day": 5
+  },
+  "zh-s25d5-3": {
+   "id": "zh-s25d5-3",
+   "tokens": [
+    {
+     "t": "哥哥",
+     "p": "gēge"
+    },
+    {
+     "t": "喜欢",
+     "p": "xǐhuan"
+    },
+    {
+     "t": "工作",
+     "p": "gōngzuò"
+    },
+    {
+     "t": "吗",
+     "p": "ma"
+    },
+    {
+     "t": "？",
+     "p": ""
+    }
+   ],
+   "hanzi": "哥哥喜欢工作吗？",
+   "pinyin": "Gēge xǐhuan gōngzuò ma?",
+   "meaning": {
+    "ko": "오빠는 일을 좋아해요?",
+    "en": "Does my older brother like his work?"
+   },
+   "week": 25,
+   "day": 5
+  },
+  "zh-s25d5-4": {
+   "id": "zh-s25d5-4",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "喜欢",
+     "p": "xǐhuan"
+    },
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "的",
+     "p": "de"
+    },
+    {
+     "t": "工作",
+     "p": "gōngzuò"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我喜欢我的工作。",
+   "pinyin": "Wǒ xǐhuan wǒ de gōngzuò.",
+   "meaning": {
+    "ko": "저는 제 일을 좋아해요.",
+    "en": "I like my work."
+   },
+   "week": 25,
+   "day": 5
+  }
+ },
+ "grammar": {
+  "zh-g25-0": {
+   "week": 25,
+   "text": {
+    "ko": "이름은 我叫 + 이름, 직업은 我是 + 직업으로 말해요. 나라 이름은 我是 + 나라 + 人 (~사람)입니다.",
+    "en": "Say your name with 我叫 + name, and your job with 我是 + job. For a nationality use 我是 + country + 人 (a person from ~)."
+   },
+   "examples": [
+    "zh-s25d1-1",
+    "zh-s25d2-1"
+   ]
+  }
+ },
+ "missions": {
+  "zh-m25": {
+   "id": "zh-m25",
+   "title": {
+    "ko": "새 친구에게 자기소개하기",
+    "en": "Introducing yourself to a new friend"
+   },
+   "steps": [
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "叫",
+       "p": "jiào"
+      },
+      {
+       "t": "什么",
+       "p": "shénme"
+      },
+      {
+       "t": "名字",
+       "p": "míngzi"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "你叫什么名字？",
+     "pinyin": "Nǐ jiào shénme míngzi?",
+     "meaning": {
+      "ko": "이름이 뭐예요?",
+      "en": "What is your name?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "叫",
+         "p": "jiào"
+        },
+        {
+         "t": "小",
+         "p": "xiǎo"
+        },
+        {
+         "t": "李",
+         "p": "Lǐ"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我叫小李。",
+       "pinyin": "Wǒ jiào xiǎo Lǐ.",
+       "meaning": {
+        "ko": "저는 샤오리예요.",
+        "en": "I am Xiao Li."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "忙",
+         "p": "máng"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我很忙。",
+       "pinyin": "Wǒ hěn máng.",
+       "meaning": {
+        "ko": "저는 바빠요.",
+        "en": "I am busy."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "是",
+       "p": "shì"
+      },
+      {
+       "t": "哪",
+       "p": "nǎ"
+      },
+      {
+       "t": "国人",
+       "p": "guórén"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "你是哪国人？",
+     "pinyin": "Nǐ shì nǎ guórén?",
+     "meaning": {
+      "ko": "어느 나라 사람이에요?",
+      "en": "What nationality are you?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "是",
+         "p": "shì"
+        },
+        {
+         "t": "韩国人",
+         "p": "Hánguórén"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我是韩国人。",
+       "pinyin": "Wǒ shì Hánguórén.",
+       "meaning": {
+        "ko": "저는 한국 사람이에요.",
+        "en": "I am Korean."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "喝",
+         "p": "hē"
+        },
+        {
+         "t": "水",
+         "p": "shuǐ"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我不喝水。",
+       "pinyin": "Wǒ bù hē shuǐ.",
+       "meaning": {
+        "ko": "저는 물을 안 마셔요.",
+        "en": "I don't drink water."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "做",
+       "p": "zuò"
+      },
+      {
+       "t": "什么",
+       "p": "shénme"
+      },
+      {
+       "t": "工作",
+       "p": "gōngzuò"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "你做什么工作？",
+     "pinyin": "Nǐ zuò shénme gōngzuò?",
+     "meaning": {
+      "ko": "무슨 일을 하세요?",
+      "en": "What do you do for work?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "是",
+         "p": "shì"
+        },
+        {
+         "t": "老师",
+         "p": "lǎoshī"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我是老师。",
+       "pinyin": "Wǒ shì lǎoshī.",
+       "meaning": {
+        "ko": "저는 선생님이에요.",
+        "en": "I am a teacher."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "好",
+         "p": "hǎo"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我很好。",
+       "pinyin": "Wǒ hěn hǎo.",
+       "meaning": {
+        "ko": "저는 잘 지내요.",
+        "en": "I am fine."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "再见",
+       "p": "zàijiàn"
+      },
+      {
+       "t": "！",
+       "p": ""
+      }
+     ],
+     "hanzi": "再见！",
+     "pinyin": "Zàijiàn!",
+     "meaning": {
+      "ko": "다음에 봐요!",
+      "en": "See you!"
+     }
+    }
+   ]
+  },
+  "zh-d25d1": {
+   "id": "zh-d25d1",
+   "title": {
+    "ko": "처음 자기소개하기",
+    "en": "Introducing yourself"
+   },
+   "steps": [
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "叫",
+       "p": "jiào"
+      },
+      {
+       "t": "什么",
+       "p": "shénme"
+      },
+      {
+       "t": "名字",
+       "p": "míngzi"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "你叫什么名字？",
+     "pinyin": "Nǐ jiào shénme míngzi?",
+     "meaning": {
+      "ko": "이름이 뭐예요?",
+      "en": "What is your name?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "叫",
+         "p": "jiào"
+        },
+        {
+         "t": "朋友",
+         "p": "péngyou"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我叫朋友。",
+       "pinyin": "Wǒ jiào péngyou.",
+       "meaning": {
+        "ko": "저는 친구라고 해요.",
+        "en": "My name is Friend."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "累",
+         "p": "lèi"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我很累。",
+       "pinyin": "Wǒ hěn lèi.",
+       "meaning": {
+        "ko": "나 피곤해요.",
+        "en": "I am tired."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "是",
+       "p": "shì"
+      },
+      {
+       "t": "哪",
+       "p": "nǎ"
+      },
+      {
+       "t": "国",
+       "p": "guó"
+      },
+      {
+       "t": "人",
+       "p": "rén"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "你是哪国人？",
+     "pinyin": "Nǐ shì nǎ guó rén?",
+     "meaning": {
+      "ko": "어느 나라 사람이에요?",
+      "en": "Which country are you from?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "是",
+         "p": "shì"
+        },
+        {
+         "t": "韩国人",
+         "p": "hánguórén"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我是韩国人。",
+       "pinyin": "Wǒ shì hánguórén.",
+       "meaning": {
+        "ko": "한국 사람이에요.",
+        "en": "I am Korean."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "喝",
+         "p": "hē"
+        },
+        {
+         "t": "水",
+         "p": "shuǐ"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我不喝水。",
+       "pinyin": "Wǒ bù hē shuǐ.",
+       "meaning": {
+        "ko": "저는 물을 안 마셔요.",
+        "en": "I don't drink water."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d25d2": {
+   "id": "zh-d25d2",
+   "title": {
+    "ko": "직업 묻기",
+    "en": "Asking about jobs"
+   },
+   "steps": [
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "职业",
+       "p": "zhíyè"
+      },
+      {
+       "t": "是",
+       "p": "shì"
+      },
+      {
+       "t": "什么",
+       "p": "shénme"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "你的职业是什么？",
+     "pinyin": "Nǐ de zhíyè shì shénme?",
+     "meaning": {
+      "ko": "직업이 뭐예요?",
+      "en": "What is your job?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "是",
+         "p": "shì"
+        },
+        {
+         "t": "老师",
+         "p": "lǎoshī"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我是老师。",
+       "pinyin": "Wǒ shì lǎoshī.",
+       "meaning": {
+        "ko": "저는 선생님이에요.",
+        "en": "I am a teacher."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "累",
+         "p": "lèi"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我很累。",
+       "pinyin": "Wǒ hěn lèi.",
+       "meaning": {
+        "ko": "나 피곤해요.",
+        "en": "I am tired."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "在",
+       "p": "zài"
+      },
+      {
+       "t": "哪",
+       "p": "nǎ"
+      },
+      {
+       "t": "个",
+       "p": "gè"
+      },
+      {
+       "t": "学校",
+       "p": "xuéxiào"
+      },
+      {
+       "t": "工作",
+       "p": "gōngzuò"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "你在哪个学校工作？",
+     "pinyin": "Nǐ zài nǎ gè xuéxiào gōngzuò?",
+     "meaning": {
+      "ko": "어느 학교에서 일해요?",
+      "en": "Which school do you work at?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "在",
+         "p": "zài"
+        },
+        {
+         "t": "这儿",
+         "p": "zhèr"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "学校",
+         "p": "xuéxiào"
+        },
+        {
+         "t": "工作",
+         "p": "gōngzuò"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我在这儿的学校工作。",
+       "pinyin": "Wǒ zài zhèr de xuéxiào gōngzuò.",
+       "meaning": {
+        "ko": "여기 학교에서 일해요.",
+        "en": "I work at the school here."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "喝",
+         "p": "hē"
+        },
+        {
+         "t": "水",
+         "p": "shuǐ"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我不喝水。",
+       "pinyin": "Wǒ bù hē shuǐ.",
+       "meaning": {
+        "ko": "저는 물을 안 마셔요.",
+        "en": "I don't drink water."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d25d3": {
+   "id": "zh-d25d3",
+   "title": {
+    "ko": "국가 말하기",
+    "en": "Talking about countries"
+   },
+   "steps": [
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "会",
+       "p": "huì"
+      },
+      {
+       "t": "说",
+       "p": "shuō"
+      },
+      {
+       "t": "汉语",
+       "p": "hànyǔ"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "你会说汉语吗？",
+     "pinyin": "Nǐ huì shuō hànyǔ ma?",
+     "meaning": {
+      "ko": "중국어 할 줄 알아요?",
+      "en": "Can you speak Chinese?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "会",
+         "p": "huì"
+        },
+        {
+         "t": "说",
+         "p": "shuō"
+        },
+        {
+         "t": "一点",
+         "p": "yìdiǎn"
+        },
+        {
+         "t": "汉语",
+         "p": "hànyǔ"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我会说一点汉语。",
+       "pinyin": "Wǒ huì shuō yìdiǎn hànyǔ.",
+       "meaning": {
+        "ko": "조금 할 줄 알아요.",
+        "en": "I can speak a little Chinese."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "累",
+         "p": "lèi"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我很累。",
+       "pinyin": "Wǒ hěn lèi.",
+       "meaning": {
+        "ko": "나 피곤해요.",
+        "en": "I am tired."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "国家",
+       "p": "guójiā"
+      },
+      {
+       "t": "大",
+       "p": "dà"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "你的国家大吗？",
+     "pinyin": "Nǐ de guójiā dà ma?",
+     "meaning": {
+      "ko": "당신 나라는 큰가요?",
+      "en": "Is your country big?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "大",
+         "p": "dà"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "人",
+         "p": "rén"
+        },
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "多",
+         "p": "duō"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "不大，人不多。",
+       "pinyin": "Bù dà, rén bù duō.",
+       "meaning": {
+        "ko": "크지 않고 사람도 많지 않아요.",
+        "en": "Not big, and not many people."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "喝",
+         "p": "hē"
+        },
+        {
+         "t": "水",
+         "p": "shuǐ"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我不喝水。",
+       "pinyin": "Wǒ bù hē shuǐ.",
+       "meaning": {
+        "ko": "저는 물을 안 마셔요.",
+        "en": "I don't drink water."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d25d4": {
+   "id": "zh-d25d4",
+   "title": {
+    "ko": "가족 직업 말하기",
+    "en": "Talking about family jobs"
+   },
+   "steps": [
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "爸爸",
+       "p": "bàba"
+      },
+      {
+       "t": "做",
+       "p": "zuò"
+      },
+      {
+       "t": "什么",
+       "p": "shénme"
+      },
+      {
+       "t": "工作",
+       "p": "gōngzuò"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "你爸爸做什么工作？",
+     "pinyin": "Nǐ bàba zuò shénme gōngzuò?",
+     "meaning": {
+      "ko": "아버지는 무슨 일 하세요?",
+      "en": "What does your father do?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "爸爸",
+         "p": "bàba"
+        },
+        {
+         "t": "是",
+         "p": "shì"
+        },
+        {
+         "t": "医生",
+         "p": "yīshēng"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我爸爸是医生。",
+       "pinyin": "Wǒ bàba shì yīshēng.",
+       "meaning": {
+        "ko": "아버지는 의사세요.",
+        "en": "My father is a doctor."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "累",
+         "p": "lèi"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我很累。",
+       "pinyin": "Wǒ hěn lèi.",
+       "meaning": {
+        "ko": "나 피곤해요.",
+        "en": "I am tired."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "妈妈",
+       "p": "māma"
+      },
+      {
+       "t": "做",
+       "p": "zuò"
+      },
+      {
+       "t": "什么",
+       "p": "shénme"
+      },
+      {
+       "t": "工作",
+       "p": "gōngzuò"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "你妈妈做什么工作？",
+     "pinyin": "Nǐ māma zuò shénme gōngzuò?",
+     "meaning": {
+      "ko": "어머니는 무슨 일 하세요?",
+      "en": "What does your mother do?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "妈妈",
+         "p": "māma"
+        },
+        {
+         "t": "也",
+         "p": "yě"
+        },
+        {
+         "t": "是",
+         "p": "shì"
+        },
+        {
+         "t": "老师",
+         "p": "lǎoshī"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我妈妈也是老师。",
+       "pinyin": "Wǒ māma yě shì lǎoshī.",
+       "meaning": {
+        "ko": "어머니도 선생님이세요.",
+        "en": "My mother is also a teacher."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "喝",
+         "p": "hē"
+        },
+        {
+         "t": "水",
+         "p": "shuǐ"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我不喝水。",
+       "pinyin": "Wǒ bù hē shuǐ.",
+       "meaning": {
+        "ko": "저는 물을 안 마셔요.",
+        "en": "I don't drink water."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d25d5": {
+   "id": "zh-d25d5",
+   "title": {
+    "ko": "학교 이야기 나누기",
+    "en": "Talking about school"
+   },
+   "steps": [
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "喜欢",
+       "p": "xǐhuan"
+      },
+      {
+       "t": "学校",
+       "p": "xuéxiào"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "你喜欢学校吗？",
+     "pinyin": "Nǐ xǐhuan xuéxiào ma?",
+     "meaning": {
+      "ko": "학교 좋아해요?",
+      "en": "Do you like school?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "喜欢",
+         "p": "xǐhuan"
+        },
+        {
+         "t": "学校",
+         "p": "xuéxiào"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我很喜欢学校。",
+       "pinyin": "Wǒ hěn xǐhuan xuéxiào.",
+       "meaning": {
+        "ko": "학교를 아주 좋아해요.",
+        "en": "I like school very much."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "累",
+         "p": "lèi"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我很累。",
+       "pinyin": "Wǒ hěn lèi.",
+       "meaning": {
+        "ko": "나 피곤해요.",
+        "en": "I am tired."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "哥哥",
+       "p": "gēge"
+      },
+      {
+       "t": "也",
+       "p": "yě"
+      },
+      {
+       "t": "是",
+       "p": "shì"
+      },
+      {
+       "t": "学生",
+       "p": "xuésheng"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "你的哥哥也是学生吗？",
+     "pinyin": "Nǐ de gēge yě shì xuésheng ma?",
+     "meaning": {
+      "ko": "형도 학생이에요?",
+      "en": "Is your older brother a student too?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "是",
+         "p": "shì"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "他",
+         "p": "tā"
+        },
+        {
+         "t": "在",
+         "p": "zài"
+        },
+        {
+         "t": "学校",
+         "p": "xuéxiào"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "是的，他在学校。",
+       "pinyin": "Shì de, tā zài xuéxiào.",
+       "meaning": {
+        "ko": "네, 학교에 다녀요.",
+        "en": "Yes, he goes to school."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "喝",
+         "p": "hē"
+        },
+        {
+         "t": "水",
+         "p": "shuǐ"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我不喝水。",
+       "pinyin": "Wǒ bù hē shuǐ.",
+       "meaning": {
+        "ko": "저는 물을 안 마셔요.",
+        "en": "I don't drink water."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "days": [
+  {
+   "week": 25,
+   "day": 1,
+   "id": "zh-w25d1",
+   "theme": {
+    "ko": "자기소개 다시 하기",
+    "en": "Introducing yourself again"
+   },
+   "newWords": [
+    "zh-w25d1-1",
+    "zh-w25d1-2",
+    "zh-w25d1-3",
+    "zh-w25d1-4"
+   ],
+   "sentences": [
+    "zh-s25d1-1",
+    "zh-s25d1-2",
+    "zh-s25d1-3",
+    "zh-s25d1-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q3501",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w25d1-1"
+     },
+     "audio": "名字",
+     "options": [
+      {
+       "meaning": {
+        "ko": "좋아하다",
+        "en": "like"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "이름",
+        "en": "name"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "말하다",
+        "en": "speak"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "선생님",
+        "en": "teacher"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q3502",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w25d1-2"
+     },
+     "audio": "国家",
+     "options": [
+      {
+       "meaning": {
+        "ko": "여기",
+        "en": "here"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "나라",
+        "en": "country"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "말하다",
+        "en": "speak"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "의사",
+        "en": "doctor"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q3503",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w25d1-3"
+     },
+     "audio": "叫",
+     "options": [
+      {
+       "meaning": {
+        "ko": "오빠, 형",
+        "en": "older brother"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "~라고 부르다",
+        "en": "be called"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "나라",
+        "en": "country"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "말하다",
+        "en": "speak"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q3504",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w25d1-4"
+     },
+     "audio": "人",
+     "options": [
+      {
+       "meaning": {
+        "ko": "직업",
+        "en": "job"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "사람",
+        "en": "person"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "엄마",
+        "en": "mom"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "일, 일하다",
+        "en": "work"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q3505",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "이름",
+       "en": "name"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w25d4-4",
+       "hanzi": "点",
+       "pinyin": "diǎn"
+      },
+      {
+       "word": "zh-w25d1-1",
+       "hanzi": "名字",
+       "pinyin": "míngzi"
+      },
+      {
+       "word": "zh-w25d4-3",
+       "hanzi": "汉语",
+       "pinyin": "Hànyǔ"
+      },
+      {
+       "word": "zh-w25d3-3",
+       "hanzi": "在",
+       "pinyin": "zài"
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q3506",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "~라고 부르다",
+       "en": "be called"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w25d2-3",
+       "hanzi": "老师",
+       "pinyin": "lǎoshī"
+      },
+      {
+       "word": "zh-w25d3-1",
+       "hanzi": "学校",
+       "pinyin": "xuéxiào"
+      },
+      {
+       "word": "zh-w25d4-2",
+       "hanzi": "说",
+       "pinyin": "shuō"
+      },
+      {
+       "word": "zh-w25d1-3",
+       "hanzi": "叫",
+       "pinyin": "jiào"
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q3507",
+     "type": "pick_tone",
+     "audio": "国",
+     "show": {
+      "hanzi": "国"
+     },
+     "syllable": "guó",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q3508",
+     "type": "pick_tone",
+     "audio": "人",
+     "show": {
+      "hanzi": "人"
+     },
+     "syllable": "rén",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q3509",
+     "type": "pinyin_dictation",
+     "audio": "名字",
+     "blocks": [
+      "míng",
+      "shēng",
+      "zi"
+     ],
+     "answer": [
+      "míng",
+      "zi"
+     ],
+     "reveal": {
+      "hanzi": "名字",
+      "pinyin": "míngzi"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q3510",
+     "type": "pinyin_dictation",
+     "audio": "人",
+     "blocks": [
+      "bà",
+      "huì",
+      "rén"
+     ],
+     "answer": [
+      "rén"
+     ],
+     "reveal": {
+      "hanzi": "人",
+      "pinyin": "rén"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q3511",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "저는 샤오리라고 해요.",
+       "en": "My name is Xiao Li."
+      }
+     },
+     "blocks": [
+      {
+       "t": "李",
+       "p": "Lǐ"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "小",
+       "p": "xiǎo"
+      },
+      {
+       "t": "叫",
+       "p": "jiào"
+      }
+     ],
+     "answer": [
+      "我",
+      "叫",
+      "小",
+      "李"
+     ],
+     "sentence": "zh-s25d1-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q3512",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "이름이 뭐예요?",
+       "en": "What is your name?"
+      }
+     },
+     "blocks": [
+      {
+       "t": "名字",
+       "p": "míngzi"
+      },
+      {
+       "t": "叫",
+       "p": "jiào"
+      },
+      {
+       "t": "什么",
+       "p": "shénme"
+      },
+      {
+       "t": "你",
+       "p": "nǐ"
+      }
+     ],
+     "answer": [
+      "你",
+      "叫",
+      "什么",
+      "名字"
+     ],
+     "sentence": "zh-s25d1-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q3513",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "小",
+       "p": "xiǎo"
+      },
+      {
+       "t": "李",
+       "p": "Lǐ"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "저는 샤오리라고 해요.",
+      "en": "My name is Xiao Li."
+     },
+     "options": [
+      {
+       "word": "zh-w25d1-2",
+       "hanzi": "国家",
+       "pinyin": "guójiā"
+      },
+      {
+       "word": "zh-w25d1-4",
+       "hanzi": "人",
+       "pinyin": "rén"
+      },
+      {
+       "word": "zh-w25d1-3",
+       "hanzi": "叫",
+       "pinyin": "jiào"
+      },
+      {
+       "word": "zh-w25d1-1",
+       "hanzi": "名字",
+       "pinyin": "míngzi"
+      }
+     ],
+     "answer": 2,
+     "sentence": "zh-s25d1-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q3514",
+     "type": "listen_true_false",
+     "audio": "我叫小李。",
+     "sentence": "zh-s25d1-1",
+     "statement": {
+      "ko": "저는 샤오리라고 해요.",
+      "en": "My name is Xiao Li."
+     },
+     "answer": true,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s25d1-1",
+     "zh-s25d1-2",
+     "zh-s25d1-3",
+     "zh-s25d1-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w24d5-1",
+        "zh-w24d5-2",
+        "zh-w24d5-3",
+        "zh-w24d5-4"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w25d1-1",
+        "zh-w25d1-2",
+        "zh-w25d1-3",
+        "zh-w25d1-4"
+       ],
+       "quizzes": [
+        "zh-q3501",
+        "zh-q3502",
+        "zh-q3503",
+        "zh-q3504",
+        "zh-q3505",
+        "zh-q3506"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q3507",
+        "zh-q3508",
+        "zh-q3509",
+        "zh-q3510",
+        "zh-q3514"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q3511",
+        "zh-q3512"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q3513"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d25d1",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w24d5-1",
+        "zh-w24d5-2",
+        "zh-w24d5-3",
+        "zh-w24d5-4"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w25d1-1",
+        "zh-w25d1-2",
+        "zh-w25d1-3",
+        "zh-w25d1-4"
+       ],
+       "sentences": [
+        "zh-s25d1-1",
+        "zh-s25d1-2",
+        "zh-s25d1-3",
+        "zh-s25d1-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q3507",
+        "zh-q3508",
+        "zh-q3509",
+        "zh-q3510",
+        "zh-q3514"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q3511",
+        "zh-q3512"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q3513"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d25d1",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 25,
+   "day": 2,
+   "id": "zh-w25d2",
+   "theme": {
+    "ko": "직업 말하기",
+    "en": "Talking about jobs"
+   },
+   "newWords": [
+    "zh-w25d2-1",
+    "zh-w25d2-2",
+    "zh-w25d2-3",
+    "zh-w25d2-4"
+   ],
+   "sentences": [
+    "zh-s25d2-1",
+    "zh-s25d2-2",
+    "zh-s25d2-3",
+    "zh-s25d2-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q3521",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w25d2-1"
+     },
+     "audio": "工作",
+     "options": [
+      {
+       "meaning": {
+        "ko": "말하다",
+        "en": "speak"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "조금",
+        "en": "a little"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "~에 있다, ~에서",
+        "en": "at, in"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "일, 일하다",
+        "en": "work"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q3522",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w25d2-2"
+     },
+     "audio": "职业",
+     "options": [
+      {
+       "meaning": {
+        "ko": "선생님",
+        "en": "teacher"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "학생",
+        "en": "student"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "나라",
+        "en": "country"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "직업",
+        "en": "job"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q3523",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w25d2-3"
+     },
+     "audio": "老师",
+     "options": [
+      {
+       "meaning": {
+        "ko": "할 줄 알다",
+        "en": "can, know how"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "선생님",
+        "en": "teacher"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "좋아하다",
+        "en": "like"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "여기",
+        "en": "here"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q3524",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w25d2-4"
+     },
+     "audio": "学生",
+     "options": [
+      {
+       "meaning": {
+        "ko": "엄마",
+        "en": "mom"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "일, 일하다",
+        "en": "work"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "학생",
+        "en": "student"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "직업",
+        "en": "job"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q3525",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "일, 일하다",
+       "en": "work"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w25d2-1",
+       "hanzi": "工作",
+       "pinyin": "gōngzuò"
+      },
+      {
+       "word": "zh-w25d3-4",
+       "hanzi": "这儿",
+       "pinyin": "zhèr"
+      },
+      {
+       "word": "zh-w25d1-2",
+       "hanzi": "国家",
+       "pinyin": "guójiā"
+      },
+      {
+       "word": "zh-w25d5-4",
+       "hanzi": "喜欢",
+       "pinyin": "xǐhuan"
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q3526",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "선생님",
+       "en": "teacher"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w25d4-3",
+       "hanzi": "汉语",
+       "pinyin": "Hànyǔ"
+      },
+      {
+       "word": "zh-w25d2-4",
+       "hanzi": "学生",
+       "pinyin": "xuésheng"
+      },
+      {
+       "word": "zh-w25d2-3",
+       "hanzi": "老师",
+       "pinyin": "lǎoshī"
+      },
+      {
+       "word": "zh-w25d1-4",
+       "hanzi": "人",
+       "pinyin": "rén"
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q3527",
+     "type": "pick_tone",
+     "audio": "职",
+     "show": {
+      "hanzi": "职"
+     },
+     "syllable": "zhí",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q3528",
+     "type": "pick_tone",
+     "audio": "学",
+     "show": {
+      "hanzi": "学"
+     },
+     "syllable": "xué",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q3529",
+     "type": "pinyin_dictation",
+     "audio": "工作",
+     "blocks": [
+      "yī",
+      "zuò",
+      "gōng"
+     ],
+     "answer": [
+      "gōng",
+      "zuò"
+     ],
+     "reveal": {
+      "hanzi": "工作",
+      "pinyin": "gōngzuò"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q3530",
+     "type": "pinyin_dictation",
+     "audio": "学生",
+     "blocks": [
+      "xué",
+      "r",
+      "sheng"
+     ],
+     "answer": [
+      "xué",
+      "sheng"
+     ],
+     "reveal": {
+      "hanzi": "学生",
+      "pinyin": "xuésheng"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q3531",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "직업이 뭐예요?",
+       "en": "What is your job?"
+      }
+     },
+     "blocks": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "职业",
+       "p": "zhíyè"
+      },
+      {
+       "t": "是",
+       "p": "shì"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "什么",
+       "p": "shénme"
+      }
+     ],
+     "answer": [
+      "你",
+      "的",
+      "职业",
+      "是",
+      "什么"
+     ],
+     "sentence": "zh-s25d2-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q3532",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "저는 선생님이에요.",
+       "en": "I am a teacher."
+      }
+     },
+     "blocks": [
+      {
+       "t": "老师",
+       "p": "lǎoshī"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "是",
+       "p": "shì"
+      }
+     ],
+     "answer": [
+      "我",
+      "是",
+      "老师"
+     ],
+     "sentence": "zh-s25d2-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q3533",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "是",
+       "p": "shì"
+      },
+      {
+       "t": "什么",
+       "p": "shénme"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "직업이 뭐예요?",
+      "en": "What is your job?"
+     },
+     "options": [
+      {
+       "word": "zh-w25d2-4",
+       "hanzi": "学生",
+       "pinyin": "xuésheng"
+      },
+      {
+       "word": "zh-w25d2-3",
+       "hanzi": "老师",
+       "pinyin": "lǎoshī"
+      },
+      {
+       "word": "zh-w25d2-2",
+       "hanzi": "职业",
+       "pinyin": "zhíyè"
+      },
+      {
+       "word": "zh-w25d2-1",
+       "hanzi": "工作",
+       "pinyin": "gōngzuò"
+      }
+     ],
+     "answer": 2,
+     "sentence": "zh-s25d2-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q3534",
+     "type": "listen_true_false",
+     "audio": "我是老师。",
+     "sentence": "zh-s25d2-2",
+     "statement": {
+      "ko": "제 일은 바빠요.",
+      "en": "My work is busy."
+     },
+     "answer": false,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s25d1-1",
+     "zh-s25d1-2",
+     "zh-s25d1-3",
+     "zh-s25d1-4",
+     "zh-s25d2-1",
+     "zh-s25d2-2",
+     "zh-s25d2-3",
+     "zh-s25d2-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w25d1-1",
+        "zh-w25d1-2",
+        "zh-w25d1-3",
+        "zh-w25d1-4"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w25d2-1",
+        "zh-w25d2-2",
+        "zh-w25d2-3",
+        "zh-w25d2-4"
+       ],
+       "quizzes": [
+        "zh-q3521",
+        "zh-q3522",
+        "zh-q3523",
+        "zh-q3524",
+        "zh-q3525",
+        "zh-q3526"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q3527",
+        "zh-q3528",
+        "zh-q3529",
+        "zh-q3530",
+        "zh-q3534"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q3531",
+        "zh-q3532"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q3533"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d25d2",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w25d1-1",
+        "zh-w25d1-2",
+        "zh-w25d1-3",
+        "zh-w25d1-4"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w25d2-1",
+        "zh-w25d2-2",
+        "zh-w25d2-3",
+        "zh-w25d2-4"
+       ],
+       "sentences": [
+        "zh-s25d2-1",
+        "zh-s25d2-2",
+        "zh-s25d2-3",
+        "zh-s25d2-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q3527",
+        "zh-q3528",
+        "zh-q3529",
+        "zh-q3530",
+        "zh-q3534"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q3531",
+        "zh-q3532"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q3533"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d25d2",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 25,
+   "day": 3,
+   "id": "zh-w25d3",
+   "theme": {
+    "ko": "어디서 일해요?",
+    "en": "Where do you work?"
+   },
+   "newWords": [
+    "zh-w25d3-1",
+    "zh-w25d3-2",
+    "zh-w25d3-3",
+    "zh-w25d3-4"
+   ],
+   "sentences": [
+    "zh-s25d3-1",
+    "zh-s25d3-2",
+    "zh-s25d3-3",
+    "zh-s25d3-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q3541",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w25d3-1"
+     },
+     "audio": "学校",
+     "options": [
+      {
+       "meaning": {
+        "ko": "학생",
+        "en": "student"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "조금",
+        "en": "a little"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "학교",
+        "en": "school"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "사람",
+        "en": "person"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q3542",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w25d3-2"
+     },
+     "audio": "医生",
+     "options": [
+      {
+       "meaning": {
+        "ko": "여기",
+        "en": "here"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "의사",
+        "en": "doctor"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "좋아하다",
+        "en": "like"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "말하다",
+        "en": "speak"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q3543",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w25d3-3"
+     },
+     "audio": "在",
+     "options": [
+      {
+       "meaning": {
+        "ko": "아빠",
+        "en": "dad"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "~에 있다, ~에서",
+        "en": "at, in"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "선생님",
+        "en": "teacher"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "나라",
+        "en": "country"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q3544",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w25d3-4"
+     },
+     "audio": "这儿",
+     "options": [
+      {
+       "meaning": {
+        "ko": "여기",
+        "en": "here"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "학생",
+        "en": "student"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "엄마",
+        "en": "mom"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "아빠",
+        "en": "dad"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q3545",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "학교",
+       "en": "school"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w25d4-3",
+       "hanzi": "汉语",
+       "pinyin": "Hànyǔ"
+      },
+      {
+       "word": "zh-w25d4-2",
+       "hanzi": "说",
+       "pinyin": "shuō"
+      },
+      {
+       "word": "zh-w25d3-1",
+       "hanzi": "学校",
+       "pinyin": "xuéxiào"
+      },
+      {
+       "word": "zh-w25d1-2",
+       "hanzi": "国家",
+       "pinyin": "guójiā"
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q3546",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "~에 있다, ~에서",
+       "en": "at, in"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w25d3-3",
+       "hanzi": "在",
+       "pinyin": "zài"
+      },
+      {
+       "word": "zh-w25d3-1",
+       "hanzi": "学校",
+       "pinyin": "xuéxiào"
+      },
+      {
+       "word": "zh-w25d1-2",
+       "hanzi": "国家",
+       "pinyin": "guójiā"
+      },
+      {
+       "word": "zh-w25d1-4",
+       "hanzi": "人",
+       "pinyin": "rén"
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q3547",
+     "type": "pick_tone",
+     "audio": "医",
+     "show": {
+      "hanzi": "医"
+     },
+     "syllable": "yī",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q3548",
+     "type": "pick_tone",
+     "audio": "这",
+     "show": {
+      "hanzi": "这"
+     },
+     "syllable": "zhè",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 4,
+     "xp": 10
+    },
+    {
+     "id": "zh-q3549",
+     "type": "pinyin_dictation",
+     "audio": "学校",
+     "blocks": [
+      "xiào",
+      "gōng",
+      "xué"
+     ],
+     "answer": [
+      "xué",
+      "xiào"
+     ],
+     "reveal": {
+      "hanzi": "学校",
+      "pinyin": "xuéxiào"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q3550",
+     "type": "pinyin_dictation",
+     "audio": "这儿",
+     "blocks": [
+      "zhè",
+      "r",
+      "shuō"
+     ],
+     "answer": [
+      "zhè",
+      "r"
+     ],
+     "reveal": {
+      "hanzi": "这儿",
+      "pinyin": "zhèr"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q3551",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "어디에서 일해요?",
+       "en": "Where do you work?"
+      }
+     },
+     "blocks": [
+      {
+       "t": "哪儿",
+       "p": "nǎr"
+      },
+      {
+       "t": "在",
+       "p": "zài"
+      },
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "工作",
+       "p": "gōngzuò"
+      }
+     ],
+     "answer": [
+      "你",
+      "在",
+      "哪儿",
+      "工作"
+     ],
+     "sentence": "zh-s25d3-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q3552",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "저는 학교에서 일해요.",
+       "en": "I work at a school."
+      }
+     },
+     "blocks": [
+      {
+       "t": "学校",
+       "p": "xuéxiào"
+      },
+      {
+       "t": "工作",
+       "p": "gōngzuò"
+      },
+      {
+       "t": "在",
+       "p": "zài"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      }
+     ],
+     "answer": [
+      "我",
+      "在",
+      "学校",
+      "工作"
+     ],
+     "sentence": "zh-s25d3-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q3553",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "哪儿",
+       "p": "nǎr"
+      },
+      {
+       "t": "工作",
+       "p": "gōngzuò"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "어디에서 일해요?",
+      "en": "Where do you work?"
+     },
+     "options": [
+      {
+       "word": "zh-w25d3-4",
+       "hanzi": "这儿",
+       "pinyin": "zhèr"
+      },
+      {
+       "word": "zh-w25d3-2",
+       "hanzi": "医生",
+       "pinyin": "yīshēng"
+      },
+      {
+       "word": "zh-w25d3-1",
+       "hanzi": "学校",
+       "pinyin": "xuéxiào"
+      },
+      {
+       "word": "zh-w25d3-3",
+       "hanzi": "在",
+       "pinyin": "zài"
+      }
+     ],
+     "answer": 3,
+     "sentence": "zh-s25d3-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q3554",
+     "type": "listen_true_false",
+     "audio": "她是医生。",
+     "sentence": "zh-s25d3-3",
+     "statement": {
+      "ko": "그녀는 의사예요.",
+      "en": "She is a doctor."
+     },
+     "answer": true,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s25d1-1",
+     "zh-s25d1-2",
+     "zh-s25d1-3",
+     "zh-s25d1-4",
+     "zh-s25d2-1",
+     "zh-s25d2-2",
+     "zh-s25d2-3",
+     "zh-s25d2-4",
+     "zh-s25d3-1",
+     "zh-s25d3-2",
+     "zh-s25d3-3",
+     "zh-s25d3-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w25d1-1",
+        "zh-w25d1-2",
+        "zh-w25d2-1",
+        "zh-w25d2-2"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w25d3-1",
+        "zh-w25d3-2",
+        "zh-w25d3-3",
+        "zh-w25d3-4"
+       ],
+       "quizzes": [
+        "zh-q3541",
+        "zh-q3542",
+        "zh-q3543",
+        "zh-q3544",
+        "zh-q3545",
+        "zh-q3546"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q3547",
+        "zh-q3548",
+        "zh-q3549",
+        "zh-q3550",
+        "zh-q3554"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q3551",
+        "zh-q3552"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q3553"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d25d3",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w25d1-1",
+        "zh-w25d1-2",
+        "zh-w25d2-1",
+        "zh-w25d2-2"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w25d3-1",
+        "zh-w25d3-2",
+        "zh-w25d3-3",
+        "zh-w25d3-4"
+       ],
+       "sentences": [
+        "zh-s25d3-1",
+        "zh-s25d3-2",
+        "zh-s25d3-3",
+        "zh-s25d3-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q3547",
+        "zh-q3548",
+        "zh-q3549",
+        "zh-q3550",
+        "zh-q3554"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q3551",
+        "zh-q3552"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q3553"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d25d3",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 25,
+   "day": 4,
+   "id": "zh-w25d4",
+   "theme": {
+    "ko": "중국어를 해요",
+    "en": "I speak Chinese"
+   },
+   "newWords": [
+    "zh-w25d4-1",
+    "zh-w25d4-2",
+    "zh-w25d4-3",
+    "zh-w25d4-4"
+   ],
+   "sentences": [
+    "zh-s25d4-1",
+    "zh-s25d4-2",
+    "zh-s25d4-3",
+    "zh-s25d4-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q3561",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w25d4-1"
+     },
+     "audio": "会",
+     "options": [
+      {
+       "meaning": {
+        "ko": "~에 있다, ~에서",
+        "en": "at, in"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "조금",
+        "en": "a little"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "여기",
+        "en": "here"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "할 줄 알다",
+        "en": "can, know how"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q3562",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w25d4-2"
+     },
+     "audio": "说",
+     "options": [
+      {
+       "meaning": {
+        "ko": "말하다",
+        "en": "speak"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "~라고 부르다",
+        "en": "be called"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "이름",
+        "en": "name"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "학생",
+        "en": "student"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q3563",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w25d4-3"
+     },
+     "audio": "汉语",
+     "options": [
+      {
+       "meaning": {
+        "ko": "중국어",
+        "en": "Chinese language"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "엄마",
+        "en": "mom"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "좋아하다",
+        "en": "like"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "여기",
+        "en": "here"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q3564",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w25d4-4"
+     },
+     "audio": "点",
+     "options": [
+      {
+       "meaning": {
+        "ko": "직업",
+        "en": "job"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "선생님",
+        "en": "teacher"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "조금",
+        "en": "a little"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "사람",
+        "en": "person"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q3565",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "할 줄 알다",
+       "en": "can, know how"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w25d2-4",
+       "hanzi": "学生",
+       "pinyin": "xuésheng"
+      },
+      {
+       "word": "zh-w25d4-1",
+       "hanzi": "会",
+       "pinyin": "huì"
+      },
+      {
+       "word": "zh-w25d5-2",
+       "hanzi": "妈妈",
+       "pinyin": "māma"
+      },
+      {
+       "word": "zh-w25d5-4",
+       "hanzi": "喜欢",
+       "pinyin": "xǐhuan"
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q3566",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "중국어",
+       "en": "Chinese language"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w25d1-4",
+       "hanzi": "人",
+       "pinyin": "rén"
+      },
+      {
+       "word": "zh-w25d5-4",
+       "hanzi": "喜欢",
+       "pinyin": "xǐhuan"
+      },
+      {
+       "word": "zh-w25d4-3",
+       "hanzi": "汉语",
+       "pinyin": "Hànyǔ"
+      },
+      {
+       "word": "zh-w25d3-4",
+       "hanzi": "这儿",
+       "pinyin": "zhèr"
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q3567",
+     "type": "pick_tone",
+     "audio": "说",
+     "show": {
+      "hanzi": "说"
+     },
+     "syllable": "shuō",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q3568",
+     "type": "pick_tone",
+     "audio": "点",
+     "show": {
+      "hanzi": "点"
+     },
+     "syllable": "diǎn",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q3569",
+     "type": "pinyin_dictation",
+     "audio": "汉语",
+     "blocks": [
+      "yǔ",
+      "jiā",
+      "Hàn"
+     ],
+     "answer": [
+      "Hàn",
+      "yǔ"
+     ],
+     "reveal": {
+      "hanzi": "汉语",
+      "pinyin": "Hànyǔ"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q3570",
+     "type": "pinyin_dictation",
+     "audio": "点",
+     "blocks": [
+      "zhè",
+      "diǎn",
+      "huì"
+     ],
+     "answer": [
+      "diǎn"
+     ],
+     "reveal": {
+      "hanzi": "点",
+      "pinyin": "diǎn"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q3571",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "중국어 할 줄 알아요?",
+       "en": "Can you speak Chinese?"
+      }
+     },
+     "blocks": [
+      {
+       "t": "会",
+       "p": "huì"
+      },
+      {
+       "t": "汉语",
+       "p": "Hànyǔ"
+      },
+      {
+       "t": "说",
+       "p": "shuō"
+      },
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      }
+     ],
+     "answer": [
+      "你",
+      "会",
+      "说",
+      "汉语",
+      "吗"
+     ],
+     "sentence": "zh-s25d4-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q3572",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "중국어를 조금 할 줄 알아요.",
+       "en": "I can speak a little Chinese."
+      }
+     },
+     "blocks": [
+      {
+       "t": "说",
+       "p": "shuō"
+      },
+      {
+       "t": "汉语",
+       "p": "Hànyǔ"
+      },
+      {
+       "t": "会",
+       "p": "huì"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "一点",
+       "p": "yìdiǎn"
+      }
+     ],
+     "answer": [
+      "我",
+      "会",
+      "说",
+      "一点",
+      "汉语"
+     ],
+     "sentence": "zh-s25d4-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q3573",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "说",
+       "p": "shuō"
+      },
+      {
+       "t": "汉语",
+       "p": "Hànyǔ"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "중국어 할 줄 알아요?",
+      "en": "Can you speak Chinese?"
+     },
+     "options": [
+      {
+       "word": "zh-w25d4-4",
+       "hanzi": "点",
+       "pinyin": "diǎn"
+      },
+      {
+       "word": "zh-w25d4-1",
+       "hanzi": "会",
+       "pinyin": "huì"
+      },
+      {
+       "word": "zh-w25d4-3",
+       "hanzi": "汉语",
+       "pinyin": "Hànyǔ"
+      },
+      {
+       "word": "zh-w25d4-2",
+       "hanzi": "说",
+       "pinyin": "shuō"
+      }
+     ],
+     "answer": 1,
+     "sentence": "zh-s25d4-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q3574",
+     "type": "listen_true_false",
+     "audio": "你会说汉语吗？",
+     "sentence": "zh-s25d4-1",
+     "statement": {
+      "ko": "잘하시네요.",
+      "en": "You speak very well."
+     },
+     "answer": false,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s25d2-1",
+     "zh-s25d2-2",
+     "zh-s25d2-3",
+     "zh-s25d2-4",
+     "zh-s25d3-1",
+     "zh-s25d3-2",
+     "zh-s25d3-3",
+     "zh-s25d3-4",
+     "zh-s25d4-1",
+     "zh-s25d4-2",
+     "zh-s25d4-3",
+     "zh-s25d4-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w25d2-1",
+        "zh-w25d2-2",
+        "zh-w25d3-1",
+        "zh-w25d3-2"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w25d4-1",
+        "zh-w25d4-2",
+        "zh-w25d4-3",
+        "zh-w25d4-4"
+       ],
+       "quizzes": [
+        "zh-q3561",
+        "zh-q3562",
+        "zh-q3563",
+        "zh-q3564",
+        "zh-q3565",
+        "zh-q3566"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q3567",
+        "zh-q3568",
+        "zh-q3569",
+        "zh-q3570",
+        "zh-q3574"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q3571",
+        "zh-q3572"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q3573"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d25d4",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w25d2-1",
+        "zh-w25d2-2",
+        "zh-w25d3-1",
+        "zh-w25d3-2"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w25d4-1",
+        "zh-w25d4-2",
+        "zh-w25d4-3",
+        "zh-w25d4-4"
+       ],
+       "sentences": [
+        "zh-s25d4-1",
+        "zh-s25d4-2",
+        "zh-s25d4-3",
+        "zh-s25d4-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q3567",
+        "zh-q3568",
+        "zh-q3569",
+        "zh-q3570",
+        "zh-q3574"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q3571",
+        "zh-q3572"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q3573"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d25d4",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 25,
+   "day": 5,
+   "id": "zh-w25d5",
+   "theme": {
+    "ko": "가족의 직업",
+    "en": "Family jobs"
+   },
+   "newWords": [
+    "zh-w25d5-1",
+    "zh-w25d5-2",
+    "zh-w25d5-3",
+    "zh-w25d5-4"
+   ],
+   "sentences": [
+    "zh-s25d5-1",
+    "zh-s25d5-2",
+    "zh-s25d5-3",
+    "zh-s25d5-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q3581",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w25d5-1"
+     },
+     "audio": "爸爸",
+     "options": [
+      {
+       "meaning": {
+        "ko": "아빠",
+        "en": "dad"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "이름",
+        "en": "name"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "선생님",
+        "en": "teacher"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "일, 일하다",
+        "en": "work"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q3582",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w25d5-2"
+     },
+     "audio": "妈妈",
+     "options": [
+      {
+       "meaning": {
+        "ko": "엄마",
+        "en": "mom"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "사람",
+        "en": "person"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "의사",
+        "en": "doctor"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "선생님",
+        "en": "teacher"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q3583",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w25d5-3"
+     },
+     "audio": "哥哥",
+     "options": [
+      {
+       "meaning": {
+        "ko": "선생님",
+        "en": "teacher"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "오빠, 형",
+        "en": "older brother"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "이름",
+        "en": "name"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "일, 일하다",
+        "en": "work"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q3584",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w25d5-4"
+     },
+     "audio": "喜欢",
+     "options": [
+      {
+       "meaning": {
+        "ko": "중국어",
+        "en": "Chinese language"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "좋아하다",
+        "en": "like"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "이름",
+        "en": "name"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "~에 있다, ~에서",
+        "en": "at, in"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q3585",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "아빠",
+       "en": "dad"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w25d4-4",
+       "hanzi": "点",
+       "pinyin": "diǎn"
+      },
+      {
+       "word": "zh-w25d1-3",
+       "hanzi": "叫",
+       "pinyin": "jiào"
+      },
+      {
+       "word": "zh-w25d4-3",
+       "hanzi": "汉语",
+       "pinyin": "Hànyǔ"
+      },
+      {
+       "word": "zh-w25d5-1",
+       "hanzi": "爸爸",
+       "pinyin": "bàba"
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q3586",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "오빠, 형",
+       "en": "older brother"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w25d1-3",
+       "hanzi": "叫",
+       "pinyin": "jiào"
+      },
+      {
+       "word": "zh-w25d5-2",
+       "hanzi": "妈妈",
+       "pinyin": "māma"
+      },
+      {
+       "word": "zh-w25d3-2",
+       "hanzi": "医生",
+       "pinyin": "yīshēng"
+      },
+      {
+       "word": "zh-w25d5-3",
+       "hanzi": "哥哥",
+       "pinyin": "gēge"
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q3587",
+     "type": "pick_tone",
+     "audio": "妈",
+     "show": {
+      "hanzi": "妈"
+     },
+     "syllable": "mā",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q3588",
+     "type": "pick_tone",
+     "audio": "喜",
+     "show": {
+      "hanzi": "喜"
+     },
+     "syllable": "xǐ",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q3589",
+     "type": "pinyin_dictation",
+     "audio": "爸爸",
+     "blocks": [
+      "yǔ",
+      "bà",
+      "ba"
+     ],
+     "answer": [
+      "bà",
+      "ba"
+     ],
+     "reveal": {
+      "hanzi": "爸爸",
+      "pinyin": "bàba"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q3590",
+     "type": "pinyin_dictation",
+     "audio": "喜欢",
+     "blocks": [
+      "huan",
+      "guó",
+      "xǐ"
+     ],
+     "answer": [
+      "xǐ",
+      "huan"
+     ],
+     "reveal": {
+      "hanzi": "喜欢",
+      "pinyin": "xǐhuan"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q3591",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "우리 아빠는 선생님이에요.",
+       "en": "My dad is a teacher."
+      }
+     },
+     "blocks": [
+      {
+       "t": "是",
+       "p": "shì"
+      },
+      {
+       "t": "爸爸",
+       "p": "bàba"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "老师",
+       "p": "lǎoshī"
+      }
+     ],
+     "answer": [
+      "我",
+      "爸爸",
+      "是",
+      "老师"
+     ],
+     "sentence": "zh-s25d5-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q3592",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "엄마의 일은 좋아요.",
+       "en": "Mom's work is good."
+      }
+     },
+     "blocks": [
+      {
+       "t": "工作",
+       "p": "gōngzuò"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "好",
+       "p": "hǎo"
+      },
+      {
+       "t": "妈妈",
+       "p": "māma"
+      },
+      {
+       "t": "很",
+       "p": "hěn"
+      }
+     ],
+     "answer": [
+      "妈妈",
+      "的",
+      "工作",
+      "很",
+      "好"
+     ],
+     "sentence": "zh-s25d5-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q3593",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "是",
+       "p": "shì"
+      },
+      {
+       "t": "老师",
+       "p": "lǎoshī"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "우리 아빠는 선생님이에요.",
+      "en": "My dad is a teacher."
+     },
+     "options": [
+      {
+       "word": "zh-w25d5-2",
+       "hanzi": "妈妈",
+       "pinyin": "māma"
+      },
+      {
+       "word": "zh-w25d5-4",
+       "hanzi": "喜欢",
+       "pinyin": "xǐhuan"
+      },
+      {
+       "word": "zh-w25d5-3",
+       "hanzi": "哥哥",
+       "pinyin": "gēge"
+      },
+      {
+       "word": "zh-w25d5-1",
+       "hanzi": "爸爸",
+       "pinyin": "bàba"
+      }
+     ],
+     "answer": 3,
+     "sentence": "zh-s25d5-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q3594",
+     "type": "listen_true_false",
+     "audio": "妈妈的工作很好。",
+     "sentence": "zh-s25d5-2",
+     "statement": {
+      "ko": "엄마의 일은 좋아요.",
+      "en": "Mom's work is good."
+     },
+     "answer": true,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s25d3-1",
+     "zh-s25d3-2",
+     "zh-s25d3-3",
+     "zh-s25d3-4",
+     "zh-s25d4-1",
+     "zh-s25d4-2",
+     "zh-s25d4-3",
+     "zh-s25d4-4",
+     "zh-s25d5-1",
+     "zh-s25d5-2",
+     "zh-s25d5-3",
+     "zh-s25d5-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w25d3-1",
+        "zh-w25d3-2",
+        "zh-w25d4-1",
+        "zh-w25d4-2"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w25d5-1",
+        "zh-w25d5-2",
+        "zh-w25d5-3",
+        "zh-w25d5-4"
+       ],
+       "quizzes": [
+        "zh-q3581",
+        "zh-q3582",
+        "zh-q3583",
+        "zh-q3584",
+        "zh-q3585",
+        "zh-q3586"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q3587",
+        "zh-q3588",
+        "zh-q3589",
+        "zh-q3590",
+        "zh-q3594"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q3591",
+        "zh-q3592"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q3593"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d25d5",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w25d3-1",
+        "zh-w25d3-2",
+        "zh-w25d4-1",
+        "zh-w25d4-2"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w25d5-1",
+        "zh-w25d5-2",
+        "zh-w25d5-3",
+        "zh-w25d5-4"
+       ],
+       "sentences": [
+        "zh-s25d5-1",
+        "zh-s25d5-2",
+        "zh-s25d5-3",
+        "zh-s25d5-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q3587",
+        "zh-q3588",
+        "zh-q3589",
+        "zh-q3590",
+        "zh-q3594"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q3591",
+        "zh-q3592"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q3593"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d25d5",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 25,
+   "day": 6,
+   "id": "zh-w25d6",
+   "theme": {
+    "ko": "주간 모의고사와 주말 대화",
+    "en": "Weekly mock test and a weekend chat"
+   },
+   "newWords": [],
+   "sentences": [],
+   "quizzes": [
+    {
+     "id": "zh-q3601",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w25d3-4"
+     },
+     "audio": "这儿",
+     "options": [
+      {
+       "meaning": {
+        "ko": "직업",
+        "en": "job"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "~에 있다, ~에서",
+        "en": "at, in"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "여기",
+        "en": "here"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "사람",
+        "en": "person"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q3602",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w25d2-1"
+     },
+     "audio": "工作",
+     "options": [
+      {
+       "meaning": {
+        "ko": "엄마",
+        "en": "mom"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "오빠, 형",
+        "en": "older brother"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "학교",
+        "en": "school"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "일, 일하다",
+        "en": "work"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q3603",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "이름",
+       "en": "name"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w25d1-1",
+       "hanzi": "名字",
+       "pinyin": "míngzi"
+      },
+      {
+       "word": "zh-w25d1-2",
+       "hanzi": "国家",
+       "pinyin": "guójiā"
+      },
+      {
+       "word": "zh-w25d2-2",
+       "hanzi": "职业",
+       "pinyin": "zhíyè"
+      },
+      {
+       "word": "zh-w25d5-1",
+       "hanzi": "爸爸",
+       "pinyin": "bàba"
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q3604",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "사람",
+       "en": "person"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w25d2-2",
+       "hanzi": "职业",
+       "pinyin": "zhíyè"
+      },
+      {
+       "word": "zh-w25d4-2",
+       "hanzi": "说",
+       "pinyin": "shuō"
+      },
+      {
+       "word": "zh-w25d1-4",
+       "hanzi": "人",
+       "pinyin": "rén"
+      },
+      {
+       "word": "zh-w25d4-1",
+       "hanzi": "会",
+       "pinyin": "huì"
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q3605",
+     "type": "listen_true_false",
+     "audio": "她是医生。",
+     "sentence": "zh-s25d3-3",
+     "statement": {
+      "ko": "그녀는 의사예요.",
+      "en": "She is a doctor."
+     },
+     "answer": true,
+     "xp": 10
+    },
+    {
+     "id": "zh-q3606",
+     "type": "listen_true_false",
+     "audio": "你叫什么名字？",
+     "sentence": "zh-s25d1-2",
+     "statement": {
+      "ko": "제 나라는 커요.",
+      "en": "My country is big."
+     },
+     "answer": false,
+     "xp": 10
+    },
+    {
+     "id": "zh-q3607",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "她",
+       "p": "tā"
+      },
+      {
+       "t": "是",
+       "p": "shì"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "그녀는 의사예요.",
+      "en": "She is a doctor."
+     },
+     "options": [
+      {
+       "word": "zh-w25d3-2",
+       "hanzi": "医生",
+       "pinyin": "yīshēng"
+      },
+      {
+       "word": "zh-w25d2-4",
+       "hanzi": "学生",
+       "pinyin": "xuésheng"
+      },
+      {
+       "word": "zh-w25d5-4",
+       "hanzi": "喜欢",
+       "pinyin": "xǐhuan"
+      },
+      {
+       "word": "zh-w25d2-2",
+       "hanzi": "职业",
+       "pinyin": "zhíyè"
+      }
+     ],
+     "answer": 0,
+     "sentence": "zh-s25d3-3",
+     "xp": 15
+    },
+    {
+     "id": "zh-q3608",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "什么",
+       "p": "shénme"
+      },
+      {
+       "t": "名字",
+       "p": "míngzi"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "이름이 뭐예요?",
+      "en": "What is your name?"
+     },
+     "options": [
+      {
+       "word": "zh-w25d2-2",
+       "hanzi": "职业",
+       "pinyin": "zhíyè"
+      },
+      {
+       "word": "zh-w25d5-2",
+       "hanzi": "妈妈",
+       "pinyin": "māma"
+      },
+      {
+       "word": "zh-w25d1-3",
+       "hanzi": "叫",
+       "pinyin": "jiào"
+      },
+      {
+       "word": "zh-w25d3-1",
+       "hanzi": "学校",
+       "pinyin": "xuéxiào"
+      }
+     ],
+     "answer": 2,
+     "sentence": "zh-s25d1-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q3609",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "이름이 뭐예요?",
+       "en": "What is your name?"
+      }
+     },
+     "blocks": [
+      {
+       "t": "叫",
+       "p": "jiào"
+      },
+      {
+       "t": "什么",
+       "p": "shénme"
+      },
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "名字",
+       "p": "míngzi"
+      }
+     ],
+     "answer": [
+      "你",
+      "叫",
+      "什么",
+      "名字"
+     ],
+     "sentence": "zh-s25d1-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q3610",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w25d2-3"
+     },
+     "audio": "老师",
+     "options": [
+      {
+       "meaning": {
+        "ko": "할 줄 알다",
+        "en": "can, know how"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "아빠",
+        "en": "dad"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "선생님",
+        "en": "teacher"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "나라",
+        "en": "country"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s25d3-1",
+     "zh-s25d3-2",
+     "zh-s25d3-3",
+     "zh-s25d3-4",
+     "zh-s25d4-1",
+     "zh-s25d4-2",
+     "zh-s25d4-3",
+     "zh-s25d4-4",
+     "zh-s25d5-1",
+     "zh-s25d5-2",
+     "zh-s25d5-3",
+     "zh-s25d5-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "mini_mock",
+       "minutes": 60,
+       "quizzes": [
+        "zh-q3601",
+        "zh-q3602",
+        "zh-q3603",
+        "zh-q3604",
+        "zh-q3605",
+        "zh-q3606",
+        "zh-q3607",
+        "zh-q3608",
+        "zh-q3609",
+        "zh-q3610"
+       ]
+      },
+      {
+       "block": "mistake_review",
+       "minutes": 30,
+       "srsWords": [
+        "zh-w25d1-1",
+        "zh-w25d2-2",
+        "zh-w25d3-3",
+        "zh-w25d4-1",
+        "zh-w25d5-4",
+        "zh-w25d5-2"
+       ]
+      },
+      {
+       "block": "weak_words",
+       "minutes": 20,
+       "srsWords": [
+        "zh-w25d2-4",
+        "zh-w25d3-4",
+        "zh-w25d5-2",
+        "zh-w25d5-3"
+       ]
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "story_mission",
+       "minutes": 60,
+       "mission": "zh-m25",
+       "quizzes": []
+      },
+      {
+       "block": "review",
+       "minutes": 50,
+       "srsWords": [
+        "zh-w25d1-1",
+        "zh-w25d2-2",
+        "zh-w25d3-3",
+        "zh-w25d4-1",
+        "zh-w25d5-4",
+        "zh-w25d5-2"
+       ]
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

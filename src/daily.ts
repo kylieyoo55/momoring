@@ -33,17 +33,55 @@ export const weekTheme = (p: Pack, week: number): G | null => daysOfWeek(p, week
 export const bandOfWeek = (week: number) => { let b = 0; BAND_WEEKS.forEach((w, i) => { if (week >= w) b = i; }); return b; };
 
 /** Where the learner is: weeks before `openThrough` are free to open; after it, days unlock in order. */
-export function courseState(p: Pack, done: string[], startWeek: number, skipTo: number) {
-  const openThrough = Math.max(startWeek, skipTo);
+/**
+ * Checkpoint tests. Inside each level (band) the chapters go in threes, and a 20-question test follows each three.
+ * The last chapters of a level are covered by the 40-question level test that follows the level instead.
+ */
+export type Checkpoint = { id: string; kind: 'mini' | 'band'; band: number; lo: number; hi: number; size: number; maxWrong: number };
+export const CHECKPOINTS: Checkpoint[] = BAND_WEEKS.flatMap((lo, band) => {
+  const hi = (BAND_WEEKS[band + 1] ?? TOTAL_WEEKS + 1) - 1;
+  const out: Checkpoint[] = [];
+  for (let s = lo; s + 2 < hi; s += 3) out.push({ id: `mini-${s + 2}`, kind: 'mini', band, lo: s, hi: s + 2, size: 20, maxWrong: 4 });
+  out.push({ id: `band-${band}`, kind: 'band', band, lo, hi, size: 40, maxWrong: 7 });
+  return out;
+});
+export const checkpointById = (id: string) => CHECKPOINTS.find((c) => c.id === id);
+
+export function courseState(p: Pack, done: string[], startWeek: number, skipTo: number, passed: string[] = []) {
+  // placement can point past the content that exists (e.g. level 4 starts at week 66); start at the last chapter that has lessons
+  const lastWeek = p.weeks.length ? Math.max(...p.weeks) : 1;
+  const openThrough = Math.min(Math.max(startWeek, skipTo), lastWeek);
   const doneSet = new Set(done);
   const ordered = [...p.days].sort((a, b) => a.week - b.week || a.day - b.day);
-  const next = ordered.find((d) => d.week >= openThrough && !doneSet.has(d.id)) ?? null;
-  const isOpen = (d: PDay) => d.week < openThrough || doneSet.has(d.id) || d.id === next?.id;
-  return { openThrough, next, isOpen, doneSet };
+  // content ends at the last pack week; if the start week is past it (e.g. band 4 starts at week 66), continue from the earliest unfinished day
+  let lastDone = -1;
+  ordered.forEach((d, i) => { if (doneSet.has(d.id)) lastDone = i; });
+  // When the placement points past the content, openThrough is only the newest chapter, and it moves every time a
+  // chapter is added. A learner who has already started keeps going from their last lesson instead of jumping ahead.
+  const pastContent = Math.max(startWeek, skipTo) > lastWeek;
+  const afterLast = ordered.slice(lastDone + 1).find((d) => !doneSet.has(d.id));
+  const next =
+    (pastContent && lastDone >= 0 ? afterLast : undefined) ??
+    ordered.find((d) => d.week >= openThrough && !doneSet.has(d.id)) ??
+    afterLast ??
+    ordered.find((d) => !doneSet.has(d.id)) ??
+    null;
+  // A checkpoint counts once its last chapter is finished. Tests of chapters before the placement are not required.
+  const placeStart = Math.max(startWeek, skipTo);
+  const weekDone = (w: number) => { const ds = daysOfWeek(p, w); return ds.length > 0 && ds.every((d) => doneSet.has(d.id)); };
+  const required = (c: Checkpoint) => c.hi >= placeStart && c.lo <= lastWeek;
+  // The first required test not passed yet whose chapters are all done: everything after it waits until it is passed.
+  const gate = CHECKPOINTS.find((c) => required(c) && !passed.includes(c.id) && weekDone(c.hi)) ?? null;
+  const baseOpen = (d: PDay) => d.week < openThrough || doneSet.has(d.id) || d.id === next?.id;
+  const isOpen = (d: PDay) => baseOpen(d) && (doneSet.has(d.id) || !gate || d.week <= gate.hi);
+  /** passed, ready (take it now), locked (chapters not finished) or optional (before your placement, practice only). */
+  const testStatus = (c: Checkpoint): 'passed' | 'ready' | 'locked' | 'optional' =>
+    passed.includes(c.id) ? 'passed' : !required(c) ? 'optional' : weekDone(c.hi) ? 'ready' : 'locked';
+  return { openThrough, next, isOpen, doneSet, gate, testStatus };
 }
 
 /* ---------- placement items made from the course content ---------- */
-export type AutoItem = { t: string; r: string; opts: G[]; listen?: boolean };
+export type AutoItem = { t: string; r: string; opts: G[]; listen?: boolean; wid?: string };
 /** The two learning tracks. Each has its own placement, progress and skip tests. */
 export type CourseTrack = 'exam' | 'speak';
 
@@ -77,16 +115,18 @@ export function itemsForWeeks(tl: TL, lo: number, hi: number, track: CourseTrack
   words.forEach((w) => {
     const samePos = words.filter((x) => x.pos === w.pos).map((x) => x.meaning);
     const opts = pick(samePos.length >= 4 ? samePos : words.map((x) => x.meaning), w.meaning);
-    if (opts) out.push({ t: w.hanzi, r: w.pinyin, opts });
+    if (opts) out.push({ t: w.hanzi, r: w.pinyin, opts, wid: w.id });
   });
   return out;
 }
 
 /** Chapter number of a study day: its place in the course (1, 2, 3 …), and its title in the learner's language. */
-export function chapterOf(p: Pack, id: string): number {
-  const ordered = [...p.days].sort((a, b) => a.week - b.week || a.day - b.day);
-  return ordered.findIndex((x) => x.id === id) + 1;
+export function chapterOf(p: Pack, id: string, nl: 'ko' | 'en' = 'ko'): string {
+  const d = p.days.find((x) => x.id === id);
+  if (!d) return '';
+  return nl === 'ko' ? `챕터 ${d.week} · 레슨 ${d.day}` : `Ch ${d.week} · Lesson ${d.day}`;
 }
 export function dayTitle(d: PDay, nl: 'ko' | 'en'): string {
-  return d.title?.[nl] ?? d.theme[nl];
+  const t = d.title?.[nl] ?? d.theme[nl];
+  return t.replace(/^\d+주차 정리 시험$/, '챕터 정리 시험').replace(/^Week \d+ review test$/, 'Chapter review test');
 }

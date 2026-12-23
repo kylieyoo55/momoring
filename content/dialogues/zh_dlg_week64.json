@@ -1,0 +1,47 @@
+[
+ { "title": { "ko": "얼굴이 안 좋아", "en": "You look unwell" }, "steps": [
+  { "sp": "同事", "tok": "你/nǐ 看起来/kànqǐlái 不/bù 舒服/shūfu ， 怎么/zěnme 了/le ？/", "ko": "안 좋아 보이는데, 왜 그래요?", "en": "You look unwell — what's up?" },
+  { "choose": [
+   { "tok": "我/wǒ 头疼/tóuténg ， 嗓子/sǎngzi 也/yě 疼/téng 。/", "ko": "머리 아프고 목도 아파요.", "en": "Headache, and my throat hurts too.", "ok": true },
+   { "tok": "护士/hùshi 对/duì 病人/bìngrén 很/hěn 好/hǎo 。/", "ko": "간호사가 환자한테 잘해요.", "en": "The nurses are kind to patients.", "ok": false } ] },
+  { "sp": "同事", "tok": "疼/téng 了/le 多/duō 长/cháng 时间/shíjiān 了/le ？/", "ko": "아픈 지 얼마나 됐어요?", "en": "How long has it hurt?" },
+  { "choose": [
+   { "tok": "从/cóng 昨天/zuótiān 开始/kāishǐ 的/de 。/", "ko": "어제부터요.", "en": "Since yesterday.", "ok": true },
+   { "tok": "我/wǒ 对/duì 牛奶/niúnǎi 过敏/guòmǐn 。/", "ko": "우유 알레르기 있어요.", "en": "I'm allergic to milk.", "ok": false } ] } ] },
+ { "title": { "ko": "주사 맞아요?", "en": "A jab?" }, "steps": [
+  { "sp": "医生", "tok": "你/nǐ 发烧/fāshāo 了/le ， 三十八/sānshíbā 度/dù 。/", "ko": "열이 나네요, 38도예요.", "en": "You have a fever — 38 degrees." },
+  { "choose": [
+   { "tok": "要/yào 打针/dǎzhēn 吗/ma ？ 我/wǒ 有/yǒu 点儿/diǎnr 怕/pà 。/", "ko": "주사 맞아야 해요? 좀 무서워요.", "en": "Do I need a jab? I'm a bit scared.", "ok": true },
+   { "tok": "她/tā 明天/míngtiān 做/zuò 手术/shǒushù 。/", "ko": "그분 내일 수술해요.", "en": "She has surgery tomorrow.", "ok": false } ] },
+  { "sp": "医生", "tok": "不/bú 用/yòng 打针/dǎzhēn ， 吃/chī 药/yào 就/jiù 行/xíng 。/", "ko": "주사는 필요 없고 약만 먹으면 돼요.", "en": "No jab — medicine will do." },
+  { "choose": [
+   { "tok": "太/tài 好/hǎo 了/le ， 谢谢/xièxie 医生/yīshēng 。/", "ko": "다행이다, 감사합니다.", "en": "Phew, thank you, doctor.", "ok": true },
+   { "tok": "我们/wǒmen 去/qù 看望/kànwàng 奶奶/nǎinai 。/", "ko": "할머니 문병 가요.", "en": "Let's visit Grandma.", "ok": false } ] } ] },
+ { "title": { "ko": "약국에서", "en": "At the pharmacy" }, "steps": [
+  { "sp": "店员", "tok": "你好/nǐhǎo ， 有/yǒu 处方/chǔfāng 吗/ma ？/", "ko": "안녕하세요, 처방전 있어요?", "en": "Hello, do you have a prescription?" },
+  { "choose": [
+   { "tok": "有/yǒu ， 这/zhè 是/shì 医生/yīshēng 给/gěi 的/de 处方/chǔfāng 。/", "ko": "네, 의사 선생님이 준 처방전이에요.", "en": "Yes, here's the one the doctor gave me.", "ok": true },
+   { "tok": "我/wǒ 奶奶/nǎinai 住院/zhùyuàn 了/le 。/", "ko": "할머니가 입원하셨어요.", "en": "My grandma's in hospital.", "ok": false } ] },
+  { "sp": "店员", "tok": "你/nǐ 对/duì 什么/shénme 药/yào 过敏/guòmǐn 吗/ma ？/", "ko": "알레르기 있는 약 있어요?", "en": "Any drug allergies?" },
+  { "choose": [
+   { "tok": "没有/méiyǒu ， 不过/búguò 我/wǒ 对/duì 牛奶/niúnǎi 过敏/guòmǐn 。/", "ko": "없어요, 근데 우유 알레르기는 있어요.", "en": "No, but I'm allergic to milk.", "ok": true },
+   { "tok": "先/xiān 量/liáng 一下/yíxià 体温/tǐwēn 。/", "ko": "먼저 체온 잴게요.", "en": "Let's take your temperature.", "ok": false } ] } ] },
+ { "title": { "ko": "할머니 입원하셨어", "en": "Grandma's in hospital" }, "steps": [
+  { "sp": "朋友", "tok": "听说/tīngshuō 你/nǐ 奶奶/nǎinai 住院/zhùyuàn 了/le ， 严重/yánzhòng 吗/ma ？/", "ko": "할머니 입원하셨다며, 심각해?", "en": "I heard your grandma's in hospital — is it serious?" },
+  { "choose": [
+   { "tok": "不/bú 太/tài 严重/yánzhòng ， 不过/búguò 要/yào 做/zuò 手术/shǒushù 。/", "ko": "심각하진 않은데 수술을 해야 해.", "en": "Not too serious, but she needs an operation.", "ok": true },
+   { "tok": "你/nǐ 的/de 血压/xuèyā 有/yǒu 一点儿/yìdiǎnr 高/gāo 。/", "ko": "혈압이 좀 높네.", "en": "Your blood pressure's a bit high.", "ok": false } ] },
+  { "sp": "朋友", "tok": "我/wǒ 跟/gēn 你/nǐ 一起/yìqǐ 去/qù 看望/kànwàng 她/tā ， 好/hǎo 吗/ma ？/", "ko": "나도 같이 문병 갈까?", "en": "Shall I come and visit her with you?" },
+  { "choose": [
+   { "tok": "好/hǎo ， 她/tā 一定/yídìng 很/hěn 高兴/gāoxìng 。/", "ko": "좋아, 할머니가 분명 기뻐하실 거야.", "en": "Sure, she'll be really pleased.", "ok": true },
+   { "tok": "我/wǒ 嗓子/sǎngzi 疼/téng 了/le 三/sān 天/tiān 了/le 。/", "ko": "목 아픈 지 사흘 됐어.", "en": "My throat's hurt for three days.", "ok": false } ] } ] },
+ { "title": { "ko": "많이 나아졌어", "en": "Much better" }, "steps": [
+  { "sp": "朋友", "tok": "你/nǐ 奶奶/nǎinai 怎么样/zěnmeyàng 了/le ？/", "ko": "할머니 어떠셔?", "en": "How's your grandma?" },
+  { "choose": [
+   { "tok": "手术/shǒushù 以后/yǐhòu 恢复/huīfù 得/de 很/hěn 好/hǎo 。/", "ko": "수술 후에 회복이 잘 되고 있어.", "en": "She's recovering well after surgery.", "ok": true },
+   { "tok": "要/yào 打针/dǎzhēn 吗/ma ？/", "ko": "주사 맞아야 돼?", "en": "Do I need a jab?", "ok": false } ] },
+  { "sp": "朋友", "tok": "什么/shénme 时候/shíhou 能/néng 出院/chūyuàn ？/", "ko": "언제 퇴원하실 수 있어?", "en": "When can she go home?" },
+  { "choose": [
+   { "tok": "医生/yīshēng 说/shuō 下/xià 个/ge 星期/xīngqī 就/jiù 能/néng 出院/chūyuàn 。/", "ko": "의사 선생님이 다음 주면 퇴원할 수 있대.", "en": "The doctor says next week.", "ok": true },
+   { "tok": "这/zhè 是/shì 你/nǐ 的/de 处方/chǔfāng 。/", "ko": "이게 처방전이에요.", "en": "Here's your prescription.", "ok": false } ] } ] }
+]

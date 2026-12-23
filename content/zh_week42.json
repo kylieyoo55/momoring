@@ -1,0 +1,5925 @@
+{
+ "meta": {
+  "app": "Momoring",
+  "language": "zh",
+  "scope": "week 42",
+  "version": "2026-12-23",
+  "nativeLanguages": [
+   "ko",
+   "en"
+  ],
+  "tracks": [
+   "exam",
+   "conversation"
+  ],
+  "rules": {
+   "romanizationUnderEveryChineseItem": true,
+   "maxShadowingSentencesPerDay": 10,
+   "speechRecognition": false,
+   "minutesPerDay": 120,
+   "answerChecking": "on-device (option index, block order)"
+  }
+ },
+ "words": {
+  "zh-w42d1-1": {
+   "id": "zh-w42d1-1",
+   "hanzi": "心情",
+   "pinyin": "xīnqíng",
+   "meaning": {
+    "ko": "기분",
+    "en": "mood"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 42,
+   "day": 1
+  },
+  "zh-w42d1-2": {
+   "id": "zh-w42d1-2",
+   "hanzi": "开心",
+   "pinyin": "kāixīn",
+   "meaning": {
+    "ko": "즐겁다, 기쁘다",
+    "en": "happy"
+   },
+   "pos": "adj",
+   "image": "",
+   "hsk": 1,
+   "week": 42,
+   "day": 1
+  },
+  "zh-w42d1-3": {
+   "id": "zh-w42d1-3",
+   "hanzi": "难过",
+   "pinyin": "nánguò",
+   "meaning": {
+    "ko": "슬프다",
+    "en": "sad"
+   },
+   "pos": "adj",
+   "image": "",
+   "hsk": 1,
+   "week": 42,
+   "day": 1
+  },
+  "zh-w42d1-4": {
+   "id": "zh-w42d1-4",
+   "hanzi": "觉得",
+   "pinyin": "juéde",
+   "meaning": {
+    "ko": "느끼다, 생각하다",
+    "en": "feel, think"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 42,
+   "day": 1
+  },
+  "zh-w42d2-1": {
+   "id": "zh-w42d2-1",
+   "hanzi": "因为",
+   "pinyin": "yīnwèi",
+   "meaning": {
+    "ko": "왜냐하면, ~때문에",
+    "en": "because"
+   },
+   "pos": "conj",
+   "image": "",
+   "hsk": 1,
+   "week": 42,
+   "day": 2
+  },
+  "zh-w42d2-2": {
+   "id": "zh-w42d2-2",
+   "hanzi": "所以",
+   "pinyin": "suǒyǐ",
+   "meaning": {
+    "ko": "그래서",
+    "en": "so"
+   },
+   "pos": "conj",
+   "image": "",
+   "hsk": 1,
+   "week": 42,
+   "day": 2
+  },
+  "zh-w42d2-3": {
+   "id": "zh-w42d2-3",
+   "hanzi": "担心",
+   "pinyin": "dānxīn",
+   "meaning": {
+    "ko": "걱정하다",
+    "en": "worry"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 42,
+   "day": 2
+  },
+  "zh-w42d2-4": {
+   "id": "zh-w42d2-4",
+   "hanzi": "问题",
+   "pinyin": "wèntí",
+   "meaning": {
+    "ko": "문제",
+    "en": "problem, question"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 42,
+   "day": 2
+  },
+  "zh-w42d3-1": {
+   "id": "zh-w42d3-1",
+   "hanzi": "生气",
+   "pinyin": "shēngqì",
+   "meaning": {
+    "ko": "화내다",
+    "en": "get angry"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 42,
+   "day": 3
+  },
+  "zh-w42d3-2": {
+   "id": "zh-w42d3-2",
+   "hanzi": "害怕",
+   "pinyin": "hàipà",
+   "meaning": {
+    "ko": "무서워하다",
+    "en": "be afraid"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 42,
+   "day": 3
+  },
+  "zh-w42d3-3": {
+   "id": "zh-w42d3-3",
+   "hanzi": "哭",
+   "pinyin": "kū",
+   "meaning": {
+    "ko": "울다",
+    "en": "cry"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 42,
+   "day": 3
+  },
+  "zh-w42d3-4": {
+   "id": "zh-w42d3-4",
+   "hanzi": "笑",
+   "pinyin": "xiào",
+   "meaning": {
+    "ko": "웃다",
+    "en": "laugh, smile"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 42,
+   "day": 3
+  },
+  "zh-w42d4-1": {
+   "id": "zh-w42d4-1",
+   "hanzi": "加油",
+   "pinyin": "jiāyóu",
+   "meaning": {
+    "ko": "힘내다, 파이팅",
+    "en": "go for it, cheer up"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 42,
+   "day": 4
+  },
+  "zh-w42d4-2": {
+   "id": "zh-w42d4-2",
+   "hanzi": "一定",
+   "pinyin": "yídìng",
+   "meaning": {
+    "ko": "반드시, 꼭",
+    "en": "surely, definitely"
+   },
+   "pos": "adv",
+   "image": "",
+   "hsk": 1,
+   "week": 42,
+   "day": 4
+  },
+  "zh-w42d4-3": {
+   "id": "zh-w42d4-3",
+   "hanzi": "相信",
+   "pinyin": "xiāngxìn",
+   "meaning": {
+    "ko": "믿다",
+    "en": "believe"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 42,
+   "day": 4
+  },
+  "zh-w42d4-4": {
+   "id": "zh-w42d4-4",
+   "hanzi": "放心",
+   "pinyin": "fàngxīn",
+   "meaning": {
+    "ko": "안심하다",
+    "en": "don't worry, rest assured"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 42,
+   "day": 4
+  },
+  "zh-w42d5-1": {
+   "id": "zh-w42d5-1",
+   "hanzi": "感谢",
+   "pinyin": "gǎnxiè",
+   "meaning": {
+    "ko": "감사하다",
+    "en": "thank, be grateful"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 42,
+   "day": 5
+  },
+  "zh-w42d5-2": {
+   "id": "zh-w42d5-2",
+   "hanzi": "关心",
+   "pinyin": "guānxīn",
+   "meaning": {
+    "ko": "관심, 걱정해 주다",
+    "en": "care, concern"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 42,
+   "day": 5
+  },
+  "zh-w42d5-3": {
+   "id": "zh-w42d5-3",
+   "hanzi": "抱歉",
+   "pinyin": "bàoqiàn",
+   "meaning": {
+    "ko": "미안하다",
+    "en": "sorry"
+   },
+   "pos": "adj",
+   "image": "",
+   "hsk": 1,
+   "week": 42,
+   "day": 5
+  },
+  "zh-w42d5-4": {
+   "id": "zh-w42d5-4",
+   "hanzi": "原谅",
+   "pinyin": "yuánliàng",
+   "meaning": {
+    "ko": "용서하다",
+    "en": "forgive"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 42,
+   "day": 5
+  }
+ },
+ "sentences": {
+  "zh-s42d1-1": {
+   "id": "zh-s42d1-1",
+   "tokens": [
+    {
+     "t": "你",
+     "p": "nǐ"
+    },
+    {
+     "t": "今天",
+     "p": "jīntiān"
+    },
+    {
+     "t": "心情",
+     "p": "xīnqíng"
+    },
+    {
+     "t": "怎么样",
+     "p": "zěnmeyàng"
+    },
+    {
+     "t": "？",
+     "p": ""
+    }
+   ],
+   "hanzi": "你今天心情怎么样？",
+   "pinyin": "Nǐ jīntiān xīnqíng zěnmeyàng?",
+   "meaning": {
+    "ko": "오늘 기분 어때요?",
+    "en": "How are you feeling today?"
+   },
+   "week": 42,
+   "day": 1
+  },
+  "zh-s42d1-2": {
+   "id": "zh-s42d1-2",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "今天",
+     "p": "jīntiān"
+    },
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "开心",
+     "p": "kāixīn"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我今天很开心。",
+   "pinyin": "Wǒ jīntiān hěn kāixīn.",
+   "meaning": {
+    "ko": "오늘 기분이 좋아요.",
+    "en": "I'm happy today."
+   },
+   "week": 42,
+   "day": 1
+  },
+  "zh-s42d1-3": {
+   "id": "zh-s42d1-3",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "觉得",
+     "p": "juéde"
+    },
+    {
+     "t": "有点儿",
+     "p": "yǒudiǎnr"
+    },
+    {
+     "t": "难过",
+     "p": "nánguò"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我觉得有点儿难过。",
+   "pinyin": "Wǒ juéde yǒudiǎnr nánguò.",
+   "meaning": {
+    "ko": "좀 슬퍼요.",
+    "en": "I feel a little sad."
+   },
+   "week": 42,
+   "day": 1
+  },
+  "zh-s42d1-4": {
+   "id": "zh-s42d1-4",
+   "tokens": [
+    {
+     "t": "你",
+     "p": "nǐ"
+    },
+    {
+     "t": "为什么",
+     "p": "wèishénme"
+    },
+    {
+     "t": "难过",
+     "p": "nánguò"
+    },
+    {
+     "t": "？",
+     "p": ""
+    }
+   ],
+   "hanzi": "你为什么难过？",
+   "pinyin": "Nǐ wèishénme nánguò?",
+   "meaning": {
+    "ko": "왜 슬퍼요?",
+    "en": "Why are you sad?"
+   },
+   "week": 42,
+   "day": 1
+  },
+  "zh-s42d2-1": {
+   "id": "zh-s42d2-1",
+   "tokens": [
+    {
+     "t": "因为",
+     "p": "yīnwèi"
+    },
+    {
+     "t": "明天",
+     "p": "míngtiān"
+    },
+    {
+     "t": "有",
+     "p": "yǒu"
+    },
+    {
+     "t": "考试",
+     "p": "kǎoshì"
+    },
+    {
+     "t": "，",
+     "p": ""
+    },
+    {
+     "t": "所以",
+     "p": "suǒyǐ"
+    },
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "担心",
+     "p": "dānxīn"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "因为明天有考试，所以我很担心。",
+   "pinyin": "Yīnwèi míngtiān yǒu kǎoshì, suǒyǐ wǒ hěn dānxīn.",
+   "meaning": {
+    "ko": "내일 시험이 있어서 걱정돼요.",
+    "en": "I'm worried because I have an exam tomorrow."
+   },
+   "week": 42,
+   "day": 2
+  },
+  "zh-s42d2-2": {
+   "id": "zh-s42d2-2",
+   "tokens": [
+    {
+     "t": "不",
+     "p": "bú"
+    },
+    {
+     "t": "要",
+     "p": "yào"
+    },
+    {
+     "t": "担心",
+     "p": "dānxīn"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "不要担心。",
+   "pinyin": "Bú yào dānxīn.",
+   "meaning": {
+    "ko": "걱정하지 마세요.",
+    "en": "Don't worry."
+   },
+   "week": 42,
+   "day": 2
+  },
+  "zh-s42d2-3": {
+   "id": "zh-s42d2-3",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "觉得",
+     "p": "juéde"
+    },
+    {
+     "t": "你",
+     "p": "nǐ"
+    },
+    {
+     "t": "没",
+     "p": "méi"
+    },
+    {
+     "t": "问题",
+     "p": "wèntí"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我觉得你没问题。",
+   "pinyin": "Wǒ juéde nǐ méi wèntí.",
+   "meaning": {
+    "ko": "당신은 문제없을 것 같아요.",
+    "en": "I think you'll be fine."
+   },
+   "week": 42,
+   "day": 2
+  },
+  "zh-s42d2-4": {
+   "id": "zh-s42d2-4",
+   "tokens": [
+    {
+     "t": "因为",
+     "p": "yīnwèi"
+    },
+    {
+     "t": "下雨",
+     "p": "xiàyǔ"
+    },
+    {
+     "t": "，",
+     "p": ""
+    },
+    {
+     "t": "所以",
+     "p": "suǒyǐ"
+    },
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "不",
+     "p": "bù"
+    },
+    {
+     "t": "去",
+     "p": "qù"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "因为下雨，所以我不去。",
+   "pinyin": "Yīnwèi xiàyǔ, suǒyǐ wǒ bù qù.",
+   "meaning": {
+    "ko": "비가 와서 안 가요.",
+    "en": "It's raining, so I'm not going."
+   },
+   "week": 42,
+   "day": 2
+  },
+  "zh-s42d3-1": {
+   "id": "zh-s42d3-1",
+   "tokens": [
+    {
+     "t": "他",
+     "p": "tā"
+    },
+    {
+     "t": "为什么",
+     "p": "wèishénme"
+    },
+    {
+     "t": "生气",
+     "p": "shēngqì"
+    },
+    {
+     "t": "？",
+     "p": ""
+    }
+   ],
+   "hanzi": "他为什么生气？",
+   "pinyin": "Tā wèishénme shēngqì?",
+   "meaning": {
+    "ko": "그는 왜 화났어요?",
+    "en": "Why is he angry?"
+   },
+   "week": 42,
+   "day": 3
+  },
+  "zh-s42d3-2": {
+   "id": "zh-s42d3-2",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "害怕",
+     "p": "hàipà"
+    },
+    {
+     "t": "狗",
+     "p": "gǒu"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我害怕狗。",
+   "pinyin": "Wǒ hàipà gǒu.",
+   "meaning": {
+    "ko": "저는 개가 무서워요.",
+    "en": "I'm afraid of dogs."
+   },
+   "week": 42,
+   "day": 3
+  },
+  "zh-s42d3-3": {
+   "id": "zh-s42d3-3",
+   "tokens": [
+    {
+     "t": "孩子",
+     "p": "háizi"
+    },
+    {
+     "t": "在",
+     "p": "zài"
+    },
+    {
+     "t": "哭",
+     "p": "kū"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "孩子在哭。",
+   "pinyin": "Háizi zài kū.",
+   "meaning": {
+    "ko": "아이가 울고 있어요.",
+    "en": "The child is crying."
+   },
+   "week": 42,
+   "day": 3
+  },
+  "zh-s42d3-4": {
+   "id": "zh-s42d3-4",
+   "tokens": [
+    {
+     "t": "她",
+     "p": "tā"
+    },
+    {
+     "t": "笑",
+     "p": "xiào"
+    },
+    {
+     "t": "了",
+     "p": "le"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "她笑了。",
+   "pinyin": "Tā xiào le.",
+   "meaning": {
+    "ko": "그녀가 웃었어요.",
+    "en": "She smiled."
+   },
+   "week": 42,
+   "day": 3
+  },
+  "zh-s42d4-1": {
+   "id": "zh-s42d4-1",
+   "tokens": [
+    {
+     "t": "加油",
+     "p": "jiāyóu"
+    },
+    {
+     "t": "！",
+     "p": ""
+    },
+    {
+     "t": "你",
+     "p": "nǐ"
+    },
+    {
+     "t": "一定",
+     "p": "yídìng"
+    },
+    {
+     "t": "可以",
+     "p": "kěyǐ"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "加油！你一定可以。",
+   "pinyin": "Jiāyóu! nǐ yídìng kěyǐ.",
+   "meaning": {
+    "ko": "힘내요! 당신은 꼭 할 수 있어요.",
+    "en": "Go for it! You can surely do it."
+   },
+   "week": 42,
+   "day": 4
+  },
+  "zh-s42d4-2": {
+   "id": "zh-s42d4-2",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "相信",
+     "p": "xiāngxìn"
+    },
+    {
+     "t": "你",
+     "p": "nǐ"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我相信你。",
+   "pinyin": "Wǒ xiāngxìn nǐ.",
+   "meaning": {
+    "ko": "당신을 믿어요.",
+    "en": "I believe in you."
+   },
+   "week": 42,
+   "day": 4
+  },
+  "zh-s42d4-3": {
+   "id": "zh-s42d4-3",
+   "tokens": [
+    {
+     "t": "放心",
+     "p": "fàngxīn"
+    },
+    {
+     "t": "，",
+     "p": ""
+    },
+    {
+     "t": "没",
+     "p": "méi"
+    },
+    {
+     "t": "问题",
+     "p": "wèntí"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "放心，没问题。",
+   "pinyin": "Fàngxīn, méi wèntí.",
+   "meaning": {
+    "ko": "걱정 마요, 문제없어요.",
+    "en": "Don't worry, it's no problem."
+   },
+   "week": 42,
+   "day": 4
+  },
+  "zh-s42d4-4": {
+   "id": "zh-s42d4-4",
+   "tokens": [
+    {
+     "t": "谢谢",
+     "p": "xièxie"
+    },
+    {
+     "t": "，",
+     "p": ""
+    },
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "会",
+     "p": "huì"
+    },
+    {
+     "t": "加油",
+     "p": "jiāyóu"
+    },
+    {
+     "t": "的",
+     "p": "de"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "谢谢，我会加油的。",
+   "pinyin": "Xièxie, wǒ huì jiāyóu de.",
+   "meaning": {
+    "ko": "고마워요, 힘낼게요.",
+    "en": "Thanks, I'll do my best."
+   },
+   "week": 42,
+   "day": 4
+  },
+  "zh-s42d5-1": {
+   "id": "zh-s42d5-1",
+   "tokens": [
+    {
+     "t": "感谢",
+     "p": "gǎnxiè"
+    },
+    {
+     "t": "你",
+     "p": "nǐ"
+    },
+    {
+     "t": "的",
+     "p": "de"
+    },
+    {
+     "t": "关心",
+     "p": "guānxīn"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "感谢你的关心。",
+   "pinyin": "Gǎnxiè nǐ de guānxīn.",
+   "meaning": {
+    "ko": "걱정해 줘서 고마워요.",
+    "en": "Thank you for your concern."
+   },
+   "week": 42,
+   "day": 5
+  },
+  "zh-s42d5-2": {
+   "id": "zh-s42d5-2",
+   "tokens": [
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "抱歉",
+     "p": "bàoqiàn"
+    },
+    {
+     "t": "，",
+     "p": ""
+    },
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "来",
+     "p": "lái"
+    },
+    {
+     "t": "晚",
+     "p": "wǎn"
+    },
+    {
+     "t": "了",
+     "p": "le"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "很抱歉，我来晚了。",
+   "pinyin": "Hěn bàoqiàn, wǒ lái wǎn le.",
+   "meaning": {
+    "ko": "늦어서 정말 미안해요.",
+    "en": "I'm very sorry I'm late."
+   },
+   "week": 42,
+   "day": 5
+  },
+  "zh-s42d5-3": {
+   "id": "zh-s42d5-3",
+   "tokens": [
+    {
+     "t": "请",
+     "p": "qǐng"
+    },
+    {
+     "t": "原谅",
+     "p": "yuánliàng"
+    },
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "请原谅我。",
+   "pinyin": "Qǐng yuánliàng wǒ.",
+   "meaning": {
+    "ko": "용서해 주세요.",
+    "en": "Please forgive me."
+   },
+   "week": 42,
+   "day": 5
+  },
+  "zh-s42d5-4": {
+   "id": "zh-s42d5-4",
+   "tokens": [
+    {
+     "t": "没关系",
+     "p": "méiguānxi"
+    },
+    {
+     "t": "，",
+     "p": ""
+    },
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "不",
+     "p": "bù"
+    },
+    {
+     "t": "生气",
+     "p": "shēngqì"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "没关系，我不生气。",
+   "pinyin": "Méiguānxi, wǒ bù shēngqì.",
+   "meaning": {
+    "ko": "괜찮아요, 화 안 났어요.",
+    "en": "It's OK, I'm not angry."
+   },
+   "week": 42,
+   "day": 5
+  }
+ },
+ "grammar": {
+  "zh-g42-0": {
+   "week": 42,
+   "text": {
+    "ko": "因为 A, 所以 B: A이기 때문에 B예요. 觉得 + 생각: ~라고 느껴요 / 생각해요.",
+    "en": "因为 A, 所以 B: because A, so B. 觉得 + thought: feel / think that."
+   },
+   "examples": [
+    "zh-s42d2-1",
+    "zh-s42d1-3"
+   ]
+  }
+ },
+ "missions": {
+  "zh-m42": {
+   "id": "zh-m42",
+   "title": {
+    "ko": "걱정하는 친구 위로하기",
+    "en": "Comforting a worried friend"
+   },
+   "steps": [
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "今天",
+       "p": "jīntiān"
+      },
+      {
+       "t": "心情",
+       "p": "xīnqíng"
+      },
+      {
+       "t": "不",
+       "p": "bù"
+      },
+      {
+       "t": "好",
+       "p": "hǎo"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "hanzi": "我今天心情不好。",
+     "pinyin": "Wǒ jīntiān xīnqíng bù hǎo.",
+     "meaning": {
+      "ko": "오늘 기분이 안 좋아.",
+      "en": "I'm not in a good mood today."
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "你",
+         "p": "nǐ"
+        },
+        {
+         "t": "为什么",
+         "p": "wèishénme"
+        },
+        {
+         "t": "难过",
+         "p": "nánguò"
+        },
+        {
+         "t": "？",
+         "p": ""
+        }
+       ],
+       "hanzi": "你为什么难过？",
+       "pinyin": "Nǐ wèishénme nánguò?",
+       "meaning": {
+        "ko": "왜 슬퍼?",
+        "en": "Why are you sad?"
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "害怕",
+         "p": "hàipà"
+        },
+        {
+         "t": "狗",
+         "p": "gǒu"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我害怕狗。",
+       "pinyin": "Wǒ hàipà gǒu.",
+       "meaning": {
+        "ko": "나는 개가 무서워.",
+        "en": "I'm afraid of dogs."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "因为",
+       "p": "yīnwèi"
+      },
+      {
+       "t": "明天",
+       "p": "míngtiān"
+      },
+      {
+       "t": "有",
+       "p": "yǒu"
+      },
+      {
+       "t": "考试",
+       "p": "kǎoshì"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "hanzi": "因为明天有考试。",
+     "pinyin": "Yīnwèi míngtiān yǒu kǎoshì.",
+     "meaning": {
+      "ko": "내일 시험이 있어서.",
+      "en": "Because I have an exam tomorrow."
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "放心",
+         "p": "fàngxīn"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "你",
+         "p": "nǐ"
+        },
+        {
+         "t": "一定",
+         "p": "yídìng"
+        },
+        {
+         "t": "可以",
+         "p": "kěyǐ"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "放心，你一定可以。",
+       "pinyin": "Fàngxīn, nǐ yídìng kěyǐ.",
+       "meaning": {
+        "ko": "걱정 마, 넌 꼭 할 수 있어.",
+        "en": "Don't worry, you can surely do it."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "请",
+         "p": "qǐng"
+        },
+        {
+         "t": "原谅",
+         "p": "yuánliàng"
+        },
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "请原谅我。",
+       "pinyin": "Qǐng yuánliàng wǒ.",
+       "meaning": {
+        "ko": "용서해 줘.",
+        "en": "Please forgive me."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d42d1": {
+   "id": "zh-d42d1",
+   "title": {
+    "ko": "기분 좋은 날",
+    "en": "A happy day"
+   },
+   "steps": [
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "今天",
+       "p": "jīntiān"
+      },
+      {
+       "t": "心情",
+       "p": "xīnqíng"
+      },
+      {
+       "t": "怎么样",
+       "p": "zěnmeyàng"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "你今天心情怎么样？",
+     "pinyin": "Nǐ jīntiān xīnqíng zěnmeyàng?",
+     "meaning": {
+      "ko": "오늘 기분 어때?",
+      "en": "How are you feeling today?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "好",
+         "p": "hǎo"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "开心",
+         "p": "kāixīn"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "很好，我很开心。",
+       "pinyin": "Hěn hǎo, wǒ hěn kāixīn.",
+       "meaning": {
+        "ko": "좋아, 아주 기뻐.",
+        "en": "Great, I'm really happy."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "孩子",
+         "p": "háizi"
+        },
+        {
+         "t": "在",
+         "p": "zài"
+        },
+        {
+         "t": "哭",
+         "p": "kū"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "孩子在哭。",
+       "pinyin": "Háizi zài kū.",
+       "meaning": {
+        "ko": "아이가 울고 있어.",
+        "en": "The child is crying."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "为什么",
+       "p": "wèishénme"
+      },
+      {
+       "t": "开心",
+       "p": "kāixīn"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "你为什么开心？",
+     "pinyin": "Nǐ wèishénme kāixīn?",
+     "meaning": {
+      "ko": "왜 기분이 좋아?",
+      "en": "Why are you happy?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "因为",
+         "p": "yīnwèi"
+        },
+        {
+         "t": "今天",
+         "p": "jīntiān"
+        },
+        {
+         "t": "是",
+         "p": "shì"
+        },
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "生日",
+         "p": "shēngrì"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "因为今天是我的生日。",
+       "pinyin": "Yīnwèi jīntiān shì wǒ de shēngrì.",
+       "meaning": {
+        "ko": "오늘 내 생일이거든.",
+        "en": "Because today is my birthday."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "害怕",
+         "p": "hàipà"
+        },
+        {
+         "t": "狗",
+         "p": "gǒu"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我害怕狗。",
+       "pinyin": "Wǒ hàipà gǒu.",
+       "meaning": {
+        "ko": "나는 개가 무서워.",
+        "en": "I'm afraid of dogs."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d42d2": {
+   "id": "zh-d42d2",
+   "title": {
+    "ko": "시험 걱정",
+    "en": "Exam worries"
+   },
+   "steps": [
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "为什么",
+       "p": "wèishénme"
+      },
+      {
+       "t": "担心",
+       "p": "dānxīn"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "你为什么担心？",
+     "pinyin": "Nǐ wèishénme dānxīn?",
+     "meaning": {
+      "ko": "왜 걱정해?",
+      "en": "Why are you worried?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "因为",
+         "p": "yīnwèi"
+        },
+        {
+         "t": "明天",
+         "p": "míngtiān"
+        },
+        {
+         "t": "有",
+         "p": "yǒu"
+        },
+        {
+         "t": "考试",
+         "p": "kǎoshì"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "因为明天有考试。",
+       "pinyin": "Yīnwèi míngtiān yǒu kǎoshì.",
+       "meaning": {
+        "ko": "내일 시험이 있어서.",
+        "en": "Because I have an exam tomorrow."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "感谢",
+         "p": "gǎnxiè"
+        },
+        {
+         "t": "你",
+         "p": "nǐ"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "关心",
+         "p": "guānxīn"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "感谢你的关心。",
+       "pinyin": "Gǎnxiè nǐ de guānxīn.",
+       "meaning": {
+        "ko": "걱정해 줘서 고마워.",
+        "en": "Thanks for your concern."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "不",
+       "p": "bú"
+      },
+      {
+       "t": "要",
+       "p": "yào"
+      },
+      {
+       "t": "担心",
+       "p": "dānxīn"
+      },
+      {
+       "t": "，",
+       "p": ""
+      },
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "没",
+       "p": "méi"
+      },
+      {
+       "t": "问题",
+       "p": "wèntí"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "hanzi": "不要担心，你没问题。",
+     "pinyin": "Bú yào dānxīn, nǐ méi wèntí.",
+     "meaning": {
+      "ko": "걱정 마, 넌 문제없어.",
+      "en": "Don't worry, you'll be fine."
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "谢谢",
+         "p": "xièxie"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "会",
+         "p": "huì"
+        },
+        {
+         "t": "加油",
+         "p": "jiāyóu"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "谢谢，我会加油的。",
+       "pinyin": "Xièxie, wǒ huì jiāyóu de.",
+       "meaning": {
+        "ko": "고마워, 힘낼게.",
+        "en": "Thanks, I'll do my best."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "她",
+         "p": "tā"
+        },
+        {
+         "t": "笑",
+         "p": "xiào"
+        },
+        {
+         "t": "了",
+         "p": "le"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "她笑了。",
+       "pinyin": "Tā xiào le.",
+       "meaning": {
+        "ko": "그녀가 웃었어.",
+        "en": "She smiled."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d42d3": {
+   "id": "zh-d42d3",
+   "title": {
+    "ko": "화난 친구",
+    "en": "An angry friend"
+   },
+   "steps": [
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "他",
+       "p": "tā"
+      },
+      {
+       "t": "为什么",
+       "p": "wèishénme"
+      },
+      {
+       "t": "生气",
+       "p": "shēngqì"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "他为什么生气？",
+     "pinyin": "Tā wèishénme shēngqì?",
+     "meaning": {
+      "ko": "그는 왜 화났어?",
+      "en": "Why is he angry?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "因为",
+         "p": "yīnwèi"
+        },
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "来",
+         "p": "lái"
+        },
+        {
+         "t": "晚",
+         "p": "wǎn"
+        },
+        {
+         "t": "了",
+         "p": "le"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "因为我来晚了。",
+       "pinyin": "Yīnwèi wǒ lái wǎn le.",
+       "meaning": {
+        "ko": "내가 늦게 와서.",
+        "en": "Because I was late."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "今天",
+         "p": "jīntiān"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "开心",
+         "p": "kāixīn"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我今天很开心。",
+       "pinyin": "Wǒ jīntiān hěn kāixīn.",
+       "meaning": {
+        "ko": "나는 오늘 기뻐.",
+        "en": "I'm happy today."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "要",
+       "p": "yào"
+      },
+      {
+       "t": "说",
+       "p": "shuō"
+      },
+      {
+       "t": "对不起",
+       "p": "duìbuqǐ"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "hanzi": "你要说对不起。",
+     "pinyin": "Nǐ yào shuō duìbuqǐ.",
+     "meaning": {
+      "ko": "미안하다고 해야 해.",
+      "en": "You should say sorry."
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "好",
+         "p": "hǎo"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "去",
+         "p": "qù"
+        },
+        {
+         "t": "说",
+         "p": "shuō"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "好，我去说。",
+       "pinyin": "Hǎo, wǒ qù shuō.",
+       "meaning": {
+        "ko": "응, 가서 말할게.",
+        "en": "OK, I'll go and say it."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "相信",
+         "p": "xiāngxìn"
+        },
+        {
+         "t": "你",
+         "p": "nǐ"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我相信你。",
+       "pinyin": "Wǒ xiāngxìn nǐ.",
+       "meaning": {
+        "ko": "너를 믿어.",
+        "en": "I believe in you."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d42d4": {
+   "id": "zh-d42d4",
+   "title": {
+    "ko": "무서워하는 친구",
+    "en": "A scared friend"
+   },
+   "steps": [
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "有点儿",
+       "p": "yǒudiǎnr"
+      },
+      {
+       "t": "害怕",
+       "p": "hàipà"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "hanzi": "我有点儿害怕。",
+     "pinyin": "Wǒ yǒudiǎnr hàipà.",
+     "meaning": {
+      "ko": "나 좀 무서워.",
+      "en": "I'm a little scared."
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "放心",
+         "p": "fàngxīn"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "在",
+         "p": "zài"
+        },
+        {
+         "t": "这儿",
+         "p": "zhèr"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "放心，我在这儿。",
+       "pinyin": "Fàngxīn, wǒ zài zhèr.",
+       "meaning": {
+        "ko": "걱정 마, 내가 여기 있어.",
+        "en": "Don't worry, I'm here."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "孩子",
+         "p": "háizi"
+        },
+        {
+         "t": "在",
+         "p": "zài"
+        },
+        {
+         "t": "哭",
+         "p": "kū"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "孩子在哭。",
+       "pinyin": "Háizi zài kū.",
+       "meaning": {
+        "ko": "아이가 울고 있어.",
+        "en": "The child is crying."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "能",
+       "p": "néng"
+      },
+      {
+       "t": "做",
+       "p": "zuò"
+      },
+      {
+       "t": "好",
+       "p": "hǎo"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "我能做好吗？",
+     "pinyin": "Wǒ néng zuò hǎo ma?",
+     "meaning": {
+      "ko": "나 잘할 수 있을까?",
+      "en": "Can I do it well?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "加油",
+         "p": "jiāyóu"
+        },
+        {
+         "t": "！",
+         "p": ""
+        },
+        {
+         "t": "你",
+         "p": "nǐ"
+        },
+        {
+         "t": "一定",
+         "p": "yídìng"
+        },
+        {
+         "t": "可以",
+         "p": "kěyǐ"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "加油！你一定可以。",
+       "pinyin": "Jiāyóu! nǐ yídìng kěyǐ.",
+       "meaning": {
+        "ko": "힘내! 넌 꼭 할 수 있어.",
+        "en": "Go for it! You can surely do it."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "请",
+         "p": "qǐng"
+        },
+        {
+         "t": "原谅",
+         "p": "yuánliàng"
+        },
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "请原谅我。",
+       "pinyin": "Qǐng yuánliàng wǒ.",
+       "meaning": {
+        "ko": "용서해 줘.",
+        "en": "Please forgive me."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d42d5": {
+   "id": "zh-d42d5",
+   "title": {
+    "ko": "늦어서 미안해",
+    "en": "Sorry I'm late"
+   },
+   "steps": [
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "很",
+       "p": "hěn"
+      },
+      {
+       "t": "抱歉",
+       "p": "bàoqiàn"
+      },
+      {
+       "t": "，",
+       "p": ""
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "来",
+       "p": "lái"
+      },
+      {
+       "t": "晚",
+       "p": "wǎn"
+      },
+      {
+       "t": "了",
+       "p": "le"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "hanzi": "很抱歉，我来晚了。",
+     "pinyin": "Hěn bàoqiàn, wǒ lái wǎn le.",
+     "meaning": {
+      "ko": "늦어서 정말 미안해.",
+      "en": "I'm really sorry I'm late."
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "没关系",
+         "p": "méiguānxi"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "生气",
+         "p": "shēngqì"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "没关系，我不生气。",
+       "pinyin": "Méiguānxi, wǒ bù shēngqì.",
+       "meaning": {
+        "ko": "괜찮아, 화 안 났어.",
+        "en": "It's OK, I'm not angry."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "因为",
+         "p": "yīnwèi"
+        },
+        {
+         "t": "下雨",
+         "p": "xiàyǔ"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "所以",
+         "p": "suǒyǐ"
+        },
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "去",
+         "p": "qù"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "因为下雨，所以我不去。",
+       "pinyin": "Yīnwèi xiàyǔ, suǒyǐ wǒ bù qù.",
+       "meaning": {
+        "ko": "비가 와서 난 안 가.",
+        "en": "It's raining, so I'm not going."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "谢谢",
+       "p": "xièxie"
+      },
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "等",
+       "p": "děng"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "hanzi": "谢谢你等我。",
+     "pinyin": "Xièxie nǐ děng wǒ.",
+     "meaning": {
+      "ko": "기다려 줘서 고마워.",
+      "en": "Thanks for waiting for me."
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "不",
+         "p": "bú"
+        },
+        {
+         "t": "客气",
+         "p": "kèqi"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "不客气。",
+       "pinyin": "Bú kèqi.",
+       "meaning": {
+        "ko": "천만에.",
+        "en": "You're welcome."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "害怕",
+         "p": "hàipà"
+        },
+        {
+         "t": "狗",
+         "p": "gǒu"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我害怕狗。",
+       "pinyin": "Wǒ hàipà gǒu.",
+       "meaning": {
+        "ko": "나는 개가 무서워.",
+        "en": "I'm afraid of dogs."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "days": [
+  {
+   "week": 42,
+   "day": 1,
+   "id": "zh-w42d1",
+   "theme": {
+    "ko": "감정과 기분",
+    "en": "Feelings and moods"
+   },
+   "newWords": [
+    "zh-w42d1-1",
+    "zh-w42d1-2",
+    "zh-w42d1-3",
+    "zh-w42d1-4"
+   ],
+   "sentences": [
+    "zh-s42d1-1",
+    "zh-s42d1-2",
+    "zh-s42d1-3",
+    "zh-s42d1-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q5901",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w42d1-1"
+     },
+     "audio": "心情",
+     "options": [
+      {
+       "meaning": {
+        "ko": "용서하다",
+        "en": "forgive"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "기분",
+        "en": "mood"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "반드시, 꼭",
+        "en": "surely, definitely"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "걱정하다",
+        "en": "worry"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q5902",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w42d1-2"
+     },
+     "audio": "开心",
+     "options": [
+      {
+       "meaning": {
+        "ko": "웃다",
+        "en": "laugh, smile"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "즐겁다, 기쁘다",
+        "en": "happy"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "반드시, 꼭",
+        "en": "surely, definitely"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "무서워하다",
+        "en": "be afraid"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q5903",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w42d1-3"
+     },
+     "audio": "难过",
+     "options": [
+      {
+       "meaning": {
+        "ko": "미안하다",
+        "en": "sorry"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "슬프다",
+        "en": "sad"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "즐겁다, 기쁘다",
+        "en": "happy"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "반드시, 꼭",
+        "en": "surely, definitely"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q5904",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w42d1-4"
+     },
+     "audio": "觉得",
+     "options": [
+      {
+       "meaning": {
+        "ko": "그래서",
+        "en": "so"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "느끼다, 생각하다",
+        "en": "feel, think"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "관심, 걱정해 주다",
+        "en": "care, concern"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "왜냐하면, ~때문에",
+        "en": "because"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q5905",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "기분",
+       "en": "mood"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w42d4-4",
+       "hanzi": "放心",
+       "pinyin": "fàngxīn"
+      },
+      {
+       "word": "zh-w42d1-1",
+       "hanzi": "心情",
+       "pinyin": "xīnqíng"
+      },
+      {
+       "word": "zh-w42d4-3",
+       "hanzi": "相信",
+       "pinyin": "xiāngxìn"
+      },
+      {
+       "word": "zh-w42d3-3",
+       "hanzi": "哭",
+       "pinyin": "kū"
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q5906",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "슬프다",
+       "en": "sad"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w42d2-3",
+       "hanzi": "担心",
+       "pinyin": "dānxīn"
+      },
+      {
+       "word": "zh-w42d3-1",
+       "hanzi": "生气",
+       "pinyin": "shēngqì"
+      },
+      {
+       "word": "zh-w42d4-2",
+       "hanzi": "一定",
+       "pinyin": "yídìng"
+      },
+      {
+       "word": "zh-w42d1-3",
+       "hanzi": "难过",
+       "pinyin": "nánguò"
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q5907",
+     "type": "pick_tone",
+     "audio": "开",
+     "show": {
+      "hanzi": "开"
+     },
+     "syllable": "kāi",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q5908",
+     "type": "pick_tone",
+     "audio": "觉",
+     "show": {
+      "hanzi": "觉"
+     },
+     "syllable": "jué",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q5909",
+     "type": "pinyin_dictation",
+     "audio": "心情",
+     "blocks": [
+      "xīn",
+      "pà",
+      "qíng"
+     ],
+     "answer": [
+      "xīn",
+      "qíng"
+     ],
+     "reveal": {
+      "hanzi": "心情",
+      "pinyin": "xīnqíng"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q5910",
+     "type": "pinyin_dictation",
+     "audio": "觉得",
+     "blocks": [
+      "de",
+      "jué",
+      "dìng"
+     ],
+     "answer": [
+      "jué",
+      "de"
+     ],
+     "reveal": {
+      "hanzi": "觉得",
+      "pinyin": "juéde"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q5911",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "오늘 기분 어때요?",
+       "en": "How are you feeling today?"
+      }
+     },
+     "blocks": [
+      {
+       "t": "怎么样",
+       "p": "zěnmeyàng"
+      },
+      {
+       "t": "今天",
+       "p": "jīntiān"
+      },
+      {
+       "t": "心情",
+       "p": "xīnqíng"
+      },
+      {
+       "t": "你",
+       "p": "nǐ"
+      }
+     ],
+     "answer": [
+      "你",
+      "今天",
+      "心情",
+      "怎么样"
+     ],
+     "sentence": "zh-s42d1-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q5912",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "오늘 기분이 좋아요.",
+       "en": "I'm happy today."
+      }
+     },
+     "blocks": [
+      {
+       "t": "今天",
+       "p": "jīntiān"
+      },
+      {
+       "t": "开心",
+       "p": "kāixīn"
+      },
+      {
+       "t": "很",
+       "p": "hěn"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      }
+     ],
+     "answer": [
+      "我",
+      "今天",
+      "很",
+      "开心"
+     ],
+     "sentence": "zh-s42d1-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q5913",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "今天",
+       "p": "jīntiān"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "怎么样",
+       "p": "zěnmeyàng"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "오늘 기분 어때요?",
+      "en": "How are you feeling today?"
+     },
+     "options": [
+      {
+       "word": "zh-w42d1-1",
+       "hanzi": "心情",
+       "pinyin": "xīnqíng"
+      },
+      {
+       "word": "zh-w42d1-3",
+       "hanzi": "难过",
+       "pinyin": "nánguò"
+      },
+      {
+       "word": "zh-w42d1-4",
+       "hanzi": "觉得",
+       "pinyin": "juéde"
+      },
+      {
+       "word": "zh-w42d1-2",
+       "hanzi": "开心",
+       "pinyin": "kāixīn"
+      }
+     ],
+     "answer": 0,
+     "sentence": "zh-s42d1-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q5914",
+     "type": "listen_true_false",
+     "audio": "你今天心情怎么样？",
+     "sentence": "zh-s42d1-1",
+     "statement": {
+      "ko": "오늘 기분 어때요?",
+      "en": "How are you feeling today?"
+     },
+     "answer": true,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s42d1-1",
+     "zh-s42d1-2",
+     "zh-s42d1-3",
+     "zh-s42d1-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w41d5-1",
+        "zh-w41d5-2",
+        "zh-w41d5-3",
+        "zh-w41d5-4"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w42d1-1",
+        "zh-w42d1-2",
+        "zh-w42d1-3",
+        "zh-w42d1-4"
+       ],
+       "quizzes": [
+        "zh-q5901",
+        "zh-q5902",
+        "zh-q5903",
+        "zh-q5904",
+        "zh-q5905",
+        "zh-q5906"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q5907",
+        "zh-q5908",
+        "zh-q5909",
+        "zh-q5910",
+        "zh-q5914"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q5911",
+        "zh-q5912"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q5913"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d42d1",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w41d5-1",
+        "zh-w41d5-2",
+        "zh-w41d5-3",
+        "zh-w41d5-4"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w42d1-1",
+        "zh-w42d1-2",
+        "zh-w42d1-3",
+        "zh-w42d1-4"
+       ],
+       "sentences": [
+        "zh-s42d1-1",
+        "zh-s42d1-2",
+        "zh-s42d1-3",
+        "zh-s42d1-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q5907",
+        "zh-q5908",
+        "zh-q5909",
+        "zh-q5910",
+        "zh-q5914"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q5911",
+        "zh-q5912"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q5913"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d42d1",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 42,
+   "day": 2,
+   "id": "zh-w42d2",
+   "theme": {
+    "ko": "이유 말하기",
+    "en": "Giving a reason"
+   },
+   "newWords": [
+    "zh-w42d2-1",
+    "zh-w42d2-2",
+    "zh-w42d2-3",
+    "zh-w42d2-4"
+   ],
+   "sentences": [
+    "zh-s42d2-1",
+    "zh-s42d2-2",
+    "zh-s42d2-3",
+    "zh-s42d2-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q5921",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w42d2-1"
+     },
+     "audio": "因为",
+     "options": [
+      {
+       "meaning": {
+        "ko": "왜냐하면, ~때문에",
+        "en": "because"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "걱정하다",
+        "en": "worry"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "미안하다",
+        "en": "sorry"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "믿다",
+        "en": "believe"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q5922",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w42d2-2"
+     },
+     "audio": "所以",
+     "options": [
+      {
+       "meaning": {
+        "ko": "무서워하다",
+        "en": "be afraid"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "그래서",
+        "en": "so"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "힘내다, 파이팅",
+        "en": "go for it, cheer up"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "슬프다",
+        "en": "sad"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q5923",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w42d2-3"
+     },
+     "audio": "担心",
+     "options": [
+      {
+       "meaning": {
+        "ko": "감사하다",
+        "en": "thank, be grateful"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "걱정하다",
+        "en": "worry"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "그래서",
+        "en": "so"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "무서워하다",
+        "en": "be afraid"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q5924",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w42d2-4"
+     },
+     "audio": "问题",
+     "options": [
+      {
+       "meaning": {
+        "ko": "믿다",
+        "en": "believe"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "걱정하다",
+        "en": "worry"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "왜냐하면, ~때문에",
+        "en": "because"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "문제",
+        "en": "problem, question"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q5925",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "왜냐하면, ~때문에",
+       "en": "because"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w42d4-2",
+       "hanzi": "一定",
+       "pinyin": "yídìng"
+      },
+      {
+       "word": "zh-w42d2-1",
+       "hanzi": "因为",
+       "pinyin": "yīnwèi"
+      },
+      {
+       "word": "zh-w42d2-2",
+       "hanzi": "所以",
+       "pinyin": "suǒyǐ"
+      },
+      {
+       "word": "zh-w42d1-3",
+       "hanzi": "难过",
+       "pinyin": "nánguò"
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q5926",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "걱정하다",
+       "en": "worry"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w42d2-2",
+       "hanzi": "所以",
+       "pinyin": "suǒyǐ"
+      },
+      {
+       "word": "zh-w42d2-1",
+       "hanzi": "因为",
+       "pinyin": "yīnwèi"
+      },
+      {
+       "word": "zh-w42d2-3",
+       "hanzi": "担心",
+       "pinyin": "dānxīn"
+      },
+      {
+       "word": "zh-w42d5-1",
+       "hanzi": "感谢",
+       "pinyin": "gǎnxiè"
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q5927",
+     "type": "pick_tone",
+     "audio": "所",
+     "show": {
+      "hanzi": "所"
+     },
+     "syllable": "suǒ",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q5928",
+     "type": "pick_tone",
+     "audio": "问",
+     "show": {
+      "hanzi": "问"
+     },
+     "syllable": "wèn",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 4,
+     "xp": 10
+    },
+    {
+     "id": "zh-q5929",
+     "type": "pinyin_dictation",
+     "audio": "因为",
+     "blocks": [
+      "xiāng",
+      "yīn",
+      "wèi"
+     ],
+     "answer": [
+      "yīn",
+      "wèi"
+     ],
+     "reveal": {
+      "hanzi": "因为",
+      "pinyin": "yīnwèi"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q5930",
+     "type": "pinyin_dictation",
+     "audio": "问题",
+     "blocks": [
+      "tí",
+      "yǐ",
+      "wèn"
+     ],
+     "answer": [
+      "wèn",
+      "tí"
+     ],
+     "reveal": {
+      "hanzi": "问题",
+      "pinyin": "wèntí"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q5931",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "내일 시험이 있어서 걱정돼요.",
+       "en": "I'm worried because I have an exam tomorrow."
+      }
+     },
+     "blocks": [
+      {
+       "t": "考试",
+       "p": "kǎoshì"
+      },
+      {
+       "t": "担心",
+       "p": "dānxīn"
+      },
+      {
+       "t": "有",
+       "p": "yǒu"
+      },
+      {
+       "t": "明天",
+       "p": "míngtiān"
+      },
+      {
+       "t": "很",
+       "p": "hěn"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "所以",
+       "p": "suǒyǐ"
+      },
+      {
+       "t": "因为",
+       "p": "yīnwèi"
+      }
+     ],
+     "answer": [
+      "因为",
+      "明天",
+      "有",
+      "考试",
+      "所以",
+      "我",
+      "很",
+      "担心"
+     ],
+     "sentence": "zh-s42d2-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q5932",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "걱정하지 마세요.",
+       "en": "Don't worry."
+      }
+     },
+     "blocks": [
+      {
+       "t": "要",
+       "p": "yào"
+      },
+      {
+       "t": "担心",
+       "p": "dānxīn"
+      },
+      {
+       "t": "不",
+       "p": "bú"
+      }
+     ],
+     "answer": [
+      "不",
+      "要",
+      "担心"
+     ],
+     "sentence": "zh-s42d2-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q5933",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "明天",
+       "p": "míngtiān"
+      },
+      {
+       "t": "有",
+       "p": "yǒu"
+      },
+      {
+       "t": "考试",
+       "p": "kǎoshì"
+      },
+      {
+       "t": "，",
+       "p": ""
+      },
+      {
+       "t": "所以",
+       "p": "suǒyǐ"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "很",
+       "p": "hěn"
+      },
+      {
+       "t": "担心",
+       "p": "dānxīn"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "내일 시험이 있어서 걱정돼요.",
+      "en": "I'm worried because I have an exam tomorrow."
+     },
+     "options": [
+      {
+       "word": "zh-w42d2-2",
+       "hanzi": "所以",
+       "pinyin": "suǒyǐ"
+      },
+      {
+       "word": "zh-w42d2-3",
+       "hanzi": "担心",
+       "pinyin": "dānxīn"
+      },
+      {
+       "word": "zh-w42d2-1",
+       "hanzi": "因为",
+       "pinyin": "yīnwèi"
+      },
+      {
+       "word": "zh-w42d2-4",
+       "hanzi": "问题",
+       "pinyin": "wèntí"
+      }
+     ],
+     "answer": 2,
+     "sentence": "zh-s42d2-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q5934",
+     "type": "listen_true_false",
+     "audio": "不要担心。",
+     "sentence": "zh-s42d2-2",
+     "statement": {
+      "ko": "내일 시험이 있어서 걱정돼요.",
+      "en": "I'm worried because I have an exam tomorrow."
+     },
+     "answer": false,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s42d1-1",
+     "zh-s42d1-2",
+     "zh-s42d1-3",
+     "zh-s42d1-4",
+     "zh-s42d2-1",
+     "zh-s42d2-2",
+     "zh-s42d2-3",
+     "zh-s42d2-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w42d1-1",
+        "zh-w42d1-2",
+        "zh-w42d1-3",
+        "zh-w42d1-4"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w42d2-1",
+        "zh-w42d2-2",
+        "zh-w42d2-3",
+        "zh-w42d2-4"
+       ],
+       "quizzes": [
+        "zh-q5921",
+        "zh-q5922",
+        "zh-q5923",
+        "zh-q5924",
+        "zh-q5925",
+        "zh-q5926"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q5927",
+        "zh-q5928",
+        "zh-q5929",
+        "zh-q5930",
+        "zh-q5934"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q5931",
+        "zh-q5932"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q5933"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d42d2",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w42d1-1",
+        "zh-w42d1-2",
+        "zh-w42d1-3",
+        "zh-w42d1-4"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w42d2-1",
+        "zh-w42d2-2",
+        "zh-w42d2-3",
+        "zh-w42d2-4"
+       ],
+       "sentences": [
+        "zh-s42d2-1",
+        "zh-s42d2-2",
+        "zh-s42d2-3",
+        "zh-s42d2-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q5927",
+        "zh-q5928",
+        "zh-q5929",
+        "zh-q5930",
+        "zh-q5934"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q5931",
+        "zh-q5932"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q5933"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d42d2",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 42,
+   "day": 3,
+   "id": "zh-w42d3",
+   "theme": {
+    "ko": "화나고 무서울 때",
+    "en": "Angry and scared"
+   },
+   "newWords": [
+    "zh-w42d3-1",
+    "zh-w42d3-2",
+    "zh-w42d3-3",
+    "zh-w42d3-4"
+   ],
+   "sentences": [
+    "zh-s42d3-1",
+    "zh-s42d3-2",
+    "zh-s42d3-3",
+    "zh-s42d3-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q5941",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w42d3-1"
+     },
+     "audio": "生气",
+     "options": [
+      {
+       "meaning": {
+        "ko": "화내다",
+        "en": "get angry"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "힘내다, 파이팅",
+        "en": "go for it, cheer up"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "즐겁다, 기쁘다",
+        "en": "happy"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "느끼다, 생각하다",
+        "en": "feel, think"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q5942",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w42d3-2"
+     },
+     "audio": "害怕",
+     "options": [
+      {
+       "meaning": {
+        "ko": "기분",
+        "en": "mood"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "무서워하다",
+        "en": "be afraid"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "믿다",
+        "en": "believe"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "미안하다",
+        "en": "sorry"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q5943",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w42d3-3"
+     },
+     "audio": "哭",
+     "options": [
+      {
+       "meaning": {
+        "ko": "느끼다, 생각하다",
+        "en": "feel, think"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "울다",
+        "en": "cry"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "힘내다, 파이팅",
+        "en": "go for it, cheer up"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "믿다",
+        "en": "believe"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q5944",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w42d3-4"
+     },
+     "audio": "笑",
+     "options": [
+      {
+       "meaning": {
+        "ko": "웃다",
+        "en": "laugh, smile"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "걱정하다",
+        "en": "worry"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "문제",
+        "en": "problem, question"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "안심하다",
+        "en": "don't worry, rest assured"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q5945",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "화내다",
+       "en": "get angry"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w42d4-3",
+       "hanzi": "相信",
+       "pinyin": "xiāngxìn"
+      },
+      {
+       "word": "zh-w42d1-2",
+       "hanzi": "开心",
+       "pinyin": "kāixīn"
+      },
+      {
+       "word": "zh-w42d3-1",
+       "hanzi": "生气",
+       "pinyin": "shēngqì"
+      },
+      {
+       "word": "zh-w42d2-1",
+       "hanzi": "因为",
+       "pinyin": "yīnwèi"
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q5946",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "울다",
+       "en": "cry"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w42d3-3",
+       "hanzi": "哭",
+       "pinyin": "kū"
+      },
+      {
+       "word": "zh-w42d5-4",
+       "hanzi": "原谅",
+       "pinyin": "yuánliàng"
+      },
+      {
+       "word": "zh-w42d3-1",
+       "hanzi": "生气",
+       "pinyin": "shēngqì"
+      },
+      {
+       "word": "zh-w42d1-2",
+       "hanzi": "开心",
+       "pinyin": "kāixīn"
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q5947",
+     "type": "pick_tone",
+     "audio": "害",
+     "show": {
+      "hanzi": "害"
+     },
+     "syllable": "hài",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 4,
+     "xp": 10
+    },
+    {
+     "id": "zh-q5948",
+     "type": "pick_tone",
+     "audio": "笑",
+     "show": {
+      "hanzi": "笑"
+     },
+     "syllable": "xiào",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 4,
+     "xp": 10
+    },
+    {
+     "id": "zh-q5949",
+     "type": "pinyin_dictation",
+     "audio": "生气",
+     "blocks": [
+      "shēng",
+      "xiào",
+      "qì"
+     ],
+     "answer": [
+      "shēng",
+      "qì"
+     ],
+     "reveal": {
+      "hanzi": "生气",
+      "pinyin": "shēngqì"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q5950",
+     "type": "pinyin_dictation",
+     "audio": "笑",
+     "blocks": [
+      "yīn",
+      "xiào",
+      "suǒ"
+     ],
+     "answer": [
+      "xiào"
+     ],
+     "reveal": {
+      "hanzi": "笑",
+      "pinyin": "xiào"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q5951",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "그는 왜 화났어요?",
+       "en": "Why is he angry?"
+      }
+     },
+     "blocks": [
+      {
+       "t": "为什么",
+       "p": "wèishénme"
+      },
+      {
+       "t": "他",
+       "p": "tā"
+      },
+      {
+       "t": "生气",
+       "p": "shēngqì"
+      }
+     ],
+     "answer": [
+      "他",
+      "为什么",
+      "生气"
+     ],
+     "sentence": "zh-s42d3-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q5952",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "저는 개가 무서워요.",
+       "en": "I'm afraid of dogs."
+      }
+     },
+     "blocks": [
+      {
+       "t": "狗",
+       "p": "gǒu"
+      },
+      {
+       "t": "害怕",
+       "p": "hàipà"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      }
+     ],
+     "answer": [
+      "我",
+      "害怕",
+      "狗"
+     ],
+     "sentence": "zh-s42d3-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q5953",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "他",
+       "p": "tā"
+      },
+      {
+       "t": "为什么",
+       "p": "wèishénme"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "그는 왜 화났어요?",
+      "en": "Why is he angry?"
+     },
+     "options": [
+      {
+       "word": "zh-w42d3-4",
+       "hanzi": "笑",
+       "pinyin": "xiào"
+      },
+      {
+       "word": "zh-w42d3-1",
+       "hanzi": "生气",
+       "pinyin": "shēngqì"
+      },
+      {
+       "word": "zh-w42d3-2",
+       "hanzi": "害怕",
+       "pinyin": "hàipà"
+      },
+      {
+       "word": "zh-w42d3-3",
+       "hanzi": "哭",
+       "pinyin": "kū"
+      }
+     ],
+     "answer": 1,
+     "sentence": "zh-s42d3-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q5954",
+     "type": "listen_true_false",
+     "audio": "孩子在哭。",
+     "sentence": "zh-s42d3-3",
+     "statement": {
+      "ko": "아이가 울고 있어요.",
+      "en": "The child is crying."
+     },
+     "answer": true,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s42d1-1",
+     "zh-s42d1-2",
+     "zh-s42d1-3",
+     "zh-s42d1-4",
+     "zh-s42d2-1",
+     "zh-s42d2-2",
+     "zh-s42d2-3",
+     "zh-s42d2-4",
+     "zh-s42d3-1",
+     "zh-s42d3-2",
+     "zh-s42d3-3",
+     "zh-s42d3-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w42d1-1",
+        "zh-w42d1-2",
+        "zh-w42d2-1",
+        "zh-w42d2-2"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w42d3-1",
+        "zh-w42d3-2",
+        "zh-w42d3-3",
+        "zh-w42d3-4"
+       ],
+       "quizzes": [
+        "zh-q5941",
+        "zh-q5942",
+        "zh-q5943",
+        "zh-q5944",
+        "zh-q5945",
+        "zh-q5946"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q5947",
+        "zh-q5948",
+        "zh-q5949",
+        "zh-q5950",
+        "zh-q5954"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q5951",
+        "zh-q5952"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q5953"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d42d3",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w42d1-1",
+        "zh-w42d1-2",
+        "zh-w42d2-1",
+        "zh-w42d2-2"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w42d3-1",
+        "zh-w42d3-2",
+        "zh-w42d3-3",
+        "zh-w42d3-4"
+       ],
+       "sentences": [
+        "zh-s42d3-1",
+        "zh-s42d3-2",
+        "zh-s42d3-3",
+        "zh-s42d3-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q5947",
+        "zh-q5948",
+        "zh-q5949",
+        "zh-q5950",
+        "zh-q5954"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q5951",
+        "zh-q5952"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q5953"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d42d3",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 42,
+   "day": 4,
+   "id": "zh-w42d4",
+   "theme": {
+    "ko": "힘내요!",
+    "en": "Cheer up!"
+   },
+   "newWords": [
+    "zh-w42d4-1",
+    "zh-w42d4-2",
+    "zh-w42d4-3",
+    "zh-w42d4-4"
+   ],
+   "sentences": [
+    "zh-s42d4-1",
+    "zh-s42d4-2",
+    "zh-s42d4-3",
+    "zh-s42d4-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q5961",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w42d4-1"
+     },
+     "audio": "加油",
+     "options": [
+      {
+       "meaning": {
+        "ko": "느끼다, 생각하다",
+        "en": "feel, think"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "기분",
+        "en": "mood"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "힘내다, 파이팅",
+        "en": "go for it, cheer up"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "감사하다",
+        "en": "thank, be grateful"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q5962",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w42d4-2"
+     },
+     "audio": "一定",
+     "options": [
+      {
+       "meaning": {
+        "ko": "즐겁다, 기쁘다",
+        "en": "happy"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "반드시, 꼭",
+        "en": "surely, definitely"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "그래서",
+        "en": "so"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "관심, 걱정해 주다",
+        "en": "care, concern"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q5963",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w42d4-3"
+     },
+     "audio": "相信",
+     "options": [
+      {
+       "meaning": {
+        "ko": "믿다",
+        "en": "believe"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "문제",
+        "en": "problem, question"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "감사하다",
+        "en": "thank, be grateful"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "왜냐하면, ~때문에",
+        "en": "because"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q5964",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w42d4-4"
+     },
+     "audio": "放心",
+     "options": [
+      {
+       "meaning": {
+        "ko": "웃다",
+        "en": "laugh, smile"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "화내다",
+        "en": "get angry"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "관심, 걱정해 주다",
+        "en": "care, concern"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "안심하다",
+        "en": "don't worry, rest assured"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q5965",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "힘내다, 파이팅",
+       "en": "go for it, cheer up"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w42d4-2",
+       "hanzi": "一定",
+       "pinyin": "yídìng"
+      },
+      {
+       "word": "zh-w42d4-1",
+       "hanzi": "加油",
+       "pinyin": "jiāyóu"
+      },
+      {
+       "word": "zh-w42d1-1",
+       "hanzi": "心情",
+       "pinyin": "xīnqíng"
+      },
+      {
+       "word": "zh-w42d4-4",
+       "hanzi": "放心",
+       "pinyin": "fàngxīn"
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q5966",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "믿다",
+       "en": "believe"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w42d1-2",
+       "hanzi": "开心",
+       "pinyin": "kāixīn"
+      },
+      {
+       "word": "zh-w42d4-3",
+       "hanzi": "相信",
+       "pinyin": "xiāngxìn"
+      },
+      {
+       "word": "zh-w42d5-2",
+       "hanzi": "关心",
+       "pinyin": "guānxīn"
+      },
+      {
+       "word": "zh-w42d3-4",
+       "hanzi": "笑",
+       "pinyin": "xiào"
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q5967",
+     "type": "pick_tone",
+     "audio": "一",
+     "show": {
+      "hanzi": "一"
+     },
+     "syllable": "yí",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q5968",
+     "type": "pick_tone",
+     "audio": "放",
+     "show": {
+      "hanzi": "放"
+     },
+     "syllable": "fàng",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 4,
+     "xp": 10
+    },
+    {
+     "id": "zh-q5969",
+     "type": "pinyin_dictation",
+     "audio": "加油",
+     "blocks": [
+      "yóu",
+      "jiā",
+      "fàng"
+     ],
+     "answer": [
+      "jiā",
+      "yóu"
+     ],
+     "reveal": {
+      "hanzi": "加油",
+      "pinyin": "jiāyóu"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q5970",
+     "type": "pinyin_dictation",
+     "audio": "放心",
+     "blocks": [
+      "fàng",
+      "qiàn",
+      "xīn"
+     ],
+     "answer": [
+      "fàng",
+      "xīn"
+     ],
+     "reveal": {
+      "hanzi": "放心",
+      "pinyin": "fàngxīn"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q5971",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "힘내요! 당신은 꼭 할 수 있어요.",
+       "en": "Go for it! You can surely do it."
+      }
+     },
+     "blocks": [
+      {
+       "t": "可以",
+       "p": "kěyǐ"
+      },
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "加油",
+       "p": "jiāyóu"
+      },
+      {
+       "t": "一定",
+       "p": "yídìng"
+      }
+     ],
+     "answer": [
+      "加油",
+      "你",
+      "一定",
+      "可以"
+     ],
+     "sentence": "zh-s42d4-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q5972",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "당신을 믿어요.",
+       "en": "I believe in you."
+      }
+     },
+     "blocks": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "相信",
+       "p": "xiāngxìn"
+      }
+     ],
+     "answer": [
+      "我",
+      "相信",
+      "你"
+     ],
+     "sentence": "zh-s42d4-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q5973",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "！",
+       "p": ""
+      },
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "一定",
+       "p": "yídìng"
+      },
+      {
+       "t": "可以",
+       "p": "kěyǐ"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "힘내요! 당신은 꼭 할 수 있어요.",
+      "en": "Go for it! You can surely do it."
+     },
+     "options": [
+      {
+       "word": "zh-w42d4-1",
+       "hanzi": "加油",
+       "pinyin": "jiāyóu"
+      },
+      {
+       "word": "zh-w42d4-3",
+       "hanzi": "相信",
+       "pinyin": "xiāngxìn"
+      },
+      {
+       "word": "zh-w42d4-2",
+       "hanzi": "一定",
+       "pinyin": "yídìng"
+      },
+      {
+       "word": "zh-w42d4-4",
+       "hanzi": "放心",
+       "pinyin": "fàngxīn"
+      }
+     ],
+     "answer": 0,
+     "sentence": "zh-s42d4-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q5974",
+     "type": "listen_true_false",
+     "audio": "加油！你一定可以。",
+     "sentence": "zh-s42d4-1",
+     "statement": {
+      "ko": "당신을 믿어요.",
+      "en": "I believe in you."
+     },
+     "answer": false,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s42d2-1",
+     "zh-s42d2-2",
+     "zh-s42d2-3",
+     "zh-s42d2-4",
+     "zh-s42d3-1",
+     "zh-s42d3-2",
+     "zh-s42d3-3",
+     "zh-s42d3-4",
+     "zh-s42d4-1",
+     "zh-s42d4-2",
+     "zh-s42d4-3",
+     "zh-s42d4-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w42d2-1",
+        "zh-w42d2-2",
+        "zh-w42d3-1",
+        "zh-w42d3-2"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w42d4-1",
+        "zh-w42d4-2",
+        "zh-w42d4-3",
+        "zh-w42d4-4"
+       ],
+       "quizzes": [
+        "zh-q5961",
+        "zh-q5962",
+        "zh-q5963",
+        "zh-q5964",
+        "zh-q5965",
+        "zh-q5966"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q5967",
+        "zh-q5968",
+        "zh-q5969",
+        "zh-q5970",
+        "zh-q5974"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q5971",
+        "zh-q5972"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q5973"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d42d4",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w42d2-1",
+        "zh-w42d2-2",
+        "zh-w42d3-1",
+        "zh-w42d3-2"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w42d4-1",
+        "zh-w42d4-2",
+        "zh-w42d4-3",
+        "zh-w42d4-4"
+       ],
+       "sentences": [
+        "zh-s42d4-1",
+        "zh-s42d4-2",
+        "zh-s42d4-3",
+        "zh-s42d4-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q5967",
+        "zh-q5968",
+        "zh-q5969",
+        "zh-q5970",
+        "zh-q5974"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q5971",
+        "zh-q5972"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q5973"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d42d4",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 42,
+   "day": 5,
+   "id": "zh-w42d5",
+   "theme": {
+    "ko": "고마움과 사과",
+    "en": "Thanks and apologies"
+   },
+   "newWords": [
+    "zh-w42d5-1",
+    "zh-w42d5-2",
+    "zh-w42d5-3",
+    "zh-w42d5-4"
+   ],
+   "sentences": [
+    "zh-s42d5-1",
+    "zh-s42d5-2",
+    "zh-s42d5-3",
+    "zh-s42d5-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q5981",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w42d5-1"
+     },
+     "audio": "感谢",
+     "options": [
+      {
+       "meaning": {
+        "ko": "무서워하다",
+        "en": "be afraid"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "왜냐하면, ~때문에",
+        "en": "because"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "감사하다",
+        "en": "thank, be grateful"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "걱정하다",
+        "en": "worry"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q5982",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w42d5-2"
+     },
+     "audio": "关心",
+     "options": [
+      {
+       "meaning": {
+        "ko": "감사하다",
+        "en": "thank, be grateful"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "문제",
+        "en": "problem, question"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "왜냐하면, ~때문에",
+        "en": "because"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "관심, 걱정해 주다",
+        "en": "care, concern"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q5983",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w42d5-3"
+     },
+     "audio": "抱歉",
+     "options": [
+      {
+       "meaning": {
+        "ko": "기분",
+        "en": "mood"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "감사하다",
+        "en": "thank, be grateful"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "왜냐하면, ~때문에",
+        "en": "because"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "미안하다",
+        "en": "sorry"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q5984",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w42d5-4"
+     },
+     "audio": "原谅",
+     "options": [
+      {
+       "meaning": {
+        "ko": "힘내다, 파이팅",
+        "en": "go for it, cheer up"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "감사하다",
+        "en": "thank, be grateful"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "용서하다",
+        "en": "forgive"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "느끼다, 생각하다",
+        "en": "feel, think"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q5985",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "감사하다",
+       "en": "thank, be grateful"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w42d3-3",
+       "hanzi": "哭",
+       "pinyin": "kū"
+      },
+      {
+       "word": "zh-w42d5-4",
+       "hanzi": "原谅",
+       "pinyin": "yuánliàng"
+      },
+      {
+       "word": "zh-w42d3-4",
+       "hanzi": "笑",
+       "pinyin": "xiào"
+      },
+      {
+       "word": "zh-w42d5-1",
+       "hanzi": "感谢",
+       "pinyin": "gǎnxiè"
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q5986",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "미안하다",
+       "en": "sorry"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w42d1-1",
+       "hanzi": "心情",
+       "pinyin": "xīnqíng"
+      },
+      {
+       "word": "zh-w42d1-3",
+       "hanzi": "难过",
+       "pinyin": "nánguò"
+      },
+      {
+       "word": "zh-w42d5-3",
+       "hanzi": "抱歉",
+       "pinyin": "bàoqiàn"
+      },
+      {
+       "word": "zh-w42d3-4",
+       "hanzi": "笑",
+       "pinyin": "xiào"
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q5987",
+     "type": "pick_tone",
+     "audio": "关",
+     "show": {
+      "hanzi": "关"
+     },
+     "syllable": "guān",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q5988",
+     "type": "pick_tone",
+     "audio": "原",
+     "show": {
+      "hanzi": "原"
+     },
+     "syllable": "yuán",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q5989",
+     "type": "pinyin_dictation",
+     "audio": "感谢",
+     "blocks": [
+      "yuán",
+      "xiè",
+      "gǎn"
+     ],
+     "answer": [
+      "gǎn",
+      "xiè"
+     ],
+     "reveal": {
+      "hanzi": "感谢",
+      "pinyin": "gǎnxiè"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q5990",
+     "type": "pinyin_dictation",
+     "audio": "原谅",
+     "blocks": [
+      "liàng",
+      "yǐ",
+      "yuán"
+     ],
+     "answer": [
+      "yuán",
+      "liàng"
+     ],
+     "reveal": {
+      "hanzi": "原谅",
+      "pinyin": "yuánliàng"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q5991",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "걱정해 줘서 고마워요.",
+       "en": "Thank you for your concern."
+      }
+     },
+     "blocks": [
+      {
+       "t": "感谢",
+       "p": "gǎnxiè"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "关心",
+       "p": "guānxīn"
+      }
+     ],
+     "answer": [
+      "感谢",
+      "你",
+      "的",
+      "关心"
+     ],
+     "sentence": "zh-s42d5-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q5992",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "늦어서 정말 미안해요.",
+       "en": "I'm very sorry I'm late."
+      }
+     },
+     "blocks": [
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "了",
+       "p": "le"
+      },
+      {
+       "t": "晚",
+       "p": "wǎn"
+      },
+      {
+       "t": "很",
+       "p": "hěn"
+      },
+      {
+       "t": "抱歉",
+       "p": "bàoqiàn"
+      },
+      {
+       "t": "来",
+       "p": "lái"
+      }
+     ],
+     "answer": [
+      "很",
+      "抱歉",
+      "我",
+      "来",
+      "晚",
+      "了"
+     ],
+     "sentence": "zh-s42d5-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q5993",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "关心",
+       "p": "guānxīn"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "걱정해 줘서 고마워요.",
+      "en": "Thank you for your concern."
+     },
+     "options": [
+      {
+       "word": "zh-w42d5-1",
+       "hanzi": "感谢",
+       "pinyin": "gǎnxiè"
+      },
+      {
+       "word": "zh-w42d5-2",
+       "hanzi": "关心",
+       "pinyin": "guānxīn"
+      },
+      {
+       "word": "zh-w42d5-3",
+       "hanzi": "抱歉",
+       "pinyin": "bàoqiàn"
+      },
+      {
+       "word": "zh-w42d5-4",
+       "hanzi": "原谅",
+       "pinyin": "yuánliàng"
+      }
+     ],
+     "answer": 0,
+     "sentence": "zh-s42d5-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q5994",
+     "type": "listen_true_false",
+     "audio": "很抱歉，我来晚了。",
+     "sentence": "zh-s42d5-2",
+     "statement": {
+      "ko": "늦어서 정말 미안해요.",
+      "en": "I'm very sorry I'm late."
+     },
+     "answer": true,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s42d3-1",
+     "zh-s42d3-2",
+     "zh-s42d3-3",
+     "zh-s42d3-4",
+     "zh-s42d4-1",
+     "zh-s42d4-2",
+     "zh-s42d4-3",
+     "zh-s42d4-4",
+     "zh-s42d5-1",
+     "zh-s42d5-2",
+     "zh-s42d5-3",
+     "zh-s42d5-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w42d3-1",
+        "zh-w42d3-2",
+        "zh-w42d4-1",
+        "zh-w42d4-2"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w42d5-1",
+        "zh-w42d5-2",
+        "zh-w42d5-3",
+        "zh-w42d5-4"
+       ],
+       "quizzes": [
+        "zh-q5981",
+        "zh-q5982",
+        "zh-q5983",
+        "zh-q5984",
+        "zh-q5985",
+        "zh-q5986"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q5987",
+        "zh-q5988",
+        "zh-q5989",
+        "zh-q5990",
+        "zh-q5994"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q5991",
+        "zh-q5992"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q5993"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d42d5",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w42d3-1",
+        "zh-w42d3-2",
+        "zh-w42d4-1",
+        "zh-w42d4-2"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w42d5-1",
+        "zh-w42d5-2",
+        "zh-w42d5-3",
+        "zh-w42d5-4"
+       ],
+       "sentences": [
+        "zh-s42d5-1",
+        "zh-s42d5-2",
+        "zh-s42d5-3",
+        "zh-s42d5-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q5987",
+        "zh-q5988",
+        "zh-q5989",
+        "zh-q5990",
+        "zh-q5994"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q5991",
+        "zh-q5992"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q5993"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d42d5",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 42,
+   "day": 6,
+   "id": "zh-w42d6",
+   "theme": {
+    "ko": "모의고사와 위로 대화",
+    "en": "Mock test and a comforting chat"
+   },
+   "newWords": [],
+   "sentences": [],
+   "quizzes": [
+    {
+     "id": "zh-q6001",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w42d3-2"
+     },
+     "audio": "害怕",
+     "options": [
+      {
+       "meaning": {
+        "ko": "왜냐하면, ~때문에",
+        "en": "because"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "즐겁다, 기쁘다",
+        "en": "happy"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "무서워하다",
+        "en": "be afraid"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "힘내다, 파이팅",
+        "en": "go for it, cheer up"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q6002",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w42d1-4"
+     },
+     "audio": "觉得",
+     "options": [
+      {
+       "meaning": {
+        "ko": "반드시, 꼭",
+        "en": "surely, definitely"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "기분",
+        "en": "mood"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "느끼다, 생각하다",
+        "en": "feel, think"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "즐겁다, 기쁘다",
+        "en": "happy"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q6003",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "즐겁다, 기쁘다",
+       "en": "happy"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w42d1-2",
+       "hanzi": "开心",
+       "pinyin": "kāixīn"
+      },
+      {
+       "word": "zh-w42d3-4",
+       "hanzi": "笑",
+       "pinyin": "xiào"
+      },
+      {
+       "word": "zh-w42d5-2",
+       "hanzi": "关心",
+       "pinyin": "guānxīn"
+      },
+      {
+       "word": "zh-w42d2-2",
+       "hanzi": "所以",
+       "pinyin": "suǒyǐ"
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q6004",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "슬프다",
+       "en": "sad"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w42d2-3",
+       "hanzi": "担心",
+       "pinyin": "dānxīn"
+      },
+      {
+       "word": "zh-w42d3-2",
+       "hanzi": "害怕",
+       "pinyin": "hàipà"
+      },
+      {
+       "word": "zh-w42d1-3",
+       "hanzi": "难过",
+       "pinyin": "nánguò"
+      },
+      {
+       "word": "zh-w42d4-4",
+       "hanzi": "放心",
+       "pinyin": "fàngxīn"
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q6005",
+     "type": "listen_true_false",
+     "audio": "他为什么生气？",
+     "sentence": "zh-s42d3-1",
+     "statement": {
+      "ko": "그는 왜 화났어요?",
+      "en": "Why is he angry?"
+     },
+     "answer": true,
+     "xp": 10
+    },
+    {
+     "id": "zh-q6006",
+     "type": "listen_true_false",
+     "audio": "加油！你一定可以。",
+     "sentence": "zh-s42d4-1",
+     "statement": {
+      "ko": "비가 와서 안 가요.",
+      "en": "It's raining, so I'm not going."
+     },
+     "answer": false,
+     "xp": 10
+    },
+    {
+     "id": "zh-q6007",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "他",
+       "p": "tā"
+      },
+      {
+       "t": "为什么",
+       "p": "wèishénme"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "그는 왜 화났어요?",
+      "en": "Why is he angry?"
+     },
+     "options": [
+      {
+       "word": "zh-w42d5-1",
+       "hanzi": "感谢",
+       "pinyin": "gǎnxiè"
+      },
+      {
+       "word": "zh-w42d3-1",
+       "hanzi": "生气",
+       "pinyin": "shēngqì"
+      },
+      {
+       "word": "zh-w42d4-2",
+       "hanzi": "一定",
+       "pinyin": "yídìng"
+      },
+      {
+       "word": "zh-w42d5-4",
+       "hanzi": "原谅",
+       "pinyin": "yuánliàng"
+      }
+     ],
+     "answer": 1,
+     "sentence": "zh-s42d3-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q6008",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "！",
+       "p": ""
+      },
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "一定",
+       "p": "yídìng"
+      },
+      {
+       "t": "可以",
+       "p": "kěyǐ"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "힘내요! 당신은 꼭 할 수 있어요.",
+      "en": "Go for it! You can surely do it."
+     },
+     "options": [
+      {
+       "word": "zh-w42d2-4",
+       "hanzi": "问题",
+       "pinyin": "wèntí"
+      },
+      {
+       "word": "zh-w42d4-1",
+       "hanzi": "加油",
+       "pinyin": "jiāyóu"
+      },
+      {
+       "word": "zh-w42d1-4",
+       "hanzi": "觉得",
+       "pinyin": "juéde"
+      },
+      {
+       "word": "zh-w42d2-1",
+       "hanzi": "因为",
+       "pinyin": "yīnwèi"
+      }
+     ],
+     "answer": 1,
+     "sentence": "zh-s42d4-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q6009",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "힘내요! 당신은 꼭 할 수 있어요.",
+       "en": "Go for it! You can surely do it."
+      }
+     },
+     "blocks": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "可以",
+       "p": "kěyǐ"
+      },
+      {
+       "t": "加油",
+       "p": "jiāyóu"
+      },
+      {
+       "t": "一定",
+       "p": "yídìng"
+      }
+     ],
+     "answer": [
+      "加油",
+      "你",
+      "一定",
+      "可以"
+     ],
+     "sentence": "zh-s42d4-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q6010",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w42d2-4"
+     },
+     "audio": "问题",
+     "options": [
+      {
+       "meaning": {
+        "ko": "용서하다",
+        "en": "forgive"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "걱정하다",
+        "en": "worry"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "반드시, 꼭",
+        "en": "surely, definitely"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "문제",
+        "en": "problem, question"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s42d3-1",
+     "zh-s42d3-2",
+     "zh-s42d3-3",
+     "zh-s42d3-4",
+     "zh-s42d4-1",
+     "zh-s42d4-2",
+     "zh-s42d4-3",
+     "zh-s42d4-4",
+     "zh-s42d5-1",
+     "zh-s42d5-2",
+     "zh-s42d5-3",
+     "zh-s42d5-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "mini_mock",
+       "minutes": 60,
+       "quizzes": [
+        "zh-q6001",
+        "zh-q6002",
+        "zh-q6003",
+        "zh-q6004",
+        "zh-q6005",
+        "zh-q6006",
+        "zh-q6007",
+        "zh-q6008",
+        "zh-q6009",
+        "zh-q6010"
+       ]
+      },
+      {
+       "block": "mistake_review",
+       "minutes": 30,
+       "srsWords": [
+        "zh-w42d1-1",
+        "zh-w42d2-2",
+        "zh-w42d3-3",
+        "zh-w42d4-1",
+        "zh-w42d5-4",
+        "zh-w42d5-2"
+       ]
+      },
+      {
+       "block": "weak_words",
+       "minutes": 20,
+       "srsWords": [
+        "zh-w42d2-4",
+        "zh-w42d3-4",
+        "zh-w42d5-2",
+        "zh-w42d5-3"
+       ]
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "story_mission",
+       "minutes": 60,
+       "mission": "zh-m42",
+       "quizzes": []
+      },
+      {
+       "block": "review",
+       "minutes": 50,
+       "srsWords": [
+        "zh-w42d1-1",
+        "zh-w42d2-2",
+        "zh-w42d3-3",
+        "zh-w42d4-1",
+        "zh-w42d5-4",
+        "zh-w42d5-2"
+       ]
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

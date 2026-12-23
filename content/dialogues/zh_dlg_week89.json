@@ -1,0 +1,47 @@
+[
+ { "title": { "ko": "베이징 가 봤어?", "en": "Been to Beijing?" }, "steps": [
+  { "sp": "朋友", "tok": "你/nǐ 去过/qùguo 北京/Běijīng 吗/ma ？/", "ko": "베이징 가 봤어?", "en": "Have you been to Beijing?" },
+  { "choose": [
+    { "tok": "去过/qùguo ， 我/wǒ 去/qù 了/le 故宫/Gùgōng 和/hé 长城/Chángchéng 。/", "ko": "가 봤어, 자금성이랑 만리장성 갔어.", "en": "Yes — I went to the Forbidden City and the Great Wall.", "ok": true },
+    { "tok": "我/wǒ 把/bǎ 旧/jiù 衣服/yīfu 捐/juān 了/le 。/", "ko": "헌 옷을 기부했어.", "en": "I donated my old clothes.", "ok": false } ] },
+  { "sp": "朋友", "tok": "冬天/dōngtiān 去/qù 冷/lěng 不/bu 冷/lěng ？/", "ko": "겨울에 가면 추워?", "en": "Is it cold in winter?" },
+  { "choose": [
+    { "tok": "特别/tèbié 冷/lěng ， 北方/běifāng 的/de 冬天/dōngtiān 要/yào 穿/chuān 很/hěn 多/duō 。/", "ko": "엄청 추워, 북쪽 겨울엔 많이 껴입어야 해.", "en": "Freezing — you need lots of layers in a northern winter.", "ok": true },
+    { "tok": "我/wǒ 周末/zhōumò 做/zuò 义工/yìgōng 。/", "ko": "난 주말에 봉사해.", "en": "I volunteer at weekends.", "ok": false } ] } ] },
+ { "title": { "ko": "상하이 야경", "en": "Shanghai at night" }, "steps": [
+  { "sp": "同事", "tok": "下/xià 个/ge 月/yuè 我/wǒ 去/qù 上海/Shànghǎi 出差/chūchāi 。/", "ko": "다음 달에 상하이로 출장 가.", "en": "I'm on a business trip to Shanghai next month." },
+  { "choose": [
+    { "tok": "晚上/wǎnshang 一定/yídìng 要/yào 去/qù 外滩/Wàitān 看/kàn 夜景/yèjǐng 。/", "ko": "밤에 꼭 와이탄 가서 야경 봐.", "en": "Make sure you see the Bund at night.", "ok": true },
+    { "tok": "老人/lǎorén 最/zuì 需要/xūyào 陪伴/péibàn 。/", "ko": "어르신들은 말동무가 제일 필요해.", "en": "The elderly need company most.", "ok": false } ] },
+  { "sp": "同事", "tok": "上海/Shànghǎi 人/rén 多/duō 吗/ma ？/", "ko": "상하이 사람 많아?", "en": "Is Shanghai crowded?" },
+  { "choose": [
+    { "tok": "人口/rénkǒu 很/hěn 多/duō ， 非常/fēicháng 繁华/fánhuá 。/", "ko": "인구가 아주 많고 정말 번화해.", "en": "Huge population — very bustling.", "ok": true },
+    { "tok": "献血/xiànxuè 一点儿/yìdiǎnr 也/yě 不/bù 疼/téng 。/", "ko": "헌혈은 하나도 안 아파.", "en": "Giving blood doesn't hurt at all.", "ok": false } ] } ] },
+ { "title": { "ko": "시안 가면 뭐 해?", "en": "What to do in Xi'an?" }, "steps": [
+  { "sp": "朋友", "tok": "去/qù 西安/Xī'ān 应该/yīnggāi 看/kàn 什么/shénme ？/", "ko": "시안 가면 뭘 봐야 해?", "en": "What should I see in Xi'an?" },
+  { "choose": [
+    { "tok": "兵马俑/bīngmǎyǒng 一定/yídìng 要/yào 去/qù ， 很/hěn 值得/zhíde 。/", "ko": "병마용은 꼭 가, 갈 만해.", "en": "Don't miss the Terracotta Warriors — well worth it.", "ok": true },
+    { "tok": "我/wǒ 想/xiǎng 去/qù 山区/shānqū 支教/zhījiào 。/", "ko": "산간 지역에 교육 봉사 가고 싶어.", "en": "I want to teach in the mountains.", "ok": false } ] },
+  { "sp": "朋友", "tok": "那里/nàlǐ 有/yǒu 什么/shénme 好吃/hǎochī 的/de ？/", "ko": "거기 맛있는 거 뭐 있어?", "en": "What's good to eat there?" },
+  { "choose": [
+    { "tok": "西安/Xī'ān 的/de 小吃/xiǎochī 又/yòu 便宜/piányi 又/yòu 好吃/hǎochī 。/", "ko": "시안 길거리 음식은 싸고 맛있어.", "en": "Xi'an street food is cheap and delicious.", "ok": true },
+    { "tok": "这个/zhège 活动/huódòng 是/shì 学校/xuéxiào 组织/zǔzhī 的/de 。/", "ko": "이 활동은 학교에서 조직했어.", "en": "The school organised this.", "ok": false } ] } ] },
+ { "title": { "ko": "훠궈 먹으러 청두로", "en": "Hotpot in Chengdu" }, "steps": [
+  { "sp": "朋友", "tok": "成都/Chéngdū 有/yǒu 什么/shénme 特色/tèsè ？/", "ko": "청두는 뭐가 특색이야?", "en": "What's special about Chengdu?" },
+  { "choose": [
+    { "tok": "成都/Chéngdū 以/yǐ 火锅/huǒguō 和/hé 大熊猫/dàxióngmāo 有名/yǒumíng 。/", "ko": "청두는 훠궈랑 판다로 유명해.", "en": "Chengdu's famous for hotpot and pandas.", "ok": true },
+    { "tok": "她/tā 是/shì 很/hěn 善良/shànliáng 的/de 人/rén 。/", "ko": "그녀는 아주 착한 사람이야.", "en": "She's very kind.", "ok": false } ] },
+  { "sp": "朋友", "tok": "可是/kěshì 我/wǒ 不/bù 能/néng 吃/chī 辣/là 。/", "ko": "그런데 나 매운 거 못 먹어.", "en": "But I can't eat spicy food." },
+  { "choose": [
+    { "tok": "没/méi 关系/guānxi ， 可以/kěyǐ 点/diǎn 不/bú 辣/là 的/de 锅/guō 。/", "ko": "괜찮아, 안 매운 냄비로 시키면 돼.", "en": "No problem — you can order a non-spicy pot.", "ok": true },
+    { "tok": "地震/dìzhèn 以后/yǐhòu 很/hěn 多/duō 人/rén 捐款/juānkuǎn 。/", "ko": "지진 후에 많은 사람이 기부했어.", "en": "Many donated after the quake.", "ok": false } ] } ] },
+ { "title": { "ko": "자유 여행 vs 단체 관광", "en": "Solo or tour group?" }, "steps": [
+  { "sp": "妈妈", "tok": "你/nǐ 一个人/yígèrén 去/qù 中国/Zhōngguó ， 跟/gēn 旅游团/lǚyóutuán 吗/ma ？/", "ko": "혼자 중국 가는데 단체 관광으로 가니?", "en": "Going to China alone — with a tour group?" },
+  { "choose": [
+    { "tok": "不/bù ， 我/wǒ 想/xiǎng 自由行/zìyóuxíng ， 攻略/gōnglüè 都/dōu 看/kàn 好/hǎo 了/le 。/", "ko": "아니요, 자유 여행 하려고요, 여행 정보 다 봐 뒀어요.", "en": "No — I'm going independently; I've read all the tips.", "ok": true },
+    { "tok": "我/wǒ 每/měi 个/ge 月/yuè 去/qù 一/yí 次/cì 敬老院/jìnglǎoyuàn 。/", "ko": "매달 한 번 양로원에 가요.", "en": "I visit the care home monthly.", "ok": false } ] },
+  { "sp": "妈妈", "tok": "注意/zhùyì 安全/ānquán ， 每天/měitiān 给/gěi 我/wǒ 打/dǎ 电话/diànhuà 。/", "ko": "안전 조심하고, 매일 전화해.", "en": "Stay safe and call me every day." },
+  { "choose": [
+    { "tok": "放心/fàngxīn ， 我/wǒ 每天/měitiān 给/gěi 你/nǐ 发/fā 照片/zhàopiàn 。/", "ko": "걱정 마세요, 매일 사진 보낼게요.", "en": "Don't worry — I'll send you photos every day.", "ok": true },
+    { "tok": "帮助/bāngzhù 别人/biérén 不/bù 需要/xūyào 回报/huíbào 。/", "ko": "남을 도울 땐 보답이 필요 없어요.", "en": "Helping needs no reward.", "ok": false } ] } ] }
+]

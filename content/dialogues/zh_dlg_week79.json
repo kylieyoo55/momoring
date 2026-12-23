@@ -1,0 +1,47 @@
+[
+ { "title": { "ko": "선물로 받은 차", "en": "Tea as a gift" }, "steps": [
+  { "sp": "同事", "tok": "这/zhè 是/shì 我/wǒ 老家/lǎojiā 的/de 茶叶/cháyè ， 送/sòng 给/gěi 你/nǐ 。/", "ko": "이거 우리 고향 찻잎이야, 선물이야.", "en": "These are tea leaves from my hometown — for you." },
+  { "choose": [
+   { "tok": "谢谢/xièxie ！ 是/shì 绿茶/lǜchá 吗/ma ？/", "ko": "고마워! 녹차야?", "en": "Thanks! Is it green tea?", "ok": true },
+   { "tok": "他/tā 从/cóng 小/xiǎo 学/xué 武术/wǔshù 。/", "ko": "그는 어릴 때부터 무술을 배웠어.", "en": "He's done martial arts since childhood.", "ok": false } ] },
+  { "sp": "同事", "tok": "对/duì ， 泡茶/pàochá 的/de 水/shuǐ 不/bú 要/yào 太/tài 热/rè 。/", "ko": "응, 차 우릴 물은 너무 뜨거우면 안 돼.", "en": "Yes — the water shouldn't be too hot." },
+  { "choose": [
+   { "tok": "知道/zhīdào 了/le ， 我/wǒ 回家/huíjiā 就/jiù 试试/shìshi 。/", "ko": "알았어, 집에 가서 바로 해 볼게.", "en": "Got it — I'll try it at home.", "ok": true },
+   { "tok": "她/tā 穿/chuān 旗袍/qípáo 很/hěn 漂亮/piàoliang 。/", "ko": "그녀는 치파오가 예뻐.", "en": "She looks lovely in a qipao.", "ok": false } ] } ] },
+ { "title": { "ko": "서예 수업", "en": "Calligraphy class" }, "steps": [
+  { "sp": "老师", "tok": "用/yòng 毛笔/máobǐ 的/de 时候/shíhou ， 手/shǒu 要/yào 放松/fàngsōng 。/", "ko": "붓을 쓸 때 손에 힘을 빼야 해요.", "en": "Relax your hand when using the brush." },
+  { "choose": [
+   { "tok": "好/hǎo 的/de ， 老师/lǎoshī ， 这样/zhèyàng 对/duì 吗/ma ？/", "ko": "네, 선생님, 이렇게 하면 돼요?", "en": "OK, teacher — like this?", "ok": true },
+   { "tok": "我们/wǒmen 去/qù 茶馆/cháguǎn 。/", "ko": "우리 찻집 가.", "en": "We're going to a teahouse.", "ok": false } ] },
+  { "sp": "老师", "tok": "很/hěn 好/hǎo ！ 你/nǐ 写/xiě 得/de 越来越/yuèláiyuè 好/hǎo 了/le 。/", "ko": "좋아요! 글씨가 점점 좋아지네요.", "en": "Good! Your writing keeps getting better." },
+  { "choose": [
+   { "tok": "谢谢/xièxie ， 我/wǒ 每天/měitiān 都/dōu 在/zài 家/jiā 练/liàn 。/", "ko": "감사합니다, 매일 집에서 연습해요.", "en": "Thanks — I practise at home every day.", "ok": true },
+   { "tok": "针灸/zhēnjiǔ 疼/téng 不/bu 疼/téng ？/", "ko": "침 맞으면 아파요?", "en": "Does acupuncture hurt?", "ok": false } ] } ] },
+ { "title": { "ko": "경극 보러 가자", "en": "Off to the opera" }, "steps": [
+  { "sp": "朋友", "tok": "周六/zhōuliù 有/yǒu 京剧/jīngjù 表演/biǎoyǎn ， 你/nǐ 想/xiǎng 去/qù 吗/ma ？/", "ko": "토요일에 경극 공연 있는데 갈래?", "en": "There's Peking opera on Saturday — want to go?" },
+  { "choose": [
+   { "tok": "想/xiǎng ！ 可是/kěshì 我/wǒ 怕/pà 听/tīng 不/bu 懂/dǒng 。/", "ko": "가고 싶어! 근데 못 알아들을까 봐 걱정돼.", "en": "Yes! But I'm worried I won't understand.", "ok": true },
+   { "tok": "我/wǒ 学/xué 了/le 三/sān 个/ge 月/yuè 太极拳/tàijíquán 。/", "ko": "태극권을 석 달 배웠어.", "en": "I've done tai chi for three months.", "ok": false } ] },
+  { "sp": "朋友", "tok": "没关系/méiguānxi ， 京剧/jīngjù 是/shì 用/yòng 眼睛/yǎnjing 欣赏/xīnshǎng 的/de 艺术/yìshù 。/", "ko": "괜찮아, 경극은 눈으로 감상하는 예술이야.", "en": "Don't worry — opera is an art you enjoy with your eyes." },
+  { "choose": [
+   { "tok": "那/nà 好/hǎo ， 我们/wǒmen 一起/yìqǐ 去/qù 。/", "ko": "그럼 좋아, 같이 가자.", "en": "Great, let's go together.", "ok": true },
+   { "tok": "这/zhè 是/shì 我/wǒ 老家/lǎojiā 的/de 茶叶/cháyè 。/", "ko": "이건 우리 고향 찻잎이야.", "en": "These are tea leaves from my hometown.", "ok": false } ] } ] },
+ { "title": { "ko": "공원의 태극권", "en": "Tai chi in the park" }, "steps": [
+  { "sp": "爷爷", "tok": "小/xiǎo 朋友/péngyou ， 你/nǐ 想/xiǎng 学/xué 太极拳/tàijíquán 吗/ma ？/", "ko": "얘야, 태극권 배워 보고 싶니?", "en": "Young one, want to learn tai chi?" },
+  { "choose": [
+   { "tok": "想/xiǎng ， 可是/kěshì 难/nán 不/bu 难/nán ？/", "ko": "배우고 싶어요, 근데 어려워요?", "en": "I'd love to — is it hard?", "ok": true },
+   { "tok": "用/yòng 毛笔/máobǐ 写字/xiězì 很/hěn 难/nán 。/", "ko": "붓으로 쓰는 건 어려워요.", "en": "Brush writing is hard.", "ok": false } ] },
+  { "sp": "爷爷", "tok": "不/bù 难/nán ， 每天/měitiān 早上/zǎoshang 来/lái 练/liàn ， 一/yí 个/ge 月/yuè 就/jiù 能/néng 学会/xuéhuì 。/", "ko": "안 어려워, 매일 아침 와서 연습하면 한 달이면 배워.", "en": "Not hard — come practise every morning and you'll get it in a month." },
+  { "choose": [
+   { "tok": "太/tài 好/hǎo 了/le ， 我/wǒ 明天/míngtiān 早上/zǎoshang 就/jiù 来/lái 。/", "ko": "잘됐다, 내일 아침에 바로 올게요.", "en": "Great — I'll come tomorrow morning.", "ok": true },
+   { "tok": "窗户/chuānghu 上/shang 有/yǒu 剪纸/jiǎnzhǐ 。/", "ko": "창문에 종이 공예가 있어요.", "en": "There are paper cuts on the window.", "ok": false } ] } ] },
+ { "title": { "ko": "한의원에서", "en": "At the Chinese doctor's" }, "steps": [
+  { "sp": "中医", "tok": "你/nǐ 哪儿/nǎr 不/bù 舒服/shūfu ？/", "ko": "어디가 불편하세요?", "en": "What's bothering you?" },
+  { "choose": [
+   { "tok": "我/wǒ 最近/zuìjìn 常常/chángcháng 头疼/tóuténg ， 睡/shuì 不/bu 好/hǎo 。/", "ko": "요즘 자주 머리가 아프고 잠을 잘 못 자요.", "en": "I often get headaches and sleep badly lately.", "ok": true },
+   { "tok": "很/hěn 多/duō 外国人/wàiguórén 喜欢/xǐhuan 功夫/gōngfu 。/", "ko": "많은 외국인이 쿵후를 좋아해요.", "en": "Lots of foreigners like kung fu.", "ok": false } ] },
+  { "sp": "中医", "tok": "压力/yālì 太/tài 大/dà 了/le 。 我/wǒ 给/gěi 你/nǐ 做/zuò 针灸/zhēnjiǔ ， 好/hǎo 吗/ma ？/", "ko": "스트레스가 너무 많네요. 침 놔 드릴까요?", "en": "Too much stress. Shall I give you acupuncture?" },
+  { "choose": [
+   { "tok": "好/hǎo ， 可是/kěshì 疼/téng 不/bu 疼/téng ？/", "ko": "네, 근데 아파요?", "en": "OK — but does it hurt?", "ok": true },
+   { "tok": "今天/jīntiān 的/de 表演/biǎoyǎn 很/hěn 精彩/jīngcǎi 。/", "ko": "오늘 공연 멋졌어요.", "en": "Today's show was great.", "ok": false } ] } ] }
+]

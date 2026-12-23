@@ -1,0 +1,6525 @@
+{
+ "meta": {
+  "app": "Momoring",
+  "language": "zh",
+  "scope": "week 65",
+  "version": "2026-12-23",
+  "nativeLanguages": [
+   "ko",
+   "en"
+  ],
+  "tracks": [
+   "exam",
+   "conversation"
+  ],
+  "rules": {
+   "romanizationUnderEveryChineseItem": true,
+   "maxShadowingSentencesPerDay": 10,
+   "speechRecognition": false,
+   "minutesPerDay": 120,
+   "answerChecking": "on-device (option index, block order)"
+  }
+ },
+ "words": {
+  "zh-w65d1-1": {
+   "id": "zh-w65d1-1",
+   "hanzi": "社会",
+   "pinyin": "shèhuì",
+   "meaning": {
+    "ko": "사회",
+    "en": "society"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 65,
+   "day": 1
+  },
+  "zh-w65d1-2": {
+   "id": "zh-w65d1-2",
+   "hanzi": "发展",
+   "pinyin": "fāzhǎn",
+   "meaning": {
+    "ko": "발전하다",
+    "en": "develop"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 65,
+   "day": 1
+  },
+  "zh-w65d1-3": {
+   "id": "zh-w65d1-3",
+   "hanzi": "经济",
+   "pinyin": "jīngjì",
+   "meaning": {
+    "ko": "경제",
+    "en": "economy"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 65,
+   "day": 1
+  },
+  "zh-w65d1-4": {
+   "id": "zh-w65d1-4",
+   "hanzi": "世界",
+   "pinyin": "shìjiè",
+   "meaning": {
+    "ko": "세계",
+    "en": "world"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 65,
+   "day": 1
+  },
+  "zh-w65d2-1": {
+   "id": "zh-w65d2-1",
+   "hanzi": "互联网",
+   "pinyin": "hùliánwǎng",
+   "meaning": {
+    "ko": "인터넷",
+    "en": "the internet"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 65,
+   "day": 2
+  },
+  "zh-w65d2-2": {
+   "id": "zh-w65d2-2",
+   "hanzi": "网络",
+   "pinyin": "wǎngluò",
+   "meaning": {
+    "ko": "네트워크, 인터넷",
+    "en": "network, online"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 65,
+   "day": 2
+  },
+  "zh-w65d2-3": {
+   "id": "zh-w65d2-3",
+   "hanzi": "直播",
+   "pinyin": "zhíbō",
+   "meaning": {
+    "ko": "생방송, 라이브",
+    "en": "livestream"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 65,
+   "day": 2
+  },
+  "zh-w65d2-4": {
+   "id": "zh-w65d2-4",
+   "hanzi": "数据",
+   "pinyin": "shùjù",
+   "meaning": {
+    "ko": "데이터",
+    "en": "data"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 65,
+   "day": 2
+  },
+  "zh-w65d3-1": {
+   "id": "zh-w65d3-1",
+   "hanzi": "人工智能",
+   "pinyin": "réngōngzhìnéng",
+   "meaning": {
+    "ko": "인공지능",
+    "en": "artificial intelligence"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 65,
+   "day": 3
+  },
+  "zh-w65d3-2": {
+   "id": "zh-w65d3-2",
+   "hanzi": "机器人",
+   "pinyin": "jīqìrén",
+   "meaning": {
+    "ko": "로봇",
+    "en": "robot"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 65,
+   "day": 3
+  },
+  "zh-w65d3-3": {
+   "id": "zh-w65d3-3",
+   "hanzi": "技术",
+   "pinyin": "jìshù",
+   "meaning": {
+    "ko": "기술",
+    "en": "technology, skill"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 65,
+   "day": 3
+  },
+  "zh-w65d3-4": {
+   "id": "zh-w65d3-4",
+   "hanzi": "科技",
+   "pinyin": "kējì",
+   "meaning": {
+    "ko": "과학 기술",
+    "en": "science and technology"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 65,
+   "day": 3
+  },
+  "zh-w65d4-1": {
+   "id": "zh-w65d4-1",
+   "hanzi": "古代",
+   "pinyin": "gǔdài",
+   "meaning": {
+    "ko": "고대, 옛날",
+    "en": "ancient times"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 65,
+   "day": 4
+  },
+  "zh-w65d4-2": {
+   "id": "zh-w65d4-2",
+   "hanzi": "现代",
+   "pinyin": "xiàndài",
+   "meaning": {
+    "ko": "현대",
+    "en": "modern times"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 65,
+   "day": 4
+  },
+  "zh-w65d4-3": {
+   "id": "zh-w65d4-3",
+   "hanzi": "发明",
+   "pinyin": "fāmíng",
+   "meaning": {
+    "ko": "발명하다",
+    "en": "invent"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 65,
+   "day": 4
+  },
+  "zh-w65d4-4": {
+   "id": "zh-w65d4-4",
+   "hanzi": "影响",
+   "pinyin": "yǐngxiǎng",
+   "meaning": {
+    "ko": "영향",
+    "en": "influence, effect"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 65,
+   "day": 4
+  },
+  "zh-w65d5-1": {
+   "id": "zh-w65d5-1",
+   "hanzi": "未来",
+   "pinyin": "wèilái",
+   "meaning": {
+    "ko": "미래",
+    "en": "the future"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 65,
+   "day": 5
+  },
+  "zh-w65d5-2": {
+   "id": "zh-w65d5-2",
+   "hanzi": "电动车",
+   "pinyin": "diàndòngchē",
+   "meaning": {
+    "ko": "전기차",
+    "en": "electric vehicle"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 65,
+   "day": 5
+  },
+  "zh-w65d5-3": {
+   "id": "zh-w65d5-3",
+   "hanzi": "智能",
+   "pinyin": "zhìnéng",
+   "meaning": {
+    "ko": "스마트, 지능",
+    "en": "smart, intelligent"
+   },
+   "pos": "adj",
+   "image": "",
+   "hsk": 1,
+   "week": 65,
+   "day": 5
+  },
+  "zh-w65d5-4": {
+   "id": "zh-w65d5-4",
+   "hanzi": "改变",
+   "pinyin": "gǎibiàn",
+   "meaning": {
+    "ko": "바꾸다, 변화",
+    "en": "change"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 65,
+   "day": 5
+  }
+ },
+ "sentences": {
+  "zh-s65d1-1": {
+   "id": "zh-s65d1-1",
+   "tokens": [
+    {
+     "t": "中国",
+     "p": "Zhōngguó"
+    },
+    {
+     "t": "发展",
+     "p": "fāzhǎn"
+    },
+    {
+     "t": "得",
+     "p": "de"
+    },
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "快",
+     "p": "kuài"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "中国发展得很快。",
+   "pinyin": "Zhōngguó fāzhǎn de hěn kuài.",
+   "meaning": {
+    "ko": "중국은 빠르게 발전해요.",
+    "en": "China is developing fast."
+   },
+   "week": 65,
+   "day": 1
+  },
+  "zh-s65d1-2": {
+   "id": "zh-s65d1-2",
+   "tokens": [
+    {
+     "t": "最近",
+     "p": "zuìjìn"
+    },
+    {
+     "t": "经济",
+     "p": "jīngjì"
+    },
+    {
+     "t": "不",
+     "p": "bú"
+    },
+    {
+     "t": "太",
+     "p": "tài"
+    },
+    {
+     "t": "好",
+     "p": "hǎo"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "最近经济不太好。",
+   "pinyin": "Zuìjìn jīngjì bú tài hǎo.",
+   "meaning": {
+    "ko": "요즘 경제가 별로 안 좋아요.",
+    "en": "The economy isn't great lately."
+   },
+   "week": 65,
+   "day": 1
+  },
+  "zh-s65d1-3": {
+   "id": "zh-s65d1-3",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "想",
+     "p": "xiǎng"
+    },
+    {
+     "t": "去",
+     "p": "qù"
+    },
+    {
+     "t": "世界",
+     "p": "shìjiè"
+    },
+    {
+     "t": "上",
+     "p": "shang"
+    },
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "多",
+     "p": "duō"
+    },
+    {
+     "t": "地方",
+     "p": "dìfang"
+    },
+    {
+     "t": "旅游",
+     "p": "lǚyóu"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我想去世界上很多地方旅游。",
+   "pinyin": "Wǒ xiǎng qù shìjiè shang hěn duō dìfang lǚyóu.",
+   "meaning": {
+    "ko": "세계 여러 곳을 여행하고 싶어요.",
+    "en": "I want to travel to lots of places in the world."
+   },
+   "week": 65,
+   "day": 1
+  },
+  "zh-s65d1-4": {
+   "id": "zh-s65d1-4",
+   "tokens": [
+    {
+     "t": "社会",
+     "p": "shèhuì"
+    },
+    {
+     "t": "发展",
+     "p": "fāzhǎn"
+    },
+    {
+     "t": "了",
+     "p": "le"
+    },
+    {
+     "t": "，",
+     "p": ""
+    },
+    {
+     "t": "生活",
+     "p": "shēnghuó"
+    },
+    {
+     "t": "越来越",
+     "p": "yuèláiyuè"
+    },
+    {
+     "t": "方便",
+     "p": "fāngbiàn"
+    },
+    {
+     "t": "了",
+     "p": "le"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "社会发展了，生活越来越方便了。",
+   "pinyin": "Shèhuì fāzhǎn le, shēnghuó yuèláiyuè fāngbiàn le.",
+   "meaning": {
+    "ko": "사회가 발전해서 생활이 점점 편리해졌어요.",
+    "en": "Society has developed, and life keeps getting more convenient."
+   },
+   "week": 65,
+   "day": 1
+  },
+  "zh-s65d2-1": {
+   "id": "zh-s65d2-1",
+   "tokens": [
+    {
+     "t": "现在",
+     "p": "xiànzài"
+    },
+    {
+     "t": "人们",
+     "p": "rénmen"
+    },
+    {
+     "t": "每天",
+     "p": "měitiān"
+    },
+    {
+     "t": "都",
+     "p": "dōu"
+    },
+    {
+     "t": "用",
+     "p": "yòng"
+    },
+    {
+     "t": "互联网",
+     "p": "hùliánwǎng"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "现在人们每天都用互联网。",
+   "pinyin": "Xiànzài rénmen měitiān dōu yòng hùliánwǎng.",
+   "meaning": {
+    "ko": "요즘 사람들은 매일 인터넷을 써요.",
+    "en": "These days people use the internet every day."
+   },
+   "week": 65,
+   "day": 2
+  },
+  "zh-s65d2-2": {
+   "id": "zh-s65d2-2",
+   "tokens": [
+    {
+     "t": "这儿",
+     "p": "zhèr"
+    },
+    {
+     "t": "的",
+     "p": "de"
+    },
+    {
+     "t": "网络",
+     "p": "wǎngluò"
+    },
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "慢",
+     "p": "màn"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "这儿的网络很慢。",
+   "pinyin": "Zhèr de wǎngluò hěn màn.",
+   "meaning": {
+    "ko": "여기 인터넷이 느려요.",
+    "en": "The connection here is slow."
+   },
+   "week": 65,
+   "day": 2
+  },
+  "zh-s65d2-3": {
+   "id": "zh-s65d2-3",
+   "tokens": [
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "多",
+     "p": "duō"
+    },
+    {
+     "t": "人",
+     "p": "rén"
+    },
+    {
+     "t": "在",
+     "p": "zài"
+    },
+    {
+     "t": "网上",
+     "p": "wǎngshàng"
+    },
+    {
+     "t": "看",
+     "p": "kàn"
+    },
+    {
+     "t": "直播",
+     "p": "zhíbō"
+    },
+    {
+     "t": "买",
+     "p": "mǎi"
+    },
+    {
+     "t": "东西",
+     "p": "dōngxi"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "很多人在网上看直播买东西。",
+   "pinyin": "Hěn duō rén zài wǎngshàng kàn zhíbō mǎi dōngxi.",
+   "meaning": {
+    "ko": "많은 사람이 인터넷 라이브를 보며 물건을 사요.",
+    "en": "Lots of people shop by watching livestreams."
+   },
+   "week": 65,
+   "day": 2
+  },
+  "zh-s65d2-4": {
+   "id": "zh-s65d2-4",
+   "tokens": [
+    {
+     "t": "手机",
+     "p": "shǒujī"
+    },
+    {
+     "t": "的",
+     "p": "de"
+    },
+    {
+     "t": "数据",
+     "p": "shùjù"
+    },
+    {
+     "t": "用",
+     "p": "yòng"
+    },
+    {
+     "t": "完",
+     "p": "wán"
+    },
+    {
+     "t": "了",
+     "p": "le"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "手机的数据用完了。",
+   "pinyin": "Shǒujī de shùjù yòng wán le.",
+   "meaning": {
+    "ko": "휴대폰 데이터를 다 썼어요.",
+    "en": "I've used up my phone data."
+   },
+   "week": 65,
+   "day": 2
+  },
+  "zh-s65d3-1": {
+   "id": "zh-s65d3-1",
+   "tokens": [
+    {
+     "t": "人工智能",
+     "p": "réngōngzhìnéng"
+    },
+    {
+     "t": "可以",
+     "p": "kěyǐ"
+    },
+    {
+     "t": "帮",
+     "p": "bāng"
+    },
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "学",
+     "p": "xué"
+    },
+    {
+     "t": "中文",
+     "p": "Zhōngwén"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "人工智能可以帮我学中文。",
+   "pinyin": "Réngōngzhìnéng kěyǐ bāng wǒ xué Zhōngwén.",
+   "meaning": {
+    "ko": "인공지능이 제 중국어 공부를 도와줄 수 있어요.",
+    "en": "AI can help me learn Chinese."
+   },
+   "week": 65,
+   "day": 3
+  },
+  "zh-s65d3-2": {
+   "id": "zh-s65d3-2",
+   "tokens": [
+    {
+     "t": "饭店",
+     "p": "fàndiàn"
+    },
+    {
+     "t": "里",
+     "p": "li"
+    },
+    {
+     "t": "有",
+     "p": "yǒu"
+    },
+    {
+     "t": "送",
+     "p": "sòng"
+    },
+    {
+     "t": "菜",
+     "p": "cài"
+    },
+    {
+     "t": "的",
+     "p": "de"
+    },
+    {
+     "t": "机器人",
+     "p": "jīqìrén"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "饭店里有送菜的机器人。",
+   "pinyin": "Fàndiàn li yǒu sòng cài de jīqìrén.",
+   "meaning": {
+    "ko": "식당에 음식을 나르는 로봇이 있어요.",
+    "en": "The restaurant has a food-delivery robot."
+   },
+   "week": 65,
+   "day": 3
+  },
+  "zh-s65d3-3": {
+   "id": "zh-s65d3-3",
+   "tokens": [
+    {
+     "t": "这个",
+     "p": "zhège"
+    },
+    {
+     "t": "技术",
+     "p": "jìshù"
+    },
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "新",
+     "p": "xīn"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "这个技术很新。",
+   "pinyin": "Zhège jìshù hěn xīn.",
+   "meaning": {
+    "ko": "이 기술은 아주 새로워요.",
+    "en": "This technology is very new."
+   },
+   "week": 65,
+   "day": 3
+  },
+  "zh-s65d3-4": {
+   "id": "zh-s65d3-4",
+   "tokens": [
+    {
+     "t": "科技",
+     "p": "kējì"
+    },
+    {
+     "t": "让",
+     "p": "ràng"
+    },
+    {
+     "t": "生活",
+     "p": "shēnghuó"
+    },
+    {
+     "t": "变",
+     "p": "biàn"
+    },
+    {
+     "t": "得",
+     "p": "de"
+    },
+    {
+     "t": "更",
+     "p": "gèng"
+    },
+    {
+     "t": "好",
+     "p": "hǎo"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "科技让生活变得更好。",
+   "pinyin": "Kējì ràng shēnghuó biàn de gèng hǎo.",
+   "meaning": {
+    "ko": "과학 기술이 생활을 더 좋게 만들어요.",
+    "en": "Technology makes life better."
+   },
+   "week": 65,
+   "day": 3
+  },
+  "zh-s65d4-1": {
+   "id": "zh-s65d4-1",
+   "tokens": [
+    {
+     "t": "古代",
+     "p": "gǔdài"
+    },
+    {
+     "t": "的",
+     "p": "de"
+    },
+    {
+     "t": "人",
+     "p": "rén"
+    },
+    {
+     "t": "没有",
+     "p": "méiyǒu"
+    },
+    {
+     "t": "手机",
+     "p": "shǒujī"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "古代的人没有手机。",
+   "pinyin": "Gǔdài de rén méiyǒu shǒujī.",
+   "meaning": {
+    "ko": "옛날 사람들은 휴대폰이 없었어요.",
+    "en": "People in ancient times had no phones."
+   },
+   "week": 65,
+   "day": 4
+  },
+  "zh-s65d4-2": {
+   "id": "zh-s65d4-2",
+   "tokens": [
+    {
+     "t": "现代",
+     "p": "xiàndài"
+    },
+    {
+     "t": "生活",
+     "p": "shēnghuó"
+    },
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "忙",
+     "p": "máng"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "现代生活很忙。",
+   "pinyin": "Xiàndài shēnghuó hěn máng.",
+   "meaning": {
+    "ko": "현대 생활은 바빠요.",
+    "en": "Modern life is busy."
+   },
+   "week": 65,
+   "day": 4
+  },
+  "zh-s65d4-3": {
+   "id": "zh-s65d4-3",
+   "tokens": [
+    {
+     "t": "纸",
+     "p": "zhǐ"
+    },
+    {
+     "t": "是",
+     "p": "shì"
+    },
+    {
+     "t": "中国人",
+     "p": "Zhōngguórén"
+    },
+    {
+     "t": "发明",
+     "p": "fāmíng"
+    },
+    {
+     "t": "的",
+     "p": "de"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "纸是中国人发明的。",
+   "pinyin": "Zhǐ shì Zhōngguórén fāmíng de.",
+   "meaning": {
+    "ko": "종이는 중국인이 발명했어요.",
+    "en": "Paper was invented by the Chinese."
+   },
+   "week": 65,
+   "day": 4
+  },
+  "zh-s65d4-4": {
+   "id": "zh-s65d4-4",
+   "tokens": [
+    {
+     "t": "手机",
+     "p": "shǒujī"
+    },
+    {
+     "t": "对",
+     "p": "duì"
+    },
+    {
+     "t": "孩子",
+     "p": "háizi"
+    },
+    {
+     "t": "有",
+     "p": "yǒu"
+    },
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "大",
+     "p": "dà"
+    },
+    {
+     "t": "的",
+     "p": "de"
+    },
+    {
+     "t": "影响",
+     "p": "yǐngxiǎng"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "手机对孩子有很大的影响。",
+   "pinyin": "Shǒujī duì háizi yǒu hěn dà de yǐngxiǎng.",
+   "meaning": {
+    "ko": "휴대폰은 아이들에게 큰 영향을 줘요.",
+    "en": "Phones have a big effect on children."
+   },
+   "week": 65,
+   "day": 4
+  },
+  "zh-s65d5-1": {
+   "id": "zh-s65d5-1",
+   "tokens": [
+    {
+     "t": "未来",
+     "p": "wèilái"
+    },
+    {
+     "t": "的",
+     "p": "de"
+    },
+    {
+     "t": "生活",
+     "p": "shēnghuó"
+    },
+    {
+     "t": "会",
+     "p": "huì"
+    },
+    {
+     "t": "是",
+     "p": "shì"
+    },
+    {
+     "t": "什么",
+     "p": "shénme"
+    },
+    {
+     "t": "样子",
+     "p": "yàngzi"
+    },
+    {
+     "t": "？",
+     "p": ""
+    }
+   ],
+   "hanzi": "未来的生活会是什么样子？",
+   "pinyin": "Wèilái de shēnghuó huì shì shénme yàngzi?",
+   "meaning": {
+    "ko": "미래의 생활은 어떤 모습일까요?",
+    "en": "What will life be like in the future?"
+   },
+   "week": 65,
+   "day": 5
+  },
+  "zh-s65d5-2": {
+   "id": "zh-s65d5-2",
+   "tokens": [
+    {
+     "t": "现在",
+     "p": "xiànzài"
+    },
+    {
+     "t": "开",
+     "p": "kāi"
+    },
+    {
+     "t": "电动车",
+     "p": "diàndòngchē"
+    },
+    {
+     "t": "的",
+     "p": "de"
+    },
+    {
+     "t": "人",
+     "p": "rén"
+    },
+    {
+     "t": "越来越",
+     "p": "yuèláiyuè"
+    },
+    {
+     "t": "多",
+     "p": "duō"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "现在开电动车的人越来越多。",
+   "pinyin": "Xiànzài kāi diàndòngchē de rén yuèláiyuè duō.",
+   "meaning": {
+    "ko": "요즘 전기차를 모는 사람이 점점 많아져요.",
+    "en": "More and more people drive EVs now."
+   },
+   "week": 65,
+   "day": 5
+  },
+  "zh-s65d5-3": {
+   "id": "zh-s65d5-3",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "家",
+     "p": "jiā"
+    },
+    {
+     "t": "有",
+     "p": "yǒu"
+    },
+    {
+     "t": "智能",
+     "p": "zhìnéng"
+    },
+    {
+     "t": "音箱",
+     "p": "yīnxiāng"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我家有智能音箱。",
+   "pinyin": "Wǒ jiā yǒu zhìnéng yīnxiāng.",
+   "meaning": {
+    "ko": "우리 집에 스마트 스피커가 있어요.",
+    "en": "We have a smart speaker at home."
+   },
+   "week": 65,
+   "day": 5
+  },
+  "zh-s65d5-4": {
+   "id": "zh-s65d5-4",
+   "tokens": [
+    {
+     "t": "科技",
+     "p": "kējì"
+    },
+    {
+     "t": "改变",
+     "p": "gǎibiàn"
+    },
+    {
+     "t": "了",
+     "p": "le"
+    },
+    {
+     "t": "我们",
+     "p": "wǒmen"
+    },
+    {
+     "t": "的",
+     "p": "de"
+    },
+    {
+     "t": "生活",
+     "p": "shēnghuó"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "科技改变了我们的生活。",
+   "pinyin": "Kējì gǎibiàn le wǒmen de shēnghuó.",
+   "meaning": {
+    "ko": "과학 기술이 우리 생활을 바꿨어요.",
+    "en": "Technology has changed our lives."
+   },
+   "week": 65,
+   "day": 5
+  }
+ },
+ "grammar": {
+  "zh-g65-0": {
+   "week": 65,
+   "text": {
+    "ko": "对 + 대상 + 有影响: ~에 영향을 줘요. 让 + 대상 + 변화: ~을 …하게 만들어요. 越来越 + 형용사: 점점 더 ~해요.",
+    "en": "对 + something + 有影响: has an effect on. 让 + something + change: makes it... . 越来越 + adj: more and more."
+   },
+   "examples": [
+    "zh-s65d4-4",
+    "zh-s65d3-4",
+    "zh-s65d5-2"
+   ]
+  }
+ },
+ "missions": {
+  "zh-m65": {
+   "id": "zh-m65",
+   "title": {
+    "ko": "인공지능에 대해 토론하기",
+    "en": "Debating AI"
+   },
+   "steps": [
+    {
+     "speaker": "老师",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "觉得",
+       "p": "juéde"
+      },
+      {
+       "t": "人工智能",
+       "p": "réngōngzhìnéng"
+      },
+      {
+       "t": "对",
+       "p": "duì"
+      },
+      {
+       "t": "我们",
+       "p": "wǒmen"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "生活",
+       "p": "shēnghuó"
+      },
+      {
+       "t": "有",
+       "p": "yǒu"
+      },
+      {
+       "t": "什么",
+       "p": "shénme"
+      },
+      {
+       "t": "影响",
+       "p": "yǐngxiǎng"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "你觉得人工智能对我们的生活有什么影响？",
+     "pinyin": "Nǐ juéde réngōngzhìnéng duì wǒmen de shēnghuó yǒu shénme yǐngxiǎng?",
+     "meaning": {
+      "ko": "인공지능이 우리 생활에 어떤 영향을 준다고 생각해요?",
+      "en": "What effect do you think AI has on our lives?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "认为",
+         "p": "rènwéi"
+        },
+        {
+         "t": "人工智能",
+         "p": "réngōngzhìnéng"
+        },
+        {
+         "t": "让",
+         "p": "ràng"
+        },
+        {
+         "t": "生活",
+         "p": "shēnghuó"
+        },
+        {
+         "t": "越来越",
+         "p": "yuèláiyuè"
+        },
+        {
+         "t": "方便",
+         "p": "fāngbiàn"
+        },
+        {
+         "t": "了",
+         "p": "le"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我认为人工智能让生活越来越方便了。",
+       "pinyin": "Wǒ rènwéi réngōngzhìnéng ràng shēnghuó yuèláiyuè fāngbiàn le.",
+       "meaning": {
+        "ko": "생활을 점점 편리하게 만든다고 생각해요.",
+        "en": "I think it makes life more and more convenient."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "手机",
+         "p": "shǒujī"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "数据",
+         "p": "shùjù"
+        },
+        {
+         "t": "用",
+         "p": "yòng"
+        },
+        {
+         "t": "完",
+         "p": "wán"
+        },
+        {
+         "t": "了",
+         "p": "le"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "手机的数据用完了。",
+       "pinyin": "Shǒujī de shùjù yòng wán le.",
+       "meaning": {
+        "ko": "휴대폰 데이터 다 썼어요.",
+        "en": "I've run out of data."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "老师",
+     "tokens": [
+      {
+       "t": "有",
+       "p": "yǒu"
+      },
+      {
+       "t": "没有",
+       "p": "méiyǒu"
+      },
+      {
+       "t": "不",
+       "p": "bù"
+      },
+      {
+       "t": "好",
+       "p": "hǎo"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "地方",
+       "p": "dìfang"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "有没有不好的地方？",
+     "pinyin": "Yǒu méiyǒu bù hǎo de dìfang?",
+     "meaning": {
+      "ko": "안 좋은 점은 없어요?",
+      "en": "Any downsides?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "有",
+         "p": "yǒu"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "比如",
+         "p": "bǐrú"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "多",
+         "p": "duō"
+        },
+        {
+         "t": "工作",
+         "p": "gōngzuò"
+        },
+        {
+         "t": "会",
+         "p": "huì"
+        },
+        {
+         "t": "被",
+         "p": "bèi"
+        },
+        {
+         "t": "机器人",
+         "p": "jīqìrén"
+        },
+        {
+         "t": "做",
+         "p": "zuò"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "有，比如很多工作会被机器人做。",
+       "pinyin": "Yǒu, bǐrú hěn duō gōngzuò huì bèi jīqìrén zuò.",
+       "meaning": {
+        "ko": "있어요, 예를 들면 많은 일을 로봇이 하게 될 거예요.",
+        "en": "Yes — for example, robots will do lots of jobs."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "古代",
+         "p": "gǔdài"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "人",
+         "p": "rén"
+        },
+        {
+         "t": "没有",
+         "p": "méiyǒu"
+        },
+        {
+         "t": "手机",
+         "p": "shǒujī"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "古代的人没有手机。",
+       "pinyin": "Gǔdài de rén méiyǒu shǒujī.",
+       "meaning": {
+        "ko": "옛날 사람들은 휴대폰이 없었어요.",
+        "en": "Ancient people had no phones."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d65d1": {
+   "id": "zh-d65d1",
+   "title": {
+    "ko": "변한 고향",
+    "en": "My changed hometown"
+   },
+   "steps": [
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "回",
+       "p": "huí"
+      },
+      {
+       "t": "老家",
+       "p": "lǎojiā"
+      },
+      {
+       "t": "了",
+       "p": "le"
+      },
+      {
+       "t": "，",
+       "p": ""
+      },
+      {
+       "t": "那儿",
+       "p": "nàr"
+      },
+      {
+       "t": "怎么样",
+       "p": "zěnmeyàng"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "你回老家了，那儿怎么样？",
+     "pinyin": "Nǐ huí lǎojiā le, nàr zěnmeyàng?",
+     "meaning": {
+      "ko": "고향 다녀왔지, 거기 어때?",
+      "en": "You went home — how is it there?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "变化",
+         "p": "biànhuà"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "大",
+         "p": "dà"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "发展",
+         "p": "fāzhǎn"
+        },
+        {
+         "t": "得",
+         "p": "de"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "快",
+         "p": "kuài"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "变化很大，发展得很快。",
+       "pinyin": "Biànhuà hěn dà, fāzhǎn de hěn kuài.",
+       "meaning": {
+        "ko": "많이 변했어, 빠르게 발전하고 있어.",
+        "en": "It's changed a lot — it's developing fast."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "手机",
+         "p": "shǒujī"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "数据",
+         "p": "shùjù"
+        },
+        {
+         "t": "用",
+         "p": "yòng"
+        },
+        {
+         "t": "完",
+         "p": "wán"
+        },
+        {
+         "t": "了",
+         "p": "le"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "手机的数据用完了。",
+       "pinyin": "Shǒujī de shùjù yòng wán le.",
+       "meaning": {
+        "ko": "휴대폰 데이터 다 썼어.",
+        "en": "I've used up my phone data."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "经济",
+       "p": "jīngjì"
+      },
+      {
+       "t": "也",
+       "p": "yě"
+      },
+      {
+       "t": "好",
+       "p": "hǎo"
+      },
+      {
+       "t": "了",
+       "p": "le"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "经济也好了吗？",
+     "pinyin": "Jīngjì yě hǎo le ma?",
+     "meaning": {
+      "ko": "경제도 좋아졌어?",
+      "en": "Is the economy better too?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "好",
+         "p": "hǎo"
+        },
+        {
+         "t": "多",
+         "p": "duō"
+        },
+        {
+         "t": "了",
+         "p": "le"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "大家",
+         "p": "dàjiā"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "生活",
+         "p": "shēnghuó"
+        },
+        {
+         "t": "越来越",
+         "p": "yuèláiyuè"
+        },
+        {
+         "t": "好",
+         "p": "hǎo"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "好多了，大家的生活越来越好。",
+       "pinyin": "Hǎo duō le, dàjiā de shēnghuó yuèláiyuè hǎo.",
+       "meaning": {
+        "ko": "훨씬 좋아졌어, 다들 생활이 점점 나아져.",
+        "en": "Much better — everyone's life keeps improving."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "家",
+         "p": "jiā"
+        },
+        {
+         "t": "有",
+         "p": "yǒu"
+        },
+        {
+         "t": "智能",
+         "p": "zhìnéng"
+        },
+        {
+         "t": "音箱",
+         "p": "yīnxiāng"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我家有智能音箱。",
+       "pinyin": "Wǒ jiā yǒu zhìnéng yīnxiāng.",
+       "meaning": {
+        "ko": "우리 집에 스마트 스피커 있어.",
+        "en": "We have a smart speaker at home."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d65d2": {
+   "id": "zh-d65d2",
+   "title": {
+    "ko": "라이브 방송",
+    "en": "The livestream"
+   },
+   "steps": [
+    {
+     "speaker": "室友",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "在",
+       "p": "zài"
+      },
+      {
+       "t": "看",
+       "p": "kàn"
+      },
+      {
+       "t": "什么",
+       "p": "shénme"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "你在看什么？",
+     "pinyin": "Nǐ zài kàn shénme?",
+     "meaning": {
+      "ko": "뭐 보고 있어?",
+      "en": "What are you watching?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "在",
+         "p": "zài"
+        },
+        {
+         "t": "看",
+         "p": "kàn"
+        },
+        {
+         "t": "直播",
+         "p": "zhíbō"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "想",
+         "p": "xiǎng"
+        },
+        {
+         "t": "买",
+         "p": "mǎi"
+        },
+        {
+         "t": "衣服",
+         "p": "yīfu"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我在看直播，想买衣服。",
+       "pinyin": "Wǒ zài kàn zhíbō, xiǎng mǎi yīfu.",
+       "meaning": {
+        "ko": "라이브 방송 보고 있어, 옷 사고 싶어서.",
+        "en": "A livestream — I want to buy clothes."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "纸",
+         "p": "zhǐ"
+        },
+        {
+         "t": "是",
+         "p": "shì"
+        },
+        {
+         "t": "中国人",
+         "p": "Zhōngguórén"
+        },
+        {
+         "t": "发明",
+         "p": "fāmíng"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "纸是中国人发明的。",
+       "pinyin": "Zhǐ shì Zhōngguórén fāmíng de.",
+       "meaning": {
+        "ko": "종이는 중국인이 발명했어.",
+        "en": "Paper was invented by the Chinese."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "室友",
+     "tokens": [
+      {
+       "t": "这儿",
+       "p": "zhèr"
+      },
+      {
+       "t": "网络",
+       "p": "wǎngluò"
+      },
+      {
+       "t": "怎么样",
+       "p": "zěnmeyàng"
+      },
+      {
+       "t": "？",
+       "p": ""
+      },
+      {
+       "t": "卡",
+       "p": "kǎ"
+      },
+      {
+       "t": "不",
+       "p": "bu"
+      },
+      {
+       "t": "卡",
+       "p": "kǎ"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "这儿网络怎么样？卡不卡？",
+     "pinyin": "Zhèr wǎngluò zěnmeyàng? kǎ bu kǎ?",
+     "meaning": {
+      "ko": "여기 인터넷 어때? 끊기지 않아?",
+      "en": "How's the connection here? Is it laggy?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "有点儿",
+         "p": "yǒudiǎnr"
+        },
+        {
+         "t": "慢",
+         "p": "màn"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "可是",
+         "p": "kěshì"
+        },
+        {
+         "t": "还",
+         "p": "hái"
+        },
+        {
+         "t": "可以",
+         "p": "kěyǐ"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "有点儿慢，可是还可以。",
+       "pinyin": "Yǒudiǎnr màn, kěshì hái kěyǐ.",
+       "meaning": {
+        "ko": "좀 느린데 그래도 괜찮아.",
+        "en": "A bit slow, but OK."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "饭店",
+         "p": "fàndiàn"
+        },
+        {
+         "t": "里",
+         "p": "li"
+        },
+        {
+         "t": "有",
+         "p": "yǒu"
+        },
+        {
+         "t": "机器人",
+         "p": "jīqìrén"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "饭店里有机器人。",
+       "pinyin": "Fàndiàn li yǒu jīqìrén.",
+       "meaning": {
+        "ko": "식당에 로봇이 있어.",
+        "en": "There's a robot in the restaurant."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d65d3": {
+   "id": "zh-d65d3",
+   "title": {
+    "ko": "로봇 식당",
+    "en": "The robot restaurant"
+   },
+   "steps": [
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "看",
+       "p": "kàn"
+      },
+      {
+       "t": "，",
+       "p": ""
+      },
+      {
+       "t": "送",
+       "p": "sòng"
+      },
+      {
+       "t": "菜",
+       "p": "cài"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "是",
+       "p": "shì"
+      },
+      {
+       "t": "机器人",
+       "p": "jīqìrén"
+      },
+      {
+       "t": "！",
+       "p": ""
+      }
+     ],
+     "hanzi": "你看，送菜的是机器人！",
+     "pinyin": "Nǐ kàn, sòng cài de shì jīqìrén!",
+     "meaning": {
+      "ko": "봐, 음식 나르는 게 로봇이야!",
+      "en": "Look, a robot's bringing the food!"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "真",
+         "p": "zhēn"
+        },
+        {
+         "t": "厉害",
+         "p": "lìhai"
+        },
+        {
+         "t": "！",
+         "p": ""
+        },
+        {
+         "t": "现在",
+         "p": "xiànzài"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "技术",
+         "p": "jìshù"
+        },
+        {
+         "t": "太",
+         "p": "tài"
+        },
+        {
+         "t": "好",
+         "p": "hǎo"
+        },
+        {
+         "t": "了",
+         "p": "le"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "真厉害！现在的技术太好了。",
+       "pinyin": "Zhēn lìhai! xiànzài de jìshù tài hǎo le.",
+       "meaning": {
+        "ko": "진짜 대단하다! 요즘 기술 정말 좋다.",
+        "en": "Amazing! Technology is so good now."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "古代",
+         "p": "gǔdài"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "人",
+         "p": "rén"
+        },
+        {
+         "t": "没有",
+         "p": "méiyǒu"
+        },
+        {
+         "t": "手机",
+         "p": "shǒujī"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "古代的人没有手机。",
+       "pinyin": "Gǔdài de rén méiyǒu shǒujī.",
+       "meaning": {
+        "ko": "옛날 사람들은 휴대폰이 없었어.",
+        "en": "People long ago had no phones."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "以后",
+       "p": "yǐhòu"
+      },
+      {
+       "t": "服务员",
+       "p": "fúwùyuán"
+      },
+      {
+       "t": "会",
+       "p": "huì"
+      },
+      {
+       "t": "不",
+       "p": "bú"
+      },
+      {
+       "t": "会",
+       "p": "huì"
+      },
+      {
+       "t": "都",
+       "p": "dōu"
+      },
+      {
+       "t": "是",
+       "p": "shì"
+      },
+      {
+       "t": "机器人",
+       "p": "jīqìrén"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "以后服务员会不会都是机器人？",
+     "pinyin": "Yǐhòu fúwùyuán huì bú huì dōu shì jīqìrén?",
+     "meaning": {
+      "ko": "나중에 종업원이 다 로봇이 될까?",
+      "en": "Will all waiters be robots someday?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "可能",
+         "p": "kěnéng"
+        },
+        {
+         "t": "会",
+         "p": "huì"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "人工智能",
+         "p": "réngōngzhìnéng"
+        },
+        {
+         "t": "发展",
+         "p": "fāzhǎn"
+        },
+        {
+         "t": "得",
+         "p": "de"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "快",
+         "p": "kuài"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "可能会，人工智能发展得很快。",
+       "pinyin": "Kěnéng huì, réngōngzhìnéng fāzhǎn de hěn kuài.",
+       "meaning": {
+        "ko": "그럴 수도 있어, 인공지능이 빠르게 발전하니까.",
+        "en": "Maybe — AI is developing fast."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "想",
+         "p": "xiǎng"
+        },
+        {
+         "t": "点",
+         "p": "diǎn"
+        },
+        {
+         "t": "一",
+         "p": "yí"
+        },
+        {
+         "t": "杯",
+         "p": "bēi"
+        },
+        {
+         "t": "咖啡",
+         "p": "kāfēi"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我想点一杯咖啡。",
+       "pinyin": "Wǒ xiǎng diǎn yí bēi kāfēi.",
+       "meaning": {
+        "ko": "커피 한 잔 주문하고 싶어.",
+        "en": "I'd like to order a coffee."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d65d4": {
+   "id": "zh-d65d4",
+   "title": {
+    "ko": "휴대폰과 아이들",
+    "en": "Kids and phones"
+   },
+   "steps": [
+    {
+     "speaker": "妈妈",
+     "tokens": [
+      {
+       "t": "孩子",
+       "p": "háizi"
+      },
+      {
+       "t": "每天",
+       "p": "měitiān"
+      },
+      {
+       "t": "玩",
+       "p": "wán"
+      },
+      {
+       "t": "手机",
+       "p": "shǒujī"
+      },
+      {
+       "t": "，",
+       "p": ""
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "很",
+       "p": "hěn"
+      },
+      {
+       "t": "着急",
+       "p": "zháojí"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "hanzi": "孩子每天玩手机，我很着急。",
+     "pinyin": "Háizi měitiān wán shǒujī, wǒ hěn zháojí.",
+     "meaning": {
+      "ko": "애가 매일 휴대폰만 해서 걱정이야.",
+      "en": "The kid's on the phone every day — I'm worried."
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "对",
+         "p": "duì"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "手机",
+         "p": "shǒujī"
+        },
+        {
+         "t": "对",
+         "p": "duì"
+        },
+        {
+         "t": "孩子",
+         "p": "háizi"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "影响",
+         "p": "yǐngxiǎng"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "大",
+         "p": "dà"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "对，手机对孩子的影响很大。",
+       "pinyin": "Duì, shǒujī duì háizi de yǐngxiǎng hěn dà.",
+       "meaning": {
+        "ko": "맞아, 휴대폰은 아이한테 영향이 커.",
+        "en": "Right, phones affect kids a lot."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "想",
+         "p": "xiǎng"
+        },
+        {
+         "t": "买",
+         "p": "mǎi"
+        },
+        {
+         "t": "电动车",
+         "p": "diàndòngchē"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我想买电动车。",
+       "pinyin": "Wǒ xiǎng mǎi diàndòngchē.",
+       "meaning": {
+        "ko": "전기차 사고 싶어.",
+        "en": "I want to buy an EV."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "妈妈",
+     "tokens": [
+      {
+       "t": "那",
+       "p": "nà"
+      },
+      {
+       "t": "怎么",
+       "p": "zěnme"
+      },
+      {
+       "t": "办",
+       "p": "bàn"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "那怎么办？",
+     "pinyin": "Nà zěnme bàn?",
+     "meaning": {
+      "ko": "그럼 어떻게 하지?",
+      "en": "So what should I do?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "可以",
+         "p": "kěyǐ"
+        },
+        {
+         "t": "每天",
+         "p": "měitiān"
+        },
+        {
+         "t": "只",
+         "p": "zhǐ"
+        },
+        {
+         "t": "玩",
+         "p": "wán"
+        },
+        {
+         "t": "一",
+         "p": "yí"
+        },
+        {
+         "t": "个",
+         "p": "ge"
+        },
+        {
+         "t": "小时",
+         "p": "xiǎoshí"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "可以每天只玩一个小时。",
+       "pinyin": "Kěyǐ měitiān zhǐ wán yí ge xiǎoshí.",
+       "meaning": {
+        "ko": "하루에 한 시간만 하게 하면 돼.",
+        "en": "Let them play just one hour a day."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "现代",
+         "p": "xiàndài"
+        },
+        {
+         "t": "生活",
+         "p": "shēnghuó"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "忙",
+         "p": "máng"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "现代生活很忙。",
+       "pinyin": "Xiàndài shēnghuó hěn máng.",
+       "meaning": {
+        "ko": "현대 생활은 바빠.",
+        "en": "Modern life is busy."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d65d5": {
+   "id": "zh-d65d5",
+   "title": {
+    "ko": "미래의 우리",
+    "en": "Us in the future"
+   },
+   "steps": [
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "觉得",
+       "p": "juéde"
+      },
+      {
+       "t": "十",
+       "p": "shí"
+      },
+      {
+       "t": "年",
+       "p": "nián"
+      },
+      {
+       "t": "以后",
+       "p": "yǐhòu"
+      },
+      {
+       "t": "生活",
+       "p": "shēnghuó"
+      },
+      {
+       "t": "会",
+       "p": "huì"
+      },
+      {
+       "t": "怎么样",
+       "p": "zěnmeyàng"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "你觉得十年以后生活会怎么样？",
+     "pinyin": "Nǐ juéde shí nián yǐhòu shēnghuó huì zěnmeyàng?",
+     "meaning": {
+      "ko": "10년 후에 생활이 어떨 것 같아?",
+      "en": "What will life be like in ten years?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "觉得",
+         "p": "juéde"
+        },
+        {
+         "t": "科技",
+         "p": "kējì"
+        },
+        {
+         "t": "会",
+         "p": "huì"
+        },
+        {
+         "t": "改变",
+         "p": "gǎibiàn"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "多",
+         "p": "duō"
+        },
+        {
+         "t": "东西",
+         "p": "dōngxi"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我觉得科技会改变很多东西。",
+       "pinyin": "Wǒ juéde kējì huì gǎibiàn hěn duō dōngxi.",
+       "meaning": {
+        "ko": "과학 기술이 많은 걸 바꿀 것 같아.",
+        "en": "I think technology will change a lot of things."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "这儿",
+         "p": "zhèr"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "网络",
+         "p": "wǎngluò"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "慢",
+         "p": "màn"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "这儿的网络很慢。",
+       "pinyin": "Zhèr de wǎngluò hěn màn.",
+       "meaning": {
+        "ko": "여기 인터넷이 느려.",
+        "en": "The connection here is slow."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "想",
+       "p": "xiǎng"
+      },
+      {
+       "t": "有",
+       "p": "yǒu"
+      },
+      {
+       "t": "一",
+       "p": "yí"
+      },
+      {
+       "t": "个",
+       "p": "ge"
+      },
+      {
+       "t": "机器人",
+       "p": "jīqìrén"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "你想有一个机器人吗？",
+     "pinyin": "Nǐ xiǎng yǒu yí ge jīqìrén ma?",
+     "meaning": {
+      "ko": "로봇 하나 갖고 싶어?",
+      "en": "Would you want a robot?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "想",
+         "p": "xiǎng"
+        },
+        {
+         "t": "！",
+         "p": ""
+        },
+        {
+         "t": "让",
+         "p": "ràng"
+        },
+        {
+         "t": "机器人",
+         "p": "jīqìrén"
+        },
+        {
+         "t": "帮",
+         "p": "bāng"
+        },
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "打扫",
+         "p": "dǎsǎo"
+        },
+        {
+         "t": "房间",
+         "p": "fángjiān"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "想！让机器人帮我打扫房间。",
+       "pinyin": "Xiǎng! ràng jīqìrén bāng wǒ dǎsǎo fángjiān.",
+       "meaning": {
+        "ko": "응! 방 청소를 시키고 싶어.",
+        "en": "Yes! I'd have it clean my room."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "经济",
+         "p": "jīngjì"
+        },
+        {
+         "t": "不",
+         "p": "bú"
+        },
+        {
+         "t": "太",
+         "p": "tài"
+        },
+        {
+         "t": "好",
+         "p": "hǎo"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "经济不太好。",
+       "pinyin": "Jīngjì bú tài hǎo.",
+       "meaning": {
+        "ko": "경제가 별로 안 좋아.",
+        "en": "The economy isn't great."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "days": [
+  {
+   "week": 65,
+   "day": 1,
+   "id": "zh-w65d1",
+   "theme": {
+    "ko": "과학 기술과 미래",
+    "en": "Technology and the future"
+   },
+   "newWords": [
+    "zh-w65d1-1",
+    "zh-w65d1-2",
+    "zh-w65d1-3",
+    "zh-w65d1-4"
+   ],
+   "sentences": [
+    "zh-s65d1-1",
+    "zh-s65d1-2",
+    "zh-s65d1-3",
+    "zh-s65d1-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q9121",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w65d1-1"
+     },
+     "audio": "社会",
+     "options": [
+      {
+       "meaning": {
+        "ko": "바꾸다, 변화",
+        "en": "change"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "사회",
+        "en": "society"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "현대",
+        "en": "modern times"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "생방송, 라이브",
+        "en": "livestream"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q9122",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w65d1-2"
+     },
+     "audio": "发展",
+     "options": [
+      {
+       "meaning": {
+        "ko": "과학 기술",
+        "en": "science and technology"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "발전하다",
+        "en": "develop"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "현대",
+        "en": "modern times"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "로봇",
+        "en": "robot"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q9123",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w65d1-3"
+     },
+     "audio": "经济",
+     "options": [
+      {
+       "meaning": {
+        "ko": "스마트, 지능",
+        "en": "smart, intelligent"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "경제",
+        "en": "economy"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "발전하다",
+        "en": "develop"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "현대",
+        "en": "modern times"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q9124",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w65d1-4"
+     },
+     "audio": "世界",
+     "options": [
+      {
+       "meaning": {
+        "ko": "네트워크, 인터넷",
+        "en": "network, online"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "세계",
+        "en": "world"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "전기차",
+        "en": "electric vehicle"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "인터넷",
+        "en": "the internet"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q9125",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "사회",
+       "en": "society"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w65d4-4",
+       "hanzi": "影响",
+       "pinyin": "yǐngxiǎng"
+      },
+      {
+       "word": "zh-w65d1-1",
+       "hanzi": "社会",
+       "pinyin": "shèhuì"
+      },
+      {
+       "word": "zh-w65d4-3",
+       "hanzi": "发明",
+       "pinyin": "fāmíng"
+      },
+      {
+       "word": "zh-w65d3-3",
+       "hanzi": "技术",
+       "pinyin": "jìshù"
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q9126",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "경제",
+       "en": "economy"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w65d2-3",
+       "hanzi": "直播",
+       "pinyin": "zhíbō"
+      },
+      {
+       "word": "zh-w65d3-1",
+       "hanzi": "人工智能",
+       "pinyin": "réngōngzhìnéng"
+      },
+      {
+       "word": "zh-w65d4-2",
+       "hanzi": "现代",
+       "pinyin": "xiàndài"
+      },
+      {
+       "word": "zh-w65d1-3",
+       "hanzi": "经济",
+       "pinyin": "jīngjì"
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q9127",
+     "type": "pick_tone",
+     "audio": "发",
+     "show": {
+      "hanzi": "发"
+     },
+     "syllable": "fā",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q9128",
+     "type": "pick_tone",
+     "audio": "世",
+     "show": {
+      "hanzi": "世"
+     },
+     "syllable": "shì",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 4,
+     "xp": 10
+    },
+    {
+     "id": "zh-q9129",
+     "type": "pinyin_dictation",
+     "audio": "社会",
+     "blocks": [
+      "zhí",
+      "shè",
+      "huì"
+     ],
+     "answer": [
+      "shè",
+      "huì"
+     ],
+     "reveal": {
+      "hanzi": "社会",
+      "pinyin": "shèhuì"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q9130",
+     "type": "pinyin_dictation",
+     "audio": "世界",
+     "blocks": [
+      "jiè",
+      "jì",
+      "shì"
+     ],
+     "answer": [
+      "shì",
+      "jiè"
+     ],
+     "reveal": {
+      "hanzi": "世界",
+      "pinyin": "shìjiè"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q9131",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "중국은 빠르게 발전해요.",
+       "en": "China is developing fast."
+      }
+     },
+     "blocks": [
+      {
+       "t": "得",
+       "p": "de"
+      },
+      {
+       "t": "发展",
+       "p": "fāzhǎn"
+      },
+      {
+       "t": "快",
+       "p": "kuài"
+      },
+      {
+       "t": "中国",
+       "p": "Zhōngguó"
+      },
+      {
+       "t": "很",
+       "p": "hěn"
+      }
+     ],
+     "answer": [
+      "中国",
+      "发展",
+      "得",
+      "很",
+      "快"
+     ],
+     "sentence": "zh-s65d1-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q9132",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "요즘 경제가 별로 안 좋아요.",
+       "en": "The economy isn't great lately."
+      }
+     },
+     "blocks": [
+      {
+       "t": "经济",
+       "p": "jīngjì"
+      },
+      {
+       "t": "不",
+       "p": "bú"
+      },
+      {
+       "t": "好",
+       "p": "hǎo"
+      },
+      {
+       "t": "最近",
+       "p": "zuìjìn"
+      },
+      {
+       "t": "太",
+       "p": "tài"
+      }
+     ],
+     "answer": [
+      "最近",
+      "经济",
+      "不",
+      "太",
+      "好"
+     ],
+     "sentence": "zh-s65d1-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q9133",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "中国",
+       "p": "Zhōngguó"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "得",
+       "p": "de"
+      },
+      {
+       "t": "很",
+       "p": "hěn"
+      },
+      {
+       "t": "快",
+       "p": "kuài"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "중국은 빠르게 발전해요.",
+      "en": "China is developing fast."
+     },
+     "options": [
+      {
+       "word": "zh-w65d1-1",
+       "hanzi": "社会",
+       "pinyin": "shèhuì"
+      },
+      {
+       "word": "zh-w65d1-4",
+       "hanzi": "世界",
+       "pinyin": "shìjiè"
+      },
+      {
+       "word": "zh-w65d1-3",
+       "hanzi": "经济",
+       "pinyin": "jīngjì"
+      },
+      {
+       "word": "zh-w65d1-2",
+       "hanzi": "发展",
+       "pinyin": "fāzhǎn"
+      }
+     ],
+     "answer": 3,
+     "sentence": "zh-s65d1-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q9134",
+     "type": "listen_true_false",
+     "audio": "中国发展得很快。",
+     "sentence": "zh-s65d1-1",
+     "statement": {
+      "ko": "중국은 빠르게 발전해요.",
+      "en": "China is developing fast."
+     },
+     "answer": true,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s65d1-1",
+     "zh-s65d1-2",
+     "zh-s65d1-3",
+     "zh-s65d1-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w64d5-1",
+        "zh-w64d5-2",
+        "zh-w64d5-3",
+        "zh-w64d5-4"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w65d1-1",
+        "zh-w65d1-2",
+        "zh-w65d1-3",
+        "zh-w65d1-4"
+       ],
+       "quizzes": [
+        "zh-q9121",
+        "zh-q9122",
+        "zh-q9123",
+        "zh-q9124",
+        "zh-q9125",
+        "zh-q9126"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q9127",
+        "zh-q9128",
+        "zh-q9129",
+        "zh-q9130",
+        "zh-q9134"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q9131",
+        "zh-q9132"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q9133"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d65d1",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w64d5-1",
+        "zh-w64d5-2",
+        "zh-w64d5-3",
+        "zh-w64d5-4"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w65d1-1",
+        "zh-w65d1-2",
+        "zh-w65d1-3",
+        "zh-w65d1-4"
+       ],
+       "sentences": [
+        "zh-s65d1-1",
+        "zh-s65d1-2",
+        "zh-s65d1-3",
+        "zh-s65d1-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q9127",
+        "zh-q9128",
+        "zh-q9129",
+        "zh-q9130",
+        "zh-q9134"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q9131",
+        "zh-q9132"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q9133"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d65d1",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 65,
+   "day": 2,
+   "id": "zh-w65d2",
+   "theme": {
+    "ko": "인터넷 시대",
+    "en": "The internet age"
+   },
+   "newWords": [
+    "zh-w65d2-1",
+    "zh-w65d2-2",
+    "zh-w65d2-3",
+    "zh-w65d2-4"
+   ],
+   "sentences": [
+    "zh-s65d2-1",
+    "zh-s65d2-2",
+    "zh-s65d2-3",
+    "zh-s65d2-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q9141",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w65d2-1"
+     },
+     "audio": "互联网",
+     "options": [
+      {
+       "meaning": {
+        "ko": "인터넷",
+        "en": "the internet"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "인공지능",
+        "en": "artificial intelligence"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "로봇",
+        "en": "robot"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "네트워크, 인터넷",
+        "en": "network, online"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q9142",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w65d2-2"
+     },
+     "audio": "网络",
+     "options": [
+      {
+       "meaning": {
+        "ko": "인터넷",
+        "en": "the internet"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "네트워크, 인터넷",
+        "en": "network, online"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "스마트, 지능",
+        "en": "smart, intelligent"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "인공지능",
+        "en": "artificial intelligence"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q9143",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w65d2-3"
+     },
+     "audio": "直播",
+     "options": [
+      {
+       "meaning": {
+        "ko": "네트워크, 인터넷",
+        "en": "network, online"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "데이터",
+        "en": "data"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "생방송, 라이브",
+        "en": "livestream"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "현대",
+        "en": "modern times"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q9144",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w65d2-4"
+     },
+     "audio": "数据",
+     "options": [
+      {
+       "meaning": {
+        "ko": "데이터",
+        "en": "data"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "발명하다",
+        "en": "invent"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "과학 기술",
+        "en": "science and technology"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "경제",
+        "en": "economy"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q9145",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "인터넷",
+       "en": "the internet"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w65d5-1",
+       "hanzi": "未来",
+       "pinyin": "wèilái"
+      },
+      {
+       "word": "zh-w65d2-1",
+       "hanzi": "互联网",
+       "pinyin": "hùliánwǎng"
+      },
+      {
+       "word": "zh-w65d2-2",
+       "hanzi": "网络",
+       "pinyin": "wǎngluò"
+      },
+      {
+       "word": "zh-w65d1-4",
+       "hanzi": "世界",
+       "pinyin": "shìjiè"
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q9146",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "생방송, 라이브",
+       "en": "livestream"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w65d2-4",
+       "hanzi": "数据",
+       "pinyin": "shùjù"
+      },
+      {
+       "word": "zh-w65d5-1",
+       "hanzi": "未来",
+       "pinyin": "wèilái"
+      },
+      {
+       "word": "zh-w65d1-1",
+       "hanzi": "社会",
+       "pinyin": "shèhuì"
+      },
+      {
+       "word": "zh-w65d2-3",
+       "hanzi": "直播",
+       "pinyin": "zhíbō"
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q9147",
+     "type": "pick_tone",
+     "audio": "网",
+     "show": {
+      "hanzi": "网"
+     },
+     "syllable": "wǎng",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q9148",
+     "type": "pick_tone",
+     "audio": "数",
+     "show": {
+      "hanzi": "数"
+     },
+     "syllable": "shù",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 4,
+     "xp": 10
+    },
+    {
+     "id": "zh-q9149",
+     "type": "pinyin_dictation",
+     "audio": "互联网",
+     "blocks": [
+      "hù",
+      "wǎng",
+      "diàn",
+      "lián"
+     ],
+     "answer": [
+      "hù",
+      "lián",
+      "wǎng"
+     ],
+     "reveal": {
+      "hanzi": "互联网",
+      "pinyin": "hùliánwǎng"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q9150",
+     "type": "pinyin_dictation",
+     "audio": "数据",
+     "blocks": [
+      "shù",
+      "jù",
+      "lái"
+     ],
+     "answer": [
+      "shù",
+      "jù"
+     ],
+     "reveal": {
+      "hanzi": "数据",
+      "pinyin": "shùjù"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q9151",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "요즘 사람들은 매일 인터넷을 써요.",
+       "en": "These days people use the internet every day."
+      }
+     },
+     "blocks": [
+      {
+       "t": "都",
+       "p": "dōu"
+      },
+      {
+       "t": "现在",
+       "p": "xiànzài"
+      },
+      {
+       "t": "人们",
+       "p": "rénmen"
+      },
+      {
+       "t": "互联网",
+       "p": "hùliánwǎng"
+      },
+      {
+       "t": "用",
+       "p": "yòng"
+      },
+      {
+       "t": "每天",
+       "p": "měitiān"
+      }
+     ],
+     "answer": [
+      "现在",
+      "人们",
+      "每天",
+      "都",
+      "用",
+      "互联网"
+     ],
+     "sentence": "zh-s65d2-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q9152",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "여기 인터넷이 느려요.",
+       "en": "The connection here is slow."
+      }
+     },
+     "blocks": [
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "这儿",
+       "p": "zhèr"
+      },
+      {
+       "t": "很",
+       "p": "hěn"
+      },
+      {
+       "t": "网络",
+       "p": "wǎngluò"
+      },
+      {
+       "t": "慢",
+       "p": "màn"
+      }
+     ],
+     "answer": [
+      "这儿",
+      "的",
+      "网络",
+      "很",
+      "慢"
+     ],
+     "sentence": "zh-s65d2-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q9153",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "现在",
+       "p": "xiànzài"
+      },
+      {
+       "t": "人们",
+       "p": "rénmen"
+      },
+      {
+       "t": "每天",
+       "p": "měitiān"
+      },
+      {
+       "t": "都",
+       "p": "dōu"
+      },
+      {
+       "t": "用",
+       "p": "yòng"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "요즘 사람들은 매일 인터넷을 써요.",
+      "en": "These days people use the internet every day."
+     },
+     "options": [
+      {
+       "word": "zh-w65d2-1",
+       "hanzi": "互联网",
+       "pinyin": "hùliánwǎng"
+      },
+      {
+       "word": "zh-w65d2-3",
+       "hanzi": "直播",
+       "pinyin": "zhíbō"
+      },
+      {
+       "word": "zh-w65d2-2",
+       "hanzi": "网络",
+       "pinyin": "wǎngluò"
+      },
+      {
+       "word": "zh-w65d2-4",
+       "hanzi": "数据",
+       "pinyin": "shùjù"
+      }
+     ],
+     "answer": 0,
+     "sentence": "zh-s65d2-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q9154",
+     "type": "listen_true_false",
+     "audio": "这儿的网络很慢。",
+     "sentence": "zh-s65d2-2",
+     "statement": {
+      "ko": "많은 사람이 인터넷 라이브를 보며 물건을 사요.",
+      "en": "Lots of people shop by watching livestreams."
+     },
+     "answer": false,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s65d1-1",
+     "zh-s65d1-2",
+     "zh-s65d1-3",
+     "zh-s65d1-4",
+     "zh-s65d2-1",
+     "zh-s65d2-2",
+     "zh-s65d2-3",
+     "zh-s65d2-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w65d1-1",
+        "zh-w65d1-2",
+        "zh-w65d1-3",
+        "zh-w65d1-4"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w65d2-1",
+        "zh-w65d2-2",
+        "zh-w65d2-3",
+        "zh-w65d2-4"
+       ],
+       "quizzes": [
+        "zh-q9141",
+        "zh-q9142",
+        "zh-q9143",
+        "zh-q9144",
+        "zh-q9145",
+        "zh-q9146"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q9147",
+        "zh-q9148",
+        "zh-q9149",
+        "zh-q9150",
+        "zh-q9154"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q9151",
+        "zh-q9152"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q9153"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d65d2",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w65d1-1",
+        "zh-w65d1-2",
+        "zh-w65d1-3",
+        "zh-w65d1-4"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w65d2-1",
+        "zh-w65d2-2",
+        "zh-w65d2-3",
+        "zh-w65d2-4"
+       ],
+       "sentences": [
+        "zh-s65d2-1",
+        "zh-s65d2-2",
+        "zh-s65d2-3",
+        "zh-s65d2-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q9147",
+        "zh-q9148",
+        "zh-q9149",
+        "zh-q9150",
+        "zh-q9154"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q9151",
+        "zh-q9152"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q9153"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d65d2",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 65,
+   "day": 3,
+   "id": "zh-w65d3",
+   "theme": {
+    "ko": "인공지능",
+    "en": "Artificial intelligence"
+   },
+   "newWords": [
+    "zh-w65d3-1",
+    "zh-w65d3-2",
+    "zh-w65d3-3",
+    "zh-w65d3-4"
+   ],
+   "sentences": [
+    "zh-s65d3-1",
+    "zh-s65d3-2",
+    "zh-s65d3-3",
+    "zh-s65d3-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q9161",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w65d3-1"
+     },
+     "audio": "人工智能",
+     "options": [
+      {
+       "meaning": {
+        "ko": "인공지능",
+        "en": "artificial intelligence"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "네트워크, 인터넷",
+        "en": "network, online"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "발명하다",
+        "en": "invent"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "전기차",
+        "en": "electric vehicle"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q9162",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w65d3-2"
+     },
+     "audio": "机器人",
+     "options": [
+      {
+       "meaning": {
+        "ko": "로봇",
+        "en": "robot"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "인공지능",
+        "en": "artificial intelligence"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "과학 기술",
+        "en": "science and technology"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "영향",
+        "en": "influence, effect"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q9163",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w65d3-3"
+     },
+     "audio": "技术",
+     "options": [
+      {
+       "meaning": {
+        "ko": "네트워크, 인터넷",
+        "en": "network, online"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "발명하다",
+        "en": "invent"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "사회",
+        "en": "society"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "기술",
+        "en": "technology, skill"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q9164",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w65d3-4"
+     },
+     "audio": "科技",
+     "options": [
+      {
+       "meaning": {
+        "ko": "과학 기술",
+        "en": "science and technology"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "생방송, 라이브",
+        "en": "livestream"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "미래",
+        "en": "the future"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "경제",
+        "en": "economy"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q9165",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "인공지능",
+       "en": "artificial intelligence"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w65d1-3",
+       "hanzi": "经济",
+       "pinyin": "jīngjì"
+      },
+      {
+       "word": "zh-w65d3-1",
+       "hanzi": "人工智能",
+       "pinyin": "réngōngzhìnéng"
+      },
+      {
+       "word": "zh-w65d5-4",
+       "hanzi": "改变",
+       "pinyin": "gǎibiàn"
+      },
+      {
+       "word": "zh-w65d4-1",
+       "hanzi": "古代",
+       "pinyin": "gǔdài"
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q9166",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "기술",
+       "en": "technology, skill"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w65d3-3",
+       "hanzi": "技术",
+       "pinyin": "jìshù"
+      },
+      {
+       "word": "zh-w65d4-1",
+       "hanzi": "古代",
+       "pinyin": "gǔdài"
+      },
+      {
+       "word": "zh-w65d3-1",
+       "hanzi": "人工智能",
+       "pinyin": "réngōngzhìnéng"
+      },
+      {
+       "word": "zh-w65d5-4",
+       "hanzi": "改变",
+       "pinyin": "gǎibiàn"
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q9167",
+     "type": "pick_tone",
+     "audio": "机",
+     "show": {
+      "hanzi": "机"
+     },
+     "syllable": "jī",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q9168",
+     "type": "pick_tone",
+     "audio": "科",
+     "show": {
+      "hanzi": "科"
+     },
+     "syllable": "kē",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q9169",
+     "type": "pinyin_dictation",
+     "audio": "人工智能",
+     "blocks": [
+      "rén",
+      "zhì",
+      "néng",
+      "gōng",
+      "bō"
+     ],
+     "answer": [
+      "rén",
+      "gōng",
+      "zhì",
+      "néng"
+     ],
+     "reveal": {
+      "hanzi": "人工智能",
+      "pinyin": "réngōngzhìnéng"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q9170",
+     "type": "pinyin_dictation",
+     "audio": "科技",
+     "blocks": [
+      "kē",
+      "jì",
+      "néng"
+     ],
+     "answer": [
+      "kē",
+      "jì"
+     ],
+     "reveal": {
+      "hanzi": "科技",
+      "pinyin": "kējì"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q9171",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "인공지능이 제 중국어 공부를 도와줄 수 있어요.",
+       "en": "AI can help me learn Chinese."
+      }
+     },
+     "blocks": [
+      {
+       "t": "中文",
+       "p": "Zhōngwén"
+      },
+      {
+       "t": "可以",
+       "p": "kěyǐ"
+      },
+      {
+       "t": "帮",
+       "p": "bāng"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "人工智能",
+       "p": "réngōngzhìnéng"
+      },
+      {
+       "t": "学",
+       "p": "xué"
+      }
+     ],
+     "answer": [
+      "人工智能",
+      "可以",
+      "帮",
+      "我",
+      "学",
+      "中文"
+     ],
+     "sentence": "zh-s65d3-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q9172",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "식당에 음식을 나르는 로봇이 있어요.",
+       "en": "The restaurant has a food-delivery robot."
+      }
+     },
+     "blocks": [
+      {
+       "t": "里",
+       "p": "li"
+      },
+      {
+       "t": "菜",
+       "p": "cài"
+      },
+      {
+       "t": "有",
+       "p": "yǒu"
+      },
+      {
+       "t": "饭店",
+       "p": "fàndiàn"
+      },
+      {
+       "t": "送",
+       "p": "sòng"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "机器人",
+       "p": "jīqìrén"
+      }
+     ],
+     "answer": [
+      "饭店",
+      "里",
+      "有",
+      "送",
+      "菜",
+      "的",
+      "机器人"
+     ],
+     "sentence": "zh-s65d3-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q9173",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "可以",
+       "p": "kěyǐ"
+      },
+      {
+       "t": "帮",
+       "p": "bāng"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "学",
+       "p": "xué"
+      },
+      {
+       "t": "中文",
+       "p": "Zhōngwén"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "인공지능이 제 중국어 공부를 도와줄 수 있어요.",
+      "en": "AI can help me learn Chinese."
+     },
+     "options": [
+      {
+       "word": "zh-w65d3-1",
+       "hanzi": "人工智能",
+       "pinyin": "réngōngzhìnéng"
+      },
+      {
+       "word": "zh-w65d3-3",
+       "hanzi": "技术",
+       "pinyin": "jìshù"
+      },
+      {
+       "word": "zh-w65d3-2",
+       "hanzi": "机器人",
+       "pinyin": "jīqìrén"
+      },
+      {
+       "word": "zh-w65d3-4",
+       "hanzi": "科技",
+       "pinyin": "kējì"
+      }
+     ],
+     "answer": 0,
+     "sentence": "zh-s65d3-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q9174",
+     "type": "listen_true_false",
+     "audio": "这个技术很新。",
+     "sentence": "zh-s65d3-3",
+     "statement": {
+      "ko": "이 기술은 아주 새로워요.",
+      "en": "This technology is very new."
+     },
+     "answer": true,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s65d1-1",
+     "zh-s65d1-2",
+     "zh-s65d1-3",
+     "zh-s65d1-4",
+     "zh-s65d2-1",
+     "zh-s65d2-2",
+     "zh-s65d2-3",
+     "zh-s65d2-4",
+     "zh-s65d3-1",
+     "zh-s65d3-2",
+     "zh-s65d3-3",
+     "zh-s65d3-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w65d1-1",
+        "zh-w65d1-2",
+        "zh-w65d2-1",
+        "zh-w65d2-2"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w65d3-1",
+        "zh-w65d3-2",
+        "zh-w65d3-3",
+        "zh-w65d3-4"
+       ],
+       "quizzes": [
+        "zh-q9161",
+        "zh-q9162",
+        "zh-q9163",
+        "zh-q9164",
+        "zh-q9165",
+        "zh-q9166"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q9167",
+        "zh-q9168",
+        "zh-q9169",
+        "zh-q9170",
+        "zh-q9174"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q9171",
+        "zh-q9172"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q9173"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d65d3",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w65d1-1",
+        "zh-w65d1-2",
+        "zh-w65d2-1",
+        "zh-w65d2-2"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w65d3-1",
+        "zh-w65d3-2",
+        "zh-w65d3-3",
+        "zh-w65d3-4"
+       ],
+       "sentences": [
+        "zh-s65d3-1",
+        "zh-s65d3-2",
+        "zh-s65d3-3",
+        "zh-s65d3-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q9167",
+        "zh-q9168",
+        "zh-q9169",
+        "zh-q9170",
+        "zh-q9174"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q9171",
+        "zh-q9172"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q9173"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d65d3",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 65,
+   "day": 4,
+   "id": "zh-w65d4",
+   "theme": {
+    "ko": "옛날과 지금",
+    "en": "Then and now"
+   },
+   "newWords": [
+    "zh-w65d4-1",
+    "zh-w65d4-2",
+    "zh-w65d4-3",
+    "zh-w65d4-4"
+   ],
+   "sentences": [
+    "zh-s65d4-1",
+    "zh-s65d4-2",
+    "zh-s65d4-3",
+    "zh-s65d4-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q9181",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w65d4-1"
+     },
+     "audio": "古代",
+     "options": [
+      {
+       "meaning": {
+        "ko": "고대, 옛날",
+        "en": "ancient times"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "로봇",
+        "en": "robot"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "데이터",
+        "en": "data"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "미래",
+        "en": "the future"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q9182",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w65d4-2"
+     },
+     "audio": "现代",
+     "options": [
+      {
+       "meaning": {
+        "ko": "전기차",
+        "en": "electric vehicle"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "과학 기술",
+        "en": "science and technology"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "고대, 옛날",
+        "en": "ancient times"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "현대",
+        "en": "modern times"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q9183",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w65d4-3"
+     },
+     "audio": "发明",
+     "options": [
+      {
+       "meaning": {
+        "ko": "생방송, 라이브",
+        "en": "livestream"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "인공지능",
+        "en": "artificial intelligence"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "발명하다",
+        "en": "invent"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "고대, 옛날",
+        "en": "ancient times"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q9184",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w65d4-4"
+     },
+     "audio": "影响",
+     "options": [
+      {
+       "meaning": {
+        "ko": "현대",
+        "en": "modern times"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "세계",
+        "en": "world"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "영향",
+        "en": "influence, effect"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "전기차",
+        "en": "electric vehicle"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q9185",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "고대, 옛날",
+       "en": "ancient times"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w65d4-1",
+       "hanzi": "古代",
+       "pinyin": "gǔdài"
+      },
+      {
+       "word": "zh-w65d4-4",
+       "hanzi": "影响",
+       "pinyin": "yǐngxiǎng"
+      },
+      {
+       "word": "zh-w65d3-3",
+       "hanzi": "技术",
+       "pinyin": "jìshù"
+      },
+      {
+       "word": "zh-w65d1-4",
+       "hanzi": "世界",
+       "pinyin": "shìjiè"
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q9186",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "발명하다",
+       "en": "invent"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w65d1-4",
+       "hanzi": "世界",
+       "pinyin": "shìjiè"
+      },
+      {
+       "word": "zh-w65d2-4",
+       "hanzi": "数据",
+       "pinyin": "shùjù"
+      },
+      {
+       "word": "zh-w65d4-3",
+       "hanzi": "发明",
+       "pinyin": "fāmíng"
+      },
+      {
+       "word": "zh-w65d1-3",
+       "hanzi": "经济",
+       "pinyin": "jīngjì"
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q9187",
+     "type": "pick_tone",
+     "audio": "现",
+     "show": {
+      "hanzi": "现"
+     },
+     "syllable": "xiàn",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 4,
+     "xp": 10
+    },
+    {
+     "id": "zh-q9188",
+     "type": "pick_tone",
+     "audio": "影",
+     "show": {
+      "hanzi": "影"
+     },
+     "syllable": "yǐng",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q9189",
+     "type": "pinyin_dictation",
+     "audio": "古代",
+     "blocks": [
+      "dài",
+      "huì",
+      "gǔ"
+     ],
+     "answer": [
+      "gǔ",
+      "dài"
+     ],
+     "reveal": {
+      "hanzi": "古代",
+      "pinyin": "gǔdài"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q9190",
+     "type": "pinyin_dictation",
+     "audio": "影响",
+     "blocks": [
+      "xiǎng",
+      "yǐng",
+      "zhì"
+     ],
+     "answer": [
+      "yǐng",
+      "xiǎng"
+     ],
+     "reveal": {
+      "hanzi": "影响",
+      "pinyin": "yǐngxiǎng"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q9191",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "옛날 사람들은 휴대폰이 없었어요.",
+       "en": "People in ancient times had no phones."
+      }
+     },
+     "blocks": [
+      {
+       "t": "古代",
+       "p": "gǔdài"
+      },
+      {
+       "t": "手机",
+       "p": "shǒujī"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "没有",
+       "p": "méiyǒu"
+      },
+      {
+       "t": "人",
+       "p": "rén"
+      }
+     ],
+     "answer": [
+      "古代",
+      "的",
+      "人",
+      "没有",
+      "手机"
+     ],
+     "sentence": "zh-s65d4-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q9192",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "현대 생활은 바빠요.",
+       "en": "Modern life is busy."
+      }
+     },
+     "blocks": [
+      {
+       "t": "忙",
+       "p": "máng"
+      },
+      {
+       "t": "现代",
+       "p": "xiàndài"
+      },
+      {
+       "t": "生活",
+       "p": "shēnghuó"
+      },
+      {
+       "t": "很",
+       "p": "hěn"
+      }
+     ],
+     "answer": [
+      "现代",
+      "生活",
+      "很",
+      "忙"
+     ],
+     "sentence": "zh-s65d4-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q9193",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "人",
+       "p": "rén"
+      },
+      {
+       "t": "没有",
+       "p": "méiyǒu"
+      },
+      {
+       "t": "手机",
+       "p": "shǒujī"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "옛날 사람들은 휴대폰이 없었어요.",
+      "en": "People in ancient times had no phones."
+     },
+     "options": [
+      {
+       "word": "zh-w65d4-3",
+       "hanzi": "发明",
+       "pinyin": "fāmíng"
+      },
+      {
+       "word": "zh-w65d4-1",
+       "hanzi": "古代",
+       "pinyin": "gǔdài"
+      },
+      {
+       "word": "zh-w65d4-4",
+       "hanzi": "影响",
+       "pinyin": "yǐngxiǎng"
+      },
+      {
+       "word": "zh-w65d4-2",
+       "hanzi": "现代",
+       "pinyin": "xiàndài"
+      }
+     ],
+     "answer": 1,
+     "sentence": "zh-s65d4-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q9194",
+     "type": "listen_true_false",
+     "audio": "古代的人没有手机。",
+     "sentence": "zh-s65d4-1",
+     "statement": {
+      "ko": "현대 생활은 바빠요.",
+      "en": "Modern life is busy."
+     },
+     "answer": false,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s65d2-1",
+     "zh-s65d2-2",
+     "zh-s65d2-3",
+     "zh-s65d2-4",
+     "zh-s65d3-1",
+     "zh-s65d3-2",
+     "zh-s65d3-3",
+     "zh-s65d3-4",
+     "zh-s65d4-1",
+     "zh-s65d4-2",
+     "zh-s65d4-3",
+     "zh-s65d4-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w65d2-1",
+        "zh-w65d2-2",
+        "zh-w65d3-1",
+        "zh-w65d3-2"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w65d4-1",
+        "zh-w65d4-2",
+        "zh-w65d4-3",
+        "zh-w65d4-4"
+       ],
+       "quizzes": [
+        "zh-q9181",
+        "zh-q9182",
+        "zh-q9183",
+        "zh-q9184",
+        "zh-q9185",
+        "zh-q9186"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q9187",
+        "zh-q9188",
+        "zh-q9189",
+        "zh-q9190",
+        "zh-q9194"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q9191",
+        "zh-q9192"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q9193"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d65d4",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w65d2-1",
+        "zh-w65d2-2",
+        "zh-w65d3-1",
+        "zh-w65d3-2"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w65d4-1",
+        "zh-w65d4-2",
+        "zh-w65d4-3",
+        "zh-w65d4-4"
+       ],
+       "sentences": [
+        "zh-s65d4-1",
+        "zh-s65d4-2",
+        "zh-s65d4-3",
+        "zh-s65d4-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q9187",
+        "zh-q9188",
+        "zh-q9189",
+        "zh-q9190",
+        "zh-q9194"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q9191",
+        "zh-q9192"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q9193"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d65d4",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 65,
+   "day": 5,
+   "id": "zh-w65d5",
+   "theme": {
+    "ko": "미래의 생활",
+    "en": "Life in the future"
+   },
+   "newWords": [
+    "zh-w65d5-1",
+    "zh-w65d5-2",
+    "zh-w65d5-3",
+    "zh-w65d5-4"
+   ],
+   "sentences": [
+    "zh-s65d5-1",
+    "zh-s65d5-2",
+    "zh-s65d5-3",
+    "zh-s65d5-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q9201",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w65d5-1"
+     },
+     "audio": "未来",
+     "options": [
+      {
+       "meaning": {
+        "ko": "미래",
+        "en": "the future"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "발전하다",
+        "en": "develop"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "세계",
+        "en": "world"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "인터넷",
+        "en": "the internet"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q9202",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w65d5-2"
+     },
+     "audio": "电动车",
+     "options": [
+      {
+       "meaning": {
+        "ko": "영향",
+        "en": "influence, effect"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "세계",
+        "en": "world"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "전기차",
+        "en": "electric vehicle"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "과학 기술",
+        "en": "science and technology"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q9203",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w65d5-3"
+     },
+     "audio": "智能",
+     "options": [
+      {
+       "meaning": {
+        "ko": "스마트, 지능",
+        "en": "smart, intelligent"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "세계",
+        "en": "world"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "발전하다",
+        "en": "develop"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "사회",
+        "en": "society"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q9204",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w65d5-4"
+     },
+     "audio": "改变",
+     "options": [
+      {
+       "meaning": {
+        "ko": "인터넷",
+        "en": "the internet"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "바꾸다, 변화",
+        "en": "change"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "사회",
+        "en": "society"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "스마트, 지능",
+        "en": "smart, intelligent"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q9205",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "미래",
+       "en": "the future"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w65d2-1",
+       "hanzi": "互联网",
+       "pinyin": "hùliánwǎng"
+      },
+      {
+       "word": "zh-w65d5-4",
+       "hanzi": "改变",
+       "pinyin": "gǎibiàn"
+      },
+      {
+       "word": "zh-w65d3-3",
+       "hanzi": "技术",
+       "pinyin": "jìshù"
+      },
+      {
+       "word": "zh-w65d5-1",
+       "hanzi": "未来",
+       "pinyin": "wèilái"
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q9206",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "스마트, 지능",
+       "en": "smart, intelligent"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w65d5-3",
+       "hanzi": "智能",
+       "pinyin": "zhìnéng"
+      },
+      {
+       "word": "zh-w65d2-1",
+       "hanzi": "互联网",
+       "pinyin": "hùliánwǎng"
+      },
+      {
+       "word": "zh-w65d3-3",
+       "hanzi": "技术",
+       "pinyin": "jìshù"
+      },
+      {
+       "word": "zh-w65d5-4",
+       "hanzi": "改变",
+       "pinyin": "gǎibiàn"
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q9207",
+     "type": "pick_tone",
+     "audio": "电",
+     "show": {
+      "hanzi": "电"
+     },
+     "syllable": "diàn",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 4,
+     "xp": 10
+    },
+    {
+     "id": "zh-q9208",
+     "type": "pick_tone",
+     "audio": "改",
+     "show": {
+      "hanzi": "改"
+     },
+     "syllable": "gǎi",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q9209",
+     "type": "pinyin_dictation",
+     "audio": "未来",
+     "blocks": [
+      "biàn",
+      "lái",
+      "wèi"
+     ],
+     "answer": [
+      "wèi",
+      "lái"
+     ],
+     "reveal": {
+      "hanzi": "未来",
+      "pinyin": "wèilái"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q9210",
+     "type": "pinyin_dictation",
+     "audio": "改变",
+     "blocks": [
+      "gǎi",
+      "shè",
+      "biàn"
+     ],
+     "answer": [
+      "gǎi",
+      "biàn"
+     ],
+     "reveal": {
+      "hanzi": "改变",
+      "pinyin": "gǎibiàn"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q9211",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "미래의 생활은 어떤 모습일까요?",
+       "en": "What will life be like in the future?"
+      }
+     },
+     "blocks": [
+      {
+       "t": "未来",
+       "p": "wèilái"
+      },
+      {
+       "t": "什么",
+       "p": "shénme"
+      },
+      {
+       "t": "会",
+       "p": "huì"
+      },
+      {
+       "t": "是",
+       "p": "shì"
+      },
+      {
+       "t": "样子",
+       "p": "yàngzi"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "生活",
+       "p": "shēnghuó"
+      }
+     ],
+     "answer": [
+      "未来",
+      "的",
+      "生活",
+      "会",
+      "是",
+      "什么",
+      "样子"
+     ],
+     "sentence": "zh-s65d5-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q9212",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "요즘 전기차를 모는 사람이 점점 많아져요.",
+       "en": "More and more people drive EVs now."
+      }
+     },
+     "blocks": [
+      {
+       "t": "开",
+       "p": "kāi"
+      },
+      {
+       "t": "多",
+       "p": "duō"
+      },
+      {
+       "t": "电动车",
+       "p": "diàndòngchē"
+      },
+      {
+       "t": "现在",
+       "p": "xiànzài"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "人",
+       "p": "rén"
+      },
+      {
+       "t": "越来越",
+       "p": "yuèláiyuè"
+      }
+     ],
+     "answer": [
+      "现在",
+      "开",
+      "电动车",
+      "的",
+      "人",
+      "越来越",
+      "多"
+     ],
+     "sentence": "zh-s65d5-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q9213",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "生活",
+       "p": "shēnghuó"
+      },
+      {
+       "t": "会",
+       "p": "huì"
+      },
+      {
+       "t": "是",
+       "p": "shì"
+      },
+      {
+       "t": "什么",
+       "p": "shénme"
+      },
+      {
+       "t": "样子",
+       "p": "yàngzi"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "미래의 생활은 어떤 모습일까요?",
+      "en": "What will life be like in the future?"
+     },
+     "options": [
+      {
+       "word": "zh-w65d5-3",
+       "hanzi": "智能",
+       "pinyin": "zhìnéng"
+      },
+      {
+       "word": "zh-w65d5-2",
+       "hanzi": "电动车",
+       "pinyin": "diàndòngchē"
+      },
+      {
+       "word": "zh-w65d5-1",
+       "hanzi": "未来",
+       "pinyin": "wèilái"
+      },
+      {
+       "word": "zh-w65d5-4",
+       "hanzi": "改变",
+       "pinyin": "gǎibiàn"
+      }
+     ],
+     "answer": 2,
+     "sentence": "zh-s65d5-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q9214",
+     "type": "listen_true_false",
+     "audio": "现在开电动车的人越来越多。",
+     "sentence": "zh-s65d5-2",
+     "statement": {
+      "ko": "요즘 전기차를 모는 사람이 점점 많아져요.",
+      "en": "More and more people drive EVs now."
+     },
+     "answer": true,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s65d3-1",
+     "zh-s65d3-2",
+     "zh-s65d3-3",
+     "zh-s65d3-4",
+     "zh-s65d4-1",
+     "zh-s65d4-2",
+     "zh-s65d4-3",
+     "zh-s65d4-4",
+     "zh-s65d5-1",
+     "zh-s65d5-2",
+     "zh-s65d5-3",
+     "zh-s65d5-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w65d3-1",
+        "zh-w65d3-2",
+        "zh-w65d4-1",
+        "zh-w65d4-2"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w65d5-1",
+        "zh-w65d5-2",
+        "zh-w65d5-3",
+        "zh-w65d5-4"
+       ],
+       "quizzes": [
+        "zh-q9201",
+        "zh-q9202",
+        "zh-q9203",
+        "zh-q9204",
+        "zh-q9205",
+        "zh-q9206"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q9207",
+        "zh-q9208",
+        "zh-q9209",
+        "zh-q9210",
+        "zh-q9214"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q9211",
+        "zh-q9212"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q9213"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d65d5",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w65d3-1",
+        "zh-w65d3-2",
+        "zh-w65d4-1",
+        "zh-w65d4-2"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w65d5-1",
+        "zh-w65d5-2",
+        "zh-w65d5-3",
+        "zh-w65d5-4"
+       ],
+       "sentences": [
+        "zh-s65d5-1",
+        "zh-s65d5-2",
+        "zh-s65d5-3",
+        "zh-s65d5-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q9207",
+        "zh-q9208",
+        "zh-q9209",
+        "zh-q9210",
+        "zh-q9214"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q9211",
+        "zh-q9212"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q9213"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d65d5",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 65,
+   "day": 6,
+   "id": "zh-w65d6",
+   "theme": {
+    "ko": "모의고사와 미래 이야기",
+    "en": "Mock test and a future chat"
+   },
+   "newWords": [],
+   "sentences": [],
+   "quizzes": [
+    {
+     "id": "zh-q9221",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w65d5-1"
+     },
+     "audio": "未来",
+     "options": [
+      {
+       "meaning": {
+        "ko": "인공지능",
+        "en": "artificial intelligence"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "미래",
+        "en": "the future"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "데이터",
+        "en": "data"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "세계",
+        "en": "world"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q9222",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w65d2-4"
+     },
+     "audio": "数据",
+     "options": [
+      {
+       "meaning": {
+        "ko": "전기차",
+        "en": "electric vehicle"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "로봇",
+        "en": "robot"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "데이터",
+        "en": "data"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "사회",
+        "en": "society"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q9223",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "현대",
+       "en": "modern times"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w65d2-3",
+       "hanzi": "直播",
+       "pinyin": "zhíbō"
+      },
+      {
+       "word": "zh-w65d5-2",
+       "hanzi": "电动车",
+       "pinyin": "diàndòngchē"
+      },
+      {
+       "word": "zh-w65d4-2",
+       "hanzi": "现代",
+       "pinyin": "xiàndài"
+      },
+      {
+       "word": "zh-w65d2-2",
+       "hanzi": "网络",
+       "pinyin": "wǎngluò"
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q9224",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "발명하다",
+       "en": "invent"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w65d5-4",
+       "hanzi": "改变",
+       "pinyin": "gǎibiàn"
+      },
+      {
+       "word": "zh-w65d2-3",
+       "hanzi": "直播",
+       "pinyin": "zhíbō"
+      },
+      {
+       "word": "zh-w65d4-1",
+       "hanzi": "古代",
+       "pinyin": "gǔdài"
+      },
+      {
+       "word": "zh-w65d4-3",
+       "hanzi": "发明",
+       "pinyin": "fāmíng"
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q9225",
+     "type": "listen_true_false",
+     "audio": "社会发展了，生活越来越方便了。",
+     "sentence": "zh-s65d1-4",
+     "statement": {
+      "ko": "사회가 발전해서 생활이 점점 편리해졌어요.",
+      "en": "Society has developed, and life keeps getting more convenient."
+     },
+     "answer": true,
+     "xp": 10
+    },
+    {
+     "id": "zh-q9226",
+     "type": "listen_true_false",
+     "audio": "现在开电动车的人越来越多。",
+     "sentence": "zh-s65d5-2",
+     "statement": {
+      "ko": "현대 생활은 바빠요.",
+      "en": "Modern life is busy."
+     },
+     "answer": false,
+     "xp": 10
+    },
+    {
+     "id": "zh-q9227",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "这儿",
+       "p": "zhèr"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "很",
+       "p": "hěn"
+      },
+      {
+       "t": "慢",
+       "p": "màn"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "여기 인터넷이 느려요.",
+      "en": "The connection here is slow."
+     },
+     "options": [
+      {
+       "word": "zh-w65d2-2",
+       "hanzi": "网络",
+       "pinyin": "wǎngluò"
+      },
+      {
+       "word": "zh-w65d4-2",
+       "hanzi": "现代",
+       "pinyin": "xiàndài"
+      },
+      {
+       "word": "zh-w65d3-1",
+       "hanzi": "人工智能",
+       "pinyin": "réngōngzhìnéng"
+      },
+      {
+       "word": "zh-w65d3-4",
+       "hanzi": "科技",
+       "pinyin": "kējì"
+      }
+     ],
+     "answer": 0,
+     "sentence": "zh-s65d2-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q9228",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "这个",
+       "p": "zhège"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "很",
+       "p": "hěn"
+      },
+      {
+       "t": "新",
+       "p": "xīn"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "이 기술은 아주 새로워요.",
+      "en": "This technology is very new."
+     },
+     "options": [
+      {
+       "word": "zh-w65d2-2",
+       "hanzi": "网络",
+       "pinyin": "wǎngluò"
+      },
+      {
+       "word": "zh-w65d3-3",
+       "hanzi": "技术",
+       "pinyin": "jìshù"
+      },
+      {
+       "word": "zh-w65d5-3",
+       "hanzi": "智能",
+       "pinyin": "zhìnéng"
+      },
+      {
+       "word": "zh-w65d3-4",
+       "hanzi": "科技",
+       "pinyin": "kējì"
+      }
+     ],
+     "answer": 1,
+     "sentence": "zh-s65d3-3",
+     "xp": 15
+    },
+    {
+     "id": "zh-q9229",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "여기 인터넷이 느려요.",
+       "en": "The connection here is slow."
+      }
+     },
+     "blocks": [
+      {
+       "t": "这儿",
+       "p": "zhèr"
+      },
+      {
+       "t": "慢",
+       "p": "màn"
+      },
+      {
+       "t": "网络",
+       "p": "wǎngluò"
+      },
+      {
+       "t": "的",
+       "p": "de"
+      },
+      {
+       "t": "很",
+       "p": "hěn"
+      }
+     ],
+     "answer": [
+      "这儿",
+      "的",
+      "网络",
+      "很",
+      "慢"
+     ],
+     "sentence": "zh-s65d2-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q9230",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w65d2-3"
+     },
+     "audio": "直播",
+     "options": [
+      {
+       "meaning": {
+        "ko": "미래",
+        "en": "the future"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "스마트, 지능",
+        "en": "smart, intelligent"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "바꾸다, 변화",
+        "en": "change"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "생방송, 라이브",
+        "en": "livestream"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s65d3-1",
+     "zh-s65d3-2",
+     "zh-s65d3-3",
+     "zh-s65d3-4",
+     "zh-s65d4-1",
+     "zh-s65d4-2",
+     "zh-s65d4-3",
+     "zh-s65d4-4",
+     "zh-s65d5-1",
+     "zh-s65d5-2",
+     "zh-s65d5-3",
+     "zh-s65d5-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "mini_mock",
+       "minutes": 60,
+       "quizzes": [
+        "zh-q9221",
+        "zh-q9222",
+        "zh-q9223",
+        "zh-q9224",
+        "zh-q9225",
+        "zh-q9226",
+        "zh-q9227",
+        "zh-q9228",
+        "zh-q9229",
+        "zh-q9230"
+       ]
+      },
+      {
+       "block": "mistake_review",
+       "minutes": 30,
+       "srsWords": [
+        "zh-w65d1-1",
+        "zh-w65d2-2",
+        "zh-w65d3-3",
+        "zh-w65d4-1",
+        "zh-w65d5-4",
+        "zh-w65d5-2"
+       ]
+      },
+      {
+       "block": "weak_words",
+       "minutes": 20,
+       "srsWords": [
+        "zh-w65d2-4",
+        "zh-w65d3-4",
+        "zh-w65d5-2",
+        "zh-w65d5-3"
+       ]
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "story_mission",
+       "minutes": 60,
+       "mission": "zh-m65",
+       "quizzes": []
+      },
+      {
+       "block": "review",
+       "minutes": 50,
+       "srsWords": [
+        "zh-w65d1-1",
+        "zh-w65d2-2",
+        "zh-w65d3-3",
+        "zh-w65d4-1",
+        "zh-w65d5-4",
+        "zh-w65d5-2"
+       ]
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

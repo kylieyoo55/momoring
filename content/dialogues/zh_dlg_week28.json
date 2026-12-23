@@ -1,0 +1,262 @@
+[
+ {
+  "title": {
+   "ko": "옷 색깔 고르기",
+   "en": "Choosing clothing colors"
+  },
+  "steps": [
+   {
+    "sp": "店员",
+    "tok": "你/nǐ 要/yào 什么/shénme 颜色/yánsè ？/",
+    "ko": "어떤 색으로 드릴까요?",
+    "en": "What color would you like?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "我/wǒ 要/yào 红色/hóngsè 的/de 。/",
+      "ko": "빨간색으로 주세요.",
+      "en": "I want red.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 很/hěn 累/lèi 。/",
+      "ko": "나 피곤해요.",
+      "en": "I am tired.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "店员",
+    "tok": "红色/hóngsè 很/hěn 漂亮/piàoliang 。/",
+    "ko": "빨간색 예뻐요.",
+    "en": "Red is very pretty."
+   },
+   {
+    "choose": [
+     {
+      "tok": "好/hǎo 的/de ， 我/wǒ 试/shì 一下/yíxià 。/",
+      "ko": "네, 한번 입어 볼게요.",
+      "en": "OK, I will try it on.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 不/bù 喝/hē 水/shuǐ 。/",
+      "ko": "저는 물을 안 마셔요.",
+      "en": "I don't drink water.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": {
+   "ko": "치수 맞춰 보기",
+   "en": "Trying on sizes"
+  },
+  "steps": [
+   {
+    "sp": "朋友",
+    "tok": "这/zhè 件/jiàn 穿/chuān 得/de 合适/héshì 吗/ma ？/",
+    "ko": "이 옷 잘 맞아요?",
+    "en": "Does this fit well?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "有点/yǒudiǎn 小/xiǎo ， 有/yǒu 长/cháng 一点/yìdiǎn 的/de 吗/ma ？/",
+      "ko": "조금 작아요, 좀 긴 거 있어요?",
+      "en": "It is a bit small, is there a longer one?",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 很/hěn 累/lèi 。/",
+      "ko": "나 피곤해요.",
+      "en": "I am tired.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "朋友",
+    "tok": "你/nǐ 要/yào 短/duǎn 的/de 吗/ma ？/",
+    "ko": "짧은 걸로 드릴까요?",
+    "en": "Would you like a shorter one?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "不/bù 要/yào ， 谢谢/xièxie 。/",
+      "ko": "아니요, 고마워요.",
+      "en": "No, thank you.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 不/bù 喝/hē 水/shuǐ 。/",
+      "ko": "저는 물을 안 마셔요.",
+      "en": "I don't drink water.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": {
+   "ko": "할인 묻기",
+   "en": "Asking about discounts"
+  },
+  "steps": [
+   {
+    "sp": "朋友",
+    "tok": "这/zhè 个/gè 打折/dǎzhé 吗/ma ？/",
+    "ko": "이거 할인해요?",
+    "en": "Is this on sale?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "打折/dǎzhé 了/le ， 比较/bǐjiào 便宜/piányi 。/",
+      "ko": "할인해요. 꽤 싸요.",
+      "en": "It is on sale, quite cheap.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 很/hěn 累/lèi 。/",
+      "ko": "나 피곤해요.",
+      "en": "I am tired.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "朋友",
+    "tok": "贵/guì 吗/ma ？/",
+    "ko": "비싸요?",
+    "en": "Is it expensive?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "不/bù 贵/guì ， 很/hěn 便宜/piányi 。/",
+      "ko": "안 비싸요, 싸요.",
+      "en": "Not expensive, it is cheap.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 不/bù 喝/hē 水/shuǐ 。/",
+      "ko": "저는 물을 안 마셔요.",
+      "en": "I don't drink water.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": {
+   "ko": "생일 선물 고르기",
+   "en": "Choosing a birthday gift"
+  },
+  "steps": [
+   {
+    "sp": "朋友",
+    "tok": "明天/míngtiān 是/shì 他/tā 的/de 生日/shēngrì ， 你/nǐ 要/yào 送/sòng 什么/shénme ？/",
+    "ko": "내일 그 사람 생일이에요, 뭘 선물할 거예요?",
+    "en": "His birthday is tomorrow, what will you give him?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "我/wǒ 送/sòng 一/yī 本/běn 书/shū 。/",
+      "ko": "책을 선물할 거예요.",
+      "en": "I will give him a book.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 很/hěn 累/lèi 。/",
+      "ko": "나 피곤해요.",
+      "en": "I am tired.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "朋友",
+    "tok": "他/tā 会/huì 喜欢/xǐhuan 。/",
+    "ko": "그 사람 좋아할 거예요.",
+    "en": "He will like it."
+   },
+   {
+    "choose": [
+     {
+      "tok": "希望/xīwàng 他/tā 快乐/kuàilè 。/",
+      "ko": "그 사람이 행복하길 바라요.",
+      "en": "I hope he is happy.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 不/bù 喝/hē 水/shuǐ 。/",
+      "ko": "저는 물을 안 마셔요.",
+      "en": "I don't drink water.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": {
+   "ko": "축하 카드 쓰기",
+   "en": "Writing a card"
+  },
+  "steps": [
+   {
+    "sp": "朋友",
+    "tok": "生日/shēngrì 快乐/kuàilè ！/",
+    "ko": "생일 축하해요!",
+    "en": "Happy birthday!"
+   },
+   {
+    "choose": [
+     {
+      "tok": "谢谢/xièxie ！/ 我/wǒ 很/hěn 开心/kāixīn 。/",
+      "ko": "고마워요! 정말 기뻐요.",
+      "en": "Thank you! I am very happy.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 很/hěn 累/lèi 。/",
+      "ko": "나 피곤해요.",
+      "en": "I am tired.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "朋友",
+    "tok": "这/zhè 是/shì 送给/sòngěi 你/nǐ 的/de 礼物/lǐwù 。/",
+    "ko": "이거 너한테 주는 선물이야.",
+    "en": "This is a gift for you."
+   },
+   {
+    "choose": [
+     {
+      "tok": "你/nǐ 太/tài 好/hǎo 了/le ！/",
+      "ko": "정말 고마워!",
+      "en": "You are so kind!",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 不/bù 喝/hē 水/shuǐ 。/",
+      "ko": "저는 물을 안 마셔요.",
+      "en": "I don't drink water.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ }
+]

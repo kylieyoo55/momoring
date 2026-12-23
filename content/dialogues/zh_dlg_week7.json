@@ -1,0 +1,262 @@
+[
+ {
+  "title": {
+   "ko": "길 묻기",
+   "en": "Asking the way"
+  },
+  "steps": [
+   {
+    "sp": "路人",
+    "tok": "请问/qǐngwèn ， 银行/yínháng 在/zài 哪儿/nǎr ？/",
+    "ko": "실례합니다, 은행이 어디예요?",
+    "en": "Excuse me, where is the bank?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "一直/yìzhí 走/zǒu ， 在/zài 右边/yòubian 。/",
+      "ko": "쭉 가면 오른쪽에 있어요.",
+      "en": "Go straight, it is on the right.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 在/zài 学校/xuéxiào 。/",
+      "ko": "저는 학교에 있어요.",
+      "en": "I am at school.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "路人",
+    "tok": "远/yuǎn 吗/ma ？/",
+    "ko": "멀어요?",
+    "en": "Is it far?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "不/bù 远/yuǎn ， 很/hěn 近/jìn 。/",
+      "ko": "안 멀어요, 가까워요.",
+      "en": "Not far, it is close.",
+      "ok": true
+     },
+     {
+      "tok": "很/hěn 远/yuǎn ， 坐/zuò 出租车/chūzūchē 。/",
+      "ko": "아주 멀어요, 택시 타요.",
+      "en": "It is far, I take a taxi.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": {
+   "ko": "교통 수단 말하기",
+   "en": "Talking about transport"
+  },
+  "steps": [
+   {
+    "sp": "朋友",
+    "tok": "你/nǐ 怎么/zěnme 去/qù ？/",
+    "ko": "어떻게 가요?",
+    "en": "How are you going?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "我/wǒ 坐/zuò 地铁/dìtiě 去/qù 。/",
+      "ko": "지하철 타고 가요.",
+      "en": "I am taking the subway.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 去/qù 医院/yīyuàn 。/",
+      "ko": "병원에 가요.",
+      "en": "I go to the hospital.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "朋友",
+    "tok": "出租车/chūzūchē 很/hěn 贵/guì 吗/ma ？/",
+    "ko": "택시는 비싸요?",
+    "en": "Is a taxi expensive?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "有/yǒu 点/diǎn 贵/guì 。/",
+      "ko": "조금 비싸요.",
+      "en": "It is a bit expensive.",
+      "ok": true
+     },
+     {
+      "tok": "不/bù 贵/guì ， 很/hěn 便宜/piányi 。/",
+      "ko": "안 비싸요, 아주 싸요.",
+      "en": "Not expensive, very cheap.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": {
+   "ko": "학교 위치 묻기",
+   "en": "Asking where school is"
+  },
+  "steps": [
+   {
+    "sp": "朋友",
+    "tok": "你/nǐ 的/de 学校/xuéxiào 在/zài 哪儿/nǎr ？/",
+    "ko": "학교가 어디예요?",
+    "en": "Where is your school?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "在/zài 医院/yīyuàn 前面/qiánmiàn 。/",
+      "ko": "병원 앞에 있어요.",
+      "en": "It is in front of the hospital.",
+      "ok": true
+     },
+     {
+      "tok": "学校/xuéxiào 在/zài 左边/zuǒbian 。/",
+      "ko": "학교는 왼쪽에 있어요.",
+      "en": "The school is on the left.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "朋友",
+    "tok": "离/lí 这儿/zhèr 远/yuǎn 吗/ma ？/",
+    "ko": "여기서 멀어요?",
+    "en": "Is it far from here?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "不/bù 远/yuǎn ， 走/zǒu 路/lù 到/dào 。/",
+      "ko": "안 멀어요, 걸어서 가요.",
+      "en": "Not far, you can walk there.",
+      "ok": true
+     },
+     {
+      "tok": "很/hěn 近/jìn ， 坐/zuò 地铁/dìtiě 去/qù 。/",
+      "ko": "아주 가까워요, 지하철 타고 가요.",
+      "en": "It is very close, I take the subway.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": {
+   "ko": "건물 위치 설명하기",
+   "en": "Describing where a building is"
+  },
+  "steps": [
+   {
+    "sp": "路人",
+    "tok": "饭店/fàndiàn 在/zài 哪儿/nǎr ？/",
+    "ko": "식당이 어디예요?",
+    "en": "Where is the restaurant?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "在/zài 左边/zuǒbian ， 上/shàng 面/miàn 。/",
+      "ko": "왼쪽에 있어요.",
+      "en": "It is on the left.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 去/qù 银行/yínháng 。/",
+      "ko": "은행에 가요.",
+      "en": "I am going to the bank.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "路人",
+    "tok": "银行/yínháng 在/zài 哪儿/nǎr ？/",
+    "ko": "그럼 은행은 어디예요?",
+    "en": "Then where is the bank?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "在/zài 下面/xiàmian ， 右边/yòubian 。/",
+      "ko": "아래쪽, 오른쪽에 있어요.",
+      "en": "It is below, on the right.",
+      "ok": true
+     },
+     {
+      "tok": "在/zài 医院/yīyuàn 。/",
+      "ko": "병원에 있어요.",
+      "en": "It is at the hospital.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": {
+   "ko": "지하철 타기",
+   "en": "Taking the subway"
+  },
+  "steps": [
+   {
+    "sp": "朋友",
+    "tok": "我/wǒ 们/men 坐/zuò 地铁/dìtiě 去/qù 好/hǎo 吗/ma ？/",
+    "ko": "우리 지하철 타고 갈래요?",
+    "en": "Shall we take the subway?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "好/hǎo 的/de ， 到/dào 站/zhàn 了/le 叫/jiào 我/wǒ 。/",
+      "ko": "좋아요, 역에 도착하면 불러 주세요.",
+      "en": "OK, call me when we arrive.",
+      "ok": true
+     },
+     {
+      "tok": "不/bù 去/qù ， 我/wǒ 累/lèi 。/",
+      "ko": "안 갈래요, 피곤해요.",
+      "en": "No, I am tired.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "朋友",
+    "tok": "很/hěn 近/jìn 吗/ma ？/",
+    "ko": "가까워요?",
+    "en": "Is it close?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "不/bù 近/jìn ， 一直/yìzhí 走/zǒu 。/",
+      "ko": "안 가까워요, 계속 가야 해요.",
+      "en": "Not close, keep going.",
+      "ok": true
+     },
+     {
+      "tok": "很/hěn 近/jìn ， 一直/yìzhí 走/zǒu 。/",
+      "ko": "아주 가까워요, 계속 가세요.",
+      "en": "Very close, keep going.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ }
+]

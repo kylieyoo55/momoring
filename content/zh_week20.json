@@ -1,0 +1,5894 @@
+{
+ "meta": {
+  "app": "Momoring",
+  "language": "zh",
+  "scope": "week 20",
+  "version": "2026-12-23",
+  "nativeLanguages": [
+   "ko",
+   "en"
+  ],
+  "tracks": [
+   "exam",
+   "conversation"
+  ],
+  "rules": {
+   "romanizationUnderEveryChineseItem": true,
+   "maxShadowingSentencesPerDay": 10,
+   "speechRecognition": false,
+   "minutesPerDay": 120,
+   "answerChecking": "on-device (option index, block order)"
+  }
+ },
+ "words": {
+  "zh-w20d1-1": {
+   "id": "zh-w20d1-1",
+   "hanzi": "逛街",
+   "pinyin": "guàngjiē",
+   "meaning": {
+    "ko": "쇼핑하러 다니다",
+    "en": "go shopping, stroll"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 20,
+   "day": 1
+  },
+  "zh-w20d1-2": {
+   "id": "zh-w20d1-2",
+   "hanzi": "周末",
+   "pinyin": "zhōumò",
+   "meaning": {
+    "ko": "주말",
+    "en": "weekend"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 20,
+   "day": 1
+  },
+  "zh-w20d1-3": {
+   "id": "zh-w20d1-3",
+   "hanzi": "游泳",
+   "pinyin": "yóuyǒng",
+   "meaning": {
+    "ko": "수영하다",
+    "en": "swim"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 20,
+   "day": 1
+  },
+  "zh-w20d1-4": {
+   "id": "zh-w20d1-4",
+   "hanzi": "看书",
+   "pinyin": "kànshū",
+   "meaning": {
+    "ko": "책을 보다",
+    "en": "read a book"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 20,
+   "day": 1
+  },
+  "zh-w20d2-1": {
+   "id": "zh-w20d2-1",
+   "hanzi": "玩",
+   "pinyin": "wán",
+   "meaning": {
+    "ko": "놀다",
+    "en": "play"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 20,
+   "day": 2
+  },
+  "zh-w20d2-2": {
+   "id": "zh-w20d2-2",
+   "hanzi": "游戏",
+   "pinyin": "yóuxì",
+   "meaning": {
+    "ko": "게임",
+    "en": "game"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 20,
+   "day": 2
+  },
+  "zh-w20d2-3": {
+   "id": "zh-w20d2-3",
+   "hanzi": "跑步",
+   "pinyin": "pǎobù",
+   "meaning": {
+    "ko": "달리기",
+    "en": "running"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 20,
+   "day": 2
+  },
+  "zh-w20d2-4": {
+   "id": "zh-w20d2-4",
+   "hanzi": "运动",
+   "pinyin": "yùndòng",
+   "meaning": {
+    "ko": "운동",
+    "en": "sport"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 20,
+   "day": 2
+  },
+  "zh-w20d3-1": {
+   "id": "zh-w20d3-1",
+   "hanzi": "买",
+   "pinyin": "mǎi",
+   "meaning": {
+    "ko": "사다",
+    "en": "buy"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 20,
+   "day": 3
+  },
+  "zh-w20d3-2": {
+   "id": "zh-w20d3-2",
+   "hanzi": "便宜",
+   "pinyin": "piányi",
+   "meaning": {
+    "ko": "싸다",
+    "en": "cheap"
+   },
+   "pos": "adj",
+   "image": "",
+   "hsk": 1,
+   "week": 20,
+   "day": 3
+  },
+  "zh-w20d3-3": {
+   "id": "zh-w20d3-3",
+   "hanzi": "好看",
+   "pinyin": "hǎokàn",
+   "meaning": {
+    "ko": "예쁘다, 보기 좋다",
+    "en": "good-looking"
+   },
+   "pos": "adj",
+   "image": "",
+   "hsk": 1,
+   "week": 20,
+   "day": 3
+  },
+  "zh-w20d3-4": {
+   "id": "zh-w20d3-4",
+   "hanzi": "衣服",
+   "pinyin": "yīfu",
+   "meaning": {
+    "ko": "옷",
+    "en": "clothes"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 20,
+   "day": 3
+  },
+  "zh-w20d4-1": {
+   "id": "zh-w20d4-1",
+   "hanzi": "想",
+   "pinyin": "xiǎng",
+   "meaning": {
+    "ko": "~하고 싶다",
+    "en": "want to"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 20,
+   "day": 4
+  },
+  "zh-w20d4-2": {
+   "id": "zh-w20d4-2",
+   "hanzi": "去",
+   "pinyin": "qù",
+   "meaning": {
+    "ko": "가다",
+    "en": "go"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 20,
+   "day": 4
+  },
+  "zh-w20d4-3": {
+   "id": "zh-w20d4-3",
+   "hanzi": "一下",
+   "pinyin": "yíxià",
+   "meaning": {
+    "ko": "좀, 잠깐",
+    "en": "a little, once"
+   },
+   "pos": "adv",
+   "image": "",
+   "hsk": 1,
+   "week": 20,
+   "day": 4
+  },
+  "zh-w20d4-4": {
+   "id": "zh-w20d4-4",
+   "hanzi": "这儿",
+   "pinyin": "zhèr",
+   "meaning": {
+    "ko": "여기",
+    "en": "here"
+   },
+   "pos": "pron",
+   "image": "",
+   "hsk": 1,
+   "week": 20,
+   "day": 4
+  },
+  "zh-w20d5-1": {
+   "id": "zh-w20d5-1",
+   "hanzi": "睡觉",
+   "pinyin": "shuìjiào",
+   "meaning": {
+    "ko": "자다",
+    "en": "sleep"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 20,
+   "day": 5
+  },
+  "zh-w20d5-2": {
+   "id": "zh-w20d5-2",
+   "hanzi": "电视",
+   "pinyin": "diànshì",
+   "meaning": {
+    "ko": "텔레비전",
+    "en": "TV"
+   },
+   "pos": "noun",
+   "image": "",
+   "hsk": 1,
+   "week": 20,
+   "day": 5
+  },
+  "zh-w20d5-3": {
+   "id": "zh-w20d5-3",
+   "hanzi": "休息",
+   "pinyin": "xiūxi",
+   "meaning": {
+    "ko": "쉬다",
+    "en": "rest"
+   },
+   "pos": "verb",
+   "image": "",
+   "hsk": 1,
+   "week": 20,
+   "day": 5
+  },
+  "zh-w20d5-4": {
+   "id": "zh-w20d5-4",
+   "hanzi": "舒服",
+   "pinyin": "shūfu",
+   "meaning": {
+    "ko": "편안하다",
+    "en": "comfortable"
+   },
+   "pos": "adj",
+   "image": "",
+   "hsk": 1,
+   "week": 20,
+   "day": 5
+  }
+ },
+ "sentences": {
+  "zh-s20d1-1": {
+   "id": "zh-s20d1-1",
+   "tokens": [
+    {
+     "t": "周末",
+     "p": "zhōumò"
+    },
+    {
+     "t": "你",
+     "p": "nǐ"
+    },
+    {
+     "t": "做",
+     "p": "zuò"
+    },
+    {
+     "t": "什么",
+     "p": "shénme"
+    },
+    {
+     "t": "？",
+     "p": ""
+    }
+   ],
+   "hanzi": "周末你做什么？",
+   "pinyin": "Zhōumò nǐ zuò shénme?",
+   "meaning": {
+    "ko": "주말에 뭐 해요?",
+    "en": "What do you do on weekends?"
+   },
+   "week": 20,
+   "day": 1
+  },
+  "zh-s20d1-2": {
+   "id": "zh-s20d1-2",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "想",
+     "p": "xiǎng"
+    },
+    {
+     "t": "去",
+     "p": "qù"
+    },
+    {
+     "t": "逛街",
+     "p": "guàngjiē"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我想去逛街。",
+   "pinyin": "Wǒ xiǎng qù guàngjiē.",
+   "meaning": {
+    "ko": "저는 쇼핑하러 가고 싶어요.",
+    "en": "I want to go shopping."
+   },
+   "week": 20,
+   "day": 1
+  },
+  "zh-s20d1-3": {
+   "id": "zh-s20d1-3",
+   "tokens": [
+    {
+     "t": "我们",
+     "p": "wǒmen"
+    },
+    {
+     "t": "一起",
+     "p": "yìqǐ"
+    },
+    {
+     "t": "游泳",
+     "p": "yóuyǒng"
+    },
+    {
+     "t": "。",
+     "p": ""
+    },
+    {
+     "t": "好",
+     "p": "hǎo"
+    },
+    {
+     "t": "吗",
+     "p": "ma"
+    },
+    {
+     "t": "？",
+     "p": ""
+    }
+   ],
+   "hanzi": "我们一起游泳。好吗？",
+   "pinyin": "Wǒmen yìqǐ yóuyǒng. hǎo ma?",
+   "meaning": {
+    "ko": "우리 같이 수영해요. 괜찮아요?",
+    "en": "Shall we swim together? OK?"
+   },
+   "week": 20,
+   "day": 1
+  },
+  "zh-s20d1-4": {
+   "id": "zh-s20d1-4",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "周末",
+     "p": "zhōumò"
+    },
+    {
+     "t": "看书",
+     "p": "kànshū"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我周末看书。",
+   "pinyin": "Wǒ zhōumò kànshū.",
+   "meaning": {
+    "ko": "저는 주말에 책을 봐요.",
+    "en": "I read books on weekends."
+   },
+   "week": 20,
+   "day": 1
+  },
+  "zh-s20d2-1": {
+   "id": "zh-s20d2-1",
+   "tokens": [
+    {
+     "t": "我们",
+     "p": "wǒmen"
+    },
+    {
+     "t": "一起",
+     "p": "yìqǐ"
+    },
+    {
+     "t": "玩",
+     "p": "wán"
+    },
+    {
+     "t": "游戏",
+     "p": "yóuxì"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我们一起玩游戏。",
+   "pinyin": "Wǒmen yìqǐ wán yóuxì.",
+   "meaning": {
+    "ko": "우리 같이 게임해요.",
+    "en": "Let's play a game together."
+   },
+   "week": 20,
+   "day": 2
+  },
+  "zh-s20d2-2": {
+   "id": "zh-s20d2-2",
+   "tokens": [
+    {
+     "t": "他",
+     "p": "tā"
+    },
+    {
+     "t": "每天",
+     "p": "měitiān"
+    },
+    {
+     "t": "跑步",
+     "p": "pǎobù"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "他每天跑步。",
+   "pinyin": "Tā měitiān pǎobù.",
+   "meaning": {
+    "ko": "그는 매일 달리기를 해요.",
+    "en": "He runs every day."
+   },
+   "week": 20,
+   "day": 2
+  },
+  "zh-s20d2-3": {
+   "id": "zh-s20d2-3",
+   "tokens": [
+    {
+     "t": "运动",
+     "p": "yùndòng"
+    },
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "好",
+     "p": "hǎo"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "运动很好。",
+   "pinyin": "Yùndòng hěn hǎo.",
+   "meaning": {
+    "ko": "운동은 좋아요.",
+    "en": "Exercise is good."
+   },
+   "week": 20,
+   "day": 2
+  },
+  "zh-s20d2-4": {
+   "id": "zh-s20d2-4",
+   "tokens": [
+    {
+     "t": "你",
+     "p": "nǐ"
+    },
+    {
+     "t": "会",
+     "p": "huì"
+    },
+    {
+     "t": "玩",
+     "p": "wán"
+    },
+    {
+     "t": "游戏",
+     "p": "yóuxì"
+    },
+    {
+     "t": "吗",
+     "p": "ma"
+    },
+    {
+     "t": "？",
+     "p": ""
+    }
+   ],
+   "hanzi": "你会玩游戏吗？",
+   "pinyin": "Nǐ huì wán yóuxì ma?",
+   "meaning": {
+    "ko": "게임 할 줄 알아요?",
+    "en": "Can you play games?"
+   },
+   "week": 20,
+   "day": 2
+  },
+  "zh-s20d3-1": {
+   "id": "zh-s20d3-1",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "想",
+     "p": "xiǎng"
+    },
+    {
+     "t": "买",
+     "p": "mǎi"
+    },
+    {
+     "t": "衣服",
+     "p": "yīfu"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我想买衣服。",
+   "pinyin": "Wǒ xiǎng mǎi yīfu.",
+   "meaning": {
+    "ko": "저는 옷을 사고 싶어요.",
+    "en": "I want to buy clothes."
+   },
+   "week": 20,
+   "day": 3
+  },
+  "zh-s20d3-2": {
+   "id": "zh-s20d3-2",
+   "tokens": [
+    {
+     "t": "这",
+     "p": "zhè"
+    },
+    {
+     "t": "件",
+     "p": "jiàn"
+    },
+    {
+     "t": "衣服",
+     "p": "yīfu"
+    },
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "便宜",
+     "p": "piányi"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "这件衣服很便宜。",
+   "pinyin": "Zhè jiàn yīfu hěn piányi.",
+   "meaning": {
+    "ko": "이 옷은 싸요.",
+    "en": "These clothes are cheap."
+   },
+   "week": 20,
+   "day": 3
+  },
+  "zh-s20d3-3": {
+   "id": "zh-s20d3-3",
+   "tokens": [
+    {
+     "t": "好看",
+     "p": "hǎokàn"
+    },
+    {
+     "t": "吗",
+     "p": "ma"
+    },
+    {
+     "t": "？",
+     "p": ""
+    }
+   ],
+   "hanzi": "好看吗？",
+   "pinyin": "Hǎokàn ma?",
+   "meaning": {
+    "ko": "예뻐요?",
+    "en": "Does it look nice?"
+   },
+   "week": 20,
+   "day": 3
+  },
+  "zh-s20d3-4": {
+   "id": "zh-s20d3-4",
+   "tokens": [
+    {
+     "t": "我们",
+     "p": "wǒmen"
+    },
+    {
+     "t": "一起",
+     "p": "yìqǐ"
+    },
+    {
+     "t": "逛街",
+     "p": "guàngjiē"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我们一起逛街。",
+   "pinyin": "Wǒmen yìqǐ guàngjiē.",
+   "meaning": {
+    "ko": "우리 같이 쇼핑해요.",
+    "en": "Let's go shopping together."
+   },
+   "week": 20,
+   "day": 3
+  },
+  "zh-s20d4-1": {
+   "id": "zh-s20d4-1",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "想",
+     "p": "xiǎng"
+    },
+    {
+     "t": "去",
+     "p": "qù"
+    },
+    {
+     "t": "北京",
+     "p": "Běijīng"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我想去北京。",
+   "pinyin": "Wǒ xiǎng qù Běijīng.",
+   "meaning": {
+    "ko": "저는 베이징에 가고 싶어요.",
+    "en": "I want to go to Beijing."
+   },
+   "week": 20,
+   "day": 4
+  },
+  "zh-s20d4-2": {
+   "id": "zh-s20d4-2",
+   "tokens": [
+    {
+     "t": "请",
+     "p": "qǐng"
+    },
+    {
+     "t": "等",
+     "p": "děng"
+    },
+    {
+     "t": "一下",
+     "p": "yíxià"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "请等一下。",
+   "pinyin": "Qǐng děng yíxià.",
+   "meaning": {
+    "ko": "잠깐 기다려 주세요.",
+    "en": "Please wait a moment."
+   },
+   "week": 20,
+   "day": 4
+  },
+  "zh-s20d4-3": {
+   "id": "zh-s20d4-3",
+   "tokens": [
+    {
+     "t": "你",
+     "p": "nǐ"
+    },
+    {
+     "t": "在",
+     "p": "zài"
+    },
+    {
+     "t": "这儿",
+     "p": "zhèr"
+    },
+    {
+     "t": "吗",
+     "p": "ma"
+    },
+    {
+     "t": "？",
+     "p": ""
+    }
+   ],
+   "hanzi": "你在这儿吗？",
+   "pinyin": "Nǐ zài zhèr ma?",
+   "meaning": {
+    "ko": "여기 있어요?",
+    "en": "Are you here?"
+   },
+   "week": 20,
+   "day": 4
+  },
+  "zh-s20d4-4": {
+   "id": "zh-s20d4-4",
+   "tokens": [
+    {
+     "t": "这儿",
+     "p": "zhèr"
+    },
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "好",
+     "p": "hǎo"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "这儿很好。",
+   "pinyin": "Zhèr hěn hǎo.",
+   "meaning": {
+    "ko": "여기 좋아요.",
+    "en": "It is nice here."
+   },
+   "week": 20,
+   "day": 4
+  },
+  "zh-s20d5-1": {
+   "id": "zh-s20d5-1",
+   "tokens": [
+    {
+     "t": "周末",
+     "p": "zhōumò"
+    },
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "在",
+     "p": "zài"
+    },
+    {
+     "t": "家",
+     "p": "jiā"
+    },
+    {
+     "t": "休息",
+     "p": "xiūxi"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "周末我在家休息。",
+   "pinyin": "Zhōumò wǒ zài jiā xiūxi.",
+   "meaning": {
+    "ko": "주말에 저는 집에서 쉬어요.",
+    "en": "On weekends I rest at home."
+   },
+   "week": 20,
+   "day": 5
+  },
+  "zh-s20d5-2": {
+   "id": "zh-s20d5-2",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "看",
+     "p": "kàn"
+    },
+    {
+     "t": "电视",
+     "p": "diànshì"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我看电视。",
+   "pinyin": "Wǒ kàn diànshì.",
+   "meaning": {
+    "ko": "저는 텔레비전을 봐요.",
+    "en": "I watch TV."
+   },
+   "week": 20,
+   "day": 5
+  },
+  "zh-s20d5-3": {
+   "id": "zh-s20d5-3",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ"
+    },
+    {
+     "t": "想",
+     "p": "xiǎng"
+    },
+    {
+     "t": "睡觉",
+     "p": "shuìjiào"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "我想睡觉。",
+   "pinyin": "Wǒ xiǎng shuìjiào.",
+   "meaning": {
+    "ko": "저는 자고 싶어요.",
+    "en": "I want to sleep."
+   },
+   "week": 20,
+   "day": 5
+  },
+  "zh-s20d5-4": {
+   "id": "zh-s20d5-4",
+   "tokens": [
+    {
+     "t": "这儿",
+     "p": "zhèr"
+    },
+    {
+     "t": "很",
+     "p": "hěn"
+    },
+    {
+     "t": "舒服",
+     "p": "shūfu"
+    },
+    {
+     "t": "。",
+     "p": ""
+    }
+   ],
+   "hanzi": "这儿很舒服。",
+   "pinyin": "Zhèr hěn shūfu.",
+   "meaning": {
+    "ko": "여기 편안해요.",
+    "en": "It is comfortable here."
+   },
+   "week": 20,
+   "day": 5
+  }
+ },
+ "grammar": {
+  "zh-g20-0": {
+   "week": 20,
+   "text": {
+    "ko": "하고 싶은 일은 想 + 동사, 같이 하자고 할 때는 我们 + 一起 + 동사로 말해요: 我们一起逛街 (우리 같이 쇼핑하러 가요).",
+    "en": "Say what you want to do with 想 + verb, and invite someone with 我们一起 + verb: 我们一起逛街 (let us go shopping together)."
+   },
+   "examples": [
+    "zh-s20d1-2",
+    "zh-s20d5-1"
+   ]
+  }
+ },
+ "missions": {
+  "zh-m20": {
+   "id": "zh-m20",
+   "title": {
+    "ko": "주말 약속 잡기",
+    "en": "Making a weekend plan"
+   },
+   "steps": [
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "周末",
+       "p": "zhōumò"
+      },
+      {
+       "t": "我们",
+       "p": "wǒmen"
+      },
+      {
+       "t": "一起",
+       "p": "yìqǐ"
+      },
+      {
+       "t": "逛街",
+       "p": "guàngjiē"
+      },
+      {
+       "t": "，",
+       "p": ""
+      },
+      {
+       "t": "好",
+       "p": "hǎo"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "周末我们一起逛街，好吗？",
+     "pinyin": "Zhōumò wǒmen yìqǐ guàngjiē, hǎo ma?",
+     "meaning": {
+      "ko": "주말에 같이 쇼핑해요, 괜찮아요?",
+      "en": "Shall we go shopping this weekend?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "好",
+         "p": "hǎo"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "。",
+         "p": ""
+        },
+        {
+         "t": "几",
+         "p": "jǐ"
+        },
+        {
+         "t": "点",
+         "p": "diǎn"
+        },
+        {
+         "t": "？",
+         "p": ""
+        }
+       ],
+       "hanzi": "好的。几点？",
+       "pinyin": "Hǎo de. jǐ diǎn?",
+       "meaning": {
+        "ko": "좋아요. 몇 시에요?",
+        "en": "OK. What time?"
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "饱",
+         "p": "bǎo"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我很饱。",
+       "pinyin": "Wǒ hěn bǎo.",
+       "meaning": {
+        "ko": "저는 배불러요.",
+        "en": "I'm full."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "十",
+       "p": "shí"
+      },
+      {
+       "t": "点",
+       "p": "diǎn"
+      },
+      {
+       "t": "见面",
+       "p": "jiànmiàn"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "hanzi": "十点见面。",
+     "pinyin": "Shí diǎn jiànmiàn.",
+     "meaning": {
+      "ko": "10시에 만나요.",
+      "en": "Let us meet at 10."
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "好",
+         "p": "hǎo"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "！",
+         "p": ""
+        },
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "明天",
+         "p": "míngtiān"
+        },
+        {
+         "t": "来",
+         "p": "lái"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "好的！我明天来。",
+       "pinyin": "Hǎo de! wǒ míngtiān lái.",
+       "meaning": {
+        "ko": "좋아요! 내일 갈게요.",
+        "en": "OK! I will come tomorrow."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "知道",
+         "p": "zhīdào"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我不知道。",
+       "pinyin": "Wǒ bù zhīdào.",
+       "meaning": {
+        "ko": "몰라요.",
+        "en": "I don't know."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "再见",
+       "p": "zàijiàn"
+      },
+      {
+       "t": "！",
+       "p": ""
+      }
+     ],
+     "hanzi": "再见！",
+     "pinyin": "Zàijiàn!",
+     "meaning": {
+      "ko": "안녕히 가세요!",
+      "en": "Goodbye!"
+     }
+    }
+   ]
+  },
+  "zh-d20d1": {
+   "id": "zh-d20d1",
+   "title": {
+    "ko": "쇼핑 약속하기",
+    "en": "Making a shopping plan"
+   },
+   "steps": [
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "周末",
+       "p": "zhōumò"
+      },
+      {
+       "t": "我们",
+       "p": "wǒmen"
+      },
+      {
+       "t": "去",
+       "p": "qù"
+      },
+      {
+       "t": "逛街",
+       "p": "guàngjiē"
+      },
+      {
+       "t": "好",
+       "p": "hǎo"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "周末我们去逛街好吗？",
+     "pinyin": "Zhōumò wǒmen qù guàngjiē hǎo ma?",
+     "meaning": {
+      "ko": "주말에 같이 쇼핑 갈래요?",
+      "en": "Shall we go shopping on the weekend?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "好",
+         "p": "hǎo"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "想",
+         "p": "xiǎng"
+        },
+        {
+         "t": "买",
+         "p": "mǎi"
+        },
+        {
+         "t": "衣服",
+         "p": "yīfu"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "好的，我想买衣服。",
+       "pinyin": "Hǎo de, wǒ xiǎng mǎi yīfu.",
+       "meaning": {
+        "ko": "좋아요, 옷을 사고 싶어요.",
+        "en": "OK, I want to buy clothes."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "去",
+         "p": "qù"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我不去。",
+       "pinyin": "Wǒ bù qù.",
+       "meaning": {
+        "ko": "저는 안 가요.",
+        "en": "I'm not going."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "这",
+       "p": "zhè"
+      },
+      {
+       "t": "件",
+       "p": "jiàn"
+      },
+      {
+       "t": "衣服",
+       "p": "yīfu"
+      },
+      {
+       "t": "好看",
+       "p": "hǎokàn"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "这件衣服好看吗？",
+     "pinyin": "Zhè jiàn yīfu hǎokàn ma?",
+     "meaning": {
+      "ko": "이 옷 예뻐요?",
+      "en": "Is this piece of clothing pretty?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "好看",
+         "p": "hǎokàn"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "也",
+         "p": "yě"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "便宜",
+         "p": "piányi"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "很好看，也很便宜。",
+       "pinyin": "Hěn hǎokàn, yě hěn piányi.",
+       "meaning": {
+        "ko": "예쁘고 싸요.",
+        "en": "It is pretty and cheap."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "累",
+         "p": "lèi"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我很累。",
+       "pinyin": "Wǒ hěn lèi.",
+       "meaning": {
+        "ko": "피곤해요.",
+        "en": "I am tired."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d20d2": {
+   "id": "zh-d20d2",
+   "title": {
+    "ko": "주말 활동 말하기",
+    "en": "Talking about weekend activities"
+   },
+   "steps": [
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "周末",
+       "p": "zhōumò"
+      },
+      {
+       "t": "做",
+       "p": "zuò"
+      },
+      {
+       "t": "什么",
+       "p": "shénme"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "你周末做什么？",
+     "pinyin": "Nǐ zhōumò zuò shénme?",
+     "meaning": {
+      "ko": "주말에 뭐 해요?",
+      "en": "What do you do on weekends?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "看书",
+         "p": "kànshū"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "也",
+         "p": "yě"
+        },
+        {
+         "t": "游泳",
+         "p": "yóuyǒng"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我看书，也游泳。",
+       "pinyin": "Wǒ kànshū, yě yóuyǒng.",
+       "meaning": {
+        "ko": "책도 보고 수영도 해요.",
+        "en": "I read books and swim too."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "饿",
+         "p": "è"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我很饿。",
+       "pinyin": "Wǒ hěn è.",
+       "meaning": {
+        "ko": "배고파요.",
+        "en": "I'm hungry."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "玩",
+       "p": "wán"
+      },
+      {
+       "t": "游戏",
+       "p": "yóuxì"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "玩游戏吗？",
+     "pinyin": "Wán yóuxì ma?",
+     "meaning": {
+      "ko": "게임도 해요?",
+      "en": "Do you play games too?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "有时候",
+         "p": "yǒushíhou"
+        },
+        {
+         "t": "玩",
+         "p": "wán"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "常",
+         "p": "cháng"
+        },
+        {
+         "t": "玩",
+         "p": "wán"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "有时候玩，不常玩。",
+       "pinyin": "Yǒushíhou wán, bù cháng wán.",
+       "meaning": {
+        "ko": "가끔 해요, 자주는 안 해요.",
+        "en": "Sometimes, not often."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "喜",
+         "p": "xǐ"
+        },
+        {
+         "t": "欢",
+         "p": "huan"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我不喜欢。",
+       "pinyin": "Wǒ bù xǐ huan.",
+       "meaning": {
+        "ko": "저는 안 좋아해요.",
+        "en": "I don't like it."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d20d3": {
+   "id": "zh-d20d3",
+   "title": {
+    "ko": "잠과 휴식 이야기",
+    "en": "Talking about sleep and rest"
+   },
+   "steps": [
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "今天",
+       "p": "jīntiān"
+      },
+      {
+       "t": "累",
+       "p": "lèi"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "你今天累吗？",
+     "pinyin": "Nǐ jīntiān lèi ma?",
+     "meaning": {
+      "ko": "오늘 피곤해요?",
+      "en": "Are you tired today?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "累",
+         "p": "lèi"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "想",
+         "p": "xiǎng"
+        },
+        {
+         "t": "睡觉",
+         "p": "shuìjiào"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "很累，我想睡觉。",
+       "pinyin": "Hěn lèi, wǒ xiǎng shuìjiào.",
+       "meaning": {
+        "ko": "많이 피곤해요. 자고 싶어요.",
+        "en": "I am very tired, I want to sleep."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "好",
+         "p": "hǎo"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我很好。",
+       "pinyin": "Wǒ hěn hǎo.",
+       "meaning": {
+        "ko": "잘 지내요.",
+        "en": "I am doing well."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "休息",
+       "p": "xiūxi"
+      },
+      {
+       "t": "一下",
+       "p": "yíxià"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "hanzi": "休息一下。",
+     "pinyin": "Xiūxi yíxià.",
+     "meaning": {
+      "ko": "조금 쉬어요.",
+      "en": "Take a rest for a while."
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "好",
+         "p": "hǎo"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "谢谢",
+         "p": "xièxie"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "好的，谢谢。",
+       "pinyin": "Hǎo de, xièxie.",
+       "meaning": {
+        "ko": "네, 고마워요.",
+        "en": "OK, thank you."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "没",
+         "p": "méi"
+        },
+        {
+         "t": "有",
+         "p": "yǒu"
+        },
+        {
+         "t": "书",
+         "p": "shū"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我没有书。",
+       "pinyin": "Wǒ méi yǒu shū.",
+       "meaning": {
+        "ko": "책이 없어요.",
+        "en": "I don't have a book."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d20d4": {
+   "id": "zh-d20d4",
+   "title": {
+    "ko": "이 근처 쇼핑 말하기",
+    "en": "Talking about shopping nearby"
+   },
+   "steps": [
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "这儿",
+       "p": "zhèr"
+      },
+      {
+       "t": "有",
+       "p": "yǒu"
+      },
+      {
+       "t": "商店",
+       "p": "shāngdiàn"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "这儿有商店吗？",
+     "pinyin": "Zhèr yǒu shāngdiàn ma?",
+     "meaning": {
+      "ko": "여기 가게 있어요?",
+      "en": "Is there a shop here?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "有",
+         "p": "yǒu"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "在",
+         "p": "zài"
+        },
+        {
+         "t": "那",
+         "p": "nà"
+        },
+        {
+         "t": "边",
+         "p": "biān"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "有的，在那边。",
+       "pinyin": "Yǒu de, zài nà biān.",
+       "meaning": {
+        "ko": "있어요, 저쪽에 있어요.",
+        "en": "Yes, it is over there."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "喝",
+         "p": "hē"
+        },
+        {
+         "t": "水",
+         "p": "shuǐ"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我不喝水。",
+       "pinyin": "Wǒ bù hē shuǐ.",
+       "meaning": {
+        "ko": "물을 안 마셔요.",
+        "en": "I don't drink water."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "商品",
+       "p": "shāngpǐn"
+      },
+      {
+       "t": "便宜",
+       "p": "piányi"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "商品便宜吗？",
+     "pinyin": "Shāngpǐn piányi ma?",
+     "meaning": {
+      "ko": "물건 싼가요?",
+      "en": "Are the goods cheap?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "有",
+         "p": "yǒu"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "便宜",
+         "p": "piányi"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "有",
+         "p": "yǒu"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "贵",
+         "p": "guì"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "有的很便宜，有的贵。",
+       "pinyin": "Yǒu de hěn piányi, yǒu de guì.",
+       "meaning": {
+        "ko": "싼 것도 있고 비싼 것도 있어요.",
+        "en": "Some are cheap, some are expensive."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "小",
+         "p": "xiǎo"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我很小。",
+       "pinyin": "Wǒ hěn xiǎo.",
+       "meaning": {
+        "ko": "저는 어려요.",
+        "en": "I am young."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d20d5": {
+   "id": "zh-d20d5",
+   "title": {
+    "ko": "운동 시간 정하기",
+    "en": "Setting an exercise time"
+   },
+   "steps": [
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "每天",
+       "p": "měitiān"
+      },
+      {
+       "t": "运动",
+       "p": "yùndòng"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "你每天运动吗？",
+     "pinyin": "Nǐ měitiān yùndòng ma?",
+     "meaning": {
+      "ko": "매일 운동해요?",
+      "en": "Do you exercise every day?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "是",
+         "p": "shì"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "经常",
+         "p": "jīngcháng"
+        },
+        {
+         "t": "跑步",
+         "p": "pǎobù"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "是的，我经常跑步。",
+       "pinyin": "Shì de, wǒ jīngcháng pǎobù.",
+       "meaning": {
+        "ko": "네, 자주 달리기해요.",
+        "en": "Yes, I often run."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "忙",
+         "p": "máng"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我很忙。",
+       "pinyin": "Wǒ hěn máng.",
+       "meaning": {
+        "ko": "저는 바빠요.",
+        "en": "I am busy."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "睡觉",
+       "p": "shuìjiào"
+      },
+      {
+       "t": "前",
+       "p": "qián"
+      },
+      {
+       "t": "运动",
+       "p": "yùndòng"
+      },
+      {
+       "t": "舒服",
+       "p": "shūfu"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "睡觉前运动舒服吗？",
+     "pinyin": "Shuìjiào qián yùndòng shūfu ma?",
+     "meaning": {
+      "ko": "자기 전에 운동하면 편해요?",
+      "en": "Is it comfortable to exercise before bed?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "太",
+         "p": "tài"
+        },
+        {
+         "t": "舒服",
+         "p": "shūfu"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "早上",
+         "p": "zǎoshang"
+        },
+        {
+         "t": "比较",
+         "p": "bǐjiào"
+        },
+        {
+         "t": "好",
+         "p": "hǎo"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "不太舒服，早上比较好。",
+       "pinyin": "Bù tài shūfu, zǎoshang bǐjiào hǎo.",
+       "meaning": {
+        "ko": "별로 편하지 않아요, 아침이 더 좋아요.",
+        "en": "Not so comfortable, mornings are better."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "冷",
+         "p": "lěng"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我不冷。",
+       "pinyin": "Wǒ bù lěng.",
+       "meaning": {
+        "ko": "저는 안 추워요.",
+        "en": "I'm not cold."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "days": [
+  {
+   "week": 20,
+   "day": 1,
+   "id": "zh-w20d1",
+   "theme": {
+    "ko": "주말 활동",
+    "en": "Weekend activities"
+   },
+   "newWords": [
+    "zh-w20d1-1",
+    "zh-w20d1-2",
+    "zh-w20d1-3",
+    "zh-w20d1-4"
+   ],
+   "sentences": [
+    "zh-s20d1-1",
+    "zh-s20d1-2",
+    "zh-s20d1-3",
+    "zh-s20d1-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q2301",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w20d1-1"
+     },
+     "audio": "逛街",
+     "options": [
+      {
+       "meaning": {
+        "ko": "편안하다",
+        "en": "comfortable"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "쇼핑하러 다니다",
+        "en": "go shopping, stroll"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "가다",
+        "en": "go"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "달리기",
+        "en": "running"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2302",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w20d1-2"
+     },
+     "audio": "周末",
+     "options": [
+      {
+       "meaning": {
+        "ko": "옷",
+        "en": "clothes"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "주말",
+        "en": "weekend"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "가다",
+        "en": "go"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "싸다",
+        "en": "cheap"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2303",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w20d1-3"
+     },
+     "audio": "游泳",
+     "options": [
+      {
+       "meaning": {
+        "ko": "쉬다",
+        "en": "rest"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "수영하다",
+        "en": "swim"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "주말",
+        "en": "weekend"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "가다",
+        "en": "go"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2304",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w20d1-4"
+     },
+     "audio": "看书",
+     "options": [
+      {
+       "meaning": {
+        "ko": "게임",
+        "en": "game"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "책을 보다",
+        "en": "read a book"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "텔레비전",
+        "en": "TV"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "놀다",
+        "en": "play"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2305",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "쇼핑하러 다니다",
+       "en": "go shopping, stroll"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w20d4-4",
+       "hanzi": "这儿",
+       "pinyin": "zhèr"
+      },
+      {
+       "word": "zh-w20d1-1",
+       "hanzi": "逛街",
+       "pinyin": "guàngjiē"
+      },
+      {
+       "word": "zh-w20d4-3",
+       "hanzi": "一下",
+       "pinyin": "yíxià"
+      },
+      {
+       "word": "zh-w20d3-3",
+       "hanzi": "好看",
+       "pinyin": "hǎokàn"
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2306",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "수영하다",
+       "en": "swim"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w20d2-3",
+       "hanzi": "跑步",
+       "pinyin": "pǎobù"
+      },
+      {
+       "word": "zh-w20d3-1",
+       "hanzi": "买",
+       "pinyin": "mǎi"
+      },
+      {
+       "word": "zh-w20d4-2",
+       "hanzi": "去",
+       "pinyin": "qù"
+      },
+      {
+       "word": "zh-w20d1-3",
+       "hanzi": "游泳",
+       "pinyin": "yóuyǒng"
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2307",
+     "type": "pick_tone",
+     "audio": "周",
+     "show": {
+      "hanzi": "周"
+     },
+     "syllable": "zhōu",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2308",
+     "type": "pick_tone",
+     "audio": "看",
+     "show": {
+      "hanzi": "看"
+     },
+     "syllable": "kàn",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 4,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2309",
+     "type": "pinyin_dictation",
+     "audio": "逛街",
+     "blocks": [
+      "jiē",
+      "guàng",
+      "bù"
+     ],
+     "answer": [
+      "guàng",
+      "jiē"
+     ],
+     "reveal": {
+      "hanzi": "逛街",
+      "pinyin": "guàngjiē"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q2310",
+     "type": "pinyin_dictation",
+     "audio": "看书",
+     "blocks": [
+      "dòng",
+      "kàn",
+      "shū"
+     ],
+     "answer": [
+      "kàn",
+      "shū"
+     ],
+     "reveal": {
+      "hanzi": "看书",
+      "pinyin": "kànshū"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q2311",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "주말에 뭐 해요?",
+       "en": "What do you do on weekends?"
+      }
+     },
+     "blocks": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "做",
+       "p": "zuò"
+      },
+      {
+       "t": "周末",
+       "p": "zhōumò"
+      },
+      {
+       "t": "什么",
+       "p": "shénme"
+      }
+     ],
+     "answer": [
+      "周末",
+      "你",
+      "做",
+      "什么"
+     ],
+     "sentence": "zh-s20d1-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q2312",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "저는 쇼핑하러 가고 싶어요.",
+       "en": "I want to go shopping."
+      }
+     },
+     "blocks": [
+      {
+       "t": "想",
+       "p": "xiǎng"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "去",
+       "p": "qù"
+      },
+      {
+       "t": "逛街",
+       "p": "guàngjiē"
+      }
+     ],
+     "answer": [
+      "我",
+      "想",
+      "去",
+      "逛街"
+     ],
+     "sentence": "zh-s20d1-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q2313",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "做",
+       "p": "zuò"
+      },
+      {
+       "t": "什么",
+       "p": "shénme"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "주말에 뭐 해요?",
+      "en": "What do you do on weekends?"
+     },
+     "options": [
+      {
+       "word": "zh-w20d1-2",
+       "hanzi": "周末",
+       "pinyin": "zhōumò"
+      },
+      {
+       "word": "zh-w20d1-3",
+       "hanzi": "游泳",
+       "pinyin": "yóuyǒng"
+      },
+      {
+       "word": "zh-w20d1-1",
+       "hanzi": "逛街",
+       "pinyin": "guàngjiē"
+      },
+      {
+       "word": "zh-w20d1-4",
+       "hanzi": "看书",
+       "pinyin": "kànshū"
+      }
+     ],
+     "answer": 0,
+     "sentence": "zh-s20d1-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q2314",
+     "type": "listen_true_false",
+     "audio": "周末你做什么？",
+     "sentence": "zh-s20d1-1",
+     "statement": {
+      "ko": "주말에 뭐 해요?",
+      "en": "What do you do on weekends?"
+     },
+     "answer": true,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s20d1-1",
+     "zh-s20d1-2",
+     "zh-s20d1-3",
+     "zh-s20d1-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w19d5-1",
+        "zh-w19d5-2",
+        "zh-w19d5-3",
+        "zh-w19d5-4"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w20d1-1",
+        "zh-w20d1-2",
+        "zh-w20d1-3",
+        "zh-w20d1-4"
+       ],
+       "quizzes": [
+        "zh-q2301",
+        "zh-q2302",
+        "zh-q2303",
+        "zh-q2304",
+        "zh-q2305",
+        "zh-q2306"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q2307",
+        "zh-q2308",
+        "zh-q2309",
+        "zh-q2310",
+        "zh-q2314"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q2311",
+        "zh-q2312"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q2313"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d20d1",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w19d5-1",
+        "zh-w19d5-2",
+        "zh-w19d5-3",
+        "zh-w19d5-4"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w20d1-1",
+        "zh-w20d1-2",
+        "zh-w20d1-3",
+        "zh-w20d1-4"
+       ],
+       "sentences": [
+        "zh-s20d1-1",
+        "zh-s20d1-2",
+        "zh-s20d1-3",
+        "zh-s20d1-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q2307",
+        "zh-q2308",
+        "zh-q2309",
+        "zh-q2310",
+        "zh-q2314"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q2311",
+        "zh-q2312"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q2313"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d20d1",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 20,
+   "day": 2,
+   "id": "zh-w20d2",
+   "theme": {
+    "ko": "같이 놀아요",
+    "en": "Let us play together"
+   },
+   "newWords": [
+    "zh-w20d2-1",
+    "zh-w20d2-2",
+    "zh-w20d2-3",
+    "zh-w20d2-4"
+   ],
+   "sentences": [
+    "zh-s20d2-1",
+    "zh-s20d2-2",
+    "zh-s20d2-3",
+    "zh-s20d2-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q2321",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w20d2-1"
+     },
+     "audio": "玩",
+     "options": [
+      {
+       "meaning": {
+        "ko": "옷",
+        "en": "clothes"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "자다",
+        "en": "sleep"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "텔레비전",
+        "en": "TV"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "놀다",
+        "en": "play"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2322",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w20d2-2"
+     },
+     "audio": "游戏",
+     "options": [
+      {
+       "meaning": {
+        "ko": "게임",
+        "en": "game"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "주말",
+        "en": "weekend"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "책을 보다",
+        "en": "read a book"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "사다",
+        "en": "buy"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2323",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w20d2-3"
+     },
+     "audio": "跑步",
+     "options": [
+      {
+       "meaning": {
+        "ko": "달리기",
+        "en": "running"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "가다",
+        "en": "go"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "운동",
+        "en": "sport"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "책을 보다",
+        "en": "read a book"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2324",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w20d2-4"
+     },
+     "audio": "运动",
+     "options": [
+      {
+       "meaning": {
+        "ko": "달리기",
+        "en": "running"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "놀다",
+        "en": "play"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "게임",
+        "en": "game"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "운동",
+        "en": "sport"
+       }
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2325",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "놀다",
+       "en": "play"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w20d2-1",
+       "hanzi": "玩",
+       "pinyin": "wán"
+      },
+      {
+       "word": "zh-w20d3-3",
+       "hanzi": "好看",
+       "pinyin": "hǎokàn"
+      },
+      {
+       "word": "zh-w20d1-2",
+       "hanzi": "周末",
+       "pinyin": "zhōumò"
+      },
+      {
+       "word": "zh-w20d5-4",
+       "hanzi": "舒服",
+       "pinyin": "shūfu"
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2326",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "달리기",
+       "en": "running"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w20d2-3",
+       "hanzi": "跑步",
+       "pinyin": "pǎobù"
+      },
+      {
+       "word": "zh-w20d2-1",
+       "hanzi": "玩",
+       "pinyin": "wán"
+      },
+      {
+       "word": "zh-w20d1-4",
+       "hanzi": "看书",
+       "pinyin": "kànshū"
+      },
+      {
+       "word": "zh-w20d4-4",
+       "hanzi": "这儿",
+       "pinyin": "zhèr"
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2327",
+     "type": "pick_tone",
+     "audio": "游",
+     "show": {
+      "hanzi": "游"
+     },
+     "syllable": "yóu",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2328",
+     "type": "pick_tone",
+     "audio": "运",
+     "show": {
+      "hanzi": "运"
+     },
+     "syllable": "yùn",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 4,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2329",
+     "type": "pinyin_dictation",
+     "audio": "游戏",
+     "blocks": [
+      "wán",
+      "yóu",
+      "xì"
+     ],
+     "answer": [
+      "yóu",
+      "xì"
+     ],
+     "reveal": {
+      "hanzi": "游戏",
+      "pinyin": "yóuxì"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q2330",
+     "type": "pinyin_dictation",
+     "audio": "运动",
+     "blocks": [
+      "shū",
+      "yùn",
+      "dòng"
+     ],
+     "answer": [
+      "yùn",
+      "dòng"
+     ],
+     "reveal": {
+      "hanzi": "运动",
+      "pinyin": "yùndòng"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q2331",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "우리 같이 게임해요.",
+       "en": "Let's play a game together."
+      }
+     },
+     "blocks": [
+      {
+       "t": "玩",
+       "p": "wán"
+      },
+      {
+       "t": "游戏",
+       "p": "yóuxì"
+      },
+      {
+       "t": "我们",
+       "p": "wǒmen"
+      },
+      {
+       "t": "一起",
+       "p": "yìqǐ"
+      }
+     ],
+     "answer": [
+      "我们",
+      "一起",
+      "玩",
+      "游戏"
+     ],
+     "sentence": "zh-s20d2-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q2332",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "그는 매일 달리기를 해요.",
+       "en": "He runs every day."
+      }
+     },
+     "blocks": [
+      {
+       "t": "他",
+       "p": "tā"
+      },
+      {
+       "t": "跑步",
+       "p": "pǎobù"
+      },
+      {
+       "t": "每天",
+       "p": "měitiān"
+      }
+     ],
+     "answer": [
+      "他",
+      "每天",
+      "跑步"
+     ],
+     "sentence": "zh-s20d2-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q2333",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "我们",
+       "p": "wǒmen"
+      },
+      {
+       "t": "一起",
+       "p": "yìqǐ"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "游戏",
+       "p": "yóuxì"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "우리 같이 게임해요.",
+      "en": "Let's play a game together."
+     },
+     "options": [
+      {
+       "word": "zh-w20d2-2",
+       "hanzi": "游戏",
+       "pinyin": "yóuxì"
+      },
+      {
+       "word": "zh-w20d2-3",
+       "hanzi": "跑步",
+       "pinyin": "pǎobù"
+      },
+      {
+       "word": "zh-w20d2-4",
+       "hanzi": "运动",
+       "pinyin": "yùndòng"
+      },
+      {
+       "word": "zh-w20d2-1",
+       "hanzi": "玩",
+       "pinyin": "wán"
+      }
+     ],
+     "answer": 3,
+     "sentence": "zh-s20d2-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q2334",
+     "type": "listen_true_false",
+     "audio": "他每天跑步。",
+     "sentence": "zh-s20d2-2",
+     "statement": {
+      "ko": "우리 같이 게임해요.",
+      "en": "Let's play a game together."
+     },
+     "answer": false,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s20d1-1",
+     "zh-s20d1-2",
+     "zh-s20d1-3",
+     "zh-s20d1-4",
+     "zh-s20d2-1",
+     "zh-s20d2-2",
+     "zh-s20d2-3",
+     "zh-s20d2-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w20d1-1",
+        "zh-w20d1-2",
+        "zh-w20d1-3",
+        "zh-w20d1-4"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w20d2-1",
+        "zh-w20d2-2",
+        "zh-w20d2-3",
+        "zh-w20d2-4"
+       ],
+       "quizzes": [
+        "zh-q2321",
+        "zh-q2322",
+        "zh-q2323",
+        "zh-q2324",
+        "zh-q2325",
+        "zh-q2326"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q2327",
+        "zh-q2328",
+        "zh-q2329",
+        "zh-q2330",
+        "zh-q2334"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q2331",
+        "zh-q2332"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q2333"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d20d2",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w20d1-1",
+        "zh-w20d1-2",
+        "zh-w20d1-3",
+        "zh-w20d1-4"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w20d2-1",
+        "zh-w20d2-2",
+        "zh-w20d2-3",
+        "zh-w20d2-4"
+       ],
+       "sentences": [
+        "zh-s20d2-1",
+        "zh-s20d2-2",
+        "zh-s20d2-3",
+        "zh-s20d2-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q2327",
+        "zh-q2328",
+        "zh-q2329",
+        "zh-q2330",
+        "zh-q2334"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q2331",
+        "zh-q2332"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q2333"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d20d2",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 20,
+   "day": 3,
+   "id": "zh-w20d3",
+   "theme": {
+    "ko": "쇼핑하러 가요",
+    "en": "Going shopping"
+   },
+   "newWords": [
+    "zh-w20d3-1",
+    "zh-w20d3-2",
+    "zh-w20d3-3",
+    "zh-w20d3-4"
+   ],
+   "sentences": [
+    "zh-s20d3-1",
+    "zh-s20d3-2",
+    "zh-s20d3-3",
+    "zh-s20d3-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q2341",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w20d3-1"
+     },
+     "audio": "买",
+     "options": [
+      {
+       "meaning": {
+        "ko": "사다",
+        "en": "buy"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "달리기",
+        "en": "running"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "주말",
+        "en": "weekend"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "수영하다",
+        "en": "swim"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2342",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w20d3-2"
+     },
+     "audio": "便宜",
+     "options": [
+      {
+       "meaning": {
+        "ko": "쇼핑하러 다니다",
+        "en": "go shopping, stroll"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "싸다",
+        "en": "cheap"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "좀, 잠깐",
+        "en": "a little, once"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "쉬다",
+        "en": "rest"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2343",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w20d3-3"
+     },
+     "audio": "好看",
+     "options": [
+      {
+       "meaning": {
+        "ko": "예쁘다, 보기 좋다",
+        "en": "good-looking"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "가다",
+        "en": "go"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "책을 보다",
+        "en": "read a book"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "자다",
+        "en": "sleep"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2344",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w20d3-4"
+     },
+     "audio": "衣服",
+     "options": [
+      {
+       "meaning": {
+        "ko": "옷",
+        "en": "clothes"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "달리기",
+        "en": "running"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "싸다",
+        "en": "cheap"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "좀, 잠깐",
+        "en": "a little, once"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2345",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "사다",
+       "en": "buy"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w20d5-3",
+       "hanzi": "休息",
+       "pinyin": "xiūxi"
+      },
+      {
+       "word": "zh-w20d4-4",
+       "hanzi": "这儿",
+       "pinyin": "zhèr"
+      },
+      {
+       "word": "zh-w20d5-4",
+       "hanzi": "舒服",
+       "pinyin": "shūfu"
+      },
+      {
+       "word": "zh-w20d3-1",
+       "hanzi": "买",
+       "pinyin": "mǎi"
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2346",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "예쁘다, 보기 좋다",
+       "en": "good-looking"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w20d2-1",
+       "hanzi": "玩",
+       "pinyin": "wán"
+      },
+      {
+       "word": "zh-w20d2-2",
+       "hanzi": "游戏",
+       "pinyin": "yóuxì"
+      },
+      {
+       "word": "zh-w20d5-1",
+       "hanzi": "睡觉",
+       "pinyin": "shuìjiào"
+      },
+      {
+       "word": "zh-w20d3-3",
+       "hanzi": "好看",
+       "pinyin": "hǎokàn"
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2347",
+     "type": "pick_tone",
+     "audio": "便",
+     "show": {
+      "hanzi": "便"
+     },
+     "syllable": "pián",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2348",
+     "type": "pick_tone",
+     "audio": "衣",
+     "show": {
+      "hanzi": "衣"
+     },
+     "syllable": "yī",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2349",
+     "type": "pinyin_dictation",
+     "audio": "便宜",
+     "blocks": [
+      "pián",
+      "yi",
+      "yùn"
+     ],
+     "answer": [
+      "pián",
+      "yi"
+     ],
+     "reveal": {
+      "hanzi": "便宜",
+      "pinyin": "piányi"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q2350",
+     "type": "pinyin_dictation",
+     "audio": "衣服",
+     "blocks": [
+      "kàn",
+      "yī",
+      "fu"
+     ],
+     "answer": [
+      "yī",
+      "fu"
+     ],
+     "reveal": {
+      "hanzi": "衣服",
+      "pinyin": "yīfu"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q2351",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "저는 옷을 사고 싶어요.",
+       "en": "I want to buy clothes."
+      }
+     },
+     "blocks": [
+      {
+       "t": "想",
+       "p": "xiǎng"
+      },
+      {
+       "t": "衣服",
+       "p": "yīfu"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "买",
+       "p": "mǎi"
+      }
+     ],
+     "answer": [
+      "我",
+      "想",
+      "买",
+      "衣服"
+     ],
+     "sentence": "zh-s20d3-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q2352",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "이 옷은 싸요.",
+       "en": "These clothes are cheap."
+      }
+     },
+     "blocks": [
+      {
+       "t": "衣服",
+       "p": "yīfu"
+      },
+      {
+       "t": "很",
+       "p": "hěn"
+      },
+      {
+       "t": "这",
+       "p": "zhè"
+      },
+      {
+       "t": "便宜",
+       "p": "piányi"
+      },
+      {
+       "t": "件",
+       "p": "jiàn"
+      }
+     ],
+     "answer": [
+      "这",
+      "件",
+      "衣服",
+      "很",
+      "便宜"
+     ],
+     "sentence": "zh-s20d3-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q2353",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "想",
+       "p": "xiǎng"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "衣服",
+       "p": "yīfu"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "저는 옷을 사고 싶어요.",
+      "en": "I want to buy clothes."
+     },
+     "options": [
+      {
+       "word": "zh-w20d3-2",
+       "hanzi": "便宜",
+       "pinyin": "piányi"
+      },
+      {
+       "word": "zh-w20d3-3",
+       "hanzi": "好看",
+       "pinyin": "hǎokàn"
+      },
+      {
+       "word": "zh-w20d3-4",
+       "hanzi": "衣服",
+       "pinyin": "yīfu"
+      },
+      {
+       "word": "zh-w20d3-1",
+       "hanzi": "买",
+       "pinyin": "mǎi"
+      }
+     ],
+     "answer": 3,
+     "sentence": "zh-s20d3-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q2354",
+     "type": "listen_true_false",
+     "audio": "好看吗？",
+     "sentence": "zh-s20d3-3",
+     "statement": {
+      "ko": "예뻐요?",
+      "en": "Does it look nice?"
+     },
+     "answer": true,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s20d1-1",
+     "zh-s20d1-2",
+     "zh-s20d1-3",
+     "zh-s20d1-4",
+     "zh-s20d2-1",
+     "zh-s20d2-2",
+     "zh-s20d2-3",
+     "zh-s20d2-4",
+     "zh-s20d3-1",
+     "zh-s20d3-2",
+     "zh-s20d3-3",
+     "zh-s20d3-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w20d1-1",
+        "zh-w20d1-2",
+        "zh-w20d2-1",
+        "zh-w20d2-2"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w20d3-1",
+        "zh-w20d3-2",
+        "zh-w20d3-3",
+        "zh-w20d3-4"
+       ],
+       "quizzes": [
+        "zh-q2341",
+        "zh-q2342",
+        "zh-q2343",
+        "zh-q2344",
+        "zh-q2345",
+        "zh-q2346"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q2347",
+        "zh-q2348",
+        "zh-q2349",
+        "zh-q2350",
+        "zh-q2354"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q2351",
+        "zh-q2352"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q2353"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d20d3",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w20d1-1",
+        "zh-w20d1-2",
+        "zh-w20d2-1",
+        "zh-w20d2-2"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w20d3-1",
+        "zh-w20d3-2",
+        "zh-w20d3-3",
+        "zh-w20d3-4"
+       ],
+       "sentences": [
+        "zh-s20d3-1",
+        "zh-s20d3-2",
+        "zh-s20d3-3",
+        "zh-s20d3-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q2347",
+        "zh-q2348",
+        "zh-q2349",
+        "zh-q2350",
+        "zh-q2354"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q2351",
+        "zh-q2352"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q2353"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d20d3",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 20,
+   "day": 4,
+   "id": "zh-w20d4",
+   "theme": {
+    "ko": "여행 가고 싶어요",
+    "en": "I want to travel"
+   },
+   "newWords": [
+    "zh-w20d4-1",
+    "zh-w20d4-2",
+    "zh-w20d4-3",
+    "zh-w20d4-4"
+   ],
+   "sentences": [
+    "zh-s20d4-1",
+    "zh-s20d4-2",
+    "zh-s20d4-3",
+    "zh-s20d4-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q2361",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w20d4-1"
+     },
+     "audio": "想",
+     "options": [
+      {
+       "meaning": {
+        "ko": "~하고 싶다",
+        "en": "want to"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "달리기",
+        "en": "running"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "책을 보다",
+        "en": "read a book"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "게임",
+        "en": "game"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2362",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w20d4-2"
+     },
+     "audio": "去",
+     "options": [
+      {
+       "meaning": {
+        "ko": "여기",
+        "en": "here"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "달리기",
+        "en": "running"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "가다",
+        "en": "go"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "좀, 잠깐",
+        "en": "a little, once"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2363",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w20d4-3"
+     },
+     "audio": "一下",
+     "options": [
+      {
+       "meaning": {
+        "ko": "수영하다",
+        "en": "swim"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "게임",
+        "en": "game"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "좀, 잠깐",
+        "en": "a little, once"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "달리기",
+        "en": "running"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2364",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w20d4-4"
+     },
+     "audio": "这儿",
+     "options": [
+      {
+       "meaning": {
+        "ko": "옷",
+        "en": "clothes"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "사다",
+        "en": "buy"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "여기",
+        "en": "here"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "예쁘다, 보기 좋다",
+        "en": "good-looking"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2365",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "~하고 싶다",
+       "en": "want to"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w20d4-1",
+       "hanzi": "想",
+       "pinyin": "xiǎng"
+      },
+      {
+       "word": "zh-w20d4-4",
+       "hanzi": "这儿",
+       "pinyin": "zhèr"
+      },
+      {
+       "word": "zh-w20d5-4",
+       "hanzi": "舒服",
+       "pinyin": "shūfu"
+      },
+      {
+       "word": "zh-w20d3-3",
+       "hanzi": "好看",
+       "pinyin": "hǎokàn"
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2366",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "좀, 잠깐",
+       "en": "a little, once"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w20d4-3",
+       "hanzi": "一下",
+       "pinyin": "yíxià"
+      },
+      {
+       "word": "zh-w20d5-4",
+       "hanzi": "舒服",
+       "pinyin": "shūfu"
+      },
+      {
+       "word": "zh-w20d4-4",
+       "hanzi": "这儿",
+       "pinyin": "zhèr"
+      },
+      {
+       "word": "zh-w20d3-1",
+       "hanzi": "买",
+       "pinyin": "mǎi"
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2367",
+     "type": "pick_tone",
+     "audio": "去",
+     "show": {
+      "hanzi": "去"
+     },
+     "syllable": "qù",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 4,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2368",
+     "type": "pick_tone",
+     "audio": "这",
+     "show": {
+      "hanzi": "这"
+     },
+     "syllable": "zhè",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 4,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2369",
+     "type": "pinyin_dictation",
+     "audio": "一下",
+     "blocks": [
+      "yí",
+      "pián",
+      "xià"
+     ],
+     "answer": [
+      "yí",
+      "xià"
+     ],
+     "reveal": {
+      "hanzi": "一下",
+      "pinyin": "yíxià"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q2370",
+     "type": "pinyin_dictation",
+     "audio": "这儿",
+     "blocks": [
+      "r",
+      "jiào",
+      "zhè"
+     ],
+     "answer": [
+      "zhè",
+      "r"
+     ],
+     "reveal": {
+      "hanzi": "这儿",
+      "pinyin": "zhèr"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q2371",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "저는 베이징에 가고 싶어요.",
+       "en": "I want to go to Beijing."
+      }
+     },
+     "blocks": [
+      {
+       "t": "去",
+       "p": "qù"
+      },
+      {
+       "t": "北京",
+       "p": "Běijīng"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "想",
+       "p": "xiǎng"
+      }
+     ],
+     "answer": [
+      "我",
+      "想",
+      "去",
+      "北京"
+     ],
+     "sentence": "zh-s20d4-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q2372",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "잠깐 기다려 주세요.",
+       "en": "Please wait a moment."
+      }
+     },
+     "blocks": [
+      {
+       "t": "一下",
+       "p": "yíxià"
+      },
+      {
+       "t": "等",
+       "p": "děng"
+      },
+      {
+       "t": "请",
+       "p": "qǐng"
+      }
+     ],
+     "answer": [
+      "请",
+      "等",
+      "一下"
+     ],
+     "sentence": "zh-s20d4-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q2373",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "去",
+       "p": "qù"
+      },
+      {
+       "t": "北京",
+       "p": "Běijīng"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "저는 베이징에 가고 싶어요.",
+      "en": "I want to go to Beijing."
+     },
+     "options": [
+      {
+       "word": "zh-w20d4-4",
+       "hanzi": "这儿",
+       "pinyin": "zhèr"
+      },
+      {
+       "word": "zh-w20d4-2",
+       "hanzi": "去",
+       "pinyin": "qù"
+      },
+      {
+       "word": "zh-w20d4-3",
+       "hanzi": "一下",
+       "pinyin": "yíxià"
+      },
+      {
+       "word": "zh-w20d4-1",
+       "hanzi": "想",
+       "pinyin": "xiǎng"
+      }
+     ],
+     "answer": 3,
+     "sentence": "zh-s20d4-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q2374",
+     "type": "listen_true_false",
+     "audio": "我想去北京。",
+     "sentence": "zh-s20d4-1",
+     "statement": {
+      "ko": "여기 있어요?",
+      "en": "Are you here?"
+     },
+     "answer": false,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s20d2-1",
+     "zh-s20d2-2",
+     "zh-s20d2-3",
+     "zh-s20d2-4",
+     "zh-s20d3-1",
+     "zh-s20d3-2",
+     "zh-s20d3-3",
+     "zh-s20d3-4",
+     "zh-s20d4-1",
+     "zh-s20d4-2",
+     "zh-s20d4-3",
+     "zh-s20d4-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w20d2-1",
+        "zh-w20d2-2",
+        "zh-w20d3-1",
+        "zh-w20d3-2"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w20d4-1",
+        "zh-w20d4-2",
+        "zh-w20d4-3",
+        "zh-w20d4-4"
+       ],
+       "quizzes": [
+        "zh-q2361",
+        "zh-q2362",
+        "zh-q2363",
+        "zh-q2364",
+        "zh-q2365",
+        "zh-q2366"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q2367",
+        "zh-q2368",
+        "zh-q2369",
+        "zh-q2370",
+        "zh-q2374"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q2371",
+        "zh-q2372"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q2373"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d20d4",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w20d2-1",
+        "zh-w20d2-2",
+        "zh-w20d3-1",
+        "zh-w20d3-2"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w20d4-1",
+        "zh-w20d4-2",
+        "zh-w20d4-3",
+        "zh-w20d4-4"
+       ],
+       "sentences": [
+        "zh-s20d4-1",
+        "zh-s20d4-2",
+        "zh-s20d4-3",
+        "zh-s20d4-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q2367",
+        "zh-q2368",
+        "zh-q2369",
+        "zh-q2370",
+        "zh-q2374"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q2371",
+        "zh-q2372"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q2373"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d20d4",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 20,
+   "day": 5,
+   "id": "zh-w20d5",
+   "theme": {
+    "ko": "집에서 쉬어요",
+    "en": "Resting at home"
+   },
+   "newWords": [
+    "zh-w20d5-1",
+    "zh-w20d5-2",
+    "zh-w20d5-3",
+    "zh-w20d5-4"
+   ],
+   "sentences": [
+    "zh-s20d5-1",
+    "zh-s20d5-2",
+    "zh-s20d5-3",
+    "zh-s20d5-4"
+   ],
+   "quizzes": [
+    {
+     "id": "zh-q2381",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w20d5-1"
+     },
+     "audio": "睡觉",
+     "options": [
+      {
+       "meaning": {
+        "ko": "자다",
+        "en": "sleep"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "쇼핑하러 다니다",
+        "en": "go shopping, stroll"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "주말",
+        "en": "weekend"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "예쁘다, 보기 좋다",
+        "en": "good-looking"
+       }
+      }
+     ],
+     "answer": 0,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2382",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w20d5-2"
+     },
+     "audio": "电视",
+     "options": [
+      {
+       "meaning": {
+        "ko": "편안하다",
+        "en": "comfortable"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "여기",
+        "en": "here"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "텔레비전",
+        "en": "TV"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "주말",
+        "en": "weekend"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2383",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w20d5-3"
+     },
+     "audio": "休息",
+     "options": [
+      {
+       "meaning": {
+        "ko": "책을 보다",
+        "en": "read a book"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "달리기",
+        "en": "running"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "쉬다",
+        "en": "rest"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "수영하다",
+        "en": "swim"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2384",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w20d5-4"
+     },
+     "audio": "舒服",
+     "options": [
+      {
+       "meaning": {
+        "ko": "사다",
+        "en": "buy"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "옷",
+        "en": "clothes"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "편안하다",
+        "en": "comfortable"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "운동",
+        "en": "sport"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2385",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "자다",
+       "en": "sleep"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w20d5-3",
+       "hanzi": "休息",
+       "pinyin": "xiūxi"
+      },
+      {
+       "word": "zh-w20d4-2",
+       "hanzi": "去",
+       "pinyin": "qù"
+      },
+      {
+       "word": "zh-w20d2-2",
+       "hanzi": "游戏",
+       "pinyin": "yóuxì"
+      },
+      {
+       "word": "zh-w20d5-1",
+       "hanzi": "睡觉",
+       "pinyin": "shuìjiào"
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2386",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "쉬다",
+       "en": "rest"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w20d1-3",
+       "hanzi": "游泳",
+       "pinyin": "yóuyǒng"
+      },
+      {
+       "word": "zh-w20d5-3",
+       "hanzi": "休息",
+       "pinyin": "xiūxi"
+      },
+      {
+       "word": "zh-w20d3-3",
+       "hanzi": "好看",
+       "pinyin": "hǎokàn"
+      },
+      {
+       "word": "zh-w20d3-1",
+       "hanzi": "买",
+       "pinyin": "mǎi"
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2387",
+     "type": "pick_tone",
+     "audio": "电",
+     "show": {
+      "hanzi": "电"
+     },
+     "syllable": "diàn",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 4,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2388",
+     "type": "pick_tone",
+     "audio": "舒",
+     "show": {
+      "hanzi": "舒"
+     },
+     "syllable": "shū",
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2389",
+     "type": "pinyin_dictation",
+     "audio": "睡觉",
+     "blocks": [
+      "jiào",
+      "shuì",
+      "mǎi"
+     ],
+     "answer": [
+      "shuì",
+      "jiào"
+     ],
+     "reveal": {
+      "hanzi": "睡觉",
+      "pinyin": "shuìjiào"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q2390",
+     "type": "pinyin_dictation",
+     "audio": "舒服",
+     "blocks": [
+      "bù",
+      "fu",
+      "shū"
+     ],
+     "answer": [
+      "shū",
+      "fu"
+     ],
+     "reveal": {
+      "hanzi": "舒服",
+      "pinyin": "shūfu"
+     },
+     "xp": 10
+    },
+    {
+     "id": "zh-q2391",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "주말에 저는 집에서 쉬어요.",
+       "en": "On weekends I rest at home."
+      }
+     },
+     "blocks": [
+      {
+       "t": "家",
+       "p": "jiā"
+      },
+      {
+       "t": "周末",
+       "p": "zhōumò"
+      },
+      {
+       "t": "休息",
+       "p": "xiūxi"
+      },
+      {
+       "t": "在",
+       "p": "zài"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      }
+     ],
+     "answer": [
+      "周末",
+      "我",
+      "在",
+      "家",
+      "休息"
+     ],
+     "sentence": "zh-s20d5-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q2392",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "저는 텔레비전을 봐요.",
+       "en": "I watch TV."
+      }
+     },
+     "blocks": [
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "电视",
+       "p": "diànshì"
+      },
+      {
+       "t": "看",
+       "p": "kàn"
+      }
+     ],
+     "answer": [
+      "我",
+      "看",
+      "电视"
+     ],
+     "sentence": "zh-s20d5-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q2393",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "周末",
+       "p": "zhōumò"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "在",
+       "p": "zài"
+      },
+      {
+       "t": "家",
+       "p": "jiā"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "주말에 저는 집에서 쉬어요.",
+      "en": "On weekends I rest at home."
+     },
+     "options": [
+      {
+       "word": "zh-w20d5-4",
+       "hanzi": "舒服",
+       "pinyin": "shūfu"
+      },
+      {
+       "word": "zh-w20d5-3",
+       "hanzi": "休息",
+       "pinyin": "xiūxi"
+      },
+      {
+       "word": "zh-w20d5-1",
+       "hanzi": "睡觉",
+       "pinyin": "shuìjiào"
+      },
+      {
+       "word": "zh-w20d5-2",
+       "hanzi": "电视",
+       "pinyin": "diànshì"
+      }
+     ],
+     "answer": 1,
+     "sentence": "zh-s20d5-1",
+     "xp": 15
+    },
+    {
+     "id": "zh-q2394",
+     "type": "listen_true_false",
+     "audio": "我看电视。",
+     "sentence": "zh-s20d5-2",
+     "statement": {
+      "ko": "저는 텔레비전을 봐요.",
+      "en": "I watch TV."
+     },
+     "answer": true,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s20d3-1",
+     "zh-s20d3-2",
+     "zh-s20d3-3",
+     "zh-s20d3-4",
+     "zh-s20d4-1",
+     "zh-s20d4-2",
+     "zh-s20d4-3",
+     "zh-s20d4-4",
+     "zh-s20d5-1",
+     "zh-s20d5-2",
+     "zh-s20d5-3",
+     "zh-s20d5-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w20d3-1",
+        "zh-w20d3-2",
+        "zh-w20d4-1",
+        "zh-w20d4-2"
+       ]
+      },
+      {
+       "block": "new_words",
+       "minutes": 20,
+       "words": [
+        "zh-w20d5-1",
+        "zh-w20d5-2",
+        "zh-w20d5-3",
+        "zh-w20d5-4"
+       ],
+       "quizzes": [
+        "zh-q2381",
+        "zh-q2382",
+        "zh-q2383",
+        "zh-q2384",
+        "zh-q2385",
+        "zh-q2386"
+       ]
+      },
+      {
+       "block": "listening",
+       "minutes": 25,
+       "quizzes": [
+        "zh-q2387",
+        "zh-q2388",
+        "zh-q2389",
+        "zh-q2390",
+        "zh-q2394"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 20,
+       "quizzes": [
+        "zh-q2391",
+        "zh-q2392"
+       ]
+      },
+      {
+       "block": "writing",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q2393"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d20d5",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "wrap_up",
+       "minutes": 5
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "review",
+       "minutes": 15,
+       "srsWords": [
+        "zh-w20d3-1",
+        "zh-w20d3-2",
+        "zh-w20d4-1",
+        "zh-w20d4-2"
+       ]
+      },
+      {
+       "block": "new_expressions",
+       "minutes": 20,
+       "words": [
+        "zh-w20d5-1",
+        "zh-w20d5-2",
+        "zh-w20d5-3",
+        "zh-w20d5-4"
+       ],
+       "sentences": [
+        "zh-s20d5-1",
+        "zh-s20d5-2",
+        "zh-s20d5-3",
+        "zh-s20d5-4"
+       ]
+      },
+      {
+       "block": "pattern",
+       "minutes": 10
+      },
+      {
+       "block": "listening",
+       "minutes": 30,
+       "quizzes": [
+        "zh-q2387",
+        "zh-q2388",
+        "zh-q2389",
+        "zh-q2390",
+        "zh-q2394"
+       ]
+      },
+      {
+       "block": "reading",
+       "minutes": 15,
+       "quizzes": [
+        "zh-q2391",
+        "zh-q2392"
+       ]
+      },
+      {
+       "block": "build",
+       "minutes": 10,
+       "quizzes": [
+        "zh-q2393"
+       ]
+      },
+      {
+       "block": "dialogue",
+       "minutes": 10,
+       "mission": "zh-d20d5",
+       "quizzes": []
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      },
+      {
+       "block": "mission",
+       "minutes": 10,
+       "quizzes": []
+      }
+     ]
+    }
+   }
+  },
+  {
+   "week": 20,
+   "day": 6,
+   "id": "zh-w20d6",
+   "theme": {
+    "ko": "주간 모의고사와 주말 대화",
+    "en": "Weekly mock test and a weekend chat"
+   },
+   "newWords": [],
+   "sentences": [],
+   "quizzes": [
+    {
+     "id": "zh-q2401",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w20d4-2"
+     },
+     "audio": "去",
+     "options": [
+      {
+       "meaning": {
+        "ko": "달리기",
+        "en": "running"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "가다",
+        "en": "go"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "싸다",
+        "en": "cheap"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "편안하다",
+        "en": "comfortable"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2402",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w20d4-4"
+     },
+     "audio": "这儿",
+     "options": [
+      {
+       "meaning": {
+        "ko": "쉬다",
+        "en": "rest"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "책을 보다",
+        "en": "read a book"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "여기",
+        "en": "here"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "주말",
+        "en": "weekend"
+       }
+      }
+     ],
+     "answer": 2,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2403",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "편안하다",
+       "en": "comfortable"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w20d2-3",
+       "hanzi": "跑步",
+       "pinyin": "pǎobù"
+      },
+      {
+       "word": "zh-w20d5-4",
+       "hanzi": "舒服",
+       "pinyin": "shūfu"
+      },
+      {
+       "word": "zh-w20d1-1",
+       "hanzi": "逛街",
+       "pinyin": "guàngjiē"
+      },
+      {
+       "word": "zh-w20d1-2",
+       "hanzi": "周末",
+       "pinyin": "zhōumò"
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2404",
+     "type": "choose_word",
+     "prompt": {
+      "meaning": {
+       "ko": "쉬다",
+       "en": "rest"
+      }
+     },
+     "options": [
+      {
+       "word": "zh-w20d3-2",
+       "hanzi": "便宜",
+       "pinyin": "piányi"
+      },
+      {
+       "word": "zh-w20d2-4",
+       "hanzi": "运动",
+       "pinyin": "yùndòng"
+      },
+      {
+       "word": "zh-w20d4-4",
+       "hanzi": "这儿",
+       "pinyin": "zhèr"
+      },
+      {
+       "word": "zh-w20d5-3",
+       "hanzi": "休息",
+       "pinyin": "xiūxi"
+      }
+     ],
+     "answer": 3,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2405",
+     "type": "listen_true_false",
+     "audio": "我想去逛街。",
+     "sentence": "zh-s20d1-2",
+     "statement": {
+      "ko": "저는 쇼핑하러 가고 싶어요.",
+      "en": "I want to go shopping."
+     },
+     "answer": true,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2406",
+     "type": "listen_true_false",
+     "audio": "运动很好。",
+     "sentence": "zh-s20d2-3",
+     "statement": {
+      "ko": "여기 있어요?",
+      "en": "Are you here?"
+     },
+     "answer": false,
+     "xp": 10
+    },
+    {
+     "id": "zh-q2407",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "去",
+       "p": "qù"
+      },
+      {
+       "t": "逛街",
+       "p": "guàngjiē"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "저는 쇼핑하러 가고 싶어요.",
+      "en": "I want to go shopping."
+     },
+     "options": [
+      {
+       "word": "zh-w20d5-1",
+       "hanzi": "睡觉",
+       "pinyin": "shuìjiào"
+      },
+      {
+       "word": "zh-w20d1-2",
+       "hanzi": "周末",
+       "pinyin": "zhōumò"
+      },
+      {
+       "word": "zh-w20d5-4",
+       "hanzi": "舒服",
+       "pinyin": "shūfu"
+      },
+      {
+       "word": "zh-w20d4-1",
+       "hanzi": "想",
+       "pinyin": "xiǎng"
+      }
+     ],
+     "answer": 3,
+     "sentence": "zh-s20d1-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q2408",
+     "type": "fill_blank",
+     "tokens": [
+      {
+       "t": "＿＿",
+       "p": "＿＿"
+      },
+      {
+       "t": "很",
+       "p": "hěn"
+      },
+      {
+       "t": "好",
+       "p": "hǎo"
+      },
+      {
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "meaning": {
+      "ko": "운동은 좋아요.",
+      "en": "Exercise is good."
+     },
+     "options": [
+      {
+       "word": "zh-w20d5-3",
+       "hanzi": "休息",
+       "pinyin": "xiūxi"
+      },
+      {
+       "word": "zh-w20d2-1",
+       "hanzi": "玩",
+       "pinyin": "wán"
+      },
+      {
+       "word": "zh-w20d2-4",
+       "hanzi": "运动",
+       "pinyin": "yùndòng"
+      },
+      {
+       "word": "zh-w20d4-4",
+       "hanzi": "这儿",
+       "pinyin": "zhèr"
+      }
+     ],
+     "answer": 2,
+     "sentence": "zh-s20d2-3",
+     "xp": 15
+    },
+    {
+     "id": "zh-q2409",
+     "type": "order_sentence",
+     "prompt": {
+      "meaning": {
+       "ko": "저는 쇼핑하러 가고 싶어요.",
+       "en": "I want to go shopping."
+      }
+     },
+     "blocks": [
+      {
+       "t": "去",
+       "p": "qù"
+      },
+      {
+       "t": "我",
+       "p": "wǒ"
+      },
+      {
+       "t": "逛街",
+       "p": "guàngjiē"
+      },
+      {
+       "t": "想",
+       "p": "xiǎng"
+      }
+     ],
+     "answer": [
+      "我",
+      "想",
+      "去",
+      "逛街"
+     ],
+     "sentence": "zh-s20d1-2",
+     "xp": 15
+    },
+    {
+     "id": "zh-q2410",
+     "type": "choose_meaning",
+     "prompt": {
+      "word": "zh-w20d2-1"
+     },
+     "audio": "玩",
+     "options": [
+      {
+       "meaning": {
+        "ko": "달리기",
+        "en": "running"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "놀다",
+        "en": "play"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "게임",
+        "en": "game"
+       }
+      },
+      {
+       "meaning": {
+        "ko": "예쁘다, 보기 좋다",
+        "en": "good-looking"
+       }
+      }
+     ],
+     "answer": 1,
+     "xp": 10
+    }
+   ],
+   "shadowing": {
+    "fixed": [
+     "zh-s20d3-1",
+     "zh-s20d3-2",
+     "zh-s20d3-3",
+     "zh-s20d3-4",
+     "zh-s20d4-1",
+     "zh-s20d4-2",
+     "zh-s20d4-3",
+     "zh-s20d4-4",
+     "zh-s20d5-1",
+     "zh-s20d5-2",
+     "zh-s20d5-3",
+     "zh-s20d5-4"
+    ],
+    "redoSlots": 3,
+    "maxPerDay": 10,
+    "steps": [
+     "listen",
+     "repeat_x2",
+     "record_and_compare",
+     "self_rate"
+    ],
+    "selfRate": [
+     {
+      "ko": "똑같다",
+      "en": "Same"
+     },
+     {
+      "ko": "조금 다르다",
+      "en": "A bit off"
+     },
+     {
+      "ko": "다시 할래",
+      "en": "Again tomorrow"
+     }
+    ]
+   },
+   "tracks": {
+    "exam": {
+     "blocks": [
+      {
+       "block": "mini_mock",
+       "minutes": 60,
+       "quizzes": [
+        "zh-q2401",
+        "zh-q2402",
+        "zh-q2403",
+        "zh-q2404",
+        "zh-q2405",
+        "zh-q2406",
+        "zh-q2407",
+        "zh-q2408",
+        "zh-q2409",
+        "zh-q2410"
+       ]
+      },
+      {
+       "block": "mistake_review",
+       "minutes": 30,
+       "srsWords": [
+        "zh-w20d1-1",
+        "zh-w20d2-2",
+        "zh-w20d3-3",
+        "zh-w20d4-1",
+        "zh-w20d5-4",
+        "zh-w20d5-2"
+       ]
+      },
+      {
+       "block": "weak_words",
+       "minutes": 20,
+       "srsWords": [
+        "zh-w20d2-4",
+        "zh-w20d3-4",
+        "zh-w20d5-2",
+        "zh-w20d5-3"
+       ]
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      }
+     ]
+    },
+    "conversation": {
+     "blocks": [
+      {
+       "block": "story_mission",
+       "minutes": 60,
+       "mission": "zh-m20",
+       "quizzes": []
+      },
+      {
+       "block": "review",
+       "minutes": 50,
+       "srsWords": [
+        "zh-w20d1-1",
+        "zh-w20d2-2",
+        "zh-w20d3-3",
+        "zh-w20d4-1",
+        "zh-w20d5-4",
+        "zh-w20d5-2"
+       ]
+      },
+      {
+       "block": "shadowing",
+       "minutes": 10
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

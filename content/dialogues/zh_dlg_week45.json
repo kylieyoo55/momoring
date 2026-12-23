@@ -1,0 +1,47 @@
+[
+ { "title": { "ko": "일 구했어?", "en": "Found a job?" }, "steps": [
+  { "sp": "朋友", "tok": "你/nǐ 找/zhǎo 到/dào 工作/gōngzuò 了/le 吗/ma ？/", "ko": "일자리 구했어?", "en": "Did you find a job?" },
+  { "choose": [
+   { "tok": "还/hái 没有/méiyǒu ， 我/wǒ 在/zài 找/zhǎo 。/", "ko": "아직, 찾고 있어.", "en": "Not yet, I'm looking.", "ok": true },
+   { "tok": "我/wǒ 马上/mǎshàng 来/lái 。/", "ko": "곧 갈게.", "en": "I'll be right there.", "ok": false } ] },
+  { "sp": "朋友", "tok": "你/nǐ 写/xiě 简历/jiǎnlì 了/le 吗/ma ？/", "ko": "이력서 썼어?", "en": "Did you write your CV?" },
+  { "choose": [
+   { "tok": "我/wǒ 已经/yǐjīng 写/xiě 好/hǎo 了/le 。/", "ko": "이미 다 썼어.", "en": "I've already finished it.", "ok": true },
+   { "tok": "今天/jīntiān 我/wǒ 要/yào 加班/jiābān 。/", "ko": "오늘 야근해야 해.", "en": "I have to work overtime today.", "ok": false } ] } ] },
+ { "title": { "ko": "면접 전에", "en": "Before the interview" }, "steps": [
+  { "sp": "朋友", "tok": "明天/míngtiān 面试/miànshì ， 你/nǐ 紧张/jǐnzhāng 吗/ma ？/", "ko": "내일 면접인데 긴장돼?", "en": "Interview tomorrow — are you nervous?" },
+  { "choose": [
+   { "tok": "有/yǒu 一点儿/yìdiǎnr 紧张/jǐnzhāng 。/", "ko": "조금 긴장돼.", "en": "A little nervous.", "ok": true },
+   { "tok": "工资/gōngzī 多少/duōshao ？/", "ko": "월급이 얼마야?", "en": "How much is the salary?", "ok": false } ] },
+  { "sp": "朋友", "tok": "别/bié 紧张/jǐnzhāng ， 你/nǐ 很/hěn 认真/rènzhēn 。/", "ko": "긴장하지 마, 넌 성실하잖아.", "en": "Don't be nervous, you're diligent." },
+  { "choose": [
+   { "tok": "谢谢/xièxie 你/nǐ ！/", "ko": "고마워!", "en": "Thank you!", "ok": true },
+   { "tok": "他/tā 十/shí 点/diǎn 才/cái 来/lái 。/", "ko": "그는 열 시에야 왔어.", "en": "He didn't come until ten.", "ok": false } ] } ] },
+ { "title": { "ko": "몇 시에 퇴근해?", "en": "When do you finish?" }, "steps": [
+  { "sp": "同事", "tok": "你/nǐ 几/jǐ 点/diǎn 下班/xiàbān ？/", "ko": "몇 시에 퇴근해?", "en": "What time do you get off?" },
+  { "choose": [
+   { "tok": "今天/jīntiān 要/yào 加班/jiābān 。/", "ko": "오늘은 야근해야 해.", "en": "I have to work overtime today.", "ok": true },
+   { "tok": "我/wǒ 在/zài 找/zhǎo 工作/gōngzuò 。/", "ko": "일자리 찾고 있어.", "en": "I'm looking for a job.", "ok": false } ] },
+  { "sp": "同事", "tok": "你/nǐ 每天/měitiān 都/dōu 加班/jiābān 吗/ma ？/", "ko": "매일 야근해?", "en": "Do you work overtime every day?" },
+  { "choose": [
+   { "tok": "不/bù ， 我/wǒ 五/wǔ 点/diǎn 就/jiù 下班/xiàbān 。/", "ko": "아니, 다섯 시면 퇴근해.", "en": "No, I'm off by five.", "ok": true },
+   { "tok": "请/qǐng 你/nǐ 介绍/jièshào 一下/yíxià 。/", "ko": "소개 좀 해 주세요.", "en": "Please introduce yourself.", "ok": false } ] } ] },
+ { "title": { "ko": "또 지각했어", "en": "Late again" }, "steps": [
+  { "sp": "老板", "tok": "你/nǐ 怎么/zěnme 十/shí 点/diǎn 才/cái 来/lái ？/", "ko": "왜 열 시에야 왔어요?", "en": "Why are you only here at ten?" },
+  { "choose": [
+   { "tok": "对不起/duìbuqǐ ， 我/wǒ 迟到/chídào 了/le 。/", "ko": "죄송해요, 늦었어요.", "en": "Sorry, I'm late.", "ok": true },
+   { "tok": "面试/miànshì 成功/chénggōng 了/le ！/", "ko": "면접 합격했어요!", "en": "I passed the interview!", "ok": false } ] },
+  { "sp": "老板", "tok": "明天/míngtiān 不要/búyào 迟到/chídào 。/", "ko": "내일은 늦지 마세요.", "en": "Don't be late tomorrow." },
+  { "choose": [
+   { "tok": "好/hǎo 的/de ， 明天/míngtiān 我/wǒ 七/qī 点/diǎn 就/jiù 来/lái 。/", "ko": "네, 내일은 일곱 시에 바로 올게요.", "en": "OK, tomorrow I'll be here by seven.", "ok": true },
+   { "tok": "我/wǒ 有/yǒu 工作/gōngzuò 经验/jīngyàn 。/", "ko": "저는 업무 경험이 있어요.", "en": "I have work experience.", "ok": false } ] } ] },
+ { "title": { "ko": "합격 소식", "en": "Good news" }, "steps": [
+  { "sp": "朋友", "tok": "面试/miànshì 怎么样/zěnmeyàng ？/", "ko": "면접 어땠어?", "en": "How was the interview?" },
+  { "choose": [
+   { "tok": "成功/chénggōng 了/le ！ 公司/gōngsī 已经/yǐjīng 通知/tōngzhī 我/wǒ 了/le 。/", "ko": "합격했어! 회사에서 벌써 연락 왔어.", "en": "I got it! The company already told me.", "ok": true },
+   { "tok": "你/nǐ 几/jǐ 点/diǎn 下班/xiàbān ？/", "ko": "몇 시에 퇴근해?", "en": "What time do you get off?", "ok": false } ] },
+  { "sp": "朋友", "tok": "太/tài 好/hǎo 了/le ！ 希望/xīwàng 你/nǐ 成功/chénggōng ！/", "ko": "잘됐다! 성공하길 바라!", "en": "Great! I hope you succeed!" },
+  { "choose": [
+   { "tok": "谢谢/xièxie ， 这/zhè 是/shì 一个/yíge 好/hǎo 机会/jīhuì 。/", "ko": "고마워, 좋은 기회야.", "en": "Thanks, it's a good chance.", "ok": true },
+   { "tok": "我/wǒ 有/yǒu 一点儿/yìdiǎnr 紧张/jǐnzhāng 。/", "ko": "조금 긴장돼.", "en": "I'm a bit nervous.", "ok": false } ] } ] }
+]

@@ -1,0 +1,47 @@
+[
+ { "title": { "ko": "방학 계획", "en": "Holiday plans" }, "steps": [
+  { "sp": "朋友", "tok": "放假/fàngjià 你/nǐ 打算/dǎsuàn 去/qù 哪儿/nǎr ？/", "ko": "방학 때 어디 갈 거야?", "en": "Where are you going on holiday?" },
+  { "choose": [
+   { "tok": "我/wǒ 打算/dǎsuàn 去/qù 北京/Běijīng 旅游/lǚyóu 。/", "ko": "베이징 여행 갈 계획이야.", "en": "I plan to travel to Beijing.", "ok": true },
+   { "tok": "这儿/zhèr 可以/kěyǐ 拍照/pāizhào 吗/ma ？/", "ko": "여기서 사진 찍어도 돼?", "en": "Can I take photos here?", "ok": false } ] },
+  { "sp": "朋友", "tok": "你/nǐ 想/xiǎng 去/qù 什么/shénme 地方/dìfang ？/", "ko": "어떤 곳에 가고 싶어?", "en": "What places do you want to see?" },
+  { "choose": [
+   { "tok": "我/wǒ 想/xiǎng 去/qù 长城/Chángchéng 。/", "ko": "만리장성에 가고 싶어.", "en": "I want to see the Great Wall.", "ok": true },
+   { "tok": "我/wǒ 已经/yǐjīng 办/bàn 好/hǎo 签证/qiānzhèng 了/le 。/", "ko": "비자는 벌써 받았어.", "en": "I already got my visa.", "ok": false } ] } ] },
+ { "title": { "ko": "어디부터 갈까?", "en": "Where first?" }, "steps": [
+  { "sp": "朋友", "tok": "我们/wǒmen 明天/míngtiān 去/qù 哪个/nǎge 景点/jǐngdiǎn ？/", "ko": "우리 내일 어느 관광지 갈까?", "en": "Which sight shall we see tomorrow?" },
+  { "choose": [
+   { "tok": "去/qù 长城/Chángchéng ， 那儿/nàr 非常/fēicháng 好玩/hǎowán 。/", "ko": "만리장성 가자, 거기 정말 재미있어.", "en": "The Great Wall — it's really fun.", "ok": true },
+   { "tok": "我/wǒ 想/xiǎng 了解/liǎojiě 中国/Zhōngguó 的/de 历史/lìshǐ 。/", "ko": "중국 역사를 알고 싶어.", "en": "I want to learn Chinese history.", "ok": false } ] },
+  { "sp": "朋友", "tok": "门票/ménpiào 贵/guì 吗/ma ？/", "ko": "입장권 비싸?", "en": "Are tickets expensive?" },
+  { "choose": [
+   { "tok": "不/bù 贵/guì ， 三十/sānshí 块/kuài 。/", "ko": "안 비싸, 30위안이야.", "en": "Not expensive, thirty kuai.", "ok": true },
+   { "tok": "我/wǒ 没/méi 去/qù 过/guo 外国/wàiguó 。/", "ko": "외국에 가 본 적 없어.", "en": "I've never been abroad.", "ok": false } ] } ] },
+ { "title": { "ko": "박물관에서", "en": "At the museum" }, "steps": [
+  { "sp": "导游", "tok": "这个/zhège 博物馆/bówùguǎn 的/de 历史/lìshǐ 很/hěn 长/cháng 。/", "ko": "이 박물관은 역사가 깊어요.", "en": "This museum has a long history." },
+  { "choose": [
+   { "tok": "我/wǒ 想/xiǎng 多/duō 了解/liǎojiě 一下/yíxià 。/", "ko": "더 알고 싶어요.", "en": "I'd like to learn more.", "ok": true },
+   { "tok": "我们/wǒmen 去/qù 海边/hǎibiān 拍照/pāizhào 。/", "ko": "해변에 가서 사진 찍어요.", "en": "Let's take photos at the beach.", "ok": false } ] },
+  { "sp": "导游", "tok": "有/yǒu 问题/wèntí 可以/kěyǐ 问/wèn 我/wǒ 。/", "ko": "궁금한 게 있으면 물어보세요.", "en": "Ask me if you have questions." },
+  { "choose": [
+   { "tok": "这儿/zhèr 可以/kěyǐ 拍照/pāizhào 吗/ma ？/", "ko": "여기서 사진 찍어도 돼요?", "en": "Can I take photos here?", "ok": true },
+   { "tok": "我/wǒ 打算/dǎsuàn 去/qù 爬山/páshān 。/", "ko": "등산 갈 계획이에요.", "en": "I plan to go hiking.", "ok": false } ] } ] },
+ { "title": { "ko": "바다냐 산이냐", "en": "Beach or mountains?" }, "steps": [
+  { "sp": "朋友", "tok": "你/nǐ 想/xiǎng 去/qù 海边/hǎibiān 还是/háishi 爬山/páshān ？/", "ko": "해변 갈래, 등산 갈래?", "en": "Beach or hiking?" },
+  { "choose": [
+   { "tok": "去/qù 海边/hǎibiān ， 我/wǒ 想/xiǎng 拍照/pāizhào 。/", "ko": "해변 가자, 사진 찍고 싶어.", "en": "The beach — I want to take photos.", "ok": true },
+   { "tok": "门票/ménpiào 多少/duōshao 钱/qián ？/", "ko": "입장권 얼마야?", "en": "How much is a ticket?", "ok": false } ] },
+  { "sp": "朋友", "tok": "好/hǎo ， 我们/wǒmen 几/jǐ 点/diǎn 回来/huílái ？/", "ko": "좋아, 몇 시에 돌아와?", "en": "OK, what time do we come back?" },
+  { "choose": [
+   { "tok": "晚上/wǎnshang 七/qī 点/diǎn 回来/huílái 。/", "ko": "저녁 일곱 시에 돌아와.", "en": "Back at seven in the evening.", "ok": true },
+   { "tok": "导游/dǎoyóu 介绍/jièshào 得/de 很/hěn 好/hǎo 。/", "ko": "가이드가 설명 잘하네.", "en": "The guide explains well.", "ok": false } ] } ] },
+ { "title": { "ko": "뭘 챙길까?", "en": "What to pack?" }, "steps": [
+  { "sp": "朋友", "tok": "去/qù 中国/Zhōngguó 需要/xūyào 签证/qiānzhèng 吗/ma ？/", "ko": "중국 가려면 비자 필요해?", "en": "Do you need a visa for China?" },
+  { "choose": [
+   { "tok": "需要/xūyào ， 我/wǒ 已经/yǐjīng 办/bàn 好/hǎo 了/le 。/", "ko": "필요해, 나는 벌써 받았어.", "en": "Yes, I've already got mine.", "ok": true },
+   { "tok": "那儿/nàr 非常/fēicháng 好玩/hǎowán 。/", "ko": "거기 정말 재미있어.", "en": "It's really fun there.", "ok": false } ] },
+  { "sp": "朋友", "tok": "除了/chúle 护照/hùzhào 以外/yǐwài ， 还/hái 要/yào 带/dài 什么/shénme ？/", "ko": "여권 말고 또 뭐 챙겨야 해?", "en": "Besides the passport, what else?" },
+  { "choose": [
+   { "tok": "还/hái 要/yào 带/dài 钱/qián 和/hé 手机/shǒujī 。/", "ko": "돈이랑 휴대폰도 챙겨야 해.", "en": "Money and your phone too.", "ok": true },
+   { "tok": "我/wǒ 想/xiǎng 去/qù 长城/Chángchéng 。/", "ko": "만리장성에 가고 싶어.", "en": "I want to go to the Great Wall.", "ok": false } ] } ] }
+]

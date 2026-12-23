@@ -1,0 +1,47 @@
+[
+ { "title": { "ko": "용돈이 다 떨어졌어", "en": "Out of pocket money" }, "steps": [
+  { "sp": "弟弟", "tok": "我/wǒ 的/de 零花钱/línghuāqián 花/huā 完/wán 了/le ！/", "ko": "내 용돈 다 썼어!", "en": "I've spent all my pocket money!" },
+  { "choose": [
+   { "tok": "这么/zhème 快/kuài ？ 你/nǐ 把/bǎ 钱/qián 花/huā 在/zài 哪儿/nǎr 了/le ？/", "ko": "벌써? 돈을 어디에 썼어?", "en": "Already? What did you spend it on?", "ok": true },
+   { "tok": "他/tā 买/mǎi 的/de 股票/gǔpiào 涨/zhǎng 了/le 。/", "ko": "그가 산 주식이 올랐어.", "en": "His shares went up.", "ok": false } ] },
+  { "sp": "弟弟", "tok": "买/mǎi 游戏/yóuxì 和/hé 零食/língshí 了/le 。/", "ko": "게임이랑 과자 샀어.", "en": "Games and snacks." },
+  { "choose": [
+   { "tok": "以后/yǐhòu 要/yào 学/xué 会/huì 省钱/shěngqián 。/", "ko": "앞으로 돈 아끼는 법을 배워야 해.", "en": "You need to learn to save money.", "ok": true },
+   { "tok": "买/mǎi 房子/fángzi 要/yào 贷款/dàikuǎn 。/", "ko": "집 사려면 대출받아야 해.", "en": "You need a loan to buy a home.", "ok": false } ] } ] },
+ { "title": { "ko": "가계부 쓰기", "en": "Keeping accounts" }, "steps": [
+  { "sp": "室友", "tok": "你/nǐ 每天/měitiān 在/zài 手机/shǒujī 上/shang 写/xiě 什么/shénme ？/", "ko": "매일 휴대폰에 뭘 써?", "en": "What do you write on your phone every day?" },
+  { "choose": [
+   { "tok": "我/wǒ 在/zài 记账/jìzhàng ， 看看/kànkan 每天/měitiān 的/de 开支/kāizhī 。/", "ko": "가계부 써, 매일 지출을 보려고.", "en": "I'm keeping accounts to track daily spending.", "ok": true },
+   { "tok": "水果/shuǐguǒ 又/yòu 涨/zhǎng 价/jià 了/le 。/", "ko": "과일 값 또 올랐어.", "en": "Fruit went up again.", "ok": false } ] },
+  { "sp": "室友", "tok": "有用/yǒuyòng 吗/ma ？/", "ko": "도움 돼?", "en": "Does it help?" },
+  { "choose": [
+   { "tok": "很/hěn 有用/yǒuyòng ， 这个/zhège 月/yuè 我/wǒ 没有/méiyǒu 超过/chāoguò 预算/yùsuàn 。/", "ko": "많이 돼, 이번 달엔 예산을 안 넘었어.", "en": "Very — I stayed within budget this month.", "ok": true },
+   { "tok": "我/wǒ 还/hái 欠/qiàn 他/tā 一百/yìbǎi 块/kuài 。/", "ko": "아직 그한테 100위안 빚졌어.", "en": "I still owe him 100 yuan.", "ok": false } ] } ] },
+ { "title": { "ko": "살 만할까?", "en": "Worth it?" }, "steps": [
+  { "sp": "朋友", "tok": "这个/zhège 包/bāo 打折/dǎzhé ， 你/nǐ 觉得/juéde 值得/zhíde 买/mǎi 吗/ma ？/", "ko": "이 가방 할인하는데 살 만한 것 같아?", "en": "This bag's on sale — worth buying?" },
+  { "choose": [
+   { "tok": "质量/zhìliàng 很/hěn 好/hǎo ， 价钱/jiàqián 也/yě 便宜/piányi ， 很/hěn 划算/huásuàn 。/", "ko": "품질도 좋고 가격도 싸서 이득이야.", "en": "Good quality and cheap — great value.", "ok": true },
+   { "tok": "我/wǒ 每天/měitiān 在/zài 家/jiā 做/zuò 饭/fàn 。/", "ko": "나 매일 집에서 밥해.", "en": "I cook at home every day.", "ok": false } ] },
+  { "sp": "朋友", "tok": "可是/kěshì 我/wǒ 这个/zhège 月/yuè 花/huā 了/le 很/hěn 多/duō 钱/qián 。/", "ko": "근데 이번 달에 돈을 많이 썼어.", "en": "But I've spent a lot this month." },
+  { "choose": [
+   { "tok": "那/nà 下/xià 个/ge 月/yuè 再/zài 买/mǎi ， 不/bú 着急/zháojí 。/", "ko": "그럼 다음 달에 사, 급할 거 없잖아.", "en": "Then buy it next month — no rush.", "ok": true },
+   { "tok": "投资/tóuzī 要/yào 小心/xiǎoxīn 。/", "ko": "투자는 조심해야 해.", "en": "Be careful investing.", "ok": false } ] } ] },
+ { "title": { "ko": "돈 좀 빌려줘", "en": "Lend me some money" }, "steps": [
+  { "sp": "同学", "tok": "你/nǐ 能/néng 借/jiè 我/wǒ 两百/liǎngbǎi 块/kuài 钱/qián 吗/ma ？/", "ko": "200위안만 빌려줄 수 있어?", "en": "Could you lend me 200 yuan?" },
+  { "choose": [
+   { "tok": "可以/kěyǐ ， 你/nǐ 什么/shénme 时候/shíhou 能/néng 还/huán ？/", "ko": "돼, 언제 갚을 수 있어?", "en": "Sure — when can you pay it back?", "ok": true },
+   { "tok": "这儿/zhèr 的/de 物价/wùjià 越来越/yuèláiyuè 高/gāo 。/", "ko": "여기 물가가 점점 높아져.", "en": "Prices here keep rising.", "ok": false } ] },
+  { "sp": "同学", "tok": "下/xià 个/ge 星期/xīngqī 发/fā 工资/gōngzī 就/jiù 还/huán 你/nǐ 。/", "ko": "다음 주 월급 나오면 바로 갚을게.", "en": "I'll pay you back when I get paid next week." },
+  { "choose": [
+   { "tok": "好/hǎo ， 不/bú 着急/zháojí 。/", "ko": "응, 급하지 않아.", "en": "OK, no rush.", "ok": true },
+   { "tok": "年轻人/niánqīngrén 喜欢/xǐhuan 在/zài 网上/wǎngshàng 消费/xiāofèi 。/", "ko": "젊은 사람들은 인터넷에서 소비하는 걸 좋아해.", "en": "Young people like to shop online.", "ok": false } ] } ] },
+ { "title": { "ko": "주식 해?", "en": "Do you invest?" }, "steps": [
+  { "sp": "同事", "tok": "你/nǐ 买/mǎi 股票/gǔpiào 吗/ma ？/", "ko": "주식 사?", "en": "Do you buy shares?" },
+  { "choose": [
+   { "tok": "买/mǎi 一点儿/yìdiǎnr ， 可是/kěshì 投资/tóuzī 要/yào 小心/xiǎoxīn 。/", "ko": "조금 사, 근데 투자는 조심해야 해.", "en": "A little — but you have to be careful investing.", "ok": true },
+   { "tok": "我/wǒ 的/de 零花钱/línghuāqián 花/huā 完/wán 了/le 。/", "ko": "용돈 다 썼어.", "en": "My pocket money's gone.", "ok": false } ] },
+  { "sp": "同事", "tok": "我/wǒ 想/xiǎng 学/xué 理财/lǐcái ， 你/nǐ 可以/kěyǐ 教/jiāo 我/wǒ 吗/ma ？/", "ko": "재테크 배우고 싶은데 가르쳐 줄 수 있어?", "en": "I want to learn money management — can you teach me?" },
+  { "choose": [
+   { "tok": "当然/dāngrán ， 先/xiān 从/cóng 记账/jìzhàng 开始/kāishǐ 。/", "ko": "물론이지, 먼저 가계부부터 시작해.", "en": "Sure — start by keeping accounts.", "ok": true },
+   { "tok": "买/mǎi 一/yī 送/sòng 一/yī ， 很/hěn 划算/huásuàn 。/", "ko": "하나 사면 하나 더, 이득이야.", "en": "Buy one get one free.", "ok": false } ] } ] }
+]

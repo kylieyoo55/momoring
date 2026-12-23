@@ -39,6 +39,13 @@ export const IMG = {
   mic_ja: { src: require('../assets/img/mic_ja.png'), ar: 1.1587 },
   mic_tr: { src: require('../assets/img/mic_tr.png'), ar: 1.0956 },
   mic_zh: { src: require('../assets/img/mic_zh.png'), ar: 1.2273 },
+  mac_1: { src: require('../assets/img/mac_1.png'), ar: 1.0213 },
+  mac_2: { src: require('../assets/img/mac_2.png'), ar: 1.0042 },
+  mac_3: { src: require('../assets/img/mac_3.png'), ar: 1.0042 },
+  mac_4: { src: require('../assets/img/mac_4.png'), ar: 1.0042 },
+  mac_5: { src: require('../assets/img/mac_5.png'), ar: 0.9877 },
+  mac_6: { src: require('../assets/img/mac_6.png'), ar: 0.9449 },
+  panda_cheer: { src: require('../assets/img/panda_cheer.png'), ar: 0.8232 },
   node_1: { src: require('../assets/img/node_1.png'), ar: 1.3034 },
   node_2: { src: require('../assets/img/node_2.png'), ar: 1.2188 },
   node_3: { src: require('../assets/img/node_3.png'), ar: 1.3111 },
@@ -60,9 +67,12 @@ export const IMG = {
   wave_id: { src: require('../assets/img/wave_id.png'), ar: 1.4220 },
   wave_ja: { src: require('../assets/img/wave_ja.png'), ar: 1.2447 },
   wave_tr: { src: require('../assets/img/wave_tr.png'), ar: 0.9733 },
+  tiger_zh: { src: require('../assets/img/tiger_zh.png'), ar: 1 },
   wave_zh: { src: require('../assets/img/wave_zh.png'), ar: 1.0311 },
   zh_chapter: { src: require('../assets/img/zh_chapter.png'), ar: 1.1111 },
   zh_done: { src: require('../assets/img/zh_done.jpg'), ar: 1.3144 },
   zh_home: { src: require('../assets/img/zh_home.jpg'), ar: 1.3918 },
+  zh_home_3d: { src: require('../assets/img/zh_home_3d.jpg'), ar: 2 }, // sharp 3D panda header, panda small in the middle
+  zh_home_wide: { src: require('../assets/img/zh_home_wide.jpg'), ar: 1.9493 }, // zh_home with its sides widened, so the panda sits smaller in the header
 } as const;
 export type ImgKey = keyof typeof IMG;

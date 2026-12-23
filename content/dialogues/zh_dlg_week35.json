@@ -1,0 +1,262 @@
+[
+ {
+  "title": {
+   "ko": "그림 이야기하기",
+   "en": "Talking about a painting"
+  },
+  "steps": [
+   {
+    "sp": "朋友",
+    "tok": "这/zhè 幅/fú 画/huà 很/hěn 美/měi 。/",
+    "ko": "이 그림 정말 아름다워요.",
+    "en": "This painting is beautiful."
+   },
+   {
+    "choose": [
+     {
+      "tok": "是/shì 的/de ， 我/wǒ 很/hěn 喜欢/xǐhuan 。/",
+      "ko": "맞아요, 저도 아주 좋아해요.",
+      "en": "Yes, I like it very much.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 很/hěn 累/lèi 。/",
+      "ko": "나 피곤해요.",
+      "en": "I am tired.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "朋友",
+    "tok": "你/nǐ 会/huì 画画/huàhuà 吗/ma ？/",
+    "ko": "그림 그릴 줄 알아요?",
+    "en": "Can you draw?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "我/wǒ 想/xiǎng 学/xué 画画/huàhuà 。/",
+      "ko": "그림을 배우고 싶어요.",
+      "en": "I want to learn to draw.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 不/bù 喝/hē 水/shuǐ 。/",
+      "ko": "저는 물을 안 마셔요.",
+      "en": "I don't drink water.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": {
+   "ko": "음악 이야기하기",
+   "en": "Talking about music"
+  },
+  "steps": [
+   {
+    "sp": "朋友",
+    "tok": "你/nǐ 听/tīng 音乐/yīnyuè 吗/ma ？/",
+    "ko": "음악 들어요?",
+    "en": "Do you listen to music?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "我/wǒ 每天/měitiān 听/tīng 音乐/yīnyuè 。/",
+      "ko": "매일 음악을 들어요.",
+      "en": "I listen to music every day.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 很/hěn 累/lèi 。/",
+      "ko": "나 피곤해요.",
+      "en": "I am tired.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "朋友",
+    "tok": "这/zhè 首/shǒu 歌/gē 好听/hǎotīng 吗/ma ？/",
+    "ko": "이 노래 듣기 좋아요?",
+    "en": "Is this song nice to listen to?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "很/hěn 好听/hǎotīng ， 我/wǒ 喜欢/xǐhuan 。/",
+      "ko": "듣기 좋아요, 좋아해요.",
+      "en": "It sounds nice, I like it.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 不/bù 喝/hē 水/shuǐ 。/",
+      "ko": "저는 물을 안 마셔요.",
+      "en": "I don't drink water.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": {
+   "ko": "피아노 연습 이야기",
+   "en": "Talking about piano practice"
+  },
+  "steps": [
+   {
+    "sp": "朋友",
+    "tok": "你/nǐ 会/huì 弹/tán 钢琴/gāngqín 吗/ma ？/",
+    "ko": "피아노 칠 줄 알아요?",
+    "en": "Can you play the piano?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "我/wǒ 在/zài 练习/liànxí 弹/tán 钢琴/gāngqín 。/",
+      "ko": "피아노를 연습하고 있어요.",
+      "en": "I am practising the piano.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 很/hěn 累/lèi 。/",
+      "ko": "나 피곤해요.",
+      "en": "I am tired.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "朋友",
+    "tok": "你/nǐ 进步/jìnbù 了/le 吗/ma ？/",
+    "ko": "많이 늘었어요?",
+    "en": "Have you improved?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "是/shì 的/de ， 我/wǒ 进步/jìnbù 了/le 。/",
+      "ko": "네, 많이 늘었어요.",
+      "en": "Yes, I have improved.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 不/bù 喝/hē 水/shuǐ 。/",
+      "ko": "저는 물을 안 마셔요.",
+      "en": "I don't drink water.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": {
+   "ko": "전시회 가기",
+   "en": "Going to an exhibition"
+  },
+  "steps": [
+   {
+    "sp": "朋友",
+    "tok": "这/zhè 个/gè 展览/zhǎnlǎn 免费/miǎnfèi 吗/ma ？/",
+    "ko": "이 전시회 무료예요?",
+    "en": "Is this exhibition free?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "免费/miǎnfèi 的/de ， 我/wǒ 们/men 去/qù 参观/cānguān 。/",
+      "ko": "무료예요. 같이 가 봐요.",
+      "en": "It is free, let us go and look around.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 很/hěn 累/lèi 。/",
+      "ko": "나 피곤해요.",
+      "en": "I am tired.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "朋友",
+    "tok": "展览/zhǎnlǎn 在/zài 哪儿/nǎr ？/",
+    "ko": "전시회는 어디예요?",
+    "en": "Where is the exhibition?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "在/zài 那/nà 边/biān 。/",
+      "ko": "저쪽이에요.",
+      "en": "It is over there.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 不/bù 喝/hē 水/shuǐ 。/",
+      "ko": "저는 물을 안 마셔요.",
+      "en": "I don't drink water.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": {
+   "ko": "취미 이야기하기",
+   "en": "Talking about hobbies"
+  },
+  "steps": [
+   {
+    "sp": "朋友",
+    "tok": "你/nǐ 的/de 爱好/àihào 是/shì 什么/shénme ？/",
+    "ko": "취미가 뭐예요?",
+    "en": "What is your hobby?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "我/wǒ 的/de 爱好/àihào 是/shì 画画/huàhuà 。/",
+      "ko": "제 취미는 그림 그리기예요.",
+      "en": "My hobby is drawing.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 很/hěn 累/lèi 。/",
+      "ko": "나 피곤해요.",
+      "en": "I am tired.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "朋友",
+    "tok": "我们/wǒmen 的/de 爱好/àihào 一样/yíyàng 吗/ma ？/",
+    "ko": "우리 취미가 같아요?",
+    "en": "Are our hobbies the same?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "一样/yíyàng ！ 我/wǒ 很/hěn 开心/kāixīn 。/",
+      "ko": "같아요! 기뻐요.",
+      "en": "The same! I am happy.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 不/bù 喝/hē 水/shuǐ 。/",
+      "ko": "저는 물을 안 마셔요.",
+      "en": "I don't drink water.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ }
+]

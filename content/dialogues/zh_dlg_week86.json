@@ -1,0 +1,47 @@
+[
+ { "title": { "ko": "중국어 정말 잘하시네요", "en": "Your Chinese is great" }, "steps": [
+  { "sp": "朋友", "tok": "你/nǐ 的/de 中文/Zhōngwén 越来越/yuèláiyuè 流利/liúlì 了/le ！/", "ko": "너 중국어 점점 유창해진다!", "en": "Your Chinese is getting so fluent!" },
+  { "choose": [
+    { "tok": "谢谢/xièxie ！ 我/wǒ 每天/měitiān 都/dōu 和/hé 中国/Zhōngguó 朋友/péngyou 交流/jiāoliú 。/", "ko": "고마워! 매일 중국 친구랑 이야기해.", "en": "Thanks! I talk with Chinese friends every day.", "ok": true },
+    { "tok": "我/wǒ 把/bǎ 包/bāo 落/là 在/zài 出租车/chūzūchē 上/shang 了/le 。/", "ko": "가방을 택시에 두고 내렸어.", "en": "I left my bag in a taxi.", "ok": false } ] },
+  { "sp": "朋友", "tok": "你/nǐ 的/de 母语/mǔyǔ 是/shì 什么/shénme ？/", "ko": "네 모국어는 뭐야?", "en": "What's your mother tongue?" },
+  { "choose": [
+    { "tok": "是/shì 韩语/Hányǔ ， 不过/búguò 我/wǒ 也/yě 会/huì 说/shuō 一点儿/yìdiǎnr 英语/Yīngyǔ 。/", "ko": "한국어야, 그런데 영어도 조금 해.", "en": "Korean — but I speak a little English too.", "ok": true },
+    { "tok": "这/zhè 张/zhāng 照片/zhàopiàn 很/hěn 模糊/móhu 。/", "ko": "이 사진 흐릿해.", "en": "This photo's blurry.", "ok": false } ] } ] },
+ { "title": { "ko": "성조가 어려워요", "en": "Tones are hard" }, "steps": [
+  { "sp": "老师", "tok": "你/nǐ 再/zài 说/shuō 一/yí 次/cì ， 声调/shēngdiào 不/bú 太/tài 准/zhǔn 。/", "ko": "한 번 더 말해 보세요, 성조가 좀 부정확해요.", "en": "Say it again — the tone's a bit off." },
+  { "choose": [
+    { "tok": "好/hǎo 的/de ， 是/shì 第/dì 三/sān 声/shēng 吗/ma ？/", "ko": "네, 3성인가요?", "en": "OK — is it the third tone?", "ok": true },
+    { "tok": "我/wǒ 想/xiǎng 续住/xùzhù 一/yí 个/ge 晚上/wǎnshang 。/", "ko": "하룻밤 더 묵고 싶어요.", "en": "I'd like to stay one more night.", "ok": false } ] },
+  { "sp": "老师", "tok": "对/duì ， 现在/xiànzài 很/hěn 标准/biāozhǔn 了/le ！/", "ko": "맞아요, 이제 아주 표준적이에요!", "en": "Right — now it's perfect!" },
+  { "choose": [
+    { "tok": "太/tài 好/hǎo 了/le ， 我/wǒ 回家/huíjiā 再/zài 多/duō 练习/liànxí 。/", "ko": "잘됐다, 집에 가서 더 연습할게요.", "en": "Great — I'll practise more at home.", "ok": true },
+    { "tok": "请/qǐng 帮/bāng 我/wǒ 叫车/jiàochē 。/", "ko": "차 좀 불러 주세요.", "en": "Please call me a car.", "ok": false } ] } ] },
+ { "title": { "ko": "단어가 안 외워져", "en": "Words won't stick" }, "steps": [
+  { "sp": "同学", "tok": "生词/shēngcí 太/tài 多/duō 了/le ， 我/wǒ 背/bèi 了/le 还是/háishi 记/jì 不/bu 住/zhù 。/", "ko": "새 단어가 너무 많아, 외워도 기억이 안 나.", "en": "Too many new words — I memorise them and still forget." },
+  { "choose": [
+    { "tok": "用/yòng 句子/jùzi 记/jì 单词/dāncí ， 更/gèng 容易/róngyì 记住/jìzhù 。/", "ko": "문장으로 단어를 외우면 더 잘 기억돼.", "en": "Learn words in sentences — they stick better.", "ok": true },
+    { "tok": "早上/zǎoshang 的/de 光线/guāngxiàn 最/zuì 好/hǎo 。/", "ko": "아침 빛이 제일 좋아.", "en": "Morning light is best.", "ok": false } ] },
+  { "sp": "同学", "tok": "每天/měitiān 背/bèi 多少/duōshao 个/ge 好/hǎo ？/", "ko": "매일 몇 개씩 외우는 게 좋아?", "en": "How many a day is good?" },
+  { "choose": [
+    { "tok": "二十/èrshí 个/ge 就/jiù 够/gòu 了/le ， 重要/zhòngyào 的/de 是/shì 复习/fùxí 。/", "ko": "20개면 충분해, 중요한 건 복습이야.", "en": "Twenty is enough — reviewing is what matters.", "ok": true },
+    { "tok": "我/wǒ 的/de 钱包/qiánbāo 找到/zhǎodào 了/le 。/", "ko": "내 지갑 찾았어.", "en": "I found my wallet.", "ok": false } ] } ] },
+ { "title": { "ko": "말하는 게 무서워요", "en": "Scared to speak" }, "steps": [
+  { "sp": "朋友", "tok": "你/nǐ 为什么/wèishénme 不/bù 说/shuō 中文/Zhōngwén ？/", "ko": "왜 중국어로 말 안 해?", "en": "Why don't you speak Chinese?" },
+  { "choose": [
+    { "tok": "我/wǒ 害怕/hàipà 犯错/fàncuò ， 不/bù 敢/gǎn 开口/kāikǒu 。/", "ko": "실수할까 봐 무서워서 말을 못 꺼내겠어.", "en": "I'm afraid of mistakes, so I don't dare speak.", "ok": true },
+    { "tok": "加/jiā 一/yí 个/ge 滤镜/lǜjìng 更/gèng 好看/hǎokàn 。/", "ko": "필터 넣으면 더 예뻐.", "en": "A filter makes it nicer.", "ok": false } ] },
+  { "sp": "朋友", "tok": "勇敢/yǒnggǎn 一点儿/yìdiǎnr ， 越/yuè 说/shuō 越/yuè 好/hǎo ！/", "ko": "용기 좀 내, 말할수록 늘어!", "en": "Be brave — the more you speak, the better!" },
+  { "choose": [
+    { "tok": "好/hǎo ， 那/nà 我们/wǒmen 现在/xiànzài 用/yòng 中文/Zhōngwén 聊天/liáotiān 。/", "ko": "좋아, 그럼 지금부터 중국어로 이야기하자.", "en": "OK — let's chat in Chinese now.", "ok": true },
+    { "tok": "博物馆/bówùguǎn 里/lǐ 不/bù 能/néng 录像/lùxiàng 。/", "ko": "박물관에서는 촬영하면 안 돼.", "en": "No filming in the museum.", "ok": false } ] } ] },
+ { "title": { "ko": "좋은 공부법 있어?", "en": "Any good method?" }, "steps": [
+  { "sp": "同事", "tok": "你/nǐ 学/xué 中文/Zhōngwén 有/yǒu 什么/shénme 好/hǎo 方法/fāngfǎ ？/", "ko": "중국어 공부하는 좋은 방법 있어?", "en": "Any good way to learn Chinese?" },
+  { "choose": [
+    { "tok": "我/wǒ 每天/měitiān 听/tīng 中文/Zhōngwén 歌/gē ， 听力/tīnglì 进步/jìnbù 很/hěn 快/kuài 。/", "ko": "매일 중국 노래를 들어, 듣기가 빨리 늘어.", "en": "I listen to Chinese songs daily — my listening's improved fast.", "ok": true },
+    { "tok": "钱包/qiánbāo 被/bèi 小偷/xiǎotōu 偷/tōu 了/le 。/", "ko": "지갑을 도둑맞았어.", "en": "A thief stole the wallet.", "ok": false } ] },
+  { "sp": "同事", "tok": "写作/xiězuò 怎么/zěnme 练习/liànxí ？/", "ko": "작문은 어떻게 연습해?", "en": "How do you practise writing?" },
+  { "choose": [
+    { "tok": "用/yòng 中文/Zhōngwén 写/xiě 日记/rìjì ， 每天/měitiān 写/xiě 几/jǐ 句/jù 。/", "ko": "중국어로 일기를 써, 매일 몇 문장씩.", "en": "I keep a diary in Chinese — a few lines a day.", "ok": true },
+    { "tok": "这个/zhège 相机/xiàngjī 的/de 镜头/jìngtóu 很/hěn 贵/guì 。/", "ko": "이 카메라 렌즈 비싸.", "en": "This camera lens is pricey.", "ok": false } ] } ] }
+]

@@ -1,0 +1,262 @@
+[
+ {
+  "title": {
+   "ko": "오늘 날씨와 일정",
+   "en": "Today's weather and plans"
+  },
+  "steps": [
+   {
+    "sp": "朋友",
+    "tok": "今天/jīntiān 天气/tiānqì 怎么样/zěnmeyàng ？/",
+    "ko": "오늘 날씨 어때?",
+    "en": "How is the weather today?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "今天/jīntiān 天气/tiānqì 很/hěn 好/hǎo 。/",
+      "ko": "오늘 날씨가 좋아요.",
+      "en": "The weather is nice today.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 很/hěn 累/lèi 。/",
+      "ko": "저는 피곤해요.",
+      "en": "I am tired.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "朋友",
+    "tok": "明天/míngtiān 你/nǐ 忙/máng 吗/ma ？/",
+    "ko": "내일 바빠요?",
+    "en": "Are you busy tomorrow?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "明天/míngtiān 我/wǒ 很/hěn 忙/máng 。/",
+      "ko": "내일 많이 바빠요.",
+      "en": "I am very busy tomorrow.",
+      "ok": true
+     },
+     {
+      "tok": "昨天/zuótiān 很/hěn 忙/máng 。/",
+      "ko": "어제 많이 바빴어요.",
+      "en": "I was very busy yesterday.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": {
+   "ko": "하루 일과 묻기",
+   "en": "Asking about someone's day"
+  },
+  "steps": [
+   {
+    "sp": "朋友",
+    "tok": "你/nǐ 几点/jǐ diǎn 起床/qǐchuáng ？/",
+    "ko": "몇 시에 일어나요?",
+    "en": "What time do you get up?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "早上/zǎoshang 七/qī 点/diǎn 起床/qǐchuáng 。/",
+      "ko": "아침 일곱 시에 일어나요.",
+      "en": "I get up at seven in the morning.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 十/shí 点/diǎn 睡觉/shuìjiào 。/",
+      "ko": "열 시에 자요.",
+      "en": "I sleep at ten.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "朋友",
+    "tok": "晚上/wǎnshang 你/nǐ 几点/jǐ diǎn 睡觉/shuìjiào ？/",
+    "ko": "저녁에 몇 시에 자요?",
+    "en": "What time do you sleep at night?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "我/wǒ 十/shí 点/diǎn 睡觉/shuìjiào 。/",
+      "ko": "열 시에 자요.",
+      "en": "I sleep at ten.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 早上/zǎoshang 七/qī 点/diǎn 起床/qǐchuáng 。/",
+      "ko": "아침 일곱 시에 일어나요.",
+      "en": "I get up at seven.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": {
+   "ko": "점심 약속 잡기",
+   "en": "Making a lunch plan"
+  },
+  "steps": [
+   {
+    "sp": "同事",
+    "tok": "中午/zhōngwǔ 一起/yìqǐ 吃饭/chīfàn 吗/ma ？/",
+    "ko": "점심 같이 먹을래요?",
+    "en": "Shall we eat lunch together?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "好/hǎo 的/de ， 我/wǒ 们/men 一起/yìqǐ 吃饭/chīfàn 。/",
+      "ko": "좋아요, 같이 먹어요.",
+      "en": "OK, let's eat together.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 回家/huíjiā 。/",
+      "ko": "저는 집에 가요.",
+      "en": "I am going home.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "同事",
+    "tok": "下午/xiàwǔ 你/nǐ 休息/xiūxi 吗/ma ？/",
+    "ko": "오후에는 쉬어요?",
+    "en": "Are you resting in the afternoon?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "下午/xiàwǔ 我/wǒ 工作/gōngzuò 。/",
+      "ko": "오후에는 일해요.",
+      "en": "I work in the afternoon.",
+      "ok": true
+     },
+     {
+      "tok": "中午/zhōngwǔ 我/wǒ 吃饭/chīfàn 。/",
+      "ko": "점심에는 밥을 먹어요.",
+      "en": "I eat lunch at noon.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": {
+   "ko": "퇴근 후 계획",
+   "en": "Plans after work"
+  },
+  "steps": [
+   {
+    "sp": "朋友",
+    "tok": "你/nǐ 今天/jīntiān 回家/huíjiā 吗/ma ？/",
+    "ko": "오늘 집에 가요?",
+    "en": "Are you going home today?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "我/wǒ 回家/huíjiā 。/",
+      "ko": "네, 집에 가요.",
+      "en": "Yes, I am going home.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 不/bù 喝/hē 水/shuǐ 。/",
+      "ko": "저는 물을 안 마셔요.",
+      "en": "I don't drink water.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "朋友",
+    "tok": "晚上/wǎnshang 我/wǒ 们/men 学习/xuéxí 汉语/hànyǔ 好/hǎo 吗/ma ？/",
+    "ko": "저녁에 같이 중국어 공부할래요?",
+    "en": "Shall we study Chinese tonight?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "好/hǎo 的/de 。/",
+      "ko": "좋아요.",
+      "en": "OK.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 很/hěn 饿/è 。/",
+      "ko": "저는 배고파요.",
+      "en": "I am hungry.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": {
+   "ko": "어제 이야기하기",
+   "en": "Talking about yesterday"
+  },
+  "steps": [
+   {
+    "sp": "朋友",
+    "tok": "昨天/zuótiān 你/nǐ 忙/máng 吗/ma ？/",
+    "ko": "어제 바빴어요?",
+    "en": "Were you busy yesterday?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "昨天/zuótiān 很/hěn 忙/máng 。/",
+      "ko": "어제 많이 바빴어요.",
+      "en": "I was very busy yesterday.",
+      "ok": true
+     },
+     {
+      "tok": "今天/jīntiān 我/wǒ 很/hěn 忙/máng 。/",
+      "ko": "오늘 많이 바빠요.",
+      "en": "I am very busy today.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "朋友",
+    "tok": "那/nà 今天/jīntiān 休息/xiūxi 吗/ma ？/",
+    "ko": "그럼 오늘은 쉬어요?",
+    "en": "Then will you rest today?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "今天/jīntiān 我/wǒ 休息/xiūxi 。/",
+      "ko": "오늘은 쉬어요.",
+      "en": "I will rest today.",
+      "ok": true
+     },
+     {
+      "tok": "昨天/zuótiān 我/wǒ 休息/xiūxi 。/",
+      "ko": "어제 쉬었어요.",
+      "en": "I rested yesterday.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ }
+]

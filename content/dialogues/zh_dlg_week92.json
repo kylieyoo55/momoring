@@ -1,0 +1,47 @@
+[
+ { "title": { "ko": "새로운 걸 해 볼래", "en": "Trying something new" }, "steps": [
+  { "sp": "朋友", "tok": "我/wǒ 想/xiǎng 去/qù 学/xué 游泳/yóuyǒng ， 可是/kěshì 有点儿/yǒudiǎnr 害怕/hàipà 。/", "ko": "수영 배우고 싶은데 좀 무서워.", "en": "I want to learn to swim, but I'm a bit scared." },
+  { "choose": [
+    { "tok": "尝试/chángshì 一下/yíxià ， 走出/zǒuchū 舒适区/shūshìqū 才/cái 能/néng 进步/jìnbù 。/", "ko": "한번 해 봐, 안전지대를 벗어나야 늘어.", "en": "Give it a go — you only grow outside your comfort zone.", "ok": true },
+    { "tok": "唐朝/Tángcháo 有/yǒu 很/hěn 多/duō 诗人/shīrén 。/", "ko": "당나라엔 시인이 많았어.", "en": "The Tang had many poets.", "ok": false } ] },
+  { "sp": "朋友", "tok": "好/hǎo ， 这/zhè 是/shì 我/wǒ 今年/jīnnián 的/de 挑战/tiǎozhàn ！/", "ko": "좋아, 이게 내 올해 도전이야!", "en": "OK — this is my challenge for the year!" },
+  { "choose": [
+    { "tok": "加油/jiāyóu ， 我/wǒ 陪/péi 你/nǐ 一起/yìqǐ 去/qù 。/", "ko": "힘내, 내가 같이 가 줄게.", "en": "Go for it — I'll come with you.", "ok": true },
+    { "tok": "我/wǒ 和/hé 室友/shìyǒu 有/yǒu 矛盾/máodùn 。/", "ko": "룸메이트랑 갈등이 있어.", "en": "I'm at odds with my roommate.", "ok": false } ] } ] },
+ { "title": { "ko": "그만두고 싶어", "en": "I want to quit" }, "steps": [
+  { "sp": "同事", "tok": "这个/zhège 项目/xiàngmù 太/tài 难/nán 了/le ， 我/wǒ 想/xiǎng 放弃/fàngqì 。/", "ko": "이 프로젝트 너무 어려워, 포기하고 싶어.", "en": "This project's too hard — I want to give up." },
+  { "choose": [
+    { "tok": "再/zài 难/nán 也/yě 别/bié 放弃/fàngqì ， 我们/wǒmen 一起/yìqǐ 克服/kèfú 。/", "ko": "아무리 어려워도 포기하지 마, 같이 극복하자.", "en": "However hard, don't quit — let's overcome it together.", "ok": true },
+    { "tok": "放心/fàngxīn ， 我/wǒ 一定/yídìng 保密/bǎomì 。/", "ko": "걱정 마, 꼭 비밀 지킬게.", "en": "Don't worry, I'll keep it secret.", "ok": false } ] },
+  { "sp": "同事", "tok": "谢谢/xièxie ， 你/nǐ 真/zhēn 坚强/jiānqiáng 。/", "ko": "고마워, 너 정말 강하다.", "en": "Thanks — you're so strong." },
+  { "choose": [
+    { "tok": "只要/zhǐyào 有/yǒu 毅力/yìlì ， 就/jiù 一定/yídìng 能/néng 完成/wánchéng 。/", "ko": "끈기만 있으면 꼭 해낼 수 있어.", "en": "With perseverance, we'll get it done.", "ok": true },
+    { "tok": "每/měi 个/ge 人/rén 都/dōu 有/yǒu 隐私/yǐnsī 。/", "ko": "누구나 사생활이 있어.", "en": "Everyone has privacy.", "ok": false } ] } ] },
+ { "title": { "ko": "또 미뤘어", "en": "Procrastinating again" }, "steps": [
+  { "sp": "妈妈", "tok": "作业/zuòyè 做完/zuòwán 了/le 吗/ma ？/", "ko": "숙제 다 했니?", "en": "Have you finished your homework?" },
+  { "choose": [
+    { "tok": "还/hái 没/méi … 我/wǒ 又/yòu 拖延/tuōyán 了/le 。/", "ko": "아직이요… 또 미뤘어요.", "en": "Not yet… I procrastinated again.", "ok": true },
+    { "tok": "你/nǐ 有/yǒu 很/hěn 多/duō 优点/yōudiǎn 。/", "ko": "넌 장점이 많아.", "en": "You have lots of strengths.", "ok": false } ] },
+  { "sp": "妈妈", "tok": "你/nǐ 要/yào 自律/zìlǜ 一点儿/yìdiǎnr ， 先/xiān 做/zuò 作业/zuòyè 再/zài 玩/wán 。/", "ko": "자기 관리를 좀 해, 숙제 먼저 하고 놀아.", "en": "Be more disciplined — homework first, then play." },
+  { "choose": [
+    { "tok": "知道/zhīdào 了/le ， 我/wǒ 现在/xiànzài 就/jiù 做/zuò 。/", "ko": "알겠어요, 지금 바로 할게요.", "en": "OK, I'll do it right now.", "ok": true },
+    { "tok": "别/bié 哭/kū 了/le ， 抱抱/bàobao 。/", "ko": "울지 마, 안아 줄게.", "en": "Don't cry — hug.", "ok": false } ] } ] },
+ { "title": { "ko": "긍정적으로 생각해", "en": "Look on the bright side" }, "steps": [
+  { "sp": "朋友", "tok": "面试/miànshì 又/yòu 失败/shībài 了/le ， 我/wǒ 很/hěn 失望/shīwàng 。/", "ko": "면접 또 떨어졌어, 너무 실망이야.", "en": "Failed another interview — I'm so disappointed." },
+  { "choose": [
+    { "tok": "乐观/lèguān 一点儿/yìdiǎnr ， 你/nǐ 从/cóng 这/zhè 次/cì 学到/xuédào 了/le 经验/jīngyàn 。/", "ko": "좀 긍정적으로 생각해, 이번에 경험을 얻었잖아.", "en": "Stay positive — you gained experience this time.", "ok": true },
+    { "tok": "我/wǒ 信任/xìnrèn 你/nǐ 。/", "ko": "널 믿어.", "en": "I trust you.", "ok": false } ] },
+  { "sp": "朋友", "tok": "你/nǐ 说/shuō 得/de 对/duì ， 态度/tàidu 很/hěn 重要/zhòngyào 。/", "ko": "네 말이 맞아, 태도가 중요하지.", "en": "You're right — attitude matters." },
+  { "choose": [
+    { "tok": "下/xià 次/cì 一定/yídìng 会/huì 成功/chénggōng 的/de ！/", "ko": "다음엔 꼭 성공할 거야!", "en": "You'll make it next time!", "ok": true },
+    { "tok": "我/wǒ 去/qù 跑步/pǎobù 发泄/fāxiè 一下/yíxià 。/", "ko": "달리기로 좀 풀고 올게.", "en": "I'll go for a run to vent.", "ok": false } ] } ] },
+ { "title": { "ko": "올해 나는", "en": "My year" }, "steps": [
+  { "sp": "老师", "tok": "这/zhè 一/yì 年/nián 你/nǐ 有/yǒu 什么/shénme 收获/shōuhuò ？/", "ko": "올 한 해 무엇을 얻었어요?", "en": "What did you gain this year?" },
+  { "choose": [
+    { "tok": "我/wǒ 的/de 中文/Zhōngwén 进步/jìnbù 了/le ， 我/wǒ 也/yě 成长/chéngzhǎng 了/le 很/hěn 多/duō 。/", "ko": "중국어가 늘었고, 저도 많이 성장했어요.", "en": "My Chinese improved, and I grew a lot too.", "ok": true },
+    { "tok": "我/wǒ 还/hái 在/zài 犹豫/yóuyù 。/", "ko": "아직 망설이고 있어요.", "en": "I'm still hesitating.", "ok": false } ] },
+  { "sp": "老师", "tok": "很/hěn 好/hǎo ， 你/nǐ 一直/yìzhí 很/hěn 勤奋/qínfèn 。/", "ko": "좋아요, 늘 부지런했죠.", "en": "Great — you've always worked hard." },
+  { "choose": [
+    { "tok": "谢谢/xièxie 老师/lǎoshī ， 我/wǒ 会/huì 珍惜/zhēnxī 每/měi 一/yì 天/tiān 。/", "ko": "감사합니다, 하루하루를 소중히 할게요.", "en": "Thank you — I'll make every day count.", "ok": true },
+    { "tok": "说/shuō 出来/chūlai 需要/xūyào 勇气/yǒngqì 。/", "ko": "말하려면 용기가 필요해요.", "en": "Saying it takes courage.", "ok": false } ] } ] }
+]

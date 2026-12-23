@@ -5,10 +5,10 @@ import { SafeAreaProvider } from 'react-native-safe-area-context';
 import { AuthProvider, useAuth } from './src/lib/auth';
 import { Nav, NavCtx, Route } from './src/nav';
 import { LoginScreen } from './src/screens/Login';
-import { DailyCourseScreen, DailyDayScreen, DailySkipScreen } from './src/screens/Daily';
+import { DailyCourseScreen, DailyDayScreen, DailyReviewScreen, DailySkipScreen, DailyTestScreen } from './src/screens/Daily';
 import { CompleteScreen, LessonScreen } from './src/screens/Lesson';
 import { HomeScreen, PathScreen, ProfileScreen, ReviewScreen, TryoutScreen } from './src/screens/Main';
-import { GoalScreen, LanguageScreen, LevelScreen, LevelTestScreen, NativeScreen } from './src/screens/Onboarding';
+import { ExamScreen, GoalScreen, LanguageScreen, LevelScreen, LevelTestScreen, NativeScreen } from './src/screens/Onboarding';
 import { StoreProvider, isPlaced, useStore } from './src/store';
 import { C } from './src/theme';
 import { stopAllSpeech, ToastHost } from './src/ui';
@@ -56,12 +56,15 @@ function Router() {
     case 'native': screen = <NativeScreen />; break;
     case 'language': screen = <LanguageScreen />; break;
     case 'goal': screen = <GoalScreen />; break;
+    case 'exam': screen = <ExamScreen />; break;
     case 'level': screen = <LevelScreen />; break;
     case 'levelTest': screen = <LevelTestScreen />; break;
     case 'path': screen = <PathScreen />; break;
     case 'daily': screen = <DailyCourseScreen />; break;
     case 'day': screen = <DailyDayScreen key={r.id} id={r.id} />; break;
     case 'dailySkip': screen = <DailySkipScreen key={r.week} week={r.week} />; break;
+    case 'dailyTest': screen = <DailyTestScreen key={r.id} id={r.id} />; break;
+    case 'dailyReview': screen = <DailyReviewScreen />; break;
     case 'lesson': screen = <LessonScreen key={`${r.step}-${r.mode}-${r.target}`} step={r.step} mode={r.mode} target={r.target} />; break;
     case 'complete': screen = <CompleteScreen xp={r.xp} acc={r.acc} step={r.step} mode={r.mode} />; break;
     case 'tabs':

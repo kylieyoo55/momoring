@@ -1,0 +1,262 @@
+[
+ {
+  "title": {
+   "ko": "공항 가기",
+   "en": "Going to the airport"
+  },
+  "steps": [
+   {
+    "sp": "朋友",
+    "tok": "你/nǐ 去/qù 机场/jīchǎng 吗/ma ？/",
+    "ko": "공항 가요?",
+    "en": "Are you going to the airport?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "我/wǒ 坐/zuò 火车/huǒchē 去/qù 。/",
+      "ko": "기차 타고 가요.",
+      "en": "I am taking the train.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 不/bù 去/qù 机场/jīchǎng 。/",
+      "ko": "저는 공항에 안 가요.",
+      "en": "I am not going to the airport.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "朋友",
+    "tok": "你/nǐ 的/de 行李/xíngli 多/duō 吗/ma ？/",
+    "ko": "짐 많아요?",
+    "en": "Do you have a lot of luggage?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "不/bù 多/duō ， 我/wǒ 有/yǒu 一/yī 个/gè 包/bāo 。/",
+      "ko": "많지 않아요, 가방 하나예요.",
+      "en": "Not much, one bag.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 的/de 行李/xíngli 很/hěn 多/duō 。/",
+      "ko": "짐이 아주 많아요.",
+      "en": "I have a lot of luggage.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": {
+   "ko": "호텔 예약하기",
+   "en": "Booking a hotel"
+  },
+  "steps": [
+   {
+    "sp": "服务员/fúwùyuán",
+    "tok": "你/nǐ 好/hǎo ， 要/yào 预订/yùdìng 房间/fángjiān 吗/ma ？/",
+    "ko": "안녕하세요, 방 예약하실 건가요?",
+    "en": "Hello, would you like to book a room?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "好/hǎo 的/de ， 我/wǒ 要/yào 一/yī 个/gè 房间/fángjiān 。/",
+      "ko": "네, 방 하나 주세요.",
+      "en": "Yes, one room please.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 想/xiǎng 买/mǎi 票/piào 。/",
+      "ko": "표를 사고 싶어요.",
+      "en": "I want to buy a ticket.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "服务员/fúwùyuán",
+    "tok": "请/qǐng 给/gěi 我/wǒ 看/kàn 一下/yíxià 护照/hùzhào 。/",
+    "ko": "여권 좀 보여 주세요.",
+    "en": "Please show me your passport."
+   },
+   {
+    "choose": [
+     {
+      "tok": "好/hǎo 的/de ， 给/gěi 你/nǐ 。/",
+      "ko": "네, 여기 있어요.",
+      "en": "OK, here you are.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 没有/méiyǒu 护照/hùzhào 。/",
+      "ko": "저는 여권이 없어요.",
+      "en": "I don't have a passport.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": {
+   "ko": "길 찾기 도와주기",
+   "en": "Helping someone find the way"
+  },
+  "steps": [
+   {
+    "sp": "朋友",
+    "tok": "出口/chūkǒu 在/zài 哪儿/nǎr ？/",
+    "ko": "출구가 어디예요?",
+    "en": "Where is the exit?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "在/zài 那/nà 边/biān ， 我/wǒ 帮/bāng 你/nǐ 看/kàn 地图/dìtú 。/",
+      "ko": "저쪽에 있어요. 지도를 같이 봐요.",
+      "en": "It is over there. I will look at the map with you.",
+      "ok": true
+     },
+     {
+      "tok": "厕所/cèsuǒ 在/zài 那/nà 边/biān 。/",
+      "ko": "화장실은 저쪽에 있어요.",
+      "en": "The restroom is over there.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "朋友",
+    "tok": "我/wǒ 不/bù 太/tài 懂/dǒng 。/",
+    "ko": "잘 모르겠어요.",
+    "en": "I don't quite understand."
+   },
+   {
+    "choose": [
+     {
+      "tok": "没/méi 关系/guānxi ， 很/hěn 容易/róngyì 。/",
+      "ko": "괜찮아요, 쉬워요.",
+      "en": "It is OK, it is easy.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 很/hěn 懂/dǒng 。/",
+      "ko": "저는 잘 알아요.",
+      "en": "I understand well.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": {
+   "ko": "선물 나눠 주기",
+   "en": "Giving a gift"
+  },
+  "steps": [
+   {
+    "sp": "朋友",
+    "tok": "这/zhè 是/shì 送给/sònggěi 你/nǐ 的/de 礼物/lǐwù 。/",
+    "ko": "이거 너한테 주는 선물이야.",
+    "en": "This is a gift for you."
+   },
+   {
+    "choose": [
+     {
+      "tok": "谢谢/xièxie ， 我/wǒ 很/hěn 喜欢/xǐhuan 。/",
+      "ko": "고마워, 정말 좋아해.",
+      "en": "Thank you, I really like it.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 不/bù 喜欢/xǐhuan 礼物/lǐwù 。/",
+      "ko": "저는 선물을 안 좋아해요.",
+      "en": "I don't like gifts.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "朋友",
+    "tok": "这/zhè 个/gè 纪念品/jìniànpǐn 也/yě 给/gěi 你/nǐ 。/",
+    "ko": "이 기념품도 줄게.",
+    "en": "This souvenir is for you too."
+   },
+   {
+    "choose": [
+     {
+      "tok": "你/nǐ 太/tài 好/hǎo 了/le ！/",
+      "ko": "정말 고마워!",
+      "en": "You are so kind!",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 很/hěn 忙/máng ， 不/bù 能/néng 去/qù 。/",
+      "ko": "나 바빠서 못 가.",
+      "en": "I am busy, I can't go.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": {
+   "ko": "화장실 위치 묻기",
+   "en": "Asking where the restroom is"
+  },
+  "steps": [
+   {
+    "sp": "朋友",
+    "tok": "厕所/cèsuǒ 在/zài 哪儿/nǎr ？/",
+    "ko": "화장실 어디예요?",
+    "en": "Where is the restroom?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "在/zài 那/nà 边/biān ， 在/zài 出口/chūkǒu 。/",
+      "ko": "저쪽에 있어요, 출구 쪽이에요.",
+      "en": "It is over there, near the exit.",
+      "ok": true
+     },
+     {
+      "tok": "这/zhè 个/gè 包/bāo 很/hěn 贵/guì 。/",
+      "ko": "이 가방 비싸요.",
+      "en": "This bag is expensive.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "朋友",
+    "tok": "请/qǐng 帮/bāng 我/wǒ 看/kàn 包/bāo 好/hǎo 吗/ma ？/",
+    "ko": "제 가방 좀 봐 줄래요?",
+    "en": "Could you watch my bag for me?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "好/hǎo 的/de ， 很/hěn 安全/ānquán 。/",
+      "ko": "네, 안전해요.",
+      "en": "OK, it is safe.",
+      "ok": true
+     },
+     {
+      "tok": "我/wǒ 的/de 包/bāo 很/hěn 小/xiǎo 。/",
+      "ko": "제 가방은 작아요.",
+      "en": "My bag is small.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ }
+]
