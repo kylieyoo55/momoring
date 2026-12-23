@@ -1,6 +1,6 @@
 import { Ionicons } from '@expo/vector-icons';
 import { LinearGradient } from 'expo-linear-gradient';
-import React, { useEffect, useRef, useState } from 'react';
+import React, { useEffect, useMemo, useRef, useState } from 'react';
 import Svg, { Path } from 'react-native-svg';
 import { Animated, Platform, Pressable, ScrollView, Text, useWindowDimensions, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
@@ -9,6 +9,7 @@ import { isOpen, useCourse } from '../course';
 import { chapterOf, courseState, dayTitle, daysOfWeek, packOf } from '../daily';
 import { HomeRoad, testTitle } from './Daily';
 import { START_WEEK, bandLabel } from '../placement';
+import { buildChapters, chapterIndexOf } from '../hskChapters';
 import { signOut, useAuth } from '../lib/auth';
 import { supabase } from '../lib/supabase';
 import { tr } from '../i18n';
@@ -355,6 +356,31 @@ const lessonLabel = (unit: Unit | null) => (unit ? unit.label : 'Chapter 1');
 
 const CARD = 158; // lesson card width + its side margins
 
+/* Exam track roadmap: chapters of 10 lessons per HSK level. Tap a chapter to jump to its first lesson. */
+function ChapterStrip({ units, u, ck }: { units: Unit[]; u: number; ck: string }) {
+  const { s, set } = useStore();
+  const chapters = useMemo(() => buildChapters(units), [units]);
+  const cur = chapterIndexOf(chapters, u);
+  return (
+    <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={{ paddingHorizontal: 14, gap: 8 }} style={{ marginTop: 12 }}>
+      {chapters.map((c, ci) => {
+        let done = 0;
+        for (let i = c.start; i < c.end; i++) if ((s.progress[`${ck}.${units[i].id}`] ?? 0) >= 6) done++;
+        const open = isOpen(units, c.start, ck, s);
+        const on = ci === cur;
+        return (
+          <Tap key={c.key} onPress={() => { if (open) set({ unit: { ...s.unit, [ck]: c.start } }); }}>
+            <View style={{ paddingHorizontal: 12, paddingVertical: 8, borderRadius: 14, backgroundColor: on ? C.coral : '#fff', borderWidth: 1, borderColor: on ? C.coral : C.line, opacity: open ? 1 : 0.5, ...shadow }}>
+              <Text style={{ fontSize: 13, fontWeight: '700', color: on ? '#fff' : C.text }}>{c.title}</Text>
+              <Text style={{ fontSize: 11, color: on ? '#FFEDE8' : C.sub, marginTop: 2 }}>{done}/{c.end - c.start}{open ? '' : ' 🔒'}</Text>
+            </View>
+          </Tap>
+        );
+      })}
+    </ScrollView>
+  );
+}
+
 function LessonPicker({ units, u, ck }: { units: Unit[]; u: number; ck: string }) {
   const { s, set } = useStore();
   const nav = useNav();
@@ -394,6 +420,7 @@ function LessonPicker({ units, u, ck }: { units: Unit[]; u: number; ck: string }
   return (
     <View style={{ marginTop: 16 }}>
       <Text style={{ marginHorizontal: 18, fontSize: 15, fontWeight: '700', color: C.text }}>{tr('lessons', nl)} <Text style={{ fontWeight: '400', color: C.sub }}>· {units.length}</Text></Text>
+      {ck === 'zh.exam' ? <ChapterStrip units={units} u={u} ck={ck} /> : null}
       <View>
       <ScrollView
         ref={ref}
