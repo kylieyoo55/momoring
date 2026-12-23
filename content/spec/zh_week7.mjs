@@ -1,7 +1,7 @@
 // Hand-written source for Chinese week 7 (places and asking the way). See zh_week6.mjs for the format.
 export default {
   "week": 7,
-  "qBase": 1001,
+  "qBase": 941,
   "weekTheme": {
     "ko": "장소와 길 묻기",
     "en": "Places and asking the way"

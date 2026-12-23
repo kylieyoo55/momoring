@@ -1,7 +1,7 @@
 // Chinese week 20: weekend activities.
 export default {
   "week": 20,
-  "qBase": 2301,
+  "qBase": 2761,
   "weekTheme": {
     "ko": "주말 활동",
     "en": "Weekend activities"

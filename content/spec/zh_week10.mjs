@@ -1,7 +1,7 @@
 // Hand-written source for Chinese week 10 (home and daily life). See zh_week6.mjs for the format.
 export default {
   "week": 10,
-  "qBase": 1301,
+  "qBase": 1361,
   "weekTheme": {
     "ko": "집과 생활",
     "en": "Home and daily life"

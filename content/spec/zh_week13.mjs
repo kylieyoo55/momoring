@@ -1,7 +1,7 @@
 // Hand-written source for Chinese week 13 (the end of the basics and first steps of conversation). See zh_week6.mjs for the format.
 export default {
   "week": 13,
-  "qBase": 1601,
+  "qBase": 1781,
   "weekTheme": {
     "ko": "입문 마무리",
     "en": "Finishing the basics"

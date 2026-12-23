@@ -1,7 +1,7 @@
 // Chinese week 21: polite words and simple questions.
 export default {
   "week": 21,
-  "qBase": 2401,
+  "qBase": 2901,
   "weekTheme": {
     "ko": "예절 있는 말",
     "en": "Polite everyday phrases"

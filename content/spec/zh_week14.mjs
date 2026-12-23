@@ -1,7 +1,7 @@
 // Chinese week 14 (HSK 1 band starts): birthdays, age and family.
 export default {
   "week": 14,
-  "qBase": 1701,
+  "qBase": 1921,
   "weekTheme": {
     "ko": "생일과 나이",
     "en": "Birthdays and age"

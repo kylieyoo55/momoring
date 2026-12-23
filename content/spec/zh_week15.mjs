@@ -1,7 +1,7 @@
 // Chinese week 15: seasons, dates and daily routines.
 export default {
   "week": 15,
-  "qBase": 1801,
+  "qBase": 2061,
   "weekTheme": {
     "ko": "계절과 날짜",
     "en": "Seasons and dates"

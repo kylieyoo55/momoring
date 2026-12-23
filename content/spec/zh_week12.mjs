@@ -1,7 +1,7 @@
 // Hand-written source for Chinese week 12 (travel). See zh_week6.mjs for the format.
 export default {
   "week": 12,
-  "qBase": 1501,
+  "qBase": 1641,
   "weekTheme": {
     "ko": "여행 준비",
     "en": "Getting ready to travel"

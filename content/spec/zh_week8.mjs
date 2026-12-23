@@ -1,7 +1,7 @@
 // Hand-written source for Chinese week 8 (time, days and making plans). See zh_week6.mjs for the format.
 export default {
   "week": 8,
-  "qBase": 1101,
+  "qBase": 1081,
   "weekTheme": {
     "ko": "시간과 약속",
     "en": "Time and making plans"

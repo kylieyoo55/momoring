@@ -1,7 +1,7 @@
 // Chinese week 16: school life.
 export default {
   "week": 16,
-  "qBase": 1901,
+  "qBase": 2201,
   "weekTheme": {
     "ko": "학교 생활",
     "en": "School life"

@@ -1,7 +1,7 @@
 // Chinese week 17: work and the office.
 export default {
   "week": 17,
-  "qBase": 2001,
+  "qBase": 2341,
   "weekTheme": {
     "ko": "직장과 사무실",
     "en": "Work and the office"

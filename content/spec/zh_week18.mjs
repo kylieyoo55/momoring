@@ -1,7 +1,7 @@
 // Chinese week 18: animals and nature.
 export default {
   "week": 18,
-  "qBase": 2101,
+  "qBase": 2481,
   "weekTheme": {
     "ko": "동물과 자연",
     "en": "Animals and nature"

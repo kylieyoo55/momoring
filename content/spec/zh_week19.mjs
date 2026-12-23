@@ -1,7 +1,7 @@
 // Chinese week 19: more ways to travel, shapes and colours.
 export default {
   "week": 19,
-  "qBase": 2201,
+  "qBase": 2621,
   "weekTheme": {
     "ko": "교통수단과 모양",
     "en": "Vehicles and shapes"

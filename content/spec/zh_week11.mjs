@@ -1,7 +1,7 @@
 // Hand-written source for Chinese week 11 (food, tastes and ordering). See zh_week6.mjs for the format.
 export default {
   "week": 11,
-  "qBase": 1401,
+  "qBase": 1501,
   "weekTheme": {
     "ko": "음식과 주문",
     "en": "Food and ordering"

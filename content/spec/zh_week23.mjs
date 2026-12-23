@@ -1,7 +1,7 @@
 // Chinese week 23: money and small payments.
 export default {
   "week": 23,
-  "qBase": 2601,
+  "qBase": 3181,
   "weekTheme": {
     "ko": "돈과 계산",
     "en": "Money and paying"

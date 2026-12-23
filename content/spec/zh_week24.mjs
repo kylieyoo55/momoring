@@ -1,7 +1,7 @@
 // Chinese week 24: housework and family.
 export default {
   "week": 24,
-  "qBase": 2401,
+  "qBase": 3321,
   "weekTheme": {
     "ko": "집안일과 가족",
     "en": "Housework and family"

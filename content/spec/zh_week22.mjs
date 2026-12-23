@@ -1,7 +1,7 @@
 // Chinese week 22: at the doctor's.
 export default {
   "week": 22,
-  "qBase": 2501,
+  "qBase": 3041,
   "weekTheme": {
     "ko": "병원에서",
     "en": "At the doctor"

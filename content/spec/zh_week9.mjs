@@ -1,7 +1,7 @@
 // Hand-written source for Chinese week 9 (hobbies and talking about likes). See zh_week6.mjs for the format.
 export default {
   "week": 9,
-  "qBase": 1201,
+  "qBase": 1221,
   "weekTheme": {
     "ko": "취미 이야기",
     "en": "Talking about hobbies"
