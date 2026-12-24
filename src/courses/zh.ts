@@ -638,8 +638,20 @@ export const ZH_EXAM: Unit[] = [...lessons('hsk_l', EXAM), ...hsk1x, ...hsk2, ..
 
 /** Where a learner starts on the exam node map. Band 0 = no placement (HSK 1, Lesson 1); band 1 = Basics; band N = HSK N, Lesson 1. */
 export function examStartIndex(band: number): number {
+  if (band >= 6) return zhBandRange(band)[0];
   const id = band <= 0 ? 'hsk_l1' : band === 1 ? 'basics1' : `hsk${band}_l1`;
   return Math.max(0, ZH_EXAM.findIndex((u) => u.id === id));
+}
+
+/** ZH_EXAM index range [from, to) of placement bands 6–9 (HSK 6, then HSK 7–9 in three parts). The list has no per-level tags for 7–9, so the 212 lessons are split evenly in list order. */
+export function zhBandRange(band: number): [number, number] {
+  const at = (id: string) => ZH_EXAM.findIndex((u) => u.id === id);
+  if (band === 6) return [at('hsk6_l1'), at('hsk79_l1')];
+  const start = at('hsk79_l1');
+  const n = ZH_EXAM.filter((u) => u.id.startsWith('hsk79_')).length;
+  const part = Math.ceil(n / 3);
+  const k = band - 7;
+  return [start + k * part, Math.min(start + (k + 1) * part, ZH_EXAM.length)];
 }
 
 export type ExamLevel = { label: string; from: number; to: number };

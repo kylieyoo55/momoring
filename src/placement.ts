@@ -241,7 +241,7 @@ export const meaning = (k: Key): G => M[k];
 
 /** What each band is called in that language's exam world (index = band, 0 = none). */
 export const BAND_LABEL: Record<TL, string[]> = {
-  zh: ['처음부터', 'HSK 1급', 'HSK 2급', 'HSK 3급', 'HSK 4급', 'HSK 5급'],
+  zh: ['처음부터', 'HSK 1급', 'HSK 2급', 'HSK 3급', 'HSK 4급', 'HSK 5급', 'HSK 6급', 'HSK 7급', 'HSK 8급', 'HSK 9급'],
   ja: ['처음부터', 'JLPT N5', 'JLPT N4', 'JLPT N3', 'JLPT N2', 'JLPT N2+'],
   tr: ['처음부터', 'A1', 'A2', 'B1', 'B2', 'B2+'],
   id: ['처음부터', 'BIPA 1', 'BIPA 2', 'BIPA 3', 'BIPA 4', 'BIPA 5'],
@@ -252,19 +252,21 @@ export const bandLabel = (tl: TL, band: number, nl: 'en' | 'ko', goal: 'exam' | 
   band === 0 ? (nl === 'ko' ? '처음부터' : 'Beginner') : goal === 'exam' ? BAND_LABEL[tl][band] : nl === 'ko' ? `회화 ${band}단계` : `Conversation level ${band}`;
 
 /** Week of the 104-week plan to start at after passing `band` (0 = week 1). */
-export const START_WEEK = [1, 14, 27, 44, 66, 92];
+export const START_WEEK = [1, 14, 27, 44, 66, 92, 104, 104, 104, 104];
+/** Highest placement band for a goal: exam goals use every level in BAND_LABEL (zh: HSK 9), conversation stops at 5. */
+export const maxBand = (tl: TL, goal: 'exam' | 'conversation') => (goal === 'exam' ? BAND_LABEL[tl].length - 1 : 5);
 
 /** Adaptive engine: start at band 2, two right in a band = up, a miss = down. */
 export type Answer = { band: number; idx: number; ok: boolean };
-export function nextStep(history: Answer[], maxQ = 15, sizes = [0, 4, 4, 4, 4, 4]): { done: true; band: number } | { done: false; band: number; idx: number } {
-  const right = [0, 0, 0, 0, 0, 0], wrong = [0, 0, 0, 0, 0, 0];
+export function nextStep(history: Answer[], maxQ = 15, sizes = [0, 4, 4, 4, 4, 4, 4, 4, 4, 4], top = 5): { done: true; band: number } | { done: false; band: number; idx: number } {
+  const right = Array<number>(top + 1).fill(0), wrong = Array<number>(top + 1).fill(0);
   history.forEach((h) => (h.ok ? right[h.band]++ : wrong[h.band]++));
   const passed = (b: number) => (right[b] >= 2 && wrong[b] === 0) || (right[b] >= 3 && right[b] > wrong[b]);
   const failed = (b: number) => wrong[b] >= 2;
-  const result = () => { let r = 0; for (let b = 1; b <= 5; b++) if (passed(b)) r = b; return r; };
+  const result = () => { let r = 0; for (let b = 1; b <= top; b++) if (passed(b)) r = b; return r; };
   // finish rules
-  if (passed(5)) return { done: true, band: 5 };
-  for (let b = 1; b <= 4; b++) if (passed(b) && failed(b + 1)) return { done: true, band: result() };
+  if (passed(top)) return { done: true, band: top };
+  for (let b = 1; b < top; b++) if (passed(b) && failed(b + 1)) return { done: true, band: result() };
   if (failed(1) && !passed(1)) return { done: true, band: 0 };
   if (history.length >= maxQ) return { done: true, band: result() };
   // where to go next
@@ -272,8 +274,8 @@ export function nextStep(history: Answer[], maxQ = 15, sizes = [0, 4, 4, 4, 4, 4
   if (history.length) {
     const last = history.at(-1)!;
     const streakRight = last.ok && history.filter((h) => h.band === last.band && h.ok).length >= 2;
-    band = last.ok ? (streakRight ? Math.min(5, last.band + 1) : last.band) : Math.max(1, last.band - 1);
-    if (passed(band) && band < 5) band += 1;
+    band = last.ok ? (streakRight ? Math.min(top, last.band + 1) : last.band) : Math.max(1, last.band - 1);
+    if (passed(band) && band < top) band += 1;
   }
   const used = new Set(history.filter((h) => h.band === band).map((h) => h.idx));
   const free = [...Array(sizes[band] ?? 0).keys()].filter((i) => !used.has(i));
@@ -286,9 +288,10 @@ export function nextStep(history: Answer[], maxQ = 15, sizes = [0, 4, 4, 4, 4, 4
  * from the course content of that band, shuffled, so a retake shows different questions.
  * Index = band - 1. Hand items stay in every session (they anchor the level), auto items rotate.
  */
-export function sessionBank(tl: TL, perBand = 8, track: CourseTrack = 'exam'): AutoItem[][] {
+export function sessionBank(tl: TL, perBand = 8, track: CourseTrack = 'exam', top = BANK[tl].length): AutoItem[][] {
   const mix = <T,>(a: T[]) => { const b = [...a]; for (let i = b.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [b[i], b[j]] = [b[j], b[i]]; } return b; };
-  return BANK[tl].map((hand, i) => {
+  return Array.from({ length: top }, (_, i) => {
+    const hand = BANK[tl][i] ?? [];
     const anchors: AutoItem[] = hand.map((it) => ({ t: it.t, r: it.r, listen: it.listen, opts: it.opts.map((k) => (typeof k === 'string' ? M[k] : k)) }));
     const auto = mix(autoItems(tl, i + 1, track)).slice(0, Math.max(0, perBand - 2));
     // two anchors + rotating content items, anchors spread through the band

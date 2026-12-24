@@ -2,13 +2,13 @@ import { Ionicons } from '@expo/vector-icons';
 import { LinearGradient } from 'expo-linear-gradient';
 import React, { useEffect, useMemo, useRef, useState } from 'react';
 import Svg, { Path } from 'react-native-svg';
-import { Animated, Platform, Pressable, ScrollView, Text, useWindowDimensions, View } from 'react-native';
+import { Platform, Pressable, ScrollView, Text, useWindowDimensions, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
-import { LANGS, Lang, Note, PATH_IMG, STEP_NAMES, Unit, targetsFor } from '../content';
+import { LANGS, Lang, Note, STEP_NAMES, Unit, targetsFor } from '../content';
 import { isOpen, useCourse } from '../course';
 import { chapterOf, courseState, dayTitle, daysOfWeek, packOf } from '../daily';
-import { HomeRoad, testTitle } from './Daily';
-import { START_WEEK, bandLabel } from '../placement';
+import { HomeRoad, MAC_IMG, PANDA_W, PandaHop, WM_NODE, WeekPulse, testTitle } from './Daily';
+import { START_WEEK, bandLabel, maxBand } from '../placement';
 import { buildChapters, chapterIndexOf } from '../hskChapters';
 import { signOut, useAuth } from '../lib/auth';
 import { supabase } from '../lib/supabase';
@@ -154,7 +154,7 @@ export function HomeScreen() {
           const ko = nl === 'ko';
           const band = cp.placementBand ?? 0;
           const avg = cp.calib.length >= 3 ? cp.calib.slice(0, 3).reduce((a, b) => a + b, 0) / 3 : null;
-          const up = avg !== null && avg >= 90 && band < 5, down = avg !== null && avg < 60 && band > 0;
+          const up = avg !== null && avg >= 90 && band < maxBand(L.code, s.goal === 'exam' ? 'exam' : 'conversation'), down = avg !== null && avg < 60 && band > 0;
           const check = cp.placementBand !== null && (up || down) && !cp.calibAsked ? (
             <Card style={{ marginHorizontal: 16, marginTop: 14, marginBottom: 0, padding: 16 }}>
               <Text style={{ fontSize: 15.5, fontWeight: '700', color: C.text }}>
@@ -244,20 +244,6 @@ export function HomeScreen() {
 }
 
 /* ---------- Chapter learning path ---------- */
-function Pulse({ children, on }: { children: React.ReactNode; on: boolean }) {
-  const v = useRef(new Animated.Value(0)).current;
-  useEffect(() => {
-    if (!on) return;
-    const l = Animated.loop(Animated.sequence([
-      Animated.timing(v, { toValue: 1, duration: 700, useNativeDriver: true }),
-      Animated.timing(v, { toValue: 0, duration: 700, useNativeDriver: true }),
-    ]));
-    l.start();
-    return () => l.stop();
-  }, [on, v]);
-  return <Animated.View style={{ transform: [{ scale: v.interpolate({ inputRange: [0, 1], outputRange: [1, 1.06] }) }] }}>{children}</Animated.View>;
-}
-
 export function PathScreen() {
   const { s } = useStore();
   const nav = useNav();
@@ -312,16 +298,17 @@ export function PathScreen() {
   );
 }
 
-/* ---------- winding learning path with curved links ---------- */
-const NODE_W = 104;
-const ROW_H = 118;
+/* ---------- winding learning path: the same macaron map as the daily course ---------- */
+const ROW_H = 128; // vertical distance between nodes, as in the daily course map
+const MAP_TOP = 64; // room above the first node for the panda
 function PathMap({ done, sub, onOpen }: { done: number; sub: string[] | null; onOpen: (i: number) => void }) {
   const [w, setW] = useState(0);
-  const pts = STEP_NAMES.map((_, i) => ({ x: w * (i % 2 ? 0.7 : 0.3), y: 22 + i * ROW_H + 38 }));
+  const H = MAP_TOP + STEP_NAMES.length * ROW_H + 10;
+  const pts = STEP_NAMES.map((_, i) => ({ x: w * (i % 2 ? 0.7 : 0.3), y: MAP_TOP + i * ROW_H + 38 }));
   return (
-    <View onLayout={(e) => setW(e.nativeEvent.layout.width)} style={{ marginTop: 22, marginHorizontal: 12, height: 22 + STEP_NAMES.length * ROW_H + 10 }}>
+    <View onLayout={(e) => setW(e.nativeEvent.layout.width)} style={{ marginTop: 22, marginHorizontal: 12, height: H }}>
       {w ? (
-        <Svg width={w} height={22 + STEP_NAMES.length * ROW_H + 10} style={{ position: 'absolute', left: 0, top: 0 }}>
+        <Svg width={w} height={H} style={{ position: 'absolute', left: 0, top: 0 }}>
           {pts.slice(0, -1).map((p, i) => {
             const q = pts[i + 1];
             const mx = (p.x + q.x) / 2;
@@ -332,19 +319,17 @@ function PathMap({ done, sub, onOpen }: { done: number; sub: string[] | null; on
       {w ? STEP_NAMES.map((name, i) => {
         const isDone = i < done, current = i === done, locked = i > done;
         return (
-          <Tap key={i} onPress={locked ? undefined : () => onOpen(i)} style={{ position: 'absolute', top: 22 + i * ROW_H - 4, left: pts[i].x - 75, width: 150, alignItems: 'center' }}>
-            <View style={{ alignItems: 'center' }}>
-            <Pulse on={current}>
+          <Tap key={i} onPress={locked ? undefined : () => onOpen(i)} style={{ position: 'absolute', top: pts[i].y - 42, left: pts[i].x - 75, width: 150, alignItems: 'center' }}>
+            <WeekPulse on={current}>
               <View style={{ opacity: locked ? 0.55 : 1 }}>
-                <Img k={PATH_IMG[i]} width={NODE_W} />
+                <Img k={MAC_IMG[i % MAC_IMG.length]} width={WM_NODE} />
                 {isDone ? <Ionicons name="checkmark-circle" size={26} color={C.green} style={{ position: 'absolute', right: -4, bottom: 0, backgroundColor: '#fff', borderRadius: 13 }} /> : null}
                 {locked ? <Ionicons name="lock-closed" size={18} color="#9C918D" style={{ position: 'absolute', right: 0, bottom: 2 }} /> : null}
               </View>
-            </Pulse>
-            <Text style={{ fontSize: 14, fontWeight: '600', color: C.text, textAlign: 'center', marginTop: 2 }}>{name}</Text>
+            </WeekPulse>
+            {current ? <View pointerEvents="none" style={{ position: 'absolute', top: -30, left: (150 - PANDA_W) / 2 }}><PandaHop /></View> : null}
+            <Text numberOfLines={2} style={{ fontSize: 13, fontWeight: current ? '800' : '600', color: current ? C.coralText : locked ? C.sub : C.text, textAlign: 'center', marginTop: 2 }}>{name}</Text>
             {sub ? <Text style={{ fontSize: 12, color: C.sub }}>({sub[i]})</Text> : null}
-
-            </View>
           </Tap>
         );
       }) : null}

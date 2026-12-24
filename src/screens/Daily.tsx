@@ -8,14 +8,15 @@ import { Animated, Easing, Pressable, ScrollView, Text, View, useWindowDimension
 import Svg, { Path } from 'react-native-svg';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { G, LANGS, NL } from '../content';
-import { BAND_WEEKS, CHECKPOINTS, Checkpoint, checkpointById, MissionChoice, MissionLine, PDay, PMission, Pack, Quiz, TOTAL_WEEKS, Tok, bandOfWeek, chapterOf, courseState, daysOfWeek, dayTitle, itemsForWeeks, packOf, weekTheme } from '../daily';
+import { BAND_WEEKS, CHECKPOINTS, Checkpoint, checkpointById, MissionChoice, MissionLine, PDay, PMission, Pack, Quiz, TOTAL_WEEKS, Tok, chapterOf, courseState, daysOfWeek, dayTitle, hskCourse, hskRangeItems, HskChapter, itemsForWeeks, packOf, weekTheme } from '../daily';
+import { isOpen } from '../course';
 import { useNav } from '../nav';
 import { bandLabel } from '../placement';
-import { ExamLevel, ZH_EXAM, zhExamLevels } from '../courses/zh';
+import { ZH_EXAM } from '../courses/zh';
 import { nextStreak, todayStr, useCourseProgress, useStore } from '../store';
 import { playSfx } from '../sfx';
 import { C, shadow } from '../theme';
-import { BigRound, Block, CTA, Card, FullMascot, Img, Mascot, Option, Progress, RoundIcon, Screen, SpeakerBtn, Tap, say, stopAllSpeech } from '../ui';
+import { BigRound, CTA, Card, FullMascot, Img, Mascot, Option, Progress, RoundIcon, Screen, SpeakerBtn, Tap, say, stopAllSpeech } from '../ui';
 import { shuffle } from './Onboarding';
 import { SYL_AUDIO } from '../packs/sylAudio';
 import { createAudioPlayer } from 'expo-audio';
@@ -105,7 +106,8 @@ function Builder({ blocks, answer, locked, onDone, nl, show }: { blocks: Tok[]; 
   };
   const removeAt = (k: number) => { setChosen(chosen.filter((_, x) => x !== k)); setAt(null); };
   // Thin tap target before each block and at the end; the coral bar shows where the next block will land.
-  const Gap = ({ k }: { k: number }) => {
+  // A plain function, not a component: a component defined inside render remounts on every change.
+  const gap = (k: number) => {
     const on = at === k || (at === null && k === chosen.length);
     return (
       <Pressable onPress={locked ? undefined : () => setAt(k === chosen.length ? null : k)} hitSlop={6} style={{ width: 10, height: 44, marginBottom: 8, alignItems: 'center', justifyContent: 'center' }}>
@@ -118,11 +120,11 @@ function Builder({ blocks, answer, locked, onDone, nl, show }: { blocks: Tok[]; 
       <View style={{ minHeight: 64, borderBottomWidth: 1.5, borderColor: C.line, flexDirection: 'row', flexWrap: 'wrap', alignItems: 'flex-start', paddingBottom: 6, marginBottom: 14 }}>
         {chosen.map((i, k) => (
           <React.Fragment key={`${i}-${k}`}>
-            <Gap k={k} />
+            {gap(k)}
             <Tap onPress={locked ? undefined : () => removeAt(k)} style={{ marginRight: 2, marginBottom: 8 }}><View style={{ backgroundColor: '#FCDCD5', borderRadius: 12, paddingHorizontal: 12, paddingVertical: 6, alignItems: 'center' }}>{show(blocks[i])}</View></Tap>
           </React.Fragment>
         ))}
-        <Gap k={chosen.length} />
+        {gap(chosen.length)}
       </View>
       <View style={{ flexDirection: 'row', flexWrap: 'wrap', justifyContent: 'center' }}>
         {order.map((i) => (
@@ -765,7 +767,7 @@ export function DailyReviewScreen() {
 
 /* ---------- the 104-week map ---------- */
 /* ---------- winding week map: each week is a node on a zigzag road ---------- */
-const WM_NODE = 104; // width of a node picture
+export const WM_NODE = 104; // width of a node picture
 const WM_SOON = 3; // placeholder weeks shown after the last one with content
 
 /** The day to open for a week: the first open day not yet done, else the first open day to review. */
@@ -818,7 +820,7 @@ function Burst() {
 }
 
 /** Gently breathes while `on` is true, like the current step on the lesson path. */
-function WeekPulse({ on, children }: { on: boolean; children: React.ReactNode }) {
+export function WeekPulse({ on, children }: { on: boolean; children: React.ReactNode }) {
   const [v] = useState(() => new Animated.Value(0));
   useEffect(() => {
     if (!on) return;
@@ -835,11 +837,11 @@ function WeekPulse({ on, children }: { on: boolean; children: React.ReactNode })
 const CP_ROW = 128; // vertical distance between the six day nodes of one chapter
 const CP_TOP = 64; // room above the first node for the panda
 // macaron nodes in path order: five lessons, then the crowned test
-const MAC_IMG = ['mac_1', 'mac_2', 'mac_3', 'mac_4', 'mac_5', 'mac_6'] as const;
-const PANDA_W = 58;
+export const MAC_IMG = ['mac_1', 'mac_2', 'mac_3', 'mac_4', 'mac_5', 'mac_6'] as const;
+export const PANDA_W = 58;
 
 /** The cheering panda that stands on your current node, hopping gently. */
-function PandaHop() {
+export function PandaHop() {
   const [v] = useState(() => new Animated.Value(0));
   const [pop] = useState(() => new Animated.Value(0));
   useEffect(() => {
@@ -861,17 +863,18 @@ function PandaHop() {
 
 /** Name of a checkpoint test: "복습 시험 · 챕터 1–3" or "회화 1단계 총정리 시험". */
 export function testTitle(c: Checkpoint, tl: Parameters<typeof bandLabel>[0], nl: NL, goal: 'exam' | 'conversation'): string {
+  if (c.title) return c.title[nl];
   if (c.kind === 'mini') return ko(nl) ? `복습 시험 · 챕터 ${c.lo}–${c.hi}` : `Review test · chapters ${c.lo}–${c.hi}`;
   const lvl = c.band === 0 ? (ko(nl) ? '입문' : 'Basics') : bandLabel(tl, c.band, nl, goal);
   return ko(nl) ? `${lvl} 총정리 시험` : `${lvl} level test`;
 }
 
 /** The test row that follows a group of chapters on the map. */
-function TestRow({ c, st, nl }: { c: Checkpoint; st: ReturnType<typeof courseState>; nl: NL }) {
+function TestRow({ c, st, nl, status: given }: { c: Checkpoint; st?: ReturnType<typeof courseState>; nl: NL; status?: 'locked' | 'ready' | 'passed' }) {
   const nav = useNav();
   const { s } = useStore();
   const { tl } = useCourseProgress();
-  const status = st.testStatus(c);
+  const status = given ?? st!.testStatus(c);
   const ready = status === 'ready', passed = status === 'passed', locked = status === 'locked';
   const sub = ko(nl)
     ? `${c.size}문제 · ${c.maxWrong}개까지 틀려도 통과${passed ? ' · 통과 ✓' : ready ? ' · 지금 볼 수 있어요' : locked ? ' · 앞 챕터를 끝내면 열려요' : ''}`
@@ -891,6 +894,101 @@ function TestRow({ c, st, nl }: { c: Checkpoint; st: ReturnType<typeof courseSta
   );
 }
 const testsAfter = (wk: number) => CHECKPOINTS.filter((c) => c.hi === wk).sort((a, b) => (a.kind === 'mini' ? -1 : 1) - (b.kind === 'mini' ? -1 : 1));
+
+/* ---------- HSK exam map: the same layout as the daily course (levels > chapters of six lesson nodes, tests between) ---------- */
+const lessonDone = (s: { progress: Record<string, number> }, i: number) => (s.progress[`zh.exam.${ZH_EXAM[i].id}`] ?? 0) >= 6;
+
+function HskChapterPath({ ch, cur, open, onToggle, nl }: { ch: HskChapter; cur: number; open: boolean; onToggle: () => void; nl: NL }) {
+  const nav = useNav();
+  const { s, set } = useStore();
+  const [w, setW] = useState(0);
+  const idxs = Array.from({ length: ch.to - ch.from }, (_, k) => ch.from + k);
+  const doneN = idxs.filter((i) => lessonDone(s, i)).length;
+  const current = cur >= ch.from && cur < ch.to;
+  const H = CP_TOP + idxs.length * CP_ROW + 10;
+  const pos = (k: number) => ({ x: w * (k % 2 ? 0.7 : 0.3), y: CP_TOP + k * CP_ROW + 38 });
+  return (
+    <View style={{ marginTop: 10 }}>
+      <Pressable onPress={onToggle} style={{ flexDirection: 'row', alignItems: 'center', backgroundColor: current ? '#fff' : 'transparent', borderRadius: 14, paddingHorizontal: 12, paddingVertical: 10 }}>
+        <View style={{ flex: 1 }}>
+          <Text style={{ fontSize: 15, fontWeight: current ? '800' : '700', color: current ? C.coralText : C.text }}>{ko(nl) ? `챕터 ${ch.n}` : `Chapter ${ch.n}`}</Text>
+          <Text style={{ fontSize: 12, color: C.sub, marginTop: 2 }}>{ko(nl) ? `${doneN} / ${idxs.length} 완료` : `${doneN} / ${idxs.length} done`}</Text>
+        </View>
+        {current ? <Text style={{ fontSize: 12, fontWeight: '800', color: C.coralText, marginRight: 8 }}>{ko(nl) ? '지금 여기' : 'You are here'}</Text> : null}
+        <Ionicons name={open ? 'chevron-up' : 'chevron-down'} size={16} color={C.sub} />
+      </Pressable>
+      {open ? (
+        <View onLayout={(e) => setW(e.nativeEvent.layout.width)} style={{ marginHorizontal: 12, height: H }}>
+          {w ? (
+            <Svg width={w} height={H} style={{ position: 'absolute', left: 0, top: 0 }}>
+              {idxs.slice(0, -1).map((i, k) => {
+                const a = pos(k), b = pos(k + 1), mx = (a.x + b.x) / 2;
+                return <Path key={i} d={`M${a.x} ${a.y} C${mx} ${a.y} ${mx} ${b.y} ${b.x} ${b.y}`} stroke={lessonDone(s, i) ? '#F3A497' : '#EDCDBB'} strokeWidth={5} strokeLinecap="round" fill="none" />;
+              })}
+            </Svg>
+          ) : null}
+          {w ? idxs.map((i, k) => {
+            const pt = pos(k);
+            const done = lessonDone(s, i), lessonOpen = isOpen(ZH_EXAM, i, 'zh.exam', s), isNext = i === cur;
+            return (
+              <Tap key={ZH_EXAM[i].id} onPress={lessonOpen ? () => { set({ unit: { ...s.unit, 'zh.exam': i } }); nav.push({ name: 'path' }); } : undefined} style={{ position: 'absolute', top: pt.y - 42, left: pt.x - 75, width: 150, alignItems: 'center' }}>
+                <WeekPulse on={isNext}>
+                  <View style={{ opacity: lessonOpen ? 1 : 0.55 }}>
+                    <Img k={MAC_IMG[k % MAC_IMG.length]} width={WM_NODE} />
+                    {done ? <Ionicons name="checkmark-circle" size={26} color={C.green} style={{ position: 'absolute', right: -4, bottom: 0, backgroundColor: '#fff', borderRadius: 13 }} /> : null}
+                    {!lessonOpen ? <Ionicons name="lock-closed" size={18} color="#9C918D" style={{ position: 'absolute', right: 0, bottom: 2 }} /> : null}
+                  </View>
+                </WeekPulse>
+                {isNext ? <View pointerEvents="none" style={{ position: 'absolute', top: -30, left: (150 - PANDA_W) / 2 }}><PandaHop /></View> : null}
+                <Text numberOfLines={2} style={{ fontSize: 13, fontWeight: isNext ? '800' : '600', color: isNext ? C.coralText : lessonOpen ? C.text : C.sub, textAlign: 'center', marginTop: 2 }}>{isNext ? `${ko(nl) ? '오늘' : 'Today'} · ${ZH_EXAM[i].title[nl]}` : ZH_EXAM[i].title[nl]}</Text>
+              </Tap>
+            );
+          }) : null}
+        </View>
+      ) : null}
+    </View>
+  );
+}
+
+function HskCourse({ nl, cur, passed }: { nl: NL; cur: number; passed: string[] }) {
+  const { s } = useStore();
+  const levels = hskCourse();
+  const curLevel = Math.max(0, levels.findIndex((lv) => cur >= lv.from && cur <= lv.to));
+  const [expanded, setExpanded] = useState<Record<number, boolean>>({});
+  const [chSel, setChSel] = useState<number | null | undefined>(undefined); // chapter start index; undefined = the current chapter
+  const chIsOpen = (ch: HskChapter) => (chSel === undefined ? cur >= ch.from && cur < ch.to : chSel === ch.from);
+  const status = (c: Checkpoint) => {
+    if (passed.includes(c.id)) return 'passed' as const;
+    for (let i = c.lo; i <= c.hi; i++) if (!lessonDone(s, i)) return 'locked' as const;
+    return 'ready' as const;
+  };
+  return (
+    <View>
+      {levels.map((lv, li) => {
+        const isOpen = expanded[li] ?? li === curLevel;
+        return (
+          <View key={lv.label} style={{ marginTop: 20 }}>
+            <Pressable onPress={() => setExpanded({ ...expanded, [li]: !isOpen })} style={{ flexDirection: 'row', alignItems: 'center' }}>
+              <Text style={{ flex: 1, fontSize: 13, fontWeight: '800', color: C.coralText, letterSpacing: 0.5 }}>{lv.label}</Text>
+              <Text style={{ fontSize: 12.5, color: C.sub, marginRight: 4 }}>{isOpen ? (ko(nl) ? '접기' : 'Hide') : (ko(nl) ? '펼치기' : 'Show')}</Text>
+              <Ionicons name={isOpen ? 'chevron-up' : 'chevron-down'} size={16} color={C.sub} />
+            </Pressable>
+            {isOpen ? (
+              <View>
+                {lv.chapters.map((ch) => (
+                  <View key={ch.from}>
+                    <HskChapterPath ch={ch} cur={cur} nl={nl} open={chIsOpen(ch)} onToggle={() => setChSel(chIsOpen(ch) ? null : ch.from)} />
+                    {lv.tests.filter((c) => c.hi === ch.to - 1).map((c) => <TestRow key={c.id} c={c} nl={nl} status={status(c)} />)}
+                  </View>
+                ))}
+              </View>
+            ) : null}
+          </View>
+        );
+      })}
+    </View>
+  );
+}
 
 // One chapter (week) on the course map: a header you can open, and inside it the six day nodes
 // (five lessons and the test) on a winding path. Only the current chapter starts open.
@@ -1033,22 +1131,6 @@ function SpeakerAvatar({ name, me = false }: { name: string; me?: boolean }) {
 }
 
 
-function ExamLevelRow({ lv, done, nl, onPress }: { lv: ExamLevel; done: number; nl: NL; onPress: () => void }) {
-  const n = lv.to - lv.from + 1;
-  const d = Math.max(0, Math.min(done - lv.from, n));
-  return (
-    <Pressable onPress={onPress} style={{ marginTop: 14 }}>
-      <Card style={{ padding: 14 }}>
-        <View style={{ flexDirection: 'row', alignItems: 'center' }}>
-          <Text style={{ flex: 1, fontSize: 15, fontWeight: '800', color: C.coralText }}>{lv.label}</Text>
-          <Text style={{ fontSize: 12.5, color: C.sub }}>{ko(nl) ? `${d}/${n} 레슨` : `${d}/${n} lessons`}</Text>
-        </View>
-        <Progress value={d / n} style={{ marginTop: 8 }} />
-      </Card>
-    </Pressable>
-  );
-}
-
 export function DailyCourseScreen() {
   const { s } = useStore();
   const { cp, tl } = useCourseProgress();
@@ -1060,7 +1142,6 @@ export function DailyCourseScreen() {
   const doneCount = cp.dayDone.length;
   // Exam goal on Chinese: the lesson track (ZH_EXAM) is the source, not the 104-week daily plan.
   const examZh = s.goal === 'exam' && tl === 'zh';
-  const examLevels = examZh ? zhExamLevels() : [];
   const examTotal = ZH_EXAM.length;
   const examDone = Math.min(s.unit?.['zh.exam'] ?? 0, examTotal);
   const bands = [0, 1, 2, 3, 4, 5].map((b) => ({ b, lo: BAND_WEEKS[b], hi: (BAND_WEEKS[b + 1] ?? TOTAL_WEEKS + 1) - 1 }));
@@ -1077,7 +1158,7 @@ export function DailyCourseScreen() {
         <RoundIcon name="chevron-back" size={36} onPress={nav.back} />
         <View style={{ marginLeft: 10, flex: 1 }}>
           <Text style={{ fontSize: 13, color: C.sub }}>{L.sub} · {s.goal === 'exam' ? (ko(nl) ? '시험 준비' : 'Exam prep') : ko(nl) ? '일상 회화' : 'Conversation'}</Text>
-          <Text style={{ fontSize: 21, fontWeight: '800', color: C.text }}>{s.goal === 'exam' ? (ko(nl) ? '시험 준비 레슨' : 'Exam prep lessons') : ko(nl) ? '회화 레슨' : 'Conversation lessons'}</Text>
+          <Text style={{ fontSize: 21, fontWeight: '800', color: C.text }}>{s.goal === 'exam' ? (examZh ? (ko(nl) ? 'HSK 시험' : 'HSK exam') : ko(nl) ? '시험 준비 레슨' : 'Exam prep lessons') : ko(nl) ? '회화 레슨' : 'Conversation lessons'}</Text>
         </View>
       </View>
       <ScrollView contentContainerStyle={{ padding: 18, paddingBottom: 50 }}>
@@ -1109,7 +1190,7 @@ export function DailyCourseScreen() {
           </Card>
         ) : (
           <View>
-            {examZh ? examLevels.map((lv) => <ExamLevelRow key={lv.label} lv={lv} done={examDone} nl={nl} onPress={() => nav.push({ name: 'path' })} />) : bands.map(({ b, lo, hi }) => {
+            {examZh ? <HskCourse nl={nl} cur={Math.min(examDone, examTotal - 1)} passed={cp.testsPassed} /> : bands.map(({ b, lo, hi }) => {
               const isOpen = expanded[b] ?? b === curBand;
               const title = b === 0 ? (ko(nl) ? '입문' : 'BASICS') : bandLabel(tl, b, nl, s.goal === 'exam' ? 'exam' : 'conversation');
               const inBand = cw >= lo && cw <= hi;
@@ -1272,7 +1353,7 @@ export function DailyTestScreen({ id }: { id: string }) {
   const c = checkpointById(id)!;
   const goal = s.goal === 'exam' ? 'exam' : 'conversation';
   const [attempt, setAttempt] = useState(0);
-  const items = useMemo(() => shuffle(itemsForWeeks(tl, c.lo, c.hi + 1, 'exam')).slice(0, c.size), [id, attempt]); // eslint-disable-line react-hooks/exhaustive-deps
+  const items = useMemo(() => shuffle(id.startsWith('hsk-') ? hskRangeItems(c.lo, c.hi + 1) : itemsForWeeks(tl, c.lo, c.hi + 1, 'exam')).slice(0, c.size), [id, attempt]); // eslint-disable-line react-hooks/exhaustive-deps
   const [i, setI] = useState(0);
   const [wrong, setWrong] = useState(0);
   const [missedIds, setMissedIds] = useState<string[]>([]);

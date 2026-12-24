@@ -9,7 +9,7 @@ import { IMG, ImgKey } from '../images';
 import { useNav } from '../nav';
 import { Level, useCourseProgress, useStore } from '../store';
 import { C } from '../theme';
-import { Answer, BAND_LABEL, START_WEEK, bandLabel, nextStep, sessionBank } from '../placement';
+import { Answer, BAND_LABEL, START_WEEK, bandLabel, maxBand, nextStep, sessionBank } from '../placement';
 import { BigRound, Card, ExamChip, FlatCTA, FullMascot, Img, Mascot, Option, Progress, RoundIcon, Screen, Tap, say, st, stopAllSpeech } from '../ui';
 import { examStartIndex } from '../courses/zh';
 
@@ -284,12 +284,13 @@ export function LevelTestScreen() {
   const L = LANGS[s.tl ?? 'zh'];
   const { height } = useWindowDimensions();
   const isExam = s.goal === 'exam';
-  const bank = useMemo(() => sessionBank(L.code, 8, track), [L.code, track]);
+  const top = maxBand(L.code, isExam ? 'exam' : 'conversation');
+  const bank = useMemo(() => sessionBank(L.code, 8, track, top), [L.code, track, top]);
   const sizes = [0, ...bank.map((b) => b.length)];
   const [hist, setHist] = useState<Answer[]>([]);
   const [showText, setShowText] = useState(false);
   const [started, setStarted] = useState(false);
-  const step = nextStep(hist, 15, sizes);
+  const step = nextStep(hist, top > 5 ? 24 : 15, sizes, top);
   const item = !step.done ? bank[step.band - 1][step.idx] : null;
   const opts = useMemo(() => (item ? shuffle(item.opts.map((g, i) => ({ g, k: `${i}`, ok: i === 0 }))) : []), [item]);
   useLayoutEffect(() => { stopAllSpeech(); }, [hist.length]);
