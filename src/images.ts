@@ -71,7 +71,7 @@ export const IMG = {
   wave_zh: { src: require('../assets/img/wave_zh.png'), ar: 1.0311 },
   zh_chapter: { src: require('../assets/img/zh_chapter.png'), ar: 1.1111 },
   zh_done: { src: require('../assets/img/zh_done.jpg'), ar: 1.3144 },
-  zh_done_hd: { src: require('../assets/img/zh_done_hd.jpg'), ar: 1.3714 }, // sharp 960x700 crop of zh_home_3d, framed like the other languages' done pictures
+  zh_done_3d: { src: require('../assets/img/zh_done_3d.jpg'), ar: 1.3714 }, // sharp 960x700 crop of zh_home_3d, framed like the other languages' done pictures
   zh_home: { src: require('../assets/img/zh_home.jpg'), ar: 1.3918 },
   zh_home_3d: { src: require('../assets/img/zh_home_3d.jpg'), ar: 2 }, // sharp 3D panda header, panda small in the middle
   zh_home_wide: { src: require('../assets/img/zh_home_wide.jpg'), ar: 1.9493 }, // zh_home with its sides widened, so the panda sits smaller in the header
