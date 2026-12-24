@@ -70,6 +70,28 @@ import { HSK6Z } from './zh-hsk6z';
 import { HSK6AA } from './zh-hsk6aa';
 import { HSK6AB } from './zh-hsk6ab';
 import { HSK6AD } from './zh-hsk6ad';
+import { HSK79V } from './zh-hsk79v';
+import { HSK79U } from './zh-hsk79u';
+import { HSK79T } from './zh-hsk79t';
+import { HSK79S } from './zh-hsk79s';
+import { HSK79R } from './zh-hsk79r';
+import { HSK79Q } from './zh-hsk79q';
+import { HSK79P } from './zh-hsk79p';
+import { HSK79O } from './zh-hsk79o';
+import { HSK79N } from './zh-hsk79n';
+import { HSK79M } from './zh-hsk79m';
+import { HSK79L } from './zh-hsk79l';
+import { HSK79K } from './zh-hsk79k';
+import { HSK79J } from './zh-hsk79j';
+import { HSK79I } from './zh-hsk79i';
+import { HSK79H } from './zh-hsk79h';
+import { HSK79G } from './zh-hsk79g';
+import { HSK79F } from './zh-hsk79f';
+import { HSK79E } from './zh-hsk79e';
+import { HSK79D } from './zh-hsk79d';
+import { HSK79C } from './zh-hsk79c';
+import { HSK79B } from './zh-hsk79b';
+import { HSK79A } from './zh-hsk79a';
 import { HSK6AC } from './zh-hsk6ac';
 import { HSK1X } from './zh-hsk1x';
 
@@ -609,8 +631,9 @@ const hsk3: Unit[] = [...HSK3A, ...HSK3B, ...HSK3C, ...HSK3D].map((l, i): Unit =
 const hsk4: Unit[] = [...HSK4A, ...HSK4B, ...HSK4C, ...HSK4D].map((l, i): Unit => ({ ...l, id: `hsk4_l${i + 1}`, label: `HSK 4 · Lesson ${i + 1}` }));
 const hsk5: Unit[] = [...HSK5A, ...HSK5B, ...HSK5C, ...HSK5D, ...HSK5E, ...HSK5F, ...HSK5G, ...HSK5H, ...HSK5I, ...HSK5J, ...HSK5K, ...HSK5L, ...HSK5M, ...HSK5N, ...HSK5O, ...HSK5P, ...HSK5Q, ...HSK5R, ...HSK5S, ...HSK5T, ...HSK5U, ...HSK5V, ...HSK5W, ...HSK5X, ...HSK5Y, ...HSK5Z].map((l, i): Unit => ({ ...l, id: `hsk5_l${i + 1}`, label: `HSK 5 · Lesson ${i + 1}` }));
 const hsk6: Unit[] = [...HSK6A, ...HSK6B, ...HSK6C, ...HSK6D, ...HSK6E, ...HSK6F, ...HSK6G, ...HSK6H, ...HSK6I, ...HSK6J, ...HSK6K, ...HSK6L, ...HSK6M, ...HSK6N, ...HSK6O, ...HSK6P, ...HSK6Q, ...HSK6R, ...HSK6S, ...HSK6T, ...HSK6U, ...HSK6V, ...HSK6W, ...HSK6X, ...HSK6Y, ...HSK6Z, ...HSK6AA, ...HSK6AB, ...HSK6AC, ...HSK6AD].map((l, i): Unit => ({ ...l, id: `hsk6_l${i + 1}`, label: `HSK 6 · Lesson ${i + 1}` }));
+const hsk79: Unit[] = [...HSK79A, ...HSK79B, ...HSK79C, ...HSK79D, ...HSK79E, ...HSK79F, ...HSK79G, ...HSK79H, ...HSK79I, ...HSK79J, ...HSK79K, ...HSK79L, ...HSK79M, ...HSK79N, ...HSK79O, ...HSK79P, ...HSK79Q, ...HSK79R, ...HSK79S, ...HSK79T, ...HSK79U, ...HSK79V].map((l, i): Unit => ({ ...l, id: `hsk79_l${i + 1}`, label: `HSK 7–9 · Lesson ${i + 1}` }));
 const hsk1x: Unit[] = HSK1X.map((l, i): Unit => ({ ...l, id: `hsk1x_l${i + 1}`, label: `HSK 1 · Lesson ${i + 7}` }));
-export const ZH_EXAM: Unit[] = [...basics, ...lessons('hsk_l', EXAM), ...hsk1x, ...hsk2, ...hsk3, ...hsk4, ...hsk5, ...hsk6];
+export const ZH_EXAM: Unit[] = [...basics, ...lessons('hsk_l', EXAM), ...hsk1x, ...hsk2, ...hsk3, ...hsk4, ...hsk5, ...hsk6, ...hsk79];
 
 /** Where a learner starts on the exam node map. Band 0 = no placement (HSK 1, Lesson 1); band 1 = Basics; band N = HSK N, Lesson 1. */
 export function examStartIndex(band: number): number {
