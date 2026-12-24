@@ -61,6 +61,8 @@ import { HSK6Q } from './zh-hsk6q';
 import { HSK6R } from './zh-hsk6r';
 import { HSK6S } from './zh-hsk6s';
 import { HSK6T } from './zh-hsk6t';
+import { HSK6U } from './zh-hsk6u';
+import { HSK6V } from './zh-hsk6v';
 import { HSK1X } from './zh-hsk1x';
 
 const g = (en: string, ko: string): G => ({ en, ko });
@@ -598,7 +600,7 @@ const hsk2: Unit[] = HSK2.map((l, i): Unit => ({ ...l, id: `hsk2_l${i + 1}`, lab
 const hsk3: Unit[] = [...HSK3A, ...HSK3B, ...HSK3C, ...HSK3D].map((l, i): Unit => ({ ...l, id: `hsk3_l${i + 1}`, label: `HSK 3 · Lesson ${i + 1}` }));
 const hsk4: Unit[] = [...HSK4A, ...HSK4B, ...HSK4C, ...HSK4D].map((l, i): Unit => ({ ...l, id: `hsk4_l${i + 1}`, label: `HSK 4 · Lesson ${i + 1}` }));
 const hsk5: Unit[] = [...HSK5A, ...HSK5B, ...HSK5C, ...HSK5D, ...HSK5E, ...HSK5F, ...HSK5G, ...HSK5H, ...HSK5I, ...HSK5J, ...HSK5K, ...HSK5L, ...HSK5M, ...HSK5N, ...HSK5O, ...HSK5P, ...HSK5Q, ...HSK5R, ...HSK5S, ...HSK5T, ...HSK5U, ...HSK5V, ...HSK5W, ...HSK5X, ...HSK5Y, ...HSK5Z].map((l, i): Unit => ({ ...l, id: `hsk5_l${i + 1}`, label: `HSK 5 · Lesson ${i + 1}` }));
-const hsk6: Unit[] = [...HSK6A, ...HSK6B, ...HSK6C, ...HSK6D, ...HSK6E, ...HSK6F, ...HSK6G, ...HSK6H, ...HSK6I, ...HSK6J, ...HSK6K, ...HSK6L, ...HSK6M, ...HSK6N, ...HSK6O, ...HSK6P, ...HSK6Q, ...HSK6R, ...HSK6S, ...HSK6T].map((l, i): Unit => ({ ...l, id: `hsk6_l${i + 1}`, label: `HSK 6 · Lesson ${i + 1}` }));
+const hsk6: Unit[] = [...HSK6A, ...HSK6B, ...HSK6C, ...HSK6D, ...HSK6E, ...HSK6F, ...HSK6G, ...HSK6H, ...HSK6I, ...HSK6J, ...HSK6K, ...HSK6L, ...HSK6M, ...HSK6N, ...HSK6O, ...HSK6P, ...HSK6Q, ...HSK6R, ...HSK6S, ...HSK6T, ...HSK6U, ...HSK6V].map((l, i): Unit => ({ ...l, id: `hsk6_l${i + 1}`, label: `HSK 6 · Lesson ${i + 1}` }));
 const hsk1x: Unit[] = HSK1X.map((l, i): Unit => ({ ...l, id: `hsk1x_l${i + 1}`, label: `HSK 1 · Lesson ${i + 7}` }));
 export const ZH_EXAM: Unit[] = [...basics, ...lessons('hsk_l', EXAM), ...hsk1x, ...hsk2, ...hsk3, ...hsk4, ...hsk5, ...hsk6];
 
