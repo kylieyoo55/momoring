@@ -41,6 +41,16 @@ import { HSK5W } from './zh-hsk5w';
 import { HSK5X } from './zh-hsk5x';
 import { HSK5Y } from './zh-hsk5y';
 import { HSK5Z } from './zh-hsk5z';
+import { HSK6A } from './zh-hsk6a';
+import { HSK6B } from './zh-hsk6b';
+import { HSK6C } from './zh-hsk6c';
+import { HSK6D } from './zh-hsk6d';
+import { HSK6E } from './zh-hsk6e';
+import { HSK6F } from './zh-hsk6f';
+import { HSK6G } from './zh-hsk6g';
+import { HSK6H } from './zh-hsk6h';
+import { HSK6I } from './zh-hsk6i';
+import { HSK6J } from './zh-hsk6j';
 import { HSK1X } from './zh-hsk1x';
 
 const g = (en: string, ko: string): G => ({ en, ko });
@@ -578,8 +588,9 @@ const hsk2: Unit[] = HSK2.map((l, i): Unit => ({ ...l, id: `hsk2_l${i + 1}`, lab
 const hsk3: Unit[] = [...HSK3A, ...HSK3B, ...HSK3C, ...HSK3D].map((l, i): Unit => ({ ...l, id: `hsk3_l${i + 1}`, label: `HSK 3 · Lesson ${i + 1}` }));
 const hsk4: Unit[] = [...HSK4A, ...HSK4B, ...HSK4C, ...HSK4D].map((l, i): Unit => ({ ...l, id: `hsk4_l${i + 1}`, label: `HSK 4 · Lesson ${i + 1}` }));
 const hsk5: Unit[] = [...HSK5A, ...HSK5B, ...HSK5C, ...HSK5D, ...HSK5E, ...HSK5F, ...HSK5G, ...HSK5H, ...HSK5I, ...HSK5J, ...HSK5K, ...HSK5L, ...HSK5M, ...HSK5N, ...HSK5O, ...HSK5P, ...HSK5Q, ...HSK5R, ...HSK5S, ...HSK5T, ...HSK5U, ...HSK5V, ...HSK5W, ...HSK5X, ...HSK5Y, ...HSK5Z].map((l, i): Unit => ({ ...l, id: `hsk5_l${i + 1}`, label: `HSK 5 · Lesson ${i + 1}` }));
+const hsk6: Unit[] = [...HSK6A, ...HSK6B, ...HSK6C, ...HSK6D, ...HSK6E, ...HSK6F, ...HSK6G, ...HSK6H, ...HSK6I, ...HSK6J].map((l, i): Unit => ({ ...l, id: `hsk6_l${i + 1}`, label: `HSK 6 · Lesson ${i + 1}` }));
 const hsk1x: Unit[] = HSK1X.map((l, i): Unit => ({ ...l, id: `hsk1x_l${i + 1}`, label: `HSK 1 · Lesson ${i + 7}` }));
-export const ZH_EXAM: Unit[] = [...basics, ...lessons('hsk_l', EXAM), ...hsk1x, ...hsk2, ...hsk3, ...hsk4, ...hsk5];
+export const ZH_EXAM: Unit[] = [...basics, ...lessons('hsk_l', EXAM), ...hsk1x, ...hsk2, ...hsk3, ...hsk4, ...hsk5, ...hsk6];
 
 /** Where a learner starts on the exam node map. Band 0 = no placement (HSK 1, Lesson 1); band 1 = Basics; band N = HSK N, Lesson 1. */
 export function examStartIndex(band: number): number {
