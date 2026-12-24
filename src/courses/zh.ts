@@ -20,6 +20,16 @@ import { HSK5B } from './zh-hsk5b';
 import { HSK5C } from './zh-hsk5c';
 import { HSK5D } from './zh-hsk5d';
 import { HSK5E } from './zh-hsk5e';
+import { HSK5F } from './zh-hsk5f';
+import { HSK5G } from './zh-hsk5g';
+import { HSK5H } from './zh-hsk5h';
+import { HSK5I } from './zh-hsk5i';
+import { HSK5J } from './zh-hsk5j';
+import { HSK5K } from './zh-hsk5k';
+import { HSK5L } from './zh-hsk5l';
+import { HSK5M } from './zh-hsk5m';
+import { HSK5N } from './zh-hsk5n';
+import { HSK5O } from './zh-hsk5o';
 import { HSK1X } from './zh-hsk1x';
 
 const g = (en: string, ko: string): G => ({ en, ko });
@@ -556,7 +566,7 @@ export const ZH_SPEAK: Unit[] = [...basics, ...lessons('ge_l', SPEAK)];
 const hsk2: Unit[] = HSK2.map((l, i): Unit => ({ ...l, id: `hsk2_l${i + 1}`, label: `HSK 2 · Lesson ${i + 1}` }));
 const hsk3: Unit[] = [...HSK3A, ...HSK3B, ...HSK3C, ...HSK3D].map((l, i): Unit => ({ ...l, id: `hsk3_l${i + 1}`, label: `HSK 3 · Lesson ${i + 1}` }));
 const hsk4: Unit[] = [...HSK4A, ...HSK4B, ...HSK4C, ...HSK4D].map((l, i): Unit => ({ ...l, id: `hsk4_l${i + 1}`, label: `HSK 4 · Lesson ${i + 1}` }));
-const hsk5: Unit[] = [...HSK5A, ...HSK5B, ...HSK5C, ...HSK5D, ...HSK5E].map((l, i): Unit => ({ ...l, id: `hsk5_l${i + 1}`, label: `HSK 5 · Lesson ${i + 1}` }));
+const hsk5: Unit[] = [...HSK5A, ...HSK5B, ...HSK5C, ...HSK5D, ...HSK5E, ...HSK5F, ...HSK5G, ...HSK5H, ...HSK5I, ...HSK5J, ...HSK5K, ...HSK5L, ...HSK5M, ...HSK5N, ...HSK5O].map((l, i): Unit => ({ ...l, id: `hsk5_l${i + 1}`, label: `HSK 5 · Lesson ${i + 1}` }));
 const hsk1x: Unit[] = HSK1X.map((l, i): Unit => ({ ...l, id: `hsk1x_l${i + 1}`, label: `HSK 1 · Lesson ${i + 7}` }));
 export const ZH_EXAM: Unit[] = [...basics, ...lessons('hsk_l', EXAM), ...hsk1x, ...hsk2, ...hsk3, ...hsk4, ...hsk5];
 

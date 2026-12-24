@@ -959,6 +959,8 @@ export function HomeRoad({ p, st, nl }: { p: Pack; st: ReturnType<typeof courseS
 
 function WeekDays({ p, st, w, nl }: { p: Pack; st: ReturnType<typeof courseState>; w: number; nl: NL }) {
   const nav = useNav();
+  const { s } = useStore();
+  const lessonLabels = s.tl === 'zh';
   return (
     <View style={{ flexDirection: 'row', justifyContent: 'space-between', marginTop: 12 }}>
       {daysOfWeek(p, w).map((x, _i, all) => {
@@ -966,9 +968,9 @@ function WeekDays({ p, st, w, nl }: { p: Pack; st: ReturnType<typeof courseState
         return (
           <Pressable key={x.id} disabled={!open} onPress={() => nav.push({ name: 'day', id: x.id })} style={{ alignItems: 'center' }}>
             <View style={{ width: 38, height: 38, borderRadius: 19, alignItems: 'center', justifyContent: 'center', backgroundColor: done ? C.coral : isNext ? '#fff' : open ? '#FFF6F3' : '#F1EBE9', borderWidth: isNext ? 3 : 1.5, borderColor: done ? C.coral : open ? C.coral : '#E6DDDA' }}>
-              {done ? <Ionicons name="checkmark" size={20} color="#fff" /> : open ? <Text style={{ fontWeight: '800', color: C.coralText }}>{x.day === all[all.length - 1].day ? '★' : x.day}</Text> : <Ionicons name="lock-closed" size={14} color={C.muted} />}
+              {done ? <Ionicons name="checkmark" size={20} color="#fff" /> : open ? <Text style={{ fontWeight: '800', color: C.coralText }}>{x.day === all[all.length - 1].day ? '★' : lessonLabels ? `L${x.day}` : x.day}</Text> : <Ionicons name="lock-closed" size={14} color={C.muted} />}
             </View>
-            <Text style={{ fontSize: 10.5, color: isNext ? C.coralText : C.sub, marginTop: 3, fontWeight: isNext ? '700' : '400' }}>{isNext ? (ko(nl) ? '오늘' : 'Today') : x.day === all[all.length - 1].day ? (ko(nl) ? '모의' : 'Mock') : `D${x.day}`}</Text>
+            <Text style={{ fontSize: 10.5, color: isNext ? C.coralText : C.sub, marginTop: 3, fontWeight: isNext ? '700' : '400' }}>{isNext ? (ko(nl) ? '오늘' : 'Today') : x.day === all[all.length - 1].day ? (ko(nl) ? '모의' : 'Mock') : lessonLabels ? `L${x.day}` : `D${x.day}`}</Text>
           </Pressable>
         );
       })}
