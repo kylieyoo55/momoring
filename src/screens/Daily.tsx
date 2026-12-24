@@ -11,6 +11,7 @@ import { G, LANGS, NL } from '../content';
 import { BAND_WEEKS, CHECKPOINTS, Checkpoint, checkpointById, MissionChoice, MissionLine, PDay, PMission, Pack, Quiz, TOTAL_WEEKS, Tok, bandOfWeek, chapterOf, courseState, daysOfWeek, dayTitle, itemsForWeeks, packOf, weekTheme } from '../daily';
 import { useNav } from '../nav';
 import { bandLabel } from '../placement';
+import { ExamLevel, ZH_EXAM, zhExamLevels } from '../courses/zh';
 import { nextStreak, todayStr, useCourseProgress, useStore } from '../store';
 import { playSfx } from '../sfx';
 import { C, shadow } from '../theme';
@@ -1032,6 +1033,22 @@ function SpeakerAvatar({ name, me = false }: { name: string; me?: boolean }) {
 }
 
 
+function ExamLevelRow({ lv, done, nl, onPress }: { lv: ExamLevel; done: number; nl: NL; onPress: () => void }) {
+  const n = lv.to - lv.from + 1;
+  const d = Math.max(0, Math.min(done - lv.from, n));
+  return (
+    <Pressable onPress={onPress} style={{ marginTop: 14 }}>
+      <Card style={{ padding: 14 }}>
+        <View style={{ flexDirection: 'row', alignItems: 'center' }}>
+          <Text style={{ flex: 1, fontSize: 15, fontWeight: '800', color: C.coralText }}>{lv.label}</Text>
+          <Text style={{ fontSize: 12.5, color: C.sub }}>{ko(nl) ? `${d}/${n} 레슨` : `${d}/${n} lessons`}</Text>
+        </View>
+        <Progress value={d / n} style={{ marginTop: 8 }} />
+      </Card>
+    </Pressable>
+  );
+}
+
 export function DailyCourseScreen() {
   const { s } = useStore();
   const { cp, tl } = useCourseProgress();
@@ -1041,6 +1058,11 @@ export function DailyCourseScreen() {
   const p = packOf(tl);
   const st = p ? courseState(p, cp.dayDone, cp.startWeek, cp.skipTo, cp.testsPassed) : null;
   const doneCount = cp.dayDone.length;
+  // Exam goal on Chinese: the lesson track (ZH_EXAM) is the source, not the 104-week daily plan.
+  const examZh = s.goal === 'exam' && tl === 'zh';
+  const examLevels = examZh ? zhExamLevels() : [];
+  const examTotal = ZH_EXAM.length;
+  const examDone = Math.min(s.unit?.['zh.exam'] ?? 0, examTotal);
   const bands = [0, 1, 2, 3, 4, 5].map((b) => ({ b, lo: BAND_WEEKS[b], hi: (BAND_WEEKS[b + 1] ?? TOTAL_WEEKS + 1) - 1 }));
   // Only the band you are in is open; the others fold away and can be opened with their header.
   const cw = st?.next?.week ?? 1;
@@ -1063,8 +1085,8 @@ export function DailyCourseScreen() {
           <Mascot k={L.img.peek} width={78} bob={false} />
           <View style={{ flex: 1, marginLeft: 10 }}>
             <Text style={{ fontSize: 15, fontWeight: '700', color: C.text }}>{cp.placementLabel ? `${ko(nl) ? '내 레벨' : 'My level'}: ${cp.placementLabel}` : ko(nl) ? '처음부터 시작' : 'Starting from scratch'}</Text>
-            <Text style={{ fontSize: 13, color: C.sub, marginTop: 3 }}>{ko(nl) ? `완료한 수업 ${doneCount}개 · 전체 ${TOTAL_WEEKS * 6}개` : `${doneCount} lessons done of ${TOTAL_WEEKS * 6}`}</Text>
-            <Progress value={doneCount / (TOTAL_WEEKS * 6)} style={{ marginTop: 8 }} />
+            <Text style={{ fontSize: 13, color: C.sub, marginTop: 3 }}>{examZh ? (ko(nl) ? `완료한 수업 ${examDone}개 · 전체 ${examTotal}개` : `${examDone} lessons done of ${examTotal}`) : ko(nl) ? `완료한 수업 ${doneCount}개 · 전체 ${TOTAL_WEEKS * 6}개` : `${doneCount} lessons done of ${TOTAL_WEEKS * 6}`}</Text>
+            <Progress value={examZh ? examDone / examTotal : doneCount / (TOTAL_WEEKS * 6)} style={{ marginTop: 8 }} />
           </View>
         </Card>
         {p && cp.wordsMissed.length ? (
@@ -1087,7 +1109,7 @@ export function DailyCourseScreen() {
           </Card>
         ) : (
           <View>
-            {bands.map(({ b, lo, hi }) => {
+            {examZh ? examLevels.map((lv) => <ExamLevelRow key={lv.label} lv={lv} done={examDone} nl={nl} onPress={() => nav.push({ name: 'path' })} />) : bands.map(({ b, lo, hi }) => {
               const isOpen = expanded[b] ?? b === curBand;
               const title = b === 0 ? (ko(nl) ? '입문' : 'BASICS') : bandLabel(tl, b, nl, s.goal === 'exam' ? 'exam' : 'conversation');
               const inBand = cw >= lo && cw <= hi;
