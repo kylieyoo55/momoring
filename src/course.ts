@@ -1,5 +1,6 @@
 import { LANGS, Lang, Track, Unit, courseFor } from './content';
 import { State, useStore } from './store';
+import { examStartIndex } from './courses/zh';
 
 /**
  * The lesson the learner is on: the language's content with the picked unit merged in.
@@ -12,7 +13,7 @@ export function useCourse() {
   const course = courseFor(base.code, track, s.exam);
   const units = course?.units ?? null;
   const ck = course?.id ?? `${base.code}.main`;
-  const u = units ? Math.min(s.unit?.[ck] ?? 0, units.length - 1) : 0;
+  const u = units ? Math.min(s.unit?.[ck] ?? (ck === 'zh.exam' ? examStartIndex(0) : 0), units.length - 1) : 0;
   const unit = units ? units[u] : null;
   // A "coming soon" lesson keeps the base content so the screens never see empty lists.
   const L: Lang = unit && !unit.soon ? { ...base, ...unit } : base;

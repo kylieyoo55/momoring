@@ -68,7 +68,8 @@ export function HomeScreen() {
   const t = todayIdx();
   const isExam = s.goal === 'exam';
   const exam = s.exam ?? L.exams[0].label;
-  const hasDaily = !!packOf(s.tl); // languages with the daily course show only that course on home
+  // Chinese shows the goal's own node map (HSK for exam, general for speak); the daily course is hidden here.
+  const hasDaily = !!packOf(s.tl) && s.tl !== 'zh';
   const week = s.weekXp;
   return (
     <View style={{ flex: 1, backgroundColor: C.bg }}>

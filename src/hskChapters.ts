@@ -17,6 +17,7 @@ const LEVELS: [RegExp, string][] = [
   [/^hsk2_l/, 'HSK 2'],
   [/^hsk3_l/, 'HSK 3'],
   [/^hsk4_l/, 'HSK 4'],
+  [/^hsk5_l/, 'HSK 5'],
 ];
 
 export function levelOf(unitId: string): string {

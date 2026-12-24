@@ -192,7 +192,10 @@ export function LessonScreen({ step, mode = 'lesson', target = 0 }: { step: numb
     if (missedNow.length) missed[key] = Array.from(new Set([...(missed[key] ?? []), ...missedNow]));
     const progress = { ...s.progress };
     if (mode === 'lesson') progress[key] = Math.max(progress[key] ?? 0, step + 1);
-    set({ xp: s.xp + tally.xp, weekXp: week, missed, progress, resume: mode === 'lesson' ? null : s.resume });
+    // Finishing the last step completes the lesson: move the path to the next lesson, so "Continue" lands on it.
+    const finishedLesson = mode === 'lesson' && step + 1 >= STEP_KEYS.length;
+    const moveOn = finishedLesson && units && unitIdx + 1 < units.length ? { unit: { ...s.unit, [ck]: unitIdx + 1 } } : {};
+    set({ xp: s.xp + tally.xp, weekXp: week, missed, progress, resume: mode === 'lesson' ? null : s.resume, ...moveOn });
     nav.reset({ name: 'complete', xp: tally.xp, acc, step, mode });
   };
 

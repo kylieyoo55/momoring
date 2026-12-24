@@ -11,6 +11,7 @@ import { Level, useCourseProgress, useStore } from '../store';
 import { C } from '../theme';
 import { Answer, BAND_LABEL, START_WEEK, bandLabel, nextStep, sessionBank } from '../placement';
 import { BigRound, Card, ExamChip, FlatCTA, FullMascot, Img, Mascot, Option, Progress, RoundIcon, Screen, Tap, say, st, stopAllSpeech } from '../ui';
+import { examStartIndex } from '../courses/zh';
 
 function Footer({ children }: { children: React.ReactNode }) {
   const ins = useSafeAreaInsets();
@@ -352,7 +353,7 @@ export function LevelTestScreen() {
           </Text>
         </Card>
         <View style={{ flex: 1 }} />
-        <Footer><FlatCTA label="Continue" onPress={() => { set({ level: BAND_TO_LEVEL[band], onboarded: true }); setCp({ placementBand: band, placementLabel: label, startWeek: week, calib: [], calibAsked: false }); nav.reset({ name: 'tabs', tab: 'learn' }); }} /></Footer>
+        <Footer><FlatCTA label="Continue" onPress={() => { const ex = s.tl === 'zh' && s.goal === 'exam' ? { unit: { ...s.unit, 'zh.exam': examStartIndex(band) }, unlocked: { ...s.unlocked, 'zh.exam': examStartIndex(band) } } : {}; set({ level: BAND_TO_LEVEL[band], onboarded: true, ...ex }); setCp({ placementBand: band, placementLabel: label, startWeek: week, calib: [], calibAsked: false }); nav.reset({ name: 'tabs', tab: 'learn' }); }} /></Footer>
       </View>
     );
   }
