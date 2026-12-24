@@ -1,0 +1,171 @@
+// HSK 5 exam prep, part T: lessons 191–205 (HSK 3.0 Level 5, words 3135–3224 in list order).
+// Hanzi and pinyin come from the HSK 5 list; glosses, sentences and translations are course-written and need native review.
+import type { Build, Fill, G, Phrase, Speak, Word } from '../content';
+import type { Lesson } from './zh-basics';
+
+const g = (en: string, ko: string): G => ({ en, ko });
+const pos = {
+  noun: g('noun', '명사'), verb: g('verb', '동사'), adj: g('adjective', '형용사'), adv: g('adverb', '부사'),
+  conj: g('conjunction', '접속사'), prep: g('preposition', '전치사'), mw: g('measure word', '양사'), pron: g('pronoun', '대명사'),
+  interj: g('interjection', '감탄사'),
+};
+const W = (t: string, r: string, en: string, ko: string, p: G = pos.noun): Word => ({ t, r, m: g(en, ko), pos: p });
+const P = (t: string, r: string, en: string, ko: string): Phrase => ({ t, r, m: g(en, ko) });
+const A = (t: string, r: string, en: string, ko: string) => ({ who: 'staff' as const, ...P(t, r, en, ko) });
+const B = (t: string, r: string, en: string, ko: string) => ({ who: 'you' as const, ...P(t, r, en, ko) });
+const build = (en: string, ko: string, answer: string[], extras: string[]): Build => ({ prompt: g(en, ko), answer, extras });
+const fill = (tpl: (string | null)[], ans: string[], distract: string[]): Fill => ({ tpl, ans, distract });
+const N = (t: string, en: string, ko: string) => ({ t, m: g(en, ko) });
+const speak = (tokens: string[], r: string, en: string, ko: string): Speak => ({ tokens, r, m: g(en, ko), sep: '' });
+
+export const HSK5T: Lesson[] = [
+  /* 191 */ { week: 191, title: g('Long jump, stick, railway, stop over, usually, pass through', '멀리뛰기, 붙이다, 철도, 잠시 머물다, 보통, 통행하다'), chapterTitle: '跳远',
+    words: [W('跳远', 'tiàoyuǎn', 'long jump', '멀리뛰기', pos.verb), W('贴', 'tiē', 'to stick', '붙이다', pos.verb), W('铁路', 'tiělù', 'railway', '철도'), W('停留', 'tíngliú', 'to stop over', '잠시 머물다', pos.verb), W('通常', 'tōngcháng', 'usually', '보통', pos.adv), W('通行', 'tōngxíng', 'to pass through', '통행하다', pos.verb)],
+    listen: [P('他跳远跳得很远。', 'Tā tiàoyuǎn tiào de hěn yuǎn.', 'He jumped very far in the long jump.', '그는 멀리뛰기를 아주 멀리 뛰었어요.'), P('我们在上海停留了两天。', 'Wǒmen zài Shànghǎi tíngliú le liǎng tiān.', 'We stopped over in Shanghai for two days.', '우리는 상하이에 이틀 머물렀어요.')],
+    builds: [build('Please stick the notice on the wall.', '벽에 공지를 붙여 주세요.', ['请', '把', '通知', '贴', '在', '墙上', '。'], ['铁路', '通常'])],
+    fill: fill(['这条路现在可以', null, '了。'], ['通行'], ['停留', '通常']),
+    bubble: P('火车通常很准时。', 'Huǒchē tōngcháng hěn zhǔnshí.', 'Trains are usually on time.', '기차는 보통 정시에 와요.'),
+    dialogue: [A('你们怎么去的？', 'Nǐmen zěnme qù de?', 'How did you go?', '어떻게 가셨어요?'), B('我们坐铁路去，中间在一个小城停留了一下。通常这条路不好走，但现在可以通行了。', 'Wǒmen zuò tiělù qù, zhōngjiān zài yí ge xiǎo chéng tíngliú le yíxià. Tōngcháng zhè tiáo lù bù hǎo zǒu, dàn xiànzài kěyǐ tōngxíng le.', 'We went by railway and stopped for a short time in a small town along the way. This road is usually hard to travel, but now it is open.', '철도로 갔고, 중간에 작은 도시에서 잠깐 머물렀어요. 이 길은 보통 다니기 힘들었는데 지금은 통행이 가능해요.')],
+    q: g('Where did B stop over?', 'B는 어디에서 잠깐 머물렀나요?'),
+    speaks: [speak(['请把照片贴在墙上。'], 'Qǐng bǎ zhàopiàn tiē zài qiáng shàng.', 'Please stick the photo on the wall.', '사진을 벽에 붙여 주세요.')], notes: [{ h: g('Key words', '핵심 단어'), items: [N('跳远', 'long jump', '멀리뛰기'), N('贴', 'to stick', '붙이다'), N('铁路', 'railway', '철도'), N('停留', 'to stop over', '잠시 머물다'), N('通常', 'usually', '보통'), N('通行', 'to pass through', '통행하다')] }] },
+
+  /* 192 */ { week: 192, title: g('Same, sympathize, identical, add up, unify, suffering', '같다, 동정하다, 동일한, 집계하다, 통일하다, 고통스러운'), chapterTitle: '同',
+    words: [W('同', 'tóng', 'same', '같은', pos.adj), W('同情', 'tóngqíng', 'to sympathize with', '동정하다', pos.verb), W('同一', 'tóngyī', 'identical', '동일한', pos.adj), W('统计', 'tǒngjì', 'to add up', '집계하다', pos.verb), W('统一', 'tǒngyī', 'to unify', '통일하다', pos.verb), W('痛苦', 'tòngkǔ', 'painful', '고통스러운', pos.adj)],
+    listen: [P('我同你一起去。', 'Wǒ tóng nǐ yìqǐ qù.', 'I will go with you.', '저는 당신과 함께 갈게요.'), P('我很同情他的遭遇。', 'Wǒ hěn tóngqíng tā de zāoyù.', 'I really sympathize with what he went through.', '그가 겪은 일이 정말 안타까워요.')],
+    builds: [build('The two answers are the same.', '두 답은 같아요.', ['两个', '答案', '是', '同一', '的', '。'], ['统计', '痛苦'])],
+    fill: fill(['我们要', null, '标准才能比较。'], ['统一'], ['统计', '同情']),
+    bubble: P('这段经历很痛苦。', 'Zhè duàn jīnglì hěn tòngkǔ.', 'This experience was very painful.', '이 경험은 아주 고통스러웠어요.'),
+    dialogue: [A('你为什么帮他们？', 'Nǐ wèishénme bāng tāmen?', 'Why are you helping them?', '왜 그들을 도와요?'), B('我同情他们，因为我们经历的是同一种痛苦。我在统计数据，希望统一大家的标准。', 'Wǒ tóngqíng tāmen, yīnwèi wǒmen jīnglì de shì tóng yì zhǒng tòngkǔ. Wǒ zài tǒngjì shùjù, xīwàng tǒngyī dàjiā de biāozhǔn.', 'I sympathize with them, because we went through the same kind of pain. I am compiling the data and hope to unify everyone’s standard.', '그들이 안타까워요. 우리가 같은 고통을 겪었거든요. 데이터를 집계하면서 모두의 기준을 통일하고 싶어요.')],
+    q: g('What is B doing with the data?', 'B는 데이터로 무엇을 하고 있나요?'),
+    speaks: [speak(['大家的看法是同一的。'], 'Dàjiā de kànfǎ shì tóngyī de.', 'Everyone’s view is the same.', '모두의 생각이 같아요.')], notes: [{ h: g('Key words', '핵심 단어'), items: [N('同', 'same', '같은'), N('同情', 'to sympathize with', '동정하다'), N('同一', 'identical', '동일한'), N('统计', 'to add up', '집계하다'), N('统一', 'to unify', '통일하다'), N('痛苦', 'painful', '고통스러운')] }] },
+
+  /* 193 */ { week: 193, title: g('Throw, invest, head, stand out, drawing, books', '던지다, 투입하다, 사람을 세는 단위, 두드러지다, 그림, 도서'), chapterTitle: '投',
+    words: [W('投', 'tóu', 'to throw', '던지다', pos.verb), W('投入', 'tóurù', 'to put into', '쏟아붓다', pos.verb), W('头', 'tou', 'suffix forming nouns', '~머리(접미사)', pos.noun), W('突出', 'tūchū', 'to highlight', '두드러지다', pos.verb), W('图画', 'túhuà', 'drawing', '그림'), W('图书', 'túshū', 'books', '도서')],
+    listen: [P('他把球投进了篮筐。', 'Tā bǎ qiú tóu jìn le lánkuāng.', 'He threw the ball into the basket.', '그는 공을 바구니에 던져 넣었어요.'), P('图书馆里有很多图书。', 'Túshūguǎn lǐ yǒu hěn duō túshū.', 'The library has many books.', '도서관에는 책이 많아요.')],
+    builds: [build('She put a lot of effort into the drawing.', '그녀는 그림에 많은 노력을 쏟았어요.', ['她', '对', '这幅', '图画', '投入', '了', '很多', '精力', '。'], ['突出', '图书'])],
+    fill: fill(['这个设计的特点很', null, '。'], ['突出'], ['投入', '图画']),
+    bubble: P('他投入了全部精力。', 'Tā tóurù le quánbù jīnglì.', 'He poured all his energy into it.', '그는 모든 힘을 쏟아부었어요.'),
+    dialogue: [A('你最近在忙什么？', 'Nǐ zuìjìn zài máng shénme?', 'What have you been busy with lately?', '요즘 뭐 하느라 바빠요?'), B('我在画图画，投入得很多。我还在整理图书，希望突出我们的特色。', 'Wǒ zài huà túhuà, tóurù de hěn duō. Wǒ hái zài zhěnglǐ túshū, xīwàng tūchū wǒmen de tèsè.', 'I am drawing pictures and putting a lot of effort into them. I am also organizing books, hoping to highlight our features.', '그림을 그리는 데 많은 노력을 쏟고 있어요. 책도 정리하면서 우리만의 특색을 두드러지게 하고 싶어요.')],
+    q: g('What does B hope to highlight?', 'B는 무엇을 두드러지게 하고 싶어 하나요?'),
+    speaks: [speak(['请把球投过来。'], 'Qǐng bǎ qiú tóu guòlái.', 'Please throw the ball over here.', '공을 이쪽으로 던져 주세요.')], notes: [{ h: g('Key words', '핵심 단어'), items: [N('投', 'to throw', '던지다'), N('投入', 'to put into', '쏟아붓다'), N('头', 'suffix forming nouns', '~머리(접미사)'), N('突出', 'to highlight', '두드러지다'), N('图画', 'drawing', '그림'), N('图书', 'books', '도서')] }] },
+
+  /* 194 */ { week: 194, title: g('Land, potato, rabbit, group, team, push', '토지, 감자, 토끼, 덩어리, 팀, 추진하다'), chapterTitle: '土地',
+    words: [W('土地', 'tǔdì', 'land', '토지'), W('土豆', 'tǔdòu', 'potato', '감자'), W('兔子', 'tùzi', 'rabbit', '토끼'), W('团', 'tuán', 'group, lump', '덩어리', pos.mw), W('团队', 'tuánduì', 'team', '팀'), W('推动', 'tuīdòng', 'to push', '추진하다', pos.verb)],
+    listen: [P('这块土地很肥沃。', 'Zhè kuài tǔdì hěn féiwò.', 'This land is very fertile.', '이 땅은 아주 비옥해요.'), P('我们的团队很努力。', 'Wǒmen de tuánduì hěn nǔlì.', 'Our team works very hard.', '우리 팀은 아주 열심히 해요.')],
+    builds: [build('This rabbit is very cute.', '이 토끼는 아주 귀여워요.', ['这只', '兔子', '很', '可爱', '。'], ['土豆', '推动'])],
+    fill: fill(['请把面团揉成一', null, '。'], ['团'], ['团队', '土地']),
+    bubble: P('我们要推动这个计划。', 'Wǒmen yào tuīdòng zhège jìhuà.', 'We need to push this plan forward.', '우리는 이 계획을 추진해야 해요.'),
+    dialogue: [A('你们的新项目进展如何？', 'Nǐmen de xīn xiàngmù jìnzhǎn rúhé?', 'How is your new project going?', '새 프로젝트는 어떻게 되고 있어요?'), B('团队很努力，我们推动了土地的改造。大家还一起种了土豆，还有小兔子跑来跑去。', 'Tuánduì hěn nǔlì, wǒmen tuīdòng le tǔdì de gǎizào. Dàjiā hái yìqǐ zhòng le tǔdòu, hái yǒu xiǎo tùzi pǎolái pǎoqù.', 'The team is working hard. We pushed forward the land renovation. Everyone also planted potatoes together, and little rabbits were running around.', '팀이 열심히 하고 있어요. 땅을 개간하는 일을 추진했고, 다 같이 감자도 심었어요. 작은 토끼들도 여기저기 뛰어다녔어요.')],
+    q: g('What did the team plant?', '팀은 무엇을 심었나요?'),
+    speaks: [speak(['我们团队一起推动这件事。'], 'Wǒmen tuánduì yìqǐ tuīdòng zhè jiàn shì.', 'Our team pushes this work forward together.', '우리 팀은 이 일을 함께 추진해요.')], notes: [{ h: g('Key words', '핵심 단어'), items: [N('土地', 'land', '토지'), N('土豆', 'potato', '감자'), N('兔子', 'rabbit', '토끼'), N('团', 'group, lump', '덩어리'), N('团队', 'team', '팀'), N('推动', 'to push', '추진하다')] }] },
+
+  /* 195 */ { week: 195, title: g('Promote, recommend, push forward, retreat, withdraw, return', '보급하다, 추천하다, 추진하다, 물러나다, 탈퇴하다, 환불하다'), chapterTitle: '推广',
+    words: [W('推广', 'tuīguǎng', 'to promote', '보급하다', pos.verb), W('推荐', 'tuījiàn', 'to recommend', '추천하다', pos.verb), W('推进', 'tuījìn', 'to push forward', '추진하다', pos.verb), W('退', 'tuì', 'to retreat', '물러나다', pos.verb), W('退出', 'tuìchū', 'to withdraw', '탈퇴하다', pos.verb), W('退还', 'tuìhuán', 'to return', '환불하다', pos.verb)],
+    listen: [P('我们要推广这个产品。', 'Wǒmen yào tuīguǎng zhège chǎnpǐn.', 'We need to promote this product.', '우리는 이 제품을 널리 알려야 해요.'), P('我推荐你读这本书。', 'Wǒ tuījiàn nǐ dú zhè běn shū.', 'I recommend that you read this book.', '이 책을 읽어 보시라고 추천해요.')],
+    builds: [build('Please push the project forward quickly.', '프로젝트를 빨리 추진해 주세요.', ['请', '尽快', '推进', '这个', '项目', '。'], ['推广', '退还'])],
+    fill: fill(['如果不满意，可以', null, '全部商品。'], ['退还'], ['退出', '推荐']),
+    bubble: P('他决定退出比赛。', 'Tā juédìng tuìchū bǐsài.', 'He decided to withdraw from the competition.', '그는 대회에서 빠지기로 했어요.'),
+    dialogue: [A('你为什么推荐这个方法？', 'Nǐ wèishénme tuījiàn zhège fāngfǎ?', 'Why do you recommend this method?', '왜 이 방법을 추천해요?'), B('因为它能推广得很快，也能推进工作。如果不合适，你可以退出，我们会退还费用。', 'Yīnwèi tā néng tuīguǎng de hěn kuài, yě néng tuījìn gōngzuò. Rúguǒ bù héshì, nǐ kěyǐ tuìchū, wǒmen huì tuìhuán fèiyòng.', 'Because it can spread quickly and also move the work forward. If it does not suit you, you can withdraw, and we will refund the fee.', '빨리 확산될 수 있고 일도 추진할 수 있어서요. 맞지 않으면 빠지셔도 되고, 비용은 환불해 드릴게요.')],
+    q: g('What will happen if you withdraw?', '탈퇴하면 어떻게 되나요?'),
+    speaks: [speak(['我想推荐一家好餐厅。'], 'Wǒ xiǎng tuījiàn yì jiā hǎo cāntīng.', 'I would like to recommend a good restaurant.', '좋은 식당을 추천하고 싶어요.')], notes: [{ h: g('Key words', '핵심 단어'), items: [N('推广', 'to promote', '보급하다'), N('推荐', 'to recommend', '추천하다'), N('推进', 'to push forward', '추진하다'), N('退', 'to retreat', '물러나다'), N('退出', 'to withdraw', '탈퇴하다'), N('退还', 'to return', '환불하다')] }] },
+
+  /* 196 */ { week: 196, title: g('Retire, slippers, outside, maternal grandfather, appearance, maternal grandmother', '퇴직하다, 슬리퍼, 바깥쪽, 외할아버지, 외관, 외할머니'), chapterTitle: '退休',
+    words: [W('退休', 'tuìxiū', 'to retire', '퇴직하다', pos.verb), W('拖鞋', 'tuōxié', 'slippers', '슬리퍼'), W('外部', 'wàibù', 'the outside', '바깥쪽'), W('外公', 'wàigōng', 'maternal grandfather', '외할아버지'), W('外观', 'wàiguān', 'outward appearance', '외관'), W('外婆', 'wàipó', 'maternal grandmother', '외할머니')],
+    listen: [P('爷爷去年退休了。', 'Yéye qùnián tuìxiū le.', 'Grandpa retired last year.', '할아버지는 작년에 퇴직하셨어요.'), P('外公很喜欢喝茶。', 'Wàigōng hěn xǐhuan hē chá.', 'Maternal grandfather loves drinking tea.', '외할아버지는 차 마시는 걸 아주 좋아하세요.')],
+    builds: [build('These slippers are very comfortable.', '이 슬리퍼는 아주 편해요.', ['这双', '拖鞋', '很', '舒服', '。'], ['外观', '外部'])],
+    fill: fill(['这栋楼的', null, '很有现代感。'], ['外观'], ['外部', '拖鞋']),
+    bubble: P('外婆做的饭很好吃。', 'Wàipó zuò de fàn hěn hǎochī.', 'The food grandma makes is delicious.', '외할머니가 해 주신 밥은 아주 맛있어요.'),
+    dialogue: [A('外公退休后做什么？', 'Wàigōng tuìxiū hòu zuò shénme?', 'What does your maternal grandfather do after retiring?', '외할아버지는 퇴직 후에 뭘 하세요?'), B('他穿着拖鞋在外部花园散步，还很关心房子的外观。外婆说他终于有时间了。', 'Tā chuānzhe tuōxié zài wàibù huāyuán sànbù, hái hěn guānxīn fángzi de wàiguān. Wàipó shuō tā zhōngyú yǒu shíjiān le.', 'He walks in the outside garden in slippers, and he also cares a lot about the appearance of the house. Grandma says he finally has time.', '슬리퍼를 신고 바깥 정원을 산책하시고, 집의 외관도 많이 신경 쓰세요. 외할머니는 드디어 시간이 생겼다고 하세요.')],
+    q: g('What does B’s grandfather care about?', 'B의 외할아버지는 무엇을 신경 쓰나요?'),
+    speaks: [speak(['外婆的拖鞋放在门口。'], 'Wàipó de tuōxié fàng zài ménkǒu.', 'Grandma’s slippers are at the door.', '외할머니의 슬리퍼는 문 앞에 있어요.')], notes: [{ h: g('Key words', '핵심 단어'), items: [N('退休', 'to retire', '퇴직하다'), N('拖鞋', 'slippers', '슬리퍼'), N('外部', 'the outside', '바깥쪽'), N('外公', 'maternal grandfather', '외할아버지'), N('外观', 'outward appearance', '외관'), N('外婆', 'maternal grandmother', '외할머니')] }] },
+
+  /* 197 */ { week: 197, title: g('Appearance, bent, toy, perfect, improve, complete', '외형, 굽은, 장난감, 완벽한, 보완하다, 완전한'), chapterTitle: '外形',
+    words: [W('外形', 'wàixíng', 'external shape', '외형'), W('弯', 'wān', 'bent', '굽은', pos.adj), W('玩具', 'wánjù', 'toy', '장난감'), W('完美', 'wánměi', 'perfect', '완벽한', pos.adj), W('完善', 'wánshàn', 'to improve', '보완하다', pos.verb), W('完整', 'wánzhěng', 'complete', '완전한', pos.adj)],
+    listen: [P('这把伞的外形很特别。', 'Zhè bǎ sǎn de wàixíng hěn tèbié.', 'The shape of this umbrella is very unusual.', '이 우산의 외형은 아주 특별해요.'), P('这条路有很多弯。', 'Zhè tiáo lù yǒu hěn duō wān.', 'This road has many bends.', '이 길에는 굽은 곳이 많아요.')],
+    builds: [build('The plan is almost perfect.', '그 계획은 거의 완벽해요.', ['这个', '计划', '几乎', '完美', '。'], ['完整', '玩具'])],
+    fill: fill(['请把这份资料', null, '地保存下来。'], ['完整'], ['完善', '玩具']),
+    bubble: P('我们要不断完善产品。', 'Wǒmen yào bùduàn wánshàn chǎnpǐn.', 'We must keep improving the product.', '우리는 제품을 계속 보완해야 해요.'),
+    dialogue: [A('你的玩具设计怎么样？', 'Nǐ de wánjù shèjì zěnmeyàng?', 'How is your toy design?', '장난감 디자인은 어때요?'), B('外形已经很好了，但还要完善一下。有个地方是弯的，我想把它改得更完美。', 'Wàixíng yǐjīng hěn hǎo le, dàn hái yào wánshàn yíxià. Yǒu ge dìfang shì wān de, wǒ xiǎng bǎ tā gǎi de gèng wánměi.', 'The shape is already good, but I still need to refine it. One part is bent, and I want to change it to make it more perfect.', '외형은 이미 좋지만 조금 더 다듬어야 해요. 한 부분이 굽어 있어서 더 완벽하게 고치려고 해요.')],
+    q: g('What part does B want to change?', 'B는 어느 부분을 고치고 싶어 하나요?'),
+    speaks: [speak(['这个玩具很完整。'], 'Zhège wánjù hěn wánzhěng.', 'This toy is complete.', '이 장난감은 완전해요.')], notes: [{ h: g('Key words', '핵심 단어'), items: [N('外形', 'external shape', '외형'), N('弯', 'bent', '굽은'), N('玩具', 'toy', '장난감'), N('完美', 'perfect', '완벽한'), N('完善', 'to improve', '보완하다'), N('完整', 'complete', '완전한')] }] },
+
+  /* 198 */ { week: 198, title: g('Just in case, round trip, network, harm, smile, threaten', '혹시라도, 왕복하다, 인터넷, 해치다, 미소, 위협하다'), chapterTitle: '万一',
+    words: [W('万一', 'wànyī', 'just in case', '혹시라도', pos.conj), W('往返', 'wǎngfǎn', 'to make a round trip', '왕복하다', pos.verb), W('网络', 'wǎngluò', 'network', '인터넷'), W('危害', 'wēihài', 'to harm', '해치다', pos.verb), W('微笑', 'wēixiào', 'smile', '미소', pos.noun), W('威胁', 'wēixié', 'to threaten', '위협하다', pos.verb)],
+    listen: [P('万一下雨，我们就取消。', 'Wànyī xià yǔ, wǒmen jiù qǔxiāo.', 'Just in case it rains, we will cancel.', '혹시 비가 오면 취소할게요.'), P('她对我微笑。', 'Tā duì wǒ wēixiào.', 'She smiled at me.', '그녀가 저에게 미소를 지었어요.')],
+    builds: [build('The network connection is very stable.', '인터넷 연결이 아주 안정적이에요.', ['网络', '连接', '很', '稳定', '。'], ['威胁', '危害'])],
+    fill: fill(['我每天要', null, '两次去公司。'], ['往返'], ['网络', '威胁']),
+    bubble: P('这样做会危害健康。', 'Zhèyàng zuò huì wēihài jiànkāng.', 'Doing this would harm your health.', '이렇게 하면 건강을 해칠 수 있어요.'),
+    dialogue: [A('你怎么看起来这么紧张？', 'Nǐ zěnme kàn qǐlái zhème jǐnzhāng?', 'Why do you look so nervous?', '왜 이렇게 긴장해 보여요?'), B('万一网络出问题怎么办？我每天往返公司，有人在网上威胁我，我很担心。', 'Wànyī wǎngluò chū wèntí zěnme bàn? Wǒ měitiān wǎngfǎn gōngsī, yǒu rén zài wǎng shàng wēixié wǒ, wǒ hěn dānxīn.', 'What if the network has a problem? I commute to the company every day, and someone is threatening me online, so I am very worried.', '혹시 인터넷에 문제가 생기면 어떡하죠? 매일 회사를 왕복하는데 누군가 인터넷에서 저를 위협하고 있어서 걱정돼요.')],
+    q: g('What is B worried about?', 'B는 무엇이 걱정되나요?'),
+    speaks: [speak(['他对我微笑，好像没有威胁。'], 'Tā duì wǒ wēixiào, hǎoxiàng méiyǒu wēixié.', 'He smiled at me, as if there were no threat.', '그가 저에게 웃어 줬는데 위협하는 것 같지는 않았어요.')], notes: [{ h: g('Key words', '핵심 단어'), items: [N('万一', 'just in case', '혹시라도'), N('往返', 'to make a round trip', '왕복하다'), N('网络', 'network', '인터넷'), N('危害', 'to harm', '해치다'), N('微笑', 'smile', '미소'), N('威胁', 'to threaten', '위협하다')] }] },
+
+  /* 199 */ { week: 199, title: g('Surround, for, maintain, break the law, violate, scarf', '둘러싸다, ~에 의해, 유지하다, 불법이다, 위반하다, 목도리'), chapterTitle: '围',
+    words: [W('围', 'wéi', 'to surround', '둘러싸다', pos.verb), W('为', 'wéi', 'by', '~에 의해', pos.prep), W('维持', 'wéichí', 'to maintain', '유지하다', pos.verb), W('违法', 'wéifǎ', 'to break the law', '불법이다', pos.verb), W('违反', 'wéifǎn', 'to violate', '위반하다', pos.verb), W('围巾', 'wéijīn', 'scarf', '목도리')],
+    listen: [P('大家把他围住了。', 'Dàjiā bǎ tā wéi zhù le.', 'Everyone surrounded him.', '모두 그를 둘러쌌어요.'), P('这样做违法。', 'Zhèyàng zuò wéifǎ.', 'Doing this breaks the law.', '이렇게 하는 것은 불법이에요.')],
+    builds: [build('He is wearing a red scarf.', '그는 빨간 목도리를 하고 있어요.', ['他', '戴着', '一条', '红色', '围巾', '。'], ['维持', '违反'])],
+    fill: fill(['请大家', null, '秩序，不要大声喧哗。'], ['维持'], ['围', '违反']),
+    bubble: P('这项规定被违反了。', 'Zhè xiàng guīdìng bèi wéifǎn le.', 'This rule was violated.', '이 규정이 위반되었어요.'),
+    dialogue: [A('外面怎么这么多人？', 'Wàimiàn zěnme zhème duō rén?', 'Why are there so many people outside?', '밖에 왜 이렇게 사람이 많아요?'), B('有人围着一个摊位，被警察维持秩序。他们违反了规定，被认为是违法的。我的围巾也被挤掉了。', 'Yǒu rén wéizhe yí ge tānwèi, bèi jǐngchá wéichí zhìxù. Tāmen wéifǎn le guīdìng, bèi rènwéi shì wéifǎ de. Wǒ de wéijīn yě bèi jǐ diào le.', 'Some people are surrounding a stall, and the police are keeping order. They violated the rules and were considered to be breaking the law. My scarf was even pushed off.', '누군가 노점을 둘러싸고 있어서 경찰이 질서를 유지하고 있어요. 규정을 위반해서 불법으로 간주됐어요. 제 목도리도 밀려서 떨어졌어요.')],
+    q: g('What happened to B’s scarf?', 'B의 목도리는 어떻게 됐나요?'),
+    speaks: [speak(['请不要违反规则。'], 'Qǐng bú yào wéifǎn guīzé.', 'Please do not break the rules.', '규칙을 어기지 마세요.')], notes: [{ h: g('Key words', '핵심 단어'), items: [N('围', 'to surround', '둘러싸다'), N('为', 'by', '~에 의해'), N('维持', 'to maintain', '유지하다'), N('违法', 'to break the law', '불법이다'), N('违反', 'to violate', '위반하다'), N('围巾', 'scarf', '목도리')] }] },
+
+  /* 200 */ { week: 200, title: g('Revolve around, repair, only, tail, great, stomach', '둘러싸다, 수리하다, 유일한, 꼬리, 위대한, 위'), chapterTitle: '围绕',
+    words: [W('围绕', 'wéirào', 'to revolve around', '~을 중심으로 하다', pos.verb), W('维修', 'wéixiū', 'to repair', '수리하다', pos.verb), W('唯一', 'wéiyī', 'only', '유일한', pos.adj), W('尾巴', 'wěiba', 'tail', '꼬리'), W('伟大', 'wěidà', 'great', '위대한', pos.adj), W('胃', 'wèi', 'stomach', '위')],
+    listen: [P('会议围绕新计划展开。', 'Huìyì wéirào xīn jìhuà zhǎnkāi.', 'The meeting centers on the new plan.', '회의는 새 계획을 중심으로 진행돼요.'), P('这是唯一的办法。', 'Zhè shì wéiyī de bànfǎ.', 'This is the only way.', '이것이 유일한 방법이에요.')],
+    builds: [build('The cat wags its tail.', '고양이가 꼬리를 흔들어요.', ['小猫', '摇着', '尾巴', '。'], ['伟大', '胃'])],
+    fill: fill(['请找人来', null, '这台空调。'], ['维修'], ['唯一', '尾巴']),
+    bubble: P('他是一位伟大的科学家。', 'Tā shì yí wèi wěidà de kēxuéjiā.', 'He is a great scientist.', '그는 위대한 과학자예요.'),
+    dialogue: [A('你们的谈话都围绕什么？', 'Nǐmen de tánhuà dōu wéirào shénme?', 'What is your conversation centered on?', '여러분의 대화는 주로 무엇을 중심으로 해요?'), B('我们围绕一位伟大的老师。他说唯一的问题是胃不舒服，还让人来维修他的小车。', 'Wǒmen wéirào yí wèi wěidà de lǎoshī. Tā shuō wéiyī de wèntí shì wèi bù shūfu, hái ràng rén lái wéixiū tā de xiǎo chē.', 'We are centered on a great teacher. He said the only problem is that his stomach is uncomfortable, and he also asked someone to repair his small car.', '위대한 선생님을 중심으로 이야기하고 있어요. 선생님은 유일한 문제가 위가 불편하다고 하셨고, 차도 수리를 맡기셨어요.')],
+    q: g('What is the teacher’s only problem?', '선생님의 유일한 문제는 무엇인가요?'),
+    speaks: [speak(['我们的讨论围绕这个问题展开。'], 'Wǒmen de tǎolùn wéirào zhège wèntí zhǎnkāi.', 'Our discussion centers on this problem.', '우리의 토론은 이 문제를 중심으로 전개돼요.')], notes: [{ h: g('Key words', '핵심 단어'), items: [N('围绕', 'to revolve around', '~을 중심으로 하다'), N('维修', 'to repair', '수리하다'), N('唯一', 'only', '유일한'), N('尾巴', 'tail', '꼬리'), N('伟大', 'great', '위대한'), N('胃', 'stomach', '위')] }] },
+
+  /* 201 */ { week: 201, title: g('Feed, future, be located in, location, warm, literature', '먹이를 주다, 미래, ~에 위치하다, 위치, 따뜻한, 문학'), chapterTitle: '喂',
+    words: [W('喂', 'wèi', 'to feed', '먹이를 주다', pos.verb), W('未来', 'wèilái', 'future', '미래'), W('位于', 'wèiyú', 'to be located in', '~에 위치하다', pos.verb), W('位置', 'wèizhì', 'location', '위치'), W('温暖', 'wēnnuǎn', 'warm', '따뜻한', pos.adj), W('文学', 'wénxué', 'literature', '문학')],
+    listen: [P('我每天喂小狗。', 'Wǒ měitiān wèi xiǎo gǒu.', 'I feed the puppy every day.', '저는 매일 강아지에게 밥을 줘요.'), P('我们的未来很光明。', 'Wǒmen de wèilái hěn guāngmíng.', 'Our future is very bright.', '우리의 미래는 아주 밝아요.')],
+    builds: [build('This restaurant is located near the station.', '이 식당은 역 근처에 있어요.', ['这家', '餐厅', '位于', '车站', '附近', '。'], ['位置', '温暖'])],
+    fill: fill(['我想学习中国', null, '。'], ['文学'], ['未来', '位置']),
+    bubble: P('这家店的位置很好找。', 'Zhè jiā diàn de wèizhì hěn hǎo zhǎo.', 'This shop’s location is easy to find.', '이 가게 위치는 찾기 쉬워요.'),
+    dialogue: [A('你为什么喜欢文学？', 'Nǐ wèishénme xǐhuan wénxué?', 'Why do you like literature?', '왜 문학을 좋아해요?'), B('因为文学很温暖。我想在未来写一本书，我的家位于一个安静的地方，我每天在那里喂猫。', 'Yīnwèi wénxué hěn wēnnuǎn. Wǒ xiǎng zài wèilái xiě yì běn shū, wǒ de jiā wèiyú yí ge ānjìng de dìfang, wǒ měitiān zài nàlǐ wèi māo.', 'Because literature is warm. I want to write a book in the future. My home is located in a quiet place, and I feed the cat there every day.', '문학은 따뜻하니까요. 미래에 책을 한 권 쓰고 싶어요. 제 집은 조용한 곳에 있고, 매일 거기서 고양이에게 밥을 줘요.')],
+    q: g('What does B want to do in the future?', 'B는 미래에 무엇을 하고 싶어 하나요?'),
+    speaks: [speak(['我的未来位置很稳定。'], 'Wǒ de wèilái wèizhì hěn wěndìng.', 'My future position is very stable.', '제 미래의 위치는 아주 안정적이에요.')], notes: [{ h: g('Key words', '핵심 단어'), items: [N('喂', 'to feed', '먹이를 주다'), N('未来', 'future', '미래'), N('位于', 'to be located in', '~에 위치하다'), N('位置', 'location', '위치'), N('温暖', 'warm', '따뜻한'), N('文学', 'literature', '문학')] }] },
+
+  /* 202 */ { week: 202, title: g('Stable, questionnaire, hold, bedroom, shake hands, unrelated', '안정적인, 설문지, 잡다, 침실, 악수하다, 무관하다'), chapterTitle: '稳定',
+    words: [W('稳定', 'wěndìng', 'stable', '안정적인', pos.adj), W('问卷', 'wènjuàn', 'questionnaire', '설문지'), W('握', 'wò', 'to hold', '잡다', pos.verb), W('卧室', 'wòshì', 'bedroom', '침실'), W('握手', 'wòshǒu', 'to shake hands', '악수하다', pos.verb), W('无关', 'wúguān', 'unrelated', '무관하다', pos.verb)],
+    listen: [P('物价很稳定。', 'Wùjià hěn wěndìng.', 'Prices are very stable.', '물가가 아주 안정적이에요.'), P('请填写这份问卷。', 'Qǐng tiánxiě zhè fèn wènjuàn.', 'Please fill out this questionnaire.', '이 설문지를 작성해 주세요.')],
+    builds: [build('They shook hands happily.', '그들은 기쁘게 악수했어요.', ['他们', '高兴地', '握手', '。'], ['握', '无关'])],
+    fill: fill(['请把你的', null, '发给我。'], ['问卷'], ['握手', '卧室']),
+    bubble: P('这件事与你无关。', 'Zhè jiàn shì yǔ nǐ wúguān.', 'This matter has nothing to do with you.', '이 일은 당신과 무관해요.'),
+    dialogue: [A('你卧室里的灯怎么了？', 'Nǐ wòshì lǐ de dēng zěnme le?', 'What happened to the light in your bedroom?', '침실 등에 무슨 문제가 있어요?'), B('灯很稳定，只是我握着手电筒找问卷的时候不小心弄乱了。这跟灯无关。', 'Dēng hěn wěndìng, zhǐshì wǒ wòzhe shǒudiàntǒng zhǎo wènjuàn de shíhou bù xiǎoxīn nòng luàn le. Zhè gēn dēng wúguān.', 'The light is stable. It was just that I was holding a flashlight while looking for the questionnaire and accidentally messed things up. That has nothing to do with the light.', '등은 안정적이에요. 설문지를 찾으려고 손전등을 잡고 있다가 실수로 헝클어뜨린 거예요. 등과는 상관없어요.')],
+    q: g('What did B hold while looking?', 'B는 찾는 동안 무엇을 들고 있었나요?'),
+    speaks: [speak(['我们在卧室里握手道别。'], 'Wǒmen zài wòshì lǐ wòshǒu dàobié.', 'We shook hands and said goodbye in the bedroom.', '우리는 침실에서 악수하고 작별 인사를 했어요.')], notes: [{ h: g('Key words', '핵심 단어'), items: [N('稳定', 'stable', '안정적인'), N('问卷', 'questionnaire', '설문지'), N('握', 'to hold', '잡다'), N('卧室', 'bedroom', '침실'), N('握手', 'to shake hands', '악수하다'), N('无关', 'unrelated', '무관하다')] }] },
+
+  /* 203 */ { week: 203, title: g('Helpless, countless, unlimited, invalid, dance, martial arts', '어쩔 수 없이, 무수한, 무한한, 무효하다, 춤, 무술'), chapterTitle: '无奈',
+    words: [W('无奈', 'wúnài', 'helpless', '어쩔 수 없이', pos.adj), W('无数', 'wúshù', 'countless', '무수한', pos.adj), W('无限', 'wúxiàn', 'unlimited', '무한한', pos.adj), W('无效', 'wúxiào', 'invalid', '무효하다', pos.adj), W('舞蹈', 'wǔdǎo', 'dance', '춤'), W('武术', 'wǔshù', 'martial arts', '무술')],
+    listen: [P('天上有无数星星。', 'Tiānshàng yǒu wúshù xīngxing.', 'There are countless stars in the sky.', '하늘에는 무수한 별이 있어요.'), P('他喜欢学习武术。', 'Tā xǐhuan xuéxí wǔshù.', 'He likes to learn martial arts.', '그는 무술 배우기를 좋아해요.')],
+    builds: [build('This ticket is invalid now.', '이 표는 지금 무효예요.', ['这张', '票', '现在', '无效', '。'], ['无限', '舞蹈'])],
+    fill: fill(['他学习的', null, '很有力量。'], ['武术'], ['舞蹈', '无限']),
+    bubble: P('我的想象力是无限的。', 'Wǒ de xiǎngxiànglì shì wúxiàn de.', 'My imagination is unlimited.', '제 상상력은 무한해요.'),
+    dialogue: [A('你为什么没去跳舞？', 'Nǐ wèishénme méi qù tiàowǔ?', 'Why didn’t you go dancing?', '왜 춤추러 안 갔어요?'), B('无奈，我的票无效了。我本来想学舞蹈，还想学武术，但今天有无数事情要处理。', 'Wúnài, wǒ de piào wúxiào le. Wǒ běnlái xiǎng xué wǔdǎo, hái xiǎng xué wǔshù, dàn jīntiān yǒu wúshù shìqing yào chǔlǐ.', 'Unfortunately, my ticket became invalid. I had wanted to learn dance, and I also wanted to learn martial arts, but there are countless things to deal with today.', '어쩔 수 없었어요. 표가 무효가 됐거든요. 원래 춤도 배우고 싶었고 무술도 배우고 싶었는데, 오늘은 처리할 일이 무수히 많아요.')],
+    q: g('Why didn’t B go?', 'B는 왜 가지 않았나요?'),
+    speaks: [speak(['武术需要无限的耐心。'], 'Wǔshù xūyào wúxiàn de nàixīn.', 'Martial arts requires unlimited patience.', '무술에는 무한한 인내가 필요해요.')], notes: [{ h: g('Key words', '핵심 단어'), items: [N('无奈', 'helpless', '어쩔 수 없이'), N('无数', 'countless', '무수한'), N('无限', 'unlimited', '무한한'), N('无效', 'invalid', '무효하다'), N('舞蹈', 'dance', '춤'), N('武术', 'martial arts', '무술')] }] },
+
+  /* 204 */ { week: 204, title: g('Stage, multicolored, fog, prices, physics, goods', '무대, 오색찬란한, 안개, 물가, 물리학, 물품'), chapterTitle: '舞台',
+    words: [W('舞台', 'wǔtái', 'stage', '무대'), W('五颜六色', 'wǔyán-liùsè', 'multicolored', '오색찬란한', pos.adj), W('雾', 'wù', 'fog', '안개'), W('物价', 'wùjià', 'prices', '물가'), W('物理', 'wùlǐ', 'physics', '물리학'), W('物品', 'wùpǐn', 'items', '물품')],
+    listen: [P('舞台上很亮。', 'Wǔtái shàng hěn liàng.', 'The stage is very bright.', '무대 위는 아주 밝아요.'), P('今天有很大的雾。', 'Jīntiān yǒu hěn dà de wù.', 'There is heavy fog today.', '오늘은 안개가 아주 짙어요.')],
+    builds: [build('The flowers are multicolored.', '꽃들이 오색찬란해요.', ['这些', '花', '五颜六色', '。'], ['雾', '物品'])],
+    fill: fill(['请不要把', null, '放在过道上。'], ['物品'], ['雾', '物理']),
+    bubble: P('物价最近有点上涨。', 'Wùjià zuìjìn yǒudiǎn shàngzhǎng.', 'Prices have risen a little recently.', '요즘 물가가 조금 올랐어요.'),
+    dialogue: [A('你今天去哪里了？', 'Nǐ jīntiān qù nǎlǐ le?', 'Where did you go today?', '오늘 어디 갔다 왔어요?'), B('我去看了一场舞台剧，舞台布置得五颜六色。路上有雾，物价也涨了，我在学物理。', 'Wǒ qù kàn le yì chǎng wǔtái jù, wǔtái bùzhì de wǔyán-liùsè. Lùshàng yǒu wù, wùjià yě zhǎng le, wǒ zài xué wùlǐ.', 'I went to see a stage play, and the stage was decorated in many bright colors. There was fog on the road, prices have also gone up, and I am studying physics.', '무대극을 보러 갔는데 무대가 오색찬란하게 꾸며져 있었어요. 길에는 안개가 끼었고, 물가도 올랐어요. 저는 물리학을 공부하고 있어요.')],
+    q: g('What is B studying?', 'B는 무엇을 공부하고 있나요?'),
+    speaks: [speak(['这些物品的物价很合理。'], 'Zhèxiē wùpǐn de wùjià hěn hélǐ.', 'The prices of these items are reasonable.', '이 물품들의 가격은 합리적이에요.')], notes: [{ h: g('Key words', '핵심 단어'), items: [N('舞台', 'stage', '무대'), N('五颜六色', 'multicolored', '오색찬란한'), N('雾', 'fog', '안개'), N('物价', 'prices', '물가'), N('物理', 'physics', '물리학'), N('物品', 'items', '물품')] }] },
+
+  /* 205 */ { week: 205, title: g('Property, material, Western food, straw, absorb, suit', '부동산 관리, 물질, 양식, 빨대, 흡수하다, 양복'), chapterTitle: '物业',
+    words: [W('物业', 'wùyè', 'property management', '부동산 관리'), W('物质', 'wùzhì', 'matter', '물질'), W('西餐', 'xīcān', 'Western-style food', '양식'), W('吸管', 'xīguǎn', 'drinking straw', '빨대'), W('吸收', 'xīshōu', 'to absorb', '흡수하다', pos.verb), W('西装', 'xīzhuāng', 'suit', '양복')],
+    listen: [P('物业会修理水管。', 'Wùyè huì xiūlǐ shuǐguǎn.', 'The property management will fix the water pipe.', '관리사무소가 수도관을 고쳐 줄 거예요.'), P('我喜欢吃西餐。', 'Wǒ xǐhuan chī xīcān.', 'I like eating Western food.', '저는 양식 먹는 걸 좋아해요.')],
+    builds: [build('He wears a suit to work.', '그는 출근할 때 양복을 입어요.', ['他', '上班', '穿', '西装', '。'], ['吸管', '吸收'])],
+    fill: fill(['请用', null, '喝这杯饮料。'], ['吸管'], ['西装', '物质']),
+    bubble: P('植物吸收阳光。', 'Zhíwù xīshōu yángguāng.', 'Plants absorb sunlight.', '식물은 햇빛을 흡수해요.'),
+    dialogue: [A('你们的物业最近怎么样？', 'Nǐmen de wùyè zuìjìn zěnmeyàng?', 'How is your property management lately?', '관리사무소는 요즘 어때요?'), B('很好。他们说会加强物质管理，还会在大堂摆放一些西餐桌。我穿着西装去开会，大家都很满意。', 'Hěn hǎo. Tāmen shuō huì jiāqiáng wùzhì guǎnlǐ, hái huì zài dàtáng bǎifàng yìxiē xīcān zhuō. Wǒ chuānzhe xīzhuāng qù kāihuì, dàjiā dōu hěn mǎnyì.', 'Very good. They say they will strengthen material management, and they will also put some Western-style tables in the lobby. I wore a suit to the meeting, and everyone was satisfied.', '아주 좋아요. 물자 관리를 강화하겠다고 했고, 로비에 양식 테이블도 놓겠다고 했어요. 저는 양복을 입고 회의에 갔는데 모두 만족했어요.')],
+    q: g('What did B wear to the meeting?', 'B는 회의에 무엇을 입고 갔나요?'),
+    speaks: [speak(['请用吸管喝水。'], 'Qǐng yòng xīguǎn hē shuǐ.', 'Please drink water with a straw.', '빨대로 물을 마셔 주세요.')], notes: [{ h: g('Key words', '핵심 단어'), items: [N('物业', 'property management', '부동산 관리'), N('物质', 'matter', '물질'), N('西餐', 'Western-style food', '양식'), N('吸管', 'drinking straw', '빨대'), N('吸收', 'to absorb', '흡수하다'), N('西装', 'suit', '양복')] }] },
+];
