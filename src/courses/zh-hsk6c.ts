@@ -110,7 +110,7 @@ export const HSK6C: Lesson[] = [
     speaks: [speak(['这个方案很持久。'], 'Zhège fāng’àn hěn chíjiǔ.', 'This plan is sustainable.', '이 방안은 지속 가능해요.')], notes: [{ h: g('Key words', '핵심 단어'), items: [N('持久', 'lasting; enduring', '오래가는'), N('持有', 'to hold; to possess', '보유하다'), N('尺', 'ruler; Chinese foot', '자'), N('尺寸', 'size; dimensions', '치수'), N('冲动', 'impulse; impulsive', '충동'), N('冲击', 'to hit; to have an impact on', '충격을 주다')] }] },
 
   /* 30 */ { week: 30, title: g('Substantial, conflict, admire, rebuild, brew, lottery draw', '알찬, 충돌, 존경하다, 재건하다, 우리다, 추첨하다'), chapterTitle: '充实',
-    words: [W('充实', 'chōngshí', 'rich; fulfilling', '알찬', pos.adj), W('冲突', 'chōngtū', 'to conflict; to clash', '충돌', pos.verb), W('崇拜', 'chóngbài', 'to admire; to worship', '존경하다', pos.verb), W('重建', 'chóngjiàn', 'to rebuild', '재건하다', pos.verb), W('冲', 'chōng', 'to brew; to rinse', '우리다', pos.verb), W('抽奖', 'chōujiǎng', 'to draw a prize', '추첨하다', pos.verb)],
+    words: [W('充实', 'chōngshí', 'rich; fulfilling', '알찬', pos.adj), W('冲突', 'chōngtū', 'to conflict; to clash', '충돌', pos.verb), W('崇拜', 'chóngbài', 'to admire; to worship', '존경하다', pos.verb), W('重建', 'chóngjiàn', 'to rebuild', '재건하다', pos.verb), W('冲', 'chòng', 'to brew; to rinse', '우리다', pos.verb), W('抽奖', 'chōujiǎng', 'to draw a prize', '추첨하다', pos.verb)],
     listen: [P('这一周过得很充实。', 'Zhè yì zhōu guò de hěn chōngshí.', 'This week was very fulfilling.', '이번 주는 아주 알차게 지냈어요.'), P('我们要重建这座城市。', 'Wǒmen yào chóngjiàn zhè zuò chéngshì.', 'We must rebuild this city.', '우리는 이 도시를 재건해야 해요.')],
     builds: [build('They held a lucky draw at the event.', '그들은 행사에서 추첨을 했어요.', ['他们', '在活动上', '举行了', '抽奖', '。'], ['冲突', '崇拜'])],
     fill: fill(['双方的', null, '已经解决了。'], ['冲突'], ['崇拜', '重建']),

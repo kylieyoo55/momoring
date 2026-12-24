@@ -170,13 +170,13 @@ export function Card({ children, style }: { children: React.ReactNode; style?: S
 }
 
 /* ---------- images ---------- */
-export function Img({ k, width, style, radius = 0 }: { k: ImgKey; width: number | `${number}%`; style?: StyleProp<ImageStyle>; radius?: number }) {
+export function Img({ k, width, style, radius = 0, fit = 'cover' }: { k: ImgKey; width: number | `${number}%`; style?: StyleProp<ImageStyle>; radius?: number; fit?: 'cover' | 'contain' }) {
   const size = typeof width === 'number' ? { width, height: width / IMG[k].ar } : { width, aspectRatio: IMG[k].ar };
-  return <Image source={IMG[k].src} style={[size, { borderRadius: radius }, style]} resizeMode="cover" />;
+  return <Image source={IMG[k].src} style={[size, { borderRadius: radius }, style]} resizeMode={fit} />;
 }
 
 /** Mascot with the gentle looping "idle" bob used across the showcase. */
-export function Mascot({ k, width, style, radius = 0, bob = true }: { k: ImgKey; width: number | `${number}%`; style?: StyleProp<ViewStyle>; radius?: number; bob?: boolean }) {
+export function Mascot({ k, width, style, radius = 0, bob = true, fit = 'cover' }: { k: ImgKey; width: number | `${number}%`; style?: StyleProp<ViewStyle>; radius?: number; bob?: boolean; fit?: 'cover' | 'contain' }) {
   const v = useRef(new Animated.Value(0)).current;
   useEffect(() => {
     if (!bob) return;
@@ -193,7 +193,7 @@ export function Mascot({ k, width, style, radius = 0, bob = true }: { k: ImgKey;
   const scale = v.interpolate({ inputRange: [0, 1], outputRange: [1, 1.006] });
   return (
     <Animated.View style={[{ transform: [{ translateY }, { scale }] }, style]}>
-      <Img k={k} width={width} radius={radius} />
+      <Img k={k} width={width} radius={radius} fit={fit} />
     </Animated.View>
   );
 }
@@ -207,14 +207,15 @@ export function FullMascot({ k, maxH }: { k: ImgKey; maxH?: number }) {
   useEffect(() => {
     const loop = Animated.loop(
       Animated.sequence([
-        Animated.timing(v, { toValue: 1, duration: 1500, easing: Easing.inOut(Easing.sin), useNativeDriver: Platform.OS !== 'web' }),
-        Animated.timing(v, { toValue: 0, duration: 1500, easing: Easing.inOut(Easing.sin), useNativeDriver: Platform.OS !== 'web' }),
+        Animated.timing(v, { toValue: 1, duration: 1400, easing: Easing.inOut(Easing.sin), useNativeDriver: Platform.OS !== 'web' }),
+        Animated.timing(v, { toValue: 0, duration: 1400, easing: Easing.inOut(Easing.sin), useNativeDriver: Platform.OS !== 'web' }),
       ]),
     );
     loop.start();
     return () => loop.stop();
   }, [v]);
-  const scale = v.interpolate({ inputRange: [0, 1], outputRange: [1, 1.03] });
+  // a clear, slow breathe: the picture grows 8% and settles back, zooming inside its frame
+  const scale = v.interpolate({ inputRange: [0, 1], outputRange: [1, 1.08] });
   return (
     <View style={{ width: '100%', aspectRatio: IMG[k].ar, maxHeight: maxH, overflow: 'hidden', backgroundColor: C.bg }} pointerEvents="none">
       <Animated.Image source={IMG[k].src} resizeMode="cover" style={{ width: '100%', height: '100%', transform: [{ scale }] }} />

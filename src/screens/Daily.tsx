@@ -4,7 +4,7 @@
 import { Ionicons } from '@expo/vector-icons';
 import { LinearGradient } from 'expo-linear-gradient';
 import React, { useEffect, useLayoutEffect, useMemo, useState } from 'react';
-import { Animated, Easing, Pressable, ScrollView, Text, View } from 'react-native';
+import { Animated, Easing, Pressable, ScrollView, Text, View, useWindowDimensions } from 'react-native';
 import Svg, { Path } from 'react-native-svg';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { G, LANGS, NL } from '../content';
@@ -14,7 +14,7 @@ import { bandLabel } from '../placement';
 import { nextStreak, todayStr, useCourseProgress, useStore } from '../store';
 import { playSfx } from '../sfx';
 import { C, shadow } from '../theme';
-import { BigRound, Block, CTA, Card, Img, Mascot, Option, Progress, RoundIcon, Screen, SpeakerBtn, Tap, say, stopAllSpeech } from '../ui';
+import { BigRound, Block, CTA, Card, FullMascot, Img, Mascot, Option, Progress, RoundIcon, Screen, SpeakerBtn, Tap, say, stopAllSpeech } from '../ui';
 import { shuffle } from './Onboarding';
 import { SYL_AUDIO } from '../packs/sylAudio';
 import { createAudioPlayer } from 'expo-audio';
@@ -522,6 +522,7 @@ export function DailyDayScreen({ id }: { id: string }) {
   const { cp, setCp, tl } = useCourseProgress();
   const nav = useNav();
   const ins = useSafeAreaInsets();
+  const { height } = useWindowDimensions();
   const nl: NL = s.nl ?? 'en';
   const L = LANGS[tl];
   const p = packOf(tl)!;
@@ -578,41 +579,49 @@ export function DailyDayScreen({ id }: { id: string }) {
     const curWeek = d.week;
     return (
       <View style={{ flex: 1, backgroundColor: C.bg }}>
-        <ScrollView>
-          <View style={{ borderBottomLeftRadius: 80, borderBottomRightRadius: 80, overflow: 'hidden' }}>
-            <WeekPulse on><Mascot k={L.img.done} width="100%" /></WeekPulse>
-            <Burst />
-          </View>
-          <View style={{ alignItems: 'center', paddingTop: 14, paddingHorizontal: 24 }}>
-            <Text style={{ color: C.text, fontSize: 29, fontWeight: '800', textAlign: 'center' }}>{ko(nl) ? '축하해요!' : 'Congrats!'} {L.done}</Text>
-            <Text style={{ color: C.coralText, fontSize: 16, fontWeight: '700', textAlign: 'center', marginTop: 4 }}>{chapterOf(p, d.id, nl)} · {dayTitle(d, nl)}</Text>
-          </View>
-          <View style={{ flexDirection: 'row', paddingHorizontal: 14, marginTop: 14 }}>
-            <Card style={{ flex: 1, marginHorizontal: 4, padding: 12, alignItems: 'center' }}>
-              <CountUp to={tally.xp + reward.bonus} prefix="+" style={{ fontSize: 24, fontWeight: '800', color: C.text }} />
-              <Text style={{ fontSize: 12, color: C.sub }}>XP</Text>
-            </Card>
-            {[{ v: `${acc}%`, l: ko(nl) ? '정확도' : 'Accuracy' }, { v: `${d.newWords.length}`, l: ko(nl) ? '새 단어' : 'New words' }].map((x) => (
-              <Card key={x.l} style={{ flex: 1, marginHorizontal: 4, padding: 12, alignItems: 'center' }}>
-                <Text style={{ fontSize: 24, fontWeight: '800', color: C.text }}>{x.v}</Text>
-                <Text style={{ fontSize: 12, color: C.sub }}>{x.l}</Text>
-              </Card>
+        <FullMascot k={L.img.done} maxH={height * 0.36} />
+        <Burst />
+        <Text style={{ fontSize: 25, fontWeight: '800', color: C.coralText, textAlign: 'center', marginTop: -22, paddingHorizontal: 12 }}>{ko(nl) ? '축하해요!' : 'Lesson complete!'} {L.done}</Text>
+        <Text style={{ fontSize: 15, color: C.sub, textAlign: 'center', marginTop: 2, marginBottom: 12, paddingHorizontal: 16 }}>{chapterOf(p, d.id, nl)} · {dayTitle(d, nl)}</Text>
+        <View style={{ flexDirection: 'row', paddingHorizontal: 14 }}>
+          <Card style={{ flex: 1, marginHorizontal: 4, paddingVertical: 10, paddingHorizontal: 12 }}>
+            <Ionicons name="flash" size={18} color={C.orange} />
+            <CountUp to={tally.xp + reward.bonus} prefix="+" style={{ fontSize: 21, fontWeight: '800', color: C.text, marginTop: 2 }} />
+            <Text style={{ fontSize: 12, color: C.sub }}>{ko(nl) ? '획득 XP' : 'XP earned'}</Text>
+          </Card>
+          <Card style={{ flex: 1, marginHorizontal: 4, paddingVertical: 10, paddingHorizontal: 12 }}>
+            <Ionicons name="disc" size={18} color="#F0546A" />
+            <Text style={{ fontSize: 21, fontWeight: '800', color: C.text, marginTop: 2 }}>{acc}%</Text>
+            <Text style={{ fontSize: 12, color: C.sub }}>{ko(nl) ? '정확도' : 'Accuracy'}</Text>
+          </Card>
+          <Card style={{ flex: 1, marginHorizontal: 4, paddingVertical: 10, paddingHorizontal: 12 }}>
+            <Ionicons name="flame" size={18} color="#F0546A" />
+            <Text style={{ fontSize: 21, fontWeight: '800', color: C.text, marginTop: 2 }}>{s.streak}</Text>
+            <Text style={{ fontSize: 12, color: C.sub }}>{ko(nl) ? '연속 학습' : 'Day streak'}</Text>
+          </Card>
+        </View>
+        {reward.perfect || reward.weekDone ? (
+          <Text style={{ textAlign: 'center', color: C.coralText, fontWeight: '700', marginTop: 10, paddingHorizontal: 18 }}>
+            {[reward.perfect ? (ko(nl) ? '퍼펙트! 전부 맞혔어요 · +20 XP' : 'Perfect! Every answer right · +20 XP') : '', reward.weekDone ? (ko(nl) ? `${d.week}주차 완주! · +50 XP` : `Week ${d.week} complete! · +50 XP`) : ''].filter(Boolean).join('   ')}
+          </Text>
+        ) : null}
+        {/* shrinks to fit the screen; the word list scrolls inside it when long */}
+        <Card style={{ marginHorizontal: 18, marginTop: 12, paddingHorizontal: 16, paddingTop: 14, paddingBottom: 6, flexShrink: 1, minHeight: 0 }}>
+          <Text style={{ fontSize: 15, fontWeight: '600', color: C.text, marginBottom: 4 }}>{ko(nl) ? '새로 배운 단어' : 'New words learned'}</Text>
+          <ScrollView style={{ flexGrow: 0 }}>
+            {d.newWords.map((id) => p.words[id]).filter(Boolean).map((w) => (
+              <View key={w.id} style={{ flexDirection: 'row', alignItems: 'center', paddingVertical: 6 }}>
+                <View style={{ flex: 1 }}>
+                  <Text style={{ fontSize: 18, fontWeight: '700', color: C.text }}>{w.hanzi}</Text>
+                  <Text style={{ fontSize: 13, color: C.sub }}>{w.pinyin} · {ko(nl) ? w.meaning.ko : w.meaning.en}</Text>
+                </View>
+                <SpeakerBtn onPress={() => say(w.hanzi, TTS)} size={32} />
+              </View>
             ))}
-          </View>
-          <View style={{ alignItems: 'center', marginTop: 14 }}>
-            <View style={{ flexDirection: 'row', alignItems: 'center', backgroundColor: '#fff', borderRadius: 18, paddingHorizontal: 14, paddingVertical: 7 }}>
-              <Ionicons name="flame" size={18} color={C.orange} />
-              <Text style={{ marginLeft: 6, fontWeight: '800', color: '#9A5A2B' }}>{ko(nl) ? `${s.streak}일 연속 학습 중` : `${s.streak}-day streak`}</Text>
-            </View>
-          </View>
-          {reward.perfect || reward.weekDone ? (
-            <View style={{ marginHorizontal: 18, marginTop: 14, gap: 8 }}>
-              {reward.perfect ? <Card style={{ padding: 14, flexDirection: 'row', alignItems: 'center' }}><Ionicons name="star" size={22} color={C.orange} /><Text style={{ marginLeft: 10, color: C.text, fontWeight: '700', flex: 1 }}>{ko(nl) ? '퍼펙트! 전부 맞혔어요 · +20 XP' : 'Perfect! Every answer right · +20 XP'}</Text></Card> : null}
-              {reward.weekDone ? <Card style={{ padding: 14, flexDirection: 'row', alignItems: 'center' }}><Ionicons name="trophy" size={22} color={C.coral} /><Text style={{ marginLeft: 10, color: C.text, fontWeight: '700', flex: 1 }}>{ko(nl) ? `${d.week}주차 완주! · +50 XP` : `Week ${d.week} complete! · +50 XP`}</Text></Card> : null}
-            </View>
-          ) : null}
-          {missed.length ? <Text style={{ textAlign: 'center', color: C.sub, marginTop: 16, paddingHorizontal: 24 }}>{ko(nl) ? `틀린 단어 ${missed.length}개는 다음 레슨 복습에 나와요.` : `${missed.length} missed words come back in tomorrow's review.`}</Text> : null}
-        </ScrollView>
+          </ScrollView>
+        </Card>
+        {missed.length ? <Text style={{ textAlign: 'center', color: C.sub, fontSize: 13, marginTop: 8, paddingHorizontal: 24 }}>{ko(nl) ? `틀린 단어 ${missed.length}개는 다음 레슨 복습에 나와요.` : `${missed.length} missed words come back in the next review.`}</Text> : null}
+        <View style={{ flex: 1 }} />
         <View style={{ paddingHorizontal: 18, paddingBottom: Math.max(ins.bottom, 14), paddingTop: 8, gap: 10 }}>
           {!nextDay && after.gate ? <CTA label={ko(nl) ? `시험 보러 가기 · ${testTitle(after.gate, tl, nl, s.goal === 'exam' ? 'exam' : 'conversation')}` : `Take the test · ${testTitle(after.gate, tl, nl, s.goal === 'exam' ? 'exam' : 'conversation')}`} onPress={() => nav.reset({ name: 'dailyTest', id: after.gate!.id })} /> : null}
           {nextDay ? <CTA label={ko(nl) ? (nextDay.week !== curWeek ? `다음 챕터 바로 하기 · ${weekTheme(p, nextDay.week)?.[nl] ?? ''}` : `다음 레슨 바로 하기 · ${dayTitle(nextDay, nl)}`) : (nextDay.week !== curWeek ? `Next chapter · ${weekTheme(p, nextDay.week)?.en ?? ''}` : `Next lesson · ${dayTitle(nextDay, nl)}`)} arrow={false} onPress={() => nav.reset({ name: 'day', id: nextDay.id })} /> : null}
@@ -1141,6 +1150,8 @@ export function DailySkipScreen({ week }: { week: number }) {
   const { s } = useStore();
   const { cp, setCp, tl, track } = useCourseProgress();
   const nav = useNav();
+  const ins = useSafeAreaInsets();
+  const { height } = useWindowDimensions();
   const nl: NL = s.nl ?? 'en';
   const L = LANGS[tl];
   const p = packOf(tl)!;
@@ -1159,27 +1170,47 @@ export function DailySkipScreen({ week }: { week: number }) {
 
   if (!it) {
     const ok = right >= PASS;
+    const pick = (g: G) => (ko(nl) ? g.ko : g.en);
+    const pct = items.length ? Math.round((right / items.length) * 100) : 0;
+    const stats: { icon: keyof typeof Ionicons.glyphMap; c: string; v: string; l: string }[] = [
+      { icon: 'checkmark-circle', c: C.orange, v: `${right}/${items.length}`, l: ko(nl) ? '정답' : 'Correct' },
+      { icon: 'disc', c: '#F0546A', v: `${pct}%`, l: ko(nl) ? '정확도' : 'Accuracy' },
+      { icon: 'flame', c: '#F0546A', v: `${s.streak}`, l: ko(nl) ? '연속 학습' : 'Day streak' },
+    ];
     return (
       <View style={{ flex: 1, backgroundColor: C.bg }}>
-        <LinearGradient colors={ok ? ['#FDB07E', '#F7836F'] : ['#F3D9CF', '#EBC3B6']} style={{ borderBottomLeftRadius: 32, borderBottomRightRadius: 32, paddingBottom: 34 }}>
-          <Mascot k={ok ? L.img.done : L.img.peek} width="100%" />
-          <View style={{ alignItems: 'center', paddingHorizontal: 28, marginTop: 6 }}>
-            <Text style={{ color: ok ? '#fff' : C.text, fontSize: 30, fontWeight: '800', textAlign: 'center' }}>{ok ? (ko(nl) ? '건너뛰기 성공!' : 'Jump unlocked!') : ko(nl) ? '조금만 더 연습해요' : 'Almost there'}</Text>
-            <View style={{ marginTop: 12, paddingHorizontal: 16, paddingVertical: 7, borderRadius: 999, backgroundColor: ok ? 'rgba(255,255,255,0.28)' : 'rgba(255,255,255,0.5)' }}>
-              <Text style={{ color: ok ? '#fff' : C.text, fontSize: 15, fontWeight: '600', textAlign: 'center' }}>{ko(nl) ? `${items.length}문제 중 ${right}개 정답 · 통과 ${PASS}개` : `${right} of ${items.length} right · pass ${PASS}`}</Text>
-            </View>
-          </View>
-        </LinearGradient>
-        <View style={{ paddingHorizontal: 22, marginTop: 26 }}>
-          <View style={{ padding: 8, alignItems: 'center' }}>
-            <Text style={{ fontSize: 20, fontWeight: '800', color: C.text, textAlign: 'center' }}>{ok ? (ko(nl) ? '여기까지 열렸어요' : 'Everything up to here is open') : (ko(nl) ? '지금 단원부터 시작해요' : 'Start from the current unit')}</Text>
-            <Text style={{ fontSize: 16, color: C.sub, textAlign: 'center', lineHeight: 24, marginTop: 10 }}>
-              {ok ? (ko(nl) ? '건너뛴 단원도 언제든 다시 볼 수 있어요.' : 'Skipped units stay open for review.') : (ko(nl) ? '차근차근 하면 금방 갈 수 있어요. 언제든 다시 도전할 수 있어요.' : 'Step by step you will get there fast. You can try again anytime.')}
-            </Text>
-          </View>
+        <FullMascot k={ok ? L.img.done : L.img.peek} maxH={height * 0.36} />
+        {ok ? <Burst /> : null}
+        <Text style={{ fontSize: 25, fontWeight: '800', color: C.coralText, textAlign: 'center', marginTop: -22, paddingHorizontal: 12 }}>{ok ? (ko(nl) ? '건너뛰기 성공!' : 'Jump unlocked!') : ko(nl) ? '조금만 더 연습해요' : 'Almost there'}</Text>
+        <Text style={{ fontSize: 15, color: C.sub, textAlign: 'center', marginTop: 2, marginBottom: 12, paddingHorizontal: 16 }}>{ok ? (ko(nl) ? '여기까지 열렸어요' : 'Everything up to here is open') : (ko(nl) ? '지금 단원부터 시작해요' : 'Start from the current unit')}</Text>
+        <View style={{ flexDirection: 'row', paddingHorizontal: 14 }}>
+          {stats.map((x) => (
+            <Card key={x.l} style={{ flex: 1, marginHorizontal: 4, paddingVertical: 10, paddingHorizontal: 12 }}>
+              <Ionicons name={x.icon} size={18} color={x.c} />
+              <Text style={{ fontSize: 21, fontWeight: '800', color: C.text, marginTop: 2 }}>{x.v}</Text>
+              <Text style={{ fontSize: 12, color: C.sub }}>{x.l}</Text>
+            </Card>
+          ))}
         </View>
+        {/* shrinks to fit the screen; the word list scrolls inside it when long */}
+        <Card style={{ marginHorizontal: 18, marginTop: 12, paddingHorizontal: 16, paddingTop: 14, paddingBottom: 6, flexShrink: 1, minHeight: 0 }}>
+          <Text style={{ fontSize: 15, fontWeight: '600', color: C.text, marginBottom: 4 }}>{ko(nl) ? '이번 테스트 단어' : 'Words in this test'}</Text>
+          <ScrollView style={{ flexGrow: 0 }}>
+            {items.map((x, k) => (
+              <View key={k} style={{ flexDirection: 'row', alignItems: 'center', paddingVertical: 6 }}>
+                <View style={{ flex: 1 }}>
+                  <Text style={{ fontSize: 18, fontWeight: '700', color: C.text }}>{x.t}</Text>
+                  <Text style={{ fontSize: 13, color: C.sub }}>{x.r}{x.opts[0] ? ` · ${pick(x.opts[0])}` : ''}</Text>
+                </View>
+                <SpeakerBtn onPress={() => say(x.t, TTS)} size={32} />
+              </View>
+            ))}
+          </ScrollView>
+        </Card>
         <View style={{ flex: 1 }} />
-        <View style={{ padding: 22 }}><CTA label="Continue" arrow={false} onPress={() => { if (ok) setCp({ skipTo: week }); nav.reset({ name: 'daily' }); }} /></View>
+        <View style={{ paddingHorizontal: 18, paddingBottom: Math.max(ins.bottom, 14), paddingTop: 8 }}>
+          <CTA label="Continue" arrow={false} onPress={() => { if (ok) setCp({ skipTo: week }); nav.reset({ name: 'daily' }); }} />
+        </View>
       </View>
     );
   }
