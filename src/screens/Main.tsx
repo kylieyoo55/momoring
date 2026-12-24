@@ -68,8 +68,8 @@ export function HomeScreen() {
   const t = todayIdx();
   const isExam = s.goal === 'exam';
   const exam = s.exam ?? L.exams[0].label;
-  // Chinese shows the goal's own node map (HSK for exam, general for speak); the daily course is hidden here.
-  const hasDaily = !!packOf(s.tl) && s.tl !== 'zh';
+  // Chinese learners who have not started the daily course see the goal's node map card (beginners); learners with daily progress see the daily course.
+  const hasDaily = !!packOf(s.tl) && (s.tl !== 'zh' || cp.dayDone.length > 0);
   const week = s.weekXp;
   return (
     <View style={{ flex: 1, backgroundColor: C.bg }}>
