@@ -181,7 +181,7 @@ export function HomeScreen() {
               <Card style={{ marginHorizontal: 16, marginTop: 14, padding: 14 }}>
                 <View style={{ flexDirection: 'row', alignItems: 'center' }}>
                   <View style={{ flex: 1 }}>
-                    <Text style={{ fontSize: 19, fontWeight: '800', color: C.text }} numberOfLines={1}>{ko ? (track === 'exam' ? '시험 준비 코스' : '일상회화 코스') : (track === 'exam' ? 'Exam prep course' : 'Conversation course')}</Text>
+                    <Text style={{ fontSize: 19, fontWeight: '800', color: C.text }} numberOfLines={1}>{ko ? (track === 'exam' ? 'HSK 준비 코스' : '일상회화 코스') : (track === 'exam' ? 'Exam prep course' : 'Conversation course')}</Text>
                     <Text style={{ fontSize: 14, color: C.sub, marginTop: 2 }} numberOfLines={1}>{nx ? `${chapterOf(pk, nx.id, nl)} · ${dayTitle(nx, nl)}` : ko ? '열린 단원을 복습해요' : 'Review the units you have opened'}</Text>
                   </View>
                   {cp.placementLabel ? <View style={{ backgroundColor: C.coralSoft, borderRadius: 10, paddingHorizontal: 9, paddingVertical: 4 }}><Text style={{ color: C.coralText, fontWeight: '700', fontSize: 12 }}>{cp.placementLabel}</Text></View> : null}

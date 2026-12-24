@@ -317,7 +317,7 @@ export function LevelTestScreen() {
             <Text style={{ fontSize: 26, fontWeight: '800', color: C.coralText, marginTop: 14, textAlign: 'center' }}>{ko ? '먼저 레벨 테스트를 봐요' : 'First, a short level test'}</Text>
             <Text style={{ fontSize: 15, color: C.text, marginTop: 10, textAlign: 'center', lineHeight: 22 }}>
               {isExam
-                ? (ko ? '시험 준비 코스는 이 테스트 결과로 시작 위치를 정해요. HSK 단계 중 지금 실력에 맞는 곳부터 시작합니다.' : 'The exam-prep course starts where this test places you, at the HSK level that fits your skill now.')
+                ? (ko ? 'HSK 준비 코스는 이 테스트 결과로 시작 위치를 정해요. HSK 단계 중 지금 실력에 맞는 곳부터 시작합니다.' : 'The exam-prep course starts where this test places you, at the HSK level that fits your skill now.')
                 : (ko ? '회화 코스의 시작 단원을 정하는 테스트예요.' : 'This test sets where your conversation course starts.')}
             </Text>
           </View>
@@ -344,7 +344,7 @@ export function LevelTestScreen() {
         <Card style={{ marginHorizontal: 22, padding: 20, alignItems: 'center' }}>
           <TrackBadge exam={isExam} name={s.exam} nl={nl} />
           <Text style={{ fontSize: 32, fontWeight: '800', color: C.coralText, marginTop: 10 }}>{label}</Text>
-          <Text style={{ fontSize: 13, color: C.sub, marginTop: 4 }}>{isExam ? (ko ? '시험 준비 코스로 시작해요' : 'You will start the exam-prep course') : ko ? '회화 실력은 이 정도 수준이에요' : 'Your conversation level is about this'}</Text>
+          <Text style={{ fontSize: 13, color: C.sub, marginTop: 4 }}>{isExam ? (ko ? 'HSK 준비 코스로 시작해요' : 'You will start the exam-prep course') : ko ? '회화 실력은 이 정도 수준이에요' : 'Your conversation level is about this'}</Text>
           <Text style={{ fontSize: 16, color: C.text, marginTop: 8, fontWeight: '600' }}>{ko ? '이 단원부터 시작해요' : 'Starting from this unit'}</Text>
           <Text style={{ fontSize: 13, color: C.sub, marginTop: 6, textAlign: 'center', lineHeight: 19 }}>
             {week > 1
