@@ -17,7 +17,11 @@
         "foregroundImage": "./assets/android-icon-foreground.png"
       },
       "predictiveBackGestureEnabled": false,
-      "package": "com.momoring.app"
+      "package": "com.momoring.app",
+      "permissions": [
+        "android.permission.RECORD_AUDIO",
+        "android.permission.MODIFY_AUDIO_SETTINGS"
+      ]
     },
     "web": {
       "favicon": "./assets/favicon.png"
@@ -31,8 +35,22 @@
     "plugins": [
       "expo-web-browser",
       "expo-apple-authentication",
-      ["expo-audio", { "enableBackgroundPlayback": false }]
+      [
+        "expo-audio",
+        {
+          "enableBackgroundPlayback": false
+        }
+      ]
     ],
-    "scheme": "momoring"
+    "scheme": "momoring",
+    "runtimeVersion": {
+      "policy": "appVersion"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "8df8da8c-33a3-4994-8019-dcd82888996b"
+      }
+    },
+    "owner": "kylieyoo55"
   }
 }
