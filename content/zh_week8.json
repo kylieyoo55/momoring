@@ -2,8 +2,9 @@
  "meta": {
   "app": "Momoring",
   "language": "zh",
+  "hskVersion": "3.0",
   "scope": "week 8",
-  "version": "2026-12-23",
+  "version": "2026-12-25",
   "nativeLanguages": [
    "ko",
    "en"
@@ -1172,19 +1173,15 @@
       },
       {
        "t": "几点",
-       "p": "jǐ"
-      },
-      {
-       "t": "diǎn",
-       "p": ""
+       "p": "jǐ diǎn"
       },
       {
        "t": "？",
        "p": ""
       }
      ],
-     "hanzi": "现在几点diǎn？",
-     "pinyin": "Xiànzài jǐdiǎn?",
+     "hanzi": "现在几点？",
+     "pinyin": "Xiànzài jǐ diǎn?",
      "meaning": {
       "ko": "지금 몇 시예요?",
       "en": "What time is it now?"
@@ -1226,27 +1223,27 @@
       {
        "tokens": [
         {
-         "t": "我",
-         "p": "wǒ"
+         "t": "现在",
+         "p": "xiànzài"
         },
         {
-         "t": "很",
-         "p": "hěn"
+         "t": "十",
+         "p": "shí"
         },
         {
-         "t": "累",
-         "p": "lèi"
+         "t": "点",
+         "p": "diǎn"
         },
         {
          "t": "。",
          "p": ""
         }
        ],
-       "hanzi": "我很累。",
-       "pinyin": "Wǒ hěn lèi.",
+       "hanzi": "现在十点。",
+       "pinyin": "Xiànzài shí diǎn.",
        "meaning": {
-        "ko": "나 피곤해요.",
-        "en": "I am tired."
+        "ko": "지금 열 시예요.",
+        "en": "It is ten now."
        },
        "correct": false
       }
@@ -1311,31 +1308,27 @@
       {
        "tokens": [
         {
-         "t": "我",
-         "p": "wǒ"
+         "t": "今天",
+         "p": "jīntiān"
         },
         {
-         "t": "不",
-         "p": "bù"
+         "t": "星期",
+         "p": "xīngqī"
         },
         {
-         "t": "喝",
-         "p": "hē"
-        },
-        {
-         "t": "水",
-         "p": "shuǐ"
+         "t": "天",
+         "p": "tiān"
         },
         {
          "t": "。",
          "p": ""
         }
        ],
-       "hanzi": "我不喝水。",
-       "pinyin": "Wǒ bù hē shuǐ.",
+       "hanzi": "今天星期天。",
+       "pinyin": "Jīntiān xīngqī tiān.",
        "meaning": {
-        "ko": "저는 물을 안 마셔요.",
-        "en": "I don't drink water."
+        "ko": "오늘은 일요일이에요.",
+        "en": "Today is Sunday."
        },
        "correct": false
       }
@@ -1429,23 +1422,23 @@
          "p": "wǒ"
         },
         {
-         "t": "很",
-         "p": "hěn"
+         "t": "中午",
+         "p": "zhōngwǔ"
         },
         {
-         "t": "累",
-         "p": "lèi"
+         "t": "吃饭",
+         "p": "chīfàn"
         },
         {
          "t": "。",
          "p": ""
         }
        ],
-       "hanzi": "我很累。",
-       "pinyin": "Wǒ hěn lèi.",
+       "hanzi": "我中午吃饭。",
+       "pinyin": "Wǒ zhōngwǔ chīfàn.",
        "meaning": {
-        "ko": "나 피곤해요.",
-        "en": "I am tired."
+        "ko": "점심 먹어요.",
+        "en": "I eat lunch."
        },
        "correct": false
       }
@@ -1534,27 +1527,27 @@
          "p": "wǒ"
         },
         {
-         "t": "不",
-         "p": "bù"
+         "t": "十",
+         "p": "shí"
         },
         {
-         "t": "喝",
-         "p": "hē"
+         "t": "点",
+         "p": "diǎn"
         },
         {
-         "t": "水",
-         "p": "shuǐ"
+         "t": "起床",
+         "p": "qǐchuáng"
         },
         {
          "t": "。",
          "p": ""
         }
        ],
-       "hanzi": "我不喝水。",
-       "pinyin": "Wǒ bù hē shuǐ.",
+       "hanzi": "我十点起床。",
+       "pinyin": "Wǒ shí diǎn qǐchuáng.",
        "meaning": {
-        "ko": "저는 물을 안 마셔요.",
-        "en": "I don't drink water."
+        "ko": "열 시에 일어나요.",
+        "en": "I get up at ten."
        },
        "correct": false
       }
@@ -1644,23 +1637,23 @@
          "p": "wǒ"
         },
         {
-         "t": "很",
-         "p": "hěn"
+         "t": "每天",
+         "p": "měitiān"
         },
         {
-         "t": "累",
-         "p": "lèi"
+         "t": "休息",
+         "p": "xiūxi"
         },
         {
          "t": "。",
          "p": ""
         }
        ],
-       "hanzi": "我很累。",
-       "pinyin": "Wǒ hěn lèi.",
+       "hanzi": "我每天休息。",
+       "pinyin": "Wǒ měitiān xiūxi.",
        "meaning": {
-        "ko": "나 피곤해요.",
-        "en": "I am tired."
+        "ko": "저는 매일 쉬어요.",
+        "en": "I rest every day."
        },
        "correct": false
       }
@@ -1725,31 +1718,27 @@
       {
        "tokens": [
         {
+         "t": "周末",
+         "p": "zhōumò"
+        },
+        {
          "t": "我",
          "p": "wǒ"
         },
         {
-         "t": "不",
-         "p": "bù"
-        },
-        {
-         "t": "喝",
-         "p": "hē"
-        },
-        {
-         "t": "水",
-         "p": "shuǐ"
+         "t": "上班",
+         "p": "shàngbān"
         },
         {
          "t": "。",
          "p": ""
         }
        ],
-       "hanzi": "我不喝水。",
-       "pinyin": "Wǒ bù hē shuǐ.",
+       "hanzi": "周末我上班。",
+       "pinyin": "Zhōumò wǒ shàngbān.",
        "meaning": {
-        "ko": "저는 물을 안 마셔요.",
-        "en": "I don't drink water."
+        "ko": "주말에도 출근해요.",
+        "en": "I go to work on weekends too."
        },
        "correct": false
       }
@@ -1851,23 +1840,27 @@
          "p": "wǒ"
         },
         {
-         "t": "很",
-         "p": "hěn"
+         "t": "不",
+         "p": "bù"
         },
         {
-         "t": "累",
-         "p": "lèi"
+         "t": "看",
+         "p": "kàn"
+        },
+        {
+         "t": "电影",
+         "p": "diànyǐng"
         },
         {
          "t": "。",
          "p": ""
         }
        ],
-       "hanzi": "我很累。",
-       "pinyin": "Wǒ hěn lèi.",
+       "hanzi": "我不看电影。",
+       "pinyin": "Wǒ bù kàn diànyǐng.",
        "meaning": {
-        "ko": "나 피곤해요.",
-        "en": "I am tired."
+        "ko": "저는 영화를 안 봐요.",
+        "en": "I do not watch movies."
        },
        "correct": false
       }
@@ -1948,27 +1941,27 @@
          "p": "wǒ"
         },
         {
-         "t": "不",
-         "p": "bù"
+         "t": "十",
+         "p": "shí"
         },
         {
-         "t": "喝",
-         "p": "hē"
+         "t": "点",
+         "p": "diǎn"
         },
         {
-         "t": "水",
-         "p": "shuǐ"
+         "t": "结束",
+         "p": "jiéshù"
         },
         {
          "t": "。",
          "p": ""
         }
        ],
-       "hanzi": "我不喝水。",
-       "pinyin": "Wǒ bù hē shuǐ.",
+       "hanzi": "我十点结束。",
+       "pinyin": "Wǒ shí diǎn jiéshù.",
        "meaning": {
-        "ko": "저는 물을 안 마셔요.",
-        "en": "I don't drink water."
+        "ko": "저는 열 시에 끝나요.",
+        "en": "I finish at ten."
        },
        "correct": false
       }
@@ -2074,23 +2067,23 @@
          "p": "wǒ"
         },
         {
-         "t": "很",
-         "p": "hěn"
+         "t": "中午",
+         "p": "zhōngwǔ"
         },
         {
-         "t": "累",
-         "p": "lèi"
+         "t": "上班",
+         "p": "shàngbān"
         },
         {
          "t": "。",
          "p": ""
         }
        ],
-       "hanzi": "我很累。",
-       "pinyin": "Wǒ hěn lèi.",
+       "hanzi": "我中午上班。",
+       "pinyin": "Wǒ zhōngwǔ shàngbān.",
        "meaning": {
-        "ko": "나 피곤해요.",
-        "en": "I am tired."
+        "ko": "저는 점심에 출근해요.",
+        "en": "I go to work at noon."
        },
        "correct": false
       }
@@ -2191,27 +2184,27 @@
          "p": "wǒ"
         },
         {
-         "t": "不",
-         "p": "bù"
+         "t": "每天",
+         "p": "měitiān"
         },
         {
-         "t": "喝",
-         "p": "hē"
+         "t": "早上",
+         "p": "zǎoshang"
         },
         {
-         "t": "水",
-         "p": "shuǐ"
+         "t": "起床",
+         "p": "qǐchuáng"
         },
         {
          "t": "。",
          "p": ""
         }
        ],
-       "hanzi": "我不喝水。",
-       "pinyin": "Wǒ bù hē shuǐ.",
+       "hanzi": "我每天早上起床。",
+       "pinyin": "Wǒ měitiān zǎoshang qǐchuáng.",
        "meaning": {
-        "ko": "저는 물을 안 마셔요.",
-        "en": "I don't drink water."
+        "ko": "저는 매일 아침에 일어나요.",
+        "en": "I get up every morning."
        },
        "correct": false
       }
@@ -2797,7 +2790,7 @@
       },
       {
        "block": "listening",
-       "minutes": 30,
+       "minutes": 20,
        "quizzes": [
         "zh-q1087",
         "zh-q1088",
@@ -3278,12 +3271,12 @@
    ],
    "shadowing": {
     "fixed": [
-     "zh-s8d1-1",
-     "zh-s8d1-2",
-     "zh-s8d1-3",
      "zh-s8d2-1",
      "zh-s8d2-2",
-     "zh-s8d2-3"
+     "zh-s8d2-3",
+     "zh-s8d1-1",
+     "zh-s8d1-2",
+     "zh-s8d1-3"
     ],
     "redoSlots": 3,
     "maxPerDay": 10,
@@ -3414,7 +3407,7 @@
       },
       {
        "block": "listening",
-       "minutes": 30,
+       "minutes": 20,
        "quizzes": [
         "zh-q1107",
         "zh-q1108",
@@ -3900,15 +3893,15 @@
    ],
    "shadowing": {
     "fixed": [
+     "zh-s8d3-1",
+     "zh-s8d3-2",
+     "zh-s8d3-3",
      "zh-s8d1-1",
      "zh-s8d1-2",
      "zh-s8d1-3",
      "zh-s8d2-1",
      "zh-s8d2-2",
-     "zh-s8d2-3",
-     "zh-s8d3-1",
-     "zh-s8d3-2",
-     "zh-s8d3-3"
+     "zh-s8d2-3"
     ],
     "redoSlots": 3,
     "maxPerDay": 10,
@@ -4039,7 +4032,7 @@
       },
       {
        "block": "listening",
-       "minutes": 30,
+       "minutes": 20,
        "quizzes": [
         "zh-q1127",
         "zh-q1128",
@@ -4539,15 +4532,15 @@
    ],
    "shadowing": {
     "fixed": [
+     "zh-s8d4-1",
+     "zh-s8d4-2",
+     "zh-s8d4-3",
      "zh-s8d2-1",
      "zh-s8d2-2",
      "zh-s8d2-3",
      "zh-s8d3-1",
      "zh-s8d3-2",
-     "zh-s8d3-3",
-     "zh-s8d4-1",
-     "zh-s8d4-2",
-     "zh-s8d4-3"
+     "zh-s8d3-3"
     ],
     "redoSlots": 3,
     "maxPerDay": 10,
@@ -4678,7 +4671,7 @@
       },
       {
        "block": "listening",
-       "minutes": 30,
+       "minutes": 20,
        "quizzes": [
         "zh-q1147",
         "zh-q1148",
@@ -5168,15 +5161,15 @@
    ],
    "shadowing": {
     "fixed": [
+     "zh-s8d5-1",
+     "zh-s8d5-2",
+     "zh-s8d5-3",
      "zh-s8d3-1",
      "zh-s8d3-2",
      "zh-s8d3-3",
      "zh-s8d4-1",
      "zh-s8d4-2",
-     "zh-s8d4-3",
-     "zh-s8d5-1",
-     "zh-s8d5-2",
-     "zh-s8d5-3"
+     "zh-s8d4-3"
     ],
     "redoSlots": 3,
     "maxPerDay": 10,
@@ -5307,7 +5300,7 @@
       },
       {
        "block": "listening",
-       "minutes": 30,
+       "minutes": 20,
        "quizzes": [
         "zh-q1167",
         "zh-q1168",
@@ -5711,40 +5704,6 @@
      ],
      "answer": 1,
      "xp": 10
-    },
-    {
-     "id": "zh-w8d6-match",
-     "type": "match_pairs",
-     "pairs": [
-      {
-       "word": "zh-w8d1-1",
-       "hanzi": "几",
-       "pinyin": "jǐ",
-       "meaning": {
-        "ko": "몇",
-        "en": "how many, what"
-       }
-      },
-      {
-       "word": "zh-w8d2-1",
-       "hanzi": "星期",
-       "pinyin": "xīngqī",
-       "meaning": {
-        "ko": "요일, 주",
-        "en": "weekday, week"
-       }
-      },
-      {
-       "word": "zh-w8d3-1",
-       "hanzi": "上午",
-       "pinyin": "shàngwǔ",
-       "meaning": {
-        "ko": "오전",
-        "en": "morning, before noon"
-       }
-      }
-     ],
-     "xp": 15
     }
    ],
    "shadowing": {
@@ -5789,7 +5748,6 @@
        "block": "mini_mock",
        "minutes": 60,
        "quizzes": [
-        "zh-w8d6-match",
         "zh-q1181",
         "zh-q1182",
         "zh-q1183",
@@ -5836,9 +5794,7 @@
        "block": "story_mission",
        "minutes": 60,
        "mission": "zh-m8",
-       "quizzes": [
-        "zh-w8d6-match"
-       ]
+       "quizzes": []
       },
       {
        "block": "review",

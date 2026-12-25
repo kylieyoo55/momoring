@@ -2,8 +2,9 @@
  "meta": {
   "app": "Momoring",
   "language": "zh",
+  "hskVersion": "3.0",
   "scope": "week 3",
-  "version": "2026-12-23",
+  "version": "2026-12-25",
   "nativeLanguages": [
    "ko",
    "en"
@@ -121,13 +122,13 @@
   },
   "zh-w3d2-4": {
    "id": "zh-w3d2-4",
-   "hanzi": "吗",
-   "pinyin": "ma",
+   "hanzi": "一",
+   "pinyin": "yī",
    "meaning": {
-    "ko": "~요? (의문)",
-    "en": "question particle"
+    "ko": "하나, 한",
+    "en": "one"
    },
-   "pos": "particle",
+   "pos": "num",
    "image": "",
    "hsk": 1,
    "week": 3,
@@ -136,7 +137,7 @@
   "zh-w3d3-1": {
    "id": "zh-w3d3-1",
    "hanzi": "想",
-   "pinyin": "xiǎn",
+   "pinyin": "xiǎng",
    "meaning": {
     "ko": "~하고 싶다",
     "en": "to want to"
@@ -164,7 +165,7 @@
   "zh-w3d3-3": {
    "id": "zh-w3d3-3",
    "hanzi": "冰",
-   "pinyin": "bīn",
+   "pinyin": "bīng",
    "meaning": {
     "ko": "얼음, 차가운",
     "en": "ice, iced"
@@ -604,16 +605,16 @@
      "p": "bīng"
     },
     {
-     "t": "美式",
-     "p": "měishì"
+     "t": "美式咖啡",
+     "p": "Měishìkāfēi"
     },
     {
      "t": "。",
      "p": ""
     }
    ],
-   "hanzi": "我要冰美式。",
-   "pinyin": "Wǒ yào bīng měishì.",
+   "hanzi": "我要冰美式咖啡。",
+   "pinyin": "Wǒ yào bīng Měishìkāfēi.",
    "meaning": {
     "ko": "아이스 아메리카노 주세요.",
     "en": "Iced Americano, please."
@@ -1039,16 +1040,16 @@
          "p": "bīng"
         },
         {
-         "t": "美式",
-         "p": "měishì"
+         "t": "美式咖啡",
+         "p": "Měishìkāfēi"
         },
         {
          "t": "。",
          "p": ""
         }
        ],
-       "hanzi": "我要冰美式。",
-       "pinyin": "Wǒ yào bīng měishì.",
+       "hanzi": "我要冰美式咖啡。",
+       "pinyin": "Wǒ yào bīng Měishìkāfēi.",
        "meaning": {
         "ko": "아이스 아메리카노 주세요.",
         "en": "Iced Americano, please."
@@ -1224,12 +1225,8 @@
       {
        "tokens": [
         {
-         "t": "好",
-         "p": "hǎo"
-        },
-        {
-         "t": "的",
-         "p": "de"
+         "t": "好的",
+         "p": "hǎode"
         },
         {
          "t": "，",
@@ -1245,7 +1242,7 @@
         }
        ],
        "hanzi": "好的，谢谢。",
-       "pinyin": "Hǎo de, xièxie.",
+       "pinyin": "Hǎode, xièxie.",
        "meaning": {
         "ko": "좋아요, 감사합니다.",
         "en": "OK, thank you."
@@ -1278,8 +1275,191 @@
   "zh-d3d1": {
    "id": "zh-d3d1",
    "title": {
-    "ko": "커피 주문하기",
-    "en": "Ordering coffee"
+    "ko": "음료 물어보기",
+    "en": "Asking about drinks"
+   },
+   "steps": [
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "喝",
+       "p": "hē"
+      },
+      {
+       "t": "咖啡",
+       "p": "kāfēi"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "你喝咖啡吗？",
+     "pinyin": "Nǐ hē kāfēi ma?",
+     "meaning": {
+      "ko": "커피 마셔요?",
+      "en": "Do you drink coffee?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "不",
+         "p": "bù"
+        },
+        {
+         "t": "喝",
+         "p": "hē"
+        },
+        {
+         "t": "咖啡",
+         "p": "kāfēi"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我不喝咖啡。",
+       "pinyin": "Wǒ bù hē kāfēi.",
+       "meaning": {
+        "ko": "저는 커피를 안 마셔요.",
+        "en": "I do not drink coffee."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "是",
+         "p": "shì"
+        },
+        {
+         "t": "学生",
+         "p": "xuésheng"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我是学生。",
+       "pinyin": "Wǒ shì xuésheng.",
+       "meaning": {
+        "ko": "저는 학생이에요.",
+        "en": "I am a student."
+       },
+       "correct": false
+      }
+     ]
+    },
+    {
+     "speaker": "朋友",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "喝",
+       "p": "hē"
+      },
+      {
+       "t": "什么",
+       "p": "shénme"
+      },
+      {
+       "t": "？",
+       "p": ""
+      }
+     ],
+     "hanzi": "你喝什么？",
+     "pinyin": "Nǐ hē shénme?",
+     "meaning": {
+      "ko": "뭐 마셔요?",
+      "en": "What do you drink?"
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "喝",
+         "p": "hē"
+        },
+        {
+         "t": "茶",
+         "p": "chá"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "我喝茶。",
+       "pinyin": "Wǒ hē chá.",
+       "meaning": {
+        "ko": "저는 차를 마셔요.",
+        "en": "I drink tea."
+       },
+       "correct": true
+      },
+      {
+       "tokens": [
+        {
+         "t": "谢谢",
+         "p": "xièxie"
+        },
+        {
+         "t": "你",
+         "p": "nǐ"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "谢谢你。",
+       "pinyin": "Xièxie nǐ.",
+       "meaning": {
+        "ko": "고마워요.",
+        "en": "Thank you."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d3d2": {
+   "id": "zh-d3d2",
+   "title": {
+    "ko": "커피 한 잔 주문하기",
+    "en": "Ordering one cup of coffee"
    },
    "steps": [
     {
@@ -1322,8 +1502,12 @@
          "p": "yào"
         },
         {
-         "t": "一杯",
-         "p": "yìbēi"
+         "t": "一",
+         "p": "yì"
+        },
+        {
+         "t": "杯",
+         "p": "bēi"
         },
         {
          "t": "咖啡",
@@ -1335,37 +1519,29 @@
         }
        ],
        "hanzi": "我要一杯咖啡。",
-       "pinyin": "Wǒ yào yìbēi kāfēi.",
+       "pinyin": "Wǒ yào yì bēi kāfēi.",
        "meaning": {
         "ko": "커피 한 잔 주세요.",
-        "en": "One coffee, please."
+        "en": "One cup of coffee, please."
        },
        "correct": true
       },
       {
        "tokens": [
         {
-         "t": "我",
-         "p": "wǒ"
-        },
-        {
-         "t": "很",
-         "p": "hěn"
-        },
-        {
-         "t": "累",
-         "p": "lèi"
+         "t": "谢谢",
+         "p": "xièxie"
         },
         {
          "t": "。",
          "p": ""
         }
        ],
-       "hanzi": "我很累。",
-       "pinyin": "Wǒ hěn lèi.",
+       "hanzi": "谢谢。",
+       "pinyin": "Xièxie.",
        "meaning": {
-        "ko": "나 피곤해요.",
-        "en": "I am tired."
+        "ko": "고맙습니다.",
+        "en": "Thank you."
        },
        "correct": false
       }
@@ -1375,31 +1551,105 @@
      "speaker": "店员",
      "tokens": [
       {
-       "t": "要",
-       "p": "yào"
+       "t": "给",
+       "p": "gěi"
       },
       {
-       "t": "热",
-       "p": "rè"
+       "t": "你",
+       "p": "nǐ"
       },
       {
-       "t": "的",
-       "p": "de"
+       "t": "。",
+       "p": ""
+      }
+     ],
+     "hanzi": "给你。",
+     "pinyin": "Gěi nǐ.",
+     "meaning": {
+      "ko": "여기 있어요.",
+      "en": "Here you go."
+     }
+    },
+    {
+     "choose": [
+      {
+       "tokens": [
+        {
+         "t": "谢谢",
+         "p": "xièxie"
+        },
+        {
+         "t": "！",
+         "p": ""
+        }
+       ],
+       "hanzi": "谢谢！",
+       "pinyin": "Xièxie!",
+       "meaning": {
+        "ko": "고맙습니다!",
+        "en": "Thank you!"
+       },
+       "correct": true
       },
       {
-       "t": "吗",
-       "p": "ma"
+       "tokens": [
+        {
+         "t": "对不起",
+         "p": "duìbuqǐ"
+        },
+        {
+         "t": "。",
+         "p": ""
+        }
+       ],
+       "hanzi": "对不起。",
+       "pinyin": "Duìbuqǐ.",
+       "meaning": {
+        "ko": "미안합니다.",
+        "en": "Sorry."
+       },
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  "zh-d3d3": {
+   "id": "zh-d3d3",
+   "title": {
+    "ko": "뜨거운 음료, 차가운 음료",
+    "en": "Hot or iced drinks"
+   },
+   "steps": [
+    {
+     "speaker": "店员",
+     "tokens": [
+      {
+       "t": "你",
+       "p": "nǐ"
+      },
+      {
+       "t": "想",
+       "p": "xiǎng"
+      },
+      {
+       "t": "喝",
+       "p": "hē"
+      },
+      {
+       "t": "什么",
+       "p": "shénme"
       },
       {
        "t": "？",
        "p": ""
       }
      ],
-     "hanzi": "要热的吗？",
-     "pinyin": "Yào rè de ma?",
+     "hanzi": "你想喝什么？",
+     "pinyin": "Nǐ xiǎng hē shénme?",
      "meaning": {
-      "ko": "따뜻한 거 드릴까요, 따뜻한 것로 드릴까요?",
-      "en": "Hot or iced?"
+      "ko": "뭐 마시고 싶어요?",
+      "en": "What would you like to drink?"
      }
     },
     {
@@ -1411,27 +1661,31 @@
          "p": "wǒ"
         },
         {
-         "t": "要",
-         "p": "yào"
+         "t": "想",
+         "p": "xiǎng"
         },
         {
-         "t": "热",
-         "p": "rè"
+         "t": "喝",
+         "p": "hē"
         },
         {
-         "t": "的",
-         "p": "de"
+         "t": "冰",
+         "p": "bīng"
+        },
+        {
+         "t": "美式咖啡",
+         "p": "Měishìkāfēi"
         },
         {
          "t": "。",
          "p": ""
         }
        ],
-       "hanzi": "我要热的。",
-       "pinyin": "Wǒ yào rè de.",
+       "hanzi": "我想喝冰美式咖啡。",
+       "pinyin": "Wǒ xiǎng hē bīng Měishìkāfēi.",
        "meaning": {
-        "ko": "따뜻한 걸로 주세요.",
-        "en": "Hot, please."
+        "ko": "아이스 아메리카노 마시고 싶어요.",
+        "en": "I want to drink an iced Americano."
        },
        "correct": true
       },
@@ -1462,35 +1716,26 @@
        "pinyin": "Wǒ bù hē shuǐ.",
        "meaning": {
         "ko": "저는 물을 안 마셔요.",
-        "en": "I don't drink water."
+        "en": "I do not drink water."
        },
        "correct": false
       }
      ]
-    }
-   ]
-  },
-  "zh-d3d2": {
-   "id": "zh-d3d2",
-   "title": {
-    "ko": "음료 고르기",
-    "en": "Choosing a drink"
-   },
-   "steps": [
+    },
     {
-     "speaker": "朋友",
+     "speaker": "店员",
      "tokens": [
       {
        "t": "你",
        "p": "nǐ"
       },
       {
-       "t": "想",
-       "p": "xiǎng"
+       "t": "要",
+       "p": "yào"
       },
       {
-       "t": "喝",
-       "p": "hē"
+       "t": "热",
+       "p": "rè"
       },
       {
        "t": "茶",
@@ -1505,104 +1750,11 @@
        "p": ""
       }
      ],
-     "hanzi": "你想喝茶吗？",
-     "pinyin": "Nǐ xiǎng hē chá ma?",
+     "hanzi": "你要热茶吗？",
+     "pinyin": "Nǐ yào rè chá ma?",
      "meaning": {
-      "ko": "차 마실래요?",
-      "en": "Do you want some tea?"
-     }
-    },
-    {
-     "choose": [
-      {
-       "tokens": [
-        {
-         "t": "好",
-         "p": "hǎo"
-        },
-        {
-         "t": "的",
-         "p": "de"
-        },
-        {
-         "t": "，",
-         "p": ""
-        },
-        {
-         "t": "谢谢",
-         "p": "xièxie"
-        },
-        {
-         "t": "。",
-         "p": ""
-        }
-       ],
-       "hanzi": "好的，谢谢。",
-       "pinyin": "Hǎo de, xièxie.",
-       "meaning": {
-        "ko": "좋아요, 고마워요.",
-        "en": "OK, thank you."
-       },
-       "correct": true
-      },
-      {
-       "tokens": [
-        {
-         "t": "我",
-         "p": "wǒ"
-        },
-        {
-         "t": "很",
-         "p": "hěn"
-        },
-        {
-         "t": "累",
-         "p": "lèi"
-        },
-        {
-         "t": "。",
-         "p": ""
-        }
-       ],
-       "hanzi": "我很累。",
-       "pinyin": "Wǒ hěn lèi.",
-       "meaning": {
-        "ko": "나 피곤해요.",
-        "en": "I am tired."
-       },
-       "correct": false
-      }
-     ]
-    },
-    {
-     "speaker": "朋友",
-     "tokens": [
-      {
-       "t": "你",
-       "p": "nǐ"
-      },
-      {
-       "t": "喝",
-       "p": "hē"
-      },
-      {
-       "t": "牛奶",
-       "p": "niúnǎi"
-      },
-      {
-       "t": "吗",
-       "p": "ma"
-      },
-      {
-       "t": "？",
-       "p": ""
-      }
-     ],
-     "hanzi": "你喝牛奶吗？",
-     "pinyin": "Nǐ hē niúnǎi ma?",
-     "meaning": {
-      "ko": "우유 마실래요, 물 마실래요?",
-      "en": "Milk or water?"
+      "ko": "따뜻한 차 드릴까요?",
+      "en": "Would you like hot tea?"
      }
     },
     {
@@ -1614,50 +1766,46 @@
          "p": "wǒ"
         },
         {
-         "t": "喝",
-         "p": "hē"
+         "t": "要",
+         "p": "yào"
         },
         {
-         "t": "牛奶",
-         "p": "niúnǎi"
+         "t": "热",
+         "p": "rè"
+        },
+        {
+         "t": "茶",
+         "p": "chá"
         },
         {
          "t": "。",
          "p": ""
         }
        ],
-       "hanzi": "我喝牛奶。",
-       "pinyin": "Wǒ hē niúnǎi.",
+       "hanzi": "我要热茶。",
+       "pinyin": "Wǒ yào rè chá.",
        "meaning": {
-        "ko": "저는 물 마실게요.",
-        "en": "I will drink water."
+        "ko": "네, 따뜻한 차 주세요.",
+        "en": "Yes, hot tea please."
        },
        "correct": true
       },
       {
        "tokens": [
         {
-         "t": "我",
-         "p": "wǒ"
-        },
-        {
-         "t": "很",
-         "p": "hěn"
-        },
-        {
-         "t": "累",
-         "p": "lèi"
+         "t": "没关系",
+         "p": "méiguānxi"
         },
         {
          "t": "。",
          "p": ""
         }
        ],
-       "hanzi": "我很累。",
-       "pinyin": "Wǒ hěn lèi.",
+       "hanzi": "没关系。",
+       "pinyin": "Méiguānxi.",
        "meaning": {
-        "ko": "나 피곤해요.",
-        "en": "I am tired."
+        "ko": "괜찮아요.",
+        "en": "It is OK."
        },
        "correct": false
       }
@@ -1665,11 +1813,11 @@
     }
    ]
   },
-  "zh-d3d3": {
-   "id": "zh-d3d3",
+  "zh-d3d4": {
+   "id": "zh-d3d4",
    "title": {
-    "ko": "간식 고르기",
-    "en": "Choosing a snack"
+    "ko": "우유와 간식 고르기",
+    "en": "Choosing milk and snacks"
    },
    "steps": [
     {
@@ -1708,18 +1856,6 @@
       {
        "tokens": [
         {
-         "t": "好",
-         "p": "hǎo"
-        },
-        {
-         "t": "的",
-         "p": "de"
-        },
-        {
-         "t": "，",
-         "p": ""
-        },
-        {
          "t": "我",
          "p": "wǒ"
         },
@@ -1728,15 +1864,19 @@
          "p": "chī"
         },
         {
+         "t": "苹果",
+         "p": "píngguǒ"
+        },
+        {
          "t": "。",
          "p": ""
         }
        ],
-       "hanzi": "好的，我吃。",
-       "pinyin": "Hǎo de, wǒ chī.",
+       "hanzi": "我吃苹果。",
+       "pinyin": "Wǒ chī píngguǒ.",
        "meaning": {
-        "ko": "좋아요, 먹을게요.",
-        "en": "OK, I will eat it."
+        "ko": "네, 사과 먹을게요.",
+        "en": "Yes, I will eat an apple."
        },
        "correct": true
       },
@@ -1755,19 +1895,19 @@
          "p": "hē"
         },
         {
-         "t": "水",
-         "p": "shuǐ"
+         "t": "咖啡",
+         "p": "kāfēi"
         },
         {
          "t": "。",
          "p": ""
         }
        ],
-       "hanzi": "我不喝水。",
-       "pinyin": "Wǒ bù hē shuǐ.",
+       "hanzi": "我不喝咖啡。",
+       "pinyin": "Wǒ bù hē kāfēi.",
        "meaning": {
-        "ko": "저는 물을 안 마셔요.",
-        "en": "I don't drink water."
+        "ko": "저는 커피를 안 마셔요.",
+        "en": "I do not drink coffee."
        },
        "correct": false
       }
@@ -1777,12 +1917,20 @@
      "speaker": "朋友",
      "tokens": [
       {
-       "t": "要",
-       "p": "yào"
+       "t": "你",
+       "p": "nǐ"
       },
       {
-       "t": "面包",
-       "p": "miànbāo"
+       "t": "想",
+       "p": "xiǎng"
+      },
+      {
+       "t": "喝",
+       "p": "hē"
+      },
+      {
+       "t": "牛奶",
+       "p": "niúnǎi"
       },
       {
        "t": "吗",
@@ -1793,11 +1941,11 @@
        "p": ""
       }
      ],
-     "hanzi": "要面包吗？",
-     "pinyin": "Yào miànbāo ma?",
+     "hanzi": "你想喝牛奶吗？",
+     "pinyin": "Nǐ xiǎng hē niúnǎi ma?",
      "meaning": {
-      "ko": "빵도 더 드릴까요?",
-      "en": "Do you want some bread too?"
+      "ko": "우유 마실래요?",
+      "en": "Do you want to drink milk?"
      }
     },
     {
@@ -1805,16 +1953,16 @@
       {
        "tokens": [
         {
-         "t": "不",
-         "p": "bù"
+         "t": "我",
+         "p": "wǒ"
         },
         {
          "t": "要",
          "p": "yào"
         },
         {
-         "t": "了",
-         "p": "le"
+         "t": "牛奶",
+         "p": "niúnǎi"
         },
         {
          "t": "，",
@@ -1829,11 +1977,11 @@
          "p": ""
         }
        ],
-       "hanzi": "不要了，谢谢。",
-       "pinyin": "Bù yào le, xièxie.",
+       "hanzi": "我要牛奶，谢谢。",
+       "pinyin": "Wǒ yào niúnǎi, xièxie.",
        "meaning": {
-        "ko": "이제 됐어요, 고마워요.",
-        "en": "No more, thank you."
+        "ko": "우유 주세요, 고마워요.",
+        "en": "Milk please, thank you."
        },
        "correct": true
       },
@@ -1844,23 +1992,23 @@
          "p": "wǒ"
         },
         {
-         "t": "很",
-         "p": "hěn"
+         "t": "吃",
+         "p": "chī"
         },
         {
-         "t": "累",
-         "p": "lèi"
+         "t": "面包",
+         "p": "miànbāo"
         },
         {
          "t": "。",
          "p": ""
         }
        ],
-       "hanzi": "我很累。",
-       "pinyin": "Wǒ hěn lèi.",
+       "hanzi": "我吃面包。",
+       "pinyin": "Wǒ chī miànbāo.",
        "meaning": {
-        "ko": "나 피곤해요.",
-        "en": "I am tired."
+        "ko": "저는 빵을 먹어요.",
+        "en": "I eat bread."
        },
        "correct": false
       }
@@ -1868,38 +2016,42 @@
     }
    ]
   },
-  "zh-d3d4": {
-   "id": "zh-d3d4",
+  "zh-d3d5": {
+   "id": "zh-d3d5",
    "title": {
-    "ko": "가격 묻기",
-    "en": "Asking the price"
+    "ko": "사이즈와 가격 묻기",
+    "en": "Asking size and price"
    },
    "steps": [
     {
      "speaker": "店员",
      "tokens": [
       {
-       "t": "这个",
-       "p": "zhège"
+       "t": "你",
+       "p": "nǐ"
       },
       {
-       "t": "多少钱",
-       "p": "duōshao"
+       "t": "要",
+       "p": "yào"
       },
       {
-       "t": "qián",
-       "p": ""
+       "t": "中杯",
+       "p": "zhōngbēi"
+      },
+      {
+       "t": "吗",
+       "p": "ma"
       },
       {
        "t": "？",
        "p": ""
       }
      ],
-     "hanzi": "这个多少钱qián？",
-     "pinyin": "Zhège duōshaoqián?",
+     "hanzi": "你要中杯吗？",
+     "pinyin": "Nǐ yào zhōngbēi ma?",
      "meaning": {
-      "ko": "이거 얼마예요?",
-      "en": "How much is this?"
+      "ko": "중간 사이즈로 드릴까요?",
+      "en": "Would you like a medium?"
      }
     },
     {
@@ -1907,23 +2059,27 @@
       {
        "tokens": [
         {
-         "t": "多少钱",
-         "p": "duōshao"
+         "t": "好的",
+         "p": "hǎode"
         },
         {
-         "t": "qián",
+         "t": "，",
          "p": ""
         },
         {
-         "t": "？",
+         "t": "中杯",
+         "p": "zhōngbēi"
+        },
+        {
+         "t": "。",
          "p": ""
         }
        ],
-       "hanzi": "多少钱qián？",
-       "pinyin": "Duōshaoqián?",
+       "hanzi": "好的，中杯。",
+       "pinyin": "Hǎode, zhōngbēi.",
        "meaning": {
-        "ko": "얼마예요?",
-        "en": "How much?"
+        "ko": "네, 중간 사이즈요.",
+        "en": "OK, a medium."
        },
        "correct": true
       },
@@ -1955,205 +2111,6 @@
        "meaning": {
         "ko": "저는 물을 안 마셔요.",
         "en": "I don't drink water."
-       },
-       "correct": false
-      }
-     ]
-    },
-    {
-     "speaker": "店员",
-     "tokens": [
-      {
-       "t": "三",
-       "p": "sān"
-      },
-      {
-       "t": "块",
-       "p": "kuài"
-      },
-      {
-       "t": "，",
-       "p": ""
-      },
-      {
-       "t": "谢谢",
-       "p": "xièxie"
-      },
-      {
-       "t": "。",
-       "p": ""
-      }
-     ],
-     "hanzi": "三块，谢谢。",
-     "pinyin": "Sān kuài, xièxie.",
-     "meaning": {
-      "ko": "3위안이에요, 감사합니다.",
-      "en": "Three yuan, thank you."
-     }
-    },
-    {
-     "choose": [
-      {
-       "tokens": [
-        {
-         "t": "好",
-         "p": "hǎo"
-        },
-        {
-         "t": "的",
-         "p": "de"
-        },
-        {
-         "t": "，",
-         "p": ""
-        },
-        {
-         "t": "给",
-         "p": "gěi"
-        },
-        {
-         "t": "你",
-         "p": "nǐ"
-        },
-        {
-         "t": "。",
-         "p": ""
-        }
-       ],
-       "hanzi": "好的，给你。",
-       "pinyin": "Hǎo de, gěi nǐ.",
-       "meaning": {
-        "ko": "네, 여기 있어요.",
-        "en": "OK, here you are."
-       },
-       "correct": true
-      },
-      {
-       "tokens": [
-        {
-         "t": "我",
-         "p": "wǒ"
-        },
-        {
-         "t": "很",
-         "p": "hěn"
-        },
-        {
-         "t": "累",
-         "p": "lèi"
-        },
-        {
-         "t": "。",
-         "p": ""
-        }
-       ],
-       "hanzi": "我很累。",
-       "pinyin": "Wǒ hěn lèi.",
-       "meaning": {
-        "ko": "나 피곤해요.",
-        "en": "I am tired."
-       },
-       "correct": false
-      }
-     ]
-    }
-   ]
-  },
-  "zh-d3d5": {
-   "id": "zh-d3d5",
-   "title": {
-    "ko": "작은 컵 주문하기",
-    "en": "Ordering a small cup"
-   },
-   "steps": [
-    {
-     "speaker": "店员",
-     "tokens": [
-      {
-       "t": "要",
-       "p": "yào"
-      },
-      {
-       "t": "小",
-       "p": "xiǎo"
-      },
-      {
-       "t": "杯",
-       "p": "bēi"
-      },
-      {
-       "t": "吗",
-       "p": "ma"
-      },
-      {
-       "t": "？",
-       "p": ""
-      }
-     ],
-     "hanzi": "要小杯吗？",
-     "pinyin": "Yào xiǎo bēi ma?",
-     "meaning": {
-      "ko": "작은 컵이요, 중간 컵이요?",
-      "en": "Small or medium?"
-     }
-    },
-    {
-     "choose": [
-      {
-       "tokens": [
-        {
-         "t": "我",
-         "p": "wǒ"
-        },
-        {
-         "t": "要",
-         "p": "yào"
-        },
-        {
-         "t": "小",
-         "p": "xiǎo"
-        },
-        {
-         "t": "杯",
-         "p": "bēi"
-        },
-        {
-         "t": "。",
-         "p": ""
-        }
-       ],
-       "hanzi": "我要小杯。",
-       "pinyin": "Wǒ yào xiǎo bēi.",
-       "meaning": {
-        "ko": "작은 컵으로 주세요.",
-        "en": "A small cup, please."
-       },
-       "correct": true
-      },
-      {
-       "tokens": [
-        {
-         "t": "我",
-         "p": "wǒ"
-        },
-        {
-         "t": "很",
-         "p": "hěn"
-        },
-        {
-         "t": "累",
-         "p": "lèi"
-        },
-        {
-         "t": "。",
-         "p": ""
-        }
-       ],
-       "hanzi": "我很累。",
-       "pinyin": "Wǒ hěn lèi.",
-       "meaning": {
-        "ko": "나 피곤해요.",
-        "en": "I am tired."
        },
        "correct": false
       }
@@ -2171,31 +2128,23 @@
        "p": ""
       },
       {
-       "t": "想",
-       "p": "xiǎng"
+       "t": "给",
+       "p": "gěi"
       },
       {
-       "t": "吃",
-       "p": "chī"
+       "t": "你",
+       "p": "nǐ"
       },
       {
-       "t": "面包",
-       "p": "miànbāo"
-      },
-      {
-       "t": "吗",
-       "p": "ma"
-      },
-      {
-       "t": "？",
+       "t": "。",
        "p": ""
       }
      ],
-     "hanzi": "好的，想吃面包吗？",
-     "pinyin": "Hǎode, xiǎng chī miànbāo ma?",
+     "hanzi": "好的，给你。",
+     "pinyin": "Hǎode, gěi nǐ.",
      "meaning": {
-      "ko": "네, 빵도 드릴까요?",
-      "en": "OK, would you like bread?"
+      "ko": "네, 여기 있어요.",
+      "en": "OK, here you go."
      }
     },
     {
@@ -2203,54 +2152,38 @@
       {
        "tokens": [
         {
-         "t": "好",
-         "p": "hǎo"
+         "t": "多少钱",
+         "p": "duōshaoqián"
         },
         {
-         "t": "的",
-         "p": "de"
-        },
-        {
-         "t": "。",
+         "t": "？",
          "p": ""
         }
        ],
-       "hanzi": "好的。",
-       "pinyin": "Hǎo de.",
+       "hanzi": "多少钱？",
+       "pinyin": "Duōshaoqián?",
        "meaning": {
-        "ko": "좋아요.",
-        "en": "Sure."
+        "ko": "얼마예요?",
+        "en": "How much is it?"
        },
        "correct": true
       },
       {
        "tokens": [
         {
-         "t": "我",
-         "p": "wǒ"
-        },
-        {
-         "t": "不",
-         "p": "bù"
-        },
-        {
-         "t": "喝",
-         "p": "hē"
-        },
-        {
-         "t": "水",
-         "p": "shuǐ"
+         "t": "没关系",
+         "p": "méiguānxi"
         },
         {
          "t": "。",
          "p": ""
         }
        ],
-       "hanzi": "我不喝水。",
-       "pinyin": "Wǒ bù hē shuǐ.",
+       "hanzi": "没关系。",
+       "pinyin": "Méiguānxi.",
        "meaning": {
-        "ko": "저는 물을 안 마셔요.",
-        "en": "I don't drink water."
+        "ko": "괜찮아요.",
+        "en": "It is OK."
        },
        "correct": false
       }
@@ -2453,7 +2386,7 @@
       {
        "word": "zh-w3d3-3",
        "hanzi": "冰",
-       "pinyin": "bīn"
+       "pinyin": "bīng"
       }
      ],
      "answer": 1,
@@ -2477,7 +2410,7 @@
       {
        "word": "zh-w3d3-1",
        "hanzi": "想",
-       "pinyin": "xiǎn"
+       "pinyin": "xiǎng"
       },
       {
        "word": "zh-w3d4-2",
@@ -2555,7 +2488,7 @@
      "blocks": [
       "shuǐ",
       "hē",
-      "zhōn"
+      "zhōng"
      ],
      "answer": [
       "hē"
@@ -2829,7 +2762,7 @@
       },
       {
        "block": "listening",
-       "minutes": 30,
+       "minutes": 20,
        "quizzes": [
         "zh-q0287",
         "zh-q0288",
@@ -3007,7 +2940,7 @@
      "prompt": {
       "word": "zh-w3d2-4"
      },
-     "audio": "吗",
+     "audio": "一",
      "options": [
       {
        "meaning": {
@@ -3023,8 +2956,8 @@
       },
       {
        "meaning": {
-        "ko": "~요? (의문)",
-        "en": "question particle"
+        "ko": "하나, 한",
+        "en": "one"
        }
       },
       {
@@ -3094,7 +3027,7 @@
       {
        "word": "zh-w3d3-1",
        "hanzi": "想",
-       "pinyin": "xiǎn"
+       "pinyin": "xiǎng"
       },
       {
        "word": "zh-w3d2-3",
@@ -3126,11 +3059,11 @@
     {
      "id": "zh-q0308",
      "type": "pick_tone",
-     "audio": "吗",
+     "audio": "一",
      "show": {
-      "hanzi": "吗"
+      "hanzi": "一"
      },
-     "syllable": "ma",
+     "syllable": "yī",
      "options": [
       1,
       2,
@@ -3138,7 +3071,7 @@
       4,
       5
      ],
-     "answer": 5,
+     "answer": 1,
      "xp": 10
     },
     {
@@ -3162,18 +3095,18 @@
     {
      "id": "zh-q0310",
      "type": "pinyin_dictation",
-     "audio": "吗",
+     "audio": "一",
      "blocks": [
       "fēi",
-      "gguǒ",
-      "ma"
+      "guǒ",
+      "yī"
      ],
      "answer": [
-      "ma"
+      "yī"
      ],
      "reveal": {
-      "hanzi": "吗",
-      "pinyin": "ma"
+      "hanzi": "一",
+      "pinyin": "yī"
      },
      "xp": 10
     },
@@ -3291,8 +3224,8 @@
       },
       {
        "word": "zh-w3d2-4",
-       "hanzi": "吗",
-       "pinyin": "ma"
+       "hanzi": "一",
+       "pinyin": "yī"
       },
       {
        "word": "zh-w3d2-2",
@@ -3324,14 +3257,14 @@
    ],
    "shadowing": {
     "fixed": [
-     "zh-s3d1-1",
-     "zh-s3d1-2",
-     "zh-s3d1-3",
-     "zh-s3d1-4",
      "zh-s3d2-1",
      "zh-s3d2-2",
      "zh-s3d2-3",
-     "zh-s3d2-4"
+     "zh-s3d2-4",
+     "zh-s3d1-1",
+     "zh-s3d1-2",
+     "zh-s3d1-3",
+     "zh-s3d1-4"
     ],
     "redoSlots": 3,
     "maxPerDay": 10,
@@ -3463,7 +3396,7 @@
       },
       {
        "block": "listening",
-       "minutes": 30,
+       "minutes": 20,
        "quizzes": [
         "zh-q0307",
         "zh-q0308",
@@ -3591,8 +3524,8 @@
       },
       {
        "meaning": {
-        "ko": "~요? (의문)",
-        "en": "question particle"
+        "ko": "하나, 한",
+        "en": "one"
        }
       }
      ],
@@ -3689,7 +3622,7 @@
       {
        "word": "zh-w3d3-1",
        "hanzi": "想",
-       "pinyin": "xiǎn"
+       "pinyin": "xiǎng"
       },
       {
        "word": "zh-w3d4-3",
@@ -3733,7 +3666,7 @@
       {
        "word": "zh-w3d3-3",
        "hanzi": "冰",
-       "pinyin": "bīn"
+       "pinyin": "bīng"
       }
      ],
      "answer": 3,
@@ -3803,16 +3736,16 @@
      "type": "pinyin_dictation",
      "audio": "想",
      "blocks": [
-      "xiǎn",
-      "pín",
+      "xiǎng",
+      "píng",
       "xiǎo"
      ],
      "answer": [
-      "xiǎn"
+      "xiǎng"
      ],
      "reveal": {
       "hanzi": "想",
-      "pinyin": "xiǎn"
+      "pinyin": "xiǎng"
      },
      "xp": 10
     },
@@ -3871,8 +3804,8 @@
        "p": "wǒ"
       },
       {
-       "t": "美式",
-       "p": "měishì"
+       "t": "美式咖啡",
+       "p": "Měishìkāfēi"
       },
       {
        "t": "要",
@@ -3883,7 +3816,7 @@
       "我",
       "要",
       "冰",
-      "美式"
+      "美式咖啡"
      ],
      "sentence": "zh-s3d3-2",
      "xp": 15
@@ -3921,7 +3854,7 @@
       {
        "word": "zh-w3d3-1",
        "hanzi": "想",
-       "pinyin": "xiǎn"
+       "pinyin": "xiǎng"
       },
       {
        "word": "zh-w3d3-2",
@@ -3936,7 +3869,7 @@
       {
        "word": "zh-w3d3-3",
        "hanzi": "冰",
-       "pinyin": "bīn"
+       "pinyin": "bīng"
       }
      ],
      "answer": 0,
@@ -3958,18 +3891,16 @@
    ],
    "shadowing": {
     "fixed": [
+     "zh-s3d3-1",
+     "zh-s3d3-2",
+     "zh-s3d3-3",
+     "zh-s3d3-4",
      "zh-s3d1-1",
      "zh-s3d1-2",
      "zh-s3d1-3",
      "zh-s3d1-4",
      "zh-s3d2-1",
-     "zh-s3d2-2",
-     "zh-s3d2-3",
-     "zh-s3d2-4",
-     "zh-s3d3-1",
-     "zh-s3d3-2",
-     "zh-s3d3-3",
-     "zh-s3d3-4"
+     "zh-s3d2-2"
     ],
     "redoSlots": 3,
     "maxPerDay": 10,
@@ -4101,7 +4032,7 @@
       },
       {
        "block": "listening",
-       "minutes": 30,
+       "minutes": 20,
        "quizzes": [
         "zh-q0327",
         "zh-q0328",
@@ -4361,7 +4292,7 @@
       {
        "word": "zh-w3d3-3",
        "hanzi": "冰",
-       "pinyin": "bīn"
+       "pinyin": "bīng"
       },
       {
        "word": "zh-w3d4-3",
@@ -4583,18 +4514,16 @@
    ],
    "shadowing": {
     "fixed": [
-     "zh-s3d2-1",
-     "zh-s3d2-2",
-     "zh-s3d2-3",
-     "zh-s3d2-4",
-     "zh-s3d3-1",
-     "zh-s3d3-2",
-     "zh-s3d3-3",
-     "zh-s3d3-4",
      "zh-s3d4-1",
      "zh-s3d4-2",
      "zh-s3d4-3",
-     "zh-s3d4-4"
+     "zh-s3d4-4",
+     "zh-s3d2-3",
+     "zh-s3d2-4",
+     "zh-s3d2-1",
+     "zh-s3d2-2",
+     "zh-s3d3-1",
+     "zh-s3d3-2"
     ],
     "redoSlots": 3,
     "maxPerDay": 10,
@@ -4726,7 +4655,7 @@
       },
       {
        "block": "listening",
-       "minutes": 30,
+       "minutes": 20,
        "quizzes": [
         "zh-q0347",
         "zh-q0348",
@@ -4926,8 +4855,8 @@
       },
       {
        "meaning": {
-        "ko": "~요? (의문)",
-        "en": "question particle"
+        "ko": "하나, 한",
+        "en": "one"
        }
       }
      ],
@@ -4947,7 +4876,7 @@
       {
        "word": "zh-w3d3-1",
        "hanzi": "想",
-       "pinyin": "xiǎn"
+       "pinyin": "xiǎng"
       },
       {
        "word": "zh-w3d5-1",
@@ -5009,7 +4938,7 @@
      "show": {
       "hanzi": "中"
      },
-     "syllable": "zhōn",
+     "syllable": "zhōng",
      "options": [
       1,
       2,
@@ -5043,13 +4972,13 @@
      "type": "pinyin_dictation",
      "audio": "中杯",
      "blocks": [
-      "zhōn",
-      "shì",
-      "gbēi"
+      "zhōng",
+      "duō",
+      "bēi"
      ],
      "answer": [
-      "zhōn",
-      "gbēi"
+      "zhōng",
+      "bēi"
      ],
      "reveal": {
       "hanzi": "中杯",
@@ -5064,8 +4993,8 @@
      "blocks": [
       "qián",
       "duō",
-      "bāo",
-      "shao"
+      "shao",
+      "bēi"
      ],
      "answer": [
       "duō",
@@ -5139,9 +5068,9 @@
      },
      "options": [
       {
-       "word": "zh-w3d5-1",
-       "hanzi": "小",
-       "pinyin": "xiǎo"
+       "word": "zh-w3d5-4",
+       "hanzi": "多少钱",
+       "pinyin": "duōshaoqián"
       },
       {
        "word": "zh-w3d5-3",
@@ -5149,14 +5078,14 @@
        "pinyin": "hǎode"
       },
       {
-       "word": "zh-w3d5-4",
-       "hanzi": "多少钱",
-       "pinyin": "duōshaoqián"
-      },
-      {
        "word": "zh-w3d5-2",
        "hanzi": "中杯",
        "pinyin": "zhōngbēi"
+      },
+      {
+       "word": "zh-w3d5-1",
+       "hanzi": "小",
+       "pinyin": "xiǎo"
       }
      ],
      "answer": 1,
@@ -5178,18 +5107,16 @@
    ],
    "shadowing": {
     "fixed": [
-     "zh-s3d3-1",
-     "zh-s3d3-2",
-     "zh-s3d3-3",
-     "zh-s3d3-4",
-     "zh-s3d4-1",
-     "zh-s3d4-2",
-     "zh-s3d4-3",
-     "zh-s3d4-4",
      "zh-s3d5-1",
      "zh-s3d5-2",
      "zh-s3d5-3",
-     "zh-s3d5-4"
+     "zh-s3d5-4",
+     "zh-s3d3-3",
+     "zh-s3d3-4",
+     "zh-s3d3-1",
+     "zh-s3d3-2",
+     "zh-s3d4-1",
+     "zh-s3d4-2"
     ],
     "redoSlots": 3,
     "maxPerDay": 10,
@@ -5321,7 +5248,7 @@
       },
       {
        "block": "listening",
-       "minutes": 30,
+       "minutes": 20,
        "quizzes": [
         "zh-q0367",
         "zh-q0368",
@@ -5379,46 +5306,52 @@
      "id": "zh-q0381",
      "type": "choose_meaning",
      "prompt": {
-      "word": "zh-w3d1-2"
+      "word": "zh-w3d2-2"
      },
-     "audio": "茶",
+     "audio": "杯",
      "options": [
       {
        "meaning": {
-        "ko": "커피",
-        "en": "coffee"
+        "ko": "알겠습니다, 좋아요",
+        "en": "okay"
        }
       },
       {
        "meaning": {
-        "ko": "~하고 싶다",
-        "en": "to want to"
+        "ko": "아메리카노",
+        "en": "Americano"
        }
       },
       {
        "meaning": {
-        "ko": "마시다",
-        "en": "to drink"
+        "ko": "잔 (컵을 세는 말)",
+        "en": "cup (measure word)"
        }
       },
       {
        "meaning": {
-        "ko": "차",
-        "en": "tea"
+        "ko": "얼마예요",
+        "en": "how much is it"
        }
       }
      ],
-     "answer": 3,
+     "answer": 2,
      "xp": 10
     },
     {
      "id": "zh-q0382",
      "type": "choose_meaning",
      "prompt": {
-      "word": "zh-w3d1-4"
+      "word": "zh-w3d1-2"
      },
-     "audio": "喝",
+     "audio": "茶",
      "options": [
+      {
+       "meaning": {
+        "ko": "물",
+        "en": "water"
+       }
+      },
       {
        "meaning": {
         "ko": "차",
@@ -5427,20 +5360,14 @@
       },
       {
        "meaning": {
-        "ko": "마시다",
-        "en": "to drink"
+        "ko": "중간 크기 컵 (톨)",
+        "en": "medium cup (tall)"
        }
       },
       {
        "meaning": {
-        "ko": "원하다, 주세요",
-        "en": "to want"
-       }
-      },
-      {
-       "meaning": {
-        "ko": "알겠습니다, 좋아요",
-        "en": "okay"
+        "ko": "아메리카노",
+        "en": "Americano"
        }
       }
      ],
@@ -5458,14 +5385,14 @@
      },
      "options": [
       {
-       "word": "zh-w3d1-3",
-       "hanzi": "水",
-       "pinyin": "shuǐ"
+       "word": "zh-w3d3-2",
+       "hanzi": "热",
+       "pinyin": "rè"
       },
       {
-       "word": "zh-w3d3-3",
-       "hanzi": "冰",
-       "pinyin": "bīn"
+       "word": "zh-w3d5-1",
+       "hanzi": "小",
+       "pinyin": "xiǎo"
       },
       {
        "word": "zh-w3d5-3",
@@ -5473,9 +5400,9 @@
        "pinyin": "hǎode"
       },
       {
-       "word": "zh-w3d2-4",
-       "hanzi": "吗",
-       "pinyin": "ma"
+       "word": "zh-w3d1-3",
+       "hanzi": "水",
+       "pinyin": "shuǐ"
       }
      ],
      "answer": 2,
@@ -5486,30 +5413,30 @@
      "type": "choose_word",
      "prompt": {
       "meaning": {
-       "ko": "얼음, 차가운",
-       "en": "ice, iced"
+       "ko": "얼마예요",
+       "en": "how much is it"
       }
      },
      "options": [
       {
+       "word": "zh-w3d5-4",
+       "hanzi": "多少钱",
+       "pinyin": "duōshaoqián"
+      },
+      {
+       "word": "zh-w3d4-4",
+       "hanzi": "吃",
+       "pinyin": "chī"
+      },
+      {
+       "word": "zh-w3d2-3",
+       "hanzi": "给",
+       "pinyin": "gěi"
+      },
+      {
        "word": "zh-w3d3-3",
        "hanzi": "冰",
-       "pinyin": "bīn"
-      },
-      {
-       "word": "zh-w3d2-4",
-       "hanzi": "吗",
-       "pinyin": "ma"
-      },
-      {
-       "word": "zh-w3d5-1",
-       "hanzi": "小",
-       "pinyin": "xiǎo"
-      },
-      {
-       "word": "zh-w3d1-4",
-       "hanzi": "喝",
-       "pinyin": "hē"
+       "pinyin": "bīng"
       }
      ],
      "answer": 0,
@@ -5518,11 +5445,11 @@
     {
      "id": "zh-q0385",
      "type": "listen_true_false",
-     "audio": "他不吃苹果。",
-     "sentence": "zh-s3d4-4",
+     "audio": "我要冰美式咖啡。",
+     "sentence": "zh-s3d3-2",
      "statement": {
-      "ko": "그는 사과를 안 먹어요.",
-      "en": "He doesn't eat apples."
+      "ko": "아이스 아메리카노 주세요.",
+      "en": "Iced Americano, please."
      },
      "answer": true,
      "xp": 10
@@ -5530,11 +5457,11 @@
     {
      "id": "zh-q0386",
      "type": "listen_true_false",
-     "audio": "你想吃什么？",
-     "sentence": "zh-s3d4-2",
+     "audio": "一杯咖啡多少钱？",
+     "sentence": "zh-s3d5-4",
      "statement": {
-      "ko": "차 한 잔 주세요.",
-      "en": "I'd like a cup of tea."
+      "ko": "저는 커피를 마셔요.",
+      "en": "I drink coffee."
      },
      "answer": false,
      "xp": 10
@@ -5544,20 +5471,20 @@
      "type": "fill_blank",
      "tokens": [
       {
-       "t": "他",
-       "p": "tā"
-      },
-      {
-       "t": "不",
-       "p": "bù"
+       "t": "我",
+       "p": "wǒ"
       },
       {
        "t": "＿＿",
        "p": "＿＿"
       },
       {
-       "t": "苹果",
-       "p": "píngguǒ"
+       "t": "冰",
+       "p": "bīng"
+      },
+      {
+       "t": "美式咖啡",
+       "p": "Měishìkāfēi"
       },
       {
        "t": "。",
@@ -5565,33 +5492,33 @@
       }
      ],
      "meaning": {
-      "ko": "그는 사과를 안 먹어요.",
-      "en": "He doesn't eat apples."
+      "ko": "아이스 아메리카노 주세요.",
+      "en": "Iced Americano, please."
      },
      "options": [
-      {
-       "word": "zh-w3d5-2",
-       "hanzi": "中杯",
-       "pinyin": "zhōngbēi"
-      },
-      {
-       "word": "zh-w3d4-4",
-       "hanzi": "吃",
-       "pinyin": "chī"
-      },
-      {
-       "word": "zh-w3d3-3",
-       "hanzi": "冰",
-       "pinyin": "bīn"
-      },
       {
        "word": "zh-w3d3-4",
        "hanzi": "美式咖啡",
        "pinyin": "Měishìkāfēi"
+      },
+      {
+       "word": "zh-w3d5-1",
+       "hanzi": "小",
+       "pinyin": "xiǎo"
+      },
+      {
+       "word": "zh-w3d1-2",
+       "hanzi": "茶",
+       "pinyin": "chá"
+      },
+      {
+       "word": "zh-w3d2-1",
+       "hanzi": "要",
+       "pinyin": "yào"
       }
      ],
-     "answer": 1,
-     "sentence": "zh-s3d4-4",
+     "answer": 3,
+     "sentence": "zh-s3d3-2",
      "xp": 15
     },
     {
@@ -5599,20 +5526,20 @@
      "type": "fill_blank",
      "tokens": [
       {
-       "t": "你",
-       "p": "nǐ"
-      },
-      {
        "t": "＿＿",
        "p": "＿＿"
       },
       {
-       "t": "吃",
-       "p": "chī"
+       "t": "杯",
+       "p": "bēi"
       },
       {
-       "t": "什么",
-       "p": "shénme"
+       "t": "咖啡",
+       "p": "kāfēi"
+      },
+      {
+       "t": "多少钱",
+       "p": "duōshaoqián"
       },
       {
        "t": "？",
@@ -5620,33 +5547,33 @@
       }
      ],
      "meaning": {
-      "ko": "뭐 먹고 싶어요?",
-      "en": "What do you want to eat?"
+      "ko": "커피 한 잔에 얼마예요?",
+      "en": "How much is a cup of coffee?"
      },
      "options": [
       {
-       "word": "zh-w3d5-2",
-       "hanzi": "中杯",
-       "pinyin": "zhōngbēi"
+       "word": "zh-w3d4-4",
+       "hanzi": "吃",
+       "pinyin": "chī"
       },
       {
-       "word": "zh-w3d3-3",
-       "hanzi": "冰",
-       "pinyin": "bīn"
+       "word": "zh-w3d3-2",
+       "hanzi": "热",
+       "pinyin": "rè"
       },
       {
-       "word": "zh-w3d5-4",
-       "hanzi": "多少钱",
-       "pinyin": "duōshaoqián"
+       "word": "zh-w3d2-4",
+       "hanzi": "一",
+       "pinyin": "yī"
       },
       {
-       "word": "zh-w3d3-1",
-       "hanzi": "想",
-       "pinyin": "xiǎn"
+       "word": "zh-w3d5-3",
+       "hanzi": "好的",
+       "pinyin": "hǎode"
       }
      ],
-     "answer": 3,
-     "sentence": "zh-s3d4-2",
+     "answer": 2,
+     "sentence": "zh-s3d5-4",
      "xp": 15
     },
     {
@@ -5654,45 +5581,51 @@
      "type": "order_sentence",
      "prompt": {
       "meaning": {
-       "ko": "그는 사과를 안 먹어요.",
-       "en": "He doesn't eat apples."
+       "ko": "아이스 아메리카노 주세요.",
+       "en": "Iced Americano, please."
       }
      },
      "blocks": [
       {
-       "t": "不",
-       "p": "bù"
+       "t": "我",
+       "p": "wǒ"
       },
       {
-       "t": "他",
-       "p": "tā"
+       "t": "冰",
+       "p": "bīng"
       },
       {
-       "t": "苹果",
-       "p": "píngguǒ"
+       "t": "美式咖啡",
+       "p": "Měishìkāfēi"
       },
       {
-       "t": "吃",
-       "p": "chī"
+       "t": "要",
+       "p": "yào"
       }
      ],
      "answer": [
-      "他",
-      "不",
-      "吃",
-      "苹果"
+      "我",
+      "要",
+      "冰",
+      "美式咖啡"
      ],
-     "sentence": "zh-s3d4-4",
+     "sentence": "zh-s3d3-2",
      "xp": 15
     },
     {
      "id": "zh-q0390",
      "type": "choose_meaning",
      "prompt": {
-      "word": "zh-w3d2-3"
+      "word": "zh-w3d5-2"
      },
-     "audio": "给",
+     "audio": "中杯",
      "options": [
+      {
+       "meaning": {
+        "ko": "중간 크기 컵 (톨)",
+        "en": "medium cup (tall)"
+       }
+      },
       {
        "meaning": {
         "ko": "커피",
@@ -5701,8 +5634,8 @@
       },
       {
        "meaning": {
-        "ko": "주다",
-        "en": "to give"
+        "ko": "마시다",
+        "en": "to drink"
        }
       },
       {
@@ -5710,66 +5643,24 @@
         "ko": "아메리카노",
         "en": "Americano"
        }
-      },
-      {
-       "meaning": {
-        "ko": "빵",
-        "en": "bread"
-       }
       }
      ],
-     "answer": 1,
+     "answer": 0,
      "xp": 10
-    },
-    {
-     "id": "zh-w3d6-match",
-     "type": "match_pairs",
-     "pairs": [
-      {
-       "word": "zh-w3d1-1",
-       "hanzi": "咖啡",
-       "pinyin": "kāfēi",
-       "meaning": {
-        "ko": "커피",
-        "en": "coffee"
-       }
-      },
-      {
-       "word": "zh-w3d2-1",
-       "hanzi": "要",
-       "pinyin": "yào",
-       "meaning": {
-        "ko": "원하다, 주세요",
-        "en": "to want"
-       }
-      },
-      {
-       "word": "zh-w3d3-1",
-       "hanzi": "想",
-       "pinyin": "xiǎn",
-       "meaning": {
-        "ko": "~하고 싶다",
-        "en": "to want to"
-       }
-      }
-     ],
-     "xp": 15
     }
    ],
    "shadowing": {
     "fixed": [
+     "zh-s3d4-3",
+     "zh-s3d4-4",
      "zh-s3d3-1",
      "zh-s3d3-2",
      "zh-s3d3-3",
      "zh-s3d3-4",
      "zh-s3d4-1",
      "zh-s3d4-2",
-     "zh-s3d4-3",
-     "zh-s3d4-4",
      "zh-s3d5-1",
-     "zh-s3d5-2",
-     "zh-s3d5-3",
-     "zh-s3d5-4"
+     "zh-s3d5-2"
     ],
     "redoSlots": 3,
     "maxPerDay": 10,
@@ -5801,7 +5692,6 @@
        "block": "mini_mock",
        "minutes": 60,
        "quizzes": [
-        "zh-w3d6-match",
         "zh-q0381",
         "zh-q0382",
         "zh-q0383",
@@ -5848,9 +5738,7 @@
        "block": "story_mission",
        "minutes": 60,
        "mission": "zh-m3",
-       "quizzes": [
-        "zh-w3d6-match"
-       ]
+       "quizzes": []
       },
       {
        "block": "review",

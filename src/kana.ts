@@ -248,6 +248,7 @@ export const nextNode = (k: KanaProgress) => KANA_NODES.find((n) => !k.done.incl
  */
 export type KQ =
   | { kind: 'read' | 'listen' | 'find' | 'pair'; letter: string; opts: string[]; answer: number }
+  | { kind: 'match'; letters: string[] }
   | { kind: 'word'; word: KWord; opts: string[]; answer: number }
   | { kind: 'spell'; word: KWord; tiles: string[] }
   | { kind: 'pick'; pick: KPick; opts: G[]; answer: number };
@@ -291,18 +292,28 @@ const pickQ = (p: KPick): KQ => ({ kind: 'pick', pick: p, ...mixed(p.opts[0], p.
 const poolOf = (node: KNode) => { const i = at(node.id); return KANA_NODES.slice(i > LAST_H ? LAST_H + 1 : 0, i + 1).flatMap((n) => n.letters); };
 const wordsUpTo = (node: KNode) => { const i = at(node.id); return KANA_NODES.slice(i > LAST_H ? LAST_H + 1 : 0, i + 1).flatMap((n) => n.words); };
 
-/** Every new letter four times (three in the long lessons), its words, and older letters that are still weak. */
+/**
+ * Beginner-friendly, fun quiz flow for one Kana lesson:
+ * 1. Match game (tap pairs of letter <-> sound) right after tracing the 5 letters
+ * 2. One crisp listen round + one read round (plus hiragana<->katakana pair on katakana lessons)
+ * 3. Rule picks (if any) + 2–3 easy real words built ONLY from learned letters + up to 2 weak review letters
+ */
 export function lessonQuiz(node: KNode, k: KanaProgress): KQ[] {
   const pool: string[] = poolOf(node), kata = isKata(node.letters[0] ?? '');
   const round = (kind: 'read' | 'listen' | 'find' | 'pair') => shuffle(node.letters).map((l) => letterQ(kind, l, pool));
-  const old = shuffle(pool.filter((l) => !node.letters.includes(l) && k.box[l])).sort((a, b) => k.box[a][0] - k.box[b][0]).slice(0, 5)
+  const matchGame: KQ[] = node.letters.length >= 3 ? [{ kind: 'match', letters: shuffle(node.letters).slice(0, 5) }] : [];
+  const old = shuffle(pool.filter((l) => !node.letters.includes(l) && k.box[l])).sort((a, b) => k.box[a][0] - k.box[b][0]).slice(0, 2)
     .map((l) => letterQ(Math.random() < 0.5 ? 'read' : 'listen', l, pool));
-  const kinds = node.words.map((x) => wordQs(x, wordsUpTo(node), pool));
-  const last = node.letters.length > 6 ? [] : round(kata ? 'read' : 'find');
+  const wordsSample = shuffle(node.words).slice(0, 3);
+  const kinds = wordsSample.map((x) => wordQs(x, wordsUpTo(node), pool));
+  const secondRound = node.letters.length > 6 ? [] : round(kata ? 'pair' : 'read');
   return [
-    ...round('read'), ...round('listen'), ...shuffle(node.picks).map(pickQ),
-    ...shuffle([...kinds.map((x) => x[0]), ...old]), ...round(kata ? 'pair' : 'read'),
-    ...shuffle([...kinds.flatMap((x) => x.slice(1)), ...last]),
+    ...matchGame,
+    ...round('listen'),
+    ...shuffle(node.picks).map(pickQ),
+    ...secondRound,
+    ...shuffle([...kinds.map((x) => x[0]), ...old]),
+    ...shuffle(kinds.slice(0, 2).flatMap((x) => x.slice(1))),
   ];
 }
 export const REVIEW_MAX = 20;

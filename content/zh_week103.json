@@ -2,8 +2,9 @@
  "meta": {
   "app": "Momoring",
   "language": "zh",
+  "hskVersion": "3.0",
   "scope": "week 103",
-  "version": "2026-12-23",
+  "version": "2026-12-25",
   "nativeLanguages": [
    "ko",
    "en"
@@ -715,11 +716,7 @@
     },
     {
      "t": "还没",
-     "p": "hái"
-    },
-    {
-     "t": "méi",
-     "p": ""
+     "p": "hái méi"
     },
     {
      "t": "更新",
@@ -742,8 +739,8 @@
      "p": ""
     }
    ],
-   "hanzi": "我还没méi更新，等一下。",
-   "pinyin": "Wǒ háiméi gēngxīn, děng yíxià.",
+   "hanzi": "我还没更新，等一下。",
+   "pinyin": "Wǒ hái méi gēngxīn, děng yíxià.",
    "meaning": {
     "ko": "아직 업데이트 안 했어요, 잠깐만요.",
     "en": "I haven't updated yet — hang on a moment."
@@ -2941,7 +2938,7 @@
       },
       {
        "block": "listening",
-       "minutes": 30,
+       "minutes": 20,
        "quizzes": [
         "zh-q14447",
         "zh-q14448",
@@ -3468,14 +3465,14 @@
    ],
    "shadowing": {
     "fixed": [
-     "zh-s103d1-1",
-     "zh-s103d1-2",
-     "zh-s103d1-3",
-     "zh-s103d1-4",
      "zh-s103d2-1",
      "zh-s103d2-2",
      "zh-s103d2-3",
-     "zh-s103d2-4"
+     "zh-s103d2-4",
+     "zh-s103d1-1",
+     "zh-s103d1-2",
+     "zh-s103d1-3",
+     "zh-s103d1-4"
     ],
     "redoSlots": 3,
     "maxPerDay": 10,
@@ -3607,7 +3604,7 @@
       },
       {
        "block": "listening",
-       "minutes": 30,
+       "minutes": 20,
        "quizzes": [
         "zh-q14467",
         "zh-q14468",
@@ -4103,18 +4100,16 @@
    ],
    "shadowing": {
     "fixed": [
+     "zh-s103d3-1",
+     "zh-s103d3-2",
+     "zh-s103d3-3",
+     "zh-s103d3-4",
      "zh-s103d1-1",
      "zh-s103d1-2",
      "zh-s103d1-3",
      "zh-s103d1-4",
      "zh-s103d2-1",
-     "zh-s103d2-2",
-     "zh-s103d2-3",
-     "zh-s103d2-4",
-     "zh-s103d3-1",
-     "zh-s103d3-2",
-     "zh-s103d3-3",
-     "zh-s103d3-4"
+     "zh-s103d2-2"
     ],
     "redoSlots": 3,
     "maxPerDay": 10,
@@ -4246,7 +4241,7 @@
       },
       {
        "block": "listening",
-       "minutes": 30,
+       "minutes": 20,
        "quizzes": [
         "zh-q14487",
         "zh-q14488",
@@ -4771,18 +4766,16 @@
    ],
    "shadowing": {
     "fixed": [
-     "zh-s103d2-1",
-     "zh-s103d2-2",
-     "zh-s103d2-3",
-     "zh-s103d2-4",
-     "zh-s103d3-1",
-     "zh-s103d3-2",
-     "zh-s103d3-3",
-     "zh-s103d3-4",
      "zh-s103d4-1",
      "zh-s103d4-2",
      "zh-s103d4-3",
-     "zh-s103d4-4"
+     "zh-s103d4-4",
+     "zh-s103d2-3",
+     "zh-s103d2-4",
+     "zh-s103d2-1",
+     "zh-s103d2-2",
+     "zh-s103d3-1",
+     "zh-s103d3-2"
     ],
     "redoSlots": 3,
     "maxPerDay": 10,
@@ -4914,7 +4907,7 @@
       },
       {
        "block": "listening",
-       "minutes": 30,
+       "minutes": 20,
        "quizzes": [
         "zh-q14507",
         "zh-q14508",
@@ -5339,56 +5332,20 @@
      ],
      "answer": 1,
      "xp": 10
-    },
-    {
-     "id": "zh-w103d5-match",
-     "type": "match_pairs",
-     "pairs": [
-      {
-       "word": "zh-w103d1-1",
-       "hanzi": "流量",
-       "pinyin": "liúliàng",
-       "meaning": {
-        "ko": "데이터",
-        "en": "mobile data"
-       }
-      },
-      {
-       "word": "zh-w103d2-1",
-       "hanzi": "支付宝",
-       "pinyin": "zhīfùbǎo",
-       "meaning": {
-        "ko": "알리페이",
-        "en": "Alipay"
-       }
-      },
-      {
-       "word": "zh-w103d3-1",
-       "hanzi": "更新",
-       "pinyin": "gēngxīn",
-       "meaning": {
-        "ko": "업데이트하다",
-        "en": "update"
-       }
-      }
-     ],
-     "xp": 15
     }
    ],
    "shadowing": {
     "fixed": [
+     "zh-s103d3-3",
+     "zh-s103d3-4",
      "zh-s103d2-1",
      "zh-s103d2-2",
      "zh-s103d2-3",
      "zh-s103d2-4",
      "zh-s103d3-1",
      "zh-s103d3-2",
-     "zh-s103d3-3",
-     "zh-s103d3-4",
      "zh-s103d4-1",
-     "zh-s103d4-2",
-     "zh-s103d4-3",
-     "zh-s103d4-4"
+     "zh-s103d4-2"
     ],
     "redoSlots": 3,
     "maxPerDay": 10,
@@ -5420,7 +5377,6 @@
        "block": "mini_mock",
        "minutes": 60,
        "quizzes": [
-        "zh-w103d5-match",
         "zh-q14521",
         "zh-q14522",
         "zh-q14523",
@@ -5467,9 +5423,7 @@
        "block": "story_mission",
        "minutes": 60,
        "mission": "zh-m103",
-       "quizzes": [
-        "zh-w103d5-match"
-       ]
+       "quizzes": []
       },
       {
        "block": "review",

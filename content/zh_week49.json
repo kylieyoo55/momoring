@@ -2,8 +2,9 @@
  "meta": {
   "app": "Momoring",
   "language": "zh",
+  "hskVersion": "3.0",
   "scope": "week 49",
-  "version": "2026-12-23",
+  "version": "2026-12-25",
   "nativeLanguages": [
    "ko",
    "en"
@@ -1361,11 +1362,7 @@
       },
       {
        "t": "小李",
-       "p": "Xiǎo"
-      },
-      {
-       "t": "Lǐ",
-       "p": ""
+       "p": "Xiǎo Lǐ"
       },
       {
        "t": "要",
@@ -1384,8 +1381,8 @@
        "p": ""
       }
      ],
-     "hanzi": "你知道吗？小李Lǐ要结婚了！",
-     "pinyin": "Nǐ zhīdào ma? XiǎoLǐ yào jiéhūn le!",
+     "hanzi": "你知道吗？小李要结婚了！",
+     "pinyin": "Nǐ zhīdào ma? Xiǎo Lǐ yào jiéhūn le!",
      "meaning": {
       "ko": "너 알아? 샤오리가 결혼한대!",
       "en": "Did you know? Xiao Li is getting married!"
@@ -3124,7 +3121,7 @@
       },
       {
        "block": "listening",
-       "minutes": 30,
+       "minutes": 20,
        "quizzes": [
         "zh-q6887",
         "zh-q6888",
@@ -3629,14 +3626,14 @@
    ],
    "shadowing": {
     "fixed": [
-     "zh-s49d1-1",
-     "zh-s49d1-2",
-     "zh-s49d1-3",
-     "zh-s49d1-4",
      "zh-s49d2-1",
      "zh-s49d2-2",
      "zh-s49d2-3",
-     "zh-s49d2-4"
+     "zh-s49d2-4",
+     "zh-s49d1-1",
+     "zh-s49d1-2",
+     "zh-s49d1-3",
+     "zh-s49d1-4"
     ],
     "redoSlots": 3,
     "maxPerDay": 10,
@@ -3768,7 +3765,7 @@
       },
       {
        "block": "listening",
-       "minutes": 30,
+       "minutes": 20,
        "quizzes": [
         "zh-q6907",
         "zh-q6908",
@@ -4260,18 +4257,16 @@
    ],
    "shadowing": {
     "fixed": [
+     "zh-s49d3-1",
+     "zh-s49d3-2",
+     "zh-s49d3-3",
+     "zh-s49d3-4",
      "zh-s49d1-1",
      "zh-s49d1-2",
      "zh-s49d1-3",
      "zh-s49d1-4",
      "zh-s49d2-1",
-     "zh-s49d2-2",
-     "zh-s49d2-3",
-     "zh-s49d2-4",
-     "zh-s49d3-1",
-     "zh-s49d3-2",
-     "zh-s49d3-3",
-     "zh-s49d3-4"
+     "zh-s49d2-2"
     ],
     "redoSlots": 3,
     "maxPerDay": 10,
@@ -4403,7 +4398,7 @@
       },
       {
        "block": "listening",
-       "minutes": 30,
+       "minutes": 20,
        "quizzes": [
         "zh-q6927",
         "zh-q6928",
@@ -4945,18 +4940,16 @@
    ],
    "shadowing": {
     "fixed": [
-     "zh-s49d2-1",
-     "zh-s49d2-2",
-     "zh-s49d2-3",
-     "zh-s49d2-4",
-     "zh-s49d3-1",
-     "zh-s49d3-2",
-     "zh-s49d3-3",
-     "zh-s49d3-4",
      "zh-s49d4-1",
      "zh-s49d4-2",
      "zh-s49d4-3",
-     "zh-s49d4-4"
+     "zh-s49d4-4",
+     "zh-s49d2-3",
+     "zh-s49d2-4",
+     "zh-s49d2-1",
+     "zh-s49d2-2",
+     "zh-s49d3-1",
+     "zh-s49d3-2"
     ],
     "redoSlots": 3,
     "maxPerDay": 10,
@@ -5088,7 +5081,7 @@
       },
       {
        "block": "listening",
-       "minutes": 30,
+       "minutes": 20,
        "quizzes": [
         "zh-q6947",
         "zh-q6948",
@@ -5603,18 +5596,16 @@
    ],
    "shadowing": {
     "fixed": [
-     "zh-s49d3-1",
-     "zh-s49d3-2",
-     "zh-s49d3-3",
-     "zh-s49d3-4",
-     "zh-s49d4-1",
-     "zh-s49d4-2",
-     "zh-s49d4-3",
-     "zh-s49d4-4",
      "zh-s49d5-1",
      "zh-s49d5-2",
      "zh-s49d5-3",
-     "zh-s49d5-4"
+     "zh-s49d5-4",
+     "zh-s49d3-3",
+     "zh-s49d3-4",
+     "zh-s49d3-1",
+     "zh-s49d3-2",
+     "zh-s49d4-1",
+     "zh-s49d4-2"
     ],
     "redoSlots": 3,
     "maxPerDay": 10,
@@ -5746,7 +5737,7 @@
       },
       {
        "block": "listening",
-       "minutes": 30,
+       "minutes": 20,
        "quizzes": [
         "zh-q6967",
         "zh-q6968",
@@ -6175,56 +6166,20 @@
      ],
      "answer": 0,
      "xp": 10
-    },
-    {
-     "id": "zh-w49d6-match",
-     "type": "match_pairs",
-     "pairs": [
-      {
-       "word": "zh-w49d1-1",
-       "hanzi": "结婚",
-       "pinyin": "jiéhūn",
-       "meaning": {
-        "ko": "결혼하다",
-        "en": "get married"
-       }
-      },
-      {
-       "word": "zh-w49d2-1",
-       "hanzi": "客人",
-       "pinyin": "kèrén",
-       "meaning": {
-        "ko": "손님",
-        "en": "guest"
-       }
-      },
-      {
-       "word": "zh-w49d3-1",
-       "hanzi": "新郎",
-       "pinyin": "xīnláng",
-       "meaning": {
-        "ko": "신랑",
-        "en": "groom"
-       }
-      }
-     ],
-     "xp": 15
     }
    ],
    "shadowing": {
     "fixed": [
+     "zh-s49d4-3",
+     "zh-s49d4-4",
      "zh-s49d3-1",
      "zh-s49d3-2",
      "zh-s49d3-3",
      "zh-s49d3-4",
      "zh-s49d4-1",
      "zh-s49d4-2",
-     "zh-s49d4-3",
-     "zh-s49d4-4",
      "zh-s49d5-1",
-     "zh-s49d5-2",
-     "zh-s49d5-3",
-     "zh-s49d5-4"
+     "zh-s49d5-2"
     ],
     "redoSlots": 3,
     "maxPerDay": 10,
@@ -6256,7 +6211,6 @@
        "block": "mini_mock",
        "minutes": 60,
        "quizzes": [
-        "zh-w49d6-match",
         "zh-q6981",
         "zh-q6982",
         "zh-q6983",
@@ -6303,9 +6257,7 @@
        "block": "story_mission",
        "minutes": 60,
        "mission": "zh-m49",
-       "quizzes": [
-        "zh-w49d6-match"
-       ]
+       "quizzes": []
       },
       {
        "block": "review",

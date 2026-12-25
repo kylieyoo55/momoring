@@ -82,7 +82,7 @@ export default {
       "sentences": [
         { "tok": "大家/dàjiā 一起/yìqǐ 为/wèi 选手/xuǎnshǒu 加油/jiāyóu ！/", "ko": "다 같이 선수들을 응원해요!", "en": "Let's all cheer for the athletes together!" },
         { "tok": "他/tā 的/de 海报/hǎibào 贴/tiē 在/zài 房间/fángjiān 里/lǐ 。/", "ko": "그의 포스터가 벽에 붙어 있어요.", "en": "His poster is up on the wall." },
-        { "tok": "他/tā 这/zhè 次/cì 获奖/huòjiǎng 了/le ， 得到/dédào 一个/yí ge 奖杯/jiǎngbēi 。/", "ko": "그는 이번에 수상해서 트로피를 받았어요.", "en": "He won an award this time and got a trophy." },
+        { "tok": "他/tā 这/zhè 次/cì 获奖/huòjiǎng 了/le ， 得到/dédào 一个/yí_ge 奖杯/jiǎngbēi 。/", "ko": "그는 이번에 수상해서 트로피를 받았어요.", "en": "He won an award this time and got a trophy." },
         { "tok": "选手/xuǎnshǒu 们/men 都/dōu 很/hěn 感动/gǎndòng ， 观众/guānzhòng 也/yě 很/hěn 激动/jīdòng 。/", "ko": "선수들도 감동했고, 관중도 흥분했어요.", "en": "The athletes were moved, and the crowd was thrilled too." }
       ]
     }

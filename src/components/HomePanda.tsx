@@ -7,8 +7,8 @@ import { Bit, Floaty } from './CutePanda';
 const ND = Platform.OS !== 'web'; // the native driver isn't available on web
 /** Layers, their proportions, the shoulder the arm turns around, how far it swings, and how wide the mascot may get. */
 const MASCOTS = {
-  zh: { arm: require('../../assets/img/panda_hi_arm.webp'), body: require('../../assets/img/panda_hi_body.webp'), eyes: require('../../assets/img/panda_hi_eyes.webp'), ar: 740 / 655, pivot: '69% 75%', swing: ['-14deg', '13deg'], label: 'Panda', share: 0.56, max: 212 },
-  ja: { arm: require('../../assets/img/shiba_hi_arm.webp'), body: require('../../assets/img/shiba_hi_body.webp'), eyes: require('../../assets/img/shiba_hi_eyes.webp'), ar: 824 / 844, pivot: '74% 78.4%', swing: ['-8deg', '8deg'], label: 'Shiba', share: 0.5, max: 186 },
+  zh: { arm: require('../../assets/img/panda_hi_arm.webp'), body: require('../../assets/img/panda_hi_body.webp'), eyes: require('../../assets/img/panda_hi_eyes.webp'), ar: 740 / 655, pivot: '69% 75%', swing: ['-14deg', '13deg'], label: 'Panda', share: 0.56, max: 212, maxTablet: 248 },
+  ja: { arm: require('../../assets/img/shiba_hi_arm.webp'), body: require('../../assets/img/shiba_hi_body.webp'), eyes: require('../../assets/img/shiba_hi_eyes.webp'), ar: 824 / 844, pivot: '74% 78.4%', swing: ['-8deg', '8deg'], label: 'Shiba', share: 0.5, max: 186, maxTablet: 218 },
 };
 export type WavingTL = keyof typeof MASCOTS;
 export const hasWaving = (tl: string): tl is WavingTL => tl in MASCOTS;
@@ -25,7 +25,7 @@ const waves = (v: Animated.Value) => Animated.sequence([to(v, 1, 220), to(v, -1,
 
 /** `space` is the width of the header it stands in. */
 export function HomePanda({ tl, space }: { tl: WavingTL; space: number }) {
-  const M = MASCOTS[tl], width = Math.min(space * M.share, M.max), h = width / M.ar;
+  const M = MASCOTS[tl], cap = space >= 560 ? M.maxTablet : M.max, width = Math.min(space * M.share, cap), h = width / M.ar;
   const [enter] = useState(() => new Animated.Value(0));
   const [arm] = useState(() => new Animated.Value(0));
   const [breath] = useState(() => new Animated.Value(0));

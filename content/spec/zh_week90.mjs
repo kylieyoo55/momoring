@@ -81,7 +81,7 @@ export default {
       ],
       "sentences": [
         { "tok": "中国/Zhōngguó 孩子/háizi 从/cóng 小/xiǎo 就/jiù 学/xué 背/bèi 诗/shī 。/", "ko": "중국 아이들은 어릴 때부터 시를 외워요.", "en": "Chinese kids learn poems by heart from a young age." },
-        { "tok": "李白/Lǐ Bái 是/shì 唐朝/Tángcháo 最/zuì 有名/yǒumíng 的/de 诗人/shīrén 。/", "ko": "이백은 당나라에서 가장 유명한 시인이에요.", "en": "Li Bai is the Tang dynasty's most famous poet." },
+        { "tok": "李白/Lǐ_Bái 是/shì 唐朝/Tángcháo 最/zuì 有名/yǒumíng 的/de 诗人/shīrén 。/", "ko": "이백은 당나라에서 가장 유명한 시인이에요.", "en": "Li Bai is the Tang dynasty's most famous poet." },
         { "tok": "关于/guānyú 长城/Chángchéng 有/yǒu 很/hěn 多/duō 传说/chuánshuō 。/", "ko": "만리장성에 관한 전설이 많아요.", "en": "There are many legends about the Great Wall." },
         { "tok": "这个/zhège 故事/gùshi 里/lǐ 的/de 英雄/yīngxióng 保护/bǎohù 了/le 大家/dàjiā 。/", "ko": "이 이야기 속 영웅은 모두를 지켰어요.", "en": "The hero in this story protected everyone." }
       ]

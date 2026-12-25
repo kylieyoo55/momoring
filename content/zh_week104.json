@@ -2,8 +2,9 @@
  "meta": {
   "app": "Momoring",
   "language": "zh",
+  "hskVersion": "3.0",
   "scope": "week 104",
-  "version": "2026-12-23",
+  "version": "2026-12-25",
   "nativeLanguages": [
    "ko",
    "en"
@@ -3071,7 +3072,7 @@
       },
       {
        "block": "listening",
-       "minutes": 30,
+       "minutes": 20,
        "quizzes": [
         "zh-q14587",
         "zh-q14588",
@@ -3592,14 +3593,14 @@
    ],
    "shadowing": {
     "fixed": [
-     "zh-s104d1-1",
-     "zh-s104d1-2",
-     "zh-s104d1-3",
-     "zh-s104d1-4",
      "zh-s104d2-1",
      "zh-s104d2-2",
      "zh-s104d2-3",
-     "zh-s104d2-4"
+     "zh-s104d2-4",
+     "zh-s104d1-1",
+     "zh-s104d1-2",
+     "zh-s104d1-3",
+     "zh-s104d1-4"
     ],
     "redoSlots": 3,
     "maxPerDay": 10,
@@ -3731,7 +3732,7 @@
       },
       {
        "block": "listening",
-       "minutes": 30,
+       "minutes": 20,
        "quizzes": [
         "zh-q14607",
         "zh-q14608",
@@ -4265,18 +4266,16 @@
    ],
    "shadowing": {
     "fixed": [
+     "zh-s104d3-1",
+     "zh-s104d3-2",
+     "zh-s104d3-3",
+     "zh-s104d3-4",
      "zh-s104d1-1",
      "zh-s104d1-2",
      "zh-s104d1-3",
      "zh-s104d1-4",
      "zh-s104d2-1",
-     "zh-s104d2-2",
-     "zh-s104d2-3",
-     "zh-s104d2-4",
-     "zh-s104d3-1",
-     "zh-s104d3-2",
-     "zh-s104d3-3",
-     "zh-s104d3-4"
+     "zh-s104d2-2"
     ],
     "redoSlots": 3,
     "maxPerDay": 10,
@@ -4408,7 +4407,7 @@
       },
       {
        "block": "listening",
-       "minutes": 30,
+       "minutes": 20,
        "quizzes": [
         "zh-q14627",
         "zh-q14628",
@@ -4944,18 +4943,16 @@
    ],
    "shadowing": {
     "fixed": [
-     "zh-s104d2-1",
-     "zh-s104d2-2",
-     "zh-s104d2-3",
-     "zh-s104d2-4",
-     "zh-s104d3-1",
-     "zh-s104d3-2",
-     "zh-s104d3-3",
-     "zh-s104d3-4",
      "zh-s104d4-1",
      "zh-s104d4-2",
      "zh-s104d4-3",
-     "zh-s104d4-4"
+     "zh-s104d4-4",
+     "zh-s104d2-3",
+     "zh-s104d2-4",
+     "zh-s104d2-1",
+     "zh-s104d2-2",
+     "zh-s104d3-1",
+     "zh-s104d3-2"
     ],
     "redoSlots": 3,
     "maxPerDay": 10,
@@ -5087,7 +5084,7 @@
       },
       {
        "block": "listening",
-       "minutes": 30,
+       "minutes": 20,
        "quizzes": [
         "zh-q14647",
         "zh-q14648",
@@ -5498,56 +5495,20 @@
      ],
      "answer": 3,
      "xp": 10
-    },
-    {
-     "id": "zh-w104d5-match",
-     "type": "match_pairs",
-     "pairs": [
-      {
-       "word": "zh-w104d1-1",
-       "hanzi": "回顾",
-       "pinyin": "huígù",
-       "meaning": {
-        "ko": "되돌아보다",
-        "en": "look back on"
-       }
-      },
-      {
-       "word": "zh-w104d2-1",
-       "hanzi": "通过",
-       "pinyin": "tōngguò",
-       "meaning": {
-        "ko": "통과하다",
-        "en": "pass"
-       }
-      },
-      {
-       "word": "zh-w104d3-1",
-       "hanzi": "感谢",
-       "pinyin": "gǎnxiè",
-       "meaning": {
-        "ko": "감사하다",
-        "en": "thank"
-       }
-      }
-     ],
-     "xp": 15
     }
    ],
    "shadowing": {
     "fixed": [
+     "zh-s104d3-3",
+     "zh-s104d3-4",
      "zh-s104d2-1",
      "zh-s104d2-2",
      "zh-s104d2-3",
      "zh-s104d2-4",
      "zh-s104d3-1",
      "zh-s104d3-2",
-     "zh-s104d3-3",
-     "zh-s104d3-4",
      "zh-s104d4-1",
-     "zh-s104d4-2",
-     "zh-s104d4-3",
-     "zh-s104d4-4"
+     "zh-s104d4-2"
     ],
     "redoSlots": 3,
     "maxPerDay": 10,
@@ -5579,7 +5540,6 @@
        "block": "mini_mock",
        "minutes": 60,
        "quizzes": [
-        "zh-w104d5-match",
         "zh-q14661",
         "zh-q14662",
         "zh-q14663",
@@ -5626,9 +5586,7 @@
        "block": "story_mission",
        "minutes": 60,
        "mission": "zh-m104",
-       "quizzes": [
-        "zh-w104d5-match"
-       ]
+       "quizzes": []
       },
       {
        "block": "review",

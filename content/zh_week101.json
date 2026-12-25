@@ -2,8 +2,9 @@
  "meta": {
   "app": "Momoring",
   "language": "zh",
+  "hskVersion": "3.0",
   "scope": "week 101",
-  "version": "2026-12-23",
+  "version": "2026-12-25",
   "nativeLanguages": [
    "ko",
    "en"
@@ -1142,11 +1143,7 @@
     },
     {
      "t": "一个",
-     "p": "yí"
-    },
-    {
-     "t": "ge",
-     "p": ""
+     "p": "yí ge"
     },
     {
      "t": "奖杯",
@@ -1157,8 +1154,8 @@
      "p": ""
     }
    ],
-   "hanzi": "他这次获奖了，得到一个ge奖杯。",
-   "pinyin": "Tā zhè cì huòjiǎng le, dédào yíge jiǎngbēi.",
+   "hanzi": "他这次获奖了，得到一个奖杯。",
+   "pinyin": "Tā zhè cì huòjiǎng le, dédào yí ge jiǎngbēi.",
    "meaning": {
     "ko": "그는 이번에 수상해서 트로피를 받았어요.",
     "en": "He won an award this time and got a trophy."
@@ -3410,7 +3407,7 @@
       },
       {
        "block": "listening",
-       "minutes": 30,
+       "minutes": 20,
        "quizzes": [
         "zh-q14167",
         "zh-q14168",
@@ -3916,14 +3913,14 @@
    ],
    "shadowing": {
     "fixed": [
-     "zh-s101d1-1",
-     "zh-s101d1-2",
-     "zh-s101d1-3",
-     "zh-s101d1-4",
      "zh-s101d2-1",
      "zh-s101d2-2",
      "zh-s101d2-3",
-     "zh-s101d2-4"
+     "zh-s101d2-4",
+     "zh-s101d1-1",
+     "zh-s101d1-2",
+     "zh-s101d1-3",
+     "zh-s101d1-4"
     ],
     "redoSlots": 3,
     "maxPerDay": 10,
@@ -4055,7 +4052,7 @@
       },
       {
        "block": "listening",
-       "minutes": 30,
+       "minutes": 20,
        "quizzes": [
         "zh-q14187",
         "zh-q14188",
@@ -4570,18 +4567,16 @@
    ],
    "shadowing": {
     "fixed": [
+     "zh-s101d3-1",
+     "zh-s101d3-2",
+     "zh-s101d3-3",
+     "zh-s101d3-4",
      "zh-s101d1-1",
      "zh-s101d1-2",
      "zh-s101d1-3",
      "zh-s101d1-4",
      "zh-s101d2-1",
-     "zh-s101d2-2",
-     "zh-s101d2-3",
-     "zh-s101d2-4",
-     "zh-s101d3-1",
-     "zh-s101d3-2",
-     "zh-s101d3-3",
-     "zh-s101d3-4"
+     "zh-s101d2-2"
     ],
     "redoSlots": 3,
     "maxPerDay": 10,
@@ -4713,7 +4708,7 @@
       },
       {
        "block": "listening",
-       "minutes": 30,
+       "minutes": 20,
        "quizzes": [
         "zh-q14207",
         "zh-q14208",
@@ -5251,18 +5246,16 @@
    ],
    "shadowing": {
     "fixed": [
-     "zh-s101d2-1",
-     "zh-s101d2-2",
-     "zh-s101d2-3",
-     "zh-s101d2-4",
-     "zh-s101d3-1",
-     "zh-s101d3-2",
-     "zh-s101d3-3",
-     "zh-s101d3-4",
      "zh-s101d4-1",
      "zh-s101d4-2",
      "zh-s101d4-3",
-     "zh-s101d4-4"
+     "zh-s101d4-4",
+     "zh-s101d2-3",
+     "zh-s101d2-4",
+     "zh-s101d2-1",
+     "zh-s101d2-2",
+     "zh-s101d3-1",
+     "zh-s101d3-2"
     ],
     "redoSlots": 3,
     "maxPerDay": 10,
@@ -5394,7 +5387,7 @@
       },
       {
        "block": "listening",
-       "minutes": 30,
+       "minutes": 20,
        "quizzes": [
         "zh-q14227",
         "zh-q14228",
@@ -5910,18 +5903,16 @@
    ],
    "shadowing": {
     "fixed": [
-     "zh-s101d3-1",
-     "zh-s101d3-2",
-     "zh-s101d3-3",
-     "zh-s101d3-4",
-     "zh-s101d4-1",
-     "zh-s101d4-2",
-     "zh-s101d4-3",
-     "zh-s101d4-4",
      "zh-s101d5-1",
      "zh-s101d5-2",
      "zh-s101d5-3",
-     "zh-s101d5-4"
+     "zh-s101d5-4",
+     "zh-s101d3-3",
+     "zh-s101d3-4",
+     "zh-s101d3-1",
+     "zh-s101d3-2",
+     "zh-s101d4-1",
+     "zh-s101d4-2"
     ],
     "redoSlots": 3,
     "maxPerDay": 10,
@@ -6053,7 +6044,7 @@
       },
       {
        "block": "listening",
-       "minutes": 30,
+       "minutes": 20,
        "quizzes": [
         "zh-q14247",
         "zh-q14248",
@@ -6474,56 +6465,20 @@
      ],
      "answer": 1,
      "xp": 10
-    },
-    {
-     "id": "zh-w101d6-match",
-     "type": "match_pairs",
-     "pairs": [
-      {
-       "word": "zh-w101d1-1",
-       "hanzi": "比赛",
-       "pinyin": "bǐsài",
-       "meaning": {
-        "ko": "경기",
-        "en": "match, competition"
-       }
-      },
-      {
-       "word": "zh-w101d2-1",
-       "hanzi": "选手",
-       "pinyin": "xuǎnshǒu",
-       "meaning": {
-        "ko": "선수",
-        "en": "athlete"
-       }
-      },
-      {
-       "word": "zh-w101d3-1",
-       "hanzi": "热身",
-       "pinyin": "rèshēn",
-       "meaning": {
-        "ko": "준비 운동, 워밍업",
-        "en": "warm up"
-       }
-      }
-     ],
-     "xp": 15
     }
    ],
    "shadowing": {
     "fixed": [
+     "zh-s101d4-3",
+     "zh-s101d4-4",
      "zh-s101d3-1",
      "zh-s101d3-2",
      "zh-s101d3-3",
      "zh-s101d3-4",
      "zh-s101d4-1",
      "zh-s101d4-2",
-     "zh-s101d4-3",
-     "zh-s101d4-4",
      "zh-s101d5-1",
-     "zh-s101d5-2",
-     "zh-s101d5-3",
-     "zh-s101d5-4"
+     "zh-s101d5-2"
     ],
     "redoSlots": 3,
     "maxPerDay": 10,
@@ -6555,7 +6510,6 @@
        "block": "mini_mock",
        "minutes": 60,
        "quizzes": [
-        "zh-w101d6-match",
         "zh-q14261",
         "zh-q14262",
         "zh-q14263",
@@ -6602,9 +6556,7 @@
        "block": "story_mission",
        "minutes": 60,
        "mission": "zh-m101",
-       "quizzes": [
-        "zh-w101d6-match"
-       ]
+       "quizzes": []
       },
       {
        "block": "review",

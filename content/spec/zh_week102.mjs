@@ -85,7 +85,7 @@ export default {
         { "tok": "我/wǒ 不/bù 喜欢/xǐhuan 吃/chī 辣/là 的/de 。/", "ko": "저는 매운 거 싫어해요.", "en": "I don't like spicy food.", "ok": false } ] },
       { "sp": "路人", "tok": "你/nǐ 从/cóng 这儿/zhèr 往/wǎng 前/qián 走/zǒu ， 过/guò 天桥/tiānqiáo 以后/yǐhòu 左转/zuǒzhuǎn 。/", "ko": "여기서 앞으로 가서 육교를 건너고 좌회전하세요.", "en": "Go forward from here, cross the footbridge, then turn left." },
       { "choose": [
-        { "tok": "从/cóng 这儿/zhèr 到/dào 那里/nàlǐ 大概/dàgài 要/yào 多长时间/duōcháng shíjiān ？/", "ko": "여기서 거기까지 대략 얼마나 걸려요?", "en": "About how long from here to there?", "ok": true },
+        { "tok": "从/cóng 这儿/zhèr 到/dào 那里/nàlǐ 大概/dàgài 要/yào 多长时间/duōcháng_shíjiān ？/", "ko": "여기서 거기까지 대략 얼마나 걸려요?", "en": "About how long from here to there?", "ok": true },
         { "tok": "这/zhè 件/jiàn 衣服/yīfu 很/hěn 好看/hǎokàn 。/", "ko": "이 옷 예쁘네요.", "en": "This clothing looks nice.", "ok": false } ] }
     ]
   }

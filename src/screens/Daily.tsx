@@ -8,8 +8,9 @@ import { Animated, Easing, Platform, Pressable, ScrollView, Text, View } from 'r
 import { useScreenSize } from '../components/DeviceFrame';
 import Svg, { Path } from 'react-native-svg';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
+import { cefrByBand, cefrForExamLabel } from '../certificates';
 import { G, LANGS, NL, TL } from '../content';
-import { BAND_WEEKS, CHECKPOINTS, Checkpoint, checkpointById, MissionChoice, MissionLine, PDay, PMission, Pack, Quiz, TOTAL_WEEKS, Tok, tokSpeech, wordSpeech, chapterOf, courseState, daysOfWeek, dayTitle, EXAM_TRACK, examItems, examMap, ExamTL, hasExamMap, HskChapter, itemsForWeeks, packOf, weekTheme } from '../daily';
+import { Checkpoint, checkpointById, MissionChoice, MissionLine, PDay, PMission, Pack, Quiz, Tok, tokSpeech, wordSpeech, bandWeeksOf, chapterOf, checkpointsFor, courseState, daysOfWeek, dayTitle, EXAM_TRACK, examItems, examMap, ExamTL, hasExamMap, HskChapter, itemsForWeeks, packOf, totalWeeksOf, weekTheme } from '../daily';
 import { isOpen } from '../course';
 import { useAuth } from '../lib/auth';
 import { useNav } from '../nav';
@@ -17,13 +18,14 @@ import { bandLabel } from '../placement';
 import { nextStreak, todayStr, useCourseProgress, useStore } from '../store';
 import { playSfx } from '../sfx';
 import { C, shadow } from '../theme';
-import { BigRound, CTA, Card, FullMascot, Img, Mascot, Option, Progress, RoundIcon, Screen, SpeakerBtn, Tap, say, stopAllSpeech } from '../ui';
+import { BigRound, CTA, Card, FullMascot, Img, Mascot, Option, Progress, RoundIcon, Screen, SpeakerBtn, Tap, Wave, say, stopAllSpeech } from '../ui';
 import { shuffle } from './Onboarding';
 import { SYL_AUDIO } from '../packs/sylAudio';
 import { createAudioPlayer } from 'expo-audio';
 import type { Voice } from '../googleTts';
 import { toRomaji } from '../romaji';
 import { registerPlayer } from '../idAudio';
+import { KanaCourseSection, KanaCurrentRoad, lettersFirst } from './Kana';
 
 /** A bare syllable: the recorded file when we have it, otherwise the device voice reading a character. */
 export function playSyl(p: Pack, pinyin: string, rate?: number) {
@@ -51,7 +53,7 @@ function Han({ text, py, size = 24, tokens, center = true, color = C.text }: { t
     });
     const small = Math.max(11, Math.round(size * 0.5)), tiny = Math.max(10, Math.round(size * 0.45)), kanaRow = cols.some((c) => c.over);
     const big = { fontSize: size, lineHeight: Math.round(size * 1.4), fontWeight: '700', color, ...(tokens.some((t) => /[\u3040-\u30ff]/.test(t.t)) ? JA_FONT : null) } as const;
-    return (
+  return (
       <View style={{ flexDirection: 'row', flexWrap: 'wrap', justifyContent: center ? 'center' : 'flex-start', alignItems: 'flex-start', columnGap: Math.round(size * 0.35), rowGap: 6 }}>
         {cols.map((c, i) => (
           <View key={i} style={{ flexDirection: 'row' }}>
@@ -128,14 +130,14 @@ function Builder({ blocks, answer, locked, onDone, nl, show }: { blocks: Tok[]; 
   // A plain function, not a component: a component defined inside render remounts on every change.
   const gap = (k: number) => {
     const on = at === k || (at === null && k === chosen.length);
-    return (
+  return (
       <Pressable onPress={locked ? undefined : () => setAt(k === chosen.length ? null : k)} hitSlop={6} style={{ width: 10, height: 44, marginBottom: 8, alignItems: 'center', justifyContent: 'center' }}>
         <View style={{ width: 3, height: 34, borderRadius: 2, backgroundColor: on && !locked ? C.coral : 'transparent' }} />
       </Pressable>
     );
   };
   return (
-    <>
+    <View style={{ flex: 1 }}>
       <View style={{ minHeight: 64, borderBottomWidth: 1.5, borderColor: C.line, flexDirection: 'row', flexWrap: 'wrap', alignItems: 'flex-start', paddingBottom: 6, marginBottom: 14 }}>
         {chosen.map((i, k) => (
           <React.Fragment key={`${i}-${k}`}>
@@ -152,8 +154,9 @@ function Builder({ blocks, answer, locked, onDone, nl, show }: { blocks: Tok[]; 
           </Tap>
         ))}
       </View>
-      {!locked ? <CTA label={ko(nl) ? '확인' : 'Check'} arrow={false} disabled={chosen.length !== answer.length} onPress={() => onDone(chosen.map((i) => blocks[i].t).join('|') === answer.join('|'))} style={{ marginTop: 14 }} /> : null}
-    </>
+      <View style={{ flex: 1, minHeight: 16 }} />
+      {!locked ? <CTA label={ko(nl) ? '확인' : 'Check'} arrow={false} disabled={chosen.length !== answer.length} onPress={() => onDone(chosen.map((i) => blocks[i].t).join('|') === answer.join('|'))} /> : null}
+    </View>
   );
 }
 
@@ -233,7 +236,7 @@ export function QuizView(props: QProps) {
   switch (q.type) {
     case 'choose_meaning': {
       const w = p.words[(q.prompt as { word: string }).word];
-      return (
+  return (
         <>
           <Prompt label={ko(nl) ? '뜻을 고르세요' : 'Choose the meaning'}>
             <Han text={w.hanzi} py={w.pinyin} size={34} />
@@ -245,7 +248,7 @@ export function QuizView(props: QProps) {
     }
     case 'choose_word': {
       const m = (q.prompt as { meaning: G }).meaning;
-      return (
+  return (
         <>
           <Prompt label={ko(nl) ? '알맞은 단어를 고르세요' : 'Choose the word'}><Text style={{ fontSize: 22, fontWeight: '700', color: C.text }}>{m[nl]}</Text></Prompt>
           <Choices opts={opts.map((o) => ({ title: o.hanzi!, sub: o.pinyin }))} answer={ans} locked={locked} picked={picked} onPick={(i) => { say(wordSpeech(p.lang, opts[i].hanzi, opts[i].pinyin), TTS(p)); pick(i, ans, `${opts[ans].hanzi} ${opts[ans].pinyin}`); }} />
@@ -253,14 +256,14 @@ export function QuizView(props: QProps) {
       );
     }
     case 'listen_pick_picture':
-      return (
+  return (
         <>
           {listenBox(ko(nl) ? '듣고 알맞은 그림을 고르세요' : 'Listen and pick the picture')}
           <View style={{ flexDirection: 'row', flexWrap: 'wrap', justifyContent: 'space-between' }}>
             {opts.map((o, i) => {
               const w = p.words[o.word!];
               const st = !locked ? 'idle' : i === ans ? 'correct' : i === picked ? 'wrong' : 'dim';
-              return (
+  return (
                 <Tap key={i} onPress={locked ? undefined : () => pick(i, ans, `${p.words[opts[ans].word!].hanzi} ${p.words[opts[ans].word!].pinyin}`)} style={{ width: '48%', marginBottom: 10 }}>
                   <View style={{ backgroundColor: st === 'correct' ? C.greenBg : st === 'wrong' ? '#FFF1EF' : '#fff', borderWidth: 1.5, borderColor: st === 'correct' ? C.greenLine : st === 'wrong' ? '#F3A9A0' : C.line, borderRadius: 16, padding: 14, alignItems: 'center', opacity: st === 'dim' ? 0.6 : 1 }}>
                     <Text style={{ fontSize: 40 }}>{o.image || '❔'}</Text>
@@ -278,7 +281,7 @@ export function QuizView(props: QProps) {
       const syl = q.syllable as string;
       const toneOpts = (q.options as number[]);
       const ai = toneOpts.indexOf(ans);
-      return (
+  return (
         <>
           <Prompt label={ko(nl) ? '듣고 성조를 고르세요' : 'Listen and pick the tone'}>
             <Han text={show.hanzi} py={locked ? syl : stripTone(syl)} size={40} />
@@ -291,7 +294,7 @@ export function QuizView(props: QProps) {
     }
     case 'minimal_pair': {
       const o = q.options as string[];
-      return (
+  return (
         <>
           {listenBox(ko(nl) ? '어떤 소리였나요?' : 'Which sound did you hear?')}
           <Choices opts={o.map((x) => ({ title: x }))} answer={ans} locked={locked} picked={picked} onPick={(i) => pick(i, ans, o[ans])} />
@@ -301,7 +304,7 @@ export function QuizView(props: QProps) {
     }
     case 'kana_reading': { // Japanese: a kanji word and four readings, or a sound and four spellings
       const w = p.words[q.word as string], o = q.options as string[];
-      return (
+  return (
         <>
           <Prompt label={q.listen ? (ko(nl) ? '듣고 맞는 글자를 고르세요' : 'Listen and pick the spelling') : ko(nl) ? '어떻게 읽을까요?' : 'How is it read?'}>
             {q.listen ? <BigRound icon="volume-high" onPress={() => play()} size={64} /> : null}
@@ -316,28 +319,28 @@ export function QuizView(props: QProps) {
       const blocks = (q.blocks as string[]).map((b) => ({ t: b, p: '' }));
       const rev = q.reveal as { hanzi: string; pinyin: string };
       return (
-        <>
+        <View style={{ flex: 1 }}>
           {listenBox(p.lang === 'ja' ? (ko(nl) ? '듣고 글자를 골라 보세요' : 'Listen and spell it in kana') : ko(nl) ? '듣고 병음을 골라 보세요' : 'Listen and build the pinyin')}
           <Builder blocks={blocks} answer={q.answer as string[]} locked={locked} nl={nl} show={(t) => <Text style={{ fontSize: 18, fontWeight: '600', color: C.text }}>{t.t}</Text>} onDone={(ok) => onAnswer(ok, `${rev.hanzi} ${rev.pinyin}`)} />
           {locked ? <View style={{ marginTop: 10 }}><Han text={rev.hanzi} py={rev.pinyin} size={26} /><Meaning p={p} hanzi={rev.hanzi} nl={nl} /></View> : null}
-        </>
+        </View>
       );
     }
     case 'order_sentence': {
       const s = p.sentences[q.sentence as string];
       return (
-        <>
+        <View style={{ flex: 1 }}>
           <Prompt label={ko(nl) ? '순서대로 문장을 만드세요' : 'Put the words in order'}>
             <Text style={{ fontSize: 19, fontWeight: '700', color: C.text, textAlign: 'center' }}>{(q.prompt as { meaning: G }).meaning[nl]}</Text>
             <View style={{ marginTop: 8 }}><SpeakerBtn onPress={() => say(tokSpeech(p.lang, s.tokens), TTS(p))} /></View>
           </Prompt>
           <Builder blocks={q.blocks as Tok[]} answer={q.answer as string[]} locked={locked} nl={nl} show={(t) => <><Text style={{ fontSize: 19, fontWeight: '700', color: C.text }}>{t.t}</Text><Text style={{ fontSize: 11, color: C.sub }}>{t.p}</Text></>} onDone={(ok) => { say(tokSpeech(p.lang, s.tokens), TTS(p)); onAnswer(ok, `${s.hanzi} ${s.pinyin}`); }} />
-        </>
+        </View>
       );
     }
     case 'fill_blank': {
       const s = p.sentences[q.sentence as string];
-      return (
+  return (
         <>
           <Prompt label={ko(nl) ? '빈칸에 알맞은 말을 고르세요' : 'Fill in the blank'}>
             <Han tokens={(q.tokens as Tok[]).map((t) => (t.t === '＿＿' ? { t: locked ? opts[ans].hanzi! : '＿＿', p: locked ? opts[ans].pinyin! : '' } : t))} size={24} />
@@ -350,7 +353,7 @@ export function QuizView(props: QProps) {
     case 'listen_true_false': {
       const s = p.sentences[q.sentence as string];
       const a = (q.answer as boolean) ? 0 : 1;
-      return (
+  return (
         <>
           <Prompt label={ko(nl) ? '듣고 맞으면 O, 틀리면 X' : 'Listen: true or false?'}>
             <BigRound icon="volume-high" onPress={() => play()} size={64} />
@@ -378,6 +381,7 @@ type Step =
 
 const BLOCK_NAME: Record<string, G> = {
   review: { ko: '복습', en: 'Review' }, new_words: { ko: '새 단어', en: 'New words' }, new_expressions: { ko: '새 표현', en: 'New expressions' },
+  tones: { ko: '성조 연습', en: 'Tones' }, pinyin: { ko: '병음 연습', en: 'Pinyin' }, dialogue: { ko: '대화 연습', en: 'Dialogue' },
   grammar: { ko: '문법', en: 'Grammar' }, pattern: { ko: '문형', en: 'Patterns' }, listening: { ko: '듣기', en: 'Listening' }, reading: { ko: '읽기', en: 'Reading' },
   writing: { ko: '쓰기', en: 'Writing' }, build: { ko: '문장 만들기', en: 'Build' }, shadowing: { ko: '따라 말하기', en: 'Shadowing' },
   wrap_up: { ko: '마무리', en: 'Wrap-up' }, mission: { ko: '대화 미션', en: 'Chat mission' }, mock: { ko: '미니 모의고사', en: 'Mini mock' }, mini_mock: { ko: '미니 모의고사', en: 'Mini mock' }, story_mission: { ko: '스토리 미션', en: 'Story mission' },
@@ -425,11 +429,12 @@ function WordCard({ p, id, nl }: { p: Pack; id: string; nl: NL }) {
   );
 }
 
-function GrammarCard({ p, id, nl }: { p: Pack; id: string; nl: NL }) {
+function GrammarCard({ p, id, nl, block }: { p: Pack; id: string; nl: NL; block?: string }) {
   const g = p.grammar[id];
+  const isPron = block === 'tones' || block === 'pinyin' || g.kind === 'pronunciation';
   return (
     <Card style={{ padding: 20 }}>
-      <Text style={{ fontSize: 13, color: C.coralText, fontWeight: '700' }}>{ko(nl) ? '오늘의 문법' : 'GRAMMAR'}</Text>
+      <Text style={{ fontSize: 13, color: C.coralText, fontWeight: '700' }}>{isPron ? (ko(nl) ? '오늘의 발음' : 'PRONUNCIATION') : (ko(nl) ? '오늘의 문법' : 'GRAMMAR')}</Text>
       <Text style={{ fontSize: 17, color: C.text, marginTop: 8, lineHeight: 25, fontWeight: '600' }}>{g.text[nl]}</Text>
       {g.examples.map((e) => p.sentences[e] && (
         <Tap key={e} onPress={() => say(tokSpeech(p.lang, p.sentences[e].tokens), TTS(p))} style={{ marginTop: 14 }}>
@@ -466,12 +471,12 @@ function Mission({ m, p, nl, onDone }: { m: PMission; p: Pack; nl: NL; onDone: (
     if (!('choose' in step)) {
       const t1 = setTimeout(() => { setLog((l) => [...l, { me: false, line: step }]); say(tokSpeech(p.lang, step.tokens), TTS(p)); }, 150);
       const t2 = setTimeout(() => setAt((a) => a + 1), 150 + lineMs(step.hanzi));
-      return () => { clearTimeout(t1); clearTimeout(t2); };
+  return () => { clearTimeout(t1); clearTimeout(t2); };
     }
   }, [at]); // eslint-disable-line react-hooks/exhaustive-deps
   const choice = !waiting && step && 'choose' in step ? shuffleOnce(step as MissionChoice, at) : null;
   return (
-    <View>
+    <View style={{ flex: 1 }}>
       <Card style={{ padding: 14, marginBottom: 12 }}>
         <Text style={{ fontSize: 13, color: C.coralText, fontWeight: '700' }}>{ko(nl) ? '대화 미션' : 'CHAT MISSION'}</Text>
         <Text style={{ fontSize: 16, fontWeight: '700', color: C.text, marginTop: 4 }}>{m.title[nl]}</Text>
@@ -507,7 +512,8 @@ function Mission({ m, p, nl, onDone }: { m: PMission; p: Pack; nl: NL; onDone: (
           ))}
         </View>
       ) : null}
-      {!step ? <CTA label={ko(nl) ? '미션 완료' : 'Mission done'} arrow={false} onPress={() => onDone(miss)} style={{ marginTop: 10 }} /> : null}
+      <View style={{ flex: 1, minHeight: 12 }} />
+      {!step ? <CTA label={ko(nl) ? '미션 완료' : 'Mission done'} arrow={false} onPress={() => onDone(miss)} /> : null}
     </View>
   );
 }
@@ -524,39 +530,231 @@ function Shadowing({ p, ids, redo, nl, onDone }: { p: Pack; ids: string[]; redo:
   const [at, setAt] = useState(0);
   const [reps, setReps] = useState(0);
   const [redoUsed, setRedoUsed] = useState(0);
+  const [playing, setPlaying] = useState(false);
+  const timerRef = React.useRef<ReturnType<typeof setTimeout> | null>(null);
+  const sfx = useSfx();
   const s = p.sentences[queue[at]];
-  useEffect(() => { if (s) say(tokSpeech(p.lang, s.tokens), TTS(p)); }, [at]); // eslint-disable-line react-hooks/exhaustive-deps
-  if (!s) return null;
-  const rate = (again: boolean) => {
-    let q = queue;
-    if (again && redoUsed < redo && q.length < 10) { q = [...q, queue[at]]; setQueue(q); setRedoUsed(redoUsed + 1); }
-    setReps(0);
-    if (at + 1 < q.length) setAt(at + 1); else onDone();
+
+  const clearTimer = () => {
+    if (timerRef.current) {
+      clearTimeout(timerRef.current);
+      timerRef.current = null;
+    }
   };
+
+  const playLine = (rate?: number) => {
+    if (!s) return;
+    clearTimer();
+    setPlaying(true);
+    say(tokSpeech(p.lang, s.tokens), TTS(p), rate);
+    const ms = rate && rate < 0.8 ? 2200 : 1600;
+    timerRef.current = setTimeout(() => setPlaying(false), ms);
+  };
+
+  useEffect(() => {
+    if (s) {
+      clearTimer();
+      say(tokSpeech(p.lang, s.tokens), TTS(p));
+    }
+  return () => clearTimer();
+  }, [at]); // eslint-disable-line react-hooks/exhaustive-deps
+
+  if (!s) return null;
+
+  const practiceTap = () => {
+    setReps((r) => Math.min(2, r + 1));
+    playLine();
+  };
+
+  const rate = (again: boolean) => {
+    clearTimer();
+    setPlaying(false);
+    sfx(again ? 'click' : 'correct');
+    let q = queue;
+    if (again && redoUsed < redo && q.length < 10) {
+      q = [...q, queue[at]];
+      setQueue(q);
+      setRedoUsed(redoUsed + 1);
+    }
+    setReps(0);
+    if (at + 1 < q.length) setAt(at + 1);
+    else onDone();
+  };
+
+  const ratings: {
+    key: string;
+    label: string;
+    sub: string;
+    icon: keyof typeof Ionicons.glyphMap;
+    color: string;
+    bg: string;
+    border: string;
+    again: boolean;
+  }[] = [
+    {
+      key: 'same',
+      label: ko(nl) ? '똑같아요' : 'Exact match',
+      sub: ko(nl) ? '잘 들렸어요' : 'Sounds great',
+      icon: 'checkmark-circle',
+      color: '#2E9E5B',
+      bg: '#EEF8F1',
+      border: '#BFE8CD',
+      again: false,
+    },
+    {
+      key: 'off',
+      label: ko(nl) ? '조금 달라요' : 'A bit off',
+      sub: ko(nl) ? '한 번 더 볼래요' : 'Review later',
+      icon: 'sparkles',
+      color: '#D97B18',
+      bg: '#FFF6E8',
+      border: '#F6D8AA',
+      again: true,
+    },
+    {
+      key: 'again',
+      label: ko(nl) ? '다시 할래요' : 'Try again',
+      sub: ko(nl) ? '큐에 추가해요' : 'Add to queue',
+      icon: 'refresh-circle',
+      color: C.coralText,
+      bg: '#FFF0EE',
+      border: '#F5C4BC',
+      again: true,
+    },
+  ];
+
   return (
-    <Card style={{ padding: 20 }}>
-      <View style={{ flexDirection: 'row', justifyContent: 'space-between' }}>
-        <Text style={{ fontSize: 13, color: C.coralText, fontWeight: '700' }}>{ko(nl) ? '따라 말하기' : 'SHADOWING'}</Text>
-        <Text style={{ fontSize: 13, color: C.sub }}>{at + 1}/{queue.length} · {ko(nl) ? '하루 최대 10문장' : 'max 10 a day'}</Text>
+    <View style={{ gap: 16 }}>
+      {/* Top badge + compact progress dots */}
+      <View style={{ flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' }}>
+        <View style={{ flexDirection: 'row', alignItems: 'center', backgroundColor: C.coralSoft, borderRadius: 999, paddingHorizontal: 12, paddingVertical: 6 }}>
+          <Ionicons name="headset" size={15} color={C.coralText} />
+          <Text style={{ fontSize: 12.5, color: C.coralText, fontWeight: '800', marginLeft: 5 }}>
+            {ko(nl) ? '듣고 따라 말하기' : 'Listen & Repeat'}
+          </Text>
+        </View>
+        <View style={{ flexDirection: 'row', alignItems: 'center', gap: 6 }}>
+          <View style={{ flexDirection: 'row', alignItems: 'center', gap: 4 }}>
+            {queue.map((qid, idx) => (
+              <View
+                key={`${qid}-${idx}`}
+                style={{
+                  width: idx === at ? 16 : 6,
+                  height: 6,
+                  borderRadius: 3,
+                  backgroundColor: idx < at ? C.green : idx === at ? C.coral : '#EADCD7',
+                }}
+              />
+            ))}
+          </View>
+          <Text style={{ fontSize: 12.5, fontWeight: '700', color: C.sub }}>{at + 1}/{queue.length}</Text>
+        </View>
       </View>
-      <View style={{ marginTop: 14 }}><Han tokens={s.tokens} size={26} /></View>
-      <Text style={{ textAlign: 'center', color: C.sub, marginTop: 4 }}>{s.meaning[nl]}</Text>
-      <View style={{ flexDirection: 'row', justifyContent: 'center', marginTop: 16 }}>
-        <Pressable onPress={() => say(tokSpeech(p.lang, s.tokens), TTS(p))} style={{ backgroundColor: C.coralSoft, borderRadius: 12, paddingHorizontal: 14, paddingVertical: 9, marginRight: 8 }}><Text style={{ color: C.coralText, fontWeight: '700' }}>🔊 {ko(nl) ? '듣기' : 'Listen'}</Text></Pressable>
-        <Pressable onPress={() => say(tokSpeech(p.lang, s.tokens), TTS(p), 0.55)} style={{ backgroundColor: C.coralSoft, borderRadius: 12, paddingHorizontal: 14, paddingVertical: 9 }}><Text style={{ color: C.coralText, fontWeight: '700' }}>🐢 {ko(nl) ? '천천히' : 'Slow'}</Text></Pressable>
+
+      {/* Main sentence card */}
+      <Card style={{ paddingHorizontal: 20, paddingTop: 26, paddingBottom: 18, alignItems: 'center' }}>
+        <Han tokens={s.tokens} size={30} />
+        <Text style={{ textAlign: 'center', color: C.sub, fontSize: 15.5, fontWeight: '500', marginTop: 10 }}>
+          {s.meaning[nl]}
+        </Text>
+        <View style={{ width: '100%', height: 1, backgroundColor: C.lineSoft, marginTop: 20, marginBottom: 14 }} />
+        <View style={{ flexDirection: 'row', width: '100%', gap: 10 }}>
+          <Tap onPress={() => playLine()} style={{ flex: 1 }}>
+            <View style={{ flexDirection: 'row', alignItems: 'center', justifyContent: 'center', backgroundColor: C.coralSoft, borderRadius: 14, paddingVertical: 11, paddingHorizontal: 10 }}>
+              <Ionicons name="volume-high" size={18} color={C.coralText} />
+              <Text style={{ color: C.coralText, fontWeight: '700', fontSize: 14, marginLeft: 6 }}>
+                {ko(nl) ? '듣기 (1.0×)' : 'Listen (1.0×)'}
+              </Text>
+            </View>
+          </Tap>
+          <Tap onPress={() => playLine(0.55)} style={{ flex: 1 }}>
+            <View style={{ flexDirection: 'row', alignItems: 'center', justifyContent: 'center', backgroundColor: '#FFF7F2', borderWidth: 1, borderColor: '#F3DDD3', borderRadius: 14, paddingVertical: 11, paddingHorizontal: 10 }}>
+              <Text style={{ fontSize: 15, marginRight: 5 }}>🐢</Text>
+              <Text style={{ color: C.text, fontWeight: '700', fontSize: 14 }}>
+                {ko(nl) ? '천천히 (0.6×)' : 'Slow (0.6×)'}
+              </Text>
+            </View>
+          </Tap>
+        </View>
+      </Card>
+
+      {/* Mascot + speaking practice zone */}
+      <Card style={{ paddingVertical: 18, paddingHorizontal: 16, alignItems: 'center' }}>
+        <Mascot k={LANGS[p.lang].img.speak} width={116} />
+        <View style={{ flexDirection: 'row', alignItems: 'center', justifyContent: 'center', marginTop: 4, gap: 6 }}>
+          <Wave active={playing} />
+          <BigRound icon="mic" onPress={practiceTap} active={playing} size={68} />
+          <Wave active={playing} flip />
+        </View>
+        <View style={{ flexDirection: 'row', alignItems: 'center', gap: 8, marginTop: 10 }}>
+          {[1, 2].map((n) => {
+            const done = reps >= n;
+  return (
+              <View
+                key={n}
+                style={{
+                  flexDirection: 'row',
+                  alignItems: 'center',
+                  backgroundColor: done ? '#EEF8F1' : '#F6F0EE',
+                  borderWidth: 1,
+                  borderColor: done ? '#BFE8CD' : C.lineSoft,
+                  borderRadius: 999,
+                  paddingHorizontal: 12,
+                  paddingVertical: 5,
+                }}
+              >
+                <Ionicons name={done ? 'checkmark-circle' : 'ellipse-outline'} size={15} color={done ? '#2E9E5B' : C.muted} />
+                <Text style={{ fontSize: 12.5, fontWeight: '700', color: done ? '#2E9E5B' : C.sub, marginLeft: 4 }}>
+                  {ko(nl) ? `${n}회` : `Try ${n}`}
+                </Text>
+              </View>
+            );
+          })}
+        </View>
+        <Text style={{ textAlign: 'center', color: reps > 0 ? C.coralText : C.sub, fontSize: 13.5, fontWeight: '600', marginTop: 10 }}>
+          {reps === 0
+            ? (ko(nl) ? '마이크를 눌러 소리 내어 2번 따라 말해 보세요' : 'Tap the mic and say it out loud twice')
+            : reps === 1
+              ? (ko(nl) ? '좋아요! 한 번 더 따라 말하거나 바로 평가해요' : 'Nice! Say it once more or rate below')
+              : (ko(nl) ? '잘했어요! 아래에서 내 발음을 평가해 주세요' : 'Awesome! Rate how you sounded below')}
+        </Text>
+      </Card>
+
+      {/* Self-rating cards */}
+      <View>
+        <Text style={{ fontSize: 13, fontWeight: '800', color: C.sub, textAlign: 'center', marginBottom: 10, letterSpacing: 0.3 }}>
+          {ko(nl) ? '내 발음은 어땠나요?' : 'HOW DID IT SOUND?'}
+        </Text>
+        <View style={{ flexDirection: 'row', gap: 8, opacity: reps ? 1 : 0.45 }}>
+          {ratings.map((x) => (
+            <Tap key={x.key} onPress={reps ? () => rate(x.again) : undefined} style={{ flex: 1 }}>
+              <View style={{
+                backgroundColor: reps ? x.bg : '#fff',
+                borderWidth: 1.5,
+                borderColor: reps ? x.border : C.line,
+                borderRadius: 16,
+                paddingVertical: 14,
+                paddingHorizontal: 6,
+                alignItems: 'center',
+              }}>
+                <Ionicons name={x.icon} size={24} color={reps ? x.color : C.muted} />
+                <Text style={{ fontWeight: '800', color: reps ? x.color : C.sub, fontSize: 13.5, marginTop: 6, textAlign: 'center' }}>
+                  {x.label}
+                </Text>
+                <Text style={{ fontSize: 11, color: C.sub, marginTop: 2, textAlign: 'center' }}>
+                  {x.sub}
+                </Text>
+              </View>
+            </Tap>
+          ))}
+        </View>
+        {!reps ? (
+          <Text style={{ textAlign: 'center', color: C.muted, fontSize: 12, marginTop: 8 }}>
+            {ko(nl) ? '먼저 위 마이크 버튼을 눌러 따라 말해 보세요' : 'Tap the mic button above first to unlock rating'}
+          </Text>
+        ) : null}
       </View>
-      <Pressable onPress={() => { setReps(Math.min(2, reps + 1)); say(tokSpeech(p.lang, s.tokens), TTS(p)); }} style={{ alignSelf: 'center', marginTop: 14, borderWidth: 1.5, borderColor: C.line, borderRadius: 14, paddingHorizontal: 18, paddingVertical: 10 }}>
-        <Text style={{ fontWeight: '700', color: C.text }}>🗣️ {ko(nl) ? `2번 듣고 따라하기 ${reps}/2` : `Listen 2 times & repeat ${reps}/2`}</Text>
-      </Pressable>
-      <Text style={{ textAlign: 'center', color: C.sub, fontSize: 12.5, marginTop: 14 }}>{ko(nl) ? '내 발음은 어땠나요?' : 'How did it sound?'}</Text>
-      <View style={{ flexDirection: 'row', justifyContent: 'center', marginTop: 8, opacity: reps ? 1 : 0.4 }}>
-        {[{ l: ko(nl) ? '😀 똑같다' : '😀 Same', a: false }, { l: ko(nl) ? '🙂 조금 달라요' : '🙂 A bit off', a: true }, { l: ko(nl) ? '🔁 다시 할래' : '🔁 Again', a: true }].map((x) => (
-          <Pressable key={x.l} disabled={!reps} onPress={() => rate(x.a)} style={{ backgroundColor: '#fff', borderWidth: 1.5, borderColor: C.line, borderRadius: 12, paddingHorizontal: 10, paddingVertical: 8, marginHorizontal: 4 }}>
-            <Text style={{ fontWeight: '600', color: C.text, fontSize: 13 }}>{x.l}</Text>
-          </Pressable>
-        ))}
-      </View>
-    </Card>
+    </View>
   );
 }
 
@@ -621,12 +819,12 @@ export function DailyDayScreen({ id }: { id: string }) {
     const after = courseState(p, cp.dayDone, cp.startWeek, cp.skipTo, cp.testsPassed, isAdmin);
     const nextDay = cand && after.isOpen(cand) ? cand : null;
     const curWeek = d.week;
-    return (
+  return (
       <View style={{ flex: 1, backgroundColor: C.bg }}>
         <FullMascot k={L.img.done} maxH={height * 0.36} />
         <Burst />
         <Text style={{ fontSize: 25, fontWeight: '800', color: C.coralText, textAlign: 'center', marginTop: -22, paddingHorizontal: 12 }}>{ko(nl) ? '축하해요!' : 'Lesson complete!'} {L.done}</Text>
-        <Text style={{ fontSize: 15, color: C.sub, textAlign: 'center', marginTop: 2, marginBottom: 12, paddingHorizontal: 16 }}>{chapterOf(p, d.id, nl)} · {dayTitle(d, nl)}</Text>
+        <Text style={{ fontSize: 15, color: C.sub, textAlign: 'center', marginTop: 2, marginBottom: 12, paddingHorizontal: 16 }}>{(() => { const ch = chapterOf(p, d.id, nl), dt = dayTitle(d, nl); return ch && ch !== dt ? `${ch} · ${dt}` : dt || ch; })()}</Text>
         <View style={{ flexDirection: 'row', paddingHorizontal: 14 }}>
           <Card style={{ flex: 1, marginHorizontal: 4, paddingVertical: 10, paddingHorizontal: 12 }}>
             <Ionicons name="flash" size={18} color={C.orange} />
@@ -646,7 +844,7 @@ export function DailyDayScreen({ id }: { id: string }) {
         </View>
         {reward.perfect || reward.weekDone ? (
           <Text style={{ textAlign: 'center', color: C.coralText, fontWeight: '700', marginTop: 10, paddingHorizontal: 18 }}>
-            {[reward.perfect ? (ko(nl) ? '퍼펙트! 전부 맞혔어요 · +20 XP' : 'Perfect! Every answer right · +20 XP') : '', reward.weekDone ? (ko(nl) ? `${d.week}주차 완주! · +50 XP` : `Week ${d.week} complete! · +50 XP`) : ''].filter(Boolean).join('   ')}
+            {[reward.perfect ? (ko(nl) ? '퍼펙트! 전부 맞혔어요 · +20 XP' : 'Perfect! Every answer right · +20 XP') : '', reward.weekDone ? (ko(nl) ? `${weekTheme(p, d.week)?.[nl] ?? '단원'} 완주! · +50 XP` : `${weekTheme(p, d.week)?.en ?? 'Unit'} complete! · +50 XP`) : ''].filter(Boolean).join('   ')}
           </Text>
         ) : null}
         {/* shrinks to fit the screen; the word list scrolls inside it when long */}
@@ -668,7 +866,7 @@ export function DailyDayScreen({ id }: { id: string }) {
         <View style={{ flex: 1 }} />
         <View style={{ paddingHorizontal: 18, paddingBottom: Math.max(ins.bottom, 14), paddingTop: 8, gap: 10 }}>
           {!nextDay && after.gate ? <CTA label={ko(nl) ? `시험 보러 가기 · ${testTitle(after.gate, tl, nl, s.goal === 'exam' ? 'exam' : 'conversation')}` : `Take the test · ${testTitle(after.gate, tl, nl, s.goal === 'exam' ? 'exam' : 'conversation')}`} onPress={() => nav.reset({ name: 'dailyTest', id: after.gate!.id })} /> : null}
-          {nextDay ? <CTA label={ko(nl) ? (nextDay.week !== curWeek ? `다음 챕터 바로 하기 · ${weekTheme(p, nextDay.week)?.[nl] ?? ''}` : `다음 레슨 바로 하기 · ${dayTitle(nextDay, nl)}`) : (nextDay.week !== curWeek ? `Next chapter · ${weekTheme(p, nextDay.week)?.en ?? ''}` : `Next lesson · ${dayTitle(nextDay, nl)}`)} arrow={false} onPress={() => nav.reset({ name: 'day', id: nextDay.id })} /> : null}
+          {nextDay ? <CTA label={ko(nl) ? (nextDay.week !== curWeek ? `다음 주제 바로 하기 · ${weekTheme(p, nextDay.week)?.[nl] ?? ''}` : `다음 레슨 바로 하기 · ${dayTitle(nextDay, nl)}`) : (nextDay.week !== curWeek ? `Next topic · ${weekTheme(p, nextDay.week)?.en ?? ''}` : `Next lesson · ${dayTitle(nextDay, nl)}`)} arrow={false} onPress={() => nav.reset({ name: 'day', id: nextDay.id })} /> : null}
           <CTA label={ko(nl) ? '코스 지도로' : 'Back to the map'} arrow={false} onPress={() => nav.reset({ name: 'daily' })} />
         </View>
       </View>
@@ -680,7 +878,7 @@ export function DailyDayScreen({ id }: { id: string }) {
   return (
     <Screen>
       <View style={{ paddingHorizontal: 18, paddingTop: 6 }}>
-        <Text style={{ textAlign: 'center', color: C.sub, fontSize: 13.5 }}>{chapterOf(p, d.id, nl)} · {dayTitle(d, nl)} · {BLOCK_NAME[cur.block]?.[nl] ?? cur.block}</Text>
+        <Text style={{ textAlign: 'center', color: C.sub, fontSize: 13.5 }}>{(() => { const ch = chapterOf(p, d.id, nl), dt = dayTitle(d, nl), bn = BLOCK_NAME[cur.block]?.[nl] ?? cur.block; return [ch && ch !== dt ? ch : '', dt, bn].filter(Boolean).join(' · '); })()}</Text>
         <View style={{ flexDirection: 'row', alignItems: 'center', marginTop: 8 }}>
           <RoundIcon name="close" size={34} onPress={nav.back} />
           <Progress value={(i + (needsNext ? 1 : 0)) / steps.length} style={{ flex: 1, marginLeft: 12 }} />
@@ -689,7 +887,7 @@ export function DailyDayScreen({ id }: { id: string }) {
       </View>
       <ScrollView contentContainerStyle={{ flexGrow: 1, padding: 20, paddingBottom: 12 }} key={i}>
         {cur.s.k === 'word' ? <WordCard p={p} id={cur.s.id} nl={nl} /> : null}
-        {cur.s.k === 'grammar' ? <GrammarCard p={p} id={cur.s.id} nl={nl} /> : null}
+        {cur.s.k === 'grammar' ? <GrammarCard p={p} id={cur.s.id} nl={nl} block={cur.block} /> : null}
         {cur.s.k === 'quiz' ? <QuizView q={cur.s.q} p={p} nl={nl} locked={!!result} onAnswer={onAnswer(cur.s.q)} /> : null}
         {cur.s.k === 'mission' ? <Mission p={p} m={p.missions[cur.s.id]} nl={nl} onDone={(mistakes) => { setTally((t) => ({ xp: t.xp + 20, right: t.right + (mistakes ? 0 : 1), total: t.total + 1 })); next(); }} /> : null}
         {cur.s.k === 'shadow' ? <Shadowing p={p} ids={cur.s.ids} redo={cur.s.redo} nl={nl} onDone={() => { setTally((t) => ({ ...t, xp: t.xp + 10 })); next(); }} /> : null}
@@ -729,7 +927,7 @@ export function DailyReviewScreen() {
   useLayoutEffect(() => { stopAllSpeech(); }, [round, i, summary]);
 
   if (!quizzes.length) {
-    return (
+  return (
       <Screen>
         <View style={{ paddingHorizontal: 18, paddingTop: 6 }}><RoundIcon name="close" size={34} onPress={nav.back} /></View>
         <View style={{ flex: 1, alignItems: 'center', justifyContent: 'center', padding: 30 }}>
@@ -763,7 +961,7 @@ export function DailyReviewScreen() {
 
   if (summary) {
     const more = round + 1 < rounds;
-    return (
+  return (
       <View style={{ flex: 1, backgroundColor: C.bg }}>
         <LinearGradient colors={['#FDB07E', '#F7836F']} style={{ paddingTop: ins.top, borderBottomLeftRadius: 30, borderBottomRightRadius: 30, paddingBottom: 46, alignItems: 'center' }}>
           <Mascot k={L.img.done} width="70%" />
@@ -825,7 +1023,7 @@ function CountUp({ to, prefix = '', style }: { to: number; prefix?: string; styl
     const id = v.addListener(({ value }) => setShown(Math.round(value)));
     const run = Animated.timing(v, { toValue: to, duration: 1100, useNativeDriver: false });
     run.start();
-    return () => { v.removeListener(id); run.stop(); };
+  return () => { v.removeListener(id); run.stop(); };
   }, [to, v]);
   return <Text style={style}>{prefix}{shown}</Text>;
 }
@@ -870,7 +1068,7 @@ export function WeekPulse({ on, children }: { on: boolean; children: React.React
       Animated.timing(v, { toValue: 0, duration: 800, useNativeDriver: true }),
     ]));
     l.start();
-    return () => l.stop();
+  return () => l.stop();
   }, [on, v]);
   return <Animated.View style={{ transform: [{ scale: v.interpolate({ inputRange: [0, 1], outputRange: [1, 1.1] }) }] }}>{children}</Animated.View>;
 }
@@ -896,7 +1094,7 @@ export function PandaHop() {
       Animated.delay(700),
     ]));
     l.start();
-    return () => l.stop();
+  return () => l.stop();
   }, [v, pop]);
   return (
     <Animated.View pointerEvents="none" style={{ transform: [{ scale: pop }, { translateY: v.interpolate({ inputRange: [0, 1], outputRange: [0, -10] }) }] }}>
@@ -908,7 +1106,14 @@ export function PandaHop() {
 /** Name of a checkpoint test: "복습 시험 · 챕터 1–3" or "회화 1단계 총정리 시험". */
 export function testTitle(c: Checkpoint, tl: Parameters<typeof bandLabel>[0], nl: NL, goal: 'exam' | 'conversation'): string {
   if (c.title) return c.title[nl];
-  if (c.kind === 'mini') return ko(nl) ? `복습 시험 · 챕터 ${c.lo}–${c.hi}` : `Review test · chapters ${c.lo}–${c.hi}`;
+  if (c.kind === 'mini') {
+    const p = packOf(tl);
+    const first = p ? weekTheme(p, c.lo)?.[nl] : null;
+    const last = p ? weekTheme(p, c.hi)?.[nl] : null;
+    if (first && last) return ko(nl) ? `복습 시험 · ${first} ~ ${last}` : `Review · ${first} – ${last}`;
+    if (first) return ko(nl) ? `복습 시험 · ${first}` : `Review · ${first}`;
+    return ko(nl) ? '복습 시험' : 'Review test';
+  }
   const lvl = c.band === 0 ? (ko(nl) ? '입문' : 'Basics') : bandLabel(tl, c.band, nl, goal);
   return ko(nl) ? `${lvl} 총정리 시험` : `${lvl} level test`;
 }
@@ -937,7 +1142,7 @@ function TestRow({ c, st, nl, status: given }: { c: Checkpoint; st?: ReturnType<
     </Pressable>
   );
 }
-const testsAfter = (wk: number) => CHECKPOINTS.filter((c) => c.hi === wk).sort((a, b) => (a.kind === 'mini' ? -1 : 1) - (b.kind === 'mini' ? -1 : 1));
+const testsAfter = (wk: number, tl: TL) => checkpointsFor(tl).filter((c) => c.hi === wk).sort((a, b) => (a.kind === 'mini' ? -1 : 1) - (b.kind === 'mini' ? -1 : 1));
 
 /* ---------- exam map (HSK, JLPT): the same layout as the daily course (levels > chapters of six lesson nodes, tests between) ---------- */
 /** The exam track of the language being learned. */
@@ -955,12 +1160,12 @@ function HskChapterPath({ ch, cur, open, onToggle, nl }: { ch: HskChapter; cur: 
   const doneN = idxs.filter((i) => lessonDone(s, i)).length;
   const current = cur >= ch.from && cur < ch.to;
   const H = CP_TOP + idxs.length * CP_ROW + 10;
-  const pos = (k: number) => ({ x: w * (k % 2 ? 0.7 : 0.3), y: CP_TOP + k * CP_ROW + 38 });
+  const pos = (k: number) => ({ x: w * (k % 2 ? (w > 600 ? 0.66 : 0.7) : (w > 600 ? 0.34 : 0.3)), y: CP_TOP + k * CP_ROW + 38 });
   return (
     <View style={{ marginTop: 10 }}>
       <Pressable onPress={onToggle} style={{ flexDirection: 'row', alignItems: 'center', backgroundColor: current ? '#fff' : 'transparent', borderRadius: 14, paddingHorizontal: 12, paddingVertical: 10 }}>
         <View style={{ flex: 1 }}>
-          <Text style={{ fontSize: 15, fontWeight: current ? '800' : '700', color: current ? C.coralText : C.text }}>{ko(nl) ? `챕터 ${ch.n}` : `Chapter ${ch.n}`}</Text>
+          <Text style={{ fontSize: 15, fontWeight: current ? '800' : '700', color: current ? C.coralText : C.text }}>{units[ch.from]?.title[nl] ?? (ko(nl) ? `주제 ${ch.n}` : `Topic ${ch.n}`)}</Text>
           <Text style={{ fontSize: 12, color: C.sub, marginTop: 2 }}>{ko(nl) ? `${doneN} / ${idxs.length} 완료` : `${doneN} / ${idxs.length} done`}</Text>
         </View>
         {current ? <Text style={{ fontSize: 12, fontWeight: '800', color: C.coralText, marginRight: 8 }}>{ko(nl) ? '지금 여기' : 'You are here'}</Text> : null}
@@ -979,8 +1184,9 @@ function HskChapterPath({ ch, cur, open, onToggle, nl }: { ch: HskChapter; cur: 
           {w ? idxs.map((i, k) => {
             const pt = pos(k);
             const done = lessonDone(s, i), lessonOpen = isOpen(units, i, ck, s, isAdmin), isNext = i === cur;
-            return (
-              <Tap key={units[i].id} onPress={lessonOpen ? () => { set({ unit: { ...s.unit, [ck]: i } }); nav.push({ name: 'path' }); } : undefined} style={{ position: 'absolute', top: pt.y - 42, left: pt.x - 75, width: 150, alignItems: 'center' }}>
+            const dStep = s.progress[`${ck}.${units[i].id}`] ?? 0;
+  return (
+              <Tap key={units[i].id} onPress={lessonOpen ? () => { set({ unit: { ...s.unit, [ck]: i } }); nav.push({ name: 'lesson', step: dStep >= 6 ? 0 : dStep }); } : undefined} style={{ position: 'absolute', top: pt.y - 42, left: pt.x - 75, width: 150, alignItems: 'center' }}>
                 <WeekPulse on={isNext}>
                   <View style={{ opacity: lessonOpen ? 1 : 0.55 }}>
                     <Img k={macImg(s.tl, k)} width={WM_NODE} />
@@ -999,10 +1205,12 @@ function HskChapterPath({ ch, cur, open, onToggle, nl }: { ch: HskChapter; cur: 
   );
 }
 
-function HskCourse({ nl, cur, passed }: { nl: NL; cur: number; passed: string[] }) {
+function HskCourse({ nl, cur, passed, kanaFirst }: { nl: NL; cur: number; passed: string[]; kanaFirst?: boolean }) {
   const { isAdmin } = useAuth(); // admins can open everything
   const { s } = useStore();
-  const levels = examMap(examTl(s));
+  const nav = useNav();
+  const tl = examTl(s);
+  const levels = examMap(tl);
   const curLevel = Math.max(0, levels.findIndex((lv) => cur >= lv.from && cur <= lv.to));
   const [expanded, setExpanded] = useState<Record<number, boolean>>({});
   const [chSel, setChSel] = useState<number | null | undefined>(undefined); // chapter start index; undefined = the current chapter
@@ -1014,13 +1222,43 @@ function HskCourse({ nl, cur, passed }: { nl: NL; cur: number; passed: string[] 
   };
   return (
     <View>
+      {s.tl === 'ja' ? <KanaCourseSection defaultOpen={!!kanaFirst} /> : null}
       {levels.map((lv, li) => {
-        const isOpen = expanded[li] ?? li === curLevel;
-        return (
-          <View key={lv.label} style={{ marginTop: 20 }}>
-            <Pressable onPress={() => setExpanded({ ...expanded, [li]: !isOpen })} style={{ flexDirection: 'row', alignItems: 'center' }}>
-              <Text style={{ flex: 1, fontSize: 13, fontWeight: '800', color: C.coralText, letterSpacing: 0.5 }}>{lv.label}</Text>
-              <Text style={{ fontSize: 12.5, color: C.sub, marginRight: 4 }}>{isOpen ? (ko(nl) ? '접기' : 'Hide') : (ko(nl) ? '펼치기' : 'Show')}</Text>
+        const isOpen = expanded[li] ?? (!kanaFirst && li === curLevel);
+        const chCount = lv.chapters.length;
+        const cefr = cefrForExamLabel(lv.label);
+        const bandTest = lv.tests.find((t) => t.kind === 'band');
+        const levelPassed = !!bandTest && passed.includes(bandTest.id);
+        const levelKey = `${tl}:exam:${lv.label}`;
+        const issued = (s.certificates ?? []).some((x) => x.levelKey === levelKey);
+  return (
+          <View key={lv.label} style={{ marginTop: 18 }}>
+            <Pressable onPress={() => setExpanded({ ...expanded, [li]: !isOpen })} style={{ flexDirection: 'row', alignItems: 'center', backgroundColor: '#fff', borderRadius: 14, paddingHorizontal: 12, paddingVertical: 11, borderWidth: 1, borderColor: C.lineSoft }}>
+              <View style={{ paddingHorizontal: 8, paddingVertical: 4, borderRadius: 8, backgroundColor: cefr.bg, borderWidth: 1, borderColor: cefr.color, marginRight: 9 }}>
+                <Text style={{ fontSize: 11, fontWeight: '800', color: cefr.color }}>{cefr.cefr}</Text>
+              </View>
+              <View style={{ flex: 1 }}>
+                <Text style={{ fontSize: 14, fontWeight: '800', color: C.text }}>{lv.label} · {ko(nl) ? cefr.ko : cefr.en} ({ko(nl) ? `${chCount}챕터` : `${chCount} ch`})</Text>
+                <Text style={{ fontSize: 11.5, color: C.sub, marginTop: 2 }}>{cefr.summary[nl]}</Text>
+              </View>
+              {levelPassed || isAdmin ? (
+                <Pressable
+                  onPress={(e) => {
+                    e.stopPropagation?.();
+                    nav.push({
+                      name: 'certificates',
+                      claim: {
+                        tl, track: 'exam', cefr: cefr.cefr, levelKey,
+                        levelTitleKo: `${lv.label} · ${cefr.ko}`, levelTitleEn: `${lv.label} · ${cefr.en}`,
+                        summaryKo: cefr.summary.ko, summaryEn: cefr.summary.en,
+                      },
+                    });
+                  }}
+                  style={{ backgroundColor: issued ? C.greenBg : '#FDF6E3', borderRadius: 10, paddingHorizontal: 8, paddingVertical: 5, marginRight: 6 }}
+                >
+                  <Text style={{ fontSize: 11, fontWeight: '800', color: issued ? C.green : '#9A6B16' }}>{issued ? '✓ 수료증' : '🏆 수료증'}</Text>
+                </Pressable>
+              ) : null}
               <Ionicons name={isOpen ? 'chevron-up' : 'chevron-down'} size={16} color={C.sub} />
             </Pressable>
             {isOpen ? (
@@ -1051,7 +1289,7 @@ function ChapterPath({ p, st, wk, nl, current, open, onToggle }: { p: Pack; st: 
   const weekOpen = wk < st.openThrough || days.some((x) => st.isOpen(x));
   const locked = !content || !weekOpen;
   const H = CP_TOP + days.length * CP_ROW + 10;
-  const pos = (i: number) => ({ x: w * (i % 2 ? 0.7 : 0.3), y: CP_TOP + i * CP_ROW + 38 });
+  const pos = (i: number) => ({ x: w * (i % 2 ? (w > 600 ? 0.66 : 0.7) : (w > 600 ? 0.34 : 0.3)), y: CP_TOP + i * CP_ROW + 38 });
   return (
     <View style={{ marginTop: 10 }}>
       <Pressable onPress={content ? onToggle : undefined} style={{ flexDirection: 'row', alignItems: 'center', backgroundColor: current ? '#fff' : 'transparent', borderRadius: 14, paddingHorizontal: 12, paddingVertical: 10 }}>
@@ -1076,7 +1314,7 @@ function ChapterPath({ p, st, wk, nl, current, open, onToggle }: { p: Pack; st: 
             const pt = pos(i);
             const done = st.doneSet.has(x.id), dayOpen = st.isOpen(x), isNext = st.next?.id === x.id, isTest = i === days.length - 1;
             const label = isTest ? (ko(nl) ? '정리 시험' : 'Review test') : dayTitle(x, nl);
-            return (
+  return (
               <Tap key={x.id} onPress={dayOpen ? () => nav.push({ name: 'day', id: x.id }) : () => nav.push({ name: 'dailySkip', week: wk })} style={{ position: 'absolute', top: pt.y - 42, left: pt.x - 75, width: 150, alignItems: 'center' }}>
                 <WeekPulse on={isNext}>
                   <View style={{ opacity: dayOpen ? 1 : 0.55 }}>
@@ -1097,7 +1335,7 @@ function ChapterPath({ p, st, wk, nl, current, open, onToggle }: { p: Pack; st: 
 }
 
 /** Home: the path of the chapter being studied. The button unfolds the whole course in place and folds it again. */
-export function HomeRoad({ p, st, nl }: { p: Pack; st: ReturnType<typeof courseState>; nl: NL }) {
+export function HomeRoad({ p, st, nl, kanaFirst }: { p: Pack; st: ReturnType<typeof courseState>; nl: NL; kanaFirst?: boolean }) {
   const { s } = useStore();
   const [all, setAll] = useState(false);
   const [open, setOpen] = useState(true);
@@ -1115,10 +1353,11 @@ export function HomeRoad({ p, st, nl }: { p: Pack; st: ReturnType<typeof courseS
       {toggle}
       {all ? (
         <>
-          <CourseMap p={p} st={st} nl={nl} home />
+          <CourseMap p={p} st={st} nl={nl} home kanaFirst={kanaFirst} />
           {toggle}
         </>
-      ) : hsk ? <HskChapterPath ch={hsk} cur={cur} nl={nl} open={open} onToggle={() => setOpen(!open)} />
+      ) : kanaFirst ? <KanaCurrentRoad />
+        : hsk ? <HskChapterPath ch={hsk} cur={cur} nl={nl} open={open} onToggle={() => setOpen(!open)} />
         : <ChapterPath p={p} st={st} wk={st.next?.week ?? 1} nl={nl} current open={open} onToggle={() => setOpen(!open)} />}
     </View>
   );
@@ -1132,7 +1371,7 @@ function WeekDays({ p, st, w, nl }: { p: Pack; st: ReturnType<typeof courseState
     <View style={{ flexDirection: 'row', justifyContent: 'space-between', marginTop: 12 }}>
       {daysOfWeek(p, w).map((x, _i, all) => {
         const done = st.doneSet.has(x.id), open = st.isOpen(x), isNext = st.next?.id === x.id;
-        return (
+  return (
           <Pressable key={x.id} disabled={!open} onPress={() => nav.push({ name: 'day', id: x.id })} style={{ alignItems: 'center' }}>
             <View style={{ width: 38, height: 38, borderRadius: 19, alignItems: 'center', justifyContent: 'center', backgroundColor: done ? C.coral : isNext ? '#fff' : open ? '#FFF6F3' : '#F1EBE9', borderWidth: isNext ? 3 : 1.5, borderColor: done ? C.coral : open ? C.coral : '#E6DDDA' }}>
               {done ? <Ionicons name="checkmark" size={20} color="#fff" /> : open ? <Text style={{ fontWeight: '800', color: C.coralText }}>{x.day === all[all.length - 1].day ? '★' : lessonLabels ? `L${x.day}` : x.day}</Text> : <Ionicons name="lock-closed" size={14} color={C.muted} />}
@@ -1170,7 +1409,7 @@ export function SpeakerAvatar({ name, me = false }: { name: string; me?: boolean
       ]),
     );
     loop.start();
-    return () => loop.stop();
+  return () => loop.stop();
   }, [pop, bob]);
   return (
     <Animated.View
@@ -1193,11 +1432,14 @@ export function SpeakerAvatar({ name, me = false }: { name: string; me?: boolean
 
 
 /** The whole course: levels that fold, chapters inside them and the tests between. `home` leaves out the "studying now" card. */
-function CourseMap({ p, st, nl, home }: { p: Pack; st: ReturnType<typeof courseState>; nl: NL; home?: boolean }) {
+function CourseMap({ p, st, nl, home, kanaFirst }: { p: Pack; st: ReturnType<typeof courseState>; nl: NL; home?: boolean; kanaFirst?: boolean }) {
+  const { isAdmin } = useAuth();
   const { s } = useStore();
   const { cp, tl } = useCourseProgress();
   const nav = useNav();
-  const bands = [0, 1, 2, 3, 4, 5].map((b) => ({ b, lo: BAND_WEEKS[b], hi: (BAND_WEEKS[b + 1] ?? TOTAL_WEEKS + 1) - 1 }));
+  const bw = bandWeeksOf(tl);
+  const tw = totalWeeksOf(tl);
+  const bands = bw.map((lo, b) => ({ b, lo, hi: (bw[b + 1] ?? tw + 1) - 1 }));
   // Only the band you are in is open; the others fold away and can be opened with their header.
   const cw = st.next?.week ?? 1;
   const curBand = bands.find(({ lo, hi }) => cw >= lo && cw <= hi)?.b ?? 0;
@@ -1206,20 +1448,50 @@ function CourseMap({ p, st, nl, home }: { p: Pack; st: ReturnType<typeof courseS
   const chIsOpen = (wk: number) => (chSel === undefined ? wk === cw : chSel === wk);
   const reach = Math.max(...p.weeks, st.openThrough) + WM_SOON;
   // Exam goal on Chinese or Japanese: the exam lesson track is the source, not the 104-week daily plan.
-  if (s.goal === 'exam' && hasExamMap(tl)) return <HskCourse nl={nl} cur={hskCur(s)} passed={cp.testsPassed} />;
+  if (s.goal === 'exam' && hasExamMap(tl)) return <HskCourse nl={nl} cur={hskCur(s)} passed={cp.testsPassed} kanaFirst={kanaFirst} />;
   return (
     <View>
+      {tl === 'ja' ? <KanaCourseSection defaultOpen={!!kanaFirst} /> : null}
       {bands.map(({ b, lo, hi }) => {
-        const isOpen = expanded[b] ?? b === curBand;
-        const title = b === 0 ? (ko(nl) ? '입문' : 'BASICS') : bandLabel(tl, b, nl, s.goal === 'exam' ? 'exam' : 'conversation');
+        const isOpen = expanded[b] ?? (!kanaFirst && b === curBand);
+        const chCount = hi - lo + 1;
+        const lv = cefrByBand(b);
         const inBand = cw >= lo && cw <= hi;
         const nextW = cw + 1;
         const canSkipNext = inBand && nextW <= hi && nextW > st.openThrough && !daysOfWeek(p, nextW).every((x) => st.doneSet.has(x.id));
-        return (
-          <View key={b} style={{ marginTop: 20 }}>
-            <Pressable onPress={() => setExpanded({ ...expanded, [b]: !isOpen })} style={{ flexDirection: 'row', alignItems: 'center' }}>
-              <Text style={{ flex: 1, fontSize: 13, fontWeight: '800', color: C.coralText, letterSpacing: 0.5 }}>{title}</Text>
-              <Text style={{ fontSize: 12.5, color: C.sub, marginRight: 4 }}>{isOpen ? (ko(nl) ? '접기' : 'Hide') : (ko(nl) ? '펼치기' : 'Show')}</Text>
+        const levelPassed = cp.testsPassed.includes(`band-${b}`);
+        const levelKey = `${tl}:speak:band-${b}`;
+        const issued = (s.certificates ?? []).some((x) => x.levelKey === levelKey);
+  return (
+          <View key={b} style={{ marginTop: 18 }}>
+            <Pressable onPress={() => setExpanded({ ...expanded, [b]: !isOpen })} style={{ flexDirection: 'row', alignItems: 'center', backgroundColor: '#fff', borderRadius: 14, paddingHorizontal: 12, paddingVertical: 11, borderWidth: 1, borderColor: C.lineSoft }}>
+              <View style={{ paddingHorizontal: 8, paddingVertical: 4, borderRadius: 8, backgroundColor: lv.bg, borderWidth: 1, borderColor: lv.color, marginRight: 9 }}>
+                <Text style={{ fontSize: 11, fontWeight: '800', color: lv.color }}>{lv.cefr}</Text>
+              </View>
+              <View style={{ flex: 1 }}>
+                <Text style={{ fontSize: 14, fontWeight: '800', color: C.text }}>
+                  {ko(nl) ? `${lv.ko} · ${lv.en.split(' / ')[0]}` : lv.en} ({ko(nl) ? `${chCount}챕터` : `${chCount} ch`})
+                </Text>
+                <Text style={{ fontSize: 11.5, color: C.sub, marginTop: 2 }}>{lv.summary[nl]}</Text>
+              </View>
+              {levelPassed || isAdmin ? (
+                <Pressable
+                  onPress={(e) => {
+                    e.stopPropagation?.();
+                    nav.push({
+                      name: 'certificates',
+                      claim: {
+                        tl, track: 'speak', cefr: lv.cefr, levelKey,
+                        levelTitleKo: `${lv.ko} (${lv.cefr})`, levelTitleEn: lv.en,
+                        summaryKo: lv.summary.ko, summaryEn: lv.summary.en,
+                      },
+                    });
+                  }}
+                  style={{ backgroundColor: issued ? C.greenBg : '#FDF6E3', borderRadius: 10, paddingHorizontal: 8, paddingVertical: 5, marginRight: 6 }}
+                >
+                  <Text style={{ fontSize: 11, fontWeight: '800', color: issued ? C.green : '#9A6B16' }}>{issued ? '✓ 수료증' : '🏆 수료증'}</Text>
+                </Pressable>
+              ) : null}
               <Ionicons name={isOpen ? 'chevron-up' : 'chevron-down'} size={16} color={C.sub} />
             </Pressable>
             {isOpen ? (
@@ -1229,7 +1501,7 @@ function CourseMap({ p, st, nl, home }: { p: Pack; st: ReturnType<typeof courseS
                     {Array.from({ length: hi - lo + 1 }, (_, i) => lo + i).filter((wk) => wk <= reach).map((wk) => (
                       <View key={wk}>
                         <ChapterPath p={p} st={st} wk={wk} nl={nl} current={wk === cw} open={chIsOpen(wk)} onToggle={() => setChSel(chIsOpen(wk) ? null : wk)} />
-                        {testsAfter(wk).map((c) => <TestRow key={c.id} c={c} st={st} nl={nl} />)}
+                        {testsAfter(wk, tl).map((c) => <TestRow key={c.id} c={c} st={st} nl={nl} />)}
                       </View>
                     ))}
                   </View>
@@ -1279,6 +1551,7 @@ export function DailyCourseScreen() {
   const examZh = s.goal === 'exam' && hasExamMap(tl);
   const examTotal = trackOf(s).units.length;
   const examDone = Math.min(s.unit?.[trackOf(s).ck] ?? 0, examTotal);
+  const totalLessons = totalWeeksOf(tl) * 6;
   return (
     <Screen>
       <View style={{ flexDirection: 'row', alignItems: 'center', paddingHorizontal: 18, paddingTop: 6 }}>
@@ -1293,8 +1566,8 @@ export function DailyCourseScreen() {
           <Mascot k={L.img.peek} width={78} bob={false} />
           <View style={{ flex: 1, marginLeft: 10 }}>
             <Text style={{ fontSize: 15, fontWeight: '700', color: C.text }}>{cp.placementLabel ? `${ko(nl) ? '내 레벨' : 'My level'}: ${cp.placementLabel}` : ko(nl) ? '처음부터 시작' : 'Starting from scratch'}</Text>
-            <Text style={{ fontSize: 13, color: C.sub, marginTop: 3 }}>{examZh ? (ko(nl) ? `완료한 수업 ${examDone}개 · 전체 ${examTotal}개` : `${examDone} lessons done of ${examTotal}`) : ko(nl) ? `완료한 수업 ${doneCount}개 · 전체 ${TOTAL_WEEKS * 6}개` : `${doneCount} lessons done of ${TOTAL_WEEKS * 6}`}</Text>
-            <Progress value={examZh ? examDone / examTotal : doneCount / (TOTAL_WEEKS * 6)} style={{ marginTop: 8 }} />
+            <Text style={{ fontSize: 13, color: C.sub, marginTop: 3 }}>{examZh ? (ko(nl) ? `완료한 수업 ${examDone}개 · 전체 ${Math.ceil(examTotal / 6)}챕터 (${examTotal}레슨)` : `${examDone} lessons done · ${Math.ceil(examTotal / 6)} chapters (${examTotal} lessons)`) : ko(nl) ? `완료한 수업 ${doneCount}개 · 전체 ${totalWeeksOf(tl)}챕터 (${totalLessons}레슨)` : `${doneCount} lessons done · ${totalWeeksOf(tl)} chapters (${totalLessons} lessons)`}</Text>
+            <Progress value={examZh ? examDone / examTotal : doneCount / totalLessons} style={{ marginTop: 8 }} />
           </View>
         </Card>
         {p && cp.wordsMissed.length ? (
@@ -1313,11 +1586,11 @@ export function DailyCourseScreen() {
           <Card style={{ padding: 16, marginTop: 14 }}>
             <Text style={{ color: C.text, fontSize: 15, fontWeight: '600' }}>{ko(nl) ? `${L.sub.split(' · ')[0]} 코스 콘텐츠는 준비 중이에요.` : 'Course content for this language is coming soon.'}</Text>
             <Text style={{ color: C.sub, marginTop: 4 }}>{ko(nl) ? '지금은 1단원(카페)으로 연습할 수 있어요.' : 'You can practise unit 1 (café) for now.'}</Text>
-            <CTA label={ko(nl) ? '1단원 하러 가기' : 'Go to unit 1'} onPress={() => nav.push({ name: 'path' })} style={{ marginTop: 12 }} />
+            <CTA label={ko(nl) ? '1단원 하러 가기' : 'Go to unit 1'} onPress={() => nav.push({ name: 'lesson', step: 0 })} style={{ marginTop: 12 }} />
           </Card>
         ) : (
           <View>
-            <CourseMap p={p} st={st!} nl={nl} />
+            <CourseMap p={p} st={st!} nl={nl} kanaFirst={lettersFirst(s)} />
           </View>
         )}
       </ScrollView>
@@ -1358,7 +1631,7 @@ export function DailySkipScreen({ week }: { week: number }) {
       { icon: 'disc', c: '#F0546A', v: `${pct}%`, l: ko(nl) ? '정확도' : 'Accuracy' },
       { icon: 'flame', c: '#F0546A', v: `${s.streak}`, l: ko(nl) ? '연속 학습' : 'Day streak' },
     ];
-    return (
+  return (
       <View style={{ flex: 1, backgroundColor: C.bg }}>
         <FullMascot k={ok ? L.img.done : L.img.peek} maxH={height * 0.36} />
         {ok ? <Burst /> : null}
@@ -1402,9 +1675,9 @@ export function DailySkipScreen({ week }: { week: number }) {
           <RoundIcon name="close" size={34} onPress={nav.back} />
           <Progress value={(i + (picked !== null ? 1 : 0)) / items.length} style={{ flex: 1, marginLeft: 12 }} />
         </View>
-        <Text style={{ textAlign: 'center', color: C.sub, fontSize: 13, marginTop: 10 }}>⚡ {ko(nl) ? `${week}주차로 건너뛰기 시험 · ${PASS}/${items.length} 이상 통과` : `Jump to week ${week} · pass ${PASS}/${items.length}`}</Text>
+        <Text style={{ textAlign: 'center', color: C.sub, fontSize: 13, marginTop: 10 }}>⚡ {ko(nl) ? `${weekTheme(p, week)?.[nl] ?? '다음 주제'} 건너뛰기 시험 · ${PASS}/${items.length} 이상 통과` : `Jump to ${weekTheme(p, week)?.en ?? 'next topic'} · pass ${PASS}/${items.length}`}</Text>
       </View>
-      <ScrollView contentContainerStyle={{ padding: 22 }}>
+      <ScrollView contentContainerStyle={{ flexGrow: 1, padding: 22 }}>
         <Text style={{ fontSize: 15, color: C.text, marginBottom: 10, textAlign: 'center' }}>{it.listen ? (ko(nl) ? '듣고 뜻을 고르세요' : 'Listen and choose the meaning') : ko(nl) ? '뜻을 고르세요' : 'Choose the meaning'}</Text>
         <Card style={{ padding: 20, marginBottom: 16, alignItems: 'center' }}>
           {it.listen ? <BigRound icon="volume-high" onPress={() => say(it.t, L.tts)} size={60} /> : null}
@@ -1415,8 +1688,12 @@ export function DailySkipScreen({ week }: { week: number }) {
           <Option key={`${i}-${k}`} n={k + 1} title={o.g[nl]} onPress={picked !== null ? undefined : () => { setPicked(k); playSfx(o.ok ? 'correct' : 'wrong', s.sound); if (o.ok) setRight(right + 1); }}
             state={picked === null ? 'idle' : o.ok ? 'correct' : k === picked ? 'wrong' : 'dim'} />
         ))}
-        {picked !== null ? <CTA label="Continue" arrow={false} onPress={() => { setPicked(null); setI(i + 1); }} style={{ marginTop: 8 }} /> : null}
       </ScrollView>
+      {picked !== null ? (
+        <View style={{ paddingHorizontal: 18, paddingBottom: Math.max(ins.bottom, 14), paddingTop: 6 }}>
+          <CTA label="Continue" arrow={false} onPress={() => { setPicked(null); setI(i + 1); }} />
+        </View>
+      ) : null}
     </Screen>
   );
 }
@@ -1426,9 +1703,10 @@ export function DailyTestScreen({ id }: { id: string }) {
   const { s } = useStore();
   const { cp, setCp, tl } = useCourseProgress();
   const nav = useNav();
+  const ins = useSafeAreaInsets();
   const nl: NL = s.nl ?? 'en';
   const L = LANGS[tl];
-  const c = checkpointById(id)!;
+  const c = checkpointById(id, tl)!;
   const goal = s.goal === 'exam' ? 'exam' : 'conversation';
   const [attempt, setAttempt] = useState(0);
   const items = useMemo(() => shuffle(/^(hsk|jlpt)-/.test(id) ? examItems(id.startsWith('jlpt') ? 'ja' : 'zh', c.lo, c.hi + 1) : itemsForWeeks(tl, c.lo, c.hi + 1, 'exam')).slice(0, c.size), [id, attempt]); // eslint-disable-line react-hooks/exhaustive-deps
@@ -1451,7 +1729,7 @@ export function DailyTestScreen({ id }: { id: string }) {
   const retry = () => { setI(0); setWrong(0); setMissedIds([]); setPicked(null); setAttempt(attempt + 1); };
 
   if (!it) {
-    return (
+  return (
       <View style={{ flex: 1, backgroundColor: C.bg }}>
         <LinearGradient colors={ok ? ['#FDB07E', '#F7836F'] : ['#F3D9CF', '#EBC3B6']} style={{ borderBottomLeftRadius: 32, borderBottomRightRadius: 32, paddingBottom: 30 }}>
           <Mascot k={ok ? L.img.done : L.img.peek} width="100%" />
@@ -1470,6 +1748,32 @@ export function DailyTestScreen({ id }: { id: string }) {
         </View>
         <View style={{ flex: 1 }} />
         <View style={{ padding: 22, gap: 10 }}>
+          {ok && c.kind === 'band' ? (
+            <CTA
+              label={ko(nl) ? '🏆 레벨 수료증 발급받기 (이름 입력)' : '🏆 Claim Level Certificate'}
+              icon="ribbon"
+              onPress={() => {
+                const isExamCert = /^(hsk|jlpt)-/.test(id);
+                const examLabel = isExamCert ? EXAM_TRACK[id.startsWith('jlpt') ? 'ja' : 'zh'].levels()[c.band]?.label ?? `Level ${c.band + 1}` : '';
+                const cefr = isExamCert ? cefrForExamLabel(examLabel) : cefrByBand(c.band);
+                const score = Math.round(((items.length - wrong) / Math.max(1, items.length)) * 100);
+                nav.push({
+                  name: 'certificates',
+                  claim: {
+                    tl,
+                    track: isExamCert ? 'exam' : 'speak',
+                    cefr: cefr.cefr,
+                    levelKey: isExamCert ? `${tl}:exam:${examLabel}` : `${tl}:speak:band-${c.band}`,
+                    levelTitleKo: isExamCert ? `${examLabel} · ${cefr.ko}` : `${cefr.ko} (${cefr.cefr})`,
+                    levelTitleEn: isExamCert ? `${examLabel} · ${cefr.en}` : cefr.en,
+                    summaryKo: cefr.summary.ko,
+                    summaryEn: cefr.summary.en,
+                    score,
+                  },
+                });
+              }}
+            />
+          ) : null}
           {ok ? <CTA label={ko(nl) ? '코스 지도로' : 'Back to the map'} arrow={false} onPress={() => nav.reset({ name: 'daily' })} /> : (
             <>
               {missedIds.length ? <CTA label={ko(nl) ? '틀린 단어 복습하기' : 'Review missed words'} arrow={false} onPress={() => nav.push({ name: 'dailyReview' })} /> : null}
@@ -1490,7 +1794,7 @@ export function DailyTestScreen({ id }: { id: string }) {
         </View>
         <Text style={{ textAlign: 'center', color: C.sub, fontSize: 13, marginTop: 10 }}>{testTitle(c, tl, nl, goal)} · {i + 1}/{items.length}</Text>
       </View>
-      <ScrollView contentContainerStyle={{ padding: 22 }}>
+      <ScrollView contentContainerStyle={{ flexGrow: 1, padding: 22 }}>
         <Text style={{ fontSize: 15, color: C.text, marginBottom: 10, textAlign: 'center' }}>{it.ask ? it.ask[nl] : it.listen ? (ko(nl) ? '듣고 뜻을 고르세요' : 'Listen and choose the meaning') : ko(nl) ? '뜻을 고르세요' : 'Choose the meaning'}</Text>
         <Card style={{ padding: 20, marginBottom: 16, alignItems: 'center' }}>
           {it.listen ? <BigRound icon="volume-high" onPress={() => say(it.t, L.tts)} size={60} /> : null}
@@ -1505,8 +1809,12 @@ export function DailyTestScreen({ id }: { id: string }) {
           }}
             state={picked === null ? 'idle' : o.ok ? 'correct' : k === picked ? 'wrong' : 'dim'} />
         ))}
-        {picked !== null ? <CTA label="Continue" arrow={false} onPress={() => { setPicked(null); setI(i + 1); }} style={{ marginTop: 8 }} /> : null}
       </ScrollView>
+      {picked !== null ? (
+        <View style={{ paddingHorizontal: 18, paddingBottom: Math.max(ins.bottom, 14), paddingTop: 6 }}>
+          <CTA label="Continue" arrow={false} onPress={() => { setPicked(null); setI(i + 1); }} />
+        </View>
+      ) : null}
     </Screen>
   );
 }

@@ -2,8 +2,9 @@
  "meta": {
   "app": "Momoring",
   "language": "zh",
+  "hskVersion": "3.0",
   "scope": "week 67",
-  "version": "2026-12-23",
+  "version": "2026-12-25",
   "nativeLanguages": [
    "ko",
    "en"
@@ -3406,7 +3407,7 @@
       },
       {
        "block": "listening",
-       "minutes": 30,
+       "minutes": 20,
        "quizzes": [
         "zh-q9407",
         "zh-q9408",
@@ -3947,14 +3948,14 @@
    ],
    "shadowing": {
     "fixed": [
-     "zh-s67d1-1",
-     "zh-s67d1-2",
-     "zh-s67d1-3",
-     "zh-s67d1-4",
      "zh-s67d2-1",
      "zh-s67d2-2",
      "zh-s67d2-3",
-     "zh-s67d2-4"
+     "zh-s67d2-4",
+     "zh-s67d1-1",
+     "zh-s67d1-2",
+     "zh-s67d1-3",
+     "zh-s67d1-4"
     ],
     "redoSlots": 3,
     "maxPerDay": 10,
@@ -4086,7 +4087,7 @@
       },
       {
        "block": "listening",
-       "minutes": 30,
+       "minutes": 20,
        "quizzes": [
         "zh-q9427",
         "zh-q9428",
@@ -4596,18 +4597,16 @@
    ],
    "shadowing": {
     "fixed": [
+     "zh-s67d3-1",
+     "zh-s67d3-2",
+     "zh-s67d3-3",
+     "zh-s67d3-4",
      "zh-s67d1-1",
      "zh-s67d1-2",
      "zh-s67d1-3",
      "zh-s67d1-4",
      "zh-s67d2-1",
-     "zh-s67d2-2",
-     "zh-s67d2-3",
-     "zh-s67d2-4",
-     "zh-s67d3-1",
-     "zh-s67d3-2",
-     "zh-s67d3-3",
-     "zh-s67d3-4"
+     "zh-s67d2-2"
     ],
     "redoSlots": 3,
     "maxPerDay": 10,
@@ -4739,7 +4738,7 @@
       },
       {
        "block": "listening",
-       "minutes": 30,
+       "minutes": 20,
        "quizzes": [
         "zh-q9447",
         "zh-q9448",
@@ -5281,18 +5280,16 @@
    ],
    "shadowing": {
     "fixed": [
-     "zh-s67d2-1",
-     "zh-s67d2-2",
-     "zh-s67d2-3",
-     "zh-s67d2-4",
-     "zh-s67d3-1",
-     "zh-s67d3-2",
-     "zh-s67d3-3",
-     "zh-s67d3-4",
      "zh-s67d4-1",
      "zh-s67d4-2",
      "zh-s67d4-3",
-     "zh-s67d4-4"
+     "zh-s67d4-4",
+     "zh-s67d2-3",
+     "zh-s67d2-4",
+     "zh-s67d2-1",
+     "zh-s67d2-2",
+     "zh-s67d3-1",
+     "zh-s67d3-2"
     ],
     "redoSlots": 3,
     "maxPerDay": 10,
@@ -5424,7 +5421,7 @@
       },
       {
        "block": "listening",
-       "minutes": 30,
+       "minutes": 20,
        "quizzes": [
         "zh-q9467",
         "zh-q9468",
@@ -5968,18 +5965,16 @@
    ],
    "shadowing": {
     "fixed": [
-     "zh-s67d3-1",
-     "zh-s67d3-2",
-     "zh-s67d3-3",
-     "zh-s67d3-4",
-     "zh-s67d4-1",
-     "zh-s67d4-2",
-     "zh-s67d4-3",
-     "zh-s67d4-4",
      "zh-s67d5-1",
      "zh-s67d5-2",
      "zh-s67d5-3",
-     "zh-s67d5-4"
+     "zh-s67d5-4",
+     "zh-s67d3-3",
+     "zh-s67d3-4",
+     "zh-s67d3-1",
+     "zh-s67d3-2",
+     "zh-s67d4-1",
+     "zh-s67d4-2"
     ],
     "redoSlots": 3,
     "maxPerDay": 10,
@@ -6111,7 +6106,7 @@
       },
       {
        "block": "listening",
-       "minutes": 30,
+       "minutes": 20,
        "quizzes": [
         "zh-q9487",
         "zh-q9488",
@@ -6527,56 +6522,20 @@
      ],
      "answer": 2,
      "xp": 10
-    },
-    {
-     "id": "zh-w67d6-match",
-     "type": "match_pairs",
-     "pairs": [
-      {
-       "word": "zh-w67d1-1",
-       "hanzi": "楼上",
-       "pinyin": "lóushàng",
-       "meaning": {
-        "ko": "위층",
-        "en": "upstairs"
-       }
-      },
-      {
-       "word": "zh-w67d2-1",
-       "hanzi": "理发店",
-       "pinyin": "lǐfàdiàn",
-       "meaning": {
-        "ko": "미용실, 이발소",
-        "en": "hair salon"
-       }
-      },
-      {
-       "word": "zh-w67d3-1",
-       "hanzi": "菜市场",
-       "pinyin": "càishìchǎng",
-       "meaning": {
-        "ko": "재래시장",
-        "en": "wet market"
-       }
-      }
-     ],
-     "xp": 15
     }
    ],
    "shadowing": {
     "fixed": [
+     "zh-s67d4-3",
+     "zh-s67d4-4",
      "zh-s67d3-1",
      "zh-s67d3-2",
      "zh-s67d3-3",
      "zh-s67d3-4",
      "zh-s67d4-1",
      "zh-s67d4-2",
-     "zh-s67d4-3",
-     "zh-s67d4-4",
      "zh-s67d5-1",
-     "zh-s67d5-2",
-     "zh-s67d5-3",
-     "zh-s67d5-4"
+     "zh-s67d5-2"
     ],
     "redoSlots": 3,
     "maxPerDay": 10,
@@ -6608,7 +6567,6 @@
        "block": "mini_mock",
        "minutes": 60,
        "quizzes": [
-        "zh-w67d6-match",
         "zh-q9501",
         "zh-q9502",
         "zh-q9503",
@@ -6655,9 +6613,7 @@
        "block": "story_mission",
        "minutes": 60,
        "mission": "zh-m67",
-       "quizzes": [
-        "zh-w67d6-match"
-       ]
+       "quizzes": []
       },
       {
        "block": "review",

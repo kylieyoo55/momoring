@@ -1,47 +1,262 @@
 [
- { "title": { "ko": "요즘 잠을 못 자", "en": "Can't sleep lately" }, "steps": [
-  { "sp": "同事", "tok": "你/nǐ 看/kàn 起来/qǐlai 很/hěn 累/lèi ， 怎么/zěnme 了/le ？/", "ko": "피곤해 보여, 무슨 일이야?", "en": "You look tired — what's up?" },
-  { "choose": [
-    { "tok": "我/wǒ 一/yì 想/xiǎng 到/dào 下/xià 周/zhōu 的/de 报告/bàogào 就/jiù 失眠/shīmián 。/", "ko": "다음 주 보고서 생각만 하면 잠이 안 와.", "en": "Whenever I think about next week's report I can't sleep.", "ok": true },
-    { "tok": "李白/Lǐ Bái 是/shì 诗人/shīrén 。/", "ko": "이백은 시인이야.", "en": "Li Bai is a poet.", "ok": false } ] },
-  { "sp": "同事", "tok": "别/bié 太/tài 焦虑/jiāolǜ ， 我/wǒ 可以/kěyǐ 帮/bāng 你/nǐ 。/", "ko": "너무 불안해하지 마, 내가 도와줄게.", "en": "Don't stress — I can help you." },
-  { "choose": [
-    { "tok": "真/zhēn 的/de 吗/ma ？ 太/tài 感谢/gǎnxiè 你/nǐ 了/le ！/", "ko": "정말? 너무 고마워!", "en": "Really? Thank you so much!", "ok": true },
-    { "tok": "唐朝/Tángcháo 的/de 文化/wénhuà 很/hěn 发达/fādá 。/", "ko": "당나라 문화는 아주 발달했어.", "en": "Tang culture flourished.", "ok": false } ] } ] },
- { "title": { "ko": "억울해", "en": "It's so unfair" }, "steps": [
-  { "sp": "朋友", "tok": "你/nǐ 怎么/zěnme 哭/kū 了/le ？/", "ko": "왜 울어?", "en": "Why are you crying?" },
-  { "choose": [
-    { "tok": "我/wǒ 没有/méiyǒu 做错/zuòcuò ， 可是/kěshì 被/bèi 批评/pīpíng 了/le ， 很/hěn 委屈/wěiqu 。/", "ko": "잘못한 게 없는데 혼나서 너무 억울해.", "en": "I did nothing wrong but got criticised — it's so unfair.", "ok": true },
-    { "tok": "指南针/zhǐnánzhēn 是/shì 中国/Zhōngguó 发明/fāmíng 的/de 。/", "ko": "나침반은 중국이 발명했어.", "en": "China invented the compass.", "ok": false } ] },
-  { "sp": "朋友", "tok": "来/lái ， 抱抱/bàobao 。 想/xiǎng 哭/kū 就/jiù 哭/kū 。/", "ko": "이리 와, 안아 줄게. 울고 싶으면 울어.", "en": "Come here, a hug. Cry if you need to." },
-  { "choose": [
-    { "tok": "谢谢/xièxie 你/nǐ ， 有/yǒu 你/nǐ 在/zài 真/zhēn 好/hǎo 。/", "ko": "고마워, 네가 있어서 정말 다행이야.", "en": "Thank you — I'm so glad you're here.", "ok": true },
-    { "tok": "丝绸/sīchóu 又/yòu 软/ruǎn 又/yòu 漂亮/piàoliang 。/", "ko": "비단은 부드럽고 예뻐.", "en": "Silk is soft and pretty.", "ok": false } ] } ] },
- { "title": { "ko": "룸메이트와 갈등", "en": "Trouble with a roommate" }, "steps": [
-  { "sp": "朋友", "tok": "我/wǒ 和/hé 室友/shìyǒu 有/yǒu 矛盾/máodùn ， 不/bù 知道/zhīdào 怎么/zěnme 办/bàn 。/", "ko": "룸메이트랑 갈등이 있는데 어떻게 해야 할지 모르겠어.", "en": "My roommate and I are at odds — I don't know what to do." },
-  { "choose": [
-    { "tok": "你们/nǐmen 冷静/lěngjìng 下来/xiàlai ， 好好/hǎohǎo 聊聊/liáoliao 。/", "ko": "둘 다 진정하고 잘 얘기해 봐.", "en": "Calm down, both of you, and talk it through.", "ok": true },
-    { "tok": "关于/guānyú 长城/Chángchéng 有/yǒu 很/hěn 多/duō 传说/chuánshuō 。/", "ko": "만리장성에 관한 전설이 많아.", "en": "There are many Great Wall legends.", "ok": false } ] },
-  { "sp": "朋友", "tok": "可是/kěshì 我/wǒ 现在/xiànzài 很/hěn 生气/shēngqì 。/", "ko": "그런데 지금 너무 화가 나.", "en": "But I'm really angry right now." },
-  { "choose": [
-    { "tok": "那/nà 先/xiān 去/qù 跑步/pǎobù 发泄/fāxiè 一下/yíxià ， 想开/xiǎngkāi 一点儿/yìdiǎnr 。/", "ko": "그럼 먼저 달리기로 좀 풀고, 마음 편히 먹어.", "en": "Go for a run and let it out first — try to let it go.", "ok": true },
-    { "tok": "孔子/Kǒngzǐ 很/hěn 伟大/wěidà 。/", "ko": "공자는 위대해.", "en": "Confucius was great.", "ok": false } ] } ] },
- { "title": { "ko": "비밀 지켜 줄게", "en": "Your secret's safe" }, "steps": [
-  { "sp": "朋友", "tok": "我/wǒ 跟/gēn 你/nǐ 说/shuō 一/yí 个/ge 秘密/mìmì ， 你/nǐ 能/néng 保密/bǎomì 吗/ma ？/", "ko": "비밀 하나 말해 줄게, 지켜 줄 수 있어?", "en": "I'll tell you a secret — can you keep it?" },
-  { "choose": [
-    { "tok": "放心/fàngxīn ， 我/wǒ 一定/yídìng 不/bú 跟/gēn 别人/biérén 说/shuō 。/", "ko": "걱정 마, 절대 다른 사람한테 말 안 해.", "en": "Don't worry — I won't tell anyone.", "ok": true },
-    { "tok": "印刷/yìnshuā 让/ràng 更/gèng 多/duō 人/rén 读/dú 书/shū 。/", "ko": "인쇄 덕분에 더 많은 사람이 책을 읽어.", "en": "Printing let more people read.", "ok": false } ] },
-  { "sp": "朋友", "tok": "我/wǒ 信任/xìnrèn 你/nǐ ， 所以/suǒyǐ 才/cái 跟/gēn 你/nǐ 说/shuō 。/", "ko": "널 믿으니까 말하는 거야.", "en": "I trust you — that's why I'm telling you." },
-  { "choose": [
-    { "tok": "谢谢/xièxie 你/nǐ 信任/xìnrèn 我/wǒ 。/", "ko": "믿어 줘서 고마워.", "en": "Thanks for trusting me.", "ok": true },
-    { "tok": "中国/Zhōngguó 有/yǒu 很/hěn 多/duō 朝代/cháodài 。/", "ko": "중국에는 왕조가 많아.", "en": "China had many dynasties.", "ok": false } ] } ] },
- { "title": { "ko": "넌 장점이 많아", "en": "You've got so much going for you" }, "steps": [
-  { "sp": "朋友", "tok": "我/wǒ 觉得/juéde 我/wǒ 什么/shénme 都/dōu 做/zuò 不/bu 好/hǎo 。/", "ko": "난 뭘 해도 잘 못하는 것 같아.", "en": "I feel like I can't do anything right." },
-  { "choose": [
-    { "tok": "别/bié 自卑/zìbēi ， 你/nǐ 有/yǒu 很/hěn 多/duō 优点/yōudiǎn 。/", "ko": "주눅 들지 마, 넌 장점이 많아.", "en": "Don't put yourself down — you have lots of strengths.", "ok": true },
-    { "tok": "兵马俑/bīngmǎyǒng 很/hěn 值得/zhíde 看/kàn 。/", "ko": "병마용은 볼 만해.", "en": "The Terracotta Warriors are worth seeing.", "ok": false } ] },
-  { "sp": "朋友", "tok": "真/zhēn 的/de 吗/ma ？ 比如/bǐrú ？/", "ko": "정말? 예를 들면?", "en": "Really? Like what?" },
-  { "choose": [
-    { "tok": "你/nǐ 又/yòu 认真/rènzhēn 又/yòu 善良/shànliáng ， 大家/dàjiā 都/dōu 喜欢/xǐhuan 你/nǐ 。/", "ko": "성실하고 착해서 다들 널 좋아해.", "en": "You're diligent and kind — everyone likes you.", "ok": true },
-    { "tok": "火药/huǒyào 是/shì 四/sì 大/dà 发明/fāmíng 之一/zhīyī 。/", "ko": "화약은 4대 발명 중 하나야.", "en": "Gunpowder is one of the four great inventions.", "ok": false } ] } ] }
+ {
+  "title": {
+   "ko": "요즘 잠을 못 자",
+   "en": "Can't sleep lately"
+  },
+  "steps": [
+   {
+    "sp": "同事",
+    "tok": "你/nǐ 看/kàn 起来/qǐlai 很/hěn 累/lèi ， 怎么/zěnme 了/le ？/",
+    "ko": "피곤해 보여, 무슨 일이야?",
+    "en": "You look tired — what's up?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "我/wǒ 一/yì 想/xiǎng 到/dào 下/xià 周/zhōu 的/de 报告/bàogào 就/jiù 失眠/shīmián 。/",
+      "ko": "다음 주 보고서 생각만 하면 잠이 안 와.",
+      "en": "Whenever I think about next week's report I can't sleep.",
+      "ok": true
+     },
+     {
+      "tok": "李白/Lǐ_Bái 是/shì 诗人/shīrén 。/",
+      "ko": "이백은 시인이야.",
+      "en": "Li Bai is a poet.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "同事",
+    "tok": "别/bié 太/tài 焦虑/jiāolǜ ， 我/wǒ 可以/kěyǐ 帮/bāng 你/nǐ 。/",
+    "ko": "너무 불안해하지 마, 내가 도와줄게.",
+    "en": "Don't stress — I can help you."
+   },
+   {
+    "choose": [
+     {
+      "tok": "真/zhēn 的/de 吗/ma ？ 太/tài 感谢/gǎnxiè 你/nǐ 了/le ！/",
+      "ko": "정말? 너무 고마워!",
+      "en": "Really? Thank you so much!",
+      "ok": true
+     },
+     {
+      "tok": "唐朝/Tángcháo 的/de 文化/wénhuà 很/hěn 发达/fādá 。/",
+      "ko": "당나라 문화는 아주 발달했어.",
+      "en": "Tang culture flourished.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": {
+   "ko": "억울해",
+   "en": "It's so unfair"
+  },
+  "steps": [
+   {
+    "sp": "朋友",
+    "tok": "你/nǐ 怎么/zěnme 哭/kū 了/le ？/",
+    "ko": "왜 울어?",
+    "en": "Why are you crying?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "我/wǒ 没有/méiyǒu 做错/zuòcuò ， 可是/kěshì 被/bèi 批评/pīpíng 了/le ， 很/hěn 委屈/wěiqu 。/",
+      "ko": "잘못한 게 없는데 혼나서 너무 억울해.",
+      "en": "I did nothing wrong but got criticised — it's so unfair.",
+      "ok": true
+     },
+     {
+      "tok": "指南针/zhǐnánzhēn 是/shì 中国/Zhōngguó 发明/fāmíng 的/de 。/",
+      "ko": "나침반은 중국이 발명했어.",
+      "en": "China invented the compass.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "朋友",
+    "tok": "来/lái ， 抱抱/bàobao 。 想/xiǎng 哭/kū 就/jiù 哭/kū 。/",
+    "ko": "이리 와, 안아 줄게. 울고 싶으면 울어.",
+    "en": "Come here, a hug. Cry if you need to."
+   },
+   {
+    "choose": [
+     {
+      "tok": "谢谢/xièxie 你/nǐ ， 有/yǒu 你/nǐ 在/zài 真/zhēn 好/hǎo 。/",
+      "ko": "고마워, 네가 있어서 정말 다행이야.",
+      "en": "Thank you — I'm so glad you're here.",
+      "ok": true
+     },
+     {
+      "tok": "丝绸/sīchóu 又/yòu 软/ruǎn 又/yòu 漂亮/piàoliang 。/",
+      "ko": "비단은 부드럽고 예뻐.",
+      "en": "Silk is soft and pretty.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": {
+   "ko": "룸메이트와 갈등",
+   "en": "Trouble with a roommate"
+  },
+  "steps": [
+   {
+    "sp": "朋友",
+    "tok": "我/wǒ 和/hé 室友/shìyǒu 有/yǒu 矛盾/máodùn ， 不/bù 知道/zhīdào 怎么/zěnme 办/bàn 。/",
+    "ko": "룸메이트랑 갈등이 있는데 어떻게 해야 할지 모르겠어.",
+    "en": "My roommate and I are at odds — I don't know what to do."
+   },
+   {
+    "choose": [
+     {
+      "tok": "你们/nǐmen 冷静/lěngjìng 下来/xiàlai ， 好好/hǎohǎo 聊聊/liáoliao 。/",
+      "ko": "둘 다 진정하고 잘 얘기해 봐.",
+      "en": "Calm down, both of you, and talk it through.",
+      "ok": true
+     },
+     {
+      "tok": "关于/guānyú 长城/Chángchéng 有/yǒu 很/hěn 多/duō 传说/chuánshuō 。/",
+      "ko": "만리장성에 관한 전설이 많아.",
+      "en": "There are many Great Wall legends.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "朋友",
+    "tok": "可是/kěshì 我/wǒ 现在/xiànzài 很/hěn 生气/shēngqì 。/",
+    "ko": "그런데 지금 너무 화가 나.",
+    "en": "But I'm really angry right now."
+   },
+   {
+    "choose": [
+     {
+      "tok": "那/nà 先/xiān 去/qù 跑步/pǎobù 发泄/fāxiè 一下/yíxià ， 想开/xiǎngkāi 一点儿/yìdiǎnr 。/",
+      "ko": "그럼 먼저 달리기로 좀 풀고, 마음 편히 먹어.",
+      "en": "Go for a run and let it out first — try to let it go.",
+      "ok": true
+     },
+     {
+      "tok": "孔子/Kǒngzǐ 很/hěn 伟大/wěidà 。/",
+      "ko": "공자는 위대해.",
+      "en": "Confucius was great.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": {
+   "ko": "비밀 지켜 줄게",
+   "en": "Your secret's safe"
+  },
+  "steps": [
+   {
+    "sp": "朋友",
+    "tok": "我/wǒ 跟/gēn 你/nǐ 说/shuō 一/yí 个/ge 秘密/mìmì ， 你/nǐ 能/néng 保密/bǎomì 吗/ma ？/",
+    "ko": "비밀 하나 말해 줄게, 지켜 줄 수 있어?",
+    "en": "I'll tell you a secret — can you keep it?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "放心/fàngxīn ， 我/wǒ 一定/yídìng 不/bú 跟/gēn 别人/biérén 说/shuō 。/",
+      "ko": "걱정 마, 절대 다른 사람한테 말 안 해.",
+      "en": "Don't worry — I won't tell anyone.",
+      "ok": true
+     },
+     {
+      "tok": "印刷/yìnshuā 让/ràng 更/gèng 多/duō 人/rén 读/dú 书/shū 。/",
+      "ko": "인쇄 덕분에 더 많은 사람이 책을 읽어.",
+      "en": "Printing let more people read.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "朋友",
+    "tok": "我/wǒ 信任/xìnrèn 你/nǐ ， 所以/suǒyǐ 才/cái 跟/gēn 你/nǐ 说/shuō 。/",
+    "ko": "널 믿으니까 말하는 거야.",
+    "en": "I trust you — that's why I'm telling you."
+   },
+   {
+    "choose": [
+     {
+      "tok": "谢谢/xièxie 你/nǐ 信任/xìnrèn 我/wǒ 。/",
+      "ko": "믿어 줘서 고마워.",
+      "en": "Thanks for trusting me.",
+      "ok": true
+     },
+     {
+      "tok": "中国/Zhōngguó 有/yǒu 很/hěn 多/duō 朝代/cháodài 。/",
+      "ko": "중국에는 왕조가 많아.",
+      "en": "China had many dynasties.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": {
+   "ko": "넌 장점이 많아",
+   "en": "You've got so much going for you"
+  },
+  "steps": [
+   {
+    "sp": "朋友",
+    "tok": "我/wǒ 觉得/juéde 我/wǒ 什么/shénme 都/dōu 做/zuò 不/bu 好/hǎo 。/",
+    "ko": "난 뭘 해도 잘 못하는 것 같아.",
+    "en": "I feel like I can't do anything right."
+   },
+   {
+    "choose": [
+     {
+      "tok": "别/bié 自卑/zìbēi ， 你/nǐ 有/yǒu 很/hěn 多/duō 优点/yōudiǎn 。/",
+      "ko": "주눅 들지 마, 넌 장점이 많아.",
+      "en": "Don't put yourself down — you have lots of strengths.",
+      "ok": true
+     },
+     {
+      "tok": "兵马俑/bīngmǎyǒng 很/hěn 值得/zhíde 看/kàn 。/",
+      "ko": "병마용은 볼 만해.",
+      "en": "The Terracotta Warriors are worth seeing.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "朋友",
+    "tok": "真/zhēn 的/de 吗/ma ？ 比如/bǐrú ？/",
+    "ko": "정말? 예를 들면?",
+    "en": "Really? Like what?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "你/nǐ 又/yòu 认真/rènzhēn 又/yòu 善良/shànliáng ， 大家/dàjiā 都/dōu 喜欢/xǐhuan 你/nǐ 。/",
+      "ko": "성실하고 착해서 다들 널 좋아해.",
+      "en": "You're diligent and kind — everyone likes you.",
+      "ok": true
+     },
+     {
+      "tok": "火药/huǒyào 是/shì 四/sì 大/dà 发明/fāmíng 之一/zhīyī 。/",
+      "ko": "화약은 4대 발명 중 하나야.",
+      "en": "Gunpowder is one of the four great inventions.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ }
 ]

@@ -2,8 +2,9 @@
  "meta": {
   "app": "Momoring",
   "language": "zh",
+  "hskVersion": "3.0",
   "scope": "week 87",
-  "version": "2026-12-23",
+  "version": "2026-12-25",
   "nativeLanguages": [
    "ko",
    "en"
@@ -3409,7 +3410,7 @@
       },
       {
        "block": "listening",
-       "minutes": 30,
+       "minutes": 20,
        "quizzes": [
         "zh-q12207",
         "zh-q12208",
@@ -3953,14 +3954,14 @@
    ],
    "shadowing": {
     "fixed": [
-     "zh-s87d1-1",
-     "zh-s87d1-2",
-     "zh-s87d1-3",
-     "zh-s87d1-4",
      "zh-s87d2-1",
      "zh-s87d2-2",
      "zh-s87d2-3",
-     "zh-s87d2-4"
+     "zh-s87d2-4",
+     "zh-s87d1-1",
+     "zh-s87d1-2",
+     "zh-s87d1-3",
+     "zh-s87d1-4"
     ],
     "redoSlots": 3,
     "maxPerDay": 10,
@@ -4092,7 +4093,7 @@
       },
       {
        "block": "listening",
-       "minutes": 30,
+       "minutes": 20,
        "quizzes": [
         "zh-q12227",
         "zh-q12228",
@@ -4606,18 +4607,16 @@
    ],
    "shadowing": {
     "fixed": [
+     "zh-s87d3-1",
+     "zh-s87d3-2",
+     "zh-s87d3-3",
+     "zh-s87d3-4",
      "zh-s87d1-1",
      "zh-s87d1-2",
      "zh-s87d1-3",
      "zh-s87d1-4",
      "zh-s87d2-1",
-     "zh-s87d2-2",
-     "zh-s87d2-3",
-     "zh-s87d2-4",
-     "zh-s87d3-1",
-     "zh-s87d3-2",
-     "zh-s87d3-3",
-     "zh-s87d3-4"
+     "zh-s87d2-2"
     ],
     "redoSlots": 3,
     "maxPerDay": 10,
@@ -4749,7 +4748,7 @@
       },
       {
        "block": "listening",
-       "minutes": 30,
+       "minutes": 20,
        "quizzes": [
         "zh-q12247",
         "zh-q12248",
@@ -5275,18 +5274,16 @@
    ],
    "shadowing": {
     "fixed": [
-     "zh-s87d2-1",
-     "zh-s87d2-2",
-     "zh-s87d2-3",
-     "zh-s87d2-4",
-     "zh-s87d3-1",
-     "zh-s87d3-2",
-     "zh-s87d3-3",
-     "zh-s87d3-4",
      "zh-s87d4-1",
      "zh-s87d4-2",
      "zh-s87d4-3",
-     "zh-s87d4-4"
+     "zh-s87d4-4",
+     "zh-s87d2-3",
+     "zh-s87d2-4",
+     "zh-s87d2-1",
+     "zh-s87d2-2",
+     "zh-s87d3-1",
+     "zh-s87d3-2"
     ],
     "redoSlots": 3,
     "maxPerDay": 10,
@@ -5418,7 +5415,7 @@
       },
       {
        "block": "listening",
-       "minutes": 30,
+       "minutes": 20,
        "quizzes": [
         "zh-q12267",
         "zh-q12268",
@@ -5966,18 +5963,16 @@
    ],
    "shadowing": {
     "fixed": [
-     "zh-s87d3-1",
-     "zh-s87d3-2",
-     "zh-s87d3-3",
-     "zh-s87d3-4",
-     "zh-s87d4-1",
-     "zh-s87d4-2",
-     "zh-s87d4-3",
-     "zh-s87d4-4",
      "zh-s87d5-1",
      "zh-s87d5-2",
      "zh-s87d5-3",
-     "zh-s87d5-4"
+     "zh-s87d5-4",
+     "zh-s87d3-3",
+     "zh-s87d3-4",
+     "zh-s87d3-1",
+     "zh-s87d3-2",
+     "zh-s87d4-1",
+     "zh-s87d4-2"
     ],
     "redoSlots": 3,
     "maxPerDay": 10,
@@ -6109,7 +6104,7 @@
       },
       {
        "block": "listening",
-       "minutes": 30,
+       "minutes": 20,
        "quizzes": [
         "zh-q12287",
         "zh-q12288",
@@ -6534,56 +6529,20 @@
      ],
      "answer": 2,
      "xp": 10
-    },
-    {
-     "id": "zh-w87d6-match",
-     "type": "match_pairs",
-     "pairs": [
-      {
-       "word": "zh-w87d1-1",
-       "hanzi": "外卖",
-       "pinyin": "wàimài",
-       "meaning": {
-        "ko": "배달 음식",
-        "en": "takeaway, delivery food"
-       }
-      },
-      {
-       "word": "zh-w87d2-1",
-       "hanzi": "备注",
-       "pinyin": "bèizhù",
-       "meaning": {
-        "ko": "요청사항, 메모",
-        "en": "note, remark"
-       }
-      },
-      {
-       "word": "zh-w87d3-1",
-       "hanzi": "骑手",
-       "pinyin": "qíshǒu",
-       "meaning": {
-        "ko": "배달 기사",
-        "en": "delivery rider"
-       }
-      }
-     ],
-     "xp": 15
     }
    ],
    "shadowing": {
     "fixed": [
+     "zh-s87d4-3",
+     "zh-s87d4-4",
      "zh-s87d3-1",
      "zh-s87d3-2",
      "zh-s87d3-3",
      "zh-s87d3-4",
      "zh-s87d4-1",
      "zh-s87d4-2",
-     "zh-s87d4-3",
-     "zh-s87d4-4",
      "zh-s87d5-1",
-     "zh-s87d5-2",
-     "zh-s87d5-3",
-     "zh-s87d5-4"
+     "zh-s87d5-2"
     ],
     "redoSlots": 3,
     "maxPerDay": 10,
@@ -6615,7 +6574,6 @@
        "block": "mini_mock",
        "minutes": 60,
        "quizzes": [
-        "zh-w87d6-match",
         "zh-q12301",
         "zh-q12302",
         "zh-q12303",
@@ -6662,9 +6620,7 @@
        "block": "story_mission",
        "minutes": 60,
        "mission": "zh-m87",
-       "quizzes": [
-        "zh-w87d6-match"
-       ]
+       "quizzes": []
       },
       {
        "block": "review",

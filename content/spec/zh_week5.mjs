@@ -32,10 +32,7 @@ export default {
         },
         {
           "h": "明天",
-          "syl": [
-            "mín",
-            "gtiān"
-          ],
+          "syl": ["míng", "tiān"],
           "ko": "내일",
           "en": "tomorrow",
           "pos": "time"
@@ -87,20 +84,14 @@ export default {
       "words": [
         {
           "h": "早上",
-          "syl": [
-            "zǎo",
-            "shan"
-          ],
+          "syl": ["zǎo", "shang"],
           "ko": "아침",
           "en": "morning",
           "pos": "time"
         },
         {
           "h": "晚上",
-          "syl": [
-            "wǎn",
-            "shan"
-          ],
+          "syl": ["wǎn", "shang"],
           "ko": "저녁",
           "en": "evening",
           "pos": "time"
@@ -152,10 +143,7 @@ export default {
       "words": [
         {
           "h": "上午",
-          "syl": [
-            "shàn",
-            "gwǔ"
-          ],
+          "syl": ["shàng", "wǔ"],
           "ko": "오전",
           "en": "morning (a.m.)",
           "pos": "time"
@@ -172,10 +160,7 @@ export default {
         },
         {
           "h": "中午",
-          "syl": [
-            "zhōn",
-            "gwǔ"
-          ],
+          "syl": ["zhōng", "wǔ"],
           "ko": "정오",
           "en": "noon",
           "pos": "time"
@@ -216,10 +201,7 @@ export default {
       "words": [
         {
           "h": "起床",
-          "syl": [
-            "qǐ",
-            "chuán"
-          ],
+          "syl": ["qǐ", "chuáng"],
           "ko": "일어나다",
           "en": "get up",
           "pos": "verb"
@@ -246,10 +228,7 @@ export default {
         },
         {
           "h": "工作",
-          "syl": [
-            "gōn",
-            "gzuò"
-          ],
+          "syl": ["gōng", "zuò"],
           "ko": "일하다",
           "en": "work",
           "pos": "verb"
@@ -311,9 +290,7 @@ export default {
         },
         {
           "h": "忙",
-          "syl": [
-            "mán"
-          ],
+          "syl": ["máng"],
           "ko": "바쁘다",
           "en": "busy",
           "pos": "adj"
@@ -340,8 +317,8 @@ export default {
   ],
   "day7": {
     "title": {
-      "ko": "5주차 정리: 주말 약속",
-      "en": "Week 5 review: weekend plans"
+      "ko": "주말 약속 정리 시험",
+      "en": "Weekend plans review test"
     },
     "theme": {
       "ko": "주간 모의고사와 주말 대화",

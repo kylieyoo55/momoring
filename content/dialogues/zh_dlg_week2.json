@@ -6,7 +6,7 @@
   },
   "steps": [
    {
-    "sp": "朋友",
+    "sp": "老师",
     "tok": "你/nǐ 叫/jiào 什么/shénme 名字/míngzi ？/",
     "ko": "이름이 뭐예요?",
     "en": "What is your name?"
@@ -14,37 +14,37 @@
    {
     "choose": [
      {
-      "tok": "我/wǒ 叫/jiào 朋友/péngyou 。/",
-      "ko": "저는 친구라고 해요.",
-      "en": "My name is Friend.",
+      "tok": "我/wǒ 叫/jiào 小明/Xiǎomíng 。/",
+      "ko": "저는 샤오밍이에요.",
+      "en": "My name is Xiaoming.",
       "ok": true
      },
      {
-      "tok": "你/nǐ 好/hǎo ！/",
-      "ko": "안녕하세요!",
-      "en": "Hello!",
+      "tok": "再见/zàijiàn ！/",
+      "ko": "안녕히 가세요!",
+      "en": "Goodbye!",
       "ok": false
      }
     ]
    },
    {
-    "sp": "朋友",
-    "tok": "你/nǐ 是/shì 中国人/zhōngguórén 吗/ma ？/",
-    "ko": "중국 사람이에요?",
-    "en": "Are you Chinese?"
+    "sp": "老师",
+    "tok": "他/tā 是/shì 老师/lǎoshī 吗/ma ？/",
+    "ko": "그는 선생님이에요?",
+    "en": "Is he a teacher?"
    },
    {
     "choose": [
      {
-      "tok": "我/wǒ 不/bù 是/shì 中国人/zhōngguórén 。/",
-      "ko": "저는 중국 사람이 아니에요.",
-      "en": "I am not Chinese.",
+      "tok": "他/tā 是/shì 老师/lǎoshī 。/",
+      "ko": "네, 그는 선생님이에요.",
+      "en": "Yes, he is a teacher.",
       "ok": true
      },
      {
-      "tok": "我/wǒ 是/shì 学生/xuésheng 。/",
-      "ko": "저는 학생이에요.",
-      "en": "I am a student.",
+      "tok": "她/tā 很/hěn 好/hǎo 。/",
+      "ko": "그녀는 잘 지내요.",
+      "en": "She is fine.",
       "ok": false
      }
     ]
@@ -58,21 +58,21 @@
   },
   "steps": [
    {
-    "sp": "朋友",
-    "tok": "你/nǐ 是/shì 韩国人/hánguórén 吗/ma ？/",
+    "sp": "同学",
+    "tok": "你/nǐ 是/shì 韩国/Hánguó 人/rén 吗/ma ？/",
     "ko": "한국 사람이에요?",
     "en": "Are you Korean?"
    },
    {
     "choose": [
      {
-      "tok": "我/wǒ 是/shì 韩国人/hánguórén 。/",
+      "tok": "我/wǒ 是/shì 韩国/Hánguó 人/rén 。/",
       "ko": "네, 저는 한국 사람이에요.",
       "en": "Yes, I am Korean.",
       "ok": true
      },
      {
-      "tok": "我/wǒ 是/shì 中国人/zhōngguórén 。/",
+      "tok": "我/wǒ 是/shì 中国/Zhōngguó 人/rén 。/",
       "ko": "저는 중국 사람이에요.",
       "en": "I am Chinese.",
       "ok": false
@@ -80,23 +80,23 @@
     ]
    },
    {
-    "sp": "朋友",
-    "tok": "你/nǐ 也/yě 是/shì 学生/xuésheng 吗/ma ？/",
-    "ko": "학생이기도 해요?",
-    "en": "Are you a student too?"
+    "sp": "同学",
+    "tok": "他/tā 是/shì 美国/Měiguó 人/rén 吗/ma ？/",
+    "ko": "그는 미국 사람이에요?",
+    "en": "Is he American?"
    },
    {
     "choose": [
      {
-      "tok": "我/wǒ 也/yě 是/shì 学生/xuésheng 。/",
-      "ko": "저도 학생이에요.",
-      "en": "I am a student too.",
+      "tok": "他/tā 是/shì 美国/Měiguó 人/rén 。/",
+      "ko": "네, 그는 미국 사람이에요.",
+      "en": "Yes, he is American.",
       "ok": true
      },
      {
-      "tok": "我/wǒ 是/shì 医生/yīshēng 。/",
-      "ko": "저는 의사예요.",
-      "en": "I am a doctor.",
+      "tok": "他/tā 是/shì 韩国/Hánguó 人/rén 。/",
+      "ko": "그는 한국 사람이에요.",
+      "en": "He is Korean.",
       "ok": false
      }
     ]
@@ -110,45 +110,45 @@
   },
   "steps": [
    {
-    "sp": "朋友",
-    "tok": "他/tā 是/shì 医生/yīshēng 吗/ma ？/",
-    "ko": "그 사람 의사예요?",
-    "en": "Is he a doctor?"
+    "sp": "同学",
+    "tok": "你/nǐ 是/shì 学生/xuésheng 吗/ma ？/",
+    "ko": "학생이에요?",
+    "en": "Are you a student?"
    },
    {
     "choose": [
      {
-      "tok": "他/tā 是/shì 医生/yīshēng 。/",
-      "ko": "네, 그는 의사예요.",
-      "en": "Yes, he is a doctor.",
+      "tok": "我/wǒ 是/shì 学生/xuésheng 。/",
+      "ko": "네, 저는 학생이에요.",
+      "en": "Yes, I am a student.",
       "ok": true
      },
      {
-      "tok": "他/tā 是/shì 学生/xuésheng 。/",
-      "ko": "그는 학생이에요.",
-      "en": "He is a student.",
+      "tok": "我/wǒ 不是/búshì 医生/yīshēng 。/",
+      "ko": "저는 의사가 아니에요.",
+      "en": "I am not a doctor.",
       "ok": false
      }
     ]
    },
    {
-    "sp": "朋友",
-    "tok": "大家/dàjiā 说/shuō 汉语/hànyǔ 吗/ma ？/",
-    "ko": "다들 중국어로 말해요?",
-    "en": "Does everyone speak Chinese?"
+    "sp": "同学",
+    "tok": "他/tā 也/yě 是/shì 医生/yīshēng 吗/ma ？/",
+    "ko": "그도 의사예요?",
+    "en": "Is he a doctor too?"
    },
    {
     "choose": [
      {
-      "tok": "大家/dàjiā 都/dōu 说/shuō 汉语/hànyǔ 。/",
-      "ko": "다들 중국어로 말해요.",
-      "en": "Everyone speaks Chinese.",
+      "tok": "不/bù ，/ 他/tā 是/shì 学生/xuésheng 。/",
+      "ko": "아니요, 그는 학생이에요.",
+      "en": "No, he is a student.",
       "ok": true
      },
      {
-      "tok": "我/wǒ 不/bù 说/shuō 汉语/hànyǔ 。/",
-      "ko": "저는 중국어를 못 해요.",
-      "en": "I cannot speak Chinese.",
+      "tok": "我/wǒ 也/yě 是/shì 医生/yīshēng 。/",
+      "ko": "저도 의사예요.",
+      "en": "I am a doctor too.",
       "ok": false
      }
     ]
@@ -163,38 +163,16 @@
   "steps": [
    {
     "sp": "朋友",
-    "tok": "这/zhè 是/shì 我/wǒ 的/de 朋友/péngyou 。/",
-    "ko": "이 사람은 제 친구예요.",
-    "en": "This is my friend."
+    "tok": "你/nǐ 是/shì 哪/nǎ 国/guó 人/rén ？/",
+    "ko": "어느 나라 사람이에요?",
+    "en": "Which country are you from?"
    },
    {
     "choose": [
      {
-      "tok": "你好/nǐhǎo ！/ 我/wǒ 是/shì 学生/xuésheng 。/",
-      "ko": "안녕하세요! 저는 학생이에요.",
-      "en": "Hello! I am a student.",
-      "ok": true
-     },
-     {
-      "tok": "谢谢/xièxie 你/nǐ ！/",
-      "ko": "고마워요!",
-      "en": "Thank you!",
-      "ok": false
-     }
-    ]
-   },
-   {
-    "sp": "朋友",
-    "tok": "你/nǐ 家/jiā 在/zài 哪儿/nǎr ？/",
-    "ko": "집이 어디예요?",
-    "en": "Where is your home?"
-   },
-   {
-    "choose": [
-     {
-      "tok": "我/wǒ 家/jiā 在/zài 中国/zhōngguó 。/",
-      "ko": "우리 집은 중국에 있어요.",
-      "en": "My home is in China.",
+      "tok": "我/wǒ 是/shì 韩国/Hánguó 人/rén 。/",
+      "ko": "저는 한국 사람이에요.",
+      "en": "I am Korean.",
       "ok": true
      },
      {
@@ -204,55 +182,77 @@
       "ok": false
      }
     ]
+   },
+   {
+    "sp": "朋友",
+    "tok": "他/tā 是/shì 你/nǐ 朋友/péngyou 吗/ma ？/",
+    "ko": "그는 당신 친구예요?",
+    "en": "Is he your friend?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "他/tā 是/shì 我/wǒ 朋友/péngyou 。/",
+      "ko": "네, 그는 제 친구예요.",
+      "en": "Yes, he is my friend.",
+      "ok": true
+     },
+     {
+      "tok": "不客气/búkèqi 。/",
+      "ko": "천만에요.",
+      "en": "You are welcome.",
+      "ok": false
+     }
+    ]
    }
   ]
  },
  {
   "title": {
-   "ko": "학교 이야기",
-   "en": "Talking about school"
+   "ko": "말하는 언어 묻기",
+   "en": "Asking what language you speak"
   },
   "steps": [
    {
     "sp": "朋友",
-    "tok": "你/nǐ 是/shì 哪/nǎ 国/guó 人/rén ？/",
-    "ko": "어느 나라 사람이에요?",
-    "en": "Which country are you from?"
+    "tok": "你/nǐ 说/shuō 汉语/Hànyǔ 吗/ma ？/",
+    "ko": "중국어 할 줄 아세요?",
+    "en": "Do you speak Chinese?"
    },
    {
     "choose": [
      {
-      "tok": "我/wǒ 是/shì 英国人/yīngguórén 。/",
-      "ko": "저는 영국 사람이에요.",
-      "en": "I am British.",
+      "tok": "我/wǒ 说/shuō 汉语/Hànyǔ 。/",
+      "ko": "네, 저는 중국어를 해요.",
+      "en": "Yes, I speak Chinese.",
       "ok": true
      },
      {
-      "tok": "我/wǒ 是/shì 美国人/Měiguórén 。/",
-      "ko": "저는 미국 사람이에요.",
-      "en": "I am American.",
+      "tok": "我/wǒ 是/shì 学生/xuésheng 。/",
+      "ko": "저는 학생이에요.",
+      "en": "I am a student.",
       "ok": false
      }
     ]
    },
    {
     "sp": "朋友",
-    "tok": "你/nǐ 说/shuō 英语/yīngyǔ 吗/ma ？/",
-    "ko": "영어 할 줄 아세요?",
-    "en": "Do you speak English?"
+    "tok": "他/tā 也/yě 说/shuō 英语/Yīngyǔ 吗/ma ？/",
+    "ko": "그도 영어를 해요?",
+    "en": "Does he speak English too?"
    },
    {
     "choose": [
      {
-      "tok": "我/wǒ 说/shuō 一点/yìdiǎn 英语/yīngyǔ 。/",
-      "ko": "영어를 조금 해요.",
-      "en": "I speak a little English.",
+      "tok": "他/tā 也/yě 说/shuō 英语/Yīngyǔ 。/",
+      "ko": "네, 그도 영어를 해요.",
+      "en": "Yes, he speaks English too.",
       "ok": true
      },
      {
-      "tok": "我/wǒ 说/shuō 汉语/hànyǔ 。/",
-      "ko": "저는 중국어를 해요.",
-      "en": "I speak Chinese.",
+      "tok": "我/wǒ 说/shuō 韩语/Hányǔ 。/",
+      "ko": "저는 한국어를 해요.",
+      "en": "I speak Korean.",
       "ok": false
      }
     ]

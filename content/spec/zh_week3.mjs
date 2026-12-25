@@ -115,13 +115,13 @@ export default {
           "pos": "verb"
         },
         {
-          "h": "吗",
+          "h": "一",
           "syl": [
-            "ma"
+            "yī"
           ],
-          "ko": "~요? (의문)",
-          "en": "question particle",
-          "pos": "particle"
+          "ko": "하나, 한",
+          "en": "one",
+          "pos": "num"
         }
       ],
       "sentences": [
@@ -155,9 +155,7 @@ export default {
       "words": [
         {
           "h": "想",
-          "syl": [
-            "xiǎn"
-          ],
+          "syl": ["xiǎng"],
           "ko": "~하고 싶다",
           "en": "to want to",
           "pos": "verb"
@@ -173,9 +171,7 @@ export default {
         },
         {
           "h": "冰",
-          "syl": [
-            "bīn"
-          ],
+          "syl": ["bīng"],
           "ko": "얼음, 차가운",
           "en": "ice, iced",
           "pos": "adj"
@@ -200,7 +196,7 @@ export default {
           "en": "I want to drink coffee."
         },
         {
-          "tok": "我/wǒ 要/yào 冰/bīng 美式/měishì 。/",
+          "tok": "我/wǒ 要/yào 冰/bīng 美式咖啡/Měishìkāfēi 。/",
           "ko": "아이스 아메리카노 주세요.",
           "en": "Iced Americano, please."
         },
@@ -244,10 +240,7 @@ export default {
         },
         {
           "h": "苹果",
-          "syl": [
-            "pín",
-            "gguǒ"
-          ],
+          "syl": ["píng", "guǒ"],
           "ko": "사과",
           "en": "apple",
           "pos": "noun"
@@ -302,10 +295,7 @@ export default {
         },
         {
           "h": "中杯",
-          "syl": [
-            "zhōn",
-            "gbēi"
-          ],
+          "syl": ["zhōng", "bēi"],
           "ko": "중간 크기 컵 (톨)",
           "en": "medium cup (tall)",
           "pos": "noun"
@@ -358,8 +348,8 @@ export default {
   ],
   "day7": {
     "title": {
-      "ko": "3주차 정리 시험",
-      "en": "Week 3 review test"
+      "ko": "카페에서 주문하기 정리 시험",
+      "en": "Ordering at a café review test"
     },
     "theme": {
       "ko": "카페에서 주문하기",
@@ -391,7 +381,7 @@ export default {
             "en": "Goodbye!"
           },
           {
-            "tok": "我/wǒ 要/yào 冰/bīng 美式/měishì 。/",
+            "tok": "我/wǒ 要/yào 冰/bīng 美式咖啡/Měishìkāfēi 。/",
             "ko": "아이스 아메리카노 주세요.",
             "en": "Iced Americano, please.",
             "ok": true
@@ -438,7 +428,7 @@ export default {
             "en": "How much?"
           },
           {
-            "tok": "好/hǎo 的/de ，/ 谢谢/xièxie 。/",
+            "tok": "好的/hǎode ，/ 谢谢/xièxie 。/",
             "ko": "좋아요, 감사합니다.",
             "en": "OK, thank you.",
             "ok": true

@@ -2,8 +2,9 @@
  "meta": {
   "app": "Momoring",
   "language": "zh",
+  "hskVersion": "3.0",
   "scope": "week 90",
-  "version": "2026-12-23",
+  "version": "2026-12-25",
   "nativeLanguages": [
    "ko",
    "en"
@@ -1157,11 +1158,7 @@
    "tokens": [
     {
      "t": "李白",
-     "p": "Lǐ"
-    },
-    {
-     "t": "Bái",
-     "p": ""
+     "p": "Lǐ Bái"
     },
     {
      "t": "是",
@@ -1192,8 +1189,8 @@
      "p": ""
     }
    ],
-   "hanzi": "李白Bái是唐朝最有名的诗人。",
-   "pinyin": "LǐBái shì Tángcháo zuì yǒumíng de shīrén.",
+   "hanzi": "李白是唐朝最有名的诗人。",
+   "pinyin": "Lǐ Bái shì Tángcháo zuì yǒumíng de shīrén.",
    "meaning": {
     "ko": "이백은 당나라에서 가장 유명한 시인이에요.",
     "en": "Li Bai is the Tang dynasty's most famous poet."
@@ -2678,11 +2675,7 @@
         },
         {
          "t": "李白",
-         "p": "Lǐ"
-        },
-        {
-         "t": "Bái",
-         "p": ""
+         "p": "Lǐ Bái"
         },
         {
          "t": "写",
@@ -2697,8 +2690,8 @@
          "p": ""
         }
        ],
-       "hanzi": "会一首，是李白Bái写的。",
-       "pinyin": "Huì yì shǒu, shì LǐBái xiě de.",
+       "hanzi": "会一首，是李白写的。",
+       "pinyin": "Huì yì shǒu, shì Lǐ Bái xiě de.",
        "meaning": {
         "ko": "한 수 외워요, 이백이 쓴 거예요.",
         "en": "One — by Li Bai."
@@ -2739,11 +2732,7 @@
      "tokens": [
       {
        "t": "李白",
-       "p": "Lǐ"
-      },
-      {
-       "t": "Bái",
-       "p": ""
+       "p": "Lǐ Bái"
       },
       {
        "t": "是",
@@ -2774,8 +2763,8 @@
        "p": ""
       }
      ],
-     "hanzi": "李白Bái是唐朝最有名的诗人。",
-     "pinyin": "LǐBái shì Tángcháo zuì yǒumíng de shīrén.",
+     "hanzi": "李白是唐朝最有名的诗人。",
+     "pinyin": "Lǐ Bái shì Tángcháo zuì yǒumíng de shīrén.",
      "meaning": {
       "ko": "이백은 당나라에서 가장 유명한 시인이에요.",
       "en": "Li Bai is the Tang's most famous poet."
@@ -3505,7 +3494,7 @@
       },
       {
        "block": "listening",
-       "minutes": 30,
+       "minutes": 20,
        "quizzes": [
         "zh-q12627",
         "zh-q12628",
@@ -4044,14 +4033,14 @@
    ],
    "shadowing": {
     "fixed": [
-     "zh-s90d1-1",
-     "zh-s90d1-2",
-     "zh-s90d1-3",
-     "zh-s90d1-4",
      "zh-s90d2-1",
      "zh-s90d2-2",
      "zh-s90d2-3",
-     "zh-s90d2-4"
+     "zh-s90d2-4",
+     "zh-s90d1-1",
+     "zh-s90d1-2",
+     "zh-s90d1-3",
+     "zh-s90d1-4"
     ],
     "redoSlots": 3,
     "maxPerDay": 10,
@@ -4183,7 +4172,7 @@
       },
       {
        "block": "listening",
-       "minutes": 30,
+       "minutes": 20,
        "quizzes": [
         "zh-q12647",
         "zh-q12648",
@@ -4733,18 +4722,16 @@
    ],
    "shadowing": {
     "fixed": [
+     "zh-s90d3-1",
+     "zh-s90d3-2",
+     "zh-s90d3-3",
+     "zh-s90d3-4",
      "zh-s90d1-1",
      "zh-s90d1-2",
      "zh-s90d1-3",
      "zh-s90d1-4",
      "zh-s90d2-1",
-     "zh-s90d2-2",
-     "zh-s90d2-3",
-     "zh-s90d2-4",
-     "zh-s90d3-1",
-     "zh-s90d3-2",
-     "zh-s90d3-3",
-     "zh-s90d3-4"
+     "zh-s90d2-2"
     ],
     "redoSlots": 3,
     "maxPerDay": 10,
@@ -4876,7 +4863,7 @@
       },
       {
        "block": "listening",
-       "minutes": 30,
+       "minutes": 20,
        "quizzes": [
         "zh-q12667",
         "zh-q12668",
@@ -5415,18 +5402,16 @@
    ],
    "shadowing": {
     "fixed": [
-     "zh-s90d2-1",
-     "zh-s90d2-2",
-     "zh-s90d2-3",
-     "zh-s90d2-4",
-     "zh-s90d3-1",
-     "zh-s90d3-2",
-     "zh-s90d3-3",
-     "zh-s90d3-4",
      "zh-s90d4-1",
      "zh-s90d4-2",
      "zh-s90d4-3",
-     "zh-s90d4-4"
+     "zh-s90d4-4",
+     "zh-s90d2-3",
+     "zh-s90d2-4",
+     "zh-s90d2-1",
+     "zh-s90d2-2",
+     "zh-s90d3-1",
+     "zh-s90d3-2"
     ],
     "redoSlots": 3,
     "maxPerDay": 10,
@@ -5558,7 +5543,7 @@
       },
       {
        "block": "listening",
-       "minutes": 30,
+       "minutes": 20,
        "quizzes": [
         "zh-q12687",
         "zh-q12688",
@@ -5980,7 +5965,7 @@
       },
       {
        "t": "李白",
-       "p": "Lǐ"
+       "p": "Lǐ Bái"
       },
       {
        "t": "的",
@@ -6089,7 +6074,7 @@
     {
      "id": "zh-q12714",
      "type": "listen_true_false",
-     "audio": "李白Bái是唐朝最有名的诗人。",
+     "audio": "李白是唐朝最有名的诗人。",
      "sentence": "zh-s90d5-2",
      "statement": {
       "ko": "이백은 당나라에서 가장 유명한 시인이에요.",
@@ -6101,18 +6086,16 @@
    ],
    "shadowing": {
     "fixed": [
-     "zh-s90d3-1",
-     "zh-s90d3-2",
-     "zh-s90d3-3",
-     "zh-s90d3-4",
-     "zh-s90d4-1",
-     "zh-s90d4-2",
-     "zh-s90d4-3",
-     "zh-s90d4-4",
      "zh-s90d5-1",
      "zh-s90d5-2",
      "zh-s90d5-3",
-     "zh-s90d5-4"
+     "zh-s90d5-4",
+     "zh-s90d3-3",
+     "zh-s90d3-4",
+     "zh-s90d3-1",
+     "zh-s90d3-2",
+     "zh-s90d4-1",
+     "zh-s90d4-2"
     ],
     "redoSlots": 3,
     "maxPerDay": 10,
@@ -6244,7 +6227,7 @@
       },
       {
        "block": "listening",
-       "minutes": 30,
+       "minutes": 20,
        "quizzes": [
         "zh-q12707",
         "zh-q12708",
@@ -6669,56 +6652,20 @@
      ],
      "answer": 1,
      "xp": 10
-    },
-    {
-     "id": "zh-w90d6-match",
-     "type": "match_pairs",
-     "pairs": [
-      {
-       "word": "zh-w90d1-1",
-       "hanzi": "朝代",
-       "pinyin": "cháodài",
-       "meaning": {
-        "ko": "왕조",
-        "en": "dynasty"
-       }
-      },
-      {
-       "word": "zh-w90d2-1",
-       "hanzi": "孔子",
-       "pinyin": "Kǒngzǐ",
-       "meaning": {
-        "ko": "공자",
-        "en": "Confucius"
-       }
-      },
-      {
-       "word": "zh-w90d3-1",
-       "hanzi": "造纸",
-       "pinyin": "zàozhǐ",
-       "meaning": {
-        "ko": "제지(종이 만들기)",
-        "en": "papermaking"
-       }
-      }
-     ],
-     "xp": 15
     }
    ],
    "shadowing": {
     "fixed": [
+     "zh-s90d4-3",
+     "zh-s90d4-4",
      "zh-s90d3-1",
      "zh-s90d3-2",
      "zh-s90d3-3",
      "zh-s90d3-4",
      "zh-s90d4-1",
      "zh-s90d4-2",
-     "zh-s90d4-3",
-     "zh-s90d4-4",
      "zh-s90d5-1",
-     "zh-s90d5-2",
-     "zh-s90d5-3",
-     "zh-s90d5-4"
+     "zh-s90d5-2"
     ],
     "redoSlots": 3,
     "maxPerDay": 10,
@@ -6750,7 +6697,6 @@
        "block": "mini_mock",
        "minutes": 60,
        "quizzes": [
-        "zh-w90d6-match",
         "zh-q12721",
         "zh-q12722",
         "zh-q12723",
@@ -6797,9 +6743,7 @@
        "block": "story_mission",
        "minutes": 60,
        "mission": "zh-m90",
-       "quizzes": [
-        "zh-w90d6-match"
-       ]
+       "quizzes": []
       },
       {
        "block": "review",

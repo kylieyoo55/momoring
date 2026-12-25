@@ -2,8 +2,9 @@
  "meta": {
   "app": "Momoring",
   "language": "zh",
+  "hskVersion": "3.0",
   "scope": "week 6",
-  "version": "2026-12-23",
+  "version": "2026-12-25",
   "nativeLanguages": [
    "ko",
    "en"
@@ -1419,23 +1420,31 @@
          "p": "wǒ"
         },
         {
-         "t": "很",
-         "p": "hěn"
+         "t": "不",
+         "p": "bù"
         },
         {
-         "t": "累",
-         "p": "lèi"
+         "t": "要",
+         "p": "yào"
+        },
+        {
+         "t": "。",
+         "p": ""
+        },
+        {
+         "t": "谢谢",
+         "p": "xièxie"
         },
         {
          "t": "。",
          "p": ""
         }
        ],
-       "hanzi": "我很累。",
-       "pinyin": "Wǒ hěn lèi.",
+       "hanzi": "我不要。谢谢。",
+       "pinyin": "Wǒ bù yào. xièxie.",
        "meaning": {
-        "ko": "나 피곤해요.",
-        "en": "I am tired."
+        "ko": "필요 없어요, 고마워요.",
+        "en": "No need, thank you."
        },
        "correct": false
       }
@@ -1516,23 +1525,19 @@
          "p": "bù"
         },
         {
-         "t": "喝",
-         "p": "hē"
-        },
-        {
-         "t": "水",
-         "p": "shuǐ"
+         "t": "喜欢",
+         "p": "xǐhuan"
         },
         {
          "t": "。",
          "p": ""
         }
        ],
-       "hanzi": "我不喝水。",
-       "pinyin": "Wǒ bù hē shuǐ.",
+       "hanzi": "我不喜欢。",
+       "pinyin": "Wǒ bù xǐhuan.",
        "meaning": {
-        "ko": "저는 물을 안 마셔요.",
-        "en": "I don't drink water."
+        "ko": "저는 안 좋아해요.",
+        "en": "I do not like it."
        },
        "correct": false
       }
@@ -1638,27 +1643,35 @@
       {
        "tokens": [
         {
-         "t": "我",
-         "p": "wǒ"
+         "t": "这",
+         "p": "zhè"
+        },
+        {
+         "t": "件",
+         "p": "jiàn"
+        },
+        {
+         "t": "衣服",
+         "p": "yīfu"
         },
         {
          "t": "很",
          "p": "hěn"
         },
         {
-         "t": "累",
-         "p": "lèi"
+         "t": "贵",
+         "p": "guì"
         },
         {
          "t": "。",
          "p": ""
         }
        ],
-       "hanzi": "我很累。",
-       "pinyin": "Wǒ hěn lèi.",
+       "hanzi": "这件衣服很贵。",
+       "pinyin": "Zhè jiàn yīfu hěn guì.",
        "meaning": {
-        "ko": "나 피곤해요.",
-        "en": "I am tired."
+        "ko": "이 옷 너무 비싸요.",
+        "en": "This clothing is too expensive."
        },
        "correct": false
       }
@@ -1739,10 +1752,6 @@
          "p": "wǒ"
         },
         {
-         "t": "不",
-         "p": "bù"
-        },
-        {
          "t": "喝",
          "p": "hē"
         },
@@ -1755,11 +1764,11 @@
          "p": ""
         }
        ],
-       "hanzi": "我不喝水。",
-       "pinyin": "Wǒ bù hē shuǐ.",
+       "hanzi": "我喝水。",
+       "pinyin": "Wǒ hē shuǐ.",
        "meaning": {
-        "ko": "저는 물을 안 마셔요.",
-        "en": "I don't drink water."
+        "ko": "저는 물 마실게요.",
+        "en": "I will drink water."
        },
        "correct": false
       }
@@ -1845,23 +1854,27 @@
          "p": "wǒ"
         },
         {
-         "t": "很",
-         "p": "hěn"
+         "t": "要",
+         "p": "yào"
         },
         {
-         "t": "累",
-         "p": "lèi"
+         "t": "大",
+         "p": "dà"
+        },
+        {
+         "t": "的",
+         "p": "de"
         },
         {
          "t": "。",
          "p": ""
         }
        ],
-       "hanzi": "我很累。",
-       "pinyin": "Wǒ hěn lèi.",
+       "hanzi": "我要大的。",
+       "pinyin": "Wǒ yào dà de.",
        "meaning": {
-        "ko": "나 피곤해요.",
-        "en": "I am tired."
+        "ko": "큰 걸로 주세요.",
+        "en": "The big one, please."
        },
        "correct": false
       }
@@ -1938,27 +1951,23 @@
          "p": "wǒ"
         },
         {
-         "t": "不",
-         "p": "bù"
+         "t": "很",
+         "p": "hěn"
         },
         {
-         "t": "喝",
-         "p": "hē"
-        },
-        {
-         "t": "水",
-         "p": "shuǐ"
+         "t": "饿",
+         "p": "è"
         },
         {
          "t": "。",
          "p": ""
         }
        ],
-       "hanzi": "我不喝水。",
-       "pinyin": "Wǒ bù hē shuǐ.",
+       "hanzi": "我很饿。",
+       "pinyin": "Wǒ hěn è.",
        "meaning": {
-        "ko": "저는 물을 안 마셔요.",
-        "en": "I don't drink water."
+        "ko": "저는 배고파요.",
+        "en": "I am hungry."
        },
        "correct": false
       }
@@ -2052,23 +2061,27 @@
          "p": "wǒ"
         },
         {
-         "t": "很",
-         "p": "hěn"
+         "t": "吃",
+         "p": "chī"
         },
         {
-         "t": "累",
-         "p": "lèi"
+         "t": "了",
+         "p": "le"
+        },
+        {
+         "t": "面包",
+         "p": "miànbāo"
         },
         {
          "t": "。",
          "p": ""
         }
        ],
-       "hanzi": "我很累。",
-       "pinyin": "Wǒ hěn lèi.",
+       "hanzi": "我吃了面包。",
+       "pinyin": "Wǒ chī le miànbāo.",
        "meaning": {
-        "ko": "나 피곤해요.",
-        "en": "I am tired."
+        "ko": "빵을 먹었어요.",
+        "en": "I ate bread."
        },
        "correct": false
       }
@@ -2149,27 +2162,27 @@
          "p": "wǒ"
         },
         {
-         "t": "不",
-         "p": "bù"
-        },
-        {
          "t": "喝",
          "p": "hē"
         },
         {
-         "t": "水",
-         "p": "shuǐ"
+         "t": "了",
+         "p": "le"
+        },
+        {
+         "t": "茶",
+         "p": "chá"
         },
         {
          "t": "。",
          "p": ""
         }
        ],
-       "hanzi": "我不喝水。",
-       "pinyin": "Wǒ bù hē shuǐ.",
+       "hanzi": "我喝了茶。",
+       "pinyin": "Wǒ hē le chá.",
        "meaning": {
-        "ko": "저는 물을 안 마셔요.",
-        "en": "I don't drink water."
+        "ko": "차를 마셨어요.",
+        "en": "I drank tea."
        },
        "correct": false
       }
@@ -2255,23 +2268,23 @@
          "p": "wǒ"
         },
         {
-         "t": "很",
-         "p": "hěn"
+         "t": "去",
+         "p": "qù"
         },
         {
-         "t": "累",
-         "p": "lèi"
+         "t": "学校",
+         "p": "xuéxiào"
         },
         {
          "t": "。",
          "p": ""
         }
        ],
-       "hanzi": "我很累。",
-       "pinyin": "Wǒ hěn lèi.",
+       "hanzi": "我去学校。",
+       "pinyin": "Wǒ qù xuéxiào.",
        "meaning": {
-        "ko": "나 피곤해요.",
-        "en": "I am tired."
+        "ko": "학교에 가요.",
+        "en": "I am going to school."
        },
        "correct": false
       }
@@ -2356,27 +2369,27 @@
          "p": "wǒ"
         },
         {
-         "t": "不",
-         "p": "bù"
+         "t": "们",
+         "p": "men"
         },
         {
-         "t": "喝",
-         "p": "hē"
+         "t": "去",
+         "p": "qù"
         },
         {
-         "t": "水",
-         "p": "shuǐ"
+         "t": "银行",
+         "p": "yínháng"
         },
         {
          "t": "。",
          "p": ""
         }
        ],
-       "hanzi": "我不喝水。",
-       "pinyin": "Wǒ bù hē shuǐ.",
+       "hanzi": "我们去银行。",
+       "pinyin": "Wǒ men qù yínháng.",
        "meaning": {
-        "ko": "저는 물을 안 마셔요.",
-        "en": "I don't drink water."
+        "ko": "우리 은행에 가요.",
+        "en": "We are going to the bank."
        },
        "correct": false
       }
@@ -2961,7 +2974,7 @@
       },
       {
        "block": "listening",
-       "minutes": 30,
+       "minutes": 20,
        "quizzes": [
         "zh-q0807",
         "zh-q0808",
@@ -3459,12 +3472,12 @@
    ],
    "shadowing": {
     "fixed": [
-     "zh-s6d1-1",
-     "zh-s6d1-2",
-     "zh-s6d1-3",
      "zh-s6d2-1",
      "zh-s6d2-2",
-     "zh-s6d2-3"
+     "zh-s6d2-3",
+     "zh-s6d1-1",
+     "zh-s6d1-2",
+     "zh-s6d1-3"
     ],
     "redoSlots": 3,
     "maxPerDay": 10,
@@ -3595,7 +3608,7 @@
       },
       {
        "block": "listening",
-       "minutes": 30,
+       "minutes": 20,
        "quizzes": [
         "zh-q0827",
         "zh-q0828",
@@ -4108,15 +4121,15 @@
    ],
    "shadowing": {
     "fixed": [
+     "zh-s6d3-1",
+     "zh-s6d3-2",
+     "zh-s6d3-3",
      "zh-s6d1-1",
      "zh-s6d1-2",
      "zh-s6d1-3",
      "zh-s6d2-1",
      "zh-s6d2-2",
-     "zh-s6d2-3",
-     "zh-s6d3-1",
-     "zh-s6d3-2",
-     "zh-s6d3-3"
+     "zh-s6d2-3"
     ],
     "redoSlots": 3,
     "maxPerDay": 10,
@@ -4247,7 +4260,7 @@
       },
       {
        "block": "listening",
-       "minutes": 30,
+       "minutes": 20,
        "quizzes": [
         "zh-q0847",
         "zh-q0848",
@@ -4738,15 +4751,15 @@
    ],
    "shadowing": {
     "fixed": [
+     "zh-s6d4-1",
+     "zh-s6d4-2",
+     "zh-s6d4-3",
      "zh-s6d2-1",
      "zh-s6d2-2",
      "zh-s6d2-3",
      "zh-s6d3-1",
      "zh-s6d3-2",
-     "zh-s6d3-3",
-     "zh-s6d4-1",
-     "zh-s6d4-2",
-     "zh-s6d4-3"
+     "zh-s6d3-3"
     ],
     "redoSlots": 3,
     "maxPerDay": 10,
@@ -4877,7 +4890,7 @@
       },
       {
        "block": "listening",
-       "minutes": 30,
+       "minutes": 20,
        "quizzes": [
         "zh-q0867",
         "zh-q0868",
@@ -5372,15 +5385,15 @@
    ],
    "shadowing": {
     "fixed": [
+     "zh-s6d5-1",
+     "zh-s6d5-2",
+     "zh-s6d5-3",
      "zh-s6d3-1",
      "zh-s6d3-2",
      "zh-s6d3-3",
      "zh-s6d4-1",
      "zh-s6d4-2",
-     "zh-s6d4-3",
-     "zh-s6d5-1",
-     "zh-s6d5-2",
-     "zh-s6d5-3"
+     "zh-s6d4-3"
     ],
     "redoSlots": 3,
     "maxPerDay": 10,
@@ -5511,7 +5524,7 @@
       },
       {
        "block": "listening",
-       "minutes": 30,
+       "minutes": 20,
        "quizzes": [
         "zh-q0887",
         "zh-q0888",
@@ -5932,40 +5945,6 @@
      ],
      "answer": 2,
      "xp": 10
-    },
-    {
-     "id": "zh-w6d6-match",
-     "type": "match_pairs",
-     "pairs": [
-      {
-       "word": "zh-w6d1-1",
-       "hanzi": "买",
-       "pinyin": "mǎi",
-       "meaning": {
-        "ko": "사다",
-        "en": "buy"
-       }
-      },
-      {
-       "word": "zh-w6d2-1",
-       "hanzi": "百",
-       "pinyin": "bǎi",
-       "meaning": {
-        "ko": "백 (100)",
-        "en": "hundred"
-       }
-      },
-      {
-       "word": "zh-w6d3-1",
-       "hanzi": "衣服",
-       "pinyin": "yīfu",
-       "meaning": {
-        "ko": "옷",
-        "en": "clothes"
-       }
-      }
-     ],
-     "xp": 15
     }
    ],
    "shadowing": {
@@ -6010,7 +5989,6 @@
        "block": "mini_mock",
        "minutes": 60,
        "quizzes": [
-        "zh-w6d6-match",
         "zh-q0901",
         "zh-q0902",
         "zh-q0903",
@@ -6057,9 +6035,7 @@
        "block": "story_mission",
        "minutes": 60,
        "mission": "zh-m6",
-       "quizzes": [
-        "zh-w6d6-match"
-       ]
+       "quizzes": []
       },
       {
        "block": "review",

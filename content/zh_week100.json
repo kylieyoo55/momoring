@@ -2,8 +2,9 @@
  "meta": {
   "app": "Momoring",
   "language": "zh",
+  "hskVersion": "3.0",
   "scope": "week 100",
-  "version": "2026-12-23",
+  "version": "2026-12-25",
   "nativeLanguages": [
    "ko",
    "en"
@@ -3691,7 +3692,7 @@
       },
       {
        "block": "listening",
-       "minutes": 30,
+       "minutes": 20,
        "quizzes": [
         "zh-q14027",
         "zh-q14028",
@@ -4250,14 +4251,14 @@
    ],
    "shadowing": {
     "fixed": [
-     "zh-s100d1-1",
-     "zh-s100d1-2",
-     "zh-s100d1-3",
-     "zh-s100d1-4",
      "zh-s100d2-1",
      "zh-s100d2-2",
      "zh-s100d2-3",
-     "zh-s100d2-4"
+     "zh-s100d2-4",
+     "zh-s100d1-1",
+     "zh-s100d1-2",
+     "zh-s100d1-3",
+     "zh-s100d1-4"
     ],
     "redoSlots": 3,
     "maxPerDay": 10,
@@ -4389,7 +4390,7 @@
       },
       {
        "block": "listening",
-       "minutes": 30,
+       "minutes": 20,
        "quizzes": [
         "zh-q14047",
         "zh-q14048",
@@ -4946,18 +4947,16 @@
    ],
    "shadowing": {
     "fixed": [
+     "zh-s100d3-1",
+     "zh-s100d3-2",
+     "zh-s100d3-3",
+     "zh-s100d3-4",
      "zh-s100d1-1",
      "zh-s100d1-2",
      "zh-s100d1-3",
      "zh-s100d1-4",
      "zh-s100d2-1",
-     "zh-s100d2-2",
-     "zh-s100d2-3",
-     "zh-s100d2-4",
-     "zh-s100d3-1",
-     "zh-s100d3-2",
-     "zh-s100d3-3",
-     "zh-s100d3-4"
+     "zh-s100d2-2"
     ],
     "redoSlots": 3,
     "maxPerDay": 10,
@@ -5089,7 +5088,7 @@
       },
       {
        "block": "listening",
-       "minutes": 30,
+       "minutes": 20,
        "quizzes": [
         "zh-q14067",
         "zh-q14068",
@@ -5645,18 +5644,16 @@
    ],
    "shadowing": {
     "fixed": [
-     "zh-s100d2-1",
-     "zh-s100d2-2",
-     "zh-s100d2-3",
-     "zh-s100d2-4",
-     "zh-s100d3-1",
-     "zh-s100d3-2",
-     "zh-s100d3-3",
-     "zh-s100d3-4",
      "zh-s100d4-1",
      "zh-s100d4-2",
      "zh-s100d4-3",
-     "zh-s100d4-4"
+     "zh-s100d4-4",
+     "zh-s100d2-3",
+     "zh-s100d2-4",
+     "zh-s100d2-1",
+     "zh-s100d2-2",
+     "zh-s100d3-1",
+     "zh-s100d3-2"
     ],
     "redoSlots": 3,
     "maxPerDay": 10,
@@ -5788,7 +5785,7 @@
       },
       {
        "block": "listening",
-       "minutes": 30,
+       "minutes": 20,
        "quizzes": [
         "zh-q14087",
         "zh-q14088",
@@ -5836,8 +5833,8 @@
    "day": 5,
    "id": "zh-w100d5",
    "theme": {
-    "ko": "100주차 축하",
-    "en": "Celebrating week 100"
+    "ko": "긴 여정 축하하기",
+    "en": "Celebrating a big milestone"
    },
    "newWords": [
     "zh-w100d5-1",
@@ -6317,18 +6314,16 @@
    ],
    "shadowing": {
     "fixed": [
-     "zh-s100d3-1",
-     "zh-s100d3-2",
-     "zh-s100d3-3",
-     "zh-s100d3-4",
-     "zh-s100d4-1",
-     "zh-s100d4-2",
-     "zh-s100d4-3",
-     "zh-s100d4-4",
      "zh-s100d5-1",
      "zh-s100d5-2",
      "zh-s100d5-3",
-     "zh-s100d5-4"
+     "zh-s100d5-4",
+     "zh-s100d3-3",
+     "zh-s100d3-4",
+     "zh-s100d3-1",
+     "zh-s100d3-2",
+     "zh-s100d4-1",
+     "zh-s100d4-2"
     ],
     "redoSlots": 3,
     "maxPerDay": 10,
@@ -6460,7 +6455,7 @@
       },
       {
        "block": "listening",
-       "minutes": 30,
+       "minutes": 20,
        "quizzes": [
         "zh-q14107",
         "zh-q14108",
@@ -6867,56 +6862,20 @@
      ],
      "answer": 0,
      "xp": 10
-    },
-    {
-     "id": "zh-w100d6-match",
-     "type": "match_pairs",
-     "pairs": [
-      {
-       "word": "zh-w100d1-1",
-       "hanzi": "经历",
-       "pinyin": "jīnglì",
-       "meaning": {
-        "ko": "경험",
-        "en": "experience"
-       }
-      },
-      {
-       "word": "zh-w100d2-1",
-       "hanzi": "适应",
-       "pinyin": "shìyìng",
-       "meaning": {
-        "ko": "적응하다",
-        "en": "adapt"
-       }
-      },
-      {
-       "word": "zh-w100d3-1",
-       "hanzi": "结交",
-       "pinyin": "jiéjiāo",
-       "meaning": {
-        "ko": "사귀다",
-        "en": "make friends with"
-       }
-      }
-     ],
-     "xp": 15
     }
    ],
    "shadowing": {
     "fixed": [
+     "zh-s100d4-3",
+     "zh-s100d4-4",
      "zh-s100d3-1",
      "zh-s100d3-2",
      "zh-s100d3-3",
      "zh-s100d3-4",
      "zh-s100d4-1",
      "zh-s100d4-2",
-     "zh-s100d4-3",
-     "zh-s100d4-4",
      "zh-s100d5-1",
-     "zh-s100d5-2",
-     "zh-s100d5-3",
-     "zh-s100d5-4"
+     "zh-s100d5-2"
     ],
     "redoSlots": 3,
     "maxPerDay": 10,
@@ -6948,7 +6907,6 @@
        "block": "mini_mock",
        "minutes": 60,
        "quizzes": [
-        "zh-w100d6-match",
         "zh-q14121",
         "zh-q14122",
         "zh-q14123",
@@ -6995,9 +6953,7 @@
        "block": "story_mission",
        "minutes": 60,
        "mission": "zh-m100",
-       "quizzes": [
-        "zh-w100d6-match"
-       ]
+       "quizzes": []
       },
       {
        "block": "review",

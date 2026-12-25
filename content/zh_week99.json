@@ -2,8 +2,9 @@
  "meta": {
   "app": "Momoring",
   "language": "zh",
+  "hskVersion": "3.0",
   "scope": "week 99",
-  "version": "2026-12-23",
+  "version": "2026-12-25",
   "nativeLanguages": [
    "ko",
    "en"
@@ -1469,19 +1470,15 @@
       },
       {
        "t": "多长时间",
-       "p": "duōcháng"
-      },
-      {
-       "t": "shíjiān",
-       "p": ""
+       "p": "duōcháng shíjiān"
       },
       {
        "t": "？",
        "p": ""
       }
      ],
-     "hanzi": "你这台电脑买了多长时间shíjiān？",
-     "pinyin": "Nǐ zhè tái diànnǎo mǎi le duōchángshíjiān?",
+     "hanzi": "你这台电脑买了多长时间？",
+     "pinyin": "Nǐ zhè tái diànnǎo mǎi le duōcháng shíjiān?",
      "meaning": {
       "ko": "이 컴퓨터 산 지 얼마나 됐어?",
       "en": "How long have you had this laptop?"
@@ -2842,7 +2839,7 @@
       },
       {
        "block": "listening",
-       "minutes": 30,
+       "minutes": 20,
        "quizzes": [
         "zh-q13887",
         "zh-q13888",
@@ -3339,14 +3336,14 @@
    ],
    "shadowing": {
     "fixed": [
-     "zh-s99d1-1",
-     "zh-s99d1-2",
-     "zh-s99d1-3",
-     "zh-s99d1-4",
      "zh-s99d2-1",
      "zh-s99d2-2",
      "zh-s99d2-3",
-     "zh-s99d2-4"
+     "zh-s99d2-4",
+     "zh-s99d1-1",
+     "zh-s99d1-2",
+     "zh-s99d1-3",
+     "zh-s99d1-4"
     ],
     "redoSlots": 3,
     "maxPerDay": 10,
@@ -3478,7 +3475,7 @@
       },
       {
        "block": "listening",
-       "minutes": 30,
+       "minutes": 20,
        "quizzes": [
         "zh-q13907",
         "zh-q13908",
@@ -3993,18 +3990,16 @@
    ],
    "shadowing": {
     "fixed": [
+     "zh-s99d3-1",
+     "zh-s99d3-2",
+     "zh-s99d3-3",
+     "zh-s99d3-4",
      "zh-s99d1-1",
      "zh-s99d1-2",
      "zh-s99d1-3",
      "zh-s99d1-4",
      "zh-s99d2-1",
-     "zh-s99d2-2",
-     "zh-s99d2-3",
-     "zh-s99d2-4",
-     "zh-s99d3-1",
-     "zh-s99d3-2",
-     "zh-s99d3-3",
-     "zh-s99d3-4"
+     "zh-s99d2-2"
     ],
     "redoSlots": 3,
     "maxPerDay": 10,
@@ -4136,7 +4131,7 @@
       },
       {
        "block": "listening",
-       "minutes": 30,
+       "minutes": 20,
        "quizzes": [
         "zh-q13927",
         "zh-q13928",
@@ -4681,18 +4676,16 @@
    ],
    "shadowing": {
     "fixed": [
-     "zh-s99d2-1",
-     "zh-s99d2-2",
-     "zh-s99d2-3",
-     "zh-s99d2-4",
-     "zh-s99d3-1",
-     "zh-s99d3-2",
-     "zh-s99d3-3",
-     "zh-s99d3-4",
      "zh-s99d4-1",
      "zh-s99d4-2",
      "zh-s99d4-3",
-     "zh-s99d4-4"
+     "zh-s99d4-4",
+     "zh-s99d2-3",
+     "zh-s99d2-4",
+     "zh-s99d2-1",
+     "zh-s99d2-2",
+     "zh-s99d3-1",
+     "zh-s99d3-2"
     ],
     "redoSlots": 3,
     "maxPerDay": 10,
@@ -4824,7 +4817,7 @@
       },
       {
        "block": "listening",
-       "minutes": 30,
+       "minutes": 20,
        "quizzes": [
         "zh-q13947",
         "zh-q13948",
@@ -5232,56 +5225,20 @@
      ],
      "answer": 0,
      "xp": 10
-    },
-    {
-     "id": "zh-w99d5-match",
-     "type": "match_pairs",
-     "pairs": [
-      {
-       "word": "zh-w99d1-1",
-       "hanzi": "现金",
-       "pinyin": "xiànjīn",
-       "meaning": {
-        "ko": "현금",
-        "en": "cash"
-       }
-      },
-      {
-       "word": "zh-w99d2-1",
-       "hanzi": "保修",
-       "pinyin": "bǎoxiū",
-       "meaning": {
-        "ko": "보증 수리",
-        "en": "warranty repair"
-       }
-      },
-      {
-       "word": "zh-w99d3-1",
-       "hanzi": "故障",
-       "pinyin": "gùzhàng",
-       "meaning": {
-        "ko": "고장",
-        "en": "fault, breakdown"
-       }
-      }
-     ],
-     "xp": 15
     }
    ],
    "shadowing": {
     "fixed": [
+     "zh-s99d3-3",
+     "zh-s99d3-4",
      "zh-s99d2-1",
      "zh-s99d2-2",
      "zh-s99d2-3",
      "zh-s99d2-4",
      "zh-s99d3-1",
      "zh-s99d3-2",
-     "zh-s99d3-3",
-     "zh-s99d3-4",
      "zh-s99d4-1",
-     "zh-s99d4-2",
-     "zh-s99d4-3",
-     "zh-s99d4-4"
+     "zh-s99d4-2"
     ],
     "redoSlots": 3,
     "maxPerDay": 10,
@@ -5313,7 +5270,6 @@
        "block": "mini_mock",
        "minutes": 60,
        "quizzes": [
-        "zh-w99d5-match",
         "zh-q13961",
         "zh-q13962",
         "zh-q13963",
@@ -5360,9 +5316,7 @@
        "block": "story_mission",
        "minutes": 60,
        "mission": "zh-m99",
-       "quizzes": [
-        "zh-w99d5-match"
-       ]
+       "quizzes": []
       },
       {
        "block": "review",

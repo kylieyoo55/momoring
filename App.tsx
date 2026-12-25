@@ -9,6 +9,7 @@ import { LoginScreen } from './src/screens/Login';
 import { DailyCourseScreen, DailyDayScreen, DailyReviewScreen, DailySkipScreen, DailyTestScreen } from './src/screens/Daily';
 import { CompleteScreen, LessonScreen } from './src/screens/Lesson';
 import { KanaLessonScreen, KanaReviewScreen, KanaScreen } from './src/screens/Kana';
+import { CertificatesScreen } from './src/screens/Certificates';
 import { DramaGroupScreen, DramaSceneScreen, DramaScreen } from './src/screens/Drama';
 import { HomeScreen, PathScreen, ProfileScreen, ReviewScreen, TryoutScreen } from './src/screens/Main';
 import { ExamScreen, GoalScreen, LanguageScreen, LevelScreen, LevelTestScreen, NativeScreen } from './src/screens/Onboarding';
@@ -65,6 +66,7 @@ function Router() {
     case 'kana': screen = <KanaScreen />; break;
     case 'kanaLesson': screen = <KanaLessonScreen key={r.id} id={r.id} />; break;
     case 'kanaReview': screen = <KanaReviewScreen />; break;
+    case 'certificates': screen = <CertificatesScreen admin={r.admin} claim={r.claim} />; break;
     case 'path': screen = <PathScreen />; break;
     case 'daily': screen = <DailyCourseScreen />; break;
     case 'day': screen = <DailyDayScreen key={r.id} id={r.id} />; break;
@@ -73,7 +75,7 @@ function Router() {
     case 'dailyReview': screen = <DailyReviewScreen />; break;
     case 'dramaGroup': screen = <DramaGroupScreen key={r.group} group={r.group} />; break;
     case 'drama': screen = <DramaSceneScreen key={r.id} id={r.id} />; break;
-    case 'lesson': screen = <LessonScreen key={`${r.step}-${r.mode}-${r.target}`} step={r.step} mode={r.mode} target={r.target} />; break;
+    case 'lesson': screen = <LessonScreen key={`${r.step}-${r.mode}-${r.target}-${r.mockLevel}-${r.mockSet}`} step={r.step} mode={r.mode} target={r.target} mockLevel={r.mockLevel} mockSet={r.mockSet} />; break;
     case 'complete': screen = <CompleteScreen xp={r.xp} acc={r.acc} step={r.step} mode={r.mode} />; break;
     case 'tabs':
       if (needsLevel) { screen = <LanguageScreen />; break; }

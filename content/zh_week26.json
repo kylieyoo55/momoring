@@ -2,8 +2,9 @@
  "meta": {
   "app": "Momoring",
   "language": "zh",
+  "hskVersion": "3.0",
   "scope": "week 26",
-  "version": "2026-12-23",
+  "version": "2026-12-25",
   "nativeLanguages": [
    "ko",
    "en"
@@ -1656,19 +1657,15 @@
       },
       {
        "t": "多少钱",
-       "p": "duōshǎo"
-      },
-      {
-       "t": "qián",
-       "p": ""
+       "p": "duōshǎo qián"
       },
       {
        "t": "？",
        "p": ""
       }
      ],
-     "hanzi": "这个多少钱qián？",
-     "pinyin": "Zhè gè duōshǎoqián?",
+     "hanzi": "这个多少钱？",
+     "pinyin": "Zhè gè duōshǎo qián?",
      "meaning": {
       "ko": "이거 얼마예요?",
       "en": "How much is this?"
@@ -2869,7 +2866,7 @@
       },
       {
        "block": "listening",
-       "minutes": 30,
+       "minutes": 20,
        "quizzes": [
         "zh-q3647",
         "zh-q3648",
@@ -3346,14 +3343,14 @@
    ],
    "shadowing": {
     "fixed": [
-     "zh-s26d1-1",
-     "zh-s26d1-2",
-     "zh-s26d1-3",
-     "zh-s26d1-4",
      "zh-s26d2-1",
      "zh-s26d2-2",
      "zh-s26d2-3",
-     "zh-s26d2-4"
+     "zh-s26d2-4",
+     "zh-s26d1-1",
+     "zh-s26d1-2",
+     "zh-s26d1-3",
+     "zh-s26d1-4"
     ],
     "redoSlots": 3,
     "maxPerDay": 10,
@@ -3485,7 +3482,7 @@
       },
       {
        "block": "listening",
-       "minutes": 30,
+       "minutes": 20,
        "quizzes": [
         "zh-q3667",
         "zh-q3668",
@@ -3962,18 +3959,16 @@
    ],
    "shadowing": {
     "fixed": [
+     "zh-s26d3-1",
+     "zh-s26d3-2",
+     "zh-s26d3-3",
+     "zh-s26d3-4",
      "zh-s26d1-1",
      "zh-s26d1-2",
      "zh-s26d1-3",
      "zh-s26d1-4",
      "zh-s26d2-1",
-     "zh-s26d2-2",
-     "zh-s26d2-3",
-     "zh-s26d2-4",
-     "zh-s26d3-1",
-     "zh-s26d3-2",
-     "zh-s26d3-3",
-     "zh-s26d3-4"
+     "zh-s26d2-2"
     ],
     "redoSlots": 3,
     "maxPerDay": 10,
@@ -4105,7 +4100,7 @@
       },
       {
        "block": "listening",
-       "minutes": 30,
+       "minutes": 20,
        "quizzes": [
         "zh-q3687",
         "zh-q3688",
@@ -4601,18 +4596,16 @@
    ],
    "shadowing": {
     "fixed": [
-     "zh-s26d2-1",
-     "zh-s26d2-2",
-     "zh-s26d2-3",
-     "zh-s26d2-4",
-     "zh-s26d3-1",
-     "zh-s26d3-2",
-     "zh-s26d3-3",
-     "zh-s26d3-4",
      "zh-s26d4-1",
      "zh-s26d4-2",
      "zh-s26d4-3",
-     "zh-s26d4-4"
+     "zh-s26d4-4",
+     "zh-s26d2-3",
+     "zh-s26d2-4",
+     "zh-s26d2-1",
+     "zh-s26d2-2",
+     "zh-s26d3-1",
+     "zh-s26d3-2"
     ],
     "redoSlots": 3,
     "maxPerDay": 10,
@@ -4744,7 +4737,7 @@
       },
       {
        "block": "listening",
-       "minutes": 30,
+       "minutes": 20,
        "quizzes": [
         "zh-q3707",
         "zh-q3708",
@@ -5230,18 +5223,16 @@
    ],
    "shadowing": {
     "fixed": [
-     "zh-s26d3-1",
-     "zh-s26d3-2",
-     "zh-s26d3-3",
-     "zh-s26d3-4",
-     "zh-s26d4-1",
-     "zh-s26d4-2",
-     "zh-s26d4-3",
-     "zh-s26d4-4",
      "zh-s26d5-1",
      "zh-s26d5-2",
      "zh-s26d5-3",
-     "zh-s26d5-4"
+     "zh-s26d5-4",
+     "zh-s26d3-3",
+     "zh-s26d3-4",
+     "zh-s26d3-1",
+     "zh-s26d3-2",
+     "zh-s26d4-1",
+     "zh-s26d4-2"
     ],
     "redoSlots": 3,
     "maxPerDay": 10,
@@ -5373,7 +5364,7 @@
       },
       {
        "block": "listening",
-       "minutes": 30,
+       "minutes": 20,
        "quizzes": [
         "zh-q3727",
         "zh-q3728",
@@ -5772,56 +5763,20 @@
      ],
      "answer": 1,
      "xp": 10
-    },
-    {
-     "id": "zh-w26d6-match",
-     "type": "match_pairs",
-     "pairs": [
-      {
-       "word": "zh-w26d1-1",
-       "hanzi": "你好",
-       "pinyin": "nǐhǎo",
-       "meaning": {
-        "ko": "안녕하세요",
-        "en": "hello"
-       }
-      },
-      {
-       "word": "zh-w26d2-1",
-       "hanzi": "哪儿",
-       "pinyin": "nǎr",
-       "meaning": {
-        "ko": "어디",
-        "en": "where"
-       }
-      },
-      {
-       "word": "zh-w26d3-1",
-       "hanzi": "吃饭",
-       "pinyin": "chīfàn",
-       "meaning": {
-        "ko": "밥 먹다",
-        "en": "eat a meal"
-       }
-      }
-     ],
-     "xp": 15
     }
    ],
    "shadowing": {
     "fixed": [
+     "zh-s26d4-3",
+     "zh-s26d4-4",
      "zh-s26d3-1",
      "zh-s26d3-2",
      "zh-s26d3-3",
      "zh-s26d3-4",
      "zh-s26d4-1",
      "zh-s26d4-2",
-     "zh-s26d4-3",
-     "zh-s26d4-4",
      "zh-s26d5-1",
-     "zh-s26d5-2",
-     "zh-s26d5-3",
-     "zh-s26d5-4"
+     "zh-s26d5-2"
     ],
     "redoSlots": 3,
     "maxPerDay": 10,
@@ -5853,7 +5808,6 @@
        "block": "mini_mock",
        "minutes": 60,
        "quizzes": [
-        "zh-w26d6-match",
         "zh-q3741",
         "zh-q3742",
         "zh-q3743",
@@ -5900,9 +5854,7 @@
        "block": "story_mission",
        "minutes": 60,
        "mission": "zh-m26",
-       "quizzes": [
-        "zh-w26d6-match"
-       ]
+       "quizzes": []
       },
       {
        "block": "review",

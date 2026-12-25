@@ -2,8 +2,9 @@
  "meta": {
   "app": "Momoring",
   "language": "zh",
+  "hskVersion": "3.0",
   "scope": "week 7",
-  "version": "2026-12-23",
+  "version": "2026-12-25",
   "nativeLanguages": [
    "ko",
    "en"
@@ -1270,23 +1271,23 @@
          "p": "wǒ"
         },
         {
-         "t": "很",
-         "p": "hěn"
+         "t": "在",
+         "p": "zài"
         },
         {
-         "t": "累",
-         "p": "lèi"
+         "t": "学校",
+         "p": "xuéxiào"
         },
         {
          "t": "。",
          "p": ""
         }
        ],
-       "hanzi": "我很累。",
-       "pinyin": "Wǒ hěn lèi.",
+       "hanzi": "我在学校。",
+       "pinyin": "Wǒ zài xuéxiào.",
        "meaning": {
-        "ko": "나 피곤해요.",
-        "en": "I am tired."
+        "ko": "저는 학교에 있어요.",
+        "en": "I am at school."
        },
        "correct": false
       }
@@ -1355,31 +1356,35 @@
       {
        "tokens": [
         {
-         "t": "我",
-         "p": "wǒ"
+         "t": "很",
+         "p": "hěn"
         },
         {
-         "t": "不",
-         "p": "bù"
+         "t": "远",
+         "p": "yuǎn"
         },
         {
-         "t": "喝",
-         "p": "hē"
+         "t": "，",
+         "p": ""
         },
         {
-         "t": "水",
-         "p": "shuǐ"
+         "t": "坐",
+         "p": "zuò"
+        },
+        {
+         "t": "出租车",
+         "p": "chūzūchē"
         },
         {
          "t": "。",
          "p": ""
         }
        ],
-       "hanzi": "我不喝水。",
-       "pinyin": "Wǒ bù hē shuǐ.",
+       "hanzi": "很远，坐出租车。",
+       "pinyin": "Hěn yuǎn, zuò chūzūchē.",
        "meaning": {
-        "ko": "저는 물을 안 마셔요.",
-        "en": "I don't drink water."
+        "ko": "아주 멀어요, 택시 타요.",
+        "en": "It is far, I take a taxi."
        },
        "correct": false
       }
@@ -1461,23 +1466,23 @@
          "p": "wǒ"
         },
         {
-         "t": "很",
-         "p": "hěn"
+         "t": "去",
+         "p": "qù"
         },
         {
-         "t": "累",
-         "p": "lèi"
+         "t": "医院",
+         "p": "yīyuàn"
         },
         {
          "t": "。",
          "p": ""
         }
        ],
-       "hanzi": "我很累。",
-       "pinyin": "Wǒ hěn lèi.",
+       "hanzi": "我去医院。",
+       "pinyin": "Wǒ qù yīyuàn.",
        "meaning": {
-        "ko": "나 피곤해요.",
-        "en": "I am tired."
+        "ko": "병원에 가요.",
+        "en": "I go to the hospital."
        },
        "correct": false
       }
@@ -1546,31 +1551,35 @@
       {
        "tokens": [
         {
-         "t": "我",
-         "p": "wǒ"
-        },
-        {
          "t": "不",
          "p": "bù"
         },
         {
-         "t": "喝",
-         "p": "hē"
+         "t": "贵",
+         "p": "guì"
         },
         {
-         "t": "水",
-         "p": "shuǐ"
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "便宜",
+         "p": "piányi"
         },
         {
          "t": "。",
          "p": ""
         }
        ],
-       "hanzi": "我不喝水。",
-       "pinyin": "Wǒ bù hē shuǐ.",
+       "hanzi": "不贵，很便宜。",
+       "pinyin": "Bù guì, hěn piányi.",
        "meaning": {
-        "ko": "저는 물을 안 마셔요.",
-        "en": "I don't drink water."
+        "ko": "안 비싸요, 아주 싸요.",
+        "en": "Not expensive, very cheap."
        },
        "correct": false
       }
@@ -1652,27 +1661,27 @@
       {
        "tokens": [
         {
-         "t": "我",
-         "p": "wǒ"
+         "t": "学校",
+         "p": "xuéxiào"
         },
         {
-         "t": "很",
-         "p": "hěn"
+         "t": "在",
+         "p": "zài"
         },
         {
-         "t": "累",
-         "p": "lèi"
+         "t": "左边",
+         "p": "zuǒbian"
         },
         {
          "t": "。",
          "p": ""
         }
        ],
-       "hanzi": "我很累。",
-       "pinyin": "Wǒ hěn lèi.",
+       "hanzi": "学校在左边。",
+       "pinyin": "Xuéxiào zài zuǒbian.",
        "meaning": {
-        "ko": "나 피곤해요.",
-        "en": "I am tired."
+        "ko": "학교는 왼쪽에 있어요.",
+        "en": "The school is on the left."
        },
        "correct": false
       }
@@ -1753,31 +1762,39 @@
       {
        "tokens": [
         {
-         "t": "我",
-         "p": "wǒ"
+         "t": "很",
+         "p": "hěn"
         },
         {
-         "t": "不",
-         "p": "bù"
+         "t": "近",
+         "p": "jìn"
         },
         {
-         "t": "喝",
-         "p": "hē"
+         "t": "，",
+         "p": ""
         },
         {
-         "t": "水",
-         "p": "shuǐ"
+         "t": "坐",
+         "p": "zuò"
+        },
+        {
+         "t": "地铁",
+         "p": "dìtiě"
+        },
+        {
+         "t": "去",
+         "p": "qù"
         },
         {
          "t": "。",
          "p": ""
         }
        ],
-       "hanzi": "我不喝水。",
-       "pinyin": "Wǒ bù hē shuǐ.",
+       "hanzi": "很近，坐地铁去。",
+       "pinyin": "Hěn jìn, zuò dìtiě qù.",
        "meaning": {
-        "ko": "저는 물을 안 마셔요.",
-        "en": "I don't drink water."
+        "ko": "아주 가까워요, 지하철 타고 가요.",
+        "en": "It is very close, I take the subway."
        },
        "correct": false
       }
@@ -1863,23 +1880,23 @@
          "p": "wǒ"
         },
         {
-         "t": "很",
-         "p": "hěn"
+         "t": "去",
+         "p": "qù"
         },
         {
-         "t": "累",
-         "p": "lèi"
+         "t": "银行",
+         "p": "yínháng"
         },
         {
          "t": "。",
          "p": ""
         }
        ],
-       "hanzi": "我很累。",
-       "pinyin": "Wǒ hěn lèi.",
+       "hanzi": "我去银行。",
+       "pinyin": "Wǒ qù yínháng.",
        "meaning": {
-        "ko": "나 피곤해요.",
-        "en": "I am tired."
+        "ko": "은행에 가요.",
+        "en": "I am going to the bank."
        },
        "correct": false
       }
@@ -1948,31 +1965,23 @@
       {
        "tokens": [
         {
-         "t": "我",
-         "p": "wǒ"
+         "t": "在",
+         "p": "zài"
         },
         {
-         "t": "不",
-         "p": "bù"
-        },
-        {
-         "t": "喝",
-         "p": "hē"
-        },
-        {
-         "t": "水",
-         "p": "shuǐ"
+         "t": "医院",
+         "p": "yīyuàn"
         },
         {
          "t": "。",
          "p": ""
         }
        ],
-       "hanzi": "我不喝水。",
-       "pinyin": "Wǒ bù hē shuǐ.",
+       "hanzi": "在医院。",
+       "pinyin": "Zài yīyuàn.",
        "meaning": {
-        "ko": "저는 물을 안 마셔요.",
-        "en": "I don't drink water."
+        "ko": "병원에 있어요.",
+        "en": "It is at the hospital."
        },
        "correct": false
       }
@@ -2082,12 +2091,20 @@
       {
        "tokens": [
         {
-         "t": "我",
-         "p": "wǒ"
+         "t": "不",
+         "p": "bù"
         },
         {
-         "t": "很",
-         "p": "hěn"
+         "t": "去",
+         "p": "qù"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "我",
+         "p": "wǒ"
         },
         {
          "t": "累",
@@ -2098,11 +2115,11 @@
          "p": ""
         }
        ],
-       "hanzi": "我很累。",
-       "pinyin": "Wǒ hěn lèi.",
+       "hanzi": "不去，我累。",
+       "pinyin": "Bù qù, wǒ lèi.",
        "meaning": {
-        "ko": "나 피곤해요.",
-        "en": "I am tired."
+        "ko": "안 갈래요, 피곤해요.",
+        "en": "No, I am tired."
        },
        "correct": false
       }
@@ -2175,31 +2192,35 @@
       {
        "tokens": [
         {
-         "t": "我",
-         "p": "wǒ"
+         "t": "很",
+         "p": "hěn"
         },
         {
-         "t": "不",
-         "p": "bù"
+         "t": "近",
+         "p": "jìn"
         },
         {
-         "t": "喝",
-         "p": "hē"
+         "t": "，",
+         "p": ""
         },
         {
-         "t": "水",
-         "p": "shuǐ"
+         "t": "一直",
+         "p": "yìzhí"
+        },
+        {
+         "t": "走",
+         "p": "zǒu"
         },
         {
          "t": "。",
          "p": ""
         }
        ],
-       "hanzi": "我不喝水。",
-       "pinyin": "Wǒ bù hē shuǐ.",
+       "hanzi": "很近，一直走。",
+       "pinyin": "Hěn jìn, yìzhí zǒu.",
        "meaning": {
-        "ko": "저는 물을 안 마셔요.",
-        "en": "I don't drink water."
+        "ko": "아주 가까워요, 계속 가세요.",
+        "en": "Very close, keep going."
        },
        "correct": false
       }
@@ -2812,7 +2833,7 @@
       },
       {
        "block": "listening",
-       "minutes": 30,
+       "minutes": 20,
        "quizzes": [
         "zh-q0947",
         "zh-q0948",
@@ -3322,12 +3343,12 @@
    ],
    "shadowing": {
     "fixed": [
-     "zh-s7d1-1",
-     "zh-s7d1-2",
-     "zh-s7d1-3",
      "zh-s7d2-1",
      "zh-s7d2-2",
-     "zh-s7d2-3"
+     "zh-s7d2-3",
+     "zh-s7d1-1",
+     "zh-s7d1-2",
+     "zh-s7d1-3"
     ],
     "redoSlots": 3,
     "maxPerDay": 10,
@@ -3458,7 +3479,7 @@
       },
       {
        "block": "listening",
-       "minutes": 30,
+       "minutes": 20,
        "quizzes": [
         "zh-q0967",
         "zh-q0968",
@@ -3940,15 +3961,15 @@
    ],
    "shadowing": {
     "fixed": [
+     "zh-s7d3-1",
+     "zh-s7d3-2",
+     "zh-s7d3-3",
      "zh-s7d1-1",
      "zh-s7d1-2",
      "zh-s7d1-3",
      "zh-s7d2-1",
      "zh-s7d2-2",
-     "zh-s7d2-3",
-     "zh-s7d3-1",
-     "zh-s7d3-2",
-     "zh-s7d3-3"
+     "zh-s7d2-3"
     ],
     "redoSlots": 3,
     "maxPerDay": 10,
@@ -4079,7 +4100,7 @@
       },
       {
        "block": "listening",
-       "minutes": 30,
+       "minutes": 20,
        "quizzes": [
         "zh-q0987",
         "zh-q0988",
@@ -4571,15 +4592,15 @@
    ],
    "shadowing": {
     "fixed": [
+     "zh-s7d4-1",
+     "zh-s7d4-2",
+     "zh-s7d4-3",
      "zh-s7d2-1",
      "zh-s7d2-2",
      "zh-s7d2-3",
      "zh-s7d3-1",
      "zh-s7d3-2",
-     "zh-s7d3-3",
-     "zh-s7d4-1",
-     "zh-s7d4-2",
-     "zh-s7d4-3"
+     "zh-s7d3-3"
     ],
     "redoSlots": 3,
     "maxPerDay": 10,
@@ -4710,7 +4731,7 @@
       },
       {
        "block": "listening",
-       "minutes": 30,
+       "minutes": 20,
        "quizzes": [
         "zh-q1007",
         "zh-q1008",
@@ -5222,15 +5243,15 @@
    ],
    "shadowing": {
     "fixed": [
+     "zh-s7d5-1",
+     "zh-s7d5-2",
+     "zh-s7d5-3",
      "zh-s7d3-1",
      "zh-s7d3-2",
      "zh-s7d3-3",
      "zh-s7d4-1",
      "zh-s7d4-2",
-     "zh-s7d4-3",
-     "zh-s7d5-1",
-     "zh-s7d5-2",
-     "zh-s7d5-3"
+     "zh-s7d4-3"
     ],
     "redoSlots": 3,
     "maxPerDay": 10,
@@ -5361,7 +5382,7 @@
       },
       {
        "block": "listening",
-       "minutes": 30,
+       "minutes": 20,
        "quizzes": [
         "zh-q1027",
         "zh-q1028",
@@ -5778,40 +5799,6 @@
      ],
      "answer": 2,
      "xp": 10
-    },
-    {
-     "id": "zh-w7d6-match",
-     "type": "match_pairs",
-     "pairs": [
-      {
-       "word": "zh-w7d1-1",
-       "hanzi": "学校",
-       "pinyin": "xuéxiào",
-       "meaning": {
-        "ko": "학교",
-        "en": "school"
-       }
-      },
-      {
-       "word": "zh-w7d2-1",
-       "hanzi": "上",
-       "pinyin": "shàng",
-       "meaning": {
-        "ko": "위",
-        "en": "on, above"
-       }
-      },
-      {
-       "word": "zh-w7d3-1",
-       "hanzi": "左边",
-       "pinyin": "zuǒbian",
-       "meaning": {
-        "ko": "왼쪽",
-        "en": "left side"
-       }
-      }
-     ],
-     "xp": 15
     }
    ],
    "shadowing": {
@@ -5856,7 +5843,6 @@
        "block": "mini_mock",
        "minutes": 60,
        "quizzes": [
-        "zh-w7d6-match",
         "zh-q1041",
         "zh-q1042",
         "zh-q1043",
@@ -5903,9 +5889,7 @@
        "block": "story_mission",
        "minutes": 60,
        "mission": "zh-m7",
-       "quizzes": [
-        "zh-w7d6-match"
-       ]
+       "quizzes": []
       },
       {
        "block": "review",

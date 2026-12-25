@@ -2,8 +2,9 @@
  "meta": {
   "app": "Momoring",
   "language": "zh",
+  "hskVersion": "3.0",
   "scope": "week 102",
-  "version": "2026-12-23",
+  "version": "2026-12-25",
   "nativeLanguages": [
    "ko",
    "en"
@@ -1156,19 +1157,15 @@
         },
         {
          "t": "多长时间",
-         "p": "duōcháng"
-        },
-        {
-         "t": "shíjiān",
-         "p": ""
+         "p": "duōcháng shíjiān"
         },
         {
          "t": "？",
          "p": ""
         }
        ],
-       "hanzi": "从这儿到那里大概要多长时间shíjiān？",
-       "pinyin": "Cóng zhèr dào nàlǐ dàgài yào duōchángshíjiān?",
+       "hanzi": "从这儿到那里大概要多长时间？",
+       "pinyin": "Cóng zhèr dào nàlǐ dàgài yào duōcháng shíjiān?",
        "meaning": {
         "ko": "여기서 거기까지 대략 얼마나 걸려요?",
         "en": "About how long from here to there?"
@@ -1541,19 +1538,15 @@
         },
         {
          "t": "多长时间",
-         "p": "duōcháng"
-        },
-        {
-         "t": "shíjiān",
-         "p": ""
+         "p": "duōcháng shíjiān"
         },
         {
          "t": "？",
          "p": ""
         }
        ],
-       "hanzi": "从这儿到红绿灯大概要多长时间shíjiān？",
-       "pinyin": "Cóng zhèr dào hónglǜdēng dàgài yào duōchángshíjiān?",
+       "hanzi": "从这儿到红绿灯大概要多长时间？",
+       "pinyin": "Cóng zhèr dào hónglǜdēng dàgài yào duōcháng shíjiān?",
        "meaning": {
         "ko": "여기서 신호등까지 대략 얼마나 걸려요?",
         "en": "About how long from here to the lights?"
@@ -2865,7 +2858,7 @@
       },
       {
        "block": "listening",
-       "minutes": 30,
+       "minutes": 20,
        "quizzes": [
         "zh-q14307",
         "zh-q14308",
@@ -3389,14 +3382,14 @@
    ],
    "shadowing": {
     "fixed": [
-     "zh-s102d1-1",
-     "zh-s102d1-2",
-     "zh-s102d1-3",
-     "zh-s102d1-4",
      "zh-s102d2-1",
      "zh-s102d2-2",
      "zh-s102d2-3",
-     "zh-s102d2-4"
+     "zh-s102d2-4",
+     "zh-s102d1-1",
+     "zh-s102d1-2",
+     "zh-s102d1-3",
+     "zh-s102d1-4"
     ],
     "redoSlots": 3,
     "maxPerDay": 10,
@@ -3528,7 +3521,7 @@
       },
       {
        "block": "listening",
-       "minutes": 30,
+       "minutes": 20,
        "quizzes": [
         "zh-q14327",
         "zh-q14328",
@@ -4073,18 +4066,16 @@
    ],
    "shadowing": {
     "fixed": [
+     "zh-s102d3-1",
+     "zh-s102d3-2",
+     "zh-s102d3-3",
+     "zh-s102d3-4",
      "zh-s102d1-1",
      "zh-s102d1-2",
      "zh-s102d1-3",
      "zh-s102d1-4",
      "zh-s102d2-1",
-     "zh-s102d2-2",
-     "zh-s102d2-3",
-     "zh-s102d2-4",
-     "zh-s102d3-1",
-     "zh-s102d3-2",
-     "zh-s102d3-3",
-     "zh-s102d3-4"
+     "zh-s102d2-2"
     ],
     "redoSlots": 3,
     "maxPerDay": 10,
@@ -4216,7 +4207,7 @@
       },
       {
        "block": "listening",
-       "minutes": 30,
+       "minutes": 20,
        "quizzes": [
         "zh-q14347",
         "zh-q14348",
@@ -4741,18 +4732,16 @@
    ],
    "shadowing": {
     "fixed": [
-     "zh-s102d2-1",
-     "zh-s102d2-2",
-     "zh-s102d2-3",
-     "zh-s102d2-4",
-     "zh-s102d3-1",
-     "zh-s102d3-2",
-     "zh-s102d3-3",
-     "zh-s102d3-4",
      "zh-s102d4-1",
      "zh-s102d4-2",
      "zh-s102d4-3",
-     "zh-s102d4-4"
+     "zh-s102d4-4",
+     "zh-s102d2-3",
+     "zh-s102d2-4",
+     "zh-s102d2-1",
+     "zh-s102d2-2",
+     "zh-s102d3-1",
+     "zh-s102d3-2"
     ],
     "redoSlots": 3,
     "maxPerDay": 10,
@@ -4884,7 +4873,7 @@
       },
       {
        "block": "listening",
-       "minutes": 30,
+       "minutes": 20,
        "quizzes": [
         "zh-q14367",
         "zh-q14368",
@@ -5299,56 +5288,20 @@
      ],
      "answer": 3,
      "xp": 10
-    },
-    {
-     "id": "zh-w102d5-match",
-     "type": "match_pairs",
-     "pairs": [
-      {
-       "word": "zh-w102d1-1",
-       "hanzi": "问路",
-       "pinyin": "wènlù",
-       "meaning": {
-        "ko": "길을 묻다",
-        "en": "ask the way"
-       }
-      },
-      {
-       "word": "zh-w102d2-1",
-       "hanzi": "往",
-       "pinyin": "wǎng",
-       "meaning": {
-        "ko": "~쪽으로",
-        "en": "towards"
-       }
-      },
-      {
-       "word": "zh-w102d3-1",
-       "hanzi": "售票处",
-       "pinyin": "shòupiàochù",
-       "meaning": {
-        "ko": "매표소",
-        "en": "ticket office"
-       }
-      }
-     ],
-     "xp": 15
     }
    ],
    "shadowing": {
     "fixed": [
+     "zh-s102d3-3",
+     "zh-s102d3-4",
      "zh-s102d2-1",
      "zh-s102d2-2",
      "zh-s102d2-3",
      "zh-s102d2-4",
      "zh-s102d3-1",
      "zh-s102d3-2",
-     "zh-s102d3-3",
-     "zh-s102d3-4",
      "zh-s102d4-1",
-     "zh-s102d4-2",
-     "zh-s102d4-3",
-     "zh-s102d4-4"
+     "zh-s102d4-2"
     ],
     "redoSlots": 3,
     "maxPerDay": 10,
@@ -5380,7 +5333,6 @@
        "block": "mini_mock",
        "minutes": 60,
        "quizzes": [
-        "zh-w102d5-match",
         "zh-q14381",
         "zh-q14382",
         "zh-q14383",
@@ -5427,9 +5379,7 @@
        "block": "story_mission",
        "minutes": 60,
        "mission": "zh-m102",
-       "quizzes": [
-        "zh-w102d5-match"
-       ]
+       "quizzes": []
       },
       {
        "block": "review",

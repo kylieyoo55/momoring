@@ -72,7 +72,7 @@ export default {
       ]
     },
     {
-      "title": { "ko": "100주차 축하", "en": "Celebrating week 100" },
+      "title": { "ko": "긴 여정 축하하기", "en": "Celebrating a big milestone" },
       "words": [
         { "h": "珍贵", "syl": ["zhēn", "guì"], "ko": "귀중하다", "en": "precious", "pos": "adj" },
         { "h": "思念", "syl": ["sī", "niàn"], "ko": "그리움", "en": "longing", "pos": "noun" },

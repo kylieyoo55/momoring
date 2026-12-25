@@ -2,8 +2,9 @@
  "meta": {
   "app": "Momoring",
   "language": "zh",
+  "hskVersion": "3.0",
   "scope": "week 85",
-  "version": "2026-12-23",
+  "version": "2026-12-25",
   "nativeLanguages": [
    "ko",
    "en"
@@ -3395,7 +3396,7 @@
       },
       {
        "block": "listening",
-       "minutes": 30,
+       "minutes": 20,
        "quizzes": [
         "zh-q11927",
         "zh-q11928",
@@ -3915,14 +3916,14 @@
    ],
    "shadowing": {
     "fixed": [
-     "zh-s85d1-1",
-     "zh-s85d1-2",
-     "zh-s85d1-3",
-     "zh-s85d1-4",
      "zh-s85d2-1",
      "zh-s85d2-2",
      "zh-s85d2-3",
-     "zh-s85d2-4"
+     "zh-s85d2-4",
+     "zh-s85d1-1",
+     "zh-s85d1-2",
+     "zh-s85d1-3",
+     "zh-s85d1-4"
     ],
     "redoSlots": 3,
     "maxPerDay": 10,
@@ -4054,7 +4055,7 @@
       },
       {
        "block": "listening",
-       "minutes": 30,
+       "minutes": 20,
        "quizzes": [
         "zh-q11947",
         "zh-q11948",
@@ -4578,18 +4579,16 @@
    ],
    "shadowing": {
     "fixed": [
+     "zh-s85d3-1",
+     "zh-s85d3-2",
+     "zh-s85d3-3",
+     "zh-s85d3-4",
      "zh-s85d1-1",
      "zh-s85d1-2",
      "zh-s85d1-3",
      "zh-s85d1-4",
      "zh-s85d2-1",
-     "zh-s85d2-2",
-     "zh-s85d2-3",
-     "zh-s85d2-4",
-     "zh-s85d3-1",
-     "zh-s85d3-2",
-     "zh-s85d3-3",
-     "zh-s85d3-4"
+     "zh-s85d2-2"
     ],
     "redoSlots": 3,
     "maxPerDay": 10,
@@ -4721,7 +4720,7 @@
       },
       {
        "block": "listening",
-       "minutes": 30,
+       "minutes": 20,
        "quizzes": [
         "zh-q11967",
         "zh-q11968",
@@ -5246,18 +5245,16 @@
    ],
    "shadowing": {
     "fixed": [
-     "zh-s85d2-1",
-     "zh-s85d2-2",
-     "zh-s85d2-3",
-     "zh-s85d2-4",
-     "zh-s85d3-1",
-     "zh-s85d3-2",
-     "zh-s85d3-3",
-     "zh-s85d3-4",
      "zh-s85d4-1",
      "zh-s85d4-2",
      "zh-s85d4-3",
-     "zh-s85d4-4"
+     "zh-s85d4-4",
+     "zh-s85d2-3",
+     "zh-s85d2-4",
+     "zh-s85d2-1",
+     "zh-s85d2-2",
+     "zh-s85d3-1",
+     "zh-s85d3-2"
     ],
     "redoSlots": 3,
     "maxPerDay": 10,
@@ -5389,7 +5386,7 @@
       },
       {
        "block": "listening",
-       "minutes": 30,
+       "minutes": 20,
        "quizzes": [
         "zh-q11987",
         "zh-q11988",
@@ -5938,18 +5935,16 @@
    ],
    "shadowing": {
     "fixed": [
-     "zh-s85d3-1",
-     "zh-s85d3-2",
-     "zh-s85d3-3",
-     "zh-s85d3-4",
-     "zh-s85d4-1",
-     "zh-s85d4-2",
-     "zh-s85d4-3",
-     "zh-s85d4-4",
      "zh-s85d5-1",
      "zh-s85d5-2",
      "zh-s85d5-3",
-     "zh-s85d5-4"
+     "zh-s85d5-4",
+     "zh-s85d3-3",
+     "zh-s85d3-4",
+     "zh-s85d3-1",
+     "zh-s85d3-2",
+     "zh-s85d4-1",
+     "zh-s85d4-2"
     ],
     "redoSlots": 3,
     "maxPerDay": 10,
@@ -6081,7 +6076,7 @@
       },
       {
        "block": "listening",
-       "minutes": 30,
+       "minutes": 20,
        "quizzes": [
         "zh-q12007",
         "zh-q12008",
@@ -6506,56 +6501,20 @@
      ],
      "answer": 0,
      "xp": 10
-    },
-    {
-     "id": "zh-w85d6-match",
-     "type": "match_pairs",
-     "pairs": [
-      {
-       "word": "zh-w85d1-1",
-       "hanzi": "照相",
-       "pinyin": "zhàoxiàng",
-       "meaning": {
-        "ko": "사진을 찍다",
-        "en": "take a photo"
-       }
-      },
-      {
-       "word": "zh-w85d2-1",
-       "hanzi": "镜头",
-       "pinyin": "jìngtóu",
-       "meaning": {
-        "ko": "렌즈, (카메라) 화면",
-        "en": "lens, shot"
-       }
-      },
-      {
-       "word": "zh-w85d3-1",
-       "hanzi": "角度",
-       "pinyin": "jiǎodù",
-       "meaning": {
-        "ko": "각도",
-        "en": "angle"
-       }
-      }
-     ],
-     "xp": 15
     }
    ],
    "shadowing": {
     "fixed": [
+     "zh-s85d4-3",
+     "zh-s85d4-4",
      "zh-s85d3-1",
      "zh-s85d3-2",
      "zh-s85d3-3",
      "zh-s85d3-4",
      "zh-s85d4-1",
      "zh-s85d4-2",
-     "zh-s85d4-3",
-     "zh-s85d4-4",
      "zh-s85d5-1",
-     "zh-s85d5-2",
-     "zh-s85d5-3",
-     "zh-s85d5-4"
+     "zh-s85d5-2"
     ],
     "redoSlots": 3,
     "maxPerDay": 10,
@@ -6587,7 +6546,6 @@
        "block": "mini_mock",
        "minutes": 60,
        "quizzes": [
-        "zh-w85d6-match",
         "zh-q12021",
         "zh-q12022",
         "zh-q12023",
@@ -6634,9 +6592,7 @@
        "block": "story_mission",
        "minutes": 60,
        "mission": "zh-m85",
-       "quizzes": [
-        "zh-w85d6-match"
-       ]
+       "quizzes": []
       },
       {
        "block": "review",

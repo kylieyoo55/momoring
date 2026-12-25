@@ -88,20 +88,14 @@ export default {
       "words": [
         {
           "h": "工作",
-          "syl": [
-            "gōn",
-            "gzuò"
-          ],
+          "syl": ["gōng", "zuò"],
           "ko": "일, 일하다",
           "en": "work, to work",
           "pos": "noun/verb"
         },
         {
           "h": "公司",
-          "syl": [
-            "gōn",
-            "gsī"
-          ],
+          "syl": ["gōng", "sī"],
           "ko": "회사",
           "en": "company",
           "pos": "noun"
@@ -168,10 +162,7 @@ export default {
         },
         {
           "h": "英国",
-          "syl": [
-            "Yīn",
-            "gguó"
-          ],
+          "syl": ["Yīng", "guó"],
           "ko": "영국",
           "en": "the UK",
           "pos": "noun"
@@ -222,10 +213,7 @@ export default {
       "words": [
         {
           "h": "北京",
-          "syl": [
-            "Běi",
-            "jīn"
-          ],
+          "syl": ["Běi", "jīng"],
           "ko": "베이징",
           "en": "Beijing",
           "pos": "noun"
@@ -309,20 +297,14 @@ export default {
         },
         {
           "h": "东西",
-          "syl": [
-            "dōn",
-            "gxi"
-          ],
+          "syl": ["dōng", "xi"],
           "ko": "물건",
           "en": "thing",
           "pos": "noun"
         },
         {
           "h": "名片",
-          "syl": [
-            "mín",
-            "gpiàn"
-          ],
+          "syl": ["míng", "piàn"],
           "ko": "명함",
           "en": "business card",
           "pos": "noun"

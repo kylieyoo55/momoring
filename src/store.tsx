@@ -1,6 +1,7 @@
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import React, { createContext, useContext, useEffect, useRef, useState } from 'react';
 import { AppState, Platform } from 'react-native';
+import type { Certificate } from './certificates';
 import { NL, TL } from './content';
 import type { CourseTrack } from './daily';
 import { KanaProgress, emptyKana } from './kana';
@@ -31,6 +32,8 @@ export type State = {
   resume: Resume | null; // lesson step left unfinished, see LessonScreen
   drama: string[]; // C-Drama scenes passed
   kana: KanaProgress; // Japanese letters course, see kana.ts
+  mockDone: Record<string, number>; // best accuracy % per mock test key ("ja:0:1" -> 90)
+  certificates: Certificate[]; // official level completion certificates issued to this learner
   course: Record<string, CourseProgress>; // placement, progress and skip tests per "zh.exam" / "zh.speak"
 };
 
@@ -57,7 +60,7 @@ export const isPlaced = (s: State, tl: TL | null = s.tl) => s.course[courseKey(t
 const initial: State = {
   nl: null, name: '', tl: null, goal: null, exam: null, level: null, onboarded: false,
   xp: 0, weekXp: [0, 0, 0, 0, 0, 0, 0], streak: 0, lastStudy: null, progress: {}, missed: {}, unit: {}, unlocked: {}, sound: true, resume: null,
-  drama: [], kana: emptyKana, course: {},
+  drama: [], kana: emptyKana, mockDone: {}, certificates: [], course: {},
 };
 
 const ymd = (d: Date) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;

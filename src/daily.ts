@@ -9,7 +9,7 @@ import { ZH_EXAM, examStartIndex, zhBandRange, zhExamLevels } from './courses/zh
 export type Tok = { t: string; p: string };
 export type PWord = { id: string; hanzi: string; pinyin: string; meaning: G; pos: string; image: string; week: number; day: number };
 export type PSentence = { id: string; tokens: Tok[]; hanzi: string; pinyin: string; meaning: G; week: number; day: number };
-export type PGrammar = { week: number; text: G; examples: string[] };
+export type PGrammar = { week: number; kind?: string; text: G; examples: string[] };
 export type MissionLine = { speaker: string; tokens: Tok[]; hanzi: string; pinyin: string; meaning: G };
 export type MissionChoice = { choose: (Omit<MissionLine, 'speaker'> & { correct: boolean })[] };
 export type PMission = { id: string; title: G; steps: (MissionLine | MissionChoice)[] };
@@ -21,7 +21,7 @@ export type PDay = {
   tracks: { exam: { blocks: Block[] }; conversation: { blocks: Block[] } };
 };
 export type Pack = {
-  lang: TL; weeks: number[]; words: Record<string, PWord>; sentences: Record<string, PSentence>;
+  lang: TL; hskVersion?: string; weeks: number[]; words: Record<string, PWord>; sentences: Record<string, PSentence>;
   grammar: Record<string, PGrammar>; missions: Record<string, PMission>; days: PDay[]; syl: Record<string, string>;
 };
 
@@ -31,13 +31,16 @@ export const wordSpeech = (lang: TL, hanzi = '', pinyin = '') => { if (lang !== 
 
 export const PACKS: Partial<Record<TL, Pack>> = { zh: zhPack as unknown as Pack, ja: jaPack as unknown as Pack };
 export const TOTAL_WEEKS = 104;
-/** Week each band starts at (index = band, 0 = from scratch). Same as placement START_WEEK. */
-export const BAND_WEEKS = [1, 14, 27, 44, 66, 92];
+/** Total chapters per language (Chinese: 104, Japanese: 150). */
+export const totalWeeksOf = (tl?: TL | null) => (tl === 'ja' ? 150 : TOTAL_WEEKS);
+/** Week each CEFR level (0=Pre-A1 .. 6=C2) starts at: 7 levels across 104 ZH chapters & 150 JA chapters. */
+export const BAND_WEEKS = [1, 11, 25, 41, 57, 73, 89];
+export const bandWeeksOf = (tl?: TL | null) => (tl === 'ja' ? [1, 16, 36, 56, 81, 106, 129] : BAND_WEEKS);
 
 export const packOf = (tl: TL | null) => (tl ? PACKS[tl] : undefined);
 export const daysOfWeek = (p: Pack, week: number) => p.days.filter((d) => d.week === week).sort((a, b) => a.day - b.day);
 export const weekTheme = (p: Pack, week: number): G | null => daysOfWeek(p, week)[0]?.theme ?? null;
-export const bandOfWeek = (week: number) => { let b = 0; BAND_WEEKS.forEach((w, i) => { if (week >= w) b = i; }); return b; };
+export const bandOfWeek = (week: number, tl?: TL | null) => { let b = 0; bandWeeksOf(tl).forEach((w, i) => { if (week >= w) b = i; }); return b; };
 
 /** Where the learner is: weeks before `openThrough` are free to open; after it, days unlock in order. */
 /**
@@ -45,14 +48,22 @@ export const bandOfWeek = (week: number) => { let b = 0; BAND_WEEKS.forEach((w, 
  * The last chapters of a level are covered by the 40-question level test that follows the level instead.
  */
 export type Checkpoint = { id: string; kind: 'mini' | 'band'; band: number; lo: number; hi: number; size: number; maxWrong: number; title?: G };
-export const CHECKPOINTS: Checkpoint[] = BAND_WEEKS.flatMap((lo, band) => {
-  const hi = (BAND_WEEKS[band + 1] ?? TOTAL_WEEKS + 1) - 1;
-  const out: Checkpoint[] = [];
-  for (let s = lo; s + 2 < hi; s += 3) out.push({ id: `mini-${s + 2}`, kind: 'mini', band, lo: s, hi: s + 2, size: 20, maxWrong: 4 });
-  out.push({ id: `band-${band}`, kind: 'band', band, lo, hi, size: 40, maxWrong: 7 });
-  return out;
-});
-export const checkpointById = (id: string) => CHECKPOINTS.find((c) => c.id === id) ?? [...examMap('zh'), ...examMap('ja')].flatMap((l) => l.tests).find((c) => c.id === id);
+const checkpointCache: Partial<Record<TL, Checkpoint[]>> = {};
+export function checkpointsFor(tl?: TL | null): Checkpoint[] {
+  const key: TL = tl === 'ja' ? 'ja' : 'zh';
+  return (checkpointCache[key] ??= bandWeeksOf(key).flatMap((lo, band) => {
+    const bw = bandWeeksOf(key);
+    const hi = (bw[band + 1] ?? totalWeeksOf(key) + 1) - 1;
+    const out: Checkpoint[] = [];
+    for (let s = lo; s + 2 < hi; s += 3) out.push({ id: `mini-${s + 2}`, kind: 'mini', band, lo: s, hi: s + 2, size: 20, maxWrong: 4 });
+    out.push({ id: `band-${band}`, kind: 'band', band, lo, hi, size: 40, maxWrong: 7 });
+    return out;
+  }));
+}
+export const CHECKPOINTS: Checkpoint[] = checkpointsFor('zh');
+export const checkpointById = (id: string, tl?: TL | null) =>
+  (tl ? checkpointsFor(tl) : [...checkpointsFor('zh'), ...checkpointsFor('ja')]).find((c) => c.id === id) ??
+  [...examMap('zh'), ...examMap('ja')].flatMap((l) => l.tests).find((c) => c.id === id);
 
 /** Languages whose exam goal follows its own lesson track (HSK, JLPT) instead of the 104-week plan. */
 export type ExamTL = 'zh' | 'ja';
@@ -81,7 +92,10 @@ export function examMap(tl: ExamTL): HskLevel[] {
     const tests: Checkpoint[] = [];
     for (let k = 0; k + 2 < chapters.length - 1; k += 3) {
       const lo = chapters[k].from, hi = chapters[k + 2].to - 1;
-      tests.push({ id: `${prefix}-mini-${lo}`, kind: 'mini', band: li, lo, hi, size: 20, maxWrong: 4, title: { ko: `복습 시험 · 챕터 ${k + 1}–${k + 3}`, en: `Review test · chapters ${k + 1}–${k + 3}` } });
+      const units = EXAM_TRACK[tl].units;
+      const firstKo = units[lo]?.title.ko ?? lv.label;
+      const firstEn = units[lo]?.title.en ?? en;
+      tests.push({ id: `${prefix}-mini-${lo}`, kind: 'mini', band: li, lo, hi, size: 20, maxWrong: 4, title: { ko: `복습 시험 · ${firstKo}`, en: `Review test · ${firstEn}` } });
     }
     tests.push({ id: `${prefix}-band-${li}`, kind: 'band', band: li, lo: lv.from, hi: lv.to, size: 40, maxWrong: 7, title: { ko: `${lv.label} 총정리 시험`, en: `${en} level test` } });
     return { label: lv.label, from: lv.from, to: lv.to, chapters, tests };
@@ -113,7 +127,7 @@ export function courseState(p: Pack, done: string[], startWeek: number, skipTo: 
   const weekDone = (w: number) => { const ds = daysOfWeek(p, w); return ds.length > 0 && ds.every((d) => doneSet.has(d.id)); };
   const required = (c: Checkpoint) => c.hi >= placeStart && c.lo <= lastWeek;
   // The first required test not passed yet whose chapters are all done: everything after it waits until it is passed.
-  const gate = CHECKPOINTS.find((c) => required(c) && !passed.includes(c.id) && weekDone(c.hi)) ?? null;
+  const gate = checkpointsFor(p.lang).find((c) => required(c) && !passed.includes(c.id) && weekDone(c.hi)) ?? null;
   const baseOpen = (d: PDay) => d.week < openThrough || doneSet.has(d.id) || d.id === next?.id;
   const isOpen = (d: PDay) => all || baseOpen(d) && (doneSet.has(d.id) || !gate || d.week <= gate.hi);
   /** passed, ready (take it now), locked (chapters not finished) or optional (before your placement, practice only). */
@@ -135,9 +149,10 @@ const same = (a: G, b: G) => a.ko === b.ko || a.en === b.en;
 /** Items for placement band `band` (1-5): content from weeks [BAND_WEEKS[band-1], BAND_WEEKS[band]). */
 export function autoItems(tl: TL, band: number, track: CourseTrack = 'exam'): AutoItem[] {
   if (tl === 'zh' && track === 'exam' && band >= 6 && band <= 9) return hskBandItems(band);
-  if (tl === 'ja' && track === 'exam') { const lv = JLPT_LEVELS[band]; return band >= 1 && lv ? wordItems(JA_JLPT.slice(lv.from, lv.to + 1)) : []; }
-  if (band < 1 || band > 5) return [];
-  return itemsForWeeks(tl, BAND_WEEKS[band - 1], BAND_WEEKS[band] ?? TOTAL_WEEKS + 1, track);
+  if (tl === 'ja' && track === 'exam') { const lv = JLPT_LEVELS[band - 1]; return band >= 1 && lv ? wordItems(JA_JLPT.slice(lv.from, lv.to + 1)) : []; }
+  if (band < 1 || band > 6) return [];
+  const bw = bandWeeksOf(tl);
+  return itemsForWeeks(tl, bw[band - 1], bw[band] ?? totalWeeksOf(tl) + 1, track);
 }
 
 /** Exam placement bands 6–9: "what does it mean?" items from the HSK lesson words of that band. */
@@ -200,13 +215,13 @@ export function itemsForWeeks(tl: TL, lo: number, hi: number, track: CourseTrack
   return out;
 }
 
-/** Chapter number of a study day: its place in the course (1, 2, 3 …), and its title in the learner's language. */
+/** Topic title of a study day's unit in the learner's language (no week/chapter numbers). */
 export function chapterOf(p: Pack, id: string, nl: 'ko' | 'en' = 'ko'): string {
   const d = p.days.find((x) => x.id === id);
   if (!d) return '';
-  return nl === 'ko' ? `챕터 ${d.week} · 레슨 ${d.day}` : `Ch ${d.week} · Lesson ${d.day}`;
+  return weekTheme(p, d.week)?.[nl] ?? '';
 }
 export function dayTitle(d: PDay, nl: 'ko' | 'en'): string {
   const t = d.title?.[nl] ?? d.theme[nl];
-  return t.replace(/^\d+주차 정리 시험$/, '챕터 정리 시험').replace(/^Week \d+ review test$/, 'Chapter review test');
+  return t.replace(/^\d+주차 정리 시험$/, '정리 시험').replace(/^Week \d+ review test$/, 'Review test');
 }

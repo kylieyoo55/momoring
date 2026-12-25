@@ -2,8 +2,9 @@
  "meta": {
   "app": "Momoring",
   "language": "zh",
+  "hskVersion": "3.0",
   "scope": "week 91",
-  "version": "2026-12-23",
+  "version": "2026-12-25",
   "nativeLanguages": [
    "ko",
    "en"
@@ -1689,11 +1690,7 @@
        "tokens": [
         {
          "t": "李白",
-         "p": "Lǐ"
-        },
-        {
-         "t": "Bái",
-         "p": ""
+         "p": "Lǐ Bái"
         },
         {
          "t": "是",
@@ -1708,8 +1705,8 @@
          "p": ""
         }
        ],
-       "hanzi": "李白Bái是诗人。",
-       "pinyin": "LǐBái shì shīrén.",
+       "hanzi": "李白是诗人。",
+       "pinyin": "Lǐ Bái shì shīrén.",
        "meaning": {
         "ko": "이백은 시인이야.",
         "en": "Li Bai is a poet."
@@ -3564,7 +3561,7 @@
       },
       {
        "block": "listening",
-       "minutes": 30,
+       "minutes": 20,
        "quizzes": [
         "zh-q12767",
         "zh-q12768",
@@ -4137,14 +4134,14 @@
    ],
    "shadowing": {
     "fixed": [
-     "zh-s91d1-1",
-     "zh-s91d1-2",
-     "zh-s91d1-3",
-     "zh-s91d1-4",
      "zh-s91d2-1",
      "zh-s91d2-2",
      "zh-s91d2-3",
-     "zh-s91d2-4"
+     "zh-s91d2-4",
+     "zh-s91d1-1",
+     "zh-s91d1-2",
+     "zh-s91d1-3",
+     "zh-s91d1-4"
     ],
     "redoSlots": 3,
     "maxPerDay": 10,
@@ -4276,7 +4273,7 @@
       },
       {
        "block": "listening",
-       "minutes": 30,
+       "minutes": 20,
        "quizzes": [
         "zh-q12787",
         "zh-q12788",
@@ -4806,18 +4803,16 @@
    ],
    "shadowing": {
     "fixed": [
+     "zh-s91d3-1",
+     "zh-s91d3-2",
+     "zh-s91d3-3",
+     "zh-s91d3-4",
      "zh-s91d1-1",
      "zh-s91d1-2",
      "zh-s91d1-3",
      "zh-s91d1-4",
      "zh-s91d2-1",
-     "zh-s91d2-2",
-     "zh-s91d2-3",
-     "zh-s91d2-4",
-     "zh-s91d3-1",
-     "zh-s91d3-2",
-     "zh-s91d3-3",
-     "zh-s91d3-4"
+     "zh-s91d2-2"
     ],
     "redoSlots": 3,
     "maxPerDay": 10,
@@ -4949,7 +4944,7 @@
       },
       {
        "block": "listening",
-       "minutes": 30,
+       "minutes": 20,
        "quizzes": [
         "zh-q12807",
         "zh-q12808",
@@ -5509,18 +5504,16 @@
    ],
    "shadowing": {
     "fixed": [
-     "zh-s91d2-1",
-     "zh-s91d2-2",
-     "zh-s91d2-3",
-     "zh-s91d2-4",
-     "zh-s91d3-1",
-     "zh-s91d3-2",
-     "zh-s91d3-3",
-     "zh-s91d3-4",
      "zh-s91d4-1",
      "zh-s91d4-2",
      "zh-s91d4-3",
-     "zh-s91d4-4"
+     "zh-s91d4-4",
+     "zh-s91d2-3",
+     "zh-s91d2-4",
+     "zh-s91d2-1",
+     "zh-s91d2-2",
+     "zh-s91d3-1",
+     "zh-s91d3-2"
     ],
     "redoSlots": 3,
     "maxPerDay": 10,
@@ -5652,7 +5645,7 @@
       },
       {
        "block": "listening",
-       "minutes": 30,
+       "minutes": 20,
        "quizzes": [
         "zh-q12827",
         "zh-q12828",
@@ -6190,18 +6183,16 @@
    ],
    "shadowing": {
     "fixed": [
-     "zh-s91d3-1",
-     "zh-s91d3-2",
-     "zh-s91d3-3",
-     "zh-s91d3-4",
-     "zh-s91d4-1",
-     "zh-s91d4-2",
-     "zh-s91d4-3",
-     "zh-s91d4-4",
      "zh-s91d5-1",
      "zh-s91d5-2",
      "zh-s91d5-3",
-     "zh-s91d5-4"
+     "zh-s91d5-4",
+     "zh-s91d3-3",
+     "zh-s91d3-4",
+     "zh-s91d3-1",
+     "zh-s91d3-2",
+     "zh-s91d4-1",
+     "zh-s91d4-2"
     ],
     "redoSlots": 3,
     "maxPerDay": 10,
@@ -6333,7 +6324,7 @@
       },
       {
        "block": "listening",
-       "minutes": 30,
+       "minutes": 20,
        "quizzes": [
         "zh-q12847",
         "zh-q12848",
@@ -6758,56 +6749,20 @@
      ],
      "answer": 3,
      "xp": 10
-    },
-    {
-     "id": "zh-w91d6-match",
-     "type": "match_pairs",
-     "pairs": [
-      {
-       "word": "zh-w91d1-1",
-       "hanzi": "烦恼",
-       "pinyin": "fánnǎo",
-       "meaning": {
-        "ko": "고민, 걱정",
-        "en": "worry, trouble"
-       }
-      },
-      {
-       "word": "zh-w91d2-1",
-       "hanzi": "委屈",
-       "pinyin": "wěiqu",
-       "meaning": {
-        "ko": "억울하다, 서럽다",
-        "en": "wronged, hurt"
-       }
-      },
-      {
-       "word": "zh-w91d3-1",
-       "hanzi": "倾听",
-       "pinyin": "qīngtīng",
-       "meaning": {
-        "ko": "귀 기울여 듣다",
-        "en": "listen attentively"
-       }
-      }
-     ],
-     "xp": 15
     }
    ],
    "shadowing": {
     "fixed": [
+     "zh-s91d4-3",
+     "zh-s91d4-4",
      "zh-s91d3-1",
      "zh-s91d3-2",
      "zh-s91d3-3",
      "zh-s91d3-4",
      "zh-s91d4-1",
      "zh-s91d4-2",
-     "zh-s91d4-3",
-     "zh-s91d4-4",
      "zh-s91d5-1",
-     "zh-s91d5-2",
-     "zh-s91d5-3",
-     "zh-s91d5-4"
+     "zh-s91d5-2"
     ],
     "redoSlots": 3,
     "maxPerDay": 10,
@@ -6839,7 +6794,6 @@
        "block": "mini_mock",
        "minutes": 60,
        "quizzes": [
-        "zh-w91d6-match",
         "zh-q12861",
         "zh-q12862",
         "zh-q12863",
@@ -6886,9 +6840,7 @@
        "block": "story_mission",
        "minutes": 60,
        "mission": "zh-m91",
-       "quizzes": [
-        "zh-w91d6-match"
-       ]
+       "quizzes": []
       },
       {
        "block": "review",

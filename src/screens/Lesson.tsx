@@ -7,9 +7,10 @@ import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { lessonBuilds } from '../builds';
 import { pinyin } from '../pinyin';
 import { romajiOf } from '../readings';
-import { Build, G, Lang, NL, STEP_KEYS, Unit } from '../content';
+import { Build, G, Lang, NL, STEP_KEYS, STEP_NAMES, Unit } from '../content';
 import { useCourse } from '../course';
 import { EXAM_ASK, wordSpeech } from '../daily';
+import { buildMockTest } from '../mockTests';
 import { tr } from '../i18n';
 import { IMG, ImgKey } from '../images';
 import { Mode, useNav } from '../nav';
@@ -59,8 +60,8 @@ function buildItems(step: number, mode: Mode, missed: number[], units: Unit[] | 
   if (mode === 'skip') return skipItems(units ?? [], target);
   if (mode === 'review') return (missed.length ? missed : [0, 1, 2, 3]).map(wordQ);
   if (mode === 'mock') return [listenQ(0), wordQ(1), wordQ(3), { k: 'build', b: 0 }, listenQ(2), wordQ(4), { k: 'fill' }, listenQ(3), wordQ(5), { k: 'build', b: 1 }];
-  const isHsk = (units?.[u]?.id ?? '').startsWith('hsk');
-  const matchStep: Ex[] = isHsk ? [{ k: 'match' }] : [];
+  const isExamUnit = /^(hsk|n[1-5]_)/.test(units?.[u]?.id ?? '');
+  const matchStep: Ex[] = isExamUnit ? [{ k: 'match' }] : [];
   switch (step) {
     case 0: return [{ k: 'flash', w: 0 }, { k: 'flash', w: 1 }, { k: 'flash', w: 2 }, wordQ(0), wordQ(1), wordQ(2), { k: 'flash', w: 3 }, { k: 'flash', w: 4 }, { k: 'flash', w: 5 }, wordQ(3), wordQ(4), wordQ(5)];
     case 1: return [listenQ(0), listenQ(2), ...shuffle([0, 1, 2, 3, 4, 5]).slice(0, 4).map(wordQ), ...matchStep];
@@ -130,16 +131,24 @@ function Feedback({ ok, xp, answer }: { ok: boolean | null; xp: number; answer?:
 }
 
 /* ---------- the player ---------- */
-export function LessonScreen({ step, mode = 'lesson', target = 0 }: { step: number; mode?: Mode; target?: number }) {
+export function LessonScreen({ step, mode = 'lesson', target = 0, mockLevel, mockSet }: { step: number; mode?: Mode; target?: number; mockLevel?: number; mockSet?: number }) {
   const { s, set } = useStore();
   const nav = useNav();
   const ins = useSafeAreaInsets();
   const nl: NL = s.nl ?? 'en';
   const { L: cur, base, units, u: unitIdx, ck, key } = useCourse();
   const [seed, setSeed] = useState(0);
+  const mockData = useMemo(
+    () => (mode === 'mock' ? buildMockTest(s.tl, mockLevel ?? 0, mockSet ?? 1, units, cur) : null),
+    [mode, s.tl, mockLevel, mockSet, units, cur, seed], // eslint-disable-line react-hooks/exhaustive-deps
+  );
+  const activeUnits = mockData?.units ?? units;
   // Resume: an unfinished lesson step picks up at the saved question, in the same question order.
   const saved = mode === 'lesson' && s.resume && s.resume.key === key && s.resume.step === step ? s.resume : null;
-  const items = useMemo(() => (saved ? (saved.items as Ex[]) : buildItems(step, mode, s.missed[key] ?? [], units, target, cur, unitIdx)), [step, mode, seed]); // eslint-disable-line react-hooks/exhaustive-deps
+  const items = useMemo(
+    () => (saved ? (saved.items as Ex[]) : mockData ? (mockData.items as Ex[]) : buildItems(step, mode, s.missed[key] ?? [], units, target, cur, unitIdx)),
+    [step, mode, seed, mockData], // eslint-disable-line react-hooks/exhaustive-deps
+  );
   const [i, setI] = useState(saved?.i ?? 0);
   const [askLeave, setAskLeave] = useState(false);
   const [lives, setLives] = useState(mode === 'skip' ? SKIP_LIVES : 5);
@@ -150,9 +159,10 @@ export function LessonScreen({ step, mode = 'lesson', target = 0 }: { step: numb
   const [failed, setFailed] = useState<'' | 'lives' | 'test' | 'skip'>('');
 
   const ex = items[i];
-  // A skip-test question shows the content of the lesson it was drawn from.
-  const L: Lang = useMemo(() => (ex?.u !== undefined && units ? { ...base, ...units[ex.u] } : cur), [ex, units, base, cur]);
-  const stepLabel = mode === 'skip' ? `Skip Test · ${i + 1}/${items.length}` : mode === 'mock' ? `Mock Test · ${i + 1}/${items.length}` : mode === 'review' ? `Review · ${i + 1}/${items.length}` : `Step ${step + 1}/6 · ${STEP_KEYS[step]}`;
+  // A skip-test or multi-unit mock question shows the content of the lesson it was drawn from.
+  const L: Lang = useMemo(() => (ex?.u !== undefined && activeUnits ? { ...base, ...activeUnits[ex.u] } : cur), [ex, activeUnits, base, cur]);
+  const mockTitle = mockData ? (nl === 'ko' ? `${mockData.label} 모의고사 ${mockSet ?? 1}회` : `${mockData.label} · Mock ${mockSet ?? 1}`) : 'Mock Test';
+  const stepLabel = mode === 'skip' ? `Skip Test · ${i + 1}/${items.length}` : mode === 'mock' ? `${mockTitle} · ${i + 1}/${items.length}` : mode === 'review' ? `Review · ${i + 1}/${items.length}` : `Step ${step + 1}/6 · ${STEP_KEYS[step]}`;
   const chrome: Chrome = { label: stepLabel, progress: (i + (ok !== null || ex?.k === 'flash' ? 1 : 0)) / items.length, lives, onClose: () => setAskLeave(true) };
 
   useEffect(() => { if (s.sound) preloadSfx(); }, [s.sound]);
@@ -206,7 +216,8 @@ export function LessonScreen({ step, mode = 'lesson', target = 0 }: { step: numb
     // Finishing the last step completes the lesson: move the path to the next lesson, so "Continue" lands on it.
     const finishedLesson = mode === 'lesson' && step + 1 >= STEP_KEYS.length;
     const moveOn = finishedLesson && units && unitIdx + 1 < units.length ? { unit: { ...s.unit, [ck]: unitIdx + 1 } } : {};
-    set({ xp: s.xp + tally.xp, weekXp: week, missed, progress, resume: mode === 'lesson' ? null : s.resume, ...moveOn });
+    const mockDone = mockData ? { ...(s.mockDone ?? {}), [mockData.key]: Math.max(s.mockDone?.[mockData.key] ?? 0, acc) } : s.mockDone;
+    set({ xp: s.xp + tally.xp, weekXp: week, missed, progress, mockDone, resume: mode === 'lesson' ? null : s.resume, ...moveOn });
     nav.reset({ name: 'complete', xp: tally.xp, acc, step, mode });
   };
 
@@ -694,12 +705,14 @@ function SpeakEx({ L, nl, chrome, sp, ok, report, next, footer }: P & { sp: numb
 
 /* ---------- Lesson complete ---------- */
 export function CompleteScreen({ xp, acc, step, mode }: { xp: number; acc: number; step: number; mode: Mode }) {
-  const { s } = useStore();
+  const { s, set } = useStore();
   const nav = useNav();
   const ins = useSafeAreaInsets();
   const { height } = useScreenSize();
   const nl = s.nl ?? 'en';
-  const { L } = useCourse();
+  const ko = nl === 'ko';
+  const { L, units, u, ck } = useCourse();
+  const nextUnit = units && u + 1 < units.length ? units[u + 1] : null;
   useEffect(() => { playSfx(acc === 100 ? 'perfect' : 'complete', s.sound); }, []); // eslint-disable-line react-hooks/exhaustive-deps
   const words = step === 0 ? L.words : L.words.slice(0, 3);
   const stats: { v: string; l: string; i: keyof typeof Ionicons.glyphMap; c: string }[] = [
@@ -739,8 +752,24 @@ export function CompleteScreen({ xp, acc, step, mode }: { xp: number; acc: numbe
         </ScrollView>
       </Card>
       <View style={{ flex: 1 }} />
-      <View style={{ paddingHorizontal: 18, paddingBottom: Math.max(ins.bottom, 14), paddingTop: 8 }}>
-        <CTA label="Continue" arrow={false} onPress={() => nav.reset(mode === 'lesson' ? { name: 'path' } : mode === 'skip' ? { name: 'tabs' } : { name: 'tabs', tab: mode === 'mock' ? 'tryout' : 'review' })} />
+      <View style={{ paddingHorizontal: 18, paddingBottom: Math.max(ins.bottom, 14), paddingTop: 8, gap: 10 }}>
+        {mode === 'lesson' && step < 5 ? (
+          <>
+            <CTA label={ko ? `다음 단계 · ${STEP_NAMES[step + 1]}` : `Next step · ${STEP_NAMES[step + 1]}`} onPress={() => nav.reset({ name: 'lesson', step: step + 1 })} />
+            <Pressable onPress={() => nav.reset({ name: 'tabs', tab: 'learn' })} style={{ alignItems: 'center', paddingVertical: 8 }}>
+              <Text style={{ color: C.coralText, fontSize: 15, fontWeight: '700' }}>{ko ? '홈으로' : 'Back to Home'}</Text>
+            </Pressable>
+          </>
+        ) : mode === 'lesson' ? (
+          <>
+            {nextUnit ? (
+              <CTA label={ko ? `다음 레슨 · ${nextUnit.title[nl]}` : `Next lesson · ${nextUnit.title[nl]}`} onPress={() => { set({ unit: { ...s.unit, [ck]: u + 1 } }); nav.reset({ name: 'lesson', step: 0 }); }} />
+            ) : null}
+            <CTA label={ko ? '홈으로' : 'Back to Home'} arrow={false} onPress={() => nav.reset({ name: 'tabs', tab: 'learn' })} />
+          </>
+        ) : (
+          <CTA label="Continue" arrow={false} onPress={() => nav.reset(mode === 'skip' ? { name: 'tabs' } : { name: 'tabs', tab: mode === 'mock' ? 'tryout' : 'review' })} />
+        )}
       </View>
     </View>
   );

@@ -1,47 +1,262 @@
 [
- { "title": { "ko": "뭘 사야 할까?", "en": "What should I buy?" }, "steps": [
-  { "sp": "朋友", "tok": "下/xià 周/zhōu 是/shì 我/wǒ 女朋友/nǚpéngyou 的/de 生日/shēngrì ， 送/sòng 什么/shénme 好/hǎo ？/", "ko": "다음 주가 여자친구 생일인데 뭘 선물하면 좋을까?", "en": "It's my girlfriend's birthday next week — what should I give?" },
-  { "choose": [
-    { "tok": "不/bú 用/yòng 太/tài 贵重/guìzhòng ， 心意/xīnyì 最/zuì 重要/zhòngyào 。/", "ko": "너무 비쌀 필요 없어, 마음이 제일 중요해.", "en": "It needn't be pricey — the thought matters most.", "ok": true },
-    { "tok": "爸爸/bàba 去年/qùnián 退休/tuìxiū 了/le 。/", "ko": "아빠가 작년에 은퇴하셨어.", "en": "Dad retired last year.", "ok": false } ] },
-  { "sp": "朋友", "tok": "那/nà 鲜花/xiānhuā 和/hé 卡片/kǎpiàn 怎么样/zěnmeyàng ？/", "ko": "그럼 꽃이랑 카드는 어때?", "en": "How about flowers and a card?" },
-  { "choose": [
-    { "tok": "很/hěn 浪漫/làngmàn ， 她/tā 一定/yídìng 会/huì 喜欢/xǐhuan 。/", "ko": "로맨틱하다, 분명 좋아할 거야.", "en": "Romantic — she'll love it.", "ok": true },
-    { "tok": "保健品/bǎojiànpǐn 不/bú 是/shì 药/yào 。/", "ko": "보조제는 약이 아니야.", "en": "Supplements aren't medicine.", "ok": false } ] } ] },
- { "title": { "ko": "부모님 결혼기념일", "en": "Parents' anniversary" }, "steps": [
-  { "sp": "姐姐", "tok": "爸妈/bàmā 的/de 结婚纪念日/jiéhūnjìniànrì 快/kuài 到/dào 了/le 。/", "ko": "엄마 아빠 결혼기념일이 곧이야.", "en": "Mum and Dad's anniversary is coming up." },
-  { "choose": [
-    { "tok": "是/shì 三十/sānshí 周年/zhōunián 吗/ma ？ 我们/wǒmen 给/gěi 他们/tāmen 一个/yí ge 惊喜/jīngxǐ 。/", "ko": "30주년이지? 우리가 깜짝 선물 해 드리자.", "en": "It's their 30th, right? Let's surprise them.", "ok": true },
-    { "tok": "爷爷/yéye 耳朵/ěrduo 不/bù 好/hǎo 。/", "ko": "할아버지 귀가 안 좋으셔.", "en": "Grandpa's hearing is poor.", "ok": false } ] },
-  { "sp": "姐姐", "tok": "送/sòng 什么/shénme 实用/shíyòng 的/de 东西/dōngxi ？/", "ko": "뭐 실용적인 걸 드릴까?", "en": "Something practical?" },
-  { "choose": [
-    { "tok": "送/sòng 一/yì 次/cì 旅行/lǚxíng ， 又/yòu 实用/shíyòng 又/yòu 有/yǒu 意义/yìyì 。/", "ko": "여행을 보내 드리자, 실용적이고 의미도 있어.", "en": "A trip — practical and meaningful.", "ok": true },
-    { "tok": "晚上/wǎnshang 跳/tiào 广场舞/guǎngchǎngwǔ 。/", "ko": "저녁에 광장무 춰.", "en": "Square dancing tonight.", "ok": false } ] } ] },
- { "title": { "ko": "스승의 날", "en": "Teachers' Day" }, "steps": [
-  { "sp": "同学", "tok": "明天/míngtiān 是/shì 教师节/Jiàoshījié ， 我们/wǒmen 送/sòng 老师/lǎoshī 什么/shénme ？/", "ko": "내일 스승의 날인데 선생님께 뭘 드리지?", "en": "Tomorrow's Teachers' Day — what shall we give the teacher?" },
-  { "choose": [
-    { "tok": "大家/dàjiā 一起/yìqǐ 写/xiě 一/yì 张/zhāng 卡片/kǎpiàn ， 表达/biǎodá 我们/wǒmen 的/de 感恩/gǎn'ēn 。/", "ko": "다 같이 카드 한 장 써서 감사 마음을 전하자.", "en": "Let's all write a card to show our thanks.", "ok": true },
-    { "tok": "外公/wàigōng 住/zhù 得/de 很/hěn 远/yuǎn 。/", "ko": "외할아버지는 멀리 사셔.", "en": "Grandpa lives far away.", "ok": false } ] },
-  { "sp": "同学", "tok": "好/hǎo 主意/zhǔyi ， 再/zài 买/mǎi 一/yí 束/shù 鲜花/xiānhuā 。/", "ko": "좋은 생각이야, 꽃다발도 하나 사자.", "en": "Good idea — and a bunch of flowers." },
-  { "choose": [
-    { "tok": "好/hǎo ， 我/wǒ 去/qù 挑/tiāo 花/huā 。/", "ko": "좋아, 꽃은 내가 고를게.", "en": "OK — I'll pick the flowers.", "ok": true },
-    { "tok": "记性/jìxing 越来越/yuèláiyuè 差/chà 了/le 。/", "ko": "기억력이 점점 나빠져.", "en": "Memory's getting worse.", "ok": false } ] } ] },
- { "title": { "ko": "시계는 안 돼!", "en": "Not a clock!" }, "steps": [
-  { "sp": "同事", "tok": "我/wǒ 想/xiǎng 送/sòng 中国/Zhōngguó 客户/kèhù 一/yí 个/ge 漂亮/piàoliang 的/de 钟/zhōng 。/", "ko": "중국 고객한테 예쁜 시계를 선물하려고.", "en": "I want to give a Chinese client a nice clock." },
-  { "choose": [
-    { "tok": "一定/yídìng 不要/búyào 送/sòng 钟/zhōng ， 这/zhè 是/shì 忌讳/jìhuì ！/", "ko": "시계는 절대 선물하면 안 돼, 금기야!", "en": "Never give a clock — it's taboo!", "ok": true },
-    { "tok": "常回家/chánghuíjiā 看看/kànkan 。/", "ko": "집에 자주 가 봬.", "en": "Visit home often.", "ok": false } ] },
-  { "sp": "同事", "tok": "为什么/wèishénme ？/", "ko": "왜?", "en": "Why?" },
-  { "choose": [
-    { "tok": "送钟/sòngzhōng 和/hé 送终/sòngzhōng 的/de 发音/fāyīn 一样/yíyàng ， 意思/yìsi 不/bù 好/hǎo 。/", "ko": "'시계 선물'이랑 '임종'의 발음이 같아서 뜻이 안 좋아.", "en": "'Give a clock' sounds like 'attend a deathbed' — bad meaning.", "ok": true },
-    { "tok": "父母/fùmǔ 总是/zǒngshì 为/wèi 孩子/háizi 操心/cāoxīn 。/", "ko": "부모님은 늘 자식 걱정하셔.", "en": "Parents always worry about kids.", "ok": false } ] } ] },
- { "title": { "ko": "선물 받았어", "en": "I got a present" }, "steps": [
-  { "sp": "中国朋友", "tok": "这/zhè 是/shì 给/gěi 你/nǐ 的/de 礼物/lǐwù 。/", "ko": "이건 너한테 주는 선물이야.", "en": "This is a gift for you." },
-  { "choose": [
-    { "tok": "太/tài 谢谢/xièxie 你/nǐ 了/le ！ 我/wǒ 回家/huíjiā 再/zài 拆/chāi 。/", "ko": "정말 고마워! 집에 가서 열어 볼게.", "en": "Thank you so much! I'll open it at home.", "ok": true },
-    { "tok": "外婆/wàipó 很/hěn 寂寞/jìmò 。/", "ko": "외할머니가 외로우셔.", "en": "Grandma is lonely.", "ok": false } ] },
-  { "sp": "中国朋友", "tok": "不/bú 贵/guì ， 是/shì 我/wǒ 的/de 一点儿/yìdiǎnr 心意/xīnyì 。/", "ko": "비싼 거 아니야, 작은 성의야.", "en": "It's not expensive — just a small token." },
-  { "choose": [
-    { "tok": "礼轻情意重/lǐqīngqíngyìzhòng ， 下/xià 次/cì 我/wǒ 也/yě 给/gěi 你/nǐ 回礼/huílǐ 。/", "ko": "마음이 중요하지, 다음엔 나도 답례할게.", "en": "It's the thought that counts — I'll return the favour next time.", "ok": true },
-    { "tok": "电话/diànhuà 里/lǐ 我/wǒ 听不清/tīngbuqīng 。/", "ko": "전화로는 잘 안 들려.", "en": "I can't hear on the phone.", "ok": false } ] } ] }
+ {
+  "title": {
+   "ko": "뭘 사야 할까?",
+   "en": "What should I buy?"
+  },
+  "steps": [
+   {
+    "sp": "朋友",
+    "tok": "下/xià 周/zhōu 是/shì 我/wǒ 女朋友/nǚpéngyou 的/de 生日/shēngrì ， 送/sòng 什么/shénme 好/hǎo ？/",
+    "ko": "다음 주가 여자친구 생일인데 뭘 선물하면 좋을까?",
+    "en": "It's my girlfriend's birthday next week — what should I give?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "不/bú 用/yòng 太/tài 贵重/guìzhòng ， 心意/xīnyì 最/zuì 重要/zhòngyào 。/",
+      "ko": "너무 비쌀 필요 없어, 마음이 제일 중요해.",
+      "en": "It needn't be pricey — the thought matters most.",
+      "ok": true
+     },
+     {
+      "tok": "爸爸/bàba 去年/qùnián 退休/tuìxiū 了/le 。/",
+      "ko": "아빠가 작년에 은퇴하셨어.",
+      "en": "Dad retired last year.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "朋友",
+    "tok": "那/nà 鲜花/xiānhuā 和/hé 卡片/kǎpiàn 怎么样/zěnmeyàng ？/",
+    "ko": "그럼 꽃이랑 카드는 어때?",
+    "en": "How about flowers and a card?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "很/hěn 浪漫/làngmàn ， 她/tā 一定/yídìng 会/huì 喜欢/xǐhuan 。/",
+      "ko": "로맨틱하다, 분명 좋아할 거야.",
+      "en": "Romantic — she'll love it.",
+      "ok": true
+     },
+     {
+      "tok": "保健品/bǎojiànpǐn 不/bú 是/shì 药/yào 。/",
+      "ko": "보조제는 약이 아니야.",
+      "en": "Supplements aren't medicine.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": {
+   "ko": "부모님 결혼기념일",
+   "en": "Parents' anniversary"
+  },
+  "steps": [
+   {
+    "sp": "姐姐",
+    "tok": "爸妈/bàmā 的/de 结婚纪念日/jiéhūnjìniànrì 快/kuài 到/dào 了/le 。/",
+    "ko": "엄마 아빠 결혼기념일이 곧이야.",
+    "en": "Mum and Dad's anniversary is coming up."
+   },
+   {
+    "choose": [
+     {
+      "tok": "是/shì 三十/sānshí 周年/zhōunián 吗/ma ？ 我们/wǒmen 给/gěi 他们/tāmen 一个/yí_ge 惊喜/jīngxǐ 。/",
+      "ko": "30주년이지? 우리가 깜짝 선물 해 드리자.",
+      "en": "It's their 30th, right? Let's surprise them.",
+      "ok": true
+     },
+     {
+      "tok": "爷爷/yéye 耳朵/ěrduo 不/bù 好/hǎo 。/",
+      "ko": "할아버지 귀가 안 좋으셔.",
+      "en": "Grandpa's hearing is poor.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "姐姐",
+    "tok": "送/sòng 什么/shénme 实用/shíyòng 的/de 东西/dōngxi ？/",
+    "ko": "뭐 실용적인 걸 드릴까?",
+    "en": "Something practical?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "送/sòng 一/yì 次/cì 旅行/lǚxíng ， 又/yòu 实用/shíyòng 又/yòu 有/yǒu 意义/yìyì 。/",
+      "ko": "여행을 보내 드리자, 실용적이고 의미도 있어.",
+      "en": "A trip — practical and meaningful.",
+      "ok": true
+     },
+     {
+      "tok": "晚上/wǎnshang 跳/tiào 广场舞/guǎngchǎngwǔ 。/",
+      "ko": "저녁에 광장무 춰.",
+      "en": "Square dancing tonight.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": {
+   "ko": "스승의 날",
+   "en": "Teachers' Day"
+  },
+  "steps": [
+   {
+    "sp": "同学",
+    "tok": "明天/míngtiān 是/shì 教师节/Jiàoshījié ， 我们/wǒmen 送/sòng 老师/lǎoshī 什么/shénme ？/",
+    "ko": "내일 스승의 날인데 선생님께 뭘 드리지?",
+    "en": "Tomorrow's Teachers' Day — what shall we give the teacher?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "大家/dàjiā 一起/yìqǐ 写/xiě 一/yì 张/zhāng 卡片/kǎpiàn ， 表达/biǎodá 我们/wǒmen 的/de 感恩/gǎn'ēn 。/",
+      "ko": "다 같이 카드 한 장 써서 감사 마음을 전하자.",
+      "en": "Let's all write a card to show our thanks.",
+      "ok": true
+     },
+     {
+      "tok": "外公/wàigōng 住/zhù 得/de 很/hěn 远/yuǎn 。/",
+      "ko": "외할아버지는 멀리 사셔.",
+      "en": "Grandpa lives far away.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "同学",
+    "tok": "好/hǎo 主意/zhǔyi ， 再/zài 买/mǎi 一/yí 束/shù 鲜花/xiānhuā 。/",
+    "ko": "좋은 생각이야, 꽃다발도 하나 사자.",
+    "en": "Good idea — and a bunch of flowers."
+   },
+   {
+    "choose": [
+     {
+      "tok": "好/hǎo ， 我/wǒ 去/qù 挑/tiāo 花/huā 。/",
+      "ko": "좋아, 꽃은 내가 고를게.",
+      "en": "OK — I'll pick the flowers.",
+      "ok": true
+     },
+     {
+      "tok": "记性/jìxing 越来越/yuèláiyuè 差/chà 了/le 。/",
+      "ko": "기억력이 점점 나빠져.",
+      "en": "Memory's getting worse.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": {
+   "ko": "시계는 안 돼!",
+   "en": "Not a clock!"
+  },
+  "steps": [
+   {
+    "sp": "同事",
+    "tok": "我/wǒ 想/xiǎng 送/sòng 中国/Zhōngguó 客户/kèhù 一/yí 个/ge 漂亮/piàoliang 的/de 钟/zhōng 。/",
+    "ko": "중국 고객한테 예쁜 시계를 선물하려고.",
+    "en": "I want to give a Chinese client a nice clock."
+   },
+   {
+    "choose": [
+     {
+      "tok": "一定/yídìng 不要/búyào 送/sòng 钟/zhōng ， 这/zhè 是/shì 忌讳/jìhuì ！/",
+      "ko": "시계는 절대 선물하면 안 돼, 금기야!",
+      "en": "Never give a clock — it's taboo!",
+      "ok": true
+     },
+     {
+      "tok": "常回家/chánghuíjiā 看看/kànkan 。/",
+      "ko": "집에 자주 가 봬.",
+      "en": "Visit home often.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "同事",
+    "tok": "为什么/wèishénme ？/",
+    "ko": "왜?",
+    "en": "Why?"
+   },
+   {
+    "choose": [
+     {
+      "tok": "送钟/sòngzhōng 和/hé 送终/sòngzhōng 的/de 发音/fāyīn 一样/yíyàng ， 意思/yìsi 不/bù 好/hǎo 。/",
+      "ko": "'시계 선물'이랑 '임종'의 발음이 같아서 뜻이 안 좋아.",
+      "en": "'Give a clock' sounds like 'attend a deathbed' — bad meaning.",
+      "ok": true
+     },
+     {
+      "tok": "父母/fùmǔ 总是/zǒngshì 为/wèi 孩子/háizi 操心/cāoxīn 。/",
+      "ko": "부모님은 늘 자식 걱정하셔.",
+      "en": "Parents always worry about kids.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": {
+   "ko": "선물 받았어",
+   "en": "I got a present"
+  },
+  "steps": [
+   {
+    "sp": "中国朋友",
+    "tok": "这/zhè 是/shì 给/gěi 你/nǐ 的/de 礼物/lǐwù 。/",
+    "ko": "이건 너한테 주는 선물이야.",
+    "en": "This is a gift for you."
+   },
+   {
+    "choose": [
+     {
+      "tok": "太/tài 谢谢/xièxie 你/nǐ 了/le ！ 我/wǒ 回家/huíjiā 再/zài 拆/chāi 。/",
+      "ko": "정말 고마워! 집에 가서 열어 볼게.",
+      "en": "Thank you so much! I'll open it at home.",
+      "ok": true
+     },
+     {
+      "tok": "外婆/wàipó 很/hěn 寂寞/jìmò 。/",
+      "ko": "외할머니가 외로우셔.",
+      "en": "Grandma is lonely.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "中国朋友",
+    "tok": "不/bú 贵/guì ， 是/shì 我/wǒ 的/de 一点儿/yìdiǎnr 心意/xīnyì 。/",
+    "ko": "비싼 거 아니야, 작은 성의야.",
+    "en": "It's not expensive — just a small token."
+   },
+   {
+    "choose": [
+     {
+      "tok": "礼轻情意重/lǐqīngqíngyìzhòng ， 下/xià 次/cì 我/wǒ 也/yě 给/gěi 你/nǐ 回礼/huílǐ 。/",
+      "ko": "마음이 중요하지, 다음엔 나도 답례할게.",
+      "en": "It's the thought that counts — I'll return the favour next time.",
+      "ok": true
+     },
+     {
+      "tok": "电话/diànhuà 里/lǐ 我/wǒ 听不清/tīngbuqīng 。/",
+      "ko": "전화로는 잘 안 들려.",
+      "en": "I can't hear on the phone.",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ }
 ]

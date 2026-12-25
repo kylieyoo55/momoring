@@ -1,37 +1,67 @@
 [
  {
   "title": {
-   "ko": "처음 인사하기",
-   "en": "First greetings"
+   "ko": "엄마 아빠와 첫 성조 인사",
+   "en": "First tone greetings with mom and dad"
   },
   "steps": [
    {
-    "sp": "老师",
-    "tok": "你好/nǐhǎo ！/",
-    "ko": "안녕하세요!",
-    "en": "Hello!"
+    "sp": "妈妈",
+    "tok": "爸爸/bàba 好/hǎo ！/",
+    "ko": "아빠, 안녕!",
+    "en": "Hi, Dad!"
    },
    {
     "choose": [
      {
-      "tok": "老师/lǎoshī 好/hǎo ！/",
-      "ko": "선생님, 안녕하세요!",
-      "en": "Hello, teacher!",
+      "tok": "妈妈/māma 好/hǎo ！/",
+      "ko": "엄마, 안녕!",
+      "en": "Hi, Mom!",
       "ok": true
      },
      {
-      "tok": "再见/zàijiàn ！/",
-      "ko": "안녕히 계세요!",
-      "en": "Goodbye!",
+      "tok": "好/hǎo 大/dà ！/",
+      "ko": "정말 커요!",
+      "en": "So big!",
       "ok": false
      }
     ]
    },
    {
-    "sp": "同学",
-    "tok": "你/nǐ 好/hǎo 吗/ma ？/",
-    "ko": "잘 지내요?",
-    "en": "How are you?"
+    "sp": "妈妈",
+    "tok": "好/hǎo 大/dà ！/",
+    "ko": "정말 크다!",
+    "en": "So big!"
+   },
+   {
+    "choose": [
+     {
+      "tok": "好/hǎo ！/",
+      "ko": "좋아요!",
+      "en": "Good!",
+      "ok": true
+     },
+     {
+      "tok": "爸爸/bàba ！/",
+      "ko": "아빠!",
+      "en": "Dad!",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": {
+   "ko": "서로 안부 인사하기",
+   "en": "Checking in with each other"
+  },
+  "steps": [
+   {
+    "sp": "爸爸",
+    "tok": "你/nǐ 好/hǎo ！/",
+    "ko": "안녕!",
+    "en": "Hello!"
    },
    {
     "choose": [
@@ -42,9 +72,31 @@
       "ok": true
      },
      {
-      "tok": "我/wǒ 是/shì 学生/xuésheng 。/",
-      "ko": "저는 학생이에요.",
-      "en": "I am a student.",
+      "tok": "好/hǎo 大/dà ！/",
+      "ko": "정말 커요!",
+      "en": "So big!",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "爸爸",
+    "tok": "他/tā 很/hěn 好/hǎo 。/",
+    "ko": "그는 잘 지내요.",
+    "en": "He is fine."
+   },
+   {
+    "choose": [
+     {
+      "tok": "好/hǎo ！/",
+      "ko": "좋아요!",
+      "en": "Good!",
+      "ok": true
+     },
+     {
+      "tok": "爸爸/bàba 好/hǎo 大/dà ！/",
+      "ko": "아빠는 정말 커요!",
+      "en": "Dad is so big!",
       "ok": false
      }
     ]
@@ -53,190 +105,34 @@
  },
  {
   "title": {
-   "ko": "고마움 주고받기",
-   "en": "Thanks and replies"
+   "ko": "안부 묻고 작별하기",
+   "en": "Asking how you are and saying goodbye"
   },
   "steps": [
-   {
-    "sp": "同学",
-    "tok": "谢谢/xièxie 你/nǐ ！/",
-    "ko": "고마워요!",
-    "en": "Thank you!"
-   },
-   {
-    "choose": [
-     {
-      "tok": "不客气/bú kèqi ！/",
-      "ko": "천만에요.",
-      "en": "You are welcome.",
-      "ok": true
-     },
-     {
-      "tok": "对不起/duìbuqǐ 。/",
-      "ko": "미안해요.",
-      "en": "Sorry.",
-      "ok": false
-     }
-    ]
-   },
-   {
-    "sp": "同学",
-    "tok": "对不起/duìbuqǐ 。/",
-    "ko": "미안해요.",
-    "en": "Sorry."
-   },
-   {
-    "choose": [
-     {
-      "tok": "没关系/méi guānxi 。/",
-      "ko": "괜찮아요.",
-      "en": "It is OK.",
-      "ok": true
-     },
-     {
-      "tok": "不客气/bú kèqi ！/",
-      "ko": "천만에요!",
-      "en": "You are welcome!",
-      "ok": false
-     }
-    ]
-   }
-  ]
- },
- {
-  "title": {
-   "ko": "아침 인사하기",
-   "en": "Morning greetings"
-  },
-  "steps": [
-   {
-    "sp": "妈妈",
-    "tok": "早上好/zǎoshang hǎo ！/",
-    "ko": "좋은 아침이구나!",
-    "en": "Good morning!"
-   },
-   {
-    "choose": [
-     {
-      "tok": "妈妈/māma 早上好/zǎoshang hǎo ！/",
-      "ko": "엄마, 좋은 아침이에요!",
-      "en": "Good morning, Mom!",
-      "ok": true
-     },
-     {
-      "tok": "晚上好/wǎnshang hǎo ！/",
-      "ko": "저녁 인사예요!",
-      "en": "Good evening!",
-      "ok": false
-     }
-    ]
-   },
    {
     "sp": "妈妈",
     "tok": "你/nǐ 好/hǎo 吗/ma ？/",
-    "ko": "잘 잤니?",
+    "ko": "잘 지내요?",
     "en": "How are you?"
    },
    {
     "choose": [
      {
-      "tok": "我/wǒ 很/hěn 好/hǎo 。/",
-      "ko": "잘 잤어요.",
-      "en": "I am fine.",
+      "tok": "我/wǒ 很/hěn 好/hǎo ，/ 谢谢/xièxie 你/nǐ ！/",
+      "ko": "저는 잘 지내요, 고마워요!",
+      "en": "I am fine, thank you!",
       "ok": true
      },
      {
-      "tok": "我/wǒ 很/hěn 饿/è 。/",
-      "ko": "저는 배고파요.",
-      "en": "I am hungry.",
-      "ok": false
-     }
-    ]
-   }
-  ]
- },
- {
-  "title": {
-   "ko": "직업 묻기",
-   "en": "Asking about someone's job"
-  },
-  "steps": [
-   {
-    "sp": "爸爸",
-    "tok": "你/nǐ 是/shì 老师/lǎoshī 吗/ma ？/",
-    "ko": "너 선생님이니?",
-    "en": "Are you a teacher?"
-   },
-   {
-    "choose": [
-     {
-      "tok": "不/bù 是/shì ， 我/wǒ 是/shì 同学/tóngxué 。/",
-      "ko": "아니요, 저는 학생이에요.",
-      "en": "No, I am a student.",
-      "ok": true
-     },
-     {
-      "tok": "我/wǒ 是/shì 老师/lǎoshī 。/",
-      "ko": "저는 선생님이에요.",
-      "en": "I am a teacher.",
+      "tok": "再见/zàijiàn ！/",
+      "ko": "안녕히 가세요!",
+      "en": "Goodbye!",
       "ok": false
      }
     ]
    },
    {
-    "sp": "爸爸",
-    "tok": "你好/nǐhǎo ， 同学/tóngxué 。/",
-    "ko": "안녕, 학생.",
-    "en": "Hello, student."
-   },
-   {
-    "choose": [
-     {
-      "tok": "爸爸/bàba 好/hǎo ！/",
-      "ko": "아빠, 안녕하세요!",
-      "en": "Hello, Dad!",
-      "ok": true
-     },
-     {
-      "tok": "谢谢/xièxie 你/nǐ ！/",
-      "ko": "고마워요!",
-      "en": "Thank you!",
-      "ok": false
-     }
-    ]
-   }
-  ]
- },
- {
-  "title": {
-   "ko": "작별 인사하기",
-   "en": "Saying goodbye"
-  },
-  "steps": [
-   {
-    "sp": "老师",
-    "tok": "你们/nǐmen 好/hǎo ！/",
-    "ko": "여러분, 안녕하세요!",
-    "en": "Hello, everyone!"
-   },
-   {
-    "choose": [
-     {
-      "tok": "老师/lǎoshī 好/hǎo ！/",
-      "ko": "선생님, 안녕하세요!",
-      "en": "Hello, teacher!",
-      "ok": true
-     },
-     {
-      "tok": "我/wǒ 叫/jiào 朋友/péngyou 。/",
-      "ko": "저는 친구라고 해요.",
-      "en": "My name is Friend.",
-      "ok": false
-     }
-    ]
-   },
-   {
-    "sp": "老师",
+    "sp": "妈妈",
     "tok": "再见/zàijiàn ！/",
     "ko": "안녕히 가세요!",
     "en": "Goodbye!"
@@ -250,9 +146,113 @@
       "ok": true
      },
      {
-      "tok": "我/wǒ 很/hěn 累/lèi 。/",
-      "ko": "저는 피곤해요.",
-      "en": "I am tired.",
+      "tok": "好/hǎo 大/dà ！/",
+      "ko": "정말 커요!",
+      "en": "So big!",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": {
+   "ko": "고마움과 사과 주고받기",
+   "en": "Thanks and apologies"
+  },
+  "steps": [
+   {
+    "sp": "她",
+    "tok": "谢谢/xièxie 你/nǐ ！/",
+    "ko": "고마워요!",
+    "en": "Thank you!"
+   },
+   {
+    "choose": [
+     {
+      "tok": "不客气/búkèqi ！/",
+      "ko": "천만에요!",
+      "en": "You are welcome!",
+      "ok": true
+     },
+     {
+      "tok": "对不起/duìbuqǐ 。/",
+      "ko": "미안해요.",
+      "en": "Sorry.",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "她",
+    "tok": "对不起/duìbuqǐ 。/",
+    "ko": "미안해요.",
+    "en": "Sorry."
+   },
+   {
+    "choose": [
+     {
+      "tok": "没关系/méiguānxi 。/",
+      "ko": "괜찮아요.",
+      "en": "It is OK.",
+      "ok": true
+     },
+     {
+      "tok": "不客气/búkèqi ！/",
+      "ko": "천만에요!",
+      "en": "You are welcome!",
+      "ok": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": {
+   "ko": "선생님과 아침 인사하기",
+   "en": "Morning greetings with the teacher"
+  },
+  "steps": [
+   {
+    "sp": "老师",
+    "tok": "同学们/tóngxuémen 好/hǎo ！/",
+    "ko": "여러분, 안녕하세요!",
+    "en": "Hello, everyone!"
+   },
+   {
+    "choose": [
+     {
+      "tok": "老师/lǎoshī 好/hǎo ！/",
+      "ko": "선생님, 안녕하세요!",
+      "en": "Hello, teacher!",
+      "ok": true
+     },
+     {
+      "tok": "再见/zàijiàn ！/",
+      "ko": "안녕히 가세요!",
+      "en": "Goodbye!",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "sp": "老师",
+    "tok": "早上好/zǎoshanghǎo ！/",
+    "ko": "좋은 아침이에요!",
+    "en": "Good morning!"
+   },
+   {
+    "choose": [
+     {
+      "tok": "老师/lǎoshī 早上好/zǎoshanghǎo ！/",
+      "ko": "선생님, 좋은 아침이에요!",
+      "en": "Good morning, teacher!",
+      "ok": true
+     },
+     {
+      "tok": "对不起/duìbuqǐ ！/",
+      "ko": "미안합니다!",
+      "en": "Sorry!",
       "ok": false
      }
     ]

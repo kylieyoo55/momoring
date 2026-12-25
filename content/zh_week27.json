@@ -2,8 +2,9 @@
  "meta": {
   "app": "Momoring",
   "language": "zh",
+  "hskVersion": "3.0",
   "scope": "week 27",
-  "version": "2026-12-23",
+  "version": "2026-12-25",
   "nativeLanguages": [
    "ko",
    "en"
@@ -1904,11 +1905,7 @@
        "tokens": [
         {
          "t": "没关系",
-         "p": "méi"
-        },
-        {
-         "t": "guānxi",
-         "p": ""
+         "p": "méi guānxi"
         },
         {
          "t": "，",
@@ -1931,8 +1928,8 @@
          "p": ""
         }
        ],
-       "hanzi": "没关系guānxi，下次再见。",
-       "pinyin": "Méiguānxi, xiàcì zài jiàn.",
+       "hanzi": "没关系，下次再见。",
+       "pinyin": "Méi guānxi, xiàcì zài jiàn.",
        "meaning": {
         "ko": "괜찮아요, 다음에 봐요.",
         "en": "It is OK, see you next time."
@@ -3020,7 +3017,7 @@
       },
       {
        "block": "listening",
-       "minutes": 30,
+       "minutes": 20,
        "quizzes": [
         "zh-q3807",
         "zh-q3808",
@@ -3521,14 +3518,14 @@
    ],
    "shadowing": {
     "fixed": [
-     "zh-s27d1-1",
-     "zh-s27d1-2",
-     "zh-s27d1-3",
-     "zh-s27d1-4",
      "zh-s27d2-1",
      "zh-s27d2-2",
      "zh-s27d2-3",
-     "zh-s27d2-4"
+     "zh-s27d2-4",
+     "zh-s27d1-1",
+     "zh-s27d1-2",
+     "zh-s27d1-3",
+     "zh-s27d1-4"
     ],
     "redoSlots": 3,
     "maxPerDay": 10,
@@ -3660,7 +3657,7 @@
       },
       {
        "block": "listening",
-       "minutes": 30,
+       "minutes": 20,
        "quizzes": [
         "zh-q3827",
         "zh-q3828",
@@ -4152,18 +4149,16 @@
    ],
    "shadowing": {
     "fixed": [
+     "zh-s27d3-1",
+     "zh-s27d3-2",
+     "zh-s27d3-3",
+     "zh-s27d3-4",
      "zh-s27d1-1",
      "zh-s27d1-2",
      "zh-s27d1-3",
      "zh-s27d1-4",
      "zh-s27d2-1",
-     "zh-s27d2-2",
-     "zh-s27d2-3",
-     "zh-s27d2-4",
-     "zh-s27d3-1",
-     "zh-s27d3-2",
-     "zh-s27d3-3",
-     "zh-s27d3-4"
+     "zh-s27d2-2"
     ],
     "redoSlots": 3,
     "maxPerDay": 10,
@@ -4295,7 +4290,7 @@
       },
       {
        "block": "listening",
-       "minutes": 30,
+       "minutes": 20,
        "quizzes": [
         "zh-q3847",
         "zh-q3848",
@@ -4781,18 +4776,16 @@
    ],
    "shadowing": {
     "fixed": [
-     "zh-s27d2-1",
-     "zh-s27d2-2",
-     "zh-s27d2-3",
-     "zh-s27d2-4",
-     "zh-s27d3-1",
-     "zh-s27d3-2",
-     "zh-s27d3-3",
-     "zh-s27d3-4",
      "zh-s27d4-1",
      "zh-s27d4-2",
      "zh-s27d4-3",
-     "zh-s27d4-4"
+     "zh-s27d4-4",
+     "zh-s27d2-3",
+     "zh-s27d2-4",
+     "zh-s27d2-1",
+     "zh-s27d2-2",
+     "zh-s27d3-1",
+     "zh-s27d3-2"
     ],
     "redoSlots": 3,
     "maxPerDay": 10,
@@ -4924,7 +4917,7 @@
       },
       {
        "block": "listening",
-       "minutes": 30,
+       "minutes": 20,
        "quizzes": [
         "zh-q3867",
         "zh-q3868",
@@ -5385,18 +5378,16 @@
    ],
    "shadowing": {
     "fixed": [
-     "zh-s27d3-1",
-     "zh-s27d3-2",
-     "zh-s27d3-3",
-     "zh-s27d3-4",
-     "zh-s27d4-1",
-     "zh-s27d4-2",
-     "zh-s27d4-3",
-     "zh-s27d4-4",
      "zh-s27d5-1",
      "zh-s27d5-2",
      "zh-s27d5-3",
-     "zh-s27d5-4"
+     "zh-s27d5-4",
+     "zh-s27d3-3",
+     "zh-s27d3-4",
+     "zh-s27d3-1",
+     "zh-s27d3-2",
+     "zh-s27d4-1",
+     "zh-s27d4-2"
     ],
     "redoSlots": 3,
     "maxPerDay": 10,
@@ -5528,7 +5519,7 @@
       },
       {
        "block": "listening",
-       "minutes": 30,
+       "minutes": 20,
        "quizzes": [
         "zh-q3887",
         "zh-q3888",
@@ -5919,56 +5910,20 @@
      ],
      "answer": 3,
      "xp": 10
-    },
-    {
-     "id": "zh-w27d6-match",
-     "type": "match_pairs",
-     "pairs": [
-      {
-       "word": "zh-w27d1-1",
-       "hanzi": "电话",
-       "pinyin": "diànhuà",
-       "meaning": {
-        "ko": "전화",
-        "en": "phone call"
-       }
-      },
-      {
-       "word": "zh-w27d2-1",
-       "hanzi": "短信",
-       "pinyin": "duǎnxìn",
-       "meaning": {
-        "ko": "문자 메시지",
-        "en": "text message"
-       }
-      },
-      {
-       "word": "zh-w27d3-1",
-       "hanzi": "约",
-       "pinyin": "yuē",
-       "meaning": {
-        "ko": "약속하다",
-        "en": "make an appointment"
-       }
-      }
-     ],
-     "xp": 15
     }
    ],
    "shadowing": {
     "fixed": [
+     "zh-s27d4-3",
+     "zh-s27d4-4",
      "zh-s27d3-1",
      "zh-s27d3-2",
      "zh-s27d3-3",
      "zh-s27d3-4",
      "zh-s27d4-1",
      "zh-s27d4-2",
-     "zh-s27d4-3",
-     "zh-s27d4-4",
      "zh-s27d5-1",
-     "zh-s27d5-2",
-     "zh-s27d5-3",
-     "zh-s27d5-4"
+     "zh-s27d5-2"
     ],
     "redoSlots": 3,
     "maxPerDay": 10,
@@ -6000,7 +5955,6 @@
        "block": "mini_mock",
        "minutes": 60,
        "quizzes": [
-        "zh-w27d6-match",
         "zh-q3901",
         "zh-q3902",
         "zh-q3903",
@@ -6047,9 +6001,7 @@
        "block": "story_mission",
        "minutes": 60,
        "mission": "zh-m27",
-       "quizzes": [
-        "zh-w27d6-match"
-       ]
+       "quizzes": []
       },
       {
        "block": "review",

@@ -89,7 +89,8 @@ const wrongReadings = (kana0) => {
   out.delete(h);
   const spare = [...h].flatMap((c, i) => (/[ゃゅょ]/.test(h[i + 1] ?? '') ? [] : [...(ROWS.find((r) => r.includes(c)) ?? '')].filter((x) => x !== c).map((x) => h.slice(0, i) + x + h.slice(i + 1))));
   const ok = (x) => moras(x).length > 0 && toRomaji(x) !== toRomaji(kana);
-  return [...shuffle([...out].map(back).filter(ok)), ...shuffle(spare.map(back).filter(ok))];
+  const fallback = ['あ', 'い', 'う', 'え', 'お', 'か', 'き', 'く', 'け', 'こ', 'さ', 'し', 'す', 'せ', 'そ'];
+  return [...shuffle([...out].map(back).filter(ok)), ...shuffle(spare.map(back).filter(ok)), ...shuffle(fallback.map(back).filter(ok))];
 };
 const readingOptions = (kana, at) => {
   const w = [], sounds = new Set();
@@ -100,15 +101,24 @@ const readingOptions = (kana, at) => {
 };
 
 /* ---------- readings are collected first, so a word may be used before the line that gives its reading ---------- */
+const jaDir = fs.readdirSync(path.join(root, 'content/ja'));
+const WEEK_FILES = [
+  ...(jaDir.includes('weeks_00_kana.txt') ? ['weeks_00_kana.txt'] : []),
+  'weeks.txt',
+  ...jaDir.filter((f) => /^weeks_(?!00_kana\.txt).*\.txt$/.test(f)).sort(),
+];
+const JLPT_FILES = ['n5', 'n4', 'n3', 'n2', 'n1'].flatMap((lv) =>
+  jaDir.filter((f) => new RegExp(`^jlpt_${lv}(_\\d+)?\\.txt$`).test(f)).sort()
+);
 const DRAMAS = ['drama.txt', 'drama_02.txt', 'drama_03.txt', 'drama_04.txt'];
-const FILES = ['readings.txt', 'weeks.txt', 'jlpt_n5.txt', 'jlpt_n4.txt', 'jlpt_n321.txt', ...DRAMAS];
+const FILES = ['readings.txt', ...WEEK_FILES, ...JLPT_FILES, ...DRAMAS];
 for (const l of FILES.flatMap(read)) for (const c of l) for (const m of c.matchAll(/([^\s|/\[\]@;]*[\u4e00-\u9fff々][^\s|/\[\]@;]*)\/([\u3040-\u30ff.]+)/g)) learn(m[1], m[2]);
 
 /* ---------- the conversation course ---------- */
 function buildWeeks() {
   const weeks = [];
   let w, d, talk;
-  for (const [k, ...c] of read('weeks.txt')) {
+  for (const [k, ...c] of WEEK_FILES.flatMap(read)) {
     const at = `week ${weeks.length} ${k}`;
     if (k === 'W') { need(c, 2, at); w = { theme: g(...c), days: [] }; weeks.push(w); }
     else if (k === 'G') { need(c, 3, at); w.grammar = { text: g(c[0], c[1]), examples: c[2].split(',') }; }
@@ -128,7 +138,10 @@ function buildWeeks() {
   const SHADOW = { redoSlots: 3, maxPerDay: 10 };
   let n = 0;
   const Q = (type, x) => ({ id: `ja-q${String(++n).padStart(4, '0')}`, type, xp: 10, ...x });
+  const themeSeen = new Set();
   weeks.forEach((wk, wi) => {
+    if (themeSeen.has(wk.theme.ko)) problems.push(`week ${wi + 1}: duplicate theme "${wk.theme.ko}"`);
+    themeSeen.add(wk.theme.ko);
     const week = wi + 1, mix = (right, wrong) => { const o = shuffle([right, ...wrong]); return { o, answer: o.indexOf(right) }; };
     if (wk.days.length !== 5 || !wk.story || !wk.grammar) problems.push(`week ${week}: needs five lessons, a grammar card and a story`);
     const W = wk.days.map((day, di) => day.words.map((x, k) => (pack.words[`ja-w${week}d${di + 1}-${k + 1}`] = { id: `ja-w${week}d${di + 1}-${k + 1}`, hanzi: x.t, pinyin: x.p, meaning: x.m, pos: x.pos, image: '', week, day: di + 1, kana: x.k })));
@@ -157,12 +170,14 @@ function buildWeeks() {
       pack.missions[id] = { id, title: t.title, steps: t.steps.map((s) => (s.choose ? { choose: shuffle(s.choose) } : s)) };
       for (const s of t.steps) if (s.choose && s.choose.length !== 3) problems.push(`${id}: ${s.choose.length} choices`);
     };
+    let shadowCarry = [];
     wk.days.forEach((day, di) => {
       const dw = W[di], ds = S[di], id = `ja-w${week}d${di + 1}`;
       if (dw.length !== 4 || ds.length !== 3 || !day.talk) { problems.push(`${id}: ${dw.length} words, ${ds.length} sentences`); return; }
       const long = ds.map((s) => s).sort((a, b) => b.tokens.length - a.tokens.length);
       const short = [...dw].filter((x) => moras(x.kana).length <= 6 && moras(x.kana).length > 1);
-      const quizzes = [...dw.map(meaning), word(dw[0]), word(dw[2]), reading(dw[1]), reading(dw[3]), spell(short[0]), spell(short[short.length - 1]), order(long[0]), order(long[1]), blank(ds, dw), truth(ds[di % 3], ds, di % 2 === 0)];
+      const shortPool = short.length ? short : dw;
+      const quizzes = [...dw.map(meaning), word(dw[0]), word(dw[2]), reading(dw[1]), reading(dw[3]), spell(shortPool[0]), spell(shortPool[shortPool.length - 1]), order(long[0]), order(long[1]), blank(ds, dw), truth(ds[di % 3], ds, di % 2 === 0)];
       const q = ids(quizzes), missionId = `ja-d${week}d${di + 1}`;
       mission(missionId, day.talk);
       const prev = di ? ids(W[di - 1]) : week > 1 ? [1, 2, 3, 4].map((k) => `ja-w${week - 1}d5-${k}`) : [];
@@ -173,14 +188,24 @@ function buildWeeks() {
         { block: 'listening', minutes: 10, quizzes: [...q.slice(6, 10), q[13]] }, { block: 'reading', minutes: 5, quizzes: q.slice(10, 12) }, { block: names[1], minutes: 5, quizzes: [q[12]] },
         talk1, { block: 'shadowing', minutes: 5 },
       ];
-      pack.days.push({ id, week, day: di + 1, theme: di === 0 ? wk.theme : day.title, title: day.title, newWords: ids(dw), sentences: ids(ds), quizzes, shadowing: { fixed: ids(S.slice(Math.max(0, di - 1), di + 1).flat()), ...SHADOW }, tracks: { exam: { blocks: blocks(['new_words', 'writing']) }, conversation: { blocks: blocks(['new_expressions', 'build']) } } });
+      const examBlocks = blocks(['new_words', 'writing']);
+      const convBlocks = blocks(['new_expressions', 'build']);
+      if (examBlocks.reduce((a, b) => a + b.minutes, 0) > 120) problems.push(`${id}: exam minutes > 120`);
+      if (convBlocks.reduce((a, b) => a + b.minutes, 0) > 120) problems.push(`${id}: conversation minutes > 120`);
+      const shadowPool = [...new Set([...ids(ds), ...shadowCarry, ...ids(S.slice(Math.max(0, di - 1), di + 1).flat())])];
+      const fixed = shadowPool.slice(0, SHADOW.maxPerDay);
+      shadowCarry = shadowPool.slice(SHADOW.maxPerDay);
+      pack.days.push({ id, week, day: di + 1, theme: di === 0 ? wk.theme : day.title, title: day.title, newWords: ids(dw), sentences: ids(ds), quizzes, shadowing: { fixed, ...SHADOW }, tracks: { exam: { blocks: examBlocks }, conversation: { blocks: convBlocks } } });
     });
     const p6 = sample(all, 8), kanji = shuffle(all.filter((x) => KANJI.test(x.hanzi)));
+    const readPool = kanji.length >= 2 ? kanji : shuffle(all);
     const longs = shuffle(sents.filter((s) => s.tokens.filter((x) => x.p).length >= 4));
-    const quizzes = [meaning(p6[0]), meaning(p6[1]), word(p6[2]), word(p6[3]), reading(kanji[0]), reading(kanji[1]), truth(sents[1], sents, true), truth(sents[4], sents, false), blank(sents, all, 2), order(longs[0])];
+    const quizzes = [meaning(p6[0]), meaning(p6[1]), word(p6[2]), word(p6[3]), reading(readPool[0]), reading(readPool[1]), truth(sents[1], sents, true), truth(sents[4], sents, false), blank(sents, all, 2), order(longs[0] ?? sents[0])];
     mission(`ja-m${week}`, wk.story);
     const weak = ids(sample(all, 5));
-    pack.days.push({ id: `ja-w${week}d6`, week, day: 6, theme: g('정리 시험', 'Review test'), title: g('정리 시험', 'Review test'), newWords: [], sentences: [], quizzes, shadowing: { fixed: ids(S[4]), ...SHADOW }, tracks: {
+    const day6Title = g(`${wk.theme.ko} 정리 시험`, `${wk.theme.en} review test`);
+    const day6Fixed = [...new Set([...shadowCarry, ...ids(S[4])])].slice(0, SHADOW.maxPerDay);
+    pack.days.push({ id: `ja-w${week}d6`, week, day: 6, theme: day6Title, title: day6Title, newWords: [], sentences: [], quizzes, shadowing: { fixed: day6Fixed, ...SHADOW }, tracks: {
       exam: { blocks: [{ block: 'mini_mock', minutes: 20, quizzes: ids(quizzes) }, { block: 'weak_words', minutes: 5, srsWords: weak }] },
       conversation: { blocks: [{ block: 'mini_mock', minutes: 15, quizzes: ids(quizzes) }, { block: 'story_mission', minutes: 10, mission: `ja-m${week}`, quizzes: [] }, { block: 'review', minutes: 5, srsWords: weak }] },
     } });
@@ -197,7 +222,7 @@ function buildJlpt() {
   let u;
   /** A piece of a sentence with blanks; its reading is kept for the lesson screen. */
   const piece = (ts) => { const t = textOf(ts); if (ts.length > 1) seen[t.replace(/[。、？！]/g, '')] = lower(ts); return t; };
-  for (const [k, ...c] of ['jlpt_n5.txt', 'jlpt_n4.txt', 'jlpt_n321.txt'].flatMap(read)) {
+  for (const [k, ...c] of JLPT_FILES.flatMap(read)) {
     const at = `${u?.id ?? ''} ${k}`;
     if (k === '@') {
       need(c, 4, at); const lv = c[0]; count[lv] = (count[lv] ?? 0) + 1;
@@ -223,7 +248,11 @@ function buildJlpt() {
       u.exam.push({ kind: c[0], t: textOf(q), r: romajiOf(q), opts, m: g(c[6], c[7]) });
     } else problems.push(`${at}: unknown line`);
   }
+  const jlptSeen = new Set();
   for (const x of lessons) {
+    const tk = `${x.level}:${x.title.ko}`;
+    if (jlptSeen.has(tk)) problems.push(`${x.id}: duplicate title "${x.title.ko}" in ${x.level}`);
+    jlptSeen.add(tk);
     if (x.words.length !== 6 || x.listen.length !== 4 || x.dialogue.length !== 4 || !x.q || !x.fill || x.exam.length < 2 || !x.forms.length) problems.push(`${x.id}: incomplete`);
     const buildable = x.lines.filter((l) => { const n = l.x.filter((y) => y.k).length; return n >= 3 && n <= 9; }).sort((a, b) => a.x.length - b.x.length).slice(0, 2);
     if (buildable.length < 2) problems.push(`${x.id}: sentences are too long to build`);

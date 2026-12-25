@@ -2,8 +2,9 @@
  "meta": {
   "app": "Momoring",
   "language": "zh",
+  "hskVersion": "3.0",
   "scope": "week 65",
-  "version": "2026-12-23",
+  "version": "2026-12-25",
   "nativeLanguages": [
    "ko",
    "en"
@@ -3349,7 +3350,7 @@
       },
       {
        "block": "listening",
-       "minutes": 30,
+       "minutes": 20,
        "quizzes": [
         "zh-q9127",
         "zh-q9128",
@@ -3866,14 +3867,14 @@
    ],
    "shadowing": {
     "fixed": [
-     "zh-s65d1-1",
-     "zh-s65d1-2",
-     "zh-s65d1-3",
-     "zh-s65d1-4",
      "zh-s65d2-1",
      "zh-s65d2-2",
      "zh-s65d2-3",
-     "zh-s65d2-4"
+     "zh-s65d2-4",
+     "zh-s65d1-1",
+     "zh-s65d1-2",
+     "zh-s65d1-3",
+     "zh-s65d1-4"
     ],
     "redoSlots": 3,
     "maxPerDay": 10,
@@ -4005,7 +4006,7 @@
       },
       {
        "block": "listening",
-       "minutes": 30,
+       "minutes": 20,
        "quizzes": [
         "zh-q9147",
         "zh-q9148",
@@ -4534,18 +4535,16 @@
    ],
    "shadowing": {
     "fixed": [
+     "zh-s65d3-1",
+     "zh-s65d3-2",
+     "zh-s65d3-3",
+     "zh-s65d3-4",
      "zh-s65d1-1",
      "zh-s65d1-2",
      "zh-s65d1-3",
      "zh-s65d1-4",
      "zh-s65d2-1",
-     "zh-s65d2-2",
-     "zh-s65d2-3",
-     "zh-s65d2-4",
-     "zh-s65d3-1",
-     "zh-s65d3-2",
-     "zh-s65d3-3",
-     "zh-s65d3-4"
+     "zh-s65d2-2"
     ],
     "redoSlots": 3,
     "maxPerDay": 10,
@@ -4677,7 +4676,7 @@
       },
       {
        "block": "listening",
-       "minutes": 30,
+       "minutes": 20,
        "quizzes": [
         "zh-q9167",
         "zh-q9168",
@@ -5178,18 +5177,16 @@
    ],
    "shadowing": {
     "fixed": [
-     "zh-s65d2-1",
-     "zh-s65d2-2",
-     "zh-s65d2-3",
-     "zh-s65d2-4",
-     "zh-s65d3-1",
-     "zh-s65d3-2",
-     "zh-s65d3-3",
-     "zh-s65d3-4",
      "zh-s65d4-1",
      "zh-s65d4-2",
      "zh-s65d4-3",
-     "zh-s65d4-4"
+     "zh-s65d4-4",
+     "zh-s65d2-3",
+     "zh-s65d2-4",
+     "zh-s65d2-1",
+     "zh-s65d2-2",
+     "zh-s65d3-1",
+     "zh-s65d3-2"
     ],
     "redoSlots": 3,
     "maxPerDay": 10,
@@ -5321,7 +5318,7 @@
       },
       {
        "block": "listening",
-       "minutes": 30,
+       "minutes": 20,
        "quizzes": [
         "zh-q9187",
         "zh-q9188",
@@ -5855,18 +5852,16 @@
    ],
    "shadowing": {
     "fixed": [
-     "zh-s65d3-1",
-     "zh-s65d3-2",
-     "zh-s65d3-3",
-     "zh-s65d3-4",
-     "zh-s65d4-1",
-     "zh-s65d4-2",
-     "zh-s65d4-3",
-     "zh-s65d4-4",
      "zh-s65d5-1",
      "zh-s65d5-2",
      "zh-s65d5-3",
-     "zh-s65d5-4"
+     "zh-s65d5-4",
+     "zh-s65d3-3",
+     "zh-s65d3-4",
+     "zh-s65d3-1",
+     "zh-s65d3-2",
+     "zh-s65d4-1",
+     "zh-s65d4-2"
     ],
     "redoSlots": 3,
     "maxPerDay": 10,
@@ -5998,7 +5993,7 @@
       },
       {
        "block": "listening",
-       "minutes": 30,
+       "minutes": 20,
        "quizzes": [
         "zh-q9207",
         "zh-q9208",
@@ -6406,56 +6401,20 @@
      ],
      "answer": 3,
      "xp": 10
-    },
-    {
-     "id": "zh-w65d6-match",
-     "type": "match_pairs",
-     "pairs": [
-      {
-       "word": "zh-w65d1-1",
-       "hanzi": "社会",
-       "pinyin": "shèhuì",
-       "meaning": {
-        "ko": "사회",
-        "en": "society"
-       }
-      },
-      {
-       "word": "zh-w65d2-1",
-       "hanzi": "互联网",
-       "pinyin": "hùliánwǎng",
-       "meaning": {
-        "ko": "인터넷",
-        "en": "the internet"
-       }
-      },
-      {
-       "word": "zh-w65d3-1",
-       "hanzi": "人工智能",
-       "pinyin": "réngōngzhìnéng",
-       "meaning": {
-        "ko": "인공지능",
-        "en": "artificial intelligence"
-       }
-      }
-     ],
-     "xp": 15
     }
    ],
    "shadowing": {
     "fixed": [
+     "zh-s65d4-3",
+     "zh-s65d4-4",
      "zh-s65d3-1",
      "zh-s65d3-2",
      "zh-s65d3-3",
      "zh-s65d3-4",
      "zh-s65d4-1",
      "zh-s65d4-2",
-     "zh-s65d4-3",
-     "zh-s65d4-4",
      "zh-s65d5-1",
-     "zh-s65d5-2",
-     "zh-s65d5-3",
-     "zh-s65d5-4"
+     "zh-s65d5-2"
     ],
     "redoSlots": 3,
     "maxPerDay": 10,
@@ -6487,7 +6446,6 @@
        "block": "mini_mock",
        "minutes": 60,
        "quizzes": [
-        "zh-w65d6-match",
         "zh-q9221",
         "zh-q9222",
         "zh-q9223",
@@ -6534,9 +6492,7 @@
        "block": "story_mission",
        "minutes": 60,
        "mission": "zh-m65",
-       "quizzes": [
-        "zh-w65d6-match"
-       ]
+       "quizzes": []
       },
       {
        "block": "review",

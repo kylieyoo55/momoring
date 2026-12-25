@@ -2,6 +2,7 @@
 // Each language has 5 bands (band 1 = first exam level ... band 5 = the 2-year target),
 // 4 items per band. Items are listening or reading "what does this mean?" questions:
 // no speaking, checked on the device. Chinese and Japanese always show romanization.
+import { CEFR_LEVELS } from './certificates';
 import { G, TL } from './content';
 import { AutoItem, CourseTrack, autoItems } from './daily';
 
@@ -247,12 +248,19 @@ export const BAND_LABEL: Record<TL, string[]> = {
   id: ['처음부터', 'BIPA 1', 'BIPA 2', 'BIPA 3', 'BIPA 4', 'BIPA 5'],
   en: ['처음부터', 'TOEIC ~300', 'TOEIC 300–500', 'TOEIC 500–700', 'TOEIC 700–850', 'TOEIC 850+'],
 };
-/** One name per level for each goal: exam goals use the exam's name, conversation goals use 회화 N단계 everywhere. */
-export const bandLabel = (tl: TL, band: number, nl: 'en' | 'ko', goal: 'exam' | 'conversation' = 'exam') =>
-  band === 0 ? (nl === 'ko' ? '처음부터' : 'Beginner') : goal === 'exam' ? BAND_LABEL[tl][band] : nl === 'ko' ? `회화 ${band}단계` : `Conversation level ${band}`;
+/** One name per level for each goal: exam goals use the exam's name, conversation goals use the 7-level CEFR ladder (Pre-A1..C2). */
+export const bandLabel = (tl: TL, band: number, nl: 'en' | 'ko', goal: 'exam' | 'conversation' = 'exam') => {
+  if (goal === 'conversation') {
+    const lv = CEFR_LEVELS[Math.max(0, Math.min(band, CEFR_LEVELS.length - 1))];
+    return nl === 'ko' ? `${lv.cefr} · ${lv.ko}` : `${lv.cefr} · ${lv.en}`;
+  }
+  return band === 0 ? (nl === 'ko' ? 'Pre-A1 · 완전 입문' : 'Pre-A1 · Starter') : BAND_LABEL[tl][band];
+};
 
-/** Week of the 104-week plan to start at after passing `band` (0 = week 1). */
-export const START_WEEK = [1, 14, 27, 44, 66, 92, 104, 104, 104, 104];
+/** Week of the daily plan to start at after passing `band` (0 = Pre-A1 week 1 .. 6 = C2). */
+export const START_WEEK = [1, 11, 25, 41, 57, 73, 89, 104, 104, 104];
+export const START_WEEK_JA = [1, 16, 36, 56, 81, 106, 129, 150, 150, 150];
+export const startWeekFor = (tl: TL | null | undefined, band: number) => (tl === 'ja' ? START_WEEK_JA : START_WEEK)[band] ?? 1;
 /** Highest placement band for a goal: exam goals use every level in BAND_LABEL (zh: HSK 9), conversation stops at 5. */
 export const maxBand = (tl: TL, goal: 'exam' | 'conversation') => (goal === 'exam' ? BAND_LABEL[tl].length - 1 : 5);
 

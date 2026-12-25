@@ -2,8 +2,9 @@
  "meta": {
   "app": "Momoring",
   "language": "zh",
+  "hskVersion": "3.0",
   "scope": "week 24",
-  "version": "2026-12-23",
+  "version": "2026-12-25",
   "nativeLanguages": [
    "ko",
    "en"
@@ -2040,11 +2041,7 @@
       },
       {
        "t": "几点",
-       "p": "jǐ"
-      },
-      {
-       "t": "diǎn",
-       "p": ""
+       "p": "jǐ diǎn"
       },
       {
        "t": "起床",
@@ -2055,8 +2052,8 @@
        "p": ""
       }
      ],
-     "hanzi": "你早上几点diǎn起床？",
-     "pinyin": "Nǐ zǎoshang jǐdiǎn qǐchuáng?",
+     "hanzi": "你早上几点起床？",
+     "pinyin": "Nǐ zǎoshang jǐ diǎn qǐchuáng?",
      "meaning": {
       "ko": "아침에 몇 시에 일어나요?",
       "en": "What time do you get up in the morning?"
@@ -2794,7 +2791,7 @@
       },
       {
        "block": "listening",
-       "minutes": 30,
+       "minutes": 20,
        "quizzes": [
         "zh-q3327",
         "zh-q3328",
@@ -3281,14 +3278,14 @@
    ],
    "shadowing": {
     "fixed": [
-     "zh-s24d1-1",
-     "zh-s24d1-2",
-     "zh-s24d1-3",
-     "zh-s24d1-4",
      "zh-s24d2-1",
      "zh-s24d2-2",
      "zh-s24d2-3",
-     "zh-s24d2-4"
+     "zh-s24d2-4",
+     "zh-s24d1-1",
+     "zh-s24d1-2",
+     "zh-s24d1-3",
+     "zh-s24d1-4"
     ],
     "redoSlots": 3,
     "maxPerDay": 10,
@@ -3420,7 +3417,7 @@
       },
       {
        "block": "listening",
-       "minutes": 30,
+       "minutes": 20,
        "quizzes": [
         "zh-q3347",
         "zh-q3348",
@@ -3897,18 +3894,16 @@
    ],
    "shadowing": {
     "fixed": [
+     "zh-s24d3-1",
+     "zh-s24d3-2",
+     "zh-s24d3-3",
+     "zh-s24d3-4",
      "zh-s24d1-1",
      "zh-s24d1-2",
      "zh-s24d1-3",
      "zh-s24d1-4",
      "zh-s24d2-1",
-     "zh-s24d2-2",
-     "zh-s24d2-3",
-     "zh-s24d2-4",
-     "zh-s24d3-1",
-     "zh-s24d3-2",
-     "zh-s24d3-3",
-     "zh-s24d3-4"
+     "zh-s24d2-2"
     ],
     "redoSlots": 3,
     "maxPerDay": 10,
@@ -4040,7 +4035,7 @@
       },
       {
        "block": "listening",
-       "minutes": 30,
+       "minutes": 20,
        "quizzes": [
         "zh-q3367",
         "zh-q3368",
@@ -4527,18 +4522,16 @@
    ],
    "shadowing": {
     "fixed": [
-     "zh-s24d2-1",
-     "zh-s24d2-2",
-     "zh-s24d2-3",
-     "zh-s24d2-4",
-     "zh-s24d3-1",
-     "zh-s24d3-2",
-     "zh-s24d3-3",
-     "zh-s24d3-4",
      "zh-s24d4-1",
      "zh-s24d4-2",
      "zh-s24d4-3",
-     "zh-s24d4-4"
+     "zh-s24d4-4",
+     "zh-s24d2-3",
+     "zh-s24d2-4",
+     "zh-s24d2-1",
+     "zh-s24d2-2",
+     "zh-s24d3-1",
+     "zh-s24d3-2"
     ],
     "redoSlots": 3,
     "maxPerDay": 10,
@@ -4670,7 +4663,7 @@
       },
       {
        "block": "listening",
-       "minutes": 30,
+       "minutes": 20,
        "quizzes": [
         "zh-q3387",
         "zh-q3388",
@@ -5148,18 +5141,16 @@
    ],
    "shadowing": {
     "fixed": [
-     "zh-s24d3-1",
-     "zh-s24d3-2",
-     "zh-s24d3-3",
-     "zh-s24d3-4",
-     "zh-s24d4-1",
-     "zh-s24d4-2",
-     "zh-s24d4-3",
-     "zh-s24d4-4",
      "zh-s24d5-1",
      "zh-s24d5-2",
      "zh-s24d5-3",
-     "zh-s24d5-4"
+     "zh-s24d5-4",
+     "zh-s24d3-3",
+     "zh-s24d3-4",
+     "zh-s24d3-1",
+     "zh-s24d3-2",
+     "zh-s24d4-1",
+     "zh-s24d4-2"
     ],
     "redoSlots": 3,
     "maxPerDay": 10,
@@ -5291,7 +5282,7 @@
       },
       {
        "block": "listening",
-       "minutes": 30,
+       "minutes": 20,
        "quizzes": [
         "zh-q3407",
         "zh-q3408",
@@ -5682,56 +5673,20 @@
      ],
      "answer": 0,
      "xp": 10
-    },
-    {
-     "id": "zh-w24d6-match",
-     "type": "match_pairs",
-     "pairs": [
-      {
-       "word": "zh-w24d1-1",
-       "hanzi": "做饭",
-       "pinyin": "zuòfàn",
-       "meaning": {
-        "ko": "밥을 짓다",
-        "en": "cook"
-       }
-      },
-      {
-       "word": "zh-w24d2-1",
-       "hanzi": "我家",
-       "pinyin": "wǒjiā",
-       "meaning": {
-        "ko": "우리 집",
-        "en": "our home"
-       }
-      },
-      {
-       "word": "zh-w24d3-1",
-       "hanzi": "大",
-       "pinyin": "dà",
-       "meaning": {
-        "ko": "크다",
-        "en": "big"
-       }
-      }
-     ],
-     "xp": 15
     }
    ],
    "shadowing": {
     "fixed": [
+     "zh-s24d4-3",
+     "zh-s24d4-4",
      "zh-s24d3-1",
      "zh-s24d3-2",
      "zh-s24d3-3",
      "zh-s24d3-4",
      "zh-s24d4-1",
      "zh-s24d4-2",
-     "zh-s24d4-3",
-     "zh-s24d4-4",
      "zh-s24d5-1",
-     "zh-s24d5-2",
-     "zh-s24d5-3",
-     "zh-s24d5-4"
+     "zh-s24d5-2"
     ],
     "redoSlots": 3,
     "maxPerDay": 10,
@@ -5763,7 +5718,6 @@
        "block": "mini_mock",
        "minutes": 60,
        "quizzes": [
-        "zh-w24d6-match",
         "zh-q3421",
         "zh-q3422",
         "zh-q3423",
@@ -5810,9 +5764,7 @@
        "block": "story_mission",
        "minutes": 60,
        "mission": "zh-m24",
-       "quizzes": [
-        "zh-w24d6-match"
-       ]
+       "quizzes": []
       },
       {
        "block": "review",

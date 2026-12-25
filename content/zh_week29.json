@@ -2,8 +2,9 @@
  "meta": {
   "app": "Momoring",
   "language": "zh",
+  "hskVersion": "3.0",
   "scope": "week 29",
-  "version": "2026-12-23",
+  "version": "2026-12-25",
   "nativeLanguages": [
    "ko",
    "en"
@@ -2068,11 +2069,7 @@
       },
       {
        "t": "几点",
-       "p": "jǐ"
-      },
-      {
-       "t": "diǎn",
-       "p": ""
+       "p": "jǐ diǎn"
       },
       {
        "t": "退房",
@@ -2083,8 +2080,8 @@
        "p": ""
       }
      ],
-     "hanzi": "你几点diǎn退房？",
-     "pinyin": "Nǐ jǐdiǎn tuìfáng?",
+     "hanzi": "你几点退房？",
+     "pinyin": "Nǐ jǐ diǎn tuìfáng?",
      "meaning": {
       "ko": "몇 시에 체크아웃하세요?",
       "en": "What time will you check out?"
@@ -2841,7 +2838,7 @@
       },
       {
        "block": "listening",
-       "minutes": 30,
+       "minutes": 20,
        "quizzes": [
         "zh-q4087",
         "zh-q4088",
@@ -3323,14 +3320,14 @@
    ],
    "shadowing": {
     "fixed": [
-     "zh-s29d1-1",
-     "zh-s29d1-2",
-     "zh-s29d1-3",
-     "zh-s29d1-4",
      "zh-s29d2-1",
      "zh-s29d2-2",
      "zh-s29d2-3",
-     "zh-s29d2-4"
+     "zh-s29d2-4",
+     "zh-s29d1-1",
+     "zh-s29d1-2",
+     "zh-s29d1-3",
+     "zh-s29d1-4"
     ],
     "redoSlots": 3,
     "maxPerDay": 10,
@@ -3462,7 +3459,7 @@
       },
       {
        "block": "listening",
-       "minutes": 30,
+       "minutes": 20,
        "quizzes": [
         "zh-q4107",
         "zh-q4108",
@@ -3939,18 +3936,16 @@
    ],
    "shadowing": {
     "fixed": [
+     "zh-s29d3-1",
+     "zh-s29d3-2",
+     "zh-s29d3-3",
+     "zh-s29d3-4",
      "zh-s29d1-1",
      "zh-s29d1-2",
      "zh-s29d1-3",
      "zh-s29d1-4",
      "zh-s29d2-1",
-     "zh-s29d2-2",
-     "zh-s29d2-3",
-     "zh-s29d2-4",
-     "zh-s29d3-1",
-     "zh-s29d3-2",
-     "zh-s29d3-3",
-     "zh-s29d3-4"
+     "zh-s29d2-2"
     ],
     "redoSlots": 3,
     "maxPerDay": 10,
@@ -4082,7 +4077,7 @@
       },
       {
        "block": "listening",
-       "minutes": 30,
+       "minutes": 20,
        "quizzes": [
         "zh-q4127",
         "zh-q4128",
@@ -4557,18 +4552,16 @@
    ],
    "shadowing": {
     "fixed": [
-     "zh-s29d2-1",
-     "zh-s29d2-2",
-     "zh-s29d2-3",
-     "zh-s29d2-4",
-     "zh-s29d3-1",
-     "zh-s29d3-2",
-     "zh-s29d3-3",
-     "zh-s29d3-4",
      "zh-s29d4-1",
      "zh-s29d4-2",
      "zh-s29d4-3",
-     "zh-s29d4-4"
+     "zh-s29d4-4",
+     "zh-s29d2-3",
+     "zh-s29d2-4",
+     "zh-s29d2-1",
+     "zh-s29d2-2",
+     "zh-s29d3-1",
+     "zh-s29d3-2"
     ],
     "redoSlots": 3,
     "maxPerDay": 10,
@@ -4700,7 +4693,7 @@
       },
       {
        "block": "listening",
-       "minutes": 30,
+       "minutes": 20,
        "quizzes": [
         "zh-q4147",
         "zh-q4148",
@@ -5172,18 +5165,16 @@
    ],
    "shadowing": {
     "fixed": [
-     "zh-s29d3-1",
-     "zh-s29d3-2",
-     "zh-s29d3-3",
-     "zh-s29d3-4",
-     "zh-s29d4-1",
-     "zh-s29d4-2",
-     "zh-s29d4-3",
-     "zh-s29d4-4",
      "zh-s29d5-1",
      "zh-s29d5-2",
      "zh-s29d5-3",
-     "zh-s29d5-4"
+     "zh-s29d5-4",
+     "zh-s29d3-3",
+     "zh-s29d3-4",
+     "zh-s29d3-1",
+     "zh-s29d3-2",
+     "zh-s29d4-1",
+     "zh-s29d4-2"
     ],
     "redoSlots": 3,
     "maxPerDay": 10,
@@ -5315,7 +5306,7 @@
       },
       {
        "block": "listening",
-       "minutes": 30,
+       "minutes": 20,
        "quizzes": [
         "zh-q4167",
         "zh-q4168",
@@ -5706,56 +5697,20 @@
      ],
      "answer": 3,
      "xp": 10
-    },
-    {
-     "id": "zh-w29d6-match",
-     "type": "match_pairs",
-     "pairs": [
-      {
-       "word": "zh-w29d1-1",
-       "hanzi": "预订",
-       "pinyin": "yùdìng",
-       "meaning": {
-        "ko": "예약하다",
-        "en": "book"
-       }
-      },
-      {
-       "word": "zh-w29d2-1",
-       "hanzi": "入住",
-       "pinyin": "rùzhù",
-       "meaning": {
-        "ko": "투숙하다",
-        "en": "check in"
-       }
-      },
-      {
-       "word": "zh-w29d3-1",
-       "hanzi": "安静",
-       "pinyin": "ānjìng",
-       "meaning": {
-        "ko": "조용하다",
-        "en": "quiet"
-       }
-      }
-     ],
-     "xp": 15
     }
    ],
    "shadowing": {
     "fixed": [
+     "zh-s29d4-3",
+     "zh-s29d4-4",
      "zh-s29d3-1",
      "zh-s29d3-2",
      "zh-s29d3-3",
      "zh-s29d3-4",
      "zh-s29d4-1",
      "zh-s29d4-2",
-     "zh-s29d4-3",
-     "zh-s29d4-4",
      "zh-s29d5-1",
-     "zh-s29d5-2",
-     "zh-s29d5-3",
-     "zh-s29d5-4"
+     "zh-s29d5-2"
     ],
     "redoSlots": 3,
     "maxPerDay": 10,
@@ -5787,7 +5742,6 @@
        "block": "mini_mock",
        "minutes": 60,
        "quizzes": [
-        "zh-w29d6-match",
         "zh-q4181",
         "zh-q4182",
         "zh-q4183",
@@ -5834,9 +5788,7 @@
        "block": "story_mission",
        "minutes": 60,
        "mission": "zh-m29",
-       "quizzes": [
-        "zh-w29d6-match"
-       ]
+       "quizzes": []
       },
       {
        "block": "review",

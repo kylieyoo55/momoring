@@ -31,10 +31,7 @@ export default {
         },
         {
           "h": "名字",
-          "syl": [
-            "mín",
-            "gzi"
-          ],
+          "syl": ["míng", "zi"],
           "ko": "이름",
           "en": "name",
           "pos": "noun"
@@ -71,9 +68,9 @@ export default {
           "en": "Hello."
         },
         {
-          "tok": "她/tā 是/shì 我/wǒ 朋友/péngyou 。/",
-          "ko": "그녀는 제 친구예요.",
-          "en": "She is my friend."
+          "tok": "她/tā 是/shì 老师/lǎoshī 。/",
+          "ko": "그녀는 선생님이에요.",
+          "en": "She is a teacher."
         }
       ]
     },
@@ -85,10 +82,7 @@ export default {
       "words": [
         {
           "h": "中国",
-          "syl": [
-            "Zhōn",
-            "gguó"
-          ],
+          "syl": ["Zhōng", "guó"],
           "ko": "중국",
           "en": "China",
           "pos": "noun"
@@ -149,20 +143,14 @@ export default {
       "words": [
         {
           "h": "学生",
-          "syl": [
-            "xué",
-            "shen"
-          ],
+          "syl": ["xué", "sheng"],
           "ko": "학생",
           "en": "student",
           "pos": "noun"
         },
         {
           "h": "医生",
-          "syl": [
-            "yī",
-            "shēn"
-          ],
+          "syl": ["yī", "shēng"],
           "ko": "의사",
           "en": "doctor",
           "pos": "noun"
@@ -226,10 +214,7 @@ export default {
         },
         {
           "h": "朋友",
-          "syl": [
-            "pén",
-            "gyou"
-          ],
+          "syl": ["péng", "you"],
           "ko": "친구",
           "en": "friend",
           "pos": "noun"
@@ -304,10 +289,7 @@ export default {
         },
         {
           "h": "英语",
-          "syl": [
-            "Yīn",
-            "gyǔ"
-          ],
+          "syl": ["Yīng", "yǔ"],
           "ko": "영어",
           "en": "English (language)",
           "pos": "noun"
@@ -349,8 +331,8 @@ export default {
   ],
   "day7": {
     "title": {
-      "ko": "2주차 정리 시험",
-      "en": "Week 2 review test"
+      "ko": "자기소개 정리 시험",
+      "en": "Introducing yourself review test"
     },
     "theme": {
       "ko": "자기소개",
@@ -377,9 +359,9 @@ export default {
             "en": "I'm a student."
           },
           {
-            "tok": "我/wǒ 很/hěn 好/hǎo 。/",
-            "ko": "저는 잘 지내요.",
-            "en": "I am well.",
+            "tok": "我/wǒ 叫/jiào 小明/Xiǎomíng 。/",
+            "ko": "저는 샤오밍이에요.",
+            "en": "My name is Xiaoming.",
             "ok": true
           },
           {

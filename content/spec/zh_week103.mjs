@@ -53,7 +53,7 @@ export default {
         { "tok": "这个/zhège 应用/yìngyòng 需要/xūyào 更新/gēngxīn 。/", "ko": "이 앱은 업데이트가 필요해요.", "en": "This app needs an update." },
         { "tok": "下载/xiàzǎi 以后/yǐhòu 再/zài 安装/ānzhuāng 。/", "ko": "다운로드한 뒤에 설치하세요.", "en": "Install it after downloading." },
         { "tok": "手机/shǒujī 的/de 存储空间/cúnchǔkōngjiān 不/bù 够/gòu 了/le 。/", "ko": "휴대폰 저장 공간이 부족해요.", "en": "My phone's storage is nearly full." },
-        { "tok": "我/wǒ 还没/hái méi 更新/gēngxīn ， 等/děng 一下/yíxià 。/", "ko": "아직 업데이트 안 했어요, 잠깐만요.", "en": "I haven't updated yet — hang on a moment." }
+        { "tok": "我/wǒ 还没/hái_méi 更新/gēngxīn ， 等/děng 一下/yíxià 。/", "ko": "아직 업데이트 안 했어요, 잠깐만요.", "en": "I haven't updated yet — hang on a moment." }
       ]
     },
     {

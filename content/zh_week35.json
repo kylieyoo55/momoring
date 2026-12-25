@@ -2,8 +2,9 @@
  "meta": {
   "app": "Momoring",
   "language": "zh",
+  "hskVersion": "3.0",
   "scope": "week 35",
-  "version": "2026-12-23",
+  "version": "2026-12-25",
   "nativeLanguages": [
    "ko",
    "en"
@@ -2828,7 +2829,7 @@
       },
       {
        "block": "listening",
-       "minutes": 30,
+       "minutes": 20,
        "quizzes": [
         "zh-q4927",
         "zh-q4928",
@@ -3324,14 +3325,14 @@
    ],
    "shadowing": {
     "fixed": [
-     "zh-s35d1-1",
-     "zh-s35d1-2",
-     "zh-s35d1-3",
-     "zh-s35d1-4",
      "zh-s35d2-1",
      "zh-s35d2-2",
      "zh-s35d2-3",
-     "zh-s35d2-4"
+     "zh-s35d2-4",
+     "zh-s35d1-1",
+     "zh-s35d1-2",
+     "zh-s35d1-3",
+     "zh-s35d1-4"
     ],
     "redoSlots": 3,
     "maxPerDay": 10,
@@ -3463,7 +3464,7 @@
       },
       {
        "block": "listening",
-       "minutes": 30,
+       "minutes": 20,
        "quizzes": [
         "zh-q4947",
         "zh-q4948",
@@ -3946,18 +3947,16 @@
    ],
    "shadowing": {
     "fixed": [
+     "zh-s35d3-1",
+     "zh-s35d3-2",
+     "zh-s35d3-3",
+     "zh-s35d3-4",
      "zh-s35d1-1",
      "zh-s35d1-2",
      "zh-s35d1-3",
      "zh-s35d1-4",
      "zh-s35d2-1",
-     "zh-s35d2-2",
-     "zh-s35d2-3",
-     "zh-s35d2-4",
-     "zh-s35d3-1",
-     "zh-s35d3-2",
-     "zh-s35d3-3",
-     "zh-s35d3-4"
+     "zh-s35d2-2"
     ],
     "redoSlots": 3,
     "maxPerDay": 10,
@@ -4089,7 +4088,7 @@
       },
       {
        "block": "listening",
-       "minutes": 30,
+       "minutes": 20,
        "quizzes": [
         "zh-q4967",
         "zh-q4968",
@@ -4585,18 +4584,16 @@
    ],
    "shadowing": {
     "fixed": [
-     "zh-s35d2-1",
-     "zh-s35d2-2",
-     "zh-s35d2-3",
-     "zh-s35d2-4",
-     "zh-s35d3-1",
-     "zh-s35d3-2",
-     "zh-s35d3-3",
-     "zh-s35d3-4",
      "zh-s35d4-1",
      "zh-s35d4-2",
      "zh-s35d4-3",
-     "zh-s35d4-4"
+     "zh-s35d4-4",
+     "zh-s35d2-3",
+     "zh-s35d2-4",
+     "zh-s35d2-1",
+     "zh-s35d2-2",
+     "zh-s35d3-1",
+     "zh-s35d3-2"
     ],
     "redoSlots": 3,
     "maxPerDay": 10,
@@ -4728,7 +4725,7 @@
       },
       {
        "block": "listening",
-       "minutes": 30,
+       "minutes": 20,
        "quizzes": [
         "zh-q4987",
         "zh-q4988",
@@ -5229,18 +5226,16 @@
    ],
    "shadowing": {
     "fixed": [
-     "zh-s35d3-1",
-     "zh-s35d3-2",
-     "zh-s35d3-3",
-     "zh-s35d3-4",
-     "zh-s35d4-1",
-     "zh-s35d4-2",
-     "zh-s35d4-3",
-     "zh-s35d4-4",
      "zh-s35d5-1",
      "zh-s35d5-2",
      "zh-s35d5-3",
-     "zh-s35d5-4"
+     "zh-s35d5-4",
+     "zh-s35d3-3",
+     "zh-s35d3-4",
+     "zh-s35d3-1",
+     "zh-s35d3-2",
+     "zh-s35d4-1",
+     "zh-s35d4-2"
     ],
     "redoSlots": 3,
     "maxPerDay": 10,
@@ -5372,7 +5367,7 @@
       },
       {
        "block": "listening",
-       "minutes": 30,
+       "minutes": 20,
        "quizzes": [
         "zh-q5007",
         "zh-q5008",
@@ -5776,56 +5771,20 @@
      ],
      "answer": 2,
      "xp": 10
-    },
-    {
-     "id": "zh-w35d6-match",
-     "type": "match_pairs",
-     "pairs": [
-      {
-       "word": "zh-w35d1-1",
-       "hanzi": "画",
-       "pinyin": "huà",
-       "meaning": {
-        "ko": "그림",
-        "en": "painting, drawing"
-       }
-      },
-      {
-       "word": "zh-w35d2-1",
-       "hanzi": "音乐",
-       "pinyin": "yīnyuè",
-       "meaning": {
-        "ko": "음악",
-        "en": "music"
-       }
-      },
-      {
-       "word": "zh-w35d3-1",
-       "hanzi": "钢琴",
-       "pinyin": "gāngqín",
-       "meaning": {
-        "ko": "피아노",
-        "en": "piano"
-       }
-      }
-     ],
-     "xp": 15
     }
    ],
    "shadowing": {
     "fixed": [
+     "zh-s35d4-3",
+     "zh-s35d4-4",
      "zh-s35d3-1",
      "zh-s35d3-2",
      "zh-s35d3-3",
      "zh-s35d3-4",
      "zh-s35d4-1",
      "zh-s35d4-2",
-     "zh-s35d4-3",
-     "zh-s35d4-4",
      "zh-s35d5-1",
-     "zh-s35d5-2",
-     "zh-s35d5-3",
-     "zh-s35d5-4"
+     "zh-s35d5-2"
     ],
     "redoSlots": 3,
     "maxPerDay": 10,
@@ -5857,7 +5816,6 @@
        "block": "mini_mock",
        "minutes": 60,
        "quizzes": [
-        "zh-w35d6-match",
         "zh-q5021",
         "zh-q5022",
         "zh-q5023",
@@ -5904,9 +5862,7 @@
        "block": "story_mission",
        "minutes": 60,
        "mission": "zh-m35",
-       "quizzes": [
-        "zh-w35d6-match"
-       ]
+       "quizzes": []
       },
       {
        "block": "review",

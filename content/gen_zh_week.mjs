@@ -24,7 +24,13 @@ const toneOf = (s) => (/[āēīōūǖ]/.test(s) ? 1 : /[áéíóúǘ]/.test(s) ?
 const PUNCT = { '。': '.', '，': ',', '？': '?', '！': '!' };
 const pad = (n) => String(n).padStart(4, '0');
 
-const parseTokens = (tok) => tok.split(' ').map((x) => { const [t, p = ''] = x.split('/'); return { t, p: p.replace(/_/g, ' ') }; });
+const parseTokens = (tok) => tok.split(' ').map((x) => {
+  const [t, p = ''] = x.split('/');
+  if (!p && /[a-zāáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜ]/.test(t)) {
+    throw new Error(`malformed token (missing / or space inside pinyin): "${x}" in "${tok}"`);
+  }
+  return { t, p: p.replace(/_/g, ' ') };
+});
 const hanziOf = (tokens) => tokens.map((x) => x.t).join('');
 const pinyinOf = (tokens) => {
   let out = '';
@@ -99,7 +105,18 @@ const trueFalse = (id, s, otherSents, truth) => {
 const SHADOW = { redoSlots: 3, maxPerDay: 10, steps: ['listen', 'repeat_x2', 'record_and_compare', 'self_rate'], selfRate: [{ ko: '똑같다', en: 'Same' }, { ko: '조금 다르다', en: 'A bit off' }, { ko: '다시 할래', en: 'Again tomorrow' }] };
 const ids = (arr) => arr.map((x) => x.id);
 const days = [];
-const prevWords = [1, 2, 3, 4].map((k) => `zh-w${week - 1}d5-${k}`);
+const prevWords = week > 1 ? [1, 2, 3, 4].map((k) => `zh-w${week - 1}d5-${k}`) : [];
+let shadowCarry = [];
+
+const makeSoundQuiz = (id, sq) => {
+  if (sq.type === 'minimal_pair') {
+    return { id, type: 'minimal_pair', audio_pinyin: sq.audio_pinyin, options: sq.options, answer: sq.answer, xp: 10 };
+  }
+  if (sq.type === 'pick_tone') {
+    return { id, type: 'pick_tone', audio: sq.audio, show: { hanzi: sq.hanzi }, syllable: sq.syllable, options: sq.options ?? [1, 2, 3, 4, 5], answer: sq.answer, xp: 10 };
+  }
+  throw new Error(`unknown sound quiz type: ${sq.type}`);
+};
 
 spec.days.forEach((d, di) => {
   const day = di + 1;
@@ -108,6 +125,53 @@ spec.days.forEach((d, di) => {
   // two different words for the two dictations: a two-syllable one first, and never the same word twice
   const dictA = dw.find((w) => w.syl.length > 1) ?? dw[0];
   const dictB = dw[3] !== dictA ? dw[3] : dw.find((w) => w !== dictA);
+  const review = day === 1 ? prevWords : day === 2 ? ids(dayWords[0]) : [...ids(dayWords[di - 2]).slice(0, 2), ...ids(dayWords[di - 1]).slice(0, 2)];
+  const windowIds = ids(daySents.slice(Math.max(0, di - 2), di + 1).flat());
+  const shadowPool = [...new Set([...ids(ds), ...shadowCarry, ...windowIds])];
+  const fixed = shadowPool.slice(0, SHADOW.maxPerDay);
+  shadowCarry = shadowPool.slice(SHADOW.maxPerDay);
+  const newWords = ids(dw);
+
+  if (d.pronunciationDay) {
+    const soundQs = (d.soundQuizzes ?? []).map((sq, k) => makeSoundQuiz(q(k), sq));
+    const offset = soundQs.length;
+    const dictQs = [dictation(q(offset), dictA), dictation(q(offset + 1), dictB)];
+    const wordQs = [...dw.map((w, k) => chooseMeaning(q(offset + 2 + k), w, allWords)), chooseWord(q(offset + 6), dw[0], allWords), chooseWord(q(offset + 7), dw[2], allWords)];
+    const orderQs = [orderSentence(q(offset + 8), ds[0]), orderSentence(q(offset + 9), ds[1])];
+    const fbQ = fillBlank(q(offset + 10), ds, dw);
+    const tfQ = trueFalse(q(offset + 11), ds[di % ds.length], ds, di % 2 === 0);
+    const quizzes = [...soundQs, ...dictQs, ...wordQs, ...orderQs, fbQ, tfQ];
+    const soundQIds = ids(soundQs);
+    const wordQIds = ids(wordQs);
+    const listenQIds = [...ids(dictQs), tfQ.id];
+    const readQIds = ids(orderQs);
+    const writeQIds = [fbQ.id];
+    const soundBlockName = d.soundBlock ?? 'tones';
+    const cards = d.grammarCard !== undefined ? [d.grammarCard] : [];
+    const exam = [
+      ...(review.length ? [{ block: 'review', minutes: 10, srsWords: review }] : []),
+      { block: soundBlockName, minutes: 25, cards, quizzes: soundQIds },
+      { block: 'new_words', minutes: 20, words: newWords, quizzes: wordQIds },
+      { block: 'listening', minutes: 15, quizzes: listenQIds },
+      { block: 'reading', minutes: 15, quizzes: readQIds },
+      { block: 'writing', minutes: 10, quizzes: writeQIds },
+      { block: 'shadowing', minutes: 10 },
+      { block: 'wrap_up', minutes: 5 },
+    ];
+    const conversation = [
+      ...(review.length ? [{ block: 'review', minutes: 10, srsWords: review }] : []),
+      { block: soundBlockName, minutes: 25, cards, quizzes: soundQIds },
+      { block: 'new_expressions', minutes: 20, words: newWords, sentences: ids(ds) },
+      { block: 'listening', minutes: 20, quizzes: listenQIds },
+      { block: 'reading', minutes: 10, quizzes: readQIds },
+      { block: 'build', minutes: 10, quizzes: writeQIds },
+      { block: 'shadowing', minutes: 10 },
+      { block: 'mission', minutes: 5, quizzes: [] },
+    ];
+    days.push({ week, day, id: `zh-w${week}d${day}`, theme: day === 1 ? spec.weekTheme : d.title, newWords, sentences: ids(ds), quizzes, shadowing: { fixed, ...SHADOW }, tracks: { exam: { blocks: exam }, conversation: { blocks: conversation } } });
+    return;
+  }
+
   const quizzes = [
     ...dw.map((w, k) => chooseMeaning(q(k), w, allWords)),
     chooseWord(q(4), dw[0], allWords), chooseWord(q(5), dw[2], allWords),
@@ -118,11 +182,8 @@ spec.days.forEach((d, di) => {
     trueFalse(q(13), ds[di % 3], ds, di % 2 === 0),
   ];
   const Q = quizzes.map((x) => x.id);
-  const review = day === 1 ? prevWords : day === 2 ? ids(dayWords[0]) : [...ids(dayWords[di - 2]).slice(0, 2), ...ids(dayWords[di - 1]).slice(0, 2)];
-  const fixed = ids(daySents.slice(Math.max(0, di - 2), di + 1).flat());
-  const newWords = ids(dw);
   const exam = [
-    { block: 'review', minutes: 15, srsWords: review },
+    ...(review.length ? [{ block: 'review', minutes: 15, srsWords: review }] : []),
     { block: 'new_words', minutes: 20, words: newWords, quizzes: Q.slice(0, 6) },
     { block: 'listening', minutes: 25, quizzes: [...Q.slice(6, 10), Q[13]] },
     { block: 'reading', minutes: 20, quizzes: Q.slice(10, 12) },
@@ -131,10 +192,10 @@ spec.days.forEach((d, di) => {
     { block: 'wrap_up', minutes: 5 },
   ];
   const conversation = [
-    { block: 'review', minutes: 15, srsWords: review },
+    ...(review.length ? [{ block: 'review', minutes: 15, srsWords: review }] : []),
     { block: 'new_expressions', minutes: 20, words: newWords, sentences: ids(ds) },
     { block: 'pattern', minutes: 10 },
-    { block: 'listening', minutes: 30, quizzes: [...Q.slice(6, 10), Q[13]] },
+    { block: 'listening', minutes: 20, quizzes: [...Q.slice(6, 10), Q[13]] },
     { block: 'reading', minutes: 15, quizzes: Q.slice(10, 12) },
     { block: 'build', minutes: 10, quizzes: [Q[12]] },
     { block: 'shadowing', minutes: 10 },
@@ -165,9 +226,11 @@ spec.days.forEach((d, di) => {
     chooseMeaning(q(9), m3 ?? c3, allWords),
   ];
   const pick = (d, k) => `zh-w${week}d${d}-${k}`;
+  const reviewPool = [...new Set([...shadowCarry, ...ids(daySents.slice(-3).flat())])];
+  const day7Fixed = reviewPool.slice(0, SHADOW.maxPerDay);
   days.push({
     week, day: spec.days.length + 1, id: `zh-w${week}d${spec.days.length + 1}`, theme: spec.day7.theme, newWords: [], sentences: [], quizzes,
-    shadowing: { fixed: ids(daySents.slice(-3).flat()), ...SHADOW },
+    shadowing: { fixed: day7Fixed, ...SHADOW },
     tracks: {
       exam: { blocks: [
         { block: 'mini_mock', minutes: 60, quizzes: ids(quizzes) },
@@ -184,9 +247,13 @@ spec.days.forEach((d, di) => {
   });
 }
 
-/* ---------- grammar card and mission ---------- */
-const grammar = { [`zh-g${week}-0`]: { week, text: spec.grammar.text, examples: spec.grammar.examples } };
-for (const e of spec.grammar.examples) if (!sentences[e]) throw new Error(`grammar example ${e} does not exist`);
+/* ---------- grammar / pronunciation cards and mission ---------- */
+const grammarList = Array.isArray(spec.grammar) ? spec.grammar : [spec.grammar];
+const grammar = {};
+grammarList.forEach((g, idx) => {
+  for (const e of g.examples) if (!sentences[e]) throw new Error(`grammar example ${e} does not exist`);
+  grammar[`zh-g${week}-${idx}`] = { week, ...(g.kind ? { kind: g.kind } : {}), text: g.text, examples: g.examples };
+});
 const line = (x) => { const tokens = parseTokens(x.tok); return { tokens, hanzi: hanziOf(tokens), pinyin: pinyinOf(tokens), meaning: { ko: x.ko, en: x.en } }; };
 const missionId = `zh-m${week}`;
 const missions = { [missionId]: { id: missionId, title: spec.mission.title, steps: spec.mission.steps.map((s) => (s.choose ? { choose: s.choose.map((c) => ({ ...line(c), correct: !!c.ok })) } : { speaker: s.sp, ...line(s) })) } };
@@ -210,17 +277,22 @@ if (existsSync(dlgPath)) {
 /* ---------- write ---------- */
 for (const w of Object.values(words)) delete w.syl; // only needed while building the quizzes
 const out = {
-  meta: { app: 'Momoring', language: 'zh', scope: `week ${week}`, version: new Date().toISOString().slice(0, 10), nativeLanguages: ['ko', 'en'], tracks: ['exam', 'conversation'], rules: { romanizationUnderEveryChineseItem: true, maxShadowingSentencesPerDay: 10, speechRecognition: false, minutesPerDay: 120, answerChecking: 'on-device (option index, block order)' } },
+  meta: { app: 'Momoring', language: 'zh', hskVersion: '3.0', scope: `week ${week}`, version: new Date().toISOString().slice(0, 10), nativeLanguages: ['ko', 'en'], tracks: ['exam', 'conversation'], rules: { romanizationUnderEveryChineseItem: true, maxShadowingSentencesPerDay: 10, speechRecognition: false, minutesPerDay: 120, answerChecking: 'on-device (option index, block order)' } },
   words, sentences, grammar, missions, days,
 };
 writeFileSync(join(ROOT, 'content', `zh_week${week}.json`), JSON.stringify(out, null, 1) + '\n');
-const titles = Object.fromEntries([...spec.days.map((d, i) => [`zh-w${week}d${i + 1}`, d.title]), [`zh-w${week}d${spec.days.length + 1}`, spec.day7.title]]);
+const day7Title = {
+  ko: /^\d+주차 정리 시험$/.test(spec.day7.title.ko) ? `${spec.weekTheme.ko} 정리 시험` : spec.day7.title.ko,
+  en: /^Week \d+ review test$/.test(spec.day7.title.en) ? `${spec.weekTheme.en} review test` : spec.day7.title.en,
+};
+const titles = Object.fromEntries([...spec.days.map((d, i) => [`zh-w${week}d${i + 1}`, d.title]), [`zh-w${week}d${spec.days.length + 1}`, day7Title]]);
 console.log(`wrote content/zh_week${week}.json: ${Object.keys(words).length} words, ${Object.keys(sentences).length} sentences, ${days.reduce((n, d) => n + d.quizzes.length, 0)} quizzes`);
 
 /* register the week: day titles (one line per day, CRLF like the file) and the build list */
 const crlf = (s) => s.replace(/\r\n/g, '\n').replace(/\n/g, '\r\n');
 const tf = join(ROOT, 'content', 'day_titles_zh.json');
 const all = { ...JSON.parse(readFileSync(tf, 'utf8')), ...titles };
+if (spec.days.length === 5 && all[`zh-w${week}d7`]) delete all[`zh-w${week}d7`];
 writeFileSync(tf, crlf('{\n' + Object.entries(all).map(([k, v]) => `  ${JSON.stringify(k)}: { "ko": ${JSON.stringify(v.ko)}, "en": ${JSON.stringify(v.en)} }`).join(',\n') + '\n}\n'));
 const bf = join(ROOT, 'content', 'build_packs.mjs');
 let b = readFileSync(bf, 'utf8').replace(/\r\n/g, '\n');

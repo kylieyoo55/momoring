@@ -60,10 +60,13 @@ export function DramaScreen() {
   const nav = useNav();
   const ko = s.nl === 'ko';
   const tl = dramaTl(s.tl), L = LANGS[tl], { name, scenes } = DRAMA[tl];
+  const { width } = useScreenSize();
+  const cols = width >= 600 ? 3 : 2;
+  const tileW = cols === 3 ? '31.5%' : '48.5%';
   const GROUPS = Math.ceil(scenes.length / GROUP), passedN = scenes.filter((x) => s.drama.includes(x.id)).length;
   const [area, setArea] = useState(0);
   const next = scenes.findIndex((x) => !s.drama.includes(x.id));
-  const rows = Math.ceil(GROUPS / 2);
+  const rows = Math.ceil(GROUPS / cols);
   const h = Math.max(MIN_TILE, Math.floor(area / rows) - 10);
   return (
     <Screen>
@@ -97,7 +100,7 @@ export function DramaScreen() {
               const full = done === ids.length;
               const now = next >= g * GROUP && next < (g + 1) * GROUP;
               return (
-                <Tap key={g} onPress={open ? () => nav.push({ name: 'dramaGroup', group: g }) : undefined} style={{ width: '48.5%', marginBottom: 10 }}>
+                <Tap key={g} onPress={open ? () => nav.push({ name: 'dramaGroup', group: g }) : undefined} style={{ width: tileW, marginBottom: 10 }}>
                   <View style={[st.card, { height: h, padding: 12, justifyContent: 'center', alignItems: 'center', borderWidth: 2, borderColor: now ? C.coral : 'transparent', opacity: open ? 1 : 0.55 }]}>
                     <View style={{ flexDirection: 'row', alignItems: 'center' }}>
                       <Ionicons name={full ? 'checkmark-circle' : open ? 'film' : 'lock-closed'} size={18} color={full ? C.green : C.coral} style={{ marginRight: 6 }} />

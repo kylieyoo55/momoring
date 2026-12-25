@@ -2,8 +2,9 @@
  "meta": {
   "app": "Momoring",
   "language": "zh",
+  "hskVersion": "3.0",
   "scope": "week 10",
-  "version": "2026-12-23",
+  "version": "2026-12-25",
   "nativeLanguages": [
    "ko",
    "en"
@@ -1411,27 +1412,35 @@
       {
        "tokens": [
         {
+         "t": "这",
+         "p": "zhè"
+        },
+        {
+         "t": "是",
+         "p": "shì"
+        },
+        {
          "t": "我",
          "p": "wǒ"
         },
         {
-         "t": "很",
-         "p": "hěn"
+         "t": "的",
+         "p": "de"
         },
         {
-         "t": "累",
-         "p": "lèi"
+         "t": "厨房",
+         "p": "chúfáng"
         },
         {
          "t": "。",
          "p": ""
         }
        ],
-       "hanzi": "我很累。",
-       "pinyin": "Wǒ hěn lèi.",
+       "hanzi": "这是我的厨房。",
+       "pinyin": "Zhè shì wǒ de chúfáng.",
        "meaning": {
-        "ko": "나 피곤해요.",
-        "en": "I am tired."
+        "ko": "여기가 제 부엌이에요.",
+        "en": "This is my kitchen."
        },
        "correct": false
       }
@@ -1496,31 +1505,31 @@
       {
        "tokens": [
         {
-         "t": "我",
-         "p": "wǒ"
+         "t": "厨房",
+         "p": "chúfáng"
         },
         {
-         "t": "不",
-         "p": "bù"
+         "t": "在",
+         "p": "zài"
         },
         {
-         "t": "喝",
-         "p": "hē"
+         "t": "房间",
+         "p": "fángjiān"
         },
         {
-         "t": "水",
-         "p": "shuǐ"
+         "t": "里",
+         "p": "lǐ"
         },
         {
          "t": "。",
          "p": ""
         }
        ],
-       "hanzi": "我不喝水。",
-       "pinyin": "Wǒ bù hē shuǐ.",
+       "hanzi": "厨房在房间里。",
+       "pinyin": "Chúfáng zài fángjiān lǐ.",
        "meaning": {
-        "ko": "저는 물을 안 마셔요.",
-        "en": "I don't drink water."
+        "ko": "부엌은 방 안에 있어요.",
+        "en": "The kitchen is inside the room."
        },
        "correct": false
       }
@@ -1598,23 +1607,23 @@
          "p": "wǒ"
         },
         {
-         "t": "很",
-         "p": "hěn"
+         "t": "手",
+         "p": "shǒu"
         },
         {
-         "t": "累",
-         "p": "lèi"
+         "t": "疼",
+         "p": "téng"
         },
         {
          "t": "。",
          "p": ""
         }
        ],
-       "hanzi": "我很累。",
-       "pinyin": "Wǒ hěn lèi.",
+       "hanzi": "我手疼。",
+       "pinyin": "Wǒ shǒu téng.",
        "meaning": {
-        "ko": "나 피곤해요.",
-        "en": "I am tired."
+        "ko": "손이 아파요.",
+        "en": "My hand hurts."
        },
        "correct": false
       }
@@ -1699,27 +1708,35 @@
          "p": "wǒ"
         },
         {
-         "t": "不",
-         "p": "bù"
+         "t": "很",
+         "p": "hěn"
         },
         {
-         "t": "喝",
-         "p": "hē"
+         "t": "好",
+         "p": "hǎo"
         },
         {
-         "t": "水",
-         "p": "shuǐ"
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "没有",
+         "p": "méiyǒu"
+        },
+        {
+         "t": "感冒",
+         "p": "gǎnmào"
         },
         {
          "t": "。",
          "p": ""
         }
        ],
-       "hanzi": "我不喝水。",
-       "pinyin": "Wǒ bù hē shuǐ.",
+       "hanzi": "我很好，没有感冒。",
+       "pinyin": "Wǒ hěn hǎo, méiyǒu gǎnmào.",
        "meaning": {
-        "ko": "저는 물을 안 마셔요.",
-        "en": "I don't drink water."
+        "ko": "저는 건강해요, 감기 안 걸렸어요.",
+        "en": "I am fine, no cold."
        },
        "correct": false
       }
@@ -1805,23 +1822,31 @@
          "p": "wǒ"
         },
         {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "电话",
+         "p": "diànhuà"
+        },
+        {
          "t": "很",
          "p": "hěn"
         },
         {
-         "t": "累",
-         "p": "lèi"
+         "t": "好",
+         "p": "hǎo"
         },
         {
          "t": "。",
          "p": ""
         }
        ],
-       "hanzi": "我很累。",
-       "pinyin": "Wǒ hěn lèi.",
+       "hanzi": "我的电话很好。",
+       "pinyin": "Wǒ de diànhuà hěn hǎo.",
        "meaning": {
-        "ko": "나 피곤해요.",
-        "en": "I am tired."
+        "ko": "제 전화기는 좋아요.",
+        "en": "My phone is good."
        },
        "correct": false
       }
@@ -1918,27 +1943,31 @@
          "p": "wǒ"
         },
         {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "号码",
+         "p": "hàomǎ"
+        },
+        {
          "t": "不",
          "p": "bù"
         },
         {
-         "t": "喝",
-         "p": "hē"
-        },
-        {
-         "t": "水",
-         "p": "shuǐ"
+         "t": "知道",
+         "p": "zhīdao"
         },
         {
          "t": "。",
          "p": ""
         }
        ],
-       "hanzi": "我不喝水。",
-       "pinyin": "Wǒ bù hē shuǐ.",
+       "hanzi": "我的号码不知道。",
+       "pinyin": "Wǒ de hàomǎ bù zhīdao.",
        "meaning": {
-        "ko": "저는 물을 안 마셔요.",
-        "en": "I don't drink water."
+        "ko": "제 번호는 모르겠어요.",
+        "en": "I don't know my number."
        },
        "correct": false
       }
@@ -2024,23 +2053,27 @@
          "p": "wǒ"
         },
         {
-         "t": "很",
-         "p": "hěn"
+         "t": "应该",
+         "p": "yīnggāi"
         },
         {
-         "t": "累",
-         "p": "lèi"
+         "t": "洗",
+         "p": "xǐ"
+        },
+        {
+         "t": "手",
+         "p": "shǒu"
         },
         {
          "t": "。",
          "p": ""
         }
        ],
-       "hanzi": "我很累。",
-       "pinyin": "Wǒ hěn lèi.",
+       "hanzi": "我应该洗手。",
+       "pinyin": "Wǒ yīnggāi xǐ shǒu.",
        "meaning": {
-        "ko": "나 피곤해요.",
-        "en": "I am tired."
+        "ko": "저는 손을 씻어야 해요.",
+        "en": "I should wash my hands."
        },
        "correct": false
       }
@@ -2117,27 +2150,31 @@
          "p": "wǒ"
         },
         {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "头",
+         "p": "tóu"
+        },
+        {
          "t": "不",
          "p": "bù"
         },
         {
-         "t": "喝",
-         "p": "hē"
-        },
-        {
-         "t": "水",
-         "p": "shuǐ"
+         "t": "疼",
+         "p": "téng"
         },
         {
          "t": "。",
          "p": ""
         }
        ],
-       "hanzi": "我不喝水。",
-       "pinyin": "Wǒ bù hē shuǐ.",
+       "hanzi": "我的头不疼。",
+       "pinyin": "Wǒ de tóu bù téng.",
        "meaning": {
-        "ko": "저는 물을 안 마셔요.",
-        "en": "I don't drink water."
+        "ko": "제 머리는 안 아파요.",
+        "en": "My head does not hurt."
        },
        "correct": false
       }
@@ -2231,27 +2268,35 @@
       {
        "tokens": [
         {
-         "t": "我",
-         "p": "wǒ"
+         "t": "这",
+         "p": "zhè"
+        },
+        {
+         "t": "张",
+         "p": "zhāng"
+        },
+        {
+         "t": "床",
+         "p": "chuáng"
         },
         {
          "t": "很",
          "p": "hěn"
         },
         {
-         "t": "累",
-         "p": "lèi"
+         "t": "大",
+         "p": "dà"
         },
         {
          "t": "。",
          "p": ""
         }
        ],
-       "hanzi": "我很累。",
-       "pinyin": "Wǒ hěn lèi.",
+       "hanzi": "这张床很大。",
+       "pinyin": "Zhè zhāng chuáng hěn dà.",
        "meaning": {
-        "ko": "나 피곤해요.",
-        "en": "I am tired."
+        "ko": "이 침대는 커요.",
+        "en": "This bed is big."
        },
        "correct": false
       }
@@ -2340,27 +2385,43 @@
          "p": "wǒ"
         },
         {
-         "t": "不",
-         "p": "bù"
+         "t": "的",
+         "p": "de"
         },
         {
-         "t": "喝",
-         "p": "hē"
+         "t": "房间",
+         "p": "fángjiān"
         },
         {
-         "t": "水",
-         "p": "shuǐ"
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "大",
+         "p": "dà"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "很",
+         "p": "hěn"
+        },
+        {
+         "t": "漂亮",
+         "p": "piàoliang"
         },
         {
          "t": "。",
          "p": ""
         }
        ],
-       "hanzi": "我不喝水。",
-       "pinyin": "Wǒ bù hē shuǐ.",
+       "hanzi": "我的房间很大，很漂亮。",
+       "pinyin": "Wǒ de fángjiān hěn dà, hěn piàoliang.",
        "meaning": {
-        "ko": "저는 물을 안 마셔요.",
-        "en": "I don't drink water."
+        "ko": "제 방은 크고 예뻐요.",
+        "en": "My room is big and pretty."
        },
        "correct": false
       }
@@ -2939,7 +3000,7 @@
       },
       {
        "block": "listening",
-       "minutes": 30,
+       "minutes": 20,
        "quizzes": [
         "zh-q1367",
         "zh-q1368",
@@ -3425,14 +3486,14 @@
    ],
    "shadowing": {
     "fixed": [
-     "zh-s10d1-1",
-     "zh-s10d1-2",
-     "zh-s10d1-3",
-     "zh-s10d1-4",
      "zh-s10d2-1",
      "zh-s10d2-2",
      "zh-s10d2-3",
-     "zh-s10d2-4"
+     "zh-s10d2-4",
+     "zh-s10d1-1",
+     "zh-s10d1-2",
+     "zh-s10d1-3",
+     "zh-s10d1-4"
     ],
     "redoSlots": 3,
     "maxPerDay": 10,
@@ -3564,7 +3625,7 @@
       },
       {
        "block": "listening",
-       "minutes": 30,
+       "minutes": 20,
        "quizzes": [
         "zh-q1387",
         "zh-q1388",
@@ -4050,18 +4111,16 @@
    ],
    "shadowing": {
     "fixed": [
+     "zh-s10d3-1",
+     "zh-s10d3-2",
+     "zh-s10d3-3",
+     "zh-s10d3-4",
      "zh-s10d1-1",
      "zh-s10d1-2",
      "zh-s10d1-3",
      "zh-s10d1-4",
      "zh-s10d2-1",
-     "zh-s10d2-2",
-     "zh-s10d2-3",
-     "zh-s10d2-4",
-     "zh-s10d3-1",
-     "zh-s10d3-2",
-     "zh-s10d3-3",
-     "zh-s10d3-4"
+     "zh-s10d2-2"
     ],
     "redoSlots": 3,
     "maxPerDay": 10,
@@ -4193,7 +4252,7 @@
       },
       {
        "block": "listening",
-       "minutes": 30,
+       "minutes": 20,
        "quizzes": [
         "zh-q1407",
         "zh-q1408",
@@ -4673,18 +4732,16 @@
    ],
    "shadowing": {
     "fixed": [
-     "zh-s10d2-1",
-     "zh-s10d2-2",
-     "zh-s10d2-3",
-     "zh-s10d2-4",
-     "zh-s10d3-1",
-     "zh-s10d3-2",
-     "zh-s10d3-3",
-     "zh-s10d3-4",
      "zh-s10d4-1",
      "zh-s10d4-2",
      "zh-s10d4-3",
-     "zh-s10d4-4"
+     "zh-s10d4-4",
+     "zh-s10d2-3",
+     "zh-s10d2-4",
+     "zh-s10d2-1",
+     "zh-s10d2-2",
+     "zh-s10d3-1",
+     "zh-s10d3-2"
     ],
     "redoSlots": 3,
     "maxPerDay": 10,
@@ -4816,7 +4873,7 @@
       },
       {
        "block": "listening",
-       "minutes": 30,
+       "minutes": 20,
        "quizzes": [
         "zh-q1427",
         "zh-q1428",
@@ -5320,18 +5377,16 @@
    ],
    "shadowing": {
     "fixed": [
-     "zh-s10d3-1",
-     "zh-s10d3-2",
-     "zh-s10d3-3",
-     "zh-s10d3-4",
-     "zh-s10d4-1",
-     "zh-s10d4-2",
-     "zh-s10d4-3",
-     "zh-s10d4-4",
      "zh-s10d5-1",
      "zh-s10d5-2",
      "zh-s10d5-3",
-     "zh-s10d5-4"
+     "zh-s10d5-4",
+     "zh-s10d3-3",
+     "zh-s10d3-4",
+     "zh-s10d3-1",
+     "zh-s10d3-2",
+     "zh-s10d4-1",
+     "zh-s10d4-2"
     ],
     "redoSlots": 3,
     "maxPerDay": 10,
@@ -5463,7 +5518,7 @@
       },
       {
        "block": "listening",
-       "minutes": 30,
+       "minutes": 20,
        "quizzes": [
         "zh-q1447",
         "zh-q1448",
@@ -5858,56 +5913,20 @@
      ],
      "answer": 2,
      "xp": 10
-    },
-    {
-     "id": "zh-w10d6-match",
-     "type": "match_pairs",
-     "pairs": [
-      {
-       "word": "zh-w10d1-1",
-       "hanzi": "房间",
-       "pinyin": "fángjiān",
-       "meaning": {
-        "ko": "방",
-        "en": "room"
-       }
-      },
-      {
-       "word": "zh-w10d2-1",
-       "hanzi": "桌子",
-       "pinyin": "zhuōzi",
-       "meaning": {
-        "ko": "책상, 탁자",
-        "en": "table, desk"
-       }
-      },
-      {
-       "word": "zh-w10d3-1",
-       "hanzi": "身体",
-       "pinyin": "shēntǐ",
-       "meaning": {
-        "ko": "몸, 신체",
-        "en": "body, health"
-       }
-      }
-     ],
-     "xp": 15
     }
    ],
    "shadowing": {
     "fixed": [
+     "zh-s10d4-3",
+     "zh-s10d4-4",
      "zh-s10d3-1",
      "zh-s10d3-2",
      "zh-s10d3-3",
      "zh-s10d3-4",
      "zh-s10d4-1",
      "zh-s10d4-2",
-     "zh-s10d4-3",
-     "zh-s10d4-4",
      "zh-s10d5-1",
-     "zh-s10d5-2",
-     "zh-s10d5-3",
-     "zh-s10d5-4"
+     "zh-s10d5-2"
     ],
     "redoSlots": 3,
     "maxPerDay": 10,
@@ -5939,7 +5958,6 @@
        "block": "mini_mock",
        "minutes": 60,
        "quizzes": [
-        "zh-w10d6-match",
         "zh-q1461",
         "zh-q1462",
         "zh-q1463",
@@ -5986,9 +6004,7 @@
        "block": "story_mission",
        "minutes": 60,
        "mission": "zh-m10",
-       "quizzes": [
-        "zh-w10d6-match"
-       ]
+       "quizzes": []
       },
       {
        "block": "review",

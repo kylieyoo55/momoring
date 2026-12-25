@@ -2,8 +2,9 @@
  "meta": {
   "app": "Momoring",
   "language": "zh",
+  "hskVersion": "3.0",
   "scope": "week 54",
-  "version": "2026-12-23",
+  "version": "2026-12-25",
   "nativeLanguages": [
    "ko",
    "en"
@@ -1771,11 +1772,7 @@
      "tokens": [
       {
        "t": "小张",
-       "p": "Xiǎo"
-      },
-      {
-       "t": "Zhāng",
-       "p": ""
+       "p": "Xiǎo Zhāng"
       },
       {
        "t": "又",
@@ -1794,8 +1791,8 @@
        "p": ""
       }
      ],
-     "hanzi": "小张Zhāng又生气了。",
-     "pinyin": "XiǎoZhāng yòu shēngqì le.",
+     "hanzi": "小张又生气了。",
+     "pinyin": "Xiǎo Zhāng yòu shēngqì le.",
      "meaning": {
       "ko": "샤오장 또 화났어.",
       "en": "Xiao Zhang is angry again."
@@ -3038,7 +3035,7 @@
       },
       {
        "block": "listening",
-       "minutes": 30,
+       "minutes": 20,
        "quizzes": [
         "zh-q7587",
         "zh-q7588",
@@ -3562,14 +3559,14 @@
    ],
    "shadowing": {
     "fixed": [
-     "zh-s54d1-1",
-     "zh-s54d1-2",
-     "zh-s54d1-3",
-     "zh-s54d1-4",
      "zh-s54d2-1",
      "zh-s54d2-2",
      "zh-s54d2-3",
-     "zh-s54d2-4"
+     "zh-s54d2-4",
+     "zh-s54d1-1",
+     "zh-s54d1-2",
+     "zh-s54d1-3",
+     "zh-s54d1-4"
     ],
     "redoSlots": 3,
     "maxPerDay": 10,
@@ -3701,7 +3698,7 @@
       },
       {
        "block": "listening",
-       "minutes": 30,
+       "minutes": 20,
        "quizzes": [
         "zh-q7607",
         "zh-q7608",
@@ -4215,18 +4212,16 @@
    ],
    "shadowing": {
     "fixed": [
+     "zh-s54d3-1",
+     "zh-s54d3-2",
+     "zh-s54d3-3",
+     "zh-s54d3-4",
      "zh-s54d1-1",
      "zh-s54d1-2",
      "zh-s54d1-3",
      "zh-s54d1-4",
      "zh-s54d2-1",
-     "zh-s54d2-2",
-     "zh-s54d2-3",
-     "zh-s54d2-4",
-     "zh-s54d3-1",
-     "zh-s54d3-2",
-     "zh-s54d3-3",
-     "zh-s54d3-4"
+     "zh-s54d2-2"
     ],
     "redoSlots": 3,
     "maxPerDay": 10,
@@ -4358,7 +4353,7 @@
       },
       {
        "block": "listening",
-       "minutes": 30,
+       "minutes": 20,
        "quizzes": [
         "zh-q7627",
         "zh-q7628",
@@ -4855,18 +4850,16 @@
    ],
    "shadowing": {
     "fixed": [
-     "zh-s54d2-1",
-     "zh-s54d2-2",
-     "zh-s54d2-3",
-     "zh-s54d2-4",
-     "zh-s54d3-1",
-     "zh-s54d3-2",
-     "zh-s54d3-3",
-     "zh-s54d3-4",
      "zh-s54d4-1",
      "zh-s54d4-2",
      "zh-s54d4-3",
-     "zh-s54d4-4"
+     "zh-s54d4-4",
+     "zh-s54d2-3",
+     "zh-s54d2-4",
+     "zh-s54d2-1",
+     "zh-s54d2-2",
+     "zh-s54d3-1",
+     "zh-s54d3-2"
     ],
     "redoSlots": 3,
     "maxPerDay": 10,
@@ -4998,7 +4991,7 @@
       },
       {
        "block": "listening",
-       "minutes": 30,
+       "minutes": 20,
        "quizzes": [
         "zh-q7647",
         "zh-q7648",
@@ -5508,18 +5501,16 @@
    ],
    "shadowing": {
     "fixed": [
-     "zh-s54d3-1",
-     "zh-s54d3-2",
-     "zh-s54d3-3",
-     "zh-s54d3-4",
-     "zh-s54d4-1",
-     "zh-s54d4-2",
-     "zh-s54d4-3",
-     "zh-s54d4-4",
      "zh-s54d5-1",
      "zh-s54d5-2",
      "zh-s54d5-3",
-     "zh-s54d5-4"
+     "zh-s54d5-4",
+     "zh-s54d3-3",
+     "zh-s54d3-4",
+     "zh-s54d3-1",
+     "zh-s54d3-2",
+     "zh-s54d4-1",
+     "zh-s54d4-2"
     ],
     "redoSlots": 3,
     "maxPerDay": 10,
@@ -5651,7 +5642,7 @@
       },
       {
        "block": "listening",
-       "minutes": 30,
+       "minutes": 20,
        "quizzes": [
         "zh-q7667",
         "zh-q7668",
@@ -6055,56 +6046,20 @@
      ],
      "answer": 0,
      "xp": 10
-    },
-    {
-     "id": "zh-w54d6-match",
-     "type": "match_pairs",
-     "pairs": [
-      {
-       "word": "zh-w54d1-1",
-       "hanzi": "性格",
-       "pinyin": "xìnggé",
-       "meaning": {
-        "ko": "성격",
-        "en": "personality"
-       }
-      },
-      {
-       "word": "zh-w54d2-1",
-       "hanzi": "友好",
-       "pinyin": "yǒuhǎo",
-       "meaning": {
-        "ko": "우호적이다, 친절하다",
-        "en": "friendly"
-       }
-      },
-      {
-       "word": "zh-w54d3-1",
-       "hanzi": "脾气",
-       "pinyin": "píqi",
-       "meaning": {
-        "ko": "성질, 성미",
-        "en": "temper"
-       }
-      }
-     ],
-     "xp": 15
     }
    ],
    "shadowing": {
     "fixed": [
+     "zh-s54d4-3",
+     "zh-s54d4-4",
      "zh-s54d3-1",
      "zh-s54d3-2",
      "zh-s54d3-3",
      "zh-s54d3-4",
      "zh-s54d4-1",
      "zh-s54d4-2",
-     "zh-s54d4-3",
-     "zh-s54d4-4",
      "zh-s54d5-1",
-     "zh-s54d5-2",
-     "zh-s54d5-3",
-     "zh-s54d5-4"
+     "zh-s54d5-2"
     ],
     "redoSlots": 3,
     "maxPerDay": 10,
@@ -6136,7 +6091,6 @@
        "block": "mini_mock",
        "minutes": 60,
        "quizzes": [
-        "zh-w54d6-match",
         "zh-q7681",
         "zh-q7682",
         "zh-q7683",
@@ -6183,9 +6137,7 @@
        "block": "story_mission",
        "minutes": 60,
        "mission": "zh-m54",
-       "quizzes": [
-        "zh-w54d6-match"
-       ]
+       "quizzes": []
       },
       {
        "block": "review",

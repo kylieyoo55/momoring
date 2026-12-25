@@ -2,8 +2,9 @@
  "meta": {
   "app": "Momoring",
   "language": "zh",
+  "hskVersion": "3.0",
   "scope": "week 4",
-  "version": "2026-12-23",
+  "version": "2026-12-25",
   "nativeLanguages": [
    "ko",
    "en"
@@ -192,7 +193,7 @@
   "zh-w4d4-1": {
    "id": "zh-w4d4-1",
    "hanzi": "北京",
-   "pinyin": "Běijīn",
+   "pinyin": "Běijīng",
    "meaning": {
     "ko": "베이징",
     "en": "Beijing"
@@ -1324,23 +1325,27 @@
          "p": "wǒ"
         },
         {
-         "t": "很",
-         "p": "hěn"
+         "t": "住",
+         "p": "zhù"
         },
         {
-         "t": "累",
-         "p": "lèi"
+         "t": "在",
+         "p": "zài"
+        },
+        {
+         "t": "北京",
+         "p": "běijīng"
         },
         {
          "t": "。",
          "p": ""
         }
        ],
-       "hanzi": "我很累。",
-       "pinyin": "Wǒ hěn lèi.",
+       "hanzi": "我住在北京。",
+       "pinyin": "Wǒ zhù zài běijīng.",
        "meaning": {
-        "ko": "나 피곤해요.",
-        "en": "I am tired."
+        "ko": "저는 베이징에 살아요.",
+        "en": "I live in Beijing."
        },
        "correct": false
       }
@@ -1425,27 +1430,23 @@
          "p": "wǒ"
         },
         {
-         "t": "不",
-         "p": "bù"
+         "t": "是",
+         "p": "shì"
         },
         {
-         "t": "喝",
-         "p": "hē"
-        },
-        {
-         "t": "水",
-         "p": "shuǐ"
+         "t": "老板",
+         "p": "lǎobǎn"
         },
         {
          "t": "。",
          "p": ""
         }
        ],
-       "hanzi": "我不喝水。",
-       "pinyin": "Wǒ bù hē shuǐ.",
+       "hanzi": "我是老板。",
+       "pinyin": "Wǒ shì lǎobǎn.",
        "meaning": {
-        "ko": "저는 물을 안 마셔요.",
-        "en": "I don't drink water."
+        "ko": "저는 사장이에요.",
+        "en": "I am the boss."
        },
        "correct": false
       }
@@ -1531,27 +1532,31 @@
       {
        "tokens": [
         {
-         "t": "我",
-         "p": "wǒ"
+         "t": "这",
+         "p": "zhè"
         },
         {
-         "t": "很",
-         "p": "hěn"
+         "t": "是",
+         "p": "shì"
         },
         {
-         "t": "累",
-         "p": "lèi"
+         "t": "老板",
+         "p": "lǎobǎn"
+        },
+        {
+         "t": "的",
+         "p": "de"
         },
         {
          "t": "。",
          "p": ""
         }
        ],
-       "hanzi": "我很累。",
-       "pinyin": "Wǒ hěn lèi.",
+       "hanzi": "这是老板的。",
+       "pinyin": "Zhè shì lǎobǎn de.",
        "meaning": {
-        "ko": "나 피곤해요.",
-        "en": "I am tired."
+        "ko": "이건 사장님 거예요.",
+        "en": "This is the boss's."
        },
        "correct": false
       }
@@ -1644,31 +1649,43 @@
       {
        "tokens": [
         {
-         "t": "我",
-         "p": "wǒ"
-        },
-        {
          "t": "不",
          "p": "bù"
         },
         {
-         "t": "喝",
-         "p": "hē"
+         "t": "是",
+         "p": "shì"
         },
         {
-         "t": "水",
-         "p": "shuǐ"
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "这",
+         "p": "zhè"
+        },
+        {
+         "t": "是",
+         "p": "shì"
+        },
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "的",
+         "p": "de"
         },
         {
          "t": "。",
          "p": ""
         }
        ],
-       "hanzi": "我不喝水。",
-       "pinyin": "Wǒ bù hē shuǐ.",
+       "hanzi": "不是，这是我的。",
+       "pinyin": "Bù shì, zhè shì wǒ de.",
        "meaning": {
-        "ko": "저는 물을 안 마셔요.",
-        "en": "I don't drink water."
+        "ko": "아니요, 이건 제 거예요.",
+        "en": "No, this is mine."
        },
        "correct": false
       }
@@ -1754,23 +1771,27 @@
          "p": "wǒ"
         },
         {
-         "t": "很",
-         "p": "hěn"
+         "t": "在",
+         "p": "zài"
         },
         {
-         "t": "累",
-         "p": "lèi"
+         "t": "公司",
+         "p": "gōngsī"
+        },
+        {
+         "t": "工作",
+         "p": "gōngzuò"
         },
         {
          "t": "。",
          "p": ""
         }
        ],
-       "hanzi": "我很累。",
-       "pinyin": "Wǒ hěn lèi.",
+       "hanzi": "我在公司工作。",
+       "pinyin": "Wǒ zài gōngsī gōngzuò.",
        "meaning": {
-        "ko": "나 피곤해요.",
-        "en": "I am tired."
+        "ko": "저는 회사에서 일해요.",
+        "en": "I work at a company."
        },
        "correct": false
       }
@@ -1851,31 +1872,39 @@
       {
        "tokens": [
         {
+         "t": "是",
+         "p": "shì"
+        },
+        {
+         "t": "的",
+         "p": "de"
+        },
+        {
+         "t": "，",
+         "p": ""
+        },
+        {
          "t": "我",
          "p": "wǒ"
         },
         {
-         "t": "不",
-         "p": "bù"
+         "t": "是",
+         "p": "shì"
         },
         {
-         "t": "喝",
-         "p": "hē"
-        },
-        {
-         "t": "水",
-         "p": "shuǐ"
+         "t": "日本人",
+         "p": "rìběnrén"
         },
         {
          "t": "。",
          "p": ""
         }
        ],
-       "hanzi": "我不喝水。",
-       "pinyin": "Wǒ bù hē shuǐ.",
+       "hanzi": "是的，我是日本人。",
+       "pinyin": "Shì de, wǒ shì rìběnrén.",
        "meaning": {
-        "ko": "저는 물을 안 마셔요.",
-        "en": "I don't drink water."
+        "ko": "네, 저는 일본 사람이에요.",
+        "en": "Yes, I am Japanese."
        },
        "correct": false
       }
@@ -1965,27 +1994,27 @@
       {
        "tokens": [
         {
-         "t": "我",
-         "p": "wǒ"
+         "t": "再见",
+         "p": "zàijiàn"
         },
         {
-         "t": "很",
-         "p": "hěn"
+         "t": "，",
+         "p": ""
         },
         {
-         "t": "累",
-         "p": "lèi"
+         "t": "老板",
+         "p": "lǎobǎn"
         },
         {
          "t": "。",
          "p": ""
         }
        ],
-       "hanzi": "我很累。",
-       "pinyin": "Wǒ hěn lèi.",
+       "hanzi": "再见，老板。",
+       "pinyin": "Zàijiàn, lǎobǎn.",
        "meaning": {
-        "ko": "나 피곤해요.",
-        "en": "I am tired."
+        "ko": "안녕히 계세요, 사장님.",
+        "en": "Goodbye, boss."
        },
        "correct": false
       }
@@ -2070,31 +2099,39 @@
       {
        "tokens": [
         {
-         "t": "我",
-         "p": "wǒ"
-        },
-        {
          "t": "不",
          "p": "bù"
         },
         {
-         "t": "喝",
-         "p": "hē"
+         "t": "是",
+         "p": "shì"
         },
         {
-         "t": "水",
-         "p": "shuǐ"
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "我",
+         "p": "wǒ"
+        },
+        {
+         "t": "是",
+         "p": "shì"
+        },
+        {
+         "t": "老板",
+         "p": "lǎobǎn"
         },
         {
          "t": "。",
          "p": ""
         }
        ],
-       "hanzi": "我不喝水。",
-       "pinyin": "Wǒ bù hē shuǐ.",
+       "hanzi": "不是，我是老板。",
+       "pinyin": "Bù shì, wǒ shì lǎobǎn.",
        "meaning": {
-        "ko": "저는 물을 안 마셔요.",
-        "en": "I don't drink water."
+        "ko": "아니요, 저는 사장이에요.",
+        "en": "No, I am the boss."
        },
        "correct": false
       }
@@ -2188,27 +2225,43 @@
       {
        "tokens": [
         {
-         "t": "我",
-         "p": "wǒ"
+         "t": "不",
+         "p": "bù"
         },
         {
-         "t": "很",
-         "p": "hěn"
+         "t": "是",
+         "p": "shì"
         },
         {
-         "t": "累",
-         "p": "lèi"
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "这",
+         "p": "zhè"
+        },
+        {
+         "t": "是",
+         "p": "shì"
+        },
+        {
+         "t": "老板",
+         "p": "lǎobǎn"
+        },
+        {
+         "t": "的",
+         "p": "de"
         },
         {
          "t": "。",
          "p": ""
         }
        ],
-       "hanzi": "我很累。",
-       "pinyin": "Wǒ hěn lèi.",
+       "hanzi": "不是，这是老板的。",
+       "pinyin": "Bù shì, zhè shì lǎobǎn de.",
        "meaning": {
-        "ko": "나 피곤해요.",
-        "en": "I am tired."
+        "ko": "아니, 이건 사장님 거예요.",
+        "en": "No, this is the boss's."
        },
        "correct": false
       }
@@ -2269,31 +2322,31 @@
       {
        "tokens": [
         {
-         "t": "我",
-         "p": "wǒ"
-        },
-        {
          "t": "不",
          "p": "bù"
         },
         {
-         "t": "喝",
-         "p": "hē"
+         "t": "要",
+         "p": "yào"
         },
         {
-         "t": "水",
-         "p": "shuǐ"
+         "t": "，",
+         "p": ""
+        },
+        {
+         "t": "谢谢",
+         "p": "xièxie"
         },
         {
          "t": "。",
          "p": ""
         }
        ],
-       "hanzi": "我不喝水。",
-       "pinyin": "Wǒ bù hē shuǐ.",
+       "hanzi": "不要，谢谢。",
+       "pinyin": "Bù yào, xièxie.",
        "meaning": {
-        "ko": "저는 물을 안 마셔요.",
-        "en": "I don't drink water."
+        "ko": "필요 없어요, 고마워요.",
+        "en": "No need, thank you."
        },
        "correct": false
       }
@@ -2578,7 +2631,7 @@
      "audio": "这",
      "blocks": [
       "běn",
-      "gōn",
+      "gōng",
       "zhè"
      ],
      "answer": [
@@ -2595,7 +2648,7 @@
      "type": "pinyin_dictation",
      "audio": "谁",
      "blocks": [
-      "gzuò",
+      "zuò",
       "jī",
       "shéi"
      ],
@@ -2889,7 +2942,7 @@
       },
       {
        "block": "listening",
-       "minutes": 30,
+       "minutes": 20,
        "quizzes": [
         "zh-q0427",
         "zh-q0428",
@@ -3149,7 +3202,7 @@
       {
        "word": "zh-w4d4-1",
        "hanzi": "北京",
-       "pinyin": "Běijīn"
+       "pinyin": "Běijīng"
       },
       {
        "word": "zh-w4d1-3",
@@ -3172,7 +3225,7 @@
      "show": {
       "hanzi": "公"
      },
-     "syllable": "gōn",
+     "syllable": "gōng",
      "options": [
       1,
       2,
@@ -3206,13 +3259,13 @@
      "type": "pinyin_dictation",
      "audio": "工作",
      "blocks": [
-      "gōn",
-      "gsī",
-      "gzuò"
+      "gōng",
+      "sī",
+      "zuò"
      ],
      "answer": [
-      "gōn",
-      "gzuò"
+      "gōng",
+      "zuò"
      ],
      "reveal": {
       "hanzi": "工作",
@@ -3225,7 +3278,7 @@
      "type": "pinyin_dictation",
      "audio": "职员",
      "blocks": [
-      "gzuò",
+      "zuò",
       "yuán",
       "zhí"
      ],
@@ -3381,14 +3434,14 @@
    ],
    "shadowing": {
     "fixed": [
-     "zh-s4d1-1",
-     "zh-s4d1-2",
-     "zh-s4d1-3",
-     "zh-s4d1-4",
      "zh-s4d2-1",
      "zh-s4d2-2",
      "zh-s4d2-3",
-     "zh-s4d2-4"
+     "zh-s4d2-4",
+     "zh-s4d1-1",
+     "zh-s4d1-2",
+     "zh-s4d1-3",
+     "zh-s4d1-4"
     ],
     "redoSlots": 3,
     "maxPerDay": 10,
@@ -3520,7 +3573,7 @@
       },
       {
        "block": "listening",
-       "minutes": 30,
+       "minutes": 20,
        "quizzes": [
         "zh-q0447",
         "zh-q0448",
@@ -3802,7 +3855,7 @@
      "show": {
       "hanzi": "英"
      },
-     "syllable": "Yīn",
+     "syllable": "Yīng",
      "options": [
       1,
       2,
@@ -3857,7 +3910,7 @@
      "blocks": [
       "zhù",
       "shǒu",
-      "gguó"
+      "guó"
      ],
      "answer": [
       "zhù"
@@ -3996,17 +4049,16 @@
    ],
    "shadowing": {
     "fixed": [
+     "zh-s4d3-1",
+     "zh-s4d3-2",
+     "zh-s4d3-3",
      "zh-s4d1-1",
      "zh-s4d1-2",
      "zh-s4d1-3",
      "zh-s4d1-4",
      "zh-s4d2-1",
      "zh-s4d2-2",
-     "zh-s4d2-3",
-     "zh-s4d2-4",
-     "zh-s4d3-1",
-     "zh-s4d3-2",
-     "zh-s4d3-3"
+     "zh-s4d2-3"
     ],
     "redoSlots": 3,
     "maxPerDay": 10,
@@ -4137,7 +4189,7 @@
       },
       {
        "block": "listening",
-       "minutes": 30,
+       "minutes": 20,
        "quizzes": [
         "zh-q0467",
         "zh-q0468",
@@ -4358,7 +4410,7 @@
       {
        "word": "zh-w4d4-1",
        "hanzi": "北京",
-       "pinyin": "Běijīn"
+       "pinyin": "Běijīng"
       },
       {
        "word": "zh-w4d3-1",
@@ -4407,7 +4459,7 @@
       {
        "word": "zh-w4d4-1",
        "hanzi": "北京",
-       "pinyin": "Běijīn"
+       "pinyin": "Běijīng"
       }
      ],
      "answer": 1,
@@ -4454,17 +4506,17 @@
      "type": "pinyin_dictation",
      "audio": "北京",
      "blocks": [
-      "jīn",
+      "jīng",
       "Rì",
       "Běi"
      ],
      "answer": [
       "Běi",
-      "jīn"
+      "jīng"
      ],
      "reveal": {
       "hanzi": "北京",
-      "pinyin": "Běijīn"
+      "pinyin": "Běijīng"
      },
      "xp": 10
     },
@@ -4601,7 +4653,7 @@
       {
        "word": "zh-w4d4-1",
        "hanzi": "北京",
-       "pinyin": "Běijīn"
+       "pinyin": "Běijīng"
       },
       {
        "word": "zh-w4d4-3",
@@ -4628,17 +4680,16 @@
    ],
    "shadowing": {
     "fixed": [
-     "zh-s4d2-1",
-     "zh-s4d2-2",
-     "zh-s4d2-3",
-     "zh-s4d2-4",
-     "zh-s4d3-1",
-     "zh-s4d3-2",
-     "zh-s4d3-3",
      "zh-s4d4-1",
      "zh-s4d4-2",
      "zh-s4d4-3",
-     "zh-s4d4-4"
+     "zh-s4d4-4",
+     "zh-s4d2-4",
+     "zh-s4d2-1",
+     "zh-s4d2-2",
+     "zh-s4d2-3",
+     "zh-s4d3-1",
+     "zh-s4d3-2"
     ],
     "redoSlots": 3,
     "maxPerDay": 10,
@@ -4770,7 +4821,7 @@
       },
       {
        "block": "listening",
-       "minutes": 30,
+       "minutes": 20,
        "quizzes": [
         "zh-q0487",
         "zh-q0488",
@@ -5006,7 +5057,7 @@
       {
        "word": "zh-w4d4-1",
        "hanzi": "北京",
-       "pinyin": "Běijīn"
+       "pinyin": "Běijīng"
       }
      ],
      "answer": 2,
@@ -5035,7 +5086,7 @@
       {
        "word": "zh-w4d4-1",
        "hanzi": "北京",
-       "pinyin": "Běijīn"
+       "pinyin": "Běijīng"
       },
       {
        "word": "zh-w4d1-4",
@@ -5071,7 +5122,7 @@
      "show": {
       "hanzi": "名"
      },
-     "syllable": "mín",
+     "syllable": "míng",
      "options": [
       1,
       2,
@@ -5088,7 +5139,7 @@
      "audio": "手机",
      "blocks": [
       "shǒu",
-      "gzuò",
+      "zuò",
       "jī"
      ],
      "answer": [
@@ -5106,13 +5157,13 @@
      "type": "pinyin_dictation",
      "audio": "名片",
      "blocks": [
-      "gxi",
-      "gpiàn",
-      "mín"
+      "xi",
+      "piàn",
+      "míng"
      ],
      "answer": [
-      "mín",
-      "gpiàn"
+      "míng",
+      "piàn"
      ],
      "reveal": {
       "hanzi": "名片",
@@ -5276,17 +5327,16 @@
    ],
    "shadowing": {
     "fixed": [
-     "zh-s4d3-1",
-     "zh-s4d3-2",
-     "zh-s4d3-3",
-     "zh-s4d4-1",
-     "zh-s4d4-2",
-     "zh-s4d4-3",
-     "zh-s4d4-4",
      "zh-s4d5-1",
      "zh-s4d5-2",
      "zh-s4d5-3",
-     "zh-s4d5-4"
+     "zh-s4d5-4",
+     "zh-s4d3-3",
+     "zh-s4d3-1",
+     "zh-s4d3-2",
+     "zh-s4d4-1",
+     "zh-s4d4-2",
+     "zh-s4d4-3"
     ],
     "redoSlots": 3,
     "maxPerDay": 10,
@@ -5418,7 +5468,7 @@
       },
       {
        "block": "listening",
-       "minutes": 30,
+       "minutes": 20,
        "quizzes": [
         "zh-q0507",
         "zh-q0508",
@@ -5821,55 +5871,20 @@
      ],
      "answer": 1,
      "xp": 10
-    },
-    {
-     "id": "zh-w4d6-match",
-     "type": "match_pairs",
-     "pairs": [
-      {
-       "word": "zh-w4d1-1",
-       "hanzi": "这",
-       "pinyin": "zhè",
-       "meaning": {
-        "ko": "이, 이것",
-        "en": "this"
-       }
-      },
-      {
-       "word": "zh-w4d2-1",
-       "hanzi": "工作",
-       "pinyin": "gōngzuò",
-       "meaning": {
-        "ko": "일, 일하다",
-        "en": "work, to work"
-       }
-      },
-      {
-       "word": "zh-w4d3-1",
-       "hanzi": "日本",
-       "pinyin": "Rìběn",
-       "meaning": {
-        "ko": "일본",
-        "en": "Japan"
-       }
-      }
-     ],
-     "xp": 15
     }
    ],
    "shadowing": {
     "fixed": [
+     "zh-s4d4-4",
      "zh-s4d3-1",
      "zh-s4d3-2",
      "zh-s4d3-3",
      "zh-s4d4-1",
      "zh-s4d4-2",
      "zh-s4d4-3",
-     "zh-s4d4-4",
      "zh-s4d5-1",
      "zh-s4d5-2",
-     "zh-s4d5-3",
-     "zh-s4d5-4"
+     "zh-s4d5-3"
     ],
     "redoSlots": 3,
     "maxPerDay": 10,
@@ -5901,7 +5916,6 @@
        "block": "mini_mock",
        "minutes": 60,
        "quizzes": [
-        "zh-w4d6-match",
         "zh-q0521",
         "zh-q0522",
         "zh-q0523",
@@ -5948,9 +5962,7 @@
        "block": "story_mission",
        "minutes": 60,
        "mission": "zh-m4",
-       "quizzes": [
-        "zh-w4d6-match"
-       ]
+       "quizzes": []
       },
       {
        "block": "review",

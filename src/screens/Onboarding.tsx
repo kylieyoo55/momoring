@@ -11,7 +11,7 @@ import { IMG, ImgKey } from '../images';
 import { useNav } from '../nav';
 import { Level, State, useCourseProgress, useStore } from '../store';
 import { C } from '../theme';
-import { Answer, BAND_LABEL, START_WEEK, bandLabel, maxBand, nextStep, sessionBank } from '../placement';
+import { Answer, BAND_LABEL, bandLabel, maxBand, nextStep, sessionBank, startWeekFor } from '../placement';
 import { BigRound, Card, ExamChip, FlatCTA, FullMascot, Mascot, Option, Progress, RoundIcon, Screen, Tap, say, st, stopAllSpeech } from '../ui';
 import { EXAM_TRACK, ExamTL, hasExamMap } from '../daily';
 
@@ -203,7 +203,7 @@ export function ExamScreen() {
     const g = groups?.find((x) => x.id === group);
     if (!g || !etl) { nav.push({ name: 'levelTest' }); return; }
     set({ level: BAND_TO_LEVEL[g.band], onboarded: true, ...examStart(s, etl, g.band) });
-    setCp({ placementBand: g.band, placementLabel: bandLabel(etl, Math.max(1, g.band), nl), startWeek: START_WEEK[g.band], calib: [], calibAsked: false });
+    setCp({ placementBand: g.band, placementLabel: bandLabel(etl, Math.max(1, g.band), nl), startWeek: startWeekFor(etl, g.band), calib: [], calibAsked: false });
     nav.reset({ name: 'tabs', tab: 'learn' });
   };
   return (
@@ -276,7 +276,7 @@ export function LevelScreen() {
     if (entry === 'some' || entry === 'many') { nav.push({ name: 'levelTest' }); return; }
     const band = 0;
     set({ level: BAND_TO_LEVEL[band], onboarded: true });
-    setCp({ placementBand: band, placementLabel: bandLabel(L.code, band, nl, s.goal === 'exam' ? 'exam' : 'conversation'), startWeek: START_WEEK[band], calib: [], calibAsked: false });
+    setCp({ placementBand: band, placementLabel: bandLabel(L.code, band, nl, s.goal === 'exam' ? 'exam' : 'conversation'), startWeek: startWeekFor(L.code, band), calib: [], calibAsked: false });
     nav.reset({ name: 'tabs', tab: 'learn' });
   };
   return (
@@ -284,7 +284,7 @@ export function LevelScreen() {
       sub={speak ? (ko ? '회화 기준으로 하나를 고르세요' : 'Pick one for conversation') : (ko ? `${s.exam ?? '시험'} 기준으로 하나를 고르세요` : `Pick one for ${s.exam ?? 'the exam'}`)}>
           <Choice on={entry === 'new'} onPress={() => setEntry('new')} img="icon_beginner"
             title={ko ? '처음이에요' : 'I am new'}
-            sub={speak ? (ko ? '인사와 기본 표현부터 시작해요' : 'Start with greetings and basic phrases') : (ko ? '1주차 발음부터 바로 시작해요' : 'Start at week 1 with sounds')} />
+            sub={speak ? (ko ? '성조와 병음, 첫 인사부터 시작해요' : 'Start with tones, pinyin and greetings') : (ko ? '성조와 병음부터 바로 시작해요' : 'Start from tones and pinyin')} />
           {/* exam goal: named by the exam's own levels (HSK 1급 … for Chinese); conversation goal: plain wording */}
           <Choice on={entry === 'some'} onPress={() => setEntry('some')} img="icon_leveltest"
             title={speak ? (ko ? '간단한 대화는 해요' : 'I can have simple chats') : ko ? `${BAND_LABEL[L.code][1]}~${BAND_LABEL[L.code][2]} 정도 알아요` : `I know ${BAND_LABEL[L.code][1]}–${BAND_LABEL[L.code][2]}`}
@@ -384,7 +384,7 @@ export function LevelTestScreen() {
 
   if (step.done) {
     const band = step.band;
-    const week = START_WEEK[band];
+    const week = startWeekFor(L.code, band);
     const label = bandLabel(L.code, band, nl, s.goal === 'exam' ? 'exam' : 'conversation');
     return (
       <View style={{ flex: 1, backgroundColor: C.bg }}>

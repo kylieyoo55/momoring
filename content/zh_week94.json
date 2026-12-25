@@ -2,8 +2,9 @@
  "meta": {
   "app": "Momoring",
   "language": "zh",
+  "hskVersion": "3.0",
   "scope": "week 94",
-  "version": "2026-12-23",
+  "version": "2026-12-25",
   "nativeLanguages": [
    "ko",
    "en"
@@ -1905,11 +1906,7 @@
         },
         {
          "t": "一个",
-         "p": "yí"
-        },
-        {
-         "t": "ge",
-         "p": ""
+         "p": "yí ge"
         },
         {
          "t": "惊喜",
@@ -1920,8 +1917,8 @@
          "p": ""
         }
        ],
-       "hanzi": "是三十周年吗？我们给他们一个ge惊喜。",
-       "pinyin": "Shì sānshí zhōunián ma? wǒmen gěi tāmen yíge jīngxǐ.",
+       "hanzi": "是三十周年吗？我们给他们一个惊喜。",
+       "pinyin": "Shì sānshí zhōunián ma? wǒmen gěi tāmen yí ge jīngxǐ.",
        "meaning": {
         "ko": "30주년이지? 우리가 깜짝 선물 해 드리자.",
         "en": "It's their 30th, right? Let's surprise them."
@@ -3536,7 +3533,7 @@
       },
       {
        "block": "listening",
-       "minutes": 30,
+       "minutes": 20,
        "quizzes": [
         "zh-q13187",
         "zh-q13188",
@@ -4061,14 +4058,14 @@
    ],
    "shadowing": {
     "fixed": [
-     "zh-s94d1-1",
-     "zh-s94d1-2",
-     "zh-s94d1-3",
-     "zh-s94d1-4",
      "zh-s94d2-1",
      "zh-s94d2-2",
      "zh-s94d2-3",
-     "zh-s94d2-4"
+     "zh-s94d2-4",
+     "zh-s94d1-1",
+     "zh-s94d1-2",
+     "zh-s94d1-3",
+     "zh-s94d1-4"
     ],
     "redoSlots": 3,
     "maxPerDay": 10,
@@ -4200,7 +4197,7 @@
       },
       {
        "block": "listening",
-       "minutes": 30,
+       "minutes": 20,
        "quizzes": [
         "zh-q13207",
         "zh-q13208",
@@ -4777,18 +4774,16 @@
    ],
    "shadowing": {
     "fixed": [
+     "zh-s94d3-1",
+     "zh-s94d3-2",
+     "zh-s94d3-3",
+     "zh-s94d3-4",
      "zh-s94d1-1",
      "zh-s94d1-2",
      "zh-s94d1-3",
      "zh-s94d1-4",
      "zh-s94d2-1",
-     "zh-s94d2-2",
-     "zh-s94d2-3",
-     "zh-s94d2-4",
-     "zh-s94d3-1",
-     "zh-s94d3-2",
-     "zh-s94d3-3",
-     "zh-s94d3-4"
+     "zh-s94d2-2"
     ],
     "redoSlots": 3,
     "maxPerDay": 10,
@@ -4920,7 +4915,7 @@
       },
       {
        "block": "listening",
-       "minutes": 30,
+       "minutes": 20,
        "quizzes": [
         "zh-q13227",
         "zh-q13228",
@@ -5435,18 +5430,16 @@
    ],
    "shadowing": {
     "fixed": [
-     "zh-s94d2-1",
-     "zh-s94d2-2",
-     "zh-s94d2-3",
-     "zh-s94d2-4",
-     "zh-s94d3-1",
-     "zh-s94d3-2",
-     "zh-s94d3-3",
-     "zh-s94d3-4",
      "zh-s94d4-1",
      "zh-s94d4-2",
      "zh-s94d4-3",
-     "zh-s94d4-4"
+     "zh-s94d4-4",
+     "zh-s94d2-3",
+     "zh-s94d2-4",
+     "zh-s94d2-1",
+     "zh-s94d2-2",
+     "zh-s94d3-1",
+     "zh-s94d3-2"
     ],
     "redoSlots": 3,
     "maxPerDay": 10,
@@ -5578,7 +5571,7 @@
       },
       {
        "block": "listening",
-       "minutes": 30,
+       "minutes": 20,
        "quizzes": [
         "zh-q13247",
         "zh-q13248",
@@ -6136,18 +6129,16 @@
    ],
    "shadowing": {
     "fixed": [
-     "zh-s94d3-1",
-     "zh-s94d3-2",
-     "zh-s94d3-3",
-     "zh-s94d3-4",
-     "zh-s94d4-1",
-     "zh-s94d4-2",
-     "zh-s94d4-3",
-     "zh-s94d4-4",
      "zh-s94d5-1",
      "zh-s94d5-2",
      "zh-s94d5-3",
-     "zh-s94d5-4"
+     "zh-s94d5-4",
+     "zh-s94d3-3",
+     "zh-s94d3-4",
+     "zh-s94d3-1",
+     "zh-s94d3-2",
+     "zh-s94d4-1",
+     "zh-s94d4-2"
     ],
     "redoSlots": 3,
     "maxPerDay": 10,
@@ -6279,7 +6270,7 @@
       },
       {
        "block": "listening",
-       "minutes": 30,
+       "minutes": 20,
        "quizzes": [
         "zh-q13267",
         "zh-q13268",
@@ -6690,56 +6681,20 @@
      ],
      "answer": 0,
      "xp": 10
-    },
-    {
-     "id": "zh-w94d6-match",
-     "type": "match_pairs",
-     "pairs": [
-      {
-       "word": "zh-w94d1-1",
-       "hanzi": "挑",
-       "pinyin": "tiāo",
-       "meaning": {
-        "ko": "고르다",
-        "en": "pick, choose"
-       }
-      },
-      {
-       "word": "zh-w94d2-1",
-       "hanzi": "周年",
-       "pinyin": "zhōunián",
-       "meaning": {
-        "ko": "주년",
-        "en": "anniversary (years)"
-       }
-      },
-      {
-       "word": "zh-w94d3-1",
-       "hanzi": "母亲节",
-       "pinyin": "Mǔqīnjié",
-       "meaning": {
-        "ko": "어머니날",
-        "en": "Mother's Day"
-       }
-      }
-     ],
-     "xp": 15
     }
    ],
    "shadowing": {
     "fixed": [
+     "zh-s94d4-3",
+     "zh-s94d4-4",
      "zh-s94d3-1",
      "zh-s94d3-2",
      "zh-s94d3-3",
      "zh-s94d3-4",
      "zh-s94d4-1",
      "zh-s94d4-2",
-     "zh-s94d4-3",
-     "zh-s94d4-4",
      "zh-s94d5-1",
-     "zh-s94d5-2",
-     "zh-s94d5-3",
-     "zh-s94d5-4"
+     "zh-s94d5-2"
     ],
     "redoSlots": 3,
     "maxPerDay": 10,
@@ -6771,7 +6726,6 @@
        "block": "mini_mock",
        "minutes": 60,
        "quizzes": [
-        "zh-w94d6-match",
         "zh-q13281",
         "zh-q13282",
         "zh-q13283",
@@ -6818,9 +6772,7 @@
        "block": "story_mission",
        "minutes": 60,
        "mission": "zh-m94",
-       "quizzes": [
-        "zh-w94d6-match"
-       ]
+       "quizzes": []
       },
       {
        "block": "review",
