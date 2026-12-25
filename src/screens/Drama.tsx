@@ -31,7 +31,7 @@ function SceneRow({ i }: { i: number }) {
   const { isAdmin } = useAuth(); // admins can open everything
   const { s } = useStore();
   const nav = useNav();
-  const nl = s.nl ?? 'en', ko = nl === 'ko';
+  const nl = s.nl ?? 'en';
   const sc = DRAMA[i];
   const passed = s.drama.includes(sc.id), open = dramaOpen(i, s.drama, isAdmin);
   return (
@@ -41,10 +41,9 @@ function SceneRow({ i }: { i: number }) {
           <Ionicons name={passed ? 'checkmark' : open ? 'film' : 'lock-closed'} size={22} color={passed ? '#fff' : C.coral} />
         </View>
         <View style={{ flex: 1 }}>
-          <Text style={{ fontSize: 12.5, fontWeight: '700', color: C.coralText }}>{ko ? `상황 ${i + 1}` : `Scene ${i + 1}`}</Text>
+          <Text style={{ fontSize: 12.5, fontWeight: '700', color: C.coralText }}>{sc.sub[nl]}</Text>
           <Text style={{ fontSize: 19, fontWeight: '800', color: C.text, marginTop: 2 }}>{sc.title}</Text>
           <Text style={{ fontSize: 13, color: C.sub, marginTop: 1 }}>{pinyinOf(sc.title)}</Text>
-          <Text style={{ fontSize: 13, color: C.sub, marginTop: 3 }}>{sc.sub[nl]}</Text>
         </View>
         {open ? <Ionicons name="chevron-forward" size={20} color={C.muted} /> : null}
       </View>
@@ -76,7 +75,7 @@ export function DramaScreen() {
               <View style={[st.card, { paddingVertical: 12, paddingHorizontal: 16, flexDirection: 'row', alignItems: 'center', backgroundColor: C.coral }]}>
                 <Ionicons name="play-circle" size={34} color="#fff" style={{ marginRight: 12 }} />
                 <View style={{ flex: 1 }}>
-                  <Text style={{ fontSize: 12.5, fontWeight: '700', color: '#fff' }}>{ko ? `이어서 하기 · 상황 ${next + 1}` : `Continue · Scene ${next + 1}`}</Text>
+                  <Text style={{ fontSize: 12.5, fontWeight: '700', color: '#fff' }}>{ko ? `이어서 하기 · ${DRAMA[next].sub.ko}` : `Continue · ${DRAMA[next].sub.en}`}</Text>
                   <Text numberOfLines={1} style={{ fontSize: 17, fontWeight: '800', color: '#fff', marginTop: 1 }}>{DRAMA[next].title}</Text>
                   <Text numberOfLines={1} style={{ fontSize: 12.5, color: '#fff' }}>{pinyinOf(DRAMA[next].title)}</Text>
                 </View>
