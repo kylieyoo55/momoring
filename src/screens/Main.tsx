@@ -121,7 +121,7 @@ export function HomeScreen() {
         {/* today's lesson: the older single course, only for languages without the daily course */}
         {!hasDaily ? <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={{ paddingHorizontal: 16, paddingVertical: 16 }}>
           <Card style={{ width: 300, padding: 18, marginRight: 12 }}>
-            <Text style={{ fontSize: 14, fontWeight: '600', color: C.text }}>Today's Lesson • {lessonLabel(unit)}</Text>
+            <Text style={{ fontSize: 14, fontWeight: '600', color: C.text }}>Today&apos;s Lesson • {lessonLabel(unit)}</Text>
             <View style={{ alignSelf: 'flex-start', marginTop: 6, backgroundColor: isExam ? '#EDE5FB' : C.coralSoft, borderRadius: 8, paddingHorizontal: 8, paddingVertical: 3 }}>
               <Text style={{ fontSize: 12, fontWeight: '700', color: isExam ? '#7A55D4' : C.coralText }}>{isExam ? `Exam Prep · ${exam}` : 'Speak with Locals'}</Text>
             </View>

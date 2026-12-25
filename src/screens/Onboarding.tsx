@@ -10,7 +10,7 @@ import { useNav } from '../nav';
 import { Level, useCourseProgress, useStore } from '../store';
 import { C } from '../theme';
 import { Answer, BAND_LABEL, START_WEEK, bandLabel, maxBand, nextStep, sessionBank } from '../placement';
-import { BigRound, Card, ExamChip, FlatCTA, FullMascot, Img, Mascot, Option, Progress, RoundIcon, Screen, Tap, say, st, stopAllSpeech } from '../ui';
+import { BigRound, Card, ExamChip, FlatCTA, FullMascot, Mascot, Option, Progress, RoundIcon, Screen, Tap, say, st, stopAllSpeech } from '../ui';
 import { examStartIndex } from '../courses/zh';
 
 function Footer({ children }: { children: React.ReactNode }) {

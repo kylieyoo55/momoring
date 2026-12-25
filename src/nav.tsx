@@ -1,4 +1,4 @@
-import React, { createContext, useContext } from 'react';
+import { createContext, useContext } from 'react';
 
 export type Route =
   | { name: 'native' } | { name: 'language' } | { name: 'goal' } | { name: 'exam' } | { name: 'level' } | { name: 'levelTest' }

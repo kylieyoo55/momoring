@@ -585,7 +585,7 @@ function Builder({ L, nl, chrome, b, B: given, ok, report, next, footer }: P & {
       <Body>
         <MascotHeader {...chrome} img={L.img.peek} />
         <Text style={{ textAlign: 'center', marginTop: 14, fontSize: 15.5, color: C.text }}>{L.buildQ && !B.auto ? L.buildQ[nl] : tr('translate', nl)}</Text>
-        <Text style={{ textAlign: 'center', marginTop: 4, fontSize: 22, fontWeight: '800', color: C.text, paddingHorizontal: 18 }}>"{(B.prompt as G)[nl]}"</Text>
+        <Text style={{ textAlign: 'center', marginTop: 4, fontSize: 22, fontWeight: '800', color: C.text, paddingHorizontal: 18 }}>&quot;{(B.prompt as G)[nl]}&quot;</Text>
         <Card style={{ marginHorizontal: 18, marginTop: 12, padding: 12, minHeight: 74, flexDirection: 'row', flexWrap: 'wrap', alignContent: 'flex-start' }}>
           {sel.map((id) => <Block key={id} text={pool.find((x) => x.id === id)!.t} sub={zh ? pinyin(pool.find((x) => x.id === id)!.t) : undefined} onPress={() => ok === null && setSel(sel.filter((x) => x !== id))} />)}
         </Card>

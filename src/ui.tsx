@@ -1,7 +1,7 @@
 import { Ionicons } from '@expo/vector-icons';
 import * as Speech from 'expo-speech';
 import { LinearGradient } from 'expo-linear-gradient';
-import React, { useEffect, useRef, useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import { Animated, Easing, Image, ImageStyle, Platform, Pressable, StyleProp, StyleSheet, Text, View, ViewStyle } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { IMG, ImgKey } from './images';
@@ -177,7 +177,7 @@ export function Img({ k, width, style, radius = 0, fit = 'cover' }: { k: ImgKey;
 
 /** Mascot with the gentle looping "idle" bob used across the showcase. */
 export function Mascot({ k, width, style, radius = 0, bob = true, fit = 'cover' }: { k: ImgKey; width: number | `${number}%`; style?: StyleProp<ViewStyle>; radius?: number; bob?: boolean; fit?: 'cover' | 'contain' }) {
-  const v = useRef(new Animated.Value(0)).current;
+  const [v] = useState(() => new Animated.Value(0));
   useEffect(() => {
     if (!bob) return;
     const loop = Animated.loop(
@@ -226,7 +226,7 @@ export function FullMascot({ k, maxH }: { k: ImgKey; maxH?: number }) {
 
 /* ---------- buttons ---------- */
 function usePress() {
-  const sc = useRef(new Animated.Value(1)).current;
+  const [sc] = useState(() => new Animated.Value(1));
   const to = (x: number) => Animated.spring(sc, { toValue: x, useNativeDriver: true, speed: 40, bounciness: 6 }).start();
   return { sc, onPressIn: () => to(0.97), onPressOut: () => to(1) };
 }
@@ -288,7 +288,7 @@ export function RoundIcon({ name, onPress, size = 40, color = C.text, bg = '#fff
 
 /* ---------- small pieces ---------- */
 export function Progress({ value, height = 8, track = C.track, style }: { value: number; height?: number; track?: string; style?: StyleProp<ViewStyle> }) {
-  const w = useRef(new Animated.Value(value)).current;
+  const [w] = useState(() => new Animated.Value(value));
   useEffect(() => {
     Animated.timing(w, { toValue: value, duration: 450, easing: Easing.out(Easing.cubic), useNativeDriver: false }).start();
   }, [value, w]);
@@ -357,7 +357,7 @@ export function Block({ text, sub, onPress, used, filled, big }: { text: string;
 export function Wave({ active, flip }: { active?: boolean; flip?: boolean }) {
   const hs = [4, 6, 9, 5, 14, 22, 12, 30, 18, 26, 10, 16, 8, 6, 4];
   const bars = flip ? [...hs].reverse() : hs;
-  const v = useRef(new Animated.Value(0)).current;
+  const [v] = useState(() => new Animated.Value(0));
   useEffect(() => {
     if (!active) { v.setValue(0); return; }
     const l = Animated.loop(Animated.sequence([
@@ -379,7 +379,7 @@ export function Wave({ active, flip }: { active?: boolean; flip?: boolean }) {
 
 /** Big coral round button with an expanding ring (Tap to listen / Tap to speak). */
 export function BigRound({ icon, onPress, active, size = 74 }: { icon: keyof typeof Ionicons.glyphMap; onPress: () => void; active?: boolean; size?: number }) {
-  const ring = useRef(new Animated.Value(0)).current;
+  const [ring] = useState(() => new Animated.Value(0));
   const click = useClick(onPress);
   useEffect(() => {
     const l = Animated.loop(Animated.timing(ring, { toValue: 1, duration: active ? 900 : 1800, useNativeDriver: true }));
