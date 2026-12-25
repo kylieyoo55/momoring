@@ -1,19 +1,21 @@
-// C-Drama conversations: original A/B dialogues (3 lines each) that use the slang, idioms and grammar heard in Chinese dramas.
-// The scenes are written in content/drama and built with `node scripts/build-drama.js`.
+// C-Drama and J-Drama conversations: original A/B dialogues (3 lines each) with the slang, idioms and grammar heard in dramas.
+// The scenes are written in content/drama (node scripts/build-drama.js) and content/ja/drama.txt (node scripts/build-ja.js).
 // Each scene ends with a 15-question quiz; 4 or more wrong keeps the next scene closed.
-import type { G } from './content';
+import type { G, TL } from './content';
 import type { Pack, Quiz, Tok } from './daily';
 import type { Voice } from './googleTts';
-import dramaPack from './packs/drama.json';
+import zhDrama from './packs/drama.json';
+import jaDrama from './packs/drama_ja.json';
 
 export const DRAMA_SIZE = 15;
 export const DRAMA_MAX_WRONG = 3;
 
 /** Drawn faces (src/components/Person.tsx). Each has its own voice, so a woman always sounds like a woman and a man like a man. */
 export type Look = 'longHair' | 'bob' | 'ponytail' | 'mom' | 'shortHair' | 'glasses' | 'boss' | 'dad';
-/** Pinyin of the names in the scenes. */
-export const NAME_PINYIN: Record<string, string> = {
+/** Readings of the names in the scenes. */
+export const NAME_READING: Record<string, string> = {
   小雨: 'Xiǎoyǔ', 佳佳: 'Jiājia', 思思: 'Sīsi', 阿明: 'Ā Míng', 子轩: 'Zǐxuān', 王总: 'Wáng zǒng', 妈妈: 'māma', 爸爸: 'bàba',
+  ゆい: 'Yui', みさき: 'Misaki', さくら: 'Sakura', けんと: 'Kento', はると: 'Haruto', お母さん: 'おかあさん okāsan', お父さん: 'おとうさん otōsan', 部長: 'ぶちょう buchō',
 };
 export const LOOK_VOICE: Record<Look, Voice> = { longHair: 'f1', bob: 'f2', ponytail: 'f3', mom: 'f4', shortHair: 'm1', glasses: 'm2', boss: 'm3', dad: 'm3' };
 
@@ -22,7 +24,7 @@ export type DramaLine = { who: 'A' | 'B'; tokens: Tok[]; meaning: G; note: G; wo
 /** `token` is the word as it stands in the dialogue (放鸽子 → 鸽子). */
 export type DramaWord = { t: string; r: string; m: G; note: G; token: string };
 export type DramaScene = {
-  id: string; title: string; sub: G; cast: Record<'A' | 'B', { name: string; look: Look }>;
+  id: string; title: string; reading?: string; sub: G; cast: Record<'A' | 'B', { name: string; look: Look }>;
   lines: DramaLine[]; words: DramaWord[]; grammar: { key: string; line: number }[];
   orders: { tokens: Tok[]; meaning: G }[];
   /** The first option is the right one; the app shuffles. */
@@ -30,8 +32,15 @@ export type DramaScene = {
   situations: { q: G; answer: string }[];
 };
 
-export const DRAMA = dramaPack.scenes as unknown as DramaScene[];
-export const DRAMA_GRAMMAR = dramaPack.grammar as Record<string, { title: G; text: G }>;
+export type DramaTL = 'zh' | 'ja';
+type DramaSet = { name: string; tts: string; scenes: DramaScene[]; grammar: Record<string, { title: G; text: G }> };
+export const DRAMA: Record<DramaTL, DramaSet> = {
+  zh: { name: 'C-Drama', tts: 'zh-CN', ...(zhDrama as unknown as Pick<DramaSet, 'scenes' | 'grammar'>) },
+  ja: { name: 'J-Drama', tts: 'ja-JP', ...(jaDrama as unknown as Pick<DramaSet, 'scenes' | 'grammar'>) },
+};
+export const hasDrama = (tl: TL | null | undefined): tl is DramaTL => tl === 'zh' || tl === 'ja';
+/** Scene ids differ between the languages (d1 …, j1 …), so an id is enough to know which drama it belongs to. */
+export const dramaTlOf = (id: string): DramaTL => (DRAMA.ja.scenes.some((x) => x.id === id) ? 'ja' : 'zh');
 export const hanziOf = (tokens: Tok[]) => tokens.map((t) => t.t).join('');
 
 const shuffle = <T,>(a: T[]) => { const b = [...a]; for (let i = b.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [b[i], b[j]] = [b[j], b[i]]; } return b; };
@@ -70,8 +79,8 @@ export function dramaQuiz(sc: DramaScene): { pack: Pack; quizzes: Quiz[] } {
     ...shuffle(sc.story).slice(0, 1).map((x): Quiz => ({ id: 'story', type: 'pick', xp: 0, q: x.q, ...mixed(x.opts[0], x.opts.slice(1)) })),
     ...shuffle(sc.situations).slice(0, 1).map((x): Quiz => ({ id: 'situation', type: 'pick', xp: 0, q: x.q, ...mixed(hanzi(x.answer), shuffle(sc.words.filter((w) => w.t !== x.answer)).slice(0, 3).map((w) => hanzi(w.t))) })),
   ];
-  return { pack: { lang: 'zh', weeks: [], words, sentences, grammar: {}, missions: {}, days: [], syl: {} }, quizzes: shuffle(list) };
+  return { pack: { lang: dramaTlOf(sc.id), weeks: [], words, sentences, grammar: {}, missions: {}, days: [], syl: {} }, quizzes: shuffle(list) };
 }
 
 /** Scenes open in order: the first one, then each scene whose previous one is passed. `all` (admins) opens every scene. */
-export const dramaOpen = (i: number, passed: string[], all = false) => all || i === 0 || passed.includes(DRAMA[i - 1].id);
+export const dramaOpen = (tl: DramaTL, i: number, passed: string[], all = false) => all || i === 0 || passed.includes(DRAMA[tl].scenes[i - 1].id);

@@ -1,12 +1,15 @@
 import { Ionicons } from '@expo/vector-icons';
 import { LinearGradient } from 'expo-linear-gradient';
 import React, { useEffect, useMemo, useState } from 'react';
-import { Pressable, ScrollView, Text, View, useWindowDimensions } from 'react-native';
+import { Pressable, ScrollView, Text, View } from 'react-native';
+import { useScreenSize } from '../components/DeviceFrame';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { lessonBuilds } from '../builds';
 import { pinyin } from '../pinyin';
+import { romajiOf } from '../readings';
 import { Build, G, Lang, NL, STEP_KEYS, Unit } from '../content';
 import { useCourse } from '../course';
+import { EXAM_ASK } from '../daily';
 import { tr } from '../i18n';
 import { IMG, ImgKey } from '../images';
 import { Mode, useNav } from '../nav';
@@ -15,6 +18,9 @@ import { useStore } from '../store';
 import { C, shadow } from '../theme';
 import { BigRound, Block, CTA, Card, FullMascot, Hearts, Img, Mascot, Option, Progress, RoundIcon, SpeakerBtn, Wave, say } from '../ui';
 import { pickOthers, shuffle } from './Onboarding';
+
+/** What stands under a word or block: pinyin for Chinese, romaji for Japanese. */
+const under = (code: string, t: string) => (code === 'zh' ? pinyin(t) : code === 'ja' ? romajiOf(t) : undefined);
 
 type Ex = (
   | { k: 'flash'; w: number }
@@ -25,10 +31,13 @@ type Ex = (
   | { k: 'build'; b: number; B?: Build }
   | { k: 'speak'; sp: number }
   | { k: 'match' }
+  | { k: 'exam'; e: number; opts: number[] }
 ) & { u?: number }; // u: the course lesson the question comes from (skip test only)
 
 const wordQ = (w: number): Ex => ({ k: 'word', w, opts: shuffle([w, ...pickOthers(w, 3)]) });
 const listenQ = (a: number): Ex => ({ k: 'listen', a, opts: [0, 1, 2, 3] });
+
+const examQ = (e: number): Ex => ({ k: 'exam', e, opts: shuffle([0, 1, 2, 3]) });
 
 export const SKIP_QUESTIONS = 20;
 export const SKIP_LIVES = 5; // the 5th wrong answer fails the skip test
@@ -58,13 +67,15 @@ function buildItems(step: number, mode: Mode, missed: number[], units: Unit[] | 
     case 2: return [{ k: 'dialogue', opts: [0, 1, 2, 3] }, { k: 'fill' }];
     case 3: return lessonBuilds(L, (units ?? []).slice(0, u)).map((B, b) => ({ k: 'build', b, B }));
     case 4: return [{ k: 'speak', sp: 0 }, { k: 'speak', sp: 1 }];
-    default: return shuffle([listenQ(1), wordQ(0), wordQ(2), wordQ(5), { k: 'build', b: 0 }, { k: 'fill' }, listenQ(3), { k: 'build', b: 1 }]);
+    default: return shuffle([listenQ(1), wordQ(0), wordQ(2), wordQ(5), { k: 'build', b: 0 }, { k: 'fill' }, listenQ(3), { k: 'build', b: 1 },
+      // JLPT lessons: the two written exam questions and one kanji reading
+      ...(L.exam?.length ? [...L.exam.map((_, e) => e).filter((e) => L.exam![e].kind !== 'reading'), ...shuffle(L.exam.map((_, e) => e).filter((e) => L.exam![e].kind === 'reading')).slice(0, 1)].map(examQ) : [])]);
   }
 }
 
 /** Lesson test (step 6): share of correct answers needed to pass. */
 const PASS_PERCENT = 70;
-const XP: Record<Ex['k'], number> = { flash: 0, word: 10, listen: 10, dialogue: 10, fill: 15, build: 15, speak: 15, match: 15 };
+const XP: Record<Ex['k'], number> = { flash: 0, word: 10, listen: 10, dialogue: 10, fill: 15, build: 15, speak: 15, match: 15, exam: 15 };
 
 /* ---------- shared chrome ---------- */
 type Chrome = { label: string; progress: number; lives: number; onClose: () => void };
@@ -226,6 +237,7 @@ export function LessonScreen({ step, mode = 'lesson', target = 0 }: { step: numb
       {ex.k === 'word' && <WordQuiz {...p} w={ex.w} opts={ex.opts} />}
       {ex.k === 'match' && <MatchLesson {...p} />}
       {ex.k === 'listen' && <Listen {...p} a={ex.a} opts={ex.opts} />}
+      {ex.k === 'exam' && <ExamQuestion {...p} e={ex.e} opts={ex.opts} />}
       {ex.k === 'dialogue' && <Dialogue {...p} opts={ex.opts} />}
       {ex.k === 'fill' && <FillBlank {...p} />}
       {ex.k === 'build' && <Builder {...p} b={ex.b} B={ex.B} />}
@@ -442,7 +454,7 @@ function Scene({ L, nl }: { L: Lang; nl: NL }) {
       )}
       <View style={{ position: 'absolute', left: '4%', top: '10%', backgroundColor: '#fff', borderRadius: 14, paddingHorizontal: 12, paddingVertical: 8, minWidth: '38%', maxWidth: '70%', ...shadow }}>
         <Text style={{ fontSize: 19, fontWeight: '700', color: C.text }}>{L.bubble.t}</Text>
-        {L.code === 'zh' && L.bubble.r ? <Text style={{ fontSize: 12.5, color: C.coralText }}>{L.bubble.r}</Text> : null}
+        {(L.code === 'zh' || L.code === 'ja') && L.bubble.r ? <Text style={{ fontSize: 12.5, color: C.coralText }}>{L.bubble.r}</Text> : null}
         <Text style={{ fontSize: 12.5, color: C.sub }}>({L.bubble.m[nl]})</Text>
       </View>
     </View>
@@ -476,9 +488,35 @@ function Dialogue({ L, nl, chrome, opts, ok, report, next, footer }: P & { opts:
           {opts.map((o, k) => (
             <Option key={o} n={k + 1}
               title={L.kana ? L.words[o].t : L.words[o].m[nl]}
-              sub={picked === null ? undefined : L.kana ? L.words[o].m[nl] : L.code === 'zh' && L.words[o].r ? `${L.words[o].t} · ${L.words[o].r}` : L.words[o].t}
+              sub={picked === null ? undefined : L.kana ? L.words[o].m[nl] : (L.code === 'zh' || L.code === 'ja') && L.words[o].r ? `${L.words[o].t} · ${L.words[o].r}` : L.words[o].t}
               state={picked === null ? 'idle' : o === 0 ? 'correct' : picked === o ? 'wrong' : 'dim'}
               onPress={() => { if (picked !== null) return; setPicked(o); report(o === 0, L.words[0].m[nl]); }} />
+          ))}
+        </View>
+      </Body>
+      {footer(<CTA label="Continue" disabled={ok === null} onPress={next} />)}
+    </>
+  );
+}
+
+/* a question in the style of the real exam (JLPT): blank, closest meaning, kanji reading */
+function ExamQuestion({ L, nl, chrome, e, opts, ok, report, next, footer }: P & { e: number; opts: number[] }) {
+  const [picked, setPicked] = useState<number | null>(null);
+  const q = L.exam![e], hide = q.kind === 'reading' && picked === null;
+  return (
+    <>
+      <Body>
+        <MascotHeader {...chrome} img={L.img.peek} />
+        <Text style={{ textAlign: 'center', marginTop: 14, fontSize: 15, color: C.text }}>{EXAM_ASK[q.kind][nl]}</Text>
+        <Card style={{ marginHorizontal: 18, marginTop: 10, marginBottom: 14, padding: 18, alignItems: 'center' }}>
+          <Text style={{ fontSize: q.t.length > 8 ? 21 : 32, fontWeight: '700', color: C.text, textAlign: 'center' }}>{q.t}</Text>
+          {hide ? null : <Text style={{ fontSize: 14, color: C.sub, marginTop: 4, textAlign: 'center' }}>{q.r}</Text>}
+          {picked !== null ? <Text style={{ fontSize: 14, color: C.sub, marginTop: 6, textAlign: 'center' }}>{q.m[nl]}</Text> : null}
+        </Card>
+        <View style={{ paddingHorizontal: 18 }}>
+          {opts.map((o, k) => (
+            <Option key={o} n={k + 1} title={q.opts[o].t} sub={q.opts[o].r} state={picked === null ? 'idle' : o === 0 ? 'correct' : picked === o ? 'wrong' : 'dim'}
+              onPress={() => { if (picked !== null) return; setPicked(o); report(o === 0, q.opts[0].t); }} />
           ))}
         </View>
       </Body>
@@ -533,7 +571,7 @@ function FillBlank({ L, nl, chrome, ok, report, next, footer }: P) {
                 if ('text' in pc) {
                   const t = pc.text;
                   // Rows with a blank ask how it is read, so their Chinese shows no pinyin: it would give the answer away.
-                  const py = L.code === 'zh' && !row.some((x) => 'blank' in x) && !/[a-zA-Zāáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜü]/.test(t) ? pinyin(t) : '';
+                  const py = L.code === 'ja' && !L.kana ? romajiOf(t) : L.code === 'zh' && !row.some((x) => 'blank' in x) && !/[a-zA-Zāáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜü]/.test(t) ? pinyin(t) : '';
                   return (
                     <View key={k} style={{ marginLeft: /^\s/.test(t) ? 8 : 0, marginRight: /\s$/.test(t) ? 8 : 0, alignItems: 'center' }}>
                       {py ? <Text style={{ fontSize: 11.5, color: C.sub }}>{py}</Text> : null}
@@ -563,7 +601,7 @@ function FillBlank({ L, nl, chrome, ok, report, next, footer }: P) {
           {chips.map((c, k) => {
             // a chip can be used as many times as it appears among the chips
             const left = chips.filter((x) => x === c).length - sel.filter((x) => x === c).length;
-            return <Block key={k} text={c} sub={L.code === 'zh' ? pinyin(c) : undefined} big used={left <= 0} onPress={() => ok === null && !full && left > 0 && setSel([...sel, c])} />;
+            return <Block key={k} text={c} sub={L.kana ? undefined : under(L.code, c)} big used={left <= 0} onPress={() => ok === null && !full && left > 0 && setSel([...sel, c])} />;
           })}
         </View>
       </Body>
@@ -578,7 +616,7 @@ function Builder({ L, nl, chrome, b, B: given, ok, report, next, footer }: P & {
   const pool = useMemo(() => shuffle([...B.answer, ...B.extras].map((t, id) => ({ t, id }))), [B]);
   const [sel, setSel] = useState<number[]>([]);
   const join = (ts: string[]) => ts.join(L.code === 'zh' || L.code === 'ja' ? '' : ' ');
-  const zh = L.code === 'zh';
+  const read = (t: string) => (L.kana ? undefined : under(L.code, t));
   const check = () => report(join(sel.map((id) => pool.find((x) => x.id === id)!.t)) === join(B.answer), join(B.answer));
   return (
     <>
@@ -587,10 +625,10 @@ function Builder({ L, nl, chrome, b, B: given, ok, report, next, footer }: P & {
         <Text style={{ textAlign: 'center', marginTop: 14, fontSize: 15.5, color: C.text }}>{L.buildQ && !B.auto ? L.buildQ[nl] : tr('translate', nl)}</Text>
         <Text style={{ textAlign: 'center', marginTop: 4, fontSize: 22, fontWeight: '800', color: C.text, paddingHorizontal: 18 }}>&quot;{(B.prompt as G)[nl]}&quot;</Text>
         <Card style={{ marginHorizontal: 18, marginTop: 12, padding: 12, minHeight: 74, flexDirection: 'row', flexWrap: 'wrap', alignContent: 'flex-start' }}>
-          {sel.map((id) => <Block key={id} text={pool.find((x) => x.id === id)!.t} sub={zh ? pinyin(pool.find((x) => x.id === id)!.t) : undefined} onPress={() => ok === null && setSel(sel.filter((x) => x !== id))} />)}
+          {sel.map((id) => <Block key={id} text={pool.find((x) => x.id === id)!.t} sub={read(pool.find((x) => x.id === id)!.t)} onPress={() => ok === null && setSel(sel.filter((x) => x !== id))} />)}
         </Card>
         <View style={{ flexDirection: 'row', flexWrap: 'wrap', paddingHorizontal: 18, marginTop: 16 }}>
-          {pool.map((x) => <Block key={x.id} text={x.t} sub={zh ? pinyin(x.t) : undefined} filled={sel.includes(x.id)} onPress={() => ok === null && !sel.includes(x.id) && setSel([...sel, x.id])} />)}
+          {pool.map((x) => <Block key={x.id} text={x.t} sub={read(x.t)} filled={sel.includes(x.id)} onPress={() => ok === null && !sel.includes(x.id) && setSel([...sel, x.id])} />)}
         </View>
       </Body>
       {footer(<CTA label="Check / Continue" arrow={false} disabled={!sel.length} onPress={ok === null ? check : next} />)}
@@ -659,7 +697,7 @@ export function CompleteScreen({ xp, acc, step, mode }: { xp: number; acc: numbe
   const { s } = useStore();
   const nav = useNav();
   const ins = useSafeAreaInsets();
-  const { height } = useWindowDimensions();
+  const { height } = useScreenSize();
   const nl = s.nl ?? 'en';
   const { L } = useCourse();
   useEffect(() => { playSfx(acc === 100 ? 'perfect' : 'complete', s.sound); }, []); // eslint-disable-line react-hooks/exhaustive-deps
@@ -693,7 +731,7 @@ export function CompleteScreen({ xp, acc, step, mode }: { xp: number; acc: numbe
             <View key={w.t} style={{ flexDirection: 'row', alignItems: 'center', paddingVertical: 6 }}>
               <View style={{ flex: 1 }}>
                 <Text style={{ fontSize: 18, fontWeight: '700', color: C.text }}>{w.t}</Text>
-                <Text style={{ fontSize: 13, color: C.sub }}>{L.code === 'zh' && w.r ? `${w.r} · ` : ''}{w.m[nl]}</Text>
+                <Text style={{ fontSize: 13, color: C.sub }}>{(L.code === 'zh' || L.code === 'ja') && w.r ? `${w.r} · ` : ''}{w.m[nl]}</Text>
               </View>
               <SpeakerBtn onPress={() => say(w.t, L.tts)} size={32} />
             </View>

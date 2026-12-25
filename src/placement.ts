@@ -242,7 +242,7 @@ export const meaning = (k: Key): G => M[k];
 /** What each band is called in that language's exam world (index = band, 0 = none). */
 export const BAND_LABEL: Record<TL, string[]> = {
   zh: ['처음부터', 'HSK 1급', 'HSK 2급', 'HSK 3급', 'HSK 4급', 'HSK 5급', 'HSK 6급', 'HSK 7급', 'HSK 8급', 'HSK 9급'],
-  ja: ['처음부터', 'JLPT N5', 'JLPT N4', 'JLPT N3', 'JLPT N2', 'JLPT N2+'],
+  ja: ['처음부터', 'JLPT N5', 'JLPT N4', 'JLPT N3', 'JLPT N2', 'JLPT N1'],
   tr: ['처음부터', 'A1', 'A2', 'B1', 'B2', 'B2+'],
   id: ['처음부터', 'BIPA 1', 'BIPA 2', 'BIPA 3', 'BIPA 4', 'BIPA 5'],
   en: ['처음부터', 'TOEIC ~300', 'TOEIC 300–500', 'TOEIC 500–700', 'TOEIC 700–850', 'TOEIC 850+'],

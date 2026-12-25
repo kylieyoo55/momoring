@@ -4,16 +4,16 @@
 import { Ionicons } from '@expo/vector-icons';
 import { LinearGradient } from 'expo-linear-gradient';
 import React, { useEffect, useLayoutEffect, useMemo, useState } from 'react';
-import { Animated, Easing, Pressable, ScrollView, Text, View, useWindowDimensions } from 'react-native';
+import { Animated, Easing, Platform, Pressable, ScrollView, Text, View } from 'react-native';
+import { useScreenSize } from '../components/DeviceFrame';
 import Svg, { Path } from 'react-native-svg';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
-import { G, LANGS, NL } from '../content';
-import { BAND_WEEKS, CHECKPOINTS, Checkpoint, checkpointById, MissionChoice, MissionLine, PDay, PMission, Pack, Quiz, TOTAL_WEEKS, Tok, chapterOf, courseState, daysOfWeek, dayTitle, hskCourse, hskRangeItems, HskChapter, itemsForWeeks, packOf, weekTheme } from '../daily';
+import { G, LANGS, NL, TL } from '../content';
+import { BAND_WEEKS, CHECKPOINTS, Checkpoint, checkpointById, MissionChoice, MissionLine, PDay, PMission, Pack, Quiz, TOTAL_WEEKS, Tok, chapterOf, courseState, daysOfWeek, dayTitle, EXAM_TRACK, examItems, examMap, ExamTL, hasExamMap, HskChapter, itemsForWeeks, packOf, weekTheme } from '../daily';
 import { isOpen } from '../course';
 import { useAuth } from '../lib/auth';
 import { useNav } from '../nav';
 import { bandLabel } from '../placement';
-import { ZH_EXAM } from '../courses/zh';
 import { nextStreak, todayStr, useCourseProgress, useStore } from '../store';
 import { playSfx } from '../sfx';
 import { C, shadow } from '../theme';
@@ -22,28 +22,45 @@ import { shuffle } from './Onboarding';
 import { SYL_AUDIO } from '../packs/sylAudio';
 import { createAudioPlayer } from 'expo-audio';
 import type { Voice } from '../googleTts';
+import { toRomaji } from '../romaji';
 import { registerPlayer } from '../idAudio';
 
 /** A bare syllable: the recorded file when we have it, otherwise the device voice reading a character. */
 export function playSyl(p: Pack, pinyin: string, rate?: number) {
   const file = SYL_AUDIO[pinyin];
   if (file && !rate) { try { const pl = createAudioPlayer(file); registerPlayer(pl); pl.play(); return; } catch { /* fall back */ } }
-  if (p.syl[pinyin]) say(p.syl[pinyin], TTS, rate);
+  if (p.syl[pinyin]) say(p.syl[pinyin], TTS(p), rate);
 }
 
-const TTS = 'zh-CN';
+/** The voice of the course the pack belongs to. */
+const TTS = (p: Pack) => LANGS[p.lang].tts;
 const ko = (nl: NL) => nl === 'ko';
 const stripTone = (p: string) => p.normalize('NFD').replace(/[\u0300-\u036f]/g, '').normalize('NFC');
+
+/** On the web one Japanese font for kana and kanji; otherwise the browser mixes thin and bold letters. Phones pick their own. */
+const JA_FONT = Platform.OS === 'web' ? { fontFamily: '"Yu Gothic UI", "Hiragino Sans", "Noto Sans JP", sans-serif' } : null;
 
 /* ---------- text with romanization underneath (always for zh / ja) ---------- */
 function Han({ text, py, size = 24, tokens, center = true, color = C.text }: { text?: string; py?: string; size?: number; tokens?: Tok[]; center?: boolean; color?: string }) {
   if (tokens) {
+    // Every word is a column of fixed rows, so words and readings stay on straight lines: kana over a kanji word (Japanese), the word, romanization.
+    const cols = tokens.map((t) => {
+      const [, word, mark] = /^(.*?)([、。，．！？!?…」』]*)$/.exec(t.t)!;
+      const kana = /^([\u3040-\u30ff]+) (.+)$/.exec(t.p);
+      return { word: word || t.t, mark: word ? mark : '', over: kana?.[1] ?? '', under: kana?.[2] ?? t.p };
+    });
+    const small = Math.max(11, Math.round(size * 0.5)), tiny = Math.max(10, Math.round(size * 0.45)), kanaRow = cols.some((c) => c.over);
+    const big = { fontSize: size, lineHeight: Math.round(size * 1.4), fontWeight: '700', color, ...(tokens.some((t) => /[\u3040-\u30ff]/.test(t.t)) ? JA_FONT : null) } as const;
     return (
-      <View style={{ flexDirection: 'row', flexWrap: 'wrap', justifyContent: center ? 'center' : 'flex-start', alignItems: 'flex-start' }}>
-        {tokens.map((t, i) => (
-          <View key={i} style={{ alignItems: 'center', marginHorizontal: 2, marginBottom: 4 }}>
-            <Text style={{ fontSize: size, fontWeight: '700', color }}>{t.t}</Text>
-            <Text style={{ fontSize: Math.max(11, size * 0.48), color: C.sub, minHeight: size * 0.6 }}>{t.p}</Text>
+      <View style={{ flexDirection: 'row', flexWrap: 'wrap', justifyContent: center ? 'center' : 'flex-start', alignItems: 'flex-start', columnGap: Math.round(size * 0.35), rowGap: 6 }}>
+        {cols.map((c, i) => (
+          <View key={i} style={{ flexDirection: 'row' }}>
+            <View style={{ alignItems: 'center' }}>
+              {kanaRow ? <Text numberOfLines={1} style={{ fontSize: tiny, lineHeight: tiny + 3, height: tiny + 3, color: C.coralText }}>{c.over}</Text> : null}
+              <Text style={big}>{c.word}</Text>
+              <Text numberOfLines={1} style={{ fontSize: small, lineHeight: small + 5, height: small + 5, color: C.sub }}>{c.under}</Text>
+            </View>
+            {c.mark ? <Text style={[big, { marginTop: kanaRow ? tiny + 3 : 0 }]}>{c.mark}</Text> : null}
           </View>
         ))}
       </View>
@@ -149,7 +166,7 @@ function useSfx() {
 /** Smallest height of a matching card: enough for two lines of characters and their pinyin. */
 const MIN_CARD = 92;
 
-function MatchPairs({ q, nl, locked, onAnswer }: QProps) {
+function MatchPairs({ q, p, nl, locked, onAnswer }: QProps) {
   const pairs = q.pairs as { word: string; hanzi: string; pinyin: string; meaning: G }[];
   const [right] = useState(() => shuffle(pairs.map((_, i) => i)));
   const [sel, setSel] = useState<number | null>(null);
@@ -184,7 +201,7 @@ function MatchPairs({ q, nl, locked, onAnswer }: QProps) {
           </View>
           <View style={{ flex: 1, marginLeft: 6 }}>
             {right.map((i) => (
-              <Tap key={i} onPress={matched.includes(i) ? undefined : () => { pickRight(i); say(pairs[i].hanzi, TTS); }}>
+              <Tap key={i} onPress={matched.includes(i) ? undefined : () => { pickRight(i); say(pairs[i].hanzi, TTS(p)); }}>
                 <View style={cell(false, matched.includes(i), bad === i)}><Han text={pairs[i].hanzi} py={pairs[i].pinyin} size={pairs[i].hanzi.length > 5 ? 19 : pairs[i].hanzi.length > 3 ? 24 : 30} /></View>
               </Tap>
             ))}
@@ -201,7 +218,7 @@ export function QuizView(props: QProps) {
   const [showText, setShowText] = useState(false);
   const sylKey = q.audio_pinyin as string | undefined;
   const audio = (q.audio as string | undefined) ?? (sylKey ? p.syl[sylKey] : undefined);
-  const play = (rate?: number) => { if (sylKey) playSyl(p, sylKey, rate); else if (audio) say(audio, TTS, rate, q.voice as Voice | undefined); };
+  const play = (rate?: number) => { if (sylKey) playSyl(p, sylKey, rate); else if (audio) say(audio, TTS(p), rate, q.voice as Voice | undefined); };
   useEffect(() => { if (audio && q.type !== 'choose_word') play(); }, [q.id]); // eslint-disable-line react-hooks/exhaustive-deps
   const pick = (i: number, ans: number, text: string) => { setPicked(i); onAnswer(i === ans, text); };
   const ans = q.answer as number;
@@ -231,7 +248,7 @@ export function QuizView(props: QProps) {
       return (
         <>
           <Prompt label={ko(nl) ? '알맞은 단어를 고르세요' : 'Choose the word'}><Text style={{ fontSize: 22, fontWeight: '700', color: C.text }}>{m[nl]}</Text></Prompt>
-          <Choices opts={opts.map((o) => ({ title: o.hanzi!, sub: o.pinyin }))} answer={ans} locked={locked} picked={picked} onPick={(i) => { say(opts[i].hanzi!, TTS); pick(i, ans, `${opts[ans].hanzi} ${opts[ans].pinyin}`); }} />
+          <Choices opts={opts.map((o) => ({ title: o.hanzi!, sub: o.pinyin }))} answer={ans} locked={locked} picked={picked} onPick={(i) => { say(opts[i].hanzi!, TTS(p)); pick(i, ans, `${opts[ans].hanzi} ${opts[ans].pinyin}`); }} />
         </>
       );
     }
@@ -282,12 +299,25 @@ export function QuizView(props: QProps) {
         </>
       );
     }
+    case 'kana_reading': { // Japanese: a kanji word and four readings, or a sound and four spellings
+      const w = p.words[q.word as string], o = q.options as string[];
+      return (
+        <>
+          <Prompt label={q.listen ? (ko(nl) ? '듣고 맞는 글자를 고르세요' : 'Listen and pick the spelling') : ko(nl) ? '어떻게 읽을까요?' : 'How is it read?'}>
+            {q.listen ? <BigRound icon="volume-high" onPress={() => play()} size={64} /> : null}
+            {!q.listen || locked ? <Han text={w.hanzi} py={locked ? w.pinyin : undefined} size={34} /> : null}
+            <Text style={{ fontSize: 14, color: C.sub, marginTop: 6 }}>{w.meaning[nl]}</Text>
+          </Prompt>
+          <Choices opts={o.map((x) => ({ title: x, sub: q.listen && !locked ? undefined : toRomaji(x) }))} answer={ans} locked={locked} picked={picked} onPick={(i) => { say(w.hanzi, TTS(p)); pick(i, ans, `${o[ans]} ${toRomaji(o[ans])}`); }} />
+        </>
+      );
+    }
     case 'pinyin_dictation': {
       const blocks = (q.blocks as string[]).map((b) => ({ t: b, p: '' }));
       const rev = q.reveal as { hanzi: string; pinyin: string };
       return (
         <>
-          {listenBox(ko(nl) ? '듣고 병음을 골라 보세요' : 'Listen and build the pinyin')}
+          {listenBox(p.lang === 'ja' ? (ko(nl) ? '듣고 글자를 골라 보세요' : 'Listen and spell it in kana') : ko(nl) ? '듣고 병음을 골라 보세요' : 'Listen and build the pinyin')}
           <Builder blocks={blocks} answer={q.answer as string[]} locked={locked} nl={nl} show={(t) => <Text style={{ fontSize: 18, fontWeight: '600', color: C.text }}>{t.t}</Text>} onDone={(ok) => onAnswer(ok, `${rev.hanzi} ${rev.pinyin}`)} />
           {locked ? <View style={{ marginTop: 10 }}><Han text={rev.hanzi} py={rev.pinyin} size={26} /><Meaning p={p} hanzi={rev.hanzi} nl={nl} /></View> : null}
         </>
@@ -299,9 +329,9 @@ export function QuizView(props: QProps) {
         <>
           <Prompt label={ko(nl) ? '순서대로 문장을 만드세요' : 'Put the words in order'}>
             <Text style={{ fontSize: 19, fontWeight: '700', color: C.text, textAlign: 'center' }}>{(q.prompt as { meaning: G }).meaning[nl]}</Text>
-            <View style={{ marginTop: 8 }}><SpeakerBtn onPress={() => say(s.hanzi, TTS)} /></View>
+            <View style={{ marginTop: 8 }}><SpeakerBtn onPress={() => say(s.hanzi, TTS(p))} /></View>
           </Prompt>
-          <Builder blocks={q.blocks as Tok[]} answer={q.answer as string[]} locked={locked} nl={nl} show={(t) => <><Text style={{ fontSize: 19, fontWeight: '700', color: C.text }}>{t.t}</Text><Text style={{ fontSize: 11, color: C.sub }}>{t.p}</Text></>} onDone={(ok) => { say(s.hanzi, TTS); onAnswer(ok, `${s.hanzi} ${s.pinyin}`); }} />
+          <Builder blocks={q.blocks as Tok[]} answer={q.answer as string[]} locked={locked} nl={nl} show={(t) => <><Text style={{ fontSize: 19, fontWeight: '700', color: C.text }}>{t.t}</Text><Text style={{ fontSize: 11, color: C.sub }}>{t.p}</Text></>} onDone={(ok) => { say(s.hanzi, TTS(p)); onAnswer(ok, `${s.hanzi} ${s.pinyin}`); }} />
         </>
       );
     }
@@ -313,7 +343,7 @@ export function QuizView(props: QProps) {
             <Han tokens={(q.tokens as Tok[]).map((t) => (t.t === '＿＿' ? { t: locked ? opts[ans].hanzi! : '＿＿', p: locked ? opts[ans].pinyin! : '' } : t))} size={24} />
             <Text style={{ color: C.sub, marginTop: 6, textAlign: 'center' }}>{(q.meaning as G)[nl]}</Text>
           </Prompt>
-          <Choices opts={opts.map((o) => ({ title: o.hanzi!, sub: o.pinyin }))} answer={ans} locked={locked} picked={picked} onPick={(i) => { say(s.hanzi, TTS); pick(i, ans, `${opts[ans].hanzi} ${opts[ans].pinyin}`); }} />
+          <Choices opts={opts.map((o) => ({ title: o.hanzi!, sub: o.pinyin }))} answer={ans} locked={locked} picked={picked} onPick={(i) => { say(s.hanzi, TTS(p)); pick(i, ans, `${opts[ans].hanzi} ${opts[ans].pinyin}`); }} />
         </>
       );
     }
@@ -380,7 +410,7 @@ function planDay(p: Pack, d: PDay, track: 'exam' | 'conversation', review: strin
 
 function WordCard({ p, id, nl }: { p: Pack; id: string; nl: NL }) {
   const w = p.words[id];
-  useEffect(() => { say(w.hanzi, TTS); }, [id]); // eslint-disable-line react-hooks/exhaustive-deps
+  useEffect(() => { say(w.hanzi, TTS(p)); }, [id]); // eslint-disable-line react-hooks/exhaustive-deps
   return (
     <Card style={{ padding: 24, alignItems: 'center' }}>
       <Text style={{ fontSize: 13, color: C.coralText, fontWeight: '700' }}>{ko(nl) ? '새 단어' : 'NEW WORD'}</Text>
@@ -388,8 +418,8 @@ function WordCard({ p, id, nl }: { p: Pack; id: string; nl: NL }) {
       <View style={{ marginTop: 10 }}><Han text={w.hanzi} py={w.pinyin} size={44} /></View>
       <Text style={{ fontSize: 20, fontWeight: '600', color: C.text, marginTop: 12 }}>{w.meaning[nl]}</Text>
       <View style={{ flexDirection: 'row', marginTop: 14 }}>
-        <SpeakerBtn onPress={() => say(w.hanzi, TTS)} size={36} />
-        <Pressable onPress={() => say(w.hanzi, TTS, 0.55)} style={{ marginLeft: 14, justifyContent: 'center' }}><Text style={{ color: C.sub }}>🐢 {ko(nl) ? '천천히' : 'Slower'}</Text></Pressable>
+        <SpeakerBtn onPress={() => say(w.hanzi, TTS(p))} size={36} />
+        <Pressable onPress={() => say(w.hanzi, TTS(p), 0.55)} style={{ marginLeft: 14, justifyContent: 'center' }}><Text style={{ color: C.sub }}>🐢 {ko(nl) ? '천천히' : 'Slower'}</Text></Pressable>
       </View>
     </Card>
   );
@@ -402,7 +432,7 @@ function GrammarCard({ p, id, nl }: { p: Pack; id: string; nl: NL }) {
       <Text style={{ fontSize: 13, color: C.coralText, fontWeight: '700' }}>{ko(nl) ? '오늘의 문법' : 'GRAMMAR'}</Text>
       <Text style={{ fontSize: 17, color: C.text, marginTop: 8, lineHeight: 25, fontWeight: '600' }}>{g.text[nl]}</Text>
       {g.examples.map((e) => p.sentences[e] && (
-        <Tap key={e} onPress={() => say(p.sentences[e].hanzi, TTS)} style={{ marginTop: 14 }}>
+        <Tap key={e} onPress={() => say(p.sentences[e].hanzi, TTS(p))} style={{ marginTop: 14 }}>
           <View style={{ backgroundColor: C.ivory, borderRadius: 14, padding: 12, borderWidth: 1, borderColor: C.lineSoft }}>
             <Han tokens={p.sentences[e].tokens} size={20} center={false} />
             <Text style={{ color: C.sub, marginTop: 2 }}>🔊 {p.sentences[e].meaning[nl]}</Text>
@@ -423,7 +453,7 @@ function Meaning({ p, hanzi, nl }: { p: Pack; hanzi: string; nl: NL }) {
 /** About how long a chat line takes to read aloud, so the next speaker waits for it to finish instead of cutting it off. */
 const lineMs = (hanzi: string) => 900 + [...hanzi].length * 330;
 
-function Mission({ m, nl, onDone }: { m: PMission; nl: NL; onDone: (mistakes: number) => void }) {
+function Mission({ m, p, nl, onDone }: { m: PMission; p: Pack; nl: NL; onDone: (mistakes: number) => void }) {
   const [at, setAt] = useState(0);
   const [waiting, setWaiting] = useState(false); // the learner's answer is still being read aloud
   const [log, setLog] = useState<{ me: boolean; line: Omit<MissionLine, 'speaker'> & { speaker?: string } }[]>([]);
@@ -434,7 +464,7 @@ function Mission({ m, nl, onDone }: { m: PMission; nl: NL; onDone: (mistakes: nu
   useEffect(() => {
     if (!step) return;
     if (!('choose' in step)) {
-      const t1 = setTimeout(() => { setLog((l) => [...l, { me: false, line: step }]); say(step.hanzi, TTS); }, 150);
+      const t1 = setTimeout(() => { setLog((l) => [...l, { me: false, line: step }]); say(step.hanzi, TTS(p)); }, 150);
       const t2 = setTimeout(() => setAt((a) => a + 1), 150 + lineMs(step.hanzi));
       return () => { clearTimeout(t1); clearTimeout(t2); };
     }
@@ -451,7 +481,7 @@ function Mission({ m, nl, onDone }: { m: PMission; nl: NL; onDone: (mistakes: nu
           {!x.me ? <SpeakerAvatar name={x.line.speaker || '?'} /> : null}
           <View style={{ flexShrink: 1, alignItems: x.me ? 'flex-end' : 'flex-start' }}>
           <Text style={{ fontSize: 12, color: C.sub, marginBottom: 3 }}>{x.me ? (ko(nl) ? '나' : 'Me') : x.line.speaker}</Text>
-          <Tap onPress={() => say(x.line.hanzi, TTS, 0.85, x.me)}>
+          <Tap onPress={() => say(x.line.hanzi, TTS(p), 0.85, x.me)}>
             <View style={{ backgroundColor: x.me ? '#FCDCD5' : '#fff', borderRadius: 16, padding: 12, ...shadow }}>
               <Han tokens={x.line.tokens} size={19} center={false} />
               <Text style={{ fontSize: 13, color: C.sub, marginTop: 2 }}>{x.line.meaning[nl]}</Text>
@@ -466,7 +496,7 @@ function Mission({ m, nl, onDone }: { m: PMission; nl: NL; onDone: (mistakes: nu
           <Text style={{ fontSize: 14, color: C.text, marginBottom: 8, fontWeight: '600' }}>{ko(nl) ? '뭐라고 답할까요?' : 'What do you say?'}</Text>
           {choice.map((c, i) => (
             <Tap key={`${at}-${i}`} onPress={() => {
-              if (c.correct) { sfx('correct'); setLog((l) => [...l, { me: true, line: c }]); say(c.hanzi, TTS, 0.85, true); setWrong(null); setWaiting(true); setTimeout(() => { setWaiting(false); setAt(at + 1); }, lineMs(c.hanzi)); }
+              if (c.correct) { sfx('correct'); setLog((l) => [...l, { me: true, line: c }]); say(c.hanzi, TTS(p), 0.85, true); setWrong(null); setWaiting(true); setTimeout(() => { setWaiting(false); setAt(at + 1); }, lineMs(c.hanzi)); }
               else { sfx('wrong'); setMiss(miss + 1); setWrong(i); }
             }} style={{ marginBottom: 8 }}>
               <View style={{ backgroundColor: wrong === i ? '#FFF1EF' : '#fff', borderWidth: 1.5, borderColor: wrong === i ? '#F3A9A0' : C.line, borderRadius: 14, padding: 12 }}>
@@ -495,7 +525,7 @@ function Shadowing({ p, ids, redo, nl, onDone }: { p: Pack; ids: string[]; redo:
   const [reps, setReps] = useState(0);
   const [redoUsed, setRedoUsed] = useState(0);
   const s = p.sentences[queue[at]];
-  useEffect(() => { if (s) say(s.hanzi, TTS); }, [at]); // eslint-disable-line react-hooks/exhaustive-deps
+  useEffect(() => { if (s) say(s.hanzi, TTS(p)); }, [at]); // eslint-disable-line react-hooks/exhaustive-deps
   if (!s) return null;
   const rate = (again: boolean) => {
     let q = queue;
@@ -512,10 +542,10 @@ function Shadowing({ p, ids, redo, nl, onDone }: { p: Pack; ids: string[]; redo:
       <View style={{ marginTop: 14 }}><Han tokens={s.tokens} size={26} /></View>
       <Text style={{ textAlign: 'center', color: C.sub, marginTop: 4 }}>{s.meaning[nl]}</Text>
       <View style={{ flexDirection: 'row', justifyContent: 'center', marginTop: 16 }}>
-        <Pressable onPress={() => say(s.hanzi, TTS)} style={{ backgroundColor: C.coralSoft, borderRadius: 12, paddingHorizontal: 14, paddingVertical: 9, marginRight: 8 }}><Text style={{ color: C.coralText, fontWeight: '700' }}>🔊 {ko(nl) ? '듣기' : 'Listen'}</Text></Pressable>
-        <Pressable onPress={() => say(s.hanzi, TTS, 0.55)} style={{ backgroundColor: C.coralSoft, borderRadius: 12, paddingHorizontal: 14, paddingVertical: 9 }}><Text style={{ color: C.coralText, fontWeight: '700' }}>🐢 {ko(nl) ? '천천히' : 'Slow'}</Text></Pressable>
+        <Pressable onPress={() => say(s.hanzi, TTS(p))} style={{ backgroundColor: C.coralSoft, borderRadius: 12, paddingHorizontal: 14, paddingVertical: 9, marginRight: 8 }}><Text style={{ color: C.coralText, fontWeight: '700' }}>🔊 {ko(nl) ? '듣기' : 'Listen'}</Text></Pressable>
+        <Pressable onPress={() => say(s.hanzi, TTS(p), 0.55)} style={{ backgroundColor: C.coralSoft, borderRadius: 12, paddingHorizontal: 14, paddingVertical: 9 }}><Text style={{ color: C.coralText, fontWeight: '700' }}>🐢 {ko(nl) ? '천천히' : 'Slow'}</Text></Pressable>
       </View>
-      <Pressable onPress={() => { setReps(Math.min(2, reps + 1)); say(s.hanzi, TTS); }} style={{ alignSelf: 'center', marginTop: 14, borderWidth: 1.5, borderColor: C.line, borderRadius: 14, paddingHorizontal: 18, paddingVertical: 10 }}>
+      <Pressable onPress={() => { setReps(Math.min(2, reps + 1)); say(s.hanzi, TTS(p)); }} style={{ alignSelf: 'center', marginTop: 14, borderWidth: 1.5, borderColor: C.line, borderRadius: 14, paddingHorizontal: 18, paddingVertical: 10 }}>
         <Text style={{ fontWeight: '700', color: C.text }}>🗣️ {ko(nl) ? `2번 듣고 따라하기 ${reps}/2` : `Listen 2 times & repeat ${reps}/2`}</Text>
       </Pressable>
       <Text style={{ textAlign: 'center', color: C.sub, fontSize: 12.5, marginTop: 14 }}>{ko(nl) ? '내 발음은 어땠나요?' : 'How did it sound?'}</Text>
@@ -536,7 +566,7 @@ export function DailyDayScreen({ id }: { id: string }) {
   const { cp, setCp, tl } = useCourseProgress();
   const nav = useNav();
   const ins = useSafeAreaInsets();
-  const { height } = useWindowDimensions();
+  const { height } = useScreenSize();
   const nl: NL = s.nl ?? 'en';
   const L = LANGS[tl];
   const p = packOf(tl)!;
@@ -629,7 +659,7 @@ export function DailyDayScreen({ id }: { id: string }) {
                   <Text style={{ fontSize: 18, fontWeight: '700', color: C.text }}>{w.hanzi}</Text>
                   <Text style={{ fontSize: 13, color: C.sub }}>{w.pinyin} · {ko(nl) ? w.meaning.ko : w.meaning.en}</Text>
                 </View>
-                <SpeakerBtn onPress={() => say(w.hanzi, TTS)} size={32} />
+                <SpeakerBtn onPress={() => say(w.hanzi, TTS(p))} size={32} />
               </View>
             ))}
           </ScrollView>
@@ -661,7 +691,7 @@ export function DailyDayScreen({ id }: { id: string }) {
         {cur.s.k === 'word' ? <WordCard p={p} id={cur.s.id} nl={nl} /> : null}
         {cur.s.k === 'grammar' ? <GrammarCard p={p} id={cur.s.id} nl={nl} /> : null}
         {cur.s.k === 'quiz' ? <QuizView q={cur.s.q} p={p} nl={nl} locked={!!result} onAnswer={onAnswer(cur.s.q)} /> : null}
-        {cur.s.k === 'mission' ? <Mission m={p.missions[cur.s.id]} nl={nl} onDone={(mistakes) => { setTally((t) => ({ xp: t.xp + 20, right: t.right + (mistakes ? 0 : 1), total: t.total + 1 })); next(); }} /> : null}
+        {cur.s.k === 'mission' ? <Mission p={p} m={p.missions[cur.s.id]} nl={nl} onDone={(mistakes) => { setTally((t) => ({ xp: t.xp + 20, right: t.right + (mistakes ? 0 : 1), total: t.total + 1 })); next(); }} /> : null}
         {cur.s.k === 'shadow' ? <Shadowing p={p} ids={cur.s.ids} redo={cur.s.redo} nl={nl} onDone={() => { setTally((t) => ({ ...t, xp: t.xp + 10 })); next(); }} /> : null}
       </ScrollView>
       {needsNext ? (
@@ -848,11 +878,14 @@ export function WeekPulse({ on, children }: { on: boolean; children: React.React
 const CP_ROW = 128; // vertical distance between the six day nodes of one chapter
 const CP_TOP = 64; // room above the first node for the panda
 // macaron nodes in path order: five lessons, then the crowned test
-export const MAC_IMG = ['mac_1', 'mac_2', 'mac_3', 'mac_4', 'mac_5', 'mac_6'] as const;
+const MACS = { zh: ['mac_1', 'mac_2', 'mac_3', 'mac_4', 'mac_5', 'mac_6'], ja: ['ja_mac_1', 'ja_mac_2', 'ja_mac_3', 'ja_mac_4', 'ja_mac_5', 'ja_mac_6'] } as const;
+/** The macaron of the i-th node; the Japanese ones carry a cherry blossom. */
+export const macImg = (tl: TL | null, i: number) => MACS[tl === 'ja' ? 'ja' : 'zh'][i % 6];
 export const PANDA_W = 58;
 
-/** The cheering panda that stands on your current node, hopping gently. */
+/** The cheering mascot (panda, or Shiba for Japanese) that stands on your current node, hopping gently. */
 export function PandaHop() {
+  const { s } = useStore();
   const [v] = useState(() => new Animated.Value(0));
   const [pop] = useState(() => new Animated.Value(0));
   useEffect(() => {
@@ -867,7 +900,7 @@ export function PandaHop() {
   }, [v, pop]);
   return (
     <Animated.View pointerEvents="none" style={{ transform: [{ scale: pop }, { translateY: v.interpolate({ inputRange: [0, 1], outputRange: [0, -10] }) }] }}>
-      <Img k="panda_cheer" width={PANDA_W} />
+      <Img k={s.tl === 'ja' ? 'ja_shiba_hop' : 'panda_cheer'} width={PANDA_W} />
     </Animated.View>
   );
 }
@@ -906,8 +939,11 @@ function TestRow({ c, st, nl, status: given }: { c: Checkpoint; st?: ReturnType<
 }
 const testsAfter = (wk: number) => CHECKPOINTS.filter((c) => c.hi === wk).sort((a, b) => (a.kind === 'mini' ? -1 : 1) - (b.kind === 'mini' ? -1 : 1));
 
-/* ---------- HSK exam map: the same layout as the daily course (levels > chapters of six lesson nodes, tests between) ---------- */
-const lessonDone = (s: { progress: Record<string, number> }, i: number) => (s.progress[`zh.exam.${ZH_EXAM[i].id}`] ?? 0) >= 6;
+/* ---------- exam map (HSK, JLPT): the same layout as the daily course (levels > chapters of six lesson nodes, tests between) ---------- */
+/** The exam track of the language being learned. */
+const trackOf = (s: { tl: TL | null }) => EXAM_TRACK[examTl(s)];
+const examTl = (s: { tl: TL | null }): ExamTL => (s.tl === 'ja' ? 'ja' : 'zh');
+const lessonDone = (s: { progress: Record<string, number>; tl: TL | null }, i: number) => (s.progress[`${trackOf(s).ck}.${trackOf(s).units[i].id}`] ?? 0) >= 6;
 
 function HskChapterPath({ ch, cur, open, onToggle, nl }: { ch: HskChapter; cur: number; open: boolean; onToggle: () => void; nl: NL }) {
   const { isAdmin } = useAuth(); // admins can open everything
@@ -915,6 +951,7 @@ function HskChapterPath({ ch, cur, open, onToggle, nl }: { ch: HskChapter; cur: 
   const { s, set } = useStore();
   const [w, setW] = useState(0);
   const idxs = Array.from({ length: ch.to - ch.from }, (_, k) => ch.from + k);
+  const { units, ck } = trackOf(s);
   const doneN = idxs.filter((i) => lessonDone(s, i)).length;
   const current = cur >= ch.from && cur < ch.to;
   const H = CP_TOP + idxs.length * CP_ROW + 10;
@@ -941,18 +978,18 @@ function HskChapterPath({ ch, cur, open, onToggle, nl }: { ch: HskChapter; cur: 
           ) : null}
           {w ? idxs.map((i, k) => {
             const pt = pos(k);
-            const done = lessonDone(s, i), lessonOpen = isOpen(ZH_EXAM, i, 'zh.exam', s, isAdmin), isNext = i === cur;
+            const done = lessonDone(s, i), lessonOpen = isOpen(units, i, ck, s, isAdmin), isNext = i === cur;
             return (
-              <Tap key={ZH_EXAM[i].id} onPress={lessonOpen ? () => { set({ unit: { ...s.unit, 'zh.exam': i } }); nav.push({ name: 'path' }); } : undefined} style={{ position: 'absolute', top: pt.y - 42, left: pt.x - 75, width: 150, alignItems: 'center' }}>
+              <Tap key={units[i].id} onPress={lessonOpen ? () => { set({ unit: { ...s.unit, [ck]: i } }); nav.push({ name: 'path' }); } : undefined} style={{ position: 'absolute', top: pt.y - 42, left: pt.x - 75, width: 150, alignItems: 'center' }}>
                 <WeekPulse on={isNext}>
                   <View style={{ opacity: lessonOpen ? 1 : 0.55 }}>
-                    <Img k={MAC_IMG[k % MAC_IMG.length]} width={WM_NODE} />
+                    <Img k={macImg(s.tl, k)} width={WM_NODE} />
                     {done ? <Ionicons name="checkmark-circle" size={26} color={C.green} style={{ position: 'absolute', right: -4, bottom: 0, backgroundColor: '#fff', borderRadius: 13 }} /> : null}
                     {!lessonOpen ? <Ionicons name="lock-closed" size={18} color="#9C918D" style={{ position: 'absolute', right: 0, bottom: 2 }} /> : null}
                   </View>
                 </WeekPulse>
                 {isNext ? <View pointerEvents="none" style={{ position: 'absolute', top: -30, left: (150 - PANDA_W) / 2 }}><PandaHop /></View> : null}
-                <Text numberOfLines={2} style={{ fontSize: 13, fontWeight: isNext ? '800' : '600', color: isNext ? C.coralText : lessonOpen ? C.text : C.sub, textAlign: 'center', marginTop: 2 }}>{isNext ? `${ko(nl) ? '오늘' : 'Today'} · ${ZH_EXAM[i].title[nl]}` : ZH_EXAM[i].title[nl]}</Text>
+                <Text numberOfLines={2} style={{ fontSize: 13, fontWeight: isNext ? '800' : '600', color: isNext ? C.coralText : lessonOpen ? C.text : C.sub, textAlign: 'center', marginTop: 2 }}>{isNext ? `${ko(nl) ? '오늘' : 'Today'} · ${units[i].title[nl]}` : units[i].title[nl]}</Text>
               </Tap>
             );
           }) : null}
@@ -965,7 +1002,7 @@ function HskChapterPath({ ch, cur, open, onToggle, nl }: { ch: HskChapter; cur: 
 function HskCourse({ nl, cur, passed }: { nl: NL; cur: number; passed: string[] }) {
   const { isAdmin } = useAuth(); // admins can open everything
   const { s } = useStore();
-  const levels = hskCourse();
+  const levels = examMap(examTl(s));
   const curLevel = Math.max(0, levels.findIndex((lv) => cur >= lv.from && cur <= lv.to));
   const [expanded, setExpanded] = useState<Record<number, boolean>>({});
   const [chSel, setChSel] = useState<number | null | undefined>(undefined); // chapter start index; undefined = the current chapter
@@ -1043,7 +1080,7 @@ function ChapterPath({ p, st, wk, nl, current, open, onToggle }: { p: Pack; st: 
               <Tap key={x.id} onPress={dayOpen ? () => nav.push({ name: 'day', id: x.id }) : () => nav.push({ name: 'dailySkip', week: wk })} style={{ position: 'absolute', top: pt.y - 42, left: pt.x - 75, width: 150, alignItems: 'center' }}>
                 <WeekPulse on={isNext}>
                   <View style={{ opacity: dayOpen ? 1 : 0.55 }}>
-                    <Img k={MAC_IMG[i % MAC_IMG.length]} width={WM_NODE} />
+                    <Img k={macImg(p.lang, i)} width={WM_NODE} />
                     {done ? <Ionicons name="checkmark-circle" size={26} color={C.green} style={{ position: 'absolute', right: -4, bottom: 0, backgroundColor: '#fff', borderRadius: 13 }} /> : null}
                     {!dayOpen ? <Ionicons name="lock-closed" size={18} color="#9C918D" style={{ position: 'absolute', right: 0, bottom: 2 }} /> : null}
                   </View>
@@ -1065,7 +1102,7 @@ export function HomeRoad({ p, st, nl }: { p: Pack; st: ReturnType<typeof courseS
   const [all, setAll] = useState(false);
   const [open, setOpen] = useState(true);
   const cur = hskCur(s);
-  const hsk = s.goal === 'exam' && s.tl === 'zh' ? hskCourse().flatMap((lv) => lv.chapters).find((ch) => cur >= ch.from && cur < ch.to) : undefined;
+  const hsk = s.goal === 'exam' && hasExamMap(s.tl) ? examMap(s.tl).flatMap((lv) => lv.chapters).find((ch) => cur >= ch.from && cur < ch.to) : undefined;
   const toggle = (
     <Pressable onPress={() => setAll(!all)} accessibilityRole="button" accessibilityState={{ expanded: all }}
       style={{ flexDirection: 'row', alignItems: 'center', justifyContent: 'center', alignSelf: 'center', marginTop: 10, paddingHorizontal: 18, paddingVertical: 10, borderRadius: 20, backgroundColor: C.coralSoft }}>
@@ -1090,7 +1127,7 @@ export function HomeRoad({ p, st, nl }: { p: Pack; st: ReturnType<typeof courseS
 function WeekDays({ p, st, w, nl }: { p: Pack; st: ReturnType<typeof courseState>; w: number; nl: NL }) {
   const nav = useNav();
   const { s } = useStore();
-  const lessonLabels = s.tl === 'zh';
+  const lessonLabels = hasExamMap(s.tl);
   return (
     <View style={{ flexDirection: 'row', justifyContent: 'space-between', marginTop: 12 }}>
       {daysOfWeek(p, w).map((x, _i, all) => {
@@ -1117,8 +1154,10 @@ const FACES = {
   mic: { k: 'mic_zh', w: 76, l: -11, t: -8 },
   tiger: { k: 'tiger_zh', w: 54, l: -4, t: -3 },
 } as const;
-const OTHER_FACES = [FACES.study, FACES.listen, FACES.mic];
+const SHIBAS = [{ k: 'study_ja', w: 54, l: -4, t: 0 }, { k: 'listen_ja', w: 84, l: -15, t: -15 }, { k: 'mic_ja', w: 76, l: -11, t: -8 }] as const;
+const PANDAS = [FACES.study, FACES.listen, FACES.mic];
 export function SpeakerAvatar({ name, me = false }: { name: string; me?: boolean }) {
+  const OTHER_FACES = useStore().s.tl === 'ja' ? SHIBAS : PANDAS;
   const face = me ? FACES.tiger : OTHER_FACES[[...name].reduce((a, c) => a + c.charCodeAt(0), 0) % OTHER_FACES.length];
   const [pop] = useState(() => new Animated.Value(0));
   const [bob] = useState(() => new Animated.Value(0));
@@ -1166,8 +1205,8 @@ function CourseMap({ p, st, nl, home }: { p: Pack; st: ReturnType<typeof courseS
   const [chSel, setChSel] = useState<number | null | undefined>(undefined);
   const chIsOpen = (wk: number) => (chSel === undefined ? wk === cw : chSel === wk);
   const reach = Math.max(...p.weeks, st.openThrough) + WM_SOON;
-  // Exam goal on Chinese: the lesson track (ZH_EXAM) is the source, not the 104-week daily plan.
-  if (s.goal === 'exam' && tl === 'zh') return <HskCourse nl={nl} cur={hskCur(s)} passed={cp.testsPassed} />;
+  // Exam goal on Chinese or Japanese: the exam lesson track is the source, not the 104-week daily plan.
+  if (s.goal === 'exam' && hasExamMap(tl)) return <HskCourse nl={nl} cur={hskCur(s)} passed={cp.testsPassed} />;
   return (
     <View>
       {bands.map(({ b, lo, hi }) => {
@@ -1224,7 +1263,7 @@ function CourseMap({ p, st, nl, home }: { p: Pack; st: ReturnType<typeof courseS
     </View>
   );
 }
-const hskCur = (s: { unit?: Record<string, number> }) => Math.min(s.unit?.['zh.exam'] ?? 0, ZH_EXAM.length - 1);
+const hskCur = (s: { unit?: Record<string, number>; tl: TL | null }) => Math.min(s.unit?.[trackOf(s).ck] ?? 0, trackOf(s).units.length - 1);
 
 export function DailyCourseScreen() {
   const { isAdmin } = useAuth(); // admins can open everything
@@ -1236,17 +1275,17 @@ export function DailyCourseScreen() {
   const p = packOf(tl);
   const st = p ? courseState(p, cp.dayDone, cp.startWeek, cp.skipTo, cp.testsPassed, isAdmin) : null;
   const doneCount = cp.dayDone.length;
-  // Exam goal on Chinese: the lesson track (ZH_EXAM) is the source, not the 104-week daily plan.
-  const examZh = s.goal === 'exam' && tl === 'zh';
-  const examTotal = ZH_EXAM.length;
-  const examDone = Math.min(s.unit?.['zh.exam'] ?? 0, examTotal);
+  // Exam goal on Chinese or Japanese: the exam lesson track is the source, not the 104-week daily plan.
+  const examZh = s.goal === 'exam' && hasExamMap(tl);
+  const examTotal = trackOf(s).units.length;
+  const examDone = Math.min(s.unit?.[trackOf(s).ck] ?? 0, examTotal);
   return (
     <Screen>
       <View style={{ flexDirection: 'row', alignItems: 'center', paddingHorizontal: 18, paddingTop: 6 }}>
         <RoundIcon name="chevron-back" size={36} onPress={nav.back} />
         <View style={{ marginLeft: 10, flex: 1 }}>
           <Text style={{ fontSize: 13, color: C.sub }}>{L.sub} · {s.goal === 'exam' ? (ko(nl) ? '시험 준비' : 'Exam prep') : ko(nl) ? '일상 회화' : 'Conversation'}</Text>
-          <Text style={{ fontSize: 21, fontWeight: '800', color: C.text }}>{s.goal === 'exam' ? (examZh ? (ko(nl) ? 'HSK 시험' : 'HSK exam') : ko(nl) ? '시험 준비 레슨' : 'Exam prep lessons') : ko(nl) ? '회화 레슨' : 'Conversation lessons'}</Text>
+          <Text style={{ fontSize: 21, fontWeight: '800', color: C.text }}>{s.goal === 'exam' ? (examZh ? `${trackOf(s).name} ${ko(nl) ? '시험' : 'exam'}` : ko(nl) ? '시험 준비 레슨' : 'Exam prep lessons') : ko(nl) ? '회화 레슨' : 'Conversation lessons'}</Text>
         </View>
       </View>
       <ScrollView contentContainerStyle={{ padding: 18, paddingBottom: 50 }}>
@@ -1293,7 +1332,7 @@ export function DailySkipScreen({ week }: { week: number }) {
   const { cp, setCp, tl, track } = useCourseProgress();
   const nav = useNav();
   const ins = useSafeAreaInsets();
-  const { height } = useWindowDimensions();
+  const { height } = useScreenSize();
   const nl: NL = s.nl ?? 'en';
   const L = LANGS[tl];
   const p = packOf(tl)!;
@@ -1303,8 +1342,8 @@ export function DailySkipScreen({ week }: { week: number }) {
   const [right, setRight] = useState(0);
   const [picked, setPicked] = useState<number | null>(null);
   const it = items[i];
-  const opts = useMemo(() => (it ? shuffle(it.opts.map((g, k) => ({ g, ok: k === 0 }))) : []), [i]); // eslint-disable-line react-hooks/exhaustive-deps
-  useEffect(() => { if (it?.listen) say(it.t, TTS); }, [i]); // eslint-disable-line react-hooks/exhaustive-deps
+  const opts = useMemo(() => (it ? shuffle(it.opts.map((g, k) => ({ g, sub: it.subs?.[k], ok: k === 0 }))) : []), [i]); // eslint-disable-line react-hooks/exhaustive-deps
+  useEffect(() => { if (it?.listen) say(it.t, L.tts); }, [i]); // eslint-disable-line react-hooks/exhaustive-deps
   const PASS = Math.ceil(items.length * 0.8);
   useLayoutEffect(() => { stopAllSpeech(); }, [i]);
 
@@ -1344,7 +1383,7 @@ export function DailySkipScreen({ week }: { week: number }) {
                   <Text style={{ fontSize: 18, fontWeight: '700', color: C.text }}>{x.t}</Text>
                   <Text style={{ fontSize: 13, color: C.sub }}>{x.r}{x.opts[0] ? ` · ${pick(x.opts[0])}` : ''}</Text>
                 </View>
-                <SpeakerBtn onPress={() => say(x.t, TTS)} size={32} />
+                <SpeakerBtn onPress={() => say(x.t, L.tts)} size={32} />
               </View>
             ))}
           </ScrollView>
@@ -1368,7 +1407,7 @@ export function DailySkipScreen({ week }: { week: number }) {
       <ScrollView contentContainerStyle={{ padding: 22 }}>
         <Text style={{ fontSize: 15, color: C.text, marginBottom: 10, textAlign: 'center' }}>{it.listen ? (ko(nl) ? '듣고 뜻을 고르세요' : 'Listen and choose the meaning') : ko(nl) ? '뜻을 고르세요' : 'Choose the meaning'}</Text>
         <Card style={{ padding: 20, marginBottom: 16, alignItems: 'center' }}>
-          {it.listen ? <BigRound icon="volume-high" onPress={() => say(it.t, TTS)} size={60} /> : null}
+          {it.listen ? <BigRound icon="volume-high" onPress={() => say(it.t, L.tts)} size={60} /> : null}
           {it.listen && picked === null && it.r ? <Text style={{ marginTop: 10, fontSize: 16, color: C.sub, letterSpacing: 0.5 }}>{it.r}</Text> : null}
           {!it.listen || picked !== null ? <View style={{ marginTop: it.listen ? 8 : 0 }}><Han text={it.t} py={it.r} size={it.t.length > 6 ? 22 : 30} /></View> : null}
         </Card>
@@ -1392,14 +1431,14 @@ export function DailyTestScreen({ id }: { id: string }) {
   const c = checkpointById(id)!;
   const goal = s.goal === 'exam' ? 'exam' : 'conversation';
   const [attempt, setAttempt] = useState(0);
-  const items = useMemo(() => shuffle(id.startsWith('hsk-') ? hskRangeItems(c.lo, c.hi + 1) : itemsForWeeks(tl, c.lo, c.hi + 1, 'exam')).slice(0, c.size), [id, attempt]); // eslint-disable-line react-hooks/exhaustive-deps
+  const items = useMemo(() => shuffle(/^(hsk|jlpt)-/.test(id) ? examItems(id.startsWith('jlpt') ? 'ja' : 'zh', c.lo, c.hi + 1) : itemsForWeeks(tl, c.lo, c.hi + 1, 'exam')).slice(0, c.size), [id, attempt]); // eslint-disable-line react-hooks/exhaustive-deps
   const [i, setI] = useState(0);
   const [wrong, setWrong] = useState(0);
   const [missedIds, setMissedIds] = useState<string[]>([]);
   const [picked, setPicked] = useState<number | null>(null);
   const it = items[i];
-  const opts = useMemo(() => (it ? shuffle(it.opts.map((g, k) => ({ g, ok: k === 0 }))) : []), [i, attempt]); // eslint-disable-line react-hooks/exhaustive-deps
-  useEffect(() => { if (it?.listen) say(it.t, TTS); }, [i, attempt]); // eslint-disable-line react-hooks/exhaustive-deps
+  const opts = useMemo(() => (it ? shuffle(it.opts.map((g, k) => ({ g, sub: it.subs?.[k], ok: k === 0 }))) : []), [i, attempt]); // eslint-disable-line react-hooks/exhaustive-deps
+  useEffect(() => { if (it?.listen) say(it.t, L.tts); }, [i, attempt]); // eslint-disable-line react-hooks/exhaustive-deps
   useLayoutEffect(() => { stopAllSpeech(); }, [i]);
   const ok = wrong <= c.maxWrong;
   // save the result once, when the last question is answered
@@ -1452,14 +1491,15 @@ export function DailyTestScreen({ id }: { id: string }) {
         <Text style={{ textAlign: 'center', color: C.sub, fontSize: 13, marginTop: 10 }}>{testTitle(c, tl, nl, goal)} · {i + 1}/{items.length}</Text>
       </View>
       <ScrollView contentContainerStyle={{ padding: 22 }}>
-        <Text style={{ fontSize: 15, color: C.text, marginBottom: 10, textAlign: 'center' }}>{it.listen ? (ko(nl) ? '듣고 뜻을 고르세요' : 'Listen and choose the meaning') : ko(nl) ? '뜻을 고르세요' : 'Choose the meaning'}</Text>
+        <Text style={{ fontSize: 15, color: C.text, marginBottom: 10, textAlign: 'center' }}>{it.ask ? it.ask[nl] : it.listen ? (ko(nl) ? '듣고 뜻을 고르세요' : 'Listen and choose the meaning') : ko(nl) ? '뜻을 고르세요' : 'Choose the meaning'}</Text>
         <Card style={{ padding: 20, marginBottom: 16, alignItems: 'center' }}>
-          {it.listen ? <BigRound icon="volume-high" onPress={() => say(it.t, TTS)} size={60} /> : null}
+          {it.listen ? <BigRound icon="volume-high" onPress={() => say(it.t, L.tts)} size={60} /> : null}
           {it.listen && picked === null && it.r ? <Text style={{ marginTop: 10, fontSize: 16, color: C.sub, letterSpacing: 0.5 }}>{it.r}</Text> : null}
-          {!it.listen || picked !== null ? <View style={{ marginTop: it.listen ? 8 : 0 }}><Han text={it.t} py={it.r} size={it.t.length > 6 ? 22 : 30} /></View> : null}
+          {!it.listen || picked !== null ? <View style={{ marginTop: it.listen ? 8 : 0 }}><Han text={it.t} py={it.hide && picked === null ? undefined : it.r} size={it.t.length > 6 ? 22 : 30} /></View> : null}
+          {it.m && picked !== null ? <Text style={{ marginTop: 8, fontSize: 14, color: C.sub, textAlign: 'center' }}>{it.m[nl]}</Text> : null}
         </Card>
         {opts.map((o, k) => (
-          <Option key={`${attempt}-${i}-${k}`} n={k + 1} title={o.g[nl]} onPress={picked !== null ? undefined : () => {
+          <Option key={`${attempt}-${i}-${k}`} n={k + 1} title={o.g[nl]} sub={o.sub} onPress={picked !== null ? undefined : () => {
             setPicked(k); playSfx(o.ok ? 'correct' : 'wrong', s.sound);
             if (!o.ok) { setWrong(wrong + 1); if (it.wid) setMissedIds([...missedIds, it.wid]); }
           }}

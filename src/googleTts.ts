@@ -14,6 +14,9 @@ export type Voice = 'f1' | 'f2' | 'f3' | 'f4' | 'm1' | 'm2' | 'm3';
 const VOICES: Record<string, Record<Voice, string>> = { 'zh-CN': {
   f1: 'cmn-CN-Wavenet-A', f2: 'cmn-CN-Wavenet-D', f3: 'cmn-CN-Chirp3-HD-Leda', f4: 'cmn-CN-Chirp3-HD-Gacrux',
   m1: 'cmn-CN-Wavenet-C', m2: 'cmn-CN-Wavenet-B', m3: 'cmn-CN-Chirp3-HD-Charon',
+}, 'ja-JP': {
+  f1: 'ja-JP-Wavenet-A', f2: 'ja-JP-Wavenet-B', f3: 'ja-JP-Chirp3-HD-Leda', f4: 'ja-JP-Chirp3-HD-Gacrux',
+  m1: 'ja-JP-Wavenet-C', m2: 'ja-JP-Wavenet-D', m3: 'ja-JP-Chirp3-HD-Charon',
 } };
 
 const cache = new Map<string, Promise<string>>(); // one request per line of text, then the audio is reused

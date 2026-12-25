@@ -13,8 +13,10 @@
     },
     "android": {
       "adaptiveIcon": {
-        "backgroundColor": "#FBE3D9",
-        "foregroundImage": "./assets/android-icon-foreground.png"
+        "backgroundColor": "#F4796B",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
       },
       "predictiveBackGestureEnabled": false,
       "package": "com.momoring.app",

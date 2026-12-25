@@ -1,13 +1,14 @@
 import { Ionicons } from '@expo/vector-icons';
 import React, { useState } from 'react';
-import { ActivityIndicator, KeyboardAvoidingView, Platform, Pressable, ScrollView, Text, TextInput, View, useWindowDimensions } from 'react-native';
+import { ActivityIndicator, KeyboardAvoidingView, Platform, Pressable, ScrollView, Text, TextInput, View } from 'react-native';
+import { useScreenSize } from '../components/DeviceFrame';
 import { LinearGradient } from 'expo-linear-gradient';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import Svg, { Path } from 'react-native-svg';
 import { signInWithApple, signInWithEmail, signInWithGoogle, signUpWithEmail } from '../lib/auth';
 import { C } from '../theme';
 import { CutePanda } from '../components/CutePanda';
-import { CTA, Card, Screen } from '../ui';
+import { CTA, Card, Img, Screen } from '../ui';
 
 /** The official multicolour Google "G". */
 function GoogleLogo({ size = 20 }: { size?: number }) {
@@ -40,7 +41,7 @@ export function LoginScreen() {
   const [busy, setBusy] = useState(false);
   const [msg, setMsg] = useState<{ text: string; ok?: boolean } | null>(null);
   const [heroW, setHeroW] = useState(0);
-  const { height } = useWindowDimensions();
+  const { height } = useScreenSize();
   const ins = useSafeAreaInsets();
   const heroH = Math.round(Math.max(340, Math.min(height * 0.56, 620)));
 
@@ -68,7 +69,10 @@ export function LoginScreen() {
             </View>
           </View>
           <View style={{ marginTop: -34, borderTopLeftRadius: 32, borderTopRightRadius: 32, backgroundColor: C.bg, paddingHorizontal: 22, paddingTop: 18 }}>
-          <Text style={{ fontSize: 30, fontWeight: '800', color: C.text, textAlign: 'center' }}>Momoring</Text>
+          <View style={{ flexDirection: 'row', alignItems: 'center', justifyContent: 'center' }}>
+            <Img k="logo_mark" width={44} style={{ marginRight: 10 }} />
+            <Text style={{ fontSize: 30, fontWeight: '800', color: C.text }}>Momoring</Text>
+          </View>
           <Text style={{ fontSize: 15, color: C.sub, textAlign: 'center', marginTop: 4, marginBottom: 22 }}>Sign in to save your progress · 로그인하고 학습을 저장하세요</Text>
 
           <SocialButton label="Continue with Google" icon={<GoogleLogo />} onPress={() => run(signInWithGoogle)} />

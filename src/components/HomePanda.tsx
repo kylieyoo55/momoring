@@ -1,14 +1,17 @@
-// The home header's panda: waves its arm, blinks, breathes, and lets hearts float up. A tap makes it jump and wave again.
+// The home header's mascot (panda for Chinese, Shiba for Japanese): waves its arm, blinks, breathes, and lets hearts float up. A tap makes it jump and wave again.
 // Three layers of one picture (arm behind, body, closed eyes on top), all the same size, so they line up by themselves.
 import React, { useEffect, useRef, useState } from 'react';
 import { Animated, Easing, Image, Platform, Pressable, StyleSheet } from 'react-native';
 import { Bit, Floaty } from './CutePanda';
 
 const ND = Platform.OS !== 'web'; // the native driver isn't available on web
-export const HOME_PANDA_AR = 740 / 655;
-const ARM = require('../../assets/img/panda_hi_arm.webp');
-const BODY = require('../../assets/img/panda_hi_body.webp');
-const EYES = require('../../assets/img/panda_hi_eyes.webp');
+/** Layers, their proportions, the shoulder the arm turns around, how far it swings, and how wide the mascot may get. */
+const MASCOTS = {
+  zh: { arm: require('../../assets/img/panda_hi_arm.webp'), body: require('../../assets/img/panda_hi_body.webp'), eyes: require('../../assets/img/panda_hi_eyes.webp'), ar: 740 / 655, pivot: '69% 75%', swing: ['-14deg', '13deg'], label: 'Panda', share: 0.56, max: 212 },
+  ja: { arm: require('../../assets/img/shiba_hi_arm.webp'), body: require('../../assets/img/shiba_hi_body.webp'), eyes: require('../../assets/img/shiba_hi_eyes.webp'), ar: 824 / 844, pivot: '74% 78.4%', swing: ['-8deg', '8deg'], label: 'Shiba', share: 0.5, max: 186 },
+};
+export type WavingTL = keyof typeof MASCOTS;
+export const hasWaving = (tl: string): tl is WavingTL => tl in MASCOTS;
 
 const BITS: Bit[] = [
   { icon: 'heart', color: '#FFE1E1', x: 0.02, size: 18, delay: 400, dur: 3000 },
@@ -20,8 +23,9 @@ const to = (v: Animated.Value, toValue: number, duration: number, easing = Easin
 /** Three friendly waves, then back to rest. */
 const waves = (v: Animated.Value) => Animated.sequence([to(v, 1, 220), to(v, -1, 260), to(v, 1, 260), to(v, -1, 260), to(v, 1, 260), to(v, 0, 240)]);
 
-export function HomePanda({ width }: { width: number }) {
-  const h = width / HOME_PANDA_AR;
+/** `space` is the width of the header it stands in. */
+export function HomePanda({ tl, space }: { tl: WavingTL; space: number }) {
+  const M = MASCOTS[tl], width = Math.min(space * M.share, M.max), h = width / M.ar;
   const [enter] = useState(() => new Animated.Value(0));
   const [arm] = useState(() => new Animated.Value(0));
   const [breath] = useState(() => new Animated.Value(0));
@@ -53,7 +57,7 @@ export function HomePanda({ width }: { width: number }) {
 
   const layer = [StyleSheet.absoluteFill, { width, height: h }];
   return (
-    <Pressable onPress={hello} accessibilityRole="image" accessibilityLabel="Panda waving hello" style={{ width, height: h }}>
+    <Pressable onPress={hello} accessibilityRole="image" accessibilityLabel={`${M.label} waving hello`} style={{ width, height: h }}>
       {BITS.map((b, i) => <Floaty key={i} bit={b} w={width} h={h} />)}
       <Animated.View style={{
         width, height: h, transformOrigin: 'bottom',
@@ -65,9 +69,9 @@ export function HomePanda({ width }: { width: number }) {
         ],
       }}>
         {/* turns around the shoulder */}
-        <Animated.Image source={ARM} style={[layer, { transformOrigin: '69% 75%', transform: [{ rotate: arm.interpolate({ inputRange: [-1, 1], outputRange: ['-14deg', '13deg'] }) }] }]} />
-        <Image source={BODY} style={layer} />
-        <Animated.Image source={EYES} style={[layer, { opacity: blink }]} />
+        <Animated.Image source={M.arm} style={[layer, { transformOrigin: M.pivot, transform: [{ rotate: arm.interpolate({ inputRange: [-1, 1], outputRange: M.swing }) }] }]} />
+        <Image source={M.body} style={layer} />
+        <Animated.Image source={M.eyes} style={[layer, { opacity: blink }]} />
       </Animated.View>
     </Pressable>
   );

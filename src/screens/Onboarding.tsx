@@ -1,6 +1,7 @@
 import { Ionicons } from '@expo/vector-icons';
 import React, { useEffect, useLayoutEffect, useMemo, useState } from 'react';
-import { Image, Pressable, ScrollView, StyleSheet, Text, TextInput, View, useWindowDimensions } from 'react-native';
+import { Image, Pressable, ScrollView, StyleSheet, Text, TextInput, View } from 'react-native';
+import { useScreenSize } from '../components/DeviceFrame';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { G, LANGS, LANG_ORDER, Lang, NL, targetsFor } from '../content';
 import { ExamArt, Flag, SpeakArt, Stage, Bubble } from '../art';
@@ -12,7 +13,7 @@ import { Level, State, useCourseProgress, useStore } from '../store';
 import { C } from '../theme';
 import { Answer, BAND_LABEL, START_WEEK, bandLabel, maxBand, nextStep, sessionBank } from '../placement';
 import { BigRound, Card, ExamChip, FlatCTA, FullMascot, Mascot, Option, Progress, RoundIcon, Screen, Tap, say, st, stopAllSpeech } from '../ui';
-import { examStartIndex } from '../courses/zh';
+import { EXAM_TRACK, ExamTL, hasExamMap } from '../daily';
 
 function Footer({ children }: { children: React.ReactNode }) {
   const ins = useSafeAreaInsets();
@@ -119,6 +120,8 @@ export function LanguageScreen() {
 }
 
 /* ---------- 2. Choose Your Goal ---------- */
+/** Levels shown next to the exam's name on the Exam Prep card. */
+const EXAM_RANGE: Record<string, G> = { HSK: { ko: '1–9급', en: '1–9' }, JLPT: { ko: 'N5–N1', en: 'N5–N1' } };
 export function GoalScreen() {
   const { s, set } = useStore();
   const nav = useNav();
@@ -144,7 +147,10 @@ export function GoalScreen() {
             <View style={[st.card, sel(goal === 'exam')]}>
               <ExamArt L={L} />
               <View style={{ padding: 14 }}>
-                <Text style={s2.goalT}>Exam Prep{tr('examPrep', nl)}</Text>
+                <View style={{ flexDirection: 'row', flexWrap: 'wrap', alignItems: 'center' }}>
+                  <Text style={[s2.goalT, { marginRight: 8 }]}>Exam Prep{tr('examPrep', nl)}</Text>
+                  <View pointerEvents="none" style={{ flexDirection: 'row', flexWrap: 'wrap', marginTop: -6 }}>{L.exams.map((x) => <ExamChip key={x.label} label={`${x.label}${EXAM_RANGE[x.label] ? ` · ${EXAM_RANGE[x.label][nl]}` : ''}`} color={x.color} active />)}</View>
+                </View>
                 <Text style={s2.goalS}>{nl === 'ko' ? '시험 종류를 골라요' : 'Choose your exam'}</Text>
               </View>
             </View>
@@ -170,12 +176,16 @@ const EXAM_INFO: Record<string, { ko: string; en: string }> = {
   'TOEIC S&W': { ko: '토익 말하기·쓰기', en: 'TOEIC Speaking & Writing' },
 };
 
-/** Chinese exam goal: start straight at a group of HSK levels, or take the level test. `band` is the placement band to start at. */
-const HSK_GROUPS: { id: string; band: number; img: ImgKey; title: G; sub: G }[] = [
+/** Chinese and Japanese exam goal: start straight at a group of levels, or take the level test. `band` is the placement band to start at. */
+const EXAM_GROUPS: Record<ExamTL, { id: string; band: number; img: ImgKey; title: G; sub: G }[]> = { zh: [
   { id: '1-3', band: 0, img: 'icon_beginner', title: { ko: 'HSK 1–3급', en: 'HSK 1–3' }, sub: { ko: '기초 단어와 문장부터, 1급에서 시작해요', en: 'Basic words and sentences, starting at HSK 1' } },
   { id: '4-6', band: 4, img: 'icon_elementary', title: { ko: 'HSK 4–6급', en: 'HSK 4–6' }, sub: { ko: '중급 단어와 문장으로, 4급에서 시작해요', en: 'Intermediate words and sentences, starting at HSK 4' } },
   { id: '7-9', band: 7, img: 'icon_advanced', title: { ko: 'HSK 7–9급', en: 'HSK 7–9' }, sub: { ko: '고급 표현과 어휘로, 7급에서 시작해요', en: 'Advanced words and expressions, starting at HSK 7' } },
-];
+], ja: [
+  { id: 'n5-n4', band: 0, img: 'icon_beginner', title: { ko: 'JLPT N5–N4', en: 'JLPT N5–N4' }, sub: { ko: '히라가나부터 기초 단어와 문장까지, 처음부터 시작해요', en: 'From hiragana to basic words and sentences' } },
+  { id: 'n3-n2', band: 3, img: 'icon_elementary', title: { ko: 'JLPT N3–N2', en: 'JLPT N3–N2' }, sub: { ko: '중급 단어와 문법으로, N3에서 시작해요', en: 'Intermediate words and grammar, starting at N3' } },
+  { id: 'n1', band: 5, img: 'icon_advanced', title: { ko: 'JLPT N1', en: 'JLPT N1' }, sub: { ko: '고급 표현과 어휘로, N1에서 시작해요', en: 'Advanced words and expressions, N1' } },
+] };
 
 export function ExamScreen() {
   const { s, set } = useStore();
@@ -184,24 +194,25 @@ export function ExamScreen() {
   const nl = s.nl ?? 'en';
   const ko = nl === 'ko';
   const L = LANGS[s.tl ?? 'zh'];
-  const hsk = L.code === 'zh';
+  const etl = hasExamMap(L.code) ? L.code : null;
+  const groups = etl ? EXAM_GROUPS[etl] : null;
   const [exam, setExam] = useState<string | null>(s.exam && L.exams.some((e) => e.label === s.exam) ? s.exam : L.exams.length === 1 ? L.exams[0].label : null);
-  const [group, setGroup] = useState<string | null>(null); // an HSK_GROUPS id, or 'test'
+  const [group, setGroup] = useState<string | null>(null); // an EXAM_GROUPS id, or 'test'
   const finish = () => {
     set({ exam });
-    const g = hsk ? HSK_GROUPS.find((x) => x.id === group) : undefined;
-    if (!g) { nav.push({ name: 'levelTest' }); return; }
-    set({ level: BAND_TO_LEVEL[g.band], onboarded: true, ...hskStart(s, g.band) });
-    setCp({ placementBand: g.band, placementLabel: bandLabel('zh', Math.max(1, g.band), nl), startWeek: START_WEEK[g.band], calib: [], calibAsked: false });
+    const g = groups?.find((x) => x.id === group);
+    if (!g || !etl) { nav.push({ name: 'levelTest' }); return; }
+    set({ level: BAND_TO_LEVEL[g.band], onboarded: true, ...examStart(s, etl, g.band) });
+    setCp({ placementBand: g.band, placementLabel: bandLabel(etl, Math.max(1, g.band), nl), startWeek: START_WEEK[g.band], calib: [], calibAsked: false });
     nav.reset({ name: 'tabs', tab: 'learn' });
   };
   return (
-    <PickScreen L={L} onBack={nav.back} disabled={hsk ? !group : !exam} onNext={finish}
-      title={hsk ? (ko ? '지금 실력이 어느 정도예요?' : 'How much do you know?') : ko ? '어떤 시험을 준비하나요?' : 'Which exam are you preparing for?'}
-      sub={hsk ? (ko ? 'HSK 기준으로 하나를 고르세요' : 'Pick one for HSK') : ko ? '고른 시험에 맞춰 레벨 테스트와 코스를 준비해요' : 'The level test and course follow your exam'}>
-      {hsk ? (
+    <PickScreen L={L} onBack={nav.back} disabled={groups ? !group : !exam} onNext={finish}
+      title={groups ? (ko ? '지금 실력이 어느 정도예요?' : 'How much do you know?') : ko ? '어떤 시험을 준비하나요?' : 'Which exam are you preparing for?'}
+      sub={etl ? (ko ? `${EXAM_TRACK[etl].name} 기준으로 하나를 고르세요` : `Pick one for ${EXAM_TRACK[etl].name}`) : ko ? '고른 시험에 맞춰 레벨 테스트와 코스를 준비해요' : 'The level test and course follow your exam'}>
+      {groups ? (
         <>
-          {HSK_GROUPS.map((g) => <Choice key={g.id} on={group === g.id} onPress={() => setGroup(g.id)} img={g.img} title={g.title[nl]} sub={g.sub[nl]} />)}
+          {groups.map((g) => <Choice key={g.id} on={group === g.id} onPress={() => setGroup(g.id)} img={g.img} title={g.title[nl]} sub={g.sub[nl]} />)}
           <Choice on={group === 'test'} onPress={() => setGroup('test')} img="icon_leveltest"
             title={ko ? '실력을 잘 모르겠어요' : 'I am not sure'} sub={ko ? '레벨 테스트로 맞는 급수를 찾아 드려요' : 'A level test finds the right level for you'} />
         </>
@@ -289,8 +300,11 @@ export function LevelScreen() {
 // Starts at band 2, two right in a band moves up, a miss moves down (see src/placement.ts).
 // Items mix hand-written anchors with items generated from the daily-course content, so a retake differs.
 const BAND_TO_LEVEL: Level[] = ['A1', 'A1', 'A2', 'B1', 'B1', 'C1', 'C1', 'C1', 'C1', 'C1'];
-/** Opens the HSK exam map at the first lesson of `band`. */
-const hskStart = (s: State, band: number) => ({ unit: { ...s.unit, 'zh.exam': examStartIndex(band) }, unlocked: { ...s.unlocked, 'zh.exam': examStartIndex(band) } });
+/** Opens the exam map (HSK, JLPT) at the first lesson of `band`. */
+const examStart = (s: State, tl: ExamTL, band: number) => {
+  const { ck, start } = EXAM_TRACK[tl];
+  return { unit: { ...s.unit, [ck]: start(band) }, unlocked: { ...s.unlocked, [ck]: start(band) } };
+};
 
 /** Which course this test places: exam prep (with the exam's name) or everyday conversation. */
 function TrackBadge({ exam, name, nl }: { exam: boolean; name: string | null; nl: NL }) {
@@ -311,8 +325,9 @@ export function LevelTestScreen() {
   const nl = s.nl ?? 'en';
   const ko = nl === 'ko';
   const L = LANGS[s.tl ?? 'zh'];
-  const { height } = useWindowDimensions();
+  const { height } = useScreenSize();
   const isExam = s.goal === 'exam';
+  const examName = s.exam ?? L.exams[0].label;
   const top = maxBand(L.code, isExam ? 'exam' : 'conversation');
   const bank = useMemo(() => sessionBank(L.code, 8, track, top), [L.code, track, top]);
   const sizes = [0, ...bank.map((b) => b.length)];
@@ -332,8 +347,8 @@ export function LevelTestScreen() {
     // Notice before the test: says what the test does and that it places the learner in the course.
     const bullets = isExam
       ? (ko
-        ? ['약 15문제, 듣고 뜻 고르기', '맞힐수록 어려워져요', '결과로 HSK 단계와 시작 단원을 정해 드려요']
-        : ['About 15 questions, listen and choose the meaning', 'Gets harder as you go right', 'Your result sets your HSK level and starting unit'])
+        ? ['약 15문제, 듣고 뜻 고르기', '맞힐수록 어려워져요', `결과로 ${examName} 단계와 시작 단원을 정해 드려요`]
+        : ['About 15 questions, listen and choose the meaning', 'Gets harder as you go right', `Your result sets your ${examName} level and starting unit`])
       : (ko
         ? ['약 15문제, 듣고 뜻 고르기', '맞힐수록 어려워져요', '결과로 회화 코스의 시작 단원을 정해 드려요']
         : ['About 15 questions, listen and choose the meaning', 'Gets harder as you go right', 'Your result sets where your conversation course starts']);
@@ -348,7 +363,7 @@ export function LevelTestScreen() {
             <Text style={{ fontSize: 26, fontWeight: '800', color: C.coralText, marginTop: 14, textAlign: 'center' }}>{ko ? '먼저 레벨 테스트를 봐요' : 'First, a short level test'}</Text>
             <Text style={{ fontSize: 15, color: C.text, marginTop: 10, textAlign: 'center', lineHeight: 22 }}>
               {isExam
-                ? (ko ? 'HSK 준비 코스는 이 테스트 결과로 시작 위치를 정해요. HSK 단계 중 지금 실력에 맞는 곳부터 시작합니다.' : 'The exam-prep course starts where this test places you, at the HSK level that fits your skill now.')
+                ? (ko ? `${examName} 준비 코스는 이 테스트 결과로 시작 위치를 정해요. ${examName} 단계 중 지금 실력에 맞는 곳부터 시작합니다.` : `The exam-prep course starts where this test places you, at the ${examName} level that fits your skill now.`)
                 : (ko ? '회화 코스의 시작 단원을 정하는 테스트예요.' : 'This test sets where your conversation course starts.')}
             </Text>
           </View>
@@ -379,7 +394,7 @@ export function LevelTestScreen() {
         <Card style={{ marginHorizontal: 22, padding: 20, alignItems: 'center' }}>
           <TrackBadge exam={isExam} name={s.exam} nl={nl} />
           <Text style={{ fontSize: 32, fontWeight: '800', color: C.coralText, marginTop: 10 }}>{label}</Text>
-          <Text style={{ fontSize: 13, color: C.sub, marginTop: 4 }}>{isExam ? (ko ? 'HSK 준비 코스로 시작해요' : 'You will start the exam-prep course') : ko ? '회화 실력은 이 정도 수준이에요' : 'Your conversation level is about this'}</Text>
+          <Text style={{ fontSize: 13, color: C.sub, marginTop: 4 }}>{isExam ? (ko ? `${examName} 준비 코스로 시작해요` : 'You will start the exam-prep course') : ko ? '회화 실력은 이 정도 수준이에요' : 'Your conversation level is about this'}</Text>
           <Text style={{ fontSize: 16, color: C.text, marginTop: 8, fontWeight: '600' }}>{ko ? '이 단원부터 시작해요' : 'Starting from this unit'}</Text>
           <Text style={{ fontSize: 13, color: C.sub, marginTop: 6, textAlign: 'center', lineHeight: 19 }}>
             {week > 1
@@ -388,7 +403,7 @@ export function LevelTestScreen() {
           </Text>
         </Card>
         <View style={{ flex: 1 }} />
-        <Footer><FlatCTA label="Continue" onPress={() => { const ex = s.tl === 'zh' && s.goal === 'exam' ? hskStart(s, band) : {}; set({ level: BAND_TO_LEVEL[band], onboarded: true, ...ex }); setCp({ placementBand: band, placementLabel: label, startWeek: week, calib: [], calibAsked: false }); nav.reset({ name: 'tabs', tab: 'learn' }); }} /></Footer>
+        <Footer><FlatCTA label="Continue" onPress={() => { const ex = hasExamMap(s.tl) && s.goal === 'exam' ? examStart(s, s.tl, band) : {}; set({ level: BAND_TO_LEVEL[band], onboarded: true, ...ex }); setCp({ placementBand: band, placementLabel: label, startWeek: week, calib: [], calibAsked: false }); nav.reset({ name: 'tabs', tab: 'learn' }); }} /></Footer>
       </View>
     );
   }

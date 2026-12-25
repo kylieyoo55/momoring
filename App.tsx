@@ -1,7 +1,8 @@
 import { StatusBar } from 'expo-status-bar';
 import React, { useEffect, useLayoutEffect, useMemo, useState } from 'react';
-import { ActivityIndicator, BackHandler, Platform, View, useWindowDimensions } from 'react-native';
+import { ActivityIndicator, BackHandler, View } from 'react-native';
 import { SafeAreaProvider } from 'react-native-safe-area-context';
+import { DeviceFrame } from './src/components/DeviceFrame';
 import { AuthProvider, useAuth } from './src/lib/auth';
 import { Nav, NavCtx, Route } from './src/nav';
 import { LoginScreen } from './src/screens/Login';
@@ -78,31 +79,17 @@ function Router() {
   return <NavCtx.Provider value={nav}><View style={{ flex: 1 }}>{screen}<ToastHost /></View></NavCtx.Provider>;
 }
 
-/** On a wide web browser (a PC), show the app inside a phone-sized frame instead of stretching it. */
-function PhoneFrame({ children }: { children: React.ReactNode }) {
-  const { width, height } = useWindowDimensions();
-  if (Platform.OS !== 'web' || width < 600) return <>{children}</>;
-  return (
-    <View style={{ flex: 1, backgroundColor: '#E9E4E2', alignItems: 'center', justifyContent: 'center' }}>
-      <View style={{ width: 390, height: Math.min(844, height - 32), borderRadius: 40, overflow: 'hidden', borderWidth: 10, borderColor: '#1F1B1A', backgroundColor: C.bg,
-        shadowColor: '#000', shadowOpacity: 0.25, shadowRadius: 30, shadowOffset: { width: 0, height: 12 } }}>
-        {children}
-      </View>
-    </View>
-  );
-}
-
 export default function App() {
   return (
     <SafeAreaProvider>
-      <PhoneFrame>
+      <DeviceFrame>
         <AuthProvider>
           <StoreProvider>
             <StatusBar style="dark" />
             <Router />
           </StoreProvider>
         </AuthProvider>
-      </PhoneFrame>
+      </DeviceFrame>
     </SafeAreaProvider>
   );
 }

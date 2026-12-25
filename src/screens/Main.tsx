@@ -2,24 +2,26 @@ import { Ionicons } from '@expo/vector-icons';
 import { LinearGradient } from 'expo-linear-gradient';
 import React, { useEffect, useMemo, useRef, useState } from 'react';
 import Svg, { Path } from 'react-native-svg';
-import { Platform, Pressable, ScrollView, Text, TextInput, useWindowDimensions, View } from 'react-native';
+import { Platform, Pressable, ScrollView, Text, TextInput, View } from 'react-native';
+import { useScreenSize } from '../components/DeviceFrame';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { LANGS, Lang, Note, STEP_NAMES, Unit, targetsFor } from '../content';
 import { isOpen, useCourse } from '../course';
-import { chapterOf, courseState, dayTitle, daysOfWeek, packOf } from '../daily';
-import { HomeRoad, MAC_IMG, PANDA_W, PandaHop, WM_NODE, WeekPulse, testTitle } from './Daily';
+import { EXAM_TRACK, chapterOf, courseState, dayTitle, daysOfWeek, hasExamMap, packOf } from '../daily';
+import { HomeRoad, PANDA_W, PandaHop, WM_NODE, WeekPulse, macImg, testTitle } from './Daily';
 import { START_WEEK, bandLabel, maxBand } from '../placement';
 import { buildChapters, chapterIndexOf } from '../hskChapters';
 import { signOut, useAuth } from '../lib/auth';
 import { supabase } from '../lib/supabase';
 import { tr } from '../i18n';
-import { pinyinOf } from '../readings';
+import { readingOf } from '../readings';
+import { DRAMA, hasDrama } from '../drama';
 import { Tab, useNav } from '../nav';
 import { playSfx } from '../sfx';
 import { isPlaced, todayIdx, useCourseProgress, useDisplayName, useStore } from '../store';
 import { C, shadow } from '../theme';
 import { ExamArt, Flag, Stage } from '../art';
-import { HomePanda } from '../components/HomePanda';
+import { HomePanda, hasWaving } from '../components/HomePanda';
 import { IMG } from '../images';
 import { CTA, Card, ExamChip, Img, Mascot, Progress, RoundIcon, Screen, SpeakerBtn, Tap, say, st } from '../ui';
 
@@ -31,7 +33,7 @@ export function TabBar({ tab }: { tab: Tab }) {
   const items: { k: Tab; label: string; icon: keyof typeof Ionicons.glyphMap }[] = [
     { k: 'learn', label: 'Learn', icon: 'home' },
     { k: 'review', label: 'Review', icon: 'book' },
-    ...(s.tl === 'zh' ? [{ k: 'drama' as const, label: 'C-Drama', icon: 'film' as const }] : []), // Chinese only
+    ...(hasDrama(s.tl) ? [{ k: 'drama' as const, label: DRAMA[s.tl].name, icon: 'film' as const }] : []), // Chinese and Japanese
     { k: 'tryout', label: 'Tryout', icon: 'trophy' },
     { k: 'profile', label: 'Profile', icon: 'person' },
   ];
@@ -52,6 +54,8 @@ export function TabBar({ tab }: { tab: Tab }) {
 }
 
 const HELLO_SHADOW = { textShadowColor: 'rgba(160,50,40,0.35)', textShadowRadius: 8 };
+/** Font size that fits "name!" on one line (adjustsFontSizeToFit does nothing on the web). Latin letters are narrower than Hangul, kana and Chinese. */
+const nameSize = (name: string, w: number) => Math.max(15, Math.min(32, Math.floor(w / ([...name].reduce((a, c) => a + (c.charCodeAt(0) < 0x1100 ? 0.72 : 1), 0) + 0.4))));
 const DAYS = ['M', 'T', 'W', 'T', 'F', 'S', 'S'];
 const Avatar = ({ name }: { name: string }) => (
   <View style={{ width: 38, height: 38, borderRadius: 19, backgroundColor: '#FCE2C4', alignItems: 'center', justifyContent: 'center' }}>
@@ -68,19 +72,19 @@ export function HomeScreen() {
   const { cp, setCp, track } = useCourseProgress();
   const nav = useNav();
   const ins = useSafeAreaInsets();
-  const { width: winW } = useWindowDimensions();
+  const { width: winW } = useScreenSize();
   const nl = s.nl ?? 'en';
-  const { L, units, unit, u, done } = useCourse();
+  const { L, units, unit, u, ck, done } = useCourse();
   const nextUnit = units && u + 1 < units.length ? units[u + 1] : null;
   const t = todayIdx();
   const isExam = s.goal === 'exam';
   const exam = s.exam ?? L.exams[0].label;
   // Languages with a daily course show only that course card and its map.
   const hasDaily = !!packOf(s.tl);
-  // The HSK exam course is its own lesson track: the course card opens the HSK lesson, or the next one once it is finished.
-  const hskHome = isExam && s.tl === 'zh' && !!unit;
+  // The HSK and JLPT exam course is its own lesson track: the course card opens its lesson, or the next one once it is finished.
+  const hskHome = isExam && hasExamMap(s.tl) && !!unit;
   const startHsk = () => {
-    if (done >= 6 && nextUnit) set({ unit: { ...s.unit, 'zh.exam': u + 1 } });
+    if (done >= 6 && nextUnit) set({ unit: { ...s.unit, [ck]: u + 1 } });
     nav.push({ name: 'path' });
   };
   const week = s.weekXp;
@@ -89,10 +93,10 @@ export function HomeScreen() {
       <ScrollView contentContainerStyle={{ paddingBottom: 24 }} showsVerticalScrollIndicator={false}>
         {/* hero */}
         <LinearGradient colors={[C.headerFrom, C.headerTo]} style={{ paddingTop: ins.top, borderBottomLeftRadius: 28, borderBottomRightRadius: 28, overflow: 'hidden' }}>
-          {L.img.home === 'zh_home_3d' ? (
-            // Chinese: the waving panda stands on the right, the greeting has the left side to itself.
+          {hasWaving(L.code) ? (
+            // Chinese and Japanese: the waving mascot stands on the right, the greeting has the left side to itself.
             <View onLayout={(e) => setHeroW(e.nativeEvent.layout.width)} style={{ width: '100%', height: 206 }}>
-              {heroW > 0 ? <View style={{ position: 'absolute', right: 6, bottom: 0 }}><HomePanda width={Math.min(heroW * 0.56, 212)} /></View> : null}
+              {heroW > 0 ? <View style={{ position: 'absolute', right: 6, bottom: 0 }}><HomePanda tl={L.code} space={heroW} /></View> : null}
             </View>
           ) : (
             <Mascot k={L.img.home} width={Math.min(winW, 640)} bob={false} style={{ marginTop: L.img.home === 'zh_home_wide' ? -6 : -30 }} />
@@ -105,10 +109,10 @@ export function HomeScreen() {
             </View>
             <Avatar name={displayName} />
           </View>
-          {L.img.home === 'zh_home_3d' ? (
+          {hasWaving(L.code) ? (
             <View pointerEvents="none" style={{ position: 'absolute', left: 20, bottom: 46, width: Math.max(0, heroW * 0.42 - 16) }}>
-              <Text style={{ color: '#fff', fontSize: 32, fontWeight: '800', ...HELLO_SHADOW }}>{L.hello},</Text>
-              <Text numberOfLines={1} adjustsFontSizeToFit style={{ color: '#fff', fontSize: 32, fontWeight: '800', ...HELLO_SHADOW }}>{displayName}!</Text>
+              <Text numberOfLines={1} adjustsFontSizeToFit style={{ color: '#fff', fontSize: nameSize(L.hello, heroW * 0.42 - 16), fontWeight: '800', ...HELLO_SHADOW }}>{L.hello},</Text>
+              <Text numberOfLines={1} adjustsFontSizeToFit style={{ color: '#fff', fontSize: nameSize(displayName, heroW * 0.42 - 16), fontWeight: '800', ...HELLO_SHADOW }}>{displayName}!</Text>
             </View>
           ) : (
             <Text style={{ position: 'absolute', left: 20, bottom: 54, color: '#fff', fontSize: 34, fontWeight: '800', ...HELLO_SHADOW }}>
@@ -201,7 +205,7 @@ export function HomeScreen() {
               <Card style={{ marginHorizontal: 16, marginTop: 14, padding: 14 }}>
                 <View style={{ flexDirection: 'row', alignItems: 'center' }}>
                   <View style={{ flex: 1 }}>
-                    <Text style={{ fontSize: 19, fontWeight: '800', color: C.text }} numberOfLines={1}>{ko ? (track === 'exam' ? 'HSK 준비 코스' : '일상회화 코스') : (track === 'exam' ? 'Exam prep course' : 'Conversation course')}</Text>
+                    <Text style={{ fontSize: 19, fontWeight: '800', color: C.text }} numberOfLines={1}>{ko ? (track === 'exam' ? `${hasExamMap(s.tl) ? EXAM_TRACK[s.tl].name : exam} 준비 코스` : '일상회화 코스') : (track === 'exam' ? 'Exam prep course' : 'Conversation course')}</Text>
                     <Text style={{ fontSize: 14, color: C.sub, marginTop: 2 }} numberOfLines={1}>{hskHome ? `${lessonLabel(unit)} · ${unit!.title[nl]}` : nx ? `${chapterOf(pk, nx.id, nl)} · ${dayTitle(nx, nl)}` : ko ? '열린 단원을 복습해요' : 'Review the units you have opened'}</Text>
                   </View>
                   {cp.placementLabel ? <View style={{ backgroundColor: C.coralSoft, borderRadius: 10, paddingHorizontal: 9, paddingVertical: 4 }}><Text style={{ color: C.coralText, fontWeight: '700', fontSize: 12 }}>{cp.placementLabel}</Text></View> : null}
@@ -210,6 +214,13 @@ export function HomeScreen() {
                   <Progress value={hskHome ? done / 6 : wd / 7} style={{ flex: 1 }} />
                   <Text style={{ marginLeft: 8, color: C.sub, fontSize: 12.5 }}>{hskHome ? `${done}/6` : `${wd}/7`}</Text>
                 </View>
+                {/* Japanese conversation: the letters are lessons of their own */}
+                {s.tl === 'ja' && !isExam ? (
+                  <Pressable onPress={() => nav.push({ name: 'path' })} style={{ flexDirection: 'row', alignSelf: 'flex-start', alignItems: 'center', backgroundColor: C.coralSoft, borderRadius: 12, paddingHorizontal: 11, paddingVertical: 6, marginBottom: 10 }}>
+                    <Text style={{ fontSize: 13, fontWeight: '700', color: C.coralText }}>{ko ? 'あ ア  글자 배우기' : 'あ ア  Learn the letters'}</Text>
+                    <Ionicons name="chevron-forward" size={14} color={C.coralText} style={{ marginLeft: 3 }} />
+                  </Pressable>
+                ) : null}
                 {cp.placementBand === null ? (
                   <Pressable onPress={() => nav.push({ name: isExam ? 'levelTest' : 'level' })} style={{ alignItems: 'center', marginBottom: 10 }}>
                     <Text style={{ color: C.text, fontWeight: '600', fontSize: 13.5 }}>{ko ? '이 코스 레벨을 아직 안 정했어요 · 레벨 정하기 →' : 'Level not set for this course yet · Set level →'}</Text>
@@ -286,12 +297,12 @@ export function PathScreen() {
         </LinearGradient>
         <Card style={{ marginHorizontal: 16, marginTop: -40, flexDirection: 'row', alignItems: 'flex-end', paddingBottom: 14 }}>
           <View style={{ width: 120, height: 92, marginRight: 4 }}>
-            <Mascot k={L.img.wave} width={128} style={{ position: 'absolute', left: -2, bottom: -14 }} />
+            <Mascot k={L.img.wave} width={L.code === 'ja' ? 106 : 128} style={{ position: 'absolute', left: -2, bottom: -14 }} />
           </View>
           <View style={{ flex: 1, paddingRight: 14, paddingTop: 14 }}>
             <Text style={{ color: C.coralText, fontSize: 14.5 }}>{lessonLabel(unit)}{unit?.week ? ` · Week ${unit.week}` : ''}</Text>
             <Text style={{ fontSize: 20, fontWeight: '700', color: C.text, marginTop: 2 }}>{L.chapterTitle}</Text>
-            {L.code === 'zh' ? <Text style={{ fontSize: 13, color: C.sub }}>{pinyinOf(L.chapterTitle)}</Text> : null}
+            {readingOf(L.code, L.chapterTitle) ? <Text style={{ fontSize: 13, color: C.sub }}>{readingOf(L.code, L.chapterTitle)}</Text> : null}
             {unit ? <Text style={{ fontSize: 13, color: C.sub }}>{unit.title[nl]}</Text> : L.code !== 'en' ? <Text style={{ fontSize: 13, color: C.sub }}>{nl === 'ko' ? '카페에서 주문하기' : 'Ordering at a Café!'}</Text> : null}
             <View style={{ flexDirection: 'row', alignItems: 'center', marginTop: 8 }}>
               <Progress value={done / 6} style={{ flex: 1 }} />
@@ -326,6 +337,7 @@ function PathMap({ done, sub, onOpen }: { done: number; sub: string[] | null; on
   const { isAdmin } = useAuth(); // admins can open everything
   const [w, setW] = useState(0);
   const H = MAP_TOP + STEP_NAMES.length * ROW_H + 10;
+  const { s } = useStore();
   const pts = STEP_NAMES.map((_, i) => ({ x: w * (i % 2 ? 0.7 : 0.3), y: MAP_TOP + i * ROW_H + 38 }));
   return (
     <View onLayout={(e) => setW(e.nativeEvent.layout.width)} style={{ marginTop: 22, marginHorizontal: 12, height: H }}>
@@ -344,7 +356,7 @@ function PathMap({ done, sub, onOpen }: { done: number; sub: string[] | null; on
           <Tap key={i} onPress={locked ? undefined : () => onOpen(i)} style={{ position: 'absolute', top: pts[i].y - 42, left: pts[i].x - 75, width: 150, alignItems: 'center' }}>
             <WeekPulse on={current}>
               <View style={{ opacity: locked ? 0.55 : 1 }}>
-                <Img k={MAC_IMG[i % MAC_IMG.length]} width={WM_NODE} />
+                <Img k={macImg(s.tl, i)} width={WM_NODE} />
                 {isDone ? <Ionicons name="checkmark-circle" size={26} color={C.green} style={{ position: 'absolute', right: -4, bottom: 0, backgroundColor: '#fff', borderRadius: 13 }} /> : null}
                 {locked ? <Ionicons name="lock-closed" size={18} color="#9C918D" style={{ position: 'absolute', right: 0, bottom: 2 }} /> : null}
               </View>
@@ -455,7 +467,7 @@ function LessonPicker({ units, u, ck }: { units: Unit[]; u: number; ck: string }
                   {locked ? <Ionicons name="lock-closed" size={14} color={C.muted} /> : x.soon ? <Ionicons name="time-outline" size={15} color={on ? '#fff' : C.muted} /> : null}
                 </View>
                 <Text numberOfLines={1} style={{ fontSize: 17, fontWeight: '800', color: on ? '#fff' : C.text, marginTop: 4 }}>{x.chapterTitle}</Text>
-                {ck.startsWith('zh') ? <Text numberOfLines={1} style={{ fontSize: 11.5, color: on ? '#FFEDE8' : C.sub }}>{pinyinOf(x.chapterTitle)}</Text> : null}
+                {/^(zh|ja)/.test(ck) ? <Text numberOfLines={1} style={{ fontSize: 11.5, color: on ? '#FFEDE8' : C.sub }}>{readingOf(s.tl, x.chapterTitle)}</Text> : null}
                 <Text numberOfLines={2} style={{ fontSize: 12, color: on ? '#FFEDE8' : C.sub, marginTop: 2 }}>{x.title[nl]}</Text>
               </View>
             </Tap>
@@ -513,7 +525,7 @@ export function ReviewScreen() {
         <Text style={[st.h1, { textAlign: 'left' }]}>Review</Text>
         <Text style={[st.h1sub, { textAlign: 'left' }]}>{tr('reviewSub', nl)}</Text>
         <Card style={{ marginTop: 16, flexDirection: 'row', alignItems: 'center', overflow: 'hidden' }}>
-          <Mascot k={L.img.chapter} width={130} />
+          <Mascot k={L.img.wave} width={130} />
           <View style={{ flex: 1, padding: 12 }}>
             <Text style={{ fontSize: 30, fontWeight: '800', color: C.coralText }}>{missed.length}</Text>
             <Text style={{ color: C.sub }}>{nl === 'ko' ? '복습할 단어' : 'words to review'}</Text>

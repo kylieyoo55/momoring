@@ -1,8 +1,10 @@
 // The 104-week course: content packs built from the curriculum JSON (content/build_packs.mjs),
 // helpers for the learning path, and placement items generated from the same content.
-import { G, TL } from './content';
+import { ExamQ, G, TL, Unit } from './content';
+import jaPack from './packs/ja.json';
 import zhPack from './packs/zh.json';
-import { ZH_EXAM, zhBandRange, zhExamLevels } from './courses/zh';
+import { JA_JLPT, JLPT_LEVELS, jlptStartIndex } from './courses/ja';
+import { ZH_EXAM, examStartIndex, zhBandRange, zhExamLevels } from './courses/zh';
 
 export type Tok = { t: string; p: string };
 export type PWord = { id: string; hanzi: string; pinyin: string; meaning: G; pos: string; image: string; week: number; day: number };
@@ -23,7 +25,7 @@ export type Pack = {
   grammar: Record<string, PGrammar>; missions: Record<string, PMission>; days: PDay[]; syl: Record<string, string>;
 };
 
-export const PACKS: Partial<Record<TL, Pack>> = { zh: zhPack as unknown as Pack };
+export const PACKS: Partial<Record<TL, Pack>> = { zh: zhPack as unknown as Pack, ja: jaPack as unknown as Pack };
 export const TOTAL_WEEKS = 104;
 /** Week each band starts at (index = band, 0 = from scratch). Same as placement START_WEEK. */
 export const BAND_WEEKS = [1, 14, 27, 44, 66, 92];
@@ -46,32 +48,40 @@ export const CHECKPOINTS: Checkpoint[] = BAND_WEEKS.flatMap((lo, band) => {
   out.push({ id: `band-${band}`, kind: 'band', band, lo, hi, size: 40, maxWrong: 7 });
   return out;
 });
-export const checkpointById = (id: string) => CHECKPOINTS.find((c) => c.id === id) ?? hskCourse().flatMap((l) => l.tests).find((c) => c.id === id);
+export const checkpointById = (id: string) => CHECKPOINTS.find((c) => c.id === id) ?? [...examMap('zh'), ...examMap('ja')].flatMap((l) => l.tests).find((c) => c.id === id);
+
+/** Languages whose exam goal follows its own lesson track (HSK, JLPT) instead of the 104-week plan. */
+export type ExamTL = 'zh' | 'ja';
+export const hasExamMap = (tl: TL | null | undefined): tl is ExamTL => tl === 'zh' || tl === 'ja';
+/** ck: progress key of the course; prefix: start of its test ids; start: first lesson for a placement band. */
+export const EXAM_TRACK: Record<ExamTL, { ck: string; name: string; prefix: string; units: Unit[]; levels: () => { label: string; from: number; to: number }[]; start: (band: number) => number }> = {
+  zh: { ck: 'zh.exam', name: 'HSK', prefix: 'hsk', units: ZH_EXAM, levels: zhExamLevels, start: examStartIndex },
+  ja: { ck: 'ja.jlpt', name: 'JLPT', prefix: 'jlpt', units: JA_JLPT, levels: () => JLPT_LEVELS, start: jlptStartIndex },
+};
 
 /**
- * The HSK exam map, laid out like the daily course: each HSK level is cut into chapters of six lessons,
+ * The exam map (HSK, JLPT), laid out like the daily course: each level is cut into chapters of six lessons,
  * a 20-question review test follows every three chapters, and a 40-question level test closes the level.
- * Test lo/hi are ZH_EXAM indexes (inclusive), not weeks.
+ * Test lo/hi are lesson indexes of the exam track (inclusive), not weeks.
  */
 export const HSK_CH = 6;
 export type HskChapter = { n: number; from: number; to: number }; // to is exclusive
 export type HskLevel = { label: string; from: number; to: number; chapters: HskChapter[]; tests: Checkpoint[] };
-let hskCache: HskLevel[] | null = null;
-export function hskCourse(): HskLevel[] {
-  if (hskCache) return hskCache;
-  hskCache = zhExamLevels().map((lv, li) => {
+const examCache: Partial<Record<ExamTL, HskLevel[]>> = {};
+export function examMap(tl: ExamTL): HskLevel[] {
+  const { prefix, levels } = EXAM_TRACK[tl];
+  return (examCache[tl] ??= levels().map((lv, li) => {
     const chapters: HskChapter[] = [];
     for (let a = lv.from, n = 1; a <= lv.to; a += HSK_CH, n++) chapters.push({ n, from: a, to: Math.min(a + HSK_CH, lv.to + 1) });
     const en = lv.label.replace('급', '');
     const tests: Checkpoint[] = [];
     for (let k = 0; k + 2 < chapters.length - 1; k += 3) {
       const lo = chapters[k].from, hi = chapters[k + 2].to - 1;
-      tests.push({ id: `hsk-mini-${lo}`, kind: 'mini', band: li, lo, hi, size: 20, maxWrong: 4, title: { ko: `복습 시험 · 챕터 ${k + 1}–${k + 3}`, en: `Review test · chapters ${k + 1}–${k + 3}` } });
+      tests.push({ id: `${prefix}-mini-${lo}`, kind: 'mini', band: li, lo, hi, size: 20, maxWrong: 4, title: { ko: `복습 시험 · 챕터 ${k + 1}–${k + 3}`, en: `Review test · chapters ${k + 1}–${k + 3}` } });
     }
-    tests.push({ id: `hsk-band-${li}`, kind: 'band', band: li, lo: lv.from, hi: lv.to, size: 40, maxWrong: 7, title: { ko: `${lv.label} 총정리 시험`, en: `${en} level test` } });
+    tests.push({ id: `${prefix}-band-${li}`, kind: 'band', band: li, lo: lv.from, hi: lv.to, size: 40, maxWrong: 7, title: { ko: `${lv.label} 총정리 시험`, en: `${en} level test` } });
     return { label: lv.label, from: lv.from, to: lv.to, chapters, tests };
-  });
-  return hskCache;
+  }));
 }
 
 /** `all` (admins) opens every day and test; what comes next still follows the learner's own progress. */
@@ -109,7 +119,9 @@ export function courseState(p: Pack, done: string[], startWeek: number, skipTo: 
 }
 
 /* ---------- placement items made from the course content ---------- */
-export type AutoItem = { t: string; r: string; opts: G[]; listen?: boolean; wid?: string };
+export type AutoItem = { t: string; r: string; opts: G[]; listen?: boolean; wid?: string;
+  /** Exam-style items: the question, the reading kept back until answered, readings of the options, the meaning shown afterwards. */
+  ask?: G; hide?: boolean; subs?: string[]; m?: G };
 /** The two learning tracks. Each has its own placement, progress and skip tests. */
 export type CourseTrack = 'exam' | 'speak';
 
@@ -119,6 +131,7 @@ const same = (a: G, b: G) => a.ko === b.ko || a.en === b.en;
 /** Items for placement band `band` (1-5): content from weeks [BAND_WEEKS[band-1], BAND_WEEKS[band]). */
 export function autoItems(tl: TL, band: number, track: CourseTrack = 'exam'): AutoItem[] {
   if (tl === 'zh' && track === 'exam' && band >= 6 && band <= 9) return hskBandItems(band);
+  if (tl === 'ja' && track === 'exam') { const lv = JLPT_LEVELS[band]; return band >= 1 && lv ? wordItems(JA_JLPT.slice(lv.from, lv.to + 1)) : []; }
   if (band < 1 || band > 5) return [];
   return itemsForWeeks(tl, BAND_WEEKS[band - 1], BAND_WEEKS[band] ?? TOTAL_WEEKS + 1, track);
 }
@@ -126,12 +139,27 @@ export function autoItems(tl: TL, band: number, track: CourseTrack = 'exam'): Au
 /** Exam placement bands 6–9: "what does it mean?" items from the HSK lesson words of that band. */
 function hskBandItems(band: number): AutoItem[] {
   const [from, to] = zhBandRange(band);
-  return hskRangeItems(from, to);
+  return wordItems(ZH_EXAM.slice(from, to));
 }
 
-/** "What does it mean?" items from the words of ZH_EXAM lessons [from, to). */
-export function hskRangeItems(from: number, to: number): AutoItem[] {
-  const words = ZH_EXAM.slice(from, to).flatMap((u) => u.words);
+export const EXAM_ASK: Record<ExamQ['kind'], G> = {
+  grammar: { ko: '빈칸에 들어갈 문법을 고르세요', en: 'Choose the grammar for the blank' },
+  context: { ko: '빈칸에 들어갈 낱말을 고르세요', en: 'Choose the word for the blank' },
+  para: { ko: '뜻이 가장 가까운 말을 고르세요', en: 'Choose the closest meaning' },
+  reading: { ko: '어떻게 읽을까요?', en: 'How is it read?' },
+};
+const plain = (t: string): G => ({ ko: t, en: t });
+
+/** Test items of the exam lessons [from, to): word meanings, plus the exam-style questions of the lessons that have them. */
+export function examItems(tl: ExamTL, from: number, to: number): AutoItem[] {
+  const units = EXAM_TRACK[tl].units.slice(from, to);
+  const asked = units.flatMap((u) => u.exam ?? []).map((q): AutoItem => ({ t: q.t, r: q.r, opts: q.opts.map((o) => plain(o.t)), subs: q.opts.map((o) => o.r), ask: EXAM_ASK[q.kind], hide: q.kind === 'reading', m: q.m }));
+  return [...wordItems(units).map((x) => (x.opts[0].ko.endsWith(' 소리') ? { ...x, ask: EXAM_ASK.reading, hide: true } : x)), ...asked];
+}
+
+/** "What does it mean?" items from the words of lessons. */
+function wordItems(units: Unit[]): AutoItem[] {
+  const words = units.flatMap((u) => u.words);
   const out: AutoItem[] = [];
   words.forEach((w) => {
     const others = shuffle(words.map((x) => x.m).filter((g) => !same(g, w.m)));

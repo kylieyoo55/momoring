@@ -1,11 +1,12 @@
-// C-Drama tab (Chinese only): the scene list, and one scene = dialogue → expressions → 15-question quiz.
+// C-Drama (Chinese) and J-Drama (Japanese) tab: the scene list, and one scene = dialogue → expressions → 15-question quiz.
 import { Ionicons } from '@expo/vector-icons';
 import React, { useLayoutEffect, useRef, useState } from 'react';
-import { Pressable, ScrollView, Text, View, useWindowDimensions } from 'react-native';
+import { Pressable, ScrollView, Text, View } from 'react-native';
+import { useScreenSize } from '../components/DeviceFrame';
 import { Person } from '../components/Person';
-import { LANGS } from '../content';
+import { LANGS, TL } from '../content';
 import type { Quiz, Tok } from '../daily';
-import { DRAMA, DRAMA_MAX_WRONG, DRAMA_SIZE, DRAMA_GRAMMAR, DramaLine, DramaScene, LOOK_VOICE, NAME_PINYIN, hanziOf, dramaOpen, dramaQuiz } from '../drama';
+import { DRAMA, DRAMA_MAX_WRONG, DRAMA_SIZE, DramaLine, DramaScene, DramaTL, LOOK_VOICE, NAME_READING, hanziOf, dramaOpen, dramaQuiz, dramaTlOf } from '../drama';
 import { IMG } from '../images';
 import { useAuth } from '../lib/auth';
 import { useNav } from '../nav';
@@ -17,23 +18,25 @@ import { CTA, Card, FullMascot, Mascot, Option, Progress, RoundIcon, Screen, Spe
 import { Feedback, Han, QuizView } from './Daily';
 import { TabBar } from './Main';
 
-const TTS = 'zh-CN';
+const TTS = (sc: DramaScene) => DRAMA[dramaTlOf(sc.id)].tts;
+const titleReading = (sc: DramaScene) => sc.reading ?? pinyinOf(sc.title);
+/** The drama of the language being learned. */
+const dramaTl = (tl: TL | null): DramaTL => (tl === 'ja' ? 'ja' : 'zh');
 const PASS_XP = 30;
 /** Smallest height of a set's tile on the C-Drama tab. */
 const MIN_TILE = 74;
 
 /** The scenes come in sets of ten, so the tab fits on one screen. */
 const GROUP = 10;
-const GROUPS = Math.ceil(DRAMA.length / GROUP);
-const groupRange = (g: number) => `${g * GROUP + 1}–${Math.min((g + 1) * GROUP, DRAMA.length)}`;
+const groupRange = (g: number, total: number) => `${g * GROUP + 1}–${Math.min((g + 1) * GROUP, total)}`;
 
 function SceneRow({ i }: { i: number }) {
   const { isAdmin } = useAuth(); // admins can open everything
   const { s } = useStore();
   const nav = useNav();
   const nl = s.nl ?? 'en';
-  const sc = DRAMA[i];
-  const passed = s.drama.includes(sc.id), open = dramaOpen(i, s.drama, isAdmin);
+  const tl = dramaTl(s.tl), sc = DRAMA[tl].scenes[i];
+  const passed = s.drama.includes(sc.id), open = dramaOpen(tl, i, s.drama, isAdmin);
   return (
     <Tap onPress={open ? () => nav.push({ name: 'drama', id: sc.id }) : undefined} style={{ marginBottom: 12 }}>
       <View style={[st.card, { padding: 16, flexDirection: 'row', alignItems: 'center', opacity: open ? 1 : 0.6 }]}>
@@ -43,7 +46,7 @@ function SceneRow({ i }: { i: number }) {
         <View style={{ flex: 1 }}>
           <Text style={{ fontSize: 12.5, fontWeight: '700', color: C.coralText }}>{sc.sub[nl]}</Text>
           <Text style={{ fontSize: 19, fontWeight: '800', color: C.text, marginTop: 2 }}>{sc.title}</Text>
-          <Text style={{ fontSize: 13, color: C.sub, marginTop: 1 }}>{pinyinOf(sc.title)}</Text>
+          <Text style={{ fontSize: 13, color: C.sub, marginTop: 1 }}>{titleReading(sc)}</Text>
         </View>
         {open ? <Ionicons name="chevron-forward" size={20} color={C.muted} /> : null}
       </View>
@@ -56,39 +59,41 @@ export function DramaScreen() {
   const { s } = useStore();
   const nav = useNav();
   const ko = s.nl === 'ko';
-  const L = LANGS.zh;
+  const tl = dramaTl(s.tl), L = LANGS[tl], { name, scenes } = DRAMA[tl];
+  const GROUPS = Math.ceil(scenes.length / GROUP), passedN = scenes.filter((x) => s.drama.includes(x.id)).length;
   const [area, setArea] = useState(0);
-  const next = DRAMA.findIndex((x) => !s.drama.includes(x.id));
+  const next = scenes.findIndex((x) => !s.drama.includes(x.id));
   const rows = Math.ceil(GROUPS / 2);
   const h = Math.max(MIN_TILE, Math.floor(area / rows) - 10);
   return (
     <Screen>
       <ScrollView contentContainerStyle={{ flexGrow: 1, paddingHorizontal: 18, paddingTop: 14, paddingBottom: 4 }}>
-        <Text style={[st.h1, { textAlign: 'left' }]}>C-Drama</Text>
-        <Text style={[st.h1sub, { textAlign: 'left' }]}>{ko ? `드라마 속 현지인 대화 · ${s.drama.length}/${DRAMA.length} 통과` : `How locals talk in dramas · ${s.drama.length}/${DRAMA.length} passed`}</Text>
+        <Text style={[st.h1, { textAlign: 'left' }]}>{name}</Text>
+        <Text style={[st.h1sub, { textAlign: 'left' }]}>{ko ? `드라마 속 현지인 대화 · ${passedN}/${scenes.length} 통과` : `How locals talk in dramas · ${passedN}/${scenes.length} passed`}</Text>
         {next >= 0 ? (
           <>
             <View style={{ alignItems: 'center', marginTop: 10, marginBottom: -9, zIndex: 3 }}>
               <Mascot k={L.img.peek} width={96 * IMG[L.img.peek].ar} />
             </View>
-            <Tap onPress={() => nav.push({ name: 'drama', id: DRAMA[next].id })} style={{ marginBottom: 12 }}>
+            <Tap onPress={() => nav.push({ name: 'drama', id: scenes[next].id })} style={{ marginBottom: 12 }}>
               <View style={[st.card, { paddingVertical: 12, paddingHorizontal: 16, flexDirection: 'row', alignItems: 'center', backgroundColor: C.coral }]}>
                 <Ionicons name="play-circle" size={34} color="#fff" style={{ marginRight: 12 }} />
                 <View style={{ flex: 1 }}>
-                  <Text style={{ fontSize: 12.5, fontWeight: '700', color: '#fff' }}>{ko ? `이어서 하기 · ${DRAMA[next].sub.ko}` : `Continue · ${DRAMA[next].sub.en}`}</Text>
-                  <Text numberOfLines={1} style={{ fontSize: 17, fontWeight: '800', color: '#fff', marginTop: 1 }}>{DRAMA[next].title}</Text>
-                  <Text numberOfLines={1} style={{ fontSize: 12.5, color: '#fff' }}>{pinyinOf(DRAMA[next].title)}</Text>
+                  <Text style={{ fontSize: 12.5, fontWeight: '700', color: '#fff' }}>{ko ? `이어서 하기 · ${scenes[next].sub.ko}` : `Continue · ${scenes[next].sub.en}`}</Text>
+                  <Text numberOfLines={1} style={{ fontSize: 17, fontWeight: '800', color: '#fff', marginTop: 1 }}>{scenes[next].title}</Text>
+                  <Text numberOfLines={1} style={{ fontSize: 12.5, color: '#fff' }}>{titleReading(scenes[next])}</Text>
                 </View>
               </View>
             </Tap>
           </>
         ) : null}
-        <View style={{ flex: 1, minHeight: rows * (MIN_TILE + 10) }} onLayout={(e) => setArea(e.nativeEvent.layout.height)}>
+        {/* a single set needs no tiles: show its scenes */}
+        {GROUPS === 1 ? scenes.map((sc, i) => <SceneRow key={sc.id} i={i} />) : <View style={{ flex: 1, minHeight: rows * (MIN_TILE + 10) }} onLayout={(e) => setArea(e.nativeEvent.layout.height)}>
           <View style={{ position: 'absolute', top: 0, left: 0, right: 0, flexDirection: 'row', flexWrap: 'wrap', justifyContent: 'space-between' }}>
             {Array.from({ length: GROUPS }, (_, g) => {
-              const ids = DRAMA.slice(g * GROUP, (g + 1) * GROUP).map((x) => x.id);
+              const ids = scenes.slice(g * GROUP, (g + 1) * GROUP).map((x) => x.id);
               const done = ids.filter((x) => s.drama.includes(x)).length;
-              const open = dramaOpen(g * GROUP, s.drama, isAdmin);
+              const open = dramaOpen(tl, g * GROUP, s.drama, isAdmin);
               const full = done === ids.length;
               const now = next >= g * GROUP && next < (g + 1) * GROUP;
               return (
@@ -96,7 +101,7 @@ export function DramaScreen() {
                   <View style={[st.card, { height: h, padding: 12, justifyContent: 'center', alignItems: 'center', borderWidth: 2, borderColor: now ? C.coral : 'transparent', opacity: open ? 1 : 0.55 }]}>
                     <View style={{ flexDirection: 'row', alignItems: 'center' }}>
                       <Ionicons name={full ? 'checkmark-circle' : open ? 'film' : 'lock-closed'} size={18} color={full ? C.green : C.coral} style={{ marginRight: 6 }} />
-                      <Text style={{ fontSize: 20, fontWeight: '800', color: C.text }}>{groupRange(g)}</Text>
+                      <Text style={{ fontSize: 20, fontWeight: '800', color: C.text }}>{groupRange(g, scenes.length)}</Text>
                     </View>
                     <Text style={{ fontSize: 12.5, color: C.sub, marginTop: 4 }}>{ko ? `${done}/${ids.length} 통과` : `${done}/${ids.length} passed`}</Text>
                     <View style={{ width: '80%', height: 6, borderRadius: 3, backgroundColor: C.coralSoft, marginTop: 6, overflow: 'hidden' }}>
@@ -107,7 +112,7 @@ export function DramaScreen() {
               );
             })}
           </View>
-        </View>
+        </View>}
       </ScrollView>
       <TabBar tab="drama" />
     </Screen>
@@ -119,14 +124,15 @@ export function DramaGroupScreen({ group }: { group: number }) {
   const { s } = useStore();
   const nav = useNav();
   const ko = s.nl === 'ko';
+  const { scenes } = DRAMA[dramaTl(s.tl)], range = groupRange(group, scenes.length);
   return (
     <Screen>
       <View style={{ flexDirection: 'row', alignItems: 'center', paddingHorizontal: 18, paddingTop: 12, paddingBottom: 6 }}>
         <RoundIcon name="chevron-back" size={34} onPress={nav.back} />
-        <Text style={{ fontSize: 19, fontWeight: '800', color: C.text, marginLeft: 12 }}>{ko ? `상황 ${groupRange(group)}` : `Scenes ${groupRange(group)}`}</Text>
+        <Text style={{ fontSize: 19, fontWeight: '800', color: C.text, marginLeft: 12 }}>{ko ? `상황 ${range}` : `Scenes ${range}`}</Text>
       </View>
       <ScrollView contentContainerStyle={{ padding: 20, paddingTop: 10, paddingBottom: 30 }}>
-        {DRAMA.slice(group * GROUP, (group + 1) * GROUP).map((sc, k) => <SceneRow key={sc.id} i={group * GROUP + k} />)}
+        {scenes.slice(group * GROUP, (group + 1) * GROUP).map((sc, k) => <SceneRow key={sc.id} i={group * GROUP + k} />)}
       </ScrollView>
       <TabBar tab="drama" />
     </Screen>
@@ -137,7 +143,7 @@ export function DramaSceneScreen({ id }: { id: string }) {
   const { s } = useStore();
   const nav = useNav();
   const ko = s.nl === 'ko';
-  const sc = DRAMA.find((x) => x.id === id)!;
+  const sc = DRAMA[dramaTlOf(id)].scenes.find((x) => x.id === id)!;
   const [stage, setStage] = useState<'talk' | 'words' | 'quiz'>('talk');
   const go = (x: typeof stage) => { stopAllSpeech(); setStage(x); };
   if (stage === 'quiz') return <DramaQuiz sc={sc} onReview={() => go('talk')} />;
@@ -148,7 +154,7 @@ export function DramaSceneScreen({ id }: { id: string }) {
         <View style={{ flex: 1, marginLeft: 12 }}>
           <Text style={{ fontSize: 12.5, fontWeight: '700', color: C.coralText }}>{stage === 'talk' ? (ko ? '1 · 대화' : '1 · Dialogue') : ko ? '2 · 핵심 표현' : '2 · Key expressions'}</Text>
           <Text style={{ fontSize: 19, fontWeight: '800', color: C.text }}>{sc.title}</Text>
-          <Text style={{ fontSize: 12.5, color: C.sub }}>{pinyinOf(sc.title)}</Text>
+          <Text style={{ fontSize: 12.5, color: C.sub }}>{titleReading(sc)}</Text>
         </View>
       </View>
       {stage === 'talk' ? <Talk sc={sc} onNext={() => go('words')} /> : <Words sc={sc} onNext={() => go('quiz')} />}
@@ -163,15 +169,15 @@ const joined = (tokens: Tok[]) => tokens.reduce<Tok[]>((a, t) => (!t.p && a.leng
 function LineHelp({ sc, line }: { sc: DramaScene; line: DramaLine }) {
   const { s } = useStore();
   const nl = s.nl ?? 'en', ko = nl === 'ko';
-  const { note, words } = line, grammar = line.grammar.map((k) => DRAMA_GRAMMAR[k]);
+  const { note, words } = line, grammar = line.grammar.map((k) => DRAMA[dramaTlOf(sc.id)].grammar[k]);
   const head = { fontSize: 12.5, fontWeight: '800', color: C.coralText, marginTop: 14, marginBottom: 6 } as const;
   return (
     <View style={{ marginTop: 10, borderTopWidth: 1, borderTopColor: C.line }}>
       <Text style={[head, { marginTop: 10 }]}>{ko ? '설명' : 'What it means'}</Text>
       <Text style={{ fontSize: 14, color: C.text, lineHeight: 21 }}>{note[nl]}</Text>
-      <Text style={head}>{ko ? '단어' : 'Words'}</Text>
+      {words.length ? <Text style={head}>{ko ? '단어' : 'Words'}</Text> : null}
       {words.map((w) => (
-        <Pressable key={w.t} onPress={() => say(w.t, TTS, 0.85, LOOK_VOICE[sc.cast[line.who].look])} style={{ flexDirection: 'row', alignItems: 'center', paddingVertical: 5 }}>
+        <Pressable key={w.t} onPress={() => say(w.t, TTS(sc), 0.85, LOOK_VOICE[sc.cast[line.who].look])} style={{ flexDirection: 'row', alignItems: 'center', paddingVertical: 5 }}>
           <Ionicons name="volume-medium" size={16} color={C.coral} style={{ marginRight: 7 }} />
           <View style={{ flex: 1 }}>
             <Text style={{ fontSize: 16, fontWeight: '800', color: C.text }}>{w.t} <Text style={{ fontSize: 12.5, fontWeight: '400', color: C.sub }}>{w.r}</Text></Text>
@@ -203,7 +209,7 @@ function Talk({ sc, onNext }: { sc: DramaScene; onNext: () => void }) {
   const end = n >= sc.lines.length;
   const speak = (i: number) => {
     const l = sc.lines[i];
-    say(hanziOf(l.tokens), TTS, 0.85, LOOK_VOICE[sc.cast[l.who].look]);
+    say(hanziOf(l.tokens), TTS(sc), 0.85, LOOK_VOICE[sc.cast[l.who].look]);
   };
   const toggle = (i: number) => { follow.current = i === n - 1; setOpen(open.includes(i) ? open.filter((x) => x !== i) : [...open, i]); };
   return (
@@ -221,7 +227,7 @@ function Talk({ sc, onNext }: { sc: DramaScene; onNext: () => void }) {
               <View key={k} style={{ alignItems: 'center' }}>
                 <Person look={sc.cast[k].look} size={132} ring={k === 'B' ? C.coral : '#fff'} />
                 <Text style={{ fontSize: 17, fontWeight: '800', color: C.text, marginTop: 12 }}>{sc.cast[k].name}</Text>
-                <Text style={{ fontSize: 14, color: C.sub, marginTop: 2 }}>{NAME_PINYIN[sc.cast[k].name]}</Text>
+                <Text style={{ fontSize: 14, color: C.sub, marginTop: 2 }}>{NAME_READING[sc.cast[k].name]}</Text>
               </View>
             ))}
           </View>
@@ -274,15 +280,15 @@ function Words({ sc, onNext }: { sc: DramaScene; onNext: () => void }) {
               <Text style={{ fontSize: 15.5, fontWeight: '700', color: C.coralText, marginTop: 3 }}>{w.m[nl]}</Text>
               <Text style={{ fontSize: 13.5, color: C.sub, marginTop: 5, lineHeight: 20 }}>{w.note[nl]}</Text>
             </View>
-            <SpeakerBtn onPress={() => say(w.t, TTS)} />
+            <SpeakerBtn onPress={() => say(w.t, TTS(sc))} />
           </Card>
         ))}
         <Text style={{ fontSize: 16, fontWeight: '800', color: C.text, marginTop: 10, marginBottom: 10 }}>{ko ? '중요 문법' : 'Key grammar'}</Text>
-        {sc.grammar.map(({ key, line }) => ({ ...DRAMA_GRAMMAR[key], example: sc.lines[line].tokens, meaning: sc.lines[line].meaning })).map((g) => (
+        {sc.grammar.map(({ key, line }) => ({ ...DRAMA[dramaTlOf(sc.id)].grammar[key], example: sc.lines[line].tokens, meaning: sc.lines[line].meaning })).map((g) => (
           <Card key={g.title.en} style={{ padding: 16, marginBottom: 10 }}>
             <Text style={{ fontSize: 19, fontWeight: '800', color: C.text }}>{g.title[nl]}</Text>
             <Text style={{ fontSize: 13.5, color: C.sub, marginTop: 5, marginBottom: 10, lineHeight: 20 }}>{g.text[nl]}</Text>
-            <Tap onPress={() => say(hanziOf(g.example), TTS)}>
+            <Tap onPress={() => say(hanziOf(g.example), TTS(sc))}>
               <View style={{ backgroundColor: C.coralSoft, borderRadius: 14, padding: 12 }}>
                 <Han tokens={joined(g.example)} size={18} center={false} />
                 <Text style={{ fontSize: 13, color: C.sub }}>{g.meaning[nl]}</Text>
@@ -299,12 +305,14 @@ function Words({ sc, onNext }: { sc: DramaScene; onNext: () => void }) {
 }
 
 /** Reading question about the story or a situation (the other question types come from the daily course). */
-function PickQuiz({ q, locked, onAnswer }: { q: Quiz; locked: boolean; onAnswer: (ok: boolean, answer: string) => void }) {
+function PickQuiz({ q, sc, locked, onAnswer }: { q: Quiz; sc: DramaScene; locked: boolean; onAnswer: (ok: boolean, answer: string) => void }) {
   const { s } = useStore();
   const nl = s.nl ?? 'en';
   const [picked, setPicked] = useState<number | null>(null);
   const opts = q.options as { ko: string; en: string }[], ans = q.answer as number;
-  const question = (q.q as { ko: string; en: string })[nl], reading = pinyinOf(question);
+  // Japanese: only the scene's own words have a written reading (a dictionary would guess the wrong one)
+  const read = (t: string) => (dramaTlOf(sc.id) === 'zh' ? pinyinOf(t) : sc.words.find((w) => w.t === t)?.r);
+  const question = (q.q as { ko: string; en: string })[nl], reading = read(question);
   return (
     <>
       <Card style={{ padding: 20, marginBottom: 16 }}>
@@ -312,7 +320,7 @@ function PickQuiz({ q, locked, onAnswer }: { q: Quiz; locked: boolean; onAnswer:
         {reading ? <Text style={{ fontSize: 14, color: C.sub, textAlign: 'center', marginTop: 6 }}>{reading}</Text> : null}
       </Card>
       {opts.map((o, i) => (
-        <Option key={i} n={i + 1} title={o[nl]} sub={pinyinOf(o[nl])} onPress={locked ? undefined : () => { setPicked(i); const right = opts[ans][nl], r = pinyinOf(right); onAnswer(i === ans, r ? `${right} (${r})` : right); }}
+        <Option key={i} n={i + 1} title={o[nl]} sub={read(o[nl])} onPress={locked ? undefined : () => { setPicked(i); const right = opts[ans][nl], r = read(right); onAnswer(i === ans, r ? `${right} (${r})` : right); }}
           state={!locked ? 'idle' : i === ans ? 'correct' : i === picked ? 'wrong' : 'dim'} />
       ))}
     </>
@@ -322,7 +330,7 @@ function PickQuiz({ q, locked, onAnswer }: { q: Quiz; locked: boolean; onAnswer:
 function DramaQuiz({ sc, onReview }: { sc: DramaScene; onReview: () => void }) {
   const { s, set } = useStore();
   const nav = useNav();
-  const { height } = useWindowDimensions();
+  const { height } = useScreenSize();
   const nl = s.nl ?? 'en', ko = nl === 'ko';
   const [quiz, setQuiz] = useState(() => dramaQuiz(sc));
   const [tries, setTries] = useState(0);
@@ -350,7 +358,7 @@ function DramaQuiz({ sc, onReview }: { sc: DramaScene; onReview: () => void }) {
   if (!q) {
     return (
       <View style={{ flex: 1, backgroundColor: C.bg }}>
-        {ok ? <FullMascot k={LANGS.zh.img.done} maxH={height * 0.42} /> : <View style={{ alignItems: 'center', paddingTop: 60 }}><Mascot k={LANGS.zh.img.peek} width={170 * IMG[LANGS.zh.img.peek].ar} /></View>}
+        {ok ? <FullMascot k={LANGS[dramaTlOf(sc.id)].img.done} maxH={height * 0.42} /> : <View style={{ alignItems: 'center', paddingTop: 60 }}><Mascot k={LANGS[dramaTlOf(sc.id)].img.peek} width={170 * IMG[LANGS[dramaTlOf(sc.id)].img.peek].ar} /></View>}
         <View style={{ paddingHorizontal: 24, marginTop: 12 }}>
           <Text style={{ fontSize: 28, fontWeight: '800', color: C.coralText, textAlign: 'center' }}>{ok ? (ko ? '통과했어요!' : 'You passed!') : ko ? '한 번만 더 해 봐요' : 'One more try'}</Text>
           <Text style={{ fontSize: 16, fontWeight: '600', color: C.text, textAlign: 'center', marginTop: 10 }}>{ko ? `${total}문제 중 ${total - wrong}개 정답` : `${total - wrong} of ${total} correct`}</Text>
@@ -380,7 +388,7 @@ function DramaQuiz({ sc, onReview }: { sc: DramaScene; onReview: () => void }) {
       </View>
       <Text style={{ textAlign: 'center', color: C.sub, fontSize: 13, marginTop: 8 }}>{i + 1}/{total}</Text>
       <ScrollView contentContainerStyle={{ flexGrow: 1, padding: 18, paddingTop: 14, paddingBottom: 8 }}>
-        {q.type === 'pick' ? <PickQuiz key={key} q={q} locked={!!res} onAnswer={answer} /> : <QuizView key={key} q={q} p={quiz.pack} nl={nl} locked={!!res} onAnswer={answer} />}
+        {q.type === 'pick' ? <PickQuiz sc={sc} key={key} q={q} locked={!!res} onAnswer={answer} /> : <QuizView key={key} q={q} p={quiz.pack} nl={nl} locked={!!res} onAnswer={answer} />}
       </ScrollView>
       {res ? (
         <View style={{ paddingHorizontal: 22, paddingBottom: 18, paddingTop: 6 }}>

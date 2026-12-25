@@ -31,6 +31,7 @@ export type Lang = {
   chapterTitle: string;
   done: string; // "学习完成!"
   stepSub: string[] | null;
+  exam?: ExamQ[]; // JLPT lessons
   words: Word[];
   listen: Phrase[];
   builds: Build[];
@@ -50,10 +51,13 @@ export type Lang = {
 
 export type Note = { h: G; items: { t: string; m: G }[] };
 /** One lesson of a course. It replaces the café content of its language while it is open. */
+/** An exam-style question. The first option is the right one; the app shuffles. */
+export type ExamQ = { kind: 'grammar' | 'context' | 'para' | 'reading'; t: string; r: string; opts: { t: string; r: string }[]; m: G };
 export type Unit = Pick<Lang, 'words' | 'listen' | 'builds' | 'fill' | 'bubble' | 'dialogue' | 'speaks' | 'chapterTitle' | 'buildQ' | 'fillQ' | 'kana'> & {
   id: string; // stable key for progress ("basics1", "ge_w1_l1")
   label: string; // "Basics 1", "Lesson 3"
   title: G; week?: number; q: G; notes: Note[];
+  exam?: ExamQ[]; // questions in the style of the real exam (JLPT)
   soon?: boolean; // listed in the course, content not written yet
 };
 export type Track = "speak" | "exam";

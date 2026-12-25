@@ -5,6 +5,7 @@
 // Each lesson feeds the 6-step lesson loop: words[0..5] (the dialogue question's answer is always words[0]),
 // 4 listening lines, 2 sentence builds, 1 fill-in, 1 dialogue, 2 speaking lines; rules and drills go in the notes.
 import type { Build, Fill, G, Phrase, Speak, Unit, Word } from '../content';
+import jlptPack from '../packs/jlpt.json';
 import { JA_KANA } from './ja-kana';
 
 type Lesson = Omit<Unit, 'id' | 'label'>;
@@ -1470,4 +1471,25 @@ const number = (prefix: string, ls: Lesson[]): Unit[] => [
 ];
 
 export const JA_GENERAL = number('ge', GENERAL);
-export const JA_JLPT = number('jlpt', JLPT);
+
+/**
+ * The JLPT course: letters and basics, then N5 to N1. The N5–N1 lessons come from content/ja (node scripts/build-ja.js);
+ * the older six-month lessons are kept inside N5 (months 1–3) and N4 (months 4–6).
+ */
+const written = jlptPack.lessons as unknown as (Unit & { level: string })[];
+const months = number('jlpt', JLPT).slice(JA_KANA.length + basics.length);
+const JLPT_PARTS: { label: string; units: Unit[] }[] = [
+  { label: '가나 · Kana', units: [...JA_KANA, ...basics] },
+  ...['N5', 'N4', 'N3', 'N2', 'N1'].map((lv) => {
+    const own = written.filter((x) => x.level === lv);
+    return { label: `JLPT ${lv}`, units: lv === 'N5' ? [...own, ...months.slice(0, 6)] : lv === 'N4' ? [...months.slice(6), ...own] : own };
+  }),
+];
+export const JA_JLPT: Unit[] = JLPT_PARTS.flatMap((x) => x.units);
+/** First and last lesson (inclusive) of each level. */
+export const JLPT_LEVELS = JLPT_PARTS.map((x, i) => {
+  const from = JLPT_PARTS.slice(0, i).reduce((n, y) => n + y.units.length, 0);
+  return { label: x.label, from, to: from + x.units.length - 1 };
+});
+/** JLPT lesson to start at for a placement band: 0 = letters, 1 = N5 … 5 = N1. */
+export const jlptStartIndex = (band: number) => JLPT_LEVELS[Math.min(band, JLPT_LEVELS.length - 1)].from;
