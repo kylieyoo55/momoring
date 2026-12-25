@@ -19,7 +19,7 @@ const N = (t: string, en: string, ko: string) => ({ t, m: g(en, ko) });
 const speak = (tokens: string[], r: string, en: string, ko: string): Speak => ({ tokens, r, m: g(en, ko), sep: '' });
 
 export const HSK6F: Lesson[] = [
-  /* 51 */ { week: 51, title: g('Electric power, shop, power source, hang, transfer, go fishing', '전력, 가게, 전원, 매달다, 배치하다, 낚시하다'), chapterTitle: '电力',
+  /* 51 */ { week: 51, title: g('Fishing', '낚시하기'), chapterTitle: '电力',
     words: [W('电力', 'diànlì', 'electrical power; electricity', '전력'), W('店铺', 'diànpù', 'shop; store', '가게'), W('电源', 'diànyuán', 'power source', '전원'), W('吊', 'diào', 'to hang up; to suspend', '매달다', pos.verb), W('调动', 'diàodòng', 'to transfer; to mobilize', '배치하다', pos.verb), W('钓鱼', 'diàoyú', 'to fish', '낚시하다', pos.verb)],
     listen: [P('这里停电了，电力没有了。', 'Zhèli tíngdiàn le, diànlì méiyǒu le.', 'The power is out here; there is no electricity.', '여기 정전이 됐어요. 전기가 없어요.'), P('他每个周末都去钓鱼。', 'Tā měi ge zhōumò dōu qù diàoyú.', 'He goes fishing every weekend.', '그는 주말마다 낚시하러 가요.')],
     builds: [build('Please turn off the power source first.', '먼저 전원을 꺼 주세요.', ['请', '先', '关掉', '电源', '。'], ['吊', '店铺'])],
@@ -29,7 +29,7 @@ export const HSK6F: Lesson[] = [
     q: g('Where were the staff moved?', '직원들은 어디로 옮겨졌나요?'),
     speaks: [speak(['请把这个电源关掉。'], 'Qǐng bǎ zhège diànyuán guān diào.', 'Please turn off this power source.', '이 전원을 꺼 주세요.')], notes: [{ h: g('Key words', '핵심 단어'), items: [N('电力', 'electrical power; electricity', '전력'), N('店铺', 'shop; store', '가게'), N('电源', 'power source', '전원'), N('吊', 'to hang up; to suspend', '매달다'), N('调动', 'to transfer; to mobilize', '배치하다'), N('钓鱼', 'to fish', '낚시하다')] }] },
 
-  /* 52 */ { week: 52, title: g('Fall, top, order, engagement, set price, schedule', '떨어지다, 최고의, 주문서, 약혼하다, 가격을 정하다, 정시에 하다'), chapterTitle: '跌',
+  /* 52 */ { week: 52, title: g('Engagement and orders', '약혼과 주문서'), chapterTitle: '跌',
     words: [W('跌', 'diē', 'to fall; to tumble', '떨어지다', pos.verb), W('顶', 'dǐng', 'top; to carry on the head', '꼭대기, 최고', pos.noun), W('订单', 'dìngdān', 'purchase order', '주문서'), W('订婚', 'dìnghūn', 'to get engaged', '약혼하다', pos.verb), W('定价', 'dìngjià', 'to set a price', '가격을 정하다', pos.verb), W('定时', 'dìngshí', 'fixed time; scheduled', '정시에 하다', pos.adj)],
     listen: [P('股票跌了很多。', 'Gǔpiào diē le hěn duō.', 'The stock price dropped a lot.', '주가가 많이 떨어졌어요.'), P('这份订单很大。', 'Zhè fèn dìngdān hěn dà.', 'This order is very large.', '이 주문은 아주 커요.')],
     builds: [build('The price has dropped again.', '가격이 또 떨어졌어요.', ['价格', '又', '跌', '了', '。'], ['顶', '定时'])],
@@ -39,7 +39,7 @@ export const HSK6F: Lesson[] = [
     q: g('What does top management suggest?', '최고 경영진은 무엇을 제안하나요?'),
     speaks: [speak(['这个订单要按时交付。'], 'Zhège dìngdān yào ànshí jiāofù.', 'This order must be delivered on time.', '이 주문은 제때 납품해야 해요.')], notes: [{ h: g('Key words', '핵심 단어'), items: [N('跌', 'to fall; to tumble', '떨어지다'), N('顶', 'top; to carry on the head', '꼭대기, 최고'), N('订单', 'purchase order', '주문서'), N('订婚', 'to get engaged', '약혼하다'), N('定价', 'to set a price', '가격을 정하다'), N('定时', 'fixed time; scheduled', '정시에 하다')] }] },
 
-  /* 53 */ { week: 53, title: g('Position, locate, define, custom-make, building, motive', '위치, 위치를 정하다, 정의하다, 맞춤 제작하다, 동, 동기'), chapterTitle: '定位',
+  /* 53 */ { week: 53, title: g('Custom-made', '맞춤 제작'), chapterTitle: '定位',
     words: [W('定位', 'dìngwèi', 'to position; positioning', '위치를 정하다', pos.verb), W('定义', 'dìngyì', 'definition; to define', '정의하다', pos.verb), W('定制', 'dìngzhì', 'to custom-make', '맞춤 제작하다', pos.verb), W('栋', 'dòng', 'measure word for buildings', '동', pos.mw), W('动机', 'dòngjī', 'motive; motivation', '동기'), W('动力', 'dònglì', 'power; motivation', '동력, 원동력')],
     listen: [P('这个产品的定位很清楚。', 'Zhège chǎnpǐn de dìngwèi hěn qīngchu.', 'This product’s positioning is very clear.', '이 제품의 포지셔닝은 아주 분명해요.'), P('这栋楼有三十层。', 'Zhè dòng lóu yǒu sānshí céng.', 'This building has thirty floors.', '이 건물은 서른 층이에요.')],
     builds: [build('Our motive is to serve customers.', '우리의 동기는 고객을 섬기는 거예요.', ['我们的', '动机', '是', '服务', '客户', '。'], ['动力', '定制'])],
@@ -49,7 +49,7 @@ export const HSK6F: Lesson[] = [
     q: g('What do they plan to offer?', '그들은 무엇을 제공할 계획인가요?'),
     speaks: [speak(['我们要定制一个新方案。'], 'Wǒmen yào dìngzhì yí ge xīn fāng’àn.', 'We will custom-make a new plan.', '우리는 새로운 방안을 맞춤으로 만들 거예요.')], notes: [{ h: g('Key words', '핵심 단어'), items: [N('定位', 'to position; positioning', '위치를 정하다'), N('定义', 'definition; to define', '정의하다'), N('定制', 'to custom-make', '맞춤 제작하다'), N('栋', 'measure word for buildings', '동'), N('动机', 'motive; motivation', '동기'), N('动力', 'power; motivation', '동력, 원동력')] }] },
 
-  /* 54 */ { week: 54, title: g('Animation and comics, dynamic, moving, fun, boxing, struggle', '애니메이션과 만화, 동향, 감동적인, 재미있다, 등 여러 가지 말, 투쟁하다'), chapterTitle: '动漫',
+  /* 54 */ { week: 54, title: g('Comic trends', '만화 동향'), chapterTitle: '动漫',
     words: [W('动漫', 'dòngmàn', 'animation and comics', '애니메이션과 만화'), W('动态', 'dòngtài', 'latest developments', '동향', pos.noun), W('动听', 'dòngtīng', 'pleasant to listen to', '감동적인', pos.adj), W('逗', 'dòu', 'to tease; amusing', '재미있는', pos.adj), W('斗争', 'dòuzhēng', 'to struggle', '투쟁하다', pos.verb), W('都市', 'dūshì', 'city; metropolis', '도시')],
     listen: [P('最近的动漫很受欢迎。', 'Zuìjìn de dòngmàn hěn shòu huānyíng.', 'Recent animation is very popular.', '요즘 애니메이션이 아주 인기가 많아요.'), P('他的歌声很动听。', 'Tā de gēshēng hěn dòngtīng.', 'His singing voice is very moving.', '그의 노랫소리는 아주 감동적이에요.')],
     builds: [build('This story is very funny.', '이 이야기는 아주 재미있어요.', ['这个', '故事', '很', '逗', '。'], ['都市', '斗争'])],
@@ -59,7 +59,7 @@ export const HSK6F: Lesson[] = [
     q: g('What kind of works is B watching?', 'B는 어떤 작품을 보고 있나요?'),
     speaks: [speak(['这首歌很动听。'], 'Zhè shǒu gē hěn dòngtīng.', 'This song is very moving.', '이 노래는 아주 감동적이에요.')], notes: [{ h: g('Key words', '핵심 단어'), items: [N('动漫', 'animation and comics', '애니메이션과 만화'), N('动态', 'latest developments', '동향'), N('动听', 'pleasant to listen to', '감동적인'), N('逗', 'to tease; amusing', '재미있는'), N('斗争', 'to struggle', '투쟁하다'), N('都市', 'city; metropolis', '도시')] }] },
 
-  /* 55 */ { week: 55, title: g('Poison, ferry across, carry, shortage, symmetrical, connect', '독, 건너다, 가져오다, 부족하다, 대칭의, 도킹하다'), chapterTitle: '毒',
+  /* 55 */ { week: 55, title: g('Poison and docking', '독과 도킹'), chapterTitle: '毒',
     words: [W('毒', 'dú', 'poison; toxic', '독', pos.noun), W('渡', 'dù', 'to cross; to ferry', '건너다', pos.verb), W('端', 'duān', 'to carry; to serve', '가져오다', pos.verb), W('短缺', 'duǎnquē', 'to be in short supply', '부족하다', pos.verb), W('对称', 'duìchèn', 'symmetrical', '대칭의', pos.adj), W('对接', 'duìjiē', 'to connect; to coordinate', '도킹하다', pos.verb)],
     listen: [P('这种车用电力作为动力。', 'Zhè zhǒng chē yòng diànlì zuòwéi dònglì.', 'This car uses electricity as its power.', '이 차는 전기를 동력으로 써요.'), P('这种东西有毒，别碰。', 'Zhè zhǒng dōngxi yǒu dú, bié pèng.', 'This thing is poisonous; don’t touch it.', '이건 독이 있으니 만지지 마세요.')],
     builds: [build('The design is symmetrical.', '디자인이 대칭이에요.', ['这个', '设计', '很', '对称', '。'], ['渡', '端'])],
@@ -69,7 +69,7 @@ export const HSK6F: Lesson[] = [
     q: g('How did they cross the river?', '그들은 강을 어떻게 건넜나요?'),
     speaks: [speak(['这个形状是对称的。'], 'Zhège xíngzhuàng shì duìchèn de.', 'This shape is symmetrical.', '이 모양은 대칭이에요.')], notes: [{ h: g('Key words', '핵심 단어'), items: [N('毒', 'poison; toxic', '독'), N('渡', 'to cross; to ferry', '건너다'), N('端', 'to carry; to serve', '가져오다'), N('短缺', 'to be in short supply', '부족하다'), N('对称', 'symmetrical', '대칭의'), N('对接', 'to connect; to coordinate', '도킹하다')] }] },
 
-  /* 56 */ { week: 56, title: g('Opposition, stand opposed, correspond, crouch, immediately, talented', '대항하다, 대립하다, 상응하다, 쭈그리고 앉다, 즉시, 재능이 많은'), chapterTitle: '对抗',
+  /* 56 */ { week: 56, title: g('Conflict and talent', '대립과 재능'), chapterTitle: '对抗',
     words: [W('对抗', 'duìkàng', 'to oppose; to resist', '대항하다', pos.verb), W('对立', 'duìlì', 'to stand opposed', '대립하다', pos.verb), W('对应', 'duìyìng', 'to correspond to', '상응하다', pos.verb), W('蹲', 'dūn', 'to crouch; to squat', '쭈그리고 앉다', pos.verb), W('顿时', 'dùnshí', 'immediately; suddenly', '즉시', pos.adv), W('多才多艺', 'duōcái-duōyì', 'talented in many ways', '재능이 많은', pos.adj)],
     listen: [P('两个系统已经对接成功。', 'Liǎng ge xìtǒng yǐjīng duìjiē chénggōng.', 'The two systems have connected successfully.', '두 시스템이 성공적으로 연결됐어요.'), P('他顿时明白了。', 'Tā dùnshí míngbai le.', 'He understood immediately.', '그는 즉시 알아들었어요.')],
     builds: [build('These two numbers must match.', '이 두 숫자는 서로 맞아야 해요.', ['这两个', '数字', '要', '对应', '。'], ['对立', '蹲'])],
@@ -79,7 +79,7 @@ export const HSK6F: Lesson[] = [
     q: g('What did they agree to do?', '그들은 무엇을 하기로 동의했나요?'),
     speaks: [speak(['这两个数字要对应起来。'], 'Zhè liǎng ge shùzì yào duìyìng qǐlái.', 'These two numbers need to match.', '이 두 숫자는 서로 맞아야 해요.')], notes: [{ h: g('Key words', '핵심 단어'), items: [N('对抗', 'to oppose; to resist', '대항하다'), N('对立', 'to stand opposed', '대립하다'), N('对应', 'to correspond to', '상응하다'), N('蹲', 'to crouch; to squat', '쭈그리고 앉다'), N('顿时', 'immediately; suddenly', '즉시'), N('多才多艺', 'talented in many ways', '재능이 많은')] }] },
 
-  /* 57 */ { week: 57, title: g('Thanks to, multimedia, surplus, diverse, seize, seize (take)', '덕분에, 멀티미디어, 쓸데없는, 다원적인, 빼앗다, 탈취하다'), chapterTitle: '多亏',
+  /* 57 */ { week: 57, title: g('Multimedia', '멀티미디어'), chapterTitle: '多亏',
     words: [W('夺取', 'duóqǔ', 'to seize; to capture', '탈취하다', pos.verb), W('多亏', 'duōkuī', 'thanks to; luckily', '덕분에'), W('多媒体', 'duōméitǐ', 'multimedia', '멀티미디어'), W('多余', 'duōyú', 'surplus; unnecessary', '쓸데없는', pos.adj), W('多元', 'duōyuán', 'diverse; multiple', '다원적인', pos.adj), W('夺', 'duó', 'to seize', '빼앗다', pos.verb)],
     listen: [P('他多才多艺，什么都会。', 'Tā duōcái-duōyì, shénme dōu huì.', 'He is talented in many ways and can do everything.', '그는 재능이 많아서 뭐든지 잘해요.'), P('多亏你的帮助，我们完成了。', 'Duōkuī nǐ de bāngzhù, wǒmen wánchéng le.', 'Thanks to your help, we finished it.', '당신 덕분에 우리가 끝냈어요.')],
     builds: [build('This is a multimedia course.', '이것은 멀티미디어 강좌예요.', ['这是', '一门', '多媒体', '课程', '。'], ['夺', '多余'])],
@@ -89,7 +89,7 @@ export const HSK6F: Lesson[] = [
     q: g('What is the team’s background like?', '팀의 배경은 어떤가요?'),
     speaks: [speak(['多亏大家的努力，我们成功了。'], 'Duōkuī dàjiā de nǔlì, wǒmen chénggōng le.', 'Thanks to everyone’s effort, we succeeded.', '여러분의 노력 덕분에 성공했어요.')], notes: [{ h: g('Key words', '핵심 단어'), items: [N('夺取', 'to seize; to capture', '탈취하다'), N('多亏', 'thanks to; luckily', '덕분에'), N('多媒体', 'multimedia', '멀티미디어'), N('多余', 'surplus; unnecessary', '쓸데없는'), N('多元', 'diverse; multiple', '다원적인'), N('夺', 'to seize', '빼앗다')] }] },
 
-  /* 58 */ { week: 58, title: g('Dodge, unpleasant, seize, nausea, poor, pediatrics', '피하다, 피하다, 빼앗다, 메스껍다, 나쁜, 소아과'), chapterTitle: '躲避',
+  /* 58 */ { week: 58, title: g('Paediatrics', '소아과'), chapterTitle: '躲避',
     words: [W('躲避', 'duǒbì', 'to hide; to evade', '피하다', pos.verb), W('恶心', 'ěxin', 'to feel nauseated; disgusting', '메스껍다', pos.adj), W('恶劣', 'èliè', 'terrible; vile', '나쁜', pos.adj), W('儿科', 'érkē', 'pediatrics', '소아과'), W('耳环', 'ěrhuán', 'earring', '귀걸이'), W('二氧化碳', 'èryǎnghuàtàn', 'carbon dioxide', '이산화탄소')],
     listen: [P('他在躲避大雨。', 'Tā zài duǒbì dà yǔ.', 'He is taking shelter from the heavy rain.', '그는 폭우를 피하고 있어요.'), P('这里的天气很恶劣。', 'Zhèli de tiānqì hěn èliè.', 'The weather here is terrible.', '이곳 날씨는 아주 나빠요.')],
     builds: [build('The air has a lot of carbon dioxide.', '공기에 이산화탄소가 많아요.', ['空气中', '有', '很多', '二氧化碳', '。'], ['耳环', '儿科'])],
@@ -99,7 +99,7 @@ export const HSK6F: Lesson[] = [
     q: g('Where is B’s child?', 'B의 아이는 어디에 있나요?'),
     speaks: [speak(['请不要躲避问题。'], 'Qǐng bú yào duǒbì wèntí.', 'Please do not avoid the problem.', '문제를 피하지 마세요.')], notes: [{ h: g('Key words', '핵심 단어'), items: [N('躲避', 'to hide; to evade', '피하다'), N('恶心', 'to feel nauseated; disgusting', '메스껍다'), N('恶劣', 'terrible; vile', '나쁜'), N('儿科', 'pediatrics', '소아과'), N('耳环', 'earring', '귀걸이'), N('二氧化碳', 'carbon dioxide', '이산화탄소')] }] },
 
-  /* 59 */ { week: 59, title: g('Fall ill, worry, generate power, launch, distribute, glow', '병이 나다, 걱정하다, 발전하다, 시작하다, 발급하다, 빛나다'), chapterTitle: '发病',
+  /* 59 */ { week: 59, title: g('Illness and worry', '병과 걱정'), chapterTitle: '发病',
     words: [W('发病', 'fābìng', 'to fall ill; to have an attack', '병이 나다', pos.verb), W('发愁', 'fāchóu', 'to worry; to fret', '걱정하다', pos.verb), W('发电', 'fādiàn', 'to generate electricity', '발전하다', pos.verb), W('发动', 'fādòng', 'to start; to launch', '시작하다', pos.verb), W('发放', 'fāfàng', 'to distribute; to issue', '배포하다', pos.verb), W('发光', 'fāguāng', 'to emit light; to shine', '빛나다', pos.verb)],
     listen: [P('他最近突然发病了。', 'Tā zuìjìn tūrán fābìng le.', 'He suddenly fell ill recently.', '그는 최근 갑자기 병이 났어요.'), P('这座工厂能发电。', 'Zhè zuò gōngchǎng néng fādiàn.', 'This factory can generate electricity.', '이 공장은 전기를 만들 수 있어요.')],
     builds: [build('The sun gives off light.', '태양은 빛을 내요.', ['太阳', '会', '发光', '。'], ['发放', '发愁'])],
@@ -109,7 +109,7 @@ export const HSK6F: Lesson[] = [
     q: g('What did they distribute?', '그들은 무엇을 지급했나요?'),
     speaks: [speak(['这盏灯发光很亮。'], 'Zhè zhǎn dēng fāguāng hěn liàng.', 'This lamp shines very brightly.', '이 등은 아주 밝게 빛나요.')], notes: [{ h: g('Key words', '핵심 단어'), items: [N('发病', 'to fall ill; to have an attack', '병이 나다'), N('发愁', 'to worry; to fret', '걱정하다'), N('发电', 'to generate electricity', '발전하다'), N('发动', 'to start; to launch', '시작하다'), N('发放', 'to distribute; to issue', '배포하다'), N('发光', 'to emit light; to shine', '빛나다')] }] },
 
-  /* 60 */ { week: 60, title: g('Inflamed, invoice, issue, development, legal, statutory', '염증이 생기다, 영수증, 발행하다, 발육하다, 법정의, 법에 따라 정한'), chapterTitle: '发炎',
+  /* 60 */ { week: 60, title: g('The receipt', '영수증'), chapterTitle: '发炎',
     words: [W('发炎', 'fāyán', 'to become inflamed', '염증이 생기다', pos.verb), W('发票', 'fāpiào', 'invoice; official receipt', '영수증'), W('发行', 'fāxíng', 'to publish; to issue', '발행하다', pos.verb), W('发育', 'fāyù', 'to develop; to mature', '발육하다', pos.verb), W('法定', 'fǎdìng', 'legal; statutory', '법정의', pos.adj), W('法官', 'fǎguān', 'judge', '판사')],
     listen: [P('我的喉咙发炎了。', 'Wǒ de hóulong fāyán le.', 'My throat is inflamed.', '목에 염증이 생겼어요.'), P('请给我开一张发票。', 'Qǐng gěi wǒ kāi yì zhāng fāpiào.', 'Please give me an invoice.', '영수증 한 장 발행해 주세요.')],
     builds: [build('The judge read the law.', '판사가 법을 읽었어요.', ['法官', '读', '了', '法律', '。'], ['发行', '法定'])],

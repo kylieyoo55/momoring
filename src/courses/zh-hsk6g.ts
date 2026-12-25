@@ -19,7 +19,7 @@ const N = (t: string, en: string, ko: string) => ({ t, m: g(en, ko) });
 const speak = (tokens: string[], r: string, en: string, ko: string): Speak => ({ tokens, r, m: g(en, ko), sep: '' });
 
 export const HSK6G: Lesson[] = [
-  /* 61 */ { week: 61, title: g('Laws and regulations, round, busy, every, breed, feedback', '법규, 번, 바쁜, 무릇, 번식하다, 피드백하다'), chapterTitle: '法规',
+  /* 61 */ { week: 61, title: g('Busy rules', '바쁜 법규'), chapterTitle: '法规',
     words: [W('法规', 'fǎguī', 'laws and regulations; legislation', '법규'), W('番', 'fān', 'measure word for a round of effort or talk', '번, 한바탕', pos.mw), W('繁忙', 'fánmáng', 'busy; bustling', '바쁜', pos.adj), W('凡是', 'fánshì', 'each and every; all', '무릇, 모든', pos.adv), W('繁殖', 'fánzhí', 'to breed; to reproduce', '번식하다', pos.verb), W('反馈', 'fǎnkuì', 'to give feedback', '피드백하다', pos.verb)],
     listen: [P('这项法规明年生效。', 'Zhè xiàng fǎguī míngnián shēngxiào.', 'This regulation takes effect next year.', '이 법규는 내년에 시행됩니다.'), P('我们需要你的反馈。', 'Wǒmen xūyào nǐ de fǎnkuì.', 'We need your feedback.', '저희는 당신의 피드백이 필요해요.')],
     builds: [build('Every busy person needs to know this.', '바쁜 사람은 누구나 이것을 알아야 해요.', ['凡是', '繁忙', '的', '人', '都', '要', '知道', '。'], ['番', '繁殖'])],
@@ -29,7 +29,7 @@ export const HSK6G: Lesson[] = [
     q: g('What should people do if they have a problem?', '문제가 생기면 사람들은 무엇을 해야 하나요?'),
     speaks: [speak(['请给我们一些反馈。'], 'Qǐng gěi wǒmen yìxiē fǎnkuì.', 'Please give us some feedback.', '저희에게 피드백을 주세요.')], notes: [{ h: g('Key words', '핵심 단어'), items: [N('法规', 'laws and regulations; legislation', '법규'), N('番', 'measure word for a round of effort or talk', '번, 한바탕'), N('繁忙', 'busy; bustling', '바쁜'), N('凡是', 'each and every; all', '무릇, 모든'), N('繁殖', 'to breed; to reproduce', '번식하다'), N('反馈', 'to give feedback', '피드백하다')] }] },
 
-  /* 62 */ { week: 62, title: g('Reflect, commit, all aspects, direction, dialect, hinder', '돌아보다, 저지르다, 모든 방면, 방위, 방언, 방해하다'), chapterTitle: '反思',
+  /* 62 */ { week: 62, title: g('Dialects and directions', '방언과 방위'), chapterTitle: '反思',
     words: [W('反思', 'fǎnsī', 'to reflect on; to think back over', '돌아보다', pos.verb), W('犯', 'fàn', 'to commit (a crime or mistake)', '저지르다', pos.verb), W('方方面面', 'fāngfāngmiànmiàn', 'all sides; all aspects', '모든 방면'), W('方位', 'fāngwèi', 'direction; bearing', '방위'), W('方言', 'fāngyán', 'dialect', '방언'), W('妨碍', 'fáng’ài', 'to hinder; to obstruct', '방해하다', pos.verb)],
     listen: [P('我们要从方方面面反思。', 'Wǒmen yào cóng fāngfāngmiànmiàn fǎnsī.', 'We must reflect on this from all aspects.', '우리는 모든 측면에서 돌아봐야 해요.'), P('他说一口地道的方言。', 'Tā shuō yì kǒu dìdao de fāngyán.', 'He speaks authentic dialect.', '그는 정통 방언을 써요.')],
     builds: [build('Do not let the noise hinder your study.', '소음이 공부를 방해하지 않게 하세요.', ['不要', '让', '噪音', '妨碍', '你', '学习', '。'], ['犯', '方位'])],
@@ -39,7 +39,7 @@ export const HSK6G: Lesson[] = [
     q: g('What may hinder communication?', '무엇이 소통을 방해할 수 있나요?'),
     speaks: [speak(['我们要反思这个问题。'], 'Wǒmen yào fǎnsī zhège wèntí.', 'We need to reflect on this problem.', '우리는 이 문제를 돌아봐야 해요.')], notes: [{ h: g('Key words', '핵심 단어'), items: [N('反思', 'to reflect on; to think back over', '돌아보다'), N('犯', 'to commit (a crime or mistake)', '저지르다'), N('方方面面', 'all sides; all aspects', '모든 방면'), N('方位', 'direction; bearing', '방위'), N('方言', 'dialect', '방언'), N('妨碍', 'to hinder; to obstruct', '방해하다')] }] },
 
-  /* 63 */ { week: 63, title: g('House price, prevent and treat, interview, enlarge, release, rapidly', '집값, 예방·치료하다, 인터뷰하다, 확대하다, 날려 보내다, 빠르게'), chapterTitle: '房价',
+  /* 63 */ { week: 63, title: g('House prices', '집값'), chapterTitle: '房价',
     words: [W('房价', 'fángjià', 'house price; cost of housing', '집값'), W('防治', 'fángzhì', 'to prevent and treat', '예방·치료하다', pos.verb), W('访谈', 'fǎngtán', 'to interview; to visit and discuss', '인터뷰하다', pos.verb), W('放大', 'fàngdà', 'to enlarge; to magnify', '확대하다', pos.verb), W('放飞', 'fàngfēi', 'to let fly; to set free', '날려 보내다', pos.verb), W('飞速', 'fēisù', 'rapidly; at top speed', '빠르게', pos.adv)],
     listen: [P('房价涨得很快。', 'Fángjià zhǎng de hěn kuài.', 'House prices are rising very fast.', '집값이 아주 빠르게 오르고 있어요.'), P('记者正在做访谈。', 'Jìzhě zhèngzài zuò fǎngtán.', 'The reporter is conducting an interview.', '기자가 인터뷰를 하고 있어요.')],
     builds: [build('The price rose rapidly.', '가격이 빠르게 올랐어요.', ['价格', '飞速', '上涨', '了', '。'], ['放飞', '防治'])],
@@ -49,7 +49,7 @@ export const HSK6G: Lesson[] = [
     q: g('Why did they interview the expert?', '그들은 왜 전문가를 인터뷰했나요?'),
     speaks: [speak(['我们要防治这个问题。'], 'Wǒmen yào fángzhì zhège wèntí.', 'We must prevent and treat this problem.', '우리는 이 문제를 예방하고 해결해야 해요.')], notes: [{ h: g('Key words', '핵심 단어'), items: [N('房价', 'house price; cost of housing', '집값'), N('防治', 'to prevent and treat', '예방·치료하다'), N('访谈', 'to interview; to visit and discuss', '인터뷰하다'), N('放大', 'to enlarge; to magnify', '확대하다'), N('放飞', 'to let fly; to set free', '날려 보내다'), N('飞速', 'rapidly; at top speed', '빠르게')] }] },
 
-  /* 64 */ { week: 64, title: g('Fat, obese, fertile, lung, pneumonia, divide the work', '살찐·기름진, 비만의, 비옥한, 폐, 폐렴, 역할을 나누다'), chapterTitle: '肥',
+  /* 64 */ { week: 64, title: g('Obesity and lungs', '비만과 폐'), chapterTitle: '肥',
     words: [W('肥', 'féi', 'fat; fertile; loose-fitting', '살찐, 기름진', pos.adj), W('肥胖', 'féipàng', 'fat; obese', '비만의', pos.adj), W('肥沃', 'féiwò', 'fertile', '비옥한', pos.adj), W('肺', 'fèi', 'lung', '폐'), W('肺炎', 'fèiyán', 'pneumonia', '폐렴'), W('分工', 'fēngōng', 'to divide up the work', '역할을 나누다', pos.verb)],
     listen: [P('这块土地很肥沃。', 'Zhè kuài tǔdì hěn féiwò.', 'This piece of land is very fertile.', '이 땅은 아주 비옥해요.'), P('他得了肺炎。', 'Tā dé le fèiyán.', 'He caught pneumonia.', '그는 폐렴에 걸렸어요.')],
     builds: [build('We must divide the work clearly.', '역할을 분명하게 나눠야 해요.', ['我们', '要', '分工', '清楚', '。'], ['肺', '肥'])],
@@ -59,7 +59,7 @@ export const HSK6G: Lesson[] = [
     q: g('What did the doctor warn about?', '의사는 무엇을 주의하라고 했나요?'),
     speaks: [speak(['我们分工合作。'], 'Wǒmen fēngōng hézuò.', 'We divide the work and cooperate.', '우리는 역할을 나누어 협력해요.')], notes: [{ h: g('Key words', '핵심 단어'), items: [N('肥', 'fat; fertile; loose-fitting', '살찐, 기름진'), N('肥胖', 'fat; obese', '비만의'), N('肥沃', 'fertile', '비옥한'), N('肺', 'lung', '폐'), N('肺炎', 'pneumonia', '폐렴'), N('分工', 'to divide up the work', '역할을 나누다')] }] },
 
-  /* 65 */ { week: 65, title: g('Classify, in stages, scattered, atmosphere, powder, angry', '등급을 나누다, 단계별로, 흩어진, 분위기, 가루, 분노한'), chapterTitle: '分级',
+  /* 65 */ { week: 65, title: g('Mood and grades', '분위기와 등급'), chapterTitle: '分级',
     words: [W('分级', 'fēnjí', 'to classify by level; to grade', '등급을 나누다', pos.verb), W('分期', 'fēnqī', 'to do in stages; to pay in installments', '단계별로 하다', pos.verb), W('分散', 'fēnsàn', 'scattered; to scatter', '흩어진', pos.adj), W('氛围', 'fēnwéi', 'ambience; atmosphere', '분위기'), W('粉', 'fěn', 'powder; flour; pink', '가루'), W('愤怒', 'fènnù', 'angry; indignant', '분노한', pos.adj)],
     listen: [P('这些内容要分级管理。', 'Zhèxiē nèiróng yào fēnjí guǎnlǐ.', 'This content must be managed by level.', '이 내용들은 등급별로 관리해야 해요.'), P('会议的氛围很好。', 'Huìyì de fēnwéi hěn hǎo.', 'The atmosphere at the meeting is very good.', '회의 분위기가 아주 좋아요.')],
     builds: [build('The atmosphere in the room is very good.', '방 안 분위기가 아주 좋아요.', ['房间里', '的', '氛围', '很', '好', '。'], ['粉', '愤怒'])],
@@ -69,7 +69,7 @@ export const HSK6G: Lesson[] = [
     q: g('How will the payment be made?', '결제는 어떻게 하나요?'),
     speaks: [speak(['这个方案要分期进行。'], 'Zhège fāng’àn yào fēnqī jìnxíng.', 'This plan must be carried out in stages.', '이 방안은 단계별로 진행해야 해요.')], notes: [{ h: g('Key words', '핵심 단어'), items: [N('分级', 'to classify by level; to grade', '등급을 나누다'), N('分期', 'to do in stages; to pay in installments', '단계별로 하다'), N('分散', 'scattered; to scatter', '흩어진'), N('氛围', 'ambience; atmosphere', '분위기'), N('粉', 'powder; flour; pink', '가루'), N('愤怒', 'angry; indignant', '분노한')] }] },
 
-  /* 66 */ { week: 66, title: g('Seal off, scenery, wind power, bumper harvest, wind and rain, devote', '봉쇄하다, 풍경, 풍력, 풍작을 이루다, 비바람, 헌신하다'), chapterTitle: '封闭',
+  /* 66 */ { week: 66, title: g('A stormy view', '비바람 풍경'), chapterTitle: '封闭',
     words: [W('封闭', 'fēngbì', 'to close; to seal off', '봉쇄하다', pos.verb), W('风光', 'fēngguāng', 'landscape; scene', '풍경'), W('风力', 'fēnglì', 'wind force; wind power', '풍력'), W('丰收', 'fēngshōu', 'to have a bumper harvest', '풍작을 이루다', pos.verb), W('风雨', 'fēngyǔ', 'wind and rain; hardships', '비바람, 고난'), W('奉献', 'fèngxiàn', 'to devote; to dedicate', '헌신하다', pos.verb)],
     listen: [P('这条路因为施工被封闭了。', 'Zhè tiáo lù yīnwèi shīgōng bèi fēngbì le.', 'This road was closed because of construction.', '이 길은 공사 때문에 막혔어요.'), P('这里的风光很美。', 'Zhèli de fēngguāng hěn měi.', 'The scenery here is beautiful.', '이곳 풍경은 아름다워요.')],
     builds: [build('This year we had a bumper harvest.', '올해는 풍작을 이뤘어요.', ['今年', '我们', '丰收', '了', '。'], ['风力', '奉献'])],
@@ -79,7 +79,7 @@ export const HSK6G: Lesson[] = [
     q: g('What does B want to do?', 'B는 무엇을 하고 싶어 하나요?'),
     speaks: [speak(['我愿意奉献自己的力量。'], 'Wǒ yuànyì fèngxiàn zìjǐ de lìliàng.', 'I am willing to devote my own strength.', '저는 제 힘을 바치고 싶어요.')], notes: [{ h: g('Key words', '핵심 단어'), items: [N('封闭', 'to close; to seal off', '봉쇄하다'), N('风光', 'landscape; scene', '풍경'), N('风力', 'wind force; wind power', '풍력'), N('丰收', 'to have a bumper harvest', '풍작을 이루다'), N('风雨', 'wind and rain; hardships', '비바람, 고난'), N('奉献', 'to devote; to dedicate', '헌신하다')] }] },
 
-  /* 67 */ { week: 67, title: g('Madam, obey, float, comply, range, symbol', '부인, 따르다, 뜨다, 복종하다, 폭, 기호'), chapterTitle: '夫人',
+  /* 67 */ { week: 67, title: g('Lady and symbols', '부인과 기호'), chapterTitle: '夫人',
     words: [W('夫人', 'fūrén', 'wife (polite term); madam; Mrs.', '부인'), W('服', 'fú', 'to obey; to be convinced; to take (medicine)', '따르다, 복용하다', pos.verb), W('浮', 'fú', 'to float; to drift', '뜨다', pos.verb), W('服从', 'fúcóng', 'to obey; to comply with', '복종하다', pos.verb), W('幅度', 'fúdù', 'extent; range (of a change)', '폭, 정도'), W('符号', 'fúhào', 'sign; symbol', '기호')],
     listen: [P('这位夫人很有礼貌。', 'Zhè wèi fūrén hěn yǒu lǐmào.', 'This lady is very polite.', '이 부인은 매우 예의가 발라요.'), P('这次调整的幅度很大。', 'Zhè cì tiáozhěng de fúdù hěn dà.', 'The range of this adjustment is very large.', '이번 조정의 폭이 아주 커요.')],
     builds: [build('Every member must obey the rules.', '모든 구성원은 규칙을 따라야 해요.', ['每位', '成员', '都', '要', '服从', '规则', '。'], ['浮', '符号'])],
@@ -89,7 +89,7 @@ export const HSK6G: Lesson[] = [
     q: g('What should everyone do with the rule?', '모두는 규정을 어떻게 해야 하나요?'),
     speaks: [speak(['我们要服从安排。'], 'Wǒmen yào fúcóng ānpái.', 'We must comply with the arrangement.', '우리는 배정에 따라야 해요.')], notes: [{ h: g('Key words', '핵심 단어'), items: [N('夫人', 'wife (polite term); madam; Mrs.', '부인'), N('服', 'to obey; to be convinced; to take (medicine)', '따르다, 복용하다'), N('浮', 'to float; to drift', '뜨다'), N('服从', 'to obey; to comply with', '복종하다'), N('幅度', 'extent; range (of a change)', '폭, 정도'), N('符号', 'sign; symbol', '기호')] }] },
 
-  /* 68 */ { week: 68, title: g('Welfare, take (medicine), tutor, assist, deputy, cover', '복지, 복용하다, 과외하다, 보조하다, 부-, 덮다'), chapterTitle: '福利',
+  /* 68 */ { week: 68, title: g('Tutoring and welfare', '과외와 복지'), chapterTitle: '福利',
     words: [W('福利', 'fúlì', 'welfare; employee benefits', '복지'), W('服用', 'fúyòng', 'to take (medicine)', '복용하다', pos.verb), W('辅导', 'fǔdǎo', 'to tutor; to coach', '과외하다', pos.verb), W('辅助', 'fǔzhù', 'to assist; supplementary', '보조하다', pos.verb), W('副', 'fù', 'deputy; vice-; secondary', '부-', pos.adj), W('覆盖', 'fùgài', 'to cover', '덮다', pos.verb)],
     listen: [P('公司的福利很好。', 'Gōngsī de fúlì hěn hǎo.', 'The company’s benefits are very good.', '회사 복지가 아주 좋아요.'), P('请按时服用这个药。', 'Qǐng ànshí fúyòng zhège yào.', 'Please take this medicine on time.', '이 약은 제때 복용하세요.')],
     builds: [build('Please take the medicine after meals.', '식후에 약을 복용하세요.', ['请', '饭后', '服用', '药', '。'], ['副', '辅导'])],
@@ -99,7 +99,7 @@ export const HSK6G: Lesson[] = [
     q: g('What does the welfare include?', '복지에는 무엇이 포함되나요?'),
     speaks: [speak(['我每天按时服用维生素。'], 'Wǒ měitiān ànshí fúyòng wéishēngsù.', 'I take vitamins on time every day.', '저는 매일 제때 비타민을 복용해요.')], notes: [{ h: g('Key words', '핵심 단어'), items: [N('福利', 'welfare; employee benefits', '복지'), N('服用', 'to take (medicine)', '복용하다'), N('辅导', 'to tutor; to coach', '과외하다'), N('辅助', 'to assist; supplementary', '보조하다'), N('副', 'deputy; vice-; secondary', '부-'), N('覆盖', 'to cover', '덮다')] }] },
 
-  /* 69 */ { week: 69, title: g('Attachment, negative, prosperous, endow, this, adapt', '첨부 파일, 부정적인, 부유한, 부여하다, 해당의, 각색하다'), chapterTitle: '附件',
+  /* 69 */ { week: 69, title: g('Attachments', '첨부 파일'), chapterTitle: '附件',
     words: [W('附件', 'fùjiàn', 'attachment; appendix', '첨부 파일'), W('负面', 'fùmiàn', 'negative', '부정적인', pos.adj), W('富裕', 'fùyù', 'prosperous; to make prosperous', '부유한', pos.adj), W('赋予', 'fùyǔ', 'to endow; to entrust', '부여하다', pos.verb), W('该', 'gāi', 'this; the above-mentioned', '해당의', pos.adj), W('改编', 'gǎibiān', 'to adapt; to rearrange', '각색하다', pos.verb)],
     listen: [P('请查收附件。', 'Qǐng cháshōu fùjiàn.', 'Please check the attachment.', '첨부 파일을 확인해 주세요.'), P('这部电影改编自一本小说。', 'Zhè bù diànyǐng gǎibiān zì yì běn xiǎoshuō.', 'This film is adapted from a novel.', '이 영화는 소설을 각색한 작품이에요.')],
     builds: [build('Please check the attachment in this email.', '이 이메일의 첨부 파일을 확인해 주세요.', ['请', '查看', '这封邮件', '的', '附件', '。'], ['负面', '赋予'])],
@@ -109,7 +109,7 @@ export const HSK6G: Lesson[] = [
     q: g('What did B send A?', 'B는 A에게 무엇을 보냈나요?'),
     speaks: [speak(['这份附件很重要。'], 'Zhè fèn fùjiàn hěn zhòngyào.', 'This attachment is very important.', '이 첨부 파일은 아주 중요해요.')], notes: [{ h: g('Key words', '핵심 단어'), items: [N('附件', 'attachment; appendix', '첨부 파일'), N('负面', 'negative', '부정적인'), N('富裕', 'prosperous; to make prosperous', '부유한'), N('赋予', 'to endow; to entrust', '부여하다'), N('该', 'this; the above-mentioned', '해당의'), N('改编', 'to adapt; to rearrange', '각색하다')] }] },
 
-  /* 70 */ { week: 70, title: g('Transform, probability, liver, simply, awkward, drought', '개조하다, 확률, 간, 차라리, 어색한, 가뭄의'), chapterTitle: '改造',
+  /* 70 */ { week: 70, title: g('An awkward drought', '어색한 가뭄'), chapterTitle: '改造',
     words: [W('改造', 'gǎizào', 'to transform; to reform', '개조하다', pos.verb), W('概率', 'gàilǜ', 'probability', '확률'), W('肝', 'gān', 'liver', '간'), W('干脆', 'gāncuì', 'direct; simply; might as well', '차라리', pos.adv), W('尴尬', 'gāngà', 'awkward; embarrassed', '어색한', pos.adj), W('干旱', 'gānhàn', 'arid; dry; drought', '가뭄의', pos.adj)],
     listen: [P('这个方案成功的概率很高。', 'Zhège fāng’àn chénggōng de gàilǜ hěn gāo.', 'This plan has a high probability of success.', '이 방안이 성공할 확률이 높아요.'), P('气氛有点尴尬。', 'Qìfēn yǒudiǎn gāngà.', 'The mood is a bit awkward.', '분위기가 조금 어색해요.')],
     builds: [build('The probability of rain is high.', '비가 올 확률이 높아요.', ['下雨', '的', '概率', '很高', '。'], ['干旱', '改造'])],

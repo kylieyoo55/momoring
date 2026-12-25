@@ -19,7 +19,7 @@ const N = (t: string, en: string, ko: string) => ({ t, m: g(en, ko) });
 const speak = (tokens: string[], r: string, en: string, ko: string): Speak => ({ tokens, r, m: g(en, ko), sep: '' });
 
 export const HSK6O: Lesson[] = [
-  /* 141 */ { week: 141, title: g('Exception, interest, United Nations, go online, associate, link', '예외, 이자, 유엔, 인터넷에 연결하다, 연상하다, 연결하다'), chapterTitle: '例外',
+  /* 141 */ { week: 141, title: g('The UN and interest', '유엔과 이자'), chapterTitle: '例外',
     words: [W('例外', 'lìwài', 'exception', '예외'), W('利息', 'lìxī', 'interest', '이자'), W('联合国', 'Liánhéguó', 'United Nations', '유엔'), W('联网', 'liánwǎng', 'to go online', '인터넷에 연결하다', pos.verb), W('联想', 'liánxiǎng', 'to associate', '연상하다', pos.verb), W('链接', 'liànjiē', 'to link; link', '연결하다', pos.verb)],
     listen: [P('这次是个例外。', 'Zhè cì shì ge lìwài.', 'This time is an exception.', '이번만은 예외예요.'), P('联合国召开了会议。', 'Liánhéguó zhàokāi le huìyì.', 'The United Nations held a meeting.', '유엔이 회의를 열었어요.')],
     builds: [build('Please connect the device to the internet.', '기기를 인터넷에 연결해 주세요.', ['请', '把', '设备', '联网', '。'], ['例外', '利息'])],
@@ -29,7 +29,7 @@ export const HSK6O: Lesson[] = [
     q: g('What will B send everyone?', 'B는 모두에게 무엇을 보내나요?'),
     speaks: [speak(['请帮我联网。'], 'Qǐng bāng wǒ liánwǎng.', 'Please help me get online.', '인터넷 연결을 도와주세요.')], notes: [{ h: g('Key words', '핵심 단어'), items: [N('例外', 'exception', '예외'), N('利息', 'interest', '이자'), N('联合国', 'United Nations', '유엔'), N('联网', 'to go online', '인터넷에 연결하다'), N('联想', 'to associate', '연상하다'), N('链接', 'to link; link', '연결하다')] }] },
 
-  /* 142 */ { week: 142, title: g('Both shores, two poles, air-dry, material, expect, drench', '양안, 양극, 말리다, 재료, 예상하다, 흠뻑 적시다'), chapterTitle: '两岸',
+  /* 142 */ { week: 142, title: g('Two shores, two poles', '양안과 양극'), chapterTitle: '两岸',
     words: [W('两岸', 'liǎng’àn', 'both shores', '양안'), W('两极', 'liǎngjí', 'two poles', '양극'), W('晾', 'liàng', 'to air-dry', '말리다', pos.verb), W('料', 'liào', 'material', '재료'), W('料', 'liào', 'to expect', '예상하다', pos.verb), W('淋', 'lín', 'to drench', '흠뻑 적시다', pos.verb)],
     listen: [P('两岸的风景很美。', 'Liǎng’àn de fēngjǐng hěn měi.', 'The scenery on both shores is beautiful.', '양안의 풍경이 아주 아름다워요.'), P('衣服晾在阳台上。', 'Yīfu liàng zài yángtái shàng.', 'The clothes are drying on the balcony.', '옷이 베란다에 널려 있어요.')],
     builds: [build('The clothes are hanging out to dry.', '옷을 널어 말리고 있어요.', ['衣服', '正在', '晾', '着', '。'], ['料', '淋'])],
@@ -39,7 +39,7 @@ export const HSK6O: Lesson[] = [
     q: g('Why were the clothes dried indoors?', '옷은 왜 실내에서 말렸나요?'),
     speaks: [speak(['这些材料要先晾干。'], 'Zhèxiē cáiliào yào xiān liànggān.', 'These materials must be air-dried first.', '이 재료들은 먼저 말려야 해요.')], notes: [{ h: g('Key words', '핵심 단어'), items: [N('两岸', 'both shores', '양안'), N('两极', 'two poles', '양극'), N('晾', 'to air-dry', '말리다'), N('料', 'material', '재료'), N('料', 'to expect', '예상하다'), N('淋', 'to drench', '흠뻑 적시다')] }] },
 
-  /* 143 */ { week: 143, title: g('Early morning, workflow, flow, browser, traffic, flow into', '새벽, 절차, 흐르다, 브라우저, 트래픽, 유입되다'), chapterTitle: '凌晨',
+  /* 143 */ { week: 143, title: g('Browsing at dawn', '브라우저 새벽'), chapterTitle: '凌晨',
     words: [W('凌晨', 'língchén', 'in the wee hours', '새벽'), W('流程', 'liúchéng', 'process; workflow', '절차'), W('流动', 'liúdòng', 'to flow; to circulate', '흐르다', pos.verb), W('浏览器', 'liúlǎnqì', 'browser', '브라우저'), W('流量', 'liúliàng', 'traffic volume', '트래픽'), W('流入', 'liúrù', 'to flow into', '유입되다', pos.verb)],
     listen: [P('他凌晨就出发了。', 'Tā língchén jiù chūfā le.', 'He set off early in the morning.', '그는 새벽에 이미 출발했어요.'), P('河水在流动。', 'Héshuǐ zài liúdòng.', 'The river water is flowing.', '강물이 흐르고 있어요.')],
     builds: [build('The workflow has been simplified.', '업무 절차가 간소화되었어요.', ['工作', '流程', '已经', '简化', '了', '。'], ['流量', '浏览器'])],
@@ -49,7 +49,7 @@ export const HSK6O: Lesson[] = [
     q: g('When did the traffic surge?', '트래픽은 언제 급증했나요?'),
     speaks: [speak(['请检查一下流程。'], 'Qǐng jiǎnchá yíxià liúchéng.', 'Please check the workflow.', '절차를 한번 점검해 주세요.')], notes: [{ h: g('Key words', '핵심 단어'), items: [N('凌晨', 'in the wee hours', '새벽'), N('流程', 'process; workflow', '절차'), N('流动', 'to flow; to circulate', '흐르다'), N('浏览器', 'browser', '브라우저'), N('流量', 'traffic volume', '트래픽'), N('流入', 'to flow into', '유입되다')] }] },
 
-  /* 144 */ { week: 144, title: g('Circulate, hallway, reveal, loophole, show, distance', '유통하다, 복도, 드러내다, 허점, 드러내다, 여정'), chapterTitle: '流通',
+  /* 144 */ { week: 144, title: g('A gap in the corridor', '복도의 허점'), chapterTitle: '流通',
     words: [W('流通', 'liútōng', 'to circulate', '유통하다', pos.verb), W('楼道', 'lóudào', 'hallway', '복도'), W('露', 'lòu', 'to show', '드러내다', pos.verb), W('漏洞', 'lòudòng', 'loophole', '허점'), W('露', 'lù', 'to reveal', '드러나다', pos.verb), W('路程', 'lùchéng', 'distance traveled', '여정')],
     listen: [P('这种钱可以在市场上流通。', 'Zhè zhǒng qián kěyǐ zài shìchǎng shàng liútōng.', 'This money can circulate in the market.', '이 돈은 시장에서 유통될 수 있어요.'), P('楼道里很安静。', 'Lóudào lǐ hěn ānjìng.', 'The hallway is very quiet.', '복도는 아주 조용해요.')],
     builds: [build('There is a loophole in the rules.', '규정에 허점이 있어요.', ['规则', '里', '有', '一个', '漏洞', '。'], ['露', '路程'])],
@@ -59,7 +59,7 @@ export const HSK6O: Lesson[] = [
     q: g('Where was the loophole?', '허점은 어디에 있었나요?'),
     speaks: [speak(['请不要露出秘密。'], 'Qǐng bú yào lòuchū mìmì.', 'Please do not reveal the secret.', '비밀을 드러내지 마세요.')], notes: [{ h: g('Key words', '핵심 단어'), items: [N('流通', 'to circulate', '유통하다'), N('楼道', 'hallway', '복도'), N('露', 'to show', '드러내다'), N('漏洞', 'loophole', '허점'), N('露', 'to reveal', '드러나다'), N('路程', 'distance traveled', '여정')] }] },
 
-  /* 145 */ { week: 145, title: g('Road conditions, road surface, record video, hire, record, journey', '도로 상황, 노면, 녹화하다, 채용하다, 녹음·녹화하다, 여정'), chapterTitle: '路况',
+  /* 145 */ { week: 145, title: g('Road conditions', '도로 상황'), chapterTitle: '路况',
     words: [W('路况', 'lùkuàng', 'road conditions', '도로 상황'), W('路面', 'lùmiàn', 'road surface', '노면'), W('录像', 'lùxiàng', 'to record video', '녹화하다', pos.verb), W('录用', 'lùyòng', 'to hire', '채용하다', pos.verb), W('录制', 'lùzhì', 'to record', '녹화·녹음하다', pos.verb), W('旅程', 'lǚchéng', 'journey', '여정')],
     listen: [P('今天路况很好。', 'Jīntiān lùkuàng hěn hǎo.', 'Road conditions are good today.', '오늘 도로 상황이 아주 좋아요.'), P('这段路面很平。', 'Zhè duàn lùmiàn hěn píng.', 'This road surface is very smooth.', '이 노면은 아주 평탄해요.')],
     builds: [build('We recorded the video yesterday.', '우리는 어제 영상을 녹화했어요.', ['我们', '昨天', '录像', '了', '。'], ['录用', '旅程'])],
@@ -69,7 +69,7 @@ export const HSK6O: Lesson[] = [
     q: g('Why did the company hire a driver?', '회사는 왜 운전기사를 채용했나요?'),
     speaks: [speak(['请录制一段视频。'], 'Qǐng lùzhì yí duàn shìpín.', 'Please record a short video.', '짧은 영상을 찍어 주세요.')], notes: [{ h: g('Key words', '핵심 단어'), items: [N('路况', 'road conditions', '도로 상황'), N('路面', 'road surface', '노면'), N('录像', 'to record video', '녹화하다'), N('录用', 'to hire', '채용하다'), N('录制', 'to record', '녹화·녹음하다'), N('旅程', 'journey', '여정')] }] },
 
-  /* 146 */ { week: 146, title: g('Journey, fulfill, rate, green, wheel, ship', '여행길, 이행하다, 비율, 녹화하다, 바퀴, 선박'), chapterTitle: '旅途',
+  /* 146 */ { week: 146, title: g('Ships and wheels', '선박과 바퀴'), chapterTitle: '旅途',
     words: [W('旅途', 'lǚtú', 'journey', '여행길'), W('履行', 'lǚxíng', 'to fulfill', '이행하다', pos.verb), W('率', 'lǜ', 'rate; ratio', '비율'), W('绿化', 'lǜhuà', 'to make green with plants', '녹화하다', pos.verb), W('轮', 'lún', 'wheel; round', '바퀴'), W('轮船', 'lúnchuán', 'ship', '선박')],
     listen: [P('旅途很愉快。', 'Lǚtú hěn yúkuài.', 'The journey was very pleasant.', '여행길이 아주 즐거웠어요.'), P('这艘轮船很大。', 'Zhè sōu lúnchuán hěn dà.', 'This ship is very big.', '이 배는 아주 커요.')],
     builds: [build('They must fulfill their promise.', '그들은 약속을 이행해야 해요.', ['他们', '必须', '履行', '承诺', '。'], ['绿化', '轮船'])],
@@ -79,7 +79,7 @@ export const HSK6O: Lesson[] = [
     q: g('How did they cross the river?', '그들은 강을 어떻게 건넜나요?'),
     speaks: [speak(['我们要履行责任。'], 'Wǒmen yào lǚxíng zérèn.', 'We must fulfill our responsibilities.', '우리는 책임을 다해야 해요.')], notes: [{ h: g('Key words', '핵심 단어'), items: [N('旅途', 'journey', '여행길'), N('履行', 'to fulfill', '이행하다'), N('率', 'rate; ratio', '비율'), N('绿化', 'to make green with plants', '녹화하다'), N('轮', 'wheel; round', '바퀴'), N('轮船', 'ship', '선박')] }] },
 
-  /* 147 */ { week: 147, title: g('Take turns, wheelchair, wheel, forum, land, fall behind', '교대로 하다, 휠체어, 바퀴, 포럼, 착륙하다, 뒤처지다'), chapterTitle: '轮流',
+  /* 147 */ { week: 147, title: g('Wheelchair and forum', '휠체어와 포럼'), chapterTitle: '轮流',
     words: [W('轮流', 'lúnliú', 'to take turns', '교대로 하다', pos.verb), W('轮椅', 'lúnyǐ', 'wheelchair', '휠체어'), W('轮子', 'lúnzi', 'wheel', '바퀴'), W('论坛', 'lùntán', 'forum', '포럼'), W('落地', 'luòdì', 'to land', '착륙하다', pos.verb), W('落后', 'luòhòu', 'to fall behind', '뒤처지다', pos.verb)],
     listen: [P('我们轮流打扫教室。', 'Wǒmen lúnliú dǎsǎo jiàoshì.', 'We take turns cleaning the classroom.', '우리는 교대로 교실을 청소해요.'), P('这辆车的轮子坏了。', 'Zhè liàng chē de lúnzi huài le.', 'The wheel of this car is broken.', '이 차의 바퀴가 망가졌어요.')],
     builds: [build('The plane landed safely.', '비행기가 안전하게 착륙했어요.', ['飞机', '安全', '落地', '了', '。'], ['轮椅', '落后'])],
@@ -89,7 +89,7 @@ export const HSK6O: Lesson[] = [
     q: g('What broke?', '무엇이 고장 났나요?'),
     speaks: [speak(['请轮流发言。'], 'Qǐng lúnliú fāyán.', 'Please speak in turns.', '차례대로 발언해 주세요.')], notes: [{ h: g('Key words', '핵심 단어'), items: [N('轮流', 'to take turns', '교대로 하다'), N('轮椅', 'wheelchair', '휠체어'), N('轮子', 'wheel', '바퀴'), N('论坛', 'forum', '포럼'), N('落地', 'to land', '착륙하다'), N('落后', 'to fall behind', '뒤처지다')] }] },
 
-  /* 148 */ { week: 148, title: g('Careless, dock, ant, particle, bury, stride', '대충하는, 부두, 개미, 어기사, 묻다, 내딛다'), chapterTitle: '马虎',
+  /* 148 */ { week: 148, title: g('Ants on the dock', '부두의 개미'), chapterTitle: '马虎',
     words: [W('马虎', 'mǎhu', 'careless; sloppy', '대충하는', pos.adj), W('码头', 'mǎtóu', 'dock', '부두'), W('蚂蚁', 'mǎyǐ', 'ant', '개미'), W('嘛', 'ma', 'particle showing obviousness', '어기사', pos.interj), W('埋', 'mái', 'to bury', '묻다', pos.verb), W('迈', 'mài', 'to stride', '내딛다', pos.verb)],
     listen: [P('别马虎，要认真检查。', 'Bié mǎhu, yào rènzhēn jiǎnchá.', 'Don’t be careless; check carefully.', '대충하지 말고 꼼꼼히 확인하세요.'), P('码头上有很多船。', 'Mǎtóu shàng yǒu hěn duō chuán.', 'There are many boats at the dock.', '부두에는 배가 많아요.')],
     builds: [build('Ants are very small.', '개미는 아주 작아요.', ['蚂蚁', '很', '小', '嘛', '。'], ['码头', '埋'])],
@@ -99,7 +99,7 @@ export const HSK6O: Lesson[] = [
     q: g('What do they bury?', '무엇을 묻나요?'),
     speaks: [speak(['我们不要马虎。'], 'Wǒmen bú yào mǎhu.', 'We must not be careless.', '우리는 대충하면 안 돼요.')], notes: [{ h: g('Key words', '핵심 단어'), items: [N('马虎', 'careless; sloppy', '대충하는'), N('码头', 'dock', '부두'), N('蚂蚁', 'ant', '개미'), N('嘛', 'particle showing obviousness', '어기사'), N('埋', 'to bury', '묻다'), N('迈', 'to stride', '내딛다')] }] },
 
-  /* 149 */ { week: 149, title: g('Microphone, endless, comic, blind person, brave, take risks', '마이크, 긴, 만화, 시각장애인, 무릅쓰다, 모험하다'), chapterTitle: '麦克风',
+  /* 149 */ { week: 149, title: g('Microphone and adventure', '마이크와 모험'), chapterTitle: '麦克风',
     words: [W('麦克风', 'màikèfēng', 'microphone', '마이크'), W('漫长', 'màncháng', 'very long; endless', '긴', pos.adj), W('漫画', 'mànhuà', 'comic; cartoon', '만화'), W('盲人', 'mángrén', 'blind person', '시각장애인'), W('冒', 'mào', 'to brave', '무릅쓰다', pos.verb), W('冒险', 'màoxiǎn', 'to take risks', '모험하다', pos.verb)],
     listen: [P('请对着麦克风说话。', 'Qǐng duìzhe màikèfēng shuōhuà.', 'Please speak into the microphone.', '마이크에 대고 말씀해 주세요.'), P('这段路很漫长。', 'Zhè duàn lù hěn màncháng.', 'This road is very long.', '이 길은 아주 멀고 길어요.')],
     builds: [build('He is reading a comic book.', '그는 만화책을 읽고 있어요.', ['他', '正在', '看', '漫画书', '。'], ['盲人', '冒险'])],
@@ -109,7 +109,7 @@ export const HSK6O: Lesson[] = [
     q: g('Who does B want to help?', 'B는 누구를 돕고 싶어 하나요?'),
     speaks: [speak(['我愿意冒险尝试。'], 'Wǒ yuànyì màoxiǎn chángshì.', 'I am willing to take a risk and try.', '위험을 무릅쓰고 시도해 보고 싶어요.')], notes: [{ h: g('Key words', '핵심 단어'), items: [N('麦克风', 'microphone', '마이크'), N('漫长', 'very long; endless', '긴'), N('漫画', 'comic; cartoon', '만화'), N('盲人', 'blind person', '시각장애인'), N('冒', 'to brave', '무릅쓰다'), N('冒险', 'to take risks', '모험하다')] }] },
 
-  /* 150 */ { week: 150, title: g('Trade, coal, plum blossom, eyebrow, beautiful, make up for', '무역, 석탄, 매화, 눈썹, 아름다운, 메우다'), chapterTitle: '贸易',
+  /* 150 */ { week: 150, title: g('Plum blossom and coal', '매화와 석탄'), chapterTitle: '贸易',
     words: [W('贸易', 'màoyì', 'trade', '무역'), W('煤', 'méi', 'coal', '석탄'), W('梅花', 'méihuā', 'plum blossom', '매화'), W('眉毛', 'méimao', 'eyebrow', '눈썹'), W('美观', 'měiguān', 'beautiful', '아름다운', pos.adj), W('弥补', 'míbǔ', 'to make up for', '메우다', pos.verb)],
     listen: [P('两国的贸易越来越多。', 'Liǎng guó de màoyì yuè lái yuè duō.', 'Trade between the two countries keeps growing.', '두 나라의 무역이 점점 늘어나요.'), P('院子里开满了梅花。', 'Yuànzi lǐ kāi mǎn le méihuā.', 'The yard is full of plum blossoms.', '마당에 매화가 가득 피었어요.')],
     builds: [build('This building looks beautiful.', '이 건물은 보기에 아름다워요.', ['这座', '建筑', '看起来', '很', '美观', '。'], ['煤', '弥补'])],

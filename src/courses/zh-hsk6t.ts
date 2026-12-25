@@ -18,7 +18,7 @@ const fill = (tpl: (string | null)[], ans: string[], distract: string[]): Fill =
 const N = (t: string, en: string, ko: string) => ({ t, m: g(en, ko) });
 const speak = (tokens: string[], r: string, en: string, ko: string): Speak => ({ tokens, r, m: g(en, ko), sep: '' });
 export const HSK6T: Lesson[] = [
-  /* 191 */ { week: 191, title: g('Lightning, (door) measure word, trademark, wound, casualties, the injured', '번개, 짝(양사), 상표, 상처, 사상자, 부상자'), chapterTitle: '闪电',
+  /* 191 */ { week: 191, title: g('Lightning and wounds', '번개와 상처'), chapterTitle: '闪电',
     words: [W('闪电', 'shǎndiàn', 'lightning', '번개'), W('扇', 'shàn', 'measure word for doors and windows', '짝, 개(양사)', pos.mw), W('商标', 'shāngbiāo', 'trademark; logo', '상표'), W('伤口', 'shāngkǒu', 'wound; cut', '상처'), W('伤亡', 'shāngwáng', 'casualties', '사상자'), W('伤员', 'shāngyuán', 'injured person', '부상자')],
     listen: [P('天上出现了一道闪电。', 'Tiān shang chūxiàn le yí dào shǎndiàn.', 'A flash of lightning appeared in the sky.', '하늘에 번개가 한 줄기 쳤어요.'), P('请把那扇窗户关上。', 'Qǐng bǎ nà shàn chuānghu guān shang.', 'Please close that window.', '저 창문 좀 닫아 주세요.')],
     builds: [build('The wound has healed.', '상처가 나았어요.', ['伤口', '已经', '好', '了', '。'], ['商标', '伤员'])],
@@ -28,7 +28,7 @@ export const HSK6T: Lesson[] = [
     q: g('Were there any casualties?', '사상자가 있었나요?'),
     speaks: [speak(['外面在打闪电。'], 'Wàimiàn zài dǎ shǎndiàn.', 'There is lightning outside.', '밖에 번개가 쳐요.')], notes: [{ h: g('Key words', '핵심 단어'), items: [N('闪电', 'lightning', '번개'), N('扇', 'measure word for doors and windows', '짝, 개(양사)'), N('商标', 'trademark; logo', '상표'), N('伤口', 'wound; cut', '상처'), N('伤亡', 'casualties', '사상자'), N('伤员', 'injured person', '부상자')] }] },
 
-  /* 192 */ { week: 192, title: g('Be fooled, superiors, strive to improve, go on sale, above-mentioned, go on stage', '속다, 상급자, 향상하려 애쓰다, 출시하다, 상술한, 무대에 오르다'), chapterTitle: '上当',
+  /* 192 */ { week: 192, title: g('The fooled boss', '속은 상급자'), chapterTitle: '上当',
     words: [W('上当', 'shàngdàng', 'to be fooled', '속다', pos.verb), W('上级', 'shàngjí', 'superiors', '상급자'), W('上进', 'shàngjìn', 'to strive to improve', '향상하려 애쓰다', pos.verb), W('上市', 'shàngshì', 'to hit the market; to go public', '출시하다, 상장하다', pos.verb), W('上述', 'shàngshù', 'above-mentioned', '상술한', pos.adj), W('上台', 'shàngtái', 'to go on stage', '무대에 오르다', pos.verb)],
     listen: [P('新手机下个月上市。', 'Xīn shǒujī xià ge yuè shàngshì.', 'The new phone goes on sale next month.', '새 휴대폰은 다음 달에 출시돼요.'), P('他是一个很上进的年轻人。', 'Tā shì yí ge hěn shàngjìn de niánqīngrén.', 'He is an ambitious young man.', '그는 아주 의욕적인 젊은이예요.')],
     builds: [build('Be careful not to be fooled.', '속지 않게 조심하세요.', ['小心', '别', '上当', '。'], ['上级', '上述'])],
@@ -38,7 +38,7 @@ export const HSK6T: Lesson[] = [
     q: g('Why can they not make mistakes?', '왜 실수하면 안 되나요?'),
     speaks: [speak(['我上当了。'], 'Wǒ shàngdàng le.', 'I was fooled.', '속았어요.')], notes: [{ h: g('Key words', '핵심 단어'), items: [N('上当', 'to be fooled', '속다'), N('上级', 'superiors', '상급자'), N('上进', 'to strive to improve', '향상하려 애쓰다'), N('上市', 'to hit the market; to go public', '출시하다, 상장하다'), N('上述', 'above-mentioned', '상술한'), N('上台', 'to go on stage', '무대에 오르다')] }] },
 
-  /* 193 */ { week: 193, title: g('First ten days of a month, children, tongue, agency, shoot, involve', '상순, 어린이, 혀, 사, 쏘다, 관련되다'), chapterTitle: '上旬',
+  /* 193 */ { week: 193, title: g('The child and the snake', '어린이와 뱀'), chapterTitle: '上旬',
     words: [W('上旬', 'shàngxún', 'first ten days of a month', '상순'), W('少儿', 'shào’ér', 'children', '어린이'), W('舌头', 'shétou', 'tongue', '혀'), W('社', 'shè', 'organization; agency', '사(단체)'), W('射', 'shè', 'to shoot; to launch', '쏘다', pos.verb), W('涉及', 'shèjí', 'to involve', '관련되다', pos.verb)],
     listen: [P('会议定在三月上旬。', 'Huìyì dìng zài sān yuè shàngxún.', 'The meeting is set for early March.', '회의는 3월 상순으로 정해졌어요.'), P('我不小心咬到了舌头。', 'Wǒ bù xiǎoxīn yǎo dào le shétou.', 'I accidentally bit my tongue.', '실수로 혀를 깨물었어요.')],
     builds: [build('This question involves many fields.', '이 문제는 많은 분야와 관련돼요.', ['这个', '问题', '涉及', '很多', '领域', '。'], ['射', '少儿'])],
@@ -48,7 +48,7 @@ export const HSK6T: Lesson[] = [
     q: g('When can they hand in the report?', '보고서는 언제 낼 수 있나요?'),
     speaks: [speak(['他把球射进了球门。'], 'Tā bǎ qiú shè jìn le qiúmén.', 'He shot the ball into the goal.', '그는 공을 골대에 차 넣었어요.')], notes: [{ h: g('Key words', '핵심 단어'), items: [N('上旬', 'first ten days of a month', '상순'), N('少儿', 'children', '어린이'), N('舌头', 'tongue', '혀'), N('社', 'organization; agency', '사(단체)'), N('射', 'to shoot; to launch', '쏘다'), N('涉及', 'to involve', '관련되다')] }] },
 
-  /* 194 */ { week: 194, title: g('Shooting, film, imagine, webcam, body and mind, late at night', '사격, 촬영하다, 상상하다, 웹캠, 몸과 마음, 깊은 밤'), chapterTitle: '射击',
+  /* 194 */ { week: 194, title: g('Webcam late at night', '웹캠과 심야'), chapterTitle: '射击',
     words: [W('射击', 'shèjī', 'to shoot (a gun); shooting', '사격하다', pos.verb), W('摄像', 'shèxiàng', 'to film', '촬영하다', pos.verb), W('设想', 'shèxiǎng', 'to imagine; to assume', '상상하다', pos.verb), W('摄像头', 'shèxiàngtóu', 'camera; webcam', '카메라, 웹캠'), W('身心', 'shēnxīn', 'body and mind', '몸과 마음'), W('深夜', 'shēnyè', 'late at night', '깊은 밤')],
     listen: [P('他是射击运动员。', 'Tā shì shèjī yùndòngyuán.', 'He is a sport shooter.', '그는 사격 선수예요.'), P('他工作到深夜。', 'Tā gōngzuò dào shēnyè.', 'He worked until late at night.', '그는 밤늦게까지 일했어요.')],
     builds: [build('There is a camera at the door.', '문 앞에 카메라가 있어요.', ['门口', '有', '一个', '摄像头', '。'], ['射击', '身心'])],
@@ -58,7 +58,7 @@ export const HSK6T: Lesson[] = [
     q: g('Who will film the wedding?', '누가 결혼식을 촬영하나요?'),
     speaks: [speak(['深夜了，早点睡吧。'], 'Shēnyè le, zǎodiǎn shuì ba.', 'It is late at night; go to sleep.', '밤이 깊었어요. 일찍 자요.')], notes: [{ h: g('Key words', '핵심 단어'), items: [N('射击', 'to shoot (a gun); shooting', '사격하다'), N('摄像', 'to film', '촬영하다'), N('设想', 'to imagine; to assume', '상상하다'), N('摄像头', 'camera; webcam', '카메라, 웹캠'), N('身心', 'body and mind', '몸과 마음'), N('深夜', 'late at night', '깊은 밤')] }] },
 
-  /* 195 */ { week: 195, title: g('God, nerve, magical, aesthetic sense, liter, generate', '신, 신경, 신기한, 심미, 리터, 생성하다'), chapterTitle: '神',
+  /* 195 */ { week: 195, title: g('Amazing nerves', '신기한 신경'), chapterTitle: '神',
     words: [W('神', 'shén', 'god; spirit; amazing', '신; 대단한'), W('神经', 'shénjīng', 'nerve', '신경'), W('神奇', 'shénqí', 'magical', '신기한', pos.adj), W('审美', 'shěnměi', 'aesthetic taste', '심미', pos.verb), W('升', 'shēng', 'liter', '리터', pos.mw), W('生成', 'shēngchéng', 'to generate', '생성하다', pos.verb)],
     listen: [P('这真是太神奇了！', 'Zhè zhēn shì tài shénqí le!', 'This is truly magical!', '이건 정말 신기해요!'), P('请买两升牛奶。', 'Qǐng mǎi liǎng shēng niúnǎi.', 'Please buy two liters of milk.', '우유 2리터 사 주세요.')],
     builds: [build('The computer generated a report.', '컴퓨터가 보고서를 생성했어요.', ['电脑', '生成', '了', '一份', '报告', '。'], ['神经', '审美'])],
@@ -68,7 +68,7 @@ export const HSK6T: Lesson[] = [
     q: g('Who made the picture?', '그림은 누가 만들었나요?'),
     speaks: [speak(['你太神了！'], 'Nǐ tài shén le!', 'You are amazing!', '너 정말 대단해!')], notes: [{ h: g('Key words', '핵심 단어'), items: [N('神', 'god; spirit; amazing', '신; 대단한'), N('神经', 'nerve', '신경'), N('神奇', 'magical', '신기한'), N('审美', 'aesthetic taste', '심미'), N('升', 'liter', '리터'), N('生成', 'to generate', '생성하다')] }] },
 
-  /* 196 */ { week: 196, title: g('Tone, vitality, ecology, go on to higher school, remaining, poetry', '성조, 생명력, 생태, 진학하다, 남다, 시사'), chapterTitle: '声调',
+  /* 196 */ { week: 196, title: g('Tones and ecology', '성조와 생태'), chapterTitle: '声调',
     words: [W('声调', 'shēngdiào', 'tone (of a syllable)', '성조'), W('生命力', 'shēngmìnglì', 'vitality', '생명력'), W('生态', 'shēngtài', 'ecology', '생태'), W('升学', 'shēngxué', 'to go on to a higher school', '진학하다', pos.verb), W('剩余', 'shèngyú', 'to remain; to be left over', '남다', pos.verb), W('诗词', 'shīcí', 'poetry; verse', '시사(시와 사)')],
     listen: [P('汉语有四个声调。', 'Hànyǔ yǒu sì ge shēngdiào.', 'Chinese has four tones.', '중국어에는 성조가 네 개 있어요.'), P('我们要保护生态环境。', 'Wǒmen yào bǎohù shēngtài huánjìng.', 'We must protect the ecological environment.', '우리는 생태 환경을 보호해야 해요.')],
     builds: [build('The remaining time is not much.', '남은 시간이 많지 않아요.', ['剩余', '的', '时间', '不多', '了', '。'], ['诗词', '升学'])],
@@ -78,7 +78,7 @@ export const HSK6T: Lesson[] = [
     q: g('What does B find hardest?', 'B가 제일 어렵다고 느끼는 것은 무엇인가요?'),
     speaks: [speak(['请注意声调。'], 'Qǐng zhùyì shēngdiào.', 'Please pay attention to the tones.', '성조에 주의하세요.')], notes: [{ h: g('Key words', '핵심 단어'), items: [N('声调', 'tone (of a syllable)', '성조'), N('生命力', 'vitality', '생명력'), N('生态', 'ecology', '생태'), N('升学', 'to go on to a higher school', '진학하다'), N('剩余', 'to remain; to be left over', '남다'), N('诗词', 'poetry; verse', '시사(시와 사)')] }] },
 
-  /* 197 */ { week: 197, title: g('Humidity, master, poetry, lion, recognize, pick up', '습도, 사부, 시가, 사자, 알다, 줍다'), chapterTitle: '湿度',
+  /* 197 */ { week: 197, title: g('The master and the lion', '사부와 사자'), chapterTitle: '湿度',
     words: [W('湿度', 'shīdù', 'humidity', '습도'), W('师父', 'shīfu', 'master; skilled worker', '사부, 기사님'), W('诗歌', 'shīgē', 'poetry; poems', '시가'), W('狮子', 'shīzi', 'lion', '사자'), W('识', 'shí', 'to know; to recognize', '알다', pos.verb), W('拾', 'shí', 'to pick up', '줍다', pos.verb)],
     listen: [P('今天的湿度很高。', 'Jīntiān de shīdù hěn gāo.', 'Humidity is high today.', '오늘은 습도가 높아요.'), P('动物园里有两只狮子。', 'Dòngwùyuán lǐ yǒu liǎng zhī shīzi.', 'There are two lions at the zoo.', '동물원에 사자가 두 마리 있어요.')],
     builds: [build('He picked up a wallet on the road.', '그는 길에서 지갑을 주웠어요.', ['他', '在', '路上', '拾', '到', '一个', '钱包', '。'], ['识', '诗歌'])],
@@ -88,7 +88,7 @@ export const HSK6T: Lesson[] = [
     q: g('What else did the master teach B?', '사부님은 B에게 또 무엇을 가르쳐 줬나요?'),
     speaks: [speak(['狮子在睡觉。'], 'Shīzi zài shuìjiào.', 'The lion is sleeping.', '사자가 자고 있어요.')], notes: [{ h: g('Key words', '핵심 단어'), items: [N('湿度', 'humidity', '습도'), N('师父', 'master; skilled worker', '사부, 기사님'), N('诗歌', 'poetry; poems', '시가'), N('狮子', 'lion', '사자'), N('识', 'to know; to recognize', '알다'), N('拾', 'to pick up', '줍다')] }] },
 
-  /* 198 */ { week: 198, title: g('Identify, time, the truth, good value, opportunity, fashion', '식별하다, 시절, 진실, 실속 있는, 시기, 패션'), chapterTitle: '识别',
+  /* 198 */ { week: 198, title: g('Fashion and truth', '패션과 진실'), chapterTitle: '识别',
     words: [W('识别', 'shíbié', 'to distinguish; to identify', '식별하다', pos.verb), W('时光', 'shíguāng', 'time; days', '시절'), W('实话', 'shíhuà', 'the truth', '진실, 솔직한 말'), W('实惠', 'shíhuì', 'good value; affordable', '실속 있는', pos.adj), W('时机', 'shíjī', 'opportunity; the right moment', '시기, 타이밍'), W('时尚', 'shíshàng', 'fashion; fashionable', '패션, 유행하는', pos.adj)],
     listen: [P('这家饭馆的菜很实惠。', 'Zhè jiā fànguǎn de cài hěn shíhuì.', 'The food at this restaurant is good value.', '이 식당 음식은 실속 있어요.'), P('那段时光很美好。', 'Nà duàn shíguāng hěn měihǎo.', 'Those were wonderful days.', '그 시절은 정말 좋았어요.')],
     builds: [build('Tell me the truth.', '솔직하게 말해 주세요.', ['跟', '我', '说', '实话', '。'], ['时尚', '识别'])],
@@ -98,7 +98,7 @@ export const HSK6T: Lesson[] = [
     q: g('How does the phone unlock?', '휴대폰은 어떻게 잠금이 해제되나요?'),
     speaks: [speak(['我说的都是实话。'], 'Wǒ shuō de dōu shì shíhuà.', 'Everything I said is true.', '제가 한 말은 다 사실이에요.')], notes: [{ h: g('Key words', '핵심 단어'), items: [N('识别', 'to distinguish; to identify', '식별하다'), N('时光', 'time; days', '시절'), N('实话', 'the truth', '진실, 솔직한 말'), N('实惠', 'good value; affordable', '실속 있는'), N('时机', 'opportunity; the right moment', '시기, 타이밍'), N('时尚', 'fashion; fashionable', '패션, 유행하는')] }] },
 
-  /* 199 */ { week: 199, title: g('Real time, speed per hour, petroleum, appetite, essence, full', '실시간, 시속, 석유, 식욕, 본질, 충분한'), chapterTitle: '实时',
+  /* 199 */ { week: 199, title: g('Oil and appetite', '석유와 식욕'), chapterTitle: '实时',
     words: [W('实时', 'shíshí', 'in real time', '실시간으로', pos.adv), W('时速', 'shísù', 'speed per hour', '시속'), W('石油', 'shíyóu', 'petroleum', '석유'), W('食欲', 'shíyù', 'appetite', '식욕'), W('实质', 'shízhì', 'substance; essence', '본질'), W('十足', 'shízú', 'full; complete', '충분한', pos.adj)],
     listen: [P('高铁的时速很快。', 'Gāotiě de shísù hěn kuài.', 'The high-speed train is very fast.', '고속 철도는 시속이 아주 빨라요.'), P('我最近没有食欲。', 'Wǒ zuìjìn méiyǒu shíyù.', 'I have had no appetite lately.', '요즘 식욕이 없어요.')],
     builds: [build('The app shows the weather in real time.', '앱이 날씨를 실시간으로 보여 줘요.', ['应用', '实时', '显示', '天气', '。'], ['石油', '十足'])],
@@ -108,7 +108,7 @@ export const HSK6T: Lesson[] = [
     q: g('Why did fuel prices rise?', '기름값은 왜 올랐나요?'),
     speaks: [speak(['他干劲十足。'], 'Tā gànjìn shízú.', 'He is full of drive.', '그는 의욕이 넘쳐요.')], notes: [{ h: g('Key words', '핵심 단어'), items: [N('实时', 'in real time', '실시간으로'), N('时速', 'speed per hour', '시속'), N('石油', 'petroleum', '석유'), N('食欲', 'appetite', '식욕'), N('实质', 'substance; essence', '본질'), N('十足', 'full; complete', '충분한')] }] },
 
-  /* 200 */ { week: 200, title: g('Push hard, soldier, moderate, demonstrate, release, afterwards', '힘을 쓰다, 병사, 적당한, 시범을 보이다, 풀어 주다, 사후'), chapterTitle: '使劲',
+  /* 200 */ { week: 200, title: g('A soldier\'s demo', '병사의 시범'), chapterTitle: '使劲',
     words: [W('使劲', 'shǐjìn', 'to use all one’s strength', '힘을 쓰다', pos.verb), W('士兵', 'shìbīng', 'soldier', '병사'), W('适度', 'shìdù', 'moderate', '적당한', pos.adj), W('示范', 'shìfàn', 'to demonstrate', '시범을 보이다', pos.verb), W('释放', 'shìfàng', 'to release', '풀어 주다, 방출하다', pos.verb), W('事后', 'shìhòu', 'afterwards', '사후, 나중에')],
     listen: [P('他使劲推开了门。', 'Tā shǐjìn tuī kāi le mén.', 'He pushed the door open with all his strength.', '그는 힘껏 문을 밀어 열었어요.'), P('运动要适度。', 'Yùndòng yào shìdù.', 'Exercise should be moderate.', '운동은 적당히 해야 해요.')],
     builds: [build('The teacher demonstrated the movement.', '선생님이 동작 시범을 보였어요.', ['老师', '示范', '了', '这个', '动作', '。'], ['士兵', '事后'])],

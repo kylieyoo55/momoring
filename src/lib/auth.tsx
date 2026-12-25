@@ -110,7 +110,10 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
     supabase.from('momoring_admins').select('user_id').eq('user_id', uid).maybeSingle()
       .then(({ data }) => setAdminOf(data ? uid : null));
   }, [uid]);
-  const isAdmin = !!uid && adminOf === uid;
+  // Development servers only: the account named in .env.local is an admin for testing, without a database row.
+  // Release builds ignore it (__DEV__ is false there).
+  const devEmail = __DEV__ ? process.env.EXPO_PUBLIC_DEV_ADMIN_EMAIL : undefined;
+  const isAdmin = !!uid && (adminOf === uid || (!!devEmail && session?.user.email === devEmail));
 
   return <Ctx.Provider value={{ session, ready, isAdmin, enabled: !!supabase }}>{children}</Ctx.Provider>;
 }

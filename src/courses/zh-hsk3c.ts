@@ -22,7 +22,7 @@ export const HSK3C: Lesson[] = [
   /* 26 · 练习 辆 聊天 了解 邻居 留学 */
   {
     week: 26,
-    title: g('Practice and neighbours', '연습과 이웃'),
+    title: g('Neighbours and practice', '이웃과 연습'),
     chapterTitle: '练习',
     words: [
       W('练习', 'liànxí', 'practise; exercise', '연습하다', pos.verb), W('辆', 'liàng', 'measure word for vehicles', '대(차량)', pos.mw),
@@ -108,7 +108,7 @@ export const HSK3C: Lesson[] = [
   /* 28 · 米 面包 明白 拿 奶奶 南 */
   {
     week: 28,
-    title: g('Food and family again', '음식과 가족'),
+    title: g('Family meal', '가족 식사'),
     chapterTitle: '面包',
     words: [
       W('米', 'mǐ', 'rice; metre', '쌀, 미터', pos.noun), W('面包', 'miànbāo', 'bread', '빵', pos.noun),
@@ -151,7 +151,7 @@ export const HSK3C: Lesson[] = [
   /* 29 · 难 难过 年级 年轻 鸟 努力 */
   {
     week: 29,
-    title: g('Difficulty and effort', '어려움과 노력'),
+    title: g('Making an effort', '노력하기'),
     chapterTitle: '努力',
     words: [
       W('难', 'nán', 'difficult', '어렵다', pos.adj), W('难过', 'nánguò', 'sad; to feel sorry', '슬프다', pos.adj),
@@ -194,7 +194,7 @@ export const HSK3C: Lesson[] = [
   /* 30 · 爬山 盘子 胖 啤酒 皮鞋 瓶子 */
   {
     week: 30,
-    title: g('Climbing and dinner', '등산과 저녁'),
+    title: g('Mountain climbing', '등산하기'),
     chapterTitle: '爬山',
     words: [
       W('爬山', 'páshān', 'climb a mountain', '등산하다', pos.verb), W('盘子', 'pánzi', 'plate', '접시', pos.noun),
@@ -237,7 +237,7 @@ export const HSK3C: Lesson[] = [
   /* 31 · 其实 其他 奇怪 骑 起飞 起来 */
   {
     week: 31,
-    title: g('Truth and transport', '진실과 이동'),
+    title: g('Telling the truth', '진실 말하기'),
     chapterTitle: '其实',
     words: [
       W('其实', 'qíshí', 'actually; in fact', '사실은', pos.adv), W('其他', 'qítā', 'other', '다른', pos.pron),
@@ -280,7 +280,7 @@ export const HSK3C: Lesson[] = [
   /* 32 · 清楚 请假 秋 裙子 然后 热情 */
   {
     week: 32,
-    title: g('Clear, leave and warm', '분명함, 휴가, 따뜻함'),
+    title: g('A warm holiday', '따뜻한 휴가'),
     chapterTitle: '清楚',
     words: [
       W('清楚', 'qīngchu', 'clear', '분명하다', pos.adj), W('请假', 'qǐngjià', 'ask for leave', '휴가를 신청하다', pos.verb),
@@ -323,7 +323,7 @@ export const HSK3C: Lesson[] = [
   /* 33 · 认为 认真 容易 如果 伞 上网 */
   {
     week: 33,
-    title: g('Think, study and online', '생각, 공부, 인터넷'),
+    title: g('Learning online', '인터넷 공부'),
     chapterTitle: '认为',
     words: [
       W('认为', 'rènwéi', 'think; consider', '생각하다, 여기다', pos.verb), W('认真', 'rènzhēn', 'serious; earnest', '성실하다, 진지하다', pos.adj),
@@ -366,7 +366,7 @@ export const HSK3C: Lesson[] = [
   /* 34 · 声音 生气 世界 试 瘦 叔叔 */
   {
     week: 34,
-    title: g('Sound, anger and the world', '소리, 화, 세상'),
+    title: g('Sounds of the world', '세상의 소리'),
     chapterTitle: '声音',
     words: [
       W('声音', 'shēngyīn', 'sound; voice', '소리, 목소리', pos.noun), W('生气', 'shēngqì', 'angry', '화나다', pos.adj),
@@ -409,7 +409,7 @@ export const HSK3C: Lesson[] = [
   /* 35 · 舒服 数学 树 刷牙 双 水平 */
   {
     week: 35,
-    title: g('Comfort and study', '편안함과 공부'),
+    title: g('Easy studying', '편한 공부'),
     chapterTitle: '舒服',
     words: [
       W('舒服', 'shūfu', 'comfortable', '편안하다', pos.adj), W('数学', 'shùxué', 'mathematics', '수학', pos.noun),
@@ -452,7 +452,7 @@ export const HSK3C: Lesson[] = [
   /* 36 · 司机 太阳 特别 疼 提高 体育 */
   {
     week: 36,
-    title: g('Driving, sun and sports', '운전, 해, 체육'),
+    title: g('Driving and PE', '운전과 체육'),
     chapterTitle: '司机',
     words: [
       W('司机', 'sījī', 'driver', '운전기사', pos.noun), W('太阳', 'tàiyáng', 'sun', '해, 태양', pos.noun),
@@ -495,7 +495,7 @@ export const HSK3C: Lesson[] = [
   /* 37 · 甜 条 同事 同意 头发 突然 */
   {
     week: 37,
-    title: g('Sweet things and colleagues', '단맛과 동료'),
+    title: g('Sweet colleagues', '달콤한 동료'),
     chapterTitle: '甜',
     words: [
       W('甜', 'tián', 'sweet', '달다', pos.adj), W('条', 'tiáo', 'strip; item (long things)', '개, 가닥 (길쭉한 것)', pos.mw),
@@ -538,7 +538,7 @@ export const HSK3C: Lesson[] = [
   /* 38 · 图书馆 腿 完成 碗 万 忘记 */
   {
     week: 38,
-    title: g('Library, legs and forgetting', '도서관, 다리, 잊기'),
+    title: g('At the library', '도서관에서'),
     chapterTitle: '图书馆',
     words: [
       W('图书馆', 'túshūguǎn', 'library', '도서관', pos.noun), W('腿', 'tuǐ', 'leg', '다리', pos.noun),

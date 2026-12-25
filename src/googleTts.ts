@@ -9,8 +9,12 @@ export const googleTtsOn = !!KEY;
 
 /** Google's language code when it differs from the one the app uses. */
 const CODE: Record<string, string> = { 'zh-CN': 'cmn-CN' };
-/** A second, male voice per language, for the learner's own lines in chats (the other speaker keeps the default voice). */
-const ALT: Record<string, string> = { 'zh-CN': 'cmn-CN-Wavenet-C' };
+/** Named speakers: four women and three men. Without one, Google picks the language's default voice. */
+export type Voice = 'f1' | 'f2' | 'f3' | 'f4' | 'm1' | 'm2' | 'm3';
+const VOICES: Record<string, Record<Voice, string>> = { 'zh-CN': {
+  f1: 'cmn-CN-Wavenet-A', f2: 'cmn-CN-Wavenet-D', f3: 'cmn-CN-Chirp3-HD-Leda', f4: 'cmn-CN-Chirp3-HD-Gacrux',
+  m1: 'cmn-CN-Wavenet-C', m2: 'cmn-CN-Wavenet-B', m3: 'cmn-CN-Chirp3-HD-Charon',
+} };
 
 const cache = new Map<string, Promise<string>>(); // one request per line of text, then the audio is reused
 let seq = 0; // a newer line, or a screen change, cancels a line that is still downloading
@@ -19,8 +23,8 @@ export const cancelGoogleTts = () => { seq++; };
 const bytes = (b64: string) => Uint8Array.from(atob(b64), (c) => c.charCodeAt(0));
 const hash = (s: string) => { let h = 5381; for (let i = 0; i < s.length; i++) h = ((h * 33) ^ s.charCodeAt(i)) >>> 0; return h.toString(16); };
 
-async function fetchAudio(text: string, lang: string, rate: number, alt: boolean): Promise<string> {
-  const name = alt ? ALT[lang] : undefined;
+async function fetchAudio(text: string, lang: string, rate: number, voice?: Voice): Promise<string> {
+  const name = voice ? VOICES[lang]?.[voice] : undefined;
   const res = await fetch(`https://texttospeech.googleapis.com/v1/text:synthesize?key=${KEY}`, {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
@@ -36,12 +40,12 @@ async function fetchAudio(text: string, lang: string, rate: number, alt: boolean
 }
 
 /** Reads `text` aloud in `lang` at `rate` (0.85 is the normal speed). Calls onFail when Google's voice can't be used. */
-export function speakGoogle(text: string, lang: string, rate: number, onFail: () => void, alt = false) {
+export function speakGoogle(text: string, lang: string, rate: number, onFail: () => void, voice?: Voice) {
   const mine = ++seq;
-  const k = `${lang}|${rate}|${alt ? 'alt' : ''}|${text}`;
+  const k = `${lang}|${rate}|${voice ?? ''}|${text}`;
   let p = cache.get(k);
   if (!p) {
-    p = fetchAudio(text, lang, rate, alt);
+    p = fetchAudio(text, lang, rate, voice);
     cache.set(k, p);
     p.catch(() => cache.delete(k));
   }

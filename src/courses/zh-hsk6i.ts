@@ -19,7 +19,7 @@ const N = (t: string, en: string, ko: string) => ({ t, m: g(en, ko) });
 const speak = (tokens: string[], r: string, en: string, ko: string): Speak => ({ tokens, r, m: g(en, ko), sep: '' });
 
 export const HSK6I: Lesson[] = [
-  /* 81 */ { week: 81, title: g('Inspire, look after, solid, adviser, malfunction, turn', '고무하다, 돌보다, 고체, 고문, 고장, 꺾다'), chapterTitle: '鼓舞',
+  /* 81 */ { week: 81, title: g('Breakdown and adviser', '고장과 고문'), chapterTitle: '鼓舞',
     words: [W('鼓舞', 'gǔwǔ', 'to inspire; to encourage', '고무하다', pos.verb), W('顾', 'gù', 'to look after; to attend to', '돌보다', pos.verb), W('固体', 'gùtǐ', 'solid', '고체'), W('顾问', 'gùwèn', 'adviser; consultant', '고문'), W('故障', 'gùzhàng', 'malfunction; breakdown', '고장'), W('拐', 'guǎi', 'to turn; to kidnap', '꺾다', pos.verb)],
     listen: [P('他的话鼓舞了大家。', 'Tā de huà gǔwǔ le dàjiā.', 'His words inspired everyone.', '그의 말이 모두를 고무했어요.'), P('这台机器出了故障。', 'Zhè tái jīqì chū le gùzhàng.', 'This machine broke down.', '이 기계가 고장 났어요.')],
     builds: [build('The machine broke down again.', '기계가 또 고장 났어요.', ['机器', '又', '出', '了', '故障', '。'], ['鼓舞', '固体'])],
@@ -29,7 +29,7 @@ export const HSK6I: Lesson[] = [
     q: g('What did the adviser suggest?', '고문은 무엇을 제안했나요?'),
     speaks: [speak(['请你顾一下这件事。'], 'Qǐng nǐ gù yíxià zhè jiàn shì.', 'Please look after this matter.', '이 일을 맡아 봐 주세요.')], notes: [{ h: g('Key words', '핵심 단어'), items: [N('鼓舞', 'to inspire; to encourage', '고무하다'), N('顾', 'to look after; to attend to', '돌보다'), N('固体', 'solid', '고체'), N('顾问', 'adviser; consultant', '고문'), N('故障', 'malfunction; breakdown', '고장'), N('拐', 'to turn; to kidnap', '꺾다')] }] },
 
-  /* 82 */ { week: 82, title: g('Turn a corner, official, care, government, tour, show concern', '모퉁이를 돌다, 관리, 아껴 주다, 공식의, 관광하다, 보살피다'), chapterTitle: '拐弯',
+  /* 82 */ { week: 82, title: g('Sightseeing and care', '관광과 배려'), chapterTitle: '拐弯',
     words: [W('拐弯', 'guǎiwān', 'to turn a corner', '모퉁이를 돌다', pos.verb), W('官', 'guān', 'government official; officer', '관리'), W('关爱', 'guān’ài', 'to show concern and care for', '아껴 주다', pos.verb), W('官方', 'guānfāng', 'the government; official', '공식의', pos.adj), W('观光', 'guānguāng', 'to tour; to go sightseeing', '관광하다', pos.verb), W('关怀', 'guānhuái', 'to show care for', '보살피다', pos.verb)],
     listen: [P('请在前面拐弯。', 'Qǐng zài qiánmiàn guǎiwān.', 'Please turn at the corner ahead.', '앞에서 모퉁이를 도세요.'), P('官方公布了新的数据。', 'Guānfāng gōngbù le xīn de shùjù.', 'The government announced new data.', '공식 기관이 새 데이터를 발표했어요.')],
     builds: [build('We went sightseeing in the city.', '우리는 도시를 관광했어요.', ['我们', '在', '城市', '里', '观光', '了', '。'], ['官', '关爱'])],
@@ -39,7 +39,7 @@ export const HSK6I: Lesson[] = [
     q: g('Who helped them?', '누가 그들을 도왔나요?'),
     speaks: [speak(['请在路口拐弯。'], 'Qǐng zài lùkǒu guǎiwān.', 'Please turn at the intersection.', '교차로에서 우회전하세요.')], notes: [{ h: g('Key words', '핵심 단어'), items: [N('拐弯', 'to turn a corner', '모퉁이를 돌다'), N('官', 'government official; officer', '관리'), N('关爱', 'to show concern and care for', '아껴 주다'), N('官方', 'the government; official', '공식의'), N('观光', 'to tour; to go sightseeing', '관광하다'), N('关怀', 'to show care for', '보살피다')] }] },
 
-  /* 83 */ { week: 83, title: g('Relate, appreciate, official, pipeline, can, vast', '연관되다, 감상하다, 관리, 관로, 통, 넓은'), chapterTitle: '关联',
+  /* 83 */ { week: 83, title: g('Officials and pipes', '관리와 관로'), chapterTitle: '关联',
     words: [W('关联', 'guānlián', 'to be related; to be connected', '연관되다', pos.verb), W('观赏', 'guānshǎng', 'to enjoy the sight of; to admire', '감상하다', pos.verb), W('官员', 'guānyuán', 'official (in government or an organization)', '관리'), W('管道', 'guǎndào', 'pipeline; channel', '관로'), W('罐', 'guàn', 'can; jar', '통'), W('广阔', 'guǎngkuò', 'wide; vast', '넓은', pos.adj)],
     listen: [P('这两件事有关联。', 'Zhè liǎng jiàn shì yǒu guānlián.', 'These two matters are related.', '이 두 일은 연관이 있어요.'), P('草原非常广阔。', 'Cǎoyuán fēicháng guǎngkuò.', 'The grassland is very vast.', '초원은 아주 넓어요.')],
     builds: [build('The sea is very vast.', '바다는 아주 넓어요.', ['大海', '很', '广阔', '。'], ['罐', '管道'])],
@@ -49,7 +49,7 @@ export const HSK6I: Lesson[] = [
     q: g('What did the official agree to?', '관리는 무엇에 동의했나요?'),
     speaks: [speak(['这个方案与我们有关联。'], 'Zhège fāng’àn yǔ wǒmen yǒu guānlián.', 'This plan is related to us.', '이 방안은 우리와 관련이 있어요.')], notes: [{ h: g('Key words', '핵심 단어'), items: [N('关联', 'to be related; to be connected', '연관되다'), N('观赏', 'to enjoy the sight of; to admire', '감상하다'), N('官员', 'official (in government or an organization)', '관리'), N('管道', 'pipeline; channel', '관로'), N('罐', 'can; jar', '통'), N('广阔', 'wide; vast', '넓은')] }] },
 
-  /* 84 */ { week: 84, title: g('Return, standard, plan, give back, rule, track', '돌아가다, 표준의, 계획, 반환하다, 규칙, 궤도'), chapterTitle: '归',
+  /* 84 */ { week: 84, title: g('Orbits and rules', '궤도와 규칙'), chapterTitle: '归',
     words: [W('归', 'guī', 'to return; to belong to', '돌아가다', pos.verb), W('规范', 'guīfàn', 'standard; to regulate', '표준의', pos.adj), W('规划', 'guīhuà', 'plan; to plan', '계획', pos.verb), W('归还', 'guīhuán', 'to return something; to give back', '반환하다', pos.verb), W('规矩', 'guīju', 'rule; custom', '규칙'), W('轨道', 'guǐdào', 'track; orbit', '궤도')],
     listen: [P('这笔钱归公司所有。', 'Zhè bǐ qián guī gōngsī suǒyǒu.', 'This money belongs to the company.', '이 돈은 회사의 것이에요.'), P('请按时归还图书。', 'Qǐng ànshí guīhuán túshū.', 'Please return the books on time.', '책은 제때 반환해 주세요.')],
     builds: [build('Please follow the rules.', '규칙을 따라 주세요.', ['请', '遵守', '规矩', '。'], ['规划', '轨道'])],
@@ -59,7 +59,7 @@ export const HSK6I: Lesson[] = [
     q: g('What must be returned first?', '먼저 무엇을 반환해야 하나요?'),
     speaks: [speak(['请把书归还。'], 'Qǐng bǎ shū guīhuán.', 'Please return the book.', '책을 반납해 주세요.')], notes: [{ h: g('Key words', '핵심 단어'), items: [N('归', 'to return; to belong to', '돌아가다'), N('规范', 'standard; to regulate', '표준의'), N('规划', 'plan; to plan', '계획'), N('归还', 'to return something; to give back', '반환하다'), N('规矩', 'rule; custom', '규칙'), N('轨道', 'track; orbit', '궤도')] }] },
 
-  /* 85 */ { week: 85, title: g('Kneel, precious, stick, national treasure, domestic, national anthem', '무릎을 꿇다, 귀중한, 막대기, 국보, 국산의, 국가'), chapterTitle: '跪',
+  /* 85 */ { week: 85, title: g('National treasures', '국보와 국산'), chapterTitle: '跪',
     words: [W('跪', 'guì', 'to kneel', '무릎을 꿇다', pos.verb), W('贵重', 'guìzhòng', 'precious', '귀중한', pos.adj), W('棍', 'gùn', 'stick; rod', '막대기'), W('国宝', 'guóbǎo', 'national treasure', '국보'), W('国产', 'guóchǎn', 'domestically produced', '국산의', pos.adj), W('国歌', 'guógē', 'national anthem', '국가')],
     listen: [P('他跪在地上哭。', 'Tā guì zài dì shàng kū.', 'He knelt on the ground and cried.', '그는 바닥에 무릎을 꿇고 울었어요.'), P('这首国歌很有名。', 'Zhè shǒu guógē hěn yǒumíng.', 'This national anthem is very famous.', '이 국가는 아주 유명해요.')],
     builds: [build('This is a precious gift.', '이것은 귀중한 선물이에요.', ['这是', '一份', '贵重', '的', '礼物', '。'], ['国宝', '棍'])],
@@ -69,7 +69,7 @@ export const HSK6I: Lesson[] = [
     q: g('What is the exhibit?', '이 전시품은 무엇인가요?'),
     speaks: [speak(['这把棍子很结实。'], 'Zhè bǎ gùnzi hěn jiēshi.', 'This stick is very sturdy.', '이 막대기는 아주 튼튼해요.')], notes: [{ h: g('Key words', '핵심 단어'), items: [N('跪', 'to kneel', '무릎을 꿇다'), N('贵重', 'precious', '귀중한'), N('棍', 'stick; rod', '막대기'), N('国宝', 'national treasure', '국보'), N('国产', 'domestically produced', '국산의'), N('国歌', 'national anthem', '국가')] }] },
 
-  /* 86 */ { week: 86, title: g('National flag, national conditions, king, transition, afterward, out of date', '국기, 국정, 국왕, 과도기, 이후, 시대에 뒤떨어진'), chapterTitle: '国旗',
+  /* 86 */ { week: 86, title: g('Flag and king', '국기와 국왕'), chapterTitle: '国旗',
     words: [W('国旗', 'guóqí', 'national flag', '국기'), W('国情', 'guóqíng', 'national conditions', '국정'), W('国王', 'guówáng', 'king', '국왕'), W('过渡', 'guòdù', 'to transition; to pass through an interim stage', '과도기를 거치다', pos.verb), W('过后', 'guòhòu', 'afterward; later', '이후', pos.adv), W('过时', 'guòshí', 'to be out of date', '시대에 뒤떨어진', pos.adj)],
     listen: [P('操场上升起了国旗。', 'Cāochǎng shàng shēngqǐ le guóqí.', 'The national flag was raised on the playground.', '운동장에 국기가 게양됐어요.'), P('这是一个国王的故事。', 'Zhè shì yí ge guówáng de gùshi.', 'This is a story about a king.', '이것은 한 국왕의 이야기예요.')],
     builds: [build('Our country’s situation is very special.', '우리나라의 국정은 아주 특별해요.', ['我们', '国家', '的', '国情', '很', '特别', '。'], ['国王', '过时'])],
@@ -79,7 +79,7 @@ export const HSK6I: Lesson[] = [
     q: g('What will happen afterward?', '이후에는 무엇을 하나요?'),
     speaks: [speak(['我们的国旗很漂亮。'], 'Wǒmen de guóqí hěn piàoliang.', 'Our national flag is very beautiful.', '우리 국기는 아주 아름다워요.')], notes: [{ h: g('Key words', '핵심 단어'), items: [N('国旗', 'national flag', '국기'), N('国情', 'national conditions', '국정'), N('国王', 'king', '국왕'), N('过渡', 'to transition; to pass through an interim stage', '과도기를 거치다'), N('过后', 'afterward; later', '이후'), N('过时', 'to be out of date', '시대에 뒤떨어진')] }] },
 
-  /* 87 */ { week: 87, title: g('At home and abroad, coast, elevation, sea surface, sea area, harm', '국내외, 해안, 해발, 해수면, 해역, 해치다'), chapterTitle: '海内外',
+  /* 87 */ { week: 87, title: g('Coast and altitude', '해안과 해발'), chapterTitle: '海内外',
     words: [W('海内外', 'hǎinèiwài', 'at home and abroad', '국내외'), W('海岸', 'hǎi’àn', 'coast; seashore', '해안'), W('海拔', 'hǎibá', 'elevation; height above sea level', '해발'), W('海面', 'hǎimiàn', 'the surface of the sea', '해수면'), W('海域', 'hǎiyù', 'sea area; waters', '해역'), W('害', 'hài', 'harm; to do harm to', '해치다', pos.verb)],
     listen: [P('他在海内外都很有名。', 'Tā zài hǎinèiwài dōu hěn yǒumíng.', 'He is famous at home and abroad.', '그는 국내외에서 모두 유명해요.'), P('这座山的海拔很高。', 'Zhè zuò shān de hǎibá hěn gāo.', 'This mountain has a high elevation.', '이 산은 해발이 아주 높아요.')],
     builds: [build('The coast is very beautiful.', '해안이 아주 아름다워요.', ['海岸', '很', '美', '。'], ['海面', '害'])],
@@ -89,7 +89,7 @@ export const HSK6I: Lesson[] = [
     q: g('What will they record?', '그들은 무엇을 기록하나요?'),
     speaks: [speak(['这片海域很干净。'], 'Zhè piàn hǎiyù hěn gānjìng.', 'This sea area is very clean.', '이 해역은 아주 깨끗해요.')], notes: [{ h: g('Key words', '핵심 단어'), items: [N('海内外', 'at home and abroad', '국내외'), N('海岸', 'coast; seashore', '해안'), N('海拔', 'elevation; height above sea level', '해발'), N('海面', 'the surface of the sea', '해수면'), N('海域', 'sea area; waters', '해역'), N('害', 'harm; to do harm to', '해치다')] }] },
 
-  /* 88 */ { week: 88, title: g('Severe winter, meaning, rare, drought, aviation, not at all', '혹한기, 의미, 드문, 가뭄 피해, 항공, 조금도 ~하지 않다'), chapterTitle: '寒冬',
+  /* 88 */ { week: 88, title: g('Aviation and drought', '항공과 가뭄'), chapterTitle: '寒冬',
     words: [W('寒冬', 'hándōng', 'severe winter; hard times', '혹한기'), W('含义', 'hányì', 'meaning; implication', '의미'), W('罕见', 'hǎnjiàn', 'rare; rarely seen', '드문', pos.adj), W('旱灾', 'hànzāi', 'drought', '가뭄 피해'), W('航空', 'hángkōng', 'aviation; air travel', '항공'), W('毫不', 'háobù', 'not at all; not in the least', '조금도 ~하지 않다', pos.adv)],
     listen: [P('寒冬已经过去了。', 'Hándōng yǐjīng guòqù le.', 'The harsh winter is over.', '혹한의 겨울이 끝났어요.'), P('这是一种罕见的动物。', 'Zhè shì yì zhǒng hǎnjiàn de dòngwù.', 'This is a rare animal.', '이것은 드문 동물이에요.')],
     builds: [build('He is not at all afraid.', '그는 조금도 두려워하지 않아요.', ['他', '毫不', '害怕', '。'], ['含义', '罕见'])],
@@ -99,7 +99,7 @@ export const HSK6I: Lesson[] = [
     q: g('How did they respond?', '그들은 어떻게 대응했나요?'),
     speaks: [speak(['这种现象很罕见。'], 'Zhè zhǒng xiànxiàng hěn hǎnjiàn.', 'This phenomenon is very rare.', '이런 현상은 아주 드물어요.')], notes: [{ h: g('Key words', '핵심 단어'), items: [N('寒冬', 'severe winter; hard times', '혹한기'), N('含义', 'meaning; implication', '의미'), N('罕见', 'rare; rarely seen', '드문'), N('旱灾', 'drought', '가뭄 피해'), N('航空', 'aviation; air travel', '항공'), N('毫不', 'not at all; not in the least', '조금도 ~하지 않다')] }] },
 
-  /* 89 */ { week: 89, title: g('Without any, millimeter, milliliter, so very, goodwill, with great difficulty', '전혀 없다, 밀리미터, 밀리리터, 얼마나, 호감, 간신히'), chapterTitle: '毫无',
+  /* 89 */ { week: 89, title: g('Millimetres', '밀리미터'), chapterTitle: '毫无',
     words: [W('毫无', 'háo wú', 'without any; completely lacking', '전혀 없다', pos.adv), W('毫米', 'háomǐ', 'millimeter', '밀리미터'), W('毫升', 'háoshēng', 'milliliter', '밀리리터'), W('好不', 'hǎobù', 'how very; so', '얼마나', pos.adv), W('好感', 'hǎogǎn', 'good opinion; favorable impression', '호감'), W('好容易', 'hǎoróngyì', 'with great difficulty', '간신히', pos.adv)],
     listen: [P('他毫无经验。', 'Tā háo wú jīngyàn.', 'He has no experience at all.', '그는 경험이 전혀 없어요.'), P('他对我有好感。', 'Tā duì wǒ yǒu hǎogǎn.', 'He has a good impression of me.', '그는 나에게 호감을 가지고 있어요.')],
     builds: [build('Please measure it in millimeters.', '밀리미터로 재 주세요.', ['请', '用', '毫米', '量', '一下', '。'], ['毫升', '好感'])],
@@ -109,7 +109,7 @@ export const HSK6I: Lesson[] = [
     q: g('How is the product measured?', '제품은 어떻게 계량하나요?'),
     speaks: [speak(['这份资料毫无错误。'], 'Zhè fèn zīliào háo wú cuòwù.', 'This material has no errors at all.', '이 자료에는 오류가 전혀 없어요.')], notes: [{ h: g('Key words', '핵심 단어'), items: [N('毫无', 'without any; completely lacking', '전혀 없다'), N('毫米', 'millimeter', '밀리미터'), N('毫升', 'milliliter', '밀리리터'), N('好不', 'how very; so', '얼마나'), N('好感', 'good opinion; favorable impression', '호감'), N('好容易', 'with great difficulty', '간신히')] }] },
 
-  /* 90 */ { week: 90, title: g('Hospitable, studious, call on, merge, synthesize, peace', '손님 접대를 좋아하는, 배우기를 좋아하는, 호소하다, 합병하다, 합성하다, 평화'), chapterTitle: '好客',
+  /* 90 */ { week: 90, title: g('A call for peace', '평화 호소'), chapterTitle: '好客',
     words: [W('好客', 'hàokè', 'hospitable', '손님 접대를 좋아하는', pos.adj), W('好学', 'hàoxué', 'to be eager to learn; studious', '배우기를 좋아하는', pos.adj), W('号召', 'hàozhào', 'to call on (people to act)', '호소하다', pos.verb), W('合并', 'hébìng', 'to merge; to combine', '합병하다', pos.verb), W('合成', 'héchéng', 'to combine into one; to synthesize', '합성하다', pos.verb), W('和平', 'hépíng', 'peace', '평화')],
     listen: [P('这里的人很好客。', 'Zhèli de rén hěn hàokè.', 'The people here are very hospitable.', '이곳 사람들은 손님 접대를 아주 잘해요.'), P('他号召大家节约用水。', 'Tā hàozhào dàjiā jiéyuē yòngshuǐ.', 'He called on everyone to save water.', '그는 모두에게 물을 아끼자고 호소했어요.')],
     builds: [build('We all want peace.', '우리는 모두 평화를 원해요.', ['我们', '都', '希望', '和平', '。'], ['合并', '好学'])],

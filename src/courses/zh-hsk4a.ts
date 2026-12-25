@@ -21,7 +21,7 @@ export const HSK4A: Lesson[] = [
   /* 1 · 爱情 安排 安全 按时 按照 百分之 */
   {
     week: 1,
-    title: g('Love, plans and safety', '사랑, 계획, 안전'),
+    title: g('Love and plans', '사랑과 계획'),
     chapterTitle: '爱情',
     words: [
       W('爱情', 'àiqíng', 'love (romantic)', '사랑 (연애)'), W('安排', 'ānpái', 'arrange; plan', '배치하다, 계획하다', pos.verb),
@@ -47,7 +47,7 @@ export const HSK4A: Lesson[] = [
   /* 2 · 棒 包子 保护 保证 报名 抱 */
   {
     week: 2,
-    title: g('Great, buns and protection', '훌륭함, 찐빵, 보호'),
+    title: g('Guarding the buns', '찐빵 지키기'),
     chapterTitle: '棒',
     words: [
       W('棒', 'bàng', 'great; excellent', '훌륭하다', pos.adj), W('包子', 'bāozi', 'steamed bun', '찐빵, 만두'),
@@ -73,7 +73,7 @@ export const HSK4A: Lesson[] = [
   /* 3 · 抱歉 倍 本来 笨 比如 毕业 */
   {
     week: 3,
-    title: g('Sorry, double and graduation', '미안함, 배, 졸업'),
+    title: g('Graduation', '졸업하기'),
     chapterTitle: '抱歉',
     words: [
       W('抱歉', 'bàoqiàn', 'sorry', '미안하다', pos.adj), W('倍', 'bèi', 'times; -fold', '배', pos.mw),
@@ -99,7 +99,7 @@ export const HSK4A: Lesson[] = [
   /* 4 · 遍 标准 表格 表示 表演 表扬 */
   {
     week: 4,
-    title: g('Times, standards and shows', '번, 기준, 공연'),
+    title: g('Seeing a show', '공연 보기'),
     chapterTitle: '遍',
     words: [
       W('遍', 'biàn', 'time (whole process)', '번(처음부터 끝까지)', pos.mw), W('标准', 'biāozhǔn', 'standard', '기준', pos.noun),
@@ -125,7 +125,7 @@ export const HSK4A: Lesson[] = [
   /* 5 · 饼干 并且 博士 不过 不得不 不管 */
   {
     week: 5,
-    title: g('Biscuits, doctorate and must', '과자, 박사, 어쩔 수 없이'),
+    title: g('The doctor\'s biscuits', '박사님의 과자'),
     chapterTitle: '饼干',
     words: [
       W('饼干', 'bǐnggān', 'biscuit; cookie', '과자, 쿠키'), W('并且', 'bìngqiě', 'and; moreover', '게다가, 그리고'),
@@ -151,7 +151,7 @@ export const HSK4A: Lesson[] = [
   /* 6 · 不仅 部分 擦 猜 材料 参观 */
   {
     week: 6,
-    title: g('Not only, parts and visits', '~뿐만 아니라, 부분, 견학'),
+    title: g('A guided visit', '견학 가기'),
     chapterTitle: '不仅',
     words: [
       W('不仅', 'bùjǐn', 'not only', '~뿐만 아니라', pos.conj), W('部分', 'bùfen', 'part; portion', '부분'),
@@ -177,7 +177,7 @@ export const HSK4A: Lesson[] = [
   /* 7 · 餐厅 厕所 差不多 尝 长城 长江 */
   {
     week: 7,
-    title: g('Restaurant, toilet and landmarks', '식당, 화장실, 명소'),
+    title: g('Eats and sights', '맛집과 명소'),
     chapterTitle: '餐厅',
     words: [
       W('餐厅', 'cāntīng', 'restaurant; dining hall', '식당'), W('厕所', 'cèsuǒ', 'toilet', '화장실'),
@@ -203,7 +203,7 @@ export const HSK4A: Lesson[] = [
   /* 8 · 场 超过 乘坐 成功 成为 诚实 */
   {
     week: 8,
-    title: g('Matches, exceed and success', '경기, 넘다, 성공'),
+    title: g('Winning the match', '경기 성공'),
     chapterTitle: '场',
     words: [
       W('场', 'chǎng', 'measure word for events', '번, 차례(행사·경기)', pos.mw), W('超过', 'chāoguò', 'exceed; surpass', '넘다, 추월하다', pos.verb),
@@ -229,7 +229,7 @@ export const HSK4A: Lesson[] = [
   /* 9 · 吃惊 重新 抽烟 出差 出发 出生 */
   {
     week: 9,
-    title: g('Surprise, restart and trips', '놀람, 다시, 출장'),
+    title: g('Business trip', '출장 가기'),
     chapterTitle: '吃惊',
     words: [
       W('吃惊', 'chījīng', 'be surprised', '놀라다', pos.adj), W('重新', 'chóngxīn', 'again; anew', '다시, 새로', pos.adv),
@@ -255,7 +255,7 @@ export const HSK4A: Lesson[] = [
   /* 10 · 出现 厨房 传真 窗户 词语 从来 */
   {
     week: 10,
-    title: g('Appear, kitchen and words', '나타나다, 부엌, 단어'),
+    title: g('Kitchen words', '부엌 단어'),
     chapterTitle: '出现',
     words: [
       W('出现', 'chūxiàn', 'appear', '나타나다', pos.verb), W('厨房', 'chúfáng', 'kitchen', '부엌'),
@@ -281,7 +281,7 @@ export const HSK4A: Lesson[] = [
   /* 11 · 粗心 存 错误 答案 打扮 打扰 */
   {
     week: 11,
-    title: g('Careless, mistake and answer', '부주의함, 실수, 답'),
+    title: g('Mistakes and answers', '실수와 답'),
     chapterTitle: '粗心',
     words: [
       W('粗心', 'cūxīn', 'careless', '부주의하다', pos.adj), W('存', 'cún', 'save; deposit', '저장하다, 저금하다', pos.verb),
@@ -307,7 +307,7 @@ export const HSK4A: Lesson[] = [
   /* 12 · 打印 打招呼 打折 打针 大概 大使馆 */
   {
     week: 12,
-    title: g('Printing, greetings and embassy', '인쇄, 인사, 대사관'),
+    title: g('At the embassy', '대사관 방문'),
     chapterTitle: '打印',
     words: [
       W('打印', 'dǎyìn', 'print', '인쇄하다', pos.verb), W('打招呼', 'dǎ zhāohu', 'greet', '인사하다', pos.verb),
@@ -333,7 +333,7 @@ export const HSK4A: Lesson[] = [
   /* 13 · 大约 大夫 戴 当 当时 刀 */
   {
     week: 13,
-    title: g('About, doctor and wear', '대략, 의사, 착용'),
+    title: g('Seeing a doctor', '의사 만나기'),
     chapterTitle: '大约',
     words: [
       W('大约', 'dàyuē', 'approximately', '대략', pos.adv), W('大夫', 'dàifu', 'doctor', '의사'),
@@ -359,7 +359,7 @@ export const HSK4A: Lesson[] = [
   /* 14 · 导游 倒 到处 到底 道歉 得 */
   {
     week: 14,
-    title: g('Guide, everywhere and apologise', '가이드, 곳곳, 사과'),
+    title: g('With a guide', '가이드와 여행'),
     chapterTitle: '导游',
     words: [
       W('导游', 'dǎoyóu', 'tour guide', '가이드'), W('倒', 'dào', 'pour; actually (contrast)', '따르다, 오히려', pos.verb),
@@ -385,7 +385,7 @@ export const HSK4A: Lesson[] = [
   /* 15 · 得意 登机牌 等 低 底 地点 */
   {
     week: 15,
-    title: g('Proud, boarding pass and place', '득의양양, 탑승권, 장소'),
+    title: g('Boarding pass', '탑승권'),
     chapterTitle: '得意',
     words: [
       W('得意', 'déyì', 'proud; pleased with oneself', '득의양양하다', pos.adj), W('登机牌', 'dēngjīpái', 'boarding pass', '탑승권'),
@@ -411,7 +411,7 @@ export const HSK4A: Lesson[] = [
   /* 16 · 地球 地址 掉 调查 丢 动作 */
   {
     week: 16,
-    title: g('Earth, address and survey', '지구, 주소, 조사'),
+    title: g('Finding an address', '주소 찾기'),
     chapterTitle: '地球',
     words: [
       W('地球', 'dìqiú', 'earth', '지구'), W('地址', 'dìzhǐ', 'address', '주소'),
@@ -437,7 +437,7 @@ export const HSK4A: Lesson[] = [
   /* 17 · 堵车 肚子 短信 对话 对面 对于 */
   {
     week: 17,
-    title: g('Traffic, stomach and messages', '교통 체증, 배, 문자'),
+    title: g('Traffic jam', '교통 체증'),
     chapterTitle: '堵车',
     words: [
       W('堵车', 'dǔchē', 'traffic jam', '차가 막히다', pos.verb), W('肚子', 'dùzi', 'belly; stomach', '배(복부)'),
@@ -463,7 +463,7 @@ export const HSK4A: Lesson[] = [
   /* 18 · 儿童 而 发生 发展 法律 翻译 */
   {
     week: 18,
-    title: g('Children, happen and translate', '아이, 발생하다, 번역'),
+    title: g('Translating', '번역하기'),
     chapterTitle: '儿童',
     words: [
       W('儿童', 'értóng', 'child', '아동'), W('而', 'ér', 'and; but (written)', '그리고, 그러나', pos.conj),
@@ -489,7 +489,7 @@ export const HSK4A: Lesson[] = [
   /* 19 · 烦恼 反对 方法 方面 方向 房东 */
   {
     week: 19,
-    title: g('Worries, methods and landlord', '걱정, 방법, 집주인'),
+    title: g('The landlord', '집주인'),
     chapterTitle: '烦恼',
     words: [
       W('烦恼', 'fánnǎo', 'worry; annoyance', '걱정, 고민', pos.noun), W('反对', 'fǎnduì', 'oppose', '반대하다', pos.verb),
@@ -515,7 +515,7 @@ export const HSK4A: Lesson[] = [
   /* 20 · 放弃 放暑假 放松 份 丰富 否则 */
   {
     week: 20,
-    title: g('Give up, rest and rich', '포기, 방학, 풍부함'),
+    title: g('School holidays', '방학 보내기'),
     chapterTitle: '放弃',
     words: [
       W('放弃', 'fàngqì', 'give up', '포기하다', pos.verb), W('放暑假', 'fàng shǔjià', 'have summer holiday', '여름방학하다', pos.verb),
@@ -541,7 +541,7 @@ export const HSK4A: Lesson[] = [
   /* 21 · 符合 付款 复印 复杂 富 父亲 */
   {
     week: 21,
-    title: g('Match, pay and copy', '부합, 결제, 복사'),
+    title: g('Paying and copying', '결제와 복사'),
     chapterTitle: '符合',
     words: [
       W('符合', 'fúhé', 'conform to; match', '부합하다', pos.verb), W('付款', 'fùkuǎn', 'pay', '지불하다', pos.verb),
@@ -567,7 +567,7 @@ export const HSK4A: Lesson[] = [
   /* 22 · 负责 改变 干杯 感动 感觉 感情 */
   {
     week: 22,
-    title: g('Responsibility, change and feelings', '책임, 변화, 감정'),
+    title: g('Changing feelings', '감정 변화'),
     chapterTitle: '负责',
     words: [
       W('负责', 'fùzé', 'be responsible for', '책임지다', pos.verb), W('改变', 'gǎibiàn', 'change', '바꾸다', pos.verb),
@@ -593,7 +593,7 @@ export const HSK4A: Lesson[] = [
   /* 23 · 感谢 敢 赶 干 刚 高速公路 */
   {
     week: 23,
-    title: g('Thanks, dare and hurry', '감사, 감히, 서두르다'),
+    title: g('Saying thanks', '감사하기'),
     chapterTitle: '感谢',
     words: [
       W('感谢', 'gǎnxiè', 'thank', '감사하다', pos.verb), W('敢', 'gǎn', 'dare', '감히 ~하다', pos.verb),
@@ -619,7 +619,7 @@ export const HSK4A: Lesson[] = [
   /* 24 · 胳膊 各 公里 功夫 工资 共同 */
   {
     week: 24,
-    title: g('Arms, distance and salary', '팔, 거리, 월급'),
+    title: g('Payday', '월급날'),
     chapterTitle: '胳膊',
     words: [
       W('胳膊', 'gēbo', 'arm', '팔'), W('各', 'gè', 'each; every', '각각', pos.pron),
@@ -645,7 +645,7 @@ export const HSK4A: Lesson[] = [
   /* 25 · 够 购物 估计 鼓励 故意 顾客 */
   {
     week: 25,
-    title: g('Enough, shopping and guess', '충분함, 쇼핑, 추측'),
+    title: g('Shopping and guessing', '쇼핑과 추측'),
     chapterTitle: '够',
     words: [
       W('够', 'gòu', 'enough', '충분하다', pos.adj), W('购物', 'gòuwù', 'shopping', '쇼핑하다', pos.verb),
@@ -671,7 +671,7 @@ export const HSK4A: Lesson[] = [
   /* 26 · 挂 关键 观众 管理 光 广播 */
   {
     week: 26,
-    title: g('Hang up, key and audience', '걸다, 핵심, 관객'),
+    title: g('Facing the audience', '관객 앞에서'),
     chapterTitle: '挂',
     words: [
       W('挂', 'guà', 'hang; put up', '걸다', pos.verb), W('关键', 'guānjiàn', 'key; crucial', '핵심, 관건', pos.adj),
@@ -697,7 +697,7 @@ export const HSK4A: Lesson[] = [
   /* 27 · 广告 逛 规定 国籍 国际 果汁 */
   {
     week: 27,
-    title: g('Ads, browse and rules', '광고, 구경, 규정'),
+    title: g('Looking at ads', '광고 구경'),
     chapterTitle: '广告',
     words: [
       W('广告', 'guǎnggào', 'advertisement', '광고'), W('逛', 'guàng', 'stroll; window-shop', '구경하다', pos.verb),
@@ -723,7 +723,7 @@ export const HSK4A: Lesson[] = [
   /* 28 · 过程 海洋 害羞 寒假 汗 航班 */
   {
     week: 28,
-    title: g('Process, ocean and holiday', '과정, 바다, 겨울방학'),
+    title: g('The winter sea', '겨울 바다'),
     chapterTitle: '过程',
     words: [
       W('过程', 'guòchéng', 'process', '과정'), W('海洋', 'hǎiyáng', 'ocean', '바다'),

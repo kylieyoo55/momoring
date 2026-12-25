@@ -351,7 +351,7 @@ const SPEAK: Lesson[] = [
 const EXAM: Lesson[] = [
   {
     week: 1,
-    title: g('你好 · Pinyin & Greetings', '你好 · 병음과 인사'),
+    title: g('Greetings', '인사하기'),
     chapterTitle: '你好',
     words: [
       W('没关系', 'méi guānxi', "that's OK", '괜찮아요', pos.phrase), W('你', 'nǐ', 'you', '너, 당신', pos.pron),
@@ -399,7 +399,7 @@ const EXAM: Lesson[] = [
   },
   {
     week: 1,
-    title: g('谢谢你 · Neutral Tone & Politeness', '谢谢你 · 경성과 예절'),
+    title: g('Polite words', '중국의 예절'),
     chapterTitle: '谢谢你',
     words: [
       W('不客气', 'bú kèqi', "you're welcome", '천만에요', pos.phrase), W('谢谢', 'xièxie', 'thank you', '고마워요', pos.verb),
@@ -447,7 +447,7 @@ const EXAM: Lesson[] = [
   },
   {
     week: 2,
-    title: g("你叫什么名字 · What's Your Name?", '你叫什么名字 · 이름이 뭐예요?'),
+    title: g('What\'s your name?', '이름이 뭐예요?'),
     chapterTitle: '你叫什么名字',
     words: [
       W('学生', 'xuésheng', 'student', '학생'), W('老师', 'lǎoshī', 'teacher', '선생님'),
@@ -494,7 +494,7 @@ const EXAM: Lesson[] = [
   },
   {
     week: 2,
-    title: g('她是我的汉语老师 · My Chinese Teacher', '她是我的汉语老师 · 내 중국어 선생님'),
+    title: g('My Chinese teacher', '중국어 선생님'),
     chapterTitle: '她是我的汉语老师',
     words: [
       W('汉语', 'Hànyǔ', 'Chinese (language)', '중국어'), W('朋友', 'péngyou', 'friend', '친구'),
@@ -533,7 +533,7 @@ const EXAM: Lesson[] = [
   },
   {
     week: 3,
-    title: g('她女儿今年二十岁 · Numbers, Family & Age', '她女儿今年二十岁 · 숫자, 가족, 나이'),
+    title: g('Family and age', '가족과 나이'),
     chapterTitle: '她女儿今年二十岁',
     words: [
       W('二十', 'èrshí', 'twenty', '스물', pos.num), W('女儿', "nǚ'ér", 'daughter', '딸'),
@@ -581,7 +581,7 @@ const EXAM: Lesson[] = [
   },
   {
     week: 3,
-    title: g('我会说汉语 · I Can Speak Chinese', '我会说汉语 · 중국어를 할 수 있어요'),
+    title: g('I can speak Chinese', '중국어 할 수 있어요'),
     chapterTitle: '我会说汉语',
     words: [
       W('写', 'xiě', 'to write', '쓰다', pos.verb), W('说', 'shuō', 'to speak', '말하다', pos.verb),

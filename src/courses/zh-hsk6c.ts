@@ -19,7 +19,7 @@ const N = (t: string, en: string, ko: string) => ({ t, m: g(en, ko) });
 const speak = (tokens: string[], r: string, en: string, ko: string): Speak => ({ tokens, r, m: g(en, ko), sep: '' });
 
 export const HSK6C: Lesson[] = [
-  /* 21 */ { week: 21, title: g('Tear down, produce, place of origin, intestines, length, routine', '철거하다, 생산하다, 산지, 장, 길이, 일상적인'), chapterTitle: '拆除',
+  /* 21 */ { week: 21, title: g('Everyday lengths', '일상의 길이'), chapterTitle: '拆除',
     words: [W('拆除', 'chāichú', 'to tear down; to demolish', '철거하다', pos.verb), W('产出', 'chǎnchū', 'to produce; to turn out', '생산하다', pos.verb), W('产地', 'chǎndì', 'place of origin', '산지'), W('肠', 'cháng', 'intestines', '장'), W('长短', 'chángduǎn', 'length', '길이'), W('常规', 'chángguī', 'routine; conventional', '일상적인, 통상의', pos.adj)],
     listen: [P('这座旧楼要拆除。', 'Zhè zuò jiù lóu yào chāichú.', 'This old building will be torn down.', '이 낡은 건물은 철거할 예정이에요.'), P('这个工厂每年产出很多零件。', 'Zhège gōngchǎng měi nián chǎnchū hěn duō língjiàn.', 'This factory produces many parts every year.', '이 공장은 매년 많은 부품을 생산해요.')],
     builds: [build('The origin of this tea is Yunnan.', '이 차의 산지는 윈난이에요.', ['这种茶', '的', '产地', '是', '云南', '。'], ['肠', '常规'])],
@@ -29,7 +29,7 @@ export const HSK6C: Lesson[] = [
     q: g('When can the goods come out?', '화물은 언제 나올 수 있나요?'),
     speaks: [speak(['我的肠胃有点不舒服。'], 'Wǒ de chángwèi yǒudiǎn bù shūfu.', 'My stomach and intestines feel a bit unwell.', '속이 조금 불편해요.')], notes: [{ h: g('Key words', '핵심 단어'), items: [N('拆除', 'to tear down; to demolish', '철거하다'), N('产出', 'to produce; to turn out', '생산하다'), N('产地', 'place of origin', '산지'), N('肠', 'intestines', '장'), N('长短', 'length', '길이'), N('常规', 'routine; conventional', '일상적인, 통상의')] }] },
 
-  /* 22 */ { week: 22, title: g('All year round, longevity, room temperature, number of showings, venue, arena', '일 년 내내, 장수, 상온, 상영 회차, 장소, 경기장'), chapterTitle: '常年',
+  /* 22 */ { week: 22, title: g('Long life and stadiums', '장수와 경기장'), chapterTitle: '常年',
     words: [W('常年', 'chángnián', 'all year round', '일 년 내내', pos.adv), W('长寿', 'chángshòu', 'long-lived; longevity', '장수하는', pos.adj), W('常温', 'chángwēn', 'room temperature', '상온'), W('场次', 'chǎngcì', 'number of showings; session', '회차'), W('场地', 'chǎngdì', 'venue; space', '장소'), W('场馆', 'chǎngguǎn', 'sports venue; arena', '경기장')],
     listen: [P('这里常年气温都很高。', 'Zhèli chángnián qìwēn dōu hěn gāo.', 'Temperatures here are high all year round.', '이곳은 일 년 내내 기온이 높아요.'), P('老人长寿是很多人的愿望。', 'Lǎorén chángshòu shì hěn duō rén de yuànwàng.', 'A long life for the elderly is many people’s wish.', '노인의 장수는 많은 사람의 바람이에요.')],
     builds: [build('Keep the milk at room temperature.', '우유는 상온에 보관하세요.', ['牛奶', '要', '放在', '常温', '下', '。'], ['场次', '场地'])],
@@ -39,7 +39,7 @@ export const HSK6C: Lesson[] = [
     q: g('How many sessions are there?', '회차는 몇 번인가요?'),
     speaks: [speak(['请保持常温保存。'], 'Qǐng bǎochí chángwēn bǎocún.', 'Please keep it at room temperature.', '상온에 보관해 주세요.')], notes: [{ h: g('Key words', '핵심 단어'), items: [N('常年', 'all year round', '일 년 내내'), N('长寿', 'long-lived; longevity', '장수하는'), N('常温', 'room temperature', '상온'), N('场次', 'number of showings; session', '회차'), N('场地', 'venue; space', '장소'), N('场馆', 'sports venue; arena', '경기장')] }] },
 
-  /* 23 */ { week: 23, title: g('Occasion, manufacturer, scene, spectacle, manufacturer, unobstructed', '자리, 제조사, 장면, 광경, 제조사, 원활한'), chapterTitle: '场合',
+  /* 23 */ { week: 23, title: g('The manufacturer', '제조사'), chapterTitle: '场合',
     words: [W('场合', 'chǎnghé', 'occasion; situation', '자리, 상황'), W('厂家', 'chǎngjiā', 'manufacturer', '제조사'), W('场景', 'chǎngjǐng', 'scene; setting', '장면'), W('场面', 'chǎngmiàn', 'scene; spectacle', '광경, 분위기'), W('厂商', 'chǎngshāng', 'manufacturer; producer', '제조사'), W('畅通', 'chàngtōng', 'unimpeded; smooth', '원활한', pos.adj)],
     listen: [P('这种场合要穿正式一点。', 'Zhè zhǒng chǎnghé yào chuān zhèngshì yìdiǎn.', 'On this kind of occasion, dress more formally.', '이런 자리에는 좀 더 격식 있게 입으세요.'), P('这条路现在畅通无阻。', 'Zhè tiáo lù xiànzài chàngtōng wú zǔ.', 'This road is now clear and unobstructed.', '이 길은 지금 막힘없이 뚫려 있어요.')],
     builds: [build('Many manufacturers attended the fair.', '많은 제조사가 박람회에 참가했어요.', ['很多', '厂家', '参加', '了', '展会', '。'], ['场面', '厂商'])],
@@ -49,7 +49,7 @@ export const HSK6C: Lesson[] = [
     q: g('What do they value most?', '그들이 가장 중시하는 것은 무엇인가요?'),
     speaks: [speak(['这个场合不适合大声说话。'], 'Zhège chǎnghé bú shìhé dàshēng shuōhuà.', 'This occasion is not suitable for speaking loudly.', '이런 자리에서는 큰 소리로 말하면 안 돼요.')], notes: [{ h: g('Key words', '핵심 단어'), items: [N('场合', 'occasion; situation', '자리, 상황'), N('厂家', 'manufacturer', '제조사'), N('场景', 'scene; setting', '장면'), N('场面', 'scene; spectacle', '광경, 분위기'), N('厂商', 'manufacturer; producer', '제조사'), N('畅通', 'unimpeded; smooth', '원활한')] }] },
 
-  /* 24 */ { week: 24, title: g('Sell well, copy, surpass, dynasty, trend, damp', '잘 팔리다, 베끼다, 넘어서다, 왕조, 유행, 습한'), chapterTitle: '畅销',
+  /* 24 */ { week: 24, title: g('Dynasty and trends', '왕조와 유행'), chapterTitle: '畅销',
     words: [W('畅销', 'chàngxiāo', 'to sell well', '잘 팔리다', pos.verb), W('抄', 'chāo', 'to copy; to plagiarize', '베끼다', pos.verb), W('超越', 'chāoyuè', 'to surpass; to exceed', '넘어서다', pos.verb), W('朝代', 'cháodài', 'dynasty; reign', '왕조'), W('潮流', 'cháoliú', 'trend; tide', '유행'), W('潮湿', 'cháoshī', 'damp; moist', '습한', pos.adj)],
     listen: [P('这本书很畅销。', 'Zhè běn shū hěn chàngxiāo.', 'This book sells very well.', '이 책은 아주 잘 팔려요.'), P('我们要超越对手。', 'Wǒmen yào chāoyuè duìshǒu.', 'We must surpass our rivals.', '우리는 경쟁자를 넘어서야 해요.')],
     builds: [build('This style is the latest trend.', '이 스타일이 최신 유행이에요.', ['这种风格', '是', '最新的', '潮流', '。'], ['抄', '朝代'])],
@@ -59,7 +59,7 @@ export const HSK6C: Lesson[] = [
     q: g('Why is the warehouse a concern?', '창고가 왜 걱정인가요?'),
     speaks: [speak(['这本书的销量超越了我的预期。'], 'Zhè běn shū de xiāoliàng chāoyuè le wǒ de yùqī.', 'This book’s sales have exceeded my expectations.', '이 책의 판매량은 제 기대를 넘어섰어요.')], notes: [{ h: g('Key words', '핵심 단어'), items: [N('畅销', 'to sell well', '잘 팔리다'), N('抄', 'to copy; to plagiarize', '베끼다'), N('超越', 'to surpass; to exceed', '넘어서다'), N('朝代', 'dynasty; reign', '왕조'), N('潮流', 'trend; tide', '유행'), N('潮湿', 'damp; moist', '습한')] }] },
 
-  /* 25 */ { week: 25, title: g('Mock, trade stocks, quarrel, withdraw, cancel, heavy', '비웃다, 주식 거래하다, 다투다, 철회하다, 취소하다, 무거운'), chapterTitle: '嘲笑',
+  /* 25 */ { week: 25, title: g('Stock trading', '주식 거래'), chapterTitle: '嘲笑',
     words: [W('嘲笑', 'cháoxiào', 'to mock; to laugh at', '비웃다', pos.verb), W('炒股', 'chǎogǔ', 'to trade stocks', '주식 거래하다', pos.verb), W('吵架', 'chǎojià', 'to quarrel', '다투다', pos.verb), W('撤回', 'chèhuí', 'to withdraw; to revoke', '철회하다', pos.verb), W('撤销', 'chèxiāo', 'to cancel; to revoke', '취소하다', pos.verb), W('沉重', 'chénzhòng', 'heavy; burdensome', '무거운', pos.adj)],
     listen: [P('别嘲笑别人的缺点。', 'Bié cháoxiào biérén de quēdiǎn.', 'Don’t mock other people’s weaknesses.', '남의 단점을 비웃지 마세요.'), P('他的负担很沉重。', 'Tā de fùdān hěn chénzhòng.', 'His burden is very heavy.', '그의 부담은 아주 무거워요.')],
     builds: [build('He withdrew his application.', '그는 신청을 철회했어요.', ['他', '撤回', '了', '申请', '。'], ['炒股', '沉重'])],
@@ -69,7 +69,7 @@ export const HSK6C: Lesson[] = [
     q: g('What did the other side do?', '상대방은 무엇을 했나요?'),
     speaks: [speak(['我们不要嘲笑他。'], 'Wǒmen bú yào cháoxiào tā.', 'We should not mock him.', '우리는 그를 비웃으면 안 돼요.')], notes: [{ h: g('Key words', '핵심 단어'), items: [N('嘲笑', 'to mock; to laugh at', '비웃다'), N('炒股', 'to trade stocks', '주식 거래하다'), N('吵架', 'to quarrel', '다투다'), N('撤回', 'to withdraw; to revoke', '철회하다'), N('撤销', 'to cancel; to revoke', '취소하다'), N('沉重', 'heavy; burdensome', '무거운')] }] },
 
-  /* 26 */ { week: 26, title: g('Take advantage of, hold up, title, address as, be called, become', '~를 틈타다, 버티다, 칭호, 호칭, ~라고 불리다, 이루다'), chapterTitle: '趁',
+  /* 26 */ { week: 26, title: g('Titles and names', '칭호와 호칭'), chapterTitle: '趁',
     words: [W('趁', 'chèn', 'to take advantage of; while', '~를 틈타다', pos.prep), W('撑', 'chēng', 'to support; to hold up', '버티다', pos.verb), W('称号', 'chēnghào', 'title; honorary name', '칭호'), W('称呼', 'chēnghu', 'to address as; form of address', '호칭', pos.verb), W('称作', 'chēngzuò', 'to be called; to be known as', '~라고 불리다', pos.verb), W('成', 'chéng', 'measure word for tenths', '성취하다', pos.verb)],
     listen: [P('趁现在天气好，我们去爬山吧。', 'Chèn xiànzài tiānqì hǎo, wǒmen qù páshān ba.', 'Let’s go hiking while the weather is nice.', '날씨 좋을 때 등산 가요.'), P('他的称号是最佳员工。', 'Tā de chēnghào shì zuìjiā yuángōng.', 'His title is best employee.', '그의 칭호는 최우수 직원이에요.')],
     builds: [build('Let’s dry the clothes while it is sunny.', '해가 있을 때 옷을 말리자.', ['趁', '天气', '好', '晾', '衣服', '吧', '。'], ['撑', '成'])],
@@ -79,7 +79,7 @@ export const HSK6C: Lesson[] = [
     q: g('What do people call B?', '사람들은 B를 무엇이라고 부르나요?'),
     speaks: [speak(['成功的人都很努力。'], 'Chénggōng de rén dōu hěn nǔlì.', 'Successful people all work hard.', '성공한 사람은 모두 열심히 노력해요.')], notes: [{ h: g('Key words', '핵심 단어'), items: [N('趁', 'to take advantage of; while', '~를 틈타다'), N('撑', 'to support; to hold up', '버티다'), N('称号', 'title; honorary name', '칭호'), N('称呼', 'to address as; form of address', '호칭'), N('称作', 'to be called; to be known as', '~라고 불리다'), N('成', 'measure word for tenths', '성취하다')] }] },
 
-  /* 27 */ { week: 27, title: g('Multiply, fill, undertake, punish, deal concluded, promise', '곱하다, 담다, 맡아서 처리하다, 벌하다, 거래 성사, 약속하다'), chapterTitle: '乘',
+  /* 27 */ { week: 27, title: g('Closing a deal', '거래 성사'), chapterTitle: '乘',
     words: [W('乘', 'chéng', 'to multiply; to ride', '곱하다, 타다', pos.verb), W('盛', 'chéng', 'to fill; to ladle', '담다', pos.verb), W('承办', 'chéngbàn', 'to undertake; to host', '맡아서 처리하다', pos.verb), W('惩罚', 'chéngfá', 'to punish; to penalize', '벌하다', pos.verb), W('成交', 'chéngjiāo', 'to complete a deal', '거래가 성사되다', pos.verb), W('承诺', 'chéngnuò', 'to promise; to commit', '약속하다', pos.verb)],
     listen: [P('二乘三等于六。', 'Èr chéng sān děngyú liù.', 'Two times three equals six.', '2 곱하기 3은 6이에요.'), P('我们承诺按时交货。', 'Wǒmen chéngnuò ànshí jiāohuò.', 'We promise to deliver on time.', '우리는 제때 납품하겠다고 약속해요.')],
     builds: [build('Please serve the soup.', '국을 담아 주세요.', ['请', '盛', '汤', '。'], ['惩罚', '承办'])],
@@ -89,7 +89,7 @@ export const HSK6C: Lesson[] = [
     q: g('What did they promise?', '그들은 무엇을 약속했나요?'),
     speaks: [speak(['我们盛情邀请大家。'], 'Wǒmen shèngqíng yāoqǐng dàjiā.', 'We warmly invite everyone.', '우리는 정성껏 여러분을 초대합니다.')], notes: [{ h: g('Key words', '핵심 단어'), items: [N('乘', 'to multiply; to ride', '곱하다, 타다'), N('盛', 'to fill; to ladle', '담다'), N('承办', 'to undertake; to host', '맡아서 처리하다'), N('惩罚', 'to punish; to penalize', '벌하다'), N('成交', 'to complete a deal', '거래가 성사되다'), N('承诺', 'to promise; to commit', '약속하다')] }] },
 
-  /* 28 */ { week: 28, title: g('Thousands upon thousands, present, effect, integrity, idiom, town', '수많은, 나타내다, 효과, 성실함, 성어, 소도시'), chapterTitle: '成千上万',
+  /* 28 */ { week: 28, title: g('Idioms and honesty', '성어와 성실'), chapterTitle: '成千上万',
     words: [W('成千上万', 'chéngqiān-shàngwàn', 'thousands upon thousands', '수많은'), W('呈现', 'chéngxiàn', 'to appear; to present', '나타내다', pos.verb), W('成效', 'chéngxiào', 'effect; result', '효과'), W('诚信', 'chéngxìn', 'honest; trustworthy', '성실한, 신뢰할 수 있는', pos.adj), W('成语', 'chéngyǔ', 'idiom; set expression', '성어'), W('城镇', 'chéngzhèn', 'town; cities and towns', '소도시')],
     listen: [P('成千上万的人来看比赛。', 'Chéngqiān-shàngwàn de rén lái kàn bǐsài.', 'Thousands upon thousands of people came to watch the match.', '수많은 사람들이 경기를 보러 왔어요.'), P('这个成语很有意思。', 'Zhège chéngyǔ hěn yǒu yìsi.', 'This idiom is very interesting.', '이 성어는 아주 재미있어요.')],
     builds: [build('Honesty is important in business.', '사업에서는 성실함이 중요해요.', ['做生意', '要', '讲', '诚信', '。'], ['城镇', '呈现'])],
@@ -99,7 +99,7 @@ export const HSK6C: Lesson[] = [
     q: g('Why do people trust them?', '사람들은 왜 그들을 믿나요?'),
     speaks: [speak(['我们要讲诚信。'], 'Wǒmen yào jiǎng chéngxìn.', 'We must be honest.', '우리는 성실해야 해요.')], notes: [{ h: g('Key words', '핵심 단어'), items: [N('成千上万', 'thousands upon thousands', '수많은'), N('呈现', 'to appear; to present', '나타내다'), N('成效', 'effect; result', '효과'), N('诚信', 'honest; trustworthy', '성실한, 신뢰할 수 있는'), N('成语', 'idiom; set expression', '성어'), N('城镇', 'town; cities and towns', '소도시')] }] },
 
-  /* 29 */ { week: 29, title: g('Lasting, possess, ruler, size, impulse, impact', '오래가는, 보유하다, 자, 치수, 충동, 충격'), chapterTitle: '持久',
+  /* 29 */ { week: 29, title: g('Impulse and size', '충동과 치수'), chapterTitle: '持久',
     words: [W('持久', 'chíjiǔ', 'lasting; enduring', '오래가는', pos.adj), W('持有', 'chíyǒu', 'to hold; to possess', '보유하다', pos.verb), W('尺', 'chǐ', 'ruler; Chinese foot', '자'), W('尺寸', 'chǐcùn', 'size; dimensions', '치수'), W('冲动', 'chōngdòng', 'impulse; impulsive', '충동', pos.noun), W('冲击', 'chōngjī', 'to hit; to have an impact on', '충격을 주다', pos.verb)],
     listen: [P('这种颜色很持久。', 'Zhè zhǒng yánsè hěn chíjiǔ.', 'This color lasts a long time.', '이 색은 오래가요.'), P('我的尺寸是中号。', 'Wǒ de chǐcùn shì zhōnghào.', 'My size is medium.', '제 사이즈는 M이에요.')],
     builds: [build('Do you have this size?', '이 사이즈 있어요?', ['你们', '有', '这个', '尺寸', '吗', '？'], ['冲动', '冲击'])],
@@ -109,7 +109,7 @@ export const HSK6C: Lesson[] = [
     q: g('Why did B reconsider?', 'B는 왜 다시 생각했나요?'),
     speaks: [speak(['这个方案很持久。'], 'Zhège fāng’àn hěn chíjiǔ.', 'This plan is sustainable.', '이 방안은 지속 가능해요.')], notes: [{ h: g('Key words', '핵심 단어'), items: [N('持久', 'lasting; enduring', '오래가는'), N('持有', 'to hold; to possess', '보유하다'), N('尺', 'ruler; Chinese foot', '자'), N('尺寸', 'size; dimensions', '치수'), N('冲动', 'impulse; impulsive', '충동'), N('冲击', 'to hit; to have an impact on', '충격을 주다')] }] },
 
-  /* 30 */ { week: 30, title: g('Substantial, conflict, admire, rebuild, brew, lottery draw', '알찬, 충돌, 존경하다, 재건하다, 우리다, 추첨하다'), chapterTitle: '充实',
+  /* 30 */ { week: 30, title: g('Respect and a draw', '존경과 추첨'), chapterTitle: '充实',
     words: [W('充实', 'chōngshí', 'rich; fulfilling', '알찬', pos.adj), W('冲突', 'chōngtū', 'to conflict; to clash', '충돌', pos.verb), W('崇拜', 'chóngbài', 'to admire; to worship', '존경하다', pos.verb), W('重建', 'chóngjiàn', 'to rebuild', '재건하다', pos.verb), W('冲', 'chòng', 'to brew; to rinse', '우리다', pos.verb), W('抽奖', 'chōujiǎng', 'to draw a prize', '추첨하다', pos.verb)],
     listen: [P('这一周过得很充实。', 'Zhè yì zhōu guò de hěn chōngshí.', 'This week was very fulfilling.', '이번 주는 아주 알차게 지냈어요.'), P('我们要重建这座城市。', 'Wǒmen yào chóngjiàn zhè zuò chéngshì.', 'We must rebuild this city.', '우리는 이 도시를 재건해야 해요.')],
     builds: [build('They held a lucky draw at the event.', '그들은 행사에서 추첨을 했어요.', ['他们', '在活动上', '举行了', '抽奖', '。'], ['冲突', '崇拜'])],

@@ -19,7 +19,7 @@ const N = (t: string, en: string, ko: string) => ({ t, m: g(en, ko) });
 const speak = (tokens: string[], r: string, en: string, ko: string): Speak => ({ tokens, r, m: g(en, ko), sep: '' });
 
 export const HSK6P: Lesson[] = [
-  /* 151 */ { week: 151, title: g('Fascinating, dense, density, bee, crowded, cotton', '매력적인, 빽빽한, 밀도, 벌, 밀집한, 면'), chapterTitle: '迷人',
+  /* 151 */ { week: 151, title: g('Fascinating bees', '매력적인 벌'), chapterTitle: '迷人',
     words: [W('迷人', 'mírén', 'fascinating', '매력적인', pos.adj), W('密', 'mì', 'dense; close', '빽빽한, 가까운', pos.adj), W('密度', 'mìdù', 'density', '밀도'), W('蜜蜂', 'mìfēng', 'bee', '벌'), W('密集', 'mìjí', 'crowded; concentrated', '밀집한', pos.adj), W('棉', 'mián', 'cotton', '면, 솜')],
     listen: [P('这里的风景很迷人。', 'Zhèlǐ de fēngjǐng hěn mírén.', 'The scenery here is fascinating.', '이곳 풍경은 매우 매력적이에요.'), P('蜜蜂在花丛中飞。', 'Mìfēng zài huācóng zhōng fēi.', 'Bees fly among the flowers.', '벌이 꽃밭 사이를 날아다녀요.')],
     builds: [build('This cotton shirt is very comfortable.', '이 면 셔츠는 아주 편해요.', ['这件', '棉', '衬衫', '很', '舒服', '。'], ['蜜蜂', '密度'])],
@@ -29,7 +29,7 @@ export const HSK6P: Lesson[] = [
     q: g('What does B say about the houses?', 'B는 집들에 대해 뭐라고 하나요?'),
     speaks: [speak(['这件棉衬衫很便宜。'], 'Zhè jiàn mián chènshān hěn piányi.', 'This cotton shirt is very cheap.', '이 면 셔츠는 아주 저렴해요.')], notes: [{ h: g('Key words', '핵심 단어'), items: [N('迷人', 'fascinating', '매력적인'), N('密', 'dense; close', '빽빽한, 가까운'), N('密度', 'density', '밀도'), N('蜜蜂', 'bee', '벌'), N('密集', 'crowded; concentrated', '밀집한'), N('棉', 'cotton', '면, 솜')] }] },
 
-  /* 152 */ { week: 152, title: g('Exempt, reluctant, tax-free, immune, face, flour', '면제하다, 억지로, 면세의, 면역이 있다, 얼굴, 밀가루'), chapterTitle: '免',
+  /* 152 */ { week: 152, title: g('Duty-free and flour', '면세와 밀가루'), chapterTitle: '免',
     words: [W('免', 'miǎn', 'to exempt; to avoid', '면제하다', pos.verb), W('勉强', 'miǎnqiǎng', 'reluctant; barely enough', '억지로, 간신히', pos.adj), W('免税', 'miǎnshuì', 'to be tax-free', '면세하다', pos.verb), W('免疫', 'miǎnyì', 'to be immune', '면역이 있다', pos.verb), W('面部', 'miànbù', 'face', '얼굴'), W('面粉', 'miànfěn', 'flour', '밀가루')],
     listen: [P('这种商品免税。', 'Zhè zhǒng shāngpǐn miǎnshuì.', 'This product is tax-free.', '이 상품은 면세예요.'), P('他勉强同意了。', 'Tā miǎnqiǎng tóngyì le.', 'He reluctantly agreed.', '그는 억지로 동의했어요.')],
     builds: [build('He reluctantly eats this.', '그는 이것을 억지로 먹어요.', ['他', '勉强', '吃', '这个', '。'], ['面粉', '免疫'])],
@@ -39,7 +39,7 @@ export const HSK6P: Lesson[] = [
     q: g('Why did B buy the item?', 'B는 왜 그 물건을 샀나요?'),
     speaks: [speak(['这个商品免税吗？'], 'Zhège shāngpǐn miǎnshuì ma?', 'Is this product tax-free?', '이 상품은 면세인가요?')], notes: [{ h: g('Key words', '핵심 단어'), items: [N('免', 'to exempt; to avoid', '면제하다'), N('勉强', 'reluctant; barely enough', '억지로, 간신히'), N('免税', 'to be tax-free', '면세하다'), N('免疫', 'to be immune', '면역이 있다'), N('面部', 'face', '얼굴'), N('面粉', 'flour', '밀가루')] }] },
 
-  /* 153 */ { week: 153, title: g('Face, describe, depict, clever, put out, folk song', '체면, 묘사하다, 그리다, 기발한, 끄다, 민요'), chapterTitle: '面子',
+  /* 153 */ { week: 153, title: g('Face and folk songs', '체면과 민요'), chapterTitle: '面子',
     words: [W('面子', 'miànzi', 'face; prestige', '체면'), W('描绘', 'miáohuì', 'to describe; to portray', '묘사하다', pos.verb), W('描写', 'miáoxiě', 'to depict', '그려 내다', pos.verb), W('妙', 'miào', 'clever; wonderful', '기발한', pos.adj), W('灭', 'miè', 'to put out', '끄다', pos.verb), W('民歌', 'míngē', 'folk song', '민요')],
     listen: [P('他很在乎面子。', 'Tā hěn zàihu miànzi.', 'He cares a lot about face.', '그는 체면을 많이 신경 써요.'), P('这首民歌很好听。', 'Zhè shǒu míngē hěn hǎotīng.', 'This folk song sounds lovely.', '이 민요는 정말 듣기 좋아요.')],
     builds: [build('This folk song is very beautiful.', '이 민요는 정말 아름다워요.', ['这首', '民歌', '很', '美', '。'], ['妙', '灭'])],
@@ -49,7 +49,7 @@ export const HSK6P: Lesson[] = [
     q: g('What does B say the author did well?', 'B는 작가가 무엇을 잘했다고 하나요?'),
     speaks: [speak(['请把火灭了。'], 'Qǐng bǎ huǒ miè le.', 'Please put out the fire.', '불을 꺼 주세요.')], notes: [{ h: g('Key words', '핵심 단어'), items: [N('面子', 'face; prestige', '체면'), N('描绘', 'to describe; to portray', '묘사하다'), N('描写', 'to depict', '그려 내다'), N('妙', 'clever; wonderful', '기발한'), N('灭', 'to put out', '끄다'), N('民歌', 'folk song', '민요')] }] },
 
-  /* 154 */ { week: 154, title: g('Folk, folk custom, homestay, the public, democracy, quota', '민간의, 민속, 민박, 민중, 민주, 정원'), chapterTitle: '民间',
+  /* 154 */ { week: 154, title: g('Homestay and folklore', '민박과 민속'), chapterTitle: '民间',
     words: [W('民间', 'mínjiān', 'folk; among the people', '민간의', pos.adj), W('民俗', 'mínsú', 'folk custom', '민속'), W('民宿', 'mínsù', 'homestay', '민박'), W('民众', 'mínzhòng', 'the public', '민중'), W('民主', 'mínzhǔ', 'democracy', '민주', pos.adj), W('名额', 'míng’é', 'quota', '정원, 인원 수')],
     listen: [P('这是民间的传统手艺。', 'Zhè shì mínjiān de chuántǒng shǒuyì.', 'This is a traditional folk craft.', '이것은 민간의 전통 공예예요.'), P('我们住在一家民宿里。', 'Wǒmen zhù zài yì jiā mínsù lǐ.', 'We stayed at a homestay.', '우리는 민박집에서 묵었어요.')],
     builds: [build('The homestay has few spots.', '이 민박집은 자리가 적어요.', ['这家', '民宿', '的', '名额', '很少', '。'], ['民众', '民主'])],
@@ -59,7 +59,7 @@ export const HSK6P: Lesson[] = [
     q: g('Where does B want to stay?', 'B는 어디에서 묵고 싶어 하나요?'),
     speaks: [speak(['民众都很热情。'], 'Mínzhòng dōu hěn rèqíng.', 'The people are all very warm.', '사람들이 모두 친절해요.')], notes: [{ h: g('Key words', '핵심 단어'), items: [N('民间', 'folk; among the people', '민간의'), N('民俗', 'folk custom', '민속'), N('民宿', 'homestay', '민박'), N('民众', 'the public', '민중'), N('民主', 'democracy', '민주'), N('名额', 'quota', '정원, 인원 수')] }] },
 
-  /* 155 */ { week: 155, title: g('Bright, obviously, reputation, scenic spot, order, name', '밝은, 분명히, 명성, 명승지, 명령, 이름 짓다'), chapterTitle: '明亮',
+  /* 155 */ { week: 155, title: g('Scenic spots', '명승지'), chapterTitle: '明亮',
     words: [W('明亮', 'míngliàng', 'bright', '밝은', pos.adj), W('明明', 'míngmíng', 'obviously', '분명히', pos.adv), W('名气', 'míngqi', 'reputation; fame', '명성'), W('名胜', 'míngshèng', 'scenic spot', '명승지'), W('命令', 'mìnglìng', 'to order; order', '명령하다', pos.verb), W('命名', 'mìngmíng', 'to name', '이름 짓다', pos.verb)],
     listen: [P('房间很明亮。', 'Fángjiān hěn míngliàng.', 'The room is bright.', '방이 아주 밝아요.'), P('这里是有名的名胜。', 'Zhèlǐ shì yǒumíng de míngshèng.', 'This is a famous scenic spot.', '이곳은 유명한 명승지예요.')],
     builds: [build('The room is bright and clean.', '방이 밝고 깨끗해요.', ['房间', '很', '明亮', '干净', '。'], ['名气', '命令'])],
@@ -69,7 +69,7 @@ export const HSK6P: Lesson[] = [
     q: g('Where is the scenic spot?', '명승지는 어디에 있나요?'),
     speaks: [speak(['请不要给我下命令。'], 'Qǐng bú yào gěi wǒ xià mìnglìng.', 'Please do not order me around.', '저에게 명령하지 마세요.')], notes: [{ h: g('Key words', '핵심 단어'), items: [N('明亮', 'bright', '밝은'), N('明明', 'obviously', '분명히'), N('名气', 'reputation; fame', '명성'), N('名胜', 'scenic spot', '명승지'), N('命令', 'to order; order', '명령하다'), N('命名', 'to name', '이름 짓다')] }] },
 
-  /* 156 */ { week: 156, title: g('Imitate, simulate, model, motorcycle, model, quietly', '모방하다, 모의하다, 모델, 오토바이, 모형, 조용히'), chapterTitle: '模仿',
+  /* 156 */ { week: 156, title: g('A model motorbike', '모형 오토바이'), chapterTitle: '模仿',
     words: [W('模仿', 'mófǎng', 'to imitate', '모방하다', pos.verb), W('模拟', 'mónǐ', 'to simulate', '모의하다', pos.verb), W('模特儿', 'mótèr', 'fashion model', '모델'), W('摩托车', 'mótuōchē', 'motorcycle', '오토바이'), W('模型', 'móxíng', 'model; mold', '모형'), W('默默', 'mòmò', 'in silence', '조용히', pos.adv)],
     listen: [P('孩子喜欢模仿大人。', 'Háizi xǐhuan mófǎng dàrén.', 'Children like to imitate adults.', '아이들은 어른을 따라 하는 걸 좋아해요.'), P('他骑摩托车去上班。', 'Tā qí mótuōchē qù shàngbān.', 'He rides a motorcycle to work.', '그는 오토바이를 타고 출근해요.')],
     builds: [build('He rides a motorcycle to work.', '그는 오토바이를 타고 출근해요.', ['他', '骑', '摩托车', '去', '上班', '。'], ['模型', '模拟'])],
@@ -79,7 +79,7 @@ export const HSK6P: Lesson[] = [
     q: g('What did B copy?', 'B는 무엇을 따라 했나요?'),
     speaks: [speak(['这个模型很漂亮。'], 'Zhège móxíng hěn piàoliang.', 'This model is very pretty.', '이 모형은 참 예뻐요.')], notes: [{ h: g('Key words', '핵심 단어'), items: [N('模仿', 'to imitate', '모방하다'), N('模拟', 'to simulate', '모의하다'), N('模特儿', 'fashion model', '모델'), N('摩托车', 'motorcycle', '오토바이'), N('模型', 'model; mold', '모형'), N('默默', 'in silence', '조용히')] }] },
 
-  /* 157 */ { week: 157, title: g('Appearance, mother, native language, timber, catalog, powdered milk', '모습, 어미, 모국어, 목재, 목록, 분유'), chapterTitle: '模样',
+  /* 157 */ { week: 157, title: g('Mother tongue and milk', '모국어와 분유'), chapterTitle: '模样',
     words: [W('模样', 'múyàng', 'appearance; look', '모습'), W('母', 'mǔ', 'female; mother', '암컷의, 어머니', pos.adj), W('母语', 'mǔyǔ', 'native language', '모국어'), W('木材', 'mùcái', 'timber', '목재'), W('目录', 'mùlù', 'catalog; table of contents', '목차'), W('奶粉', 'nǎifěn', 'powdered milk', '분유')],
     listen: [P('他的模样很像爸爸。', 'Tā de múyàng hěn xiàng bàba.', 'He looks a lot like his father.', '그는 외모가 아빠를 많이 닮았어요.'), P('我的母语是韩语。', 'Wǒ de mǔyǔ shì Hányǔ.', 'My native language is Korean.', '제 모국어는 한국어예요.')],
     builds: [build('My native language is Korean.', '제 모국어는 한국어예요.', ['我的', '母语', '是', '韩语', '。'], ['木材', '目录'])],
@@ -89,7 +89,7 @@ export const HSK6P: Lesson[] = [
     q: g('What does chapter one cover?', '1장은 무엇을 다루나요?'),
     speaks: [speak(['我们买了一些奶粉。'], 'Wǒmen mǎi le yìxiē nǎifěn.', 'We bought some powdered milk.', '우리는 분유를 좀 샀어요.')], notes: [{ h: g('Key words', '핵심 단어'), items: [N('模样', 'appearance; look', '모습'), N('母', 'female; mother', '암컷의, 어머니'), N('母语', 'native language', '모국어'), N('木材', 'timber', '목재'), N('目录', 'catalog; table of contents', '목차'), N('奶粉', 'powdered milk', '분유')] }] },
 
-  /* 158 */ { week: 158, title: g('Difficulty, Antarctica, South America, hard to avoid, head, brain', '어려운 부분, 남극 대륙, 남아메리카, 피하기 어렵다, 머리, 머리(두뇌)'), chapterTitle: '难点',
+  /* 158 */ { week: 158, title: g('Antarctica and South America', '남극과 남미'), chapterTitle: '难点',
     words: [W('难点', 'nándiǎn', 'difficulty', '어려운 부분'), W('南极洲', 'Nánjízhōu', 'Antarctica', '남극 대륙', pos.noun), W('南美洲', 'Nánměizhōu', 'South America', '남아메리카'), W('难免', 'nánmiǎn', 'hard to avoid', '피하기 어렵다', pos.adj), W('脑袋', 'nǎodai', 'head', '머리'), W('脑子', 'nǎozi', 'brains; mind', '머리(두뇌)')],
     listen: [P('这是学习的难点。', 'Zhè shì xuéxí de nándiǎn.', 'This is a difficult point in learning.', '이것이 학습의 어려운 부분이에요.'), P('南极洲很冷。', 'Nánjízhōu hěn lěng.', 'Antarctica is very cold.', '남극 대륙은 아주 추워요.')],
     builds: [build('Making mistakes is hard to avoid.', '실수는 어쩔 수 없어요.', ['犯错误', '是', '难免', '的', '。'], ['脑子', '难点'])],
@@ -99,7 +99,7 @@ export const HSK6P: Lesson[] = [
     q: g('Where does B want to go?', 'B는 어디에 가고 싶어 하나요?'),
     speaks: [speak(['我的脑袋很痛。'], 'Wǒ de nǎodai hěn tòng.', 'My head hurts.', '머리가 아파요.')], notes: [{ h: g('Key words', '핵심 단어'), items: [N('难点', 'difficulty', '어려운 부분'), N('南极洲', 'Antarctica', '남극 대륙'), N('南美洲', 'South America', '남아메리카'), N('难免', 'hard to avoid', '피하기 어렵다'), N('脑袋', 'head', '머리'), N('脑子', 'brains; mind', '머리(두뇌)')] }] },
 
-  /* 159 */ { week: 159, title: g('Inner meaning, internal medicine, inside and outside, underwear, energy, energy source', '내포, 내과, 안팎, 속옷, 에너지, 에너지원'), chapterTitle: '内涵',
+  /* 159 */ { week: 159, title: g('Medicine and energy', '내과와 에너지'), chapterTitle: '内涵',
     words: [W('内涵', 'nèihán', 'inner meaning', '내포, 깊은 뜻'), W('内科', 'nèikē', 'internal medicine', '내과'), W('内外', 'nèiwài', 'inside and outside', '안팎'), W('内衣', 'nèiyī', 'underwear', '속옷'), W('能量', 'néngliàng', 'energy', '에너지'), W('能源', 'néngyuán', 'energy source', '에너지원')],
     listen: [P('这首诗很有内涵。', 'Zhè shǒu shī hěn yǒu nèihán.', 'This poem has deep meaning.', '이 시는 깊은 뜻이 있어요.'), P('我去内科看病。', 'Wǒ qù nèikē kànbìng.', 'I went to internal medicine to see a doctor.', '저는 내과에 진료 보러 가요.')],
     builds: [build('Solar energy is a clean source of power.', '태양 에너지는 깨끗한 에너지원이에요.', ['太阳能', '是', '一种', '清洁', '能源', '。'], ['能量', '内衣'])],
@@ -109,7 +109,7 @@ export const HSK6P: Lesson[] = [
     q: g('Why is B tired?', 'B는 왜 피곤한가요?'),
     speaks: [speak(['请节约能源。'], 'Qǐng jiéyuē néngyuán.', 'Please save energy.', '에너지를 아껴 주세요.')], notes: [{ h: g('Key words', '핵심 단어'), items: [N('内涵', 'inner meaning', '내포, 깊은 뜻'), N('内科', 'internal medicine', '내과'), N('内外', 'inside and outside', '안팎'), N('内衣', 'underwear', '속옷'), N('能量', 'energy', '에너지'), N('能源', 'energy source', '에너지원')] }] },
 
-  /* 160 */ { week: 160, title: g('Mud, annual, year end, study, twist, farm produce', '진흙, 연간의, 연말, 공부하다, 비틀다, 농산물'), chapterTitle: '泥',
+  /* 160 */ { week: 160, title: g('Year-end mud', '연말의 진흙'), chapterTitle: '泥',
     words: [W('泥', 'ní', 'mud; clay', '진흙'), W('年度', 'niándù', 'year; annual', '연간의, 해당 연도'), W('年终', 'niánzhōng', 'end of the year', '연말'), W('念书', 'niànshū', 'to study', '공부하다', pos.verb), W('扭', 'niǔ', 'to turn; to twist', '비틀다', pos.verb), W('农产品', 'nóngchǎnpǐn', 'agricultural produce', '농산물')],
     listen: [P('孩子们在泥里玩。', 'Háizimen zài ní lǐ wán.', 'The children are playing in the mud.', '아이들이 진흙에서 놀아요.'), P('他年终时会拿到奖金。', 'Tā niánzhōng shí huì nádào jiǎngjīn.', 'He gets a bonus at year end.', '그는 연말에 상여금을 받아요.')],
     builds: [build('Farm produce is sold at the market.', '농산물은 시장에서 팔아요.', ['农产品', '在', '市场', '卖', '。'], ['泥', '扭'])],

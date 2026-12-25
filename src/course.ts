@@ -23,10 +23,10 @@ export function useCourse() {
 
 /**
  * Lessons open in order: the first one, the one after a finished lesson, any lesson already started or picked,
- * and everything up to a lesson opened by passing a skip test.
+ * and everything up to a lesson opened by passing a skip test. `all` (admins) opens every lesson.
  */
-export function isOpen(units: Unit[], i: number, ck: string, s: State) {
-  if (i === 0 || i <= (s.unlocked?.[ck] ?? 0) || i <= (s.unit[ck] ?? 0)) return true;
+export function isOpen(units: Unit[], i: number, ck: string, s: State, all = false) {
+  if (all || i === 0 || i <= (s.unlocked?.[ck] ?? 0) || i <= (s.unit[ck] ?? 0)) return true;
   if ((s.progress[`${ck}.${units[i].id}`] ?? 0) > 0) return true;
   return (s.progress[`${ck}.${units[i - 1].id}`] ?? 0) >= 6;
 }

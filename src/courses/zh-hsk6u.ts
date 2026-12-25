@@ -18,7 +18,7 @@ const fill = (tpl: (string | null)[], ans: string[], distract: string[]): Fill =
 const N = (t: string, en: string, ko: string) => ({ t, m: g(en, ko) });
 const speak = (tokens: string[], r: string, en: string, ko: string): Speak => ({ tokens, r, m: g(en, ko), sep: '' });
 export const HSK6U: Lesson[] = [
-  /* 201 */ { week: 201, title: g('Vision, influence, eyesight, attempt, affairs, item', '시각, 세력, 시력, 시도하다, 업무, 사항'), chapterTitle: '视觉',
+  /* 201 */ { week: 201, title: g('Sight and power', '시력과 세력'), chapterTitle: '视觉',
     words: [W('视觉', 'shìjué', 'sight; vision', '시각'), W('势力', 'shìlì', 'power; influence', '세력'), W('视力', 'shìlì', 'eyesight', '시력'), W('试图', 'shìtú', 'to attempt', '시도하다', pos.verb), W('事务', 'shìwù', 'affairs; work', '업무'), W('事项', 'shìxiàng', 'matter; item', '사항')],
     listen: [P('这部电影的视觉效果很棒。', 'Zhè bù diànyǐng de shìjué xiàoguǒ hěn bàng.', 'This film’s visual effects are great.', '이 영화는 시각 효과가 훌륭해요.'), P('他的视力不太好。', 'Tā de shìlì bú tài hǎo.', 'His eyesight is not very good.', '그는 시력이 별로 좋지 않아요.')],
     builds: [build('He tried to explain the problem.', '그는 문제를 설명하려고 했어요.', ['他', '试图', '解释', '这个', '问题', '。'], ['势力', '事项'])],
@@ -28,7 +28,7 @@ export const HSK6U: Lesson[] = [
     q: g('What is B trying to do?', 'B는 무엇을 하려고 하나요?'),
     speaks: [speak(['我想检查一下视力。'], 'Wǒ xiǎng jiǎnchá yíxià shìlì.', 'I would like to have my eyesight checked.', '시력 검사를 받고 싶어요.')], notes: [{ h: g('Key words', '핵심 단어'), items: [N('视觉', 'sight; vision', '시각'), N('势力', 'power; influence', '세력'), N('视力', 'eyesight', '시력'), N('试图', 'to attempt', '시도하다'), N('事务', 'affairs; work', '업무'), N('事项', 'matter; item', '사항')] }] },
 
-  /* 202 */ { week: 202, title: g('Suitable, collect, acquire, charge, earnings, arm', '알맞은, 수집하다, 인수하다, 받다, 수익, 팔'), chapterTitle: '适宜',
+  /* 202 */ { week: 202, title: g('Collecting and earning', '수집과 수익'), chapterTitle: '适宜',
     words: [W('适宜', 'shìyí', 'suitable', '알맞은', pos.adj), W('收藏', 'shōucáng', 'to collect; to save as a favorite', '수집하다', pos.verb), W('收购', 'shōugòu', 'to acquire; to purchase', '인수하다', pos.verb), W('收取', 'shōuqǔ', 'to receive; to charge', '받다, 징수하다', pos.verb), W('收益', 'shōuyì', 'earnings; profit', '수익'), W('手臂', 'shǒubì', 'arm', '팔')],
     listen: [P('这里的气候很适宜居住。', 'Zhèlǐ de qìhòu hěn shìyí jūzhù.', 'The climate here is good for living.', '이곳 기후는 살기에 알맞아요.'), P('我爷爷喜欢收藏邮票。', 'Wǒ yéye xǐhuan shōucáng yóupiào.', 'My grandpa likes collecting stamps.', '할아버지는 우표 수집을 좋아하세요.')],
     builds: [build('The big company acquired a small company.', '큰 회사가 작은 회사를 인수했어요.', ['大公司', '收购', '了', '一家', '小公司', '。'], ['收益', '手臂'])],
@@ -38,7 +38,7 @@ export const HSK6U: Lesson[] = [
     q: g('What does a company want to do?', '어떤 회사가 무엇을 하고 싶어 하나요?'),
     speaks: [speak(['我把这篇文章收藏了。'], 'Wǒ bǎ zhè piān wénzhāng shōucáng le.', 'I saved this article.', '이 글을 저장해 뒀어요.')], notes: [{ h: g('Key words', '핵심 단어'), items: [N('适宜', 'suitable', '알맞은'), N('收藏', 'to collect; to save as a favorite', '수집하다'), N('收购', 'to acquire; to purchase', '인수하다'), N('收取', 'to receive; to charge', '받다, 징수하다'), N('收益', 'earnings; profit', '수익'), N('手臂', 'arm', '팔')] }] },
 
-  /* 203 */ { week: 203, title: g('Technique, gesture, most important, life span, hit by disaster, output', '수법, 손짓, 가장 중요한, 수명, 재해를 입다, 출력하다'), chapterTitle: '手法',
+  /* 203 */ { week: 203, title: g('Lifespan and gestures', '수명과 손짓'), chapterTitle: '手法',
     words: [W('手法', 'shǒufǎ', 'technique; trick', '수법, 기법'), W('手势', 'shǒushì', 'gesture', '손짓'), W('首要', 'shǒuyào', 'most important', '가장 중요한', pos.adj), W('寿命', 'shòumìng', 'life span', '수명'), W('受灾', 'shòuzāi', 'to be hit by a disaster', '재해를 입다', pos.verb), W('输出', 'shūchū', 'to export; to output', '출력하다, 수출하다', pos.verb)],
     listen: [P('他用手势告诉我停下。', 'Tā yòng shǒushì gàosu wǒ tíng xià.', 'He signaled me to stop with his hand.', '그는 손짓으로 멈추라고 했어요.'), P('人们的平均寿命越来越长。', 'Rénmen de píngjūn shòumìng yuè lái yuè cháng.', 'People’s average life span keeps getting longer.', '사람들의 평균 수명이 점점 길어지고 있어요.')],
     builds: [build('Safety is the most important task.', '안전이 가장 중요한 임무예요.', ['安全', '是', '首要', '任务', '。'], ['手法', '输出'])],
@@ -48,7 +48,7 @@ export const HSK6U: Lesson[] = [
     q: g('What is the most important thing to do?', '가장 중요한 일은 무엇인가요?'),
     speaks: [speak(['请用手势回答。'], 'Qǐng yòng shǒushì huídá.', 'Please answer with a gesture.', '손짓으로 대답해 주세요.')], notes: [{ h: g('Key words', '핵심 단어'), items: [N('手法', 'technique; trick', '수법, 기법'), N('手势', 'gesture', '손짓'), N('首要', 'most important', '가장 중요한'), N('寿命', 'life span', '수명'), N('受灾', 'to be hit by a disaster', '재해를 입다'), N('输出', 'to export; to output', '출력하다, 수출하다')] }] },
 
-  /* 204 */ { week: 204, title: g('Calligraphy and painting, books, written, transport, write, belong to', '서화, 서적, 서면의, 수송하다, 쓰다, 속하다'), chapterTitle: '书画',
+  /* 204 */ { week: 204, title: g('Books and paintings', '서적과 서화'), chapterTitle: '书画',
     words: [W('书画', 'shūhuà', 'calligraphy and painting', '서화'), W('书籍', 'shūjí', 'books', '서적'), W('书面', 'shūmiàn', 'written; in writing', '서면의', pos.adj), W('输送', 'shūsòng', 'to transport', '수송하다', pos.verb), W('书写', 'shūxiě', 'to write', '쓰다', pos.verb), W('属', 'shǔ', 'to belong to; to be born in the year of', '속하다, ~띠이다', pos.verb)],
     listen: [P('博物馆里有很多古代书画。', 'Bówùguǎn lǐ yǒu hěn duō gǔdài shūhuà.', 'The museum has many ancient paintings and calligraphy works.', '박물관에 옛 서화가 많아요.'), P('我属龙。', 'Wǒ shǔ lóng.', 'I was born in the Year of the Dragon.', '저는 용띠예요.')],
     builds: [build('Please give a written answer.', '서면으로 답해 주세요.', ['请', '给', '一个', '书面', '回答', '。'], ['书籍', '输送'])],
@@ -58,7 +58,7 @@ export const HSK6U: Lesson[] = [
     q: g('What is B learning?', 'B는 무엇을 배우나요?'),
     speaks: [speak(['你属什么？'], 'Nǐ shǔ shénme?', 'What is your zodiac sign?', '무슨 띠예요?')], notes: [{ h: g('Key words', '핵심 단어'), items: [N('书画', 'calligraphy and painting', '서화'), N('书籍', 'books', '서적'), N('书面', 'written; in writing', '서면의'), N('输送', 'to transport', '수송하다'), N('书写', 'to write', '쓰다'), N('属', 'to belong to; to be born in the year of', '속하다, ~띠이다')] }] },
 
-  /* 205 */ { week: 205, title: g('Potato chips, vertical, establish, amount, digitize, aging', '감자칩, 세로의, 세우다, 수량, 디지털화하다, 노쇠한'), chapterTitle: '薯片',
+  /* 205 */ { week: 205, title: g('Crisps', '감자칩'), chapterTitle: '薯片',
     words: [W('薯片', 'shǔpiàn', 'potato chips', '감자칩'), W('竖', 'shù', 'vertical; to set upright', '세로의, 세우다', pos.adj), W('树立', 'shùlì', 'to set up; to establish', '세우다', pos.verb), W('数目', 'shùmù', 'amount; number', '수량'), W('数字化', 'shùzìhuà', 'to digitize', '디지털화하다', pos.verb), W('衰老', 'shuāilǎo', 'old and weak; aging', '노쇠한', pos.adj)],
     listen: [P('孩子们喜欢吃薯片。', 'Háizimen xǐhuan chī shǔpiàn.', 'Kids like eating potato chips.', '아이들은 감자칩을 좋아해요.'), P('请把箱子竖着放。', 'Qǐng bǎ xiāngzi shù zhe fàng.', 'Please stand the box upright.', '상자를 세워서 놓아 주세요.')],
     builds: [build('He set a good example.', '그는 좋은 본보기를 세웠어요.', ['他', '树立', '了', '好', '榜样', '。'], ['数目', '衰老'])],
@@ -68,7 +68,7 @@ export const HSK6U: Lesson[] = [
     q: g('Why does B exercise?', 'B는 왜 운동하나요?'),
     speaks: [speak(['给我一包薯片。'], 'Gěi wǒ yì bāo shǔpiàn.', 'Give me a bag of chips.', '감자칩 한 봉지 주세요.')], notes: [{ h: g('Key words', '핵심 단어'), items: [N('薯片', 'potato chips', '감자칩'), N('竖', 'vertical; to set upright', '세로의, 세우다'), N('树立', 'to set up; to establish', '세우다'), N('数目', 'amount; number', '수량'), N('数字化', 'to digitize', '디지털화하다'), N('衰老', 'old and weak; aging', '노쇠한')] }] },
 
-  /* 206 */ { week: 206, title: g('Lead, first, rice, reservoir, current, water surface', '이끌다, 앞장서서, 벼, 저수지, 물살, 수면'), chapterTitle: '率领',
+  /* 206 */ { week: 206, title: g('Reservoir and rice', '저수지와 벼'), chapterTitle: '率领',
     words: [W('率领', 'shuàilǐng', 'to lead; to command', '이끌다', pos.verb), W('率先', 'shuàixiān', 'first; ahead of others', '앞장서서', pos.adv), W('水稻', 'shuǐdào', 'rice (the crop)', '벼'), W('水库', 'shuǐkù', 'reservoir', '저수지'), W('水流', 'shuǐliú', 'stream; current', '물살'), W('水面', 'shuǐmiàn', 'water surface', '수면')],
     listen: [P('教练率领队员参加比赛。', 'Jiàoliàn shuàilǐng duìyuán cānjiā bǐsài.', 'The coach led the team to the competition.', '감독이 선수들을 이끌고 대회에 나갔어요.'), P('南方种了很多水稻。', 'Nánfāng zhòng le hěn duō shuǐdào.', 'Lots of rice is grown in the south.', '남쪽 지방에서는 벼를 많이 심어요.')],
     builds: [build('He was the first to finish the task.', '그가 가장 먼저 임무를 끝냈어요.', ['他', '率先', '完成', '了', '任务', '。'], ['水面', '水库'])],
@@ -78,7 +78,7 @@ export const HSK6U: Lesson[] = [
     q: g('Where does the city’s water come from?', '이 도시의 물은 어디에서 오나요?'),
     speaks: [speak(['他率先站了起来。'], 'Tā shuàixiān zhàn le qǐlái.', 'He was the first to stand up.', '그가 먼저 일어섰어요.')], notes: [{ h: g('Key words', '핵심 단어'), items: [N('率领', 'to lead; to command', '이끌다'), N('率先', 'first; ahead of others', '앞장서서'), N('水稻', 'rice (the crop)', '벼'), N('水库', 'reservoir', '저수지'), N('水流', 'stream; current', '물살'), N('水面', 'water surface', '수면')] }] },
 
-  /* 207 */ { week: 207, title: g('Cement, instant, line of thought, miss, death, loose', '시멘트, 순간, 사고의 흐름, 그리워하다, 사망하다, 느슨한'), chapterTitle: '水泥',
+  /* 207 */ { week: 207, title: g('Cement and longing', '시멘트와 그리움'), chapterTitle: '水泥',
     words: [W('水泥', 'shuǐní', 'cement', '시멘트'), W('瞬间', 'shùnjiān', 'instant; in a flash', '순간'), W('思路', 'sīlù', 'line of thought', '사고의 흐름'), W('思念', 'sīniàn', 'to miss; to long for', '그리워하다', pos.verb), W('死亡', 'sǐwáng', 'to die; death', '사망하다', pos.verb), W('松', 'sōng', 'loose; to loosen', '느슨한', pos.adj)],
     listen: [P('工人在搅拌水泥。', 'Gōngrén zài jiǎobàn shuǐní.', 'The workers are mixing cement.', '인부들이 시멘트를 섞고 있어요.'), P('我很思念家乡。', 'Wǒ hěn sīniàn jiāxiāng.', 'I really miss my hometown.', '고향이 정말 그리워요.')],
     builds: [build('His line of thought is very clear.', '그의 생각은 아주 명확해요.', ['他', '的', '思路', '很', '清楚', '。'], ['瞬间', '死亡'])],
@@ -88,7 +88,7 @@ export const HSK6U: Lesson[] = [
     q: g('Why should drivers not relax?', '운전자는 왜 긴장을 풀면 안 되나요?'),
     speaks: [speak(['放松一下吧。'], 'Fàngsōng yíxià ba.', 'Relax a little.', '좀 쉬어요.')], notes: [{ h: g('Key words', '핵심 단어'), items: [N('水泥', 'cement', '시멘트'), N('瞬间', 'instant; in a flash', '순간'), N('思路', 'line of thought', '사고의 흐름'), N('思念', 'to miss; to long for', '그리워하다'), N('死亡', 'to die; death', '사망하다'), N('松', 'loose; to loosen', '느슨한')] }] },
 
-  /* 208 */ { week: 208, title: g('Ship measure word, gather, shape, quality, forget it, count as', '척(양사), 수집하다, 빚어내다, 소양, 됐어, ~인 셈이다'), chapterTitle: '艘',
+  /* 208 */ { week: 208, title: g('Building character', '소양 쌓기'), chapterTitle: '艘',
     words: [W('艘', 'sōu', 'measure word for ships', '척(양사)', pos.mw), W('搜集', 'sōují', 'to gather; to collect', '수집하다', pos.verb), W('塑造', 'sùzào', 'to shape; to portray', '빚어내다, 형상화하다', pos.verb), W('素质', 'sùzhì', 'personal qualities', '소양, 자질'), W('算了', 'suànle', 'forget it; let it go', '됐어, 관두다', pos.verb), W('算是', 'suànshì', 'to be considered; at last', '~인 셈이다', pos.adv)],
     listen: [P('港口停着三艘船。', 'Gǎngkǒu tíng zhe sān sōu chuán.', 'Three ships are docked at the port.', '항구에 배 세 척이 정박해 있어요.'), P('算了，我们明天再去吧。', 'Suànle, wǒmen míngtiān zài qù ba.', 'Forget it, let’s go tomorrow.', '됐어요. 내일 다시 가요.')],
     builds: [build('We need to gather more information.', '더 많은 자료를 모아야 해요.', ['我们', '要', '搜集', '更多', '资料', '。'], ['素质', '艘'])],
@@ -98,7 +98,7 @@ export const HSK6U: Lesson[] = [
     q: g('How much of the thesis is done?', '논문은 얼마나 끝났나요?'),
     speaks: [speak(['算了，别说了。'], 'Suànle, bié shuō le.', 'Forget it, say no more.', '됐어요, 그만 말해요.')], notes: [{ h: g('Key words', '핵심 단어'), items: [N('艘', 'measure word for ships', '척(양사)'), N('搜集', 'to gather; to collect', '수집하다'), N('塑造', 'to shape; to portray', '빚어내다, 형상화하다'), N('素质', 'personal qualities', '소양, 자질'), N('算了', 'forget it; let it go', '됐어, 관두다'), N('算是', 'to be considered; at last', '~인 셈이다')] }] },
 
-  /* 209 */ { week: 209, title: g('Although, age, years, damage, harm, that which', '비록, 나이, 세월, 파손되다, 손상하다, ~하는 바'), chapterTitle: '虽',
+  /* 209 */ { week: 209, title: g('Years and age', '세월과 나이'), chapterTitle: '虽',
     words: [W('虽', 'suī', 'although', '비록', pos.conj), W('岁数', 'suìshu', 'age', '나이'), W('岁月', 'suìyuè', 'years; time', '세월'), W('损坏', 'sǔnhuài', 'to damage', '파손되다', pos.verb), W('损伤', 'sǔnshāng', 'to harm; to damage', '손상하다', pos.verb), W('所', 'suǒ', 'that which (before a verb)', '~하는 바', g('particle', '조사'))],
     listen: [P('爷爷岁数大了，但身体很好。', 'Yéye suìshu dà le, dàn shēntǐ hěn hǎo.', 'Grandpa is old, but he is in good health.', '할아버지는 연세가 많으시지만 건강하세요.'), P('岁月过得真快。', 'Suìyuè guò de zhēn kuài.', 'Time really flies.', '세월이 정말 빨리 가요.')],
     builds: [build('The package was damaged on the way.', '택배가 오는 길에 파손됐어요.', ['包裹', '在', '路上', '损坏', '了', '。'], ['虽', '岁月'])],
@@ -108,7 +108,7 @@ export const HSK6U: Lesson[] = [
     q: g('What is wrong with the computer?', '컴퓨터는 어디가 문제인가요?'),
     speaks: [speak(['您多大岁数了？'], 'Nín duō dà suìshu le?', 'How old are you, sir?', '연세가 어떻게 되세요?')], notes: [{ h: g('Key words', '핵심 단어'), items: [N('虽', 'although', '비록'), N('岁数', 'age', '나이'), N('岁月', 'years; time', '세월'), N('损坏', 'to damage', '파손되다'), N('损伤', 'to harm; to damage', '손상하다'), N('所', 'that which (before a verb)', '~하는 바')] }] },
 
-  /* 210 */ { week: 210, title: g('Steady, tower, typhoon, billiards, outer space, solar energy', '착실한, 탑, 태풍, 당구, 우주, 태양 에너지'), chapterTitle: '踏实',
+  /* 210 */ { week: 210, title: g('Typhoon and billiards', '태풍과 당구'), chapterTitle: '踏实',
     words: [W('踏实', 'tāshi', 'steady; down-to-earth; at ease', '착실한, 안심되는', pos.adj), W('塔', 'tǎ', 'pagoda; tower', '탑'), W('台风', 'táifēng', 'typhoon', '태풍'), W('台球', 'táiqiú', 'billiards', '당구'), W('太空', 'tàikōng', 'outer space', '우주'), W('太阳能', 'tàiyángnéng', 'solar energy', '태양 에너지')],
     listen: [P('台风明天会到这里。', 'Táifēng míngtiān huì dào zhèlǐ.', 'The typhoon will arrive here tomorrow.', '태풍이 내일 이곳에 와요.'), P('山上有一座古塔。', 'Shān shang yǒu yí zuò gǔ tǎ.', 'There is an ancient pagoda on the mountain.', '산 위에 오래된 탑이 하나 있어요.')],
     builds: [build('Our house uses solar energy.', '우리 집은 태양 에너지를 써요.', ['我们', '家', '用', '太阳能', '。'], ['台球', '踏实'])],

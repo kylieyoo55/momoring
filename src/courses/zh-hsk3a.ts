@@ -22,7 +22,7 @@ export const HSK3A: Lesson[] = [
   /* 1 · 啊 阿姨 矮 爱好 安静 把 */
   {
     week: 1,
-    title: g('Hobbies and people', '취미와 사람'),
+    title: g('Hobbies', '취미 이야기'),
     chapterTitle: '爱好',
     words: [
       W('啊', 'a', 'modal particle (approval)', '아 (감탄·확인)', pos.part), W('阿姨', 'ā yí', 'aunt; auntie', '이모, 아주머니', pos.noun),
@@ -65,7 +65,7 @@ export const HSK3A: Lesson[] = [
   /* 2 · 搬 班 办法 办公室 半 帮忙 */
   {
     week: 2,
-    title: g('Work and help', '일과 도움'),
+    title: g('Helping at work', '일 도와주기'),
     chapterTitle: '办公室',
     words: [
       W('搬', 'bān', 'move (house, objects)', '옮기다, 이사하다', pos.verb), W('班', 'bān', 'class; shift; team', '반, 근무', pos.noun),
@@ -151,7 +151,7 @@ export const HSK3A: Lesson[] = [
   /* 4 · 比赛 笔记本 必须 变化 别人 冰箱 */
   {
     week: 4,
-    title: g('Competitions and changes', '경기와 변화'),
+    title: g('Watching a match', '경기 보기'),
     chapterTitle: '比赛',
     words: [
       W('比赛', 'bǐsài', 'competition; match', '경기, 시합', pos.noun), W('笔记本', 'bǐjìběn', 'notebook', '노트', pos.noun),
@@ -194,7 +194,7 @@ export const HSK3A: Lesson[] = [
   /* 5 · 不但…而且… 菜单 参加 草 层 差 */
   {
     week: 5,
-    title: g('Menus and events', '메뉴와 행사'),
+    title: g('Choosing from a menu', '메뉴 고르기'),
     chapterTitle: '菜单',
     words: [
       W('不但…而且…', 'bú dàn… ér qiě…', 'not only … but also …', '~뿐만 아니라 ~도', pos.conj), W('菜单', 'càidān', 'menu', '메뉴판', pos.noun),
@@ -237,7 +237,7 @@ export const HSK3A: Lesson[] = [
   /* 6 · 超市 衬衫 城市 成绩 迟到 除了 */
   {
     week: 6,
-    title: g('Town and school results', '도시와 성적'),
+    title: g('School grades', '성적표'),
     chapterTitle: '城市',
     words: [
       W('超市', 'chāoshì', 'supermarket', '마트', pos.noun), W('衬衫', 'chènshān', 'shirt', '셔츠', pos.noun),
@@ -280,7 +280,7 @@ export const HSK3A: Lesson[] = [
   /* 7 · 船 春 词典 聪明 打扫 打算 */
   {
     week: 7,
-    title: g('Seasons and study', '계절과 공부'),
+    title: g('The seasons', '사계절'),
     chapterTitle: '春天',
     words: [
       W('船', 'chuán', 'boat; ship', '배', pos.noun), W('春', 'chūn', 'spring', '봄', pos.noun),
@@ -323,7 +323,7 @@ export const HSK3A: Lesson[] = [
   /* 8 · 带 担心 蛋糕 当然 地 灯 */
   {
     week: 8,
-    title: g('Bringing and worrying', '가져가기와 걱정'),
+    title: g('Worrying', '걱정하기'),
     chapterTitle: '蛋糕',
     words: [
       W('带', 'dài', 'bring; take; carry', '가지고 가다', pos.verb), W('担心', 'dān xīn', 'worry', '걱정하다', pos.verb),
@@ -366,7 +366,7 @@ export const HSK3A: Lesson[] = [
   /* 9 · 地方 地铁 地图 电梯 电子邮件 东 */
   {
     week: 9,
-    title: g('Getting around the city', '도시 이동'),
+    title: g('Around the city', '도시 이동'),
     chapterTitle: '地铁',
     words: [
       W('地方', 'dìfang', 'place; area', '곳, 장소', pos.noun), W('地铁', 'dìtiě', 'subway', '지하철', pos.noun),
@@ -409,7 +409,7 @@ export const HSK3A: Lesson[] = [
   /* 10 · 冬 动物 短 段 锻炼 多么 */
   {
     week: 10,
-    title: g('Winter and exercise', '겨울과 운동'),
+    title: g('Winter sports', '겨울 운동'),
     chapterTitle: '锻炼',
     words: [
       W('冬', 'dōng', 'winter', '겨울', pos.noun), W('动物', 'dòngwù', 'animal', '동물', pos.noun),

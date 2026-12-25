@@ -24,7 +24,7 @@ export const HSK2: Lesson[] = [
   /* 1 · family */
   {
     week: 1,
-    title: g('Family members', '가족'),
+    title: g('Family', '가족'),
     chapterTitle: '家人',
     words: [
       W('哥哥', 'gē ge', 'older brother', '형, 오빠', pos.noun), W('姐姐', 'jiě jie', 'older sister', '누나, 언니', pos.noun),
@@ -325,7 +325,7 @@ export const HSK2: Lesson[] = [
   /* 8 · transport */
   {
     week: 8,
-    title: g('Getting around', '교통'),
+    title: g('Transport', '교통'),
     chapterTitle: '票',
     words: [
       W('公共汽车', 'gōnggòng qìchē', 'bus', '버스', pos.noun), W('票', 'piào', 'ticket', '표', pos.noun),
@@ -583,7 +583,7 @@ export const HSK2: Lesson[] = [
   /* 14 · weather & size */
   {
     week: 14,
-    title: g('Weather, length and height', '날씨, 길이, 키'),
+    title: g('Weather and height', '날씨와 키'),
     chapterTitle: '天气',
     words: [
       W('晴', 'qíng', 'clear (weather)', '맑다', pos.adj), W('阴', 'yīn', 'overcast; cloudy', '흐리다', pos.adj),
@@ -712,7 +712,7 @@ export const HSK2: Lesson[] = [
   /* 17 · daily actions */
   {
     week: 17,
-    title: g('Everyday actions', '일상 동작'),
+    title: g('Daily actions', '일상 동작'),
     chapterTitle: '洗',
     words: [
       W('出', 'chū', 'go out', '나가다', pos.verb), W('穿', 'chuān', 'wear', '입다', pos.verb),
@@ -798,7 +798,7 @@ export const HSK2: Lesson[] = [
   /* 19 · play & travel */
   {
     week: 19,
-    title: g('Play and travel', '놀이와 여행'),
+    title: g('Fun and travel', '놀이와 여행'),
     chapterTitle: '玩',
     words: [
       W('玩', 'wán', 'play; have fun', '놀다', pos.verb), W('旅游', 'lǚ yóu', 'travel; tourism', '여행하다', pos.verb),
@@ -841,7 +841,7 @@ export const HSK2: Lesson[] = [
   /* 20 · talking */
   {
     week: 20,
-    title: g('Talking to people', '사람과 대화하기'),
+    title: g('Talking with people', '사람과 대화하기'),
     chapterTitle: '说话',
     words: [
       W('说话', 'shuō huà', 'speak; talk', '말하다', pos.verb), W('告诉', 'gào su', 'tell', '말해 주다, 알려 주다', pos.verb),
@@ -884,7 +884,7 @@ export const HSK2: Lesson[] = [
   /* 21 · connectors */
   {
     week: 21,
-    title: g('Linking ideas', '이유와 연결'),
+    title: g('Giving reasons', '이유 말하기'),
     chapterTitle: '因为',
     words: [
       W('虽然…但是…', 'suīrán… dànshì…', 'although… but…', '비록 ~지만 ~하다', pos.conj), W('因为…所以…', 'yīnwèi… suǒyǐ…', 'because… so…', '~때문에 그래서 ~하다', pos.conj),
@@ -927,7 +927,7 @@ export const HSK2: Lesson[] = [
   /* 22 · adverbs */
   {
     week: 22,
-    title: g('Degree and timing', '정도와 시점'),
+    title: g('How much and when', '정도와 시점'),
     chapterTitle: '非常',
     words: [
       W('非常', 'fēi cháng', 'very; extremely', '매우', pos.adv), W('真', 'zhēn', 'really; truly', '정말', pos.adv),
@@ -970,7 +970,7 @@ export const HSK2: Lesson[] = [
   /* 23 · particles */
   {
     week: 23,
-    title: g('Particles and small words', '조사와 작은 단어'),
+    title: g('Little words', '작은 단어들'),
     chapterTitle: '过',
     words: [
       W('得', 'de', 'structural particle (after a verb)', '~게 (동사 뒤 정도 표현)', pos.part),
@@ -1016,7 +1016,7 @@ export const HSK2: Lesson[] = [
   /* 24 · numbers */
   {
     week: 24,
-    title: g('Numbers and comparisons', '숫자와 비교'),
+    title: g('Comparing', '비교하기'),
     chapterTitle: '百',
     words: [
       W('百', 'bǎi', 'hundred', '백', pos.num), W('千', 'qiān', 'thousand', '천', pos.num),
@@ -1059,7 +1059,7 @@ export const HSK2: Lesson[] = [
   /* 25 · shop & service */
   {
     week: 25,
-    title: g('Service and wants', '서비스와 부탁'),
+    title: g('Asking for help', '부탁하기'),
     chapterTitle: '服务',
     words: [
       W('服务员', 'fú wù yuán', 'waiter; staff', '종업원, 직원', pos.noun), W('好吃', 'hǎo chī', 'tasty; delicious', '맛있다', pos.adj),

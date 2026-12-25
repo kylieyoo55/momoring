@@ -19,7 +19,7 @@ const N = (t: string, en: string, ko: string) => ({ t, m: g(en, ko) });
 const speak = (tokens: string[], r: string, en: string, ko: string): Speak => ({ tokens, r, m: g(en, ko), sep: '' });
 
 export const HSK6K: Lesson[] = [
-  /* 101 */ { week: 101, title: g('Currency, truck, defeat, base, motor vehicle, hungry', '화폐, 화물차, 물리치다, 기지, 차량, 배고픈'), chapterTitle: '货币',
+  /* 101 */ { week: 101, title: g('The hungry base', '배고픈 기지'), chapterTitle: '货币',
     words: [W('货币', 'huòbì', 'currency; money', '화폐'), W('货车', 'huòchē', 'truck; van', '화물차'), W('击败', 'jībài', 'to defeat; to beat', '물리치다', pos.verb), W('基地', 'jīdì', 'base of operations', '기지'), W('机动车', 'jīdòngchē', 'motor vehicle', '차량'), W('饥饿', 'jī’è', 'hungry; starving', '배고픈', pos.adj)],
     listen: [P('这种货币在国外也能用。', 'Zhè zhǒng huòbì zài guówài yě néng yòng.', 'This currency can also be used abroad.', '이 화폐는 해외에서도 쓸 수 있어요.'), P('他们的基地在南方。', 'Tāmen de jīdì zài nánfāng.', 'Their base is in the south.', '그들의 기지는 남쪽에 있어요.')],
     builds: [build('The truck is carrying goods.', '화물차가 물건을 싣고 있어요.', ['货车', '正在', '运货', '。'], ['饥饿', '基地'])],
@@ -29,7 +29,7 @@ export const HSK6K: Lesson[] = [
     q: g('What vehicle must they use on the way?', '길에서는 어떤 차량을 써야 하나요?'),
     speaks: [speak(['我们要击败困难。'], 'Wǒmen yào jībài kùnnan.', 'We must defeat the difficulties.', '우리는 어려움을 이겨 내야 해요.')], notes: [{ h: g('Key words', '핵심 단어'), items: [N('货币', 'currency; money', '화폐'), N('货车', 'truck; van', '화물차'), N('击败', 'to defeat; to beat', '물리치다'), N('基地', 'base of operations', '기지'), N('机动车', 'motor vehicle', '차량'), N('饥饿', 'hungry; starving', '배고픈')] }] },
 
-  /* 102 */ { week: 102, title: g('Arouse, fund, motivate, passion, machinery, gene', '불러일으키다, 기금, 격려하다, 열정, 기계, 유전자'), chapterTitle: '激发',
+  /* 102 */ { week: 102, title: g('Funds and genes', '기금과 유전자'), chapterTitle: '激发',
     words: [W('激发', 'jīfā', 'to arouse; to stimulate', '불러일으키다', pos.verb), W('基金', 'jījīn', 'fund', '기금'), W('激励', 'jīlì', 'to motivate; to inspire', '격려하다', pos.verb), W('激情', 'jīqíng', 'passion; fervor', '열정'), W('机械', 'jīxiè', 'machinery; mechanical', '기계'), W('基因', 'jīyīn', 'gene', '유전자')],
     listen: [P('这件事激发了大家的兴趣。', 'Zhè jiàn shì jīfā le dàjiā de xìngqù.', 'This matter aroused everyone’s interest.', '이 일은 모두의 흥미를 불러일으켰어요.'), P('他有很强的工作激情。', 'Tā yǒu hěn qiáng de gōngzuò jīqíng.', 'He has a strong passion for work.', '그는 일에 대한 열정이 아주 강해요.')],
     builds: [build('The fund supports young scientists.', '기금은 젊은 과학자를 지원해요.', ['基金', '支持', '年轻', '科学家', '。'], ['机械', '基因'])],
@@ -39,7 +39,7 @@ export const HSK6K: Lesson[] = [
     q: g('What does the advisor use the fund for?', '지도 교수님은 기금을 무엇에 쓰나요?'),
     speaks: [speak(['这些故事会激发孩子们的想象力。'], 'Zhèxiē gùshi huì jīfā háizimen de xiǎngxiànglì.', 'These stories will stimulate children’s imagination.', '이 이야기들은 아이들의 상상력을 키워 줄 거예요.')], notes: [{ h: g('Key words', '핵심 단어'), items: [N('激发', 'to arouse; to stimulate', '불러일으키다'), N('基金', 'fund', '기금'), N('激励', 'to motivate; to inspire', '격려하다'), N('激情', 'passion; fervor', '열정'), N('机械', 'machinery; mechanical', '기계'), N('基因', 'gene', '유전자')] }] },
 
-  /* 103 */ { week: 103, title: g('Opportunity, mechanism, even if, extreme, first aid, eager', '기회, 메커니즘, 설령, 극단적인, 응급처치, 간절한'), chapterTitle: '机遇',
+  /* 103 */ { week: 103, title: g('First aid', '응급처치'), chapterTitle: '机遇',
     words: [W('机遇', 'jīyù', 'opportunity', '기회'), W('机制', 'jīzhì', 'mechanism; system', '메커니즘'), W('即便', 'jíbiàn', 'even if', '설령 ~하더라도', pos.conj), W('极端', 'jíduān', 'extreme', '극단적인', pos.adj), W('急救', 'jíjiù', 'to give first aid', '응급 처치하다', pos.verb), W('急切', 'jíqiè', 'eager; impatient', '간절한', pos.adj)],
     listen: [P('这是一次难得的机遇。', 'Zhè shì yí cì nándé de jīyù.', 'This is a rare opportunity.', '이것은 흔치 않은 기회예요.'), P('即便下雨，我们也要去。', 'Jíbiàn xiàyǔ, wǒmen yě yào qù.', 'Even if it rains, we will still go.', '비가 와도 우리는 갈 거예요.')],
     builds: [build('Even if it is hard, we must try.', '설령 어렵더라도 우리는 노력해야 해요.', ['即便', '很难', '我们', '也', '要', '努力', '。'], ['急救', '机制'])],
@@ -49,7 +49,7 @@ export const HSK6K: Lesson[] = [
     q: g('Why are they willing to try?', '그들은 왜 해 보려고 하나요?'),
     speaks: [speak(['我们不能走极端。'], 'Wǒmen bù néng zǒu jíduān.', 'We must not go to extremes.', '우리는 극단으로 가면 안 돼요.')], notes: [{ h: g('Key words', '핵심 단어'), items: [N('机遇', 'opportunity', '기회'), N('机制', 'mechanism; system', '메커니즘'), N('即便', 'even if', '설령 ~하더라도'), N('极端', 'extreme', '극단적인'), N('急救', 'to give first aid', '응급 처치하다'), N('急切', 'eager; impatient', '간절한')] }] },
 
-  /* 104 */ { week: 104, title: g('Group, extremely, lucky, inherit, bronze medal, discipline', '그룹, 매우, 상서로운, 계승하다, 3위, 규율'), chapterTitle: '集团',
+  /* 104 */ { week: 104, title: g('A lucky group', '상서로운 그룹'), chapterTitle: '集团',
     words: [W('集团', 'jítuán', 'group of companies; bloc', '그룹'), W('极为', 'jíwéi', 'extremely; exceedingly', '매우', pos.adv), W('吉祥', 'jíxiáng', 'lucky; auspicious', '상서로운', pos.adj), W('继承', 'jìchéng', 'to inherit; to carry on', '계승하다', pos.verb), W('季军', 'jìjūn', 'bronze medalist', '3위'), W('纪律', 'jìlǜ', 'discipline', '규율')],
     listen: [P('这个集团规模很大。', 'Zhège jítuán guīmó hěn dà.', 'This group is very large.', '이 그룹은 규모가 아주 커요.'), P('他得了比赛的季军。', 'Tā dé le bǐsài de jìjūn.', 'He won third place in the competition.', '그는 대회에서 3위를 했어요.')],
     builds: [build('This is an extremely important discipline.', '이것은 매우 중요한 규율이에요.', ['这是', '极为', '重要', '的', '纪律', '。'], ['吉祥', '季军'])],
@@ -59,7 +59,7 @@ export const HSK6K: Lesson[] = [
     q: g('What place did the group take?', '그룹은 몇 위를 했나요?'),
     speaks: [speak(['我们要遵守纪律。'], 'Wǒmen yào zūnshǒu jìlǜ.', 'We must observe discipline.', '우리는 규율을 지켜야 해요.')], notes: [{ h: g('Key words', '핵심 단어'), items: [N('集团', 'group of companies; bloc', '그룹'), N('极为', 'extremely; exceedingly', '매우'), N('吉祥', 'lucky; auspicious', '상서로운'), N('继承', 'to inherit; to carry on', '계승하다'), N('季军', 'bronze medalist', '3위'), N('纪律', 'discipline', '규율')] }] },
 
-  /* 105 */ { week: 105, title: g('Lonely, skill, craft, clip, double, home-style', '외로운, 기교, 기예, 끼우다, 배가하다, 가정식의'), chapterTitle: '寂寞',
+  /* 105 */ { week: 105, title: g('Home cooking arts', '가정식 기예'), chapterTitle: '寂寞',
     words: [W('寂寞', 'jìmò', 'lonely; lonesome', '외로운', pos.adj), W('技巧', 'jìqiǎo', 'skill; technique', '기교'), W('技艺', 'jìyì', 'skill; craft', '기예'), W('夹', 'jiā', 'to hold between two things', '끼우다', pos.verb), W('加倍', 'jiābèi', 'to double', '배가하다', pos.verb), W('家常', 'jiācháng', 'home-style (of cooking)', '가정식의', pos.adj)],
     listen: [P('老人很寂寞。', 'Lǎorén hěn jìmò.', 'The old man is lonely.', '노인은 외로워요.'), P('这位厨师的技艺很高。', 'Zhè wèi chúshī de jìyì hěn gāo.', 'This chef’s craft is excellent.', '이 요리사의 기예는 아주 뛰어나요.')],
     builds: [build('Please pick up the food with chopsticks.', '젓가락으로 음식을 집어 주세요.', ['请', '用', '筷子', '夹', '菜', '。'], ['寂寞', '家常'])],
@@ -69,7 +69,7 @@ export const HSK6K: Lesson[] = [
     q: g('Why is B happy now?', 'B는 지금 왜 즐거운가요?'),
     speaks: [speak(['我愿意学习这门技艺。'], 'Wǒ yuànyì xuéxí zhè mén jìyì.', 'I am willing to learn this craft.', '저는 이 기예를 배우고 싶어요.')], notes: [{ h: g('Key words', '핵심 단어'), items: [N('寂寞', 'lonely; lonesome', '외로운'), N('技巧', 'skill; technique', '기교'), N('技艺', 'skill; craft', '기예'), N('夹', 'to hold between two things', '끼우다'), N('加倍', 'to double', '배가하다'), N('家常', 'home-style (of cooking)', '가정식의')] }] },
 
-  /* 106 */ { week: 106, title: g('Every household, intensify, home, family member, apply, homeland', '집집마다, 심해지다, 가정, 가족, 가하다, 고향'), chapterTitle: '家家户户',
+  /* 106 */ { week: 106, title: g('Family back home', '고향 가족'), chapterTitle: '家家户户',
     words: [W('家家户户', 'jiājiāhùhù', 'every household', '집집마다'), W('加剧', 'jiājù', 'to intensify', '심해지다', pos.verb), W('家居', 'jiājū', 'home furnishings', '가정'), W('家属', 'jiāshǔ', 'family member', '가족'), W('加以', 'jiāyǐ', 'to apply; to carry out', '가하다', pos.verb), W('家园', 'jiāyuán', 'homeland', '고향')],
     listen: [P('春节时家家户户都贴对联。', 'Chūnjié shí jiājiāhùhù dōu tiē duìlián.', 'During Spring Festival every household puts up couplets.', '설날에는 집집마다 대련을 붙여요.'), P('家属可以进入病房。', 'Jiāshǔ kěyǐ jìnrù bìngfáng.', 'Family members may enter the ward.', '가족은 병실에 들어갈 수 있어요.')],
     builds: [build('Every household has a garden.', '집집마다 정원이 있어요.', ['家家户户', '都', '有', '花园', '。'], ['家园', '加剧'])],
@@ -79,7 +79,7 @@ export const HSK6K: Lesson[] = [
     q: g('What must be protected?', '무엇을 보호해야 하나요?'),
     speaks: [speak(['我们要保护自己的家园。'], 'Wǒmen yào bǎohù zìjǐ de jiāyuán.', 'We must protect our homeland.', '우리는 고향을 지켜야 해요.')], notes: [{ h: g('Key words', '핵심 단어'), items: [N('家家户户', 'every household', '집집마다'), N('加剧', 'to intensify', '심해지다'), N('家居', 'home furnishings', '가정'), N('家属', 'family member', '가족'), N('加以', 'to apply; to carry out', '가하다'), N('家园', 'homeland', '고향')] }] },
 
-  /* 107 */ { week: 107, title: g('Make heavier, hypothesis, marry, pointed, shoulder, monitor', '가중하다, 가정, 시집가다, 뾰족한, 어깨, 감시하다'), chapterTitle: '加重',
+  /* 107 */ { week: 107, title: g('Getting married', '시집가기'), chapterTitle: '加重',
     words: [W('加重', 'jiāzhòng', 'to make heavier', '가중하다', pos.verb), W('假设', 'jiǎshè', 'to suppose; hypothesis', '가정'), W('嫁', 'jià', 'to marry (a husband)', '시집가다', pos.verb), W('尖', 'jiān', 'pointed; sharp', '뾰족한', pos.adj), W('肩膀', 'jiānbǎng', 'shoulder', '어깨'), W('监测', 'jiāncè', 'to monitor', '감시하다', pos.verb)],
     listen: [P('他的担子加重了。', 'Tā de dànzi jiāzhòng le.', 'His burden has become heavier.', '그의 짐이 더 무거워졌어요.'), P('我们假设这个方法有效。', 'Wǒmen jiǎshè zhège fāngfǎ yǒuxiào.', 'We assume this method works.', '우리는 이 방법이 효과가 있다고 가정해요.')],
     builds: [build('He put his hand on my shoulder.', '그는 내 어깨에 손을 얹었어요.', ['他', '把手', '放在', '我的', '肩膀', '上', '。'], ['尖', '监测'])],
@@ -89,7 +89,7 @@ export const HSK6K: Lesson[] = [
     q: g('Why must the experiment be redone?', '실험을 왜 다시 해야 하나요?'),
     speaks: [speak(['请帮我监测温度。'], 'Qǐng bāng wǒ jiāncè wēndù.', 'Please help me monitor the temperature.', '온도를 확인해 주세요.')], notes: [{ h: g('Key words', '핵심 단어'), items: [N('加重', 'to make heavier', '가중하다'), N('假设', 'to suppose; hypothesis', '가정'), N('嫁', 'to marry (a husband)', '시집가다'), N('尖', 'pointed; sharp', '뾰족한'), N('肩膀', 'shoulder', '어깨'), N('监测', 'to monitor', '감시하다')] }] },
 
-  /* 108 */ { week: 108, title: g('Firm, supervise, solid, resolute, difficult, arduous', '굳건한, 감독하다, 견고한, 단호한, 어려운, 고된'), chapterTitle: '坚定',
+  /* 108 */ { week: 108, title: g('Firm supervision', '굳건한 감독'), chapterTitle: '坚定',
     words: [W('坚定', 'jiāndìng', 'firm; to strengthen resolve', '굳건한', pos.adj), W('监督', 'jiāndū', 'to supervise', '감독하다', pos.verb), W('坚固', 'jiāngù', 'solid; sturdy', '견고한', pos.adj), W('坚决', 'jiānjué', 'firm; resolute', '단호한', pos.adj), W('艰难', 'jiānnán', 'difficult; hard', '어려운', pos.adj), W('艰辛', 'jiānxīn', 'full of hardship', '고된', pos.adj)],
     listen: [P('他的信念很坚定。', 'Tā de xìnniàn hěn jiāndìng.', 'His belief is very firm.', '그의 신념은 아주 굳건해요.'), P('这座桥很坚固。', 'Zhè zuò qiáo hěn jiāngù.', 'This bridge is very solid.', '이 다리는 아주 튼튼해요.')],
     builds: [build('The house is very solid.', '이 집은 아주 튼튼해요.', ['这所房子', '很', '坚固', '。'], ['监督', '艰难'])],
@@ -99,7 +99,7 @@ export const HSK6K: Lesson[] = [
     q: g('What does the leader do?', '팀장님은 무엇을 하나요?'),
     speaks: [speak(['我们坚决不放弃。'], 'Wǒmen jiānjué bú fàngqì.', 'We will never give up.', '우리는 결코 포기하지 않을 거예요.')], notes: [{ h: g('Key words', '핵심 단어'), items: [N('坚定', 'firm; to strengthen resolve', '굳건한'), N('监督', 'to supervise', '감독하다'), N('坚固', 'solid; sturdy', '견고한'), N('坚决', 'firm; resolute', '단호한'), N('艰难', 'difficult; hard', '어려운'), N('艰辛', 'full of hardship', '고된')] }] },
 
-  /* 109 */ { week: 109, title: g('Hard, part-time job, detect, simplify, brief introduction, weaken', '단단한, 아르바이트, 검사하다, 간소화하다, 간단한 소개, 약해지다'), chapterTitle: '坚硬',
+  /* 109 */ { week: 109, title: g('Part-time job', '아르바이트'), chapterTitle: '坚硬',
     words: [W('坚硬', 'jiānyìng', 'hard; solid', '단단한', pos.adj), W('兼职', 'jiānzhí', 'part-time job', '아르바이트', pos.noun), W('检测', 'jiǎncè', 'to detect; to test', '검사하다', pos.verb), W('简化', 'jiǎnhuà', 'to simplify', '간소화하다', pos.verb), W('简介', 'jiǎnjiè', 'brief introduction', '간단한 소개'), W('减弱', 'jiǎnruò', 'to weaken', '약해지다', pos.verb)],
     listen: [P('这块石头很坚硬。', 'Zhè kuài shítou hěn jiānyìng.', 'This stone is very hard.', '이 돌은 아주 단단해요.'), P('他在做兼职。', 'Tā zài zuò jiānzhí.', 'He has a part-time job.', '그는 아르바이트를 하고 있어요.')],
     builds: [build('Please simplify the procedure.', '절차를 간소화해 주세요.', ['请', '简化', '这个', '流程', '。'], ['减弱', '简介'])],
@@ -109,7 +109,7 @@ export const HSK6K: Lesson[] = [
     q: g('What does the cover contain?', '표지에는 무엇이 있나요?'),
     speaks: [speak(['这个问题要简化处理。'], 'Zhège wèntí yào jiǎnhuà chǔlǐ.', 'This problem should be handled simply.', '이 문제는 간단하게 처리해야 해요.')], notes: [{ h: g('Key words', '핵심 단어'), items: [N('坚硬', 'hard; solid', '단단한'), N('兼职', 'part-time job', '아르바이트'), N('检测', 'to detect; to test', '검사하다'), N('简化', 'to simplify', '간소화하다'), N('简介', 'brief introduction', '간단한 소개'), N('减弱', 'to weaken', '약해지다')] }] },
 
-  /* 110 */ { week: 110, title: g('Pressure relief, inspect, sword, arrow, appraise, gap', '스트레스 해소, 검사하다, 검, 화살, 감정하다, 간격'), chapterTitle: '减压',
+  /* 110 */ { week: 110, title: g('Arrow and gap', '화살과 간격'), chapterTitle: '减压',
     words: [W('减压', 'jiǎnyā', 'to relieve stress', '스트레스를 풀다', pos.verb), W('检验', 'jiǎnyàn', 'to inspect; to examine', '검사하다', pos.verb), W('剑', 'jiàn', 'sword', '검'), W('箭', 'jiàn', 'arrow', '화살'), W('鉴定', 'jiàndìng', 'to appraise', '감정하다', pos.verb), W('间隔', 'jiàngé', 'gap; to separate', '간격')],
     listen: [P('运动可以帮助减压。', 'Yùndòng kěyǐ bāngzhù jiǎnyā.', 'Exercise helps relieve stress.', '운동은 스트레스를 푸는 데 도움이 돼요.'), P('这把剑是古代的。', 'Zhè bǎ jiàn shì gǔdài de.', 'This sword is from ancient times.', '이 검은 고대의 것이에요.')],
     builds: [build('Leave a gap between the two rows.', '두 줄 사이에 간격을 두세요.', ['两行', '之间', '留', '一个', '间隔', '。'], ['剑', '箭'])],

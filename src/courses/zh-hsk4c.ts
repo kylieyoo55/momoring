@@ -18,7 +18,7 @@ const speak = (tokens: string[], r: string, en: string, ko: string): Speak => ({
 const N = (t: string, en: string, ko: string) => ({ t, m: g(en, ko) });
 
 export const HSK4C: Lesson[] = [
-  /* 53 */ { week: 53, title: g('Ability, age and fiddle', '능력, 나이, 만지작거리다'), chapterTitle: '难受',
+  /* 53 */ { week: 53, title: g('Ability and age', '능력과 나이'), chapterTitle: '难受',
     words: [W('难受', 'nánshòu', 'uncomfortable', '불편하다', pos.adj), W('内', 'nèi', 'inside', '안', pos.noun), W('内容', 'nèiróng', 'content', '내용'), W('能力', 'nénglì', 'ability', '능력'), W('年龄', 'niánlíng', 'age', '나이'), W('弄', 'nòng', 'do; handle', '하다, 만지다', pos.verb)],
     listen: [P('我胃很难受。', 'Wǒ wèi hěn nánshòu.', 'My stomach feels very uncomfortable.', '위가 많이 불편해요.'), P('他的能力很强。', 'Tā de nénglì hěn qiáng.', 'His ability is very strong.', '그의 능력은 아주 뛰어나요.')],
     builds: [build('I need to understand the content inside this book.', '저는 이 책 안의 내용을 이해해야 해요.', ['我', '需要', '理解', '书', '内', '的内容', '。'], ['弄', '年龄'])],
@@ -29,7 +29,7 @@ export const HSK4C: Lesson[] = [
     speaks: [speak(['我胃很难受。'], 'Wǒ wèi hěn nánshòu.', 'My stomach feels very uncomfortable.', '위가 많이 불편해요.')],
     notes: [{ h: g('Feelings and ability', '감정과 능력'), items: [N('难受', 'uncomfortable', '불편하다'), N('年龄', 'age', '나이')] }] },
 
-  /* 54 */ { week: 54, title: g('Warm, occasionally and queue', '따뜻하다, 가끔, 줄 서다'), chapterTitle: '暖和',
+  /* 54 */ { week: 54, title: g('Queueing', '줄 서기'), chapterTitle: '暖和',
     words: [W('暖和', 'nuǎnhuo', 'warm', '따뜻하다', pos.adj), W('偶尔', 'ǒu\'ěr', 'occasionally', '가끔', pos.adv), W('排队', 'páiduì', 'queue', '줄 서다', pos.verb), W('排列', 'páiliè', 'arrange; line up', '배열하다', pos.verb), W('判断', 'pànduàn', 'judge', '판단하다', pos.verb), W('陪', 'péi', 'accompany', '동행하다', pos.verb)],
     listen: [P('今天很暖和。', 'Jīntiān hěn nuǎnhuo.', 'It is warm today.', '오늘은 따뜻해요.'), P('我偶尔去公园。', 'Wǒ ǒu\'ěr qù gōngyuán.', 'I go to the park occasionally.', '가끔 공원에 가요.')],
     builds: [build('Please queue up to buy tickets.', '표를 사려면 줄을 서 주세요.', ['请', '排队', '买票', '。'], ['排列', '陪'])],
@@ -40,7 +40,7 @@ export const HSK4C: Lesson[] = [
     speaks: [speak(['今天很暖和。'], 'Jīntiān hěn nuǎnhuo.', 'It is warm today.', '오늘은 따뜻해요.')],
     notes: [{ h: g('Queue and judge', '줄서기와 판단'), items: [N('偶尔', 'occasionally', '가끔'), N('判断 + thing', 'judge', '~을 판단하다')] }] },
 
-  /* 55 */ { week: 55, title: g('Criticise, skin and temper', '비판하다, 피부, 성격'), chapterTitle: '批评',
+  /* 55 */ { week: 55, title: g('Skin and character', '피부와 성격'), chapterTitle: '批评',
     words: [W('批评', 'pīpíng', 'criticise', '비판하다', pos.verb), W('皮肤', 'pífū', 'skin', '피부'), W('脾气', 'píqi', 'temper', '성격, 성질'), W('篇', 'piān', 'measure word for articles', '편(글)', pos.mw), W('骗', 'piàn', 'cheat', '속이다', pos.verb), W('乒乓球', 'pīngpāngqiú', 'table tennis', '탁구')],
     listen: [P('老师批评了他。', 'Lǎoshī pīpíng le tā.', 'The teacher criticised him.', '선생님이 그를 꾸짖었어요.'), P('他脾气很好。', 'Tā píqi hěn hǎo.', 'He has a good temper.', '그는 성격이 아주 좋아요.')],
     builds: [build('Please don\'t cheat me.', '저를 속이지 마세요.', ['请', '不要', '骗', '我', '。'], ['篇', '乒乓球'])],
@@ -51,7 +51,7 @@ export const HSK4C: Lesson[] = [
     speaks: [speak(['老师批评了他。'], 'Lǎoshī pīpíng le tā.', 'The teacher criticised him.', '선생님이 그를 꾸짖었어요.')],
     notes: [{ h: g('Criticism and body', '비판과 몸'), items: [N('批评', 'criticise', '비판하다'), N('脾气 / 皮肤', 'temper / skin', '성격 / 피부')] }] },
 
-  /* 56 */ { week: 56, title: g('Usually, broken and universal', '평소, 깨지다, 보편적'), chapterTitle: '平时',
+  /* 56 */ { week: 56, title: g('Usual habits', '평소 습관'), chapterTitle: '平时',
     words: [W('平时', 'píngshí', 'usually', '평소'), W('破', 'pò', 'broken', '깨지다', pos.adj), W('葡萄', 'pútao', 'grape', '포도'), W('普遍', 'pǔbiàn', 'universal', '보편적이다', pos.adj), W('普通话', 'pǔtōnghuà', 'Mandarin', '표준어(보통화)'), W('其次', 'qícì', 'secondly', '그다음', pos.conj)],
     listen: [P('我平时喜欢吃葡萄。', 'Wǒ píngshí xǐhuan chī pútao.', 'I usually like to eat grapes.', '저는 평소에 포도를 좋아해요.'), P('他的普通话很标准。', 'Tā de pǔtōnghuà hěn biāozhǔn.', 'His Mandarin is very standard.', '그의 표준어 발음은 아주 정확해요.')],
     builds: [build('This is a universal problem, and secondly it is hard.', '이건 보편적인 문제이고, 그다음 어렵습니다.', ['这是', '一个普遍的问题', '，', '其次', '很难', '。'], ['破', '葡萄'])],
@@ -62,7 +62,7 @@ export const HSK4C: Lesson[] = [
     speaks: [speak(['我平时喜欢吃葡萄。'], 'Wǒ píngshí xǐhuan chī pútao.', 'I usually like to eat grapes.', '저는 평소에 포도를 좋아해요.')],
     notes: [{ h: g('Habit and language', '습관과 언어'), items: [N('平时', 'usually', '평소'), N('普通话', 'Mandarin', '표준어')] }] },
 
-  /* 57 */ { week: 57, title: g('Climate, thousands and visa', '기후, 수천, 비자'), chapterTitle: '其中',
+  /* 57 */ { week: 57, title: g('Visas and climate', '비자와 기후'), chapterTitle: '其中',
     words: [W('其中', 'qízhōng', 'among them', '그중', pos.pron), W('气候', 'qìhòu', 'climate', '기후'), W('千万', 'qiānwàn', 'must; million', '꼭, 천만', pos.adv), W('签证', 'qiānzhèng', 'visa', '비자'), W('敲', 'qiāo', 'knock', '두드리다', pos.verb), W('桥', 'qiáo', 'bridge', '다리')],
     listen: [P('其中一个人是老师。', 'Qízhōng yí ge rén shì lǎoshī.', 'One of them is a teacher.', '그중 한 명은 선생님이에요.'), P('请敲门。', 'Qǐng qiāo mén.', 'Please knock on the door.', '문을 두드려 주세요.')],
     builds: [build('You must get a visa before going.', '가기 전에 꼭 비자를 받으세요.', ['去之前', '千万', '要办', '签证', '。'], ['桥', '气候'])],
@@ -73,7 +73,7 @@ export const HSK4C: Lesson[] = [
     speaks: [speak(['其中一个人是老师。'], 'Qízhōng yí ge rén shì lǎoshī.', 'One of them is a teacher.', '그중 한 명은 선생님이에요.')],
     notes: [{ h: g('Travel rules', '여행 규칙'), items: [N('千万 + 别 / 要', 'must / must not', '꼭 ~하라 / ~하지 마라'), N('其中', 'among them', '그중')] }] },
 
-  /* 58 */ { week: 58, title: g('Chocolate, relatives and easy', '초콜릿, 친척, 가볍다'), chapterTitle: '巧克力',
+  /* 58 */ { week: 58, title: g('Relatives and chocolate', '친척과 초콜릿'), chapterTitle: '巧克力',
     words: [W('巧克力', 'qiǎokèlì', 'chocolate', '초콜릿'), W('亲戚', 'qīnqi', 'relative', '친척'), W('轻', 'qīng', 'light (weight)', '가볍다', pos.adj), W('轻松', 'qīngsōng', 'relaxed; easy', '편안하다', pos.adj), W('情况', 'qíngkuàng', 'situation', '상황'), W('穷', 'qióng', 'poor', '가난하다', pos.adj)],
     listen: [P('我喜欢吃巧克力。', 'Wǒ xǐhuan chī qiǎokèlì.', 'I like to eat chocolate.', '저는 초콜릿을 좋아해요.'), P('这个包很轻。', 'Zhège bāo hěn qīng.', 'This bag is very light.', '이 가방은 아주 가벼워요.')],
     builds: [build('The situation is relaxed now.', '지금 상황은 편안해요.', ['现在的', '情况', '很轻松', '。'], ['穷', '亲戚'])],
@@ -84,7 +84,7 @@ export const HSK4C: Lesson[] = [
     speaks: [speak(['我喜欢吃巧克力。'], 'Wǒ xǐhuan chī qiǎokèlì.', 'I like to eat chocolate.', '저는 초콜릿을 좋아해요.')],
     notes: [{ h: g('Family and light', '가족과 가벼움'), items: [N('轻 / 轻松', 'light / relaxed', '가볍다 / 편안하다'), N('情况', 'situation', '상황')] }] },
 
-  /* 59 */ { week: 59, title: g('Difference, take and whole', '차이, 취하다, 전부'), chapterTitle: '区别',
+  /* 59 */ { week: 59, title: g('A tipsy night', '취한 밤'), chapterTitle: '区别',
     words: [W('区别', 'qūbié', 'difference', '차이'), W('取', 'qǔ', 'take; get', '찾다', pos.verb), W('全部', 'quánbù', 'all', '전부'), W('缺点', 'quēdiǎn', 'weakness', '단점'), W('缺少', 'quēshǎo', 'lack', '부족하다', pos.verb), W('却', 'què', 'but; yet', '그러나', pos.adv)],
     listen: [P('这两个有什么区别？', 'Zhè liǎng ge yǒu shénme qūbié?', 'What is the difference between these two?', '이 둘은 어떤 차이가 있어요?'), P('我去银行取钱。', 'Wǒ qù yínháng qǔ qián.', 'I go to the bank to withdraw money.', '은행에 가서 돈을 찾아요.')],
     builds: [build('All the goods are missing.', '물건이 전부 부족해요.', ['货物', '全部', '缺少', '了', '。'], ['取', '却'])],
@@ -95,7 +95,7 @@ export const HSK4C: Lesson[] = [
     speaks: [speak(['这两个有什么区别？'], 'Zhè liǎng ge yǒu shénme qūbié?', 'What is the difference between these two?', '이 둘은 어떤 차이가 있어요?')],
     notes: [{ h: g('Compare and lack', '비교와 부족'), items: [N('区别', 'difference', '차이'), N('却', 'but (surprising)', '그러나 (의외로)')] }] },
 
-  /* 60 */ { week: 60, title: g('Surely, however and task', '확실히, 그러나, 임무'), chapterTitle: '确实',
+  /* 60 */ { week: 60, title: g('The task', '맡은 임무'), chapterTitle: '确实',
     words: [W('确实', 'quèshí', 'indeed; true', '확실히'), W('然而', 'rán\'ér', 'however', '그러나', pos.conj), W('热闹', 'rènao', 'lively', '북적이다', pos.adj), W('任何', 'rènhé', 'any', '어떤', pos.pron), W('任务', 'rènwu', 'task', '임무'), W('扔', 'rēng', 'throw', '버리다', pos.verb)],
     listen: [P('他确实很努力。', 'Tā quèshí hěn nǔlì.', 'He really works very hard.', '그는 정말 열심히 해요.'), P('街上很热闹。', 'Jiēshang hěn rènao.', 'The street is lively.', '거리가 북적여요.')],
     builds: [build('I have no task today.', '저는 오늘 아무 임무도 없어요.', ['我', '今天', '没有', '任何', '任务', '。'], ['扔', '热闹'])],
@@ -106,7 +106,7 @@ export const HSK4C: Lesson[] = [
     speaks: [speak(['他确实很努力。'], 'Tā quèshí hěn nǔlì.', 'He really works very hard.', '그는 정말 열심히 해요.')],
     notes: [{ h: g('Task and contrast', '임무와 대조'), items: [N('然而', 'however', '그러나'), N('任何 + noun + 都…', 'any', '어떤 ~도')] }] },
 
-  /* 61 */ { week: 61, title: g('Still, diary and forest', '여전히, 일기, 숲'), chapterTitle: '仍然',
+  /* 61 */ { week: 61, title: g('A forest diary', '숲 속 일기'), chapterTitle: '仍然',
     words: [W('仍然', 'réngrán', 'still', '여전히', pos.adv), W('日记', 'rìjì', 'diary', '일기'), W('入口', 'rùkǒu', 'entrance', '입구'), W('散步', 'sànbù', 'take a walk', '산책하다', pos.verb), W('森林', 'sēnlín', 'forest', '숲'), W('沙发', 'shāfā', 'sofa', '소파')],
     listen: [P('他仍然很忙。', 'Tā réngrán hěn máng.', 'He is still very busy.', '그는 여전히 바빠요.'), P('我每天写日记。', 'Wǒ měitiān xiě rìjì.', 'I write a diary every day.', '저는 매일 일기를 써요.')],
     builds: [build('Let\'s take a walk in the forest.', '숲에서 산책해요.', ['我们', '在森林里', '散步', '吧', '。'], ['沙发', '入口'])],
@@ -117,7 +117,7 @@ export const HSK4C: Lesson[] = [
     speaks: [speak(['他仍然很忙。'], 'Tā réngrán hěn máng.', 'He is still very busy.', '그는 여전히 바빠요.')],
     notes: [{ h: g('Routine and places', '일상과 장소'), items: [N('仍然', 'still', '여전히'), N('散步', 'take a walk', '산책하다')] }] },
 
-  /* 62 */ { week: 62, title: g('Hurt feelings, discuss and spoon', '마음이 아프다, 상의하다, 숟가락'), chapterTitle: '伤心',
+  /* 62 */ { week: 62, title: g('Talking it over', '상의하기'), chapterTitle: '伤心',
     words: [W('伤心', 'shāngxīn', 'heartbroken', '슬프다', pos.adj), W('商量', 'shāngliang', 'discuss', '상의하다', pos.verb), W('稍微', 'shāowēi', 'a little', '조금', pos.adv), W('勺子', 'sháozi', 'spoon', '숟가락'), W('社会', 'shèhuì', 'society', '사회'), W('深', 'shēn', 'deep', '깊다', pos.adj)],
     listen: [P('她很伤心。', 'Tā hěn shāngxīn.', 'She is heartbroken.', '그녀는 많이 슬퍼요.'), P('我们商量一下。', 'Wǒmen shāngliang yíxià.', "Let's discuss it a bit.", '좀 상의해 봐요.')],
     builds: [build('Please use a spoon to eat soup.', '숟가락으로 국을 드세요.', ['请', '用勺子', '喝汤', '。'], ['稍微', '深'])],
@@ -128,7 +128,7 @@ export const HSK4C: Lesson[] = [
     speaks: [speak(['她很伤心。'], 'Tā hěn shāngxīn.', 'She is heartbroken.', '그녀는 많이 슬퍼요.')],
     notes: [{ h: g('Feelings and society', '감정과 사회'), items: [N('稍微', 'a little', '조금'), N('商量', 'discuss', '상의하다')] }] },
 
-  /* 63 */ { week: 63, title: g('Apply, even and life', '신청하다, 심지어, 생활'), chapterTitle: '申请',
+  /* 63 */ { week: 63, title: g('Applying', '생활 신청'), chapterTitle: '申请',
     words: [W('申请', 'shēnqǐng', 'apply', '신청하다', pos.verb), W('甚至', 'shènzhì', 'even', '심지어', pos.adv), W('生活', 'shēnghuó', 'life', '생활'), W('生命', 'shēngmìng', 'life (existence)', '생명'), W('生意', 'shēngyi', 'business', '장사'), W('省', 'shěng', 'province; save', '성, 아끼다')],
     listen: [P('我要申请工作。', 'Wǒ yào shēnqǐng gōngzuò.', 'I want to apply for a job.', '일자리에 지원하려고 해요.'), P('生活很好。', 'Shēnghuó hěn hǎo.', 'Life is good.', '생활이 좋아요.')],
     builds: [build('He even saved his life.', '그는 심지어 생명을 구했어요.', ['他', '甚至', '救了', '生命', '。'], ['生意', '省'])],
@@ -139,7 +139,7 @@ export const HSK4C: Lesson[] = [
     speaks: [speak(['我要申请工作。'], 'Wǒ yào shēnqǐng gōngzuò.', 'I want to apply for a job.', '일자리에 지원하려고 해요.')],
     notes: [{ h: g('Work and life', '일과 생활'), items: [N('甚至', 'even', '심지어'), N('生活 vs 生命', 'daily life vs life (existence)', '생활 / 생명')] }] },
 
-  /* 64 */ { week: 64, title: g('Remain, failure and disappointed', '남다, 실패, 실망'), chapterTitle: '剩',
+  /* 64 */ { week: 64, title: g('Failure and letdown', '실패와 실망'), chapterTitle: '剩',
     words: [W('剩', 'shèng', 'be left over', '남다', pos.verb), W('失败', 'shībài', 'fail', '실패하다', pos.verb), W('失望', 'shīwàng', 'disappointed', '실망하다', pos.adj), W('师傅', 'shīfu', 'master; driver', '기사님, 장인', pos.noun), W('十分', 'shífēn', 'very', '매우', pos.adv), W('实际', 'shíjì', 'actual', '실제', pos.adj)],
     listen: [P('还剩一个苹果。', 'Hái shèng yí ge píngguǒ.', 'One apple is left.', '사과 하나가 남았어요.'), P('我很失望。', 'Wǒ hěn shīwàng.', 'I am disappointed.', '저는 실망했어요.')],
     builds: [build('The actual result is a failure.', '실제 결과는 실패예요.', ['实际', '结果', '是', '失败', '的', '。'], ['十分', '师傅'])],
@@ -150,7 +150,7 @@ export const HSK4C: Lesson[] = [
     speaks: [speak(['还剩一个苹果。'], 'Hái shèng yí ge píngguǒ.', 'One apple is left.', '사과 하나가 남았어요.')],
     notes: [{ h: g('Result and feeling', '결과와 감정'), items: [N('失败 / 失望', 'fail / disappointed', '실패하다 / 실망하다'), N('十分', 'very', '매우')] }] },
 
-  /* 65 */ { week: 65, title: g('Really, use and suitable', '정말로, 사용하다, 적합하다'), chapterTitle: '实在',
+  /* 65 */ { week: 65, title: g('The right use', '딱 맞는 사용법'), chapterTitle: '实在',
     words: [W('实在', 'shízài', 'really; truly', '정말로', pos.adv), W('使', 'shǐ', 'make; cause', '~하게 하다', pos.verb), W('使用', 'shǐyòng', 'use', '사용하다', pos.verb), W('世纪', 'shìjì', 'century', '세기'), W('是否', 'shìfǒu', 'whether', '~인지 아닌지', pos.adv), W('适合', 'shìhé', 'suitable', '알맞다', pos.verb)],
     listen: [P('这实在太好了。', 'Zhè shízài tài hǎo le.', 'This is really great.', '정말 너무 좋아요.'), P('这个软件很容易使用。', 'Zhège ruǎnjiàn hěn róngyì shǐyòng.', 'This software is easy to use.', '이 프로그램은 쓰기 쉬워요.')],
     builds: [build('This suits me very well.', '이건 저에게 아주 잘 맞아요.', ['这个', '很适合', '我', '。'], ['使用', '世纪'])],
@@ -161,7 +161,7 @@ export const HSK4C: Lesson[] = [
     speaks: [speak(['这实在太好了。'], 'Zhè shízài tài hǎo le.', 'This is really great.', '정말 너무 좋아요.')],
     notes: [{ h: g('Use and fit', '사용과 적합'), items: [N('使用', 'use', '사용하다'), N('是否', 'whether', '~인지 아닌지')] }] },
 
-  /* 66 */ { week: 66, title: g('Adapt, receive and tidy up', '적응하다, 받다, 정리하다'), chapterTitle: '适应',
+  /* 66 */ { week: 66, title: g('Settling in', '적응하기'), chapterTitle: '适应',
     words: [W('适应', 'shìyìng', 'adapt', '적응하다', pos.verb), W('收', 'shōu', 'receive; collect', '받다, 거두다', pos.verb), W('收入', 'shōurù', 'income', '수입'), W('收拾', 'shōushi', 'tidy up', '정리하다', pos.verb), W('首都', 'shǒudū', 'capital', '수도'), W('首先', 'shǒuxiān', 'first of all', '무엇보다', pos.adv)],
     listen: [P('我慢慢适应了。', 'Wǒ mànmàn shìyìng le.', 'I have slowly adapted.', '천천히 적응했어요.'), P('我的收入很高。', 'Wǒ de shōurù hěn gāo.', 'My income is high.', '제 수입은 높아요.')],
     builds: [build('First of all, please tidy up your room.', '무엇보다 먼저 방을 정리하세요.', ['首先', '请', '收拾', '一下', '房间', '。'], ['收', '首都'])],
@@ -172,7 +172,7 @@ export const HSK4C: Lesson[] = [
     speaks: [speak(['我慢慢适应了。'], 'Wǒ mànmàn shìyìng le.', 'I have slowly adapted.', '천천히 적응했어요.')],
     notes: [{ h: g('Adapt and income', '적응과 수입'), items: [N('首先', 'first of all', '우선'), N('收拾', 'tidy up', '정리하다')] }] },
 
-  /* 67 */ { week: 67, title: g('Cannot bear, receive and lose', '견딜 수 없다, 받다, 지다'), chapterTitle: '受不了',
+  /* 67 */ { week: 67, title: g('Winning and losing', '지고 이기기'), chapterTitle: '受不了',
     words: [W('受不了', 'shòu bu liǎo', 'cannot stand', '견딜 수 없다', pos.verb), W('受到', 'shòudào', 'receive; suffer', '받다', pos.verb), W('售货员', 'shòuhuòyuán', 'shop assistant', '판매원'), W('输', 'shū', 'lose', '지다', pos.verb), W('熟悉', 'shúxī', 'familiar', '익숙하다', pos.verb), W('数量', 'shùliàng', 'quantity', '수량')],
     listen: [P('天气热得我受不了。', 'Tiānqì rè de wǒ shòu bu liǎo.', 'The heat is unbearable for me.', '날씨가 더워서 견딜 수가 없어요.'), P('我输了比赛。', 'Wǒ shū le bǐsài.', 'I lost the match.', '저는 경기에서 졌어요.')],
     builds: [build('I am very familiar with this quantity.', '저는 이 수량에 아주 익숙해요.', ['我', '对这个数量', '很熟悉', '。'], ['输', '售货员'])],
@@ -183,7 +183,7 @@ export const HSK4C: Lesson[] = [
     speaks: [speak(['天气热得我受不了。'], 'Tiānqì rè de wǒ shòu bu liǎo.', 'The heat is unbearable for me.', '날씨가 더워서 견딜 수가 없어요.')],
     notes: [{ h: g('Bear and lose', '견딤과 짐'), items: [N('受不了', 'cannot stand', '견딜 수 없다'), N('受到', 'receive (impact)', '받다 (영향 등)')] }] },
 
-  /* 68 */ { week: 68, title: g('Number, handsome and convenient', '숫자, 잘생기다, 편리하다'), chapterTitle: '数字',
+  /* 68 */ { week: 68, title: g('Handsome numbers', '잘생긴 숫자'), chapterTitle: '数字',
     words: [W('数字', 'shùzì', 'number (digit)', '숫자'), W('帅', 'shuài', 'handsome', '잘생기다', pos.adj), W('顺便', 'shùnbiàn', 'by the way', '~하는 김에', pos.adv), W('顺利', 'shùnlì', 'smooth', '순조롭다', pos.adj), W('顺序', 'shùnxù', 'order', '순서'), W('说明', 'shuōmíng', 'explain', '설명하다', pos.verb)],
     listen: [P('请写下这些数字。', 'Qǐng xiě xià zhèxiē shùzì.', 'Please write down these numbers.', '이 숫자들을 적어 주세요.'), P('他很帅。', 'Tā hěn shuài.', 'He is very handsome.', '그는 아주 잘생겼어요.')],
     builds: [build('Please explain the order of the steps.', '절차의 순서를 설명해 주세요.', ['请', '说明', '步骤', '的顺序', '。'], ['顺便', '数字'])],
@@ -194,7 +194,7 @@ export const HSK4C: Lesson[] = [
     speaks: [speak(['请写下这些数字。'], 'Qǐng xiě xià zhèxiē shùzì.', 'Please write down these numbers.', '이 숫자들을 적어 주세요.')],
     notes: [{ h: g('Order and smoothness', '순서와 순조로움'), items: [N('顺便', 'by the way', '~하는 김에'), N('顺利 / 顺序', 'smooth / order', '순조롭다 / 순서')] }] },
 
-  /* 69 */ { week: 69, title: g('Master, dead and plastic bag', '석사, 죽다, 비닐봉지'), chapterTitle: '硕士',
+  /* 69 */ { week: 69, title: g('Plastic bags', '비닐봉지'), chapterTitle: '硕士',
     words: [W('硕士', 'shuòshì', 'master\'s degree', '석사'), W('死', 'sǐ', 'die', '죽다', pos.verb), W('塑料袋', 'sùliàodài', 'plastic bag', '비닐봉지'), W('速度', 'sùdù', 'speed', '속도'), W('酸', 'suān', 'sour', '시다', pos.adj), W('随便', 'suíbiàn', 'casual; anything', '마음대로', pos.adj)],
     listen: [P('他是硕士。', 'Tā shì shuòshì.', 'He has a master\'s degree.', '그는 석사예요.'), P('这个水果很酸。', 'Zhège shuǐguǒ hěn suān.', 'This fruit is very sour.', '이 과일은 아주 셔요.')],
     builds: [build('Please do not use a plastic bag.', '비닐봉지는 쓰지 마세요.', ['请', '不要', '用', '塑料袋', '。'], ['速度', '随便'])],
@@ -205,7 +205,7 @@ export const HSK4C: Lesson[] = [
     speaks: [speak(['他是硕士。'], 'Tā shì shuòshì.', 'He has a master\'s degree.', '그는 석사예요.')],
     notes: [{ h: g('Degree and choice', '학위와 선택'), items: [N('随便', 'anything', '아무거나'), N('速度', 'speed', '속도')] }] },
 
-  /* 70 */ { week: 70, title: g('Follow, grandson and everything', '따르다, 손자, 모든'), chapterTitle: '随着',
+  /* 70 */ { week: 70, title: g('With a grandson', '손자와 함께'), chapterTitle: '随着',
     words: [W('随着', 'suízhe', 'along with', '~에 따라', pos.prep), W('孙子', 'sūnzi', 'grandson', '손자'), W('所有', 'suǒyǒu', 'all', '모든', pos.pron), W('台', 'tái', 'measure word for machines', '대(기계)', pos.mw), W('抬', 'tái', 'lift', '들어 올리다', pos.verb), W('态度', 'tàidu', 'attitude', '태도')],
     listen: [P('随着时间过去，他长大了。', 'Suízhe shíjiān guòqù, tā zhǎng dà le.', 'As time passed, he grew up.', '시간이 지나면서 그는 자랐어요.'), P('我的孙子很可爱。', 'Wǒ de sūnzi hěn kě\'ài.', 'My grandson is very lovely.', '제 손자는 아주 귀여워요.')],
     builds: [build('All the people have a good attitude.', '모든 사람이 좋은 태도를 가지고 있어요.', ['所有的人', '都有', '好的态度', '。'], ['台', '抬'])],
@@ -216,7 +216,7 @@ export const HSK4C: Lesson[] = [
     speaks: [speak(['随着时间过去，', '他长大了。'], 'Suízhe shíjiān guòqù, tā zhǎng dà le.', 'As time passed, he grew up.', '시간이 지나면서 그는 자랐어요.')],
     notes: [{ h: g('Change and attitude', '변화와 태도'), items: [N('随着', 'along with', '~에 따라'), N('台 (machines)', 'measure word', '대')] }] },
 
-  /* 71 */ { week: 71, title: g('Piano, talk and soup', '피아노, 이야기하다, 국'), chapterTitle: '弹钢琴',
+  /* 71 */ { week: 71, title: g('Piano and soup', '피아노와 국'), chapterTitle: '弹钢琴',
     words: [W('弹钢琴', 'tán gāngqín', 'play piano', '피아노를 치다', pos.verb), W('谈', 'tán', 'talk about', '이야기하다', pos.verb), W('汤', 'tāng', 'soup', '국'), W('糖', 'táng', 'sugar; candy', '설탕, 사탕'), W('躺', 'tǎng', 'lie down', '눕다', pos.verb), W('趟', 'tàng', 'trip (measure word)', '번(왕복)', pos.mw)],
     listen: [P('她会弹钢琴。', 'Tā huì tán gāngqín.', 'She can play the piano.', '그녀는 피아노를 칠 줄 알아요.'), P('汤里有糖。', 'Tāng lǐ yǒu táng.', 'There is sugar in the soup.', '국에 설탕이 들어 있어요.')],
     builds: [build('I want to lie down and rest.', '저는 누워서 쉬고 싶어요.', ['我', '想', '躺下', '休息', '。'], ['汤', '趟'])],
@@ -227,7 +227,7 @@ export const HSK4C: Lesson[] = [
     speaks: [speak(['她会弹钢琴。'], 'Tā huì tán gāngqín.', 'She can play the piano.', '그녀는 피아노를 칠 줄 알아요.')],
     notes: [{ h: g('Skills and rest', '기술과 휴식'), items: [N('弹钢琴', 'play piano', '피아노를 치다'), N('躺', 'lie down', '눕다')] }] },
 
-  /* 72 */ { week: 72, title: g('Discuss, dislike and feature', '토론하다, 싫어하다, 특징'), chapterTitle: '讨论',
+  /* 72 */ { week: 72, title: g('Debating', '토론하기'), chapterTitle: '讨论',
     words: [W('讨论', 'tǎolùn', 'discuss', '토론하다', pos.verb), W('讨厌', 'tǎoyàn', 'dislike', '싫어하다', pos.verb), W('特点', 'tèdiǎn', 'feature', '특징'), W('提', 'tí', 'mention; carry', '언급하다, 들다', pos.verb), W('提供', 'tígōng', 'provide', '제공하다', pos.verb), W('提前', 'tíqián', 'in advance', '미리', pos.adv)],
     listen: [P('我们讨论一下吧。', 'Wǒmen tǎolùn yíxià ba.', "Let's discuss it.", '좀 토론해 봐요.'), P('我很讨厌下雨。', 'Wǒ hěn tǎoyàn xiàyǔ.', 'I really dislike rain.', '저는 비 오는 게 정말 싫어요.')],
     builds: [build('This restaurant provides a special feature.', '이 식당은 특별한 특징을 제공해요.', ['这家饭店', '提供', '特别的特点', '。'], ['提前', '讨厌'])],
@@ -238,7 +238,7 @@ export const HSK4C: Lesson[] = [
     speaks: [speak(['我们讨论一下吧。'], 'Wǒmen tǎolùn yíxià ba.', "Let's discuss it.", '좀 토론해 봐요.')],
     notes: [{ h: g('Discussion', '토론'), items: [N('讨厌', 'dislike', '싫어하다'), N('提前', 'in advance', '미리')] }] },
 
-  /* 73 */ { week: 73, title: g('Remind, fill in and pass', '일깨우다, 빈칸, 통과하다'), chapterTitle: '提醒',
+  /* 73 */ { week: 73, title: g('Fill in the blanks', '빈칸 채우기'), chapterTitle: '提醒',
     words: [W('提醒', 'tíxǐng', 'remind', '일깨우다', pos.verb), W('填空', 'tiánkòng', 'fill in the blank', '빈칸 채우기', pos.verb), W('条件', 'tiáojiàn', 'condition', '조건'), W('停', 'tíng', 'stop', '멈추다', pos.verb), W('挺', 'tǐng', 'quite; very', '꽤', pos.adv), W('通过', 'tōngguò', 'pass; through', '통과하다', pos.verb)],
     listen: [P('请提醒我。', 'Qǐng tíxǐng wǒ.', 'Please remind me.', '저한테 알려 주세요.'), P('这个条件挺好的。', 'Zhège tiáojiàn tǐng hǎo de.', 'This condition is quite good.', '이 조건은 꽤 괜찮아요.')],
     builds: [build('Please stop at the entrance.', '입구에서 멈춰 주세요.', ['请', '在入口', '停', '。'], ['提醒', '挺'])],
@@ -249,7 +249,7 @@ export const HSK4C: Lesson[] = [
     speaks: [speak(['请提醒我。'], 'Qǐng tíxǐng wǒ.', 'Please remind me.', '저한테 알려 주세요.')],
     notes: [{ h: g('Exam and reminders', '시험과 알림'), items: [N('通过', 'pass', '통과하다'), N('挺 + adj', 'quite', '꽤')] }] },
 
-  /* 74 */ { week: 74, title: g('Notice, sympathy and at the same time', '통지, 동정, 동시에'), chapterTitle: '通知',
+  /* 74 */ { week: 74, title: g('Getting a notice', '통지 받기'), chapterTitle: '通知',
     words: [W('通知', 'tōngzhī', 'notice', '통지'), W('同情', 'tóngqíng', 'sympathise', '동정하다', pos.verb), W('同时', 'tóngshí', 'at the same time', '동시에', pos.adv), W('推', 'tuī', 'push', '밀다', pos.verb), W('推迟', 'tuīchí', 'postpone', '미루다', pos.verb), W('脱', 'tuō', 'take off', '벗다', pos.verb)],
     listen: [P('通知已经发了。', 'Tōngzhī yǐjīng fā le.', 'The notice has been sent.', '통지가 이미 발송됐어요.'), P('我很同情他。', 'Wǒ hěn tóngqíng tā.', 'I sympathise with him.', '그가 안쓰러워요.')],
     builds: [build('The meeting is postponed.', '회의는 연기됐어요.', ['会议', '被推迟', '了', '。'], ['推', '脱'])],
@@ -260,7 +260,7 @@ export const HSK4C: Lesson[] = [
     speaks: [speak(['通知已经发了。'], 'Tōngzhī yǐjīng fā le.', 'The notice has been sent.', '통지가 이미 발송됐어요.')],
     notes: [{ h: g('Notices and feelings', '통지와 감정'), items: [N('推迟', 'postpone', '미루다'), N('同时', 'at the same time', '동시에')] }] },
 
-  /* 75 */ { week: 75, title: g('Socks, complete and tennis', '양말, 완전하다, 테니스'), chapterTitle: '袜子',
+  /* 75 */ { week: 75, title: g('Tennis socks', '테니스 양말'), chapterTitle: '袜子',
     words: [W('袜子', 'wàzi', 'socks', '양말'), W('完全', 'wánquán', 'completely', '완전히', pos.adv), W('往往', 'wǎngwǎng', 'often', '종종', pos.adv), W('网球', 'wǎngqiú', 'tennis', '테니스'), W('网站', 'wǎngzhàn', 'website', '웹사이트'), W('危险', 'wēixiǎn', 'dangerous', '위험하다', pos.adj)],
     listen: [P('我的袜子在哪儿？', 'Wǒ de wàzi zài nǎr?', 'Where are my socks?', '제 양말 어디 있어요?'), P('这个网站很好。', 'Zhège wǎngzhàn hěn hǎo.', 'This website is very good.', '이 웹사이트 아주 좋아요.')],
     builds: [build('This is completely dangerous.', '이건 완전히 위험해요.', ['这', '完全', '很危险', '。'], ['网球', '袜子'])],
@@ -271,7 +271,7 @@ export const HSK4C: Lesson[] = [
     speaks: [speak(['我的袜子在哪儿？'], 'Wǒ de wàzi zài nǎr?', 'Where are my socks?', '제 양말 어디 있어요?')],
     notes: [{ h: g('Clothes and safety', '옷과 안전'), items: [N('往往', 'often', '종종'), N('危险', 'dangerous', '위험하다')] }] },
 
-  /* 76 */ { week: 76, title: g('Restroom, taste and pollution', '화장실, 맛, 오염'), chapterTitle: '卫生间',
+  /* 76 */ { week: 76, title: g('Taste and pollution', '맛과 오염'), chapterTitle: '卫生间',
     words: [W('卫生间', 'wèishēngjiān', 'restroom', '화장실'), W('味道', 'wèidào', 'taste; smell', '맛, 냄새'), W('温度', 'wēndù', 'temperature', '온도'), W('文章', 'wénzhāng', 'article', '글'), W('污染', 'wūrǎn', 'pollution', '오염'), W('无', 'wú', 'without', '없다', pos.verb)],
     listen: [P('卫生间在哪儿？', 'Wèishēngjiān zài nǎr?', 'Where is the restroom?', '화장실 어디예요?'), P('这个菜味道很好。', 'Zhège cài wèidào hěn hǎo.', 'This dish tastes very good.', '이 요리 맛이 아주 좋아요.')],
     builds: [build('The temperature is fine, there is no pollution.', '온도는 괜찮고 오염은 없어요.', ['温度', '很好', '，', '无', '污染', '。'], ['文章', '卫生间'])],

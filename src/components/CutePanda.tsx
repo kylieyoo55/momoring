@@ -7,7 +7,7 @@ import { IMG, ImgKey } from '../images';
 
 const ND = Platform.OS !== 'web'; // the native driver isn't available on web
 
-type Bit = { icon: keyof typeof Ionicons.glyphMap; color: string; x: number; size: number; delay: number; dur: number };
+export type Bit = { icon: keyof typeof Ionicons.glyphMap; color: string; x: number; size: number; delay: number; dur: number };
 const BITS: Bit[] = [
   { icon: 'heart', color: '#F6A5A0', x: 0.08, size: 26, delay: 0, dur: 2800 },
   { icon: 'sparkles', color: '#FFD08A', x: 0.86, size: 24, delay: 500, dur: 2600 },
@@ -17,7 +17,7 @@ const BITS: Bit[] = [
   { icon: 'sparkles', color: '#FFC9A3', x: 0.04, size: 20, delay: 3000, dur: 2600 },
 ];
 
-function Floaty({ bit, w, h }: { bit: Bit; w: number; h: number }) {
+export function Floaty({ bit, w, h }: { bit: Bit; w: number; h: number }) {
   const [t] = useState(() => new Animated.Value(0));
   useEffect(() => {
     const loop = Animated.loop(Animated.sequence([

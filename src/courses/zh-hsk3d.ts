@@ -22,7 +22,7 @@ export const HSK3D: Lesson[] = [
   /* 39 · 为 为了 位 文化 西 习惯 */
   {
     week: 39,
-    title: g('For, culture and habits', '목적, 문화, 습관'),
+    title: g('Culture and habits', '문화와 습관'),
     chapterTitle: '为了',
     words: [
       W('为', 'wèi', 'for; on behalf of', '~을 위해', pos.prep), W('为了', 'wèile', 'in order to', '~하기 위해', pos.prep),
@@ -65,7 +65,7 @@ export const HSK3D: Lesson[] = [
   /* 40 · 洗手间 洗澡 夏 先 相信 香蕉 */
   {
     week: 40,
-    title: g('Bathroom and summer', '화장실과 여름'),
+    title: g('Summer and restrooms', '여름 화장실'),
     chapterTitle: '洗手间',
     words: [
       W('洗手间', 'xǐshǒujiān', 'restroom; washroom', '화장실', pos.noun), W('洗澡', 'xǐzǎo', 'take a bath or shower', '샤워하다', pos.verb),
@@ -108,7 +108,7 @@ export const HSK3D: Lesson[] = [
   /* 41 · 像 向 小心 校长 新闻 新鲜 */
   {
     week: 41,
-    title: g('Resemblance and news', '닮음과 뉴스'),
+    title: g('Looking alike', '닮은 사람'),
     chapterTitle: '像',
     words: [
       W('像', 'xiàng', 'resemble; be like', '닮다', pos.verb), W('向', 'xiàng', 'towards', '~을 향해', pos.prep),
@@ -151,7 +151,7 @@ export const HSK3D: Lesson[] = [
   /* 42 · 信用卡 行李箱 熊猫 需要 选择 要求 */
   {
     week: 42,
-    title: g('Travel and choices', '여행과 선택'),
+    title: g('Trip planning', '여행 준비'),
     chapterTitle: '信用卡',
     words: [
       W('信用卡', 'xìnyòngkǎ', 'credit card', '신용카드', pos.noun), W('行李箱', 'xínglǐxiāng', 'suitcase', '여행가방', pos.noun),
@@ -194,7 +194,7 @@ export const HSK3D: Lesson[] = [
   /* 43 · 爷爷 一直 一定 一共 一会儿 一样 */
   {
     week: 43,
-    title: g('Grandpa and always', '할아버지와 늘, 꼭'),
+    title: g('Grandfather', '할아버지'),
     chapterTitle: '爷爷',
     words: [
       W('爷爷', 'yéye', 'paternal grandfather', '할아버지 (친가)', pos.noun), W('一直', 'yìzhí', 'all along; straight', '줄곧, 계속', pos.adv),
@@ -237,7 +237,7 @@ export const HSK3D: Lesson[] = [
   /* 44 · 以前 一般 一边 音乐 银行 饮料 */
   {
     week: 44,
-    title: g('Before, music and banks', '이전, 음악, 은행'),
+    title: g('Music and the bank', '음악과 은행'),
     chapterTitle: '以前',
     words: [
       W('以前', 'yǐqián', 'before; previously', '이전에', pos.noun), W('一般', 'yìbān', 'generally; ordinary', '보통', pos.adv),
@@ -280,7 +280,7 @@ export const HSK3D: Lesson[] = [
   /* 45 · 应该 影响 用 游戏 有名 又 */
   {
     week: 45,
-    title: g('Should, games and fame', '당연함, 게임, 유명함'),
+    title: g('A famous game', '유명한 게임'),
     chapterTitle: '应该',
     words: [
       W('应该', 'yīnggāi', 'should; ought to', '~해야 한다', pos.verb), W('影响', 'yǐngxiǎng', 'influence; affect', '영향(을 주다)', pos.verb),
@@ -323,7 +323,7 @@ export const HSK3D: Lesson[] = [
   /* 46 · 遇到 元 愿意 月亮 越 站 */
   {
     week: 46,
-    title: g('Meeting, money and the moon', '만남, 돈, 달'),
+    title: g('Money and the moon', '돈과 달'),
     chapterTitle: '遇到',
     words: [
       W('遇到', 'yùdào', 'meet by chance; run into', '우연히 만나다', pos.verb), W('元', 'yuán', 'yuan (currency unit)', '위안(화폐 단위)', pos.mw),
@@ -409,7 +409,7 @@ export const HSK3D: Lesson[] = [
   /* 48 · 只 只 只有…才… 中间 中文 终于 */
   {
     week: 48,
-    title: g('Only, middle and finally', '오직, 가운데, 드디어'),
+    title: g('At last!', '드디어!'),
     chapterTitle: '只',
     words: [
       W('只', 'zhǐ', 'only', '오직, 단지', pos.adv), W('只', 'zhī', 'measure word for animals and some pairs', '마리(동물)·짝(일부)', pos.mw),
@@ -452,7 +452,7 @@ export const HSK3D: Lesson[] = [
   /* 49 · 种 重要 周末 主要 注意 自己 */
   {
     week: 49,
-    title: g('Kinds and important things', '종류와 중요한 것'),
+    title: g('What matters', '중요한 것'),
     chapterTitle: '种',
     words: [
       W('种', 'zhǒng', 'kind; type', '종류', pos.mw), W('重要', 'zhòngyào', 'important', '중요하다', pos.adj),
@@ -495,7 +495,7 @@ export const HSK3D: Lesson[] = [
   /* 50 · 自行车 总是 嘴 最后 最近 作业 */
   {
     week: 50,
-    title: g('Last lesson: bikes and homework', '마지막 레슨: 자전거와 숙제'),
+    title: g('Bikes and homework', '자전거와 숙제'),
     chapterTitle: '自行车',
     words: [
       W('自行车', 'zìxíngchē', 'bicycle', '자전거', pos.noun), W('总是', 'zǒngshì', 'always', '늘, 항상', pos.adv),

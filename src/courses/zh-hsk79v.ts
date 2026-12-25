@@ -18,7 +18,7 @@ const fill = (tpl: (string | null)[], ans: string[], distract: string[]): Fill =
 const N = (t: string, en: string, ko: string) => ({ t, m: g(en, ko) });
 const speak = (tokens: string[], r: string, en: string, ko: string): Speak => ({ tokens, r, m: g(en, ko), sep: '' });
 export const HSK79V: Lesson[] = [
-  /* 211 */ { week: 211, title: g('Go along with, resurrect, attach, rich and strong, affiliated, recover', '맞장구치다, 부활하다, 덧붙이다, 부강하다, 부속의, 회복하다'), chapterTitle: '附和',
+  /* 211 */ { week: 211, title: g('Revival and recovery', '부활과 회복'), chapterTitle: '附和',
     words: [W('附和', 'fùhè', 'to go along with', '맞장구치다', pos.verb), W('复活', 'fùhuó', 'to resurrect', '부활하다', pos.verb), W('附加', 'fùjiā', 'to attach', '덧붙이다', pos.verb), W('富强', 'fùqiáng', 'rich and strong', '부강하다', pos.adj), W('附属', 'fùshǔ', 'affiliated', '부속의', pos.adj), W('复苏', 'fùsū', 'to recover', '회복하다', pos.verb)],
     listen: [P('他从不随便附和别人。', 'Tā cóng bù suíbiàn fùhè biérén.', 'He never blindly goes along with others.', '그는 남의 말에 함부로 맞장구치지 않아요.'), P('经济正在逐渐复苏。', 'Jīngjì zhèngzài zhújiàn fùsū.', 'The economy is gradually recovering.', '경제가 점차 회복되고 있어요.')],
     builds: [build('We need to add extra features to the product.', '우리는 제품에 추가 기능을 덧붙여야 해요.', ['我们', '需要', '给', '产品', '附加', '功能', '。'], ['富强', '附属'])],
@@ -27,7 +27,7 @@ export const HSK79V: Lesson[] = [
     dialogue: [A('你为什么不同意大家的建议，却还跟着附和？', 'Nǐ wèishénme bù tóngyì dàjiā de jiànyì, què hái gēnzhe fùhè?', 'Why do you go along with everyone when you don’t agree with their suggestions?', '왜 다들 제안에 동의하지 않으면서도 맞장구를 쳐요?'), B('我只是想让经济复苏。我们附加了一些条件，让附属的公司也能稳定下来，最终实现富强。', 'Wǒ zhǐshì xiǎng ràng jīngjì fùsū. Wǒmen fùjiā le yìxiē tiáojiàn, ràng fùshǔ de gōngsī yě néng wěndìng xiàlái, zuìzhōng shíxiàn fùqiáng.', 'I just want the economy to recover. We added some conditions so that the affiliated companies can also stabilize, and in the end achieve a strong country.', '저는 경제가 회복되기를 바랄 뿐이에요. 몇 가지 조건을 덧붙여서 부속 회사들도 안정되게 하고, 결국 나라가 부강해지도록 하려고요.')],
     q: g('What did B add to the conditions?', 'B는 조건에 무엇을 덧붙였나요?'),
     speaks: [speak(['这个传统正在复活。'], 'Zhège chuántǒng zhèngzài fùhuó.', 'This tradition is coming back to life.', '이 전통이 되살아나고 있어요.')], notes: [{ h: g('Key words', '핵심 단어'), items: [N('附和', 'to go along with', '맞장구치다'), N('复活', 'to resurrect', '부활하다'), N('附加', 'to attach', '덧붙이다'), N('富强', 'rich and strong', '부강하다'), N('附属', 'affiliated', '부속의'), N('复苏', 'to recover', '회복하다')] }] },
-  /* 212 */ { week: 212, title: g('Wealthy man, diarrhea, revive, recover from illness, shoulder a heavy load, abundant', '부자, 설사, 부흥하다, 회복되다, 짐을 지다, 풍족하다'), chapterTitle: '富翁',
+  /* 212 */ { week: 212, title: g('Riches and revival', '부자와 부흥'), chapterTitle: '富翁',
     words: [W('富翁', 'fùwēng', 'rich man', '부자', pos.noun), W('腹泻', 'fùxiè', 'to have diarrhea', '설사하다', pos.verb), W('复兴', 'fùxīng', 'to revive', '부흥하다', pos.verb), W('复原', 'fùyuán', 'to recover', '회복되다', pos.verb), W('负重', 'fùzhòng', 'to bear a heavy load', '짐을 지다', pos.verb), W('富足', 'fùzú', 'rich; abundant', '풍족하다', pos.adj), W('副作用', 'fùzuòyòng', 'side effect', '부작용', pos.noun)],
     listen: [P('他一夜之间变成了富翁。', 'Tā yí yè zhī jiān biàn chéng le fùwēng.', 'He became a rich man overnight.', '그는 하룻밤 사이에 부자가 됐어요.'), P('这种药可能会引起腹泻。', 'Zhè zhǒng yào kěnéng huì yǐnqǐ fùxiè.', 'This medicine may cause diarrhea.', '이 약은 설사를 일으킬 수 있어요.')],
     builds: [build('He is slowly recovering from the injury.', '그는 부상에서 천천히 회복하고 있어요.', ['他', '正在', '慢慢', '复原', '。'], ['负重', '富足'])],

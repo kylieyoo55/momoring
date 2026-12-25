@@ -74,7 +74,8 @@ export function hskCourse(): HskLevel[] {
   return hskCache;
 }
 
-export function courseState(p: Pack, done: string[], startWeek: number, skipTo: number, passed: string[] = []) {
+/** `all` (admins) opens every day and test; what comes next still follows the learner's own progress. */
+export function courseState(p: Pack, done: string[], startWeek: number, skipTo: number, passed: string[] = [], all = false) {
   // placement can point past the content that exists (e.g. level 4 starts at week 66); start at the last chapter that has lessons
   const lastWeek = p.weeks.length ? Math.max(...p.weeks) : 1;
   const openThrough = Math.min(Math.max(startWeek, skipTo), lastWeek);
@@ -100,10 +101,10 @@ export function courseState(p: Pack, done: string[], startWeek: number, skipTo: 
   // The first required test not passed yet whose chapters are all done: everything after it waits until it is passed.
   const gate = CHECKPOINTS.find((c) => required(c) && !passed.includes(c.id) && weekDone(c.hi)) ?? null;
   const baseOpen = (d: PDay) => d.week < openThrough || doneSet.has(d.id) || d.id === next?.id;
-  const isOpen = (d: PDay) => baseOpen(d) && (doneSet.has(d.id) || !gate || d.week <= gate.hi);
+  const isOpen = (d: PDay) => all || baseOpen(d) && (doneSet.has(d.id) || !gate || d.week <= gate.hi);
   /** passed, ready (take it now), locked (chapters not finished) or optional (before your placement, practice only). */
   const testStatus = (c: Checkpoint): 'passed' | 'ready' | 'locked' | 'optional' =>
-    passed.includes(c.id) ? 'passed' : !required(c) ? 'optional' : weekDone(c.hi) ? 'ready' : 'locked';
+    passed.includes(c.id) ? 'passed' : !required(c) ? 'optional' : weekDone(c.hi) ? 'ready' : all ? 'optional' : 'locked';
   return { openThrough, next, isOpen, doneSet, gate, testStatus };
 }
 

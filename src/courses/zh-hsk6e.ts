@@ -19,7 +19,7 @@ const N = (t: string, en: string, ko: string) => ({ t, m: g(en, ko) });
 const speak = (tokens: string[], r: string, en: string, ko: string): Speak => ({ tokens, r, m: g(en, ko), sep: '' });
 
 export const HSK6E: Lesson[] = [
-  /* 41 */ { week: 41, title: g('Thunder, create, war, minister, shocked, earth', '천둥치다, 만들다, 전쟁하다, 대신, 깜짝 놀라다, 대지'), chapterTitle: '打雷',
+  /* 41 */ { week: 41, title: g('A thunderstorm', '천둥치는 날'), chapterTitle: '打雷',
     words: [W('打雷', 'dǎléi', 'to thunder', '천둥치다', pos.verb), W('打造', 'dǎzào', 'to create; to build', '만들다', pos.verb), W('打仗', 'dǎzhàng', 'to fight a battle', '전쟁하다', pos.verb), W('大臣', 'dàchén', 'minister; court official', '대신'), W('大吃一惊', 'dàchī-yìjīng', 'to be greatly startled', '깜짝 놀라다'), W('大地', 'dàdì', 'the earth; the land', '대지')],
     listen: [P('外面打雷了。', 'Wàimiàn dǎléi le.', 'It is thundering outside.', '밖에서 천둥이 쳐요.'), P('这座城市是他一手打造的。', 'Zhè zuò chéngshì shì tā yìshǒu dǎzào de.', 'He built this city single-handedly.', '이 도시는 그가 혼자 힘으로 만들었어요.')],
     builds: [build('The thunder shocked everyone.', '천둥소리에 모두 깜짝 놀랐어요.', ['打雷', '让大家', '大吃一惊', '。'], ['大地', '打仗'])],
@@ -29,7 +29,7 @@ export const HSK6E: Lesson[] = [
     q: g('What happened last night?', '어젯밤 무슨 일이 있었나요?'),
     speaks: [speak(['这支队伍是大臣打造的。'], 'Zhè zhī duìwu shì dàchén dǎzào de.', 'This team was built by a minister.', '이 조직은 대신이 만들었어요.')], notes: [{ h: g('Key words', '핵심 단어'), items: [N('打雷', 'to thunder', '천둥치다'), N('打造', 'to create; to build', '만들다'), N('打仗', 'to fight a battle', '전쟁하다'), N('大臣', 'minister; court official', '대신'), N('大吃一惊', 'to be greatly startled', '깜짝 놀라다'), N('大地', 'the earth; the land', '대지')] }] },
 
-  /* 42 */ { week: 42, title: g('Mostly, generous, substantially, everybody, ambassador, master', '대부분, 관대한, 대폭, 여러분, 대사, 거장'), chapterTitle: '大都',
+  /* 42 */ { week: 42, title: g('Master and ambassador', '거장과 대사'), chapterTitle: '大都',
     words: [W('大都', 'dàdū', 'mostly; for the most part', '대부분', pos.adv), W('大方', 'dàfang', 'generous; natural and at ease', '관대한', pos.adj), W('大幅', 'dàfú', 'substantially', '대폭', pos.adv), W('大伙儿', 'dàhuǒr', 'everybody', '여러분', pos.pron), W('大使', 'dàshǐ', 'ambassador', '대사'), W('大师', 'dàshī', 'great master', '거장')],
     listen: [P('他很大方，愿意帮助别人。', 'Tā hěn dàfang, yuànyì bāngzhù biérén.', 'He is generous and willing to help others.', '그는 관대해서 남을 기꺼이 도와요.'), P('大使在会上讲了话。', 'Dàshǐ zài huì shàng jiǎng le huà.', 'The ambassador spoke at the meeting.', '대사가 회의에서 연설했어요.')],
     builds: [build('This master is very generous.', '이 거장은 아주 관대해요.', ['这位', '大师', '很', '大方', '。'], ['大幅', '大使'])],
@@ -39,7 +39,7 @@ export const HSK6E: Lesson[] = [
     q: g('Who are most of the guests?', '대부분의 손님은 누구인가요?'),
     speaks: [speak(['大家都很大方，请放心。'], 'Dàjiā dōu hěn dàfang, qǐng fàngxīn.', 'Everyone is generous, so please rest assured.', '다들 너그러우니 안심하세요.')], notes: [{ h: g('Key words', '핵심 단어'), items: [N('大都', 'mostly; for the most part', '대부분'), N('大方', 'generous; natural and at ease', '관대한'), N('大幅', 'substantially', '대폭'), N('大伙儿', 'everybody', '여러분'), N('大使', 'ambassador', '대사'), N('大师', 'great master', '거장')] }] },
 
-  /* 43 */ { week: 43, title: g('Oceania, roughly, dazed, treat, cost, loan', '오세아니아, 대략, 멍한, 대우하다, 대가, 대출'), chapterTitle: '大洋洲',
+  /* 43 */ { week: 43, title: g('Loans and prices', '대출과 대가'), chapterTitle: '大洋洲',
     words: [W('大洋洲', 'Dàyángzhōu', 'Oceania', '오세아니아'), W('大致', 'dàzhì', 'general; roughly', '대략', pos.adj), W('呆', 'dāi', 'dazed; foolish', '멍한', pos.adj), W('待', 'dài', 'to treat; to wait for', '대우하다', pos.verb), W('代价', 'dàijià', 'price; cost', '대가'), W('贷款', 'dàikuǎn', 'loan', '대출')],
     listen: [P('大洋洲有很多美丽的岛屿。', 'Dàyángzhōu yǒu hěn duō měilì de dǎoyǔ.', 'Oceania has many beautiful islands.', '오세아니아에는 아름다운 섬이 많아요.'), P('他听到消息后呆住了。', 'Tā tīngdào xiāoxi hòu dāi zhù le.', 'He was stunned after hearing the news.', '그는 그 소식을 듣고 멍해졌어요.')],
     builds: [build('He treats every guest with respect.', '그는 모든 손님을 정중하게 대해요.', ['他', '待', '每位', '客人', '很', '有礼貌', '。'], ['大致', '贷款'])],
@@ -49,7 +49,7 @@ export const HSK6E: Lesson[] = [
     q: g('What is B worried about?', 'B는 무엇을 걱정하나요?'),
     speaks: [speak(['他待人非常热情。'], 'Tā dài rén fēicháng rèqíng.', 'He treats people very warmly.', '그는 사람을 아주 따뜻하게 대해요.')], notes: [{ h: g('Key words', '핵심 단어'), items: [N('大洋洲', 'Oceania', '오세아니아'), N('大致', 'general; roughly', '대략'), N('呆', 'dazed; foolish', '멍한'), N('待', 'to treat; to wait for', '대우하다'), N('代价', 'price; cost', '대가'), N('贷款', 'loan', '대출')] }] },
 
-  /* 44 */ { week: 44, title: g('Lead, simple, monotonous, delay, worry, protein', '이끌다, 단순한, 단조로운, 지연시키다, 걱정하다, 단백질'), chapterTitle: '带领',
+  /* 44 */ { week: 44, title: g('Plain protein', '단조로운 단백질'), chapterTitle: '带领',
     words: [W('带领', 'dàilǐng', 'to lead; to guide', '이끌다', pos.verb), W('代理', 'dàilǐ', 'to act for; agent', '대리하다', pos.verb), W('单纯', 'dānchún', 'simple; pure', '단순한', pos.adj), W('单调', 'dāndiào', 'monotonous', '단조로운', pos.adj), W('耽误', 'dānwu', 'to delay; to hold up', '지연시키다', pos.verb), W('担忧', 'dānyōu', 'to worry', '걱정하다', pos.verb)],
     listen: [P('他带领大家完成了任务。', 'Tā dàilǐng dàjiā wánchéng le rènwu.', 'He led everyone to complete the task.', '그는 모두를 이끌어 임무를 완수했어요.'), P('工作太单调，让人很累。', 'Gōngzuò tài dāndiào, ràng rén hěn lèi.', 'The work is too monotonous and tiring.', '일이 너무 단조로워서 피곤해요.')],
     builds: [build('Don’t worry, I will not delay the work.', '걱정 마세요, 제가 일을 지연시키지는 않을게요.', ['你', '别担忧', '，', '我', '不会', '耽误', '工作', '。'], ['代理', '单纯'])],
@@ -59,7 +59,7 @@ export const HSK6E: Lesson[] = [
     q: g('Did the project fall behind schedule?', '프로젝트는 일정이 늦어졌나요?'),
     speaks: [speak(['我们要带领大家完成目标。'], 'Wǒmen yào dàilǐng dàjiā wánchéng mùbiāo.', 'We must lead everyone to reach the goal.', '우리는 모두를 이끌어 목표를 이뤄야 해요.')], notes: [{ h: g('Key words', '핵심 단어'), items: [N('带领', 'to lead; to guide', '이끌다'), N('代理', 'to act for; agent', '대리하다'), N('单纯', 'simple; pure', '단순한'), N('单调', 'monotonous', '단조로운'), N('耽误', 'to delay; to hold up', '지연시키다'), N('担忧', 'to worry', '걱정하다')] }] },
 
-  /* 45 */ { week: 45, title: g('Protein, born, on the spot, originally, contemporary, nowadays', '단백질, 탄생하다, 현장에서, 당초, 현대의, 오늘날'), chapterTitle: '蛋白质',
+  /* 45 */ { week: 45, title: g('Birth and today', '탄생과 현대'), chapterTitle: '蛋白质',
     words: [W('蛋白质', 'dànbáizhì', 'protein', '단백질'), W('诞生', 'dànshēng', 'to be born; to come into being', '탄생하다', pos.verb), W('当场', 'dāngchǎng', 'on the spot', '현장에서', pos.adv), W('当初', 'dāngchū', 'originally; at that time', '당초', pos.noun), W('当代', 'dāngdài', 'the present age', '현대의', pos.noun), W('当今', 'dāngjīn', 'nowadays', '오늘날', pos.noun)],
     listen: [P('这个新产品诞生在去年。', 'Zhège xīn chǎnpǐn dànshēng zài qùnián.', 'This new product was born last year.', '이 신제품은 작년에 탄생했어요.'), P('当今社会变化很快。', 'Dāngjīn shèhuì biànhuà hěn kuài.', 'Society changes very fast nowadays.', '오늘날 사회는 변화가 아주 빨라요.')],
     builds: [build('This food is rich in protein.', '이 음식은 단백질이 풍부해요.', ['这种食物', '富含', '蛋白质', '。'], ['当场', '当代'])],
@@ -69,7 +69,7 @@ export const HSK6E: Lesson[] = [
     q: g('Why did they add protein?', '왜 단백질을 넣었나요?'),
     speaks: [speak(['我当场就决定了。'], 'Wǒ dāngchǎng jiù juédìng le.', 'I decided on the spot.', '저는 그 자리에서 바로 결정했어요.')], notes: [{ h: g('Key words', '핵심 단어'), items: [N('蛋白质', 'protein', '단백질'), N('诞生', 'to be born; to come into being', '탄생하다'), N('当场', 'on the spot', '현장에서'), N('当初', 'originally; at that time', '당초'), N('当代', 'the present age', '현대의'), N('当今', 'nowadays', '오늘날')] }] },
 
-  /* 46 */ { week: 46, title: g('Face to face, present moment, elected, file, that day, island', '얼굴을 마주하고, 현재, 당선되다, 서류철, 그날, 섬'), chapterTitle: '当面',
+  /* 46 */ { week: 46, title: g('Island and folder', '섬과 서류철'), chapterTitle: '当面',
     words: [W('当面', 'dāngmiàn', 'face to face; in person', '얼굴을 마주하고', pos.adv), W('当下', 'dāngxià', 'the present moment', '현재', pos.noun), W('当选', 'dāngxuǎn', 'to be elected', '당선되다', pos.verb), W('档案', 'dàng’àn', 'file; record', '서류철'), W('当天', 'dàngtiān', 'that day', '그날', pos.noun), W('岛', 'dǎo', 'island', '섬')],
     listen: [P('有话要当面说。', 'Yǒu huà yào dāngmiàn shuō.', 'If you have something to say, say it face to face.', '할 말은 얼굴을 보고 하세요.'), P('他当选了班长。', 'Tā dāngxuǎn le bānzhǎng.', 'He was elected class leader.', '그는 반장으로 뽑혔어요.')],
     builds: [build('The island is beautiful.', '이 섬은 아름다워요.', ['这座', '岛', '很', '美', '。'], ['档案', '当天'])],
@@ -79,7 +79,7 @@ export const HSK6E: Lesson[] = [
     q: g('What role was B elected to?', 'B는 어떤 역할로 당선됐나요?'),
     speaks: [speak(['我想当面感谢你。'], 'Wǒ xiǎng dāngmiàn gǎnxiè nǐ.', 'I want to thank you in person.', '직접 만나서 감사 인사를 드리고 싶어요.')], notes: [{ h: g('Key words', '핵심 단어'), items: [N('当面', 'face to face; in person', '얼굴을 마주하고'), N('当下', 'the present moment', '현재'), N('当选', 'to be elected', '당선되다'), N('档案', 'file; record', '서류철'), N('当天', 'that day', '그날'), N('岛', 'island', '섬')] }] },
 
-  /* 47 */ { week: 47, title: g('Go bankrupt, change buses, mentor, morality, actually, enough', '파산하다, 갈아타다, 지도교수, 도덕, 오히려, 충분하다'), chapterTitle: '倒闭',
+  /* 47 */ { week: 47, title: g('A tutor\'s ethics', '지도교수의 도덕'), chapterTitle: '倒闭',
     words: [W('倒闭', 'dǎobì', 'to go bankrupt', '파산하다', pos.verb), W('倒车', 'dǎochē', 'to change buses or trains', '갈아타다', pos.verb), W('导师', 'dǎoshī', 'mentor; academic advisor', '지도교수'), W('道德', 'dàodé', 'morality; ethics', '도덕'), W('倒是', 'dàoshì', 'actually; on the contrary', '오히려', pos.adv), W('得了', 'déle', 'enough; that’s enough', '충분하다', pos.verb)],
     listen: [P('这家公司倒闭了。', 'Zhè jiā gōngsī dǎobì le.', 'This company went bankrupt.', '이 회사는 파산했어요.'), P('我的导师很严格。', 'Wǒ de dǎoshī hěn yángé.', 'My mentor is very strict.', '제 지도교수님은 아주 엄격하세요.')],
     builds: [build('Morality matters more than money.', '도덕은 돈보다 중요해요.', ['道德', '比', '钱', '更', '重要', '。'], ['倒车', '倒是'])],
@@ -89,7 +89,7 @@ export const HSK6E: Lesson[] = [
     q: g('What does B think the conclusion needs?', 'B는 결론에 무엇이 필요하다고 생각하나요?'),
     speaks: [speak(['这些就够了，得了。'], 'Zhèxiē jiù gòu le, déle.', 'This is enough, that’s it.', '이 정도면 충분해요.')], notes: [{ h: g('Key words', '핵심 단어'), items: [N('倒闭', 'to go bankrupt', '파산하다'), N('倒车', 'to change buses or trains', '갈아타다'), N('导师', 'mentor; academic advisor', '지도교수'), N('道德', 'morality; ethics', '도덕'), N('倒是', 'actually; on the contrary', '오히려'), N('得了', 'enough; that’s enough', '충분하다')] }] },
 
-  /* 48 */ { week: 48, title: g('Be able to, learn of, lantern, grade, drip, low-carbon', '~할 수 있게 되다, 알게 되다, 등불, 등급, 방울, 저탄소의'), chapterTitle: '得以',
+  /* 48 */ { week: 48, title: g('Low-carbon lights', '저탄소 등불'), chapterTitle: '得以',
     words: [W('得以', 'déyǐ', 'to be able to; to be allowed to', '~할 수 있게 되다', pos.verb), W('得知', 'dézhī', 'to learn of; to find out', '알게 되다', pos.verb), W('灯笼', 'dēnglong', 'lantern', '등불'), W('等级', 'děngjí', 'grade; rank', '등급'), W('滴', 'dī', 'to drip; measure word for drops', '방울', pos.mw), W('低碳', 'dītàn', 'low-carbon', '저탄소의', pos.adj)],
     listen: [P('我们得以顺利完成了任务。', 'Wǒmen déyǐ shùnlì wánchéng le rènwu.', 'We were able to complete the task smoothly.', '우리는 임무를 순조롭게 끝낼 수 있었어요.'), P('我今天得知了这个消息。', 'Wǒ jīntiān dézhī le zhège xiāoxi.', 'I learned this news today.', '저는 오늘 이 소식을 알게 됐어요.')],
     builds: [build('The lantern is beautiful at night.', '등불은 밤에 아름다워요.', ['灯笼', '在夜里', '很', '漂亮', '。'], ['滴', '低碳'])],
@@ -99,7 +99,7 @@ export const HSK6E: Lesson[] = [
     q: g('What grade did they receive?', '그들은 어떤 등급을 받았나요?'),
     speaks: [speak(['我们得以按计划开始。'], 'Wǒmen déyǐ àn jìhuà kāishǐ.', 'We were able to start as planned.', '우리는 계획대로 시작할 수 있었어요.')], notes: [{ h: g('Key words', '핵심 단어'), items: [N('得以', 'to be able to; to be allowed to', '~할 수 있게 되다'), N('得知', 'to learn of; to find out', '알게 되다'), N('灯笼', 'lantern', '등불'), N('等级', 'grade; rank', '등급'), N('滴', 'to drip; measure word for drops', '방울'), N('低碳', 'low-carbon', '저탄소의')] }] },
 
-  /* 49 */ { week: 49, title: g('Arrive, resist, authentic, place, topography, region', '도착하다, 저항하다, 정통의, 곳, 지형, 지역'), chapterTitle: '抵达',
+  /* 49 */ { week: 49, title: g('Local terrain', '정통 지형'), chapterTitle: '抵达',
     words: [W('抵达', 'dǐdá', 'to arrive; to reach', '도착하다', pos.verb), W('抵抗', 'dǐkàng', 'to resist; to fight off', '저항하다', pos.verb), W('地道', 'dìdao', 'authentic; genuine', '정통의', pos.adj), W('地方', 'dìfāng', 'place; region', '곳, 지역'), W('地形', 'dìxíng', 'topography; terrain', '지형'), W('地域', 'dìyù', 'region; area', '지역')],
     listen: [P('我们抵达了目的地。', 'Wǒmen dǐdá le mùdìdì.', 'We have arrived at the destination.', '우리는 목적지에 도착했어요.'), P('这里的地形很复杂。', 'Zhèli de dìxíng hěn fùzá.', 'The terrain here is very complicated.', '이곳의 지형은 아주 복잡해요.')],
     builds: [build('We will resist the pressure together.', '우리는 함께 압박에 저항할 거예요.', ['我们', '一起', '抵抗', '压力', '。'], ['地道', '地域'])],
@@ -109,7 +109,7 @@ export const HSK6E: Lesson[] = [
     q: g('When will they arrive?', '그들은 언제 도착하나요?'),
     speaks: [speak(['请告诉我你抵达的时间。'], 'Qǐng gàosu wǒ nǐ dǐdá de shíjiān.', 'Please tell me the time you arrive.', '도착하는 시간을 알려 주세요.')], notes: [{ h: g('Key words', '핵심 단어'), items: [N('抵达', 'to arrive; to reach', '도착하다'), N('抵抗', 'to resist; to fight off', '저항하다'), N('地道', 'authentic; genuine', '정통의'), N('地方', 'place; region', '곳, 지역'), N('地形', 'topography; terrain', '지형'), N('地域', 'region; area', '지역')] }] },
 
-  /* 50 */ { week: 50, title: g('Geology, click, ceremony, ignite, typical, rice cooker', '지질, 클릭하다, 의식, 점화하다, 전형적인, 전기밥솥'), chapterTitle: '地质',
+  /* 50 */ { week: 50, title: g('Rice cooker', '전기밥솥'), chapterTitle: '地质',
     words: [W('地质', 'dìzhì', 'geology', '지질'), W('点击', 'diǎnjī', 'to click; to tap', '클릭하다', pos.verb), W('典礼', 'diǎnlǐ', 'ceremony', '의식'), W('点燃', 'diǎnrán', 'to light; to ignite', '점화하다', pos.verb), W('典型', 'diǎnxíng', 'typical; typical example', '전형적인', pos.adj), W('电饭锅', 'diànfànguō', 'electric rice cooker', '전기밥솥')],
     listen: [P('请点击这个按钮。', 'Qǐng diǎnjī zhège ànniǔ.', 'Please click this button.', '이 버튼을 클릭해 주세요.'), P('开幕典礼下午开始。', 'Kāimù diǎnlǐ xiàwǔ kāishǐ.', 'The opening ceremony starts in the afternoon.', '개막식은 오후에 시작해요.')],
     builds: [build('Please click here to sign in.', '로그인하려면 여기를 클릭하세요.', ['请', '在这里', '点击', '登录', '。'], ['典礼', '典型'])],

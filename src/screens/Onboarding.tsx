@@ -2,12 +2,13 @@ import { Ionicons } from '@expo/vector-icons';
 import React, { useEffect, useLayoutEffect, useMemo, useState } from 'react';
 import { Image, Pressable, ScrollView, StyleSheet, Text, TextInput, View, useWindowDimensions } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
-import { LANGS, LANG_ORDER, NL, targetsFor } from '../content';
+import { G, LANGS, LANG_ORDER, Lang, NL, targetsFor } from '../content';
 import { ExamArt, Flag, SpeakArt, Stage, Bubble } from '../art';
+import { CutePanda } from '../components/CutePanda';
 import { tr } from '../i18n';
 import { IMG, ImgKey } from '../images';
 import { useNav } from '../nav';
-import { Level, useCourseProgress, useStore } from '../store';
+import { Level, State, useCourseProgress, useStore } from '../store';
 import { C } from '../theme';
 import { Answer, BAND_LABEL, START_WEEK, bandLabel, maxBand, nextStep, sessionBank } from '../placement';
 import { BigRound, Card, ExamChip, FlatCTA, FullMascot, Mascot, Option, Progress, RoundIcon, Screen, Tap, say, st, stopAllSpeech } from '../ui';
@@ -35,7 +36,7 @@ export function NativeScreen() {
   const { s, set } = useStore();
   const nav = useNav();
   const [nl, setNl] = useState<NL>(s.nl ?? 'en');
-  const [name, setName] = useState(s.name);
+  const [name, setName] = useState(s.name === 'Kris' ? '' : s.name);
   const opts: { code: NL; flag: ImgKey; title: string; sub: string }[] = [
     { code: 'en', flag: 'flag_us', title: 'English', sub: 'I speak English' },
     { code: 'ko', flag: 'flag_kr', title: '한국어', sub: 'Korean · 한국어를 해요' },
@@ -74,7 +75,7 @@ export function NativeScreen() {
         </View>
       </ScrollView>
       <Footer>
-        <FlatCTA label="Continue" onPress={() => { set({ nl, name: name.trim() || 'Kris' }); nav.push({ name: 'language' }); }} />
+        <FlatCTA label="Continue" onPress={() => { set({ nl, name: name.trim() }); nav.push({ name: 'language' }); }} />
       </Footer>
     </Screen>
   );
@@ -159,7 +160,7 @@ export function GoalScreen() {
 
 /* ---------- 2b. Which exam? (exam goal only; the learner chooses, nothing is preselected) ---------- */
 const EXAM_INFO: Record<string, { ko: string; en: string }> = {
-  HSK: { ko: '중국어 능력 시험 · 1~6급', en: 'Chinese proficiency test · levels 1–6' },
+  HSK: { ko: '중국어 능력 시험 · 1~9급', en: 'Chinese proficiency test · levels 1–9' },
   JLPT: { ko: '일본어 능력 시험 · N5~N1', en: 'Japanese proficiency test · N5–N1' },
   FLEX: { ko: '한국 취업·자격용 튀르키예어 시험', en: 'Turkish test for Korean jobs and credentials' },
   TYS: { ko: '유누스 엠레 국제 튀르키예어 인증 시험', en: 'Yunus Emre international Turkish certificate' },
@@ -169,32 +170,50 @@ const EXAM_INFO: Record<string, { ko: string; en: string }> = {
   'TOEIC S&W': { ko: '토익 말하기·쓰기', en: 'TOEIC Speaking & Writing' },
 };
 
+/** Chinese exam goal: start straight at a group of HSK levels, or take the level test. `band` is the placement band to start at. */
+const HSK_GROUPS: { id: string; band: number; img: ImgKey; title: G; sub: G }[] = [
+  { id: '1-3', band: 0, img: 'icon_beginner', title: { ko: 'HSK 1–3급', en: 'HSK 1–3' }, sub: { ko: '기초 단어와 문장부터, 1급에서 시작해요', en: 'Basic words and sentences, starting at HSK 1' } },
+  { id: '4-6', band: 4, img: 'icon_elementary', title: { ko: 'HSK 4–6급', en: 'HSK 4–6' }, sub: { ko: '중급 단어와 문장으로, 4급에서 시작해요', en: 'Intermediate words and sentences, starting at HSK 4' } },
+  { id: '7-9', band: 7, img: 'icon_advanced', title: { ko: 'HSK 7–9급', en: 'HSK 7–9' }, sub: { ko: '고급 표현과 어휘로, 7급에서 시작해요', en: 'Advanced words and expressions, starting at HSK 7' } },
+];
+
 export function ExamScreen() {
   const { s, set } = useStore();
+  const { setCp } = useCourseProgress();
   const nav = useNav();
   const nl = s.nl ?? 'en';
   const ko = nl === 'ko';
   const L = LANGS[s.tl ?? 'zh'];
+  const hsk = L.code === 'zh';
   const [exam, setExam] = useState<string | null>(s.exam && L.exams.some((e) => e.label === s.exam) ? s.exam : L.exams.length === 1 ? L.exams[0].label : null);
+  const [group, setGroup] = useState<string | null>(null); // an HSK_GROUPS id, or 'test'
+  const finish = () => {
+    set({ exam });
+    const g = hsk ? HSK_GROUPS.find((x) => x.id === group) : undefined;
+    if (!g) { nav.push({ name: 'levelTest' }); return; }
+    set({ level: BAND_TO_LEVEL[g.band], onboarded: true, ...hskStart(s, g.band) });
+    setCp({ placementBand: g.band, placementLabel: bandLabel('zh', Math.max(1, g.band), nl), startWeek: START_WEEK[g.band], calib: [], calibAsked: false });
+    nav.reset({ name: 'tabs', tab: 'learn' });
+  };
   return (
-    <Screen>
-      <ScrollView contentContainerStyle={{ paddingBottom: 12 }}>
-        <Header title={ko ? '어떤 시험을 준비하나요?' : 'Which exam are you preparing for?'} sub={ko ? '고른 시험에 맞춰 레벨 테스트와 코스를 준비해요' : 'The level test and course follow your exam'} onBack={nav.back} />
-        <View style={{ paddingHorizontal: 22, paddingTop: 8 }}>
-          {L.exams.map((e) => (
-            <Tap key={e.label} onPress={() => setExam(e.label)} style={{ marginBottom: 14 }}>
-              <View style={[st.card, sel(exam === e.label), { padding: 16, flexDirection: 'row', alignItems: 'center' }]}>
-                <ExamChip label={e.label} color={e.color} active />
-                <Text style={{ flex: 1, marginLeft: 12, fontSize: 14, color: C.sub, lineHeight: 20 }}>{EXAM_INFO[e.label]?.[nl] ?? ''}</Text>
-              </View>
-            </Tap>
-          ))}
-        </View>
-      </ScrollView>
-      <Footer>
-        <FlatCTA label="Continue" disabled={!exam} onPress={() => { set({ exam }); nav.push({ name: 'levelTest' }); }} />
-      </Footer>
-    </Screen>
+    <PickScreen L={L} onBack={nav.back} disabled={hsk ? !group : !exam} onNext={finish}
+      title={hsk ? (ko ? '지금 실력이 어느 정도예요?' : 'How much do you know?') : ko ? '어떤 시험을 준비하나요?' : 'Which exam are you preparing for?'}
+      sub={hsk ? (ko ? 'HSK 기준으로 하나를 고르세요' : 'Pick one for HSK') : ko ? '고른 시험에 맞춰 레벨 테스트와 코스를 준비해요' : 'The level test and course follow your exam'}>
+      {hsk ? (
+        <>
+          {HSK_GROUPS.map((g) => <Choice key={g.id} on={group === g.id} onPress={() => setGroup(g.id)} img={g.img} title={g.title[nl]} sub={g.sub[nl]} />)}
+          <Choice on={group === 'test'} onPress={() => setGroup('test')} img="icon_leveltest"
+            title={ko ? '실력을 잘 모르겠어요' : 'I am not sure'} sub={ko ? '레벨 테스트로 맞는 급수를 찾아 드려요' : 'A level test finds the right level for you'} />
+        </>
+      ) : L.exams.map((e) => (
+        <Tap key={e.label} onPress={() => setExam(e.label)} style={{ marginBottom: 14 }}>
+          <View style={[st.card, sel(exam === e.label), { padding: 16, flexDirection: 'row', alignItems: 'center' }]}>
+            <ExamChip label={e.label} color={e.color} active />
+            <Text style={{ flex: 1, marginLeft: 12, fontSize: 14, color: C.sub, lineHeight: 20 }}>{EXAM_INFO[e.label]?.[nl] ?? ''}</Text>
+          </View>
+        </Tap>
+      ))}
+    </PickScreen>
   );
 }
 
@@ -210,6 +229,24 @@ function Choice({ on, onPress, img, title, sub }: { on: boolean; onPress: () => 
         </View>
       </View>
     </Tap>
+  );
+}
+
+/** The layout of the conversation level screen and the exam screen: title, peeking mascot, cards, Continue. */
+function PickScreen({ L, title, sub, onBack, disabled, onNext, children }: { L: Lang; title: string; sub: string; onBack: () => void; disabled: boolean; onNext: () => void; children: React.ReactNode }) {
+  return (
+    <Screen>
+      <ScrollView contentContainerStyle={{ paddingBottom: 12 }}>
+        <Header title={title} sub={sub} onBack={onBack} />
+        <View style={{ alignItems: 'center', marginBottom: -16, zIndex: 3 }}>
+          <Mascot k={L.img.peek} width={170 * IMG[L.img.peek].ar} />
+        </View>
+        <View style={{ paddingHorizontal: 22, paddingTop: 12 }}>{children}</View>
+      </ScrollView>
+      <Footer>
+        <FlatCTA label="Continue" disabled={disabled} onPress={onNext} />
+      </Footer>
+    </Screen>
   );
 }
 
@@ -232,13 +269,8 @@ export function LevelScreen() {
     nav.reset({ name: 'tabs', tab: 'learn' });
   };
   return (
-    <Screen>
-      <ScrollView contentContainerStyle={{ paddingBottom: 12 }}>
-        <Header title={ko ? '지금 실력이 어느 정도예요?' : 'How much do you know?'} sub={speak ? (ko ? '회화 기준으로 하나를 고르세요' : 'Pick one for conversation') : (ko ? `${s.exam ?? '시험'} 기준으로 하나를 고르세요` : `Pick one for ${s.exam ?? 'the exam'}`)} onBack={nav.back} />
-        <View style={{ alignItems: 'center', marginBottom: -16, zIndex: 3 }}>
-          <Mascot k={L.img.peek} width={170 * IMG[L.img.peek].ar} />
-        </View>
-        <View style={{ paddingHorizontal: 22, paddingTop: 12 }}>
+    <PickScreen L={L} onBack={nav.back} disabled={!entry} onNext={finish} title={ko ? '지금 실력이 어느 정도예요?' : 'How much do you know?'}
+      sub={speak ? (ko ? '회화 기준으로 하나를 고르세요' : 'Pick one for conversation') : (ko ? `${s.exam ?? '시험'} 기준으로 하나를 고르세요` : `Pick one for ${s.exam ?? 'the exam'}`)}>
           <Choice on={entry === 'new'} onPress={() => setEntry('new')} img="icon_beginner"
             title={ko ? '처음이에요' : 'I am new'}
             sub={speak ? (ko ? '인사와 기본 표현부터 시작해요' : 'Start with greetings and basic phrases') : (ko ? '1주차 발음부터 바로 시작해요' : 'Start at week 1 with sounds')} />
@@ -249,19 +281,16 @@ export function LevelScreen() {
           <Choice on={entry === 'many'} onPress={() => setEntry('many')} img="icon_advanced"
             title={speak ? (ko ? '일상 대화는 자연스러워요' : 'I can hold everyday conversations') : ko ? `${BAND_LABEL[L.code][3]} 이상 알아요` : `I know ${BAND_LABEL[L.code][3]} or higher`}
             sub={ko ? '같은 테스트로 더 높은 단계부터 시작할 수 있어요' : 'The same test can place you at a higher level'} />
-        </View>
-      </ScrollView>
-      <Footer>
-        <FlatCTA label="Continue" disabled={!entry} onPress={finish} />
-      </Footer>
-    </Screen>
+    </PickScreen>
   );
 }
 
 /* ---------- 3b. Placement test: adaptive, listening + reading, no speaking ---------- */
 // Starts at band 2, two right in a band moves up, a miss moves down (see src/placement.ts).
 // Items mix hand-written anchors with items generated from the daily-course content, so a retake differs.
-const BAND_TO_LEVEL: Level[] = ['A1', 'A1', 'A2', 'B1', 'B1', 'C1'];
+const BAND_TO_LEVEL: Level[] = ['A1', 'A1', 'A2', 'B1', 'B1', 'C1', 'C1', 'C1', 'C1', 'C1'];
+/** Opens the HSK exam map at the first lesson of `band`. */
+const hskStart = (s: State, band: number) => ({ unit: { ...s.unit, 'zh.exam': examStartIndex(band) }, unlocked: { ...s.unlocked, 'zh.exam': examStartIndex(band) } });
 
 /** Which course this test places: exam prep (with the exam's name) or everyday conversation. */
 function TrackBadge({ exam, name, nl }: { exam: boolean; name: string | null; nl: NL }) {
@@ -290,6 +319,7 @@ export function LevelTestScreen() {
   const [hist, setHist] = useState<Answer[]>([]);
   const [showText, setShowText] = useState(false);
   const [started, setStarted] = useState(false);
+  const [heroW, setHeroW] = useState(0); // width of the mascot box on the notice screen
   const step = nextStep(hist, top > 5 ? 24 : 15, sizes, top);
   const item = !step.done ? bank[step.band - 1][step.idx] : null;
   const opts = useMemo(() => (item ? shuffle(item.opts.map((g, i) => ({ g, k: `${i}`, ok: i === 0 }))) : []), [item]);
@@ -322,7 +352,11 @@ export function LevelTestScreen() {
                 : (ko ? '회화 코스의 시작 단원을 정하는 테스트예요.' : 'This test sets where your conversation course starts.')}
             </Text>
           </View>
-          <Card style={{ padding: 18, marginTop: 20 }}>
+          {/* the login screen's hopping, waving mascot sits behind the card */}
+          <View style={{ height: 270, marginTop: 12 }} onLayout={(e) => setHeroW(e.nativeEvent.layout.width)} pointerEvents="none">
+            {heroW > 0 ? <CutePanda k={L.img.wave} w={heroW} h={260} /> : null}
+          </View>
+          <Card style={{ padding: 18, marginTop: -22 }}>
             {bullets.map((b) => (
               <Text key={b} style={{ fontSize: 15, color: C.text, marginVertical: 5 }}>• {b}</Text>
             ))}
@@ -354,7 +388,7 @@ export function LevelTestScreen() {
           </Text>
         </Card>
         <View style={{ flex: 1 }} />
-        <Footer><FlatCTA label="Continue" onPress={() => { const ex = s.tl === 'zh' && s.goal === 'exam' ? { unit: { ...s.unit, 'zh.exam': examStartIndex(band) }, unlocked: { ...s.unlocked, 'zh.exam': examStartIndex(band) } } : {}; set({ level: BAND_TO_LEVEL[band], onboarded: true, ...ex }); setCp({ placementBand: band, placementLabel: label, startWeek: week, calib: [], calibAsked: false }); nav.reset({ name: 'tabs', tab: 'learn' }); }} /></Footer>
+        <Footer><FlatCTA label="Continue" onPress={() => { const ex = s.tl === 'zh' && s.goal === 'exam' ? hskStart(s, band) : {}; set({ level: BAND_TO_LEVEL[band], onboarded: true, ...ex }); setCp({ placementBand: band, placementLabel: label, startWeek: week, calib: [], calibAsked: false }); nav.reset({ name: 'tabs', tab: 'learn' }); }} /></Footer>
       </View>
     );
   }

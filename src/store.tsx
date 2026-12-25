@@ -28,6 +28,7 @@ export type State = {
   unlocked: Record<string, number>; // furthest lesson opened per course by passing a skip test
   sound: boolean; // sound effects on answers and results
   resume: Resume | null; // lesson step left unfinished, see LessonScreen
+  drama: string[]; // C-Drama scenes passed
   course: Record<string, CourseProgress>; // placement, progress and skip tests per "zh.exam" / "zh.speak"
 };
 
@@ -54,7 +55,7 @@ export const isPlaced = (s: State, tl: TL | null = s.tl) => s.course[courseKey(t
 const initial: State = {
   nl: null, name: '', tl: null, goal: null, exam: null, level: null, onboarded: false,
   xp: 0, weekXp: [0, 0, 0, 0, 0, 0, 0], streak: 0, lastStudy: null, progress: {}, missed: {}, unit: {}, unlocked: {}, sound: true, resume: null,
-  course: {},
+  drama: [], course: {},
 };
 
 const ymd = (d: Date) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
@@ -174,6 +175,18 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
 
 export const useStore = () => useContext(StoreCtx);
 
+/**
+ * The learner's name: the one they typed, else the name on the signed-in account (Google / Apple), else the start of
+ * their email. Saves made before this held the placeholder "Kris", which counts as no name.
+ */
+export function useDisplayName() {
+  const { s } = useStore();
+  const user = useAuth().session?.user;
+  const meta = user?.user_metadata as { full_name?: string; name?: string } | undefined;
+  const typed = s.name === 'Kris' ? '' : s.name.trim();
+  return typed || meta?.full_name || meta?.name || user?.email?.split('@')[0] || (s.nl === 'ko' ? '친구' : 'friend');
+}
+
 /** Progress of the course the learner is in now (language + goal). `setCp` saves a change to it. */
 export function useCourseProgress() {
   const { s, set } = useStore();
@@ -181,10 +194,7 @@ export function useCourseProgress() {
   const key = courseKey(tl, s.goal);
   const cp: CourseProgress = { ...emptyCourse, ...(s.course[key] ?? {}) };
   const setCp = (p: Partial<CourseProgress>) => set({ course: { ...s.course, [key]: { ...cp, ...p } } });
-  // Admins can open every week without the skip test; everyone else sees their own progress.
-  // Everyone, admins included, passes the skip test before entering a week they have not reached.
-  const shown: CourseProgress = cp;
-  return { tl, track: trackOf(s.goal), cp: shown, setCp };
+  return { tl, track: trackOf(s.goal), cp, setCp };
 }
 
 /** Mon=0 … Sun=6 */

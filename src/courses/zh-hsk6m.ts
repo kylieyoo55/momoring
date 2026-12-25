@@ -19,7 +19,7 @@ const N = (t: string, en: string, ko: string) => ({ t, m: g(en, ko) });
 const speak = (tokens: string[], r: string, en: string, ko: string): Speak => ({ tokens, r, m: g(en, ko), sep: '' });
 
 export const HSK6M: Lesson[] = [
-  /* 121 */ { week: 121, title: g('Precise, well, warn, landscape, scene, neck vertebrae', '정밀한, 우물, 경고하다, 경관, 광경, 경추'), chapterTitle: '精准',
+  /* 121 */ { week: 121, title: g('The well and the view', '우물과 경관'), chapterTitle: '精准',
     words: [W('精准', 'jīngzhǔn', 'precise; accurate', '정밀한', pos.adj), W('井', 'jǐng', 'well (for water)', '우물'), W('警告', 'jǐnggào', 'to warn', '경고하다', pos.verb), W('景观', 'jǐngguān', 'landscape', '경관'), W('景象', 'jǐngxiàng', 'scene; sight', '광경'), W('颈椎', 'jǐngzhuī', 'cervical spine', '경추')],
     listen: [P('这个测量非常精准。', 'Zhège cèliáng fēicháng jīngzhǔn.', 'This measurement is very precise.', '이 측정은 아주 정밀해요.'), P('老师警告我们不要迟到。', 'Lǎoshī jǐnggào wǒmen bú yào chídào.', 'The teacher warned us not to be late.', '선생님이 지각하지 말라고 경고하셨어요.')],
     builds: [build('The view from here is beautiful.', '여기서 보는 경관은 아름다워요.', ['从这里', '看', '的', '景观', '很', '美', '。'], ['井', '颈椎'])],
@@ -29,7 +29,7 @@ export const HSK6M: Lesson[] = [
     q: g('Why is B’s neck tired?', 'B의 목이 피곤한 이유는 무엇인가요?'),
     speaks: [speak(['这个数据很精准。'], 'Zhège shùjù hěn jīngzhǔn.', 'This data is very precise.', '이 데이터는 아주 정확해요.')], notes: [{ h: g('Key words', '핵심 단어'), items: [N('精准', 'precise; accurate', '정밀한'), N('井', 'well (for water)', '우물'), N('警告', 'to warn', '경고하다'), N('景观', 'landscape', '경관'), N('景象', 'scene; sight', '광경'), N('颈椎', 'cervical spine', '경추')] }] },
 
-  /* 122 */ { week: 122, title: g('Clean, contest, camera lens, dispute, correct, alcohol', '깨끗한, 경기, 카메라 렌즈, 분쟁, 바로잡다, 알코올'), chapterTitle: '净',
+  /* 122 */ { week: 122, title: g('Lens and alcohol', '렌즈와 알코올'), chapterTitle: '净',
     words: [W('净', 'jìng', 'clean; nothing but', '깨끗한', pos.adj), W('竞赛', 'jìngsài', 'competition; contest', '경기'), W('镜头', 'jìngtóu', 'camera lens; camera shot', '렌즈'), W('纠纷', 'jiūfēn', 'dispute', '분쟁'), W('纠正', 'jiūzhèng', 'to correct', '바로잡다', pos.verb), W('酒精', 'jiǔjīng', 'alcohol', '알코올')],
     listen: [P('这个镜头拍得很清楚。', 'Zhège jìngtóu pāi de hěn qīngchu.', 'This shot is very clear.', '이 장면은 아주 선명하게 찍혔어요.'), P('他们之间有纠纷。', 'Tāmen zhī jiān yǒu jiūfēn.', 'There is a dispute between them.', '그들 사이에 분쟁이 있어요.')],
     builds: [build('Please correct this mistake.', '이 실수를 바로잡아 주세요.', ['请', '纠正', '这个', '错误', '。'], ['净', '酒精'])],
@@ -39,7 +39,7 @@ export const HSK6M: Lesson[] = [
     q: g('What did the referee do?', '심판은 무엇을 했나요?'),
     speaks: [speak(['我们要纠正错误。'], 'Wǒmen yào jiūzhèng cuòwù.', 'We must correct the mistake.', '우리는 잘못을 바로잡아야 해요.')], notes: [{ h: g('Key words', '핵심 단어'), items: [N('净', 'clean; nothing but', '깨끗한'), N('竞赛', 'competition; contest', '경기'), N('镜头', 'camera lens; camera shot', '렌즈'), N('纠纷', 'dispute', '분쟁'), N('纠正', 'to correct', '바로잡다'), N('酒精', 'alcohol', '알코올')] }] },
 
-  /* 123 */ { week: 123, title: g('Drinks, attend school, uncle, help, even if, rescue', '주류, 재학하다, 외삼촌, 살려 주세요, 설령, 구조하다'), chapterTitle: '酒水',
+  /* 123 */ { week: 123, title: g('Uncle to the rescue', '외삼촌의 구조'), chapterTitle: '酒水',
     words: [W('酒水', 'jiǔshuǐ', 'drinks', '주류'), W('就读', 'jiùdú', 'to go to school', '재학하다', pos.verb), W('舅舅', 'jiùjiu', 'maternal uncle', '외삼촌'), W('救命', 'jiùmìng', 'Help!', '살려 주세요', pos.interj), W('就算', 'jiùsuàn', 'even if', '설령 ~하더라도', pos.conj), W('救援', 'jiùyuán', 'to rescue', '구조하다', pos.verb)],
     listen: [P('我在这所大学就读。', 'Wǒ zài zhè suǒ dàxué jiùdú.', 'I attend this university.', '저는 이 대학교에 다니고 있어요.'), P('救命！有人掉进河里了！', 'Jiùmìng! Yǒu rén diào jìn hé lǐ le!', 'Help! Someone fell into the river!', '살려 주세요! 누군가 강에 빠졌어요!')],
     builds: [build('Even if it rains, we will rescue them.', '설령 비가 와도 우리는 그들을 구조할 거예요.', ['就算', '下雨', '我们', '也要', '救援', '他们', '。'], ['舅舅', '酒水'])],
@@ -49,7 +49,7 @@ export const HSK6M: Lesson[] = [
     q: g('Who called B?', '누가 B에게 전화했나요?'),
     speaks: [speak(['请帮我救援这位病人。'], 'Qǐng bāng wǒ jiùyuán zhè wèi bìngrén.', 'Please help me rescue this patient.', '이 환자를 구조하도록 도와주세요.')], notes: [{ h: g('Key words', '핵심 단어'), items: [N('酒水', 'drinks', '주류'), N('就读', 'to go to school', '재학하다'), N('舅舅', 'maternal uncle', '외삼촌'), N('救命', 'Help!', '살려 주세요'), N('就算', 'even if', '설령 ~하더라도'), N('救援', 'to rescue', '구조하다')] }] },
 
-  /* 124 */ { week: 124, title: g('Disaster relief, aid, round, bureau, chrysanthemum, situation', '재난 구호, 구조하다, 판, 국, 국화, 국면'), chapterTitle: '救灾',
+  /* 124 */ { week: 124, title: g('Disaster relief', '재난 구호'), chapterTitle: '救灾',
     words: [W('救灾', 'jiùzāi', 'to provide disaster relief', '재난 구호하다', pos.verb), W('救助', 'jiùzhù', 'to help someone in trouble', '구조하다', pos.verb), W('局', 'jú', 'measure word for games or rounds', '판', pos.mw), W('局', 'jú', 'bureau; office', '국'), W('菊花', 'júhuā', 'chrysanthemum', '국화'), W('局面', 'júmiàn', 'situation', '국면')],
     listen: [P('我们下了一局棋。', 'Wǒmen xià le yì jú qí.', 'We played a game of chess.', '우리는 바둑 한 판을 뒀어요.'), P('他在菊花园里散步。', 'Tā zài júhuā yuán lǐ sànbù.', 'He is strolling in the chrysanthemum garden.', '그는 국화 정원에서 산책하고 있어요.')],
     builds: [build('The situation is improving.', '국면이 나아지고 있어요.', ['局面', '正在', '好转', '。'], ['救灾', '菊花'])],
@@ -59,7 +59,7 @@ export const HSK6M: Lesson[] = [
     q: g('What is being organized?', '무엇을 준비하고 있나요?'),
     speaks: [speak(['我们要尽快救助他们。'], 'Wǒmen yào jǐnkuài jiùzhù tāmen.', 'We must help them as quickly as possible.', '우리는 가능한 한 빨리 그들을 도와야 해요.')], notes: [{ h: g('Key words', '핵심 단어'), items: [N('救灾', 'to provide disaster relief', '재난 구호하다'), N('救助', 'to help someone in trouble', '구조하다'), N('局', 'measure word for games or rounds', '판'), N('局', 'bureau; office', '국'), N('菊花', 'chrysanthemum', '국화'), N('局面', 'situation', '국면')] }] },
 
-  /* 125 */ { week: 125, title: g('Limit, action, script, gather, club, intense', '국한하다, 행동, 대본, 모이다, 클럽, 격렬한'), chapterTitle: '局限',
+  /* 125 */ { week: 125, title: g('The club script', '클럽 대본'), chapterTitle: '局限',
     words: [W('局限', 'júxiàn', 'to limit', '국한하다', pos.verb), W('举动', 'jǔdòng', 'act; action', '행동'), W('剧本', 'jùběn', 'script', '대본'), W('聚集', 'jùjí', 'to gather', '모이다', pos.verb), W('俱乐部', 'jùlèbù', 'club', '클럽'), W('剧烈', 'jùliè', 'intense; violent', '격렬한', pos.adj)],
     listen: [P('影响不要局限在一个地方。', 'Yǐngxiǎng bú yào júxiàn zài yí ge dìfang.', 'The impact should not be limited to one place.', '영향이 한 곳에만 머물지 않도록 해야 해요.'), P('他的剧本写得很好。', 'Tā de jùběn xiě de hěn hǎo.', 'His script is very well written.', '그의 대본은 아주 잘 써졌어요.')],
     builds: [build('The fans gathered at the stadium.', '팬들이 경기장에 모였어요.', ['粉丝', '聚集', '在', '体育场', '。'], ['俱乐部', '剧烈'])],
@@ -69,7 +69,7 @@ export const HSK6M: Lesson[] = [
     q: g('Where do they discuss the script?', '그들은 대본을 어디서 토론하나요?'),
     speaks: [speak(['我们要让大家聚集起来。'], 'Wǒmen yào ràng dàjiā jùjí qǐlái.', 'We must bring everyone together.', '우리는 모두를 한데 모아야 해요.')], notes: [{ h: g('Key words', '핵심 단어'), items: [N('局限', 'to limit', '국한하다'), N('举动', 'act; action', '행동'), N('剧本', 'script', '대본'), N('聚集', 'to gather', '모이다'), N('俱乐部', 'club', '클럽'), N('剧烈', 'intense; violent', '격렬한')] }] },
 
-  /* 126 */ { week: 126, title: g('Donate money, donate, roll up, volume, decision, despair', '기부금, 기증하다, 말다, 권, 결정, 절망하다'), chapterTitle: '捐款',
+  /* 126 */ { week: 126, title: g('Donation and despair', '기부와 절망'), chapterTitle: '捐款',
     words: [W('捐款', 'juānkuǎn', 'to donate money', '기부금', pos.verb), W('捐赠', 'juānzèng', 'to donate', '기증하다', pos.verb), W('卷', 'juǎn', 'to roll up', '말다', pos.verb), W('卷', 'juàn', 'measure word for volumes', '권', pos.mw), W('决策', 'juécè', 'decision-making', '결정', pos.noun), W('绝望', 'juéwàng', 'to despair', '절망하다', pos.verb)],
     listen: [P('大家都在踊跃捐款。', 'Dàjiā dōu zài yǒngyuè juānkuǎn.', 'Everyone is eagerly donating money.', '모두 기꺼이 기부하고 있어요.'), P('这套书共三卷。', 'Zhè tào shū gòng sān juàn.', 'This set of books has three volumes.', '이 책 세트는 전 3권이에요.')],
     builds: [build('He rolled up his sleeves.', '그는 소매를 걷어 올렸어요.', ['他', '把袖子', '卷', '起来', '。'], ['绝望', '决策'])],
@@ -79,7 +79,7 @@ export const HSK6M: Lesson[] = [
     q: g('How many volumes were donated?', '기증된 책은 몇 권인가요?'),
     speaks: [speak(['我愿意捐款支持。'], 'Wǒ yuànyì juānkuǎn zhīchí.', 'I am willing to donate money to support it.', '기꺼이 기부해서 지원하겠어요.')], notes: [{ h: g('Key words', '핵심 단어'), items: [N('捐款', 'to donate money', '기부금'), N('捐赠', 'to donate', '기증하다'), N('卷', 'to roll up', '말다'), N('卷', 'measure word for volumes', '권'), N('决策', 'decision-making', '결정'), N('绝望', 'to despair', '절망하다')] }] },
 
-  /* 127 */ { week: 127, title: g('Armed forces, soldier, even, card, pioneer, switch', '군대, 군인, 고른, 카드, 개척하다, 스위치'), chapterTitle: '军队',
+  /* 127 */ { week: 127, title: g('The soldier\'s card', '군인과 카드'), chapterTitle: '军队',
     words: [W('军队', 'jūnduì', 'armed forces; troops', '군대'), W('军人', 'jūnrén', 'soldier', '군인'), W('均匀', 'jūnyún', 'even; well-distributed', '고른', pos.adj), W('卡片', 'kǎpiàn', 'card', '카드'), W('开创', 'kāichuàng', 'to pioneer', '개척하다', pos.verb), W('开关', 'kāiguān', 'switch', '스위치')],
     listen: [P('军队保卫着国家。', 'Jūnduì bǎowèi zhe guójiā.', 'The armed forces protect the country.', '군대는 나라를 지키고 있어요.'), P('请把油均匀地涂上去。', 'Qǐng bǎ yóu jūnyún de tú shàngqù.', 'Please spread the oil evenly.', '기름을 고르게 발라 주세요.')],
     builds: [build('He is a soldier in the army.', '그는 군대의 군인이에요.', ['他', '是', '军队', '里', '的', '军人', '。'], ['卡片', '开关'])],
@@ -89,7 +89,7 @@ export const HSK6M: Lesson[] = [
     q: g('What does B carry?', 'B는 무엇을 가지고 다니나요?'),
     speaks: [speak(['我们要开创新的局面。'], 'Wǒmen yào kāichuàng xīn de júmiàn.', 'We must open up a new situation.', '우리는 새로운 국면을 열어야 해요.')], notes: [{ h: g('Key words', '핵심 단어'), items: [N('军队', 'armed forces; troops', '군대'), N('军人', 'soldier', '군인'), N('均匀', 'even; well-distributed', '고른'), N('卡片', 'card', '카드'), N('开创', 'to pioneer', '개척하다'), N('开关', 'switch', '스위치')] }] },
 
-  /* 128 */ { week: 128, title: g('Open, establish, begin, chop, look down on, regard', '열다, 개설하다, 시작하다, 베다, 얕보다, 대하다'), chapterTitle: '开启',
+  /* 128 */ { week: 128, title: g('Looking down on others', '얕보기'), chapterTitle: '开启',
     words: [W('开启', 'kāiqǐ', 'to open; to start', '열다', pos.verb), W('开设', 'kāishè', 'to open (a business)', '개설하다', pos.verb), W('开头', 'kāitóu', 'to begin', '시작하다', pos.verb), W('砍', 'kǎn', 'to chop; to cut down', '베다', pos.verb), W('看不起', 'kànbuqǐ', 'to look down on', '얕보다', pos.verb), W('看待', 'kàndài', 'to look upon; to regard', '대하다', pos.verb)],
     listen: [P('请开启电脑。', 'Qǐng kāiqǐ diànnǎo.', 'Please turn on the computer.', '컴퓨터를 켜 주세요.'), P('别看不起别人。', 'Bié kànbuqǐ biérén.', 'Do not look down on others.', '남을 얕보지 마세요.')],
     builds: [build('Please do not look down on him.', '그를 얕보지 마세요.', ['请', '不要', '看不起', '他', '。'], ['砍', '开设'])],
@@ -99,7 +99,7 @@ export const HSK6M: Lesson[] = [
     q: g('What did someone do?', '누군가 무엇을 했나요?'),
     speaks: [speak(['我们要开启新的开头。'], 'Wǒmen yào kāiqǐ xīn de kāitóu.', 'We must open a new beginning.', '우리는 새로운 출발을 열어야 해요.')], notes: [{ h: g('Key words', '핵심 단어'), items: [N('开启', 'to open; to start', '열다'), N('开设', 'to open (a business)', '개설하다'), N('开头', 'to begin', '시작하다'), N('砍', 'to chop; to cut down', '베다'), N('看不起', 'to look down on', '얕보다'), N('看待', 'to look upon; to regard', '대하다')] }] },
 
-  /* 129 */ { week: 129, title: g('Think highly of, expect good prospects, seem, take a liking to, value, recover', '높이 평가하다, 전망이 좋다고 보다, 보기에 ~같다, 마음에 들다, 중시하다, 회복하다'), chapterTitle: '看得起',
+  /* 129 */ { week: 129, title: g('High hopes', '전망 좋게 보기'), chapterTitle: '看得起',
     words: [W('看得起', 'kàndeqǐ', 'to think highly of', '높이 평가하다', pos.verb), W('看好', 'kànhǎo', 'to expect good prospects', '전망이 좋다고 보다', pos.verb), W('看似', 'kànsì', 'to seem', '보기에 ~같다', pos.verb), W('看中', 'kànzhòng', 'to take a liking to', '마음에 들다', pos.verb), W('看重', 'kànzhòng', 'to value', '중시하다', pos.verb), W('康复', 'kāngfù', 'to recover', '회복하다', pos.verb)],
     listen: [P('老板很看得起他。', 'Lǎobǎn hěn kàndeqǐ tā.', 'The boss thinks very highly of him.', '사장님은 그를 아주 높이 평가해요.'), P('他看似很累，其实很开心。', 'Tā kànsì hěn lèi, qíshí hěn kāixīn.', 'He seems tired but is actually very happy.', '그는 피곤해 보이지만 사실은 아주 기뻐해요.')],
     builds: [build('I value your opinion very much.', '저는 당신의 의견을 아주 중시해요.', ['我', '很', '看重', '你', '的', '意见', '。'], ['康复', '看好'])],
@@ -109,7 +109,7 @@ export const HSK6M: Lesson[] = [
     q: g('What did the player do after the injury?', '선수는 부상 후 무엇을 했나요?'),
     speaks: [speak(['大家都看好这个方案。'], 'Dàjiā dōu kànhǎo zhège fāng’àn.', 'Everyone expects this plan to do well.', '모두 이 방안이 잘될 거라고 기대해요.')], notes: [{ h: g('Key words', '핵심 단어'), items: [N('看得起', 'to think highly of', '높이 평가하다'), N('看好', 'to expect good prospects', '전망이 좋다고 보다'), N('看似', 'to seem', '보기에 ~같다'), N('看中', 'to take a liking to', '마음에 들다'), N('看重', 'to value', '중시하다'), N('康复', 'to recover', '회복하다')] }] },
 
-  /* 130 */ { week: 130, title: g('Inspect, archaeology, assess, test, branch, science fiction', '고찰하다, 고고학, 평가하다, 시험하다, 학과, 공상과학'), chapterTitle: '考察',
+  /* 130 */ { week: 130, title: g('Archaeology and sci-fi', '고고학과 공상과학'), chapterTitle: '考察',
     words: [W('考察', 'kǎochá', 'to inspect; to investigate on the spot', '고찰하다', pos.verb), W('考古', 'kǎogǔ', 'archaeology', '고고학', pos.verb), W('考核', 'kǎohé', 'to assess', '평가하다', pos.verb), W('考验', 'kǎoyàn', 'to test', '시험하다', pos.verb), W('科', 'kē', 'branch of study', '학과'), W('科幻', 'kēhuàn', 'science fiction', '공상과학')],
     listen: [P('我们去考察这座遗址。', 'Wǒmen qù kǎochá zhè zuò yízhǐ.', 'We are going to inspect this site.', '우리는 이 유적지를 고찰하러 가요.'), P('他喜欢看科幻小说。', 'Tā xǐhuan kàn kēhuàn xiǎoshuō.', 'He likes reading science fiction.', '그는 공상과학 소설 읽기를 좋아해요.')],
     builds: [build('The archaeology department is very famous.', '고고학과는 아주 유명해요.', ['考古', '科', '很', '有名', '。'], ['考核', '科幻'])],

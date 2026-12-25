@@ -2,7 +2,7 @@ import { Ionicons } from '@expo/vector-icons';
 import { LinearGradient } from 'expo-linear-gradient';
 import React, { useEffect, useMemo, useRef, useState } from 'react';
 import Svg, { Path } from 'react-native-svg';
-import { Platform, Pressable, ScrollView, Text, useWindowDimensions, View } from 'react-native';
+import { Platform, Pressable, ScrollView, Text, TextInput, useWindowDimensions, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { LANGS, Lang, Note, STEP_NAMES, Unit, targetsFor } from '../content';
 import { isOpen, useCourse } from '../course';
@@ -13,21 +13,25 @@ import { buildChapters, chapterIndexOf } from '../hskChapters';
 import { signOut, useAuth } from '../lib/auth';
 import { supabase } from '../lib/supabase';
 import { tr } from '../i18n';
+import { pinyinOf } from '../readings';
 import { Tab, useNav } from '../nav';
 import { playSfx } from '../sfx';
-import { isPlaced, todayIdx, useCourseProgress, useStore } from '../store';
+import { isPlaced, todayIdx, useCourseProgress, useDisplayName, useStore } from '../store';
 import { C, shadow } from '../theme';
 import { ExamArt, Flag, Stage } from '../art';
+import { HomePanda } from '../components/HomePanda';
 import { IMG } from '../images';
 import { CTA, Card, ExamChip, Img, Mascot, Progress, RoundIcon, Screen, SpeakerBtn, Tap, say, st } from '../ui';
 
 /* ---------- bottom tabs ---------- */
 export function TabBar({ tab }: { tab: Tab }) {
+  const { s } = useStore();
   const nav = useNav();
   const ins = useSafeAreaInsets();
   const items: { k: Tab; label: string; icon: keyof typeof Ionicons.glyphMap }[] = [
     { k: 'learn', label: 'Learn', icon: 'home' },
     { k: 'review', label: 'Review', icon: 'book' },
+    ...(s.tl === 'zh' ? [{ k: 'drama' as const, label: 'C-Drama', icon: 'film' as const }] : []), // Chinese only
     { k: 'tryout', label: 'Tryout', icon: 'trophy' },
     { k: 'profile', label: 'Profile', icon: 'person' },
   ];
@@ -47,6 +51,7 @@ export function TabBar({ tab }: { tab: Tab }) {
   );
 }
 
+const HELLO_SHADOW = { textShadowColor: 'rgba(160,50,40,0.35)', textShadowRadius: 8 };
 const DAYS = ['M', 'T', 'W', 'T', 'F', 'S', 'S'];
 const Avatar = ({ name }: { name: string }) => (
   <View style={{ width: 38, height: 38, borderRadius: 19, backgroundColor: '#FCE2C4', alignItems: 'center', justifyContent: 'center' }}>
@@ -56,6 +61,8 @@ const Avatar = ({ name }: { name: string }) => (
 
 /* ---------- Learn tab: home dashboard ---------- */
 export function HomeScreen() {
+  const displayName = useDisplayName();
+  const { isAdmin } = useAuth(); // admins can open everything
   const [heroW, setHeroW] = useState(0);
   const { s, set } = useStore();
   const { cp, setCp, track } = useCourseProgress();
@@ -68,8 +75,14 @@ export function HomeScreen() {
   const t = todayIdx();
   const isExam = s.goal === 'exam';
   const exam = s.exam ?? L.exams[0].label;
-  // Chinese learners who have not started the daily course see the goal's node map card (beginners); learners with daily progress see the daily course.
-  const hasDaily = !!packOf(s.tl) && (s.tl !== 'zh' || cp.dayDone.length > 0);
+  // Languages with a daily course show only that course card and its map.
+  const hasDaily = !!packOf(s.tl);
+  // The HSK exam course is its own lesson track: the course card opens the HSK lesson, or the next one once it is finished.
+  const hskHome = isExam && s.tl === 'zh' && !!unit;
+  const startHsk = () => {
+    if (done >= 6 && nextUnit) set({ unit: { ...s.unit, 'zh.exam': u + 1 } });
+    nav.push({ name: 'path' });
+  };
   const week = s.weekXp;
   return (
     <View style={{ flex: 1, backgroundColor: C.bg }}>
@@ -77,9 +90,9 @@ export function HomeScreen() {
         {/* hero */}
         <LinearGradient colors={[C.headerFrom, C.headerTo]} style={{ paddingTop: ins.top, borderBottomLeftRadius: 28, borderBottomRightRadius: 28, overflow: 'hidden' }}>
           {L.img.home === 'zh_home_3d' ? (
-            // The panda picture is drawn at the measured width of the header, so the whole picture (panda included) shows.
-            <View onLayout={(e) => setHeroW(e.nativeEvent.layout.width)} style={{ width: '100%', height: heroW ? heroW / IMG.zh_home_3d.ar : undefined, aspectRatio: heroW ? undefined : IMG.zh_home_3d.ar, overflow: 'hidden', marginTop: -6 }}>
-              {heroW > 0 ? <Img k="zh_home_3d" width={heroW} /> : null}
+            // Chinese: the waving panda stands on the right, the greeting has the left side to itself.
+            <View onLayout={(e) => setHeroW(e.nativeEvent.layout.width)} style={{ width: '100%', height: 206 }}>
+              {heroW > 0 ? <View style={{ position: 'absolute', right: 6, bottom: 0 }}><HomePanda width={Math.min(heroW * 0.56, 212)} /></View> : null}
             </View>
           ) : (
             <Mascot k={L.img.home} width={Math.min(winW, 640)} bob={false} style={{ marginTop: L.img.home === 'zh_home_wide' ? -6 : -30 }} />
@@ -90,11 +103,18 @@ export function HomeScreen() {
               <Ionicons name="flame" size={15} color="#fff" />
               <Text style={{ color: '#fff', fontWeight: '700', marginLeft: 4, fontSize: 15 }}>{s.streak}</Text>
             </View>
-            <Avatar name={s.name} />
+            <Avatar name={displayName} />
           </View>
-          <Text style={{ position: 'absolute', left: 20, bottom: 54, color: '#fff', fontSize: 34, fontWeight: '800', textShadowColor: 'rgba(160,50,40,0.35)', textShadowRadius: 8 }}>
-            {L.hello}, {s.name || 'Kris'}!
-          </Text>
+          {L.img.home === 'zh_home_3d' ? (
+            <View pointerEvents="none" style={{ position: 'absolute', left: 20, bottom: 46, width: Math.max(0, heroW * 0.42 - 16) }}>
+              <Text style={{ color: '#fff', fontSize: 32, fontWeight: '800', ...HELLO_SHADOW }}>{L.hello},</Text>
+              <Text numberOfLines={1} adjustsFontSizeToFit style={{ color: '#fff', fontSize: 32, fontWeight: '800', ...HELLO_SHADOW }}>{displayName}!</Text>
+            </View>
+          ) : (
+            <Text style={{ position: 'absolute', left: 20, bottom: 54, color: '#fff', fontSize: 34, fontWeight: '800', ...HELLO_SHADOW }}>
+              {L.hello}, {displayName}!
+            </Text>
+          )}
         </LinearGradient>
 
         {/* stats */}
@@ -172,7 +192,7 @@ export function HomeScreen() {
             </Card>
           ) : null;
           if (!pk) return check;
-          const cs = courseState(pk, cp.dayDone, cp.startWeek, cp.skipTo, cp.testsPassed);
+          const cs = courseState(pk, cp.dayDone, cp.startWeek, cp.skipTo, cp.testsPassed, isAdmin);
           const nx = cs.next;
           const wd = nx ? daysOfWeek(pk, nx.week).filter((d) => cs.doneSet.has(d.id)).length : 7;
           return (
@@ -182,29 +202,28 @@ export function HomeScreen() {
                 <View style={{ flexDirection: 'row', alignItems: 'center' }}>
                   <View style={{ flex: 1 }}>
                     <Text style={{ fontSize: 19, fontWeight: '800', color: C.text }} numberOfLines={1}>{ko ? (track === 'exam' ? 'HSK 준비 코스' : '일상회화 코스') : (track === 'exam' ? 'Exam prep course' : 'Conversation course')}</Text>
-                    <Text style={{ fontSize: 14, color: C.sub, marginTop: 2 }} numberOfLines={1}>{nx ? `${chapterOf(pk, nx.id, nl)} · ${dayTitle(nx, nl)}` : ko ? '열린 단원을 복습해요' : 'Review the units you have opened'}</Text>
+                    <Text style={{ fontSize: 14, color: C.sub, marginTop: 2 }} numberOfLines={1}>{hskHome ? `${lessonLabel(unit)} · ${unit!.title[nl]}` : nx ? `${chapterOf(pk, nx.id, nl)} · ${dayTitle(nx, nl)}` : ko ? '열린 단원을 복습해요' : 'Review the units you have opened'}</Text>
                   </View>
                   {cp.placementLabel ? <View style={{ backgroundColor: C.coralSoft, borderRadius: 10, paddingHorizontal: 9, paddingVertical: 4 }}><Text style={{ color: C.coralText, fontWeight: '700', fontSize: 12 }}>{cp.placementLabel}</Text></View> : null}
                 </View>
                 <View style={{ flexDirection: 'row', alignItems: 'center', marginTop: 8, marginBottom: 10 }}>
-                  <Progress value={wd / 7} style={{ flex: 1 }} />
-                  <Text style={{ marginLeft: 8, color: C.sub, fontSize: 12.5 }}>{wd}/7</Text>
+                  <Progress value={hskHome ? done / 6 : wd / 7} style={{ flex: 1 }} />
+                  <Text style={{ marginLeft: 8, color: C.sub, fontSize: 12.5 }}>{hskHome ? `${done}/6` : `${wd}/7`}</Text>
                 </View>
                 {cp.placementBand === null ? (
                   <Pressable onPress={() => nav.push({ name: isExam ? 'levelTest' : 'level' })} style={{ alignItems: 'center', marginBottom: 10 }}>
                     <Text style={{ color: C.text, fontWeight: '600', fontSize: 13.5 }}>{ko ? '이 코스 레벨을 아직 안 정했어요 · 레벨 정하기 →' : 'Level not set for this course yet · Set level →'}</Text>
                   </Pressable>
                 ) : null}
-                {cs.gate ? (
+                {hskHome ? (
+                  <CTA label={ko ? '오늘 공부 시작' : "Start today's study"} icon="play" onPress={startHsk} />
+                ) : cs.gate ? (
                   <CTA label={ko ? `시험 보기 · ${testTitle(cs.gate, s.tl!, nl, track === 'exam' ? 'exam' : 'conversation')}` : `Take the test · ${testTitle(cs.gate, s.tl!, nl, track === 'exam' ? 'exam' : 'conversation')}`} icon="school" onPress={() => nav.push({ name: 'dailyTest', id: cs.gate!.id })} />
                 ) : (
                   <CTA label={ko ? '오늘 공부 시작' : "Start today's study"} icon="play" onPress={() => nav.push(nx ? { name: 'day', id: nx.id } : { name: 'daily' })} />
                 )}
-                <Pressable onPress={() => nav.push({ name: 'daily' })} style={{ alignItems: 'center', marginTop: 6 }}>
-                  <Text style={{ color: C.coralText, fontWeight: '700', fontSize: 13.5 }}>{ko ? '전체 코스 보기' : 'See the whole course'}</Text>
-                </Pressable>
               </Card>
-              <View style={{ marginTop: 14 }}>
+              <View style={{ marginTop: 4 }}>
                 <HomeRoad p={pk} st={cs} nl={nl} />
               </View>
             </>
@@ -245,6 +264,7 @@ export function HomeScreen() {
 
 /* ---------- Chapter learning path ---------- */
 export function PathScreen() {
+  const displayName = useDisplayName();
   const { s } = useStore();
   const nav = useNav();
   const ins = useSafeAreaInsets();
@@ -261,7 +281,7 @@ export function PathScreen() {
               <Ionicons name="flame" size={15} color={C.orange} />
               <Text style={{ marginLeft: 4, color: '#9A5A2B', fontWeight: '500' }}>{s.streak}-day streak</Text>
             </View>
-            <Avatar name={s.name} />
+            <Avatar name={displayName} />
           </View>
         </LinearGradient>
         <Card style={{ marginHorizontal: 16, marginTop: -40, flexDirection: 'row', alignItems: 'flex-end', paddingBottom: 14 }}>
@@ -271,6 +291,7 @@ export function PathScreen() {
           <View style={{ flex: 1, paddingRight: 14, paddingTop: 14 }}>
             <Text style={{ color: C.coralText, fontSize: 14.5 }}>{lessonLabel(unit)}{unit?.week ? ` · Week ${unit.week}` : ''}</Text>
             <Text style={{ fontSize: 20, fontWeight: '700', color: C.text, marginTop: 2 }}>{L.chapterTitle}</Text>
+            {L.code === 'zh' ? <Text style={{ fontSize: 13, color: C.sub }}>{pinyinOf(L.chapterTitle)}</Text> : null}
             {unit ? <Text style={{ fontSize: 13, color: C.sub }}>{unit.title[nl]}</Text> : L.code !== 'en' ? <Text style={{ fontSize: 13, color: C.sub }}>{nl === 'ko' ? '카페에서 주문하기' : 'Ordering at a Café!'}</Text> : null}
             <View style={{ flexDirection: 'row', alignItems: 'center', marginTop: 8 }}>
               <Progress value={done / 6} style={{ flex: 1 }} />
@@ -302,6 +323,7 @@ export function PathScreen() {
 const ROW_H = 128; // vertical distance between nodes, as in the daily course map
 const MAP_TOP = 64; // room above the first node for the panda
 function PathMap({ done, sub, onOpen }: { done: number; sub: string[] | null; onOpen: (i: number) => void }) {
+  const { isAdmin } = useAuth(); // admins can open everything
   const [w, setW] = useState(0);
   const H = MAP_TOP + STEP_NAMES.length * ROW_H + 10;
   const pts = STEP_NAMES.map((_, i) => ({ x: w * (i % 2 ? 0.7 : 0.3), y: MAP_TOP + i * ROW_H + 38 }));
@@ -317,7 +339,7 @@ function PathMap({ done, sub, onOpen }: { done: number; sub: string[] | null; on
         </Svg>
       ) : null}
       {w ? STEP_NAMES.map((name, i) => {
-        const isDone = i < done, current = i === done, locked = i > done;
+        const isDone = i < done, current = i === done, locked = i > done && !isAdmin;
         return (
           <Tap key={i} onPress={locked ? undefined : () => onOpen(i)} style={{ position: 'absolute', top: pts[i].y - 42, left: pts[i].x - 75, width: 150, alignItems: 'center' }}>
             <WeekPulse on={current}>
@@ -344,6 +366,7 @@ const CARD = 158; // lesson card width + its side margins
 
 /* Exam track roadmap: chapters of 10 lessons per HSK level. Tap a chapter to jump to its first lesson. */
 function ChapterStrip({ units, u, ck }: { units: Unit[]; u: number; ck: string }) {
+  const { isAdmin } = useAuth(); // admins can open everything
   const { s, set } = useStore();
   const chapters = useMemo(() => buildChapters(units), [units]);
   const cur = chapterIndexOf(chapters, u);
@@ -352,7 +375,7 @@ function ChapterStrip({ units, u, ck }: { units: Unit[]; u: number; ck: string }
       {chapters.map((c, ci) => {
         let done = 0;
         for (let i = c.start; i < c.end; i++) if ((s.progress[`${ck}.${units[i].id}`] ?? 0) >= 6) done++;
-        const open = isOpen(units, c.start, ck, s);
+        const open = isOpen(units, c.start, ck, s, isAdmin);
         const on = ci === cur;
         return (
           <Tap key={c.key} onPress={() => { if (open) set({ unit: { ...s.unit, [ck]: c.start } }); }}>
@@ -368,6 +391,7 @@ function ChapterStrip({ units, u, ck }: { units: Unit[]; u: number; ck: string }
 }
 
 function LessonPicker({ units, u, ck }: { units: Unit[]; u: number; ck: string }) {
+  const { isAdmin } = useAuth(); // admins can open everything
   const { s, set } = useStore();
   const nav = useNav();
   const nl = s.nl ?? 'en';
@@ -421,7 +445,7 @@ function LessonPicker({ units, u, ck }: { units: Unit[]; u: number; ck: string }
         {units.map((x, i) => {
           const on = i === u;
           const finished = (s.progress[prefix + x.id] ?? 0) >= 6;
-          const locked = !isOpen(units, i, ck, s);
+          const locked = !isOpen(units, i, ck, s, isAdmin);
           return (
             <Tap key={i} onPress={() => (locked ? setAsk(i) : (setAsk(null), set({ unit: { ...s.unit, [ck]: i } })))} style={{ marginHorizontal: 4 }}>
               <View style={{ width: 150, padding: 12, borderRadius: 16, backgroundColor: on ? C.coral : '#fff', borderWidth: 1, borderColor: on ? C.coral : ask === i ? C.coralText : C.line, opacity: (x.soon || locked) && !on ? 0.6 : 1, ...shadow }}>
@@ -431,6 +455,7 @@ function LessonPicker({ units, u, ck }: { units: Unit[]; u: number; ck: string }
                   {locked ? <Ionicons name="lock-closed" size={14} color={C.muted} /> : x.soon ? <Ionicons name="time-outline" size={15} color={on ? '#fff' : C.muted} /> : null}
                 </View>
                 <Text numberOfLines={1} style={{ fontSize: 17, fontWeight: '800', color: on ? '#fff' : C.text, marginTop: 4 }}>{x.chapterTitle}</Text>
+                {ck.startsWith('zh') ? <Text numberOfLines={1} style={{ fontSize: 11.5, color: on ? '#FFEDE8' : C.sub }}>{pinyinOf(x.chapterTitle)}</Text> : null}
                 <Text numberOfLines={2} style={{ fontSize: 12, color: on ? '#FFEDE8' : C.sub, marginTop: 2 }}>{x.title[nl]}</Text>
               </View>
             </Tap>
@@ -530,12 +555,13 @@ function WordRow({ L, w }: { L: Lang; w: number }) {
 
 /* ---------- Tryout tab (mock exams) ---------- */
 export function TryoutScreen() {
+  const { isAdmin } = useAuth(); // admins can open everything
   const { s } = useStore();
   const nav = useNav();
   const nl = s.nl ?? 'en';
   const { L, done } = useCourse();
   // The mock test uses this lesson's words and sentences, so it opens once the lesson (6 steps) is finished.
-  const ready = done >= 6;
+  const ready = isAdmin || done >= 6;
   return (
     <Screen>
       <ScrollView contentContainerStyle={{ padding: 20, paddingBottom: 30 }}>
@@ -580,6 +606,9 @@ function Row({ label, value, onPress }: { label: string; value: string; onPress?
 }
 
 export function ProfileScreen() {
+  const displayName = useDisplayName();
+  const [editName, setEditName] = useState<string | null>(null); // the name being typed
+  const saveName = () => { if (editName?.trim()) set({ name: editName.trim() }); setEditName(null); };
   const { s, set, reset } = useStore();
   const nav = useNav();
   const nl = s.nl ?? 'en';
@@ -596,7 +625,7 @@ export function ProfileScreen() {
       <ScrollView contentContainerStyle={{ padding: 20, paddingBottom: 30 }}>
         <View style={{ alignItems: 'center' }}>
           <View style={[{ width: 130, height: 130, borderRadius: 65, backgroundColor: L.tint, alignItems: 'center', justifyContent: 'flex-end', overflow: 'visible' }, shadow]}><Mascot k={L.img.peek} width={150} style={{ marginBottom: -2 }} /></View>
-          <Text style={{ fontSize: 24, fontWeight: '800', color: C.text, marginTop: 12 }}>{s.name || 'Kris'}</Text>
+          <Text style={{ fontSize: 24, fontWeight: '800', color: C.text, marginTop: 12 }}>{displayName}</Text>
           <View style={{ flexDirection: 'row', alignItems: 'center', marginTop: 4 }}><Flag k={L.img.flag} h={14} /><Text style={{ color: C.sub, marginLeft: 6 }}>{L.country} · {L.mascot[nl]} · {s.level ?? 'A1'}</Text></View>
         </View>
         <View style={{ flexDirection: 'row', marginTop: 18 }}>
@@ -609,6 +638,12 @@ export function ProfileScreen() {
           ))}
         </View>
         <Card style={{ marginTop: 16, paddingHorizontal: 16 }}>
+          {editName === null ? (
+            <Row label={nl === 'ko' ? '이름' : 'Name'} value={displayName} onPress={() => setEditName(displayName)} />
+          ) : (
+            <TextInput value={editName} onChangeText={setEditName} autoFocus selectTextOnFocus returnKeyType="done" onSubmitEditing={saveName} onBlur={saveName} maxLength={20}
+              style={{ paddingVertical: 14, fontSize: 15, color: C.text, borderBottomWidth: 1, borderBottomColor: C.coral }} />
+          )}
           <Row label={tr('iSpeak', nl)} value={nl === 'ko' ? '한국어' : 'English'} onPress={() => set({ nl: nl === 'ko' ? 'en' : 'ko', tl: nl === 'ko' && s.tl === 'en' ? 'zh' : s.tl })} />
           <Row label={tr('learning', nl)} value={L.country} />
           <Row label={nl === 'ko' ? '효과음' : 'Sound effects'} value={s.sound ? (nl === 'ko' ? '켜짐' : 'On') : (nl === 'ko' ? '꺼짐' : 'Off')} onPress={() => { const on = !s.sound; set({ sound: on }); playSfx('correct', on); }} />

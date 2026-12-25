@@ -7,6 +7,7 @@ import { Nav, NavCtx, Route } from './src/nav';
 import { LoginScreen } from './src/screens/Login';
 import { DailyCourseScreen, DailyDayScreen, DailyReviewScreen, DailySkipScreen, DailyTestScreen } from './src/screens/Daily';
 import { CompleteScreen, LessonScreen } from './src/screens/Lesson';
+import { DramaGroupScreen, DramaSceneScreen, DramaScreen } from './src/screens/Drama';
 import { HomeScreen, PathScreen, ProfileScreen, ReviewScreen, TryoutScreen } from './src/screens/Main';
 import { ExamScreen, GoalScreen, LanguageScreen, LevelScreen, LevelTestScreen, NativeScreen } from './src/screens/Onboarding';
 import { StoreProvider, isPlaced, useStore } from './src/store';
@@ -65,11 +66,13 @@ function Router() {
     case 'dailySkip': screen = <DailySkipScreen key={r.week} week={r.week} />; break;
     case 'dailyTest': screen = <DailyTestScreen key={r.id} id={r.id} />; break;
     case 'dailyReview': screen = <DailyReviewScreen />; break;
+    case 'dramaGroup': screen = <DramaGroupScreen key={r.group} group={r.group} />; break;
+    case 'drama': screen = <DramaSceneScreen key={r.id} id={r.id} />; break;
     case 'lesson': screen = <LessonScreen key={`${r.step}-${r.mode}-${r.target}`} step={r.step} mode={r.mode} target={r.target} />; break;
     case 'complete': screen = <CompleteScreen xp={r.xp} acc={r.acc} step={r.step} mode={r.mode} />; break;
     case 'tabs':
       if (needsLevel) { screen = <LanguageScreen />; break; }
-      screen = r.tab === 'review' ? <ReviewScreen /> : r.tab === 'tryout' ? <TryoutScreen /> : r.tab === 'profile' ? <ProfileScreen /> : <HomeScreen />;
+      screen = r.tab === 'review' ? <ReviewScreen /> : r.tab === 'drama' ? <DramaScreen /> : r.tab === 'tryout' ? <TryoutScreen /> : r.tab === 'profile' ? <ProfileScreen /> : <HomeScreen />;
       break;
   }
   return <NavCtx.Provider value={nav}><View style={{ flex: 1 }}>{screen}<ToastHost /></View></NavCtx.Provider>;

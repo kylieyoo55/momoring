@@ -21,7 +21,7 @@ const N = (t: string, en: string, ko: string) => ({ t, m: g(en, ko) });
 export const HSK1X: Lesson[] = [
   /* 1 · 一 一点儿 七 三 上 上午 */
   {
-    week: 1, title: g('Numbers and morning', '숫자와 오전'), chapterTitle: '一',
+    week: 1, title: g('Counting', '숫자 세기'), chapterTitle: '一',
     words: [
       W('一', 'yī', 'one', '일', pos.num), W('一点儿', 'yìdiǎnr', 'a little', '조금', pos.adv),
       W('七', 'qī', 'seven', '칠', pos.num), W('三', 'sān', 'three', '삼', pos.num),
@@ -39,7 +39,7 @@ export const HSK1X: Lesson[] = [
 
   /* 2 · 下 下午 下雨 东西 个 中午 */
   {
-    week: 2, title: g('Afternoon, rain and things', '오후, 비, 물건'), chapterTitle: '下午',
+    week: 2, title: g('A rainy afternoon', '비 오는 오후'), chapterTitle: '下午',
     words: [
       W('下', 'xià', 'down; below', '아래', pos.prep), W('下午', 'xiàwǔ', 'afternoon', '오후'),
       W('下雨', 'xiàyǔ', 'rain', '비가 오다', pos.verb), W('东西', 'dōngxi', 'thing', '물건'),
@@ -57,7 +57,7 @@ export const HSK1X: Lesson[] = [
 
   /* 3 · 九 书 买 了 二 五 */
   {
-    week: 3, title: g('Nine, books and buying', '아홉, 책, 사다'), chapterTitle: '九',
+    week: 3, title: g('Buying books', '책 사기'), chapterTitle: '九',
     words: [
       W('九', 'jiǔ', 'nine', '구', pos.num), W('书', 'shū', 'book', '책'),
       W('买', 'mǎi', 'buy', '사다', pos.verb), W('了', 'le', 'particle for completed action', '~했다(완료)', pos.part),
@@ -75,7 +75,7 @@ export const HSK1X: Lesson[] = [
 
   /* 4 · 些 人 今天 他 会 住 */
   {
-    week: 4, title: g('Some people and today', '몇몇 사람과 오늘'), chapterTitle: '些',
+    week: 4, title: g('How many today?', '오늘 몇 명?'), chapterTitle: '些',
     words: [
       W('些', 'xiē', 'some', '몇, 약간', pos.mw), W('人', 'rén', 'person', '사람'),
       W('今天', 'jīntiān', 'today', '오늘'), W('他', 'tā', 'he; him', '그, 그를', pos.pron),
@@ -93,7 +93,7 @@ export const HSK1X: Lesson[] = [
 
   /* 5 · 儿子 先生 八 六 冷 出租车 */
   {
-    week: 5, title: g('Son, Mr. and taxi', '아들, 선생님, 택시'), chapterTitle: '儿子',
+    week: 5, title: g('Taking a taxi', '택시 타기'), chapterTitle: '儿子',
     words: [
       W('儿子', 'érzi', 'son', '아들'), W('先生', 'xiānsheng', 'Mr.; husband', '~씨, 남편'),
       W('八', 'bā', 'eight', '팔', pos.num), W('六', 'liù', 'six', '육', pos.num),
@@ -111,7 +111,7 @@ export const HSK1X: Lesson[] = [
 
   /* 6 · 分钟 前面 北京 医生 医院 十 */
   {
-    week: 6, title: g('Minutes, front and hospital', '분, 앞, 병원'), chapterTitle: '分钟',
+    week: 6, title: g('At the hospital', '병원 앞에서'), chapterTitle: '分钟',
     words: [
       W('分钟', 'fēnzhōng', 'minute', '분'), W('前面', 'qiánmian', 'front', '앞쪽'),
       W('北京', 'Běijīng', 'Beijing', '베이징'), W('医生', 'yīshēng', 'doctor', '의사'),
@@ -129,7 +129,7 @@ export const HSK1X: Lesson[] = [
 
   /* 7 · 去 叫 号 吃 后面 吗 */
   {
-    week: 7, title: g('Go, call and eat', '가다, 부르다, 먹다'), chapterTitle: '去',
+    week: 7, title: g('Going to eat', '밥 먹으러 가기'), chapterTitle: '去',
     words: [
       W('去', 'qù', 'go', '가다', pos.verb), W('叫', 'jiào', 'be called; call', '부르다, ~라고 부르다', pos.verb),
       W('号', 'hào', 'number', '번호'), W('吃', 'chī', 'eat', '먹다', pos.verb),
@@ -147,7 +147,7 @@ export const HSK1X: Lesson[] = [
 
   /* 8 · 听 和 哪儿 商店 喂 喜欢 */
   {
-    week: 8, title: g('Listen, and and where', '듣다, 그리고, 어디'), chapterTitle: '听',
+    week: 8, title: g('Where is it?', '어디예요?'), chapterTitle: '听',
     words: [
       W('听', 'tīng', 'listen', '듣다', pos.verb), W('和', 'hé', 'and', '과, 와', pos.prep),
       W('哪儿', 'nǎr', 'where', '어디', pos.q), W('商店', 'shāngdiàn', 'shop', '상점'),
@@ -165,7 +165,7 @@ export const HSK1X: Lesson[] = [
 
   /* 9 · 喝 四 回 在 坐 块 */
   {
-    week: 9, title: g('Drink, four and sit', '마시다, 넷, 앉다'), chapterTitle: '喝',
+    week: 9, title: g('Sit and drink', '앉아서 마시기'), chapterTitle: '喝',
     words: [
       W('喝', 'hē', 'drink', '마시다', pos.verb), W('四', 'sì', 'four', '사', pos.num),
       W('回', 'huí', 'return', '돌아가다', pos.verb), W('在', 'zài', 'be at; at', '~에 있다', pos.verb),
@@ -183,7 +183,7 @@ export const HSK1X: Lesson[] = [
 
   /* 10 · 多 多少 大 天气 太 女儿 */
   {
-    week: 10, title: g('Many, big and weather', '많다, 크다, 날씨'), chapterTitle: '多',
+    week: 10, title: g('The weather', '날씨 말하기'), chapterTitle: '多',
     words: [
       W('多', 'duō', 'many; much', '많다', pos.adj), W('多少', 'duōshao', 'how many; how much', '얼마나', pos.q),
       W('大', 'dà', 'big', '크다', pos.adj), W('天气', 'tiānqì', 'weather', '날씨'),
@@ -201,7 +201,7 @@ export const HSK1X: Lesson[] = [
 
   /* 11 · 她 妈妈 字 学习 学校 小姐 */
   {
-    week: 11, title: g('She, mum and study', '그녀, 엄마, 공부'), chapterTitle: '她',
+    week: 11, title: g('Studying with Mum', '엄마와 공부'), chapterTitle: '她',
     words: [
       W('她', 'tā', 'she; her', '그녀', pos.pron), W('妈妈', 'māma', 'mum', '엄마'),
       W('字', 'zì', 'character', '글자'), W('学习', 'xuéxí', 'study', '공부하다', pos.verb),
@@ -219,7 +219,7 @@ export const HSK1X: Lesson[] = [
 
   /* 12 · 少 工作 年 开 很 怎么 */
   {
-    week: 12, title: g('Few, work and year', '적다, 일, 해'), chapterTitle: '少',
+    week: 12, title: g('Work and years', '일과 나이'), chapterTitle: '少',
     words: [
       W('少', 'shǎo', 'few; less', '적다', pos.adj), W('工作', 'gōngzuò', 'work', '일하다, 일'),
       W('年', 'nián', 'year', '년'), W('开', 'kāi', 'open; drive', '열다, 운전하다', pos.verb),
@@ -237,7 +237,7 @@ export const HSK1X: Lesson[] = [
 
   /* 13 · 怎么样 想 我 我们 打电话 时候 */
   {
-    week: 13, title: g('How about, want and phone', '어때, 생각하다, 전화'), chapterTitle: '怎么样',
+    week: 13, title: g('Phone calls', '전화하기'), chapterTitle: '怎么样',
     words: [
       W('怎么样', 'zěnmeyàng', 'how is it', '어떻습니까', pos.q), W('想', 'xiǎng', 'want; think', '~하고 싶다, 생각하다', pos.verb),
       W('我', 'wǒ', 'I; me', '나', pos.pron), W('我们', 'wǒmen', 'we; us', '우리', pos.pron),
@@ -255,7 +255,7 @@ export const HSK1X: Lesson[] = [
 
   /* 14 · 明天 星期 昨天 是 月 有 */
   {
-    week: 14, title: g('Tomorrow, week and yesterday', '내일, 요일, 어제'), chapterTitle: '明天',
+    week: 14, title: g('Days of the week', '요일과 내일'), chapterTitle: '明天',
     words: [
       W('明天', 'míngtiān', 'tomorrow', '내일'), W('星期', 'xīngqī', 'week; weekday', '요일, 주'),
       W('昨天', 'zuótiān', 'yesterday', '어제'), W('是', 'shì', 'to be', '~이다', pos.verb),
@@ -273,7 +273,7 @@ export const HSK1X: Lesson[] = [
 
   /* 15 · 本 来 杯子 桌子 椅子 水 */
   {
-    week: 15, title: g('Books, cups and furniture', '책, 컵, 가구'), chapterTitle: '本',
+    week: 15, title: g('On the desk', '책상 위 물건'), chapterTitle: '本',
     words: [
       W('本', 'běn', 'measure word for books', '권', pos.mw), W('来', 'lái', 'come', '오다', pos.verb),
       W('杯子', 'bēizi', 'cup', '컵'), W('桌子', 'zhuōzi', 'table', '책상, 탁자'),
@@ -291,7 +291,7 @@ export const HSK1X: Lesson[] = [
 
   /* 16 · 水果 没有 漂亮 点 热 爱 */
   {
-    week: 16, title: g('Fruit, not have and hot', '과일, 없다, 덥다'), chapterTitle: '水果',
+    week: 16, title: g('The fruit shop', '과일 가게'), chapterTitle: '水果',
     words: [
       W('水果', 'shuǐguǒ', 'fruit', '과일'), W('没有', 'méiyǒu', 'do not have', '없다'),
       W('漂亮', 'piàoliang', 'beautiful', '예쁘다', pos.adj), W('点', 'diǎn', 'o\'clock; a little', '시, 조금', pos.mw),
@@ -309,7 +309,7 @@ export const HSK1X: Lesson[] = [
 
   /* 17 · 爸爸 狗 猫 现在 电影 电脑 */
   {
-    week: 17, title: g('Dad, pets and films', '아빠, 반려동물, 영화'), chapterTitle: '爸爸',
+    week: 17, title: g('Movies with Dad', '아빠와 영화'), chapterTitle: '爸爸',
     words: [
       W('爸爸', 'bàba', 'dad', '아빠'), W('狗', 'gǒu', 'dog', '개'),
       W('猫', 'māo', 'cat', '고양이'), W('现在', 'xiànzài', 'now', '지금'),
@@ -327,7 +327,7 @@ export const HSK1X: Lesson[] = [
 
   /* 18 · 电视 的 看 看见 睡觉 米饭 */
   {
-    week: 18, title: g('TV, of and sleep', 'TV, ~의, 자다'), chapterTitle: '电视',
+    week: 18, title: g('TV and sleep', 'TV와 잠'), chapterTitle: '电视',
     words: [
       W('电视', 'diànshì', 'television', 'TV'), W('的', 'de', 'possessive particle', '~의', pos.part),
       W('看', 'kàn', 'look at; watch', '보다', pos.verb), W('看见', 'kànjiàn', 'see', '보이다', pos.verb),
@@ -345,7 +345,7 @@ export const HSK1X: Lesson[] = [
 
   /* 19 · 能 苹果 茶 菜 衣服 认识 */
   {
-    week: 19, title: g('Can, apple and clothes', '할 수 있다, 사과, 옷'), chapterTitle: '能',
+    week: 19, title: g('Clothes and apples', '옷과 사과'), chapterTitle: '能',
     words: [
       W('能', 'néng', 'can; be able to', '~할 수 있다', pos.verb), W('苹果', 'píngguǒ', 'apple', '사과'),
       W('茶', 'chá', 'tea', '차'), W('菜', 'cài', 'dish; vegetable', '요리, 채소'),
@@ -363,7 +363,7 @@ export const HSK1X: Lesson[] = [
 
   /* 20 · 请 这 那 都 里 钱 */
   {
-    week: 20, title: g('Please, this and money', '부탁, 이것, 돈'), chapterTitle: '请',
+    week: 20, title: g('Money and requests', '돈과 부탁'), chapterTitle: '请',
     words: [
       W('请', 'qǐng', 'please', '부디, 청하다', pos.verb), W('这', 'zhè', 'this', '이', pos.pron),
       W('那', 'nà', 'that', '저, 그', pos.pron), W('都', 'dōu', 'all', '모두', pos.adv),
@@ -381,7 +381,7 @@ export const HSK1X: Lesson[] = [
 
   /* 21 · 飞机 饭店 高兴 */
   {
-    week: 21, title: g('Plane, hotel and happy', '비행기, 호텔, 기쁘다'), chapterTitle: '飞机',
+    week: 21, title: g('Plane and hotel', '비행기와 호텔'), chapterTitle: '飞机',
     words: [
       W('飞机', 'fēijī', 'airplane', '비행기'), W('饭店', 'fàndiàn', 'hotel; restaurant', '호텔, 식당'),
       W('高兴', 'gāoxìng', 'happy', '기쁘다', pos.adj),

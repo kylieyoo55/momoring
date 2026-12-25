@@ -19,7 +19,7 @@ const N = (t: string, en: string, ko: string) => ({ t, m: g(en, ko) });
 const speak = (tokens: string[], r: string, en: string, ko: string): Speak => ({ tokens, r, m: g(en, ko), sep: '' });
 
 export const HSK6N: Lesson[] = [
-  /* 131 */ { week: 131, title: g('Subject, science popularization, tasty, pitiful, long for, feasible', '과목, 과학 대중화, 맛있는, 불쌍한, 갈망하다, 실행 가능한'), chapterTitle: '科目',
+  /* 131 */ { week: 131, title: g('Popular science', '과학 대중화'), chapterTitle: '科目',
     words: [W('科目', 'kēmù', 'academic subject', '과목'), W('科普', 'kēpǔ', 'to popularize science', '과학 대중화', pos.verb), W('可口', 'kěkǒu', 'tasty; delicious', '맛있는', pos.adj), W('可怜', 'kělián', 'pitiful', '불쌍한', pos.adj), W('渴望', 'kěwàng', 'to long for', '갈망하다', pos.verb), W('可行', 'kěxíng', 'feasible', '실행 가능한', pos.adj)],
     listen: [P('数学是我最喜欢的科目。', 'Shùxué shì wǒ zuì xǐhuan de kēmù.', 'Math is my favorite subject.', '수학은 제가 가장 좋아하는 과목이에요.'), P('这个方案可行吗？', 'Zhège fāng’àn kěxíng ma?', 'Is this plan feasible?', '이 방안은 실행 가능한가요?')],
     builds: [build('This food is very tasty.', '이 음식은 아주 맛있어요.', ['这道菜', '很', '可口', '。'], ['科普', '可怜'])],
@@ -29,7 +29,7 @@ export const HSK6N: Lesson[] = [
     q: g('What does B long to do?', 'B는 무엇을 하고 싶어 하나요?'),
     speaks: [speak(['这个想法很可行。'], 'Zhège xiǎngfǎ hěn kěxíng.', 'This idea is very feasible.', '이 생각은 실행 가능해요.')], notes: [{ h: g('Key words', '핵심 단어'), items: [N('科目', 'academic subject', '과목'), N('科普', 'to popularize science', '과학 대중화'), N('可口', 'tasty; delicious', '맛있는'), N('可怜', 'pitiful', '불쌍한'), N('渴望', 'to long for', '갈망하다'), N('可行', 'feasible', '실행 가능한')] }] },
 
-  /* 132 */ { week: 132, title: g('Passenger bus, research topic, willing, fear, vacant land, free time', '버스, 과제, 기꺼이 하다, 두려움, 빈터, 한가한 시간'), chapterTitle: '客车',
+  /* 132 */ { week: 132, title: g('An empty bus', '한가한 버스'), chapterTitle: '客车',
     words: [W('客车', 'kèchē', 'passenger bus', '버스'), W('课题', 'kètí', 'research topic', '과제'), W('肯', 'kěn', 'to be willing to', '기꺼이 하다', pos.verb), W('恐惧', 'kǒngjù', 'fear', '두려움', pos.noun), W('空地', 'kòngdì', 'vacant land', '빈터'), W('空闲', 'kòngxián', 'free time', '한가한', pos.adj)],
     listen: [P('这辆客车去机场。', 'Zhè liàng kèchē qù jīchǎng.', 'This bus goes to the airport.', '이 버스는 공항에 가요.'), P('他肯帮我。', 'Tā kěn bāng wǒ.', 'He is willing to help me.', '그는 기꺼이 나를 도와줘요.')],
     builds: [build('This research topic is very important.', '이 연구 과제는 아주 중요해요.', ['这个', '课题', '很', '重要', '。'], ['空地', '恐惧'])],
@@ -39,7 +39,7 @@ export const HSK6N: Lesson[] = [
     q: g('What will be built on the vacant land?', '빈터에는 무엇을 지을 예정인가요?'),
     speaks: [speak(['我不肯放弃这个课题。'], 'Wǒ bù kěn fàngqì zhège kètí.', 'I am not willing to give up this topic.', '이 과제를 포기하고 싶지 않아요.')], notes: [{ h: g('Key words', '핵심 단어'), items: [N('客车', 'passenger bus', '버스'), N('课题', 'research topic', '과제'), N('肯', 'to be willing to', '기꺼이 하다'), N('恐惧', 'fear', '두려움'), N('空地', 'vacant land', '빈터'), N('空闲', 'free time', '한가한')] }] },
 
-  /* 133 */ { week: 133, title: g('Texture, slogan, oral cavity, verbal, fasten, dull', '식감, 구호, 구강, 구두의, 채우다, 지루한'), chapterTitle: '口感',
+  /* 133 */ { week: 133, title: g('Slogans and texture', '구호와 식감'), chapterTitle: '口感',
     words: [W('口感', 'kǒugǎn', 'mouthfeel; texture', '식감'), W('口号', 'kǒuhào', 'slogan', '구호'), W('口腔', 'kǒuqiāng', 'oral cavity', '구강'), W('口头', 'kǒutóu', 'oral; verbal', '구두의', pos.adj), W('扣', 'kòu', 'to fasten', '채우다', pos.verb), W('枯燥', 'kūzào', 'dull', '지루한', pos.adj)],
     listen: [P('这块饼的口感很好。', 'Zhè kuài bǐng de kǒugǎn hěn hǎo.', 'The texture of this cake is very good.', '이 빵은 식감이 아주 좋아요.'), P('大家在喊口号。', 'Dàjiā zài hǎn kǒuhào.', 'Everyone is shouting slogans.', '모두 구호를 외치고 있어요.')],
     builds: [build('Please fasten your seat belt.', '안전벨트를 채워 주세요.', ['请', '扣好', '安全带', '。'], ['口腔', '枯燥'])],
@@ -49,7 +49,7 @@ export const HSK6N: Lesson[] = [
     q: g('What did they change?', '무엇을 바꿨나요?'),
     speaks: [speak(['请把扣子扣好。'], 'Qǐng bǎ kòuzi kòu hǎo.', 'Please fasten your buttons.', '단추를 잘 채워 주세요.')], notes: [{ h: g('Key words', '핵심 단어'), items: [N('口感', 'mouthfeel; texture', '식감'), N('口号', 'slogan', '구호'), N('口腔', 'oral cavity', '구강'), N('口头', 'oral; verbal', '구두의'), N('扣', 'to fasten', '채우다'), N('枯燥', 'dull', '지루한')] }] },
 
-  /* 134 */ { week: 134, title: g('Cool, praise, praise, exaggerated, accountant, quick', '멋진, 칭찬하다, 칭찬하다, 과장된, 회계사, 신속한'), chapterTitle: '酷',
+  /* 134 */ { week: 134, title: g('Praising the accountant', '회계사 칭찬'), chapterTitle: '酷',
     words: [W('酷', 'kù', 'cool', '멋진', pos.adj), W('夸', 'kuā', 'to praise', '칭찬하다', pos.verb), W('夸奖', 'kuājiǎng', 'to praise', '칭찬하다', pos.verb), W('夸张', 'kuāzhāng', 'exaggerated', '과장된', pos.adj), W('会计', 'kuàijì', 'accountant', '회계사'), W('快捷', 'kuàijié', 'quick', '신속한', pos.adj)],
     listen: [P('这个设计很酷。', 'Zhège shèjì hěn kù.', 'This design is very cool.', '이 디자인은 아주 멋져요.'), P('老师夸奖了他的作业。', 'Lǎoshī kuājiǎng le tā de zuòyè.', 'The teacher praised his homework.', '선생님이 그의 숙제를 칭찬했어요.')],
     builds: [build('Our service is very fast.', '우리 서비스는 아주 신속해요.', ['我们的', '服务', '很', '快捷', '。'], ['会计', '夸张'])],
@@ -59,7 +59,7 @@ export const HSK6N: Lesson[] = [
     q: g('What did the accountant say?', '회계사는 무엇이라고 말했나요?'),
     speaks: [speak(['你的方法很快捷。'], 'Nǐ de fāngfǎ hěn kuàijié.', 'Your method is very quick.', '당신의 방법은 아주 빨라요.')], notes: [{ h: g('Key words', '핵심 단어'), items: [N('酷', 'cool', '멋진'), N('夸', 'to praise', '칭찬하다'), N('夸奖', 'to praise', '칭찬하다'), N('夸张', 'exaggerated', '과장된'), N('会计', 'accountant', '회계사'), N('快捷', 'quick', '신속한')] }] },
 
-  /* 135 */ { week: 135, title: g('Sum of money, style, run a deficit, trouble, expand, leave out', '금액, 스타일, 적자가 나다, 곤란하게 하다, 확장하다, 빠뜨리다'), chapterTitle: '款',
+  /* 135 */ { week: 135, title: g('Losses and growth', '적자와 확장'), chapterTitle: '款',
     words: [W('款', 'kuǎn', 'sum of money; style', '금액', pos.mw), W('款式', 'kuǎnshì', 'style; design', '스타일'), W('亏损', 'kuīsǔn', 'to run a deficit', '적자가 나다', pos.verb), W('困扰', 'kùnrǎo', 'to trouble', '곤란하게 하다', pos.verb), W('扩展', 'kuòzhǎn', 'to expand', '확장하다', pos.verb), W('落', 'là', 'to leave out', '빠뜨리다', pos.verb)],
     listen: [P('这一款衣服很流行。', 'Zhè yì kuǎn yīfu hěn liúxíng.', 'This style of clothing is very popular.', '이 스타일 옷은 아주 유행이에요.'), P('公司去年亏损了。', 'Gōngsī qùnián kuīsǔn le.', 'The company ran a deficit last year.', '회사는 작년에 적자를 봤어요.')],
     builds: [build('The company plans to expand its business.', '회사는 사업을 확장할 계획이에요.', ['公司', '计划', '扩展', '业务', '。'], ['款式', '落'])],
@@ -69,7 +69,7 @@ export const HSK6N: Lesson[] = [
     q: g('What is troubling them?', '무엇이 그들을 괴롭히나요?'),
     speaks: [speak(['这一款商品很热门。'], 'Zhè yì kuǎn shāngpǐn hěn rèmén.', 'This product is very popular.', '이 상품은 아주 인기가 많아요.')], notes: [{ h: g('Key words', '핵심 단어'), items: [N('款', 'sum of money; style', '금액'), N('款式', 'style; design', '스타일'), N('亏损', 'to run a deficit', '적자가 나다'), N('困扰', 'to trouble', '곤란하게 하다'), N('扩展', 'to expand', '확장하다'), N('落', 'to leave out', '빠뜨리다')] }] },
 
-  /* 136 */ { week: 136, title: g('Chili, particle, arrive, dealings, blame, block', '고추, 어기사, 도래하다, 왕래하다, 탓하다, 막다'), chapterTitle: '辣椒',
+  /* 136 */ { week: 136, title: g('Chillies and visits', '고추와 왕래'), chapterTitle: '辣椒',
     words: [W('辣椒', 'làjiāo', 'hot pepper; chili', '고추'), W('啦', 'la', 'sentence-ending particle showing excitement', '어기사', pos.interj), W('来临', 'láilín', 'to arrive; to approach', '도래하다', pos.verb), W('来往', 'láiwǎng', 'to come and go; to have dealings', '왕래하다', pos.verb), W('赖', 'lài', 'to blame', '탓하다', pos.verb), W('拦', 'lán', 'to block', '막다', pos.verb)],
     listen: [P('这道菜加了很多辣椒。', 'Zhè dào cài jiā le hěn duō làjiāo.', 'This dish has a lot of chili.', '이 요리에는 고추가 많이 들어갔어요.'), P('春天来临了！', 'Chūntiān láilín le!', 'Spring has arrived!', '봄이 왔어요!')],
     builds: [build('Do not block the road.', '길을 막지 마세요.', ['不要', '拦', '在', '路上', '。'], ['赖', '辣椒'])],
@@ -79,7 +79,7 @@ export const HSK6N: Lesson[] = [
     q: g('What is coming?', '무엇이 다가오고 있나요?'),
     speaks: [speak(['请别拦着我。'], 'Qǐng bié lán zhe wǒ.', 'Please do not block me.', '저를 막지 마세요.')], notes: [{ h: g('Key words', '핵심 단어'), items: [N('辣椒', 'hot pepper; chili', '고추'), N('啦', 'sentence-ending particle showing excitement', '어기사'), N('来临', 'to arrive; to approach', '도래하다'), N('来往', 'to come and go; to have dealings', '왕래하다'), N('赖', 'to blame', '탓하다'), N('拦', 'to block', '막다')] }] },
 
-  /* 137 */ { week: 137, title: g('Fence, orchid, rotten, wolf, read aloud, prison', '울타리, 난초, 썩은, 늑대, 낭독하다, 감옥'), chapterTitle: '栏',
+  /* 137 */ { week: 137, title: g('Orchid and wolf', '난초와 늑대'), chapterTitle: '栏',
     words: [W('栏', 'lán', 'fence; railing', '울타리'), W('兰花', 'lánhuā', 'orchid', '난초'), W('烂', 'làn', 'rotten', '썩은', pos.adj), W('狼', 'láng', 'wolf', '늑대'), W('朗读', 'lǎngdú', 'to read aloud', '낭독하다', pos.verb), W('牢', 'láo', 'prison', '감옥')],
     listen: [P('请不要翻越栏杆。', 'Qǐng bú yào fānyuè lángān.', 'Please do not climb over the railing.', '난간을 넘지 마세요.'), P('老师让我们朗读课文。', 'Lǎoshī ràng wǒmen lǎngdú kèwén.', 'The teacher asked us to read the text aloud.', '선생님이 우리에게 본문을 낭독하라고 했어요.')],
     builds: [build('Please read the passage aloud.', '지문을 소리 내어 읽어 주세요.', ['请', '朗读', '这段', '文字', '。'], ['狼', '牢'])],
@@ -89,7 +89,7 @@ export const HSK6N: Lesson[] = [
     q: g('Which orchid has rotted?', '어느 난초가 썩었나요?'),
     speaks: [speak(['这块肉已经烂了。'], 'Zhè kuài ròu yǐjīng làn le.', 'This piece of meat has already gone bad.', '이 고기는 이미 상했어요.')], notes: [{ h: g('Key words', '핵심 단어'), items: [N('栏', 'fence; railing', '울타리'), N('兰花', 'orchid', '난초'), N('烂', 'rotten', '썩은'), N('狼', 'wolf', '늑대'), N('朗读', 'to read aloud', '낭독하다'), N('牢', 'prison', '감옥')] }] },
 
-  /* 138 */ { week: 138, title: g('Labor force, honest, rat, elderly lady, be happy to, thunder', '노동력, 성실한, 쥐, 할머니, 기꺼이 ~하다, 천둥'), chapterTitle: '劳动力',
+  /* 138 */ { week: 138, title: g('Granny and the mouse', '쥐와 할머니'), chapterTitle: '劳动力',
     words: [W('劳动力', 'láodònglì', 'labor force', '노동력'), W('老实', 'lǎoshi', 'honest; sincere', '성실한', pos.adj), W('老鼠', 'lǎoshǔ', 'rat; mouse', '쥐'), W('老太太', 'lǎotàitai', 'elderly lady', '할머니'), W('乐于', 'lèyú', 'to be happy to', '기꺼이 ~하다', pos.verb), W('雷', 'léi', 'thunder', '천둥')],
     listen: [P('村里缺少劳动力。', 'Cūn lǐ quēshǎo láodònglì.', 'The village lacks labor.', '마을에는 노동력이 부족해요.'), P('远处传来了雷声。', 'Yuǎnchù chuán lái le léishēng.', 'Thunder rumbled in the distance.', '멀리서 천둥소리가 들려와요.')],
     builds: [build('The old lady is very honest.', '그 할머니는 아주 성실해요.', ['那位', '老太太', '很', '老实', '。'], ['老鼠', '雷'])],
@@ -99,7 +99,7 @@ export const HSK6N: Lesson[] = [
     q: g('Where did the rats run?', '쥐들은 어디로 뛰어갔나요?'),
     speaks: [speak(['我乐于帮助大家。'], 'Wǒ lèyú bāngzhù dàjiā.', 'I am happy to help everyone.', '저는 기꺼이 모두를 도와요.')], notes: [{ h: g('Key words', '핵심 단어'), items: [N('劳动力', 'labor force', '노동력'), N('老实', 'honest; sincere', '성실한'), N('老鼠', 'rat; mouse', '쥐'), N('老太太', 'elderly lady', '할머니'), N('乐于', 'to be happy to', '기꺼이 ~하다'), N('雷', 'thunder', '천둥')] }] },
 
-  /* 139 */ { week: 139, title: g('Category, reason, personal finance, sciences, philosophy, rational', '범주, 이치, 재테크하다, 이과, 이념, 이성적인'), chapterTitle: '类别',
+  /* 139 */ { week: 139, title: g('Managing money', '재테크'), chapterTitle: '类别',
     words: [W('类别', 'lèibié', 'category', '범주'), W('理', 'lǐ', 'reason; logic', '이치'), W('理财', 'lǐcái', 'to manage finances', '재테크하다', pos.verb), W('理科', 'lǐkē', 'the sciences', '이과'), W('理念', 'lǐniàn', 'guiding philosophy', '이념'), W('理性', 'lǐxìng', 'rational', '이성적인', pos.adj)],
     listen: [P('这些书属于哪个类别？', 'Zhèxiē shū shǔyú nǎge lèibié?', 'Which category do these books belong to?', '이 책들은 어느 범주에 속하나요?'), P('他的话很有道理。', 'Tā de huà hěn yǒu dàolǐ.', 'His words make a lot of sense.', '그의 말은 아주 일리가 있어요.')],
     builds: [build('Please make your decision rationally.', '이성적으로 결정해 주세요.', ['请', '理性', '地', '做决定', '。'], ['理财', '理科'])],
@@ -109,7 +109,7 @@ export const HSK6N: Lesson[] = [
     q: g('What does B plan to learn later?', 'B는 나중에 무엇을 배울 계획인가요?'),
     speaks: [speak(['这个理论很有道理。'], 'Zhège lǐlùn hěn yǒu dàolǐ.', 'This theory makes a lot of sense.', '이 이론은 아주 일리가 있어요.')], notes: [{ h: g('Key words', '핵심 단어'), items: [N('类别', 'category', '범주'), N('理', 'reason; logic', '이치'), N('理财', 'to manage finances', '재테크하다'), N('理科', 'the sciences', '이과'), N('理念', 'guiding philosophy', '이념'), N('理性', 'rational', '이성적인')] }] },
 
-  /* 140 */ { week: 140, title: g('Stand, grain, standpoint, strength, go through, over the years', '세우다, 알갱이, 입장, 강도, 겪다, 역대'), chapterTitle: '立',
+  /* 140 */ { week: 140, title: g('Positions through history', '역대 입장'), chapterTitle: '立',
     words: [W('立', 'lì', 'to stand; to set up', '세우다', pos.verb), W('粒', 'lì', 'grain', '알갱이', pos.mw), W('立场', 'lìchǎng', 'standpoint', '입장'), W('力度', 'lìdù', 'strength', '강도'), W('历经', 'lìjīng', 'to go through', '겪다', pos.verb), W('历年', 'lìnián', 'over the years', '역대', pos.adv)],
     listen: [P('请立一块牌子。', 'Qǐng lì yí kuài páizi.', 'Please set up a sign.', '팻말을 세워 주세요.'), P('一粒米也不要浪费。', 'Yí lì mǐ yě bú yào làngfèi.', 'Do not waste even a single grain of rice.', '쌀 한 톨도 낭비하지 마세요.')],
     builds: [build('Our position is clear.', '우리의 입장은 분명해요.', ['我们的', '立场', '很', '明确', '。'], ['粒', '力度'])],

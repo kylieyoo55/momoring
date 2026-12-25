@@ -6,7 +6,7 @@ import { Animated, Easing, Image, ImageStyle, Platform, Pressable, StyleProp, St
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { IMG, ImgKey } from './images';
 import { initAudio, playSfx } from './sfx';
-import { cancelGoogleTts, googleTtsOn, speakGoogle } from './googleTts';
+import { cancelGoogleTts, googleTtsOn, speakGoogle, type Voice } from './googleTts';
 import { playClip, stopIdClip } from './idAudio';
 import { useStore } from './store';
 import { C, R, examChip, shadow } from './theme';
@@ -122,11 +122,15 @@ const sayDevice = (text: string, lang: string, rate: number, pitch = 1) => {
   else sayNative(text, lang, rate, pitch);
 };
 
+/** The phone has one voice per language: a different pitch stands in for each speaker. */
+const PITCH: Record<Voice, number> = { f1: 1, f2: 1.25, f3: 1.12, f4: 0.9, m1: 0.7, m2: 0.6, m3: 0.5 };
+
 /** Google Text-to-Speech when EXPO_PUBLIC_GOOGLE_TTS_API_KEY is set; otherwise (or if Google fails) recorded clips, then the phone voice. */
-export const say = (text: string, lang: string, rate = 0.85, alt = false) => {
+export const say = (text: string, lang: string, rate = 0.85, who: Voice | boolean = false) => {
   if (!text.trim()) return;
-  const pitch = alt ? 0.7 : 1; // the phone voice has no second speaker: a lower pitch stands in for one
-  if (googleTtsOn) { stopAllSpeech(); speakGoogle(text, lang, rate, () => sayDevice(text, lang, rate, pitch), alt); return; }
+  const voice = who === true ? 'm1' : who || undefined; // true = the learner's own lines in chats
+  const pitch = voice ? PITCH[voice] : 1;
+  if (googleTtsOn) { stopAllSpeech(); speakGoogle(text, lang, rate, () => sayDevice(text, lang, rate, pitch), voice); return; }
   sayDevice(text, lang, rate, pitch);
 };
 

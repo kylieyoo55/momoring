@@ -22,7 +22,7 @@ export const HSK3B: Lesson[] = [
   /* 11 · 饿 耳朵 发 发烧 发现 方便 */
   {
     week: 11,
-    title: g('Hunger and senses', '배고픔과 감각'),
+    title: g('I\'m hungry', '배고파요'),
     chapterTitle: '饿',
     words: [
       W('饿', 'è', 'hungry', '배고프다', pos.adj), W('耳朵', 'ěrduo', 'ear', '귀', pos.noun),
@@ -65,7 +65,7 @@ export const HSK3B: Lesson[] = [
   /* 12 · 放 放心 分 复习 附近 干净 */
   {
     week: 12,
-    title: g('Review and cleanliness', '복습과 깨끗함'),
+    title: g('Review and cleaning', '복습과 청소'),
     chapterTitle: '复习',
     words: [
       W('放', 'fàng', 'put; release; set off', '놓다, 넣다', pos.verb), W('放心', 'fàngxīn', 'feel reassured', '안심하다', pos.verb),
@@ -108,7 +108,7 @@ export const HSK3B: Lesson[] = [
   /* 13 · 感冒 感兴趣 刚才 个子 根据 跟 */
   {
     week: 13,
-    title: g('Cold and interests', '감기와 관심사'),
+    title: g('Having a cold', '감기 걸린 날'),
     chapterTitle: '感冒',
     words: [
       W('感冒', 'gǎnmào', 'catch a cold', '감기', pos.verb), W('感兴趣', 'gǎn xìng qù', 'be interested in', '흥미가 있다', pos.verb),
@@ -151,7 +151,7 @@ export const HSK3B: Lesson[] = [
   /* 14 · 更 公斤 公园 故事 刮风 关 */
   {
     week: 14,
-    title: g('Weight, parks and stories', '무게, 공원, 이야기'),
+    title: g('Stories in the park', '공원 이야기'),
     chapterTitle: '公园',
     words: [
       W('更', 'gèng', 'more; even more', '더, 더욱', pos.adv), W('公斤', 'gōngjīn', 'kilogram', '킬로그램', pos.mw),
@@ -194,7 +194,7 @@ export const HSK3B: Lesson[] = [
   /* 15 · 关系 关心 关于 国家 过 过去 */
   {
     week: 15,
-    title: g('Relationships and the past', '관계와 과거'),
+    title: g('Relationships', '사람 사이'),
     chapterTitle: '国家',
     words: [
       W('关系', 'guānxi', 'relationship', '관계', pos.noun), W('关心', 'guānxīn', 'care about', '관심을 갖다, 배려하다', pos.verb),
@@ -237,7 +237,7 @@ export const HSK3B: Lesson[] = [
   /* 16 · 还是 害怕 黑板 后来 护照 花 */
   {
     week: 16,
-    title: g('Choices and travel', '선택과 여행'),
+    title: g('Choosing a trip', '여행지 고르기'),
     chapterTitle: '护照',
     words: [
       W('还是', 'háishi', 'or (in questions)', '아니면', pos.conj), W('害怕', 'hàipà', 'be afraid', '무서워하다', pos.verb),
@@ -280,7 +280,7 @@ export const HSK3B: Lesson[] = [
   /* 17 · 花 画 坏 欢迎 环境 还 */
   {
     week: 17,
-    title: g('Flowers, painting and welcome', '꽃, 그림, 환영'),
+    title: g('Flowers and pictures', '꽃과 그림'),
     chapterTitle: '花',
     words: [
       W('花', 'huā', 'flower', '꽃', pos.noun), W('画', 'huà', 'draw; picture', '그리다, 그림', pos.verb),
@@ -323,7 +323,7 @@ export const HSK3B: Lesson[] = [
   /* 18 · 换 黄河 回答 会议 或者 几乎 */
   {
     week: 18,
-    title: g('Exchange and meetings', '교환과 회의'),
+    title: g('Meetings', '회의하기'),
     chapterTitle: '会议',
     words: [
       W('换', 'huàn', 'change; exchange', '바꾸다', pos.verb), W('黄河', 'huánghé', 'Yellow River', '황하', pos.noun),
@@ -366,7 +366,7 @@ export const HSK3B: Lesson[] = [
   /* 19 · 机会 极 季节 记得 检查 简单 */
   {
     week: 19,
-    title: g('Chances and checking', '기회와 확인'),
+    title: g('Taking a chance', '기회 잡기'),
     chapterTitle: '机会',
     words: [
       W('机会', 'jīhuì', 'opportunity', '기회', pos.noun), W('极', 'jí', 'extremely', '극히, 매우', pos.adv),
@@ -409,7 +409,7 @@ export const HSK3B: Lesson[] = [
   /* 20 · 健康 见面 讲 教 脚 角 */
   {
     week: 20,
-    title: g('Health and meeting', '건강과 만남'),
+    title: g('Meeting and health', '만남과 건강'),
     chapterTitle: '健康',
     words: [
       W('健康', 'jiànkāng', 'health; healthy', '건강하다', pos.adj), W('见面', 'jiànmiàn', 'meet', '만나다', pos.verb),
@@ -452,7 +452,7 @@ export const HSK3B: Lesson[] = [
   /* 21 · 接 街道 结婚 结束 节目 节日 */
   {
     week: 21,
-    title: g('Streets and festivals', '거리와 축제'),
+    title: g('Street festival', '거리 축제'),
     chapterTitle: '节日',
     words: [
       W('接', 'jiē', 'receive; pick up; connect', '받다, 마중하다', pos.verb), W('街道', 'jiēdào', 'street', '거리, 도로', pos.noun),
@@ -495,7 +495,7 @@ export const HSK3B: Lesson[] = [
   /* 22 · 解决 借 经常 经过 经理 久 */
   {
     week: 22,
-    title: g('Solving problems and managers', '문제 해결과 매니저'),
+    title: g('Solving problems', '문제 해결'),
     chapterTitle: '解决',
     words: [
       W('解决', 'jiějué', 'solve; resolve', '해결하다', pos.verb), W('借', 'jiè', 'borrow; lend', '빌리다, 빌려주다', pos.verb),
@@ -538,7 +538,7 @@ export const HSK3B: Lesson[] = [
   /* 23 · 旧 句子 决定 可爱 渴 刻 */
   {
     week: 23,
-    title: g('Old things and decisions', '낡은 것과 결정'),
+    title: g('Deciding', '결정하기'),
     chapterTitle: '决定',
     words: [
       W('旧', 'jiù', 'old (not new)', '낡은, 오래된', pos.adj), W('句子', 'jùzi', 'sentence', '문장', pos.noun),
@@ -581,7 +581,7 @@ export const HSK3B: Lesson[] = [
   /* 24 · 客人 空调 口 哭 裤子 筷子 */
   {
     week: 24,
-    title: g('Guests and home', '손님과 집'),
+    title: g('Welcoming guests', '손님맞이'),
     chapterTitle: '客人',
     words: [
       W('客人', 'kèrén', 'guest; visitor', '손님', pos.noun), W('空调', 'kōngtiáo', 'air conditioner', '에어컨', pos.noun),

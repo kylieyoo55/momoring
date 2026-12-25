@@ -19,7 +19,7 @@ const N = (t: string, en: string, ko: string) => ({ t, m: g(en, ko) });
 const speak = (tokens: string[], r: string, en: string, ko: string): Speak => ({ tokens, r, m: g(en, ko), sep: '' });
 
 export const HSK6D: Lesson[] = [
-  /* 31 */ { week: 31, title: g('Abstract, worry, prepare, initial, come on stage, elementary', '추상적인, 걱정하다, 준비하다, 초기의, 등장하다, 초등의'), chapterTitle: '抽象',
+  /* 31 */ { week: 31, title: g('Vague worries', '추상적 걱정'), chapterTitle: '抽象',
     words: [W('抽象', 'chōuxiàng', 'abstract', '추상적인', pos.adj), W('愁', 'chóu', 'to worry about', '걱정하다', pos.verb), W('筹备', 'chóubèi', 'to prepare for', '준비하다', pos.verb), W('初步', 'chūbù', 'initial; preliminary', '초기의', pos.adj), W('出场', 'chūchǎng', 'to come on stage', '등장하다', pos.verb), W('初等', 'chūděng', 'elementary; primary', '초등의', pos.adj)],
     listen: [P('这个概念太抽象了。', 'Zhège gàiniàn tài chōuxiàng le.', 'This concept is too abstract.', '이 개념은 너무 추상적이에요.'), P('我们正在筹备晚会。', 'Wǒmen zhèngzài chóubèi wǎnhuì.', 'We are preparing the evening party.', '우리는 저녁 행사를 준비하고 있어요.')],
     builds: [build('The preparations have only just started.', '준비는 이제 막 시작됐어요.', ['筹备', '工作', '才', '刚', '开始', '。'], ['抽象', '愁'])],
@@ -29,7 +29,7 @@ export const HSK6D: Lesson[] = [
     q: g('What is B worried about?', 'B는 무엇을 걱정하나요?'),
     speaks: [speak(['我们要认真筹备这次活动。'], 'Wǒmen yào rènzhēn chóubèi zhè cì huódòng.', 'We must carefully prepare for this event.', '우리는 이번 행사를 성실하게 준비해야 해요.')], notes: [{ h: g('Key words', '핵심 단어'), items: [N('抽象', 'abstract', '추상적인'), N('愁', 'to worry about', '걱정하다'), N('筹备', 'to prepare for', '준비하다'), N('初步', 'initial; preliminary', '초기의'), N('出场', 'to come on stage', '등장하다'), N('初等', 'elementary; primary', '초등의')] }] },
 
-  /* 32 */ { week: 32, title: g('Leave the country, exert effort, famous, discrepancy, show, outing', '출국하다, 힘을 쏟다, 유명한, 차이, 제시하다, 나들이'), chapterTitle: '出境',
+  /* 32 */ { week: 32, title: g('An outing', '나들이'), chapterTitle: '出境',
     words: [W('出境', 'chūjìng', 'to leave a country', '출국하다', pos.verb), W('出力', 'chūlì', 'to exert effort', '힘을 쏟다', pos.verb), W('出名', 'chūmíng', 'famous; well-known', '유명한', pos.adj), W('出入', 'chūrù', 'discrepancy; to come and go', '차이', pos.noun), W('出示', 'chūshì', 'to show; to present', '제시하다', pos.verb), W('出游', 'chūyóu', 'to go on an outing', '나들이 가다', pos.verb)],
     listen: [P('出境时要出示护照。', 'Chūjìng shí yào chūshì hùzhào.', 'You must show your passport when leaving the country.', '출국할 때 여권을 보여 주셔야 해요.'), P('这家餐厅很出名。', 'Zhè jiā cāntīng hěn chūmíng.', 'This restaurant is very famous.', '이 식당은 아주 유명해요.')],
     builds: [build('Please show your ticket.', '표를 보여 주세요.', ['请', '出示', '您的', '票', '。'], ['出入', '出游'])],
@@ -39,7 +39,7 @@ export const HSK6D: Lesson[] = [
     q: g('What must they do before leaving the country?', '출국 전에 무엇을 해야 하나요?'),
     speaks: [speak(['请出示你的登机牌。'], 'Qǐng chūshì nǐ de dēngjīpái.', 'Please show your boarding pass.', '탑승권을 보여 주세요.')], notes: [{ h: g('Key words', '핵심 단어'), items: [N('出境', 'to leave a country', '출국하다'), N('出力', 'to exert effort', '힘을 쏟다'), N('出名', 'famous; well-known', '유명한'), N('出入', 'discrepancy; to come and go', '차이'), N('出示', 'to show; to present', '제시하다'), N('出游', 'to go on an outing', '나들이 가다')] }] },
 
-  /* 33 */ { week: 33, title: g('Remove, unless, store, penalize, save, everywhere', '제거하다, ~이 아니라면, 저장하다, 처벌하다, 저축하다, 도처에'), chapterTitle: '除',
+  /* 33 */ { week: 33, title: g('Saving and punishment', '저축과 처벌'), chapterTitle: '除',
     words: [W('除', 'chú', 'to remove; except', '제거하다, ~외에', pos.verb), W('除非', 'chúfēi', 'unless; only if', '~이 아니라면', pos.conj), W('储存', 'chǔcún', 'to store; to stockpile', '저장하다', pos.verb), W('处罚', 'chǔfá', 'to penalize; to punish', '처벌하다', pos.verb), W('储蓄', 'chǔxù', 'to save money; savings', '저축하다', pos.verb), W('处处', 'chùchù', 'everywhere; in all respects', '도처에', pos.adv)],
     listen: [P('除了周末，我每天都上班。', 'Chú le zhōumò, wǒ měitiān dōu shàngbān.', 'Except weekends, I go to work every day.', '주말을 빼고는 매일 출근해요.'), P('除非下雨，我们就去公园。', 'Chúfēi xià yǔ, wǒmen jiù qù gōngyuán.', 'Unless it rains, we will go to the park.', '비가 오지 않는 한 공원에 갈 거예요.')],
     builds: [build('Unless you agree, I won’t go.', '당신이 동의하지 않는 한 저는 안 갈 거예요.', ['除非', '你', '同意', '，', '我', '不去', '。'], ['储存', '处罚'])],
@@ -49,7 +49,7 @@ export const HSK6D: Lesson[] = [
     q: g('When would the data be lost?', '데이터는 언제 사라질 수 있나요?'),
     speaks: [speak(['我每个月都储蓄一些钱。'], 'Wǒ měi ge yuè dōu chǔxù yìxiē qián.', 'I save some money every month.', '저는 매달 돈을 조금씩 저축해요.')], notes: [{ h: g('Key words', '핵심 단어'), items: [N('除', 'to remove; except', '제거하다, ~외에'), N('除非', 'unless; only if', '~이 아니라면'), N('储存', 'to store; to stockpile', '저장하다'), N('处罚', 'to penalize; to punish', '처벌하다'), N('储蓄', 'to save money; savings', '저축하다'), N('处处', 'everywhere; in all respects', '도처에')] }] },
 
-  /* 34 */ { week: 34, title: g('Inherit, convey, infect, infectious disease, impart, transmit', '계승하다, 전달하다, 감염시키다, 전염병, 가르쳐 주다, 전송하다'), chapterTitle: '传承',
+  /* 34 */ { week: 34, title: g('Infectious disease', '전염병'), chapterTitle: '传承',
     words: [W('传承', 'chuánchéng', 'to pass on; to inherit', '계승하다', pos.verb), W('传达', 'chuándá', 'to convey; to pass on', '전달하다', pos.verb), W('传染', 'chuánrǎn', 'to infect', '감염시키다', pos.verb), W('传染病', 'chuánrǎnbìng', 'infectious disease', '전염병'), W('传授', 'chuánshòu', 'to impart; to pass on', '가르쳐 주다', pos.verb), W('传输', 'chuánshū', 'to transmit', '전송하다', pos.verb)],
     listen: [P('这门手艺需要传承下去。', 'Zhè mén shǒuyì xūyào chuánchéng xiàqù.', 'This craft needs to be passed on.', '이 기술은 계속 전해져야 해요.'), P('这种病会传染。', 'Zhè zhǒng bìng huì chuánrǎn.', 'This disease is contagious.', '이 병은 전염돼요.')],
     builds: [build('The coach imparts skills to the students.', '코치는 학생들에게 기술을 가르쳐요.', ['教练', '向学生', '传授', '技术', '。'], ['传染', '传达'])],
@@ -59,7 +59,7 @@ export const HSK6D: Lesson[] = [
     q: g('What did the master remind them about?', '장인께서는 무엇을 조심하라고 하셨나요?'),
     speaks: [speak(['请把这份文件传输给我。'], 'Qǐng bǎ zhè fèn wénjiàn chuánshū gěi wǒ.', 'Please send this document to me.', '이 문서를 저에게 전송해 주세요.')], notes: [{ h: g('Key words', '핵심 단어'), items: [N('传承', 'to pass on; to inherit', '계승하다'), N('传达', 'to convey; to pass on', '전달하다'), N('传染', 'to infect', '감염시키다'), N('传染病', 'infectious disease', '전염병'), N('传授', 'to impart; to pass on', '가르쳐 주다'), N('传输', 'to transmit', '전송하다')] }] },
 
-  /* 35 */ { week: 35, title: g('Pass through, fax, ship, string, window, found', '지나가다, 팩스, 배, 꿰다, 창구, 설립하다'), chapterTitle: '穿过',
+  /* 35 */ { week: 35, title: g('Fax and counter', '팩스와 창구'), chapterTitle: '穿过',
     words: [W('穿过', 'chuānguò', 'to pass through', '지나가다', pos.verb), W('传真', 'chuánzhēn', 'fax', '팩스'), W('船只', 'chuánzhī', 'ship; boat', '배'), W('串', 'chuàn', 'string; measure word for strings', '꿰다', pos.mw), W('窗口', 'chuāngkǒu', 'window; service counter', '창구'), W('创办', 'chuàngbàn', 'to found; to establish', '설립하다', pos.verb)],
     listen: [P('火车穿过了一座山。', 'Huǒchē chuānguò le yí zuò shān.', 'The train passed through a mountain.', '기차가 산을 지나갔어요.'), P('请把合同用传真发过来。', 'Qǐng bǎ hétong yòng chuánzhēn fā guòlái.', 'Please send the contract to me by fax.', '계약서를 팩스로 보내 주세요.')],
     builds: [build('Please send the contract by fax.', '계약서를 팩스로 보내 주세요.', ['请', '用', '传真', '发', '合同', '。'], ['船只', '窗口'])],
@@ -69,7 +69,7 @@ export const HSK6D: Lesson[] = [
     q: g('How did they contact clients back then?', '그때는 고객에게 어떻게 연락했나요?'),
     speaks: [speak(['我们要穿过这条小路。'], 'Wǒmen yào chuānguò zhè tiáo xiǎo lù.', 'We are going to pass through this small path.', '우리는 이 작은 길을 지나갈 거예요.')], notes: [{ h: g('Key words', '핵심 단어'), items: [N('穿过', 'to pass through', '지나가다'), N('传真', 'fax', '팩스'), N('船只', 'ship; boat', '배'), N('串', 'string; measure word for strings', '꿰다'), N('窗口', 'window; service counter', '창구'), N('创办', 'to found; to establish', '설립하다')] }] },
 
-  /* 36 */ { week: 36, title: g('Rush in, establish, set up, creative idea, vertical, rush', '뛰어들다, 세우다, 설립하다, 창의적 아이디어, 수직의, 돌진하다'), chapterTitle: '闯',
+  /* 36 */ { week: 36, title: g('Creative ideas', '창의적 아이디어'), chapterTitle: '闯',
     words: [W('闯', 'chuǎng', 'to rush in; to break through', '뛰어들다', pos.verb), W('创建', 'chuàngjiàn', 'to found; to establish', '세우다', pos.verb), W('创立', 'chuànglì', 'to set up', '설립하다', pos.verb), W('创意', 'chuàngyì', 'creative idea', '창의적 아이디어', pos.noun), W('垂直', 'chuízhí', 'to be vertical; perpendicular', '수직의', pos.adj), W('纯', 'chún', 'pure; purely', '순수한', pos.adj)],
     listen: [P('他敢闯，也敢创新。', 'Tā gǎn chuǎng, yě gǎn chuàngxīn.', 'He dares to take risks and dares to innovate.', '그는 과감하게 도전하고 혁신도 해요.'), P('这条线是垂直的。', 'Zhè tiáo xiàn shì chuízhí de.', 'This line is vertical.', '이 선은 수직이에요.')],
     builds: [build('This is a pure creative idea.', '이것은 순수한 창의적 아이디어예요.', ['这是', '一个', '纯', '创意', '。'], ['闯', '垂直'])],
@@ -79,7 +79,7 @@ export const HSK6D: Lesson[] = [
     q: g('What are they planning to build?', '그들은 무엇을 만들려고 하나요?'),
     speaks: [speak(['我们要闯出一条新路。'], 'Wǒmen yào chuǎng chū yì tiáo xīn lù.', 'We must blaze a new path.', '우리는 새로운 길을 개척해야 해요.')], notes: [{ h: g('Key words', '핵심 단어'), items: [N('闯', 'to rush in; to break through', '뛰어들다'), N('创建', 'to found; to establish', '세우다'), N('创立', 'to set up', '설립하다'), N('创意', 'creative idea', '창의적 아이디어'), N('垂直', 'to be vertical; perpendicular', '수직의'), N('纯', 'pure; purely', '순수한')] }] },
 
-  /* 37 */ { week: 37, title: g('Pure, porcelain, now, stab, number of times, hurried', '순수한, 도자기, 지금, 찌르다, 횟수, 바쁜'), chapterTitle: '纯',
+  /* 37 */ { week: 37, title: g('Porcelain', '도자기'), chapterTitle: '纯',
     words: [W('出于', 'chūyú', 'to stem from; to act out of', '~에서 비롯된', pos.verb), W('瓷器', 'cíqì', 'chinaware; porcelain', '도자기'), W('此刻', 'cǐkè', 'this moment; now', '지금'), W('刺', 'cì', 'to stab; thorn', '찌르다', pos.verb), W('次数', 'cìshù', 'number of times; frequency', '횟수'), W('匆匆', 'cōngcōng', 'hurried', '바쁜', pos.adj)],
     listen: [P('这个瓷器很纯净。', 'Zhège cíqì hěn chúnjìng.', 'This porcelain is very pure.', '이 도자기는 아주 순수해 보여요.'), P('他此刻很忙。', 'Tā cǐkè hěn máng.', 'He is very busy right now.', '그는 지금 아주 바빠요.')],
     builds: [build('He is very busy right now.', '그는 지금 아주 바빠요.', ['他', '此刻', '很', '忙', '。'], ['刺', '次数'])],
@@ -89,7 +89,7 @@ export const HSK6D: Lesson[] = [
     q: g('Where is B going next?', 'B는 다음에 어디로 가나요?'),
     speaks: [speak(['此刻请保持安静。'], 'Cǐkè qǐng bǎochí ānjìng.', 'Please keep quiet at this moment.', '지금은 조용히 해 주세요.')], notes: [{ h: g('Key words', '핵심 단어'), items: [N('出于', 'to stem from; to act out of', '~에서 비롯된'), N('瓷器', 'chinaware; porcelain', '도자기'), N('此刻', 'this moment; now', '지금'), N('刺', 'to stab; thorn', '찌르다'), N('次数', 'number of times; frequency', '횟수'), N('匆匆', 'hurried', '바쁜')] }] },
 
-  /* 38 */ { week: 38, title: g('Ever, vinegar, crisp, fragile, village, store', '여태껏, 식초, 바삭한, 연약한, 마을, 저장하다'), chapterTitle: '从未',
+  /* 38 */ { week: 38, title: g('Village vinegar', '마을의 식초'), chapterTitle: '从未',
     words: [W('从未', 'cóngwèi', 'never', '여태껏 ~한 적 없다', pos.adv), W('从业', 'cóngyè', 'to work in a trade', '종사하다', pos.verb), W('醋', 'cù', 'vinegar', '식초'), W('脆', 'cuì', 'crisp; brittle', '바삭한', pos.adj), W('脆弱', 'cuìruò', 'fragile; vulnerable', '연약한', pos.adj), W('村庄', 'cūnzhuāng', 'village; hamlet', '마을')],
     listen: [P('我从未去过那个村庄。', 'Wǒ cóngwèi qù guo nà ge cūnzhuāng.', 'I have never been to that village.', '저는 그 마을에 한 번도 가 본 적이 없어요.'), P('这种饼干很脆。', 'Zhè zhǒng bǐnggān hěn cuì.', 'This kind of cookie is very crisp.', '이 과자는 아주 바삭해요.')],
     builds: [build('I have never worked in this trade.', '저는 이 업종에서 일해 본 적이 없어요.', ['我', '从未', '从业', '过', '这个行业', '。'], ['醋', '脆'])],
@@ -99,7 +99,7 @@ export const HSK6D: Lesson[] = [
     q: g('Why does the village need help?', '마을은 왜 도움이 필요한가요?'),
     speaks: [speak(['这个村庄的水果很甜。'], 'Zhège cūnzhuāng de shuǐguǒ hěn tián.', 'The fruit in this village is very sweet.', '이 마을의 과일은 아주 달아요.')], notes: [{ h: g('Key words', '핵심 단어'), items: [N('从未', 'never', '여태껏 ~한 적 없다'), N('从业', 'to work in a trade', '종사하다'), N('醋', 'vinegar', '식초'), N('脆', 'crisp; brittle', '바삭한'), N('脆弱', 'fragile; vulnerable', '연약한'), N('村庄', 'village; hamlet', '마을')] }] },
 
-  /* 39 */ { week: 39, title: g('Store, inch, setback, put up, match, reply', '저장하다, 촌, 좌절, 세우다, 어울리다, 답변하다'), chapterTitle: '存储',
+  /* 39 */ { week: 39, title: g('Setbacks and replies', '좌절과 답변'), chapterTitle: '存储',
     words: [W('存储', 'cúnchǔ', 'to store; to save', '저장하다', pos.verb), W('寸', 'cùn', 'Chinese inch', '촌'), W('挫折', 'cuòzhé', 'setback', '좌절'), W('搭', 'dā', 'to put up; to connect', '세우다', pos.verb), W('搭配', 'dāpèi', 'to match; well matched', '어울리다', pos.verb), W('答复', 'dáfù', 'to answer; to reply', '답변하다', pos.verb)],
     listen: [P('这些资料都存储在云端。', 'Zhèxiē zīliào dōu cúnchǔ zài yúnduān.', 'All this material is stored in the cloud.', '이 자료는 모두 클라우드에 저장돼 있어요.'), P('这次挫折让他成长了。', 'Zhè cì cuòzhé ràng tā chéngzhǎng le.', 'This setback helped him grow.', '이번 좌절로 그는 성장했어요.')],
     builds: [build('Please reply to the email as soon as possible.', '이메일에 최대한 빨리 답변해 주세요.', ['请', '尽快', '答复', '这封', '邮件', '。'], ['搭配', '寸'])],
@@ -109,7 +109,7 @@ export const HSK6D: Lesson[] = [
     q: g('When will they answer the client?', '고객에게는 언제 답변하나요?'),
     speaks: [speak(['我们要搭好这个平台。'], 'Wǒmen yào dā hǎo zhège píngtái.', 'We must put this platform together well.', '우리는 이 플랫폼을 잘 세워야 해요.')], notes: [{ h: g('Key words', '핵심 단어'), items: [N('存储', 'to store; to save', '저장하다'), N('寸', 'Chinese inch', '촌'), N('挫折', 'setback', '좌절'), N('搭', 'to put up; to connect', '세우다'), N('搭配', 'to match; well matched', '어울리다'), N('答复', 'to answer; to reply', '답변하다')] }] },
 
-  /* 40 */ { week: 40, title: g('Deal with, move, strike, fight, clock in, be', '교제하다, 감동시키다, 타격을 주다, 싸우다, 출근 체크하다'), chapterTitle: '打交道',
+  /* 40 */ { week: 40, title: g('Clocking in', '출근 체크'), chapterTitle: '打交道',
     words: [W('打交道', 'dǎ jiāodao', 'to deal with; to have dealings with', '교제하다', pos.verb), W('打动', 'dǎdòng', 'to move; to touch', '감동시키다', pos.verb), W('打击', 'dǎjī', 'to strike; to crack down on', '타격을 주다', pos.verb), W('打架', 'dǎjià', 'to fight; to scuffle', '싸우다', pos.verb), W('打卡', 'dǎkǎ', 'to clock in; to check in', '출근 체크하다', pos.verb), W('匆忙', 'cōngmáng', 'hasty; hurried', '급한', pos.adj)],
     listen: [P('我不想跟他打交道。', 'Wǒ bù xiǎng gēn tā dǎ jiāodao.', 'I don’t want to deal with him.', '저는 그와 교제하고 싶지 않아요.'), P('他的故事很打动人。', 'Tā de gùshi hěn dǎdòng rén.', 'His story is very moving.', '그의 이야기는 아주 감동적이에요.')],
     builds: [build('The boys were fighting in the park.', '아이들이 공원에서 싸우고 있었어요.', ['孩子们', '在公园', '打架', '。'], ['打击', '打卡'])],

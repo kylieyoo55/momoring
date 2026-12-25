@@ -19,7 +19,7 @@ const N = (t: string, en: string, ko: string) => ({ t, m: g(en, ko) });
 const speak = (tokens: string[], r: string, en: string, ko: string): Speak => ({ tokens, r, m: g(en, ko), sep: '' });
 
 export const HSK6L: Lesson[] = [
-  /* 111 */ { week: 111, title: g('Indirect, sound, building, general, explain, medal', '간접적인, 건전한, 건축물, 장군, 설명하다, 메달'), chapterTitle: '间接',
+  /* 111 */ { week: 111, title: g('The general\'s medal', '장군의 메달'), chapterTitle: '间接',
     words: [W('间接', 'jiànjiē', 'indirect', '간접적인', pos.adj), W('健全', 'jiànquán', 'sound; to improve a system', '건전한', pos.adj), W('建筑物', 'jiànzhùwù', 'building; structure', '건축물'), W('将军', 'jiāngjūn', 'general', '장군'), W('讲解', 'jiǎngjiě', 'to explain', '설명하다', pos.verb), W('奖牌', 'jiǎngpái', 'medal', '메달')],
     listen: [P('他是间接参与的。', 'Tā shì jiànjiē cānyù de.', 'He took part indirectly.', '그는 간접적으로 참여했어요.'), P('导游在讲解这座建筑物。', 'Dǎoyóu zài jiǎngjiě zhè zuò jiànzhùwù.', 'The guide is explaining this building.', '가이드가 이 건축물을 설명하고 있어요.')],
     builds: [build('He won a medal in the competition.', '그는 대회에서 메달을 땄어요.', ['他', '在', '比赛', '中', '得了', '奖牌', '。'], ['将军', '间接'])],
@@ -29,7 +29,7 @@ export const HSK6L: Lesson[] = [
     q: g('What did the guide explain?', '해설사는 무엇을 설명했나요?'),
     speaks: [speak(['我们的制度要更健全。'], 'Wǒmen de zhìdù yào gèng jiànquán.', 'Our system must become more sound.', '우리 제도는 더 건전해져야 해요.')], notes: [{ h: g('Key words', '핵심 단어'), items: [N('间接', 'indirect', '간접적인'), N('健全', 'sound; to improve a system', '건전한'), N('建筑物', 'building; structure', '건축물'), N('将军', 'general', '장군'), N('讲解', 'to explain', '설명하다'), N('奖牌', 'medal', '메달')] }] },
 
-  /* 112 */ { week: 112, title: g('Prize, sauce, soy sauce, tape, focus, socialize', '상품, 장, 간장, 테이프, 초점, 교제하다'), chapterTitle: '奖品',
+  /* 112 */ { week: 112, title: g('Soy sauce and tape', '간장과 테이프'), chapterTitle: '奖品',
     words: [W('奖品', 'jiǎngpǐn', 'award; prize', '상품'), W('酱', 'jiàng', 'thick sauce; paste', '장'), W('酱油', 'jiàngyóu', 'soy sauce', '간장'), W('胶带', 'jiāodài', 'adhesive tape', '테이프'), W('焦点', 'jiāodiǎn', 'focal point; focus', '초점'), W('交际', 'jiāojì', 'to socialize', '교제하다', pos.verb)],
     listen: [P('这个奖品很实用。', 'Zhège jiǎngpǐn hěn shíyòng.', 'This prize is very practical.', '이 상품은 아주 실용적이에요.'), P('请加一点酱油。', 'Qǐng jiā yìdiǎn jiàngyóu.', 'Please add a little soy sauce.', '간장을 조금 넣어 주세요.')],
     builds: [build('Please tape the box shut.', '상자를 테이프로 붙여 주세요.', ['请', '用', '胶带', '把', '箱子', '封上', '。'], ['焦点', '酱'])],
@@ -39,7 +39,7 @@ export const HSK6L: Lesson[] = [
     q: g('What is the focus of the event?', '행사의 초점은 무엇인가요?'),
     speaks: [speak(['我想和大家交际一下。'], 'Wǒ xiǎng hé dàjiā jiāojì yíxià.', 'I want to socialize with everyone.', '여러분과 어울리고 싶어요.')], notes: [{ h: g('Key words', '핵심 단어'), items: [N('奖品', 'award; prize', '상품'), N('酱', 'thick sauce; paste', '장'), N('酱油', 'soy sauce', '간장'), N('胶带', 'adhesive tape', '테이프'), N('焦点', 'focal point; focus', '초점'), N('交际', 'to socialize', '교제하다')] }] },
 
-  /* 113 */ { week: 113, title: g('Anxious, glue, chat, outskirts, corner, footprint', '초조한, 풀, 담소하다, 교외, 구석, 발자국'), chapterTitle: '焦虑',
+  /* 113 */ { week: 113, title: g('Footprints outside town', '교외 발자국'), chapterTitle: '焦虑',
     words: [W('焦虑', 'jiāolǜ', 'anxious; worried', '초조한', pos.adj), W('胶水', 'jiāoshuǐ', 'glue', '풀'), W('交谈', 'jiāotán', 'to chat; to converse', '담소하다', pos.verb), W('郊外', 'jiāowài', 'outskirts', '교외'), W('角落', 'jiǎoluò', 'corner', '구석'), W('脚印', 'jiǎoyìn', 'footprint', '발자국')],
     listen: [P('他最近很焦虑。', 'Tā zuìjìn hěn jiāolǜ.', 'He has been very anxious lately.', '그는 요즘 아주 초조해해요.'), P('我们在郊外散步。', 'Wǒmen zài jiāowài sànbù.', 'We are taking a walk in the outskirts.', '우리는 교외에서 산책하고 있어요.')],
     builds: [build('There are footprints in the snow.', '눈 위에 발자국이 있어요.', ['雪地上', '有', '脚印', '。'], ['胶水', '角落'])],
@@ -49,7 +49,7 @@ export const HSK6L: Lesson[] = [
     q: g('What are the others planning to use to fix the board?', '다른 사람들은 판자를 무엇으로 고치려고 하나요?'),
     speaks: [speak(['请不要焦虑。'], 'Qǐng bú yào jiāolǜ.', 'Please do not be anxious.', '초조해하지 마세요.')], notes: [{ h: g('Key words', '핵심 단어'), items: [N('焦虑', 'anxious; worried', '초조한'), N('胶水', 'glue', '풀'), N('交谈', 'to chat; to converse', '담소하다'), N('郊外', 'outskirts', '교외'), N('角落', 'corner', '구석'), N('脚印', 'footprint', '발자국')] }] },
 
-  /* 114 */ { week: 114, title: g('Relatively, lesson, result, bear fruit, one after another, sturdy', '비교적, 교훈, 결과, 열매를 맺다, 연이어, 튼튼한'), chapterTitle: '较为',
+  /* 114 */ { week: 114, title: g('Lessons and results', '교훈과 결과'), chapterTitle: '较为',
     words: [W('较为', 'jiàowéi', 'relatively; fairly', '비교적', pos.adv), W('教训', 'jiàoxùn', 'lesson learned', '교훈'), W('结', 'jié', 'to bear fruit', '열매를 맺다', pos.verb), W('结果', 'jiēguǒ', 'to bear fruit', '열매를 맺다', pos.verb), W('接连', 'jiēlián', 'one after another', '연이어', pos.adv), W('结实', 'jiēshi', 'sturdy; strong', '튼튼한', pos.adj)],
     listen: [P('这个方案较为稳妥。', 'Zhège fāng’àn jiàowéi wěntuǒ.', 'This plan is relatively safe.', '이 방안은 비교적 안정적이에요.'), P('这棵树结实了许多果子。', 'Zhè kē shù jiēshi le xǔduō guǒzi.', 'This tree bore many fruits.', '이 나무에 열매가 많이 열렸어요.')],
     builds: [build('This bag is very sturdy.', '이 가방은 아주 튼튼해요.', ['这个', '包', '很', '结实', '。'], ['教训', '接连'])],
@@ -59,7 +59,7 @@ export const HSK6L: Lesson[] = [
     q: g('What is the lesson?', '교훈은 무엇인가요?'),
     speaks: [speak(['这棵树结了很多果子。'], 'Zhè kē shù jiē le hěn duō guǒzi.', 'This tree bore a lot of fruit.', '이 나무에는 열매가 많이 열렸어요.')], notes: [{ h: g('Key words', '핵심 단어'), items: [N('较为', 'relatively; fairly', '비교적'), N('教训', 'lesson learned', '교훈'), N('结', 'to bear fruit', '열매를 맺다'), N('结果', 'to bear fruit', '열매를 맺다'), N('接连', 'one after another', '연이어'), N('结实', 'sturdy; strong', '튼튼한')] }] },
 
-  /* 115 */ { week: 115, title: g('Street, outstanding, save energy, ending, as of, deadline', '거리, 뛰어난, 에너지 절약하다, 결말, ~까지, 마감하다'), chapterTitle: '街头',
+  /* 115 */ { week: 115, title: g('The end of the street', '거리의 결말'), chapterTitle: '街头',
     words: [W('街头', 'jiētóu', 'street', '거리'), W('杰出', 'jiéchū', 'outstanding; distinguished', '뛰어난', pos.adj), W('节能', 'jiénéng', 'to save energy', '에너지를 절약하다', pos.verb), W('结尾', 'jiéwěi', 'ending', '결말'), W('截至', 'jiézhì', 'up to; as of', '~까지'), W('截止', 'jiézhǐ', 'to end; to close at a deadline', '마감하다', pos.verb)],
     listen: [P('街头有很多人。', 'Jiētóu yǒu hěn duō rén.', 'There are many people on the street.', '거리에 사람이 아주 많아요.'), P('截止到今天，报名结束了。', 'Jiézhǐ dào jīntiān, bàomíng jiéshù le.', 'Registration closed as of today.', '오늘로 접수가 마감됐어요.')],
     builds: [build('This film has a surprising ending.', '이 영화는 결말이 놀라워요.', ['这部电影', '的', '结尾', '很', '惊人', '。'], ['杰出', '节能'])],
@@ -69,7 +69,7 @@ export const HSK6L: Lesson[] = [
     q: g('When is the deadline?', '마감일은 언제인가요?'),
     speaks: [speak(['请随手节能。'], 'Qǐng suíshǒu jiénéng.', 'Please save energy whenever you can.', '틈날 때마다 에너지를 아껴 주세요.')], notes: [{ h: g('Key words', '핵심 단어'), items: [N('街头', 'street', '거리'), N('杰出', 'outstanding; distinguished', '뛰어난'), N('节能', 'to save energy', '에너지를 절약하다'), N('结尾', 'ending', '결말'), N('截至', 'up to; as of', '~까지'), N('截止', 'to end; to close at a deadline', '마감하다')] }] },
 
-  /* 116 */ { week: 116, title: g('Rhythm, solve, answer, interpret, liberate, commentary', '리듬, 풀다, 답변하다, 해석하다, 해방하다, 해설하다'), chapterTitle: '节奏',
+  /* 116 */ { week: 116, title: g('Commentary', '해설하기'), chapterTitle: '节奏',
     words: [W('节奏', 'jiézòu', 'rhythm; tempo', '리듬'), W('解', 'jiě', 'to untie; to solve', '풀다', pos.verb), W('解答', 'jiědá', 'to answer; to solve', '답변하다', pos.verb), W('解读', 'jiědú', 'to interpret; to decipher', '해석하다', pos.verb), W('解放', 'jiěfàng', 'to liberate', '해방하다', pos.verb), W('解说', 'jiěshuō', 'to give a running commentary', '해설하다', pos.verb)],
     listen: [P('这首歌的节奏很快。', 'Zhè shǒu gē de jiézòu hěn kuài.', 'The rhythm of this song is very fast.', '이 노래의 리듬이 아주 빨라요.'), P('请你解答这道题。', 'Qǐng nǐ jiědá zhè dào tí.', 'Please answer this question.', '이 문제를 풀어 주세요.')],
     builds: [build('Please answer the question.', '질문에 답해 주세요.', ['请', '解答', '这个', '问题', '。'], ['解读', '解放'])],
@@ -79,7 +79,7 @@ export const HSK6L: Lesson[] = [
     q: g('What did the commentator do?', '해설자는 무엇을 했나요?'),
     speaks: [speak(['我们要解放思想。'], 'Wǒmen yào jiěfàng sīxiǎng.', 'We must liberate our thinking.', '우리는 생각을 자유롭게 해야 해요.')], notes: [{ h: g('Key words', '핵심 단어'), items: [N('节奏', 'rhythm; tempo', '리듬'), N('解', 'to untie; to solve', '풀다'), N('解答', 'to answer; to solve', '답변하다'), N('解读', 'to interpret; to decipher', '해석하다'), N('解放', 'to liberate', '해방하다'), N('解说', 'to give a running commentary', '해설하다')] }] },
 
-  /* 117 */ { week: 117, title: g('Draw on, ring, rely on, amount, gold medal, money', '참고하다, 반지, 힘입다, 금액, 금메달, 돈'), chapterTitle: '借鉴',
+  /* 117 */ { week: 117, title: g('Gold medal and ring', '금메달과 반지'), chapterTitle: '借鉴',
     words: [W('借鉴', 'jièjiàn', 'to draw on experience', '참고하다', pos.verb), W('戒指', 'jièzhi', 'ring', '반지'), W('借助', 'jièzhù', 'to draw support from', '힘입다', pos.verb), W('金额', 'jīn’é', 'amount of money', '금액'), W('金牌', 'jīnpái', 'gold medal', '금메달'), W('金钱', 'jīnqián', 'money', '돈')],
     listen: [P('我们可以借鉴别人的经验。', 'Wǒmen kěyǐ jièjiàn biérén de jīngyàn.', 'We can learn from others’ experience.', '우리는 다른 사람의 경험을 참고할 수 있어요.'), P('他得到了金牌。', 'Tā dédào le jīnpái.', 'He won a gold medal.', '그는 금메달을 땄어요.')],
     builds: [build('She is wearing a gold ring.', '그녀는 금반지를 끼고 있어요.', ['她', '戴着', '金', '戒指', '。'], ['金钱', '金额'])],
@@ -89,7 +89,7 @@ export const HSK6L: Lesson[] = [
     q: g('How is the money to be used?', '돈은 어떻게 써야 하나요?'),
     speaks: [speak(['我们要借鉴成功经验。'], 'Wǒmen yào jièjiàn chénggōng jīngyàn.', 'We should draw on successful experience.', '우리는 성공 경험을 참고해야 해요.')], notes: [{ h: g('Key words', '핵심 단어'), items: [N('借鉴', 'to draw on experience', '참고하다'), N('戒指', 'ring', '반지'), N('借助', 'to draw support from', '힘입다'), N('金额', 'amount of money', '금액'), N('金牌', 'gold medal', '금메달'), N('金钱', 'money', '돈')] }] },
 
-  /* 118 */ { week: 118, title: g('Finance, metal, gold, exhaust, furthermore, progress', '금융, 금속, 금, 다하다, 나아가, 진도'), chapterTitle: '金融',
+  /* 118 */ { week: 118, title: g('Finance and metal', '금융과 금속'), chapterTitle: '金融',
     words: [W('金融', 'jīnróng', 'banking; finance', '금융'), W('金属', 'jīnshǔ', 'metal', '금속'), W('金子', 'jīnzi', 'gold', '금'), W('尽', 'jìn', 'to use up; to do one’s utmost', '다하다', pos.verb), W('进而', 'jìn’ér', 'and then; thereby', '나아가', pos.conj), W('进度', 'jìndù', 'rate of progress', '진도')],
     listen: [P('金融行业发展很快。', 'Jīnróng hángyè fāzhǎn hěn kuài.', 'The finance industry is developing fast.', '금융업은 아주 빠르게 발전하고 있어요.'), P('这块金属很重。', 'Zhè kuài jīnshǔ hěn zhòng.', 'This piece of metal is very heavy.', '이 금속은 아주 무거워요.')],
     builds: [build('Gold is a precious metal.', '금은 귀한 금속이에요.', ['金子', '是', '一种', '贵重', '金属', '。'], ['尽', '进度'])],
@@ -99,7 +99,7 @@ export const HSK6L: Lesson[] = [
     q: g('Which department pilots the reform first?', '개혁은 어느 부문이 먼저 시범 운영하나요?'),
     speaks: [speak(['我们要尽快推进进度。'], 'Wǒmen yào jǐnkuài tuījìn jìndù.', 'We must advance the progress as quickly as possible.', '진도를 가능한 한 빨리 밀어붙여야 해요.')], notes: [{ h: g('Key words', '핵심 단어'), items: [N('金融', 'banking; finance', '금융'), N('金属', 'metal', '금속'), N('金子', 'gold', '금'), N('尽', 'to use up; to do one’s utmost', '다하다'), N('进而', 'and then; thereby', '나아가'), N('进度', 'rate of progress', '진도')] }] },
 
-  /* 119 */ { week: 119, title: g('Evolve, recently, nearsighted, progress, exquisite, accurate', '진화하다, 최근, 근시의, 진전, 정교한, 정확한'), chapterTitle: '进化',
+  /* 119 */ { week: 119, title: g('Evolution and myopia', '진화와 근시'), chapterTitle: '进化',
     words: [W('进化', 'jìnhuà', 'to evolve', '진화하다', pos.verb), W('近来', 'jìnlái', 'recently; lately', '최근'), W('近视', 'jìnshì', 'nearsighted', '근시의', pos.adj), W('进展', 'jìnzhǎn', 'to make progress', '진전하다', pos.verb), W('精美', 'jīngměi', 'exquisite', '정교한', pos.adj), W('精确', 'jīngquè', 'accurate; precise', '정확한', pos.adj)],
     listen: [P('人类是从动物进化来的。', 'Rénlèi shì cóng dòngwù jìnhuà lái de.', 'Humans evolved from animals.', '인류는 동물에서 진화했어요.'), P('他近来近视加深了。', 'Tā jìnlái jìnshì jiāshēn le.', 'His nearsightedness has worsened recently.', '그는 최근 근시가 심해졌어요.')],
     builds: [build('This tool is very accurate.', '이 도구는 아주 정확해요.', ['这个', '工具', '很', '精确', '。'], ['精美', '近视'])],
@@ -109,7 +109,7 @@ export const HSK6L: Lesson[] = [
     q: g('What do they observe?', '그들은 무엇을 관찰하나요?'),
     speaks: [speak(['这件作品做得很精美。'], 'Zhè jiàn zuòpǐn zuò de hěn jīngměi.', 'This work is very exquisitely made.', '이 작품은 아주 정교하게 만들어졌어요.')], notes: [{ h: g('Key words', '핵심 단어'), items: [N('进化', 'to evolve', '진화하다'), N('近来', 'recently; lately', '최근'), N('近视', 'nearsighted', '근시의'), N('进展', 'to make progress', '진전하다'), N('精美', 'exquisite', '정교한'), N('精确', 'accurate; precise', '정확한')] }] },
 
-  /* 120 */ { week: 120, title: g('Astonishing, do business, be proficient, meticulous, surprised, exquisite', '놀라운, 장사하다, 정통하다, 정성 들인, 놀란, 정교한'), chapterTitle: '惊人',
+  /* 120 */ { week: 120, title: g('Smart business', '정교한 장사'), chapterTitle: '惊人',
     words: [W('惊人', 'jīngrén', 'astonishing', '놀라운', pos.adj), W('经商', 'jīngshāng', 'to do business', '장사하다', pos.verb), W('精通', 'jīngtōng', 'to be proficient in', '정통하다', pos.verb), W('精心', 'jīngxīn', 'with great care', '정성 들인', pos.adv), W('惊讶', 'jīngyà', 'amazed; astonished', '놀란', pos.adj), W('精致', 'jīngzhì', 'exquisite; finely made', '정교한', pos.adj)],
     listen: [P('他的进步非常惊人。', 'Tā de jìnbù fēicháng jīngrén.', 'His progress is astonishing.', '그의 발전은 정말 놀라워요.'), P('她很精通外语。', 'Tā hěn jīngtōng wàiyǔ.', 'She is proficient in foreign languages.', '그녀는 외국어에 능통해요.')],
     builds: [build('She carefully packed the gift.', '그녀는 정성껏 선물을 포장했어요.', ['她', '精心', '包装', '了', '礼物', '。'], ['惊讶', '精致'])],
