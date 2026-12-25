@@ -2,13 +2,14 @@ import { Ionicons } from '@expo/vector-icons';
 import { LinearGradient } from 'expo-linear-gradient';
 import React, { useEffect, useMemo, useRef, useState } from 'react';
 import Svg, { Path } from 'react-native-svg';
-import { Platform, Pressable, ScrollView, Text, TextInput, View } from 'react-native';
+import { Linking, Platform, Pressable, ScrollView, Text, TextInput, View } from 'react-native';
 import { useScreenSize } from '../components/DeviceFrame';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { LANGS, Lang, Note, STEP_NAMES, Unit, targetsFor } from '../content';
 import { isOpen, useCourse } from '../course';
 import { EXAM_TRACK, chapterOf, courseState, dayTitle, daysOfWeek, hasExamMap, packOf } from '../daily';
 import { HomeRoad, PANDA_W, PandaHop, WM_NODE, WeekPulse, macImg, testTitle } from './Daily';
+import { KanaChip, KanaHome, lettersFirst } from './Kana';
 import { START_WEEK, bandLabel, maxBand } from '../placement';
 import { buildChapters, chapterIndexOf } from '../hskChapters';
 import { signOut, useAuth } from '../lib/auth';
@@ -196,6 +197,7 @@ export function HomeScreen() {
             </Card>
           ) : null;
           if (!pk) return check;
+          if (lettersFirst(s)) return <KanaHome />;
           const cs = courseState(pk, cp.dayDone, cp.startWeek, cp.skipTo, cp.testsPassed, isAdmin);
           const nx = cs.next;
           const wd = nx ? daysOfWeek(pk, nx.week).filter((d) => cs.doneSet.has(d.id)).length : 7;
@@ -214,13 +216,7 @@ export function HomeScreen() {
                   <Progress value={hskHome ? done / 6 : wd / 7} style={{ flex: 1 }} />
                   <Text style={{ marginLeft: 8, color: C.sub, fontSize: 12.5 }}>{hskHome ? `${done}/6` : `${wd}/7`}</Text>
                 </View>
-                {/* Japanese conversation: the letters are lessons of their own */}
-                {s.tl === 'ja' && !isExam ? (
-                  <Pressable onPress={() => nav.push({ name: 'path' })} style={{ flexDirection: 'row', alignSelf: 'flex-start', alignItems: 'center', backgroundColor: C.coralSoft, borderRadius: 12, paddingHorizontal: 11, paddingVertical: 6, marginBottom: 10 }}>
-                    <Text style={{ fontSize: 13, fontWeight: '700', color: C.coralText }}>{ko ? 'あ ア  글자 배우기' : 'あ ア  Learn the letters'}</Text>
-                    <Ionicons name="chevron-forward" size={14} color={C.coralText} style={{ marginLeft: 3 }} />
-                  </Pressable>
-                ) : null}
+                {s.tl === 'ja' ? <KanaChip /> : null}
                 {cp.placementBand === null ? (
                   <Pressable onPress={() => nav.push({ name: isExam ? 'levelTest' : 'level' })} style={{ alignItems: 'center', marginBottom: 10 }}>
                     <Text style={{ color: C.text, fontWeight: '600', fontSize: 13.5 }}>{ko ? '이 코스 레벨을 아직 안 정했어요 · 레벨 정하기 →' : 'Level not set for this course yet · Set level →'}</Text>
@@ -682,6 +678,20 @@ export function ProfileScreen() {
         <Pressable onPress={() => { reset(); nav.reset({ name: 'native' }); }} style={{ alignItems: 'center', marginTop: 16 }}>
           <Text style={{ color: C.coralText, fontWeight: '600' }}>{tr('reset', nl)}</Text>
         </Pressable>
+        {s.tl === 'ja' ? (
+          <View style={{ marginTop: 22, alignItems: 'center' }}>
+            <Text style={{ fontSize: 12, lineHeight: 18, color: C.sub, textAlign: 'center' }}>
+              {nl === 'ko' ? 'JLPT 단어 급수는 Jonathan Waller의 JLPT 자료를 참고해 골라 정리했어요. 공식 급수표가 아니에요.' : "JLPT word levels are selected and adapted from Jonathan Waller's JLPT Resources. They are not an official list."}
+            </Text>
+            <View style={{ flexDirection: 'row' }}>
+              {[['tanos.co.uk/jlpt', 'https://www.tanos.co.uk/jlpt/'], ['CC BY', 'https://creativecommons.org/share-your-work/cclicenses/']].map(([label, url]) => (
+                <Pressable key={url} accessibilityRole="link" onPress={() => Linking.openURL(url)} style={{ padding: 8 }}>
+                  <Text style={{ fontSize: 12, color: C.coralText, textDecorationLine: 'underline' }}>{label}</Text>
+                </Pressable>
+              ))}
+            </View>
+          </View>
+        ) : null}
       </ScrollView>
       <TabBar tab="profile" />
     </Screen>

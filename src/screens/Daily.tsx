@@ -38,7 +38,7 @@ const ko = (nl: NL) => nl === 'ko';
 const stripTone = (p: string) => p.normalize('NFD').replace(/[\u0300-\u036f]/g, '').normalize('NFC');
 
 /** On the web one Japanese font for kana and kanji; otherwise the browser mixes thin and bold letters. Phones pick their own. */
-const JA_FONT = Platform.OS === 'web' ? { fontFamily: '"Yu Gothic UI", "Hiragino Sans", "Noto Sans JP", sans-serif' } : null;
+export const JA_FONT = Platform.OS === 'web' ? { fontFamily: '"Yu Gothic UI", "Hiragino Sans", "Noto Sans JP", sans-serif' } : null;
 
 /* ---------- text with romanization underneath (always for zh / ja) ---------- */
 function Han({ text, py, size = 24, tokens, center = true, color = C.text }: { text?: string; py?: string; size?: number; tokens?: Tok[]; center?: boolean; color?: string }) {

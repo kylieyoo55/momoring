@@ -11,7 +11,7 @@ const MACRON: Record<string, string> = { a: 'ā', i: 'ī', u: 'ū', e: 'ē', o: 
 export const isKana = (s: string) => /^[\u3040-\u309f\u30a0-\u30ff.]+$/.test(s);
 export const toHiragana = (s: string) => s.replace(/[\u30a1-\u30f6]/g, (c) => String.fromCharCode(c.charCodeAt(0) - 0x60));
 /** Splits kana into beats, small kana joined to the one before: きょう → きょ, う. */
-export const moras = (s: string) => s.replace(/\./g, '').match(/.[ゃゅょぁぃぅぇぉャュョァィゥェォ]?/g) ?? [];
+export const moras = (s: string): string[] => s.replace(/\./g, '').match(/.[ゃゅょぁぃぅぇぉャュョァィゥェォ]?/g) ?? [];
 
 export function toRomaji(kana: string): string {
   if (FIXED[kana]) return FIXED[kana];

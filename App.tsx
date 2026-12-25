@@ -8,6 +8,7 @@ import { Nav, NavCtx, Route } from './src/nav';
 import { LoginScreen } from './src/screens/Login';
 import { DailyCourseScreen, DailyDayScreen, DailyReviewScreen, DailySkipScreen, DailyTestScreen } from './src/screens/Daily';
 import { CompleteScreen, LessonScreen } from './src/screens/Lesson';
+import { KanaLessonScreen, KanaReviewScreen, KanaScreen } from './src/screens/Kana';
 import { DramaGroupScreen, DramaSceneScreen, DramaScreen } from './src/screens/Drama';
 import { HomeScreen, PathScreen, ProfileScreen, ReviewScreen, TryoutScreen } from './src/screens/Main';
 import { ExamScreen, GoalScreen, LanguageScreen, LevelScreen, LevelTestScreen, NativeScreen } from './src/screens/Onboarding';
@@ -36,7 +37,7 @@ function Router() {
       const top = st[0];
       return top && top.name !== 'tabs' && top.name !== 'native' ? [{ name: 'tabs', tab: 'learn' }] : st;
     }),
-    reset: (r) => setStack(r.name === 'path' || r.name === 'daily' ? [{ name: 'tabs', tab: 'learn' }, r] : [r]),
+    reset: (r) => setStack(r.name === 'path' || r.name === 'daily' || r.name === 'kana' ? [{ name: 'tabs', tab: 'learn' }, r] : [r]),
   }), [stack]);
 
   useEffect(() => {
@@ -61,6 +62,9 @@ function Router() {
     case 'exam': screen = <ExamScreen />; break;
     case 'level': screen = <LevelScreen />; break;
     case 'levelTest': screen = <LevelTestScreen />; break;
+    case 'kana': screen = <KanaScreen />; break;
+    case 'kanaLesson': screen = <KanaLessonScreen key={r.id} id={r.id} />; break;
+    case 'kanaReview': screen = <KanaReviewScreen />; break;
     case 'path': screen = <PathScreen />; break;
     case 'daily': screen = <DailyCourseScreen />; break;
     case 'day': screen = <DailyDayScreen key={r.id} id={r.id} />; break;
