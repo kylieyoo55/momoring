@@ -25,6 +25,10 @@ export type Pack = {
   grammar: Record<string, PGrammar>; missions: Record<string, PMission>; days: PDay[]; syl: Record<string, string>;
 };
 
+/** Japanese is read from its kana: a kanji alone is read with the wrong voice (私 → し). Chinese is read as written. */
+export const tokSpeech = (lang: TL, tokens: Tok[]) => (lang === 'ja' ? tokens.map((t) => { const k = t.p.split(' ')[0]; return /^[\u3040-\u30ff]+$/.test(k) ? k : t.t; }).join('') : tokens.map((t) => t.t).join(''));
+export const wordSpeech = (lang: TL, hanzi = '', pinyin = '') => { if (lang !== 'ja') return hanzi; const k = pinyin.split(' ')[0]; return /^[\u3040-\u30ff]+$/.test(k) ? k : hanzi; };
+
 export const PACKS: Partial<Record<TL, Pack>> = { zh: zhPack as unknown as Pack, ja: jaPack as unknown as Pack };
 export const TOTAL_WEEKS = 104;
 /** Week each band starts at (index = band, 0 = from scratch). Same as placement START_WEEK. */

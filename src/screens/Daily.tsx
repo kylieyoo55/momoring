@@ -9,7 +9,7 @@ import { useScreenSize } from '../components/DeviceFrame';
 import Svg, { Path } from 'react-native-svg';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { G, LANGS, NL, TL } from '../content';
-import { BAND_WEEKS, CHECKPOINTS, Checkpoint, checkpointById, MissionChoice, MissionLine, PDay, PMission, Pack, Quiz, TOTAL_WEEKS, Tok, chapterOf, courseState, daysOfWeek, dayTitle, EXAM_TRACK, examItems, examMap, ExamTL, hasExamMap, HskChapter, itemsForWeeks, packOf, weekTheme } from '../daily';
+import { BAND_WEEKS, CHECKPOINTS, Checkpoint, checkpointById, MissionChoice, MissionLine, PDay, PMission, Pack, Quiz, TOTAL_WEEKS, Tok, tokSpeech, wordSpeech, chapterOf, courseState, daysOfWeek, dayTitle, EXAM_TRACK, examItems, examMap, ExamTL, hasExamMap, HskChapter, itemsForWeeks, packOf, weekTheme } from '../daily';
 import { isOpen } from '../course';
 import { useAuth } from '../lib/auth';
 import { useNav } from '../nav';
@@ -201,7 +201,7 @@ function MatchPairs({ q, p, nl, locked, onAnswer }: QProps) {
           </View>
           <View style={{ flex: 1, marginLeft: 6 }}>
             {right.map((i) => (
-              <Tap key={i} onPress={matched.includes(i) ? undefined : () => { pickRight(i); say(pairs[i].hanzi, TTS(p)); }}>
+              <Tap key={i} onPress={matched.includes(i) ? undefined : () => { pickRight(i); say(wordSpeech(p.lang, pairs[i].hanzi, pairs[i].pinyin), TTS(p)); }}>
                 <View style={cell(false, matched.includes(i), bad === i)}><Han text={pairs[i].hanzi} py={pairs[i].pinyin} size={pairs[i].hanzi.length > 5 ? 19 : pairs[i].hanzi.length > 3 ? 24 : 30} /></View>
               </Tap>
             ))}
@@ -248,7 +248,7 @@ export function QuizView(props: QProps) {
       return (
         <>
           <Prompt label={ko(nl) ? '알맞은 단어를 고르세요' : 'Choose the word'}><Text style={{ fontSize: 22, fontWeight: '700', color: C.text }}>{m[nl]}</Text></Prompt>
-          <Choices opts={opts.map((o) => ({ title: o.hanzi!, sub: o.pinyin }))} answer={ans} locked={locked} picked={picked} onPick={(i) => { say(opts[i].hanzi!, TTS(p)); pick(i, ans, `${opts[ans].hanzi} ${opts[ans].pinyin}`); }} />
+          <Choices opts={opts.map((o) => ({ title: o.hanzi!, sub: o.pinyin }))} answer={ans} locked={locked} picked={picked} onPick={(i) => { say(wordSpeech(p.lang, opts[i].hanzi, opts[i].pinyin), TTS(p)); pick(i, ans, `${opts[ans].hanzi} ${opts[ans].pinyin}`); }} />
         </>
       );
     }
@@ -308,7 +308,7 @@ export function QuizView(props: QProps) {
             {!q.listen || locked ? <Han text={w.hanzi} py={locked ? w.pinyin : undefined} size={34} /> : null}
             <Text style={{ fontSize: 14, color: C.sub, marginTop: 6 }}>{w.meaning[nl]}</Text>
           </Prompt>
-          <Choices opts={o.map((x) => ({ title: x, sub: q.listen && !locked ? undefined : toRomaji(x) }))} answer={ans} locked={locked} picked={picked} onPick={(i) => { say(w.hanzi, TTS(p)); pick(i, ans, `${o[ans]} ${toRomaji(o[ans])}`); }} />
+          <Choices opts={o.map((x) => ({ title: x, sub: q.listen && !locked ? undefined : toRomaji(x) }))} answer={ans} locked={locked} picked={picked} onPick={(i) => { say(wordSpeech(p.lang, w.hanzi, w.pinyin), TTS(p)); pick(i, ans, `${o[ans]} ${toRomaji(o[ans])}`); }} />
         </>
       );
     }
@@ -329,9 +329,9 @@ export function QuizView(props: QProps) {
         <>
           <Prompt label={ko(nl) ? '순서대로 문장을 만드세요' : 'Put the words in order'}>
             <Text style={{ fontSize: 19, fontWeight: '700', color: C.text, textAlign: 'center' }}>{(q.prompt as { meaning: G }).meaning[nl]}</Text>
-            <View style={{ marginTop: 8 }}><SpeakerBtn onPress={() => say(s.hanzi, TTS(p))} /></View>
+            <View style={{ marginTop: 8 }}><SpeakerBtn onPress={() => say(tokSpeech(p.lang, s.tokens), TTS(p))} /></View>
           </Prompt>
-          <Builder blocks={q.blocks as Tok[]} answer={q.answer as string[]} locked={locked} nl={nl} show={(t) => <><Text style={{ fontSize: 19, fontWeight: '700', color: C.text }}>{t.t}</Text><Text style={{ fontSize: 11, color: C.sub }}>{t.p}</Text></>} onDone={(ok) => { say(s.hanzi, TTS(p)); onAnswer(ok, `${s.hanzi} ${s.pinyin}`); }} />
+          <Builder blocks={q.blocks as Tok[]} answer={q.answer as string[]} locked={locked} nl={nl} show={(t) => <><Text style={{ fontSize: 19, fontWeight: '700', color: C.text }}>{t.t}</Text><Text style={{ fontSize: 11, color: C.sub }}>{t.p}</Text></>} onDone={(ok) => { say(tokSpeech(p.lang, s.tokens), TTS(p)); onAnswer(ok, `${s.hanzi} ${s.pinyin}`); }} />
         </>
       );
     }
@@ -343,7 +343,7 @@ export function QuizView(props: QProps) {
             <Han tokens={(q.tokens as Tok[]).map((t) => (t.t === '＿＿' ? { t: locked ? opts[ans].hanzi! : '＿＿', p: locked ? opts[ans].pinyin! : '' } : t))} size={24} />
             <Text style={{ color: C.sub, marginTop: 6, textAlign: 'center' }}>{(q.meaning as G)[nl]}</Text>
           </Prompt>
-          <Choices opts={opts.map((o) => ({ title: o.hanzi!, sub: o.pinyin }))} answer={ans} locked={locked} picked={picked} onPick={(i) => { say(s.hanzi, TTS(p)); pick(i, ans, `${opts[ans].hanzi} ${opts[ans].pinyin}`); }} />
+          <Choices opts={opts.map((o) => ({ title: o.hanzi!, sub: o.pinyin }))} answer={ans} locked={locked} picked={picked} onPick={(i) => { say(tokSpeech(p.lang, s.tokens), TTS(p)); pick(i, ans, `${opts[ans].hanzi} ${opts[ans].pinyin}`); }} />
         </>
       );
     }
@@ -410,7 +410,7 @@ function planDay(p: Pack, d: PDay, track: 'exam' | 'conversation', review: strin
 
 function WordCard({ p, id, nl }: { p: Pack; id: string; nl: NL }) {
   const w = p.words[id];
-  useEffect(() => { say(w.hanzi, TTS(p)); }, [id]); // eslint-disable-line react-hooks/exhaustive-deps
+  useEffect(() => { say(wordSpeech(p.lang, w.hanzi, w.pinyin), TTS(p)); }, [id]); // eslint-disable-line react-hooks/exhaustive-deps
   return (
     <Card style={{ padding: 24, alignItems: 'center' }}>
       <Text style={{ fontSize: 13, color: C.coralText, fontWeight: '700' }}>{ko(nl) ? '새 단어' : 'NEW WORD'}</Text>
@@ -418,8 +418,8 @@ function WordCard({ p, id, nl }: { p: Pack; id: string; nl: NL }) {
       <View style={{ marginTop: 10 }}><Han text={w.hanzi} py={w.pinyin} size={44} /></View>
       <Text style={{ fontSize: 20, fontWeight: '600', color: C.text, marginTop: 12 }}>{w.meaning[nl]}</Text>
       <View style={{ flexDirection: 'row', marginTop: 14 }}>
-        <SpeakerBtn onPress={() => say(w.hanzi, TTS(p))} size={36} />
-        <Pressable onPress={() => say(w.hanzi, TTS(p), 0.55)} style={{ marginLeft: 14, justifyContent: 'center' }}><Text style={{ color: C.sub }}>🐢 {ko(nl) ? '천천히' : 'Slower'}</Text></Pressable>
+        <SpeakerBtn onPress={() => say(wordSpeech(p.lang, w.hanzi, w.pinyin), TTS(p))} size={36} />
+        <Pressable onPress={() => say(wordSpeech(p.lang, w.hanzi, w.pinyin), TTS(p), 0.55)} style={{ marginLeft: 14, justifyContent: 'center' }}><Text style={{ color: C.sub }}>🐢 {ko(nl) ? '천천히' : 'Slower'}</Text></Pressable>
       </View>
     </Card>
   );
@@ -432,7 +432,7 @@ function GrammarCard({ p, id, nl }: { p: Pack; id: string; nl: NL }) {
       <Text style={{ fontSize: 13, color: C.coralText, fontWeight: '700' }}>{ko(nl) ? '오늘의 문법' : 'GRAMMAR'}</Text>
       <Text style={{ fontSize: 17, color: C.text, marginTop: 8, lineHeight: 25, fontWeight: '600' }}>{g.text[nl]}</Text>
       {g.examples.map((e) => p.sentences[e] && (
-        <Tap key={e} onPress={() => say(p.sentences[e].hanzi, TTS(p))} style={{ marginTop: 14 }}>
+        <Tap key={e} onPress={() => say(tokSpeech(p.lang, p.sentences[e].tokens), TTS(p))} style={{ marginTop: 14 }}>
           <View style={{ backgroundColor: C.ivory, borderRadius: 14, padding: 12, borderWidth: 1, borderColor: C.lineSoft }}>
             <Han tokens={p.sentences[e].tokens} size={20} center={false} />
             <Text style={{ color: C.sub, marginTop: 2 }}>🔊 {p.sentences[e].meaning[nl]}</Text>
@@ -464,7 +464,7 @@ function Mission({ m, p, nl, onDone }: { m: PMission; p: Pack; nl: NL; onDone: (
   useEffect(() => {
     if (!step) return;
     if (!('choose' in step)) {
-      const t1 = setTimeout(() => { setLog((l) => [...l, { me: false, line: step }]); say(step.hanzi, TTS(p)); }, 150);
+      const t1 = setTimeout(() => { setLog((l) => [...l, { me: false, line: step }]); say(tokSpeech(p.lang, step.tokens), TTS(p)); }, 150);
       const t2 = setTimeout(() => setAt((a) => a + 1), 150 + lineMs(step.hanzi));
       return () => { clearTimeout(t1); clearTimeout(t2); };
     }
@@ -481,7 +481,7 @@ function Mission({ m, p, nl, onDone }: { m: PMission; p: Pack; nl: NL; onDone: (
           {!x.me ? <SpeakerAvatar name={x.line.speaker || '?'} /> : null}
           <View style={{ flexShrink: 1, alignItems: x.me ? 'flex-end' : 'flex-start' }}>
           <Text style={{ fontSize: 12, color: C.sub, marginBottom: 3 }}>{x.me ? (ko(nl) ? '나' : 'Me') : x.line.speaker}</Text>
-          <Tap onPress={() => say(x.line.hanzi, TTS(p), 0.85, x.me)}>
+          <Tap onPress={() => say(tokSpeech(p.lang, x.line.tokens), TTS(p), 0.85, x.me)}>
             <View style={{ backgroundColor: x.me ? '#FCDCD5' : '#fff', borderRadius: 16, padding: 12, ...shadow }}>
               <Han tokens={x.line.tokens} size={19} center={false} />
               <Text style={{ fontSize: 13, color: C.sub, marginTop: 2 }}>{x.line.meaning[nl]}</Text>
@@ -496,7 +496,7 @@ function Mission({ m, p, nl, onDone }: { m: PMission; p: Pack; nl: NL; onDone: (
           <Text style={{ fontSize: 14, color: C.text, marginBottom: 8, fontWeight: '600' }}>{ko(nl) ? '뭐라고 답할까요?' : 'What do you say?'}</Text>
           {choice.map((c, i) => (
             <Tap key={`${at}-${i}`} onPress={() => {
-              if (c.correct) { sfx('correct'); setLog((l) => [...l, { me: true, line: c }]); say(c.hanzi, TTS(p), 0.85, true); setWrong(null); setWaiting(true); setTimeout(() => { setWaiting(false); setAt(at + 1); }, lineMs(c.hanzi)); }
+              if (c.correct) { sfx('correct'); setLog((l) => [...l, { me: true, line: c }]); say(tokSpeech(p.lang, c.tokens), TTS(p), 0.85, true); setWrong(null); setWaiting(true); setTimeout(() => { setWaiting(false); setAt(at + 1); }, lineMs(c.hanzi)); }
               else { sfx('wrong'); setMiss(miss + 1); setWrong(i); }
             }} style={{ marginBottom: 8 }}>
               <View style={{ backgroundColor: wrong === i ? '#FFF1EF' : '#fff', borderWidth: 1.5, borderColor: wrong === i ? '#F3A9A0' : C.line, borderRadius: 14, padding: 12 }}>
@@ -525,7 +525,7 @@ function Shadowing({ p, ids, redo, nl, onDone }: { p: Pack; ids: string[]; redo:
   const [reps, setReps] = useState(0);
   const [redoUsed, setRedoUsed] = useState(0);
   const s = p.sentences[queue[at]];
-  useEffect(() => { if (s) say(s.hanzi, TTS(p)); }, [at]); // eslint-disable-line react-hooks/exhaustive-deps
+  useEffect(() => { if (s) say(tokSpeech(p.lang, s.tokens), TTS(p)); }, [at]); // eslint-disable-line react-hooks/exhaustive-deps
   if (!s) return null;
   const rate = (again: boolean) => {
     let q = queue;
@@ -542,10 +542,10 @@ function Shadowing({ p, ids, redo, nl, onDone }: { p: Pack; ids: string[]; redo:
       <View style={{ marginTop: 14 }}><Han tokens={s.tokens} size={26} /></View>
       <Text style={{ textAlign: 'center', color: C.sub, marginTop: 4 }}>{s.meaning[nl]}</Text>
       <View style={{ flexDirection: 'row', justifyContent: 'center', marginTop: 16 }}>
-        <Pressable onPress={() => say(s.hanzi, TTS(p))} style={{ backgroundColor: C.coralSoft, borderRadius: 12, paddingHorizontal: 14, paddingVertical: 9, marginRight: 8 }}><Text style={{ color: C.coralText, fontWeight: '700' }}>🔊 {ko(nl) ? '듣기' : 'Listen'}</Text></Pressable>
-        <Pressable onPress={() => say(s.hanzi, TTS(p), 0.55)} style={{ backgroundColor: C.coralSoft, borderRadius: 12, paddingHorizontal: 14, paddingVertical: 9 }}><Text style={{ color: C.coralText, fontWeight: '700' }}>🐢 {ko(nl) ? '천천히' : 'Slow'}</Text></Pressable>
+        <Pressable onPress={() => say(tokSpeech(p.lang, s.tokens), TTS(p))} style={{ backgroundColor: C.coralSoft, borderRadius: 12, paddingHorizontal: 14, paddingVertical: 9, marginRight: 8 }}><Text style={{ color: C.coralText, fontWeight: '700' }}>🔊 {ko(nl) ? '듣기' : 'Listen'}</Text></Pressable>
+        <Pressable onPress={() => say(tokSpeech(p.lang, s.tokens), TTS(p), 0.55)} style={{ backgroundColor: C.coralSoft, borderRadius: 12, paddingHorizontal: 14, paddingVertical: 9 }}><Text style={{ color: C.coralText, fontWeight: '700' }}>🐢 {ko(nl) ? '천천히' : 'Slow'}</Text></Pressable>
       </View>
-      <Pressable onPress={() => { setReps(Math.min(2, reps + 1)); say(s.hanzi, TTS(p)); }} style={{ alignSelf: 'center', marginTop: 14, borderWidth: 1.5, borderColor: C.line, borderRadius: 14, paddingHorizontal: 18, paddingVertical: 10 }}>
+      <Pressable onPress={() => { setReps(Math.min(2, reps + 1)); say(tokSpeech(p.lang, s.tokens), TTS(p)); }} style={{ alignSelf: 'center', marginTop: 14, borderWidth: 1.5, borderColor: C.line, borderRadius: 14, paddingHorizontal: 18, paddingVertical: 10 }}>
         <Text style={{ fontWeight: '700', color: C.text }}>🗣️ {ko(nl) ? `2번 듣고 따라하기 ${reps}/2` : `Listen 2 times & repeat ${reps}/2`}</Text>
       </Pressable>
       <Text style={{ textAlign: 'center', color: C.sub, fontSize: 12.5, marginTop: 14 }}>{ko(nl) ? '내 발음은 어땠나요?' : 'How did it sound?'}</Text>
@@ -659,7 +659,7 @@ export function DailyDayScreen({ id }: { id: string }) {
                   <Text style={{ fontSize: 18, fontWeight: '700', color: C.text }}>{w.hanzi}</Text>
                   <Text style={{ fontSize: 13, color: C.sub }}>{w.pinyin} · {ko(nl) ? w.meaning.ko : w.meaning.en}</Text>
                 </View>
-                <SpeakerBtn onPress={() => say(w.hanzi, TTS(p))} size={32} />
+                <SpeakerBtn onPress={() => say(wordSpeech(p.lang, w.hanzi, w.pinyin), TTS(p))} size={32} />
               </View>
             ))}
           </ScrollView>

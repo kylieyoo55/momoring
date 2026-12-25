@@ -9,7 +9,7 @@ import { pinyin } from '../pinyin';
 import { romajiOf } from '../readings';
 import { Build, G, Lang, NL, STEP_KEYS, Unit } from '../content';
 import { useCourse } from '../course';
-import { EXAM_ASK } from '../daily';
+import { EXAM_ASK, wordSpeech } from '../daily';
 import { tr } from '../i18n';
 import { IMG, ImgKey } from '../images';
 import { Mode, useNav } from '../nav';
@@ -285,7 +285,7 @@ function Tag({ text, soft }: { text: string; soft?: boolean }) {
 /* 1 · flashcard intro */
 function Flash({ L, nl, chrome, w, next, footer }: P & { w: number }) {
   const W = L.words[w];
-  useEffect(() => { say(W.t, L.tts); }, [W.t, L.tts]);
+  useEffect(() => { say(wordSpeech(L.code, W.t, W.r), L.tts); }, [W.t, W.r, L.code, L.tts]);
   return (
     <>
       <TopBar {...chrome} />
@@ -295,7 +295,7 @@ function Flash({ L, nl, chrome, w, next, footer }: P & { w: number }) {
           <View style={{ flexDirection: 'row', justifyContent: 'space-between' }}><Tag text={tr('newWord', nl).toUpperCase()} /><Tag soft text={`0${w + 1}`} /></View>
           <View style={{ flexDirection: 'row', alignItems: 'center', marginTop: 12 }}>
             <Text style={{ fontSize: 40, fontWeight: '800', color: C.text, flexShrink: 1 }}>{W.t}</Text>
-            <Pressable onPress={() => say(W.t, L.tts)} style={{ marginLeft: 10 }}><Ionicons name="volume-medium" size={28} color={C.sub} /></Pressable>
+            <Pressable onPress={() => say(wordSpeech(L.code, W.t, W.r), L.tts)} style={{ marginLeft: 10 }}><Ionicons name="volume-medium" size={28} color={C.sub} /></Pressable>
           </View>
           {W.r ? <Text style={{ fontSize: 16, color: C.sub, marginTop: 4 }}>/{W.r}/</Text> : null}
           <Text style={{ fontSize: 22, fontWeight: '600', color: C.coralText, marginTop: 14 }}>{W.m[nl]} <Text style={{ fontSize: 15, color: C.sub, fontWeight: '400' }}>({W.pos[nl]})</Text></Text>
@@ -322,7 +322,7 @@ function WordQuiz({ L, nl, chrome, w, opts, ok, report, next, footer }: P & { w:
           <View style={{ flexDirection: 'row', justifyContent: 'space-between' }}><Tag text={L.kana ? 'READ THE LETTER' : 'TRANSLATE THE WORD'} /><Tag soft text={L.stepSub ? `${L.stepSub[0]}` : `0${w + 1}`} /></View>
           <View style={{ flexDirection: 'row', alignItems: 'center', marginTop: 10 }}>
             <Text style={{ fontSize: L.kana ? 52 : 36, fontWeight: '800', color: C.text, flexShrink: 1 }}>{W.t}{showR && !L.kana && L.code !== 'en' && L.code !== 'tr' && L.code !== 'id' ? ` (${W.r})` : ''}</Text>
-            {L.kana && ok === null ? null : <Pressable onPress={() => say(W.t, L.tts)} style={{ marginLeft: 10 }}><Ionicons name="volume-medium" size={26} color={C.sub} /></Pressable>}
+            {L.kana && ok === null ? null : <Pressable onPress={() => say(wordSpeech(L.code, W.t, W.r), L.tts)} style={{ marginLeft: 10 }}><Ionicons name="volume-medium" size={26} color={C.sub} /></Pressable>}
           </View>
           <Text style={{ fontSize: 15, color: C.sub, marginTop: 4 }}>{showR ? `/${W.r}/` : ''}{ok !== null ? ` · ${W.m[nl]} (${W.pos[nl]})` : ''}</Text>
         </Card>

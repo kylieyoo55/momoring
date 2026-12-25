@@ -5,8 +5,8 @@ import { Pressable, ScrollView, Text, View } from 'react-native';
 import { useScreenSize } from '../components/DeviceFrame';
 import { Person } from '../components/Person';
 import { LANGS, TL } from '../content';
-import type { Quiz, Tok } from '../daily';
-import { DRAMA, DRAMA_MAX_WRONG, DRAMA_SIZE, DramaLine, DramaScene, DramaTL, LOOK_VOICE, NAME_READING, hanziOf, dramaOpen, dramaQuiz, dramaTlOf } from '../drama';
+import { tokSpeech, wordSpeech, type Quiz, type Tok } from '../daily';
+import { DRAMA, DRAMA_MAX_WRONG, DRAMA_SIZE, DramaLine, DramaScene, DramaTL, LOOK_VOICE, NAME_READING, dramaOpen, dramaQuiz, dramaTlOf } from '../drama';
 import { IMG } from '../images';
 import { useAuth } from '../lib/auth';
 import { useNav } from '../nav';
@@ -177,7 +177,7 @@ function LineHelp({ sc, line }: { sc: DramaScene; line: DramaLine }) {
       <Text style={{ fontSize: 14, color: C.text, lineHeight: 21 }}>{note[nl]}</Text>
       {words.length ? <Text style={head}>{ko ? '단어' : 'Words'}</Text> : null}
       {words.map((w) => (
-        <Pressable key={w.t} onPress={() => say(w.t, TTS(sc), 0.85, LOOK_VOICE[sc.cast[line.who].look])} style={{ flexDirection: 'row', alignItems: 'center', paddingVertical: 5 }}>
+        <Pressable key={w.t} onPress={() => say(wordSpeech(dramaTlOf(sc.id), w.t, w.r), TTS(sc), 0.85, LOOK_VOICE[sc.cast[line.who].look])} style={{ flexDirection: 'row', alignItems: 'center', paddingVertical: 5 }}>
           <Ionicons name="volume-medium" size={16} color={C.coral} style={{ marginRight: 7 }} />
           <View style={{ flex: 1 }}>
             <Text style={{ fontSize: 16, fontWeight: '800', color: C.text }}>{w.t} <Text style={{ fontSize: 12.5, fontWeight: '400', color: C.sub }}>{w.r}</Text></Text>
@@ -209,7 +209,7 @@ function Talk({ sc, onNext }: { sc: DramaScene; onNext: () => void }) {
   const end = n >= sc.lines.length;
   const speak = (i: number) => {
     const l = sc.lines[i];
-    say(hanziOf(l.tokens), TTS(sc), 0.85, LOOK_VOICE[sc.cast[l.who].look]);
+    say(tokSpeech(dramaTlOf(sc.id), l.tokens), TTS(sc), 0.85, LOOK_VOICE[sc.cast[l.who].look]);
   };
   const toggle = (i: number) => { follow.current = i === n - 1; setOpen(open.includes(i) ? open.filter((x) => x !== i) : [...open, i]); };
   return (
@@ -280,7 +280,7 @@ function Words({ sc, onNext }: { sc: DramaScene; onNext: () => void }) {
               <Text style={{ fontSize: 15.5, fontWeight: '700', color: C.coralText, marginTop: 3 }}>{w.m[nl]}</Text>
               <Text style={{ fontSize: 13.5, color: C.sub, marginTop: 5, lineHeight: 20 }}>{w.note[nl]}</Text>
             </View>
-            <SpeakerBtn onPress={() => say(w.t, TTS(sc))} />
+            <SpeakerBtn onPress={() => say(wordSpeech(dramaTlOf(sc.id), w.t, w.r), TTS(sc))} />
           </Card>
         ))}
         <Text style={{ fontSize: 16, fontWeight: '800', color: C.text, marginTop: 10, marginBottom: 10 }}>{ko ? '중요 문법' : 'Key grammar'}</Text>
@@ -288,7 +288,7 @@ function Words({ sc, onNext }: { sc: DramaScene; onNext: () => void }) {
           <Card key={g.title.en} style={{ padding: 16, marginBottom: 10 }}>
             <Text style={{ fontSize: 19, fontWeight: '800', color: C.text }}>{g.title[nl]}</Text>
             <Text style={{ fontSize: 13.5, color: C.sub, marginTop: 5, marginBottom: 10, lineHeight: 20 }}>{g.text[nl]}</Text>
-            <Tap onPress={() => say(hanziOf(g.example), TTS(sc))}>
+            <Tap onPress={() => say(tokSpeech(dramaTlOf(sc.id), g.example), TTS(sc))}>
               <View style={{ backgroundColor: C.coralSoft, borderRadius: 14, padding: 12 }}>
                 <Han tokens={joined(g.example)} size={18} center={false} />
                 <Text style={{ fontSize: 13, color: C.sub }}>{g.meaning[nl]}</Text>
