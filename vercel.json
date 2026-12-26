@@ -6,7 +6,11 @@
   "framework": null,
   "rewrites": [
     {
-      "source": "/((?!api/).*)",
+      "source": "/__/auth/:path*",
+      "destination": "https://momoring-app.firebaseapp.com/__/auth/:path*"
+    },
+    {
+      "source": "/((?!api/|__/auth/).*)",
       "destination": "/"
     }
   ]

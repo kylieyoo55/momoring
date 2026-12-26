@@ -1,0 +1,180 @@
+rules_version = '2';
+
+// ===============================================================
+// Assumed Data Model
+// ===============================================================
+//
+// This security rules file assumes the following data structures:
+//
+// Collection: momoring_admins
+// Document ID: {uid} (Firebase Auth UID of an admin user)
+// Management: Managed strictly via Firebase Console / Admin SDK only.
+//   Clients cannot list, create, update, or delete documents here.
+//   Owners may `get` only their own doc to check admin status.
+//
+// Collection: momoring_progress
+// Document ID: {uid} (Firebase Auth UID of the document owner)
+// Fields:
+//   - state: map (required, max 500 top-level keys) - serialized learner state
+//   - updatedAt: string (required, 1..64 chars) - client ISO timestamp string
+//
+// Collection: momoring_profiles
+// Document ID: {uid} (Firebase Auth UID of the document owner)
+// Fields:
+//   - planType: string (required on owner create == 'free', 1..32 chars; immutable by owner)
+//   - pricingTier: string (required on owner create; enum: 'tier1' | 'kr' | 'tier2')
+//   - pricingTierManual: null | bool | 'tier1' | 'kr' | 'tier2' (optional)
+//   - activeLanguage: string | null (optional, 0..32 chars when string)
+//   - activeTrack: null | 'general' | 'exam' (optional)
+//   - lastLanguageChangedAt: string | null (optional, 0..64 chars when string)
+//   - stripeCustomerId: string | null (optional, must be absent/null on owner create, 0..128 chars when string; immutable by owner)
+//   - subscriptionStatus: string (required on owner create == 'inactive', 1..32 chars; immutable by owner)
+//   - updatedAt: string (optional, 1..64 chars) - ISO timestamp string
+//
+// ===============================================================
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // ===============================================================
+    // Helper Functions
+    // ===============================================================
+
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isOwner(uid) {
+      return isSignedIn() && request.auth.uid == uid;
+    }
+
+    // Trusted admin check backed exclusively by a Console/Admin-SDK-managed collection.
+    function isAdmin() {
+      return isSignedIn() &&
+        exists(/databases/$(database)/documents/momoring_admins/$(request.auth.uid));
+    }
+
+    function isBoundedString(value, maxLen) {
+      return value is string && value.size() <= maxLen;
+    }
+
+    function isNonEmptyString(value, maxLen) {
+      return value is string && value.size() > 0 && value.size() <= maxLen;
+    }
+
+    function hasOnlyAllowedKeys(data, allowedKeys) {
+      return data.keys().hasOnly(allowedKeys);
+    }
+
+    // ===============================================================
+    // Domain Validators (invoked on BOTH create and update)
+    // ===============================================================
+
+    function isValidProgress(data) {
+      return data.keys().hasAll(['state', 'updatedAt']) &&
+        hasOnlyAllowedKeys(data, ['state', 'updatedAt']) &&
+        data.state is map &&
+        data.state.size() <= 500 &&
+        isNonEmptyString(data.updatedAt, 64);
+    }
+
+    function isValidPricingTier(value) {
+      return value in ['tier1', 'kr', 'tier2'];
+    }
+
+    function isValidProfile(data) {
+      return hasOnlyAllowedKeys(data, [
+          'planType',
+          'pricingTier',
+          'pricingTierManual',
+          'activeLanguage',
+          'activeTrack',
+          'lastLanguageChangedAt',
+          'stripeCustomerId',
+          'subscriptionStatus',
+          'updatedAt'
+        ]) &&
+        (!('planType' in data) || isNonEmptyString(data.planType, 32)) &&
+        (!('subscriptionStatus' in data) || isNonEmptyString(data.subscriptionStatus, 32)) &&
+        (!('pricingTier' in data) || isValidPricingTier(data.pricingTier)) &&
+        (!('pricingTierManual' in data) ||
+          data.pricingTierManual == null ||
+          data.pricingTierManual is bool ||
+          isValidPricingTier(data.pricingTierManual)) &&
+        (!('activeLanguage' in data) ||
+          data.activeLanguage == null ||
+          isBoundedString(data.activeLanguage, 32)) &&
+        (!('activeTrack' in data) ||
+          data.activeTrack == null ||
+          data.activeTrack in ['general', 'exam']) &&
+        (!('lastLanguageChangedAt' in data) ||
+          data.lastLanguageChangedAt == null ||
+          isBoundedString(data.lastLanguageChangedAt, 64)) &&
+        (!('stripeCustomerId' in data) ||
+          data.stripeCustomerId == null ||
+          isBoundedString(data.stripeCustomerId, 128)) &&
+        (!('updatedAt' in data) || isNonEmptyString(data.updatedAt, 64));
+    }
+
+    // Owners may only self-initialize a free, inactive profile with no Stripe customer ID.
+    function isValidInitialFreeProfile(data) {
+      return 'planType' in data &&
+        data.planType == 'free' &&
+        'subscriptionStatus' in data &&
+        data.subscriptionStatus == 'inactive' &&
+        (!('stripeCustomerId' in data) || data.stripeCustomerId == null) &&
+        'pricingTier' in data &&
+        isValidPricingTier(data.pricingTier);
+    }
+
+    // Owners may only change non-billing preference fields on update.
+    // Strictly blocks adding, modifying, or deleting planType, stripeCustomerId, subscriptionStatus.
+    function isAllowedOwnerProfileUpdate() {
+      return request.resource.data.diff(resource.data).affectedKeys().hasOnly([
+        'activeLanguage',
+        'activeTrack',
+        'lastLanguageChangedAt',
+        'pricingTierManual',
+        'pricingTier',
+        'updatedAt'
+      ]);
+    }
+
+    // ===============================================================
+    // Collection Rules
+    // ===============================================================
+
+    // Admin registry: read own doc only; never writable from client SDKs.
+    match /momoring_admins/{uid} {
+      allow get: if isOwner(uid);
+      allow list, create, update, delete: if false;
+    }
+
+    // User learning progress: owner read/write/delete, admin read/list.
+    match /momoring_progress/{uid} {
+      allow get: if isOwner(uid) || isAdmin();
+      allow list: if isAdmin();
+      allow create, update: if isOwner(uid) && isValidProgress(request.resource.data);
+      allow delete: if isOwner(uid);
+    }
+
+    // User profile & billing state: owner gets own doc and edits only non-billing preferences;
+    // billing fields are strictly locked to admins / server Admin SDK.
+    match /momoring_profiles/{uid} {
+      allow get: if isOwner(uid) || isAdmin();
+      allow list: if isAdmin();
+      allow create: if isSignedIn() &&
+        isValidProfile(request.resource.data) &&
+        ((isOwner(uid) && isValidInitialFreeProfile(request.resource.data)) || isAdmin());
+      allow update: if isSignedIn() &&
+        isValidProfile(request.resource.data) &&
+        ((isOwner(uid) && isAllowedOwnerProfileUpdate()) || isAdmin());
+      allow delete: if isAdmin();
+    }
+
+    // Explicit default deny for all other paths and subcollections.
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

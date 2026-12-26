@@ -7,23 +7,29 @@ import { useLayoutMode } from '../components/DeviceFrame';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { LANGS, Lang, Note, STEP_NAMES, Unit, targetsFor } from '../content';
 import { isOpen, useCourse } from '../course';
-import { EXAM_TRACK, chapterOf, courseState, dayTitle, daysOfWeek, hasExamMap, packOf } from '../daily';
+import { chapterOf, courseState, dayTitle, daysOfWeek, examTrackOf, hasExamMap, packOf } from '../daily';
 import { HomeRoad, PANDA_W, PandaHop, WM_NODE, WeekPulse, macImg, testTitle } from './Daily';
+import { EnAlphaCard, enAlphaFirst } from './EnAlpha';
+import { IdAlphaCard, idAlphaFirst } from './IdAlpha';
+import { TrAlphaCard, trAlphaFirst } from './TrAlpha';
 import { KanaCard, lettersFirst } from './Kana';
 import { bandLabel, maxBand, startWeekFor } from '../placement';
 import { buildChapters, chapterIndexOf } from '../hskChapters';
+import { canAccessMockTest, canAccessNode, canAccessParentReport, canAccessTrack, canChangeLanguage, planLabel, type CurriculumTrack, type PlanType, type PricingTier } from '../lib/accessControl';
+import { collection, getCountFromServer } from 'firebase/firestore';
 import { signOut, useAuth } from '../lib/auth';
-import { supabase } from '../lib/supabase';
+import { firestoreDb } from '../lib/firebase';
 import { tr } from '../i18n';
 import { readingOf } from '../readings';
 import { DRAMA, hasDrama } from '../drama';
 import { MOCK_TESTS_PER_LEVEL, MOCK_TEST_SIZE, mockLevelsFor, mockTestKey } from '../mockTests';
 import { Tab, useNav } from '../nav';
 import { playSfx } from '../sfx';
-import { isPlaced, todayIdx, useCourseProgress, useDisplayName, useStore } from '../store';
+import { isPlaced, todayIdx, useCourseProgress, useDisplayName, useStore, useSubscription } from '../store';
 import { C, shadow } from '../theme';
 import { ExamArt, Flag, Stage } from '../art';
 import { HomePanda, hasWaving } from '../components/HomePanda';
+import { LevelAdjustModal } from '../components/LevelAdjustModal';
 import { IMG } from '../images';
 import { CTA, Card, ExamChip, Img, Mascot, Progress, RoundIcon, Screen, SpeakerBtn, Tap, say, st } from '../ui';
 
@@ -70,8 +76,9 @@ const Avatar = ({ name }: { name: string }) => (
 /* ---------- Learn tab: home dashboard ---------- */
 export function HomeScreen() {
   const displayName = useDisplayName();
-  const { isAdmin } = useAuth(); // admins can open everything
+  const { sub, isAdmin, plan } = useSubscription();
   const [heroW, setHeroW] = useState(0);
+  const [levelOpen, setLevelOpen] = useState(false);
   const { s, set } = useStore();
   const { cp, setCp, track } = useCourseProgress();
   const nav = useNav();
@@ -88,6 +95,11 @@ export function HomeScreen() {
   // The HSK and JLPT exam course is its own lesson track: jump straight into the lesson step, bypassing PathScreen.
   const hskHome = isExam && hasExamMap(s.tl) && !!unit;
   const startHsk = () => {
+    const targetIdx = done >= 6 && nextUnit ? u + 1 : u;
+    if (!canAccessNode(sub, targetIdx % 6, 'exam', isAdmin)) {
+      nav.push({ name: 'pricing', reason: 'next_lesson', recommended: plan === 'free' ? 'pro' : 'plus' });
+      return;
+    }
     if (done >= 6 && nextUnit) {
       set({ unit: { ...s.unit, [ck]: u + 1 } });
       nav.push({ name: 'lesson', step: 0 });
@@ -154,8 +166,14 @@ export function HomeScreen() {
         {!hasDaily ? <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={{ paddingHorizontal: 16, paddingVertical: 16 }}>
           <Card style={{ width: 300, padding: 18, marginRight: 12 }}>
             <Text style={{ fontSize: 14, fontWeight: '600', color: C.text }}>Today&apos;s Lesson • {lessonLabel(unit)}</Text>
-            <View style={{ alignSelf: 'flex-start', marginTop: 6, backgroundColor: isExam ? '#EDE5FB' : C.coralSoft, borderRadius: 8, paddingHorizontal: 8, paddingVertical: 3 }}>
-              <Text style={{ fontSize: 12, fontWeight: '700', color: isExam ? '#7A55D4' : C.coralText }}>{isExam ? `Exam Prep · ${exam}` : 'Speak with Locals'}</Text>
+            <View style={{ flexDirection: 'row', alignItems: 'center', flexWrap: 'wrap', gap: 6, marginTop: 6 }}>
+              <View style={{ backgroundColor: isExam ? '#EDE5FB' : C.coralSoft, borderRadius: 8, paddingHorizontal: 8, paddingVertical: 3 }}>
+                <Text style={{ fontSize: 12, fontWeight: '700', color: isExam ? '#7A55D4' : C.coralText }}>{isExam ? `Exam Prep · ${exam}` : 'Speak with Locals'}</Text>
+              </View>
+              <Pressable onPress={() => setLevelOpen(true)} style={{ flexDirection: 'row', alignItems: 'center', backgroundColor: C.coralSoft, borderRadius: 8, paddingHorizontal: 8, paddingVertical: 3 }}>
+                <Text style={{ fontSize: 12, fontWeight: '700', color: C.coralText, marginRight: 3 }}>{cp.placementLabel ?? (nl === 'ko' ? '레벨 변경' : 'Level')}</Text>
+                <Ionicons name="swap-horizontal" size={12} color={C.coralText} />
+              </Pressable>
             </View>
             <Text style={{ fontSize: 28, fontWeight: '800', color: C.text, marginTop: 8 }}>{L.chapterTitle}</Text>
             <Text style={{ fontSize: 19, fontWeight: '600', color: C.text, marginTop: 2 }}>{unit ? unit.title[nl] : nl === 'ko' ? '카페에서 주문하기' : 'At the Café'}</Text>
@@ -165,7 +183,7 @@ export function HomeScreen() {
             </View>
             <CTA label={done ? 'Continue Learning' : 'Start Learning'} icon="play" onPress={() => nav.push({ name: 'lesson', step: done >= 6 ? 0 : done })} />
           </Card>
-          {nextUnit ? (
+          {nextUnit && (isAdmin || !units || isOpen(units, u + 1, ck, s, false)) ? (
             <Card style={{ width: 300, padding: 18 }}>
               <Text style={{ fontSize: 14, fontWeight: '600', color: C.coralText }}>Next • {lessonLabel(nextUnit)}</Text>
               <Text style={{ fontSize: 24, fontWeight: '800', color: C.text, marginTop: 8 }}>{nextUnit.chapterTitle}</Text>
@@ -173,9 +191,9 @@ export function HomeScreen() {
             </Card>
           ) : (
             <Card style={{ width: 300, padding: 18, opacity: 0.75 }}>
-              <Text style={{ fontSize: 14, fontWeight: '600', color: C.coralText }}>Next • Chapter 2</Text>
+              <Text style={{ fontSize: 14, fontWeight: '600', color: C.coralText }}>Next • {nl === 'ko' ? '다음 챕터' : 'Next chapter'}</Text>
               <Text style={{ fontSize: 24, fontWeight: '800', color: C.text, marginTop: 8 }}>🔒</Text>
-              <Text style={{ fontSize: 15, color: C.sub, marginTop: 6 }}>{nl === 'ko' ? 'Chapter 1을 마치면 열려요' : 'Unlocks after Chapter 1'}</Text>
+              <Text style={{ fontSize: 15, color: C.sub, marginTop: 6 }}>{nl === 'ko' ? '이전 챕터를 마치면 열려요' : 'Unlocks after finishing the previous chapter'}</Text>
             </Card>
           )}
         </ScrollView> : null}
@@ -205,26 +223,39 @@ export function HomeScreen() {
           ) : null;
           if (!pk) return check;
           const kanaFirst = lettersFirst(s);
+          const alphaFirst = idAlphaFirst(s);
+          const trFirst = trAlphaFirst(s);
+          const enFirst = enAlphaFirst(s);
+          const introFirst = kanaFirst || alphaFirst || trFirst || enFirst;
           const cs = courseState(pk, cp.dayDone, cp.startWeek, cp.skipTo, cp.testsPassed, isAdmin);
           const nx = cs.next;
-          const wd = nx ? daysOfWeek(pk, nx.week).filter((d) => cs.doneSet.has(d.id)).length : 7;
+          const wd = nx ? daysOfWeek(pk, nx.week).filter((d) => cs.doneSet.has(d.id)).length : 6;
           return (
             <>
               {check}
               {kanaFirst ? (
                 <KanaCard />
+              ) : alphaFirst ? (
+                <IdAlphaCard />
+              ) : trFirst ? (
+                <TrAlphaCard />
+              ) : enFirst ? (
+                <EnAlphaCard />
               ) : (
                 <Card style={{ marginHorizontal: 16, marginTop: 14, padding: 14 }}>
                   <View style={{ flexDirection: 'row', alignItems: 'center' }}>
                     <View style={{ flex: 1 }}>
-                      <Text style={{ fontSize: 19, fontWeight: '800', color: C.text }} numberOfLines={1}>{ko ? (track === 'exam' ? `${hasExamMap(s.tl) ? EXAM_TRACK[s.tl].name : exam} 준비 코스` : '일상회화 코스') : (track === 'exam' ? 'Exam prep course' : 'Conversation course')}</Text>
+                      <Text style={{ fontSize: 19, fontWeight: '800', color: C.text }} numberOfLines={1}>{ko ? (track === 'exam' ? `${hasExamMap(s.tl) ? examTrackOf(s.tl, s.exam).name : exam} 준비 코스` : '일상회화 코스') : (track === 'exam' ? `${hasExamMap(s.tl) ? examTrackOf(s.tl, s.exam).name : exam} prep course` : 'Conversation course')}</Text>
                       <Text style={{ fontSize: 14, color: C.sub, marginTop: 2 }} numberOfLines={1}>{hskHome ? `${lessonLabel(unit)} · ${unit!.title[nl]}` : nx ? (() => { const ch = chapterOf(pk, nx.id, nl), dt = dayTitle(nx, nl); return ch && ch !== dt ? `${ch} · ${dt}` : dt || ch; })() : ko ? '열린 단원을 복습해요' : 'Review the units you have opened'}</Text>
                     </View>
-                    {cp.placementLabel ? <View style={{ backgroundColor: C.coralSoft, borderRadius: 10, paddingHorizontal: 9, paddingVertical: 4 }}><Text style={{ color: C.coralText, fontWeight: '700', fontSize: 12 }}>{cp.placementLabel}</Text></View> : null}
+                    <Pressable onPress={() => setLevelOpen(true)} style={{ flexDirection: 'row', alignItems: 'center', backgroundColor: C.coralSoft, borderRadius: 10, paddingHorizontal: 9, paddingVertical: 4, marginLeft: 8 }}>
+                      <Text style={{ color: C.coralText, fontWeight: '700', fontSize: 12, marginRight: 3 }}>{cp.placementLabel ?? (ko ? '레벨 변경' : 'Level')}</Text>
+                      <Ionicons name="swap-horizontal" size={12} color={C.coralText} />
+                    </Pressable>
                   </View>
                   <View style={{ flexDirection: 'row', alignItems: 'center', marginTop: 8, marginBottom: 10 }}>
-                    <Progress value={hskHome ? done / 6 : wd / 7} style={{ flex: 1 }} />
-                    <Text style={{ marginLeft: 8, color: C.sub, fontSize: 12.5 }}>{hskHome ? `${done}/6` : `${wd}/7`}</Text>
+                    <Progress value={hskHome ? done / 6 : wd / 6} style={{ flex: 1 }} />
+                    <Text style={{ marginLeft: 8, color: C.sub, fontSize: 12.5 }}>{hskHome ? `${done}/6` : `${wd}/6`}</Text>
                   </View>
                   {cp.placementBand === null ? (
                     <Pressable onPress={() => nav.push({ name: isExam ? 'levelTest' : 'level' })} style={{ alignItems: 'center', marginBottom: 10 }}>
@@ -236,12 +267,19 @@ export function HomeScreen() {
                   ) : cs.gate ? (
                     <CTA label={ko ? `시험 보기 · ${testTitle(cs.gate, s.tl!, nl, track === 'exam' ? 'exam' : 'conversation')}` : `Take the test · ${testTitle(cs.gate, s.tl!, nl, track === 'exam' ? 'exam' : 'conversation')}`} icon="school" onPress={() => nav.push({ name: 'dailyTest', id: cs.gate!.id })} />
                   ) : (
-                    <CTA label={ko ? '오늘 공부 시작' : "Start today's study"} icon="play" onPress={() => nav.push(nx ? { name: 'day', id: nx.id } : { name: 'daily' })} />
+                    <CTA label={ko ? '오늘 공부 시작' : "Start today's study"} icon="play" onPress={() => {
+                      const curTrack: CurriculumTrack = track === 'exam' ? 'exam' : 'general';
+                      if (nx && !canAccessNode(sub, Math.max(0, nx.day - 1), curTrack, isAdmin)) {
+                        nav.push({ name: 'pricing', reason: 'next_lesson', recommended: plan === 'free' ? 'pro' : 'plus' });
+                        return;
+                      }
+                      nav.push(nx ? { name: 'day', id: nx.id } : { name: 'daily' });
+                    }} />
                   )}
                 </Card>
               )}
               <View style={{ marginTop: 4 }}>
-                <HomeRoad p={pk} st={cs} nl={nl} kanaFirst={kanaFirst} />
+                <HomeRoad p={pk} st={cs} nl={nl} kanaFirst={introFirst} />
               </View>
             </>
           );
@@ -251,7 +289,16 @@ export function HomeScreen() {
         {/* the old lesson path is hidden on home for daily-course languages; its route still exists */}
 
         {/* switch course: conversation <-> exam prep */}
-        <Tap onPress={() => set(isExam ? { goal: 'speak' } : { goal: 'exam', exam })} style={{ marginHorizontal: 16, marginTop: 26 }}>
+        <Tap onPress={() => {
+          const targetTrack: CurriculumTrack = isExam ? 'general' : 'exam';
+          if (!canAccessTrack(sub, targetTrack, isAdmin)) {
+            nav.push({ name: 'pricing', reason: 'track', recommended: 'plus' });
+            return;
+          }
+          if (isExam) set({ goal: 'speak' });
+          else if (L.exams.length > 1) { set({ goal: 'exam' }); nav.push({ name: 'exam' }); }
+          else set({ goal: 'exam', exam });
+        }} style={{ marginHorizontal: 16, marginTop: 26 }}>
           <Card style={{ flexDirection: 'row', alignItems: 'center', paddingRight: 14, paddingVertical: 12 }}>
             <View style={{ width: 104, height: 70, marginLeft: 6 }}>
               <Mascot k={isExam ? L.img.wave : L.img.peek} width={isExam ? 96 : 92} style={{ position: 'absolute', left: 4, bottom: -12 }} />
@@ -274,6 +321,7 @@ export function HomeScreen() {
           </Card>
         </Tap>
       </ScrollView>
+      <LevelAdjustModal visible={levelOpen} onClose={() => setLevelOpen(false)} />
       <TabBar tab="learn" />
     </View>
   );
@@ -398,7 +446,7 @@ function ChapterStrip({ units, u, ck }: { units: Unit[]; u: number; ck: string }
         return (
           <Tap key={c.key} onPress={() => { if (open) set({ unit: { ...s.unit, [ck]: c.start } }); }}>
             <View style={{ paddingHorizontal: 12, paddingVertical: 8, borderRadius: 14, backgroundColor: on ? C.coral : '#fff', borderWidth: 1, borderColor: on ? C.coral : C.line, opacity: open ? 1 : 0.5, ...shadow }}>
-              <Text style={{ fontSize: 13, fontWeight: '700', color: on ? '#fff' : C.text }}>{c.title}</Text>
+              <Text style={{ fontSize: 13, fontWeight: '700', color: on ? '#fff' : C.text }}>{!open && !isAdmin ? '🔒 잠긴 챕터' : c.title}</Text>
               <Text style={{ fontSize: 11, color: on ? '#FFEDE8' : C.sub, marginTop: 2 }}>{done}/{c.end - c.start}{open ? '' : ' 🔒'}</Text>
             </View>
           </Tap>
@@ -447,7 +495,7 @@ function LessonPicker({ units, u, ck }: { units: Unit[]; u: number; ck: string }
   );
   return (
     <View style={{ marginTop: 16 }}>
-      <Text style={{ marginHorizontal: 18, fontSize: 15, fontWeight: '700', color: C.text }}>{tr('lessons', nl)} <Text style={{ fontWeight: '400', color: C.sub }}>· {units.length}</Text></Text>
+      <Text style={{ marginHorizontal: 18, fontSize: 15, fontWeight: '700', color: C.text }}>{tr('lessons', nl)}{isAdmin ? <Text style={{ fontWeight: '400', color: C.sub }}> · {units.length}</Text> : null}</Text>
       {ck === 'zh.exam' ? <ChapterStrip units={units} u={u} ck={ck} /> : null}
       <View>
       <ScrollView
@@ -472,9 +520,9 @@ function LessonPicker({ units, u, ck }: { units: Unit[]; u: number; ck: string }
                   {finished ? <Ionicons name="checkmark-circle" size={16} color={on ? '#fff' : C.green} /> : null}
                   {locked ? <Ionicons name="lock-closed" size={14} color={C.muted} /> : x.soon ? <Ionicons name="time-outline" size={15} color={on ? '#fff' : C.muted} /> : null}
                 </View>
-                <Text numberOfLines={1} style={{ fontSize: 17, fontWeight: '800', color: on ? '#fff' : C.text, marginTop: 4 }}>{x.chapterTitle}</Text>
-                {/^(zh|ja)/.test(ck) ? <Text numberOfLines={1} style={{ fontSize: 11.5, color: on ? '#FFEDE8' : C.sub }}>{readingOf(s.tl, x.chapterTitle)}</Text> : null}
-                <Text numberOfLines={2} style={{ fontSize: 12, color: on ? '#FFEDE8' : C.sub, marginTop: 2 }}>{x.title[nl]}</Text>
+                <Text numberOfLines={1} style={{ fontSize: 17, fontWeight: '800', color: on ? '#fff' : locked && !isAdmin ? C.sub : C.text, marginTop: 4 }}>{locked && !isAdmin ? (nl === 'ko' ? '🔒 잠긴 레슨' : '🔒 Locked') : x.chapterTitle}</Text>
+                {!(locked && !isAdmin) && /^(zh|ja)/.test(ck) ? <Text numberOfLines={1} style={{ fontSize: 11.5, color: on ? '#FFEDE8' : C.sub }}>{readingOf(s.tl, x.chapterTitle)}</Text> : null}
+                <Text numberOfLines={2} style={{ fontSize: 12, color: on ? '#FFEDE8' : C.sub, marginTop: 2 }}>{locked && !isAdmin ? (nl === 'ko' ? '점프 시험으로 열기' : 'Pass jump test') : x.title[nl]}</Text>
               </View>
             </Tap>
           );
@@ -573,22 +621,26 @@ function WordRow({ L, w }: { L: Lang; w: number }) {
 
 /* ---------- Tryout tab (mock exams: 50 sets per level) ---------- */
 export function TryoutScreen() {
-  const { s } = useStore();
+  const { s, set } = useStore();
+  const { sub, isAdmin, plan } = useSubscription();
   const { cp } = useCourseProgress();
   const nav = useNav();
   const nl = s.nl ?? 'en', ko = nl === 'ko';
   const { L, units } = useCourse();
-  const { levels } = useMemo(() => mockLevelsFor(s.tl, units), [s.tl, units]);
+  const activeExam = s.exam ?? L.exams[0]?.label ?? null;
+  const { levels } = useMemo(() => mockLevelsFor(s.tl, units, activeExam), [s.tl, units, activeExam]);
   const defaultIdx = Math.max(0, Math.min((cp.placementBand ?? 1) - 1, Math.max(0, levels.length - 1)));
   const [selLevel, setSelLevel] = useState(defaultIdx);
   const safeLevel = Math.max(0, Math.min(selLevel, Math.max(0, levels.length - 1)));
   const activeLv = levels[safeLevel];
   const mockDone = s.mockDone ?? {};
   const sets = useMemo(() => Array.from({ length: MOCK_TESTS_PER_LEVEL }, (_, k) => k + 1), []);
-  const doneCount = sets.filter((n) => mockDone[mockTestKey(s.tl, safeLevel, n)] !== undefined).length;
+  const doneCount = sets.filter((n) => mockDone[mockTestKey(s.tl, safeLevel, n, activeExam)] !== undefined).length;
   const desc = s.tl === 'ja'
     ? (ko ? `${MOCK_TEST_SIZE}문항 · 듣기, 어휘, 문법, 한자, 문장` : `${MOCK_TEST_SIZE} questions · Listening, vocab, grammar, kanji`)
-    : (ko ? `${MOCK_TEST_SIZE}문항 · 듣기, 어휘, 빈칸, 문장` : `${MOCK_TEST_SIZE} questions · Listening, vocab, fill-in, sentences`);
+    : s.tl === 'id' || s.tl === 'tr' || s.tl === 'en'
+      ? (ko ? `${MOCK_TEST_SIZE}문항 · 듣기, 어휘, 문법, 빈칸, 문장` : `${MOCK_TEST_SIZE} questions · Listening, vocab, grammar, fill-in, sentences`)
+      : (ko ? `${MOCK_TEST_SIZE}문항 · 듣기, 어휘, 빈칸, 문장` : `${MOCK_TEST_SIZE} questions · Listening, vocab, fill-in, sentences`);
 
   return (
     <Screen>
@@ -600,7 +652,11 @@ export function TryoutScreen() {
           <View style={{ padding: 14 }}>
             <Text style={{ fontSize: 18, fontWeight: '600', color: C.text }}>Exam Prep{tr('examPrep', nl)}</Text>
             <View style={{ flexDirection: 'row', flexWrap: 'wrap' }}>
-              {s.goal === 'exam' ? L.exams.map((e) => <ExamChip key={e.label} label={e.label} color={e.color} active={(s.exam ?? L.exams[0].label) === e.label} />) : null}
+              {L.exams.map((e) => (
+                <Pressable key={e.label} onPress={() => { set({ exam: e.label }); setSelLevel(0); }}>
+                  <ExamChip label={e.label} color={e.color} active={activeExam === e.label} />
+                </Pressable>
+              ))}
             </View>
           </View>
         </Card>
@@ -609,7 +665,7 @@ export function TryoutScreen() {
         <ScrollView horizontal showsHorizontalScrollIndicator={false} style={{ marginTop: 16 }} contentContainerStyle={{ gap: 8, paddingVertical: 2 }}>
           {levels.map((lv, idx) => {
             const on = idx === safeLevel;
-            const lvDone = sets.filter((n) => mockDone[mockTestKey(s.tl, idx, n)] !== undefined).length;
+            const lvDone = sets.filter((n) => mockDone[mockTestKey(s.tl, idx, n, activeExam)] !== undefined).length;
             return (
               <Pressable key={lv.label} onPress={() => setSelLevel(idx)}
                 style={{ paddingHorizontal: 14, paddingVertical: 9, borderRadius: 20, backgroundColor: on ? C.coral : '#fff', borderWidth: 1.5, borderColor: on ? C.coral : C.line }}>
@@ -631,13 +687,14 @@ export function TryoutScreen() {
         </View>
 
         {sets.map((num) => {
-          const score = mockDone[mockTestKey(s.tl, safeLevel, num)];
+          const mockOk = canAccessMockTest(sub, num, isAdmin);
+          const score = mockDone[mockTestKey(s.tl, safeLevel, num, activeExam)];
           const passed = score !== undefined && score >= 70;
           return (
-            <Pressable key={num} onPress={() => nav.push({ name: 'lesson', step: 5, mode: 'mock', mockLevel: safeLevel, mockSet: num })}>
-              <Card style={{ marginTop: 10, padding: 14, flexDirection: 'row', alignItems: 'center' }}>
-                <View style={{ width: 44, height: 44, borderRadius: 12, backgroundColor: passed ? C.greenBg : C.coralSoft, alignItems: 'center', justifyContent: 'center', marginRight: 12 }}>
-                  {passed ? <Ionicons name="checkmark-circle" size={22} color={C.green} /> : <Text style={{ fontSize: 15, fontWeight: '800', color: C.coralText }}>{num}</Text>}
+            <Pressable key={num} onPress={() => (mockOk ? nav.push({ name: 'lesson', step: 5, mode: 'mock', mockLevel: safeLevel, mockSet: num }) : nav.push({ name: 'pricing', reason: 'mock', recommended: plan === 'pro' ? 'plus' : 'pro' }))}>
+              <Card style={{ marginTop: 10, padding: 14, flexDirection: 'row', alignItems: 'center', opacity: mockOk ? 1 : 0.72 }}>
+                <View style={{ width: 44, height: 44, borderRadius: 12, backgroundColor: !mockOk ? '#FFE8EB' : passed ? C.greenBg : C.coralSoft, alignItems: 'center', justifyContent: 'center', marginRight: 12 }}>
+                  {!mockOk ? <Ionicons name="lock-closed" size={20} color="#E24A63" /> : passed ? <Ionicons name="checkmark-circle" size={22} color={C.green} /> : <Text style={{ fontSize: 15, fontWeight: '800', color: C.coralText }}>{num}</Text>}
                 </View>
                 <View style={{ flex: 1 }}>
                   <Text style={{ fontSize: 15.5, fontWeight: '700', color: C.text }}>
@@ -647,7 +704,13 @@ export function TryoutScreen() {
                     {score !== undefined ? `${ko ? '최고 점수' : 'Best'}: ${score}% · ${desc}` : desc}
                   </Text>
                 </View>
-                <Ionicons name="play-circle" size={34} color={C.coral} />
+                {!mockOk ? (
+                  <View style={{ backgroundColor: '#FF6B7B', borderRadius: 999, paddingHorizontal: 10, paddingVertical: 5 }}>
+                    <Text style={{ fontSize: 11, fontWeight: '800', color: '#fff' }}>{plan === 'free' ? 'PRO' : 'PLUS'}</Text>
+                  </View>
+                ) : (
+                  <Ionicons name="play-circle" size={34} color={C.coral} />
+                )}
               </Card>
             </Pressable>
           );
@@ -672,17 +735,25 @@ function Row({ label, value, onPress }: { label: string; value: string; onPress?
 export function ProfileScreen() {
   const displayName = useDisplayName();
   const [editName, setEditName] = useState<string | null>(null); // the name being typed
+  const [levelOpen, setLevelOpen] = useState(false);
+  const [langPickerOpen, setLangPickerOpen] = useState(false);
   const saveName = () => { if (editName?.trim()) set({ name: editName.trim() }); setEditName(null); };
   const { s, set, reset } = useStore();
+  const { sub, setSub, isAdmin, plan } = useSubscription();
+  const { cp } = useCourseProgress();
   const nav = useNav();
   const nl = s.nl ?? 'en';
   const { L, unit, done } = useCourse();
   const auth = useAuth();
   const email = auth.session?.user.email;
+  const langCheck = canChangeLanguage(sub, isAdmin);
+  const reportOk = canAccessParentReport(sub, isAdmin);
   const [learners, setLearners] = useState<number | null>(null);
   useEffect(() => {
-    if (!auth.isAdmin || !supabase) return;
-    supabase.rpc('momoring_admin_stats').then(({ data }) => setLearners((data as { learners: number } | null)?.learners ?? null));
+    if (!auth.isAdmin || !firestoreDb) return;
+    getCountFromServer(collection(firestoreDb, 'momoring_progress'))
+      .then((snap) => setLearners(snap.data().count))
+      .catch(() => setLearners(null));
   }, [auth.isAdmin]);
   return (
     <Screen>
@@ -701,6 +772,34 @@ export function ProfileScreen() {
             </Card>
           ))}
         </View>
+
+        {/* Momoring Plan summary card */}
+        <Pressable onPress={() => nav.push({ name: 'pricing' })} style={{ marginTop: 16 }}>
+          <LinearGradient
+            colors={['#FF7484', '#FF99A0']}
+            start={{ x: 0, y: 0 }}
+            end={{ x: 1, y: 0 }}
+            style={{ borderRadius: 20, padding: 16, flexDirection: 'row', alignItems: 'center' }}
+          >
+            <View style={{ width: 44, height: 44, borderRadius: 22, backgroundColor: 'rgba(255,255,255,0.28)', alignItems: 'center', justifyContent: 'center', marginRight: 12 }}>
+              <Ionicons name="sparkles" size={22} color="#fff" />
+            </View>
+            <View style={{ flex: 1 }}>
+              <Text style={{ fontSize: 12, fontWeight: '700', color: 'rgba(255,255,255,0.9)' }}>
+                {nl === 'ko' ? '현재 멤버십 플랜' : 'Current Plan'}
+              </Text>
+              <Text style={{ fontSize: 18, fontWeight: '900', color: '#fff', marginTop: 1 }}>
+                Momoring {planLabel(plan)}
+              </Text>
+            </View>
+            <View style={{ backgroundColor: '#fff', borderRadius: 999, paddingHorizontal: 13, paddingVertical: 7 }}>
+              <Text style={{ fontSize: 12.5, fontWeight: '800', color: '#E24A63' }}>
+                {plan === 'plus' ? (nl === 'ko' ? '플랜 보기' : 'View') : (nl === 'ko' ? '업그레이드' : 'Upgrade')}
+              </Text>
+            </View>
+          </LinearGradient>
+        </Pressable>
+
         <Card style={{ marginTop: 16, paddingHorizontal: 16 }}>
           {editName === null ? (
             <Row label={nl === 'ko' ? '이름' : 'Name'} value={displayName} onPress={() => setEditName(displayName)} />
@@ -708,23 +807,105 @@ export function ProfileScreen() {
             <TextInput value={editName} onChangeText={setEditName} autoFocus selectTextOnFocus returnKeyType="done" onSubmitEditing={saveName} onBlur={saveName} maxLength={20}
               style={{ paddingVertical: 14, fontSize: 15, color: C.text, borderBottomWidth: 1, borderBottomColor: C.coral }} />
           )}
-          <Row label={tr('iSpeak', nl)} value={nl === 'ko' ? '한국어' : 'English'} onPress={() => set({ nl: nl === 'ko' ? 'en' : 'ko', tl: nl === 'ko' && s.tl === 'en' ? 'zh' : s.tl })} />
+          <Row label={tr('iSpeak', nl)} value={nl === 'ko' ? '한국어' : 'English'} onPress={() => set({ nl: nl === 'ko' ? 'en' : 'ko', tl: auth.isAdmin && nl === 'ko' && s.tl === 'en' ? 'zh' : s.tl })} />
           <Row label={tr('learning', nl)} value={L.country} />
+          {!auth.isAdmin ? (
+            <Row
+              label={nl === 'ko' ? '학습 언어 변경 (월 1회)' : 'Change language (1x/mo)'}
+              value={langCheck.allowed ? (nl === 'ko' ? '변경 가능' : 'Available') : langCheck.reason === 'cooldown' ? (nl === 'ko' ? `${langCheck.daysLeft}일 후 가능` : `In ${langCheck.daysLeft}d`) : 'PRO'}
+              onPress={() => {
+                if (langCheck.allowed) setLangPickerOpen(!langPickerOpen);
+                else nav.push({ name: 'pricing', reason: 'language', recommended: 'pro' });
+              }}
+            />
+          ) : null}
+          {!auth.isAdmin && langPickerOpen && langCheck.allowed ? (
+            <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 6, paddingVertical: 10, borderBottomWidth: 1, borderBottomColor: C.lineSoft }}>
+              {targetsFor(nl).filter((c) => c !== s.tl).map((c) => (
+                <Pressable
+                  key={c}
+                  onPress={() => {
+                    const nowIso = new Date().toISOString();
+                    set({ tl: c, exam: null, sub: { ...sub, activeLanguage: c, lastLanguageChangedAt: nowIso } });
+                    setLangPickerOpen(false);
+                    if (!isPlaced(s, c)) nav.push({ name: 'goal' });
+                  }}
+                  style={{ flexDirection: 'row', alignItems: 'center', backgroundColor: '#FFF0F1', borderRadius: 12, paddingHorizontal: 10, paddingVertical: 7 }}
+                >
+                  <Flag k={LANGS[c].img.flag} h={12} />
+                  <Text style={{ fontSize: 13, fontWeight: '700', color: C.text, marginLeft: 5 }}>{LANGS[c].country}</Text>
+                </Pressable>
+              ))}
+            </View>
+          ) : null}
+          <Row
+            label={nl === 'ko' ? '📊 주간 부모님 학습 리포트' : '📊 Weekly Parent Report'}
+            value={reportOk ? (nl === 'ko' ? '열기' : 'Open') : 'PRO'}
+            onPress={() => (reportOk ? nav.push({ name: 'parentReport' }) : nav.push({ name: 'pricing', reason: 'report', recommended: 'pro' }))}
+          />
           <Row label={nl === 'ko' ? '효과음' : 'Sound effects'} value={s.sound ? (nl === 'ko' ? '켜짐' : 'On') : (nl === 'ko' ? '꺼짐' : 'Off')} onPress={() => { const on = !s.sound; set({ sound: on }); playSfx('correct', on); }} />
           <Row label={nl === 'ko' ? '🏆 내 수료증' : '🏆 My Certificates'} value={`${(s.certificates ?? []).length}${nl === 'ko' ? '개' : ''}`} onPress={() => nav.push({ name: 'certificates' })} />
-          <Row label="Goal" value={s.goal === 'exam' ? `Exam Prep · ${s.exam ?? L.exams[0].label}` : 'Speak with Locals'} onPress={() => nav.push({ name: 'goal' })} />
+          <Row label="Goal" value={s.goal === 'exam' ? `Exam Prep · ${s.exam ?? L.exams[0].label}` : 'Speak with Locals'} onPress={() => {
+            if (plan === 'pro' && sub.activeTrack === 'exam' && L.exams.length > 1) nav.push({ name: 'exam' });
+            else if (plan === 'plus' || isAdmin) nav.push({ name: 'goal' });
+            else nav.push({ name: 'pricing', reason: 'track', recommended: 'plus' });
+          }} />
+          <Row label={nl === 'ko' ? '내 레벨 변경 (올리기 / 내리기)' : 'Change level (Up / Down)'} value={cp.placementLabel ?? (nl === 'ko' ? '설정' : 'Set')} onPress={() => setLevelOpen(true)} />
         </Card>
-        <Text style={{ fontSize: 16, fontWeight: '700', color: C.text, marginTop: 20, marginBottom: 10 }}>{tr('switchLang', nl)}</Text>
-        <View style={{ flexDirection: 'row', flexWrap: 'wrap', justifyContent: 'space-between' }}>
-          {targetsFor(nl).map((c) => (
-            <Tap key={c} onPress={() => { set({ tl: c, exam: null }); if (!isPlaced(s, c)) nav.push({ name: 'goal' }); }} style={{ width: '31%', marginBottom: 10 }}>
-              <View style={[st.card, { marginTop: 34, borderWidth: 2.5, borderColor: s.tl === c ? C.coral : 'transparent' }]}>
-                <Stage height={62} pop={34} tint={LANGS[c].tint}><Mascot k={LANGS[c].img.peek} width={90 * IMG[LANGS[c].img.peek].ar} /></Stage>
-                <View style={{ flexDirection: 'row', justifyContent: 'center', alignItems: 'center', paddingVertical: 6 }}><Flag k={LANGS[c].img.flag} h={11} /><Text style={{ fontSize: 13, fontWeight: '600', color: C.text, marginLeft: 5 }}>{LANGS[c].country}</Text></View>
-              </View>
-            </Tap>
-          ))}
-        </View>
+        {auth.isAdmin ? (
+          <Card style={{ marginTop: 16, padding: 14 }}>
+            <Text style={{ fontSize: 13.5, fontWeight: '800', color: C.text, marginBottom: 8 }}>
+              🛡️ {nl === 'ko' ? '관리자 · 플랜 / 지역 가격 미리보기' : 'Admin · Plan & Region Preview'}
+            </Text>
+            <View style={{ flexDirection: 'row', gap: 6 }}>
+              {([null, 'free', 'pro', 'plus'] as (PlanType | null)[]).map((pOpt) => {
+                const on = (sub.simPlan ?? null) === pOpt;
+                return (
+                  <Pressable
+                    key={pOpt ?? 'admin'}
+                    onPress={() => setSub({ simPlan: pOpt })}
+                    style={{ flex: 1, paddingVertical: 8, borderRadius: 10, alignItems: 'center', backgroundColor: on ? '#FF6B7B' : '#FFF0F1' }}
+                  >
+                    <Text style={{ fontSize: 11.5, fontWeight: '800', color: on ? '#fff' : '#7B6966' }}>
+                      {pOpt === null ? 'Admin' : pOpt.toUpperCase()}
+                    </Text>
+                  </Pressable>
+                );
+              })}
+            </View>
+            <View style={{ flexDirection: 'row', gap: 6, marginTop: 8 }}>
+              {(['kr', 'tier1', 'tier2'] as PricingTier[]).map((tOpt) => {
+                const on = sub.pricingTier === tOpt;
+                return (
+                  <Pressable
+                    key={tOpt}
+                    onPress={() => setSub({ pricingTier: tOpt, pricingTierManual: true })}
+                    style={{ flex: 1, paddingVertical: 7, borderRadius: 10, alignItems: 'center', backgroundColor: on ? '#322624' : '#F4ECEC' }}
+                  >
+                    <Text style={{ fontSize: 11.5, fontWeight: '700', color: on ? '#fff' : '#6E5E5C' }}>
+                      {tOpt === 'kr' ? 'KR (₩)' : tOpt === 'tier1' ? 'Global ($)' : 'Emerging ($)'}
+                    </Text>
+                  </Pressable>
+                );
+              })}
+            </View>
+          </Card>
+        ) : null}
+        {auth.isAdmin ? (
+          <>
+            <Text style={{ fontSize: 16, fontWeight: '700', color: C.text, marginTop: 20, marginBottom: 10 }}>{tr('switchLang', nl)}</Text>
+            <View style={{ flexDirection: 'row', flexWrap: 'wrap', justifyContent: 'space-between' }}>
+              {targetsFor(nl).map((c) => (
+                <Tap key={c} onPress={() => { set({ tl: c, exam: null }); if (!isPlaced(s, c)) nav.push({ name: 'goal' }); }} style={{ width: '31%', marginBottom: 10 }}>
+                  <View style={[st.card, { marginTop: 34, borderWidth: 2.5, borderColor: s.tl === c ? C.coral : 'transparent' }]}>
+                    <Stage height={62} pop={34} tint={LANGS[c].tint}><Mascot k={LANGS[c].img.peek} width={90 * IMG[LANGS[c].img.peek].ar} /></Stage>
+                    <View style={{ flexDirection: 'row', justifyContent: 'center', alignItems: 'center', paddingVertical: 6 }}><Flag k={LANGS[c].img.flag} h={11} /><Text style={{ fontSize: 13, fontWeight: '600', color: C.text, marginLeft: 5 }}>{LANGS[c].country}</Text></View>
+                  </View>
+                </Tap>
+              ))}
+            </View>
+          </>
+        ) : null}
         {auth.session ? (
           <Card style={{ marginTop: 16, paddingHorizontal: 16 }}>
             <Row label={nl === 'ko' ? '계정' : 'Account'} value={email ?? ''} />
@@ -733,9 +914,11 @@ export function ProfileScreen() {
             <Row label={nl === 'ko' ? '로그아웃' : 'Sign out'} value="" onPress={() => { signOut(); nav.reset({ name: 'tabs', tab: 'learn' }); }} />
           </Card>
         ) : null}
-        <Pressable onPress={() => { reset(); nav.reset({ name: 'native' }); }} style={{ alignItems: 'center', marginTop: 16 }}>
-          <Text style={{ color: C.coralText, fontWeight: '600' }}>{tr('reset', nl)}</Text>
-        </Pressable>
+        {auth.isAdmin ? (
+          <Pressable onPress={() => { reset(); nav.reset({ name: 'native' }); }} style={{ alignItems: 'center', marginTop: 16 }}>
+            <Text style={{ color: C.coralText, fontWeight: '600' }}>{tr('reset', nl)}</Text>
+          </Pressable>
+        ) : null}
         {s.tl === 'ja' ? (
           <View style={{ marginTop: 22, alignItems: 'center' }}>
             <Text style={{ fontSize: 12, lineHeight: 18, color: C.sub, textAlign: 'center' }}>
@@ -751,6 +934,7 @@ export function ProfileScreen() {
           </View>
         ) : null}
       </ScrollView>
+      <LevelAdjustModal visible={levelOpen} onClose={() => setLevelOpen(false)} />
       <TabBar tab="profile" />
     </Screen>
   );

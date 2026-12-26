@@ -1,7 +1,7 @@
-// The people of the C-Drama scenes: one still portrait each, in a circle.
+// The people of C-Drama, J-Drama, I-Drama, T-Drama & E-Drama scenes: one still portrait each, in a circle.
 import React from 'react';
 import { Image, ImageSourcePropType, StyleSheet, View } from 'react-native';
-import type { Look } from '../drama';
+import type { DramaTL, Look } from '../drama';
 import { shadow } from '../theme';
 
 type Face = { bg: string; picture: ImageSourcePropType };
@@ -16,8 +16,30 @@ const FACES: Record<Look, Face> = {
   dad: { bg: '#D1CDA7', picture: require('../../assets/img/people/dad.webp') },
 };
 
-export function Person({ look, size, ring = '#fff' }: { look: Look; size: number; ring?: string }) {
-  const d = FACES[look];
+const ID_FACES: Record<Look, Face> = {
+  longHair: { bg: '#CBE2DD', picture: require('../../assets/img/people/id_longHair.jpg') },
+  bob: { bg: '#D0E6F0', picture: require('../../assets/img/people/id_bob.jpg') },
+  ponytail: { bg: '#F6DCD0', picture: require('../../assets/img/people/id_ponytail.jpg') },
+  mom: { bg: '#F7EBD5', picture: require('../../assets/img/people/id_mom.jpg') },
+  shortHair: { bg: '#F1DFA9', picture: require('../../assets/img/people/id_shortHair.jpg') },
+  glasses: { bg: '#FAF0D0', picture: require('../../assets/img/people/id_glasses.jpg') },
+  boss: { bg: '#B6C9D4', picture: require('../../assets/img/people/id_boss.jpg') },
+  dad: { bg: '#DFE0C2', picture: require('../../assets/img/people/id_dad.jpg') },
+};
+
+const WEST_FACES: Record<Look, Face> = {
+  longHair: { bg: '#CBE2DD', picture: require('../../assets/img/people/west_longHair.jpg') },
+  bob: { bg: '#CBE0EE', picture: require('../../assets/img/people/west_bob.jpg') },
+  ponytail: { bg: '#F5D8CC', picture: require('../../assets/img/people/west_ponytail.jpg') },
+  mom: { bg: '#F7EBD5', picture: require('../../assets/img/people/west_mom.jpg') },
+  shortHair: { bg: '#F1DFA9', picture: require('../../assets/img/people/west_shortHair.jpg') },
+  glasses: { bg: '#FAF0D0', picture: require('../../assets/img/people/west_glasses.jpg') },
+  boss: { bg: '#B6C9D4', picture: require('../../assets/img/people/west_boss.jpg') },
+  dad: { bg: '#DFE0C2', picture: require('../../assets/img/people/west_dad.jpg') },
+};
+
+export function Person({ look, size, ring = '#fff', tl }: { look: Look; size: number; ring?: string; tl?: DramaTL }) {
+  const d = (tl === 'id' ? ID_FACES : tl === 'tr' || tl === 'en' ? WEST_FACES : FACES)[look];
   const full = { width: size, height: size, borderRadius: size / 2 };
   return (
     <View accessibilityRole="image" style={{ ...full, backgroundColor: d.bg, ...shadow }}>

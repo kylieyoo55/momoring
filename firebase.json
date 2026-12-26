@@ -1,0 +1,22 @@
+{
+  "firestore": {
+    "rules": "firestore.rules"
+  },
+  "functions": {
+    "source": "functions"
+  },
+  "auth": {
+    "providers": {
+      "emailPassword": true,
+      "googleSignIn": {
+        "oAuthBrandDisplayName": "Momoring",
+        "supportEmail": "kylieyoo55@gmail.com",
+        "authorizedRedirectUris": [
+          "https://momoring-app.firebaseapp.com/__/auth/handler",
+          "https://momoring.vercel.app/__/auth/handler",
+          "https://momoring.vercel.app/api/mobile-auth"
+        ]
+      }
+    }
+  }
+}

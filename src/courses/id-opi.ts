@@ -1,5 +1,7 @@
 // Indonesian, OPI speaking track: 30 chapters of role-play and everyday speaking tasks.
 // Each chapter has 6 words and 8 sentences, using the same layout as the general course.
+import type { Unit } from '../content';
+import opiPack from '../packs/opi.json';
 import { type Spec, unitOf } from './id';
 
 const OPI_SPECS: Spec[] = [
@@ -455,4 +457,43 @@ const OPI_SPECS: Spec[] = [
   },
 ];
 
-export const ID_OPI = OPI_SPECS.map((sp, i) => unitOf(sp, i + 1, "id_o", "Chapter"));
+type RawExamUnit = Unit & { level?: string };
+const PACK_OPI = ((opiPack as unknown as { lessons?: RawExamUnit[] }).lessons ?? []) as RawExamUnit[];
+const FALLBACK_OPI = OPI_SPECS.map((sp, i) => unitOf(sp, i + 1, "id_o", "Chapter"));
+
+export const ID_OPI: Unit[] = PACK_OPI.length ? PACK_OPI : FALLBACK_OPI;
+
+const OPI_ORDER = [
+  'OPI 1 · Novice Low',
+  'OPI 2 · Novice Mid',
+  'OPI 3 · Novice High',
+  'OPI 4 · Intermediate',
+  'OPI 5 · Intermediate High',
+  'OPI 6 · Advanced',
+  'OPI 7 · Superior',
+];
+
+function buildOpiLevels(): { label: string; from: number; to: number }[] {
+  if (!PACK_OPI.length) {
+    return [
+      { label: 'OPI 1 · Novice Low', from: 0, to: 5 },
+      { label: 'OPI 2 · Novice Mid', from: 6, to: 11 },
+      { label: 'OPI 3 · Novice High', from: 12, to: 17 },
+      { label: 'OPI 4 · Intermediate', from: 18, to: 23 },
+      { label: 'OPI 5 · Intermediate High', from: 24, to: 29 },
+    ];
+  }
+  const out: { label: string; from: number; to: number }[] = [];
+  for (const label of OPI_ORDER) {
+    const code = label.split(' · ')[0];
+    const from = PACK_OPI.findIndex((u) => (u.level ?? u.label).startsWith(code));
+    if (from < 0) continue;
+    let to = from;
+    for (let i = from; i < PACK_OPI.length; i++) if ((PACK_OPI[i].level ?? PACK_OPI[i].label).startsWith(code)) to = i;
+    out.push({ label, from, to });
+  }
+  return out.length ? out : [{ label: 'OPI 1 · Novice Low', from: 0, to: Math.max(0, ID_OPI.length - 1) }];
+}
+
+export const OPI_LEVELS = buildOpiLevels();
+export const opiStartIndex = (band: number) => OPI_LEVELS[Math.max(0, Math.min(band - 1, OPI_LEVELS.length - 1))]?.from ?? 0;

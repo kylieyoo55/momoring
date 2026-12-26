@@ -99,19 +99,22 @@ export function KanaCurrentRoad() {
 }
 
 /** Level 0 of BOTH General Japanese and JLPT course maps: Hiragana & Katakana built right into the course. */
-export function KanaCourseSection({ defaultOpen = false }: { defaultOpen?: boolean }) {
+export function KanaCourseSection({ defaultOpen = false, open, onToggle }: { defaultOpen?: boolean; open?: boolean; onToggle?: () => void }) {
+  const { isAdmin } = useAuth();
   const { s } = useStore();
   const nl = s.nl ?? 'en', ko = nl === 'ko';
   const { k, next } = useKana();
   const cur = next ? groupOf(next) : null;
-  const [sectionOpen, setSectionOpen] = useState(defaultOpen);
+  const [localOpen, setLocalOpen] = useState(defaultOpen);
+  const sectionOpen = open !== undefined ? open : localOpen;
+  const toggleSection = () => (onToggle ? onToggle() : setLocalOpen(!localOpen));
   const [openGroup, setOpenGroup] = useState<string | null>(defaultOpen && cur ? cur.title.en : null);
   const doneCount = KANA_NODES.filter((n) => k.done.includes(n.id)).length;
   return (
     <View style={{ marginTop: 20 }}>
-      <Pressable onPress={() => setSectionOpen(!sectionOpen)} style={{ flexDirection: 'row', alignItems: 'center' }}>
+      <Pressable onPress={toggleSection} style={{ flexDirection: 'row', alignItems: 'center' }}>
         <Text style={{ flex: 1, fontSize: 13, fontWeight: '800', color: C.coralText, letterSpacing: 0.5 }}>
-          {ko ? `글자 배우기 (히라가나 · 가타카나) · ${doneCount}/${KANA_NODES.length}` : `LETTERS (HIRAGANA & KATAKANA) · ${doneCount}/${KANA_NODES.length}`}
+          {ko ? `글자 배우기 (히라가나 · 가타카나)${isAdmin ? ` · ${doneCount}/${KANA_NODES.length}` : ''}` : `LETTERS (HIRAGANA & KATAKANA)${isAdmin ? ` · ${doneCount}/${KANA_NODES.length}` : ''}`}
         </Text>
         <Text style={{ fontSize: 12.5, color: C.sub, marginRight: 4 }}>{sectionOpen ? (ko ? '접기' : 'Hide') : (ko ? '펼치기' : 'Show')}</Text>
         <Ionicons name={sectionOpen ? 'chevron-up' : 'chevron-down'} size={16} color={C.sub} />
@@ -318,10 +321,10 @@ function LetterCard({ letter, example }: { letter: string; example?: KWord }) {
 function WordLine({ word }: { word: KWord }) {
   const { s } = useStore();
   return (
-    <Pressable onPress={() => say(word.t, LANG)} style={{ flexDirection: 'row', alignItems: 'center', backgroundColor: C.coralSoft, borderRadius: 12, paddingHorizontal: 12, paddingVertical: 8, marginTop: 10 }}>
-      <Ionicons name="volume-medium" size={17} color={C.coral} style={{ marginRight: 9 }} />
-      <Text style={[JA_FONT, { fontSize: 19, fontWeight: '600', color: C.text }]}>{word.t}</Text>
-      <Text style={{ fontSize: 13, color: C.sub, marginLeft: 8, flexShrink: 1 }}>{wordRomaji(word.t)} · {word.m[s.nl ?? 'en']}</Text>
+    <Pressable onPress={() => say(word.t, LANG)} style={{ flexDirection: 'row', alignItems: 'center', backgroundColor: C.coralSoft, borderRadius: 14, paddingHorizontal: 14, paddingVertical: 12, marginTop: 10 }}>
+      <Ionicons name="volume-medium" size={19} color={C.coral} style={{ marginRight: 10 }} />
+      <Text style={[JA_FONT, { fontSize: 21, fontWeight: '600', color: C.text }]}>{word.t}</Text>
+      <Text style={{ fontSize: 14, color: C.sub, marginLeft: 10, flexShrink: 1 }}>{wordRomaji(word.t)} · {word.m[s.nl ?? 'en']}</Text>
     </Pressable>
   );
 }
@@ -330,10 +333,14 @@ function RuleCard({ rule }: { rule: KRule }) {
   const { s } = useStore();
   const nl = s.nl ?? 'en';
   return (
-    <Card style={{ padding: 18 }}>
-      <Text style={{ fontSize: 21, fontWeight: '800', color: C.text }}>{rule.title[nl]}</Text>
-      <Text style={{ fontSize: 15, color: C.text, lineHeight: 24, marginTop: 8 }}>{rule.text[nl]}</Text>
-      {rule.ex.map((x) => <WordLine key={x.t} word={x} />)}
+    <Card style={{ flex: 1, minHeight: 420, padding: 26, justifyContent: 'space-between' }}>
+      <View>
+        <Text style={{ fontSize: 24, fontWeight: '800', color: C.text }}>{rule.title[nl]}</Text>
+        <Text style={{ fontSize: 17, color: C.text, lineHeight: 28, marginTop: 14 }}>{rule.text[nl]}</Text>
+      </View>
+      <View style={{ marginTop: 20 }}>
+        {rule.ex.map((x) => <WordLine key={x.t} word={x} />)}
+      </View>
     </Card>
   );
 }
@@ -360,6 +367,7 @@ function KanaMatch({ letters, locked, onAnswer }: { letters: string[]; locked: b
   const [selL, setSelL] = useState<number | null>(null);
   const [matched, setMatched] = useState<number[]>([]);
   const [wrongR, setWrongR] = useState<number | null>(null);
+  const [area, setArea] = useState(0);
   const pickLeft = (i: number) => {
     if (locked || matched.includes(i)) return;
     setSelL(i); setWrongR(null); sayLetter(letters[i]);
@@ -376,35 +384,41 @@ function KanaMatch({ letters, locked, onAnswer }: { letters: string[]; locked: b
       setWrongR(origIdx);
     }
   };
+  const n = letters.length;
+  const MIN_CARD = 88;
+  const gap = 10;
+  const h = Math.max(MIN_CARD, Math.floor((area - gap * (n - 1)) / n));
   return (
-    <View>
+    <View style={{ flex: 1 }}>
       <Text style={{ fontSize: 15, color: C.text, marginBottom: 14, textAlign: 'center', fontWeight: '600' }}>
         {ko ? '글자와 소리를 짝지어 보세요!' : 'Match each letter with its sound!'}
       </Text>
-      <View style={{ flexDirection: 'row', gap: 12 }}>
-        <View style={{ flex: 1, gap: 10 }}>
-          {letters.map((l, i) => {
-            const done = matched.includes(i), active = selL === i;
-            return (
-              <Tap key={l} onPress={() => pickLeft(i)}>
-                <View style={{ height: 64, borderRadius: 16, borderWidth: 2, alignItems: 'center', justifyContent: 'center', backgroundColor: done ? C.greenBg : active ? C.coralSoft : '#fff', borderColor: done ? C.greenLine : active ? C.coral : C.line, opacity: done ? 0.55 : 1 }}>
-                  <Text style={[JA_FONT, { fontSize: 32, fontWeight: '700', color: done ? C.green : C.text }]}>{l}</Text>
-                </View>
-              </Tap>
-            );
-          })}
-        </View>
-        <View style={{ flex: 1, gap: 10 }}>
-          {rightOrder.map((origIdx) => {
-            const l = letters[origIdx], done = matched.includes(origIdx), bad = wrongR === origIdx;
-            return (
-              <Tap key={l} onPress={() => pickRight(origIdx)}>
-                <View style={{ height: 64, borderRadius: 16, borderWidth: 2, alignItems: 'center', justifyContent: 'center', backgroundColor: done ? C.greenBg : bad ? '#FFF1EF' : '#fff', borderColor: done ? C.greenLine : bad ? '#F3A9A0' : C.line, opacity: done ? 0.55 : 1 }}>
-                  <Text style={{ fontSize: 18, fontWeight: '700', color: done ? C.green : C.text }}>{soundOf(l, nl)}</Text>
-                </View>
-              </Tap>
-            );
-          })}
+      <View style={{ flex: 1, minHeight: n * (MIN_CARD + gap) }} onLayout={(e) => setArea(e.nativeEvent.layout.height)}>
+        <View style={{ position: 'absolute', top: 0, left: 0, right: 0, flexDirection: 'row', gap: 12 }}>
+          <View style={{ flex: 1, gap }}>
+            {letters.map((l, i) => {
+              const done = matched.includes(i), active = selL === i;
+              return (
+                <Tap key={l} onPress={() => pickLeft(i)}>
+                  <View style={{ height: h, borderRadius: 18, borderWidth: 2, paddingHorizontal: 12, alignItems: 'center', justifyContent: 'center', backgroundColor: done ? C.greenBg : active ? C.coralSoft : '#fff', borderColor: done ? C.greenLine : active ? C.coral : C.line, opacity: done ? 0.55 : 1 }}>
+                    <Text style={[JA_FONT, { fontSize: 40, fontWeight: '700', color: done ? C.green : C.text }]}>{l}</Text>
+                  </View>
+                </Tap>
+              );
+            })}
+          </View>
+          <View style={{ flex: 1, gap }}>
+            {rightOrder.map((origIdx) => {
+              const l = letters[origIdx], done = matched.includes(origIdx), bad = wrongR === origIdx;
+              return (
+                <Tap key={l} onPress={() => pickRight(origIdx)}>
+                  <View style={{ height: h, borderRadius: 18, borderWidth: 2, paddingHorizontal: 12, alignItems: 'center', justifyContent: 'center', backgroundColor: done ? C.greenBg : bad ? '#FFF1EF' : '#fff', borderColor: done ? C.greenLine : bad ? '#F3A9A0' : C.line, opacity: done ? 0.55 : 1 }}>
+                    <Text style={{ fontSize: 21, fontWeight: '700', color: done ? C.green : C.text }}>{soundOf(l, nl)}</Text>
+                  </View>
+                </Tap>
+              );
+            })}
+          </View>
         </View>
       </View>
     </View>
@@ -429,7 +443,7 @@ function Question({ q, locked, onAnswer }: { q: KQ; locked: boolean; onAnswer: (
   return (
     <>
       <Text style={{ fontSize: 15, color: C.text, marginBottom: 10, textAlign: 'center' }}>{ask[q.kind]}</Text>
-      <Card style={{ padding: 18, marginBottom: 16, alignItems: 'center' }}>
+      <Card style={{ ...(q.kind === 'spell' ? { minHeight: 160 } : { flex: 1, minHeight: 220 }), padding: 24, marginBottom: 18, alignItems: 'center', justifyContent: 'center' }}>
         {q.kind === 'read' ? big(q.letter, 84) : q.kind === 'pair' ? big(twin(q.letter), 84) : q.kind === 'listen' ? speaker
           : q.kind === 'find' ? <Text style={{ fontSize: 40, fontWeight: '800', color: C.text }}>{soundOf(q.letter, nl)}</Text>
           : q.kind === 'word' ? big(q.word.t, 40)
@@ -443,7 +457,7 @@ function Question({ q, locked, onAnswer }: { q: KQ; locked: boolean; onAnswer: (
               const st = state(i);
               return (
                 <Tap key={o} onPress={locked ? undefined : () => pick(i)} style={{ width: '48.5%', marginBottom: 11 }}>
-                  <View style={{ height: 104, borderRadius: 18, borderWidth: 2, alignItems: 'center', justifyContent: 'center', opacity: st === 'dim' ? 0.6 : 1, backgroundColor: st === 'correct' ? C.greenBg : st === 'wrong' ? '#FFF1EF' : '#fff', borderColor: st === 'correct' ? C.greenLine : st === 'wrong' ? '#F3A9A0' : C.line }}>
+                  <View style={{ height: 118, borderRadius: 18, borderWidth: 2, alignItems: 'center', justifyContent: 'center', opacity: st === 'dim' ? 0.6 : 1, backgroundColor: st === 'correct' ? C.greenBg : st === 'wrong' ? '#FFF1EF' : '#fff', borderColor: st === 'correct' ? C.greenLine : st === 'wrong' ? '#F3A9A0' : C.line }}>
                     <Text style={[JA_FONT, { fontSize: 44, lineHeight: 56, fontWeight: '600', color: C.text }]}>{o}</Text>
                     {locked ? <Text style={{ fontSize: 13, color: C.sub }}>{soundOf(o, nl)}</Text> : null}
                   </View>
@@ -548,7 +562,7 @@ function KanaRun({ mode, node }: Run) {
           <Progress value={(page + 1) / pages.length} style={{ flex: 1, marginLeft: 12 }} />
           <Text style={{ marginLeft: 10, color: C.sub, fontSize: 13 }}>{page + 1}/{pages.length}</Text>
         </View>
-        <ScrollView ref={scroll} contentContainerStyle={{ paddingHorizontal: 18, paddingBottom: 8 }}>
+        <ScrollView ref={scroll} contentContainerStyle={{ flexGrow: 1, paddingHorizontal: 18, paddingBottom: 8 }}>
           {'rule' in p ? <RuleCard rule={p.rule} /> : <LetterCard letter={p.letter} example={node!.words.find((x) => moras(x.t).includes(p.letter))} />}
         </ScrollView>
         <View style={{ paddingHorizontal: 22, paddingTop: 8, paddingBottom: 18 }}>

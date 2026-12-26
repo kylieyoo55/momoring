@@ -9,6 +9,9 @@ const ND = Platform.OS !== 'web'; // the native driver isn't available on web
 const MASCOTS = {
   zh: { arm: require('../../assets/img/panda_hi_arm.webp'), body: require('../../assets/img/panda_hi_body.webp'), eyes: require('../../assets/img/panda_hi_eyes.webp'), ar: 740 / 655, pivot: '69% 75%', swing: ['-14deg', '13deg'], label: 'Panda', share: 0.56, max: 212, maxTablet: 248 },
   ja: { arm: require('../../assets/img/shiba_hi_arm.webp'), body: require('../../assets/img/shiba_hi_body.webp'), eyes: require('../../assets/img/shiba_hi_eyes.webp'), ar: 824 / 844, pivot: '74% 78.4%', swing: ['-8deg', '8deg'], label: 'Shiba', share: 0.5, max: 186, maxTablet: 218 },
+  id: { arm: null, body: require('../../assets/img/wave_id.png'), eyes: null, ar: 401 / 282, pivot: '50% 80%', swing: ['-3deg', '3deg'], label: 'Komodo Dragon', share: 0.62, max: 242, maxTablet: 280 },
+  tr: { arm: null, body: require('../../assets/img/wave_tr.png'), eyes: null, ar: 0.9733, pivot: '50% 80%', swing: ['-3deg', '3deg'], label: 'Flamingo', share: 0.52, max: 196, maxTablet: 230 },
+  en: { arm: null, body: require('../../assets/img/wave_en.png'), eyes: null, ar: 1.3396, pivot: '50% 80%', swing: ['-3deg', '3deg'], label: 'Wombat', share: 0.58, max: 228, maxTablet: 266 },
 };
 export type WavingTL = keyof typeof MASCOTS;
 export const hasWaving = (tl: string): tl is WavingTL => tl in MASCOTS;
@@ -69,9 +72,9 @@ export function HomePanda({ tl, space }: { tl: WavingTL; space: number }) {
         ],
       }}>
         {/* turns around the shoulder */}
-        <Animated.Image source={M.arm} style={[layer, { transformOrigin: M.pivot, transform: [{ rotate: arm.interpolate({ inputRange: [-1, 1], outputRange: M.swing }) }] }]} />
+        {M.arm ? <Animated.Image source={M.arm} style={[layer, { transformOrigin: M.pivot, transform: [{ rotate: arm.interpolate({ inputRange: [-1, 1], outputRange: M.swing }) }] }]} /> : null}
         <Image source={M.body} style={layer} />
-        <Animated.Image source={M.eyes} style={[layer, { opacity: blink }]} />
+        {M.eyes ? <Animated.Image source={M.eyes} style={[layer, { opacity: blink }]} /> : null}
       </Animated.View>
     </Pressable>
   );

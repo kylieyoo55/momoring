@@ -6,6 +6,8 @@
 // Each lesson feeds the 6-step lesson loop: words[0..5] (the dialogue question's answer is always words[0]),
 // 4 listening lines, 2 sentence builds, 1 fill-in, 1 dialogue, 2 speaking lines; the worksheet goes in the notes.
 import type { Build, Fill, G, Phrase, Speak, Unit, Word } from '../content';
+import flexPack from '../packs/flex.json';
+import tysPack from '../packs/tys.json';
 
 type Lesson = Omit<Unit, 'id' | 'label'>;
 const g = (en: string, ko: string): G => ({ en, ko });
@@ -1541,6 +1543,58 @@ const number = (prefix: string, ls: Lesson[]): Unit[] => [
   ...ls.map((l, i): Unit => ({ ...l, id: `${prefix}_m${i + 1}`, label: `Month ${i + 1}` })),
 ];
 
+type RawExamUnit = Unit & { level?: string };
+const PACK_FLEX = ((flexPack as unknown as { lessons?: RawExamUnit[] }).lessons ?? []) as RawExamUnit[];
+const PACK_TYS = ((tysPack as unknown as { lessons?: RawExamUnit[] }).lessons ?? []) as RawExamUnit[];
+
 export const TR_GENERAL = number('ge', GENERAL);
-export const TR_FLEX = number('flex', FLEX);
-export const TR_TYS = number('tys', TYS);
+export const TR_FLEX: Unit[] = PACK_FLEX.length ? PACK_FLEX : number('flex', FLEX);
+export const TR_TYS: Unit[] = PACK_TYS.length ? PACK_TYS : number('tys', TYS);
+
+const FLEX_ORDER = [
+  'FLEX 1 · 3C',
+  'FLEX 2 · 3B–3A',
+  'FLEX 3 · 2C',
+  'FLEX 4 · 2B',
+  'FLEX 5 · 2A',
+  'FLEX 6 · 1C–1B',
+  'FLEX 7 · 1A',
+];
+
+const TYS_ORDER = [
+  'TYS 1 · Pre-A1',
+  'TYS 2 · A1',
+  'TYS 3 · A2',
+  'TYS 4 · B1',
+  'TYS 5 · B2',
+  'TYS 6 · C1',
+  'TYS 7 · C2',
+];
+
+function buildTrLevels(pack: RawExamUnit[], fallbackUnits: Unit[], order: string[]): { label: string; from: number; to: number }[] {
+  if (!pack.length) {
+    const n = fallbackUnits.length;
+    const size = Math.max(1, Math.ceil(n / 5));
+    const out: { label: string; from: number; to: number }[] = [];
+    for (let i = 0; i < 5 && i * size < n; i++) {
+      out.push({ label: order[i], from: i * size, to: Math.min(n - 1, (i + 1) * size - 1) });
+    }
+    return out;
+  }
+  const out: { label: string; from: number; to: number }[] = [];
+  for (const label of order) {
+    const code = label.split(' · ')[0];
+    const from = pack.findIndex((u) => (u.level ?? u.label).startsWith(code));
+    if (from < 0) continue;
+    let to = from;
+    for (let i = from; i < pack.length; i++) if ((pack[i].level ?? pack[i].label).startsWith(code)) to = i;
+    out.push({ label, from, to });
+  }
+  return out.length ? out : [{ label: order[0], from: 0, to: Math.max(0, pack.length - 1) }];
+}
+
+export const FLEX_LEVELS = buildTrLevels(PACK_FLEX, TR_FLEX, FLEX_ORDER);
+export const flexStartIndex = (band: number) => FLEX_LEVELS[Math.max(0, Math.min(band - 1, FLEX_LEVELS.length - 1))]?.from ?? 0;
+
+export const TYS_LEVELS = buildTrLevels(PACK_TYS, TR_TYS, TYS_ORDER);
+export const tysStartIndex = (band: number) => TYS_LEVELS[Math.max(0, Math.min(band - 1, TYS_LEVELS.length - 1))]?.from ?? 0;

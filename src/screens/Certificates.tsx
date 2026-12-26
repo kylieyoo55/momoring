@@ -13,21 +13,27 @@ import {
   printCertificate,
   sendCertificateEmail,
 } from '../certificates';
-import type { NL, TL } from '../content';
+import { useScreenSize } from '../components/DeviceFrame';
+import { LANGS, type NL, type TL } from '../content';
+import { collection, getDocs, limit, query } from 'firebase/firestore';
 import { useAuth } from '../lib/auth';
-import { supabase } from '../lib/supabase';
+import { firestoreDb } from '../lib/firebase';
 import { useNav } from '../nav';
 import { playSfx } from '../sfx';
-import { todayStr, useDisplayName, useStore } from '../store';
+import { courseKey, todayStr, useDisplayName, useStore } from '../store';
 import { C, shadow } from '../theme';
-import { CTA, Card, RoundIcon, Screen } from '../ui';
+import { CTA, Card, FullMascot, RoundIcon, Screen } from '../ui';
 
 /* ---------- On-screen official diploma preview ---------- */
 function CertificateCard({ cert, nl }: { cert: Certificate; nl: NL }) {
   const ko = nl === 'ko';
   const langLabel = certLangName(cert.tl, nl);
   const trackLabel = cert.track === 'exam'
-    ? (cert.tl === 'ja' ? 'JLPT' : 'HSK')
+    ? (cert.tl === 'ja' ? 'JLPT'
+      : cert.tl === 'id' ? (/OPI/i.test(cert.levelKey + cert.levelTitleEn) ? 'OPI' : 'UKBI')
+      : cert.tl === 'tr' ? (/TYS/i.test(cert.levelKey + cert.levelTitleEn) ? 'TYS' : 'FLEX')
+      : cert.tl === 'en' ? (/S&W/i.test(cert.levelKey + cert.levelTitleEn) ? 'TOEIC S&W' : 'TOEIC L&R')
+      : 'HSK')
     : ko ? '일상회화 코스' : 'General Course';
   return (
     <View style={[{ backgroundColor: '#FFFDF9', borderRadius: 20, borderWidth: 4, borderColor: C.coral, padding: 8 }, shadow]}>
@@ -161,6 +167,7 @@ type AdminCertRow = Certificate & { learnerName?: string; userId?: string };
 /* ---------- Main Certificates & Admin Manager screen ---------- */
 export function CertificatesScreen({ admin = false, claim }: { admin?: boolean; claim?: ClaimSpec }) {
   const { s, set } = useStore();
+  const { height } = useScreenSize();
   const displayName = useDisplayName();
   const auth = useAuth();
   const nav = useNav();
@@ -171,6 +178,7 @@ export function CertificatesScreen({ admin = false, claim }: { admin?: boolean; 
   const existingForClaim = claim ? myCerts.find((c) => c.levelKey === claim.levelKey) : undefined;
 
   const [claiming, setClaiming] = useState<ClaimSpec | null>(claim ?? null);
+  const [showCongrats, setShowCongrats] = useState(Boolean(claim && !existingForClaim));
   const [printName, setPrintName] = useState(existingForClaim?.printName ?? displayName);
   const [selected, setSelected] = useState<Certificate | null>(null);
 
@@ -178,9 +186,9 @@ export function CertificatesScreen({ admin = false, claim }: { admin?: boolean; 
   const isAdminView = admin && auth.isAdmin;
   const [adminCerts, setAdminCerts] = useState<AdminCertRow[]>([]);
   const [loadingAdmin, setLoadingAdmin] = useState(false);
-  const [langFilter, setLangFilter] = useState<'all' | 'ja' | 'zh'>('all');
+  const [langFilter, setLangFilter] = useState<'all' | 'ja' | 'zh' | 'id' | 'tr' | 'en'>('all');
   const [search, setSearch] = useState('');
-  const [quickLang, setQuickLang] = useState<'ja' | 'zh'>(s.tl === 'zh' ? 'zh' : 'ja');
+  const [quickLang, setQuickLang] = useState<'ja' | 'zh' | 'id' | 'tr' | 'en'>(s.tl === 'zh' ? 'zh' : s.tl === 'id' ? 'id' : s.tl === 'tr' ? 'tr' : s.tl === 'en' ? 'en' : 'ja');
   const [quickTrack, setQuickTrack] = useState<'speak' | 'exam'>('speak');
   const [quickBand, setQuickBand] = useState(0);
   const [quickName, setQuickName] = useState(displayName);
@@ -192,19 +200,21 @@ export function CertificatesScreen({ admin = false, claim }: { admin?: boolean; 
       setLoadingAdmin(true);
       const rows: AdminCertRow[] = myCerts.map((c) => ({ ...c, learnerName: displayName }));
       const seenIds = new Set(rows.map((r) => r.id));
-      if (supabase) {
-        const { data } = await supabase.from('momoring_progress').select('user_id, state, updated_at').limit(200);
-        if (alive && data) {
-          for (const row of data as { user_id: string; state?: { name?: string; certificates?: Certificate[] } }[]) {
-            const list = row.state?.certificates ?? [];
-            for (const c of list) {
-              if (!seenIds.has(c.id)) {
-                seenIds.add(c.id);
-                rows.push({ ...c, learnerName: row.state?.name || c.printName, userId: row.user_id });
+      if (firestoreDb) {
+        try {
+          const snap = await getDocs(query(collection(firestoreDb, 'momoring_progress'), limit(200)));
+          if (alive) {
+            snap.forEach((docSnap) => {
+              const st = (docSnap.data().state ?? {}) as { name?: string; certificates?: Certificate[] };
+              for (const c of st.certificates ?? []) {
+                if (!seenIds.has(c.id)) {
+                  seenIds.add(c.id);
+                  rows.push({ ...c, learnerName: st.name || c.printName, userId: docSnap.id });
+                }
               }
-            }
+            });
           }
-        }
+        } catch { /* ignore if rules or network fail */ }
       }
       if (alive) {
         rows.sort((a, b) => b.issuedAt.localeCompare(a.issuedAt));
@@ -241,6 +251,70 @@ export function CertificatesScreen({ admin = false, claim }: { admin?: boolean; 
     setClaiming(null);
     setSelected(cert);
   };
+
+  // 0. Celebration screen before certificate name entry
+  if (claiming && showCongrats) {
+    return (
+      <Screen>
+        <View style={{ flexDirection: 'row', alignItems: 'center', paddingHorizontal: 18, paddingTop: 12, paddingBottom: 8 }}>
+          <RoundIcon name="chevron-back" size={34} onPress={() => { if (claim) nav.back(); else { setShowCongrats(false); setClaiming(null); } }} />
+          <Text style={{ fontSize: 19, fontWeight: '800', color: C.text, marginLeft: 12 }}>
+            {ko ? '단계 수료 축하!' : 'Level Complete!'}
+          </Text>
+        </View>
+        <ScrollView contentContainerStyle={{ flexGrow: 1, paddingHorizontal: 22, paddingBottom: 24, alignItems: 'center' }}>
+          <FullMascot k={LANGS[claiming.tl].img.done} maxH={height * 0.3} />
+          <Text style={{ fontSize: 30, fontWeight: '800', color: C.coralText, textAlign: 'center', marginTop: 4 }}>
+            🎉 {ko ? '축하합니다!' : 'Congratulations!'}
+          </Text>
+          <Text style={{ fontSize: 16, fontWeight: '700', color: C.text, textAlign: 'center', marginTop: 6 }}>
+            {certLangName(claiming.tl, nl)} · {ko ? claiming.levelTitleKo : claiming.levelTitleEn}
+          </Text>
+          <View style={{ flexDirection: 'row', gap: 8, marginTop: 12, flexWrap: 'wrap', justifyContent: 'center' }}>
+            <View style={{ backgroundColor: '#FFF0EB', borderWidth: 1, borderColor: '#F3B4A7', borderRadius: 999, paddingHorizontal: 14, paddingVertical: 6 }}>
+              <Text style={{ fontSize: 13, fontWeight: '800', color: C.coralText }}>CEFR {claiming.cefr}</Text>
+            </View>
+            {claiming.score !== undefined ? (
+              <View style={{ backgroundColor: C.greenBg, borderWidth: 1, borderColor: '#BFE8CD', borderRadius: 999, paddingHorizontal: 14, paddingVertical: 6 }}>
+                <Text style={{ fontSize: 13, fontWeight: '800', color: C.green }}>{ko ? `점수 ${claiming.score}점` : `Score ${claiming.score}%`}</Text>
+              </View>
+            ) : null}
+          </View>
+          <Card style={{ padding: 18, marginTop: 20, alignSelf: 'stretch', flexDirection: 'row', alignItems: 'flex-start', gap: 12 }}>
+            <View style={{ width: 42, height: 42, borderRadius: 12, backgroundColor: '#FFF0EB', alignItems: 'center', justifyContent: 'center' }}>
+              <Ionicons name="ribbon" size={22} color={C.coralText} />
+            </View>
+            <Text style={{ flex: 1, fontSize: 14.5, color: C.text, lineHeight: 22, fontWeight: '600' }}>
+              {ko
+                ? "🏆 수료증이 발급 가능해졌어요!\n수료증은 [프로필 / 관리자] 메뉴 안의 '내 수료증'에서 언제든 원하는 이름으로 발급·다운로드·이메일 발송할 수 있어요."
+                : "🏆 Your certificate is now unlocked!\nYou can issue, download, or email it anytime from 'My Certificates' inside the Profile / Admin menu."}
+            </Text>
+          </Card>
+          <View style={{ flex: 1, minHeight: 20 }} />
+          <View style={{ alignSelf: 'stretch', gap: 10 }}>
+            <CTA
+              label={ko ? '프로필(수료증 메뉴)로 이동' : 'Go to Profile & Certificates'}
+              icon="person-circle-outline"
+              onPress={() => nav.reset({ name: 'tabs', tab: 'profile' })}
+            />
+            <Pressable
+              onPress={() => setShowCongrats(false)}
+              style={{ backgroundColor: '#fff', borderWidth: 1.5, borderColor: C.coral, borderRadius: 16, paddingVertical: 14, alignItems: 'center' }}
+            >
+              <Text style={{ color: C.coralText, fontWeight: '800', fontSize: 15 }}>
+                {ko ? '지금 바로 이름 입력하고 수료증 발급하기' : 'Enter name & claim certificate now'}
+              </Text>
+            </Pressable>
+            <Pressable onPress={() => nav.back()} style={{ alignItems: 'center', paddingVertical: 10 }}>
+              <Text style={{ color: C.sub, fontWeight: '700', fontSize: 14 }}>
+                {ko ? '계속 학습하기' : 'Continue learning'}
+              </Text>
+            </Pressable>
+          </View>
+        </ScrollView>
+      </Screen>
+    );
+  }
 
   // 1. Printing name prompt screen (when claiming a newly unlocked level certificate)
   if (claiming) {
@@ -377,14 +451,14 @@ export function CertificatesScreen({ admin = false, claim }: { admin?: boolean; 
             <Text style={{ fontSize: 15, fontWeight: '800', color: C.text }}>
               ✨ {ko ? '수료증 즉시 생성 / 다운로드 (관리자)' : 'Quick Issue & Download (Admin)'}
             </Text>
-            <View style={{ flexDirection: 'row', gap: 8, marginTop: 10 }}>
-              {(['ja', 'zh'] as const).map((tl) => (
-                <Pressable key={tl} onPress={() => setQuickLang(tl)} style={{ flex: 1, paddingVertical: 8, borderRadius: 10, alignItems: 'center', backgroundColor: quickLang === tl ? C.coral : '#FAF5F2', borderWidth: 1, borderColor: quickLang === tl ? C.coral : C.line }}>
-                  <Text style={{ fontWeight: '700', color: quickLang === tl ? '#fff' : C.text }}>{tl === 'ja' ? '🇯🇵 일본어' : '🇨🇳 중국어'}</Text>
+            <View style={{ flexDirection: 'row', gap: 6, marginTop: 10, flexWrap: 'wrap' }}>
+              {(['ja', 'zh', 'id', 'tr', 'en'] as const).map((tl) => (
+                <Pressable key={tl} onPress={() => setQuickLang(tl)} style={{ flex: 1, minWidth: 74, paddingVertical: 8, borderRadius: 10, alignItems: 'center', backgroundColor: quickLang === tl ? C.coral : '#FAF5F2', borderWidth: 1, borderColor: quickLang === tl ? C.coral : C.line }}>
+                  <Text style={{ fontWeight: '700', fontSize: 12, color: quickLang === tl ? '#fff' : C.text }}>{tl === 'ja' ? '🇯🇵 일본어' : tl === 'zh' ? '🇨🇳 중국어' : tl === 'id' ? '🇮🇩 인니어' : tl === 'tr' ? '🇹🇷 터키어' : '🇬🇧 영어'}</Text>
                 </Pressable>
               ))}
               {(['speak', 'exam'] as const).map((tr) => (
-                <Pressable key={tr} onPress={() => setQuickTrack(tr)} style={{ flex: 1, paddingVertical: 8, borderRadius: 10, alignItems: 'center', backgroundColor: quickTrack === tr ? C.text : '#FAF5F2', borderWidth: 1, borderColor: quickTrack === tr ? C.text : C.line }}>
+                <Pressable key={tr} onPress={() => setQuickTrack(tr)} style={{ flex: 1, minWidth: 74, paddingVertical: 8, borderRadius: 10, alignItems: 'center', backgroundColor: quickTrack === tr ? C.text : '#FAF5F2', borderWidth: 1, borderColor: quickTrack === tr ? C.text : C.line }}>
                   <Text style={{ fontWeight: '700', fontSize: 12.5, color: quickTrack === tr ? '#fff' : C.text }}>{tr === 'speak' ? (ko ? '일상회화' : 'General') : (ko ? '시험반' : 'Exam')}</Text>
                 </Pressable>
               ))}
@@ -408,11 +482,11 @@ export function CertificatesScreen({ admin = false, claim }: { admin?: boolean; 
           </Card>
 
           {/* Filter & list of all learner certificates */}
-          <View style={{ flexDirection: 'row', gap: 8, marginBottom: 10 }}>
-            {(['all', 'ja', 'zh'] as const).map((f) => (
+          <View style={{ flexDirection: 'row', gap: 8, marginBottom: 10, flexWrap: 'wrap' }}>
+            {(['all', 'ja', 'zh', 'id', 'tr', 'en'] as const).map((f) => (
               <Pressable key={f} onPress={() => setLangFilter(f)} style={{ paddingHorizontal: 14, paddingVertical: 7, borderRadius: 16, backgroundColor: langFilter === f ? C.coral : '#fff', borderWidth: 1, borderColor: langFilter === f ? C.coral : C.line }}>
                 <Text style={{ fontSize: 13, fontWeight: '700', color: langFilter === f ? '#fff' : C.text }}>
-                  {f === 'all' ? (ko ? '전체' : 'All') : f === 'ja' ? (ko ? '일본어' : 'Japanese') : ko ? '중국어' : 'Chinese'}
+                  {f === 'all' ? (ko ? '전체' : 'All') : f === 'ja' ? (ko ? '일본어' : 'Japanese') : f === 'zh' ? (ko ? '중국어' : 'Chinese') : f === 'id' ? (ko ? '인도네시아어' : 'Indonesian') : f === 'tr' ? (ko ? '튀르키예어' : 'Turkish') : ko ? '영어' : 'English'}
                 </Text>
               </Pressable>
             ))}
@@ -465,7 +539,7 @@ export function CertificatesScreen({ admin = false, claim }: { admin?: boolean; 
   // 4. Learner's own Certificates gallery + 7-level CEFR ladder
   const tl: TL = s.tl ?? 'ja';
   const track: 'speak' | 'exam' = s.goal === 'exam' ? 'exam' : 'speak';
-  const cp = s.course[`${tl}.${track}`];
+  const cp = s.course[courseKey(tl, s.goal, s.exam)];
   const passedSet = new Set(cp?.testsPassed ?? []);
 
   return (

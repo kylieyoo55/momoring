@@ -1,6 +1,8 @@
 // Indonesian, UKBI exam track: 30 chapters.
 // Each chapter has 6 words and 8 sentences, using the same layout as the general course.
 // Sections: listening (1–6), grammar (7–12), reading (13–18), writing (19–24), speaking and review (25–30).
+import type { Unit } from '../content';
+import ukbiPack from '../packs/ukbi.json';
 import { type Spec, unitOf } from './id';
 
 const UKBI_SPECS: Spec[] = [
@@ -461,4 +463,43 @@ const UKBI_SPECS: Spec[] = [
   },
 ];
 
-export const ID_UKBI = UKBI_SPECS.map((sp, i) => unitOf(sp, i + 1, "id_u", "Chapter"));
+type RawExamUnit = Unit & { level?: string };
+const PACK_UKBI = ((ukbiPack as unknown as { lessons?: RawExamUnit[] }).lessons ?? []) as RawExamUnit[];
+const FALLBACK_UKBI = UKBI_SPECS.map((sp, i) => unitOf(sp, i + 1, "id_u", "Chapter"));
+
+export const ID_UKBI: Unit[] = PACK_UKBI.length ? PACK_UKBI : FALLBACK_UKBI;
+
+const UKBI_ORDER = [
+  'UKBI 1 · Terbatas',
+  'UKBI 2 · Marjinal',
+  'UKBI 3 · Semenjana',
+  'UKBI 4 · Madya',
+  'UKBI 5 · Unggul',
+  'UKBI 6 · Sangat Unggul',
+  'UKBI 7 · Istimewa',
+];
+
+function buildUkbiLevels(): { label: string; from: number; to: number }[] {
+  if (!PACK_UKBI.length) {
+    return [
+      { label: 'UKBI 1 · Terbatas', from: 0, to: 5 },
+      { label: 'UKBI 2 · Marjinal', from: 6, to: 11 },
+      { label: 'UKBI 3 · Semenjana', from: 12, to: 17 },
+      { label: 'UKBI 4 · Madya', from: 18, to: 23 },
+      { label: 'UKBI 5 · Unggul', from: 24, to: 29 },
+    ];
+  }
+  const out: { label: string; from: number; to: number }[] = [];
+  for (const label of UKBI_ORDER) {
+    const code = label.split(' · ')[0];
+    const from = PACK_UKBI.findIndex((u) => (u.level ?? u.label).startsWith(code));
+    if (from < 0) continue;
+    let to = from;
+    for (let i = from; i < PACK_UKBI.length; i++) if ((PACK_UKBI[i].level ?? PACK_UKBI[i].label).startsWith(code)) to = i;
+    out.push({ label, from, to });
+  }
+  return out.length ? out : [{ label: 'UKBI 1 · Terbatas', from: 0, to: Math.max(0, ID_UKBI.length - 1) }];
+}
+
+export const UKBI_LEVELS = buildUkbiLevels();
+export const ukbiStartIndex = (band: number) => UKBI_LEVELS[Math.max(0, Math.min(band - 1, UKBI_LEVELS.length - 1))]?.from ?? 0;

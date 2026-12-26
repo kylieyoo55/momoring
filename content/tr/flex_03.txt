@@ -1,0 +1,659 @@
+@|FLEX 1|동네 장소 1: 필수 공공시설|Town Places 1: Essential Facilities|Şehirde Yerler 1
+w|okul|오쿨|학교|school|noun
+w|hastane|하스타네|병원|hospital|noun
+w|banka|방카|은행|bank|noun
+w|market|마르케트|마트|grocery store|noun
+w|park|파르크|공원|park|noun
+w|eczane|에즈자네|약국|pharmacy|noun
+L|Okul evin yanında.|학교가 집 옆에 있어요.|The school is next to the house.
+L|Hastane çok büyük.|병원이 아주 커요.|The hospital is very big.
+L|Marketten süt alıyorum.|마트에서 우유를 사고 있어요.|I am buying milk from the grocery store.
+L|Her sabah parkta yürüyorum.|매일 아침 공원에서 걸어요.|I walk in the park every morning.
+A|Affedersiniz, burada yakın bir okul var mı?|실례합니다, 이 근처에 가까운 학교가 있나요?|Excuse me, is there a nearby school here?
+B|Evet, karşıdaki büyük bina okul.|네, 맞은편의 큰 건물이 학교예요.|Yes, the big building across the street is the school.
+A|Peki, eczane ve banka nerede?|그럼 약국과 은행은 어디에 있나요?|Well then, where are the pharmacy and the bank?
+B|Eczane hastanenin yanında, banka da parkın karşısında.|약국은 병원 옆에 있고, 은행은 공원 맞은편에 있어요.|The pharmacy is next to the hospital, and the bank is across from the park.
+Q|A가 처음에 찾고 있는 장소는 무엇인가요?|What place is A looking for first?
+F|Burada [a] ve [b] çok yakın.|eczane|market
+N|Yer isimleri (Place nouns)|기본 공공장소 명사를 그림·상황과 함께 익히세요.|Learn essential public-place nouns in daily contexts.
+N|var mı? (~이 있나요?)|장소 존재 여부를 물을 때 `Burada ... var mı?` 형태를 씁니다.|Use `Burada ... var mı?` to ask if a place exists nearby.
+E|grammar|Burada yakın bir hastane ＿＿?|var mı|var mi|var mu|var mü|이 근처에 가까운 병원이 있나요?|Is there a nearby hospital here?
+E|context|İlaç almak için ＿＿ gidiyorum.|eczaneye|okula|parka|bankaya|약을 사기 위해 약국에 가고 있어요.|I am going to the pharmacy to buy medicine.
+
+@|FLEX 1|동네 장소 2: 일상 상점과 가게|Town Places 2: Daily Shops|Günlük Yerler
+w|fırın|프른|빵집|bakery|noun
+w|kafe|카페|카페|cafe|noun
+w|restoran|레스토란|식당|restaurant|noun
+w|postane|포스타네|우체국|post office|noun
+w|kütüphane|퀴튀프하네|도서관|library|noun
+w|mağaza|마아자|상점|shop / store|noun
+L|Fırından taze ekmek alıyoruz.|빵집에서 신선한 빵을 사고 있어요.|We are buying fresh bread from the bakery.
+L|Öğleden sonra kafede buluşuyoruz.|오후에 카페에서 만나요.|We are meeting at the cafe in the afternoon.
+L|Bu restoran çok temiz ve ucuz.|이 식당은 아주 깨끗하고 저렴해요.|This restaurant is very clean and cheap.
+L|Kütüphane saat dokuzda açılıyor.|도서관은 9시에 열어요.|The library opens at nine o'clock.
+A|Sabah kahvaltısı için fırın açık mı?|아침 식사용 빵을 사려는데 빵집이 열었나요?|Is the bakery open for breakfast?
+B|Evet, fırın saat yediden beri açık.|네, 빵집은 7시부터 열려 있어요.|Yes, the bakery has been open since seven.
+A|Güzel! Sonra kafede kahve içelim mi?|좋아요! 그다음에 카페에서 커피 마실까요?|Great! Shall we drink coffee at the cafe afterward?
+B|Olur, öğlen de yakındaki restoranda yeriz.|좋아요, 점심에는 근처 식당에서 먹어요.|Sure, and at noon we'll eat at the nearby restaurant.
+Q|A가 아침에 열었는지 물어본 곳은 어디인가요?|Which place does A ask is open in the morning?
+F|Bu sokakta bir [a] ve güzel bir [b] var.|postane|mağaza
+N|ğ (Yumuşak G) 발음|mağaza에서 ğ는 소리가 나지 않고 앞 모음 a를 길게 늘려 `마아자`처럼 읽습니다.|In `mağaza`, `ğ` is silent and lengthens the preceding `a`.
+N|-dan / -den (~에서 출발·출처)|`fırından`(빵집에서)처럼 모음조화에 따라 `-dan/-den`을 붙입니다.|Attach `-dan/-den` by vowel harmony to mark origin (`fırından`).
+E|grammar|Her sabah ＿＿ taze simit alıyorum.|fırından|fırında|fırına|fırının|매일 아침 빵집에서 갓 구운 시미트를 사요.|Every morning I buy fresh simit from the bakery.
+E|context|Mektup göndermek için ＿＿ gidiyorum.|postaneye|fırına|kafeye|restorana|편지를 보내기 위해 우체국에 가고 있어요.|I am going to the post office to send a letter.
+
+@|FLEX 1|동네 장소 3: 도시와 문화 공간|Town Places 3: City & Culture|Şehir ve Kültür
+w|müze|뮈제|박물관|museum|noun
+w|sinema|시네마|영화관|cinema|noun
+w|otel|오텔|호텔|hotel|noun
+w|istasyon|이스타시욘|역|station|noun
+w|havaalanı|하바알라느|공항|airport|noun
+w|cami|자미|모스크|mosque|noun
+L|Müze pazartesi günleri kapalı.|박물관은 월요일마다 문을 닫아요.|The museum is closed on Mondays.
+L|Akşam sinemada yeni bir film var.|저녁에 영화관에서 새 영화가 있어요.|There is a new movie at the cinema in the evening.
+L|Otelimiz şehir merkezinde.|우리 호텔은 시내 중심에 있어요.|Our hotel is in the city center.
+L|Havaalanı şehirden biraz uzak.|공항은 시내에서 조금 멀어요.|The airport is a bit far from the city.
+A|Yarın müze açık mı, biliyor musun?|내일 박물관이 여는지 알고 있니?|Do you know if the museum is open tomorrow?
+B|Evet, yarın açık. Öğleden sonra gidebiliriz.|응, 내일은 열어. 오후에 갈 수 있어.|Yes, it is open tomorrow. We can go in the afternoon.
+A|Harika! Akşam da sinema planımız var mı?|멋지다! 저녁에는 영화관 갈 계획도 있어?|Awesome! Do we have a cinema plan in the evening too?
+B|Tabii, ama önce istasyondan bilet alalım.|물론이지, 하지만 먼저 역에서 표를 사자.|Of course, but first let's buy tickets at the station.
+Q|A가 내일 여는지 먼저 물어본 곳은 어디인가요?|Which place does A first ask whether it is open tomorrow?
+F|Şehir merkezinde büyük bir [a] ve yeni bir [b] var.|otel|cami
+N|i ve ı 구분|istasyon(이스타시욘)은 점 있는 i로 시작하며 대문자도 İ(İstasyon)입니다.|`istasyon` starts with dotted `i` (capital `İ`), never dotless `I`.
+N|복합 명사 havaalanı|`hava`(공기) + `alan`(공간) + `-ı`(소유접미사)가 합쳐져 `공항`이 됩니다.|`havaalanı` combines `hava` + `alan` + `-ı` to mean airport.
+E|grammar|Turistler bu büyük ＿＿ fotoğraf çekiyor.|müzede|müzeda|müzedan|müzedeği|관광객들이 이 큰 박물관에서 사진을 찍고 있어요.|Tourists are taking photos in this big museum.
+E|context|Uçakla İstanbul'a gitmek için ＿＿ gidiyoruz.|havaalanına|sinemaya|müzeye|kütüphaneye|비행기로 이스탄불에 가기 위해 공항에 가고 있어요.|We are going to the airport to fly to Istanbul.
+
+@|FLEX 1|위치 묻기: 어디에 있나요?|Asking Locations: Where Is It?|Nerede?
+w|nerede|네레데|어디에|where|question
+w|yakın|야큰|가까운|near / close|adj
+w|uzak|우자크|먼|far|adj
+w|cadde|자데|대로|avenue|noun
+w|sokak|소카크|골목길|street|noun
+w|meydan|메이단|광장|square / plaza|noun
+L|Taksim Meydanı çok kalabalık.|탁심 광장은 아주 붐벼요.|Taksim Square is very crowded.
+L|Postane bu cadde üzerinde.|우체국은 이 대로 위에 있어요.|The post office is on this avenue.
+L|Evimiz metroya çok yakın.|우리 집은 지하철역에서 아주 가까워요.|Our house is very close to the metro.
+L|Bu sokak çok sessiz ve güzel.|이 골목길은 아주 조용하고 예뻐요.|This street is very quiet and pretty.
+A|Affedersiniz, belediye binası nerede?|실례합니다, 시청 건물이 어디에 있나요?|Excuse me, where is the city hall building?
+B|Bu caddeden yürüyün, meydanın yanında.|이 대로로 걸어가시면 광장 옆에 있어요.|Walk along this avenue; it is next to the square.
+A|Buradan çok uzak mı?|여기서 아주 먼가요?|Is it very far from here?
+B|Hayır, çok yakın. Beş dakika sürer.|아니요, 아주 가까워요. 5분 걸려요.|No, it is very close. It takes five minutes.
+Q|A가 시청의 위치를 물을 때 사용한 의문사는 무엇인가요?|What question word did A use to ask the location of city hall?
+F|Banka [a], yoksa meydan buraya [b] mı?|uzak|sokak
+N|nerede? (어디에?)|장소를 물을 때 문장 끝에 `nerede?`를 둡니다: `Banka nerede?`|Place `nerede?` at the end of the clause to ask where something is.
+N|yakın ↔ uzak|반의어 쌍으로 `buraya yakın`(여기에 가까운) / `buraya uzak`(여기에서 먼)처럼 여격과 함께 씁니다.|Antonym pair: both often take a dative place noun (`buraya yakın`).
+E|grammar|En yakın eczane ＿＿?|nerede|nereye|nereden|kimde|가장 가까운 약국은 어디에 있나요?|Where is the nearest pharmacy?
+E|context|Otel istasyona yürüyerek sadece iki dakika, yani çok ＿＿.|yakın|uzak|küçük|pahalı|호텔은 역에서 걸어서 겨우 2분 거리라 아주 가까워요.|The hotel is only a two-minute walk from the station, so it is very close.
+
+@|FLEX 1|방향 1: 오른쪽·왼쪽·직진|Directions 1: Right, Left, Straight|Sağ, Sol, Düz
+w|sağ|사-|오른쪽|right|noun
+w|sol|솔|왼쪽|left|noun
+w|düz|뒤즈|똑바로|straight|adv
+w|köşe|쾨쉐|모퉁이|corner|noun
+w|karşı|카르쉬|맞은편|opposite / across|noun
+w|yan|얀|옆|beside / next to|noun
+L|İlk köşeden sağa dönün.|첫 번째 모퉁이에서 오른쪽으로 도세요.|Turn right at the first corner.
+L|Dümdüz gidin, sonra sola dönün.|쭉 직진하신 다음 왼쪽으로 도세요.|Go straight ahead, then turn left.
+L|Banka eczanenin tam karşısında.|은행은 약국 바로 맞은편에 있어요.|The bank is right across from the pharmacy.
+L|Otobüs durağı parkın yanında.|버스 정류장은 공원 옆에 있어요.|The bus stop is next to the park.
+A|Affedersiniz, metro istasyonuna nasıl giderim?|실례합니다, 지하철역에 어떻게 가나요?|Excuse me, how do I get to the metro station?
+B|Şimdi sağ tarafa bakın, bu sokaktan düz gidin.|지금 오른쪽을 보시고 이 길로 똑바로 가세요.|Look to the right now and go straight down this street.
+A|Sonra sola mı döneyim?|그다음에 왼쪽으로 돌면 될까요?|Should I turn left after that?
+B|Evet, köşeden sola dönün. İstasyon tam karşıda.|네, 모퉁이에서 왼쪽으로 도세요. 역이 바로 맞은편에 있어요.|Yes, turn left at the corner. The station is right across.
+Q|B가 A에게 지금 어느 쪽을 보라고 했나요?|Which side did B tell A to look toward right now?
+F|Önce [a] değil [b] tarafa dönün.|düz|köşe
+N|sağa / sola (오른쪽으로 / 왼쪽으로)|방향을 말할 때 `sağ`(오른쪽)과 `sol`(왼쪽)에 여격 `-a`를 붙여 `sağa`, `sola`라고 합니다.|Add the dative `-a` to `sağ` and `sol` for direction: `sağa` (to the right), `sola` (to the left).
+N|sağ 묵음 ğ|`sağ`의 `ğ`는 묵음으로 모음 `a`를 길게 발음합니다.|In `sağ`, `ğ` is silent and lengthens the `a`.
+E|grammar|İkinci sokaktan ＿＿ dönün, market orada.|sağa|sağda|sağdan|sağın|두 번째 골목에서 오른쪽으로 도세요, 마트가 거기 있어요.|Turn right at the second street; the market is there.
+E|context|Hiç dönmeyin, bu caddeden sadece ＿＿ gidin.|düz|karşı|sol|köşe|전혀 돌지 말고 이 대로로 그냥 똑바로 가세요.|Do not turn at all; just go straight along this avenue.
+
+@|FLEX 1|위치 명사: 앞·뒤·안·밖·위·아래|Position Words: Front, Back, In, Out|Ön, Arka, İç, Dış
+w|ön|왼|앞|front|noun
+w|arka|아르카|뒤|back / behind|noun
+w|iç|이츠|안|inside|noun
+w|dış|드쉬|바깥|outside|noun
+w|üst|위스트|위|top / above|noun
+w|alt|알트|아래|under / below|noun
+L|Kedi masanın altında uyuyor.|고양이가 테이블 아래에서 자고 있어요.|The cat is sleeping under the table.
+L|Çanta sandalyenin üstünde.|가방이 의자 위에 있어요.|The bag is on top of the chair.
+L|Kapının önünde bekliyorum.|문 앞에서 기다리고 있어요.|I am waiting in front of the door.
+L|Okulun arkasında büyük bir bahçe var.|학교 뒤쪽에 큰 정원이 있어요.|There is a big garden behind the school.
+A|Seni bekliyorum, neredesin?|너를 기다리고 있어, 어디야?|I'm waiting for you, where are you?
+B|Kafenin ön tarafındayım, içeri girmedim.|카페 앞쪽에 있어, 안으로 안 들어갔어.|I'm at the front of the cafe; I didn't go inside.
+A|Tamam, arka kapıdan değil ön kapıdan çıkıyorum.|알겠어, 뒷문이 아니라 앞문으로 나갈게.|Okay, I'm coming out the front door, not the back door.
+B|İyi, dışarısı biraz serin ama hava güzel.|좋아, 바깥이 조금 선선하지만 날씨가 좋네.|Good, it's a bit cool outside, but the weather is nice.
+Q|B는 지금 카페의 어느 쪽에 있나요?|Which side of the cafe is B at right now?
+F|Ben binanın [a] kısmındayım, sen [b] tarafta mısın?|iç|üst
+N|위치 명사의 소유+처소 표현|`önünde`(앞에), `arkasında`(뒤에), `içinde`(안에), `üstünde`(위에), `altında`(아래에) 패턴이 시험에 자주 출제됩니다.|Position nouns take possessive + locative: `önünde`, `arkasında`, `içinde`, `üstünde`, `altında`.
+N|t→d 자음 연화|`alt`(아래)에 모음 접미사가 붙어도 `altında`는 변화가 없지만 `üst`도 `üstünde`로 그대로 유지됩니다.|Both `altında` and `üstünde` keep their stem `t` unchanged before vowel suffixes.
+E|grammar|Anahtarlarım kitabın ＿＿ kalmış.|altında|altına|altından|altı|내 열쇠가 책 아래에 남아 있었네요.|My keys were left under the book.
+E|context|Yağmur yağıyor, lütfen ＿＿ gelme, içeride kal.|dışarı|önünde|üstüne|arkada|비가 오니 밖에 나오지 말고 안에 있어요.|It's raining; please don't come outside, stay inside.
+
+@|FLEX 1|길 안내 동사: 가다·돌다·지나다·걷다|Direction Verbs: Go, Turn, Pass, Walk|Yön Fiilleri
+w|gitmek|기트메크|가다|to go|verb
+w|dönmek|된메크|돌다|to turn|verb
+w|geçmek|게츠메크|지나다 / 건너다|to pass / cross|verb
+w|yürümek|위뤼메크|걷다|to walk|verb
+w|burada|부라다|여기에|here|adv
+w|orada|오라다|거기에|there|adv
+L|Köprüyü geçin, sonra sağa dönün.|다리를 건넌 다음 오른쪽으로 도세요.|Cross the bridge, then turn right.
+L|Her gün işe yürüyerek gidiyorum.|매일 직장에 걸어서 가요.|I walk to work every day.
+L|Postane burada değil, şurada.|우체국은 여기가 아니라 저기에 있어요.|The post office is not here, it is over there.
+L|İkinci sokaktan sola dönüyoruz.|두 번째 골목에서 왼쪽으로 돌고 있어요.|We are turning left at the second street.
+A|Müzeye buradan yürüyerek nasıl gitmek gerekiyor?|여기서 걸어서 박물관에 어떻게 가야 하나요?|How do you need to go to the museum on foot from here?
+B|Buradan sağa dönmek lazım, sonra parkı geçin.|여기서 오른쪽으로 돌아야 하고, 그다음 공원을 지나세요.|You need to turn right from here, then pass the park.
+A|Parkı geçince çok mu yürümek gerekiyor?|공원을 지나고 나서 많이 걸어야 하나요?|Do I need to walk a lot after passing the park?
+B|Hayır, hemen orada, solda göreceksiniz.|아니요, 바로 거기 왼쪽에 보일 거예요.|No, it is right there; you will see it on the left.
+Q|A가 박물관에 걸어서 어떻게 가야 하는지 물어본 동사(기본형)는 무엇인가요?|What verb did A use to ask how to go to the museum on foot?
+F|Düz [a] ve köşeden [b] gerek.|geçmek|yürümek
+N|명령형으로 길 안내하기|`gidin`(가세요), `dönün`(도세요), `geçin`(지나세요), `yürüyün`(걸으세요)은 공손한 명령형 `-ın/-in/-un/-ün`입니다.|Polite imperatives for directions use `-(y)ın/in/un/ün`: `gidin`, `dönün`, `geçin`, `yürüyün`.
+N|burada / orada|처소 부사로 `여기에 / 거기에`를 뜻하며 방향(~으로)을 말할 때는 `buraya / oraya`를 씁니다.|Use `burada/orada` for static location (`here/there`) and `buraya/oraya` for movement (`to here/there`).
+E|grammar|Şu sokağı ＿＿, kütüphane hemen karşınızda.|geçin|geç|geçti|geçiyor|저 골목을 지나세요, 도서관이 바로 맞은편에 있어요.|Pass that street; the library is right in front of you.
+E|context|Bugün hava çok güzel, otobüse binmeyelim, ＿＿.|yürüyelim|dönelim|bekleyelim|uyuyalım|오늘 날씨가 아주 좋으니 버스 타지 말고 걸어요.|The weather is great today; let's not take the bus, let's walk.
+
+@|FLEX 1|도로와 거리: 신호등·교차로·분|Roads & Distance: Lights, Intersection, Minutes|Trafik ve Mesafe
+w|trafik|트라피크|교통|traffic|noun
+w|ışık|으슈크|신호등 / 빛|light / traffic light|noun
+w|kavşak|카브샤크|교차로|intersection|noun
+w|dakika|다키카|분|minute|noun
+w|metre|메트레|미터|meter|noun
+w|yol|욜|길|road / way|noun
+L|Sabahları trafik çok yoğun oluyor.|아침마다 교통이 아주 혼잡해요.|Traffic is very heavy in the mornings.
+L|Trafik ışığından sola dönün.|신호등에서 왼쪽으로 도세요.|Turn left at the traffic light.
+L|İstasyon sadece iki yüz metre ileride.|역은 겨우 200미터 앞쪽에 있어요.|The station is just two hundred meters ahead.
+L|Bu yol doğrudan denize çıkıyor.|이 길은 곧장 바다로 이어져요.|This road leads straight to the sea.
+A|Yolda trafik var mı, geç kalır mıyız?|길에 차가 막히나요, 우리가 늦을까요?|Is there traffic on the road; will we be late?
+B|Hayır, yol açık. Sadece büyük kavşakta biraz bekleriz.|아니요, 길은 원활해요. 큰 교차로에서만 조금 기다릴 거예요.|No, the road is clear. We'll only wait a bit at the big intersection.
+A|Trafik ışığı biraz yavaş değişiyor galiba.|신호등이 좀 천천히 바뀌나 봐요.|The traffic light seems to change a bit slowly.
+B|Merak etme, on dakika içinde oradayız.|걱정 마, 10분 안에 거기 도착해.|Don't worry, we'll be there within ten minutes.
+Q|A가 길 위에서 있는지 물어본 것은 무엇인가요?|What does A ask if there is on the road?
+F|Bu saatte [a] yoğun ama sonraki [b] yeşil yanıyor.|kavşak|yol
+N|Işık (대문자 I)|`ışık`은 점 없는 `ı`로 시작하므로 대문자도 점 없는 `I`(`Işık`)로 씁니다.|`ışık` begins with dotless `ı`, so its capital form is dotless `I` (`Işık`).
+N|kavşak + 모음 = kavşağ-|`k`로 끝나는 명사에 모음이 오면 `k→ğ` 연화가 일어나 `kavşakta` / `kavşağa`가 됩니다.|Final `k` softens to `ğ` before vowels (`kavşağa`), while voiceless `t` keeps `k` (`kavşakta`).
+E|grammar|Büyük ＿＿ geçince sağdaki ilk bina.|kavşağı|kavşakı|kavşakta|kavşaktan|큰 교차로를 지나면 오른쪽 첫 번째 건물이에요.|After passing the big intersection, it's the first building on the right.
+E|context|Otobüsle gitmek sadece beş ＿＿ sürüyor.|dakika|metre|ışık|trafik|버스로 가는 데 겨우 5분 걸려요.|Going by bus takes only five minutes.
+
+@|FLEX 1|대중교통 1: 교통수단|Public Transit 1: Vehicles|Toplu Taşıma 1
+w|otobüs|오토뷔스|버스|bus|noun
+w|metro|메트로|지하철|metro / subway|noun
+w|tramvay|트람바이|트램|tram|noun
+w|taksi|탁시|택시|taxi|noun
+w|vapur|바푸르|여객선 / 페리|ferry|noun
+w|tren|트렌|기차|train|noun
+L|İşe her gün metro ile gidiyorum.|매일 지하철로 출근해요.|I go to work by metro every day.
+L|Boğaz'da vapur manzarası çok güzel.|보스포루스의 페리 풍경이 정말 아름다워요.|The ferry view on the Bosphorus is very beautiful.
+L|Tramvay Sultanahmet'ten geçiyor.|트램은 술탄아흐메트를 지나가요.|The tram passes through Sultanahmet.
+L|Hızlı tren Ankara'ya üç saatte gidiyor.|고속열차는 앙카라까지 3시간 만에 가요.|The high-speed train goes to Ankara in three hours.
+A|Kadıköy'e otobüs ile mi gidelim, vapurla mı?|카디쿄이에 버스로 갈까요, 페리로 갈까요?|Shall we go to Kadıköy by bus or by ferry?
+B|Trafik var, otobüs geç gelir. Vapur daha hızlı.|차가 막혀서 버스는 늦게 와요. 페리가 더 빨라요.|There is traffic, so the bus will come late. The ferry is faster.
+A|Peki, iskeleye metro ile gidelim mi?|그럼 선착장까지는 지하철로 갈까요?|Well then, shall we go to the pier by metro?
+B|Harika fikir, hemen çıkalım.|좋은 생각이에요, 바로 출발해요.|Great idea, let's leave right away.
+Q|A가 Kadıköy에 갈 때 첫 번째로 제안한 교통수단은 무엇인가요?|What is the first vehicle A suggests for going to Kadıköy?
+F|Sabah [a] çok dolu ama [b] daha sakin.|tramvay|taksi
+N|ile (~로/교통수단)|`metro ile` 또는 줄여서 `metroyla`, `otobüsle`처럼 수단 뒤에 `-la/-le`를 붙여 `~로`를 표현합니다.|Express means of transport with `ile` or its suffix `-(y)la/-(y)le` (`otobüsle`, `metroyla`).
+N|자음군 `tr-`|`tren`, `tramvay`처럼 외래어 첫머리의 `tr`은 사이에 모음을 넣지 않고 그대로 씁니다.|Loanwords like `tren` and `tramvay` keep initial `tr-` without an extra vowel.
+E|grammar|Okula genellikle ＿＿ gidiyorum.|otobüsle|otobüsla|otobüsde|otobüsten|학교에 보통 버스로 가요.|I usually go to school by bus.
+E|context|İki kıta arasında denizden geçmek için ＿＿ biniyoruz.|vapura|trene|taksiye|metroya|두 대륙 사이를 바다로 건너기 위해 페리에 타요.|We get on the ferry to cross by sea between two continents.
+
+@|FLEX 1|대중교통 2: 정류장·표·교통카드|Public Transit 2: Stops & Tickets|Durak ve Bilet
+w|durak|두라크|정류장|stop (bus/tram)|noun
+w|bilet|빌레트|표 / 승차권|ticket|noun
+w|kart|카르트|카드|card|noun
+w|gişe|기쉐|매표소|ticket booth|noun
+w|peron|페론|승강장|platform|noun
+w|koltuk|콜투크|좌석|seat|noun
+L|Otobüs durağı hemen köşede.|버스 정류장이 바로 모퉁이에 있어요.|The bus stop is right at the corner.
+L|Gişeden iki tren bileti aldım.|매표소에서 기차표 두 장을 샀어요.|I bought two train tickets from the ticket booth.
+L|İstanbulkart ile metroya biniyoruz.|이스탄불카드로 지하철을 타요.|We ride the metro with an Istanbulkart.
+L|Trenimiz üçüncü perondan kalkıyor.|우리 기차는 3번 승강장에서 출발해요.|Our train departs from platform three.
+A|Affedersiniz, otobüs için durak burası mı?|실례합니다, 버스 정류장이 여기 맞나요?|Excuse me, is this the stop for the bus?
+B|Evet, burası. Bilet veya kartınız var mı?|네, 여기예요. 표나 카드가 있으신가요?|Yes, it's here. Do you have a ticket or a card?
+A|Henüz kart almadım, gişe nerede?|아직 카드를 안 샀는데, 매표소가 어디에 있나요?|I haven't bought a card yet; where is the ticket booth?
+B|Şu küçük kulübe gişe, oradan kart alabilirsiniz.|저 작은 부스가 매표소예요, 거기서 카드를 살 수 있어요.|That small booth is the ticket office; you can buy a card there.
+Q|A가 버스용으로 여기가 맞는지 확인한 장소는 무엇인가요?|What place does A check if this is right for the bus?
+F|Bu [a] önünde bekleyin, ama önce [b] alın.|kart|gişe
+N|durak vs istasyon|버스·트램 정류장은 `durak`, 기차·지하철역은 보통 `istasyon`을 씁니다.|Use `durak` for bus/tram stops and `istasyon` for train/metro stations.
+N|k→ğ 연화 (durak)|`durak`에 모음 접미사가 붙으면 `durağa`(정류장으로), `durağı`(정류장을)처럼 `k`가 `ğ`로 바뀝니다.|Before vowel suffixes, `durak` softens `k` to `ğ`: `durağa`, `durağı`.
+E|grammar|Bir sonraki ＿＿ ineceğim, lütfen durun.|durakta|durakda|durağta|durağda|다음 정류장에서 내릴게요, 세워 주세요.|I will get off at the next stop; please stop.
+E|context|Trende boş bir ＿＿ buldum ve hemen oturdum.|koltuk|peron|gişe|durak|기차에서 빈 좌석을 찾아서 바로 앉았어요.|I found an empty seat on the train and sat down right away.
+
+@|FLEX 1|대중교통 3: 타다·내리다·기다리다|Public Transit 3: Riding Actions|Ulaşım Fiilleri
+w|binmek|빈메크|타다|to get on / board|verb
+w|inmek|인메크|내리다|to get off / descend|verb
+w|beklemek|베클레메크|기다리다|to wait|verb
+w|kalkmak|칼크마크|출발하다 / 일어나다|to depart / get up|verb
+w|varmak|바르마크|도착하다|to arrive / reach|verb
+w|aktarma|아크타르마|환승|transfer|noun
+L|İkinci durakta otobüsten iniyorum.|두 번째 정류장에서 버스에서 내려요.|I get off the bus at the second stop.
+L|Tren saat sekizde Ankara'ya varıyor.|기차는 8시에 앙카라에 도착해요.|The train arrives in Ankara at eight o'clock.
+L|Durakta on dakikadır bekliyoruz.|정류장에서 10분째 기다리고 있어요.|We have been waiting at the stop for ten minutes.
+L|Yenikapı'da metroya aktarma yapıyoruz.|예니카프에서 지하철로 환승하고 있어요.|We are transferring to the metro at Yenikapı.
+A|Üsküdar'a gitmek için hangi otobüse binmek gerekiyor?|위스퀴다르에 가려면 어떤 버스를 타야 하나요?|Which bus do I need to get on to go to Üsküdar?
+B|15 numaralı otobüse binin, ama beş dakika beklemek lazım.|15번 버스를 타세요, 하지만 5분 기다려야 해요.|Get on bus number 15, but you need to wait five minutes.
+A|Direkt gidiyor mu yoksa aktarma var mı?|직통으로 가나요, 아니면 환승이 있나요?|Does it go direct, or is there a transfer?
+B|Direkt gidiyor, yirmi dakikada varırsınız.|직통으로 가요, 20분 만에 도착하실 거예요.|It goes directly; you'll arrive in twenty minutes.
+Q|A가 위스퀴다르에 가기 위해 어떤 버스를 해야 하는지 물은 동작은 무엇인가요?|What action does A ask about doing to go to Üsküdar?
+F|İlk durakta [a], üçüncü durakta ise [b] istiyoruz.|beklemek|varmak
+N|binmek(+여격) vs inmek(+탈격)|`타다(binmek)`는 대상에 `-a/-e`를 쓰고(`otobüse binmek`), `내리다(inmek)`는 `-dan/-den`을 씁니다(`otobüsten inmek`).|`binmek` takes the dative (`otobüse`), whereas `inmek` takes the ablative (`otobüsten`).
+N|aktarma yapmak|대중교통을 갈아탈 때 `aktarma yapmak`(환승하다) 표현을 씁니다.|Use `aktarma yapmak` for transferring between transit lines.
+E|grammar|Çok kalabalık olduğu için bu otobüse ＿＿.|binmiyorum|binmiyoruz|binmiyor|inmiyorum|아주 붐벼서 저는 이 버스에 타지 않아요.|Because it is very crowded, I am not getting on this bus.
+E|context|Bu istasyonda metrodan ＿＿ tramvaya geçiyoruz.|inip|binip|bekleyip|kalkıp|이 역에서 지하철에서 내려서 트램으로 갈아타요.|At this station, we get off the metro and switch to the tram.
+
+@|FLEX 1|쇼핑 1: 가격 묻기|Shopping 1: Asking Prices|Fiyat Sorma
+w|fiyat|피야트|가격|price|noun
+w|lira|리라|리라 (터키 화폐)|Turkish lira|noun
+w|kuruş|쿠루쉬|쿠루쉬 (보조 화폐)|kurush (cent)|noun
+w|kaç|카츠|얼마 / 몇|how much / how many|question
+w|ne kadar|네 카다르|얼마나 / 얼마|how much|phrase
+w|para|파라|돈|money|noun
+L|Bu gömleğin fiyatı nedir?|이 셔츠의 가격은 얼마인가요?|What is the price of this shirt?
+L|Bir şişe su on lira.|물 한 병은 10리라예요.|One bottle of water is ten lira.
+L|Burası çok güzel ama biraz pahalı.|여기는 아주 좋지만 조금 비싸요.|This place is very nice, but a bit expensive.
+L|Yanımda fazla nakit para yok.|가지고 있는 현금이 많지 않아요.|I don't have much cash with me.
+A|Merhaba! Şu elmaların fiyatı ne kadar?|안녕하세요! 저 사과들 가격이 얼마인가요?|Hello! How much is the price of those apples?
+B|Kilosu elli lira efendim.|1킬로에 50리라입니다, 손님.|Fifty lira per kilo, sir/ma'am.
+A|Peki, iki kilo alırsam kaç lira olur?|그럼 2킬로 사면 몇 리라가 되나요?|Well, if I buy two kilos, how many lira will it be?
+B|Toplam yüz lira yapar.|총 100리라가 됩니다.|It makes one hundred lira in total.
+Q|A가 사과에 대해 얼마인지 물어본 명사는 무엇인가요?|What noun does A ask the amount of for the apples?
+F|Bugün [a] çok uygun, sadece on [b].|kuruş|para
+N|kaç vs ne kadar|수나 단위(kaç lira, kaç kilo)를 물을 땐 `kaç`, 총액이나 정도(Bu ne kadar?)를 물을 땐 `ne kadar`를 씁니다.|Use `kaç` before countable units (`kaç lira`), and `ne kadar` for general amounts/prices (`Bu ne kadar?`).
+N|단수 명사 규칙|`kaç`나 숫자 뒤의 명사에는 복수 `-lar/-ler`를 붙이지 않습니다(`elli lira`, `iki kilo`).|Never add `-lar/-ler` after numbers or `kaç`: `elli lira`, `iki kilo`.
+E|grammar|Bu güzel çanta ＿＿ lira?|kaç|ne|kim|hangi|이 예쁜 가방은 몇 리라인가요?|How many lira is this pretty bag?
+E|context|Yüz kuruş bir ＿＿ eşittir.|liraya|fiyata|paraya|kiloya|100쿠루쉬는 1리라와 같아요.|One hundred kurush equals one lira.
+
+@|FLEX 1|쇼핑 2: 싸다·비싸다·사이즈|Shopping 2: Cheap, Expensive & Sizes|Ucuz ve Pahalı
+w|ucuz|우주즈|싼|cheap|adj
+w|pahalı|파할르|비싼|expensive|adj
+w|indirim|인디림|할인|discount|noun
+w|büyük|뷔위크|큰|big / large|adj
+w|küçük|퀴취크|작은|small|adj
+w|orta|오르타|중간|medium|adj
+L|Bu mağazada büyük bir indirim var.|이 상점에는 큰 할인이 있어요.|There is a big discount in this store.
+L|Şehir merkezindeki kafeler biraz pahalı.|시내 중심의 카페들은 조금 비싸요.|Cafes in the city center are a bit expensive.
+L|Bu ceket çok küçük, büyüğü var mı?|이 재킷은 너무 작아요, 큰 것이 있나요?|This jacket is too small; is there a larger one?
+L|Pazarda meyveler her zaman daha ucuz.|시장에서는 과일이 항상 더 싸요.|Fruit is always cheaper at the market.
+A|Bu kazak çok şık ama biraz pahalı mı?|이 스웨터 아주 멋지지만 조금 비싼 편인가요?|This sweater is very stylish, but is it a bit expensive?
+B|Hayır, şu an yüzde yirmi indirim var, çok ucuz.|아니요, 지금 20% 할인이 있어서 아주 싸요.|No, there is a twenty percent discount right now, so it is very cheap.
+A|Harika! Ama bu küçük geldi, orta boyu var mı?|좋아요! 그런데 이건 작네요, 중간 사이즈가 있나요?|Great! But this feels small; do you have a medium size?
+B|Evet, hemen getiriyorum.|네, 바로 가져다드릴게요.|Yes, I'll bring it right away.
+Q|B가 지금 20% 할인이 있어서 이 스웨터가 아주 어떻다고 말했나요?|Because of the 20% discount, how did B say the sweater is?
+F|Burası çok [a], diğer mağaza ise biraz [b].|büyük|küçük
+N|yüzde (%) 표현|터키어에서 퍼센트는 숫자 앞에 `yüzde`를 붙입니다: `yüzde yirmi`(20%).|Percentages put `yüzde` before the number: `yüzde yirmi` (20%).
+N|비교급 daha (`더 ~한`)|형용사 앞에 `daha`를 쓰면 비교급이 됩니다: `daha ucuz`(더 싼), `daha büyük`(더 큰).|Put `daha` before an adjective for comparatives: `daha ucuz` (cheaper).
+E|grammar|Bu çanta diğerinden çok ＿＿ ucuz.|daha|en|çok|biraz|이 가방은 다른 것보다 훨씬 더 싸요.|This bag is much cheaper than the other one.
+E|context|Bugün bütün ayakkabılarda yüzde otuz ＿＿ var.|indirim|fiyat|para|orta|오늘 모든 신발에 30% 할인이 있어요.|Today there is a thirty percent discount on all shoes.
+
+@|FLEX 1|쇼핑 3: 결제와 영수증|Shopping 3: Payment & Receipts|Ödeme ve Fiş
+w|nakit|나키트|현금|cash|noun
+w|kredi kartı|크레디 카르트|신용카드|credit card|noun
+w|fiş|피쉬|영수증|receipt|noun
+w|poşet|포셰트|비닐봉투|plastic bag|noun
+w|bozuk para|보주크 파라|잔돈 / 동전|small change / coins|noun
+w|para üstü|파라 위스튀|거스름돈|change (money back)|noun
+L|Nakit mi yoksa kartla mı ödeyeceksiniz?|현금으로 내시겠어요, 카드로 내시겠어요?|Will you pay with cash or by card?
+L|Affedersiniz, poşet istiyor musunuz?|실례합니다, 봉투 필요하신가요?|Excuse me, do you want a bag?
+L|Fişinizi almayı unutmayın.|영수증 챙기는 것을 잊지 마세요.|Don't forget to take your receipt.
+L|Para üstünüz yirmi lira, buyurun.|거스름돈 20리라 여기 있습니다.|Here is your twenty lira change.
+A|Hepsi bu kadar. Ödemeyi nakit yapabilir miyim?|전부 이것뿐이에요. 결제를 현금으로 할 수 있을까요?|That's all. Can I pay in cash?
+B|Tabii, ama hiç bozuk para yok mu?|물론이죠, 그런데 잔돈은 전혀 없으신가요?|Of course, but don't you have any small change?
+A|Üzgünüm, yok. Kredi kartı da geçiyor mu?|죄송해요, 없어요. 신용카드도 되나요?|Sorry, I don't. Do you take credit cards too?
+B|Evet, geçiyor. Fiş ve poşet ister misiniz?|네, 됩니다. 영수증하고 봉투 필요하신가요?|Yes, we do. Would you like a receipt and a bag?
+Q|A가 처음에 어떤 방식으로 결제할 수 있는지 물어보았나요?|How does A first ask if they can pay?
+F|Yanımda [a] yok, bu yüzden [b] ile ödüyorum.|fiş|para üstü
+N|nakit vs kartla|`현금으로`는 그냥 `nakit` 또는 `nakit olarak`, `카드로`는 `kredi kartı ile` / `kartla`라고 합니다.|Say `nakit` for cash and `kartla` or `kredi kartı ile` for by card.
+N|bozuk para vs para üstü|`bozuk para`는 동전·잔돈 자체이고, `para üstü`는 계산 후 돌려받는 거스름돈입니다.|`bozuk para` means coins/small change, while `para üstü` means change returned after paying.
+E|grammar|Ödemeyi kredi kartı ＿＿ yapmak istiyorum.|ile|için|gibi|kadar|신용카드로 결제하고 싶어요.|I want to pay by credit card.
+E|context|Yüz lira verdim, kasiyer elli lira ＿＿ verdi.|para üstü|fiş|poşet|nakit|100리라를 냈더니 계산원이 거스름돈 50리라를 주었어요.|I gave a hundred lira, and the cashier gave me fifty lira in change.
+
+@|FLEX 1|쇼핑 4: 시장과 옷 가게|Shopping 4: Market & Clothes|Pazar ve Giyim
+w|kilo|킬로|킬로그램|kilogram|noun
+w|tane|타네|개 (수량 단위)|piece / item|noun
+w|taze|타제|신선한|fresh|adj
+w|beden|베덴|치수 / 사이즈|clothing size|noun
+w|renk|렝크|색깔|color|noun
+w|almak|알마크|사다 / 받다|to buy / take|verb
+L|Bir kilo domates ve iki ekmek alıyorum.|토마토 1킬로와 빵 두 개를 사고 있어요.|I am buying one kilo of tomatoes and two loaves of bread.
+L|Bu çilekler bugün çok taze.|이 딸기들은 오늘 아주 신선해요.|These strawberries are very fresh today.
+L|Başka renk var mı, siyah veya mavi?|다른 색깔 있나요, 검은색이나 파란색으로요?|Do you have another color, black or blue?
+L|Bu gömleğin 38 bedeni kalmış mı?|이 셔츠 38 사이즈 남았나요?|Is size 38 of this shirt left?
+A|Merhaba! Şu kirazlardan bir kilo verir misiniz?|안녕하세요! 저 체리 1킬로 주시겠어요?|Hello! Could you give me one kilo of those cherries?
+B|Tabii, çok taze ve tatlılar. Başka bir şey?|물론이죠, 아주 신선하고 달아요. 다른 건요?|Of course, they are very fresh and sweet. Anything else?
+A|Üç tane de şeftali almak istiyorum.|복숭아도 세 개 사고 싶어요.|I also want to buy three peaches.
+B|Hemen koyuyorum, toplam altmış lira.|바로 담아드릴게요, 모두 60리라입니다.|I'm packing them right away; the total is sixty lira.
+Q|A는 체리를 얼마만큼 달라고 했나요?|How much of the cherries did A ask for?
+F|İki [a] elma ve üç [b] portakal alıyorum.|taze|almak
+N|단위 명사 tane|사과·빵·티켓 등 개수를 셀 때 숫자 뒤에 `tane`를 자주 씁니다(`üç tane elma`).|Use `tane` after numbers for counting individual items (`üç tane elma`).
+N|renk + 모음 = reng-|`renk`(색)에 모음이 붙으면 `nk→ng` 변화가 일어나 `rengi`(그 색깔)가 됩니다.|When a vowel suffix follows `renk`, `nk` becomes `ng`: `rengi` (its color).
+E|grammar|Bu elbisenin mavi ＿＿ var mı?|rengi|renki|renği|renk|이 원피스의 파란색이 있나요?|Do you have the blue color of this dress?
+E|context|Üzerime tam olmadı, daha büyük bir ＿＿ deneyebilir miyim?|beden|kilo|tane|renk|몸에 딱 맞지 않아서 더 큰 사이즈를 입어 봐도 될까요?|It didn't fit me right; can I try a bigger size?
+
+@|FLEX 1|현재진행 1: -ıyor / -iyor|Present Continuous 1: -ıyor / -iyor|Şimdiki Zaman 1
+w|geliyor|겔리요르|오고 있다|is coming|verb
+w|bakıyor|바크요르|보고 있다|is looking|verb
+w|yazıyor|야즈요르|쓰고 있다|is writing|verb
+w|açıyor|아츠요르|열고 있다|is opening|verb
+w|alıyor|알르요르|사고 있다 / 받고 있다|is buying / taking|verb
+w|satıyor|사트요르|팔고 있다|is selling|verb
+L|Kardeşim şu an mektup yazıyor.|동생이 지금 편지를 쓰고 있어요.|My sibling is writing a letter right now.
+L|Otobüs köşeden geliyor.|버스가 모퉁이에서 오고 있어요.|The bus is coming from the corner.
+L|Mağaza saat dokuzda kapıyı açıyor.|상점이 9시에 문을 열어요.|The store opens its door at nine o'clock.
+L|Satıcı taze sebze satıyor.|상인이 신선한 채소를 팔고 있어요.|The vendor is selling fresh vegetables.
+A|Ali nerede, hala yolda mı?|알리 어디 있어, 아직 오는 길인가?|Where is Ali, is he still on the way?
+B|Hayır, bak! Şu an kapıdan geliyor.|아니, 저기 봐! 지금 문으로 들어오고 있어.|No, look! He is coming through the door right now.
+A|Elinde ne var, çiçek mi?|손에 뭐가 있어, 꽃이야?|What does he have in his hand, flowers?
+B|Evet, annesi için çiçek alıyor galiba.|응, 어머니를 위해 꽃을 사 오는 것 같아.|Yes, I think he is buying flowers for his mother.
+Q|B가 지금 문으로 들어오고 있다고 말한 동사 형태는 무엇인가요?|What verb form does B use to say Ali is coming through the door right now?
+F|Otobüs [a], herkes kapıya [b].|yazıyor|satıyor
+N|-ıyor / -iyor 모음조화|어간의 마지막 모음이 `a / ı`이면 `-ıyor`(bakıyor), `e / i`이면 `-iyor`(geliyor)를 붙입니다.|Use `-ıyor` after `a/ı` stems (`bakıyor`) and `-iyor` after `e/i` stems (`geliyor`).
+N|-yor는 항상 그대로|현재진행 어미 `-yor`의 `o`는 모음조화에 따라 변하지 않고 항상 `-yor`입니다.|The `o` in `-yor` is invariant and never changes for vowel harmony.
+E|grammar|Öğretmen tahtaya yeni kelimeler ＿＿.|yazıyor|yaziyor|yazıyar|yazyör|선생님이 칠판에 새 단어들을 쓰고 계세요.|The teacher is writing new words on the board.
+E|context|Sabah erken saatte fırın kapısını ＿＿.|açıyor|satıyor|bakıyor|geliyor|이른 아침에 빵집이 문을 열어요.|Early in the morning, the bakery opens its door.
+
+@|FLEX 1|현재진행 2: -uyor / -üyor|Present Continuous 2: -uyor / -üyor|Şimdiki Zaman 2
+w|okuyor|오쿠요르|읽고 있다 / 공부하고 있다|is reading / studying|verb
+w|koşuyor|코슈요르|달리고 있다|is running|verb
+w|oturuyor|오투루요르|앉아 있다 / 살고 있다|is sitting / living|verb
+w|gülüyor|귈뤼요르|웃고 있다|is laughing|verb
+w|uyuyor|우유요르|자고 있다|is sleeping|verb
+w|görüşüyor|괴뤼쉬요르|만나고 있다 / 통화하고 있다|is meeting / talking|verb
+L|Babam salonda gazete okuyor.|아버지가 거실에서 신문을 읽고 계세요.|My father is reading a newspaper in the living room.
+L|Çocuklar parkta mutlu mutlu koşuyor.|아이들이 공원에서 즐겁게 달리고 있어요.|The children are running happily in the park.
+L|Arkadaşım Ankara'da oturuyor.|내 친구는 앙카라에 살아요.|My friend lives in Ankara.
+L|Bebek odada sessizce uyuyor.|아기가 방에서 조용히 자고 있어요.|The baby is sleeping quietly in the room.
+A|Deniz ne yapıyor, bizimle geliyor mu?|데니즈는 뭐 하고 있어, 우리랑 같이 오니?|What is Deniz doing; is he coming with us?
+B|Hayır, şu an kütüphanede kitap okuyor.|아니, 지금 도서관에서 책을 읽고 있어.|No, right now he is reading a book at the library.
+A|Peki, Leyla nerede?|그럼 레일라는 어디에 있어?|Well then, where is Leyla?
+B|O da bahçede arkadaşlarıyla oturuyor ve gülüyor.|걔는 정원에서 친구들과 앉아서 웃고 있어.|She is sitting with her friends in the garden and laughing.
+Q|데니즈가 지금 도서관에서 책을 어떻게 하고 있나요?|What is Deniz doing with a book at the library right now?
+F|Deniz kitap [a], küçük kardeşi ise [b].|koşuyor|oturuyor
+N|-uyor / -üyor 원순 모음조화|어간 마지막 모음이 `o / u`이면 `-uyor`(okuyor, koşuyor), `ö / ü`이면 `-üyor`(gülüyor, görüşüyor)를 붙입니다.|Use `-uyor` after `o/u` (`okuyor`) and `-üyor` after `ö/ü` (`gülüyor`).
+N|oturmak의 두 가지 뜻|`oturuyor`는 자리에 `앉아 있다`와 어떤 도시에 `살고 있다` 두 뜻으로 모두 자주 쓰입니다.|`oturuyor` means both `is sitting` and `lives (in a city)`.
+E|grammar|Kedi güneşin altında rahatça ＿＿.|uyuyor|uyıyor|uyiyor|uyüyor|고양이가 햇볕 아래서 편하게 자고 있어요.|The cat is sleeping comfortably under the sun.
+E|context|Bugün müdürle saat ikide ofiste ＿＿.|görüşüyor|koşuyor|okuyor|gülüyor|오늘 2시에 사무실에서 매니저와 면담을 하고 있어요.|Today he/she is meeting with the manager in the office at two.
+
+@|FLEX 1|현재진행 3: 모음 탈락과 t→d 연화|Present Continuous 3: Stem Changes|Kök Değişimleri
+w|yürüyor|위뤼요르|걷고 있다|is walking|verb
+w|bekliyor|베클리요르|기다리고 있다|is waiting|verb
+w|istiyor|이스티요르|원하고 있다|is wanting|verb
+w|gidiyor|기디요르|가고 있다|is going|verb
+w|ediyor|에디요르|하고 있다 (보조동사)|is doing|verb
+w|anlıyor|안르요르|이해하고 있다|is understanding|verb
+L|Annem durakta otobüs bekliyor.|어머니가 정류장에서 버스를 기다리고 있어요.|My mother is waiting for the bus at the stop.
+L|Bir fincan Türk kahvesi istiyor.|터키 커피 한 잔을 원하고 있어요.|He/She wants a cup of Turkish coffee.
+L|Murat şimdi kütüphaneye gidiyor.|무라트는 지금 도서관에 가고 있어요.|Murat is going to the library now.
+L|Öğrenci konuyu çok iyi anlıyor.|학생이 주제를 아주 잘 이해하고 있어요.|The student understands the topic very well.
+A|Ali nerede, hala durakta mı?|알리 어디 있어, 아직 정류장에 있니?|Where is Ali; is he still at the stop?
+B|Hayır, şimdi parkta yürüyor.|아니, 지금 공원에서 걷고 있어.|No, he is walking in the park right now.
+A|Ben de onu köşede bekliyorum.|나도 모퉁이에서 걔를 기다리고 있어.|I'm waiting for him at the corner too.
+B|Tamam, birazdan gelir.|알겠어, 곧 올 거야.|Okay, he'll come soon.
+Q|B가 알리가 지금 공원에서 무엇을 하고 있다고 말했나요?|What did B say Ali is doing in the park right now?
+F|Ali parkta [a], kardeşi ise durakta [b].|istiyor|gidiyor
+N|a / e 탈락 규칙|`bekle-`→`bekliyor`, `iste-`→`istiyor`, `anla-`→`anlıyor`처럼 어간 끝 `a/e`는 `-yor` 앞에서 탈락하고 앞 음절 모음에 맞춰 변합니다.|Final `a/e` drops before `-yor` and harmonizes to the previous vowel: `bekle-` → `bekliyor`, `anla-` → `anlıyor`.
+N|t→d 자음 연화|`gitmek`→`gidiyor`, `etmek`→`ediyor`처럼 몇몇 단음절 동사는 모음 앞에서 `t`가 `d`로 바뀝니다.|A few verbs soften stem-final `t` to `d` before vowels: `git-` → `gidiyor`, `et-` → `ediyor`.
+E|grammar|Çok yorgunum, eve taksiyle ＿＿.|gidiyorum|gitiyorum|gidiyörüm|gitıyorum|너무 피곤해서 택시를 타고 집에 가고 있어요.|I am very tired; I am going home by taxi.
+E|context|Türkçe dersinde her cümleyi kolayca ＿＿.|anlıyor|bekliyor|yürüyor|gidiyor|터키어 수업에서 모든 문장을 쉽게 이해하고 있어요.|He/She understands every sentence easily in the Turkish class.
+
+@|FLEX 1|일상 동사: 현재진행 생활 표현|Daily Verbs: Routine Actions|Günlük Fiiller
+w|kalkıyor|칼크요르|일어나고 있다|is getting up|verb
+w|hazırlanıyor|하즈를라느요르|준비하고 있다|is getting ready|verb
+w|çalışıyor|찰르쉬요르|일하고 있다 / 공부하고 있다|is working / studying|verb
+w|dinleniyor|딘레니요르|쉬고 있다|is resting|verb
+w|izliyor|이즐리요르|보고 있다 (시청하다)|is watching|verb
+w|pişiriyor|피쉬리요르|요리하고 있다|is cooking|verb
+L|Her sabah saat yedide kalkıyor.|매일 아침 7시에 일어나요.|He/She gets up at seven every morning.
+L|Babam mutfakta akşam yemeği pişiriyor.|아버지가 부엌에서 저녁 식사를 요리하고 계세요.|My father is cooking dinner in the kitchen.
+L|Sınav için kütüphanede çalışıyor.|시험을 위해 도서관에서 공부하고 있어요.|He/She is studying at the library for the exam.
+L|Akşamları evde film izliyor.|저녁에는 집에서 영화를 봐요.|In the evenings, he/she watches movies at home.
+A|Kardeşin uyandı mı?|동생은 일어났니?|Did your sibling wake up?
+B|Evet, şimdi kalkıyor ve okula hazırlanıyor.|응, 지금 일어나서 학교 갈 준비를 하고 있어.|Yes, he/she is getting up now and getting ready for school.
+A|Sen ne yapıyorsun, bugün işin yok mu?|너는 뭐 해, 오늘 일 없어?|What are you doing; don't you have work today?
+B|Bugün tatil, evde dinleniyor ve film izliyorum.|오늘 휴일이라 집에서 쉬면서 영화 보고 있어.|Today is a holiday; I'm resting at home and watching a movie.
+Q|B가 동생이 지금 일어나고 있다고 말한 동사는 무엇인가요?|What verb did B use to say their sibling is getting up now?
+F|Sabah erken [a], sonra işe [b].|dinleniyor|çalışıyor
+N|çalışmak의 두 의미|`çalışıyor`는 직장에서는 `일하다`, 책상·학교에서는 `공부하다`로 쓰입니다.|`çalışıyor` means both `is working` and `is studying`.
+N|izle- → izliyor|`izlemek`(시청하다)도 어간 끝 `e`가 탈락해 `izliyor`가 됩니다.|`izlemek` drops its final `e` before `-yor`, becoming `izliyor`.
+E|grammar|Annem mutfakta lezzetli bir çorba ＿＿.|pişiriyor|pişirıyor|pişiruyor|pişiryor|어머니가 부엌에서 맛있는 수프를 요리하고 계세요.|My mother is cooking a delicious soup in the kitchen.
+E|context|Bütün gün çalıştıktan sonra koltukta ＿＿.|dinleniyor|kalkıyor|hazırlanıyor|pişiriyor|하루 종일 일한 뒤에 소파에서 쉬고 있어요.|After working all day, he/she is resting on the sofa.
+
+@|FLEX 1|인칭 어미: -iyorum / -iyorsun / -iyoruz|Person Endings with -yor|Şahıs Ekleri
+w|geliyorum|겔리요룸|내가 가고 있다 / 오고 있다|I am coming|verb
+w|gidiyorsun|기디요르순|네가 가고 있다|you are going|verb
+w|kalıyor|칼르요르|그가 머무르고 있다|he/she is staying|verb
+w|yapıyoruz|야프요루즈|우리가 하고 있다|we are doing|verb
+w|biliyorsunuz|빌리요르수누즈|당신들이 알고 있다|you (pl./polite) know|verb
+w|okuyorlar|오쿠요를라르|그들이 읽고 있다|they are reading|verb
+L|Ben beş dakika içinde geliyorum.|나는 5분 안에 가고 있어요.|I am coming within five minutes.
+L|Sen şimdi nereye gidiyorsun?|너는 지금 어디에 가고 있니?|Where are you going now?
+L|Biz hafta sonu evde kalıyoruz.|우리는 주말에 집에 머물러요.|We are staying at home on the weekend.
+L|Siz Türkçe çok iyi biliyorsunuz.|당신은 터키어를 아주 잘 아시네요.|You know Turkish very well.
+A|Merhaba Selin, ben şimdi kafeye geliyorum.|안녕 셀린, 나 지금 카페로 가고 있어.|Hi Selin, I'm coming to the cafe now.
+B|Ben de yoldayım. Sen metroyla mı gidiyorsun?|나도 가는 중이야. 너 지하철로 가고 있니?|I'm on the way too. Are you going by metro?
+A|Evet, Elif de orada bekliyor. Beraber ödev yapıyoruz.|응, 엘리프도 거기서 기다리고 있어. 같이 숙제할 거야.|Yes, Elif is waiting there too. We're doing homework together.
+B|Harika, öğrenciler de kütüphanede ders okuyorlar.|좋네, 학생들도 도서관에서 공부하고 있어.|Great, the students are studying at the library too.
+Q|A가 지금 카페로 가고 있다고 말할 때 쓴 1인칭 동사 형태는 무엇인가요?|What first-person verb form did A use to say they are coming to the cafe now?
+F|Ben şimdi [a], sen ise okula [b].|kalıyor|yapıyoruz
+N|-yor 인칭 어미 표|ben `-um`, sen `-sun`, o `(없음)`, biz `-uz`, siz `-sunuz`, onlar `-lar`를 `-yor` 뒤에 붙입니다.|Add `-um, -sun, -, -uz, -sunuz, -lar` after `-yor` according to the subject.
+N|3인칭 복수 -lar|`onlar` 주어일 때는 항상 `-yorlar`가 됩니다(`okuyorlar`, `gidiyorlar`).|Third-person plural always ends in `-yorlar` (`okuyorlar`, `gidiyorlar`).
+E|grammar|Biz bugün parkta piknik ＿＿.|yapıyoruz|yapıyorum|yapıyorsun|yapıyorlar|우리는 오늘 공원에서 피크닉을 하고 있어요.|We are having a picnic in the park today.
+E|context|Çok iyi Türkçe ＿＿, nerede öğrendiniz?|biliyorsunuz|gidiyorsun|geliyorum|kalıyor|터키어를 정말 잘 아시네요, 어디서 배우셨어요?|You know Turkish very well; where did you learn it?
+
+@|FLEX 1|부정 1: 명사·형용사 부정 değil|Negation 1: Nominal değil|İsim Cümlesi Olumsuzu
+w|değil|데일|아니다|is not|adv
+w|değilim|데일림|나는 아니다|I am not|phrase
+w|değilsin|데일신|너는 아니다|you are not|phrase
+w|değiliz|데일리즈|우리는 아니다|we are not|phrase
+w|boş|보쉬|빈 / 한가한|empty / free|adj
+w|açık|아츠크|열린 / 분명한|open / clear|adj
+L|Bugün hava hiç soğuk değil.|오늘 날씨가 전혀 춥지 않아요.|The weather is not cold at all today.
+L|Ben doktor değilim, öğretmenim.|저는 의사가 아니라 선생님이에요.|I am not a doctor; I am a teacher.
+L|Mağaza bugün açık değil.|상점은 오늘 열려 있지 않아요.|The store is not open today.
+L|Biz bu akşam meşgul değiliz.|우리는 오늘 저녁에 바쁘지 않아요.|We are not busy this evening.
+A|Bu koltuk boş mu, oturabilir miyim?|이 자리 비어 있나요, 앉아도 될까요?|Is this seat empty; may I sit?
+B|Üzgünüm, boş değil. Arkadaşım oturuyor.|죄송해요, 비어 있지 않아요. 제 친구가 앉아 있어요.|Sorry, it is not empty. My friend is sitting here.
+A|Anladım, sorun değil. Peki sen bugün müsait misin?|알겠어요, 문제없어요. 그럼 오늘 한가한가요?|I see, no problem. Well, are you free today?
+B|Maalesef, ben bugün hiç boş değilim.|아쉽게도 저는 오늘 전혀 한가하지 않아요.|Unfortunately, I am not free at all today.
+Q|B가 자리나 시간이 있다고/없다고 할 때 쓴 부정어는 무엇인가요?|What negative word did B use to say the seat is not empty?
+F|O doktor [a], ben de öğrenci [b].|boş|açık
+N|değil 인칭 활용|명사·형용사 서술어의 부정은 `değil`에 인칭 어미를 붙입니다: `değilim`, `değilsin`, `değil`, `değiliz`, `değilsiniz`, `değiller`.|Negate nouns and adjectives with `değil` + person suffix (`değilim`, `değilsin`, `değiliz`).
+N|boş의 두 의미|`boş`는 자리가 `비어 있는` 뜻과 시간이 `한가한` 뜻으로 모두 자주 쓰입니다.|`boş` means both `empty` (a seat/room) and `free` (time).
+E|grammar|Biz bugün yorgun ＿＿, dışarı çıkabiliriz.|değiliz|değilim|değilsin|değiller|우리는 오늘 피곤하지 않아서 밖에 나갈 수 있어요.|We are not tired today; we can go out.
+E|context|Saat dokuz oldu ama postane henüz ＿＿ değil.|açık|boş|pahalı|uzak|9시가 되었는데 우체국이 아직 열려 있지 않아요.|It is nine o'clock, but the post office is not open yet.
+
+@|FLEX 1|부정 2: 동사 부정 -miyor / -mıyor|Negation 2: Verbs -miyor / -mıyor|Fiil Olumsuzu 1
+w|gitmiyor|기트미요르|가지 않는다|is not going|verb
+w|gelmiyor|겔미요르|오지 않는다|is not coming|verb
+w|bilmiyor|빌미요르|모른다|does not know|verb
+w|yapmıyor|야프므요르|하지 않는다|is not doing|verb
+w|almıyor|알므요르|사지 않는다 / 받지 않는다|is not buying / taking|verb
+w|sevmiyor|세브미요르|좋아하지 않는다|does not like|verb
+L|Ali bugün okula gitmiyor.|알리는 오늘 학교에 가지 않아요.|Ali is not going to school today.
+L|Kardeşim kahve sevmiyor, çay içiyor.|동생은 커피를 좋아하지 않고 차를 마셔요.|My sibling does not like coffee and drinks tea.
+L|Kimse bu sorunun cevabını bilmiyor.|아무도 이 질문의 답을 몰라요.|Nobody knows the answer to this question.
+L|Yağmur yağıyor, bu yüzden dışarıda spor yapmıyor.|비가 와서 밖에서 운동하지 않아요.|It is raining, so he/she is not exercising outside.
+A|Emre bugün okula gidiyor mu?|엠레는 오늘 학교에 가니?|Is Emre going to school today?
+B|Hayır, bugün gitmiyor, çünkü biraz hasta.|아니, 오늘은 안 가. 조금 아프거든.|No, he is not going today because he's a bit sick.
+A|Öyle mi, ödevini de yapmıyor mu?|그래? 숙제도 안 하고 있니?|Really, isn't he doing his homework either?
+B|Evet, bugün evde dinleniyor.|응, 오늘은 집에서 쉬고 있어.|Yes, he's resting at home today.
+Q|B가 엠레가 오늘 학교에 가지 않는다고 말할 때 쓴 부정 동사는 무엇인가요?|What negative verb did B use to say Emre is not going to school today?
+F|Ali bugün okula [a], Ayşe de bize [b].|bilmiyor|yapmıyor
+N|동사 현재진행 부정 `-mıyor / -miyor`|어간 뒤에 부정 접미사 `-mı / -mi`를 먼저 붙이고 `-yor`를 연결합니다: `git + mi + yor`.|Place the negative suffix `-mı/-mi` directly after the verb stem before `-yor`: `git-mi-yor`.
+N|gitmek 부정 시 t 유지|`gidiyor`와 달리 `gitmiyor`는 뒤에 자음 `m`이 오므로 `t`가 `d`로 변하지 않습니다.|Unlike `gidiyor`, `gitmiyor` keeps `t` because `m` is a consonant.
+E|grammar|Pazar günü hiçbir mağaza erken ＿＿.|açılmıyor|açılmıyorlar|açmıyor|açıyor|일요일에는 어떤 가게도 일찍 열지 않아요.|On Sunday, no store opens early.
+E|context|Yolu hiç ＿＿, bu yüzden haritaya bakıyor.|bilmiyor|almıyor|sevmiyor|yapmıyor|길을 전혀 몰라서 지도를 보고 있어요.|He/She does not know the way at all, so he/she is looking at the map.
+
+@|FLEX 1|부정 3: -muyor / -müyor와 1인칭|Negation 3: -muyor / -müyor & 1st Person|Fiil Olumsuzu 2
+w|okumuyor|오쿠무요르|읽지 않는다|is not reading|verb
+w|uyumuyor|우유무요르|자지 않는다|is not sleeping|verb
+w|görmüyor|괴르뮈요르|보지 못한다|does not see|verb
+w|konuşmuyor|코누슈무요르|말하지 않는다|is not speaking|verb
+w|istemiyorum|이스테미요룸|원하지 않는다|I do not want|verb
+w|anlamıyorum|안라므요룸|이해하지 못한다|I do not understand|verb
+L|Gece geç saatte bile uyumuyor.|밤늦은 시간에도 자지 않아요.|He/She does not sleep even late at night.
+L|Şimdi televizyon izlemek istemiyorum.|지금 텔레비전 보고 싶지 않아요.|I do not want to watch TV right now.
+L|Çok hızlı konuşuyor, hiçbir şey anlamıyorum.|너무 빨리 말해서 아무것도 이해 못 하겠어요.|He/She speaks too fast; I don't understand anything.
+L|Gözlüksüz küçük yazıları görmüyor.|안경 없이는 작은 글씨를 보지 못해요.|Without glasses, he/she cannot see small print.
+A|Deniz bu akşam ders çalışıyor mu?|데니즈는 오늘 저녁에 공부하고 있니?|Is Deniz studying this evening?
+B|Hayır, şu an kitap okumuyor, sadece müzik dinliyor.|아니, 지금 책은 안 읽고 그냥 음악만 듣고 있어.|No, he is not reading a book right now; he's just listening to music.
+A|Peki gece erken uyuyor mu?|그럼 밤에 일찍 자니?|Well, does he sleep early at night?
+B|Hayır, gece hiç erken uyumuyor.|아니, 밤에 전혀 일찍 안 자.|No, he never sleeps early at night.
+Q|B가 데니즈가 지금 책을 읽지 않는다고 말할 때 쓴 부정 동사는 무엇인가요?|What negative verb did B use to say Deniz is not reading a book right now?
+F|Deniz gazete [a], bebek de odada [b].|görmüyor|konuşmuyor
+N|-muyor / -müyor 원순 모음조화|`o / u` 어간 뒤에는 `-muyor`(okumuyor, konuşmuyor), `ö / ü` 어간 뒤에는 `-müyor`(görmüyor)가 옵니다.|Use `-muyor` after `o/u` (`okumuyor`) and `-müyor` after `ö/ü` (`görmüyor`).
+N|-yorum 1인칭 부정|부정 접미사 뒤에 `-yorum`을 붙입니다: `istemiyorum`(원하지 않아요), `anlamıyorum`(이해 못 해요).|Add `-yorum` after the negative suffix for "I don't...": `istemiyorum`, `anlamıyorum`.
+E|grammar|Çok gürültü var, seni hiç ＿＿.|duymuyorum|duymıyor|duymuyor|duymüyörüm|너무 시끄러워서 네 말이 전혀 안 들려.|It's too noisy; I can't hear you at all.
+E|context|Lütfen biraz yavaş konuşun, henüz çok iyi ＿＿.|anlamıyorum|okumuyor|uyumuyor|görmüyor|조금만 천천히 말씀해 주세요, 아직 아주 잘 이해하지 못해요.|Please speak a little slowly; I don't understand very well yet.
+
+@|FLEX 1|의문문 1: mı / mi (명사·형용사)|Questions 1: mı / mi|Soru Eki mı / mi
+w|mı|므|~인가요? (a/ı 뒤)|question particle (a/ı)|question
+w|mi|미|~인가요? (e/i 뒤)|question particle (e/i)|question
+w|hazır|하즈르|준비된|ready|adj
+w|yorgun|요르군|피곤한|tired|adj
+w|meşgul|메쉬굴|바쁜|busy|adj
+w|doğru|도오루|맞는 / 올바른|correct / true|adj
+L|Kahvaltı hazır mı?|아침 식사 준비되었나요?|Is breakfast ready?
+L|Bu cevap doğru mu?|이 답이 맞나요?|Is this answer correct?
+L|Bugün çok meşgul müsün?|오늘 많이 바쁘니?|Are you very busy today?
+L|Otobüs durağı burası mı?|버스 정류장이 여기인가요?|Is this the bus stop?
+A|Selam, dışarı çıkmaya hazır mısın?|안녕, 나갈 준비 됐니?|Hi, are you ready to go out?
+B|Evet, hazırım! Hava bugün serin mi?|응, 준비됐어! 오늘 날씨 선선하니?|Yes, I'm ready! Is the weather cool today?
+A|Biraz serin, ceket giymek doğru olur.|조금 선선해, 재킷을 입는 게 맞을 거야.|A bit cool; wearing a jacket would be right.
+B|Haklısın, hemen alıyorum.|네 말이 맞아, 바로 챙길게.|You're right, I'll grab it right away.
+Q|A가 B에게 나갈 준비가 되었는지 묻기 위해 `hazır` 뒤에 붙인 의문 조사는 무엇인가요?|What question particle did A put after `hazır` to ask if B is ready?
+F|Hava sıcak [a], yoksa rüzgar serin [b]?|hazır|doğru
+N|의문 조사 띄어쓰기|`mı / mi / mu / mü`는 앞 단어와 반드시 **띄어 쓰고**, 인칭 어미는 의문 조사 뒤에 붙입니다(`hazır mısın`).|Always write `mı/mi/mu/mü` as a separate word, with any person ending attached to it (`hazır mısın`).
+N|mı vs mi|앞 단어 끝 모음이 `a / ı`이면 `mı`(hazır mı), `e / i`이면 `mi`(serin mi)를 씁니다.|Use `mı` after `a/ı` (`hazır mı`) and `mi` after `e/i` (`serin mi`).
+E|grammar|Bu sizin yeni kitabınız ＿＿?|mı|mi|mu|mü|이것이 당신의 새 책인가요?|Is this your new book?
+E|context|Bütün gün çalıştım, şu an gerçekten çok ＿＿.|yorgunum|hazırım|doğruyum|meşgulüm|하루 종일 일해서 지금 정말 너무 피곤해요.|I worked all day; right now I am really very tired.
+
+@|FLEX 1|의문문 2: mu / mü (원순 모음 의문)|Questions 2: mu / mü|Soru Eki mu / mü
+w|mu|무|~인가요? (o/u 뒤)|question particle (o/u)|question
+w|mü|뮈|~인가요? (ö/ü 뒤)|question particle (ö/ü)|question
+w|mutlu|무틀루|행복한|happy|adj
+w|üzgün|위즈귄|슬픈|sad|adj
+w|mümkün|뮘퀸|가능한|possible|adj
+w|soğuk|소우크|추운|cold|adj
+L|Bugün kendini mutlu hissediyor musun?|오늘 기분이 행복한가요?|Do you feel happy today?
+L|Dışarısı çok soğuk mu?|바깥이 많이 추운가요?|Is it very cold outside?
+L|Yarın görüşmek mümkün mü?|내일 만나는 것이 가능한가요?|Is it possible to meet tomorrow?
+L|Neden bu kadar üzgün görünüyorsun?|왜 그렇게 슬퍼 보이니?|Why do you look so sad?
+A|Merhaba! Bugün hava soğuk mu?|안녕하세요! 오늘 날씨가 추운가요?|Hello! Is the weather cold today?
+B|Evet, biraz soğuk. Sen mutlu musun bu havada?|네, 조금 추워요. 이런 날씨에 기분이 좋으신가요?|Yes, a bit cold. Are you happy in this weather?
+A|Ben kar yağışını seviyorum, hiç üzgün değilim.|저는 눈 오는 걸 좋아해서 전혀 우울하지 않아요.|I love snowfall; I'm not sad at all.
+B|O zaman parkta yürümek mümkün mü?|그럼 공원에서 걷는 것도 가능한가요?|Then is walking in the park possible?
+Q|A가 날씨가 추운지(`soğuk`) 묻기 위해 뒤에 붙인 의문 조사는 무엇인가요?|What question particle did A attach after `soğuk` to ask if it is cold?
+F|Hava soğuk [a], yarın yürümek mümkün [b]?|mutlu|üzgün
+N|mu / mü 모음조화|앞 단어의 마지막 모음이 `o / u`이면 `mu`(soğuk mu), `ö / ü`이면 `mü`(mümkün mü, üzgün mü)를 씁니다.|Use `mu` after `o/u` (`soğuk mu`) and `mü` after `ö/ü` (`mümkün mü`).
+N|soğuk + 모음 = soğuğ-|`soğuk`(추운)은 모음 앞에서 `k→ğ`로 변합니다(`soğuğu`).|Before vowels, `soğuk` softens `k` to `ğ` (`soğuğu`).
+E|grammar|Bu büyük paket çok ağır ＿＿?|mı|mi|mu|mü|이 큰 소포가 아주 무거운가요?|Is this big package very heavy?
+E|context|Kapıyı kapatabilir misin, oda çok ＿＿.|soğuk|mutlu|mümkün|üzgün|문 좀 닫아 줄 수 있어요? 방이 너무 추워요.|Could you close the door? The room is very cold.
+
+@|FLEX 1|의문문 3: -yor musun? & değil mi?|Questions 3: -yor Questions & Tag|Şimdiki Zaman Sorusu
+w|gidiyor musun|기디요르 무순|너 가고 있니?|are you going|phrase
+w|biliyor musunuz|빌리요르 무수누즈|아시나요?|do you know|phrase
+w|geliyor mu|겔리요르 무|그가 오고 있나요?|is he/she coming|phrase
+w|istiyor mu|이스티요르 무|원하나요?|does he/she want|phrase
+w|değil mi|데일 미|그렇죠? (부가의문)|isn't it / right?|phrase
+w|anladın mı|안라든 므|이해했니?|did you understand|phrase
+L|Şimdi eve gidiyor musun?|지금 집에 가고 있니?|Are you going home now?
+L|Bu kelimenin anlamını biliyor musunuz?|이 단어의 뜻을 아시나요?|Do you know the meaning of this word?
+L|Kahve soğumadı, değil mi?|커피 식지 않았죠, 그렇죠?|The coffee hasn't gotten cold, right?
+L|Açıklamayı iyice anladın mı?|설명을 잘 이해했니?|Did you understand the explanation well?
+A|Merhaba! Sen şimdi kütüphaneye gidiyor musun?|안녕! 너 지금 도서관에 가고 있니?|Hi! Are you going to the library now?
+B|Evet, gidiyorum. Ahmet de geliyor mu?|응, 가고 있어. 아흐메트도 오고 있니?|Yes, I am. Is Ahmet coming too?
+A|Sanırım geliyor. Çok çalışkan bir öğrenci, değil mi?|아마 오고 있을 거야. 아주 성실한 학생이지, 그렇지?|I think he is. He is a very hardworking student, isn't he?
+B|Kesinlikle! Dersleri hemen anlıyor.|당연하지! 수업을 금방 이해하더라.|Definitely! He understands lessons right away.
+Q|A가 B에게 지금 도서관에 가고 있는지 물을 때 쓴 2인칭 의문 표현은 무엇인가요?|What second-person question phrase did A use to ask if B is going to the library now?
+F|Sen eve [a], peki adresini [b]?|geliyor mu|değil mi
+N|-yor + mu?|현재진행형 `-yor`의 마지막 모음이 항상 `o`이므로, 의문 조사는 언제나 **`mu`**만 씁니다(`gidiyor mu`, `geliyor musun`).|Because `-yor` always ends in `o`, its question particle is always `mu` (`gidiyor mu`, `geliyor musun`).
+N|değil mi? (~그렇죠?)|문장 끝에 `değil mi?`를 붙여 동의를 구하는 부가의문문을 만듭니다.|Add `değil mi?` at the end of a sentence as a tag question ("isn't it?").
+E|grammar|Yarın sabah bizimle Ankara'ya ＿＿?|geliyor musun|geliyor misin|geliyor mısın|geliyor müsün|내일 아침 우리랑 앙카라에 같이 가나요?|Are you coming to Ankara with us tomorrow morning?
+E|context|Türkçe grameri aslında çok mantıklı, ＿＿?|değil mi|anladın mı|istiyor mu|geliyor mu|터키어 문법은 사실 아주 논리적이죠, 그렇지 않나요?|Turkish grammar is actually very logical, isn't it?
+
+@|FLEX 1|처소격: -da / -de / -ta / -te (~에/에서)|Locative Case: -da / -de / -ta / -te|Bulunma Durumu
+w|evde|에브데|집에 / 집에서|at home|noun
+w|okulda|오쿨다|학교에 / 학교에서|at school|noun
+w|parkta|파르크타|공원에 / 공원에서|in the park|noun
+w|markette|마르케테|마트에 / 마트에서|at the grocery store|noun
+w|otobüste|오토뷔스테|버스 안에 / 버스에서|on the bus|noun
+w|masada|마사다|테이블 위에 / 테이블에서|on the table|noun
+L|Kitap ve defter masada duruyor.|책과 공책이 테이블 위에 놓여 있어요.|The book and notebook are on the table.
+L|Çocuklar öğleden sonra parkta oynuyor.|아이들이 오후에 공원에서 놀고 있어요.|The children are playing in the park in the afternoon.
+L|Sabahları markette çok insan oluyor.|아침에는 마트에 사람이 많아요.|There are many people at the grocery store in the mornings.
+L|Şu an otobüste oturuyorum.|지금 버스 안에 앉아 있어요.|Right now I am sitting on the bus.
+A|Merhaba! Şu an işte misin, evde misin?|여보세요! 지금 직장에 있어요, 집에 있어요?|Hello! Are you at work or at home right now?
+B|Bugün evdeyim, mutfakta kahve içiyorum.|오늘 집에 있어요, 부엌에서 커피 마시고 있어요.|I'm at home today, drinking coffee in the kitchen.
+A|Güzel! Ben de okulda dersteyim, sonra markette buluşalım mı?|좋네요! 저는 학교에서 수업 중인데, 나중에 마트에서 만날까요?|Nice! I'm in class at school; shall we meet at the grocery store later?
+B|Olur, saat beşte orada görüşürüz.|좋아요, 5시에 거기서 봐요.|Sure, see you there at five.
+Q|B가 오늘 자신이 어디에 있다고 대답했나요?|Where did B reply that they are today?
+F|Annem [a] dinleniyor, kardeşim ise [b] okuyor.|parkta|otobüste
+N|무성 자음 뒤 -ta / -te|단어가 `f, s, t, k, ç, ş, h, p`로 끝나면 `d`가 `t`로 변해 `-ta / -te`가 됩니다(`parkta`, `markette`, `otobüste`).|After voiceless `f, s, t, k, ç, ş, h, p`, `d` becomes `t`: `parkta`, `markette`, `otobüste`.
+N|모음조화 -da / -de|어간 끝 모음이 `a, ı, o, u`이면 `-da/-ta`, `e, i, ö, ü`이면 `-de/-te`를 붙입니다.|Use `-da/-ta` after back vowels and `-de/-te` after front vowels.
+E|grammar|Şu an bütün öğrenciler ＿＿ ders çalışıyor.|sınıfta|sınıfda|sınıfte|sınıfde|지금 모든 학생들이 교실에서 공부하고 있어요.|Right now all the students are studying in the classroom.
+E|context|Dışarı çıkmadım, bütün gün ＿＿ dinlendim.|evde|otobüste|parkta|markette|밖에 나가지 않고 하루 종일 집에서 쉬었어요.|I didn't go out; I rested at home all day.
+
+@|FLEX 1|복수형: -lar / -ler (~들)|Plural Suffix: -lar / -ler|Çoğul Eki
+w|evler|에블레르|집들|houses|noun
+w|sokaklar|소카클라르|거리들 / 골목들|streets|noun
+w|otobüsler|오토뷔슬레르|버스들|buses|noun
+w|kitaplar|키타플라르|책들|books|noun
+w|insanlar|인산라르|사람들|people|noun
+w|öğrenciler|외렌질레르|학생들|students|noun
+L|Bu mahalledeki evler çok eski ve güzel.|이 동네의 집들은 아주 오래되고 예뻐요.|The houses in this neighborhood are very old and pretty.
+L|Sabahları sokaklar çok sakin oluyor.|아침에는 거리들이 아주 한산해요.|In the mornings, the streets are very calm.
+L|Masadaki kitaplar kütüphaneden.|테이블 위의 책들은 도서관에서 빌린 거예요.|The books on the table are from the library.
+L|Öğrenciler sınıfta öğretmenlerini bekliyor.|학생들이 교실에서 선생님을 기다리고 있어요.|The students are waiting for their teacher in the classroom.
+A|Bu şehirde evler genellikle nasıl?|이 도시의 집들은 보통 어떤가요?|What are the houses generally like in this city?
+B|Eski sokaklar dar ama evler çok sıcak ve aydınlık.|오래된 골목들은 좁지만 집들이 아주 따뜻하고 환해요.|The old streets are narrow, but the houses are very warm and bright.
+A|İnsanlar sabah işe nasıl gidiyor?|사람들은 아침에 직장에 어떻게 가나요?|How do people go to work in the morning?
+B|Çoğu kişi için otobüsler ve metro çok rahat.|대부분의 사람들에게는 버스들과 지하철이 아주 편해요.|For most people, the buses and the metro are very convenient.
+Q|A가 이 도시에서 어떤지 물어본 복수 명사는 무엇인가요?|What plural noun did A ask about in this city?
+F|Bu şehirde [a] güzel ve [b] çok temiz.|insanlar|kitaplar
+N|복수형 -lar / -ler 모음조화|단어 끝 모음이 `a, ı, o, u`이면 `-lar`(kitaplar, insanlar), `e, i, ö, ü`이면 `-ler`(evler, otobüsler)를 붙입니다.|Use `-lar` after back vowels (`kitaplar`) and `-ler` after front vowels (`evler`, `otobüsler`).
+N|숫자 뒤 복수 금지|`iki kitaplar`(X) → `iki kitap`(O). 수량사·숫자 뒤에는 `-lar/-ler`를 쓰지 않습니다.|Never use `-lar/-ler` after numbers (`iki kitap`, NOT `iki kitaplar`).
+E|grammar|Bahçedeki bütün ＿＿ baharda açıyor.|çiçekler|çiçeklar|çiçekleri|çiçeğin|정원에 있는 모든 꽃들이 봄에 피어요.|All the flowers in the garden bloom in spring.
+E|context|Üniversite kütüphanesinde ＿＿ sessizce ders çalışıyor.|öğrenciler|evler|sokaklar|otobüsler|대학교 도서관에서 학생들이 조용히 공부하고 있어요.|At the university library, students are studying quietly.
+
+@|FLEX 1|종합 복습 1: 장소·길찾기·교통·쇼핑|Review 1: Town, Transit & Shopping|Genel Tekrar 1
+w|şehir|셰히르|도시|city|noun
+w|harita|하리타|지도|map|noun
+w|yolcu|욜주|승객|passenger|noun
+w|biletçi|빌레트치|매표원|ticket seller|noun
+w|alışveriş|알르쉬베리쉬|쇼핑|shopping|noun
+w|hesap|헤사프|계산서 / 총액|bill / check|noun
+L|Büyük şehirde harita her zaman işe yarıyor.|대도시에서는 지도가 항상 도움이 돼요.|In a big city, a map is always useful.
+L|Otobüsteki bütün yolcular durağa bakıyor.|버스의 모든 승객이 정류장을 보고 있어요.|All the passengers on the bus are looking at the stop.
+L|Hafta sonu arkadaşlarımla alışveriş yapıyorum.|주말에 친구들과 쇼핑을 해요.|On the weekend I go shopping with my friends.
+L|Yemekten sonra garsondan hesap istiyoruz.|식사 후에 웨이터에게 계산서를 달라고 해요.|After the meal we ask the waiter for the bill.
+A|Bu şehir çok büyük, kaybolmayalım!|이 도시가 너무 커요, 길 잃지 말자고요!|This city is so big; let's not get lost!
+B|Merak etme, telefonumda harita var. Önce tramvaya binelim.|걱정 마, 내 휴대폰에 지도가 있어. 먼저 트램을 타자.|Don't worry, I have a map on my phone. Let's get on the tram first.
+A|Durakta biletçi var mı, yoksa kart mı alacağız?|정류장에 매표원이 있나요, 아니면 카드를 살까요?|Is there a ticket seller at the stop, or will we buy a card?
+B|Makineden kart alırız, sonra alışveriş yapar ve hesap öderiz.|기계에서 카드를 산 다음 쇼핑하고 계산하자.|We'll buy a card from the machine, then shop and pay the bill.
+Q|A가 너무 크다고 말한 대상은 무엇인가요?|What did A say is very big?
+F|Yeni bir [a] gezerken elimizde [b] var.|alışveriş|hesap
+N|şehir → şehri 모음 탈락|`şehir`(도시) 뒤에 모음이 오면 가운데 `i`가 탈락해 `şehri`, `şehre`가 됩니다.|When a vowel suffix follows `şehir`, the second `i` drops: `şehre`, `şehri`.
+N|alışveriş yapmak|`alışveriş`는 `사기(alış)` + `팔기(veriş)`가 합쳐진 말로, `alışveriş yapmak`(쇼핑하다)으로 씁니다.|`alışveriş` combines buying and selling; use `alışveriş yapmak` for "to go shopping".
+E|grammar|Yarın büyük ＿＿ merkezine gidiyoruz.|şehir|şehre|şehirden|şehri|내일 큰 도시 중심가로 가요.|Tomorrow we are going to the big city center.
+E|context|Kafede kahveleri içtik, şimdi garsondan ＿＿ istiyoruz.|hesap|harita|yolcu|biletçi|카페에서 커피를 다 마셔서 이제 웨이터에게 계산서를 요청해요.|We finished our coffees at the cafe; now we ask the waiter for the bill.
+
+@|FLEX 1|종합 복습 2: 현재진행·부정·의문·격|Review 2: Grammar Consolidation|Genel Tekrar 2
+w|buluşuyor|불루슈요르|만나고 있다|is meeting|verb
+w|kalmıyor|칼므요르|머무르지 않는다|is not staying|verb
+w|müsait|뮈사이트|시간이 되는 / 한가한|available / free|adj
+w|mağazada|마아자다|상점에서|at the store|noun
+w|fiyatlar|피야틀라르|가격들|prices|noun
+w|tekrar|테크라르|복습 / 다시|review / again|noun
+L|İki arkadaş saat üçte meydanda buluşuyor.|두 친구가 3시에 광장에서 만나고 있어요.|Two friends are meeting at the square at three o'clock.
+L|Turist otelde fazla kalmıyor, şehri geziyor.|관광객은 호텔에 오래 머물지 않고 도시를 구경해요.|The tourist doesn't stay long at the hotel; they tour the city.
+L|Bu mağazada fiyatlar bugün çok uygun.|이 상점에서는 오늘 가격들이 아주 합리적이에요.|In this store, prices are very reasonable today.
+L|Sınavdan önce bütün konuları tekrar ediyoruz.|시험 전에 모든 주제를 복습하고 있어요.|Before the exam, we are reviewing all the topics.
+A|Merhaba! Selin ile Mert bugün nerede buluşuyor?|안녕! 셀린하고 메르트는 오늘 어디서 만나?|Hi! Where are Selin and Mert meeting today?
+B|Mağazada buluşuyor, biz de gidelim mi?|상점에서 만난대, 우리도 갈까?|They're meeting at the store; shall we go too?
+A|Ben bugün müsaitim, ama fiyatlar pahalıysa orada çok kalmayız.|나는 오늘 시간 되는데, 가격들이 비싸면 거기 오래 있지는 말자.|I'm free today, but if prices are expensive, let's not stay there long.
+B|Tamam, alışverişten sonra kafede biraz tekrar yaparız.|좋아, 쇼핑 후에 카페에서 조금 복습하자.|Okay, after shopping we'll do a little review at the cafe.
+Q|A가 셀린과 메르트가 오늘 어디서 무엇을 하는지 물어볼 때 쓴 동사는 무엇인가요?|What verb did A use to ask what Selin and Mert are doing today?
+F|Arkadaşım kafede [a], ama yağmurda dışarıda [b].|müsait|fiyatlar
+N|FLEX 1 핵심 문법 총정리|`-yor`(진행) · `-mıyor/-miyor`(부정) · `mı/mi/mu/mü`(의문) · `-da/-de/-ta/-te`(처소) · `-lar/-ler`(복수) 5가지를 한 문장 안에서 조합해 보세요.|Combine all five core patterns: `-yor`, negation, `mı/mi/mu/mü`, locative, and plural.
+N|복습 팁 (tekrar etmek)|`tekrar`(반복/복습) + `etmek`으로 `복습하다`를 표현합니다. FLEX 시험 직전 어휘 회독에 꼭 활용하세요.|`tekrar etmek` means "to review/repeat"—ideal for pre-exam vocabulary drills.
+E|grammar|Bu büyük ＿＿ her şey yüzde kırk indirimli.|mağazada|mağazata|mağazadan|mağaza|이 큰 상점에서는 모든 것이 40% 할인이에요.|Everything in this big store is forty percent off.
+E|context|Dersler bitti ama yine de her akşam düzenli ＿＿ yapıyorum.|tekrar|fiyatlar|mağazada|buluşuyor|수업은 끝났지만 그래도 매일 저녁 규칙적으로 복습을 해요.|Classes are over, yet I still do regular review every evening.

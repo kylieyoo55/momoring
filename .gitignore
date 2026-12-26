@@ -42,3 +42,11 @@ yarn-error.*
 
 # large reference books (kept local only)
 docs/*.pdf
+
+# local working images, vercel link, and compiled functions
+pictures/
+.vercel
+functions/lib/
+
+.vercel
+.env*

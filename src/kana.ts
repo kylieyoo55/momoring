@@ -2,6 +2,7 @@
 // Lessons teach about five letters each and repeat them until they are answered right; every letter then comes back
 // for review after 1, 3, 7, 14 and 30 days. Look-alikes, sound rules and drill words follow docs/hiragana-katakana-… and docs/japanese-kana-….
 import type { G } from './content';
+import { shuffle, shuffleOptions } from './lib/shuffle';
 import { moras, toHiragana, toRomaji } from './romaji';
 
 const g = (ko: string, en: string): G => ({ ko, en });
@@ -253,8 +254,7 @@ export type KQ =
   | { kind: 'spell'; word: KWord; tiles: string[] }
   | { kind: 'pick'; pick: KPick; opts: G[]; answer: number };
 
-const shuffle = <X,>(a: X[]) => { const b = [...a]; for (let i = b.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [b[i], b[j]] = [b[j], b[i]]; } return b; };
-const mixed = <X,>(right: X, wrong: X[]): { opts: X[]; answer: number } => { const opts = shuffle([right, ...wrong]); return { opts, answer: opts.indexOf(right) }; };
+const mixed = <X,>(right: X, wrong: X[]): { opts: X[]; answer: number } => { const { options: opts, answer } = shuffleOptions([right, ...wrong], 0); return { opts, answer }; };
 
 /** Three letters with other sounds: look-alikes first, then letters of the same lesson, then any known one. */
 function wrongLetters(l: string, pool: string[]): string[] {

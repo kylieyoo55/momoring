@@ -65,7 +65,7 @@ export function Stage({ height, pop, children, tint }: { height: number; pop: nu
 export function SpeakArt({ L, nl, height = 170, pop = 46 }: { L: Lang; nl: NL; height?: number; pop?: number }) {
   return (
     <Stage height={height} pop={pop}>
-      <Mascot k={L.img.wave} width={(height + pop) * IMG[L.img.wave].ar * 0.98} />
+      <Mascot k={L.img.wave} width={(height + pop) * IMG[L.img.wave].ar * 0.98} style={{ marginBottom: -2 }} />
       <Bubble text={`${L.hello}!`} big style={{ right: 10, top: 6 }} />
       <Deco name="heart" color="#F45B69" size={26} style={{ left: 24, top: 8 }} />
       <Deco name="heart" color="#F7838D" size={16} style={{ left: 18, bottom: 26 }} />
@@ -80,7 +80,7 @@ export function ExamArt({ L, height = 170, pop = 46 }: { L: Lang; height?: numbe
   const w = (height + pop - 20) * IMG[L.img.peek].ar;
   return (
     <Stage height={height} pop={pop}>
-      <View style={{ width: w, alignItems: 'center' }}>
+      <View style={{ width: w, alignItems: 'center', marginBottom: -2 }}>
         <Mascot k={L.img.peek} width={w} />
         <Image source={IMG.prop_cap.src} style={{ position: 'absolute', top: -w * 0.12, width: w * 0.5, aspectRatio: IMG.prop_cap.ar, transform: [{ rotate: '-8deg' }] }} />
       </View>

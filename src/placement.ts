@@ -203,37 +203,37 @@ const T = {
 export const BANK: Record<TL, Item[][]> = {
   zh: [
     [I('谢谢', 'xièxie', T.thanks, true), I('我是学生。', 'Wǒ shì xuésheng.', T.student), I('你叫什么名字？', 'Nǐ jiào shénme míngzi?', ['whatName', 'whereLive', 'howOld', 'whatDrink'], true), I('一杯咖啡多少钱？', 'Yì bēi kāfēi duōshao qián?', ['howMuchCoffee', 'orderCoffee', 'likeCoffee', 'whereThis'])],
-    [I('我昨天跟朋友去了商店。', 'Wǒ zuótiān gēn péngyou qùle shāngdiàn.', [{ ko: '어제 친구와 상점에 갔어요', en: "I went to the 상점 with a friend yesterday" }, { ko: '내일 친구와 상점에 갈 거예요', en: "I'll go to the 상점 with a friend tomorrow" }, { ko: '친구는 상점을(를) 좋아해요', en: "My friend likes the 상점" }, { ko: '어제 혼자 상점에 갔어요', en: "I went to the 상점 alone yesterday" }], true), I('你去过中国吗？', 'Nǐ qùguo Zhōngguó ma?', [{ ko: '중국에 가 본 적 있어요?', en: "Have you ever been to China?" }, { ko: '중국에 갈 거예요?', en: "Will you go to China?" }, { ko: '중국에 살아요?', en: "Do you live in China?" }, { ko: '중국 사람이에요?', en: "Are you from China?" }]), I('今天比昨天冷。', 'Jīntiān bǐ zuótiān lěng.', T.colder, true), I('他正在看电视呢。', 'Tā zhèngzài kàn diànshì ne.', T.tv)],
+    [I('我昨天跟朋友去了商店。', 'Wǒ zuótiān gēn péngyou qùle shāngdiàn.', [{ ko: '어제 친구와 상점에 갔어요', en: 'I went to the store with a friend yesterday' }, { ko: '내일 친구와 상점에 갈 거예요', en: "I'll go to the store with a friend tomorrow" }, { ko: '친구는 상점을(를) 좋아해요', en: 'My friend likes the store' }, { ko: '어제 혼자 상점에 갔어요', en: 'I went to the store alone yesterday' }], true), I('你去过中国吗？', 'Nǐ qùguo Zhōngguó ma?', [{ ko: '중국에 가 본 적 있어요?', en: "Have you ever been to China?" }, { ko: '중국에 갈 거예요?', en: "Will you go to China?" }, { ko: '중국에 살아요?', en: "Do you live in China?" }, { ko: '중국 사람이에요?', en: "Are you from China?" }]), I('今天比昨天冷。', 'Jīntiān bǐ zuótiān lěng.', T.colder, true), I('他正在看电视呢。', 'Tā zhèngzài kàn diànshì ne.', T.tv)],
     [I('请把门关上。', 'Qǐng bǎ mén guānshang.', T.door, true), I('我的手机被弟弟拿走了。', 'Wǒ de shǒujī bèi dìdi názǒu le.', T.phone), I('虽然很累，但是我很高兴。', 'Suīrán hěn lèi, dànshì wǒ hěn gāoxìng.', T.tired, true), I('如果明天下雨，我们就不去了。', 'Rúguǒ míngtiān xià yǔ, wǒmen jiù bú qù le.', T.rain)],
     [I('无论天气怎么样，他都坚持跑步。', 'Wúlùn tiānqì zěnmeyàng, tā dōu jiānchí pǎobù.', T.run, true), I('这个问题我们需要再讨论一下。', 'Zhège wèntí wǒmen xūyào zài tǎolùn yíxià.', T.discuss), I('即使很忙，她也每天给妈妈打电话。', 'Jíshǐ hěn máng, tā yě měitiān gěi māma dǎ diànhuà.', T.mom, true), I('他不仅会说汉语，甚至还会说日语。', 'Tā bùjǐn huì shuō Hànyǔ, shènzhì hái huì shuō Rìyǔ.', [{ ko: '그는 중국어뿐 아니라 일본어도 할 줄 알아요', en: "He can speak not only Chinese but also Japanese" }, { ko: '그는 일본어만 할 줄 알아요', en: "He can only speak Japanese" }, { ko: '그는 중국어를 배우고 싶어해요', en: "He wants to learn Chinese" }, { ko: '중국어가 그에게 일본어보다 어려워요', en: "Chinese is harder for him than Japanese" }])],
     [I('与其在家等，不如我们主动去找他。', 'Yǔqí zài jiā děng, bùrú wǒmen zhǔdòng qù zhǎo tā.', T.rather, true), I('这项政策的实施引起了广泛关注。', 'Zhè xiàng zhèngcè de shíshī yǐnqǐle guǎngfàn guānzhù.', T.policy), I('他一旦做出决定，就不会轻易改变。', 'Tā yídàn zuòchū juédìng, jiù bú huì qīngyì gǎibiàn.', T.once, true), I('由于成本上涨，公司不得不提高价格。', 'Yóuyú chéngběn shàngzhǎng, gōngsī bùdébù tígāo jiàgé.', T.costs)],
   ],
   ja: [
     [I('ありがとうございます', 'arigatō gozaimasu', T.thanks, true), I('わたしは がくせいです。', 'Watashi wa gakusei desu.', T.student), I('これは いくらですか。', 'Kore wa ikura desu ka.', T.howMuch, true), I('コーヒーを ください。', 'Kōhī o kudasai.', ['orderCoffee', 'likeCoffee', 'noCoffee', 'hotCoffee'])],
-    [I('きのう ともだちと えいがかんに いきました。', 'Kinō tomodachi to eigakan ni ikimashita.', [{ ko: '어제 친구와 영화관에 갔어요', en: "I went to the 영화관 with a friend yesterday" }, { ko: '내일 친구와 영화관에 갈 거예요', en: "I'll go to the 영화관 with a friend tomorrow" }, { ko: '친구는 영화관을(를) 좋아해요', en: "My friend likes the 영화관" }, { ko: '어제 혼자 영화관에 갔어요', en: "I went to the 영화관 alone yesterday" }], true), I('にほんへ いったことが ありますか。', 'Nihon e itta koto ga arimasu ka.', [{ ko: '일본에 가 본 적 있어요?', en: "Have you ever been to Japan?" }, { ko: '일본에 갈 거예요?', en: "Will you go to Japan?" }, { ko: '일본에 살아요?', en: "Do you live in Japan?" }, { ko: '일본 사람이에요?', en: "Are you from Japan?" }]), I('ここで しゃしんを とっても いいですか。', 'Koko de shashin o tottemo ii desu ka.', ['photoOk', 'photoNo', 'photoPls', 'photoPretty'], true), I('あめが ふって いるので、タクシーで かえります。', 'Ame ga futte iru node, takushī de kaerimasu.', ['rainTaxi', 'rainWalk', 'noTaxi', 'rainStop'])],
+    [I('きのう ともだちと えいがかんに いきました。', 'Kinō tomodachi to eigakan ni ikimashita.', [{ ko: '어제 친구와 영화관에 갔어요', en: 'I went to the cinema with a friend yesterday' }, { ko: '내일 친구와 영화관에 갈 거예요', en: "I'll go to the cinema with a friend tomorrow" }, { ko: '친구는 영화관을(를) 좋아해요', en: 'My friend likes the cinema' }, { ko: '어제 혼자 영화관에 갔어요', en: 'I went to the cinema alone yesterday' }], true), I('にほんへ いったことが ありますか。', 'Nihon e itta koto ga arimasu ka.', [{ ko: '일본에 가 본 적 있어요?', en: "Have you ever been to Japan?" }, { ko: '일본에 갈 거예요?', en: "Will you go to Japan?" }, { ko: '일본에 살아요?', en: "Do you live in Japan?" }, { ko: '일본 사람이에요?', en: "Are you from Japan?" }]), I('ここで しゃしんを とっても いいですか。', 'Koko de shashin o tottemo ii desu ka.', ['photoOk', 'photoNo', 'photoPls', 'photoPretty'], true), I('あめが ふって いるので、タクシーで かえります。', 'Ame ga futte iru node, takushī de kaerimasu.', ['rainTaxi', 'rainWalk', 'noTaxi', 'rainStop'])],
     [I('かぎを なくして しまいました。', 'Kagi o nakushite shimaimashita.', T.key, true), I('せんせいに ほめられました。', 'Sensei ni homeraremashita.', ['praised', 'iPraised', 'scolded', 'teacherAway']), I('いそがしければ、むりしなくても いいですよ。', 'Isogashikereba, muri shinakute mo ii desu yo.', ['busyNoPush', 'busyMust', 'busyCouldnt', 'notBusyHelp'], true), I('かれは つかれて いるようです。', 'Kare wa tsukarete iru yō desu.', ['seemsTired', 'notTired', 'saidTired', 'sleptTired'])],
     [I('この計画は 実現するに あたって 課題が 多い。', 'Kono keikaku wa jitsugen suru ni atatte kadai ga ōi.', ['planHard', 'planDone', 'planFine', 'planCancel'], true), I('彼は 忙しい わりに よく 遊びに 行く。', 'Kare wa isogashii wari ni yoku asobi ni iku.', ['busyButOut', 'busyNoOut', 'freeOut', 'hatesOut']), I('努力した からこそ、合格できたのだ。', 'Doryoku shita kara koso, gōkaku dekita no da.', ['effortPass', 'effortFail', 'noEffortPass', 'mustEffort'], true), I('雨が 降ろうと、試合は 行われる。', 'Ame ga furou to, shiai wa okonawareru.', ['gameAnyway', 'gameCancel', 'gameDelayed', 'gameAfter'])],
     [I('景気の回復に伴い、雇用も改善しつつある。', 'Keiki no kaifuku ni tomonai, koyō mo kaizen shitsutsu aru.', ['recovery', 'worsening', 'noRelation', 'recoveredFewer'], true), I('彼の意見に賛成せざるを得ない。', 'Kare no iken ni sansei sezaru o enai.', ['mustAgree', 'neverAgree', 'notHeard', 'heAgreed']), I('便利になる反面、問題も増えている。', 'Benri ni naru hanmen, mondai mo fuete iru.', ['convenientBut', 'problemsGone', 'inconvenient', 'notConvenient'], true), I('締め切りに間に合うかどうか、微妙なところだ。', 'Shimekiri ni maniau ka dō ka, bimyō na tokoro da.', ['deadlineTight', 'deadlinePassed', 'plentyTime', 'extended'])],
   ],
   tr: [
-    [I('Teşekkür ederim.', '', T.thanks, true), I('Benim adım Ayşe.', '', [{ ko: '제 이름은 아이셰예요', en: "My name is 아이셰" }, { ko: '이름이 뭐예요?', en: "What's your name?" }, { ko: '저는 학생이에요', en: "I'm a student" }, { ko: '저는 선생님이에요', en: "I'm a teacher" }]), I('Bu ne kadar?', '', T.howMuch, true), I('Bir çay lütfen.', '', ['orderTea', 'likeTea', 'noTea', 'hotTea'])],
-    [I('Dün arkadaşımla sinemaya gittim.', '', [{ ko: '어제 친구와 영화관에 갔어요', en: "I went to the 영화관 with a friend yesterday" }, { ko: '내일 친구와 영화관에 갈 거예요', en: "I'll go to the 영화관 with a friend tomorrow" }, { ko: '친구는 영화관을(를) 좋아해요', en: "My friend likes the 영화관" }, { ko: '어제 혼자 영화관에 갔어요', en: "I went to the 영화관 alone yesterday" }], true), I("Hiç Türkiye'ye gittin mi?", '', [{ ko: '터키에 가 본 적 있어요?', en: "Have you ever been to Turkey?" }, { ko: '터키에 갈 거예요?', en: "Will you go to Turkey?" }, { ko: '터키에 살아요?', en: "Do you live in Turkey?" }, { ko: '터키 사람이에요?', en: "Are you from Turkey?" }]), I('Bugün dünden daha soğuk.', '', T.colder, true), I('Şu anda televizyon izliyor.', '', T.tv)],
+    [I('Teşekkür ederim.', '', T.thanks, true), I('Benim adım Ayşe.', '', [{ ko: '제 이름은 아이셰예요', en: 'My name is Ayşe' }, { ko: '이름이 뭐예요?', en: "What's your name?" }, { ko: '저는 학생이에요', en: "I'm a student" }, { ko: '저는 선생님이에요', en: "I'm a teacher" }]), I('Bu ne kadar?', '', T.howMuch, true), I('Bir çay lütfen.', '', ['orderTea', 'likeTea', 'noTea', 'hotTea'])],
+    [I('Dün arkadaşımla sinemaya gittim.', '', [{ ko: '어제 친구와 영화관에 갔어요', en: 'I went to the cinema with a friend yesterday' }, { ko: '내일 친구와 영화관에 갈 거예요', en: "I'll go to the cinema with a friend tomorrow" }, { ko: '친구는 영화관을(를) 좋아해요', en: 'My friend likes the cinema' }, { ko: '어제 혼자 영화관에 갔어요', en: 'I went to the cinema alone yesterday' }], true), I("Hiç Türkiye'ye gittin mi?", '', [{ ko: '터키에 가 본 적 있어요?', en: "Have you ever been to Turkey?" }, { ko: '터키에 갈 거예요?', en: "Will you go to Turkey?" }, { ko: '터키에 살아요?', en: "Do you live in Turkey?" }, { ko: '터키 사람이에요?', en: "Are you from Turkey?" }]), I('Bugün dünden daha soğuk.', '', T.colder, true), I('Şu anda televizyon izliyor.', '', T.tv)],
     [I('Yağmur yağarsa gitmeyeceğiz.', '', T.rain, true), I('Yorgun olmama rağmen mutluyum.', '', T.tired), I('Anahtarımı kaybettim.', '', T.key, true), I('Bu kitabı okumanı tavsiye ederim.', '', ['recommendBook', 'dontRead', 'readAlready', 'borrowedBook'])],
     [I('Hava nasıl olursa olsun, her gün koşuyor.', '', T.run, true), I('Bu konuyu tekrar konuşmamız gerekiyor.', '', T.discuss), I('Ne kadar meşgul olsa da annesini her gün arıyor.', '', T.mom, true), I('Sadece Türkçe değil, Japonca da konuşabiliyor.', '', [{ ko: '그녀는 터키어뿐 아니라 일본어도 할 줄 알아요', en: "She can speak not only Turkish but also Japanese" }, { ko: '그녀는 일본어만 할 줄 알아요', en: "She can only speak Japanese" }, { ko: '그녀는 터키어를 배우고 싶어해요', en: "She wants to learn Turkish" }, { ko: '그녀에게 터키어는 일본어보다 어려워요', en: "Turkish is harder for her than Japanese" }])],
     [I('Evde beklemektense gidip onu bulalım.', '', T.rather, true), I('Bu politikanın uygulanması geniş ilgi gördü.', '', T.policy), I('Bir kez karar verdi mi, kolay kolay değiştirmez.', '', T.once, true), I('Maliyetler arttığı için şirket fiyatları yükseltmek zorunda kaldı.', '', T.costs)],
   ],
   id: [
-    [I('Terima kasih.', '', T.thanks, true), I('Nama saya Budi.', '', [{ ko: '제 이름은 부디예요', en: "My name is 부디" }, { ko: '이름이 뭐예요?', en: "What's your name?" }, { ko: '저는 학생이에요', en: "I'm a student" }, { ko: '저는 선생님이에요', en: "I'm a teacher" }]), I('Ini berapa?', '', T.howMuch, true), I('Saya mau kopi satu.', '', ['orderCoffee', 'likeCoffee', 'noCoffee', 'hotCoffee'])],
-    [I('Kemarin saya pergi ke pasar dengan teman.', '', [{ ko: '어제 친구와 시장에 갔어요', en: "I went to the 시장 with a friend yesterday" }, { ko: '내일 친구와 시장에 갈 거예요', en: "I'll go to the 시장 with a friend tomorrow" }, { ko: '친구는 시장을(를) 좋아해요', en: "My friend likes the 시장" }, { ko: '어제 혼자 시장에 갔어요', en: "I went to the 시장 alone yesterday" }], true), I('Apakah kamu pernah ke Bali?', '', [{ ko: '발리에 가 본 적 있어요?', en: "Have you ever been to Bali?" }, { ko: '발리에 갈 거예요?', en: "Will you go to Bali?" }, { ko: '발리에 살아요?', en: "Do you live in Bali?" }, { ko: '발리 사람이에요?', en: "Are you from Bali?" }]), I('Hari ini lebih panas daripada kemarin.', '', T.hotter, true), I('Dia sedang menonton TV.', '', T.tv)],
+    [I('Terima kasih.', '', T.thanks, true), I('Nama saya Budi.', '', [{ ko: '제 이름은 부디예요', en: 'My name is Budi' }, { ko: '이름이 뭐예요?', en: "What's your name?" }, { ko: '저는 학생이에요', en: "I'm a student" }, { ko: '저는 선생님이에요', en: "I'm a teacher" }]), I('Ini berapa?', '', T.howMuch, true), I('Saya mau kopi satu.', '', ['orderCoffee', 'likeCoffee', 'noCoffee', 'hotCoffee'])],
+    [I('Kemarin saya pergi ke pasar dengan teman.', '', [{ ko: '어제 친구와 시장에 갔어요', en: 'I went to the market with a friend yesterday' }, { ko: '내일 친구와 시장에 갈 거예요', en: "I'll go to the market with a friend tomorrow" }, { ko: '친구는 시장을(를) 좋아해요', en: 'My friend likes the market' }, { ko: '어제 혼자 시장에 갔어요', en: 'I went to the market alone yesterday' }], true), I('Apakah kamu pernah ke Bali?', '', [{ ko: '발리에 가 본 적 있어요?', en: "Have you ever been to Bali?" }, { ko: '발리에 갈 거예요?', en: "Will you go to Bali?" }, { ko: '발리에 살아요?', en: "Do you live in Bali?" }, { ko: '발리 사람이에요?', en: "Are you from Bali?" }]), I('Hari ini lebih panas daripada kemarin.', '', T.hotter, true), I('Dia sedang menonton TV.', '', T.tv)],
     [I('Kalau besok hujan, kami tidak jadi pergi.', '', T.rain, true), I('Walaupun capek, saya senang.', '', T.tired), I('Kunci saya hilang.', '', T.key, true), I('Tolong tutup pintunya.', '', T.door)],
     [I('Bagaimanapun cuacanya, dia tetap lari setiap hari.', '', T.run, true), I('Masalah ini perlu kita bahas lagi.', '', T.discuss), I('Meskipun sibuk, dia selalu menelepon ibunya setiap hari.', '', T.mom, true), I('Dia tidak hanya bisa berbahasa Indonesia, tetapi juga bahasa Jepang.', '', [{ ko: '그는 인도네시아어뿐 아니라 일본어도 할 줄 알아요', en: "He can speak not only Indonesian but also Japanese" }, { ko: '그는 일본어만 할 줄 알아요', en: "He can only speak Japanese" }, { ko: '그는 인도네시아어를 배우고 싶어해요', en: "He wants to learn Indonesian" }, { ko: '그에게 인도네시아어는 일본어보다 어려워요', en: "Indonesian is harder for him than Japanese" }])],
     [I('Daripada menunggu di rumah, lebih baik kita mencarinya.', '', T.rather, true), I('Penerapan kebijakan ini menarik perhatian luas.', '', T.policy), I('Sekali dia mengambil keputusan, dia tidak mudah mengubahnya.', '', T.once, true), I('Karena biaya naik, perusahaan terpaksa menaikkan harga.', '', T.costs)],
   ],
   en: [
-    [I('Thank you.', '', T.thanks, true), I('My name is Kris.', '', [{ ko: '제 이름은 크리스예요', en: "My name is 크리스" }, { ko: '이름이 뭐예요?', en: "What's your name?" }, { ko: '저는 학생이에요', en: "I'm a student" }, { ko: '저는 선생님이에요', en: "I'm a teacher" }]), I('How much is this?', '', T.howMuch, true), I('A coffee, please.', '', ['orderCoffee', 'likeCoffee', 'noCoffee', 'hotCoffee'])],
-    [I('I went to the cinema with a friend yesterday.', '', [{ ko: '어제 친구와 영화관에 갔어요', en: "I went to the 영화관 with a friend yesterday" }, { ko: '내일 친구와 영화관에 갈 거예요', en: "I'll go to the 영화관 with a friend tomorrow" }, { ko: '친구는 영화관을(를) 좋아해요', en: "My friend likes the 영화관" }, { ko: '어제 혼자 영화관에 갔어요', en: "I went to the 영화관 alone yesterday" }], true), I('Have you ever been to London?', '', [{ ko: '런던에 가 본 적 있어요?', en: "Have you ever been to London?" }, { ko: '런던에 갈 거예요?', en: "Will you go to London?" }, { ko: '런던에 살아요?', en: "Do you live in London?" }, { ko: '런던 사람이에요?', en: "Are you from London?" }]), I('Today is colder than yesterday.', '', T.colder, true), I('He is watching TV right now.', '', T.tv)],
+    [I('Thank you.', '', T.thanks, true), I('My name is Kris.', '', [{ ko: '제 이름은 크리스예요', en: 'My name is Kris' }, { ko: '이름이 뭐예요?', en: "What's your name?" }, { ko: '저는 학생이에요', en: "I'm a student" }, { ko: '저는 선생님이에요', en: "I'm a teacher" }]), I('How much is this?', '', T.howMuch, true), I('A coffee, please.', '', ['orderCoffee', 'likeCoffee', 'noCoffee', 'hotCoffee'])],
+    [I('I went to the cinema with a friend yesterday.', '', [{ ko: '어제 친구와 영화관에 갔어요', en: 'I went to the cinema with a friend yesterday' }, { ko: '내일 친구와 영화관에 갈 거예요', en: "I'll go to the cinema with a friend tomorrow" }, { ko: '친구는 영화관을(를) 좋아해요', en: 'My friend likes the cinema' }, { ko: '어제 혼자 영화관에 갔어요', en: 'I went to the cinema alone yesterday' }], true), I('Have you ever been to London?', '', [{ ko: '런던에 가 본 적 있어요?', en: "Have you ever been to London?" }, { ko: '런던에 갈 거예요?', en: "Will you go to London?" }, { ko: '런던에 살아요?', en: "Do you live in London?" }, { ko: '런던 사람이에요?', en: "Are you from London?" }]), I('Today is colder than yesterday.', '', T.colder, true), I('He is watching TV right now.', '', T.tv)],
     [I("If it rains tomorrow, we won't go.", '', T.rain, true), I("Although I'm tired, I'm happy.", '', T.tired), I('My phone was taken by my younger brother.', '', T.phone, true), I('Please close the door.', '', T.door)],
-    [I('The meeting has been postponed until further notice.', '', ['postponed', 'asScheduled', 'justEnded', 'roomChanged'], true), I('Regardless of the weather, he goes running every day.', '', ['postponed', 'asScheduled', 'justEnded', 'roomChanged']), I('We need to discuss this issue again.', '', T.discuss, true), I('Not only does she speak English, but she also speaks Japanese.', '', [{ ko: '그녀는 영어뿐 아니라 일본어도 할 줄 알아요', en: "She speaks not only English but also Japanese" }, { ko: '그녀는 일본어만 할 줄 알아요', en: "She can only speak Japanese" }, { ko: '그녀는 영어를 배우고 싶어해요', en: "She wants to learn English" }, { ko: '그녀에게 영어는 일본어보다 어려워요', en: "English is harder for her than Japanese" }])],
+    [I('The meeting has been postponed until further notice.', '', ['postponed', 'asScheduled', 'justEnded', 'roomChanged'], true), I('Regardless of the weather, he goes running every day.', '', T.run), I('We need to discuss this issue again.', '', T.discuss, true), I('Not only does she speak English, but she also speaks Japanese.', '', [{ ko: '그녀는 영어뿐 아니라 일본어도 할 줄 알아요', en: "She speaks not only English but also Japanese" }, { ko: '그녀는 일본어만 할 줄 알아요', en: "She can only speak Japanese" }, { ko: '그녀는 영어를 배우고 싶어해요', en: "She wants to learn English" }, { ko: '그녀에게 영어는 일본어보다 어려워요', en: "English is harder for her than Japanese" }])],
     [I("Rather than wait at home, we'd better go and find him.", '', T.rather, true), I('The implementation of the policy drew widespread attention.', '', T.policy), I('Once he has made up his mind, he rarely changes it.', '', T.once, true), I('Due to rising costs, the company was forced to raise its prices.', '', T.costs)],
   ],
 };
@@ -244,47 +244,85 @@ export const meaning = (k: Key): G => M[k];
 export const BAND_LABEL: Record<TL, string[]> = {
   zh: ['처음부터', 'HSK 1급', 'HSK 2급', 'HSK 3급', 'HSK 4급', 'HSK 5급', 'HSK 6급', 'HSK 7급', 'HSK 8급', 'HSK 9급'],
   ja: ['처음부터', 'JLPT N5', 'JLPT N4', 'JLPT N3', 'JLPT N2', 'JLPT N1'],
-  tr: ['처음부터', 'A1', 'A2', 'B1', 'B2', 'B2+'],
-  id: ['처음부터', 'BIPA 1', 'BIPA 2', 'BIPA 3', 'BIPA 4', 'BIPA 5'],
-  en: ['처음부터', 'TOEIC ~300', 'TOEIC 300–500', 'TOEIC 500–700', 'TOEIC 700–850', 'TOEIC 850+'],
+  tr: ['처음부터', 'FLEX 1', 'FLEX 2', 'FLEX 3', 'FLEX 4', 'FLEX 5', 'FLEX 6', 'FLEX 7'],
+  id: ['처음부터', 'UKBI 1', 'UKBI 2', 'UKBI 3', 'UKBI 4', 'UKBI 5', 'UKBI 6', 'UKBI 7'],
+  en: ['처음부터', 'TOEIC L&R 1', 'TOEIC L&R 2', 'TOEIC L&R 3', 'TOEIC L&R 4', 'TOEIC L&R 5', 'TOEIC L&R 6', 'TOEIC L&R 7'],
 };
+const ID_OPI_LABELS = ['처음부터', 'OPI 1 · Novice Low', 'OPI 2 · Novice Mid', 'OPI 3 · Novice High', 'OPI 4 · Intermediate', 'OPI 5 · Interm. High', 'OPI 6 · Advanced', 'OPI 7 · Superior'];
+const TR_TYS_LABELS = ['처음부터', 'TYS 1 · Pre-A1', 'TYS 2 · A1', 'TYS 3 · A2', 'TYS 4 · B1', 'TYS 5 · B2', 'TYS 6 · C1', 'TYS 7 · C2'];
+const EN_SW_LABELS = ['처음부터', 'TOEIC S&W 1', 'TOEIC S&W 2', 'TOEIC S&W 3', 'TOEIC S&W 4', 'TOEIC S&W 5', 'TOEIC S&W 6', 'TOEIC S&W 7'];
 /** One name per level for each goal: exam goals use the exam's name, conversation goals use the 7-level CEFR ladder (Pre-A1..C2). */
-export const bandLabel = (tl: TL, band: number, nl: 'en' | 'ko', goal: 'exam' | 'conversation' = 'exam') => {
+export const bandLabel = (tl: TL, band: number, nl: 'en' | 'ko', goal: 'exam' | 'conversation' = 'exam', exam?: string | null) => {
   if (goal === 'conversation') {
     const lv = CEFR_LEVELS[Math.max(0, Math.min(band, CEFR_LEVELS.length - 1))];
     return nl === 'ko' ? `${lv.cefr} · ${lv.ko}` : `${lv.cefr} · ${lv.en}`;
   }
-  return band === 0 ? (nl === 'ko' ? 'Pre-A1 · 완전 입문' : 'Pre-A1 · Starter') : BAND_LABEL[tl][band];
+  if (band === 0) return nl === 'ko' ? 'Pre-A1 · 완전 입문' : 'Pre-A1 · Starter';
+  if (tl === 'id' && exam === 'OPI') return ID_OPI_LABELS[Math.min(band, ID_OPI_LABELS.length - 1)];
+  if (tl === 'tr' && exam === 'TYS') return TR_TYS_LABELS[Math.min(band, TR_TYS_LABELS.length - 1)];
+  if (tl === 'en' && exam === 'TOEIC S&W') return EN_SW_LABELS[Math.min(band, EN_SW_LABELS.length - 1)];
+  return BAND_LABEL[tl][Math.min(band, BAND_LABEL[tl].length - 1)];
 };
 
 /** Week of the daily plan to start at after passing `band` (0 = Pre-A1 week 1 .. 6 = C2). */
 export const START_WEEK = [1, 11, 25, 41, 57, 73, 89, 104, 104, 104];
 export const START_WEEK_JA = [1, 16, 36, 56, 81, 106, 129, 150, 150, 150];
-export const startWeekFor = (tl: TL | null | undefined, band: number) => (tl === 'ja' ? START_WEEK_JA : START_WEEK)[band] ?? 1;
+export const startWeekFor = (tl: TL | null | undefined, band: number) => (tl === 'ja' || tl === 'id' || tl === 'tr' || tl === 'en' ? START_WEEK_JA : START_WEEK)[band] ?? 1;
 /** Highest placement band for a goal: exam goals use every level in BAND_LABEL (zh: HSK 9), conversation stops at 5. */
 export const maxBand = (tl: TL, goal: 'exam' | 'conversation') => (goal === 'exam' ? BAND_LABEL[tl].length - 1 : 5);
 
-/** Adaptive engine: start at band 2, two right in a band = up, a miss = down. */
+/**
+ * Calibrated sequential-mastery + weighted-accuracy placement engine.
+ * Starts at band 1 (never skips basics) and requires sequential mastery of every band below the final level:
+ * - Bands 1-4 require >= 3 correct with <= 1 wrong (75%+).
+ * - Bands 5+ require >= 4 correct with <= 1 wrong (80%+).
+ * - Overall weighted score & accuracy ceilings prevent inflated placement from guessing.
+ */
 export type Answer = { band: number; idx: number; ok: boolean };
-export function nextStep(history: Answer[], maxQ = 15, sizes = [0, 4, 4, 4, 4, 4, 4, 4, 4, 4], top = 5): { done: true; band: number } | { done: false; band: number; idx: number } {
-  const right = Array<number>(top + 1).fill(0), wrong = Array<number>(top + 1).fill(0);
-  history.forEach((h) => (h.ok ? right[h.band]++ : wrong[h.band]++));
-  const passed = (b: number) => (right[b] >= 2 && wrong[b] === 0) || (right[b] >= 3 && right[b] > wrong[b]);
+export function nextStep(history: Answer[], maxQ = 20, sizes = [0, 4, 4, 4, 4, 4, 4, 4, 4, 4], top = 5): { done: true; band: number } | { done: false; band: number; idx: number } {
+  const right = Array<number>(top + 1).fill(0);
+  const wrong = Array<number>(top + 1).fill(0);
+  history.forEach((h) => {
+    if (h.band >= 1 && h.band <= top) {
+      if (h.ok) right[h.band]++;
+      else wrong[h.band]++;
+    }
+  });
+  const reqRight = (b: number) => (b >= 5 ? 4 : 3);
+  const passed = (b: number) => right[b] >= reqRight(b) && wrong[b] <= 1;
   const failed = (b: number) => wrong[b] >= 2;
-  const result = () => { let r = 0; for (let b = 1; b <= top; b++) if (passed(b)) r = b; return r; };
-  // finish rules
-  if (passed(top)) return { done: true, band: top };
-  for (let b = 1; b < top; b++) if (passed(b) && failed(b + 1)) return { done: true, band: result() };
-  if (failed(1) && !passed(1)) return { done: true, band: 0 };
-  if (history.length >= maxQ) return { done: true, band: result() };
-  // where to go next
-  let band = 2;
-  if (history.length) {
-    const last = history.at(-1)!;
-    const streakRight = last.ok && history.filter((h) => h.band === last.band && h.ok).length >= 2;
-    band = last.ok ? (streakRight ? Math.min(top, last.band + 1) : last.band) : Math.max(1, last.band - 1);
-    if (passed(band) && band < top) band += 1;
+  const result = () => {
+    let seq = 0;
+    for (let b = 1; b <= top; b++) {
+      if (!passed(b)) break;
+      seq = b;
+    }
+    const total = history.length;
+    const totalRight = history.filter((h) => h.ok).length;
+    const acc = total ? totalRight / total : 0;
+    const weighted = history.reduce((sum, h) => sum + (h.ok ? h.band : -0.5 * h.band), 0);
+    let accCap = top;
+    if (weighted <= 0 || acc < 0.55) accCap = 0;
+    else if (acc < 0.65) accCap = 1;
+    else if (acc < 0.72) accCap = 2;
+    else if (acc < 0.78) accCap = 3;
+    else if (acc < 0.84) accCap = 4;
+    return Math.min(seq, accCap);
+  };
+
+  // Stop immediately on any failed band (ceiling reached), full pass, or maxQ.
+  for (let b = 1; b <= top; b++) {
+    if (failed(b)) return { done: true, band: result() };
   }
+  if (history.length >= maxQ) return { done: true, band: result() };
+
+  // Find lowest band in 1..top that is not yet passed.
+  let band = 0;
+  for (let b = 1; b <= top; b++) {
+    if (!passed(b)) { band = b; break; }
+  }
+  if (band === 0) return { done: true, band: result() };
+
   const used = new Set(history.filter((h) => h.band === band).map((h) => h.idx));
   const free = [...Array(sizes[band] ?? 0).keys()].filter((i) => !used.has(i));
   if (!free.length) return { done: true, band: result() };
@@ -292,18 +330,17 @@ export function nextStep(history: Answer[], maxQ = 15, sizes = [0, 4, 4, 4, 4, 4
 }
 
 /**
- * The items for one test session: the hand-written anchor items of each band plus items generated
- * from the course content of that band, shuffled, so a retake shows different questions.
- * Index = band - 1. Hand items stay in every session (they anchor the level), auto items rotate.
+ * The items for one test session: all hand-written grammar/sentence anchor items come first
+ * (shuffled among themselves), followed by rotating auto-generated items from that band's course content.
+ * Index = band - 1.
  */
 export function sessionBank(tl: TL, perBand = 8, track: CourseTrack = 'exam', top = BANK[tl].length): AutoItem[][] {
   const mix = <T,>(a: T[]) => { const b = [...a]; for (let i = b.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [b[i], b[j]] = [b[j], b[i]]; } return b; };
   return Array.from({ length: top }, (_, i) => {
     const hand = BANK[tl][i] ?? [];
     const anchors: AutoItem[] = hand.map((it) => ({ t: it.t, r: it.r, listen: it.listen, opts: it.opts.map((k) => (typeof k === 'string' ? M[k] : k)) }));
-    const auto = mix(autoItems(tl, i + 1, track)).slice(0, Math.max(0, perBand - 2));
-    // two anchors + rotating content items, anchors spread through the band
-    const pickedAnchors = mix(anchors).slice(0, auto.length ? 2 : anchors.length);
-    return mix([...pickedAnchors, ...auto, ...mix(anchors).filter((a) => !pickedAnchors.includes(a))]).slice(0, Math.max(perBand, 4));
+    const shuffledAnchors = mix(anchors);
+    const auto = mix(autoItems(tl, i + 1, track)).slice(0, Math.max(0, perBand - shuffledAnchors.length));
+    return [...shuffledAnchors, ...auto].slice(0, Math.max(perBand, shuffledAnchors.length, 4));
   });
 }

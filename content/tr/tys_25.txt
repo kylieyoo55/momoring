@@ -1,0 +1,629 @@
+@|TYS 6|유전자 편집과 크리스퍼|Gene Editing & CRISPR|Gen Düzenleme
+w|genom|게놈|유전체|genome|명사
+w|mutasyon|무타스욘|돌연변이|mutation|명사
+w|enzim|엔짐|효소|enzyme|명사
+w|hedeflemek|헤데플레메크|표적으로 삼다|to target|동사
+w|kalıtsal|칼릇살|유전적인|hereditary|형용사
+w|onarım|오나름|복구|repair|명사
+L|CRISPR teknolojisi, araştırmacıların genom üzerindeki belirli dizileri hassasiyetle hedeflemesine olanak tanımaktadır.|CRISPR 기술은 연구자들이 유전체 상의 특정 서열을 정밀하게 표적으로 삼을 수 있게 합니다.|CRISPR technology enables researchers to precisely target specific sequences on the genome.
+L|Zararlı bir mutasyon erken evrede tespit edildiğinde hücresel onarım mekanizmaları devreye sokulabilir.|유해한 돌연변이가 초기 단계에 발견되면 세포 복구 메커니즘을 가동할 수 있습니다.|When a harmful mutation is detected at an early stage, cellular repair mechanisms can be activated.
+L|Kalıtsal kan hastalıklarının tedavisinde kullanılan kesici enzim, hedef dışı etki riskini en aza indirmelidir.|유전성 혈액 질환 치료에 사용되는 절단 효소는 표적 이탈 효과의 위험을 최소화해야 합니다.|The cutting enzyme used to treat hereditary blood disorders must minimize the risk of off-target effects.
+L|Genetik müdahalenin uzun vadeli sonuçları, kapsamlı klinik gözlem olmaksızın kesin olarak öngörülemez.|유전자 개입의 장기적인 결과는 포괄적인 임상 관찰 없이는 확실하게 예측할 수 없습니다.|The long-term outcomes of genetic intervention cannot be predicted with certainty without comprehensive clinical observation.
+A|Son çalışmada kalıtsal mutasyonu düzeltmek için hangi enzimi tercih ettiniz?|최근 연구에서 유전적 돌연변이를 교정하기 위해 어떤 효소를 선택하셨습니까?|Which enzyme did you choose to correct the hereditary mutation in the recent study?
+B|Yüksek özgüllüğe sahip yeni nesil bir Cas9 varyantı kullandık; böylece genomdaki istenmeyen kesimleri azalttık.|높은 특이성을 지닌 차세대 Cas9 변이체를 사용하여 유전체 내 원치 않는 절단을 줄였습니다.|We used a next-generation Cas9 variant with high specificity, thereby reducing unwanted cuts in the genome.
+A|Peki DNA zincirindeki onarım süreci hücrelerde beklenen verimlilikte gerçekleşti mi?|그렇다면 DNA 사슬의 복구 과정이 세포에서 기대한 효율로 이루어졌나요?|And did the repair process in the DNA strand occur at the expected efficiency in the cells?
+B|Evet, hedeflediğimiz bölgede yüzde sekseni aşan bir başarı oranı yakaladık.|네, 우리가 표적으로 삼은 부위에서 80%를 넘는 성공률을 달성했습니다.|Yes, we achieved a success rate exceeding eighty percent in the region we targeted.
+Q|생물의 모든 유전 정보를 담고 있는 전체 염기서열을 뜻하는 터키어 단어는 무엇인가요?|What is the Turkish word for the complete set of genetic material in an organism?
+F|Araştırma ekibi, [genom] içindeki hatalı bir [mutasyon] bölgesini düzeltti.|enzim|onarım
+N|-mAksIzIn / -mAdAn|'~하지 않고서'라는 뜻의 격식체 부동사로, C1 학술 문어체에서 조건이나 결여를 나타냅니다.|Formal converb meaning 'without doing', used in C1 academic writing to express absence or condition.
+E|grammar|Kapsamlı laboratuvar testleri ＿＿ klinik uygulamaya geçilmesi etik açıdan sakıncalıdır.|tamamlanmaksızın|tamamlandıkça|tamamlanınca|tamamlanırken|포괄적인 실험실 검사가 완료되지 않은 채 임상 적용으로 넘어가는 것은 윤리적으로 문제가 있습니다.|Moving to clinical application without completing comprehensive laboratory tests is ethically problematic.
+E|context|Cas9 proteini, rehber RNA aracılığıyla yalnızca hastalığa yol açan geni ＿＿ üzere programlanır.|hedeflemek|onarım|kalıtsal|enzim|Cas9 단백질은 가이드 RNA를 통해 질병을 유발하는 유전자만을 표적으로 삼도록 프로그래밍됩니다.|The Cas9 protein is programmed via guide RNA to target only the disease-causing gene.
+
+@|TYS 6|임상 시험과 위약 대조|Clinical Trials & Placebo Control|Klinik Deneyler
+w|plasebo|플라세보|위약|placebo|명사
+w|denek|데네크|피험자|trial subject|명사
+w|çift kör|치프트 쿄르|이중 맹검|double-blind|형용사
+w|yan etki|얀 에트키|부작용|side effect|명사
+w|dozaj|도자즈|투여량|dosage|명사
+w|onaylamak|오나일라마크|승인하다|to approve|동사
+L|İlacın gerçek etkinliğini ölçebilmek için kontrol grubuna aktif madde içermeyen bir plasebo verilir.|약물의 실제 효능을 측정하기 위해 대조군에는 유효 성분이 없는 위약이 투여됩니다.|To measure the drug's true efficacy, the control group is given a placebo containing no active ingredient.
+L|Çift kör tasarım sayesinde ne hekim ne de denek hangi tedavinin uygulandığını bilir.|이중 맹검 설계 덕분에 의사도 피험자도 어떤 치료가 적용되는지 알지 못합니다.|Thanks to the double-blind design, neither the physician nor the trial subject knows which treatment is administered.
+L|Birinci faz çalışmalarında öncelikli amaç, güvenli dozaj aralığını ve olası yan etkileri belirlemektir.|1상 연구의 최우선 목표는 안전한 투여량 범위와 가능한 부작용을 파악하는 것입니다.|In Phase 1 studies, the primary objective is to determine the safe dosage range and potential side effects.
+L|Düzenleyici kurumlar, yalnızca istatistiksel olarak anlamlı fayda sağlayan tedavileri onaylamaktadır.|규제 기관들은 통계적으로 유의미한 이점을 제공하는 치료법만을 승인합니다.|Regulatory agencies approve only treatments that provide statistically significant benefit.
+A|Üçüncü faz çalışmasına katılan denek sayısı istatistiksel güç açısından yeterli mi?|3상 연구에 참여한 피험자 수가 통계적 검정력 측면에서 충분합니까?|Is the number of trial subjects participating in the Phase 3 study sufficient in terms of statistical power?
+B|Evet, toplam üç bin gönüllü iki gruba ayrıldı ve çalışma çift kör yöntemle yürütüldü.|네, 총 3천 명의 지원자가 두 그룹으로 나뉘었고 연구는 이중 맹검 방식으로 진행되었습니다.|Yes, a total of three thousand volunteers were divided into two groups, and the study was conducted using a double-blind method.
+A|Katılımcılarda beklenmedik bir yan etki gözlendiğinde protokol nasıl işliyor?|참가자에게서 예상치 못한 부작용이 관찰될 때 프로토콜은 어떻게 작동하나요?|How does the protocol operate when an unexpected side effect is observed in participants?
+B|Bağımsız izleme kurulu verileri anında değerlendiriyor ve gerekirse dozajı düşürüyor.|독립 모니터링 위원회가 데이터를 즉시 평가하고 필요시 투여량을 낮춥니다.|The independent monitoring board evaluates the data immediately and lowers the dosage if necessary.
+Q|임상 시험에서 대조군에게 투여하는 약리적 효과가 없는 가짜 약을 뜻하는 단어는 무엇인가요?|What is the Turkish word for an inactive substance given to a control group in a clinical trial?
+F|Araştırmada her [denek], [plasebo] veya aktif ilaç grubuna rastgele atandı.|dozaj|onay
+N|ne ... ne (de) ...|'~도 아니고 ...도 아니다'라는 양자 부정 상관 접속사로, 주로 긍정 동사와 결합해 부정의 의미를 전달합니다.|Correlative negative conjunction meaning 'neither ... nor ...', typically paired with an affirmative verb.
+E|grammar|Çift kör yöntemde ne araştırmacı ne de hasta hangi maddenin verildiğini ＿＿.|bilmektedir|bilmemektedir|bilsin|bilmeliydi|이중 맹검 방식에서는 연구자도 환자도 어떤 물질이 투여되는지 알지 못합니다.|In the double-blind method, neither the researcher nor the patient knows which substance is administered.
+E|context|Kurul, ilacın uzun dönem güvenlik verilerini inceledikten sonra ruhsat başvurusunu ＿＿.|onayladı|çift kör|plasebo|denek|위원회는 약물의 장기 안전성 데이터를 검토한 후 허가 신청을 승인했습니다.|After reviewing the drug's long-term safety data, the board approved the licensing application.
+
+@|TYS 6|역학 조사와 집단 면역|Epidemiology & Herd Immunity|Epidemiyoloji
+w|salgın|살근|전염병 창궐|epidemic|명사
+w|bulaşıcı|불라쉬즈|전염성의|contagious|형용사
+w|kuluçka|쿨루치카|잠복기|incubation|명사
+w|bağışıklık|바으쉬클르크|면역|immunity|명사
+w|izlemek|이즐레메크|추적 관찰하다|to monitor|동사
+w|oran|오란|비율|rate|명사
+L|Hızlı yayılan bulaşıcı hastalıklar karşısında erken temaslı takibi salgın kontrolünde belirleyici rol oynar.|빠르게 확산되는 전염병 앞에서 조기 접촉자 추적은 전염병 통제에 결정적인 역할을 합니다.|In the face of rapidly spreading contagious diseases, early contact tracing plays a decisive role in epidemic control.
+L|Virüsün kuluçka süresi uzadıkça belirtisiz taşıyıcıların saptanması giderek güçleşmektedir.|바이러스의 잠복기가 길어질수록 무증상 보균자를 탐지하는 것이 점점 어려워집니다.|As the incubation period of the virus lengthens, detecting asymptomatic carriers becomes increasingly difficult.
+L|Toplumda kalıcı bağışıklık sağlanabilmesi için aşılama oranının belirli bir eşiği aşması gerekir.|사회에서 지속적인 면역이 확보되려면 접종 비율이 특정 기준치를 넘어야 합니다.|For lasting immunity to be achieved in society, the vaccination rate must exceed a certain threshold.
+L|Halk sağlığı uzmanları, mutasyon eğilimlerini atık su analizleri aracılığıyla düzenli olarak izlemektedir.|공중보건 전문가들은 하수 분석을 통해 변이 추세를 정기적으로 추적 관찰하고 있습니다.|Public health experts regularly monitor mutation trends through wastewater analyses.
+A|Bu yeni solunum yolu enfeksiyonunun kuluçka dönemi ortalama kaç gün sürüyor?|이 새로운 호흡기 감염병의 잠복기는 평균 며칠 동안 지속되나요?|How many days does the incubation period of this new respiratory infection last on average?
+B|Güncel verilere göre belirtiler maruziyetten sonraki üç ila beş gün içinde ortaya çıkıyor.|최신 데이터에 따르면 증상은 노출 후 3일에서 5일 이내에 나타납니다.|According to current data, symptoms appear within three to five days after exposure.
+A|Peki mevcut aşılama oranı bulaşıcı zinciri kırmak için yeterli düzeyde mi?|그렇다면 현재의 접종 비율이 전염 고리를 끊기에 충분한 수준인가요?|So is the current vaccination rate at a sufficient level to break the chain of transmission?
+B|Henüz değil; toplumsal bağışıklık eşiğine ulaşmak için yüzde onluk bir artışa daha ihtiyacımız var.|아직은 아닙니다. 집단 면역 기준치에 도달하려면 10%의 추가 상승이 더 필요합니다.|Not yet; we need another ten percent increase to reach the herd immunity threshold.
+Q|질병이 짧은 기간에 많은 사람들에게 급속히 퍼지는 현상을 뜻하는 터키어 단어는 무엇인가요?|What is the Turkish word for a widespread outbreak of an infectious disease?
+F|Uzmanlar [salgın] seyrini [izlemek] amacıyla günlük vaka raporlarını topluyor.|oran|kuluçka
+N|-DIkçA|'~할수록, ~함에 따라'라는 비례·진행을 나타내는 부동사로, 상태나 수량의 점진적 변화를 표현합니다.|Converb meaning 'as / the more ...', expressing proportional or progressive change.
+E|grammar|Enfeksiyonun kuluçka süresi uzadıkça temaslıları zamanında tespit etmek de bir o kadar ＿＿.|zorlaşır|zorlaştıysa|zorlaşmışken|zorlaşmadan|감염병의 잠복기가 길어질수록 접촉자를 제때 파악하는 것도 그만큼 어려워집니다.|The longer the incubation period of the infection, the harder it becomes to identify contacts on time.
+E|context|Nüfusun büyük kısmı aşılandığında toplumsal ＿＿ gelişir ve virüsün dolaşımı yavaşlar.|bağışıklık|salgın|kuluçka|oran|인구의 대다수가 백신을 접종하면 집단 면역이 형성되어 바이러스의 순환이 느려집니다.|When the majority of the population is vaccinated, herd immunity develops and viral circulation slows down.
+
+@|TYS 6|신경 영상과 뇌 가소성|Neuroimaging & Neuroplasticity|Nöroplastisite
+w|sinaps|시납스|시냅스|synapse|명사
+w|esneklik|에스네클리크|가소성|plasticity|명사
+w|görüntüleme|괴륀튈레메|영상 촬영|imaging|명사
+w|bilişsel|빌리시셀|인지의|cognitive|형용사
+w|uyarım|우야름|자극|stimulation|명사
+w|iletim|일레팀|전달|transmission|명사
+L|Fonksiyonel manyetik rezonans görüntüleme, beyin bölgeleri arasındaki eşzamanlı aktiviteyi yüksek çözünürlükle ortaya koyar.|기능적 자기공명 영상 촬영은 뇌 영역 간의 동시 활동을 고해상도로 드러냅니다.|Functional magnetic resonance imaging reveals simultaneous activity between brain regions in high resolution.
+L|Öğrenme sürecinde tekrarlanan uyarımlar, nöronlar arasındaki sinaps bağlantılarını belirgin biçimde güçlendirir.|학습 과정에서 반복되는 자극은 뉴런 사이의 시냅스 연결을 뚜렷하게 강화합니다.|During learning, repeated stimulations markedly strengthen the synapse connections between neurons.
+L|İnme sonrası rehabilitasyon programları, beynin yapısal esneklik kapasitesinden yararlanarak motor işlevleri geri kazandırır.|뇌졸중 후 재활 프로그램은 뇌의 구조적 가소성 능력을 활용하여 운동 기능을 회복시킵니다.|Post-stroke rehabilitation programs restore motor functions by utilizing the brain's capacity for structural plasticity.
+L|Yaşlanmaya bağlı bilişsel gerilemeyi yavaşlatmak için sinirsel iletim hızını koruyan egzersizler önerilmektedir.|노화에 따른 인지 저하를 늦추기 위해 신경 전달 속도를 유지하는 훈련이 권장됩니다.|Exercises that preserve neural transmission speed are recommended to slow age-related cognitive decline.
+A|Hastanın bellek testlerindeki gelişimi görüntüleme bulgularıyla örtüşüyor mu?|환자의 기억력 검사 향상이 영상 촬영 소견과 일치하나요?|Does the patient's improvement on memory tests align with the imaging findings?
+B|Evet, özellikle prefrontal kortekste yeni sinaps oluşumuna işaret eden yoğun aktivasyon gördük.|네, 특히 전전두엽 피질에서 새로운 시냅스 형성을 시사하는 활발한 활성화를 확인했습니다.|Yes, especially in the prefrontal cortex, we saw intense activation pointing to new synapse formation.
+A|Demek ki uyguladığımız bilişsel eğitim programı nöral ağları gerçekten harekete geçirmiş.|우리가 적용한 인지 훈련 프로그램이 실제로 신경망을 활성화했다는 뜻이군요.|So the cognitive training program we applied has truly activated the neural networks.
+B|Kesinlikle; erişkin beyninin bile doğru uyarım altında yüksek esneklik sergilediği bir kez daha kanıtlandı.|물론입니다. 성인의 뇌조차도 적절한 자극 아래에서 높은 가소성을 보인다는 것이 다시 한번 입증되었습니다.|Certainly; it has been proven once again that even the adult brain exhibits high plasticity under proper stimulation.
+Q|두 신경세포가 만나 신호를 주고받는 접합 부위를 가리키는 터키어 단어는 무엇인가요?|What is the Turkish word for the junction where two neurons communicate?
+F|Düzenli zihinsel [uyarım], nöronlar arası [iletim] kalitesini artırır.|sinaps|görüntüleme
+N|-mAsInA rAğmEn|'~함에도 불구하고'라는 양보 구문으로, 예상과 상반되는 결과를 학술 문체에서 강조할 때 씁니다.|Concessive structure meaning 'despite / although', emphasizing a result contrary to expectation.
+E|grammar|Nörolojik hasarın oldukça geniş bir alana yayılmasına ＿＿ hasta konuşma becerisini büyük ölçüde korudu.|rağmen|göre|karşın|dolayı|신경학적 손상이 매우 넓은 부위로 퍼졌음에도 불구하고 환자는 언어 능력을 상당 부분 유지했습니다.|Despite the neurological damage spreading to a fairly wide area, the patient largely preserved speech ability.
+E|context|Travma sonrası beyin dokusunun kendini yeniden organize etmesi, sinirsel ＿＿ kavramıyla açıklanır.|esneklik|görüntüleme|iletim|bilişsel|외상 후 뇌 조직이 스스로를 재조직하는 현상은 신경 가소성 개념으로 설명됩니다.|The brain tissue's ability to reorganize itself after trauma is explained by the concept of neural plasticity.
+
+@|TYS 6|면역 항암 치료|Cancer Immunotherapy|İmmünoterapi
+w|tümör|튀뫼르|종양|tumor|명사
+w|antikor|안티코르|항체|antibody|명사
+w|hücresel|휘즈레셀|세포의|cellular|형용사
+w|baskılamak|바스크라마크|억제하다|to suppress|동사
+w|metastaz|메타스타즈|전이|metastasis|명사
+w|sağkalım|사칼름|생존율|survival|명사
+L|Monoklonal antikor tedavileri, bağışıklık hücrelerinin kanserli dokuyu doğrudan tanımasını kolaylaştırmaktadır.|단클론 항체 치료법은 면역 세포가 암 조직을 직접 인식하는 것을 용이하게 합니다.|Monoclonal antibody therapies make it easier for immune cells to directly recognize cancerous tissue.
+L|Bazı agresif tümör tipleri, T hücrelerinin yanıtını baskılamak için özel kontrol noktası proteinleri salgılar.|일부 공격적인 종양 유형은 T세포의 반응을 억제하기 위해 특수한 관문 단백질을 분비합니다.|Some aggressive tumor types secrete special checkpoint proteins to suppress the T-cell response.
+L|İleri evre hastalarda metastaz riskini düşürmek amacıyla kemoterapi ile immünoterapi birlikte uygulanabilir.|진행성 환자에서 전이 위험을 낮추기 위해 화학요법과 면역요법을 병행할 수 있습니다.|In advanced-stage patients, chemotherapy and immunotherapy can be administered together to lower the risk of metastasis.
+L|Beş yıllık genel sağkalım verileri, yeni nesil hücresel tedavilerin klinik üstünlüğünü açıkça göstermektedir.|5년 전체 생존율 데이터는 차세대 세포 치료의 임상적 우월성을 분명히 보여줍니다.|Five-year overall survival data clearly demonstrate the clinical superiority of next-generation cellular therapies.
+A|Biyopsi sonuçları tümör mikroçevresinde yüksek oranda bağışıklık hücresi bulunduğunu doğruladı mı?|생검 결과가 종양 미세환경 내에 높은 비율의 면역 세포가 존재함을 확인했나요?|Did the biopsy results confirm the presence of a high proportion of immune cells in the tumor microenvironment?
+B|Evet, ancak kanser hücreleri bu yanıtı baskılamak için PD-L1 reseptörlerini aşırı eksprese ediyor.|네, 하지만 암세포들이 이 반응을 억제하기 위해 PD-L1 수용체를 과발현하고 있습니다.|Yes, however the cancer cells are overexpressing PD-L1 receptors to suppress this response.
+A|Bu durumda kontrol noktası inhibitörü içeren bir antikor protokolü başlatmak mantıklı görünüyor.|그렇다면 관문 억제제가 포함된 항체 프로토콜을 시작하는 것이 합리적으로 보입니다.|In that case, starting an antibody protocol containing a checkpoint inhibitor seems reasonable.
+B|Katılıyorum; erken başlanan kombinasyon tedavisi hem metastaz olasılığını azaltır hem sağkalım süresini uzatır.|동의합니다. 조기에 시작된 병용 요법은 전이 가능성을 줄이고 생존 기간도 연장합니다.|I agree; early combination therapy both reduces the likelihood of metastasis and extends survival time.
+Q|체내 세포가 비정상적으로 증식하여 형성된 덩어리인 '종양'을 뜻하는 터키어 단어는 무엇인가요?|What is the Turkish word for an abnormal mass of tissue formed by uncontrolled cell growth?
+F|Hedefe yönelik [antikor] ilacı, [tümör] büyümesini durdurmayı amaçlar.|metastaz|sağkalım
+N|hem ... hem (de) ...|'~일 뿐만 아니라 ...이기도 하다'라는 병렬 강조 구문으로 두 효과나 속성을 동시에 부각합니다.|Correlative structure meaning 'both ... and ...', highlighting two parallel effects or attributes.
+E|grammar|Yeni immünoterapi protokolü, hem hastanın yaşam kalitesini yükseltiyor ＿＿ hastalık nüksünü geciktiriyor.|hem de|veya|fakat|yahut|새로운 면역 항암 프로토콜은 환자의 삶의 질을 높일 뿐만 아니라 질병 재발도 지연시킵니다.|The new immunotherapy protocol both improves the patient's quality of life and delays disease recurrence.
+E|context|Kanserin birincil organdan kan yoluyla başka dokulara sıçramasına ＿＿ adı verilir.|metastaz|antikor|sağkalım|hücresel|암이 원발 장기에서 혈액을 통해 다른 조직으로 퍼지는 것을 전이라고 부릅니다.|The spread of cancer from the primary organ through the blood to other tissues is called metastasis.
+
+@|TYS 6|항생제 내성과 슈퍼박테리아|Antimicrobial Resistance|Antibiyotik Direnci
+w|direnç|디렌치|내성|resistance|명사
+w|patojen|파토젠|병원체|pathogen|명사
+w|reçete|레체테|처방전|prescription|명사
+w|yayılım|야이름|확산|spread|명사
+w|denetimsiz|데네팀시즈|무분별한|unregulated|형용사
+w|etkisiz|에트키시즈|무력한|ineffective|형용사
+L|Gereksiz antibiyotik kullanımı, bakterilerin mevcut ilaçlara karşı kalıcı direnç geliştirmesine zemin hazırlamaktadır.|불필요한 항생제 사용은 박테리아가 기존 약물에 대해 지속적인 내성을 기르도록 토대를 마련합니다.|Unnecessary antibiotic use paves the way for bacteria to develop lasting resistance against existing drugs.
+L|Hayvancılık sektöründeki denetimsiz antibiyotik tüketimi, çoklu ilaca dirençli patojen türlerinin yayılımını hızlandırır.|축산업계의 무분별한 항생제 소비는 다제내성 병원체 종의 확산을 가속화합니다.|Unregulated antibiotic consumption in the livestock sector accelerates the spread of multidrug-resistant pathogen strains.
+L|Hekim reçete yazmadan önce mutlaka kültür testi sonuçlarını değerlendirmeli ve dar spektrumlu seçeneklere yönelmelidir.|의사는 처방전을 작성하기 전에 반드시 배양 검사 결과를 평가하고 협범위 선택지로 방향을 잡아야 합니다.|Before writing a prescription, the physician must evaluate culture test results and opt for narrow-spectrum options.
+L|Tedavi seçenekleri tükendiğinde, sıradan enfeksiyonlar karşısında bile modern tıp etkisiz kalma tehlikesiyle yüzleşir.|치료 선택지가 고갈되면 평범한 감염 앞에서조차 현대 의학이 무력해질 위험에 직면합니다.|When treatment options are exhausted, modern medicine faces the danger of becoming ineffective even against ordinary infections.
+A|Yoğun bakım ünitesinde izole ettiğimiz bu suş neden standart antibiyotiklere yanıt vermiyor?|중환자실에서 분리한 이 균주가 왜 표준 항생제에 반응하지 않나요?|Why is this strain we isolated in the intensive care unit not responding to standard antibiotics?
+B|Maalesef yüksek düzeyde karbapenem direnci taşıyan bir patojen ile karşı karşıyayız.|안타깝게도 높은 수준의 카바페넴 내성을 지닌 병원체와 마주하고 있습니다.|Unfortunately, we are facing a pathogen carrying high-level carbapenem resistance.
+A|Hastane içi yayılımı engellemek için nasıl bir protokol uygulamalıyız?|병원 내 확산을 막기 위해 어떤 프로토콜을 적용해야 할까요?|What protocol should we apply to prevent intra-hospital spread?
+B|Acil izolasyonun yanı sıra tüm servislerde reçete denetimini sıkılaştırmamız şart.|긴급 격리와 더불어 모든 병동에서 처방전 관리를 강화하는 것이 필수적입니다.|Alongside urgent isolation, it is essential that we tighten prescription oversight across all wards.
+Q|세균이나 바이러스가 약물의 공격을 견뎌내는 성질인 '내성'을 뜻하는 터키어 단어는 무엇인가요?|What is the Turkish word for the ability of microbes to withstand drugs?
+F|Hekimler gereksiz [reçete] yazmaktan kaçınarak ilaca [direnç] gelişimini önlemelidir.|patojen|etkisiz
+N|-mAsI şart(tır) / -mAk zorundadır|의무나 필연성을 강하게 표현하는 C1 문어체 술어로, 동명사절 뒤에 `şart`를 붙여 '~하는 것이 필수적이다'를 나타냅니다.|Formal necessity predicate combining a verbal noun with `şart`, meaning 'it is essential that ...'.
+E|grammar|Küresel sağlık krizini önlemek adına antibiyotik kullanım politikalarının köklü biçimde gözden geçirilmesi ＿＿.|şarttır|şarttıysa|şartken|şartmış|글로벌 보건 위기를 막기 위해 항생제 사용 정책을 근본적으로 재검토하는 것이 필수적입니다.|To prevent a global health crisis, it is essential that antibiotic usage policies be fundamentally reviewed.
+E|context|Yıllardır kontrolsüzce kullanılan bazı ilaçlar artık mutasyona uğramış bakteriler üzerinde tamamen ＿＿ kaldı.|etkisiz|denetimsiz|bulaşıcı|reçete|수년간 무분별하게 사용된 일부 약물들은 이제 변이된 박테리아에 대해 완전히 무력해졌습니다.|Some drugs used uncontrollably for years have now become completely ineffective against mutated bacteria.
+
+@|TYS 6|mRNA 백신 플랫폼|mRNA Vaccine Platforms|mRNA Aşıları
+w|antijen|안티젠|항원|antigen|명사
+w|taşıyıcı|타시이즈|전달체|carrier|명사
+w|etkinlik|에트킨리크|효능|efficacy|명사
+w|tetiklemek|테티클레메크|유발하다|to trigger|동사
+w|depolama|데폴라마|보관|storage|명사
+w|uyarlamak|우야를라마크|개량하다|to adapt|동사
+L|Haberci RNA molekülleri, hücrelere zararsız bir viral antijen üretme talimatı vererek bağışıklık yanıtını tetikler.|전령 RNA 분자는 세포에 무해한 바이러스 항원을 생성하도록 지시하여 면역 반응을 유발합니다.|Messenger RNA molecules trigger an immune response by instructing cells to produce a harmless viral antigen.
+L|Lipid nanopartikül tabanlı taşıyıcı sistemler, hassas genetik materyalin kanda parçalanmasını önler.|지질 나노입자 기반 전달체 시스템은 민감한 유전 물질이 혈액 내에서 분해되는 것을 방지합니다.|Lipid nanoparticle-based carrier systems prevent sensitive genetic material from degrading in the blood.
+L|Yeni varyantlar ortaya çıktığında mRNA dizilimi birkaç hafta içinde güncellenerek güncel tehdide uyarlanabilir.|새로운 변이가 출현하면 mRNA 서열을 몇 주 만에 업데이트하여 최신 위협에 맞게 개량할 수 있습니다.|When new variants emerge, the mRNA sequence can be updated within a few weeks and adapted to the current threat.
+L|Ultra düşük sıcaklıklarda depolama zorunluluğu, gelişmekte olan bölgelerde lojistik maliyetleri artırmıştır.|초저온 보관 의무는 개발도상 지역에서 물류 비용을 증가시켰습니다.|The requirement for storage at ultra-low temperatures has increased logistics costs in developing regions.
+A|Yeni formülasyonda antikor üretimini tetikleyen temel mekanizma değişti mi?|새로운 제형에서 항체 생성을 유발하는 기본 메커니즘이 바뀌었나요?|Has the basic mechanism that triggers antibody production changed in the new formulation?
+B|Hayır, mekanizma aynı; ancak geliştirilen yeni taşıyıcı kapsül sayesinde klinik etkinlik yüzde doksanın üzerine çıktı.|아니요, 메커니즘은 같지만 개발된 새로운 전달체 캡슐 덕분에 임상 효능이 90%를 넘어섰습니다.|No, the mechanism is the same; however, thanks to the newly developed carrier capsule, clinical efficacy exceeded ninety percent.
+A|Peki lojistik açıdan büyük sorun yaratan soğuk zincir depolama koşulları hafifletildi mi?|그렇다면 물류 면에서 큰 문제를 일으키던 콜드체인 보관 조건이 완화되었나요?|Have the cold-chain storage conditions, which caused major logistical issues, been eased?
+B|Evet, dondurularak kurutulmuş yeni formül artık standart buzdolabı sıcaklığında altı ay saklanabiliyor.|네, 동결 건조된 새로운 제형은 이제 일반 냉장고 온도에서 6개월간 보관할 수 있습니다.|Yes, the new freeze-dried formula can now be stored at standard refrigerator temperature for six months.
+Q|체내에 들어가 면역 반응을 일으키는 외부 물질을 뜻하는 터키어 단어는 무엇인가요?|What is the Turkish word for a foreign substance that induces an immune response in the body?
+F|Geliştirilen lipit [taşıyıcı], hedef [antijen] kodunu hücre içine ulaştırır.|depolama|etkinlik
+N|-(y)ArAk|'~함으로써'라는 수단·방식을 나타내는 부동사로, 주절의 결과가 어떻게 달성되는지 설명할 때 자주 사용됩니다.|Converb meaning 'by doing', frequently used to explain the means by which the main clause result is achieved.
+E|grammar|Araştırmacılar RNA zincirini kimyasal olarak ＿＿ molekülün vücuttaki kararlılığını artırdı.|modifiye ederek|modifiye edince|modifiye etmeden|modifiye ettikçe|연구자들은 RNA 사슬을 화학적으로 변형함으로써 체내에서 분자의 안정성을 높였습니다.|By chemically modifying the RNA strand, researchers increased the molecule's stability in the body.
+E|context|Platformun modüler yapısı sayesinde aşı tasarımı yeni virüs suşlarına hızla ＿＿.|uyarlanabiliyor|tetikleniyor|depolanıyor|taşınıyor|플랫폼의 모듈식 구조 덕분에 백신 설계는 새로운 바이러스 균주에 신속하게 개량 적용될 수 있습니다.|Thanks to the modular structure of the platform, the vaccine design can be rapidly adapted to new viral strains.
+
+@|TYS 6|줄기세포와 재생 의학|Stem Cells & Regenerative Medicine|Kök Hücre
+w|kök hücre|쿄크 휘즈레|줄기세포|stem cell|명사
+w|doku|도쿠|조직|tissue|명사
+w|farklılaşma|파르클르라슈마|분화|differentiation|명사
+w|yenilenme|예닐렌메|재생|regeneration|명사
+w|nakil|나킬|이식|transplant|명사
+w|reddetmek|레데트메크|거부 반응을 보이다|to reject|동사
+L|Uyarılmış pluripotent kök hücreler, laboratuvar ortamında neredeyse her tür vücut hücresine dönüşebilir.|유도만능줄기세포는 실험실 환경에서 거의 모든 종류의 신체 세포로 변할 수 있습니다.|Induced pluripotent stem cells can transform into almost any type of body cell in a laboratory setting.
+L|Hasar görmüş kalp kası dokusunun işlevsel yenilenme süreci, rejeneratif tıbbın en zorlu hedeflerinden biridir.|손상된 심장 근육 조직의 기능적 재생 과정은 재생 의학의 가장 어려운 목표 중 하나입니다.|The functional regeneration process of damaged heart muscle tissue is one of the most challenging goals of regenerative medicine.
+L|Hastanın kendi hücrelerinden üretilen dokular kullanıldığında, bağışıklık sisteminin organı reddetme olasılığı ortadan kalkar.|환자 자신의 세포로 만든 조직을 사용하면 면역 체계가 장기를 거부할 가능성이 사라집니다.|When tissues produced from the patient's own cells are used, the possibility of the immune system rejecting the organ disappears.
+L|Kontrolsüz hücre farklılaşması tümör oluşumuna yol açabileceği için nakil öncesi sıkı saflaştırma yapılır.|제어되지 않은 세포 분화는 종양 형성을 유발할 수 있으므로 이식 전에 엄격한 정제 작업이 이루어집니다.|Because uncontrolled cell differentiation can lead to tumor formation, strict purification is performed prior to transplant.
+A|Laboratuvarda ürettiğiniz kıkırdak doku iskeleleri canlı modele nakledilmeye hazır mı?|실험실에서 배양한 연골 조직 지지체가 생체 모델에 이식할 준비가 되었나요?|Are the cartilage tissue scaffolds you produced in the laboratory ready to be transplanted into a live model?
+B|Evet, ancak kök hücre kaynaklı bu yapıda tam farklılaşma sağlandığından emin olmak için son testleri yapıyoruz.|네, 하지만 줄기세포에서 유래한 이 구조물에서 완전한 분화가 이루어졌는지 확인하기 위해 최종 검사를 진행 중입니다.|Yes, however we are running final tests to ensure complete differentiation has been achieved in this stem-cell-derived structure.
+A|Bağışıklık sisteminin yeni dokuyu reddetmemesi için ek bir ilaç tedavisi gerekecek mi?|면역 체계가 새 조직을 거부하지 않도록 추가적인 약물 치료가 필요할까요?|Will additional medication be needed so the immune system does not reject the new tissue?
+B|Hücreler doğrudan alıcıdan alındığı için nakil sonrasında bağışıklık baskılayıcı ilaç kullanmaya gerek kalmayacak.|세포를 수혜자로부터 직접 채취했기 때문에 이식 후 면역 억제제를 사용할 필요가 없을 것입니다.|Because the cells were taken directly from the recipient, there will be no need to use immunosuppressant drugs after the transplant.
+Q|다양한 신체 세포로 자라날 수 있는 미분화 세포인 '줄기세포'를 뜻하는 터키어 표현은 무엇인가요?|What is the Turkish term for an undifferentiated cell capable of developing into various specialized cell types?
+F|Sağlıklı [doku] elde etmek için [kök hücre] kültürlerinde hassas büyüme faktörleri kullanılır.|nakil|yenilenme
+N|-mAyA gerek kalmamak|동명사 여격형(`-mAyA`)과 `gerek kalmamak`이 결합해 '더 이상 ~할 필요가 없어지다'라는 상태 변화를 표현합니다.|Combines dative verbal noun `-mAyA` with `gerek kalmamak` to mean 'there is no longer a need to ...'.
+E|grammar|Otolog hücreler kullanıldığında, hastanın ömür boyu ağır ilaçlar kullanmasına ＿＿.|gerek kalmaz|gerekmezdi|kalmadan|gerekecektir|자가 세포를 사용할 경우 환자가 평생 독한 약물을 복용할 필요가 없어집니다.|When autologous cells are used, there is no longer a need for the patient to take heavy medications for life.
+E|context|Kertenkelelerdeki uzuv ＿＿ mekanizmasını incelemek, insanlarda doku onarımı çalışmalarına ışık tutmaktadır.|yenilenme|nakil|farklılaşma|reddetme|도마뱀의 사지 재생 메커니즘을 연구하는 것은 인간 조직 복구 연구에 빛을 비추고 있습니다.|Studying limb regeneration mechanisms in lizards sheds light on tissue repair research in humans.
+
+@|TYS 6|사전 동의와 피험자 보호|Informed Consent & Subject Protection|Bilgilendirilmiş Onam
+w|onam|오남|사전 동의|informed consent|명사
+w|özerklik|외제르클리크|자율성|autonomy|명사
+w|kırılgan|크를간|취약한|vulnerable|형용사
+w|açıklamak|아츠클라마크|고지하다|to disclose|동사
+w|zorlama|조를라마|강압|coercion|명사
+w|mahremiyet|마흐레미예트|사생활 보호|privacy|명사
+L|Tıbbi araştırmalarda bireyin özgür iradesine dayalı yazılı onam alınması, temel biyoetik ilkelerin başında gelir.|의학 연구에서 개인의 자유 의지에 기반한 서면 사전 동의를 받는 것은 기본 생명윤리 원칙의 최우선입니다.|Obtaining written informed consent based on the individual's free will ranks foremost among fundamental bioethical principles.
+L|Araştırmacılar, çalışmaya katılmanın olası tüm risklerini katılımcılara anlaşılır bir dille açıklamakla yükümlüdür.|연구자들은 연구 참여의 모든 잠재적 위험을 참가자들에게 이해하기 쉬운 언어로 고지할 의무가 있습니다.|Researchers are obligated to disclose all potential risks of participating in the study to participants in understandable language.
+L|Çocuklar veya zihinsel engelliler gibi kırılgan gruplar, her türlü maddi ya da psikolojik zorlama ihtimaline karşı korunmalıdır.|어린이나 정신 장애인과 같은 취약 계층은 모든 물질적 또는 심리적 강압 가능성으로부터 보호받아야 합니다.|Vulnerable groups such as children or people with cognitive disabilities must be protected against any possibility of financial or psychological coercion.
+L|Hasta özerkliği ve veri mahremiyeti gözetilmeden yürütülen hiçbir bilimsel çalışma meşru kabul edilemez.|환자 자율성과 데이터 사생활 보호를 존중하지 않고 수행된 어떠한 과학 연구도 정당하다고 인정될 수 없습니다.|No scientific study conducted without respecting patient autonomy and data privacy can be considered legitimate.
+A|Etik kurul başvurunuzda kırılgan grupların katılımına dair özel bir güvence sundunuz mu?|윤리위원회 신청서에 취약 계층의 참여에 관한 특별한 안전장치를 제시하셨나요?|Did you provide a special safeguard regarding the participation of vulnerable groups in your ethics board application?
+B|Elbette; ayrıca katılımcıların diledikleri anda gerekçe göstermeden çekilebileceğini onam formunda vurguladık.|물론입니다. 또한 참가자들이 원할 때 언제든 사유를 밝히지 않고 철회할 수 있음을 사전 동의서에서 강조했습니다.|Of course; furthermore, we emphasized in the consent form that participants may withdraw at any time without giving a reason.
+A|Peki hastalara sunulan maddi telafinin dolaylı bir zorlama yaratma riski var mı?|그렇다면 환자들에게 제공되는 금전적 보상이 간접적인 강압을 초래할 위험은 없나요?|Well, is there a risk that the financial compensation offered to patients creates indirect coercion?
+B|Ödemeleri yalnızca ulaşım masraflarıyla sınırlı tuttuk ve kişisel verilerin mahremiyetini şifreleme ile sağladık.|지급액을 교통비로만 제한했고 개인정보의 사생활 보호는 암호화를 통해 확보했습니다.|We kept payments limited solely to travel expenses and ensured the privacy of personal data through encryption.
+Q|환자나 피험자가 연구 내용을 충분히 이해한 뒤 자발적으로 내리는 '사전 동의'를 뜻하는 터키어 단어는 무엇인가요?|What is the Turkish legal and bioethical term for informed consent?
+F|Hekim tüm riskleri [açıklamak] zorunda olduğu gibi hastanın [özerklik] hakkına da saygı duymalıdır.|onam|mahremiyet
+N|-mAklA yükümlü olmak|동명사 조격형(`-mAklA`)과 `yükümlü olmak`이 결합해 법적·윤리적 의무('~할 의무가 있다')를 표현합니다.|Combines instrumental verbal noun `-mAklA` with `yükümlü olmak` to express legal or ethical obligation ('to be obligated to').
+E|grammar|Klinik veri tabanını yöneten kurumlar, katılımcı kimliklerini gizli tut＿＿ yükümlüdür.|makla|masıyla|dığından|mak üzere|임상 데이터베이스를 운영하는 기관들은 참가자 신원을 비공개로 유지할 의무가 있습니다.|Institutions managing clinical databases are obligated to keep participant identities confidential.
+E|context|Ekonomik açıdan dezavantajlı bireylere yüksek ücret teklif edilmesi, gönüllülük ilkesini zedeleyen bir ＿＿ biçimi sayılabilir.|zorlama|onam|mahremiyet|özerklik|경제적으로 취약한 개인에게 고액의 보수를 제안하는 것은 자발성 원칙을 훼손하는 일종의 강압 형태로 간주될 수 있습니다.|Offering high fees to economically disadvantaged individuals can be considered a form of coercion that undermines the principle of voluntariness.
+
+@|TYS 6|배아 유전자 편집의 윤리|Ethics of Embryo Gene Editing|Embriyo Etiği
+w|embriyo|엠브리요|배아|embryo|명사
+w|müdahale|뮈다할레|개입|intervention|명사
+w|sınır|스느르|한계선|boundary|명사
+w|tartışmalı|타르트슈말르|논란의 여지가 있는|controversial|형용사
+w|nesil|네실|세대|generation|명사
+w|yasaklamak|야사클라마크|금지하다|to prohibit|동사
+L|Üreme hücrelerinde veya erken dönem embriyo üzerinde yapılan genetik değişiklikler sonraki her nesil tarafından devralınır.|생식 세포나 초기 배아에 가해진 유전적 변형은 이후의 모든 세대에 의해 대물림됩니다.|Genetic modifications made to germ cells or an early-stage embryo are inherited by every subsequent generation.
+L|Tedavi amacı taşımayan genetik geliştirme müdahaleleri, küresel bilim camiasında son derece tartışmalı bir konudur.|치료 목적을 지니지 않은 유전적 향상 개입은 글로벌 과학계에서 극도로 논란의 여지가 있는 주제입니다.|Genetic enhancement interventions that carry no therapeutic purpose are an extremely controversial topic in the global scientific community.
+L|Birçok ülke, insan klonlamasını ve kalıtsal genetik müdahaleyi yasal düzenlemelerle kesin biçimde yasaklamaktadır.|많은 국가들이 법적 규제를 통해 인간 복제와 유전성 유전자 개입을 명백히 금지하고 있습니다.|Many countries strictly prohibit human cloning and heritable genetic intervention through legal regulations.
+L|Biyoetik kurulları, bilimsel özgürlük ile insan onurunun korunması arasındaki ahlaki sınır çizgisini belirlemeye çalışır.|생명윤리위원회들은 과학적 자유와 인간 존엄성 보호 사이의 도덕적 한계선을 설정하고자 노력합니다.|Bioethics boards strive to define the moral boundary between scientific freedom and the protection of human dignity.
+A|Sizce tedavi amaçlı embriyo düzenlemesine gelecekte izin verilebilir mi?|선생님 보시기에 치료 목적의 배아 편집이 미래에 허용될 수 있을까요?|Do you think therapeutic embryo editing could be permitted in the future?
+B|Ağır genetik hastalıkları önlemek için bile olsa, geri döndürülemez bir müdahale söz konusu olduğu için temkinliyim.|심각한 유전 질환을 예방하기 위해서라 하더라도 되돌릴 수 없는 개입이 수반되므로 저는 신중한 입장입니다.|Even for preventing severe genetic diseases, I am cautious because an irreversible intervention is involved.
+A|Zaten uluslararası anlaşmaların çoğu klinik amaçlı üreme hattı değişikliğini yasaklamıyor mu?|어차피 국제 협약의 대부분이 임상 목적의 생식계열 변형을 금지하고 있지 않나요?|Don't most international treaties already prohibit clinical germline modification anyway?
+B|Evet, çünkü bilimsel sınır aşıldığında ortaya çıkacak toplumsal eşitsizlikler öngörülemez boyutlara ulaşabilir.|네, 과학적 한계선이 무너지면 발생할 사회적 불평등이 예측 불가능한 규모에 이를 수 있기 때문입니다.|Yes, because once the scientific boundary is crossed, the resulting social inequalities could reach unpredictable proportions.
+Q|수정 후 초기 발달 단계에 있는 생명체인 '배아'를 뜻하는 터키어 단어는 무엇인가요?|What is the Turkish word for an organism in its early stages of development after fertilization?
+F|İnsan [embriyo] genetiğine yönelik kalıcı [müdahale] girişimleri pek çok ülkede yasaktır.|nesil|sınır
+N|... söz konusu olmak|'~이 문제되다 / ~가 관련되다'라는 의미로, 논점의 핵심 조건이나 제약을 지적할 때 쓰는 격식 표현입니다.|Formal expression meaning 'to be in question / at issue', used to highlight a key condition or constraint.
+E|grammar|Doğmamış kuşakların genetik mirası söz konusu ＿＿ ortak küresel bir uzlaşı sağlanmadan adım atılamaz.|olduğunda|olmasa da|olurken|olduğunu|태어나지 않은 세대의 유전적 유산이 문제될 때는 공동의 글로벌 합의 없이 발걸음을 내디딜 수 없습니다.|When the genetic heritage of unborn generations is at issue, no step can be taken without reaching a shared global consensus.
+E|context|Bilim insanları arasında genetik "tasarım bebek" kavramı etik açıdan oldukça ＿＿ bir başlık olmayı sürdürüyor.|tartışmalı|yasak|kalıtsal|kırılgan|과학자들 사이에서 유전적 '맞춤형 아기' 개념은 윤리적으로 상당히 논란의 여지가 있는 주제로 남아 있습니다.|Among scientists, the concept of genetically "designer babies" continues to be a highly controversial topic ethically.
+
+@|TYS 6|의료 인공지능과 책임 소재|Medical AI & Liability|Tıpta Yapay Zeka
+w|sorumluluk|소룸룰루크|법적 책임|liability|명사
+w|tanı|타느|진단|diagnosis|명사
+w|önyargı|외냐르그|편향성|bias|명사
+w|şeffaflık|셰파플르크|투명성|transparency|명사
+w|hata|하타|오진|error|명사
+w|denetim|데네팀|감독|oversight|명사
+L|Yapay zeka destekli radyoloji yazılımları, erken evre tümörlerin tespitinde tanı doğruluğunu kayda değer biçimde artırmaktadır.|인공지능 기반 영상의학 소프트웨어는 초기 단계 종양 탐지에서 진단 정확도를 눈에 띄게 높이고 있습니다.|AI-assisted radiology software markedly increases diagnosis accuracy in detecting early-stage tumors.
+L|Algoritma yanlış bir öneride bulunduğunda hukuki sorumluluk hekime mi yoksa yazılım geliştiricisine mi ait olacaktır?|알고리즘이 잘못된 제안을 했을 때 법적 책임은 의사에게 있을까요, 아니면 소프트웨어 개발자에게 있을까요?|When an algorithm makes an incorrect recommendation, will legal liability belong to the physician or the software developer?
+L|Eğitim veri setlerindeki temsil eksikliği, azınlık gruplar için ciddi tanısal önyargı ve eşitsizlik doğurabilir.|학습 데이터셋의 대표성 부족은 소수 집단에게 심각한 진단적 편향성과 불평등을 초래할 수 있습니다.|Lack of representation in training datasets can generate serious diagnostic bias and inequality for minority groups.
+L|Kara kutu modellerinin klinik kararlarda kullanılabilmesi için açıklanabilirlik ve algoritmik şeffaflık sağlanmalıdır.|블랙박스 모델이 임상 결정에 사용되려면 설명 가능성과 알고리즘 투명성이 확보되어야 합니다.|For black-box models to be used in clinical decisions, explainability and algorithmic transparency must be ensured.
+A|Hastanemizdeki yeni karar destek sistemi hekimlerin yerini almayı mı hedefliyor?|우리 병원의 새로운 의사결정 지원 시스템은 의사를 대체하는 것을 목표로 하나요?|Does the new decision-support system at our hospital aim to replace physicians?
+B|Kesinlikle hayır; sistem yalnızca olası bir tanı hatasını önlemeye yardımcı bir araç olarak tasarlandı.|절대 아닙니다. 이 시스템은 오직 발생할 수 있는 오진을 방지하도록 돕는 도구로 설계되었습니다.|Definitely not; the system was designed solely as a tool to help prevent a potential diagnostic error.
+A|Peki modelin hangi gerekçeyle o sonuca ulaştığını hekimler görebiliyor mu?|그렇다면 의사들이 모델이 어떤 근거로 그 결론에 도달했는지 볼 수 있나요?|So can physicians see on what grounds the model reached that conclusion?
+B|Evet, yasal denetim gereği sistem karar gerekçelerini görselleştirerek tam şeffaflık sunuyor.|네, 법적 감독 규정에 따라 시스템이 결정 근거를 시각화하여 완전한 투명성을 제공합니다.|Yes, pursuant to legal oversight requirements, the system visualizes its decision rationale, offering full transparency.
+Q|사고나 과실이 발생했을 때 누가 법적·윤리적 의무를 져야 하는지를 뜻하는 '법적 책임'의 터키어 단어는 무엇인가요?|What is the Turkish word for legal or moral responsibility when an error occurs?
+F|Algoritmik [şeffaflık] olmadan klinik [hata] durumunda adil bir karar verilemez.|tanı|önyargı
+N|-mI ... yoksa ... mI|두 가지 대안 중 하나를 엄밀하게 대비하여 묻는 양자택일 의문문 구조로, 공식 토론에서 쟁점을 명확히 합니다.|Disjunctive question structure contrasting two alternatives strictly, clarifying points of debate.
+E|grammar|Tıbbi ihmal davalarında belirleyici olan, teknolojik bir kusurun ＿＿ yoksa hekimin ihmalinin mi söz konusu olduğudur.|mu|mü|mı|mi|의료 과실 소송에서 결정적인 것은 기술적 결함인지 아니면 의사의 과실이 문제되는지 여부입니다.|What is decisive in medical malpractice cases is whether a technological defect or physician negligence is at issue.
+E|context|Yalnızca belirli bir demografik gruptan toplanan verilerle eğitilen modellerde sistematik ＿＿ riski yüksektir.|önyargı|tanı|sorumluluk|denetim|특정 인구 집단에서만 수집된 데이터로 학습된 모델에서는 체계적 편향성의 위험이 높습니다.|Models trained solely on data collected from a specific demographic group carry a high risk of systematic bias.
+
+@|TYS 6|장기 이식과 공정한 배분|Organ Transplantation & Allocation|Organ Nakli Etiği
+w|bağış|바으슈|기증|donation|명사
+w|öncelik|온젤리크|우선순위|priority|명사
+w|bekleme listesi|베클레메 리스테시|대기자 명단|waiting list|명사
+w|dağıtım|다으틈|배분|allocation|명사
+w|ticaret|티자레트|매매|trafficking|명사
+w|hakkaniyet|하카니예트|형평성|equity|명사
+L|Gönüllü organ bağış oranlarının artırılması, kritik hastaların yaşam şansını doğrudan yükselten en insani yoldur.|자발적 장기 기증 비율을 높이는 것은 위중한 환자들의 생존 가능성을 직접 높이는 가장 인도적인 방법입니다.|Increasing voluntary organ donation rates is the most humane way to directly raise critically ill patients' chances of survival.
+L|Ulusal nakil merkezleri, sınırlı sayıdaki organın dağıtım sürecini tıbbi aciliyet ve doku uyumu ölçütlerine göre yönetir.|국가 이식 센터들은 제한된 장기의 배분 과정을 의학적 시급성과 조직 적합성 기준에 따라 관리합니다.|National transplant centers manage the allocation process of limited organs according to criteria of medical urgency and tissue compatibility.
+L|Uluslararası hukuk, yoksul bireylerin sömürülmesine yol açan her türlü yasa dışı organ ticareti faaliyetini suç sayar.|국제법은 빈곤층의 착취를 초래하는 모든 종류의 불법 장기 매매 행위를 범죄로 규정합니다.|International law criminalizes all forms of illegal organ trafficking that lead to the exploitation of impoverished individuals.
+L|Bekleme listesi sıralamalarının yalnızca şeffaf ve bilimsel kriterlere dayanması, toplumsal güvenin ve hakkaniyet ilkesinin temelidir.|대기자 명단 순위가 오직 투명하고 과학적인 기준에 근거하는 것이 사회적 신뢰와 형평성 원칙의 토대입니다.|Basing waiting list rankings strictly on transparent and scientific criteria is the foundation of public trust and the principle of equity.
+A|Böbrek nakli bekleyen iki hasta aynı doku uyumuna sahipse öncelik nasıl belirleniyor?|신장 이식을 기다리는 두 환자가 동일한 조직 적합성을 보일 경우 우선순위는 어떻게 결정되나요?|If two patients waiting for a kidney transplant have the same tissue match, how is priority determined?
+B|Bu durumda bekleme listesi süresi, hastanın yaşı ve genel klinik aciliyeti puanlamaya dahil ediliyor.|이 경우 대기자 명단 등록 기간, 환자의 연령 및 전반적인 임상적 시급성이 점수에 반영됩니다.|In that case, duration on the waiting list, the patient's age, and overall clinical urgency are factored into the scoring.
+A|Sosyoekonomik statünün dağıtım kararları üzerinde herhangi bir etkisi olmaması nasıl garanti ediliyor?|사회경제적 지위가 배분 결정에 어떠한 영향도 미치지 않도록 어떻게 보장하나요?|How is it guaranteed that socioeconomic status has no influence on allocation decisions?
+B|Tüm eşleştirmeler kimlik bilgilerinin gizlendiği merkezi bir sistem üzerinden yapılıyor; böylece tam hakkaniyet sağlanıyor.|모든 매칭은 신원 정보가 비공개 처리된 중앙 시스템을 통해 이루어져 완전한 형평성이 확보됩니다.|All matching is conducted through a central system where identity details are concealed, thus ensuring full equity.
+Q|대가 없이 자신의 신체 조직이나 장기를 타인에게 내어주는 '기증'을 뜻하는 터키어 단어는 무엇인가요?|What is the Turkish word for giving an organ or blood voluntarily without payment?
+F|Şeffaf [dağıtım] kuralları sayesinde [bekleme listesi] içindeki hastalara adil davranılır.|ticaret|bağış
+N|... -A göre|'~에 따라, ~에 근거하여'라는 기준·판단 근거를 나타내는 후치사 구문으로 명사의 여격형 뒤에 결합합니다.|Postpositional phrase meaning 'according to / based on', attaching to the dative case of a noun.
+E|grammar|Etik kurallara ＿＿ organ nakli hiçbir koşulda maddi çıkar karşılığında gerçekleştirilemez.|göre|karşı|rağmen|ait|윤리 규정에 따르면 장기 이식은 어떠한 조건에서도 금전적 이익을 대가로 이루어질 수 없습니다.|According to ethical rules, organ transplantation can under no circumstances be performed in exchange for financial gain.
+E|context|Yasa dışı organ ＿＿ ile mücadele etmek için sınır ötesi adli işbirliği mekanizmaları güçlendirilmelidir.|ticaretinin|bağışının|dağıtımının|önceliğinin|불법 장기 매매와 맞서 싸우기 위해 국경 간 사법 공조 메커니즘이 강화되어야 합니다.|To combat illegal organ trafficking, cross-border judicial cooperation mechanisms must be strengthened.
+
+@|TYS 6|연명 의료와 완화 치료|End-of-Life & Palliative Care|Palyatif Bakım
+w|palyatif|팔야티프|완화의|palliative|형용사
+w|onur|오누르|존엄성|dignity|명사
+w|vasiyet|바시예트|사전 의향서|advance directive|명사
+w|acı|아즈|고통|suffering|명사
+w|sonlandırmak|손란드르마크|중단하다|to withdraw|동사
+w|karar|카라르|결정|decision|명사
+L|Modern palyatif bakım üniteleri, iyileşme şansı kalmayan hastaların fiziksel ağrısını ve ruhsal sıkıntısını hafifletmeyi amaçlar.|현대 완화 치료 병동은 회복 가능성이 없는 환자들의 신체적 통증과 정신적 고통을 덜어주는 것을 목표로 합니다.|Modern palliative care units aim to alleviate the physical pain and emotional distress of patients with no chance of recovery.
+L|Hastanın bilinci açıkken hazırladığı tıbbi vasiyet, yaşam sonu müdahalelerde hekimlere yol gösterici olur.|환자가 의식이 명료할 때 작성한 사전 의료 의향서는 임종기 처치에서 의사들에게 지침이 됩니다.|A medical advance directive prepared while the patient is conscious guides physicians in end-of-life interventions.
+L|Tıbbi fayda sağlamayan mekanik yaşam desteğini sonlandırmak, pek çok hukuk sisteminde sıkı koşullara bağlanmıştır.|의학적 이득을 주지 않는 기계적 연명 장치를 중단하는 것은 많은 법체계에서 엄격한 조건에 묶여 있습니다.|Withdrawing mechanical life support that provides no medical benefit is subject to strict conditions in many legal systems.
+L|Yaşamın son evresinde hastanın acı çekmesini önlemek, insan onuruna saygının vazgeçilmez bir gereğidir.|생의 마지막 단계에서 환자가 고통받는 것을 막는 것은 인간 존엄성에 대한 존중의 필수적인 요건입니다.|Preventing the patient from suffering in the final stage of life is an indispensable requirement of respect for human dignity.
+A|Bilinci kapalı bir hastada yapay solunum cihazını sonlandırmak için hukuki süreç nasıl işliyor?|의식이 없는 환자에서 인공호흡기를 중단하기 위한 법적 절차는 어떻게 진행되나요?|How does the legal process work for withdrawing a ventilator in an unconscious patient?
+B|Öncelikle hastanın önceden bıraktığı bir tıbbi vasiyet olup olmadığı inceleniyor ve yakınlarıyla görüşülüyor.|우선 환자가 사전에 남긴 의료 의향서가 있는지 검토하고 가족들과 상의합니다.|First, we check whether there is a medical advance directive left beforehand by the patient and consult with their relatives.
+A|Bu hassas karar alınırken hekim kurulu hangi temel ilkeyi gözetiyor?|이 민감한 결정을 내릴 때 의료진 위원회는 어떤 기본 원칙을 우선시하나요?|What fundamental principle does the medical board uphold when making this sensitive decision?
+B|Gereksiz müdahalelerle hastaya ek acı çektirmemek ve yaşamının son anlarını insan onuruyla geçirmesini sağlamak esastır.|불필요한 처치로 환자에게 추가적인 고통을 주지 않고 생의 마지막 순간을 인간의 존엄성을 지키며 보내도록 하는 것이 기본입니다.|It is essential not to cause the patient additional suffering through futile interventions and to ensure they spend their final moments with human dignity.
+Q|환자의 완치보다는 통증 경감과 삶의 질 향상에 초점을 맞추는 '완화의'를 뜻하는 터키어 형용사는 무엇인가요?|What is the Turkish adjective describing medical care focused on relieving symptoms rather than curing?
+F|Ağır hastalar için [palyatif] destek, [acı] düzeyini azaltarak yaşam kalitesini korur.|vasiyet|karar
+N|-mAk yerine|'~하는 대신에'라는 대안 비교 표현으로, 두 가지 행동이나 접근 방식 사이의 윤리적·실용적 선택을 대비합니다.|Comparative expression meaning 'instead of doing', contrasting two actions or approaches.
+E|grammar|Yararı kanıtlanmamış agresif tedavileri sürdürmek ＿＿ hastanın konforunu önceleyen yaklaşımlar benimsenmektedir.|yerine|dolayı|uğruna|sayesinde|효과가 입증되지 않은 공격적 치료를 지속하는 대신 환자의 안락함을 우선시하는 접근법이 채택되고 있습니다.|Instead of continuing aggressive treatments with unproven benefit, approaches prioritizing patient comfort are being adopted.
+E|context|Hastalar henüz karar verme ehliyetine sahipken hangi tıbbi müdahaleleri istemediklerini belirten bir ＿＿ düzenleyebilirler.|vasiyet|onur|karar|palyatif|환자들은 아직 의사결정 능력이 있을 때 어떤 의료 처치를 원하지 않는지 명시한 사전 의향서를 작성할 수 있습니다.|While patients still have decision-making capacity, they can draw up an advance directive specifying which medical interventions they do not want.
+
+@|TYS 6|동물 실험 대체와 생명 윤리|Alternatives to Animal Testing|Hayvan Deneyleri
+w|alternatif|알테르나티프|대체 수단|alternative|명사
+w|deney|데네이|실험|experiment|명사
+w|refah|레파흐|복지|welfare|명사
+w|simülasyon|시뮬라스욘|모의 실험|simulation|명사
+w|azaltmak|아잘트마크|감축하다|to reduce|동사
+w|zorunlu|조룬루|의무적인|mandatory|형용사
+L|Bilimsel araştırmalarda 3R ilkesi, canlı hayvan kullanılan deney sayısını mümkün olan en alt düzeye indirmeyi hedefler.|과학 연구에서 3R 원칙은 살아있는 동물을 사용하는 실험 횟수를 가능한 최저 수준으로 낮추는 것을 목표로 합니다.|In scientific research, the 3R principle aims to bring the number of experiments using live animals down to the lowest possible level.
+L|Çip üstü organ modelleri ve bilgisayar tabanlı simülasyon teknikleri, toksisite testlerinde güçlü birer alternatif haline gelmiştir.|장기 칩 모델과 컴퓨터 기반 모의 실험 기술은 독성 검사에서 강력한 대체 수단으로 자리 잡았습니다.|Organ-on-a-chip models and computer-based simulation techniques have become powerful alternatives in toxicity testing.
+L|Kozmetik ürünlerde hayvan testlerinin pek çok ülkede yasaklanması, hayvan refahı standartlarını küresel ölçekte yükseltmiştir.|많은 국가에서 화장품 동물 실험이 금지되면서 동물 복지 기준이 전 세계적으로 향상되었습니다.|The ban on animal testing for cosmetic products in many countries has raised animal welfare standards on a global scale.
+L|Alternatif yöntemler mevcut olduğunda canlı modellerin kullanımını azaltmak artık etik kurulların zorunlu kıldığı bir şarttır.|대체 방법이 존재할 때 생체 모델 사용을 감축하는 것은 이제 윤리위원회가 의무화하는 조건입니다.|Reducing the use of live models when alternative methods exist is now a mandatory requirement imposed by ethics boards.
+A|Yeni ilaç adayının karaciğer toksisitesini ölçmek için hayvan deneyi planlıyor musunuz?|신약 후보 물질의 간 독성을 측정하기 위해 동물 실험을 계획하고 계신가요?|Are you planning an animal experiment to measure the liver toxicity of the new drug candidate?
+B|İlk aşamada tamamen in-silico simülasyon ve insan hücre kültürleriyle ilerleyeceğiz.|초기 단계에서는 전적으로 컴퓨터 모의 실험과 인간 세포 배양으로 진행할 것입니다.|In the initial phase, we will proceed entirely with in-silico simulation and human cell cultures.
+A|Bu yöntemler yasal onay süreçlerinde geleneksel testlerin yerine geçebiliyor mu?|이러한 방법들이 법적 승인 절차에서 기존 검사를 대체할 수 있나요?|Can these methods replace traditional tests in regulatory approval processes?
+B|Henüz tüm alanlarda değil; ancak hayvan kullanımını yüzde yetmiş oranında azaltmak bile büyük bir etik kazanım.|아직 모든 분야는 아니지만, 동물 사용을 70% 비율로 감축하는 것만으로도 큰 윤리적 성과입니다.|Not yet in all areas; however, even reducing animal use by seventy percent is a major ethical achievement.
+Q|기존의 방식 대신 사용할 수 있는 다른 방법인 '대체 수단'을 뜻하는 터키어 단어는 무엇인가요?|What is the Turkish word for a method that can be used instead of a traditional one?
+F|Gelişmiş bilgisayar [simülasyon] yazılımları, canlı [deney] sayısını önemli ölçüde düşürür.|refah|alternatif
+N|-mAk zorunlu kılmak / zorunlu hale gelmek|법적·제도적 강제성을 나타낼 때 `zorunlu`를 활용해 '의무적이 되다 / 의무화하다'라는 문어체 표현을 만듭니다.|Uses `zorunlu` (mandatory) to form formal expressions of institutional or legal obligation.
+E|grammar|Yeni yönetmelik, validasyonu tamamlanmış alternatif yöntemlerin öncelikli olarak kullanılmasını zorunlu ＿＿.|kılmaktadır|kılsın|kılmadan|kıldıkça|새 규정은 검증이 완료된 대체 방법들을 우선적으로 사용하는 것을 의무화하고 있습니다.|The new regulation makes the prioritized use of validated alternative methods mandatory.
+E|context|Laboratuvar koşullarının iyileştirilmesi ve ağrı kontrolü, bilimsel süreçlerde hayvan ＿＿ düzeyini korumanın temelidir.|refahını|deneyini|simülasyonunu|alternatifini|실험실 환경 개선과 통증 관리는 과학적 과정에서 동물 복지 수준을 지키는 기본입니다.|Improving laboratory conditions and pain control are fundamental to protecting animal welfare levels in scientific processes.
+
+@|TYS 6|바이오뱅크와 유전 정보 보호|Biobanking & Genomic Privacy|Biyobanka Etiği
+w|biyobanka|비요방카|인체자원은행|biobank|명사
+w|numune|누무네|생체 시료|specimen|명사
+w|anonim|아노님|익명의|anonymous|형용사
+w|rıza|르자|동의|consent|명사
+w|paylaşım|파일라쉼|공유|sharing|명사
+w|ihlal|이흘랄|침해|breach|명사
+L|Ulusal biyobanka ağları, nadir hastalıkların genetik kökenlerini çözmek için yüz binlerce biyolojik örneği muhafaza eder.|국가 인체자원은행 네트워크는 희귀 질환의 유전적 기원을 규명하기 위해 수십만 개의 생물학적 표본을 보관합니다.|National biobank networks preserve hundreds of thousands of biological samples to unravel the genetic origins of rare diseases.
+L|Araştırma merkezlerine gönderilen her kan veya doku numune barkodu, bağışçının kimliğini gizleyecek şekilde kodlanır.|연구 센터로 보내지는 모든 혈액이나 조직 시료 바코드는 기증자의 신원을 숨기도록 암호화됩니다.|Every blood or tissue specimen barcode sent to research centers is coded to conceal the donor's identity.
+L|Verilerin tamamen anonim hale getirilmesi bile, nadir genetik profillerin yeniden tanımlanması riskini sıfıra indirmez.|데이터를 완전히 익명화하더라도 희귀 유전적 프로필이 재식별될 위험을 영(0)으로 낮추지는 못합니다.|Even rendering data completely anonymous does not reduce the risk of re-identifying rare genetic profiles to zero.
+L|Geniş kapsamlı rıza modelleri, gelecekte ortaya çıkabilecek yeni bilimsel projelerde numunelerin yeniden kullanılmasına izin verir.|포괄적 동의 모델은 향후 등장할 수 있는 새로운 과학 프로젝트에서 시료가 재사용되는 것을 허용합니다.|Broad consent models permit specimens to be reused in new scientific projects that may arise in the future.
+A|Biyobankadaki genetik verilerin uluslararası konsorsiyumlarla paylaşım kuralları nasıl düzenleniyor?|인체자원은행의 유전 데이터를 국제 컨소시엄과 공유하는 규칙은 어떻게 규정되어 있나요?|How are the rules for sharing genetic data in the biobank with international consortia regulated?
+B|Her türlü veri paylaşım talebi, bağımsız erişim komitesi tarafından bilimsel değer ve gizlilik açısından inceleniyor.|모든 데이터 공유 요청은 독립 접근 위원회에 의해 과학적 가치와 기밀성 측면에서 심사됩니다.|Every data sharing request is reviewed by an independent access committee in terms of scientific merit and confidentiality.
+A|Herhangi bir güvenlik ihlal durumunda bağışçılara bildirim yapılıyor mu?|어떠한 보안 침해 상황에서도 기증자들에게 통지가 이루어지나요?|Are donors notified in the event of any security breach?
+B|Elbette; ayrıca katılımcılar verdikleri rızayı diledikleri zaman geri çekerek örneklerinin imhasını isteyebilirler.|물론입니다. 또한 참가자들은 자신이 내린 동의를 언제든 철회하여 시료의 폐기를 요청할 수 있습니다.|Of course; moreover, participants can withdraw their consent at any time and request the destruction of their samples.
+Q|의학 연구를 위해 혈액·조직 등 인체 유래물과 임상 정보를 체계적으로 수집·보관하는 시설인 '인체자원은행'의 터키어 단어는 무엇인가요?|What is the Turkish word for a repository that stores biological samples for medical research?
+F|Araştırmacılar [biyobanka] arşivinden aldıkları [numune] üzerinde dizileme yaptı.|ihlal|rıza
+N|-sA bile / -mAsI bile|'비록 ~할지라도'라는 극단적 양보 표현으로, 최선의 조치를 취해도 남는 한계를 지적할 때 씁니다.|Concessive expression meaning 'even if / even doing', pointing out residual limits despite best efforts.
+E|grammar|Genetik veriler en gelişmiş yöntemlerle şifrelen＿＿ siber saldırı riski tamamen ortadan kalkmaz.|se bile|diği için|dikçe|meden önce|유전 데이터가 최첨단 방식으로 암호화된다 할지라도 사이버 공격 위험이 완전히 사라지지는 않습니다.|Even if genetic data are encrypted with the most advanced methods, the risk of cyberattack does not disappear completely.
+E|context|Kişisel sağlık bilgilerinin izinsiz üçüncü taraflara sızdırılması ağır bir veri mahremiyeti ＿＿ olarak değerlendirilir.|ihlali|paylaşımı|rızası|numunesi|개인 건강 정보가 허가 없이 제3자에게 유출되는 것은 중대한 데이터 사생활 침해로 간주됩니다.|Leaking personal health information to unauthorized third parties is regarded as a severe breach of data privacy.
+
+@|TYS 6|그린 수소 생산과 탈탄소화|Green Hydrogen & Decarbonization|Yeşil Hidrojen
+w|elektroliz|엘렉트롤리즈|전기분해|electrolysis|명사
+w|karbonsuzlaşma|카르본수즐라슈마|탈탄소화|decarbonization|명사
+w|yenilenebilir|예닐레네빌리르|재생 가능한|renewable|형용사
+w|yakıt|야크트|연료|fuel|명사
+w|emisyon|에미스욘|배출량|emission|명사
+w|dönüşüm|되뉘슘|전환|transition|명사
+L|Yeşil hidrojen, su moleküllerinin yalnızca temiz elektrik enerjisi kullanılarak elektroliz yoluyla ayrıştırılmasıyla elde edilir.|그린 수소는 오직 청정 전력만을 사용하여 물 분자를 전기분해 방식으로 분리함으로써 얻어집니다.|Green hydrogen is obtained by splitting water molecules via electrolysis using exclusively clean electrical energy.
+L|Çelik ve çimento gibi ağır sanayi kollarında karbonsuzlaşma hedeflerine ulaşmak için fosil yakıtların yerini hidrojen almalıdır.|철강과 시멘트 같은 중공업 분야에서 탈탄소화 목표를 달성하려면 화석 연료를 수소가 대체해야 합니다.|To reach decarbonization targets in heavy industry sectors such as steel and cement, hydrogen must replace fossil fuels.
+L|Yenilenebilir enerji kaynaklarının bolluğu, bir ülkenin yeşil hidrojen ihracatında rekabet gücünü belirleyen temel unsurdur.|재생 가능 에너지원의 풍부함은 한 국가의 그린 수소 수출 경쟁력을 결정짓는 핵심 요소입니다.|The abundance of renewable energy sources is the key factor determining a country's competitiveness in green hydrogen exports.
+L|Sanayi tesislerinden kaynaklanan sera gazı emisyon miktarını düşürmek, küresel enerji dönüşüm stratejisinin merkezinde yer alır.|산업 시설에서 발생하는 온실가스 배출량 수치를 낮추는 것은 글로벌 에너지 전환 전략의 중심에 자리합니다.|Lowering greenhouse gas emission levels originating from industrial plants lies at the center of the global energy transition strategy.
+A|Üretim tesisinizde kullandığınız elektrolizörlerin enerji verimliliği hangi düzeyde?|생산 시설에서 사용 중인 수전해 장치의 에너지 효율은 어느 수준인가요?|What level is the energy efficiency of the electrolyzers you use in your production facility?
+B|Şu an yüzde yetmiş civarında çalışıyoruz; besleme elektriğini ise tamamen yenilenebilir güneş santrallerinden sağlıyoruz.|현재 약 70% 수준으로 가동 중이며, 공급 전력은 전량 재생 가능 태양광 발전소에서 조달합니다.|We are currently operating around seventy percent; and we source the feed electricity entirely from renewable solar plants.
+A|Bu temiz yakıt özellikle hangi sektörlerin dönüşüm sürecinde öncelikli olarak kullanılacak?|이 청정 연료는 특히 어떤 산업 부문의 전환 과정에서 우선적으로 사용될 예정인가요?|In the transition process of which sectors in particular will this clean fuel be used first?
+B|Doğrudan elektrifikasyonun zor olduğu ağır taşımacılık ve kimya sanayisinde emisyon düşüşü için kritik rol oynayacak.|직접 전기화가 어려운 중장거리 운송 및 화학 산업에서 배출량 감축을 위해 결정적인 역할을 할 것입니다.|It will play a critical role for emission reduction in heavy transport and the chemical industry, where direct electrification is difficult.
+Q|전류를 흘려 물을 수소와 산소로 분해하는 화학 공정인 '전기분해'를 뜻하는 터키어 단어는 무엇인가요?|What is the Turkish word for the chemical process of splitting water using an electric current?
+F|Temiz [yakıt] üretimi amacıyla rüzgar enerjisiyle [elektroliz] tesisleri çalıştırılmaktadır.|emisyon|dönüşüm
+N|... yoluyla|'~을 통하여, ~의 방식으로'라는 수단·경로를 나타내는 격식 후치사 구문으로, 기술·경제 문어체에서 빈번합니다.|Formal postposition meaning 'via / by means of', frequent in technical and economic writing.
+E|grammar|Suyun güneş enerjisi ＿＿ ayrıştırılması sonucunda atmosfere hiç karbon salınmadan hidrojen üretilir.|yoluyla|uğruna|boyunca|karşılığında|태양 에너지를 통한 물의 분해 결과 대기 중으로 탄소가 전혀 배출되지 않고 수소가 생산됩니다.|As a result of splitting water via solar energy, hydrogen is produced with zero carbon emitted into the atmosphere.
+E|context|Fosil kaynaklardan temiz enerji sistemlerine geçiş süreci, küresel ölçekte kapsamlı bir yapısal ＿＿ gerektirir.|dönüşüm|elektroliz|yakıt|emisyon|화석 자원에서 청정 에너지 체제로의 이행 과정은 글로벌 차원에서 포괄적인 구조적 전환을 필요로 합니다.|Shifting from fossil resources to clean energy systems requires a comprehensive structural transition on a global scale.
+
+@|TYS 6|해상 풍력과 전력망 연계|Offshore Wind & Grid Integration|Açık Deniz Rüzgarı
+w|türbin|튀르빈|터빈|turbine|명사
+w|şebeke|셰베케|전력망|power grid|명사
+w|kapasite|카파시테|설비 용량|capacity|명사
+w|kesintili|케신틸리|간헐적인|intermittent|형용사
+w|bağlantı|바란트|연계|interconnection|명사
+w|kurulum|쿠룰룸|설치|installation|명사
+L|Açık denizlerdeki rüzgar hızı karaya kıyasla daha istikrarlı olduğu için dev boyutlu türbin tasarımları tercih edilmektedir.|먼 바다의 풍속은 육지에 비해 더 안정적이기 때문에 초대형 터빈 설계가 선호됩니다.|Because wind speeds offshore are more stable compared to onshore, giant turbine designs are preferred.
+L|Yeni santrallerin toplam kurulu kapasite içindeki payı arttıkça ulusal elektrik şebeke altyapısının modernize edilmesi şart olur.|총 설비 용량 내에서 신규 발전소의 비중이 커질수록 국가 전력망 인프라의 현대화가 필수적이 됩니다.|As the share of new plants in total installed capacity rises, modernizing the national power grid infrastructure becomes essential.
+L|Rüzgar ve güneş gibi kesintili üretim yapan kaynaklar, şebeke frekansını dengelemek için esnek yedekleme sistemlerine ihtiyaç duyar.|풍력과 태양광처럼 간헐적 발전을 하는 에너지원은 전력망 주파수를 맞추기 위해 유연한 백업 시스템을 필요로 합니다.|Sources with intermittent generation such as wind and solar require flexible backup systems to balance grid frequency.
+L|Derin sularda yüzer platformların kurulum maliyetleri yüksek olsa da yüksek verimli deniz altı kablo bağlantı hatları bu yatırımı telafi eder.|심해 부유식 플랫폼의 설치 비용은 높지만, 고효율 해저 케이블 연계 선로가 이러한 투자를 상쇄합니다.|Although installation costs for floating platforms in deep waters are high, high-efficiency subsea cable interconnection lines offset this investment.
+A|Kuzey açıklarındaki deniz üstü rüzgar projesinin toplam kurulum süreci ne zaman tamamlanacak?|북부 해역 해상 풍력 프로젝트의 전체 설치 공정은 언제 완료될 예정인가요?|When will the overall installation process of the northern offshore wind project be completed?
+B|Yirmi adet dev türbinin montajı bitti; şu an yalnızca kıyı istasyonuyla yüksek gerilim bağlantı testleri sürüyor.|스무 기의 초대형 터빈 조립이 끝났고, 현재는 육상 변전소와의 고압 연계 시험만 진행 중입니다.|Assembly of the twenty giant turbines is finished; right now only high-voltage interconnection tests with the onshore station are underway.
+A|Peki rüzgarsız günlerde şebeke dengesini korumak için nasıl bir önlem aldınız?|그렇다면 바람이 불지 않는 날에 전력망 균형을 유지하기 위해 어떤 조치를 취하셨나요?|So what measure did you take to maintain power grid balance on windless days?
+B|Kesintili üretimi dengelemek adına projeye büyük ölçekli batarya sistemleri ve komşu ülkelerle çapraz hatlar ekledik.|간헐적 발전을 상쇄하기 위해 프로젝트에 대규모 배터리 시스템과 인접국 간 교차 송전선을 추가했습니다.|To offset intermittent generation, we added large-scale battery systems and cross-border lines with neighboring countries to the project.
+Q|바람이나 물의 운동 에너지를 회전력으로 바꾸어 전기를 생산하는 장치인 '터빈'의 터키어 단어는 무엇인가요?|What is the Turkish word for a rotary mechanical device that extracts energy from fluid flow?
+F|Deniz tabanına döşenen kablo [bağlantı] hattı, açık denizden gelen enerjiyi ulusal [şebeke] sistemine taşır.|türbin|kurulum
+N|-A kıyasla|'~에 비하여, ~와 비교할 때'라는 비교 기준을 제시하는 격식 문어체 표현으로, 명사 여격형 뒤에 결합합니다.|Formal comparative phrase meaning 'compared to', attaching to a noun in the dative case.
+E|grammar|Geleneksel kömür santrallerine ＿＿ yenilenebilir enerji projelerinin işletme giderleri çok daha düşüktür.|kıyasla|rağmen|doğru|yönelik|전통적인 석탄 발전소에 비해 재생 에너지 프로젝트의 운영 비용은 훨씬 더 낮습니다.|Compared to traditional coal power plants, the operating costs of renewable energy projects are much lower.
+E|context|Güneş ve rüzgar doğaları gereği ＿＿ kaynaklar olduğundan, kesintisiz enerji arzı için depolama teknolojileri hayati önem taşır.|kesintili|kurulu|yüzer|verimli|태양광과 풍력은 본질적으로 간헐적인 에너지원이므로 무중단 전력 공급을 위해 저장 기술이 필수적입니다.|Since solar and wind are inherently intermittent resources, storage technologies are vital for uninterrupted energy supply.
+
+@|TYS 6|에너지 저장과 전고체 배터리|Energy Storage & Solid-State Batteries|Enerji Depolama
+w|batarya|바타르야|배터리|battery|명사
+w|yoğunluk|요운루크|에너지 밀도|density|명사
+w|katı hal|카트 할|고체 상태|solid-state|형용사
+w|şarj|샤르즈|충전|charging|명사
+w|ömür|외뮈르|수명|lifespan|명사
+w|verimlilik|베림릴리크|효율성|efficiency|명사
+L|Yeni nesil katı hal teknolojisi, sıvı elektrolitlerin yol açtığı yanma riskini ortadan kaldırarak batarya güvenliğini artırır.|차세대 고체 상태 기술은 액체 전해질이 유발하는 화재 위험을 제거함으로써 배터리 안전성을 높입니다.|Next-generation solid-state technology increases battery safety by eliminating the combustion risk caused by liquid electrolytes.
+L|Enerji yoğunluk değerinin iki katına çıkarılması, elektrikli araçların tek dolumda katettiği menzili doğrudan uzatmaktadır.|에너지 밀도 수치를 두 배로 높이는 것은 전기차의 1회 충전 주행거리를 직접 연장합니다.|Doubling the energy density value directly extends the range covered by electric vehicles on a single charge.
+L|Hızlı şarj döngülerine rağmen hücre kapasitesini koruyabilen malzemeler, pil ömür beklentisini önemli ölçüde iyileştirir.|고속 충전 주기에도 불구하고 셀 용량을 유지할 수 있는 소재는 배터리 수명 기대치를 크게 향상시킵니다.|Materials that can retain cell capacity despite fast charging cycles significantly improve battery lifespan expectations.
+L|Şebeke ölçekli depolama sistemlerinde dönüşüm verimlilik oranının yüksek olması, yatırımın geri dönüş süresini kısaltır.|전력망 규모 저장 시스템에서 변환 효율성 비율이 높은 것은 투자 회수 기간을 단축합니다.|A high conversion efficiency rate in grid-scale storage systems shortens the investment payback period.
+A|Geliştirdiğiniz katı hal prototipinin geleneksel lityum-iyon pillere göre en belirgin üstünlüğü nedir?|개발하신 전고체 시제품이 기존 리튬이온 배터리에 비해 갖는 가장 두드러진 장점은 무엇인가요?|What is the most prominent advantage of the solid-state prototype you developed compared to conventional lithium-ion batteries?
+B|Aynı ağırlıkta çok daha yüksek enerji yoğunluk sunmasının yanı sıra ısıl kararlılığı da son derece yüksek.|동일 무게 대비 훨씬 높은 에너지 밀도를 제공할 뿐만 아니라 열적 안정성도 극도로 높습니다.|Besides offering much higher energy density at the same weight, its thermal stability is also extremely high.
+A|Peki binlerce hızlı şarj döngüsünün ardından batarya kapasitesinde ciddi bir kayıp yaşanıyor mu?|그렇다면 수천 번의 고속 충전 주기 이후 배터리 용량에 심각한 손실이 발생하나요?|Well, does a serious loss in battery capacity occur after thousands of fast charging cycles?
+B|Laboratuvar testlerinde iki bin döngü sonunda bile yüzde doksanın üzerinde verimlilik ve uzun bir kullanım ömür değeri kaydettik.|실험실 테스트에서 2천 회 충방전 후에도 90% 이상의 효율성과 긴 사용 수명 수치를 기록했습니다.|In laboratory tests, even after two thousand cycles, we recorded efficiency above ninety percent and a long operational lifespan value.
+Q|전기를 화학 에너지 형태로 저장했다가 필요할 때 공급하는 '배터리'를 뜻하는 터키어 단어는 무엇인가요?|What is the Turkish word for a device that stores electrical energy chemically?
+F|Yüksek enerji [yoğunluk] sağlayan [katı hal] piller, elektrikli ulaşımın geleceğini şekillendiriyor.|şarj|ömür
+N|... yanı sıra|'~뿐만 아니라, ~와 더불어'라는 추가·병렬을 나타내는 격식 표현으로 명사 속격형이나 동명사 뒤에 쓰입니다.|Formal additive expression meaning 'in addition to / besides', following a genitive noun or verbal noun.
+E|grammar|Pil teknolojisindeki gelişmeler, menzil artışının ＿＿ üretim maliyetlerinin düşmesini de beraberinde getiriyor.|yanı sıra|aksine|yerine|dolayısı|배터리 기술의 발전은 주행거리 증가뿐만 아니라 생산 비용 하락도 함께 가져오고 있습니다.|Advances in battery technology bring about falling production costs in addition to increased driving range.
+E|context|Pil hücrelerinin bozulmadan çalışabileceği toplam döngü sayısı, cihazın ekonomik ＿＿ süresini belirler.|ömrünü|şarjını|yoğunluğunu|verimliliğini|배터리 셀이 열화 없이 작동할 수 있는 총 주기 횟수는 기기의 경제적 수명 기간을 결정합니다.|The total number of cycles battery cells can operate without degrading determines the economic lifespan of the device.
+
+@|TYS 6|탄소 포집 및 저장 기술|Carbon Capture & Storage|Karbon Yakalama
+w|karbon|카르본|탄소|carbon|명사
+w|yakalama|야칼라마|포집|capture|명사
+w|yeraltı|예랄트|지하|underground|명사
+w|sızıntı|스즌트|누출|leakage|명사
+w|maliyet|말리예트|비용|cost|명사
+w|azaltım|아잘틈|감축|abatement|명사
+L|Endüstriyel bacalardan salınan yoğun karbon gazı, özel kimyasal çözücüler yardımıyla atmosfere karışmadan ayrıştırılır.|산업 굴뚝에서 배출되는 고농도 탄소 가스는 특수 화학 용매의 도움으로 대기에 섞이기 전에 분리됩니다.|Concentrated carbon gas emitted from industrial chimneys is separated with the aid of special chemical solvents before mixing into the atmosphere.
+L|Doğrudan havadan yakalama tesisleri, geçmişte atmosfere salınmış emisyonları temizleme potansiyeli sunmaktadır.|직접 공기 포집 시설은 과거에 대기로 방출된 배출물을 정화할 잠재력을 제공합니다.|Direct air capture facilities offer the potential to clean up emissions released into the atmosphere in the past.
+L|Sıkıştırılan gazın güvenli yeraltı jeolojik katmanlarına enjekte edilmesi sırasında olası sızıntı riskleri sürekli izlenir.|압축된 가스를 안전한 지하 지질층에 주입하는 동안 발생할 수 있는 누출 위험이 지속적으로 감시됩니다.|During the injection of compressed gas into safe underground geological strata, potential leakage risks are continuously monitored.
+L|Teknolojinin yüksek enerji ve sermaye maliyet düzeyi, küresel emisyon azaltım hedeflerinde yaygınlaşmasını yavaşlatmaktadır.|이 기술의 높은 에너지 및 자본 비용 수준은 글로벌 배출 감축 목표에서의 확산을 지연시키고 있습니다.|The technology's high energy and capital cost level slows its widespread adoption in global emission abatement targets.
+A|Çimento fabrikasında kurduğunuz karbon tutma ünitesi yıllık ne kadar gazı ayrıştırabiliyor?|시멘트 공장에 설치하신 탄소 포집 장치는 연간 얼마나 많은 가스를 분리할 수 있나요?|How much gas per year can the carbon capture unit you installed at the cement plant separate?
+B|Tam kapasitede yılda beş yüz bin ton karbondioksit yakalama kapasitesine sahibiz.|최대 가동 시 연간 50만 톤의 이산화탄소를 포집할 수 있는 역량을 갖추고 있습니다.|At full capacity, we have a capture capacity of five hundred thousand tons of carbon dioxide per year.
+A|Peki yeraltı rezervuarlarına basılan bu gazın yüzeye geri çıkma ihtimali yok mu?|그렇다면 지하 저장소에 주입된 이 가스가 지표면으로 되새어 나올 가능성은 없나요?|Well, isn't there a possibility that this gas pumped into underground reservoirs escapes back to the surface?
+B|Depolama sahası geçirimsiz kayaçlarla çevrili; ayrıca olası bir sızıntı durumunu algılamak için akustik sensörler yerleştirdik.|저장 부지는 불투수성 암석으로 둘러싸여 있으며, 발생 가능한 누출 상황을 감지하기 위해 음향 센서도 설치했습니다.|The storage site is surrounded by impermeable rock; furthermore, we installed acoustic sensors to detect any possible leakage.
+Q|기후 변화의 주원인인 온실가스를 구성하는 핵심 원소인 '탄소'를 뜻하는 터키어 단어는 무엇인가요?|What is the Turkish word for the chemical element central to fossil fuels and greenhouse emissions?
+F|Yüksek kurulum [maliyet] engeline rağmen [yakalama] teknolojileri sanayi emisyonlarını düşürür.|yeraltı|sızıntı
+N|... olmasıyla birlikte|'~함과 동시에, ~임에도 불구하고'라는 동시성 또는 약한 양보를 나타내는 문어체 연결 표현입니다.|Formal linking expression meaning 'along with being / although it is', expressing simultaneity or mild concession.
+E|grammar|Karbon depolama tekniği umut verici ＿＿ tek başına fosil yakıt kullanımını sürdürmenin bahanesi olamaz.|olmakla birlikte|olduğu takdirde|olmadıkça|olmasının ardından|탄소 저장 기술이 유망하기는 하지만 그것만으로 화석 연료 사용을 지속하는 핑계가 될 수는 없습니다.|Although carbon storage technology is promising, it cannot on its own be an excuse to continue fossil fuel use.
+E|context|Sanayi sektöründeki toplam emisyon ＿＿ hedeflerine yalnızca verimlilik artışıyla ulaşmak mümkün görünmüyor.|azaltım|sızıntı|yakalama|maliyet|산업 부문의 총 배출 감축 목표는 효율성 향상만으로는 달성하기 어려워 보입니다.|It does not seem possible to reach total emission abatement targets in the industrial sector through efficiency gains alone.
+
+@|TYS 6|소형 모듈 원자로와 기저 부하|Small Modular Reactors & Baseload|Küçük Modüler Reaktör
+w|reaktör|레악퇴르|원자로|reactor|명사
+w|çekirdek|체키르데크|노심|core|명사
+w|atık|아특|폐기물|waste|명사
+w|güvenlik|귀벤리크|안전성|safety|명사
+w|modüler|모듈레르|모듈형의|modular|형용사
+w|üretim|위레팀|발전량|generation|명사
+L|Küçük modüler tasarımlar, fabrikada ön üretimi yapılan parçaların sahada hızla birleştirilmesine imkan verir.|소형 모듈식 설계는 공장에서 사전 제작된 부품들을 현장에서 신속하게 조립할 수 있게 해 줍니다.|Small modular designs allow prefabricated components made in a factory to be rapidly assembled on site.
+L|Pasif soğutma sistemleri, dışarıdan elektrik kesilse bile nükleer çekirdek sıcaklığını güvenli sınırlar içinde tutar.|수동형 냉각 시스템은 외부 전력이 끊기더라도 원자로 노심 온도를 안전한 한계 내로 유지합니다.|Passive cooling systems keep the nuclear core temperature within safe limits even if external power is cut off.
+L|Yüksek seviyeli radyoaktif atık yönetimi, nükleer enerjinin toplumsal kabulü önündeki en büyük engeldir.|고준위 방사성 폐기물 관리는 원자력 에너지의 사회적 수용성 앞에 놓인 가장 큰 걸림돌입니다.|High-level radioactive waste management is the biggest obstacle to public acceptance of nuclear energy.
+L|Kesintisiz elektrik üretim gücü sayesinde bu yeni nesil reaktör yapıları, şebekenin temel yükünü karşılayabilir.|무중단 전력 생산 능력 덕분에 이러한 차세대 원자로 구조는 전력망의 기저 부하를 감당할 수 있습니다.|Thanks to its uninterrupted electricity generation power, these next-generation reactor structures can meet the grid's baseload.
+A|Yeni nesil modüler santrallerin geleneksel büyük ölçekli tesislere kıyasla inşaat süresi ne kadar kısalıyor?|차세대 모듈식 발전소는 기존의 대규모 시설에 비해 건설 기간이 얼마나 단축되나요?|How much shorter is the construction time of next-generation modular plants compared to conventional large-scale facilities?
+B|Standartlaştırılmış modüler bileşenler sayesinde kurulum süresi neredeyse yarı yarıya azalıyor.|표준화된 모듈형 부품 덕분에 설치 기간이 거의 절반으로 줄어듭니다.|Thanks to standardized modular components, installation time is reduced by nearly half.
+A|Peki güvenlik mimarisi açısından operatör müdahalesine duyulan bağımlılık azaltıldı mı?|그렇다면 안전성 설계 측면에서 운전원 개입에 대한 의존도가 줄어들었나요?|Well, in terms of safety architecture, has dependence on operator intervention been reduced?
+B|Evet, yeni reaktör tasarımı tamamen doğal fizik yasalarına dayalı pasif güvenlik mekanizmaları içeriyor.|네, 새 원자로 설계는 전적으로 자연 물리 법칙에 기반한 수동형 안전 메커니즘을 포함하고 있습니다.|Yes, the new reactor design incorporates passive safety mechanisms based entirely on natural laws of physics.
+Q|원자력 발전소에서 핵분열 반응이 일어나 열에너지를 생성하는 장치인 '원자로'의 터키어 단어는 무엇인가요?|What is the Turkish word for a nuclear device where controlled fission takes place?
+F|Gelişmiş [güvenlik] sistemleri, herhangi bir arıza anında [çekirdek] erimesini engeller.|reaktör|atık
+N|-sA bilE / -(y)A rağmen|양보의 가정법 조건절(`-sA bile`, '~하더라도')은 극단적 비상 상황을 가정해 시스템의 견고함을 강조할 때 쓰입니다.|Concessive conditional `-sA bile` ('even if') highlights system robustness under extreme scenarios.
+E|grammar|Soğutma pompaları tamamen devre dışı kal＿＿ sistem yerçekimi ve doğal konveksiyonla ısıyı dağıtmaya devam eder.|sa bile|dığı için|madan önce|dıkça|냉각 펌프가 완전히 작동을 멈추더라도 시스템은 중력과 자연 대류를 통해 계속 열을 발산합니다.|Even if the cooling pumps fail completely, the system continues to dissipate heat through gravity and natural convection.
+E|context|Santralin uzun vadeli çevresel etkisi, ortaya çıkan nükleer ＿＿ miktarının nasıl depolanacağına bağlıdır.|atık|üretim|çekirdek|güvenlik|발전소의 장기적인 환경 영향은 발생하는 핵폐기물 양을 어떻게 저장할지에 달려 있습니다.|The plant's long-term environmental impact depends on how the resulting amount of nuclear waste is stored.
+
+@|TYS 6|스마트 그리드와 수요 반응|Smart Grids & Demand Response|Akıllı Şebeke
+w|sayaç|사야츠|계량기|meter|명사
+w|dengeleme|덴겔레메|부하 균형|balancing|명사
+w|tüketim|튀케팀|소비량|consumption|명사
+w|talep|탈레프|전력 수요|demand|명사
+w|esnek|에스네크|탄력적인|flexible|형용사
+w|kesinti|케신티|정전|outage|명사
+L|Akıllı sayaç altyapısı, hanelerin anlık elektrik kullanım verilerini dağıtım şirketlerine çift yönlü olarak iletir.|스마트 계량기 인프라는 가구의 실시간 전력 사용 데이터를 배전 회사에 양방향으로 전송합니다.|Smart meter infrastructure transmits households' real-time electricity usage data bidirectionally to distribution companies.
+L|Zirve saatlerde dinamik fiyatlandırma uygulanması, tüketicileri enerji tüketim alışkanlıklarını kaydırmaya teşvik eder.|피크 시간대에 동적 요금제를 적용하는 것은 소비자들이 에너지 소비 습관을 옮기도록 장려합니다.|Applying dynamic pricing during peak hours encourages consumers to shift their energy consumption habits.
+L|Ani talep artışlarının yaşandığı dönemlerde sanayi tesislerinin yük düşürmesi, şebeke dengeleme maliyetlerini aşağı çeker.|갑작스러운 전력 수요 급증 시기에 산업 시설이 부하를 줄이면 전력망 균형 유지 비용이 낮아집니다.|Load shedding by industrial plants during periods of sudden demand surges drives down grid balancing costs.
+L|Otomatik arıza tespit sistemleri, bölgesel kesinti riskini erkenden öngörerek yedek hatları devreye alır.|자동 고장 감지 시스템은 지역 정전 위험을 조기에 예측하여 예비 선로를 가동합니다.|Automated fault detection systems foresee regional outage risks early and activate backup lines.
+A|Dinamik tarife modeline geçen abonelerin elektrik tüketim eğrilerinde nasıl bir değişim gözlemlediniz?|동적 요금제 모델로 전환한 가입자들의 전력 소비량 곡선에서 어떤 변화를 관찰하셨나요?|What change did you observe in the electricity consumption curves of subscribers who switched to the dynamic tariff model?
+B|Özellikle akşam saatlerindeki pik talep yüzde on beş oranında azaldı ve gece saatlerine kaydı.|특히 저녁 시간대의 피크 전력 수요가 15% 비율로 감소하여 심야 시간대로 이동했습니다.|In particular, peak demand during evening hours decreased by fifteen percent and shifted to nighttime hours.
+A|Bu esnek yaklaşım aşırı yüklenmeye bağlı trafo arızalarını önleyebiliyor mu?|이 탄력적인 접근 방식이 과부하로 인한 변압기 고장을 예방할 수 있나요?|Can this flexible approach prevent transformer failures caused by overload?
+B|Kesinlikle; dijital sayaç verileri sayesinde olası bir kesinti yaşanmadan önce yük dengeleme işlemini yapabiliyoruz.|물론입니다. 디지털 계량기 데이터 덕분에 정전이 발생하기 전에 부하 균형 조정을 수행할 수 있습니다.|Certainly; thanks to digital meter data, we can perform load balancing before a potential outage occurs.
+Q|가정이나 공장에서 사용하는 전기·가스 등의 사용량을 측정하는 '계량기'를 뜻하는 터키어 단어는 무엇인가요?|What is the Turkish word for a device that measures electricity or gas consumption?
+F|Ani [talep] dalgalanmalarını yönetmek için [esnek] tarife modelleri uygulanmaktadır.|sayaç|kesinti
+N|-mAdAn önce|시간적 선후 관계를 나타내는 연결어로, 부정적인 사건(정전 등)이 발생하기 직전의 예방 조치를 설명할 때 자주 씁니다.|Temporal subordinator meaning 'before', frequently used to describe preventive actions prior to an adverse event.
+E|grammar|Şebeke voltajı kritik eşiğin altına ＿＿ yedek enerji depolama birimleri otomatik olarak devreye girer.|düşmeden önce|düştüğü için|düştükten sonra|düştükçe|전력망 전압이 임계치 아래로 떨어지기 전에 예비 에너지 저장 장치가 자동으로 가동됩니다.|Before the grid voltage drops below the critical threshold, backup energy storage units automatically engage.
+E|context|Fırtına nedeniyle ana iletim hattında meydana gelen arıza, üç ilçede altı saatlik elektrik ＿＿ yol açtı.|kesintisine|sayacına|tüketimine|talebine|폭풍으로 인해 주 송전선에 발생한 고장이 세 개 구역에서 6시간 동안의 정전을 초래했습니다.|The fault on the main transmission line caused by the storm led to a six-hour power outage across three districts.
+
+@|TYS 6|순환 경제와 핵심 광물|Circular Economy & Critical Minerals|Kritik Mineraller
+w|geri dönüşüm|게리 되뉘슘|재활용|recycling|명사
+w|lityum|리튬|리튬|lithium|명사
+w|tedarik|테다릭|공급망 조달|supply|명사
+w|kıtlık|크틀르크|희소성|scarcity|명사
+w|çıkarım|츠카름|채굴|extraction|명사
+w|sürdürülebilir|쉬르뒤륄레빌리르|지속 가능한|sustainable|형용사
+L|Kullanım ömrünü tamamlayan pillerden lityum ve kobaltın geri kazanılması, yeni maden sahalarına duyulan ihtiyacı azaltır.|수명이 다한 배터리에서 리튬과 코발트를 회수하는 것은 신규 광산 개발에 대한 필요성을 줄여줍니다.|Recovering lithium and cobalt from end-of-life batteries reduces the need for new mining sites.
+L|Nadir toprak elementlerinin yalnızca birkaç ülkede yoğunlaşması, küresel tedarik zincirlerini jeopolitik şoklara açık hale getirir.|희토류 원소가 단 몇 개국에 집중되어 있는 점은 글로벌 공급망을 지정학적 충격에 취약하게 만듭니다.|The concentration of rare earth elements in only a few countries leaves global supply chains vulnerable to geopolitical shocks.
+L|Geleneksel madencilikteki aşırı su tüketen çıkarım yöntemleri, çevre dostu biyoliç teknolojileriyle değiştirilmektedir.|전통 광업에서 물을 과도하게 소비하는 채굴 방식들은 친환경 바이오침출 기술로 대체되고 있습니다.|Water-intensive extraction methods in conventional mining are being replaced by eco-friendly bioleaching technologies.
+L|Etkin bir geri dönüşüm ekosistemi kurulmadığı sürece temiz enerji teknolojilerinin sürdürülebilir büyümesi tehlikeye girer.|효과적인 재활용 생태계가 구축되지 않는 한 청정 에너지 기술의 지속 가능한 성장은 위협받습니다.|Unless an effective recycling ecosystem is established, the sustainable growth of clean energy technologies is jeopardized.
+A|Batarya üretim tesisinizde kritik mineral tedarik güvenliğini nasıl sağlıyorsunuz?|배터리 생산 공장에서 핵심 광물의 조달 안전성을 어떻게 확보하고 계신가요?|How do you ensure supply security for critical minerals at your battery manufacturing plant?
+B|Birincil maden çıkarım kaynaklarına bağımlılığı azaltmak için hurda pillerden geri dönüşüm oranımızı yüzde elliye çıkardık.|1차 광물 채굴원에 대한 의존도를 낮추기 위해 폐배터리 재활용 비율을 50%까지 끌어올렸습니다.|To reduce dependence on primary mining extraction sources, we raised our recycling rate from scrap batteries to fifty percent.
+A|Önümüzdeki on yılda küresel ölçekte bir lityum kıtlığı yaşanmasını bekliyor musunuz?|향후 10년 안에 전 세계적인 리튬 희소성 위기가 발생할 것으로 예상하시나요?|Do you expect a global lithium scarcity to occur over the next decade?
+B|Yeni yataklar işletmeye alınmaz ve döngüsel ekonomi hızlanmazsa fiyat baskısı kaçınılmaz olur.|신규 광맥이 가동되지 않고 순환 경제가 가속화되지 않는다면 가격 압박은 불가피할 것입니다.|If new deposits are not brought into operation and the circular economy does not accelerate, price pressure will be inevitable.
+Q|폐기물을 다시 원료나 제품으로 가공하여 활용하는 '재활용'을 뜻하는 터키어 복합 명사는 무엇인가요?|What is the Turkish compound noun for reprocessing waste materials into reusable resources?
+F|Yeşil teknolojiler için gerekli [lityum] kaynaklarındaki [kıtlık], alternatif kimyalara olan ilgiyi artırıyor.|tedarik|çıkarım
+N|-mAdIğI sürece|'~하지 않는 한'이라는 부정 조건절로, 필수 선행 조건이 충족되지 않을 때의 결과를 경고하는 데 사용됩니다.|Negative conditional meaning 'unless / as long as ... not', used to warn of consequences when a prerequisite is unmet.
+E|grammar|Etik madencilik standartları sıkı biçimde uygulan＿＿ temiz enerji geçişi toplumsal meşruiyet kazanamaz.|madığı sürece|dığı takdirde|masına rağmen|mak amacıyla|윤리적 채굴 기준이 엄격히 적용되지 않는 한 청정 에너지 전환은 사회적 정당성을 얻을 수 없습니다.|Unless ethical mining standards are strictly enforced, the clean energy transition cannot gain social legitimacy.
+E|context|Döngüsel iş modelleri, sınırlı doğal kaynakları tüketmeden uzun vadeli ve ＿＿ bir sanayi yapısı kurmayı hedefler.|sürdürülebilir|kıtlık|çıkarım|tedarik|순환 비즈니스 모델은 제한된 천연자원을 고갈시키지 않고 장기적이며 지속 가능한 산업 구조를 구축하는 것을 목표로 합니다.|Circular business models aim to build a long-term and sustainable industrial structure without depleting limited natural resources.
+
+@|TYS 6|탄소 가격제와 국경조정제도|Carbon Pricing & CBAM|Karbon Fiyatlandırması
+w|vergi|베르기|세금|tax|명사
+w|kota|코타|배출권 할당량|quota|명사
+w|ihracat|이흐라자트|수출|export|명사
+w|uyum|우윰|규제 준수|compliance|명사
+w|teşvik|테슈비크|인센티브|incentive|명사
+w|yaptırım|얍트름|제재|sanction|명사
+L|Avrupa Birliği'nin Sınırda Karbon Düzenleme Mekanizması, karbon yoğun ithal ürünlere ek bir sınır vergi yükü getirmektedir.|유럽연합의 탄소국경조정제도는 탄소 집약적 수입품에 추가적인 국경 세금 부담을 부과합니다.|The European Union's Carbon Border Adjustment Mechanism imposes an additional border tax burden on carbon-intensive imported goods.
+L|Emisyon ticaret sisteminde belirlenen yıllık kota sınırını aşan işletmeler, piyasadan ek izin belgesi satın almak zorundadır.|배출권 거래제에서 정해진 연간 할당량 한도를 초과하는 기업은 시장에서 추가 허가증을 구매해야 합니다.|Businesses exceeding the annual quota limit set in the emissions trading system must purchase additional allowances from the market.
+L|Yeşil dönüşüm yatırımlarını hızlandırmak amacıyla devletler düşük faizli kredi ve vergi indirimi şeklinde teşvik paketleri sunar.|녹색 전환 투자를 가속화하기 위해 정부들은 저금리 대출과 세금 감면 형태의 인센티브 패키지를 제공합니다.|To accelerate green transition investments, governments offer incentive packages in the form of low-interest loans and tax breaks.
+L|Yeni iklim kurallarına uyum sağlayamayan üreticiler, önemli ihracat pazarlarında rekabet avantajını yitirme riskiyle karşı karşıyadır.|새로운 기후 규정을 준수하지 못하는 제조업체들은 주요 수출 시장에서 경쟁 우위를 잃을 위험에 직면해 있습니다.|Manufacturers unable to achieve compliance with new climate rules face the risk of losing competitive advantage in major export markets.
+A|Yeni sınır vergisi yürürlüğe girdiğinde demir-çelik ihracatımız bu durumdan nasıl etkilenecek?|새로운 국경세가 발효되면 우리 철강 수출은 이 상황으로부터 어떤 영향을 받게 될까요?|When the new border tax takes effect, how will our iron and steel exports be affected by this situation?
+B|Karbon ayak izini düşüren firmalar avantaj sağlarken, dönüşümü erteleyenler ağır mali yaptırım ve ek maliyetle karşılaşacak.|탄소 발자국을 줄인 기업들은 이점을 얻는 반면, 전환을 미룬 곳들은 무거운 재정적 제재와 추가 비용에 직면할 것입니다.|While firms that lower their carbon footprint gain an advantage, those that delay transition will face heavy financial sanctions and extra costs.
+A|Sanayicilerin bu yeni düzene uyum sağlaması için kamusal bir destek mekanizması mevcut mu?|산업계가 이 새로운 질서에 적응하고 규제를 준수할 수 있도록 공적 지원 메커니즘이 존재하나요?|Is there a public support mechanism for industrialists to achieve compliance with this new order?
+B|Evet, yenilenebilir öz tüketim projeleri için kapsamlı yatırım teşvik programları ve yeşil kredi hatları açıldı.|네, 재생 에너지 자가 소비 프로젝트를 위한 포괄적인 투자 인센티브 프로그램과 녹색 대출 한도가 열렸습니다.|Yes, comprehensive investment incentive programs and green credit lines have been opened for renewable self-consumption projects.
+Q|국가가 공공 재원을 마련하기 위해 기업이나 개인에게 의무적으로 부과하는 금전인 '세금'을 뜻하는 터키어 단어는 무엇인가요?|What is the Turkish word for a compulsory financial charge imposed by a government?
+F|İklim kurallarına [uyum] sağlamayan firmaların [ihracat] gelirleri sınırda kesilen ek bedellerle azalacaktır.|kota|teşvik
+N|... -ken (대비)|동작의 동시성뿐만 아니라 두 주체나 집단의 상반된 결과를 대조('~하는 반면에')할 때 쓰는 C1 문어체 대조 어미입니다.|Contrastive suffix meaning 'while / whereas', contrasting opposing outcomes between two groups.
+E|grammar|Temiz teknolojiye yatırım yapan şirketler pazar payını ＿＿, geleneksel yöntemde ısrar edenler müşteri kaybediyor.|büyütürken|büyüttükçe|büyüttüğü için|büyütmeden|청정 기술에 투자하는 기업들은 시장 점유율을 늘리는 반면, 기존 방식을 고집하는 곳들은 고객을 잃고 있습니다.|While companies investing in clean technology expand market share, those insisting on traditional methods are losing customers.
+E|context|Üretim tesisinin yıllık salım miktarı devletçe tanınan ＿＿ aştığı için şirkete ek karbon sertifikası alma zorunluluğu getirildi.|kotayı|ihracatı|teşviki|vergisi|생산 시설의 연간 배출량이 국가가 부여한 할당량을 초과함에 따라 회사에 추가 탄소 인증서 구매 의무가 부과되었습니다.|Because the plant's annual emissions exceeded the state-granted quota, the company was required to buy additional carbon certificates.
+
+@|TYS 6|중앙은행 디지털 화폐|Central Bank Digital Currencies|Dijital Merkez Bankası Parası
+w|dijital para|디지탈 파라|디지털 화폐|digital currency|명사
+w|merkez bankası|메르케즈 방카스|중앙은행|central bank|명사
+w|dağıtık|다으특|분산된|distributed|형용사
+w|izlenebilir|이즐레네빌리르|추적 가능한|traceable|형용사
+w|aracı|아라즈|중개 기관|intermediary|명사
+w|tedavül|테다뷜|유통|circulation|명사
+L|Birçok merkez bankası, nakit paraya paralel olarak işleyecek devlet destekli bir dijital para birimi üzerinde pilot çalışmalar yürütmektedir.|많은 중앙은행들이 현금과 병행하여 작동할 국가 보증 디지털 화폐 단위에 대한 시범 연구를 진행하고 있습니다.|Many central banks are conducting pilot studies on a state-backed digital currency that will operate alongside cash.
+L|Dağıtık defter teknolojisinin benimsenmesi, ödeme kayıtlarının tek bir merkeze bağımlı kalmadan güvenle tutulmasını sağlar.|분산 원장 기술의 채택은 결제 기록이 단일 중심에 종속되지 않고 안전하게 보관되도록 합니다.|Adopting distributed ledger technology enables payment records to be securely maintained without relying on a single center.
+L|Ticari bankaların aracı rolünü tamamen devreden çıkarmak, finansal kriz anlarında mevduat çıkışını hızlandırabilir.|시중 은행의 중개 기관 역할을 완전히 배제하면 금융 위기 순간에 예금 인출을 가속화할 수 있습니다.|Completely bypassing the intermediary role of commercial banks could accelerate deposit outflows during financial crises.
+L|Her işlemin dijital ortamda izlenebilir olması yasa dışı finansmanı zorlaştırsa da vatandaşların gizlilik kaygılarını artırmaktadır.|모든 거래가 디지털 환경에서 추적 가능하다는 점은 불법 자금 조달을 어렵게 만들지만 시민들의 프라이버시 우려를 높입니다.|Although every transaction being traceable in a digital environment makes illicit financing harder, it raises citizens' privacy concerns.
+A|Pilot projedeki dijital para sisteminin mevcut bankacılık altyapısından temel farkı nedir?|시범 프로젝트의 디지털 화폐 시스템이 기존 은행 인프라와 갖는 근본적인 차이점은 무엇인가요?|What is the fundamental difference between the digital currency system in the pilot project and existing banking infrastructure?
+B|İşlemler doğrudan merkez bankası bilançosu üzerinde tanımlanan dağıtık bir mimariyle anında gerçekleşiyor.|거래가 중앙은행 대차대조표 상에 직접 정의된 분산 아키텍처를 통해 즉각 이루어집니다.|Transactions occur instantly through a distributed architecture defined directly on the central bank's balance sheet.
+A|Peki bu yeni varlığın tedavül hacmi ticari bankaların kredi verme kapasitesini daraltmaz mı?|그렇다면 이 새로운 자산의 유통 규모가 시중 은행들의 대출 여력을 위축시키지 않을까요?|Well, won't the circulation volume of this new asset shrink commercial banks' lending capacity?
+B|Bu riski önlemek için bireysel cüzdanlara belirli bir bakiye üst sınırı getirmeyi ve aracı kurumlarla hibrit bir model kurmayı planlıyoruz.|이 위험을 막기 위해 개인 지갑에 일정한 잔액 상한선을 두고 중개 기관들과 하이브리드 모델을 구축할 계획입니다.|To prevent this risk, we plan to place a specific balance cap on individual wallets and build a hybrid model with intermediary institutions.
+Q|실물 지폐나 동전이 아닌 전자적 형태로 발행되는 '디지털 화폐'를 뜻하는 터키어 표현은 무엇인가요?|What is the Turkish term for money issued in electronic rather than physical form?
+F|Ödeme ağındaki her [aracı] kurum, [dağıtık] kayıt sistemine uyumlu yazılımlar geliştiriyor.|tedavül|izlenebilir
+N|... açısından|특정 관점이나 기준('~라는 측면에서')을 한정하여 학술·경제 논의를 전개할 때 쓰는 명사구 연결 표현입니다.|Noun-phrase connector meaning 'in terms of / from the perspective of', used to frame academic or economic discussion.
+E|grammar|Yeni ödeme sistemi hız ve maliyet ＿＿ büyük kolaylık sağlasa da siber güvenlik testleri henüz tamamlanmadı.|açısından|uğruna|boyunca|sonucunda|새로운 결제 시스템이 속도와 비용 측면에서 큰 편의를 제공하지만 사이버 보안 테스트는 아직 완료되지 않았습니다.|Although the new payment system offers great convenience in terms of speed and cost, cybersecurity tests are not yet complete.
+E|context|Nakit kullanımının azalmasıyla birlikte fiziki banknotların ＿＿ hacmi son beş yılda belirgin biçimde daraldı.|tedavül|dağıtık|aracı|izlenebilir|현금 사용이 감소함에 따라 실물 지폐의 유통 규모가 최근 5년간 뚜렷하게 축소되었습니다.|Along with the decline in cash usage, the circulation volume of physical banknotes has contracted markedly over the past five years.
+
+@|TYS 6|통화 정책과 물가 안정 목표|Monetary Policy & Inflation Targeting|Para Politikası
+w|enflasyon|엔플라스욘|인플레이션|inflation|명사
+w|faiz|파이즈|금리|interest rate|명사
+w|sıkılaşma|스클라슈마|긴축|tightening|명사
+w|likidite|리키디테|유동성|liquidity|명사
+w|fiyat istikrarı|피야트 이스티크라르|물가 안정|price stability|명사
+w|beklenti|베클렌티|기대 심리|expectation|명사
+L|Kronik enflasyon baskısını kırmak için politika yapıcılar çoğu zaman kararlı bir parasal sıkılaşma döngüsü başlatır.|만성적인 인플레이션 압력을 꺾기 위해 정책 입안자들은 종종 단호한 통화 긴축 주기를 개시합니다.|To break chronic inflation pressure, policymakers often initiate a decisive monetary tightening cycle.
+L|Merkez bankasının politika faiz oranını artırması, kredi talebini yavaşlatarak iç talebi soğutmayı amaçlar.|중앙은행이 기준 금리를 인상하는 것은 대출 수요를 둔화시켜 내수를 진정시키는 것을 목표로 합니다.|Raising the policy interest rate by the central bank aims to cool domestic demand by slowing credit demand.
+L|Piyasadaki aşırı likidite fazlası çekilmediği takdirde fiyat istikrarı hedefine kalıcı biçimde ulaşmak güçleşir.|시장의 과도한 유동성 잉여가 회수되지 않을 경우 물가 안정 목표에 영구적으로 도달하기 어려워집니다.|Unless excess liquidity surplus in the market is withdrawn, permanently reaching the price stability target becomes difficult.
+L|Merkez bankalarının şeffaf iletişimi, ekonomik aktörlerin geleceğe dönük fiyatlama beklenti düzeyini çıpalamada etkilidir.|중앙은행들의 투명한 소통은 경제 주체들의 미래 지향적 가격 책정 기대 심리를 고정하는 데 효과적입니다.|Transparent communication by central banks is effective in anchoring economic actors' forward-looking pricing expectations.
+A|Son para politikası kurulu toplantısında alınan faiz artış kararı piyasaları şaşırttı mı?|최근 통화정책위원회 회의에서 내려진 금리 인상 결정이 시장에 놀라움을 주었나요?|Did the interest rate hike decision made at the latest monetary policy committee meeting surprise the markets?
+B|Aslında hayır; yüksek seyreden enflasyon verileri nedeniyle analistler zaten ek bir sıkılaşma adımı bekliyordu.|사실 아닙니다. 높게 유지되는 인플레이션 지표 때문에 분석가들은 이미 추가 긴축 조치를 예상하고 있었습니다.|Actually no; due to persistently high inflation figures, analysts were already expecting an additional tightening step.
+A|Peki bu sıkı duruş ekonomik büyümeyi gereğinden fazla yavaşlatmaz mı?|그렇다면 이러한 긴축 기조가 경제 성장을 필요 이상으로 둔화시키지 않을까요?|Well, won't this tight stance slow economic growth more than necessary?
+B|Kısa vadede bir yavaşlama olasıdır ancak kalıcı fiyat istikrarı sağlanmadan sağlıklı büyüme sürdürülemez.|단기적으로 둔화는 가능하지만, 지속적인 물가 안정이 확보되지 않고서는 건전한 성장이 유지될 수 없습니다.|A slowdown in the short term is possible, yet without achieving lasting price stability, healthy growth cannot be sustained.
+Q|재화와 서비스의 전반적인 물가 수준이 지속적으로 상승하는 현상인 '인플레이션'을 뜻하는 터키어 단어는 무엇인가요?|What is the Turkish word for a sustained rise in the general price level of goods and services?
+F|Banka, piyasadaki fazla [likidite] miktarını çekmek amacıyla [faiz] oranlarını yükseltti.|enflasyon|beklenti
+N|-DIğI takdirde|'~할 경우에, ~한다면'이라는 공식·격식체 조건 구문으로 경제·법률·정책 보고서에서 널리 사용됩니다.|Formal conditional construction meaning 'in the event that / if', widely used in economic, legal, and policy reports.
+E|grammar|Enflasyon beklentileri kontrol altına alın＿＿ ücret ve fiyat sarmalı giderek hız kazanır.|madığı takdirde|dığı için|masına karşın|dıktan sonra|인플레이션 기대 심리가 통제되지 않을 경우 임금과 물가의 악순환이 점차 속도를 얻게 됩니다.|If inflation expectations are not brought under control, the wage-price spiral gradually gains momentum.
+E|context|Tüketicilerin gelecek aylarda fiyatların daha da artacağına dair ＿＿ güçlendikçe harcamalar öne çekilmektedir.|beklentisi|sıkılaşması|likiditesi|enflasyonu|향후 몇 달간 가격이 더 오를 것이라는 소비자들의 기대 심리가 강해질수록 지출이 앞당겨지고 있습니다.|As consumers' expectations that prices will rise further in coming months strengthen, spending is pulled forward.
+
+@|TYS 6|국가 부채와 재정 건전화|Sovereign Debt & Fiscal Consolidation|Kamu Borcu
+w|borç|보르치|부채|debt|명사
+w|bütçe açığı|뷧체 아츠으|재정 적자|budget deficit|명사
+w|kemer sıkma|케메르 스크마|긴축 재정|austerity|명사
+w|tahvil|타흐빌|국채|bond|명사
+w|sürdürülebilirlik|쉬르뒤륄레빌리를리크|지속 가능성|sustainability|명사
+w|temerrüt|테메륏|채무 불이행|default|명사
+L|Artan kamu borç yükü, devletlerin uluslararası piyasalardan düşük maliyetle borçlanma kapasitesini daraltmaktadır.|증가하는 국가 부채 부담은 정부들이 국제 시장에서 낮은 비용으로 차입할 수 있는 여력을 축소시킵니다.|The rising public debt burden narrows governments' capacity to borrow at low cost from international markets.
+L|Kronik hale gelen bütçe açığı, uzun vadeli tahvil getirilerinin yükselmesine ve yatırımcı güveninin aşınmasına yol açar.|만성화된 재정 적자는 장기 국채 수익률 상승과 투자자 신뢰 약화를 초래합니다.|A budget deficit that becomes chronic leads to rising long-term bond yields and an erosion of investor confidence.
+L|Sert kemer sıkma politikaları kamu harcamalarını hızla kıssa da toplumsal refah üzerinde ağır bedeller doğurabilir.|강도 높은 긴축 재정 정책은 공공 지출을 빠르게 줄이지만 사회 복지에 무거운 대가를 초래할 수 있습니다.|Although harsh austerity policies rapidly cut public spending, they can impose heavy costs on social welfare.
+L|Borç ödeyememe anlamına gelen temerrüt riskini bertaraf etmek için mali sürdürülebilirlik reformları ertelenmemelidir.|채무 상환 불능을 뜻하는 채무 불이행 위험을 제거하기 위해 재정 지속 가능성 개혁을 미루어서는 안 됩니다.|To eliminate the risk of default, meaning inability to pay debt, fiscal sustainability reforms must not be postponed.
+A|Ülkenin milli gelire oranla toplam dış borç stoku kritik sınırın üzerine çıktı mı?|국내총생산 대비 국가의 총 외채 규모가 임계치를 넘어섰나요?|Has the country's total external debt stock relative to national income crossed the critical threshold?
+B|Henüz kritik eşiğin altındayız, ancak yükselen faiz giderleri bütçe açığı üzerinde ciddi baskı yaratıyor.|아직 임계치 아래에 있지만, 상승하는 이자 비용이 재정 적자에 심각한 압박을 가하고 있습니다.|We are still below the critical threshold, yet rising interest expenses are creating serious pressure on the budget deficit.
+A|Hükümet bu tabloyu dengelemek için kemer sıkma önlemlerine başvurmayı düşünüyor mu?|정부는 이 상황을 균형 잡기 위해 긴축 재정 조치에 호소할 것을 고려하고 있나요?|Is the government considering resorting to austerity measures to balance this picture?
+B|Sosyal yardımları koruyarak gereksiz cari harcamaları kısan kademeli bir mali uyum planı üzerinde çalışılıyor.|사회적 지원은 유지하면서 불필요한 경상 지출을 줄이는 점진적인 재정 조정 계획을 수립 중입니다.|Work is underway on a gradual fiscal adjustment plan that cuts unnecessary current spending while preserving social assistance.
+Q|정부나 기업이 외부로부터 빌려 갚아야 할 돈인 '부채'를 뜻하는 터키어 단어는 무엇인가요?|What is the Turkish word for money owed by a government or entity?
+F|Yüksek [bütçe açığı] nedeniyle ihraç edilen devlet [tahvil] getirileri rekor kırdı.|borç|temerrüt
+N|-mAyA başvurmak|동명사 여격형(`-mAyA`)과 `başvurmak`이 결합하여 '(어려운 상황에서 특정 수단·조치에) 의존하다, 호소하다'를 뜻합니다.|Combines dative verbal noun with `başvurmak` to mean 'to resort to (a measure or policy)'.
+E|grammar|Borçlanma maliyetleri tırmandığında birçok ekonomi yönetimi acil vergi artışlarına ＿＿ zorunda kalır.|başvurmaya|başvurmakla|başvurmadan|başvurmaksızın|차입 비용이 급등할 때 많은 경제 당국은 긴급 증세에 의존할 수밖에 없게 됩니다.|When borrowing costs climb, many economic administrations are forced to resort to emergency tax hikes.
+E|context|Vadesi dolan dış borç anaparasının zamanında ödenememesi durumunda ülke teknik olarak ＿＿ durumuna düşer.|temerrüt|tahvil|borç|sürdürülebilirlik|만기가 도래한 외채 원금을 제때 상환하지 못할 경우 국가는 기술적으로 채무 불이행 상태에 빠집니다.|If maturing external debt principal cannot be paid on time, the country technically falls into a state of default.
+
+@|TYS 6|탈중앙화 금융과 시스템 리스크|DeFi & Systemic Risk|Merkeziyetsiz Finans
+w|akıllı sözleşme|아클르 쇠즐레슈메|스마트 계약|smart contract|명사
+w|teminat|테미나트|담보|collateral|명사
+w|kaldıraç|칼드라츠|레버리지|leverage|명사
+w|oynaklık|오이나클르크|변동성|volatility|명사
+w|çöküş|쵀퀴슈|붕괴|collapse|명사
+w|düzenleme|뒤젠레메|규제|regulation|명사
+L|Blokzincir üzerinde çalışan akıllı sözleşme kodları, belirlenen koşullar sağlandığında işlemleri aracı olmadan otomatik yürütür.|블록체인 상에서 작동하는 스마트 계약 코드는 정해진 조건이 충족되면 중개자 없이 거래를 자동으로 실행합니다.|Smart contract code running on the blockchain automatically executes transactions without an intermediary when set conditions are met.
+L|Merkeziyetsiz kredi protokolleri, borç alan taraftan genellikle kredi tutarının üzerinde dijital teminat talep eder.|탈중앙화 대출 프로토콜은 차입자로부터 보통 대출 금액을 상회하는 디지털 담보를 요구합니다.|Decentralized lending protocols typically demand digital collateral exceeding the loan amount from the borrower.
+L|Aşırı kaldıraç kullanımı, piyasadaki ani fiyat düşüşlerinde zincirleme tasfiye dalgalarını tetikleyebilir.|과도한 레버리지 사용은 시장의 갑작스러운 가격 하락 시 연쇄 청산 파동을 유발할 수 있습니다.|Excessive leverage usage can trigger cascading liquidation waves during sudden market price drops.
+L|Kripto varlıklardaki yüksek oynaklık düzeyi, kapsamlı bir yasal düzenleme çerçevesi olmadan kurumsal yatırımcıları tedirgin etmektedir.|암호화폐의 높은 변동성 수준은 포괄적인 법적 규제 틀 없이는 기관 투자자들을 불안하게 만듭니다.|The high volatility level in crypto assets unsettles institutional investors without a comprehensive legal regulatory framework.
+A|Geçen ay yaşanan protokol çöküşü geleneksel bankacılık sistemine sıçradı mı?|지난달 발생한 프로토콜 붕괴가 전통적인 은행 시스템으로 번졌나요?|Did the protocol collapse that occurred last month spill over into the traditional banking system?
+B|Doğrudan bir bulaşma olmadı; çünkü bankaların bu alandaki doğrudan pozisyonları oldukça sınırlıydı.|직접적인 전염은 없었습니다. 은행들이 이 분야에 보유한 직접 익스포저가 매우 제한적이었기 때문입니다.|There was no direct contagion, because banks' direct exposures in this area were quite limited.
+A|Yine de kripto piyasasındaki aşırı kaldıraç kullanımını sınırlamak için yeni kurallar getirilecek mi?|그럼에도 암호화폐 시장의 과도한 레버리지 사용을 제한하기 위해 새로운 규칙이 도입될까요?|Still, will new rules be introduced to limit excessive leverage use in the crypto market?
+B|Evet, düzenleyici otoriteler algoritmik sabit paralar ve teminat oranları için sıkı şeffaflık kuralları hazırlıyor.|네, 규제 당국들이 알고리즘 스테이블코인과 담보 비율에 대한 엄격한 투명성 규정을 마련하고 있습니다.|Yes, regulatory authorities are drafting strict transparency rules for algorithmic stablecoins and collateral ratios.
+Q|조건이 충족되면 블록체인 위에서 자동으로 실행되는 프로그램 코드인 '스마트 계약'의 터키어 표현은 무엇인가요?|What is the Turkish term for self-executing code on a blockchain?
+F|Piyasadaki ani [oynaklık] artışı, yüksek [kaldıraç] taşıyan hesapların hızla tasfiyesine yol açtı.|teminat|düzenleme
+N|-mAsI sebebiyle / -dIğI için (원인 인과)|공식 보고서에서 사실적 원인을 명사구로 압축해 제시할 때 `-mAsI nedeniyle/sebebiyle`를 자주 활용합니다.|Formal causal structure compressing a factual cause into a verbal noun phrase plus `nedeniyle / sebebiyle`.
+E|grammar|Akıllı sözleşme kodunda kritik bir yazılım açığı bulun＿＿ milyonlarca dolarlık varlık dakikalar içinde buharlaştı.|ması sebebiyle|masına rağmen|mak amacıyla|madığı sürece|스마트 계약 코드에 치명적인 소프트웨어 취약점이 존재한 탓에 수백만 달러 규모의 자산이 몇 분 만에 증발했습니다.|Due to the presence of a critical software vulnerability in the smart contract code, millions of dollars in assets vanished within minutes.
+E|context|Kredi protokolünden borç alabilmek için yatırımcıların öncelikle akıllı kasaya yeterli miktarda dijital ＿＿ yatırması gerekir.|teminat|kaldıraç|oynaklık|çöküş|대출 프로토콜에서 자금을 빌리려면 투자자들은 먼저 스마트 금고에 충분한 양의 디지털 담보를 예치해야 합니다.|To borrow from the lending protocol, investors must first deposit an adequate amount of digital collateral into the smart vault.
+
+@|TYS 6|알고리즘 매매와 시장 유동성|Algorithmic Trading & Market Liquidity|Algoritmik İşlemler
+w|algoritma|알고리트마|알고리즘|algorithm|명사
+w|emir|에미르|매매 주문|order|명사
+w|gecikme|게지크메|지연 시간|latency|명사
+w|makas|마카스|호가 스프레드|spread|명사
+w|dalgalanma|달갈란마|급등락|fluctuation|명사
+w|otomatik|오토마틱|자동화된|automated|형용사
+L|Yüksek frekanslı işlem yapan bir algoritma, piyasa verilerini milisaniyeler içinde analiz ederek pozisyon alır.|고빈도 매매를 수행하는 알고리즘은 시장 데이터를 밀리초 단위로 분석하여 포지션을 취합니다.|An algorithm executing high-frequency trades analyzes market data within milliseconds and takes positions.
+L|Borsa sunucularına fiziksel yakınlık sağlanması, emir iletimindeki ağ gecikme süresini en aza indirmek açısından kritiktir.|거래소 서버에 물리적으로 인접하게 배치하는 것은 매매 주문 전달의 네트워크 지연 시간을 최소화하는 데 결정적입니다.|Achieving physical proximity to exchange servers is critical for minimizing network latency in order transmission.
+L|Piyasa yapıcı robotların rekabeti normal zamanlarda alış-satış makas aralığını daraltsa da kriz anlarında bu likidite hızla çekilebilir.|시장 조성 봇들의 경쟁은 평상시 매수-매도 호가 스프레드 폭을 좁히지만, 위기 순간에는 이 유동성이 빠르게 철수될 수 있습니다.|Although competition among market-making bots narrows the bid-ask spread in normal times, this liquidity can be withdrawn rapidly during crises.
+L|Aynı yöne programlanmış otomatik stratejiler, beklenmedik haber akışlarında ani fiyat dalgalanma hareketlerini şiddetlendirebilir.|같은 방향으로 프로그래밍된 자동화 전략들은 예상치 못한 뉴스 흐름 속에서 급격한 가격 급등락 움직임을 증폭시킬 수 있습니다.|Automated strategies programmed in the same direction can amplify sudden price fluctuation movements during unexpected news flows.
+A|Borsada devre kesici mekanizması son ani düşüş sırasında tam olarak ne zaman tetiklendi?|거래소에서 서킷브레이커 장치가 최근 급락 동안 정확히 언제 작동했나요?|When exactly was the circuit breaker mechanism triggered on the exchange during the recent sudden drop?
+B|Endeks üç dakika içinde yüzde beşten fazla gerileyince otomatik emir akışını durdurmak için sistem devreye girdi.|지수가 3분 만에 5% 이상 하락하자 자동화된 매매 주문 흐름을 멈추기 위해 시스템이 가동되었습니다.|When the index fell by more than five percent within three minutes, the system kicked in to halt the automated order flow.
+A|Peki yüksek hızlı işlem altyapısı piyasanın derinliğine uzun vadede olumlu katkı sağlıyor mu?|그렇다면 초고속 거래 인프라가 장기적으로 시장의 깊이에 긍정적인 기여를 하고 있나요?|So does high-speed trading infrastructure make a positive contribution to market depth in the long run?
+B|Olağan koşullarda alış-satış makas daralıyor; ancak şok anlarında aşırı dalgalanma riskini artırdığı da bir gerçek.|평상시에는 호가 스프레드가 좁혀지지만, 충격의 순간에는 과도한 급등락 위험을 키우는 것도 사실입니다.|Under ordinary conditions the bid-ask spread narrows; however, it is also a fact that during shocks it increases the risk of excessive fluctuation.
+Q|문제를 해결하거나 거래를 수행하기 위해 정해진 논리적 절차인 '알고리즘'의 터키어 단어는 무엇인가요?|What is the Turkish word for a step-by-step computational procedure used to execute trades?
+F|Sunucu [gecikme] süresini kısaltan firmalar, piyasaya daha hızlı [emir] gönderebiliyor.|makas|dalgalanma
+N|... da bir gerçek(tir)|앞 절의 긍정적 측면을 인정한 뒤(`-sA dA` 또는 `-yor`), 문장 끝에 `... da bir gerçektir`('~라는 것도 사실이다')를 붙여 균형 잡힌 학술 비평을 완성합니다.|Adds `... da bir gerçektir` ('it is also a fact that ...') after a concession to create a balanced academic critique.
+E|grammar|Yüksek frekanslı işlemler piyasa verimliliğini artır＿＿ ani şokları derinleştirdiği de bir gerçektir.|sa da|dığı için|madan önce|mak üzere|고빈도 거래가 시장 효율성을 높이긴 하지만 갑작스러운 충격을 심화시킨다는 것도 사실입니다.|Even though high-frequency trading increases market efficiency, it is also a fact that it deepens sudden shocks.
+E|context|İşlem hacminin çok düştüğü saatlerde alıcı ve satıcı fiyatları arasındaki ＿＿ normalin birkaç katına çıkabilir.|makas|gecikme|emir|algoritma|거래량이 크게 줄어드는 시간대에는 매수자와 매도자 가격 사이의 호가 스프레드가 평소의 몇 배로 벌어질 수 있습니다.|During hours when trading volume drops sharply, the spread between buyer and seller prices can widen to several times normal.
+
+@|TYS 6|국경 간 결제와 즉시 정산|Cross-Border Payments & Instant Settlement|Sınır Ötesi Ödemeler
+w|takas|타카스|청산 및 정산|settlement|명사
+w|komisyon|코미스욘|수수료|fee|명사
+w|döviz|되비즈|외환|foreign exchange|명사
+w|aktarım|악타름|송금|transfer|명사
+w|uyumluluk|우윰룰루크|상호운용성|interoperability|명사
+w|anlık|안르크|실시간의|instant|형용사
+L|Geleneksel muhabir bankacılık ağı üzerinden yapılan uluslararası para aktarım işlemleri günlerce sürebilmektedir.|전통적인 환거래 은행 네트워크를 통해 이루어지는 국제 자금 송금 처리는 며칠씩 걸릴 수 있습니다.|International money transfer operations conducted via the traditional correspondent banking network can take days.
+L|Çoklu aracı zincirinin ortadan kaldırılması, özellikle göçmen işçilerin ödediği yüksek komisyon oranlarını düşürmektedir.|다중 중개 사슬을 제거하는 것은 특히 이주 노동자들이 지불하는 높은 수수료율을 낮춰줍니다.|Eliminating the multi-intermediary chain lowers the high fee rates paid especially by migrant workers.
+L|Farklı ülkelerin hızlı ödeme sistemleri arasında teknik uyumluluk sağlanması, küresel ticarette verimliliği artırır.|서로 다른 국가의 신속 결제 시스템 간에 기술적 상호운용성을 확보하는 것은 글로벌 무역의 효율성을 높입니다.|Ensuring technical interoperability between different countries' fast payment systems boosts efficiency in global trade.
+L|Anlık takas ve döviz dönüşüm altyapısı, şirketlerin sınır ötesi nakit akışı yönetimindeki kur riskini azaltmaktadır.|실시간 정산 및 외환 환전 인프라는 기업들의 국경 간 현금 흐름 관리에서 환율 위험을 줄여줍니다.|Instant settlement and foreign exchange conversion infrastructure reduces currency risk in companies' cross-border cash flow management.
+A|Yeni bölgesel ödeme koridoru devreye girdiğinden beri yurt dışı transfer süreleri ne kadar kısaldı?|새로운 역내 결제 통로가 가동된 이후 해외 송금 소요 시간이 얼마나 단축되었나요?|How much have overseas transfer times shortened since the new regional payment corridor went live?
+B|Eskiden üç iş günü süren uluslararası aktarım ve takas süreci artık otuz saniyenin altında tamamlanıyor.|예전에는 3영업일이 걸리던 국제 송금 및 정산 과정이 이제 30초 미만으로 완료됩니다.|The international transfer and settlement process that used to take three business days is now completed in under thirty seconds.
+A|Peki işlem başına alınan yüksek döviz çevrim komisyonları da aynı oranda düştü mü?|그렇다면 거래당 부과되던 높은 외환 환전 수수료도 같은 비율로 내려갔나요?|And have the high foreign exchange conversion fees charged per transaction also dropped at the same rate?
+B|Evet, doğrudan merkez bankaları arası uyumluluk sağlandığı için aracı banka masrafları yüzde yetmiş azaldı.|네, 중앙은행 간 직접적인 상호운용성이 확보되어 중개 은행 비용이 70% 감소했습니다.|Yes, because direct interoperability between central banks was established, correspondent bank costs fell by seventy percent.
+Q|금융 거래에서 당사자 간에 자금과 증권을 주고받아 거래를 최종 완료하는 '청산 및 정산'을 뜻하는 터키어 단어는 무엇인가요?|What is the Turkish financial word for the final clearing and settlement of a transaction?
+F|İki sistem arasındaki teknik [uyumluluk] sayesinde [anlık] ödeme yapmak mümkün hale geldi.|döviz|komisyon
+N|-dAn beri|과거의 특정 시점이나 사건 이후 현재까지 지속되는 변화('~한 이래로')를 나타내며 탈격(`-dAn`) 뒤에 결합합니다.|Temporal expression meaning 'since', attaching to the ablative case to show ongoing change from a past starting point.
+E|grammar|Yeni nesil ödeme geçidi kullanıma açıl＿＿ küçük ölçekli ihracatçıların tahsilat hızı iki katına çıktı.|dığından beri|dığı halde|masına rağmen|madan önce|차세대 결제 게이트웨이가 개통된 이래로 소규모 수출업체들의 대금 회수 속도가 두 배로 빨라졌습니다.|Since the next-generation payment gateway opened for use, the collection speed of small-scale exporters has doubled.
+E|context|Uluslararası havale işlemlerinde her aracı kurumun kestiği ek ＿＿ toplam transfer maliyetini ciddi ölçüde şişirir.|komisyon|döviz|takas|aktarım|국제 송금 거래에서 각 중개 기관이 공제하는 추가 수수료는 총 이체 비용을 크게 부풀립니다.|The extra fee deducted by each intermediary institution in international wire transfers significantly inflates total transfer costs.
+
+@|TYS 6|거시건전성 규제와 스트레스 테스트|Macroprudential Regulation & Stress Tests|Makro İhtiyati Denetim
+w|stres testi|스트레스 테스티|스트레스 테스트|stress test|명사
+w|sermaye|세르마예|자기자본|capital|명사
+w|tampon|탐폰|완충 장치|buffer|명사
+w|kırılganlık|크를간르크|취약성|vulnerability|명사
+w|iflas|이플라스|파산|insolvency|명사
+w|dayanıklılık|다야느클르크|복원력|resilience|명사
+L|Bankacılık denetim otoriteleri, olası bir durgunluk senaryosunda kurumların ayakta kalıp kalamayacağını ölçmek için düzenli stres testi uygular.|은행 감독 당국은 잠재적 경기 침체 시나리오에서 기관들이 버틸 수 있는지 측정하기 위해 정기적인 스트레스 테스트를 시행합니다.|Banking supervisory authorities conduct regular stress tests to measure whether institutions can survive a potential recession scenario.
+L|Ekonomik genişleme dönemlerinde ayrılan döngüsel sermaye tamponu, kriz anlarında kredi arzının ani çöküşünü engeller.|경기 확장기에 적립된 경기대응 자기자본 완충 장치는 위기 순간에 신용 공급의 급격한 붕괴를 막아줍니다.|A countercyclical capital buffer built up during economic expansions prevents a sudden collapse of credit supply during crises.
+L|Yüksek döviz borçluluğu ve kısa vadeli finansman bağımlılığı, bankacılık bilançolarındaki yapısal kırılganlık unsurlarını besler.|높은 외화 부채와 단기 자금 조달 의존도는 은행 대차대조표 상의 구조적 취약성 요인을 키웁니다.|High foreign currency indebtedness and reliance on short-term funding feed structural vulnerability factors on bank balance sheets.
+L|Sektör genelinde yüksek likidite standartlarının korunması, tekil bir iflas olayının sistemik krize dönüşmesine karşı kurumsal dayanıklılık sağlar.|업계 전반에 걸쳐 높은 유동성 기준을 유지하는 것은 개별 파산 사건이 시스템 위기로 번지는 것에 맞서 제도적 복원력을 제공합니다.|Maintaining high liquidity standards across the sector provides institutional resilience against a single insolvency event turning into a systemic crisis.
+A|Bu yılki senaryoda ani faiz şoku ve emlak fiyatlarında sert düşüş varsayımları yer alıyor mu?|올해 시나리오에는 급격한 금리 충격과 부동산 가격 급락 가정이 포함되어 있나요?|Does this year's scenario include assumptions of a sudden interest rate shock and a sharp drop in real estate prices?
+B|Evet, yaptığımız stres testi hem yüzde kırklık varlık değer kaybını hem de şiddetli likidite sıkışıklığını kapsıyor.|네, 우리가 실시한 스트레스 테스트는 40%의 자산 가치 하락과 극심한 유동성 경색을 모두 포괄합니다.|Yes, the stress test we conducted covers both a forty percent asset value loss and a severe liquidity crunch.
+A|Peki büyük bankaların mevcut sermaye yeterlilik oranları bu ağır tabloyu karşılayacak düzeyde mi?|그렇다면 대형 은행들의 현재 자기자본 비율은 이 가혹한 상황을 감당할 수준인가요?|Well, are the current capital adequacy ratios of major banks at a level to withstand this severe scenario?
+B|Genel dayanıklılık yüksek görünüyor; ancak iki bölgesel bankadan ek sermaye tamponu oluşturmalarını talep ettik.|전반적인 복원력은 높아 보이지만, 두 개 지방 은행에는 추가 자본 완충 장치를 구축할 것을 요구했습니다.|Overall resilience looks high; however, we required two regional banks to build an additional capital buffer.
+Q|금융 기관이 극단적인 경제 위기 시나리오를 견딜 수 있는지 평가하는 '스트레스 테스트'의 터키어 표현은 무엇인가요?|What is the Turkish financial term for an assessment of how banks withstand severe economic shocks?
+F|Yeterli [sermaye] ve likidite [tampon] düzeyine sahip bankalar krizlerde yüksek direnç gösterir.|iflas|kırılganlık
+N|-mAsInI talep etmek|타인의 행동을 공식적으로 요구할 때 요구받는 대상을 탈격(`-dAn`)으로 두고 행동을 동명사 목적격(`-mAsInI`)으로 받는 C1 행정·금융 구문입니다.|Formal administrative structure taking the demanded party in ablative (`-dAn`) and the requested action as accusative verbal noun (`-mAsInI`).
+E|grammar|Denetim kurulu, riskli kredilerin artması üzerine bankadan bilançosunu güçlendir＿＿ talep etti.|mesini|mesine|mesiyle|mekten|감독위원회는 부실 우려 대출이 증가하자 은행에 대차대조표를 강화할 것을 요구했습니다.|Upon the rise in risky loans, the supervisory board demanded that the bank strengthen its balance sheet.
+E|context|Bir bankanın varlıklarının yükümlülüklerini karşılayamayacak düzeye gerilemesi, yasal olarak ＿＿ sürecini başlatır.|iflas|tampon|dayanıklılık|sermaye|은행의 자산이 부채를 감당할 수 없는 수준으로 하락하면 법적으로 파산 절차가 개시됩니다.|When a bank's assets fall to a level unable to cover its liabilities, insolvency proceedings are legally initiated.

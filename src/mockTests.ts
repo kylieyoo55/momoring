@@ -2,7 +2,7 @@
 // Uses deterministic seeded sampling per (language, level, set) so Mock Test #1..#50
 // are distinct, reproducible, and drawn strictly from that level's real lesson pool.
 import type { Build, Lang, TL, Unit } from './content';
-import { EXAM_TRACK, hasExamMap } from './daily';
+import { examTrackOf, hasExamMap } from './daily';
 
 export const MOCK_TESTS_PER_LEVEL = 50;
 export const MOCK_TEST_SIZE = 10;
@@ -51,10 +51,10 @@ function seededShuffle<T>(arr: T[], rand: () => number): T[] {
   return out;
 }
 
-/** Levels shown in Tryout for the active language (JLPT N5–N1 for ja, HSK 1–7–9 for zh, fallback Level 1–5). */
-export function mockLevelsFor(tl: TL | null, fallbackUnits?: Unit[] | null): { units: Unit[]; levels: MockLevel[] } {
+/** Levels shown in Tryout for the active language (JLPT N5–N1, HSK 1–7–9, UKBI 1–7, OPI 1–7, fallback Level 1–5). */
+export function mockLevelsFor(tl: TL | null, fallbackUnits?: Unit[] | null, exam?: string | null): { units: Unit[]; levels: MockLevel[] } {
   if (hasExamMap(tl)) {
-    const track = EXAM_TRACK[tl];
+    const track = examTrackOf(tl, exam);
     const levels = track.levels().map((lv, index) => ({ index, label: lv.label, from: lv.from, to: lv.to }));
     return { units: track.units, levels };
   }
@@ -75,8 +75,15 @@ export function mockLevelsFor(tl: TL | null, fallbackUnits?: Unit[] | null): { u
   return { units, levels };
 }
 
-/** Stable persistence key for a mock test result, e.g. "ja:0:1". */
-export const mockTestKey = (tl: TL | null, levelIdx: number, setNum: number) => `${tl ?? 'zh'}:${levelIdx}:${setNum}`;
+/** Stable persistence key for a mock test result, e.g. "ja:0:1", "id:UKBI:0:1", "tr:FLEX:0:1", or "en:TOEIC L&R:0:1". */
+export const mockTestKey = (tl: TL | null, levelIdx: number, setNum: number, exam?: string | null) =>
+  tl === 'id'
+    ? `id:${exam === 'OPI' ? 'OPI' : 'UKBI'}:${levelIdx}:${setNum}`
+    : tl === 'tr'
+      ? `tr:${exam === 'TYS' ? 'TYS' : 'FLEX'}:${levelIdx}:${setNum}`
+      : tl === 'en'
+        ? `en:${exam === 'TOEIC S&W' ? 'TOEIC S&W' : 'TOEIC L&R'}:${levelIdx}:${setNum}`
+        : `${tl ?? 'zh'}:${levelIdx}:${setNum}`;
 
 /** Build MOCK_TEST_SIZE (10) deterministic questions for (tl, levelIdx, setNum 1..50). */
 export function buildMockTest(
@@ -85,10 +92,11 @@ export function buildMockTest(
   setNum: number,
   fallbackUnits: Unit[] | null,
   fallbackLang: Lang,
+  exam?: string | null,
 ): { units: Unit[] | null; items: MockEx[]; label: string; key: string } {
-  const { units, levels } = mockLevelsFor(tl, fallbackUnits);
+  const { units, levels } = mockLevelsFor(tl, fallbackUnits, exam);
   const lv = levels[Math.max(0, Math.min(levelIdx, levels.length - 1))];
-  const key = mockTestKey(tl, lv?.index ?? 0, setNum);
+  const key = mockTestKey(tl, lv?.index ?? 0, setNum, exam);
   const label = lv ? lv.label : 'Level 1';
   const rand = mulberry32(hashSeed(`${key}:v1`));
 

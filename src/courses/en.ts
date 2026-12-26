@@ -4,6 +4,8 @@
 //  - EN_TOEIC_SW: "TOEIC S&W 3-Month Curriculum"
 // Week 1 of each course is written here; weeks 2–12 live in en-general.ts, en-lr.ts and en-sw.ts.
 import type { Unit } from '../content';
+import lrPack from '../packs/toeic_lr.json';
+import swPack from '../packs/toeic_sw.json';
 import { GENERAL_MORE } from './en-general';
 import { A, B, type Lesson, N, P, W, build, fill, g, pos, speak } from './en-kit';
 import { LR_MORE } from './en-lr';
@@ -304,6 +306,58 @@ const SW: Lesson[] = [
   ...SW_MORE,
 ];
 
+type RawExamUnit = Unit & { level?: string };
+const PACK_LR = ((lrPack as unknown as { lessons?: RawExamUnit[] }).lessons ?? []) as RawExamUnit[];
+const PACK_SW = ((swPack as unknown as { lessons?: RawExamUnit[] }).lessons ?? []) as RawExamUnit[];
+
 export const EN_GENERAL = number('ge', GENERAL);
-export const EN_TOEIC_LR = number('lr', LR);
-export const EN_TOEIC_SW = number('sw', SW);
+export const EN_TOEIC_LR: Unit[] = PACK_LR.length ? PACK_LR : number('lr', LR);
+export const EN_TOEIC_SW: Unit[] = PACK_SW.length ? PACK_SW : number('sw', SW);
+
+const LR_ORDER = [
+  'TOEIC L&R 1 · Pre-A1',
+  'TOEIC L&R 2 · A1',
+  'TOEIC L&R 3 · A2',
+  'TOEIC L&R 4 · B1',
+  'TOEIC L&R 5 · B2',
+  'TOEIC L&R 6 · C1',
+  'TOEIC L&R 7 · C2',
+];
+
+const SW_ORDER = [
+  'TOEIC S&W 1 · Pre-A1',
+  'TOEIC S&W 2 · A1',
+  'TOEIC S&W 3 · A2',
+  'TOEIC S&W 4 · B1',
+  'TOEIC S&W 5 · B2',
+  'TOEIC S&W 6 · C1',
+  'TOEIC S&W 7 · C2',
+];
+
+function buildEnLevels(pack: RawExamUnit[], fallbackUnits: Unit[], order: string[]): { label: string; from: number; to: number }[] {
+  if (!pack.length) {
+    const n = fallbackUnits.length;
+    const size = Math.max(1, Math.ceil(n / 5));
+    const out: { label: string; from: number; to: number }[] = [];
+    for (let i = 0; i < 5 && i * size < n; i++) {
+      out.push({ label: order[i], from: i * size, to: Math.min(n - 1, (i + 1) * size - 1) });
+    }
+    return out;
+  }
+  const out: { label: string; from: number; to: number }[] = [];
+  for (const label of order) {
+    const code = label.split(' · ')[0];
+    const from = pack.findIndex((u) => (u.level ?? u.label).startsWith(code));
+    if (from < 0) continue;
+    let to = from;
+    for (let i = from; i < pack.length; i++) if ((pack[i].level ?? pack[i].label).startsWith(code)) to = i;
+    out.push({ label, from, to });
+  }
+  return out.length ? out : [{ label: order[0], from: 0, to: Math.max(0, pack.length - 1) }];
+}
+
+export const LR_LEVELS = buildEnLevels(PACK_LR, EN_TOEIC_LR, LR_ORDER);
+export const lrStartIndex = (band: number) => LR_LEVELS[Math.max(0, Math.min(band - 1, LR_LEVELS.length - 1))]?.from ?? 0;
+
+export const SW_LEVELS = buildEnLevels(PACK_SW, EN_TOEIC_SW, SW_ORDER);
+export const swStartIndex = (band: number) => SW_LEVELS[Math.max(0, Math.min(band - 1, SW_LEVELS.length - 1))]?.from ?? 0;

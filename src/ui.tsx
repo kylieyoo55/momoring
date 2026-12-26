@@ -15,6 +15,7 @@ import { C, R, examChip, shadow } from './theme';
 type Toast = (msg: string) => void;
 let toastFn: Toast = () => {};
 export const setToast = (fn: Toast) => { toastFn = fn; };
+export const showToast: Toast = (msg) => { toastFn(msg); };
 const LANG_NAME: Record<string, string> = { zh: 'Chinese', ja: 'Japanese', tr: 'Turkish', id: 'Indonesian', en: 'English' };
 const warned: Record<string, boolean> = {};
 
@@ -59,9 +60,9 @@ if (Platform.OS === 'web' && typeof window !== 'undefined' && window.speechSynth
   window.addEventListener('touchend', unlock, true);
 }
 
-function sayWeb(text: string, lang: string, rate = 0.85, pitch = 1) {
+function sayWeb(text: string, lang: string, rate = 0.85, pitch = 1, onDone?: () => void) {
   const ss = window.speechSynthesis;
-  if (!ss) return;
+  if (!ss) { onDone?.(); return; }
   // Speak right away, without waiting for the voice list: waiting moves the call out of the tap,
   // which phones then block. With no voice picked, the browser chooses one by u.lang.
   const v = ss.getVoices().length ? webVoice(lang) : null;
@@ -71,8 +72,10 @@ function sayWeb(text: string, lang: string, rate = 0.85, pitch = 1) {
   if (v) u.voice = v;
   u.rate = rate;
   u.pitch = pitch;
+  u.onend = () => onDone?.();
   u.onerror = (e) => {
     if (e.error === 'language-unavailable' || e.error === 'voice-unavailable' || e.error === 'synthesis-unavailable') warnMissing(lang);
+    onDone?.();
   };
   webUtter = u;
   ss.resume(); // Safari and Chrome on phones sometimes get stuck "paused" and stay silent
@@ -89,7 +92,7 @@ function sayWeb(text: string, lang: string, rate = 0.85, pitch = 1) {
 let nativeVoices: Speech.Voice[] | null = null;
 let nativeSeq = 0;
 
-function sayNative(text: string, lang: string, rate = 0.85, pitch = 1) {
+function sayNative(text: string, lang: string, rate = 0.85, pitch = 1, onDone?: () => void) {
   initAudio(); // let speech play with the silent switch on, from the very first word
   const want = lang.toLowerCase();
   const base = want.slice(0, 2);
@@ -103,7 +106,7 @@ function sayNative(text: string, lang: string, rate = 0.85, pitch = 1) {
     // iOS: prefer an Enhanced voice of the exact locale, else let iOS choose by language.
     const exact = same.filter((x) => x.language.toLowerCase().replace('_', '-') === want);
     const voice = Platform.OS === 'ios' ? (exact.find((x) => x.quality === Speech.VoiceQuality.Enhanced) ?? exact[0])?.identifier : undefined;
-    Speech.speak(text, { language: lang, voice, rate, pitch, onError: () => warnMissing(lang) });
+    Speech.speak(text, { language: lang, voice, rate, pitch, onDone, onError: () => { warnMissing(lang); onDone?.(); } });
   };
   const start = () => Speech.isSpeakingAsync().then((busy) => {
     if (!busy) return go();
@@ -115,23 +118,23 @@ function sayNative(text: string, lang: string, rate = 0.85, pitch = 1) {
 }
 
 /** `rate` below the normal 0.85 is the "slower" button: it always uses the phone voice, recorded clips have one speed. */
-const sayDevice = (text: string, lang: string, rate: number, pitch = 1) => {
+const sayDevice = (text: string, lang: string, rate: number, pitch = 1, onDone?: () => void) => {
   // Indonesian has recorded clips (see src/idAudio.ts); anything without one uses the phone voice.
-  if (pitch === 1 && rate === 0.85 && playClip(lang, text, () => Platform.OS === 'web' ? sayWeb(text, lang) : sayNative(text, lang))) return;
-  if (Platform.OS === 'web') sayWeb(text, lang, rate, pitch);
-  else sayNative(text, lang, rate, pitch);
+  if (pitch === 1 && rate === 0.85 && playClip(lang, text, () => Platform.OS === 'web' ? sayWeb(text, lang, rate, pitch, onDone) : sayNative(text, lang, rate, pitch, onDone), onDone)) return;
+  if (Platform.OS === 'web') sayWeb(text, lang, rate, pitch, onDone);
+  else sayNative(text, lang, rate, pitch, onDone);
 };
 
 /** The phone has one voice per language: a different pitch stands in for each speaker. */
-const PITCH: Record<Voice, number> = { f1: 1, f2: 1.25, f3: 1.12, f4: 0.9, m1: 0.7, m2: 0.6, m3: 0.5 };
+const PITCH: Record<Voice, number> = { f1: 1.05, f2: 1.22, f3: 1.12, f4: 0.94, m1: 0.78, m2: 0.68, m3: 0.56 };
 
 /** Google Text-to-Speech when EXPO_PUBLIC_GOOGLE_TTS_API_KEY is set; otherwise (or if Google fails) recorded clips, then the phone voice. */
-export const say = (text: string, lang: string, rate = 0.85, who: Voice | boolean = false) => {
-  if (!text.trim()) return;
+export const say = (text: string, lang: string, rate = 0.85, who: Voice | boolean = false, onDone?: () => void) => {
+  if (!text.trim()) { onDone?.(); return; }
   const voice = who === true ? 'm1' : who || undefined; // true = the learner's own lines in chats
   const pitch = voice ? PITCH[voice] : 1;
-  if (googleTtsOn) { stopAllSpeech(); speakGoogle(text, lang, rate, () => sayDevice(text, lang, rate, pitch), voice); return; }
-  sayDevice(text, lang, rate, pitch);
+  if (googleTtsOn) { stopAllSpeech(); speakGoogle(text, lang, rate, () => sayDevice(text, lang, rate, pitch, onDone), voice, onDone); return; }
+  sayDevice(text, lang, rate, pitch, onDone);
 };
 
 /** Stops any speech or recorded clip still playing, e.g. when the screen changes. */

@@ -44,26 +44,32 @@ if (Platform.OS === 'web' && typeof window !== 'undefined' && typeof Audio !== '
 const extra = new Set<AudioPlayer>(); // players made elsewhere (bare syllables) that stopIdClip must also stop
 export const registerPlayer = (p: AudioPlayer) => { extra.add(p); };
 export function stopIdClip() {
-  if (webEl) webEl.pause();
+  if (webEl) { webEl.onended = null; webEl.onerror = null; webEl.pause(); }
   for (const p of players.values()) p.pause();
   for (const p of extra) { try { p.pause(); } catch { /* already released */ } }
 }
 
 /** Plays a downloaded audio file or blob URL (Google Text-to-Speech). Returns false when it can't start. */
-export function playUri(uri: string): boolean {
+export function playUri(uri: string, onDone?: () => void, playbackRate = 1): boolean {
   initAudio();
   if (Platform.OS === 'web') {
     if (!webEl) return false;
+    webEl.onended = null;
+    webEl.onerror = null;
     webEl.pause();
     webEl.src = uri;
+    webEl.playbackRate = playbackRate;
     webEl.currentTime = 0;
-    webEl.play().catch(() => {});
+    webEl.onended = () => { if (webEl) webEl.onended = null; onDone?.(); };
+    webEl.onerror = () => { if (webEl) webEl.onerror = null; onDone?.(); };
+    webEl.play().catch(() => { if (webEl) { webEl.onended = null; webEl.onerror = null; } onDone?.(); });
     return true;
   }
   try {
     let p = players.get(uri);
     if (!p) { p = createAudioPlayer({ uri }); players.set(uri, p); }
     p.seekTo(0).catch(() => {});
+    try { p.setPlaybackRate(playbackRate); } catch { /* ignore */ }
     p.play();
     return true;
   } catch {
@@ -71,16 +77,20 @@ export function playUri(uri: string): boolean {
   }
 }
 
-export function playClip(lang: string, text: string, onFail: () => void): boolean {
+export function playClip(lang: string, text: string, onFail: () => void, onDone?: () => void): boolean {
   const mod = LOOKUP[lang]?.get(norm(text));
   if (mod === undefined) return false;
   initAudio();
   if (Platform.OS === 'web') {
     if (!webEl) return false;
+    webEl.onended = null;
+    webEl.onerror = null;
     webEl.pause();
     webEl.src = Asset.fromModule(mod).uri;
+    webEl.playbackRate = 1;
     webEl.currentTime = 0;
-    webEl.play().catch(onFail);
+    webEl.onended = () => { if (webEl) webEl.onended = null; onDone?.(); };
+    webEl.play().catch(() => { if (webEl) webEl.onended = null; onFail(); });
     return true;
   }
   try {

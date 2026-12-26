@@ -9,7 +9,12 @@ import { LoginScreen } from './src/screens/Login';
 import { DailyCourseScreen, DailyDayScreen, DailyReviewScreen, DailySkipScreen, DailyTestScreen } from './src/screens/Daily';
 import { CompleteScreen, LessonScreen } from './src/screens/Lesson';
 import { KanaLessonScreen, KanaReviewScreen, KanaScreen } from './src/screens/Kana';
+import { IdAlphaLessonScreen } from './src/screens/IdAlpha';
+import { EnAlphaLessonScreen } from './src/screens/EnAlpha';
+import { TrAlphaLessonScreen } from './src/screens/TrAlpha';
 import { CertificatesScreen } from './src/screens/Certificates';
+import { PricingScreen } from './src/screens/Pricing';
+import { ParentReportScreen } from './src/screens/ParentReport';
 import { DramaGroupScreen, DramaSceneScreen, DramaScreen } from './src/screens/Drama';
 import { HomeScreen, PathScreen, ProfileScreen, ReviewScreen, TryoutScreen } from './src/screens/Main';
 import { ExamScreen, GoalScreen, LanguageScreen, LevelScreen, LevelTestScreen, NativeScreen } from './src/screens/Onboarding';
@@ -23,8 +28,20 @@ function Router() {
   const [stack, setStack] = useState<Route[]>([]);
 
   useEffect(() => {
-    if (ready && !stack.length) setStack([s.onboarded ? { name: 'tabs', tab: 'learn' } : { name: 'native' }]);
-  }, [ready]); // eslint-disable-line react-hooks/exhaustive-deps
+    if (auth.enabled && !auth.session) {
+      if (stack.length) setStack([]);
+      return;
+    }
+    if (!ready) return;
+    if (!stack.length) {
+      setStack([s.onboarded ? { name: 'tabs', tab: 'learn' } : { name: 'native' }]);
+      return;
+    }
+    // Returning users may finish cloud Firestore sync after mounting `native`; jump straight to Home once onboarded.
+    if (s.onboarded && stack.length === 1 && stack[0].name === 'native') {
+      setStack([{ name: 'tabs', tab: 'learn' }]);
+    }
+  }, [ready, auth.enabled, auth.session, s.onboarded, stack]);
 
   // A signed-in account can arrive with a language that has no level yet. Until one is set, the home tabs show the
   // language step (→ goal → level), so such a course never opens without a level test.
@@ -66,7 +83,12 @@ function Router() {
     case 'kana': screen = <KanaScreen />; break;
     case 'kanaLesson': screen = <KanaLessonScreen key={r.id} id={r.id} />; break;
     case 'kanaReview': screen = <KanaReviewScreen />; break;
+    case 'idAlphaLesson': screen = <IdAlphaLessonScreen key={r.id} id={r.id} />; break;
+    case 'trAlphaLesson': screen = <TrAlphaLessonScreen key={r.id} id={r.id} />; break;
+    case 'enAlpha': screen = <EnAlphaLessonScreen key={r.id} id={r.id} />; break;
     case 'certificates': screen = <CertificatesScreen admin={r.admin} claim={r.claim} />; break;
+    case 'pricing': screen = <PricingScreen reason={r.reason} recommended={r.recommended} />; break;
+    case 'parentReport': screen = <ParentReportScreen />; break;
     case 'path': screen = <PathScreen />; break;
     case 'daily': screen = <DailyCourseScreen />; break;
     case 'day': screen = <DailyDayScreen key={r.id} id={r.id} />; break;
@@ -78,7 +100,7 @@ function Router() {
     case 'lesson': screen = <LessonScreen key={`${r.step}-${r.mode}-${r.target}-${r.mockLevel}-${r.mockSet}`} step={r.step} mode={r.mode} target={r.target} mockLevel={r.mockLevel} mockSet={r.mockSet} />; break;
     case 'complete': screen = <CompleteScreen xp={r.xp} acc={r.acc} step={r.step} mode={r.mode} />; break;
     case 'tabs':
-      if (needsLevel) { screen = <LanguageScreen />; break; }
+      if (needsLevel) { screen = !auth.isAdmin && s.tl ? <GoalScreen /> : <LanguageScreen />; break; }
       screen = r.tab === 'review' ? <ReviewScreen /> : r.tab === 'drama' ? <DramaScreen /> : r.tab === 'tryout' ? <TryoutScreen /> : r.tab === 'profile' ? <ProfileScreen /> : <HomeScreen />;
       break;
   }

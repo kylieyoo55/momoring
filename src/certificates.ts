@@ -84,14 +84,15 @@ export const CEFR_LEVELS: CEFRLevel[] = [
 
 export const cefrByBand = (band: number): CEFRLevel => CEFR_LEVELS[Math.max(0, Math.min(band, CEFR_LEVELS.length - 1))];
 
-/** Map exam levels (JLPT N5–N1, HSK 1–7~9) to their corresponding CEFR stage. */
+/** Map exam levels (JLPT N5–N1, HSK 1–7~9, UKBI 1–7, OPI 1–7, FLEX 1–7, TYS 1–7, TOEIC L&R/S&W 1–7) to their corresponding CEFR stage. */
 export function cefrForExamLabel(label: string): CEFRLevel {
-  if (/N5|HSK 1/i.test(label)) return CEFR_LEVELS[1]; // A1
-  if (/N4|HSK 2|HSK 3/i.test(label)) return CEFR_LEVELS[2]; // A2
-  if (/N3|HSK 4/i.test(label)) return CEFR_LEVELS[3]; // B1
-  if (/N2|HSK 5/i.test(label)) return CEFR_LEVELS[4]; // B2
-  if (/HSK 6/i.test(label)) return CEFR_LEVELS[5]; // C1
-  if (/N1|HSK 7/i.test(label)) return CEFR_LEVELS[6]; // C2
+  if (/UKBI 1|OPI 1|Novice Low|FLEX 1|TYS 1|TOEIC (L&R|S&W) 1|Pre-A1/i.test(label)) return CEFR_LEVELS[0]; // Pre-A1
+  if (/N5|HSK 1|UKBI 2|OPI 2|Novice Mid|FLEX 2|TYS 2|TOEIC (L&R|S&W) 2|\bA1\b/i.test(label)) return CEFR_LEVELS[1]; // A1
+  if (/N4|HSK 2|HSK 3|UKBI 3|OPI 3|Novice High|FLEX 3|TYS 3|TOEIC (L&R|S&W) 3|\bA2\b/i.test(label)) return CEFR_LEVELS[2]; // A2
+  if (/N3|HSK 4|UKBI 4|OPI 4|Intermediate(?! High)|FLEX 4|TYS 4|TOEIC (L&R|S&W) 4|\bB1\b/i.test(label)) return CEFR_LEVELS[3]; // B1
+  if (/N2|HSK 5|UKBI 5|OPI 5|Intermediate High|FLEX 5|TYS 5|TOEIC (L&R|S&W) 5|\bB2\b/i.test(label)) return CEFR_LEVELS[4]; // B2
+  if (/HSK 6|UKBI 6|OPI 6|Advanced|FLEX 6|TYS 6|TOEIC (L&R|S&W) 6|\bC1\b/i.test(label)) return CEFR_LEVELS[5]; // C1
+  if (/N1|HSK 7|UKBI 7|OPI 7|Superior|FLEX 7|TYS 7|TOEIC (L&R|S&W) 7|\bC2\b/i.test(label)) return CEFR_LEVELS[6]; // C2
   return CEFR_LEVELS[0];
 }
 
@@ -147,7 +148,12 @@ function esc(s: string): string {
 export function buildCertificateHtml(cert: Certificate): string {
   const langKo = LANG_NAME[cert.tl]?.ko ?? cert.tl;
   const langEn = LANG_NAME[cert.tl]?.en ?? cert.tl;
-  const trackLabel = cert.track === 'exam' ? (cert.tl === 'ja' ? 'JLPT Exam Prep' : 'HSK Exam Prep') : 'General Course';
+  const trackLabel = cert.track === 'exam'
+    ? (cert.tl === 'ja' ? 'JLPT Exam Prep'
+      : cert.tl === 'id' ? (/OPI/i.test(cert.levelKey + cert.levelTitleEn) ? 'OPI Exam Prep' : 'UKBI Exam Prep')
+      : cert.tl === 'tr' ? (/TYS/i.test(cert.levelKey + cert.levelTitleEn) ? 'TYS Exam Prep' : 'FLEX Exam Prep')
+      : 'HSK Exam Prep')
+    : 'General Course';
   const scoreLine = cert.score !== undefined ? `<div class="meta-item"><span>SCORE</span><strong>${cert.score}%</strong></div>` : '';
   return `<!DOCTYPE html>
 <html lang="en">

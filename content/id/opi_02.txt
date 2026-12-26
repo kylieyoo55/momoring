@@ -1,0 +1,629 @@
+@|OPI 1|카페 기본 음료 이름 말하기|Naming basic café drinks|Minuman Kafe
+w|kopi|코피|커피|coffee|noun
+w|teh|테|차|tea|noun
+w|air|아이르|물|water|noun
+w|susu|수수|우유|milk|noun
+w|jus|주스|주스|juice|noun
+w|cokelat|초클랏|초콜릿 음료|chocolate|noun
+L|Saya mau minum kopi di kafe.|저는 카페에서 커피를 마시고 싶어요.|I want to drink coffee at the café.
+L|Ibu saya suka minum teh pagi.|어머니는 아침에 차 마시는 것을 좋아해요.|My mother likes to drink tea in the morning.
+L|Teman saya minum air putih sekarang.|제 친구는 지금 생수를 마시고 있어요.|My friend is drinking water right now.
+L|Adik saya suka susu dan jus.|제 동생은 우유와 주스를 좋아해요.|My younger sibling likes milk and juice.
+A|Selamat pagi, mau minum apa?|안녕하세요, 무엇을 마시겠어요?|Good morning, what would you like to drink?
+B|Saya mau kopi satu, ya.|커피 한 잔 주세요.|I would like one coffee, please.
+A|Baik, ada lagi yang lain?|네, 다른 것도 필요하신가요?|Okay, anything else?
+B|Tidak, itu saja, terima kasih.|아니요, 그게 다예요. 감사합니다.|No, that is all, thank you.
+Q|손님이 주문하려는 음료는 무엇인가요? ("커피")|What drink does the customer want to order? ("coffee")
+F|Saya mau [minum] satu gelas [kopi].|makan|roti
+N|Saya mau + [음료/명사]|~을/를 마시고 싶어요/원해요 - 카페에서 원하는 음료를 말할 때 사용합니다.|I want + [drink/noun] - used when naming the drink you want at a café.
+E|grammar|Saya mau ＿＿ teh di kafe.|minum|makan|tidur|duduk|나는 카페에서 차를 마시고 싶다.|I want to drink tea at the café.
+E|context|Pelayan bertanya mau minum apa, lalu saya jawab mau ＿＿.|kopi|meja|tas|kunci|점원이 무엇을 마실지 물어보아서 커피를 달라고 답했다.|The server asked what I wanted to drink, so I answered coffee.
+
+@|OPI 1|뜨겁거나 차갑게 주문하기|Ordering hot or iced drinks|Panas atau Es
+w|es|에스|얼음 / 아이스|ice / iced|noun
+w|panas|파나스|뜨거운|hot|adj
+w|dingin|딩인|차가운|cold|adj
+w|hangat|항앗|따뜻한|warm|adj
+w|minum|미눔|마시다|drink|verb
+w|mau|마우|원하다 / ~하고 싶다|want|verb
+L|Saya mau minum es teh manis.|저는 달콤한 아이스티를 마시고 싶어요.|I want to drink sweet iced tea.
+L|Kopi hitam ini masih sangat panas.|이 블랙커피는 아직 아주 뜨거워요.|This black coffee is still very hot.
+L|Dia suka minum air yang dingin.|그는 차가운 물 마시는 것을 좋아해요.|He likes to drink cold water.
+L|Pagi ini saya minum susu hangat.|오늘 아침에 저는 따뜻한 우유를 마셔요.|This morning I drink warm milk.
+A|Mau kopi panas atau dingin?|뜨거운 커피로 드릴까요, 차가운 커피로 드릴까요?|Would you like hot or cold coffee?
+B|Saya mau pakai es, tolong.|얼음 넣은 아이스로 주세요.|I would like it with ice, please.
+A|Baik, es kopi segera datang.|네, 아이스커피 곧 나옵니다.|Okay, iced coffee is coming right up.
+B|Terima kasih banyak, Mbak.|정말 감사합니다.|Thank you very much.
+Q|손님이 선택한 커피의 옵션은 무엇인가요? ("얼음/아이스")|What option did the customer choose for the coffee? ("ice/iced")
+F|Saya mau kopi [pakai] [es] sekarang.|tanpa|panas
+N|[음료] + panas/dingin/hangat/es|뜨거운/차가운/따뜻한/아이스 [음료] - 인도네시아어는 형용사가 명사 뒤에 옵니다.|[drink] + panas/dingin/hangat/es - in Indonesian, temperature adjectives follow the noun.
+E|grammar|Saya mau minum teh ＿＿.|panas|minum|gelas|saya|나는 뜨거운 차를 마시고 싶다.|I want to drink hot tea.
+E|context|Cuaca sangat panas, jadi saya pesan teh pakai ＿＿.|es|panas|api|roti|날씨가 아주 더워서 얼음을 넣은 차를 주문했다.|The weather is very hot, so I ordered tea with ice.
+
+@|OPI 1|단맛과 추가 옵션 말하기|Asking for sugar and milk options|Gula dan Susu
+w|gula|굴라|설탕|sugar|noun
+w|manis|마니스|달콤한|sweet|adj
+w|tawar|타와르|달지 않은 / 밍밍한|unsweetened / plain|adj
+w|sedikit|스디킷|조금|a little|adv
+w|banyak|바냑|많이|a lot|adv
+w|tanpa|탄파|~ 없이|without|prep
+L|Saya mau teh tawar tanpa gula.|저는 설탕 없는 무가당 차를 원해요.|I want plain tea without sugar.
+L|Kopi susu ini rasanya terlalu manis.|이 밀크커피는 맛이 너무 달아요.|This milk coffee tastes too sweet.
+L|Tolong kasih gula sedikit saja, ya.|설탕은 조금만 넣어 주세요.|Please put just a little sugar.
+L|Dia suka es dengan banyak susu.|그는 우유를 많이 넣은 음료를 좋아해요.|He likes drinks with a lot of milk.
+A|Tehnya mau manis atau tawar?|차는 달게 드릴까요, 안 달게 드릴까요?|Would you like the tea sweet or unsweetened?
+B|Jangan manis, tanpa gula saja.|달지 않게, 설탕 없이 주세요.|Not sweet, without sugar only.
+A|Baik, teh tawar satu gelas ya.|네, 무가당 차 한 잔 맞으시죠?|Okay, one glass of plain tea, right?
+B|Ya, betul, terima kasih.|네, 맞아요, 감사합니다.|Yes, that is right, thank you.
+Q|손님이 차에 넣지 말아 달라고 한 것은 무엇인가요? ("설탕")|What did the customer ask to leave out of the tea? ("sugar")
+F|Tolong buat teh [tawar] [tanpa] gula.|manis|banyak
+N|tanpa + [명사] / [명사] + sedikit|[명사] 없이 / 조금만 - 음료의 당도나 얼음 양을 조절할 때 씁니다.|tanpa + [noun] / [noun] + sedikit - used to customize sugar or ice in drinks.
+E|grammar|Saya minum kopi ＿＿ gula.|tanpa|sedikit|manis|gelas|나는 설탕 없이 커피를 마신다.|I drink coffee without sugar.
+E|context|Saya tidak suka rasa manis, jadi saya pesan teh ＿＿.|tawar|gula|cokelat|banyak|단맛을 좋아하지 않아서 설탕을 뺀 무가당 차를 주문했다.|I do not like sweet taste, so I ordered plain tea.
+
+@|OPI 1|잔 수와 크기 정해서 주문하기|Ordering by cup and size|Ukuran Gelas
+w|gelas|글라스|유리잔 / 컵|glass / cup|noun
+w|cangkir|창키르|머그잔 / 찻잔|cup / mug|noun
+w|botol|보톨|병|bottle|noun
+w|besar|브사르|큰|big / large|adj
+w|kecil|크칠|작은|small|adj
+w|satu|사투|하나 / 한|one|num
+L|Saya mau satu gelas jus jeruk.|저는 오렌지 주스 한 잔을 원해요.|I want one glass of orange juice.
+L|Ayah minum satu cangkir kopi panas.|아버지는 뜨거운 커피 한 잔을 마셔요.|Father drinks one cup of hot coffee.
+L|Tolong beli satu botol air mineral.|생수 한 병 사 주세요.|Please buy one bottle of mineral water.
+L|Saya mau jus ukuran yang besar.|저는 큰 사이즈 주스로 원해요.|I want the large size juice.
+A|Mau ukuran besar atau kecil?|큰 사이즈로 드릴까요, 작은 사이즈로 드릴까요?|Would you like a large or small size?
+B|Satu gelas besar saja, ya.|큰 잔으로 한 잔만 주세요.|Just one large glass, please.
+A|Untuk jus mangga atau jus apel?|망고 주스로 드릴까요, 사과 주스로 드릴까요?|For mango juice or apple juice?
+B|Jus mangga, terima kasih.|망고 주스로요, 감사합니다.|Mango juice, thank you.
+Q|손님이 주스를 주문할 때 사용한 그릇/잔 단위는 무엇인가요? ("유리잔/컵")|What container word did the customer use when ordering juice? ("glass/cup")
+F|Tolong kasih [satu] [gelas] jus besar.|dua|botol
+N|[숫자] + gelas/cangkir/botol + [음료]|몇 잔/병의 [음료] - 음료 수량과 용기를 함께 말해 주문합니다.|[number] + gelas/cangkir/botol + [drink] - combine number and container to order drinks.
+E|grammar|Ibu minum satu ＿＿ teh hangat.|cangkir|besar|kecil|minum|어머니는 따뜻한 차 한 잔을 마신다.|Mother drinks one cup of warm tea.
+E|context|Saya sangat haus, jadi saya pesan air ukuran ＿＿.|besar|kecil|panas|gula|목이 아주 말라서 큰 사이즈의 물을 주문했다.|I am very thirsty, so I ordered a large size water.
+
+@|OPI 1|카페에서 공손하게 주문하기|Ordering politely at a café|Pesan di Kafe
+w|pesan|프산|주문하다|order|verb
+w|tolong|톨롱|제발 / ~해 주세요|please|phrase
+w|kasih|카시|주다 (구어)|give|verb
+w|menu|머누|메뉴|menu|noun
+w|meja|메자|테이블 / 책상|table|noun
+w|duduk|두둑|앉다|sit|verb
+L|Saya mau pesan minuman di kasir.|저는 카운터에서 음료를 주문하고 싶어요.|I want to order a drink at the counter.
+L|Tolong kasih menu kafe ini, ya.|이 카페 메뉴판 좀 주세요.|Please give me this café menu.
+L|Kami duduk di meja dekat pintu.|우리는 문 근처 테이블에 앉아요.|We sit at a table near the door.
+L|Teman saya sudah pesan kopi susu.|제 친구는 이미 밀크커피를 주문했어요.|My friend already ordered milk coffee.
+A|Selamat datang, silakan duduk di meja.|어서 오세요, 테이블에 앉으세요.|Welcome, please sit at a table.
+B|Terima kasih, saya mau pesan dulu.|감사합니다, 먼저 주문할게요.|Thank you, I want to order first.
+A|Silakan, mau pesan minuman apa?|네, 어떤 음료를 주문하시겠어요?|Please go ahead, what drink would you like to order?
+B|Saya pesan satu cokelat panas.|따뜻한 초콜릿 음료 한 잔 주문할게요.|I will order one hot chocolate.
+Q|손님이 자리 안내를 받은 뒤 먼저 하겠다고 한 행동은 무엇인가요? ("주문하다")|What action did the customer say they want to do first? ("order")
+F|Permisi, saya [mau] [pesan] cokelat panas.|duduk|meja
+N|Tolong + [동사] / Saya mau pesan + [메뉴]|~해 주세요 / ~을 주문할게요 - 카페에서 정중하게 요청할 때 씁니다.|Tolong + [verb] / Saya mau pesan + [item] - polite ways to request or order at a café.
+E|grammar|＿＿ ambilkan menu di meja itu.|Tolong|Pesan|Duduk|Meja|저 테이블에 있는 메뉴판 좀 가져다주세요.|Please bring the menu on that table.
+E|context|Sebelum memilih minuman, saya minta ＿＿ kepada pelayan.|menu|meja|duduk|kursi|음료를 고르기 전에 점원에게 메뉴판을 달라고 했다.|Before choosing a drink, I asked the server for the menu.
+
+@|OPI 1|매장 식사와 포장 구분하기|Dine in or take away|Bungkus atau Sini
+w|bungkus|붕쿠스|포장하다 / 포장|take away / wrap|verb
+w|sini|시니|여기|here|noun
+w|bawa|바와|가져가다 / 들다|bring / carry|verb
+w|pulang|풀랑|집에 가다|go home|verb
+w|sedotan|스도탄|빨대|straw|noun
+w|tisu|티수|휴지 / 티슈|tissue|noun
+L|Saya mau minum kopi di sini.|저는 여기에서 커피를 마시고 싶어요.|I want to drink coffee here.
+L|Tolong bungkus teh ini untuk pulang.|집에 가져갈 수 있게 이 차를 포장해 주세요.|Please pack this tea to go home.
+L|Saya perlu sedotan dan tisu bersih.|저는 빨대와 깨끗한 휴지가 필요해요.|I need a straw and clean tissues.
+L|Dia bawa minuman dingin ke kantor.|그는 사무실에 차가운 음료를 가져가요.|He brings a cold drink to the office.
+A|Minum di sini atau bungkus?|여기서 드시고 가세요, 아니면 포장해 드릴까요?|For here or to take away?
+B|Tolong bungkus saja, saya buru-buru.|포장해 주세요, 제가 좀 급해요.|Take away please, I am in a hurry.
+A|Baik, ini sedotan dan tisunya.|네, 여기 빨대와 휴지입니다.|Okay, here are the straw and tissues.
+B|Terima kasih banyak, Mas.|정말 감사합니다.|Thank you very much.
+Q|바쁜 손님이 점원에게 부탁한 것은 무엇인가요? ("포장하다")|What did the hurried customer ask the server to do? ("take away")
+F|Tolong [bungkus] kopi ini untuk [bawa] pulang.|sini|tisu
+N|Minum di sini / Bungkus|매장에서 마시기 / 포장하기 - 카페에서 가장 자주 듣는 질문에 답하는 표현입니다.|Minum di sini / Bungkus - answering the most common dine-in vs. take-away question.
+E|grammar|Kami mau makan dan minum di ＿＿.|sini|pulang|bawa|tisu|우리는 여기에서 먹고 마시고 싶다.|We want to eat and drink here.
+E|context|Saya harus naik bus sekarang, jadi kopi ini saya ＿＿.|bungkus|duduk|meja|minum|지금 버스를 타야 해서 이 커피는 포장해 간다.|I have to take the bus now, so I take this coffee to go.
+
+@|OPI 1|인도네시아 대표 밥·면 요리|Popular Indonesian rice and noodle dishes|Nasi dan Mi
+w|nasi goreng|나시 고렝|볶음밥|fried rice|noun
+w|mi goreng|미 고렝|볶음면|fried noodles|noun
+w|sate|사테|꼬치구이|satay skewers|noun
+w|bakso|박소|고기 완자 국수|meatball soup|noun
+w|soto|소토|인도네시아식 국/수프|Indonesian soup|noun
+w|rendang|른당|소고기 코코넛 스튜|beef rendang|noun
+L|Nasi goreng adalah makanan kesukaan saya.|나시 고렝은 제가 가장 좋아하는 음식이에요.|Fried rice is my favorite food.
+L|Malam ini kami makan mi goreng.|오늘 밤에 우리는 볶음면을 먹어요.|Tonight we eat fried noodles.
+L|Sate ayam ini baunya sangat harum.|이 닭고기 사테는 냄새가 정말 향기로워요.|This chicken satay smells very fragrant.
+L|Siang ini saya mau makan bakso.|오늘 점심에는 박소를 먹고 싶어요.|This afternoon I want to eat meatball soup.
+A|Di sini makanan populernya apa?|여기 인기 있는 음식이 뭐예요?|What is the popular food here?
+B|Ada nasi goreng dan sate ayam.|나시 고렝이랑 닭고기 사테가 있어요.|There are fried rice and chicken satay.
+A|Kalau begitu saya pesan nasi goreng.|그럼 저는 나시 고렝으로 주문할게요.|Then I will order fried rice.
+B|Pilihan bagus, rasanya enak sekali.|좋은 선택이에요, 맛이 아주 좋아요.|Good choice, it tastes very delicious.
+Q|손님이 인기 메뉴 중에서 최종 주문한 요리는 무엇인가요? ("볶음밥")|Which popular dish did the customer end up ordering? ("fried rice")
+F|Saya suka makan [nasi] goreng dan [sate].|bakso|minum
+N|Ada + [음식 이름]|~이/가 있어요 - 식당에서 인기 메뉴나 가능한 음식을 소개할 때 씁니다.|Ada + [dish name] - used to state what dishes are available or popular.
+E|grammar|Malam ini dia makan ＿＿ hangat.|soto|minum|gelas|panas|오늘 밤 그는 따뜻한 소토 수프를 먹는다.|Tonight he eats warm soto soup.
+E|context|Untuk makan malam dengan daging sapi yang lembut, saya pilih ＿＿.|rendang|teh|air|es|부드러운 소고기 저녁 메뉴로 른당을 골랐다.|For a tender beef dinner, I chose rendang.
+
+@|OPI 1|좋아하는 음식과 식사 말하기|Talking about favorite foods|Makanan Favorit
+w|makan|마칸|먹다|eat|verb
+w|makanan|마카난|음식|food|noun
+w|suka|수카|좋아하다|like|verb
+w|enak|에낙|맛있는|delicious|adj
+w|lezat|르잣|매우 맛있는|tasty / flavorful|adj
+w|favorit|파보릿|가장 좋아하는|favorite|adj
+L|Saya sangat suka makanan khas Indonesia.|저는 인도네시아 전통 음식을 정말 좋아해요.|I really like traditional Indonesian food.
+L|Masakan ibu saya selalu terasa enak.|어머니의 요리는 항상 맛있게 느껴져요.|My mother's cooking always tastes delicious.
+L|Makanan favorit saya adalah nasi goreng.|제가 가장 좋아하는 음식은 나시 고렝이에요.|My favorite food is fried rice.
+L|Kami makan siang bersama di kantin.|우리는 구내식당에서 함께 점심을 먹어요.|We eat lunch together in the canteen.
+A|Kamu paling suka makan apa?|너는 무엇을 먹는 걸 제일 좋아해?|What do you like to eat the most?
+B|Saya paling suka makan sate ayam.|나는 닭고기 사테 먹는 걸 제일 좋아해.|I like eating chicken satay the most.
+A|Wah, itu juga makanan favorit saya.|와, 그것도 내가 제일 좋아하는 음식이야.|Wow, that is also my favorite food.
+B|Memang sate di sini sangat lezat.|정말 여기 사테가 아주 맛있어.|Indeed the satay here is very tasty.
+Q|대화에서 "먹다"에 해당하는 인도네시아어 동사는 무엇인가요? ("먹다")|What is the Indonesian verb for "eat" in the dialogue? ("eat")
+F|Saya sangat [suka] makanan yang [enak].|makan|meja
+N|Saya paling suka + [음식/동사]|저는 ~을/를 가장 좋아해요 - 가장 좋아하는 음식이나 취향을 말할 때 씁니다.|Saya paling suka + [food/verb] - used to express your top favorite food or preference.
+E|grammar|Bakso ini rasanya sangat ＿＿.|enak|makan|suka|gelas|이 박소는 맛이 아주 맛있다.|This meatball soup tastes very delicious.
+E|context|Ini adalah ＿＿ yang paling saya cari saat di Jakarta.|makanan|minum|meja|kursi|이것은 내가 자카르타에 있을 때 가장 찾는 음식이다.|This is the food I look for most when in Jakarta.
+
+@|OPI 1|고기·생선·달걀 재료 고르기|Naming meat, fish, and egg|Lauk Pauk
+w|ayam|아얌|닭고기|chicken|noun
+w|ikan|이칸|생선|fish|noun
+w|daging|다깅|고기 (소고기)|meat / beef|noun
+w|telur|틀루르|달걀|egg|noun
+w|udang|우당|새우|shrimp|noun
+w|tahu|타후|두부|tofu|noun
+L|Saya mau nasi goreng pakai ayam.|저는 닭고기가 들어간 볶음밥을 원해요.|I want fried rice with chicken.
+L|Ibu memasak ikan goreng di dapur.|어머니는 부엌에서 생선 튀김을 요리해요.|Mother cooks fried fish in the kitchen.
+L|Nasi ini enak dengan telur dadar.|이 밥은 달걀 부침과 함께 먹으면 맛있어요.|This rice is delicious with an omelet.
+L|Adik tidak makan daging, dia pilih tahu.|동생은 고기를 안 먹고 두부를 골라요.|My younger sibling does not eat meat and chooses tofu.
+A|Nasi gorengnya mau pakai ayam atau udang?|볶음밥에 닭고기를 넣을까요, 새우를 넣을까요?|Would you like chicken or shrimp in the fried rice?
+B|Pakai ayam saja, tambah telur satu.|닭고기만 넣고 달걀 하나 추가해 주세요.|Chicken only, and add one egg.
+A|Telurnya mau digoreng atau direbus?|달걀은 튀길까요, 삶을까요?|Would you like the egg fried or boiled?
+B|Digoreng saja, terima kasih.|프라이로 해 주세요, 감사합니다.|Fried please, thank you.
+Q|손님이 볶음밥 주재료로 선택한 고기는 무엇인가요? ("닭고기")|Which protein did the customer choose as the main ingredient for fried rice? ("chicken")
+F|Saya pesan mi goreng pakai [udang] dan [telur].|ikan|susu
+N|[음식] + pakai + [재료]|~이/가 들어간 [음식] - 요리할 때 원하는 주재료나 토핑을 고를 때 씁니다.|[dish] + pakai + [ingredient] - used to choose meat or toppings in a dish.
+E|grammar|Dia suka makan nasi dengan ＿＿ goreng.|ikan|enak|manis|duduk|그는 밥과 함께 생선 튀김 먹는 것을 좋아한다.|He likes eating rice with fried fish.
+E|context|Saya tidak makan daging hewan, jadi saya pilih ＿＿.|tahu|daging|ayam|udang|고기를 먹지 않아서 두부를 선택했다.|I do not eat meat, so I chose tofu.
+
+@|OPI 1|채소·과일·빵 가볍게 말하기|Naming vegetables, fruit, and bread|Sayur dan Buah
+w|sayur|사유르|채소|vegetable|noun
+w|buah|부아|과일|fruit|noun
+w|roti|로티|빵|bread|noun
+w|pisang|피상|바나나|banana|noun
+w|mangga|망가|망고|mango|noun
+w|apel|아플|사과|apple|noun
+L|Setiap pagi saya makan roti bakar.|매일 아침 저는 토스트 빵을 먹어요.|Every morning I eat toasted bread.
+L|Anak-anak perlu makan sayur setiap hari.|아이들은 매일 채소를 먹어야 해요.|Children need to eat vegetables every day.
+L|Di pasar ini ada banyak buah.|이 시장에는 과일이 많이 있어요.|At this market there are many fruits.
+L|Saya suka jus mangga dan pisang.|저는 망고 주스와 바나나를 좋아해요.|I like mango juice and bananas.
+A|Mau beli sayur apa hari ini?|오늘 어떤 채소를 사고 싶으세요?|What vegetables do you want to buy today?
+B|Saya mau beli sayur hijau dan tomat.|푸른 채소랑 토마토를 사고 싶어요.|I want to buy green vegetables and tomatoes.
+A|Mau buah manis seperti mangga juga?|망고 같은 달콤한 과일도 원하시나요?|Do you also want sweet fruit like mango?
+B|Ya, beri saya dua mangga.|네, 망고 두 개 주세요.|Yes, give me two mangoes.
+Q|손님이 시장에서 가장 먼저 사려고 한 식재료 분류는 무엇인가요? ("채소")|What food category did the customer want to buy first at the market? ("vegetable")
+F|Ibu beli [sayur] segar dan buah [pisang].|roti|kopi
+N|Saya mau beli + [채소/과일]|~을/를 사고 싶어요 - 시장이나 가게에서 식재료를 말할 때 사용합니다.|Saya mau beli + [vegetable/fruit] - used when shopping for produce at a market.
+E|grammar|Pagi ini kami makan ＿＿ dengan selai.|roti|sayur|haus|lapar|오늘 아침에 우리는 잼을 바른 빵을 먹는다.|This morning we eat bread with jam.
+E|context|Di meja ada buah merah yang renyah, namanya ＿＿.|apel|sayur|roti|nasi|테이블 위에 아삭한 빨간 과일인 사과가 있다.|On the table there is a crisp red fruit called an apple.
+
+@|OPI 1|맵고 짜고 단 맛 표현하기|Describing spicy, salty, and sweet tastes|Rasa Makanan
+w|pedas|프다스|매운|spicy|adj
+w|asin|아신|짠|salty|adj
+w|asam|아삼|신 / 시큼한|sour|adj
+w|gurih|구리|고소한 / 감칠맛 나는|savory|adj
+w|pahit|파힛|쓴|bitter|adj
+w|sambal|삼발|인도네시아 칠리 소스|chili paste|noun
+L|Sambal di warung ini sangat pedas.|이 식당의 삼발 소스는 아주 매워요.|The chili paste at this stall is very spicy.
+L|Sup bakso ini rasanya gurih sekali.|이 박소 국물은 맛이 정말 감칠맛 나요.|This meatball soup tastes very savory.
+L|Kopi tanpa gula rasanya agak pahit.|설탕 없는 커피는 맛이 약간 써요.|Coffee without sugar tastes a little bitter.
+L|Jeruk nipis ini rasanya sangat asam.|이 라임은 맛이 아주 셔요.|This lime tastes very sour.
+A|Bagaimana rasa soto ayam ini?|이 닭고기 소토 맛이 어때요?|How does this chicken soto taste?
+B|Enak, tapi sambalnya agak pedas.|맛있어요, 그런데 삼발이 좀 매워요.|Delicious, but the chili paste is a bit spicy.
+A|Apakah kuahnya terlalu asin?|국물이 너무 짠가요?|Is the broth too salty?
+B|Tidak, kuahnya pas dan gurih.|아니요, 국물은 딱 맞고 고소해요.|No, the broth is just right and savory.
+Q|손님이 "좀 그렇다"고 표현한 삼발 소스의 맛은 무엇인가요? ("매운")|What taste did the customer say the chili paste has? ("spicy")
+F|Soto ini [gurih], tapi sambalnya sangat [pedas].|pahit|manis
+N|Rasanya + [형용사]|맛이 ~해요 - 음식이나 음료의 맛을 평가할 때 씁니다.|Rasanya + [adjective] - used to describe how food or a drink tastes.
+E|grammar|Sayur ini rasanya terlalu ＿＿.|asin|makan|sambal|minum|이 채소 요리는 맛이 너무 짜다.|This vegetable dish tastes too salty.
+E|context|Karena tidak pakai gula, kopi hitam ini terasa ＿＿.|pahit|pedas|asin|asam|설탕을 넣지 않아서 이 블랙커피는 쓴맛이 난다.|Because there is no sugar, this black coffee tastes bitter.
+
+@|OPI 1|덜 맵게 부탁하고 감상 말하기|Requesting mild spice and praising food|Tidak Pedas
+w|kurang|쿠랑|부족한 / 덜|less / lacking|adv
+w|sekali|스칼리|매우 / 아주|very|adv
+w|cukup|추쿱|충분한 / 적당한|enough / fairly|adv
+w|lapar|라파르|배고픈|hungry|adj
+w|kenyang|크냥|배부른|full|adj
+w|segar|스가르|상큼한 / 신선한|fresh / refreshing|adj
+L|Saya tidak suka pedas, jangan banyak sambal.|저는 매운 걸 안 좋아해서 삼발을 많이 넣지 마세요.|I do not like spicy food, do not put much chili.
+L|Setelah makan bakso, saya sudah kenyang.|박소를 먹고 나니 저는 이미 배불러요.|After eating meatball soup, I am already full.
+L|Jus jeruk dingin ini sangat segar.|이 차가운 오렌지 주스는 아주 상큼해요.|This cold orange juice is very refreshing.
+L|Saya lapar sekali, mari makan sekarang.|저는 아주 배고파요, 지금 밥 먹어요.|I am very hungry, let us eat now.
+A|Bagaimana rasa soto ini menurut kamu?|이 소토 맛은 당신 생각에 어때요?|How does this soto taste to you?
+B|Enak sekali, cuma kurang garam sedikit.|아주 맛있어요, 소금만 조금 부족해요.|Very delicious, just a little lacking in salt.
+A|Apakah porsinya sudah cukup?|양은 충분한가요?|Is the portion enough?
+B|Ya, saya sudah kenyang sekarang.|네, 저는 이제 배불러요.|Yes, I am full now.
+Q|손님이 소토 맛에서 조금 부족하다고 한 표현은 무엇인가요? ("부족한/덜")|What word did the customer use to say the soto lacks a bit of salt? ("less/lacking")
+F|Makanan ini enak [sekali], saya sudah [kenyang].|lapar|kurang
+N|[형용사] + sekali / sudah + [형용사]|아주 ~해요 / 이미 ~해요 - 감상을 강조하거나 현재 배고픔·포만감을 말할 때 씁니다.|[adjective] + sekali / sudah + [adjective] - intensify descriptions or state hunger/fullness.
+E|grammar|Nasi goreng ini lezat ＿＿.|sekali|kurang|cukup|lapar|이 볶음밥은 정말 맛있다.|This fried rice is very delicious.
+E|context|Minum es kelapa di hari panas terasa sangat ＿＿.|segar|lapar|pedas|pahit|더운 날 코코넛 음료를 마시니 아주 시원하고 상쾌하다.|Drinking iced coconut on a hot day feels very refreshing.
+
+@|OPI 1|기본 색깔 이름 말하기|Naming basic colors|Warna Dasar
+w|merah|메라|빨간색 / 빨간|red|adj
+w|biru|비루|파란색 / 파란|blue|adj
+w|kuning|쿠닝|노란색 / 노란|yellow|adj
+w|hijau|히자우|초록색 / 초록|green|adj
+w|putih|푸티|하얀색 / 하얀|white|adj
+w|hitam|히탐|검은색 / 검은|black|adj
+L|Saya punya baju baru berwarna merah.|저는 빨간색 새 옷이 있어요.|I have new red clothes.
+L|Langit pagi ini berwarna biru cerah.|오늘 아침 하늘은 맑은 파란색이에요.|The sky this morning is bright blue.
+L|Di meja ada buku warna putih.|테이블 위에 하얀색 책이 있어요.|On the table there is a white book.
+L|Tas kerja ayah saya berwarna hitam.|아버지의 서류 가방은 검은색이에요.|My father's work bag is black.
+A|Kamu mau pilih tas warna apa?|어떤 색깔 가방을 고르고 싶어요?|What color bag do you want to choose?
+B|Saya suka tas warna merah itu.|저 빨간색 가방이 좋아요.|I like that red bag.
+A|Yang hitam di sebelah sana bagaimana?|저기 옆에 있는 검은색은 어때요?|How about the black one over there?
+B|Bagus juga, tapi saya pilih merah.|그것도 좋지만 빨간색으로 고를게요.|That is nice too, but I will choose red.
+Q|손님이 최종적으로 고른 가방의 색깔은 무엇인가요? ("빨간색")|What color bag did the customer choose in the end? ("red")
+F|Saya suka [tas] warna [biru] dan putih.|kopi|kuning
+N|[명사] + warna + [색깔]|~색깔의 [물건] - 물건의 색깔을 묘사하는 가장 기본적인 어순입니다.|[noun] + warna + [color] - the basic word order to describe an item's color.
+E|grammar|Dia memakai topi warna ＿＿.|kuning|meja|minum|suka|그는 노란색 모자를 쓰고 있다.|He is wearing a yellow hat.
+E|context|Daun di taman itu berwarna ＿＿.|hijau|putih|hitam|biru|공원의 나뭇잎은 초록색이다.|The leaves in the park are green.
+
+@|OPI 1|다양한 색깔로 물건 고르기|Naming more everyday colors|Aneka Warna
+w|abu-abu|아부아부|회색 / 회색의|gray|adj
+w|cokelat|초클랏|갈색 / 갈색의|brown|adj
+w|ungu|웅우|보라색 / 보라색의|purple|adj
+w|oranye|오라녀|주황색 / 주황색의|orange|adj
+w|merah muda|메라 무다|분홍색 / 분홍색의|pink|adj
+w|warna|와르나|색깔|color|noun
+L|Saya suka jaket warna abu-abu ini.|저는 이 회색 재킷이 마음에 들어요.|I like this gray jacket.
+L|Sepatu kulit itu berwarna cokelat tua.|저 가죽 신발은 진한 갈색이에요.|Those leather shoes are dark brown.
+L|Adik perempuan suka warna merah muda.|여동생은 분홍색을 좋아해요.|My younger sister likes pink.
+L|Bunga di taman ini berwarna ungu.|이 정원의 꽃은 보라색이에요.|The flower in this garden is purple.
+A|Tas ini warnanya apa, ya?|이 가방은 무슨 색깔인가요?|What color is this bag?
+B|Itu warna abu-abu muda.|저것은 연한 회색이에요.|That is light gray.
+A|Apakah ada yang warna cokelat?|갈색으로 된 것도 있나요?|Is there one in brown?
+B|Ada, tunggu sebentar saya ambilkan.|네, 있어요. 잠시만 기다리시면 가져올게요.|Yes, wait a moment and I will get it.
+Q|점원이 처음에 설명한 가방의 색깔은 무엇인가요? ("회색")|What color was the bag the clerk described first? ("gray")
+F|Sepatu ini [warna] [cokelat] dan sangat bagus.|merah|susu
+N|warnanya apa / berwarna + [색깔]|무슨 색이에요? / ~색이에요 - 색깔을 묻고 답할 때 씁니다.|warnanya apa / berwarna + [color] - used to ask and state an object's color.
+E|grammar|Baju adik saya ＿＿ ungu.|berwarna|makan|minum|sedikit|내 동생의 옷은 보라색이다.|My sibling's clothes are purple.
+E|context|Buah jeruk matang biasanya berwarna ＿＿.|oranye|hitam|putih|abu-abu|잘 익은 오렌지는 보통 주황색이다.|A ripe orange is usually orange in color.
+
+@|OPI 1|크기와 길이 간단히 비교하기|Saying big, small, long, and short|Ukuran Benda
+w|panjang|판장|긴|long|adj
+w|pendek|펜덱|짧은|short (length)|adj
+w|tinggi|팅기|높은 / 키가 큰|tall / high|adj
+w|rendah|른다|낮은|low|adj
+w|lebar|레바르|넓은|wide|adj
+w|sempit|슴핏|좁은|narrow|adj
+L|Meja di ruang tamu cukup panjang.|거실에 있는 테이블이 꽤 길어요.|The table in the living room is quite long.
+L|Jalan kecil di depan rumah sempit.|집 앞 작은 골목길은 좁아요.|The small road in front of the house is narrow.
+L|Gedung kantor baru itu sangat tinggi.|저 새 사무실 건물은 아주 높아요.|That new office building is very tall.
+L|Pensil ini sudah pendek sekali.|이 연필은 이미 아주 짧아졌어요.|This pencil is already very short.
+A|Celana ini terlalu panjang untuk saya.|이 바지는 저한테 너무 길어요.|These pants are too long for me.
+B|Coba ukuran yang lebih pendek ini.|더 짧은 이 사이즈를 입어 보세요.|Try this shorter size.
+A|Apakah lebar pinggangnya sama?|허리 너비는 같은가요?|Is the waist width the same?
+B|Ya, lebarnya sama dan nyaman.|네, 너비는 같고 편해요.|Yes, the width is the same and comfortable.
+Q|손님이 입어 본 바지에 대해 불만족한 점은 무엇인가요? ("긴")|What was the customer's issue with the pants? ("long")
+F|Rok ini terlalu [panjang], saya mau yang [pendek].|tinggi|lebar
+N|terlalu + [형용사] / lebih + [형용사]|너무 ~하다 / 더 ~하다 - 옷이나 물건의 치수와 길이를 비교할 때 씁니다.|terlalu + [adjective] / lebih + [adjective] - used to compare size, length, and height.
+E|grammar|Papan tulis ini ＿＿ dan muat banyak tulisan.|lebar|sempit|pendek|rendah|이 칠판은 넓어서 글씨가 많이 들어간다.|This whiteboard is wide and fits a lot of writing.
+E|context|Kursi untuk anak kecil itu dibuat sangat ＿＿.|rendah|tinggi|panjang|lebar|어린아이를 위한 의자는 높이가 아주 낮게 만들어졌다.|The chair for small children is made very low.
+
+@|OPI 1|무게와 굵기 말하기|Saying heavy, light, thick, and thin|Berat dan Tipis
+w|berat|브랏|무거운|heavy|adj
+w|ringan|링안|가벼운|light (weight)|adj
+w|tebal|트발|두꺼운|thick|adj
+w|tipis|티피스|얇은|thin|adj
+w|penuh|프누|가득 찬|full|adj
+w|kosong|코송|비어 있는|empty|adj
+L|Tas sekolah ini terasa sangat berat.|이 책가방은 아주 무겁게 느껴져요.|This school bag feels very heavy.
+L|Laptop baru saya tipis dan ringan.|제 새 노트북은 얇고 가벼워요.|My new laptop is thin and light.
+L|Kamus bahasa Indonesia ini cukup tebal.|이 인도네시아어 사전은 꽤 두꺼워요.|This Indonesian dictionary is quite thick.
+L|Botol air minum itu sudah kosong.|저 물병은 이미 비어 있어요.|That water bottle is already empty.
+A|Tas kamu kelihatannya berat sekali.|네 가방이 아주 무거워 보여.|Your bag looks very heavy.
+B|Ya, isinya penuh dengan buku tebal.|응, 두꺼운 책으로 가득 차 있어.|Yes, it is full of thick books.
+A|Kalau laptopnya apakah berat juga?|노트북은 그것도 무거워?|Is the laptop heavy too?
+B|Tidak, laptop ini ringan sekali.|아니, 이 노트북은 아주 가벼워.|No, this laptop is very light.
+Q|대화에서 가방이 어떻게 보인다고 말했나요? ("무거운")|How did the speaker say the bag looks in the dialogue? ("heavy")
+F|Buku ini [tebal], tapi kertasnya sangat [tipis].|berat|kosong
+N|[명사] + penuh dengan + [명사]|~로 가득 차 있다 - 가방이나 그릇 안에 무엇이 들어 있는지 말합니다.|[noun] + penuh dengan + [noun] - describes what fills a bag or container.
+E|grammar|Gelas ini sudah ＿＿ dengan air.|penuh|tebal|ringan|berat|이 유리잔은 이미 물로 가득 차 있다.|This glass is already full of water.
+E|context|Tidak ada uang di dalam dompet, dompet ini ＿＿.|kosong|penuh|berat|tebal|지갑 안에 돈이 전혀 없어서 이 지갑은 비어 있다.|There is no money inside the wallet, so this wallet is empty.
+
+@|OPI 1|기본 도형과 모양 말하기|Naming basic shapes|Bentuk Benda
+w|bulat|불랏|둥근 / 원형의|round|adj
+w|kotak|코탁|네모난 / 상자|square / box|adj
+w|segitiga|스기티가|삼각형|triangle|noun
+w|lurus|루루스|곧은 / 직선의|straight|adj
+w|bentuk|븐툭|모양 / 형태|shape|noun
+w|garis|가리스|선 / 줄|line|noun
+L|Meja makan di dapur berbentuk bulat.|부엌에 있는 식탁은 둥근 모양이에요.|The dining table in the kitchen is round.
+L|Jam dinding ini bentuknya kotak putih.|이 벽시계는 모양이 하얀 네모예요.|This wall clock is a white square shape.
+L|Tolong gambar garis yang lurus, ya.|곧은 선을 그려 주세요.|Please draw a straight line.
+L|Kue potong itu berbentuk segitiga kecil.|그 조각 케이크는 작은 삼각형 모양이에요.|That cake slice is shaped like a small triangle.
+A|Kamu suka cermin bentuk apa?|어떤 모양의 거울을 좋아해요?|What shape of mirror do you like?
+B|Saya suka cermin yang bulat.|저는 둥근 거울이 좋아요.|I like a round mirror.
+A|Kalau meja kecilnya bagaimana?|작은 테이블은 어떤가요?|How about the small table?
+B|Meja kecil berbentuk kotak saja.|작은 테이블은 네모난 걸로 할게요.|I will take a square small table.
+Q|화자가 거울을 고를 때 선호한 모양은 무엇인가요? ("둥근")|What shape did the speaker prefer for the mirror? ("round")
+F|Piring ini [bulat], sedangkan kotak kue itu [kotak].|lurus|garis
+N|berbentuk + [모양] / bentuknya + [모양]|~모양이다 - 사물의 외형이나 형태를 설명할 때 사용합니다.|berbentuk + [shape] / bentuknya + [shape] - used to describe the shape of objects.
+E|grammar|Kue ulang tahun ini ＿＿ bulat.|berbentuk|garis|segitiga|lurus|이 생일 케이크는 둥근 모양이다.|This birthday cake is round in shape.
+E|context|Penggaris dipakai untuk membuat ＿＿ yang lurus.|garis|bulat|kotak|bentuk|자는 곧은 선을 그릴 때 사용한다.|A ruler is used to draw a straight line.
+
+@|OPI 1|새것과 헌것, 깨끗함 표현하기|Describing new, old, and clean items|Kondisi Barang
+w|baru|바루|새로운|new|adj
+w|lama|라마|오래된|old (things)|adj
+w|bersih|브르시|깨끗한|clean|adj
+w|kotor|코토르|더러운|dirty|adj
+w|bagus|바구스|좋은 / 멋진|good / nice|adj
+w|cantik|찬틱|예쁜|pretty|adj
+L|Saya baru beli sepatu olahraga baru.|저는 방금 새 운동화를 샀어요.|I just bought new sports shoes.
+L|Kamar tidur saya rapi dan bersih.|제 침실은 단정하고 깨끗해요.|My bedroom is neat and clean.
+L|Baju putih ini sekarang agak kotor.|이 하얀 셔츠는 지금 좀 더러워졌어요.|This white shirt is a bit dirty now.
+L|Tas lama itu masih terlihat bagus.|저 오래된 가방은 아직 멋져 보여요.|That old bag still looks nice.
+A|Apakah kamu punya ponsel baru?|새 휴대폰을 샀어요?|Do you have a new phone?
+B|Ya, ini ponsel baru saya.|네, 이게 제 새 휴대폰이에요.|Yes, this is my new phone.
+A|Wah, warnanya bagus dan cantik sekali.|와, 색깔이 정말 좋고 예쁘네요.|Wow, the color is very nice and pretty.
+B|Terima kasih, saya suka sekali.|고마워요, 저도 정말 마음에 들어요.|Thank you, I really like it.
+Q|대화에서 화자가 방금 자랑한 휴대폰의 상태는 무엇인가요? ("새로운")|How is the phone described in the dialogue? ("new")
+F|Sepatu [baru] saya masih sangat [bersih].|lama|kotor
+N|[명사] + baru/lama/bersih/kotor|새 [물건] / 낡은 [물건] / 깨끗한 [물건] - 물건의 상태나 품질을 설명합니다.|[noun] + baru/lama/bersih/kotor - describes the condition of items.
+E|grammar|Meja makan ini selalu ＿＿ dan rapi.|bersih|kotor|lama|tas|이 식탁은 항상 깨끗하고 정돈되어 있다.|This dining table is always clean and neat.
+E|context|Setelah main bola di hujan, sepatu adik menjadi ＿＿.|kotor|bersih|baru|bagus|빗속에서 축구를 한 뒤에 동생의 신발이 더러워졌다.|After playing soccer in the rain, my sibling's shoes became dirty.
+
+@|OPI 1|가방 속 필수 소지품 말하기|Naming essential items in a bag|Isi Tas
+w|tas|타스|가방|bag|noun
+w|dompet|돔펫|지갑|wallet|noun
+w|kunci|쿤치|열쇠|key|noun
+w|ponsel|폰셀|휴대폰|mobile phone|noun
+w|kacamata|카차마타|안경|glasses|noun
+w|uang|우앙|돈|money|noun
+L|Di dalam tas ada dompet saya.|가방 안에 제 지갑이 있어요.|Inside the bag there is my wallet.
+L|Saya lupa bawa kunci kamar hari ini.|오늘 방 열쇠 가져오는 걸 깜빡했어요.|I forgot to bring the room key today.
+L|Ponsel saya ada di atas meja.|제 휴대폰은 테이블 위에 있어요.|My phone is on the table.
+L|Ayah selalu memakai kacamata saat membaca.|아버지는 책을 읽을 때 항상 안경을 쓰세요.|Father always wears glasses when reading.
+A|Apa saja isi tas kamu?|가방 안에 뭐가 들어 있어요?|What is inside your bag?
+B|Di dalam tas ada dompet dan kunci.|가방 안에 지갑이랑 열쇠가 있어요.|Inside the bag there are a wallet and keys.
+A|Apakah ponsel kamu ada di sana juga?|휴대폰도 거기에 있나요?|Is your phone in there too?
+B|Tidak, ponsel ada di saku saya.|아니요, 휴대폰은 제 주머니에 있어요.|No, my phone is in my pocket.
+Q|가방 안에 들어있는 물건들을 담고 있는 큰 물건은 무엇인가요? ("가방")|What holds the wallet and keys in the dialogue? ("bag")
+F|Di dalam [tas] ada [dompet] dan uang.|meja|kamar
+N|Di dalam [장소/가방] ada + [물건]|[장소] 안에 [물건]이 있어요 - 소지품이 어디 있는지 말할 때 씁니다.|Di dalam [place/bag] ada + [item] - states what items are inside a bag or place.
+E|grammar|Saya menyimpan uang di dalam ＿＿.|dompet|kunci|kacamata|ponsel|나는 지갑 안에 돈을 보관한다.|I keep money inside my wallet.
+E|context|Untuk membuka pintu rumah, saya harus memakai ＿＿.|kunci|dompet|kacamata|uang|집 문을 열기 위해 열쇠를 사용해야 한다.|To open the house door, I have to use a key.
+
+@|OPI 1|책상 위 학용품 이름 말하기|Naming desk and study items|Alat Tulis
+w|buku|부쿠|책|book|noun
+w|pena|페나|볼펜|pen|noun
+w|pensil|펜실|연필|pencil|noun
+w|kertas|크르타스|종이|paper|noun
+w|jam|잠|시계|clock / watch|noun
+w|laptop|랩톱|노트북|laptop|noun
+L|Saya membaca buku cerita bahasa Indonesia.|저는 인도네시아어 동화책을 읽어요.|I read an Indonesian storybook.
+L|Tolong pinjamkan pena biru sebentar, ya.|파란 볼펜 잠깐만 빌려주세요.|Please lend me a blue pen for a moment.
+L|Dia menulis nama di atas kertas.|그는 종이 위에 이름을 적어요.|He writes a name on paper.
+L|Di meja belajar ada satu laptop.|책상 위에 노트북 한 대가 있어요.|On the study desk there is one laptop.
+A|Apakah kamu bawa buku catatan?|공책이나 책을 가져왔나요?|Did you bring a notebook or book?
+B|Ya, ada buku dan dua pena.|네, 책이랑 볼펜 두 자루 있어요.|Yes, I have a book and two pens.
+A|Boleh saya pinjam kertas satu lembar?|종이 한 장 빌릴 수 있을까요?|May I borrow one sheet of paper?
+B|Tentu, ini kertas dan pensilnya.|물론이죠, 여기 종이와 연필이에요.|Sure, here are the paper and pencil.
+Q|상대방이 가져왔다고 답한 첫 번째 물건은 무엇인가요? ("책")|What is the first item the speaker confirmed bringing? ("book")
+F|Saya menulis di atas [kertas] dengan [pena].|laptop|jam
+N|Saya menulis dengan + [도구]|~로 글을 써요 - 필기구나 도구를 써서 하는 행동을 표현합니다.|Saya menulis dengan + [tool] - expresses writing or working using a tool.
+E|grammar|Adik menggambar rumah dengan ＿＿.|pensil|jam|buku|tas|동생은 연필로 집을 그린다.|My sibling draws a house with a pencil.
+E|context|Untuk melihat waktu sekarang, saya melihat ＿＿ di dinding.|jam|kertas|pena|buku|지금 시간을 확인하려고 벽에 걸린 시계를 본다.|To check the current time, I look at the clock on the wall.
+
+@|OPI 1|방 안 기본 가구 말하기|Naming basic room furniture|Perabot Kamar
+w|kamar|카마르|방|room|noun
+w|kursi|쿠르시|의자|chair|noun
+w|kasur|카수르|침대 매트리스|bed / mattress|noun
+w|lemari|르마리|옷장 / 수납장|wardrobe / cabinet|noun
+w|lampu|람푸|전등 / 램프|lamp / light|noun
+w|pintu|핀투|문|door|noun
+L|Kamar saya kecil tetapi sangat nyaman.|제 방은 작지만 아주 아늑해요.|My room is small but very comfortable.
+L|Di depan meja ada kursi kayu.|책상 앞에 나무 의자가 있어요.|In front of the desk there is a wooden chair.
+L|Saya menyimpan semua baju di lemari.|저는 모든 옷을 옷장에 보관해요.|I keep all my clothes in the wardrobe.
+L|Tolong nyalakan lampu di kamar ini.|이 방의 전등을 켜 주세요.|Please turn on the light in this room.
+A|Kamar kamu ada perabot apa saja?|네 방에는 어떤 가구들이 있어?|What furniture is in your room?
+B|Di kamar ada kasur dan lemari besar.|방에 침대랑 큰 옷장이 있어.|In the room there are a bed and a large wardrobe.
+A|Apakah ada meja dan kursi juga?|책상하고 의자도 있어?|Are there a desk and a chair too?
+B|Ya, ada satu kursi dekat pintu.|응, 문 근처에 의자가 하나 있어.|Yes, there is one chair near the door.
+Q|가구가 놓여 있는 공간 전체를 가리키는 단어는 무엇인가요? ("방")|What word refers to the whole space where the furniture is? ("room")
+F|Di dalam [kamar] ada [kasur] yang empuk.|pintu|lampu
+N|Di [장소] ada + [가구]|~에 [가구]가 있어요 - 방이나 집 안의 가구 배치를 소개할 때 씁니다.|Di [place] ada + [furniture] - used to describe furniture inside a room.
+E|grammar|Saya duduk di atas ＿＿ kayu.|kursi|lampu|pintu|lemari|나는 나무 의자 위에 앉는다.|I sit on a wooden chair.
+E|context|Saat masuk ke kamar, kita membuka ＿＿ terlebih dahulu.|pintu|kasur|lemari|lampu|방에 들어갈 때 우리는 먼저 문을 연다.|When entering a room, we open the door first.
+
+@|OPI 1|창문과 생활용품 말하기|Naming everyday room items|Barang Kamar
+w|jendela|즌델라|창문|window|noun
+w|cermin|츠르민|거울|mirror|noun
+w|bantal|반탈|베개|pillow|noun
+w|selimut|슬리뭇|이불 / 담요|blanket|noun
+w|kipas|키파스|선풍기 / 부채|fan|noun
+w|karpet|카르펫|카펫 / 러그|carpet / rug|noun
+L|Tolong buka jendela agar udara masuk.|공기가 들어오게 창문을 열어 주세요.|Please open the window so air comes in.
+L|Di atas kasur ada dua bantal.|침대 위에 베개 두 개가 있어요.|On the bed there are two pillows.
+L|Malam ini dingin, saya pakai selimut.|오늘 밤은 추워서 저는 이불을 덮어요.|Tonight is cold, so I use a blanket.
+L|Di kamar mandi ada cermin bulat.|화장실에 둥근 거울이 있어요.|In the bathroom there is a round mirror.
+A|Panas sekali, boleh buka jendela?|너무 더운데 창문을 열어도 될까요?|It is very hot, may I open the window?
+B|Boleh, buka jendela dan nyalakan kipas.|네, 창문을 열고 선풍기도 켜세요.|Sure, open the window and turn on the fan.
+A|Terima kasih, udaranya langsung segar.|고마워요, 공기가 바로 시원해지네요.|Thank you, the air feels fresh right away.
+B|Sama-sama, silakan duduk di karpet.|천만에요, 카펫 위에 편히 앉으세요.|You are welcome, please sit on the rug.
+Q|공기를 통하게 하기 위해 화자가 열어도 되는지 물어본 것은 무엇인가요? ("창문")|What did the speaker ask permission to open for fresh air? ("window")
+F|Malam dingin, saya butuh [bantal] dan [selimut].|cermin|kipas
+N|boleh + [동사] / silakan + [동사]|~해도 될까요? / 편히 ~하세요 - 방 안에서 가벼운 허락을 구하고 권유할 때 씁니다.|boleh + [verb] / silakan + [verb] - asking polite permission and inviting someone inside a room.
+E|grammar|Saya melihat wajah sendiri di ＿＿.|cermin|bantal|selimut|karpet|나는 거울 속에서 내 얼굴을 본다.|I see my own face in the mirror.
+E|context|Lantai kamar terasa dingin, jadi kami pasang ＿＿ tebal.|karpet|kipas|jendela|cermin|방 바닥이 차가워서 두꺼운 카펫을 깔았다.|The room floor feels cold, so we put down a thick rug.
+
+@|OPI 1|물건 위치 간단히 말하기|Saying where objects are|Letak Benda
+w|atas|아타스|위|top / above|noun
+w|bawah|바와|아래|bottom / under|noun
+w|dalam|달람|안 / 내부|inside|noun
+w|luar|루아르|밖 / 외부|outside|noun
+w|dekat|드캇|가까운|near|adj
+w|ada|아다|있다|exist / there is|verb
+L|Buku saya ada di atas meja.|제 책은 테이블 위에 있어요.|My book is on top of the table.
+L|Sepatu adik ada di bawah kursi.|동생 신발은 의자 아래에 있어요.|My sibling's shoes are under the chair.
+L|Semua pensil ada di dalam kotak.|모든 연필은 상자 안에 있어요.|All the pencils are inside the box.
+L|Sepeda ayah parkir di luar rumah.|아버지 자전거는 집 밖에 주차되어 있어요.|Father's bicycle is parked outside the house.
+A|Kunci rumah saya ada di mana?|제 집 열쇠가 어디에 있나요?|Where is my house key?
+B|Coba lihat di atas meja makan.|식탁 위를 한번 보세요.|Try looking on top of the dining table.
+A|Oh, benar, ada di dekat lampu.|아, 맞아요, 전등 가까이에 있네요.|Oh, right, it is near the lamp.
+B|Syukurlah, kunci itu sudah ketemu.|다행이네요, 열쇠를 찾았군요.|Thank goodness, the key is found.
+Q|대화에서 열쇠가 놓여 있던 테이블의 위치는 어디인가요? ("위")|Where on the dining table was the key located? ("top/on")
+F|Kucing tidur di [bawah] kursi [dekat] pintu.|luar|dalam
+N|di atas / di bawah / di dalam / di luar|~ 위에 / 아래에 / 안에 / 밖에 - 사물의 위치를 설명하는 필수 전치사구입니다.|di atas / di bawah / di dalam / di luar - essential location phrases for objects.
+E|grammar|Uang itu ada di ＿＿ tas.|dalam|ada|dekat|bawah|그 돈은 가방 안에 있다.|That money is inside the bag.
+E|context|Hujan turun deras di ＿＿ rumah sekarang.|luar|atas|dalam|bawah|지금 집 밖에 비가 세차게 내리고 있다.|Rain is pouring heavily outside the house right now.
+
+@|OPI 1|옷과 우산 등 외출 물건 말하기|Naming clothes and going-out items|Benda Harian
+w|baju|바주|옷 / 상의|shirt / clothes|noun
+w|celana|츨라나|바지|pants|noun
+w|sepatu|스파투|신발|shoes|noun
+w|topi|토피|모자|hat / cap|noun
+w|payung|파융|우산|umbrella|noun
+w|jaket|자켓|재킷|jacket|noun
+L|Hari ini saya memakai baju warna biru.|오늘 저는 파란색 옷을 입어요.|Today I wear a blue shirt.
+L|Dia beli sepatu olahraga yang ringan.|그는 가벼운 운동화를 샀어요.|He bought light sports shoes.
+L|Jangan lupa bawa payung kalau hujan.|비가 오면 우산 가져가는 걸 잊지 마세요.|Do not forget to bring an umbrella if it rains.
+L|Malam ini dingin, pakai jaket tebal.|오늘 밤은 추우니 두꺼운 재킷을 입으세요.|Tonight is cold, wear a thick jacket.
+A|Hari ini kamu pakai baju apa?|오늘 어떤 옷을 입었어?|What shirt are you wearing today?
+B|Saya pakai baju putih dan celana hitam.|하얀 옷에 검은 바지를 입었어.|I am wearing a white shirt and black pants.
+A|Apakah kamu bawa payung juga?|우산도 챙겨 왔어?|Did you bring an umbrella too?
+B|Ya, payung kecil ada di tas.|응, 작은 우산이 가방에 있어.|Yes, a small umbrella is in the bag.
+Q|대화에서 화자가 하얀색으로 입었다고 말한 옷은 무엇인가요? ("옷/상의")|What clothing item did the speaker say they wore in white? ("shirt")
+F|Saya memakai [jaket] baru dan [topi] hitam.|payung|tas
+N|pakai / memakai + [옷·신발·모자]|~을/를 입다/신다/쓰다 - 인도네시아어는 착용 동사를 pakai 하나로 통일해 씁니다.|pakai / memakai + [clothes/shoes/hat] - Indonesian uses one verb for wearing clothes, shoes, or hats.
+E|grammar|Saya ＿＿ sepatu baru ke sekolah.|pakai|ada|atas|bawa|나는 새 신발을 신고 학교에 간다.|I wear new shoes to school.
+E|context|Di luar turun hujan, jadi kita harus membawa ＿＿.|payung|topi|celana|sepatu|밖에 비가 내리므로 우리는 우산을 챙겨야 한다.|It is raining outside, so we must bring an umbrella.
+
+@|OPI 1|기본 숫자 1부터 10까지 세기|Counting from one to ten|Angka Satu-Sepuluh
+w|dua|두아|둘 / 2|two|num
+w|tiga|티가|셋 / 3|three|num
+w|empat|음팟|넷 / 4|four|num
+w|lima|리마|다섯 / 5|five|num
+w|enam|으남|여섯 / 6|six|num
+w|sepuluh|스풀루|열 / 10|ten|num
+L|Di meja ada dua gelas kopi.|테이블 위에 커피 두 잔이 있어요.|On the table there are two glasses of coffee.
+L|Saya mau beli tiga roti manis.|저는 단빵 세 개를 사고 싶어요.|I want to buy three sweet breads.
+L|Keluarga kami berjumlah empat orang.|우리 가족은 네 명이에요.|Our family has four people.
+L|Kakak punya lima buku cerita baru.|언니는 새 동화책 다섯 권이 있어요.|My older sister has five new storybooks.
+A|Mau pesan berapa roti cokelat?|초콜릿 빵을 몇 개 주문하시겠어요?|How many chocolate breads would you like to order?
+B|Tolong kasih dua buah saja.|두 개만 주세요.|Please give me just two.
+A|Teh manisnya mau berapa gelas?|달콤한 차는 몇 잔 드릴까요?|How many glasses of sweet tea?
+B|Tiga gelas, terima kasih.|세 잔 주세요, 감사합니다.|Three glasses, thank you.
+Q|손님이 초콜릿 빵을 주문한 수량은 몇 개인가요? ("둘/2")|How many chocolate breads did the customer order? ("two")
+F|Saya beli [lima] apel dan [sepuluh] pisang.|tiga|buah
+N|[숫자] + [명사] / [숫자] + buah + [명사]|[숫자]개의 [명사] - 기본 숫자는 명사 바로 앞에 놓습니다.|[number] + [noun] / [number] + buah + [noun] - cardinal numbers go directly before the noun.
+E|grammar|Ada ＿＿ kursi di kamar saya.|empat|kursi|suka|makan|내 방에는 의자 네 개가 있다.|There are four chairs in my room.
+E|context|Di kotak pensil ada ＿＿ pensil warna baru.|enam|merah|buku|tas|필통 안에 새 색연필 여섯 자루가 있다.|In the pencil case there are six new colored pencils.
+
+@|OPI 1|큰 수와 인도네시아 루피아 단위|Big numbers and rupiah units|Puluh dan Ribu
+w|puluh|풀루|십 (10단위)|tens|num
+w|ratus|라투스|백 (100단위)|hundreds|num
+w|ribu|리부|천 (1,000단위)|thousand|num
+w|rupiah|루피아|루피아 (화폐)|rupiah|noun
+w|seribu|스리부|천 (1,000)|one thousand|num
+w|lima puluh|리마 풀루|오십 (50)|fifty|num
+L|Harga kopi ini dua puluh ribu.|이 커피 가격은 2만 루피아예요.|The price of this coffee is twenty thousand.
+L|Saya bayar dengan uang lima puluh.|저는 5만 루피아짜리 지폐로 내요.|I pay with fifty thousand rupiah money.
+L|Harga air botol ini tiga ribu rupiah.|이 병물 가격은 3천 루피아예요.|The price of this bottled water is three thousand rupiah.
+L|Satu permen harganya seribu rupiah saja.|사탕 한 개 가격은 단 1천 루피아예요.|One candy costs only one thousand rupiah.
+A|Harga nasi goreng ini berapa rupiah?|이 볶음밥은 몇 루피아인가요?|How many rupiah is this fried rice?
+B|Harganya dua puluh lima ribu.|가격은 2만 5천 루피아예요.|The price is twenty-five thousand.
+A|Kalau es teh manisnya berapa?|아이스 달콤한 차는 얼마예요?|How much is the sweet iced tea?
+B|Es teh lima ribu rupiah.|아이스티는 5천 루피아예요.|Iced tea is five thousand rupiah.
+Q|대화에서 십 단위 숫자를 만들 때 붙이는 단위는 무엇인가요? ("십")|What unit word forms tens like "twenty" in the dialogue? ("tens")
+F|Harga roti ini [lima] [ribu] rupiah.|puluh|ratus
+N|[숫자] + puluh / ratus / ribu|십 / 백 / 천 단위 - 인도네시아 화폐 루피아는 주로 ribu(천) 단위로 말합니다.|[number] + puluh / ratus / ribu - Indonesian rupiah prices usually use ribu (thousand).
+E|grammar|Harga tas ini seratus ＿＿ rupiah.|ribu|uang|murah|mahal|이 가방의 가격은 10만 루피아다.|The price of this bag is one hundred thousand rupiah.
+E|context|Mata uang resmi di Indonesia disebut ＿＿.|rupiah|puluh|ratus|ribu|인도네시아의 공식 화폐 단위는 루피아라고 한다.|The official currency in Indonesia is called rupiah.
+
+@|OPI 1|물건 개수와 가격 물어보기|Asking how many and how much|Berapa Harga
+w|berapa|브라파|얼마 / 몇|how much / how many|pron
+w|harga|하르가|가격|price|noun
+w|buah|부아|개 (물건 단위)|piece (counter)|noun
+w|pasang|파상|켤레 / 쌍|pair|noun
+w|semua|스무아|모두 / 전부|all|det
+w|total|토탈|합계 / 총액|total|noun
+L|Saya tanya berapa harga satu cangkir kopi.|저는 커피 한 잔 가격이 얼마인지 물어요.|I ask how much one cup of coffee costs.
+L|Saya mau beli dua buah mangga.|저는 망고 두 개를 사고 싶어요.|I want to buy two mangoes.
+L|Kakak membeli satu pasang sepatu baru.|언니는 새 신발 한 켤레를 샀어요.|My older sister bought one pair of new shoes.
+L|Semua belanjaan ini total harganya murah.|이 장본 것 전체 합계 가격이 싸요.|The total price of all these groceries is cheap.
+A|Permisi, berapa harga topi ini?|실례합니다, 이 모자 얼마예요?|Excuse me, how much is this hat?
+B|Harga topi ini lima puluh ribu.|이 모자 가격은 5만 루피아예요.|The price of this hat is fifty thousand.
+A|Kalau beli dua buah, jadi berapa?|두 개 사면 얼마가 되나요?|If I buy two pieces, how much is it?
+B|Total semua seratus ribu rupiah.|전부 합해서 10만 루피아예요.|Total for all is one hundred thousand rupiah.
+Q|가격이나 수량을 물어볼 때 문장 맨 앞에 쓰는 의문사는 무엇인가요? ("얼마/몇")|What question word is used to ask prices or quantities? ("how much/how many")
+F|Saya tanya [berapa] [harga] satu pasang sepatu.|total|semua
+N|Berapa harga + [물건]? / Berapa + [단위]?|[물건] 얼마예요? / 몇 개인가요? - 가격과 수량을 묻는 핵심 의문문입니다.|Berapa harga + [item]? / Berapa + [unit]? - key question pattern for price and quantity.
+E|grammar|＿＿ jumlah buku di atas meja?|Berapa|Harga|Semua|Total|테이블 위에 책이 몇 권 있나요?|How many books are on the table?
+E|context|Untuk menghitung satu kaus kaki kiri dan kanan, kita pakai satuan ＿＿.|pasang|buah|harga|semua|왼쪽과 오른쪽 한 짝씩 있는 물건을 셀 때 '켤레(쌍)' 단위를 쓴다.|To count a left and right matching item, we use the unit pair.
+
+@|OPI 1|싸고 비싼 가격 반응하기|Saying cheap or expensive|Murah dan Mahal
+w|murah|무라|싼 / 저렴한|cheap|adj
+w|mahal|마할|비싼|expensive|adj
+w|diskon|디스콘|할인|discount|noun
+w|beli|블리|사다|buy|verb
+w|jual|주얼|팔다|sell|verb
+w|uang pas|우앙 파스|딱 맞는 돈|exact change|noun
+L|Harga buah di pasar sangat murah.|시장의 과일 가격이 아주 싸요.|Fruit prices at the market are very cheap.
+L|Sepatu merek itu terlalu mahal bagi saya.|저 브랜드 신발은 저에게 너무 비싸요.|Those brand shoes are too expensive for me.
+L|Toko ini punya diskon besar hari ini.|이 가게는 오늘 큰 할인을 해요.|This store has a big discount today.
+L|Saya mau beli baju baru di mal.|저는 쇼핑몰에서 새 옷을 사고 싶어요.|I want to buy new clothes at the mall.
+A|Apakah tas ini ada diskon?|이 가방 할인이 있나요?|Is there a discount on this bag?
+B|Ya, hari ini diskon sepuluh persen.|네, 오늘 10퍼센트 할인해요.|Yes, today it is ten percent off.
+A|Wah, harganya jadi murah sekali.|와, 가격이 정말 싸지네요.|Wow, the price becomes very cheap.
+B|Benar, silakan kalau mau beli.|맞아요, 사고 싶으시면 편히 고르세요.|Right, please go ahead if you want to buy.
+Q|할인을 받아서 가방 가격이 어떻게 되었다고 말했나요? ("싼/저렴한")|How did the price feel after the discount? ("cheap")
+F|Harga baju ini [murah], tidak terlalu [mahal].|beli|jual
+N|harganya + murah/mahal / ada diskon|가격이 싸다/비싸다 / 할인이 있다 - 쇼핑할 때 가격에 반응하는 기본 표현입니다.|harganya + murah/mahal / ada diskon - reacting to prices while shopping.
+E|grammar|Toko itu ＿＿ banyak buah segar.|jual|murah|mahal|diskon|저 가게는 신선한 과일을 많이 판다.|That store sells a lot of fresh fruit.
+E|context|Saya punya ＿＿ sepuluh ribu untuk bayar parkir.|uang pas|diskon|mahal|beli|주차비를 내기 위해 딱 맞는 만 루피아를 가지고 있다.|I have exact change of ten thousand to pay for parking.
+
+@|OPI 1|계산하고 거스름돈 받기|Paying and getting change|Bayar di Kasir
+w|bayar|바야르|계산하다 / 지불하다|pay|verb
+w|tunai|투나이|현금|cash|noun
+w|kartu|카르투|카드|card|noun
+w|kasir|카시르|계산대 / 계산원|cashier|noun
+w|kembalian|큼발리안|거스름돈|change (money)|noun
+w|struk|스트룩|영수증|receipt|noun
+L|Saya mau bayar semua pesanan di kasir.|저는 계산대에서 모든 주문을 계산하고 싶어요.|I want to pay for all orders at the cashier.
+L|Di sini kita bisa bayar pakai kartu.|여기서는 우리가 카드로 결제할 수 있어요.|Here we can pay by card.
+L|Saya bayar tunai dengan uang seratus ribu.|저는 10만 루피아 현금으로 낼게요.|I pay cash with one hundred thousand rupiah.
+L|Ini uang kembalian dan struk belanja Anda.|여기 거스름돈과 쇼핑 영수증입니다.|Here are your change and shopping receipt.
+A|Mau bayar pakai tunai atau kartu?|현금으로 계산하시겠어요, 카드로 하시겠어요?|Would you like to pay by cash or card?
+B|Saya bayar tunai saja, Mbak.|현금으로 계산할게요.|I will pay in cash, please.
+A|Baik, ini kembalian dan struknya.|네, 여기 거스름돈과 영수증이에요.|Okay, here are the change and receipt.
+B|Terima kasih, sudah saya terima.|감사합니다, 잘 받았습니다.|Thank you, I have received them.
+Q|손님이 계산대에서 돈을 지불하는 동작을 뜻하는 단어는 무엇인가요? ("계산하다")|What verb means to pay at the cashier? ("pay")
+F|Saya [bayar] [tunai], lalu terima uang kembalian.|kartu|struk
+N|bayar pakai + [tunai/kartu]|[현금/카드]로 계산하다 - 결제 수단을 선택해 말할 때 사용하는 표현입니다.|bayar pakai + [cash/card] - used to state your payment method at the register.
+E|grammar|Silakan pergi ke ＿＿ untuk membayar.|kasir|tunai|kartu|struk|계산하려면 계산대로 가세요.|Please go to the cashier to pay.
+E|context|Setelah bayar, kasir memberi kertas bukti belanja yaitu ＿＿.|struk|kartu|tunai|bayar|계산 후에 점원이 구매 증명 종이인 영수증을 주었다.|After paying, the cashier gave the proof-of-purchase paper, the receipt.
+
+@|OPI 1|물건 몇 개 살지 정하고 계산하기|Choosing quantity and checking out|Belanja Simpel
+w|tambah|탐바|추가하다 / 더하다|add|verb
+w|kurangi|쿠랑이|줄이다 / 빼다|reduce / subtract|verb
+w|satu lagi|사투 라기|하나 더|one more|phrase
+w|pas|파스|딱 맞는|exact / just right|adj
+w|jadi|자디|합해서 ~이 되다|become / total to|verb
+w|terima kasih|트리마 카시|감사합니다|thank you|phrase
+L|Saya mau tambah satu botol air lagi.|저는 물 한 병을 더 추가하고 싶어요.|I want to add one more bottle of water.
+L|Tolong kurangi jumlah roti menjadi dua saja.|빵 개수를 두 개로만 줄여 주세요.|Please reduce the number of breads to two only.
+L|Uang saya pas lima puluh ribu.|제 돈은 딱 5만 루피아로 맞아요.|My money is an exact fifty thousand.
+L|Semua pesanan jadi enam puluh ribu.|모든 주문이 합해서 6만 루피아가 돼요.|All orders total to sixty thousand.
+A|Apakah ada yang mau ditambah lagi?|더 추가하실 것이 있나요?|Is there anything else you want to add?
+B|Ya, tambah satu roti keju lagi.|네, 치즈빵 하나 더 추가해 주세요.|Yes, add one more cheese bread.
+A|Baik, semua jadi empat puluh ribu.|네, 모두 합해서 4만 루피아가 됩니다.|Okay, everything comes to forty thousand.
+B|Ini uang pas, terima kasih banyak.|여기 딱 맞는 돈이에요, 정말 감사합니다.|Here is the exact money, thank you very much.
+Q|손님이 계산 전에 치즈빵 하나를 더 주문하며 사용한 동사는 무엇인가요? ("추가하다")|What verb did the customer use when ordering one more cheese bread? ("add")
+F|Tolong [tambah] satu kopi, semua [jadi] sepuluh ribu.|kurangi|pas
+N|tambah + [물건] / semua jadi + [가격]|~을 더 추가하다 / 모두 합해 ~이 되다 - 수량을 조정하고 최종 금액을 확인합니다.|tambah + [item] / semua jadi + [price] - adjusting quantity and confirming the final total.
+E|grammar|Saya mau pesan es teh ＿＿.|satu lagi|tambah|kurangi|jadi|나는 아이스티를 한 잔 더 주문하고 싶다.|I want to order one more iced tea.
+E|context|Karena terlalu banyak, saya mau ＿＿ jumlah kue menjadi dua.|kurangi|tambah|pas|jadi|너무 많아서 케이크 개수를 두 개로 줄이고 싶다.|Because it is too many, I want to reduce the number of cakes to two.

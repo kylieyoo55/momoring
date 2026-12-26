@@ -1,64 +1,76 @@
 // C-Drama (Chinese) and J-Drama (Japanese) tab: the scene list, and one scene = dialogue → expressions → 15-question quiz.
 import { Ionicons } from '@expo/vector-icons';
-import React, { useLayoutEffect, useRef, useState } from 'react';
+import React, { useLayoutEffect, useMemo, useRef, useState } from 'react';
 import { Pressable, ScrollView, Text, View } from 'react-native';
 import { useScreenSize } from '../components/DeviceFrame';
 import { Person } from '../components/Person';
 import { LANGS, TL } from '../content';
 import { tokSpeech, wordSpeech, type Quiz, type Tok } from '../daily';
-import { DRAMA, DRAMA_MAX_WRONG, DRAMA_SIZE, DramaLine, DramaScene, DramaTL, LOOK_VOICE, NAME_READING, dramaOpen, dramaQuiz, dramaTlOf } from '../drama';
+import { DRAMA, DRAMA_MAX_WRONG, DRAMA_SIZE, DramaLine, DramaScene, DramaTL, LOOK_VOICE, NAME_READING, dramaGroupTitle, dramaOpen, dramaQuiz, dramaTlOf } from '../drama';
 import { IMG } from '../images';
-import { useAuth } from '../lib/auth';
 import { useNav } from '../nav';
 import { pinyinOf } from '../readings';
 import { playSfx } from '../sfx';
-import { todayIdx, useStore } from '../store';
+import { canAccessDramaScenario } from '../lib/accessControl';
+import { shuffleOptions } from '../lib/shuffle';
+import { todayIdx, useStore, useSubscription } from '../store';
 import { C, shadow } from '../theme';
 import { CTA, Card, FullMascot, Mascot, Option, Progress, RoundIcon, Screen, SpeakerBtn, Tap, say, st, stopAllSpeech } from '../ui';
 import { Feedback, Han, QuizView } from './Daily';
 import { TabBar } from './Main';
 
 const TTS = (sc: DramaScene) => DRAMA[dramaTlOf(sc.id)].tts;
-const titleReading = (sc: DramaScene) => sc.reading ?? pinyinOf(sc.title);
+const titleReading = (sc: DramaScene) => sc.reading ?? (dramaTlOf(sc.id) === 'id' || dramaTlOf(sc.id) === 'tr' || dramaTlOf(sc.id) === 'en' ? '' : pinyinOf(sc.title));
 /** The drama of the language being learned. */
-const dramaTl = (tl: TL | null): DramaTL => (tl === 'ja' ? 'ja' : 'zh');
+const dramaTl = (tl: TL | null): DramaTL => (tl === 'ja' ? 'ja' : tl === 'id' ? 'id' : tl === 'tr' ? 'tr' : tl === 'en' ? 'en' : 'zh');
 const PASS_XP = 30;
 /** Smallest height of a set's tile on the C-Drama tab. */
 const MIN_TILE = 74;
 
 /** The scenes come in sets of ten, so the tab fits on one screen. */
 const GROUP = 10;
-const groupRange = (g: number, total: number) => `${g * GROUP + 1}–${Math.min((g + 1) * GROUP, total)}`;
 
 function SceneRow({ i }: { i: number }) {
-  const { isAdmin } = useAuth(); // admins can open everything
+  const { sub, isAdmin, plan, bypassAdmin } = useSubscription();
   const { s } = useStore();
   const nav = useNav();
   const nl = s.nl ?? 'en';
   const tl = dramaTl(s.tl), sc = DRAMA[tl].scenes[i];
-  const passed = s.drama.includes(sc.id), open = dramaOpen(tl, i, s.drama, isAdmin);
+  const inSit = i % GROUP;
+  const planOk = canAccessDramaScenario(sub, i, inSit, isAdmin);
+  const seqOpen = (plan === 'pro' && inSit === 0) || dramaOpen(tl, i, s.drama, bypassAdmin);
+  const passed = s.drama.includes(sc.id), open = planOk && seqOpen;
+  const onPress = !planOk
+    ? () => nav.push({ name: 'pricing', reason: 'drama', recommended: plan === 'free' ? 'pro' : 'plus' })
+    : open
+      ? () => nav.push({ name: 'drama', id: sc.id })
+      : undefined;
   return (
-    <Tap onPress={open ? () => nav.push({ name: 'drama', id: sc.id }) : undefined} style={{ marginBottom: 12 }}>
-      <View style={[st.card, { padding: 16, flexDirection: 'row', alignItems: 'center', opacity: open ? 1 : 0.6 }]}>
-        <View style={{ width: 46, height: 46, borderRadius: 23, backgroundColor: passed ? C.green : C.coralSoft, alignItems: 'center', justifyContent: 'center', marginRight: 14 }}>
-          <Ionicons name={passed ? 'checkmark' : open ? 'film' : 'lock-closed'} size={22} color={passed ? '#fff' : C.coral} />
+    <Tap onPress={onPress} style={{ marginBottom: 12 }}>
+      <View style={[st.card, { padding: 16, flexDirection: 'row', alignItems: 'center', opacity: open ? 1 : 0.65 }]}>
+        <View style={{ width: 46, height: 46, borderRadius: 23, backgroundColor: passed ? C.green : !planOk ? '#FFE8EB' : C.coralSoft, alignItems: 'center', justifyContent: 'center', marginRight: 14 }}>
+          <Ionicons name={passed ? 'checkmark' : !planOk ? 'lock-closed' : open ? 'film' : 'lock-closed'} size={22} color={passed ? '#fff' : !planOk ? '#E24A63' : C.coral} />
         </View>
         <View style={{ flex: 1 }}>
           <Text style={{ fontSize: 12.5, fontWeight: '700', color: C.coralText }}>{sc.sub[nl]}</Text>
           <Text style={{ fontSize: 19, fontWeight: '800', color: C.text, marginTop: 2 }}>{sc.title}</Text>
           <Text style={{ fontSize: 13, color: C.sub, marginTop: 1 }}>{titleReading(sc)}</Text>
         </View>
-        {open ? <Ionicons name="chevron-forward" size={20} color={C.muted} /> : null}
+        {!planOk ? (
+          <View style={{ backgroundColor: '#FF6B7B', borderRadius: 999, paddingHorizontal: 9, paddingVertical: 4 }}>
+            <Text style={{ fontSize: 10.5, fontWeight: '800', color: '#fff' }}>{plan === 'free' ? 'PRO' : 'PLUS'}</Text>
+          </View>
+        ) : open ? <Ionicons name="chevron-forward" size={20} color={C.muted} /> : null}
       </View>
     </Tap>
   );
 }
 
 export function DramaScreen() {
-  const { isAdmin } = useAuth();
+  const { sub, isAdmin, plan, bypassAdmin } = useSubscription();
   const { s } = useStore();
   const nav = useNav();
-  const ko = s.nl === 'ko';
+  const nl = s.nl ?? 'en', ko = nl === 'ko';
   const tl = dramaTl(s.tl), L = LANGS[tl], { name, scenes } = DRAMA[tl];
   const { width } = useScreenSize();
   const cols = width >= 600 ? 3 : 2;
@@ -66,6 +78,7 @@ export function DramaScreen() {
   const GROUPS = Math.ceil(scenes.length / GROUP), passedN = scenes.filter((x) => s.drama.includes(x.id)).length;
   const [area, setArea] = useState(0);
   const next = scenes.findIndex((x) => !s.drama.includes(x.id));
+  const nextPlanOk = next >= 0 ? canAccessDramaScenario(sub, next, next % GROUP, isAdmin) : true;
   const rows = Math.ceil(GROUPS / cols);
   const h = Math.max(MIN_TILE, Math.floor(area / rows) - 10);
   return (
@@ -78,11 +91,15 @@ export function DramaScreen() {
             <View style={{ alignItems: 'center', marginTop: 10, marginBottom: -9, zIndex: 3 }}>
               <Mascot k={L.img.peek} width={96 * IMG[L.img.peek].ar} />
             </View>
-            <Tap onPress={() => nav.push({ name: 'drama', id: scenes[next].id })} style={{ marginBottom: 12 }}>
+            <Tap onPress={() => (nextPlanOk ? nav.push({ name: 'drama', id: scenes[next].id }) : nav.push({ name: 'pricing', reason: 'drama', recommended: plan === 'free' ? 'pro' : 'plus' }))} style={{ marginBottom: 12 }}>
               <View style={[st.card, { paddingVertical: 12, paddingHorizontal: 16, flexDirection: 'row', alignItems: 'center', backgroundColor: C.coral }]}>
-                <Ionicons name="play-circle" size={34} color="#fff" style={{ marginRight: 12 }} />
+                <Ionicons name={nextPlanOk ? 'play-circle' : 'lock-open'} size={34} color="#fff" style={{ marginRight: 12 }} />
                 <View style={{ flex: 1 }}>
-                  <Text style={{ fontSize: 12.5, fontWeight: '700', color: '#fff' }}>{ko ? `이어서 하기 · ${scenes[next].sub.ko}` : `Continue · ${scenes[next].sub.en}`}</Text>
+                  <Text style={{ fontSize: 12.5, fontWeight: '700', color: '#fff' }}>
+                    {nextPlanOk
+                      ? (ko ? `이어서 하기 · ${scenes[next].sub.ko}` : `Continue · ${scenes[next].sub.en}`)
+                      : (ko ? `👑 ${plan === 'free' ? 'Pro' : 'Plus'} 업그레이드 · 다음 시나리오 열기` : `👑 Upgrade to ${plan === 'free' ? 'Pro' : 'Plus'} · Unlock next scene`)}
+                  </Text>
                   <Text numberOfLines={1} style={{ fontSize: 17, fontWeight: '800', color: '#fff', marginTop: 1 }}>{scenes[next].title}</Text>
                   <Text numberOfLines={1} style={{ fontSize: 12.5, color: '#fff' }}>{titleReading(scenes[next])}</Text>
                 </View>
@@ -96,17 +113,20 @@ export function DramaScreen() {
             {Array.from({ length: GROUPS }, (_, g) => {
               const ids = scenes.slice(g * GROUP, (g + 1) * GROUP).map((x) => x.id);
               const done = ids.filter((x) => s.drama.includes(x)).length;
-              const open = dramaOpen(tl, g * GROUP, s.drama, isAdmin);
+              const groupPlanOk = canAccessDramaScenario(sub, g * GROUP, 0, isAdmin);
+              const open = groupPlanOk && (plan === 'pro' || dramaOpen(tl, g * GROUP, s.drama, bypassAdmin));
               const full = done === ids.length;
               const now = next >= g * GROUP && next < (g + 1) * GROUP;
               return (
-                <Tap key={g} onPress={open ? () => nav.push({ name: 'dramaGroup', group: g }) : undefined} style={{ width: tileW, marginBottom: 10 }}>
-                  <View style={[st.card, { height: h, padding: 12, justifyContent: 'center', alignItems: 'center', borderWidth: 2, borderColor: now ? C.coral : 'transparent', opacity: open ? 1 : 0.55 }]}>
-                    <View style={{ flexDirection: 'row', alignItems: 'center' }}>
-                      <Ionicons name={full ? 'checkmark-circle' : open ? 'film' : 'lock-closed'} size={18} color={full ? C.green : C.coral} style={{ marginRight: 6 }} />
-                      <Text style={{ fontSize: 20, fontWeight: '800', color: C.text }}>{groupRange(g, scenes.length)}</Text>
+                <Tap key={g} onPress={!groupPlanOk ? () => nav.push({ name: 'pricing', reason: 'drama', recommended: plan === 'free' ? 'pro' : 'plus' }) : open ? () => nav.push({ name: 'dramaGroup', group: g }) : undefined} style={{ width: tileW, marginBottom: 10 }}>
+                  <View style={[st.card, { height: h, padding: 12, justifyContent: 'center', alignItems: 'center', borderWidth: 2, borderColor: now ? C.coral : 'transparent', opacity: open ? 1 : 0.6 }]}>
+                    <View style={{ flexDirection: 'row', alignItems: 'center', justifyContent: 'center' }}>
+                      <Ionicons name={full ? 'checkmark-circle' : !groupPlanOk ? 'lock-closed' : open ? 'film' : 'lock-closed'} size={17} color={full ? C.green : !groupPlanOk ? '#E24A63' : C.coral} style={{ marginRight: 6 }} />
+                      <Text numberOfLines={2} style={{ fontSize: 15, fontWeight: '800', color: C.text, textAlign: 'center', flexShrink: 1 }}>{dramaGroupTitle(tl, g, nl)}</Text>
                     </View>
-                    <Text style={{ fontSize: 12.5, color: C.sub, marginTop: 4 }}>{ko ? `${done}/${ids.length} 통과` : `${done}/${ids.length} passed`}</Text>
+                    <Text style={{ fontSize: 12.5, color: !groupPlanOk ? '#E24A63' : C.sub, fontWeight: !groupPlanOk ? '700' : '400', marginTop: 4 }}>
+                      {!groupPlanOk ? (ko ? `👑 ${plan === 'free' ? 'PRO' : 'PLUS'} 전용` : `👑 ${plan === 'free' ? 'PRO' : 'PLUS'}`) : (ko ? `${done}/${ids.length} 통과` : `${done}/${ids.length} passed`)}
+                    </Text>
                     <View style={{ width: '80%', height: 6, borderRadius: 3, backgroundColor: C.coralSoft, marginTop: 6, overflow: 'hidden' }}>
                       <View style={{ width: `${(done / ids.length) * 100}%`, height: 6, backgroundColor: C.green }} />
                     </View>
@@ -126,13 +146,13 @@ export function DramaScreen() {
 export function DramaGroupScreen({ group }: { group: number }) {
   const { s } = useStore();
   const nav = useNav();
-  const ko = s.nl === 'ko';
-  const { scenes } = DRAMA[dramaTl(s.tl)], range = groupRange(group, scenes.length);
+  const nl = s.nl ?? 'en';
+  const tl = dramaTl(s.tl), { scenes } = DRAMA[tl];
   return (
     <Screen>
       <View style={{ flexDirection: 'row', alignItems: 'center', paddingHorizontal: 18, paddingTop: 12, paddingBottom: 6 }}>
         <RoundIcon name="chevron-back" size={34} onPress={nav.back} />
-        <Text style={{ fontSize: 19, fontWeight: '800', color: C.text, marginLeft: 12 }}>{ko ? `상황 ${range}` : `Scenes ${range}`}</Text>
+        <Text numberOfLines={1} style={{ fontSize: 19, fontWeight: '800', color: C.text, marginLeft: 12, flex: 1 }}>{dramaGroupTitle(tl, group, nl)}</Text>
       </View>
       <ScrollView contentContainerStyle={{ padding: 20, paddingTop: 10, paddingBottom: 30 }}>
         {scenes.slice(group * GROUP, (group + 1) * GROUP).map((sc, k) => <SceneRow key={sc.id} i={group * GROUP + k} />)}
@@ -165,8 +185,8 @@ export function DramaSceneScreen({ id }: { id: string }) {
   );
 }
 
-/** Joins punctuation to the word before it, so a "。" never lands alone on a new row. */
-const joined = (tokens: Tok[]) => tokens.reduce<Tok[]>((a, t) => (!t.p && a.length ? [...a.slice(0, -1), { ...a[a.length - 1], t: a[a.length - 1].t + t.t }] : [...a, t]), []);
+/** Joins punctuation to the word before it, so a "。" or "." never lands alone on a new row. */
+const joined = (tokens: Tok[]) => tokens.reduce<Tok[]>((a, t) => (!t.p && /^[\p{P}]+$/u.test(t.t) && a.length ? [...a.slice(0, -1), { ...a[a.length - 1], t: a[a.length - 1].t + t.t }] : [...a, t]), []);
 
 /** Opened by the 뜻풀이 button: what the line really says, its words (tap to hear), and its grammar. */
 function LineHelp({ sc, line }: { sc: DramaScene; line: DramaLine }) {
@@ -228,7 +248,7 @@ function Talk({ sc, onNext }: { sc: DramaScene; onNext: () => void }) {
           <View style={{ flexDirection: 'row', justifyContent: 'center', gap: 28, marginTop: 30 }}>
             {(['A', 'B'] as const).map((k) => (
               <View key={k} style={{ alignItems: 'center' }}>
-                <Person look={sc.cast[k].look} size={132} ring={k === 'B' ? C.coral : '#fff'} />
+                <Person look={sc.cast[k].look} tl={dramaTlOf(sc.id)} size={132} ring={k === 'B' ? C.coral : '#fff'} />
                 <Text style={{ fontSize: 17, fontWeight: '800', color: C.text, marginTop: 12 }}>{sc.cast[k].name}</Text>
                 <Text style={{ fontSize: 14, color: C.sub, marginTop: 2 }}>{NAME_READING[sc.cast[k].name]}</Text>
               </View>
@@ -237,7 +257,7 @@ function Talk({ sc, onNext }: { sc: DramaScene; onNext: () => void }) {
         ) : null}
         {sc.lines.slice(0, n).map((l, i) => {
           const b = l.who === 'B', shown = open.includes(i);
-          const face = <View style={{ marginLeft: b ? 8 : 0, marginRight: b ? 0 : 8 }}><Person look={sc.cast[l.who].look} size={58} ring={b ? C.coral : '#fff'} /></View>;
+          const face = <View style={{ marginLeft: b ? 8 : 0, marginRight: b ? 0 : 8 }}><Person look={sc.cast[l.who].look} tl={dramaTlOf(sc.id)} size={58} ring={b ? C.coral : '#fff'} /></View>;
           return (
             <View key={i} style={{ flexDirection: 'row', alignItems: 'flex-start', alignSelf: b ? 'flex-end' : 'flex-start', maxWidth: '94%', marginBottom: 12 }}>
               {!b ? face : null}
@@ -311,16 +331,21 @@ function Words({ sc, onNext }: { sc: DramaScene; onNext: () => void }) {
 function PickQuiz({ q, sc, locked, onAnswer }: { q: Quiz; sc: DramaScene; locked: boolean; onAnswer: (ok: boolean, answer: string) => void }) {
   const { s } = useStore();
   const nl = s.nl ?? 'en';
-  const [picked, setPicked] = useState<number | null>(null);
-  const opts = q.options as { ko: string; en: string }[], ans = q.answer as number;
+  const [pickedState, setPickedState] = useState<{ id: string; v: number | null }>({ id: q.id, v: null });
+  const picked = pickedState.id === q.id ? pickedState.v : null;
+  const setPicked = (v: number | null) => setPickedState({ id: q.id, v });
+  const { options: opts, answer: ans } = useMemo(
+    () => shuffleOptions(q.options as { ko: string; en: string }[], q.answer as number),
+    [q],
+  );
   // Japanese: only the scene's own words have a written reading (a dictionary would guess the wrong one)
   const read = (t: string) => (dramaTlOf(sc.id) === 'zh' ? pinyinOf(t) : sc.words.find((w) => w.t === t)?.r);
   const question = (q.q as { ko: string; en: string })[nl], reading = read(question);
   return (
     <>
-      <Card style={{ padding: 20, marginBottom: 16 }}>
-        <Text style={{ fontSize: 18, fontWeight: '700', color: C.text, textAlign: 'center', lineHeight: 26 }}>{question}</Text>
-        {reading ? <Text style={{ fontSize: 14, color: C.sub, textAlign: 'center', marginTop: 6 }}>{reading}</Text> : null}
+      <Card style={{ flex: 1, minHeight: 220, padding: 24, marginBottom: 18, justifyContent: 'center' }}>
+        <Text style={{ fontSize: 20, fontWeight: '700', color: C.text, textAlign: 'center', lineHeight: 29 }}>{question}</Text>
+        {reading ? <Text style={{ fontSize: 15, color: C.sub, textAlign: 'center', marginTop: 8 }}>{reading}</Text> : null}
       </Card>
       {opts.map((o, i) => (
         <Option key={i} n={i + 1} title={o[nl]} sub={read(o[nl])} onPress={locked ? undefined : () => { setPicked(i); const right = opts[ans][nl], r = read(right); onAnswer(i === ans, r ? `${right} (${r})` : right); }}
@@ -332,9 +357,13 @@ function PickQuiz({ q, sc, locked, onAnswer }: { q: Quiz; sc: DramaScene; locked
 
 function DramaQuiz({ sc, onReview }: { sc: DramaScene; onReview: () => void }) {
   const { s, set } = useStore();
+  const { sub, isAdmin, plan } = useSubscription();
   const nav = useNav();
   const { height } = useScreenSize();
   const nl = s.nl ?? 'en', ko = nl === 'ko';
+  const tl = dramaTlOf(sc.id);
+  const curIdx = DRAMA[tl].scenes.findIndex((x) => x.id === sc.id);
+  const nextBlocked = curIdx >= 0 && curIdx + 1 < DRAMA[tl].scenes.length && !canAccessDramaScenario(sub, curIdx + 1, (curIdx + 1) % GROUP, isAdmin);
   const [quiz, setQuiz] = useState(() => dramaQuiz(sc));
   const [tries, setTries] = useState(0);
   const [i, setI] = useState(0);
@@ -371,7 +400,14 @@ function DramaQuiz({ sc, onReview }: { sc: DramaScene; onReview: () => void }) {
         </View>
         <View style={{ flex: 1 }} />
         <View style={{ padding: 22, gap: 10 }}>
-          {ok ? <CTA label="Continue" onPress={toList} /> : (
+          {ok ? (
+            <>
+              {nextBlocked ? (
+                <CTA label={ko ? '👑 업그레이드하고 다음 드라마 열기' : '👑 Upgrade to unlock next scene'} icon="sparkles" onPress={() => nav.push({ name: 'pricing', reason: 'drama', recommended: plan === 'free' ? 'pro' : 'plus' })} />
+              ) : null}
+              <CTA label="Continue" onPress={toList} />
+            </>
+          ) : (
             <>
               <CTA label={ko ? '다시 풀기' : 'Try again'} arrow={false} onPress={retry} />
               <Pressable onPress={onReview} style={{ alignItems: 'center', paddingVertical: 10 }}><Text style={{ color: C.coralText, fontWeight: '700', fontSize: 15 }}>{ko ? '대화 다시 보기' : 'See the dialogue again'}</Text></Pressable>

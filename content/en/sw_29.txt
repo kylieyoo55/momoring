@@ -1,0 +1,629 @@
+@|TOEIC S&W 7|프론티어 AI 거버넌스|Frontier AI Governance|AI Governance
+w|threshold|/ˈθreʃhoʊld/|임계치|a quantitative level that triggers regulatory oversight|noun
+w|compute|/kəmˈpjuːt/|연산량|computational processing power used to train models|noun
+w|mitigate|/ˈmɪtɪɡeɪt/|완화하다|to make a severe risk less harmful|verb
+w|proliferate|/prəˈlɪfəreɪt/|확산되다|to spread or multiply rapidly across actors|verb
+w|oversight|/ˈoʊvərsaɪt/|감독|formal supervision to ensure compliance|noun
+w|binding|/ˈbaɪndɪŋ/|구속력 있는|legally enforceable upon all signatories|adjective
+L|Frontier labs must report training runs exceeding the compute threshold.|프론티어 연구소는 연산량 임계치를 넘는 학습 실행을 보고해야 합니다.|Reporting frontier training runs above threshold.
+L|Independent evaluators verify safety benchmarks before public model weights proliferate.|독립 평가 기관은 모델 가중치가 확산되기 전에 안전 기준을 검증합니다.|Verifying safety benchmarks prior to model release.
+L|Binding oversight frameworks balance rapid innovation against catastrophic misuse risks.|구속력 있는 감독 체계는 빠른 혁신과 치명적 오용 위험의 균형을 맞춥니다.|Balancing innovation and risk via binding oversight.
+L|Tiered disclosure rules mitigate systemic vulnerabilities across deployed foundation models.|계층적 공개 규정은 배포된 파운데이션 모델의 구조적 취약성을 완화합니다.|Mitigating systemic risks through tiered disclosures.
+A|How should regulators classify frontier models without stifling open research?|규제 당국은 오픈 연구를 위축시키지 않으면서 프론티어 모델을 어떻게 분류해야 할까요?|Asking how to classify frontier models cleanly.
+B|Anchor reporting obligations to verified compute thresholds and capability evaluations.|보고 의무를 검증된 연산량 임계치와 역량 평가에 연계하세요.|Advising compute thresholds and capability evals.
+A|What prevents dangerous weights from proliferating across unvetted jurisdictions?|검증되지 않은 관할권으로 위험한 가중치가 확산되는 것을 무엇이 막나요?|Asking how to prevent weight proliferation.
+B|Binding licensing clauses paired with pre-deployment red-teaming mitigate that exposure.|구속력 있는 라이선스 조항과 배포 전 레드티밍이 그 위험을 완화합니다.|Citing binding licensing and pre-deployment red-teaming.
+Q|B에 따르면 위험한 모델 가중치 확산을 완화하는 두 가지 수단은 무엇인가요?|According to B, what two measures mitigate dangerous weight proliferation?
+F|Binding [oversight] rules help [mitigate] frontier model risks.|compute|proliferate
+N|Anchor + 목적어 + to + 명사|정책이나 기준을 특정 객관적 지표에 연계할 때 씁니다.|Used to tie policy obligations to measurable criteria.
+E|grammar|Regulators require labs ＿＿ pre-deployment safety results before release.|to submit|submit|submitting|submitted|require + 목적어 + to부정사 구조이므로 to submit이 알맞습니다.|"require + object + to-infinitive" takes "to submit".
+E|context|Mandatory third-party audits provide credible ＿＿ over frontier training runs.|oversight|inertia|ambiguity|attrition|감독 책임을 뜻하는 문맥이므로 oversight가 가장 자연스럽습니다.|"oversight" fits the context of supervising frontier training.
+
+@|TOEIC S&W 7|알고리즘 감사 브리핑|Algorithmic Audit Briefs|Algorithmic Audits
+w|disparate|/ˈdɪspərət/|이질적인|fundamentally different in outcome or treatment|adjective
+w|proxy|/ˈprɑːksi/|대리 변수|a variable standing in for a protected attribute|noun
+w|calibrate|/ˈkælɪbreɪt/|보정하다|to adjust model outputs to match true probabilities|verb
+w|opaque|/oʊˈpeɪk/|불투명한|difficult to inspect or explain to outsiders|adjective
+w|remediate|/rɪˈmiːdieɪt/|시정하다|to correct a documented defect or bias|verb
+w|traceability|/ˌtreɪsəˈbɪləti/|추적 가능성|the ability to track decisions to source data|noun
+L|Our audit flagged disparate error rates across regional credit applicants.|우리 감사는 지역 신용 신청자 간 이질적인 오류율을 포착했습니다.|Flagging disparate error rates in credit scoring.
+L|Zip codes acted as an unlawful proxy for protected demographics.|우편번호가 보호 대상 인구 집단의 불법적 대리 변수로 작동했습니다.|Identifying zip codes as demographic proxies.
+L|Engineers must calibrate confidence scores before we remediate the pipeline.|엔지니어들은 파이프라인을 시정하기 전에 신뢰 점수를 보정해야 합니다.|Calibrating confidence scores prior to remediation.
+L|Full data traceability replaces opaque black-box scoring with verifiable logs.|완전한 데이터 추적 가능성은 불투명한 블랙박스 채점을 검증 가능한 로그로 대체합니다.|Replacing opaque scoring with traceable logs.
+A|Why did the underwriting model fail our fairness audit yesterday?|심사 모델이 어제 왜 공정성 감사를 통과하지 못했나요?|Asking why the underwriting model failed audit.
+B|Legacy features introduced disparate impact through correlated geographic proxy variables.|기존 변수가 상관된 지리적 대리 변수를 통해 차별적 영향을 유발했습니다.|Explaining disparate impact via geographic proxies.
+A|Can the vendor remediate the drift without rebuilding the entire architecture?|공급업체가 전체 아키텍처를 재구축하지 않고 편향을 시정할 수 있나요?|Asking if remediation avoids full rebuilds.
+B|Yes, if they recalibrate thresholds and document end-to-end feature traceability.|네, 임계값을 재보정하고 전 구간 변수 추적 가능성을 문서화하면 가능합니다.|Confirming recalibration and traceability suffice.
+Q|B는 심사 모델이 감사에 실패한 원인으로 무엇을 지목했나요?|What did B identify as the cause of the audit failure?
+F|Geographic [proxy] features produced [disparate] outcomes across applicants.|opaque|calibrate
+N|act as a proxy for + 명사|특정 변수가 다른 민감 속성을 간접 대표할 때 씁니다.|Used when one variable indirectly stands in for another.
+E|grammar|Had the logs been preserved, auditors ＿＿ the drift earlier.|would have traced|will trace|have traced|traced|가정법 과거완료 도치 구문이므로 주절에 would have traced가 옵니다.|Inverted third conditional requires "would have traced".
+E|context|Stakeholders rejected the ＿＿ scoring logic because no rationale was verifiable.|opaque|lucid|transparent|explicit|근거 확인이 불가능한 불투명한 로직이므로 opaque가 알맞습니다.|"opaque" fits logic whose rationale cannot be verified.
+
+@|TOEIC S&W 7|주권 컴퓨팅 정책|Sovereign Compute Policy|Sovereign Compute
+w|sovereignty|/ˈsɑːvrənti/|주권|autonomous national control over strategic infrastructure|noun
+w|bottleneck|/ˈbɑːtlnek/|병목 현상|a narrow constraint limiting overall system throughput|noun
+w|cluster|/ˈklʌstər/|클러스터|a networked group of high-performance processors|noun
+w|allocate|/ˈæləkeɪt/|할당하다|to distribute scarce resources according to priority|verb
+w|resilience|/rɪˈzɪliəns/|회복탄력성|capacity to withstand and recover from disruptions|noun
+w|subsidize|/ˈsʌbsɪdaɪz/|보조금을 지급하다|to support strategic capacity with public funds|verb
+L|Domestic AI sovereignty depends on secure access to accelerator clusters.|국내 AI 주권은 가속기 클러스터에 대한 안정적 접근에 달려 있습니다.|Linking AI sovereignty to accelerator cluster access.
+L|Substation delays remain the primary bottleneck for national compute expansion.|변전소 지연이 국가 컴퓨팅 확장의 주된 병목 현상으로 남아 있습니다.|Identifying substation delays as the compute bottleneck.
+L|Public consortiums allocate reserved compute hours to university research teams.|공공 컨소시엄은 대학 연구팀에 예약된 연산 시간을 할당합니다.|Allocating reserved compute to academic researchers.
+L|Regional grid resilience determines whether subsidized data centers operate reliably.|지역 전력망 회복탄력성이 보조금을 받는 데이터센터의 안정적 가동을 결정합니다.|Connecting grid resilience to data center reliability.
+A|Where should the ministry allocate its next sovereign cluster tranche?|부처는 다음 주권 클러스터 배분량을 어디에 할당해야 할까요?|Asking where to allocate the next compute tranche.
+B|Prioritize healthcare and climate modeling teams facing severe compute bottlenecks.|심각한 연산 병목을 겪는 보건 및 기후 모델링 팀을 우선 배정하세요.|Recommending healthcare and climate research priority.
+A|Should the state directly subsidize private colocation facilities as well?|국가가 민간 코로케이션 시설에도 직접 보조금을 지급해야 할까요?|Asking whether to subsidize private facilities.
+B|Only if operators guarantee open-access quotas and multi-region supply resilience.|운영사가 개방형 할당량과 다지역 공급 회복탄력성을 보장할 때만 가능합니다.|Conditioning subsidies on quotas and resilience.
+Q|B는 민간 코로케이션 시설에 보조금을 지급하기 위한 조건으로 무엇을 제시했나요?|What conditions did B set for subsidizing private colocation facilities?
+F|Public grants [allocate] national [compute] capacity to bottlenecked researchers.|resilience|subsidize
+N|Only if + 주어 + 동사|예외적 승인이나 자금 지원의 엄격한 조건을 걸 때 씁니다.|Used to attach strict conditions to policy approval.
+E|grammar|Not only ＿＿ power costs, but grid delays also stall expansion.|do they raise|they raise|raising|raised|문두 부정어 Not only 뒤에는 조동사 도치 do they raise가 와야 합니다.|Fronted "Not only" triggers subject-auxiliary inversion: "do they raise".
+E|context|Single-vendor chip reliance weakens national supply-chain ＿＿ during crises.|resilience|complacency|latency|redundancy|위기 시 공급망 회복탄력성이 약화된다는 뜻이므로 resilience가 맞습니다.|"resilience" fits the ability to withstand supply shocks.
+
+@|TOEIC S&W 7|통화정책 연설|Monetary Policy Speeches|Monetary Policy
+w|anchoring|/ˈæŋkərɪŋ/|안정적 고정|keeping long-term inflation expectations firmly aligned|noun
+w|hawkish|/ˈhɔːkɪʃ/|매파적인|favoring tighter interest rates to curb inflation|adjective
+w|disinflation|/ˌdɪsɪnˈfleɪʃən/|디스인플레이션|a sustained slowdown in the rate of price increases|noun
+w|lagged|/læɡd/|시차가 있는|taking effect only after a delayed interval|adjective
+w|calibrate|/ˈkælɪbreɪt/|조정하다|to fine-tune policy settings to incoming data|verb
+w|credibility|/ˌkredəˈbɪləti/|신뢰성|market confidence in a central bank's commitment|noun
+L|Central bank credibility sustains long-run inflation anchoring during supply shocks.|중앙은행의 신뢰성은 공급 충격 속에서도 장기 인플레이션 기댓값 고정을 지탱합니다.|Sustaining inflation anchoring via credibility.
+L|Markets interpreted the governor's hawkish remarks as signaling prolonged restraint.|시장은 총재의 매파적 발언을 장기 긴축의 신호로 해석했습니다.|Reading hawkish remarks as prolonged restraint.
+L|Goods disinflation accelerated while core services prices remained stubbornly elevated.|상품 디스인플레이션은 빨라졌으나 근원 서비스 물가는 여전히 높았습니다.|Contrasting goods disinflation with sticky services.
+L|Policy tightening operates through lagged transmission across credit and housing.|통화 긴축은 신용과 주택 부문에 시차를 둔 파급 경로로 작용합니다.|Describing lagged monetary policy transmission.
+A|Did the governor sound overly hawkish given recent goods disinflation?|최근 상품 디스인플레이션을 고려하면 총재가 지나치게 매파적이었나요?|Asking if the governor sounded too hawkish.
+B|She stressed credibility because services inflation still threatens expectation anchoring.|서비스 물가가 여전히 기대 고정에 위협이 되므로 신뢰성을 강조했습니다.|Explaining focus on credibility and anchoring.
+A|Why pause rate hikes now if underlying demand stays resilient?|기저 수요가 견조한데 왜 지금 금리 인상을 멈추나요?|Asking why pause hikes amid strong demand.
+B|Lagged tightening effects have not yet fully reached corporate refinancing.|시차를 둔 긴축 효과가 아직 기업 차환에 완전히 도달하지 않았습니다.|Citing lagged transmission to corporate refinancing.
+Q|총재가 신뢰성을 강조한 이유는 무엇인가요?|Why did the governor emphasize central bank credibility?
+F|Lagged tightening supports [disinflation] while protecting inflation [anchoring] credibility.|hawkish|calibrate
+N|be interpreted as + 동명사|공식 발언이나 조치가 시장에서 어떻게 해석되는지 표현합니다.|Used to state how markets read official statements.
+E|grammar|The committee remains committed to ＿＿ price stability across cycles.|restoring|restore|restored|restores|전치사 to 뒤이므로 동명사 restoring이 와야 합니다.|"committed to" requires the gerund "restoring".
+E|context|Premature easing could undermine central bank ＿＿ if inflation rebounds.|credibility|liquidity|leverage|volatility|물가 재상승 시 중앙은행의 신뢰성이 훼손되므로 credibility가 맞습니다.|"credibility" fits market trust in policy resolve.
+
+@|TOEIC S&W 7|수익률 곡선 논평|Yield-Curve Commentary|Yield-Curve Analysis
+w|inversion|/ɪnˈvɜːrʒən/|장단기 금리 역전|a state where short yields exceed long yields|noun
+w|duration|/dʊˈreɪʃən/|듀레이션|sensitivity of a bond price to rate shifts|noun
+w|steepen|/ˈstiːpən/|가팔라지다|to widen the spread between short and long yields|verb
+w|convexity|/kənˈveksəti/|볼록성|curvature in how bond prices respond to yield changes|noun
+w|term premium|/ˈtɜːrm ˈpriːmiəm/|기간 프리미엄|extra yield demanded for holding longer maturities|noun
+w|issuance|/ˈɪʃuəns/|국채 발행|the sale of new debt securities into markets|noun
+L|A persistent curve inversion historically precedes tighter bank lending standards.|지속적인 장단기 금리 역전은 역사적으로 은행 대출 기준 강화에 선행합니다.|Linking curve inversion to tighter lending.
+L|Treasury issuance surged as fiscal deficits widened the term premium.|재정 적자가 기간 프리미엄을 키우면서 국채 발행이 급증했습니다.|Explaining wider term premium via issuance.
+L|Long-end yields climbed faster, causing the curve to bear steepen.|장기 금리가 더 빠르게 올라 곡선이 베어 스티프닝을 보였습니다.|Describing a bear steepening move.
+L|Managers added duration and convexity ahead of anticipated easing cycles.|운용사들은 예상되는 완화 사이클을 앞두고 듀레이션과 볼록성을 늘렸습니다.|Adding duration and convexity before rate cuts.
+A|Why did the ten-year yield jump despite softer payroll prints?|고용 지표가 둔화했는데도 10년물 금리가 왜 뛰었나요?|Asking why ten-year yields rose on soft payrolls.
+B|Heavy long-end Treasury issuance pushed the term premium noticeably higher.|대규모 장기 국채 발행이 기간 프리미엄을 눈에 띄게 끌어올렸습니다.|Blaming long-end issuance for higher term premium.
+A|Does that mean the two-year to ten-year inversion is ending?|그렇다면 2년물과 10년물 금리 역전이 끝난다는 뜻인가요?|Asking if the 2s10s inversion is ending.
+B|Yes, the curve may steepen even before policy rates decline.|네, 기준금리가 내려가기 전에도 곡선이 가팔라질 수 있습니다.|Confirming the curve can steepen ahead of cuts.
+Q|고용 지표 둔화에도 10년물 금리가 오른 주된 원인은 무엇인가요?|What drove the ten-year yield higher despite softer payroll data?
+F|Heavy [issuance] widened the [term premium] and steepened yields.|inversion|convexity
+N|cause + 목적어 + to + 동사원형|거시 요인이 시장 지표 변화를 유발하는 인과를 설명합니다.|Expresses how market forces trigger yield-curve shifts.
+E|grammar|Rarely ＿＿ such rapid bear steepening without a fiscal catalyst.|have traders seen|traders have seen|did traders saw|seen traders|부정어 Rarely 도치 구문이므로 조동사+주어+과거분사 have traders seen이 맞습니다.|Fronted "Rarely" requires inversion: "have traders seen".
+E|context|Portfolio managers extended ＿＿ to capture price gains if yields fall.|duration|dilution|default|deficit|금리 하락 시 채권 가격 상승을 노려 듀레이션을 늘리므로 duration이 맞습니다.|"duration" measures sensitivity to falling yields.
+
+@|TOEIC S&W 7|국가부채 재조정|Sovereign Debt Workouts|Sovereign Debt
+w|restructuring|/ˌriːˈstrʌktʃərɪŋ/|채무 재조정|renegotiating debt terms to restore solvency|noun
+w|haircut|/ˈherkʌt/|원금 삭감|a percentage reduction imposed on creditor principal|noun
+w|creditor|/ˈkredɪtər/|채권단|an institution or lender owed sovereign repayments|noun
+w|moratorium|/ˌmɔːrəˈtɔːriəm/|지급 유예|a temporary legal suspension of debt payments|noun
+w|holdout|/ˈhoʊldaʊt/|미동의 채권자|a creditor refusing to join a collective settlement|noun
+w|sustainability|/səˌsteɪnəˈbɪləti/|지속 가능성|ability to service debt without chronic crisis|noun
+L|Paris Club talks centered on comparable treatment across bilateral creditors.|파리클럽 협상은 양자 채권단 간 동등 대우 원칙에 집중되었습니다.|Focusing on comparable creditor treatment.
+L|An immediate payment moratorium gave negotiators breathing room before default.|즉각적인 지급 유예가 디폴트 전 협상단에 숨통을 틔워 주었습니다.|Granting breathing room via debt moratorium.
+L|Collective action clauses prevent lone holdout funds from blocking restructuring.|집단행동 조항은 단독 미동의 펀드가 채무 재조정을 막지 못하게 합니다.|Preventing holdouts via collective action clauses.
+L|Only a thirty-percent haircut restored medium-term debt sustainability metrics.|30퍼센트의 원금 삭감만이 중기 부채 지속 가능성 지표를 회복시켰습니다.|Restoring sustainability via a thirty-percent haircut.
+A|Will private bondholders accept a steep haircut without official concessions?|민간 채권단이 공적 양보 없이 큰 폭의 원금 삭감을 수용할까요?|Asking if bondholders will accept a steep haircut.
+B|Only if bilateral creditors match comparable restructuring terms across tranches.|양자 채권단이 모든 트랜치에서 동등한 재조정 조건을 맞출 때만 가능합니다.|Requiring comparable bilateral creditor treatment.
+A|How do negotiators neutralize aggressive holdout litigation in foreign courts?|협상단은 외국 법원에서의 공격적인 미동의 채권자 소송을 어떻게 무력화하나요?|Asking how to neutralize holdout litigation.
+B|Supermajority thresholds bind minority creditors once debt sustainability targets clear.|초다수결 임계값이 부채 지속 가능성 목표 충족 시 소수 채권단을 구속합니다.|Explaining how supermajority clauses bind holdouts.
+Q|민간 채권단이 원금 삭감을 수용하기 위해 요구하는 조건은 무엇인가요?|What condition must be met for private bondholders to accept a haircut?
+F|A temporary [moratorium] preceded the sovereign [restructuring] settlement agreement.|haircut|holdout
+N|once + 주어 + 동사|특정 기준이나 승인이 충족된 직후 발효되는 절차를 말합니다.|Indicates a legal trigger taking effect once thresholds pass.
+E|grammar|The ministry sought a maturity extension, ＿＿ immediate default.|thereby averting|thereby avert|thereby averted|to averting|분사구문으로 결과를 나타내므로 thereby averting이 알맞습니다.|Participial result clause uses "thereby averting".
+E|context|Strict collective action clauses curb disruptive lawsuits by ＿＿ bondholders.|holdout|solvent|underwriting|senior|재조정에 반대해 소송을 거는 미동의 채권자를 뜻하므로 holdout이 맞습니다.|"holdout" refers to creditors blocking a restructuring deal.
+
+@|TOEIC S&W 7|반독점 구두 변론|Antitrust Oral Arguments|Antitrust Arguments
+w|monopolization|/məˌnɑːpəlaɪˈzeɪʃən/|독점화|unlawful acquisition or maintenance of market power|noun
+w|exclusionary|/ɪkˈskluːʒəneri/|배타적인|designed to shut rivals out of competition|adjective
+w|divestiture|/daɪˈvestɪtʃər/|강제 매각|court-ordered sale of business units or assets|noun
+w|remedy|/ˈremədi/|시정 조치|a legal measure imposed to restore competition|noun
+w|market share|/ˈmɑːrkɪt ʃer/|시장 점유율|the portion of total sales controlled by one firm|noun
+w|counterfactual|/ˌkaʊntərˈfæktʃuəl/|반사실적 시나리오|an economic baseline showing what would have occurred|noun
+L|Plaintiffs argued that exclusive defaults constituted unlawful exclusionary conduct.|원고 측은 배타적 기본값 설정이 불법적 배타 행위에 해당한다고 주장했습니다.|Arguing exclusive defaults are exclusionary conduct.
+L|Judges pressed counsel on whether structural divestiture was a proportionate remedy.|재판부는 구조적 강제 매각이 비례적인 시정 조치인지 변호인에게 추궁했습니다.|Questioning whether divestiture is proportionate.
+L|Economists modeled a counterfactual market absent the platform's self-preferencing.|경제학자들은 플랫폼의 자사 우대가 없는 반사실적 시장을 모델링했습니다.|Modeling a counterfactual without self-preferencing.
+L|Sustained ninety-percent market share alone does not prove illegal monopolization.|90퍼센트의 지속적 시장 점유율만으로는 불법 독점화가 입증되지 않습니다.|Distinguishing market share from unlawful monopolization.
+A|How did the panel respond to your structural divestiture proposal?|재판부는 귀측의 구조적 강제 매각 제안에 어떻게 반응했나요?|Asking how the panel reacted to divestiture.
+B|Justices asked whether behavioral remedies could restore competition without breakup.|대법관들은 기업 분할 없이 행태적 시정 조치로 경쟁을 회복할 수 있는지 물었습니다.|Noting justices asked about behavioral remedies.
+A|Did they accept our counterfactual baseline on rival search entry?|경쟁 검색 진입에 대한 우리 반사실적 기준선은 받아들였나요?|Asking if the panel accepted the counterfactual.
+B|Partially, though they scrutinized how exclusionary contracts raised switching costs.|부분적으로 수용했으나 배타적 계약이 전환 비용을 높인 방식을 집중 추궁했습니다.|Explaining scrutiny of exclusionary switching costs.
+Q|재판부가 행태적 시정 조치에 대해 물은 핵심 질문은 무엇이었나요?|What key question did the justices ask regarding behavioral remedies?
+F|Counsel defended [divestiture] as the only durable [remedy] against monopolization.|counterfactual|exclusionary
+N|press + 목적어 + on whether|판사나 질문자가 핵심 쟁점에 대해 집중 질의할 때 씁니다.|Used when judges probe counsel on a disputed point.
+E|grammar|Neither the pricing data nor the internal memos ＿＿ coercive intent.|demonstrate|demonstrates|demonstrating|to demonstrate|neither A nor B 구문에서 동사는 가까운 복수 명사 memos에 일치시킵니다.|With "neither...nor", the verb agrees with plural "memos": "demonstrate".
+E|context|Antitrust experts constructed a ＿＿ scenario to estimate lost rival revenue.|counterfactual|redundant|unilateral|collateral|실제와 반대되는 비교 기준 시나리오이므로 counterfactual이 맞습니다.|"counterfactual" estimates outcomes absent the alleged conduct.
+
+@|TOEIC S&W 7|헌법적 위헌 심사|Constitutional Scrutiny|Constitutional Law
+w|scrutiny|/ˈskruːtəni/|심사 기준|rigorous judicial review of statutory constitutionality|noun
+w|compelling|/kəmˈpelɪŋ/|중대하고 긴박한|overridingly important under strict constitutional review|adjective
+w|narrowly tailored|/ˈnæroʊli ˈteɪlərd/|엄격히 한정된|drafted precisely without burdening lawful expression|adjective
+w|overbroad|/ˌoʊvərˈbrɔːd/|과도하게 포괄적인|sweeping in protected speech beyond valid aims|adjective
+w|chilling effect|/ˈtʃɪlɪŋ ɪˈfekt/|위축 효과|deterrence of lawful speech through vague penalties|noun
+w|precedent|/ˈpresɪdənt/|판례|an authoritative prior decision guiding later courts|noun
+L|Content-based speech restrictions trigger strict judicial scrutiny under settled precedent.|내용 기반 표현 규제는 확립된 판례에 따라 엄격 심사를 촉발합니다.|Triggering strict scrutiny for content restrictions.
+L|Even a compelling state interest fails unless statutes are narrowly tailored.|중대하고 긴박한 국가 이익이라도 법률이 엄격히 한정되지 않으면 무효가 됩니다.|Requiring narrow tailoring beyond compelling interest.
+L|Vague enforcement clauses create an unconstitutional chilling effect on journalists.|모호한 집행 조항은 언론인에게 위헌적인 위축 효과를 초래합니다.|Creating a chilling effect through vagueness.
+L|The court struck down the mandate as facially overbroad and punitive.|법원은 해당 의무 규정을 문언상 과도하게 포괄적이고 징벌적이라며 위헌 파기했습니다.|Striking down an overbroad statutory mandate.
+A|Why did the statute fail strict scrutiny despite strong safety goals?|강력한 안전 목표에도 왜 그 법률이 엄격 심사를 통과하지 못했나요?|Asking why the statute failed strict scrutiny.
+B|It was not narrowly tailored because less restrictive disclosures existed.|덜 제한적인 공개 수단이 존재했기 때문에 엄격히 한정되지 않았습니다.|Explaining less restrictive alternatives existed.
+A|Did the majority rely on earlier First Amendment precedent?|다수 의견은 기존 수정헌법 제1조 판례에 근거했나요?|Asking if the majority relied on precedent.
+B|Yes, warning that overbroad penalties produce a severe chilling effect.|네, 과도하게 포괄적인 처벌이 심각한 위축 효과를 낳는다고 경고했습니다.|Confirming precedent warning against chilling effects.
+Q|법원이 해당 법률이 엄격히 한정되지 않았다고 판단한 이유는 무엇인가요?|Why did the court find the statute was not narrowly tailored?
+F|Even a [compelling] interest requires [narrowly tailored] rules under strict scrutiny.|overbroad|precedent
+N|strike down + 명사 + as + 형용사|법원이 법률이나 규정을 특정 위헌 사유로 무효화할 때 씁니다.|Used when a court invalidates a law on stated grounds.
+E|grammar|Were the statute ＿＿ more precisely, it might survive review.|drafted|draft|drafting|to draft|가정법 과거 도치(Were + 주어 + 과거분사) 수동태이므로 drafted가 맞습니다.|Inverted conditional passive takes past participle "drafted".
+E|context|Ambiguous criminal penalties often exert a ＿＿ on investigative reporting.|chilling effect|safe harbor|due process|strict liability|언론의 위축을 초래하는 효과이므로 chilling effect가 맞습니다.|"chilling effect" describes deterrence of protected speech.
+
+@|TOEIC S&W 7|항소심 변론 전략|Appellate Persuasion|Appellate Advocacy
+w|standard of review|/ˈstændərd əv rɪˈvjuː/|심사 기준|the degree of deference an appellate court owes|noun
+w|deference|/ˈdefərəns/|존중|judicial respect accorded to trial or agency findings|noun
+w|remand|/rɪˈmænd/|환송하다|to send a case back to a lower court|verb
+w|preservation|/ˌprezərˈveɪʃən/|쟁점 보존|timely raising of objections to allow appellate review|noun
+w|dispositive|/dɪˈspɑːzətɪv/|결정적인|settling the legal outcome without further inquiry|adjective
+w|harmless error|/ˈhɑːrmləs ˈerər/|무해한 오류|a trial mistake that did not alter the verdict|noun
+L|Appellate persuasion begins by framing the most favorable standard of review.|항소심 설득은 가장 유리한 심사 기준을 설정하는 것에서 시작됩니다.|Framing the favorable standard of review.
+L|Questions of pure law receive zero deference from reviewing panels.|순수 법리 쟁점은 항소 재판부로부터 어떠한 존중도 받지 않습니다.|Reviewing pure legal questions de novo.
+L|Opposing counsel forfeited the claim through poor trial-record preservation.|상대 변호인은 1심 기록의 쟁점 보존 실패로 그 주장을 상실했습니다.|Forfeiting claims via failed record preservation.
+L|Rather than affirm, the circuit may remand on a dispositive instruction.|항소법원은 인용 대신 결정적 배심원 설시 쟁점으로 환송할 수 있습니다.|Remanding over a dispositive jury instruction.
+A|How will you overcome factual deference to the trial judge?|1심 판사의 사실인정에 대한 존중 원칙을 어떻게 돌파할 건가요?|Asking how to overcome factual deference.
+B|By reframing the ruling as statutory misinterpretation rather than factfinding.|판결을 사실인정이 아닌 법률 해석 오류로 재구성하여 돌파할 것입니다.|Reframing the issue as statutory error.
+A|Could the appellee argue that the evidentiary ruling was harmless error?|피항소인이 증거 채택 결정을 무해한 오류라고 주장할 수 있을까요?|Asking about a harmless-error defense.
+B|Unlikely, because that excluded testimony was dispositive on damages.|그 배제된 증언이 손해배상액 산정에 결정적이었기에 가능성은 낮습니다.|Explaining excluded testimony was dispositive.
+Q|B는 1심 판사에 대한 사실인정 존중을 어떻게 극복하겠다고 말했나요?|How does B plan to overcome deference to the trial judge's factfinding?
+F|Proper record [preservation] prevents courts from dismissing claims as [harmless error].|remand|deference
+N|Rather than + 동사원형, 주어 + 동사|대안적 법적 결과나 전략을 대조할 때 씁니다.|Contrasts one legal outcome against a preferred alternative.
+E|grammar|The panel vacated the judgment, ＿＿ the matter for further proceedings.|remanding|remanded|remand|to remand|부대상황을 나타내는 능동 분사구문이므로 remanding이 알맞습니다.|Participial phrase expressing concurrent action takes "remanding".
+E|context|Because the excluded contract clause was ＿＿, the verdict cannot stand.|dispositive|tangential|redundant|speculative|판결 결과를 좌우하는 결정적 조항이므로 dispositive가 알맞습니다.|"dispositive" means decisive to the legal outcome.
+
+@|TOEIC S&W 7|생명윤리 동의 심의|Bioethics Consent Panels|Bioethics Panels
+w|informed consent|/ɪnˈfɔːrmd kənˈsent/|충분한 설명에 의한 동의|voluntary agreement after full disclosure of risks|noun
+w|autonomy|/ɔːˈtɑːnəmi/|자율성|a patient's right to make independent medical choices|noun
+w|coercion|/koʊˈɜːrʒən/|강압|undue pressure undermining genuine voluntary choice|noun
+w|surrogate|/ˈsɜːrəɡət/|대리 결정권자|a person authorized to decide for an incapacitated patient|noun
+w|equipoise|/ˈekwɪpɔɪz/|임상적 균형|genuine uncertainty over which trial arm is superior|noun
+w|therapeutic|/ˌθerəˈpjuːtɪk/|치료 목적의|intended to heal or benefit the participant directly|adjective
+L|Institutional panels scrutinize informed consent forms for hidden technical jargon.|기관 심의위원회는 숨겨진 전문 용어가 없는지 동의서를 면밀히 검토합니다.|Scrutinizing consent forms for hidden jargon.
+L|Respecting patient autonomy prohibits subtle financial coercion in vulnerable cohorts.|환자 자율성 존중은 취약 집단에 대한 은밀한 금전적 강압을 금지합니다.|Protecting autonomy against subtle coercion.
+L|When patients lack capacity, a designated surrogate reviews experimental risks.|환자가 판단 능력이 없을 때 지정된 대리 결정권자가 실험 위험을 검토합니다.|Consulting surrogates for incapacitated patients.
+L|Randomized trials remain ethical only while genuine clinical equipoise persists.|무작위 임상은 진정한 임상적 균형이 유지되는 동안에만 윤리적입니다.|Conditioning trial ethics on clinical equipoise.
+A|Why did the ethics board pause enrollment in the Phase Two cohort?|윤리위원회가 왜 2상 코호트 등록을 일시 중단했나요?|Asking why the ethics board paused enrollment.
+B|Consent packets overstated therapeutic certainty and undermined true clinical equipoise.|동의서 패키지가 치료 확실성을 과장해 진정한 임상적 균형을 훼손했습니다.|Explaining overstated therapeutic benefit.
+A|Could compensation for rural volunteers also look like undue coercion?|농촌 자원자에 대한 보상 역시 부당한 강압으로 보일 수 있나요?|Asking if volunteer pay implies coercion.
+B|Yes, so stipends must reimburse expenses without compromising participant autonomy.|네, 따라서 지원금은 참여자 자율성을 해치지 않도록 실비만 보전해야 합니다.|Advising expense-only stipends to preserve autonomy.
+Q|윤리위원회가 2상 코호트 등록을 중단한 이유는 무엇인가요?|Why did the ethics board pause enrollment in the Phase Two cohort?
+F|Genuine [equipoise] and zero [coercion] are essential for valid informed consent.|surrogate|autonomy
+N|without compromising + 명사|윤리적 핵심 원칙을 훼손하지 않으면서 절차를 설계할 때 씁니다.|Used to specify ethical safeguards during execution.
+E|grammar|Only after reviewing the revised protocol ＿＿ enrollment resume.|did|was|had|were|Only after 부사절 도치 구문에서 일반동사 resume의 과거형 조동사 did가 필요합니다.|Fronted "Only after..." requires auxiliary inversion "did" before "resume".
+E|context|When a patient is comatose, a legally appointed ＿＿ authorizes care.|surrogate|placebo|cohort|clinician|의사결정 능력이 없는 환자의 대리 결정권자이므로 surrogate가 맞습니다.|"surrogate" designates an authorized medical decision-maker.
+
+@|TOEIC S&W 7|임상 평가변수 방어|Clinical Endpoint Defense|Clinical Endpoints
+w|endpoint|/ˈendpɔɪnt/|임상 평가변수|a predefined clinical outcome measuring trial efficacy|noun
+w|surrogate marker|/ˈsɜːrəɡət ˈmɑːrkər/|대리 지표|a laboratory measure substituting for clinical benefit|noun
+w|confounder|/kənˈfaʊndər/|교란 변수|an unmeasured factor distorting observed treatment effects|noun
+w|attrition|/əˈtrɪʃən/|중도 탈락|loss of enrolled trial participants over follow-up|noun
+w|statistical power|/stəˈtɪstɪkəl ˈpaʊər/|통계적 검정력|probability of detecting a true effect if present|noun
+w|non-inferiority|/ˌnɑːn ɪnˌfɪriˈɔːrəti/|비열등성|proof that a therapy is not meaningfully worse|noun
+L|Reviewers questioned whether our primary endpoint reflected meaningful patient survival.|심사위원들은 우리의 1차 평가변수가 유의미한 환자 생존을 반영하는지 의문을 제기했습니다.|Questioning whether the endpoint reflects survival.
+L|Accelerated approvals often rely on a validated surrogate marker first.|신속 승인은 종종 검증된 대리 지표에 먼저 의존합니다.|Relying on validated surrogate markers initially.
+L|High patient attrition in the control arm eroded statistical power.|대조군의 높은 중도 탈락률이 통계적 검정력을 약화시켰습니다.|Eroding statistical power via control attrition.
+L|Sensitivity analyses showed no baseline confounder biased the non-inferiority margin.|민감도 분석은 기저 교란 변수가 비열등성 한계를 왜곡하지 않았음을 보였습니다.|Ruling out confounders in non-inferiority data.
+A|How will you defend a biomarker surrogate marker before the advisory panel?|자문위원회 앞에서 바이오마커 대리 지표를 어떻게 방어할 건가요?|Asking how to defend a surrogate marker.
+B|Present longitudinal data linking biomarker drops directly to clinical endpoints.|바이오마커 감소가 임상 평가변수와 직접 연결됨을 보이는 종단 데이터를 제시하세요.|Presenting longitudinal data linking biomarker to endpoint.
+A|What about asymmetric attrition between the treatment and placebo arms?|치료군과 위약군 간의 비대칭적 중도 탈락은 어떻게 설명하나요?|Asking about asymmetric trial attrition.
+B|We ran multiple imputation models showing the statistical power holds.|결측치 다중대체 모델을 돌려 통계적 검정력이 유지됨을 입증했습니다.|Citing imputation models confirming statistical power.
+Q|B는 비대칭적 중도 탈락 문제를 입증하기 위해 어떤 방법을 사용했나요?|What method did B use to address asymmetric attrition?
+F|Unexpected [attrition] reduced [statistical power] near the primary endpoint analysis.|confounder|non-inferiority
+N|rely on + 명사 + to + 동사|검증 지표나 분석 기법이 규제 승인을 뒷받침할 때 씁니다.|Used when evidence supports a regulatory claim.
+E|grammar|The primary outcome remained significant, ＿＿ the dropout imbalance.|notwithstanding|despite of|although|even|명사구 the dropout imbalance 앞에 쓰는 전치사는 notwithstanding입니다.|"notwithstanding" is a preposition taking a noun phrase; "despite of" is wrong.
+E|context|Age differences acted as a hidden ＿＿ that skewed observational outcomes.|confounder|endpoint|dosage|protocol|관찰 결과를 왜곡하는 숨은 교란 변수이므로 confounder가 맞습니다.|"confounder" distorts the observed link between treatment and outcome.
+
+@|TOEIC S&W 7|공중보건 메시지 전략|Public Health Messaging|Public Health
+w|hesitancy|/ˈhezɪtənsi/|접종 주저|reluctance or delay in accepting recommended health measures|noun
+w|countermeasure|/ˈkaʊntərˌmeʒər/|대응 수단|a medical or behavioral step to contain outbreaks|noun
+w|equity|/ˈekwəti/|형평성|fair distribution of care across underserved populations|noun
+w|transparent|/trænsˈperənt/|투명한|openly acknowledging uncertainty and evolving evidence|adjective
+w|misinformation|/ˌmɪsɪnfərˈmeɪʃən/|오정보|false health claims spreading unintentionally or widely|noun
+w|compliance|/kəmˈplaɪəns/|수칙 준수|voluntary adherence to clinical or public guidance|noun
+L|Overstating early certainty deepens vaccine hesitancy when guidance later shifts.|초기 확실성을 과장하면 추후 지침 변경 시 백신 접종 주저가 심화됩니다.|Deepening hesitancy by overstating early certainty.
+L|Transparent risk communication sustains long-term compliance across skeptical rural communities.|투명한 위험 소통은 회의적인 농촌 지역사회의 장기적 수칙 준수를 유지시킵니다.|Sustaining compliance via transparent communication.
+L|Mobile clinics improved countermeasure equity in underserved multi-generational neighborhoods.|이동식 진료소는 소외된 다세대 거주 지역의 대응 수단 형평성을 높였습니다.|Improving countermeasure equity with mobile clinics.
+L|Trusted local clinicians rebutted viral misinformation faster than national broadcasts.|신뢰받는 지역 임상의들이 전국 방송보다 빠르게 바이러스 오정보를 반박했습니다.|Rebutting misinformation through local clinicians.
+A|Why did compliance drop right after the updated mask advisory?|마스크 지침 갱신 직후 왜 수칙 준수율이 떨어졌나요?|Asking why compliance dropped after updated advice.
+B|Officials failed to remain transparent about shifting transmission data earlier.|당국자들이 이전의 변화하는 전파 데이터에 대해 투명성을 유지하지 못했습니다.|Blaming lack of earlier transparency.
+A|How can agencies counter misinformation without worsening public hesitancy?|기관들이 대중의 주저함을 악화시키지 않고 오정보에 어떻게 대응할 수 있나요?|Asking how to counter misinformation gently.
+B|Partner with community pharmacists who deliver clear countermeasure equity outreach.|명확한 대응 수단 형평성 홍보를 수행하는 지역 약사들과 협력하세요.|Advising partnership with community pharmacists.
+Q|B는 오정보 대응을 위해 누구와 협력하라고 제안했나요?|Who did B recommend partnering with to counter misinformation?
+F|Being [transparent] about uncertainty builds [compliance] and reduces vaccine hesitancy.|equity|misinformation
+N|without worsening + 명사|부작용을 키우지 않으면서 정책 목표를 달성할 때 씁니다.|Used to express achieving goals while avoiding backlash.
+E|grammar|Had officials acknowledged uncertainty sooner, trust ＿＿ less sharply.|would have fallen|would fall|will fall|fell|가정법 과거완료 도치 문장이므로 주절은 would have fallen입니다.|Inverted third conditional requires "would have fallen".
+E|context|Deploying bilingual clinics directly advanced immunization ＿＿ across districts.|equity|hesitancy|latency|attrition|소외 지역 형평성을 높였다는 문맥이므로 equity가 가장 알맞습니다.|"equity" fits fair access across underserved districts.
+
+@|TOEIC S&W 7|팬데믹 대비 브리핑|Pandemic Readiness Briefs|Pandemic Readiness
+w|surveillance|/sɜːrˈveɪləns/|감시 체계|systematic monitoring of pathogens and clinical signals|noun
+w|zoonotic|/ˌzoʊəˈnɑːtɪk/|인수공통의|transmitted from animals to human populations|adjective
+w|stockpile|/ˈstɑːkpaɪl/|비축량|strategic reserve of vaccines and protective gear|noun
+w|surge capacity|/ˈsɜːrdʒ kəˈpæsəti/|병상·대응 여력|ability to expand hospital care during sudden outbreaks|noun
+w|containment|/kənˈteɪnmənt/|봉쇄|measures halting pathogen spread before wide transmission|noun
+w|spillover|/ˈspɪloʊvər/|종간 전파|cross-species transmission triggering a human outbreak|noun
+L|Wastewater genomic surveillance detects silent transmission days before hospital admissions.|하수 유전체 감시 체계는 병원 입원 며칠 전에 조용한 전파를 탐지합니다.|Detecting silent spread via wastewater surveillance.
+L|Rapid containment fails unless diagnostic reagents sit in regional stockpiles.|진단 시약이 지역 비축량에 확보되어 있지 않으면 신속한 봉쇄는 실패합니다.|Conditioning rapid containment on regional stockpiles.
+L|Cross-border wildlife monitoring tracks zoonotic spillover near deforested trade corridors.|국경 간 야생동물 모니터링은 산림 훼손 무역 회랑 인근의 인수공통 종간 전파를 추적합니다.|Tracking zoonotic spillover near trade corridors.
+L|Regional drills test intensive-care surge capacity before winter respiratory peaks.|지역 훈련은 겨울 호흡기 질환 정점 전에 중환자실 대응 여력을 점검합니다.|Testing ICU surge capacity ahead of peaks.
+A|What early warning gaps surfaced during last month's readiness audit?|지난달 대비 태세 감사에서 어떤 조기 경보 공백이 드러났나요?|Asking about audit gaps in early warning.
+B|Rural clinics lacked genomic surveillance links to flag zoonotic spillover.|농촌 진료소에 인수공통 종간 전파를 포착할 유전체 감시 연계가 부족했습니다.|Citing missing genomic surveillance for spillover.
+A|Can our medical stockpile sustain two weeks of acute surge capacity?|우리 의료 비축량이 2주간의 급성 대응 여력을 버틸 수 있나요?|Asking if stockpiles support two-week surge.
+B|Only after cold-chain hubs automate regional containment kit distribution.|콜드체인 거점이 지역 봉쇄 키트 배분을 자동화한 뒤에야 가능합니다.|Conditioning sustainability on automated distribution.
+Q|지난달 대비 태세 감사에서 농촌 진료소에 부족했던 것은 무엇인가요?|What did rural clinics lack in last month's readiness audit?
+F|Genomic [surveillance] helps catch [zoonotic] spillover before containment fails.|stockpile|surge capacity
+N|days before + 명사/동명사|감지 시점이 임상 지표보다 얼마나 앞서는지 강조할 때 씁니다.|Highlights lead time gained before clinical events.
+E|grammar|Scarcely ＿＿ the alert issued when border labs began sequencing.|had|was|did|has|Scarcely ... when 도치 구문이므로 had ... issued가 알맞습니다.|"Scarcely had ... when" is the required past perfect inversion.
+E|context|Emergency drills measure whether regional hospitals have adequate ＿＿.|surge capacity|spillover|attrition|hesitancy|급증하는 환자를 감당할 대응 여력이므로 surge capacity가 맞습니다.|"surge capacity" refers to emergency hospital expansion.
+
+@|TOEIC S&W 7|탄소 국경 조정|Carbon Border Adjustments|Carbon Borders
+w|leakage|/ˈliːkɪdʒ/|탄소 유출|relocation of emissions to looser regulatory jurisdictions|noun
+w|embedded|/ɪmˈbedɪd/|내재된|incorporated within a traded product's lifecycle emissions|adjective
+w|tariff|/ˈtærɪf/|관세|a border charge levied on imported carbon intensity|noun
+w|abatement|/əˈbeɪtmənt/|감축|measurable reduction of industrial greenhouse emissions|noun
+w|verification|/ˌverɪfɪˈkeɪʃən/|검증|independent audit confirming reported emissions data|noun
+w|parity|/ˈpærəti/|형평성|equivalent carbon cost between domestic and imported goods|noun
+L|Border adjustments prevent industrial carbon leakage into unregulated manufacturing hubs.|국경 조정 제도는 규제 없는 제조 거점으로의 산업 탄소 유출을 막습니다.|Preventing carbon leakage via border adjustments.
+L|Importers must declare verified embedded emissions for steel and cement.|수입업자는 철강과 시멘트의 검증된 내재 배출량을 신고해야 합니다.|Declaring verified embedded emissions on imports.
+L|Third-party verification ensures foreign producers meet domestic abatement standards.|제3자 검증은 해외 생산자가 국내 감축 기준을 충족하도록 보장합니다.|Ensuring abatement standards through third-party verification.
+L|A border tariff restores competitive parity where home carbon prices apply.|국경 관세는 자국 탄소 가격이 적용되는 시장에서 경쟁 형평성을 회복합니다.|Restoring competitive parity with carbon tariffs.
+A|How will emerging exporters comply with embedded emissions reporting rules?|신흥 수출국들은 내재 배출량 보고 규정을 어떻게 준수할 건가요?|Asking how emerging exporters will comply.
+B|They can deduct domestic carbon payments after accredited facility verification.|공인된 시설 검증을 거친 뒤 자국 내 탄소 납부액을 공제받을 수 있습니다.|Explaining deductions after accredited verification.
+A|Does the tariff risk retaliation under multilateral trade parity rules?|그 관세가 다자간 무역 형평성 규범 아래 보복 조치를 촉발할 위험이 있나요?|Asking about retaliation risks under trade rules.
+B|Not if rebates mirror domestic abatement costs and curb leakage.|국내 감축 비용을 반영하고 탄소 유출을 억제한다면 그렇지 않습니다.|Defending alignment with domestic abatement costs.
+Q|신흥 수출국이 자국 내 탄소 납부액을 공제받기 위해 거쳐야 하는 절차는 무엇인가요?|What step must emerging exporters complete to deduct domestic carbon payments?
+F|Border [verification] stops carbon [leakage] and restores domestic price parity.|abatement|tariff
+N|mirror + 목적어|국경 조치가 국내 규제 수준과 정확히 연동됨을 설명할 때 씁니다.|Used when border rules match domestic policy obligations.
+E|grammar|Exporters must retain audit trails, ＿＿ face default penalty rates.|or else|otherwise than|unless|lest not|경고성 대안(그렇지 않으면)을 연결하는 접속부사는 or else입니다.|"or else" introduces the consequence of failing to comply.
+E|context|Strict border rules penalize goods with high ＿＿ carbon from coal power.|embedded|liquid|sovereign|opaque|제품 생산 과정에 내재된 탄소를 뜻하므로 embedded가 알맞습니다.|"embedded" describes emissions built into manufactured goods.
+
+@|TOEIC S&W 7|전력망 탈탄소화|Grid Decarbonization|Grid Decarbonization
+w|intermittency|/ˌɪntərˈmɪtənsi/|간헐성|irregular output inherent to wind and solar power|noun
+w|curtailment|/kɜːrˈteɪlmənt/|출력 제한|deliberate reduction of renewable output to protect grid balance|noun
+w|dispatchable|/dɪˈspætʃəbl/|급전 가능한|capable of generating power on demand by operators|adjective
+w|interconnection|/ˌɪntərkəˈnekʃən/|계통 연계|physical linkage tying power plants into transmission grids|noun
+w|inertia|/ɪˈnɜːrʃə/|관성|rotational stability buffering sudden grid frequency drops|noun
+w|baseload|/ˈbeɪsloʊd/|기저부하|minimum continuous electricity demand over a cycle|noun
+L|Long-duration batteries smooth wind intermittency across calm winter evening peaks.|장주기 배터리는 바람이 잦아드는 겨울 저녁 피크의 풍력 간헐성을 완화합니다.|Smoothing wind intermittency with batteries.
+L|Transmission bottlenecks forced record solar curtailment during spring midday hours.|송전망 병목으로 봄철 정오 시간대에 사상 최대 태양광 출력 제한이 발생했습니다.|Forcing solar curtailment via transmission bottlenecks.
+L|Grid-forming inverters supply synthetic inertia when coal baseload units retire.|계통형성 인버터는 석탄 기저부하 발전기가 퇴역할 때 합성 관성을 공급합니다.|Supplying synthetic inertia via inverters.
+L|Streamlined interconnection queues accelerate dispatchable clean firm capacity deployment.|간소화된 계통 연계 대기열은 급전 가능한 청정 안정 전원의 배치를 앞당깁니다.|Accelerating dispatchable capacity via interconnection.
+A|Why are clean projects stalling despite plunging solar module costs?|태양광 모듈 비용이 급락하는데도 청정 프로젝트가 왜 정체되고 있나요?|Asking why clean projects stall despite cheap panels.
+B|Five-year interconnection queues and rising curtailment deter project financing.|5년짜리 계통 연계 대기열과 늘어나는 출력 제한이 프로젝트 금융을 위축시킵니다.|Blaming interconnection queues and curtailment.
+A|What replaces spinning inertia once legacy baseload plants shut down?|기존 기저부하 발전소가 폐쇄되면 회전 관성은 무엇이 대체하나요?|Asking what replaces legacy spinning inertia.
+B|Grid-forming storage paired with dispatchable geothermal covers intermittency gaps.|계통형성 저장장치와 급전 가능한 지열 발전이 간헐성 공백을 메웁니다.|Pairing storage with dispatchable geothermal.
+Q|B는 청정 프로젝트 금융을 위축시키는 두 가지 요인으로 무엇을 들었나요?|What two factors did B say deter clean project financing?
+F|Grid storage curbs [curtailment] and offsets renewable [intermittency] on peak evenings.|inertia|baseload
+N|paired with + 명사|상호 보완적인 두 기술 요소의 결합을 간결히 나타냅니다.|Concisely pairs two complementary technical solutions.
+E|grammar|The utility upgraded transformers so that excess power ＿＿ wasted.|would not be|will not|is not being|not be|과거 시제 주절과 호응하는 목적절(so that)에는 would not be가 맞습니다.|Past-tense main clause requires "would not be" in the purpose clause.
+E|context|Unlike intermittent wind, geothermal offers ＿＿ clean power around the clock.|dispatchable|curtailed|opaque|disparate|필요할 때 즉시 공급 가능한 전력이므로 dispatchable이 맞습니다.|"dispatchable" means available on operator demand.
+
+@|TOEIC S&W 7|기후 적응 금융|Climate Adaptation Finance|Adaptation Finance
+w|concessional|/kənˈseʃənəl/|양허성|offered below market interest rates for development aims|adjective
+w|blended finance|/ˈblendɪd ˈfaɪnæns/|혼합 금융|combining public risk capital with private institutional funds|noun
+w|bankable|/ˈbæŋkəbl/|금융 조달 가능한|structured to attract commercial lenders with predictable returns|adjective
+w|parametric|/ˌpærəˈmetrɪk/|지수형|paying insurance claims automatically upon verified weather triggers|adjective
+w|sovereign risk|/ˈsɑːvrən rɪsk/|국가 신용 위험|exposure to government default or currency instability|noun
+w|maladaptation|/ˌmælædæpˈteɪʃən/|부적응|actions that inadvertently heighten long-term climate vulnerability|noun
+L|Coastal floodwalls become bankable only when concessional guarantees absorb first losses.|해안 방조제는 양허성 보증이 초기 손실을 흡수할 때만 금융 조달이 가능해집니다.|Making floodwalls bankable via concessional guarantees.
+L|Blended finance crowds in private capital for resilient urban water systems.|혼합 금융은 회복력 있는 도시 수자원 시스템에 민간 자본을 끌어들입니다.|Crowding in private funds via blended finance.
+L|Parametric insurance disburses emergency liquidity hours after cyclone wind triggers.|지수형 보험은 태풍 풍속 기준 충족 후 수 시간 만에 긴급 유동성을 지급합니다.|Disbursing rapid payouts via parametric insurance.
+L|Poorly sited seawalls risk maladaptation by destroying protective mangrove buffers.|잘못 배치된 방파제는 보호용 맹그로브 완충지대를 파괴해 부적응을 초래할 수 있습니다.|Risking maladaptation through poorly sited seawalls.
+A|Why do institutional investors still avoid municipal climate adaptation bonds?|기관투자자들이 왜 아직도 지자체 기후 적응 채권을 기피하나요?|Asking why investors avoid adaptation bonds.
+B|Elevated sovereign risk and uncertain cash flows keep projects un-bankable.|높은 국가 신용 위험과 불확실한 현금 흐름이 프로젝트를 금융 조달 불가능하게 만듭니다.|Citing sovereign risk and uncertain cash flows.
+A|How can multilateral banks unlock private funds without fueling maladaptation?|다자간 은행이 부적응을 조장하지 않고 어떻게 민간 자금을 끌어낼 수 있나요?|Asking how MDBs avoid maladaptation.
+B|Use blended finance paired with strict ecological screens and parametric coverage.|엄격한 생태 심사 및 지수형 보험과 결합된 혼합 금융을 활용하세요.|Recommending blended finance and parametric cover.
+Q|지수형 보험은 언제 긴급 유동성을 지급하나요?|When does parametric insurance disburse emergency liquidity?
+F|Concessional [blended finance] turns vulnerable infrastructure into [bankable] adaptation assets.|maladaptation|parametric
+N|crowd in + 목적어|공적 자금이 민간 투자를 유인해 끌어들이는 효과를 말합니다.|Describes public capital attracting private co-investment.
+E|grammar|Should coastal flooding exceed the index threshold, payouts ＿＿ automatically.|trigger|triggered|triggering|have triggered|Should 도치 조건절에 대한 일반적 결과 주절이므로 trigger가 맞습니다.|Inverted first conditional takes present tense "trigger".
+E|context|Building luxury resorts on eroding dunes is textbook climate ＿＿.|maladaptation|mitigation|abatement|parity|기후 취약성을 오히려 키우는 부적응 사례이므로 maladaptation이 맞습니다.|"maladaptation" describes measures that worsen vulnerability.
+
+@|TOEIC S&W 7|해상 무역 조약|Maritime Trade Treaties|Maritime Treaties
+w|chokepoint|/ˈtʃoʊkpɔɪnt/|전략적 요충지|a narrow sea lane vital to global shipping|noun
+w|freedom of navigation|/ˈfriːdəm əv ˌnævɪˈɡeɪʃən/|항행의 자유|legal right of vessels to transit international waters|noun
+w|cabotage|/ˈkæbətɑːʒ/|연안 무역 유보|restriction of domestic coastal shipping to national vessels|noun
+w|arbitration|/ˌɑːrbɪˈtreɪʃən/|국제 중재|binding dispute resolution before an independent tribunal|noun
+w|transshipment|/trænsˈʃɪpmənt/|환적|transferring cargo between vessels at an intermediate port|noun
+w|flag state|/ˈflæɡ steɪt/|기국|the nation under whose laws a vessel is registered|noun
+L|Disruptions at narrow maritime chokepoints immediately elevate global container insurance premiums.|좁은 해상 전략 요충지의 교란은 즉시 전 세계 컨테이너 보험료를 끌어올립니다.|Raising insurance premiums at maritime chokepoints.
+L|Treaty signatories reaffirmed freedom of navigation across contested strait corridors.|조약 서명국들은 분쟁 해협 회랑 전역에서 항행의 자유를 재확인했습니다.|Reaffirming freedom of navigation in straits.
+L|Port inspectors flagged illegal transshipment intended to obscure vessel origin.|항만 검사관들은 선박 원산지를 은폐하려는 불법 환적을 적발했습니다.|Flagging illegal transshipment in ports.
+L|Coastal cabotage rules reserve inter-island freight for domestic flag state carriers.|연안 무역 유보 규정은 섬 간 화물을 자국 기국 선박에 배정합니다.|Reserving coastal freight via cabotage rules.
+A|What recourse exists if coastal patrols detain commercial ships illegally?|연안 경비대가 상선을 불법 억류하면 어떤 구제 수단이 있나요?|Asking about recourse against unlawful detention.
+B|Flag states can initiate binding maritime arbitration under convention annexes.|기국은 협약 부속서에 따라 구속력 있는 해양 중재를 개시할 수 있습니다.|Citing binding arbitration by flag states.
+A|Will relaxing cabotage laws lower feeder transshipment delays at hub ports?|연안 무역 유보 완화 시 허브 항구의 피더 환적 지연이 줄어들까요?|Asking if cabotage reform eases transshipment.
+B|Yes, provided security screening still covers contested chokepoint corridors.|네, 분쟁 요충지 회랑에 대한 보안 검색이 유지된다면 그렇습니다.|Conditioning reform on chokepoint security screening.
+Q|상선이 불법 억류되었을 때 구속력 있는 해양 중재를 개시할 주체는 누구인가요?|Who can initiate binding maritime arbitration if commercial ships are unlawfully detained?
+F|Unlawful [transshipment] near a strategic [chokepoint] triggered formal treaty arbitration.|cabotage|flag state
+N|provided + 주어 + 동사|조약 이행이나 규제 완화의 전제 조건을 명시할 때 씁니다.|States a strict legal condition for policy relaxation.
+E|grammar|The tribunal ruled that the coastal blockade ＿＿ treaty obligations.|violated|violate|violating|had been violate|간접화법 that절 안의 능동 과거 시제이므로 violated가 알맞습니다.|Active past-tense verb "violated" fits the reported ruling.
+E|context|Every commercial vessel must comply with safety rules set by its ＿＿.|flag state|chokepoint|cabotage|arbitration|선박이 등록된 국가의 법규를 뜻하므로 flag state가 맞습니다.|"flag state" is the jurisdiction where a ship is registered.
+
+@|TOEIC S&W 7|수출통제 외교|Export-Control Diplomacy|Export Controls
+w|dual-use|/ˈduːəl juːs/|이중용도|technology applicable to both civilian and military ends|adjective
+w|extraterritorial|/ˌekstrəˌterəˈtɔːriəl/|역외 적용의|extending domestic legal authority beyond national borders|adjective
+w|allied alignment|/ˈælaɪd əˈlaɪnmənt/|동맹국 공조|coordinated policy synchronization among partner nations|noun
+w|choke technology|/tʃoʊk tekˈnɑːlədʒi/|핵심 병목 기술|irreplaceable upstream equipment controlled by few suppliers|noun
+w|end-use check|/ˈend juːs tʃek/|최종 사용 검증|on-site verification confirming civilian product deployment|noun
+w|circumvention|/ˌsɜːrkəmˈvenʃən/|우회 수출|evading trade restrictions via shell intermediaries|noun
+L|Export controls target dual-use lithography tools rather than consumer electronics.|수출통제는 소비자 가전이 아닌 이중용도 노광 장비를 겨냥합니다.|Targeting dual-use lithography over consumer goods.
+L|Unilateral extraterritorial rules strain allied alignment during sensitive trade talks.|일방적 역외 적용 규정은 민감한 무역 협상 중 동맹국 공조에 부담을 줍니다.|Straining allied alignment via extraterritorial rules.
+L|Shell firms enabled rapid circumvention of restrictions on choke technology.|유령 회사들이 핵심 병목 기술에 대한 규제 우회 수출을 가능하게 했습니다.|Enabling circumvention through shell firms.
+L|Customs teams conduct end-use checks to verify non-military semiconductor fab usage.|세관 팀은 비군사적 반도체 팹 사용을 확인하기 위해 최종 사용 검증을 수행합니다.|Verifying civilian fab use via end-use checks.
+A|Why did unilateral chip bans underperform expectations last quarter?|일방적 반도체 금수 조치가 지난 분기 왜 기대에 못 미쳤나요?|Asking why unilateral chip bans underperformed.
+B|Without allied alignment, intermediaries routed orders through third-country circumvention.|동맹국 공조가 없자 중개상들이 제3국 우회 수출로 주문을 돌렸습니다.|Explaining circumvention absent allied alignment.
+A|How do diplomats resolve friction over extraterritorial licensing rules?|외교관들은 역외 허가 규정에 따른 마찰을 어떻게 해소하나요?|Asking how to resolve extraterritorial friction.
+B|Pair shared dual-use lists with joint end-use check protocols.|공통 이중용도 품목 목록과 합동 최종 사용 검증 절차를 결합하세요.|Combining shared lists with joint end-use checks.
+Q|동맹국 공조 없이 일방적 규제를 시행했을 때 어떤 문제가 발생했나요?|What happened when unilateral restrictions lacked allied alignment?
+F|Joint [end-use check] rules deter [circumvention] of dual-use choke technology.|extraterritorial|allied alignment
+N|target + A + rather than + B|제재나 정책의 정밀한 적용 대상을 대조해 밝힙니다.|Contrasts precise regulatory targets against excluded items.
+E|grammar|Unless partner nations harmonize lists, leakage ＿＿ inevitably persist.|will|would have|had|was|Unless 현재 조건절에 대응하는 주절 미래 시제이므로 will이 맞습니다.|First conditional after "unless" requires future "will".
+E|context|Advanced lithography scanners are classified as ＿＿ items with defense uses.|dual-use|concessional|parametric|disparate|민수·군수 겸용 기술이므로 dual-use가 문맥상 맞습니다.|"dual-use" describes goods with both civil and military uses.
+
+@|TOEIC S&W 7|인도주의 회랑 협상|Humanitarian Corridor Talks|Humanitarian Talks
+w|deconfliction|/ˌdiːkənˈflɪkʃən/|충돌 방지 조율|operational coordination protecting aid convoys from strikes|noun
+w|impartiality|/ˌɪmpɑːrʃiˈæləti/|공정성|delivering relief strictly by need without political bias|noun
+w|ceasefire|/ˈsiːsfaɪər/|휴전|a negotiated pause in active armed hostilities|noun
+w|access guarantee|/ˈækses ˌɡærənˈtiː/|접근 보장|binding assurance permitting safe relief passage|noun
+w|displacement|/dɪsˈpleɪsmənt/|강제 이주|forced uprooting of civilians from their homes|noun
+w|neutrality|/nuːˈtræləti/|중립성|strict abstention from taking sides in armed conflict|noun
+L|Humanitarian negotiators secured a localized ceasefire for emergency medical evacuations.|인도주의 협상단은 응급 의료 후송을 위한 국지적 휴전을 확보했습니다.|Securing a localized ceasefire for evacuations.
+L|Real-time deconfliction channels prevent airstrikes near marked relief convoy routes.|실시간 충돌 방지 조율 채널은 표식된 구호 수송로 인근 공습을 막습니다.|Preventing strikes via real-time deconfliction.
+L|Aid agencies guard neutrality and impartiality to retain cross-line access guarantees.|구호 기구들은 교전선 양측 접근 보장을 유지하려 중립성과 공정성을 지킵니다.|Preserving access through neutrality and impartiality.
+L|Rapid urban displacement overwhelmed shelter supplies along the northern border.|급격한 도시 강제 이주가 북부 국경의 대피소 물자를 압도했습니다.|Overwhelming border shelters amid rapid displacement.
+A|What stalled the relief convoy at the river crossing this morning?|오늘 아침 강 도하 지점에서 구호 수송대가 왜 멈춰 섰나요?|Asking what stalled the morning convoy.
+B|Conflicting checkpoints lacked written access guarantees and verified deconfliction logs.|대립 중인 검문소들에 서면 접근 보장과 검증된 충돌 방지 조율 기록이 없었습니다.|Citing missing guarantees and deconfliction logs.
+A|How can mediators sustain corridor trust after mass displacement surges?|대규모 강제 이주 급증 후 중재자들은 회랑 신뢰를 어떻게 유지할 수 있나요?|Asking how to sustain trust after displacement.
+B|Enforce strict neutrality and monitor the ceasefire through independent observers.|엄격한 중립성을 지키고 독립 감시단을 통해 휴전을 모니터링하세요.|Advising neutrality and independent ceasefire monitors.
+Q|오늘 아침 강 도하 지점에서 구호 수송대가 멈춘 이유는 무엇인가요?|Why did the relief convoy stall at the river crossing this morning?
+F|Verified [deconfliction] channels and strict [neutrality] uphold humanitarian access guarantees.|displacement|ceasefire
+N|to retain + 명사|행동 원칙이 장기적 협상 지위 유지에 필수임을 밝힙니다.|Links principled conduct to preserving operational access.
+E|grammar|The envoy insisted that medical convoys ＿＿ inspected solely by neutral monitors.|be|are|were|being|insist that 당위성 가정법 현재이므로 동사원형 be가 와야 합니다.|Subjunctive after "insisted that" requires base verb "be".
+E|context|Relief teams distributed food solely by severity to honor humanitarian ＿＿.|impartiality|coercion|leakage|attrition|정치적 편향 없이 필요에 따라 지원하는 공정성이므로 impartiality가 맞습니다.|"impartiality" means allocating aid strictly according to need.
+
+@|TOEIC S&W 7|제재 준수 브리핑|Sanctions Compliance Briefs|Sanctions Compliance
+w|beneficial owner|/ˌbenɪˈfɪʃəl ˈoʊnər/|실소유주|the real natural person ultimately controlling a corporate entity|noun
+w|secondary sanctions|/ˈsekənderi ˈsæŋkʃənz/|세컨더리 제재|penalties targeting third-country firms trading with listed parties|noun
+w|strict liability|/strɪkt ˌlaɪəˈbɪləti/|무과실 책임|legal culpability applying regardless of intent or knowledge|noun
+w|freeze|/friːz/|동결하다|to legally block access to designated financial assets|verb
+w|due diligence|/duː ˈdɪlɪdʒəns/|실사|thorough compliance verification before executing transactions|noun
+w|red flag|/red flæɡ/|위험 징후|an anomalous indicator signaling potential sanctions evasion|noun
+L|Banks must trace every beneficial owner behind multi-layered offshore trusts.|은행은 다층적 역외 신탁 이면의 모든 실소유주를 추적해야 합니다.|Tracing beneficial owners behind offshore trusts.
+L|Civil enforcement carries strict liability even when compliance officers miss gaps.|민사 집행은 준법감시인이 허점을 놓쳤더라도 무과실 책임을 적용합니다.|Applying strict liability in civil enforcement.
+L|Sudden routing shifts through free zones raised an immediate compliance red flag.|자유무역지대를 통한 갑작스러운 경로 변경이 즉각적 준법 위험 징후를 울렸습니다.|Flagging sudden routing shifts in free zones.
+L|Secondary sanctions deter foreign insurers from servicing designated tanker fleets.|세컨더리 제재는 외국 보험사들이 지정 유조선 선단에 서비스를 제공하지 못하게 막습니다.|Deterring insurers via secondary sanctions.
+A|Why did compliance freeze the trade-finance wire within ten minutes?|준법감시팀이 왜 10분 만에 무역금융 송금을 동결했나요?|Asking why compliance froze the wire rapidly.
+B|Enhanced due diligence flagged an opaque beneficial owner on the bill.|강화된 실사에서 선하증권상의 불투명한 실소유주가 포착되었습니다.|Citing an opaque beneficial owner found in due diligence.
+A|Could our overseas subsidiary face secondary sanctions over legacy shipments?|우리 해외 자회사가 기존 선적 건으로 세컨더리 제재를 받을 수 있나요?|Asking about secondary sanctions exposure.
+B|Yes, because export violations trigger strict liability regardless of intent.|네, 수출 위반은 고의 여부와 무관하게 무과실 책임을 유발하기 때문입니다.|Confirming strict liability regardless of intent.
+Q|준법감시팀이 10분 만에 무역금융 송금을 동결한 이유는 무엇인가요?|Why did compliance freeze the trade-finance wire within ten minutes?
+F|Enhanced [due diligence] exposed a hidden [beneficial owner] red flag.|freeze|strict liability
+N|regardless of + 명사|고의성이나 면책 사유와 무관하게 법적 책임이 발생함을 나타냅니다.|States that legal liability applies irrespective of intent.
+E|grammar|Had the bank screened the intermediary earlier, it ＿＿ the fine.|would have avoided|will avoid|avoided|has avoided|가정법 과거완료 도치 문장의 주절이므로 would have avoided가 맞습니다.|Inverted third conditional takes "would have avoided".
+E|context|Routing cargo through newly formed shell brokers is a classic evasion ＿＿.|red flag|term premium|surrogate|baseload|제재 회피를 알리는 전형적 위험 징후이므로 red flag가 맞습니다.|"red flag" signals potential sanctions evasion activity.
+
+@|TOEIC S&W 7|도시 주택 경제학|Urban Housing Economics|Urban Housing
+w|inclusionary zoning|/ɪnˈkluːʒəneri ˈzoʊnɪŋ/|포용적 용도지역제|mandating affordable units inside new market-rate housing projects|noun
+w|elasticity|/ˌɪlæˈstɪsəti/|공급 탄력성|responsiveness of new housing supply to price increases|noun
+w|density bonus|/ˈdensəti ˈboʊnəs/|용적률 인센티브|extra floor area granted in exchange for affordable units|noun
+w|filtering|/ˈfɪltərɪŋ/|하향 여과|gradual easing of older-stock rents as new supply opens|noun
+w|rent burden|/rent ˈbɜːrdn/|주거비 부담|share of household income consumed by housing costs|noun
+w|nimbyism|/ˈnɪmbiɪzəm/|님비 현상|local opposition blocking nearby multi-family development|noun
+L|Restrictive lot rules suppress housing supply elasticity across booming job centers.|제한적인 필지 규제는 호황인 고용 중심지의 주택 공급 탄력성을 억누릅니다.|Suppressing supply elasticity via lot rules.
+L|New market completions accelerate downward filtering into older middle-income rentals.|신규 분양 완공은 기존 중산층 임대 주택으로의 하향 여과를 촉진합니다.|Accelerating downward filtering through new completions.
+L|A modest density bonus offsets builder costs under inclusionary zoning mandates.|적정한 용적률 인센티브는 포용적 용도지역제 의무에 따른 건설사 비용을 상쇄합니다.|Offsetting costs with a density bonus.
+L|Chronic nimbyism shifts severe rent burden onto younger service-sector households.|만성적인 님비 현상은 심각한 주거비 부담을 젊은 서비스직 가구에 전가합니다.|Shifting rent burden onto younger households.
+A|Why have city rents climbed despite record luxury tower permits?|사상 최대 고급 타워 인허가에도 도시 임대료가 왜 올랐나요?|Asking why rents climbed despite luxury permits.
+B|Permitting bottlenecks and nimbyism keep overall housing elasticity stubbornly low.|인허가 병목과 님비 현상이 전체 주택 공급 탄력성을 여전히 낮게 묶어 둡니다.|Blaming low elasticity on permitting and nimbyism.
+A|Can inclusionary zoning work without stalling mid-rise apartment construction?|포용적 용도지역제가 중층 아파트 건설을 멈추지 않고 작동할 수 있나요?|Asking if inclusionary zoning stalls building.
+B|Yes, pair affordable set-asides with a generous transit-area density bonus.|네, 저렴 주택 의무 비율에 역세권 용적률 인센티브를 충분히 결합하면 됩니다.|Pairing set-asides with a density bonus.
+Q|B는 포용적 용도지역제를 작동시키기 위해 의무 비율과 무엇을 결합하라고 했나요?|What did B recommend pairing with affordable set-asides to make inclusionary zoning work?
+F|A generous [density bonus] raises supply [elasticity] and eases household rent burden.|filtering|nimbyism
+N|in exchange for + 명사|공공 정책에서 인센티브와 의무 이행의 교환 조건을 설명합니다.|Expresses the trade-off in public development incentives.
+E|grammar|The more restrictive the zoning code becomes, ＿＿ new construction grows.|the scarcer|scarcer|the more scarce than|scarcest|the + 비교급, the + 비교급 비례 구문이므로 the scarcer가 맞습니다.|Double comparative "The more..., the scarcer..." is required.
+E|context|When over half of income pays rent, families face acute ＿＿.|rent burden|filtering|cabotage|arbitration|소득의 절반 이상을 임대료로 내는 주거비 부담이므로 rent burden이 맞습니다.|"rent burden" measures housing costs relative to income.
+
+@|TOEIC S&W 7|교통 형평성 분석|Transit Equity Analysis|Transit Equity
+w|catchment|/ˈkætʃmənt/|역세권·수혜권|the geographic area served by a transit station|noun
+w|accessibility|/əkˌsesəˈbɪləti/|접근성|ease of reaching jobs and clinics via public transit|noun
+w|farebox recovery|/ˈferbɑːks rɪˈkʌvəri/|운임 회수율|share of operating costs covered directly by passenger fares|noun
+w|headway|/ˈhedweɪ/|배차 간격|time interval separating consecutive buses or trains|noun
+w|first-mile|/ˈfɜːrst maɪl/|기점 연결 구간|initial trip segment connecting homes to trunk transit|noun
+w|disinvestment|/ˌdɪsɪnˈvestmənt/|투자 철수·방치|prolonged reduction of public capital in marginalized corridors|noun
+L|Cutting off-peak bus headway hurts night-shift workers within low-income catchments.|비첨두 시간대 버스 배차 간격을 줄이면 저소득 수혜권의 야간 교대 근로자가 타격을 입습니다.|Hurting night-shift workers via cut headway.
+L|Decades of corridor disinvestment left outer suburbs with weak job accessibility.|수십 년간의 회랑 투자 방치가 외곽 교외 지역의 일자리 접근성을 약화시켰습니다.|Weakening job accessibility through disinvestment.
+L|Microtransit shuttles bridge first-mile gaps leading to regional rail hubs.|마이크로트랜짓 셔틀이 광역 철도 거점으로 이어지는 기점 연결 공백을 메웁니다.|Bridging first-mile gaps with shuttles.
+L|Chasing high farebox recovery alone often forces cuts on essential routes.|높은 운임 회수율만 추구하면 종종 필수 노선 감축을 강요하게 됩니다.|Forcing essential route cuts via farebox targets.
+A|Why did ridership fall after the agency prioritized farebox recovery?|기관이 운임 회수율을 우선시한 뒤 왜 승객 수가 줄었나요?|Asking why ridership fell under farebox focus.
+B|Wider weekend headway broke reliable job accessibility for hospital staff.|주말 배차 간격 확대가 병원 직원들의 안정적 출근 접근성을 무너뜨렸습니다.|Explaining wider headway broke job accessibility.
+A|How do we repair neighborhoods scarred by historic transit disinvestment?|역사적 교통 투자 방치로 상처 입은 지역을 어떻게 복구하나요?|Asking how to repair disinvested neighborhoods.
+B|Fund frequent feeder buses across every underserved first-mile catchment.|소외된 모든 기점 연결 수혜권에 빈번한 지선 버스를 지원하세요.|Funding frequent feeder buses across catchments.
+Q|주말 배차 간격 확대는 누구의 안정적 출근 접근성을 무너뜨렸나요?|Whose reliable job accessibility was broken by wider weekend headway?
+F|Shorter bus [headway] and reliable [first-mile] links restore regional transit accessibility.|disinvestment|farebox recovery
+N|leave + 목적어 + with + 명사|과거 정책이나 방치가 특정 지역에 남긴 결과를 서술합니다.|Describes the lasting deficit left by past policy.
+E|grammar|Not until dedicated lanes opened ＿＿ on-time performance rebound.|did|was|had|were|Not until 도치 구문에서 일반동사 rebound의 과거 조동사 did가 옵니다.|Fronted "Not until..." triggers inversion with "did".
+E|context|Safe sidewalks and feeder vans solve the ＿＿ barrier to rail stations.|first-mile|farebox|baseload|haircut|집에서 철도역까지 첫 구간 연결 장벽이므로 first-mile이 맞습니다.|"first-mile" refers to reaching a main transit hub from home.
+
+@|TOEIC S&W 7|통신 주파수 정책|Telecom Spectrum Policy|Spectrum Policy
+w|allocation|/ˌæləˈkeɪʃən/|주파수 할당|assigning radio frequency bands to specific services|noun
+w|interference|/ˌɪntərˈfɪərəns/|전파 간섭|signal degradation caused by overlapping adjacent transmissions|noun
+w|auction|/ˈɔːkʃən/|주파수 경매|competitive bidding awarding exclusive wireless spectrum licenses|noun
+w|guard band|/ˈɡɑːrd bænd/|보호 대역|unused frequency buffer separating adjacent wireless channels|noun
+w|reallocation|/ˌriːˌæləˈkeɪʃən/|재배치|clearing legacy spectrum bands for modern broadband uses|noun
+w|latency|/ˈleɪtənsi/|지연 시간|round-trip signal delay affecting real-time wireless links|noun
+L|Mid-band spectrum allocation balances wide urban coverage with low network latency.|중대역 주파수 할당은 넓은 도시 커버리지와 낮은 네트워크 지연 시간의 균형을 맞춥니다.|Balancing coverage and latency in mid-band allocation.
+L|Strict guard band limits prevent radar interference near busy international airports.|엄격한 보호 대역 제한은 혼잡한 국제공항 인근의 레이더 전파 간섭을 막습니다.|Preventing radar interference via guard bands.
+L|Incentive auctions funded satellite reallocation into higher millimeter-wave frequencies.|인센티브 경매는 위성 대역을 더 높은 밀리미터파 주파수로 재배치하는 자금을 댔습니다.|Funding satellite reallocation through auctions.
+L|Unlicensed sharing rules spur campus innovation without costly exclusive licenses.|비면허 공유 규정은 고비용 독점 면허 없이도 캠퍼스 혁신을 촉진합니다.|Spurring innovation via unlicensed spectrum sharing.
+A|What delayed the commercial C-band spectrum auction for six months?|상업용 C대역 주파수 경매가 왜 6개월간 지연되었나요?|Asking what delayed the C-band auction.
+B|Aviation regulators demanded wider guard band margins against altimeter interference.|항공 규제 당국이 고도계 전파 간섭에 대비해 더 넓은 보호 대역을 요구했습니다.|Citing guard band demands for altimeters.
+A|How do carriers justify multi-billion-dollar bids during spectrum reallocation?|통신사들은 주파수 재배치 과정에서 수십억 달러 입찰을 어떻게 정당화하나요?|Asking how carriers justify huge spectrum bids.
+B|Dedicated mid-band channels cut tail latency and unlock industrial private networks.|전용 중대역 채널이 극한 지연 시간을 줄이고 산업용 사설망을 열어 줍니다.|Highlighting lower latency and industrial private networks.
+Q|항공 규제 당국이 C대역 경매에서 요구한 것은 무엇이었나요?|What did aviation regulators demand in the C-band auction?
+F|Wider [guard band] buffers stopped altimeter [interference] after mid-band spectrum reallocation.|auction|latency
+N|balance + A + with + B|공학·정책 설계에서 상충하는 두 성능을 조율할 때 씁니다.|Used when engineering policy balances two competing goals.
+E|grammar|Had engineers narrowed the buffer further, radar signals ＿＿ degraded.|would have|will have|have|had|가정법 과거완료 도치 문장의 조동사 부분으로 would have가 알맞습니다.|Inverted third conditional takes "would have" before "degraded".
+E|context|Autonomous factory robotics require ultra-low wireless ＿＿ for safety.|latency|cabotage|attrition|inversion|실시간 안전 제어를 위한 초저지연 통신이므로 latency가 맞습니다.|"latency" measures signal delay in real-time links.
+
+@|TOEIC S&W 7|양자 보안 브리핑|Quantum Security Briefing|Quantum Security
+w|post-quantum|/ˌpoʊst ˈkwɑːntəm/|양자내성|cryptography engineered to resist quantum-computer decryption|adjective
+w|cryptography|/krɪpˈtɑːɡrəfi/|암호학|mathematical protection securing digital communications and keys|noun
+w|harvest now|/ˈhɑːrvɪst naʊ/|선(先)수집|recording encrypted traffic today for future quantum decryption|expression
+w|agility|/əˈdʒɪləti/|암호 민첩성|capability to swap cryptographic algorithms without system overhaul|noun
+w|lattice-based|/ˈlætɪs beɪst/|격자 기반의|math structure underpinning standardized quantum-resistant keys|adjective
+w|deprecation|/ˌdeprəˈkeɪʃən/|폐기 예고|planned phase-out of legacy vulnerable encryption standards|noun
+L|Adversaries run harvest now operations against long-lived diplomatic cables today.|적대 세력은 장기 보존되는 외교 전문을 상대로 오늘날 선수집 작전을 수행합니다.|Running harvest-now capture against diplomatic cables.
+L|Post-quantum cryptography migration requires inventorying every embedded hardware certificate.|양자내성 암호 전환을 위해서는 모든 내장 하드웨어 인증서의 목록화가 필요합니다.|Inventorying hardware certificates for post-quantum migration.
+L|Crypto agility lets banks replace broken ciphers before formal deprecation deadlines.|암호 민첩성은 은행이 공식 폐기 기한 전에 취약한 암호를 교체하게 해 줍니다.|Replacing ciphers early via crypto agility.
+L|New lattice-based standards secure key exchange against future quantum attacks.|새로운 격자 기반 표준은 미래 양자 공격으로부터 키 교환을 보호합니다.|Securing key exchange with lattice-based standards.
+A|Why migrate before fault-tolerant quantum machines actually exist?|결함 허용 양자 컴퓨터가 실제로 존재하기도 전에 왜 전환하나요?|Asking why migrate before quantum machines exist.
+B|Because intelligence agencies already harvest now to decrypt archives later.|정보기관들이 나중에 기록을 해독하기 위해 이미 지금 선수집하기 때문입니다.|Explaining the harvest-now, decrypt-later threat.
+A|Where do enterprise teams stumble most during post-quantum cryptography rollouts?|기업 팀들이 양자내성 암호 도입 과정에서 가장 많이 걸려 넘어지는 곳은 어디인가요?|Asking where enterprise post-quantum rollouts stumble.
+B|Hard-coded legacy libraries lack crypto agility and block clean deprecation.|하드코딩된 구형 라이브러리에 암호 민첩성이 없어 깔끔한 폐기를 가로막습니다.|Blaming hard-coded libraries lacking crypto agility.
+Q|B는 결함 허용 양자 컴퓨터가 나오기 전에 지금 전환해야 하는 이유로 무엇을 들었나요?|Why did B say migration must happen before fault-tolerant quantum computers arrive?
+F|Building crypto [agility] enables smooth [deprecation] toward lattice-based post-quantum cryptography.|harvest now|cryptography
+N|require + 동명사|대규모 기술 전환의 선행 요건을 명시할 때 씁니다.|Specifies a mandatory prerequisite for technical migration.
+E|grammar|By the time standards finalize, critical banks ＿＿ hybrid keys.|will have deployed|deploy|are deploying|deployed|미래 특정 시점(By the time)까지 완료될 동작이므로 미래완료 will have deployed가 맞습니다.|"By the time" with present tense triggers future perfect "will have deployed".
+E|context|Modern security upgrades rely on ＿＿ math problems resistant to Shor's algorithm.|lattice-based|opaque|exclusionary|concessional|쇼어 알고리즘에 저항하는 격자 기반 수학 문제이므로 lattice-based가 맞습니다.|"lattice-based" refers to standardized post-quantum math structures.
+
+@|TOEIC S&W 7|우주 잔해물 조약|Space Debris Treaties|Space Debris
+w|orbital debris|/ˈɔːrbɪtəl dəˈbriː/|우주 잔해물|defunct satellites and fragments threatening active spacecraft|noun
+w|kessler syndrome|/ˈkeslər ˈsɪndroʊm/|케슬러 증후군|cascading orbital collisions multiplying debris exponentially|noun
+w|deorbit|/diːˈɔːrbɪt/|궤도 이탈시키다|to guide a retired spacecraft down into atmospheric burnup|verb
+w|conjunction|/kənˈdʒʌŋkʃən/|근접 조우|a predicted close approach between two orbiting objects|noun
+w|salvage|/ˈsælvɪdʒ/|인양·회수|recovery or removal of derelict spacecraft under treaty law|noun
+w|strict liability|/strɪkt ˌlaɪəˈbɪləti/|절대 책임|state responsibility for damage caused by launched space objects|noun
+L|Unchecked orbital debris threatens weather and navigation constellations in low orbit.|방치된 우주 잔해물은 저궤도의 기상 및 항법 위성군을 위협합니다.|Threatening low-orbit constellations via orbital debris.
+L|Operators receive daily conjunction alerts requiring fuel-burning avoidance maneuvers.|운영사들은 연료를 소모하는 회피 기동을 요하는 근접 조우 경보를 매일 받습니다.|Receiving daily conjunction avoidance alerts.
+L|New rules cut the mandatory post-mission deorbit window to five years.|새 규정은 임무 종료 후 의무 궤도 이탈 기한을 5년으로 단축했습니다.|Cutting post-mission deorbit windows to five years.
+L|Without active salvage, crowded shells risk triggering cascading Kessler syndrome.|능동적 회수 없이는 혼잡한 궤도층이 연쇄적인 케슬러 증후군을 촉발할 위험이 있습니다.|Risking Kessler syndrome without active salvage.
+A|Why can private tugs not simply grab defunct foreign satellites?|민간 궤도 예인선이 왜 고장 난 외국 위성을 그냥 포획할 수 없나요?|Asking why private tugs cannot remove foreign debris.
+B|Space treaties bar unauthorized salvage without launching-state consent.|우주 조약은 발사국의 동의 없는 무단 인양·회수를 금지합니다.|Citing treaty bans on unauthorized salvage.
+A|Who pays if unguided rocket stages collide with active imaging craft?|유도되지 않은 로켓 단이 가동 중인 관측 위성과 충돌하면 누가 배상하나요?|Asking who pays for orbital collision damage.
+B|Surface damage carries strict liability, whereas orbit disputes require fault proof.|지표 피해는 절대 책임이지만 궤도 분쟁은 과실 입증이 필요합니다.|Distinguishing surface strict liability from orbital fault.
+Q|우주 조약상 민간 예인선이 고장 난 외국 위성을 무단 회수할 수 없는 이유는 무엇인가요?|Why do space treaties forbid unauthorized salvage of defunct foreign satellites?
+F|Faster [deorbit] rules and shared [conjunction] tracking help avert Kessler syndrome.|salvage|orbital debris
+N|whereas + 주어 + 동사|조약 조항의 적용 기준이 상황별로 어떻게 달라지는지 대조합니다.|Contrasts two distinct legal liability standards.
+E|grammar|Should two satellites collide, investigators ＿＿ telemetry logs to assign fault.|examine|examined|examining|had examined|Should 조건 도치절의 일반 결과 주절이므로 examine이 맞습니다.|Inverted conditional clause takes present verb "examine".
+E|context|Active debris removal seeks to prevent a runaway chain reaction called ＿＿.|Kessler syndrome|chilling effect|rent burden|term premium|궤도 충돌 연쇄 반응 현상이므로 Kessler syndrome이 맞습니다.|"Kessler syndrome" describes cascading orbital debris collisions.
+
+@|TOEIC S&W 7|벤처 투자 논지 방어|Venture Thesis Defense|Venture Thesis
+w|moat|/moʊt/|경제적 해자|durable competitive advantage protecting startup margins|noun
+w|unit economics|/ˈjuːnɪt ˌiːkəˈnɑːmɪks/|단위 경제성|revenue and direct cost measured per individual customer|noun
+w|burn multiple|/bɜːrn ˈmʌltɪpl/|번 멀티플|ratio of net cash burned to net new annual recurring revenue|noun
+w|churn|/tʃɜːrn/|고객 이탈률|rate at which paying customers cancel recurring subscriptions|noun
+w|TAM|/tæm/|전체 유효 시장|total addressable market revenue if one captured full share|noun
+w|dilution|/daɪˈluːʃən/|지분 희석|reduction in existing ownership share after issuing new equity|noun
+L|Limited partners challenged whether our AI startups hold any defensible moat.|출자자들은 우리 AI 스타트업들이 방어 가능한 해자를 보유했는지 의문을 제기했습니다.|Challenging defensible moats in AI startups.
+L|Disciplined founders cut their burn multiple below one before Series B.|절제된 창업자들은 시리즈 B 이전에 번 멀티플을 1 미만으로 낮췄습니다.|Lowering burn multiple before Series B.
+L|Gross margins look healthy, yet enterprise churn erodes net dollar retention.|매출총이익률은 양호하지만 기업 고객 이탈률이 순매출 유지율을 갉아먹습니다.|Eroding retention through enterprise churn.
+L|Bridge rounds delay down-round pricing but worsen founder equity dilution.|브리지 라운드는 다운라운드 가격 책정을 미루지만 창업자 지분 희석을 심화시킵니다.|Worsening founder dilution via bridge rounds.
+A|How do you defend a rich valuation when model costs keep dropping?|모델 비용이 계속 떨어지는데 높은 기업가치를 어떻게 방어하나요?|Asking how to defend valuation amid falling costs.
+B|Proprietary workflow data and low churn form a durable switching moat.|독점적 워크플로 데이터와 낮은 이탈률이 견고한 전환 해자를 형성합니다.|Citing workflow data and low churn as a moat.
+A|Did the investment committee approve the follow-on check without extra dilution?|투자심의위원회가 추가 지분 희석 없이 후속 투자를 승인했나요?|Asking if follow-on avoided extra dilution.
+B|Yes, once improved unit economics pushed the burn multiple under target.|네, 개선된 단위 경제성이 번 멀티플을 목표치 아래로 낮춘 뒤 승인했습니다.|Confirming unit economics lowered the burn multiple.
+Q|B는 모델 비용 하락 속에서도 기업가치를 방어하는 해자로 무엇을 제시했나요?|What did B cite as a durable moat despite falling model costs?
+F|Strong [unit economics] and low [churn] protect margins and limit equity dilution.|moat|burn multiple
+N|once + 주어 + 동사|투자 승인이나 성과 기준이 특정 재무 지표 달성 후 열림을 뜻합니다.|Shows approval unlocking upon hitting financial metrics.
+E|grammar|Rarely ＿＿ such disciplined cash management in early-stage hardware.|do partners see|partners see|did partners saw|seeing partners|부정어 Rarely 도치 구문이므로 조동사+주어+동사 do partners see가 맞습니다.|Fronted "Rarely" requires inversion: "do partners see".
+E|context|Rising customer ＿＿ forced management to spend heavily just to stay flat.|churn|moat|parity|equity|유지 매출을 지키기 위해 계속 비용을 쓰게 만드는 고객 이탈률이므로 churn이 맞습니다.|"churn" measures recurring customer cancellations.
+
+@|TOEIC S&W 7|기금 자산배분 메모|Endowment Allocation Memos|Endowment Memos
+w|illiquidity|/ˌɪlɪˈkwɪdəti/|비유동성|inability to convert private assets to cash quickly|noun
+w|drawdown|/ˈdrɔːdaʊn/|최대 낙폭|peak-to-trough decline in portfolio value during stress|noun
+w|rebalance|/ˌriːˈbæləns/|리밸런싱하다|to restore target asset weights after market swings|verb
+w|correlation|/ˌkɔːrəˈleɪʃən/|상관계수|degree to which different asset classes move together|noun
+w|vintage|/ˈvɪntɪdʒ/|빈티지 연도|the year a private equity fund begins deploying capital|noun
+w|spending rule|/ˈspendɪŋ ruːl/|인출 규칙|policy governing annual university payout rates from endowments|noun
+L|Overweight private equity created severe illiquidity during the university budget crunch.|사모펀드 비중 확대가 대학 예산 위기 중 심각한 비유동성을 초래했습니다.|Creating illiquidity from private equity overweight.
+L|Rising equity-bond correlation undermined classic diversification throughout the inflation shock.|주식-채권 상관계수 상승이 인플레이션 충격 내내 전통적 분산 투자를 약화시켰습니다.|Undermining diversification via rising correlation.
+L|Managers rebalance into public equities whenever a sharp drawdown breaches bands.|운용역들은 급격한 낙폭이 허용 범위를 벗어날 때마다 상장 주식으로 리밸런싱합니다.|Rebalancing after sharp portfolio drawdowns.
+L|Smoothing the five-year spending rule shields faculty grants from annual volatility.|5년 평균 인출 규칙 완화는 교수진 연구비를 연간 변동성으로부터 보호합니다.|Shielding grants via smoothed spending rules.
+A|Why pause new buyout commitments across the 2026 fund vintage?|2026년 펀드 빈티지 전반에서 신규 바이아웃 약정을 왜 중단하나요?|Asking why pause new buyout commitments.
+B|Slow exits elevated portfolio illiquidity and pushed private weights above ceiling.|회수 지연이 포트폴리오 비유동성을 높이고 사모 비중을 상한선 위로 밀어 올렸습니다.|Blaming slow exits for elevated illiquidity.
+A|Will a market drawdown force us to cut the campus spending rule?|시장 낙폭 때문에 캠퍼스 인출 규칙을 줄여야 할까요?|Asking if drawdown forces spending cuts.
+B|Not if we rebalance liquid treasuries and diversify across uncorrelated vintages.|유동성 국채를 리밸런싱하고 비상관 빈티지에 분산하면 그럴 필요 없습니다.|Advising treasury rebalancing and vintage diversification.
+Q|2026년 펀드 빈티지의 신규 바이아웃 약정을 중단한 주된 이유는 무엇인가요?|What caused the pause in new buyout commitments for the 2026 vintage?
+F|Elevated [illiquidity] and rising [correlation] prompted trustees to rebalance core sleeves.|drawdown|vintage
+N|whenever + 주어 + 동사|사전 설정된 리스크 허용 한도를 벗어날 때 자동 발동하는 규율을 나타냅니다.|Describes automatic portfolio rules triggered by band breaches.
+E|grammar|Had distributions arrived on schedule, the committee ＿＿ new funds.|would have backed|will back|backed|backs|가정법 과거완료 도치 문장의 주절이므로 would have backed가 맞습니다.|Inverted third conditional requires "would have backed".
+E|context|Slow distributions across recent ＿＿ years left the endowment short of cash.|vintage|tariff|scrutiny|headway|사모펀드 투자 집행 연도를 뜻하므로 vintage가 알맞습니다.|"vintage" designates the year a private fund began investing.
+
+@|TOEIC S&W 7|탐사 저널리즘|Investigative Journalism|Investigative Press
+w|corroborate|/kəˈrɑːbəreɪt/|교차 검증하다|to confirm sensitive allegations using independent evidence|verb
+w|whistleblower|/ˈwɪsəlˌbloʊər/|내부고발자|an insider exposing unlawful misconduct in public interest|noun
+w|redaction|/rɪˈdækʃən/|기밀 가림 처리|masking sensitive identities or classified lines before release|noun
+w|defamation|/ˌdefəˈmeɪʃən/|명예훼손|false published statements harming a person's reputation|noun
+w|chain of custody|/tʃeɪn əv ˈkʌstədi/|증거 연속성|documented handling proving leaked files were never altered|noun
+w|right of reply|/raɪt əv rɪˈplaɪ/|반론권|opportunity given to subjects to answer findings before print|noun
+L|Editors require two independent documents to corroborate every anonymous whistleblower claim.|편집국은 모든 익명 내부고발자 주장을 교차 검증하기 위해 두 건의 독립 문서를 요구합니다.|Corroborating whistleblower claims with two documents.
+L|Strict digital chain of custody proves leaked spreadsheets remained completely unaltered.|엄격한 디지털 증거 연속성은 유출된 스프레드시트가 전혀 변조되지 않았음을 입증합니다.|Proving file integrity via chain of custody.
+L|Pre-publication legal review evaluates defamation exposure and narrow source redactions.|출고 전 법률 검토는 명예훼손 위험과 제한적 출처 가림 처리를 평가합니다.|Evaluating defamation risk and source redactions.
+L|Extending a fair right of reply strengthens credibility against courtroom challenges.|공정한 반론권 보장은 법정 공방에 맞서 기사의 신뢰성을 강화합니다.|Strengthening credibility through right of reply.
+A|Are we ready to publish the procurement leak before Friday's board vote?|금요일 이사회 표결 전에 조달 비리 유출 기사를 내보낼 준비가 되었나요?|Asking if the procurement story is ready.
+B|Not until metadata audits corroborate the whistleblower's encrypted invoice trail.|메타데이터 감사가 내부고발자의 암호화된 송장 기록을 교차 검증하기 전까지는 안 됩니다.|Waiting for metadata corroboration of invoices.
+A|How did general counsel assess our defamation exposure on the CEO?|법무실장은 CEO 관련 명예훼손 위험을 어떻게 평가했나요?|Asking how counsel assessed defamation risk.
+B|Provide a detailed right of reply and apply careful metadata redaction.|상세한 반론권을 제공하고 세심한 메타데이터 가림 처리를 적용하라고 했습니다.|Advising right of reply and metadata redaction.
+Q|B는 조달 비리 유출 기사를 출고하기 전에 무엇이 완료되어야 한다고 말했나요?|What must be completed before B agrees to publish the procurement leak?
+F|Independent audits [corroborate] the [whistleblower] files while protecting chain of custody.|redaction|defamation
+N|Not until + 주어 + 동사|검증 완료 전까지 출고나 실행을 보류하는 엄격한 편집 원칙을 말합니다.|Expresses a strict editorial gate prior to publication.
+E|grammar|Only by preserving raw metadata ＿＿ the newsroom prove authenticity.|could|did|was|had|Only by 부사구 도치 구문에서 조동사 could가 주어 the newsroom 앞에 옵니다.|Fronted "Only by..." requires auxiliary inversion "could".
+E|context|Extending seventy-two hours for a ＿＿ protects newsrooms against malice claims.|right of reply|burn multiple|guard band|spending rule|보도 대상에게 반박 기회를 주는 반론권이므로 right of reply가 맞습니다.|"right of reply" gives subjects a fair chance to respond.
+
+@|TOEIC S&W 7|학술 동료 심사|Academic Peer Review|Peer Review
+w|replication|/ˌreplɪˈkeɪʃən/|재현성 검증|repeating an experiment independently to verify published findings|noun
+w|p-hacking|/ˈpiː hækɪŋ/|p-해킹|manipulating statistical tests until results look artificially significant|noun
+w|methodology|/ˌmeθəˈdɑːlədʒi/|연구 방법론|systematic design and analytical rules used in a study|noun
+w|null result|/nʌl rɪˈzʌlt/|영가설 결과|finding showing no statistically significant effect|noun
+w|pre-registration|/ˌpriː ˌredʒɪˈstreɪʃən/|사전 등록|publicly locking hypotheses and analyses before collecting data|noun
+w|referee|/ˌrefəˈriː/|심사위원|an expert peer evaluating a manuscript prior to publication|noun
+L|Journals demand open code and datasets to enable independent study replication.|학술지는 독립적인 연구 재현성 검증이 가능하도록 공개 코드와 데이터셋을 요구합니다.|Requiring open code for study replication.
+L|Strict pre-registration prevents analysts from engaging in post-hoc data p-hacking.|엄격한 사전 등록은 분석가들이 사후 데이터 p-해킹에 빠지는 것을 막습니다.|Preventing p-hacking through pre-registration.
+L|Publishing honest null results corrects bias across meta-analytic medical literature.|정직한 영가설 결과의 출판은 메타분석 의학 문헌 전반의 편향을 바로잡습니다.|Correcting publication bias with null results.
+L|Each anonymous referee praised the clarity of the identification methodology.|각 익명 심사위원은 인과 식별 연구 방법론의 명확성을 높이 평가했습니다.|Praising identification methodology clarity.
+A|Why did the second referee recommend major revisions rather than acceptance?|두 번째 심사위원이 왜 게재 승인 대신 대폭 수정을 권고했나요?|Asking why referee two urged major revisions.
+B|Exploratory subgroups looked like p-hacking outside the original pre-registration plan.|탐색적 하위집단이 원래의 사전 등록 계획 밖의 p-해킹처럼 보였습니다.|Flagging exploratory subgroups outside pre-registration.
+A|Will sharing our clean code resolve doubts about external replication?|정제된 코드를 공유하면 외부 재현성에 대한 의문이 해소될까요?|Asking if open code resolves replication doubts.
+B|Yes, especially once we report the null result alongside robustness tables.|네, 강건성 표와 함께 영가설 결과까지 보고하면 특히 그렇습니다.|Reporting null results alongside robustness tables.
+Q|두 번째 심사위원이 대폭 수정을 권고한 원인은 무엇이었나요?|What prompted the second referee to recommend major revisions?
+F|Transparent [pre-registration] deters [p-hacking] and strengthens independent study replication.|methodology|null result
+N|look like + 명사|통계적 패턴이나 서술 방식이 심사위원에게 어떤 인상을 주는지 설명합니다.|Describes how analytical choices appear to reviewers.
+E|grammar|Had the authors disclosed negative outcomes, the meta-analysis ＿＿ less skewed.|would be|will be|is|was|혼합 가정법(과거 조건 + 현재 상태)이므로 would be가 알맞습니다.|Mixed conditional pairs past condition with present result "would be".
+E|context|Refusing to publish a ＿＿ leaves later teams repeating failed trials.|null result|red flag|density bonus|vintage|유의미한 효과가 없는 영가설 결과이므로 null result가 맞습니다.|"null result" refers to a study finding no significant effect.
+
+@|TOEIC S&W 7|영역 간 정책 통합|Cross-Domain Synthesis|Cross-Domain Synthesis
+w|interoperability|/ˌɪntərˌɑːpərəˈbɪləti/|상호운용성|seamless alignment across distinct regulatory or technical systems|noun
+w|trade-off|/ˈtreɪd ɔːf/|상충 관계|a structural compromise where advancing one goal constrains another|noun
+w|harmonize|/ˈhɑːrmənaɪz/|조화시키다|to align divergent rules across agencies or jurisdictions|verb
+w|second-order|/ˌsekənd ˈɔːrdər/|2차 파급의|indirect cascading consequences emerging beyond immediate effects|adjective
+w|governance|/ˈɡʌvərnəns/|거버넌스|institutional rules and accountability guiding complex systems|noun
+w|synthesize|/ˈsɪnθəsaɪz/|종합하다|to integrate insights from separate disciplines into unified strategy|verb
+L|Effective cabinet memos synthesize economic, legal, and climate constraints clearly.|유능한 내각 보고서는 경제·법률·기후 제약을 명확하게 종합합니다.|Synthesizing multi-domain constraints in cabinet memos.
+L|Cross-border data governance fails unless allies harmonize privacy and audit rules.|국경 간 데이터 거버넌스는 동맹국들이 프라이버시와 감사 규정을 조화시키지 않으면 실패합니다.|Harmonizing privacy and audit governance rules.
+L|Policy designers weigh second-order supply shocks before locking energy trade-offs.|정책 입안자들은 에너지 상충 관계를 확정하기 전에 2차 파급 공급 충격을 따져 봅니다.|Weighing second-order shocks and trade-offs.
+L|Technical interoperability links carbon registries with customs sanctions screening seamlessly.|기술적 상호운용성은 탄소 등록부와 세관 제재 심사를 매끄럽게 연결합니다.|Linking registries and screening via interoperability.
+A|How can an AI compute mandate align with grid decarbonization targets?|AI 연산량 의무 정책이 어떻게 전력망 탈탄소화 목표와 보조를 맞출 수 있나요?|Asking how AI compute aligns with decarbonization.
+B|Synthesize siting approvals with clean firm power and emissions traceability.|입지 인허가를 청정 안정 전원 및 배출량 추적성과 종합하세요.|Synthesizing siting with clean firm power.
+A|What happens if trade ministries ignore second-order sanctions and debt spillovers?|통상 부처가 2차 파급 제재와 부채 전이 효과를 무시하면 어떻게 되나요?|Asking what happens if spillovers are ignored.
+B|Unintended trade-offs fracture compliance unless agencies harmonize cross-domain governance.|기관들이 영역 간 거버넌스를 조화시키지 않으면 의도치 않은 상충이 준수를 무너뜨립니다.|Warning that unharmonized trade-offs fracture compliance.
+Q|B는 AI 연산량 정책과 전력망 탈탄소화를 조율하기 위해 무엇을 종합하라고 했나요?|What did B advise synthesizing to align AI compute with grid decarbonization?
+F|Leaders must [synthesize] complex [trade-off] choices to harmonize cross-domain governance.|interoperability|second-order
+N|weigh + 목적어 + before + 동명사|고위 정책 결정 전 다차원적 파급 효과를 사전 검토함을 나타냅니다.|Expresses evaluating ripple effects before locking policy.
+E|grammar|Not only must agencies share telemetry, but they ＿＿ joint audits.|must also run|also run|running|to run|Not only 조동사 도치 뒤에 이어지는 병렬 절이므로 must also run이 맞습니다.|Correlative "Not only must..., but they must also run" balances the clause.
+E|context|Shared digital standards ensure full ＿＿ between customs and climate registries.|interoperability|illiquidity|defamation|hesitancy|서로 다른 기관의 시스템이 매끄럽게 연동되는 상호운용성이므로 interoperability가 맞습니다.|"interoperability" lets separate registries exchange data cleanly.

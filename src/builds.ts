@@ -17,6 +17,7 @@ const tight = (c: TL) => c === 'zh' || c === 'ja'; // written without spaces bet
 const joinFor = (c: TL, ts: string[]) => ts.join(tight(c) ? '' : ' ');
 
 const PUNCT = /^[。．.！!？?，,、；;：:…~～"“”'’「」()（）\s]+$/;
+const hasWord = (t: string) => /[\p{L}\p{N}]/u.test(t) && !PUNCT.test(t);
 const HAN = /[\u3400-\u9fff]/;
 const NATIVE = /[\u3040-\u30ff\u3400-\u9fff]/; // kana or Chinese characters
 const script = (t: string) => (NATIVE.test(t) ? 'cjk' : 'latin');
@@ -82,7 +83,8 @@ function splitJa(t: string): string[] | null {
 function blocks(code: TL, p: Phrase): string[] | null {
   // Quotes, lists (大、他) and colons belong to sound drills, which make confusing blocks.
   if (tight(code) && /[“”"「」『』：:、]/.test(p.t)) return null;
-  const toks = code === 'zh' ? splitZh(p.t, p.r) : code === 'ja' ? splitJa(p.t) : p.t.trim().split(/\s+/);
+  const rawToks = code === 'zh' ? splitZh(p.t, p.r) : code === 'ja' ? splitJa(p.t) : p.t.trim().split(/\s+/);
+  const toks = rawToks ? rawToks.filter(hasWord) : null;
   if (!toks || toks.length < 3 || toks.length > 9) return null;
   // A block may only end in punctuation, never hold it in the middle (ふたりです。おすすめ).
   if (tight(code) && toks.some((t) => /[。．！？!?，,]./.test(t))) return null;
@@ -134,10 +136,11 @@ export function lessonBuilds(L: Lang, earlier: Unit[]): Build[] {
   // Two decoy blocks from the other sentences, never one that is already in the answer.
   const all = [...new Set(picked.flatMap((b) => b.answer))];
   return picked.map((b) => {
-    if (b.orig) return b.orig;
+    const cleanAns = b.answer.filter(hasWord);
+    if (b.orig) return { ...b.orig, answer: cleanAns, extras: b.orig.extras.filter(hasWord) };
     // same writing system as the answer, and never a bare punctuation mark
-    const sc = script(b.answer.join(''));
-    const decoys = shuffle(all.filter((t) => !b.answer.includes(t) && !PUNCT.test(t) && script(t) === sc)).slice(0, 2);
-    return { prompt: b.prompt, answer: b.answer, extras: decoys, auto: true };
+    const sc = script(cleanAns.join(''));
+    const decoys = shuffle(all.filter((t) => !cleanAns.includes(t) && hasWord(t) && script(t) === sc)).slice(0, 2);
+    return { prompt: b.prompt, answer: cleanAns, extras: decoys, auto: true };
   });
 }

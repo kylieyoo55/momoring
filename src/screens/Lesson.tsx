@@ -9,16 +9,18 @@ import { pinyin } from '../pinyin';
 import { romajiOf } from '../readings';
 import { Build, G, Lang, NL, STEP_KEYS, STEP_NAMES, Unit } from '../content';
 import { useCourse } from '../course';
-import { EXAM_ASK, wordSpeech } from '../daily';
+import { EXAM_ASK, examMap, hasExamMap, wordSpeech } from '../daily';
 import { buildMockTest } from '../mockTests';
 import { tr } from '../i18n';
 import { IMG, ImgKey } from '../images';
 import { Mode, useNav } from '../nav';
 import { playSfx, preloadSfx } from '../sfx';
-import { useStore } from '../store';
+import { canAccessNode } from '../lib/accessControl';
+import { courseKey, emptyCourse, useStore, useSubscription } from '../store';
 import { C, shadow } from '../theme';
 import { BigRound, Block, CTA, Card, FullMascot, Hearts, Img, Mascot, Option, Progress, RoundIcon, SpeakerBtn, Wave, say } from '../ui';
-import { pickOthers, shuffle } from './Onboarding';
+import { hasFixedOption, shuffle } from '../lib/shuffle';
+import { pickOthers } from './Onboarding';
 
 /** What stands under a word or block: pinyin for Chinese, romaji for Japanese. */
 const under = (code: string, t: string) => (code === 'zh' ? pinyin(t) : code === 'ja' ? romajiOf(t) : undefined);
@@ -36,7 +38,7 @@ type Ex = (
 ) & { u?: number }; // u: the course lesson the question comes from (skip test only)
 
 const wordQ = (w: number): Ex => ({ k: 'word', w, opts: shuffle([w, ...pickOthers(w, 3)]) });
-const listenQ = (a: number): Ex => ({ k: 'listen', a, opts: [0, 1, 2, 3] });
+const listenQ = (a: number): Ex => ({ k: 'listen', a, opts: shuffle([0, 1, 2, 3]) });
 
 const examQ = (e: number): Ex => ({ k: 'exam', e, opts: shuffle([0, 1, 2, 3]) });
 
@@ -60,12 +62,12 @@ function buildItems(step: number, mode: Mode, missed: number[], units: Unit[] | 
   if (mode === 'skip') return skipItems(units ?? [], target);
   if (mode === 'review') return (missed.length ? missed : [0, 1, 2, 3]).map(wordQ);
   if (mode === 'mock') return [listenQ(0), wordQ(1), wordQ(3), { k: 'build', b: 0 }, listenQ(2), wordQ(4), { k: 'fill' }, listenQ(3), wordQ(5), { k: 'build', b: 1 }];
-  const isExamUnit = /^(hsk|n[1-5]_)/.test(units?.[u]?.id ?? '');
+  const isExamUnit = /^(hsk|n[1-5]_|ukbi_|opi_|id_u|id_o|flex_|tys_|tr_|lr_|sw_|en_)/.test(units?.[u]?.id ?? '');
   const matchStep: Ex[] = isExamUnit ? [{ k: 'match' }] : [];
   switch (step) {
     case 0: return [{ k: 'flash', w: 0 }, { k: 'flash', w: 1 }, { k: 'flash', w: 2 }, wordQ(0), wordQ(1), wordQ(2), { k: 'flash', w: 3 }, { k: 'flash', w: 4 }, { k: 'flash', w: 5 }, wordQ(3), wordQ(4), wordQ(5)];
     case 1: return [listenQ(0), listenQ(2), ...shuffle([0, 1, 2, 3, 4, 5]).slice(0, 4).map(wordQ), ...matchStep];
-    case 2: return [{ k: 'dialogue', opts: [0, 1, 2, 3] }, { k: 'fill' }];
+    case 2: return [{ k: 'dialogue', opts: shuffle([0, 1, 2, 3]) }, { k: 'fill' }];
     case 3: return lessonBuilds(L, (units ?? []).slice(0, u)).map((B, b) => ({ k: 'build', b, B }));
     case 4: return [{ k: 'speak', sp: 0 }, { k: 'speak', sp: 1 }];
     default: return shuffle([listenQ(1), wordQ(0), wordQ(2), wordQ(5), { k: 'build', b: 0 }, { k: 'fill' }, listenQ(3), { k: 'build', b: 1 },
@@ -139,14 +141,15 @@ export function LessonScreen({ step, mode = 'lesson', target = 0, mockLevel, moc
   const { L: cur, base, units, u: unitIdx, ck, key } = useCourse();
   const [seed, setSeed] = useState(0);
   const mockData = useMemo(
-    () => (mode === 'mock' ? buildMockTest(s.tl, mockLevel ?? 0, mockSet ?? 1, units, cur) : null),
-    [mode, s.tl, mockLevel, mockSet, units, cur, seed], // eslint-disable-line react-hooks/exhaustive-deps
+    () => (mode === 'mock' ? buildMockTest(s.tl, mockLevel ?? 0, mockSet ?? 1, units, cur, s.exam) : null),
+    [mode, s.tl, s.exam, mockLevel, mockSet, units, cur, seed], // eslint-disable-line react-hooks/exhaustive-deps
   );
   const activeUnits = mockData?.units ?? units;
   // Resume: an unfinished lesson step picks up at the saved question, in the same question order.
   const saved = mode === 'lesson' && s.resume && s.resume.key === key && s.resume.step === step ? s.resume : null;
+  const reShuffleMock = (list: Ex[]) => list.map((it) => ('opts' in it ? { ...it, opts: shuffle(it.opts) } : it));
   const items = useMemo(
-    () => (saved ? (saved.items as Ex[]) : mockData ? (mockData.items as Ex[]) : buildItems(step, mode, s.missed[key] ?? [], units, target, cur, unitIdx)),
+    () => (saved ? (saved.items as Ex[]) : mockData ? reShuffleMock(mockData.items as Ex[]) : buildItems(step, mode, s.missed[key] ?? [], units, target, cur, unitIdx)),
     [step, mode, seed, mockData], // eslint-disable-line react-hooks/exhaustive-deps
   );
   const [i, setI] = useState(saved?.i ?? 0);
@@ -201,7 +204,21 @@ export function LessonScreen({ step, mode = 'lesson', target = 0, mockLevel, moc
       // passed: open the lesson and move there
       const week = [...s.weekXp];
       week[(new Date().getDay() + 6) % 7] += tally.xp;
-      set({ xp: s.xp + tally.xp, weekXp: week, unlocked: { ...s.unlocked, [ck]: Math.max(s.unlocked?.[ck] ?? 0, target) }, unit: { ...s.unit, [ck]: target } });
+      let nextCourse = s.course;
+      if (s.goal === 'exam' && hasExamMap(s.tl)) {
+        const levels = examMap(s.tl, s.exam);
+        const li = levels.findIndex((lv) => target >= lv.from && target <= lv.to);
+        if (li >= 0) {
+          const lv = levels[li];
+          const ckKey = courseKey(s.tl, s.goal, s.exam);
+          const prevCp = s.course[ckKey] ?? emptyCourse;
+          nextCourse = {
+            ...s.course,
+            [ckKey]: { ...prevCp, placementBand: Math.max(prevCp.placementBand ?? 0, li + 1), placementLabel: lv.label },
+          };
+        }
+      }
+      set({ xp: s.xp + tally.xp, weekXp: week, unlocked: { ...s.unlocked, [ck]: Math.max(s.unlocked?.[ck] ?? 0, target) }, unit: { ...s.unit, [ck]: target }, course: nextCourse });
       nav.reset({ name: 'complete', xp: tally.xp, acc, step, mode });
       return;
     }
@@ -322,6 +339,10 @@ function Flash({ L, nl, chrome, w, next, footer }: P & { w: number }) {
 function WordQuiz({ L, nl, chrome, w, opts, ok, report, next, footer }: P & { w: number; opts: number[] }) {
   const W = L.words[w];
   const [picked, setPicked] = useState<number | null>(null);
+  const displayOpts = useMemo(
+    () => (hasFixedOption(opts.map((o) => L.words[o].m)) ? [...opts].sort((x, y) => x - y) : opts),
+    [opts, L.words],
+  );
   // In a letters lesson the reading is the answer, so it shows only once the learner has picked.
   const showR = !!W.r && (!L.kana || ok !== null);
   return (
@@ -338,7 +359,7 @@ function WordQuiz({ L, nl, chrome, w, opts, ok, report, next, footer }: P & { w:
           <Text style={{ fontSize: 15, color: C.sub, marginTop: 4 }}>{showR ? `/${W.r}/` : ''}{ok !== null ? ` · ${W.m[nl]} (${W.pos[nl]})` : ''}</Text>
         </Card>
         <View style={{ paddingHorizontal: 18, marginTop: 16 }}>
-          {opts.map((o, k) => (
+          {displayOpts.map((o, k) => (
             <Option key={o} n={k + 1} title={L.words[o].m[nl]}
               state={picked === null ? 'idle' : o === w ? 'correct' : picked === o ? 'wrong' : 'dim'}
               onPress={() => { if (picked !== null) return; setPicked(o); report(o === w, W.m[nl], w); }} />
@@ -384,7 +405,9 @@ function MatchLesson({ L, nl, chrome, ok, report, next, footer }: P) {
       <TopBar {...chrome} />
       <Body>
         <Text style={{ textAlign: 'center', fontSize: 15, color: C.text, marginTop: 14, marginBottom: 12 }}>
-          {nl === 'ko' ? '뜻과 중국어 단어를 짝지어 보세요' : 'Match each meaning with its Chinese word'}
+          {nl === 'ko'
+            ? `뜻과 ${L.code === 'ja' ? '일본어' : L.code === 'id' ? '인도네시아어' : L.code === 'tr' ? '튀르키예어' : '중국어'} 단어를 짝지어 보세요`
+            : `Match each meaning with its ${L.code === 'ja' ? 'Japanese' : L.code === 'id' ? 'Indonesian' : L.code === 'tr' ? 'Turkish' : 'Chinese'} word`}
         </Text>
         <View style={{ flexDirection: 'row', paddingHorizontal: 18 }}>
           <View style={{ flex: 1, marginRight: 6 }}>
@@ -419,6 +442,10 @@ function MatchLesson({ L, nl, chrome, ok, report, next, footer }: P) {
 function Listen({ L, nl, chrome, a, opts, ok, report, next, footer }: P & { a: number; opts: number[] }) {
   const [picked, setPicked] = useState<number | null>(null);
   const [playing, setPlaying] = useState(false);
+  const displayOpts = useMemo(
+    () => (hasFixedOption(opts.map((o) => L.listen[o])) ? [...opts].sort((x, y) => x - y) : opts),
+    [opts, L.listen],
+  );
   const play = () => { say(L.listen[a].t, L.tts); setPlaying(true); setTimeout(() => setPlaying(false), 2200); };
   return (
     <>
@@ -436,7 +463,7 @@ function Listen({ L, nl, chrome, a, opts, ok, report, next, footer }: P & { a: n
           <Text style={{ marginLeft: 10, fontSize: 15, color: C.text, flex: 1 }}>{tr('tapListenHint', nl)}</Text>
         </Card>
         <View style={{ paddingHorizontal: 18, marginTop: 12 }}>
-          {opts.map((o, k) => {
+          {displayOpts.map((o, k) => {
             const ph = L.listen[o];
             return (
               <Option key={o} n={k + 1} title={ph.t} sub={picked === null ? (L.kana ? undefined : ph.r) : `${ph.r ? ph.r + ' · ' : ''}${ph.m[nl]}`}
@@ -475,6 +502,10 @@ function Scene({ L, nl }: { L: Lang; nl: NL }) {
 /* situation dialogue */
 function Dialogue({ L, nl, chrome, opts, ok, report, next, footer }: P & { opts: number[] }) {
   const [picked, setPicked] = useState<number | null>(null);
+  const displayOpts = useMemo(
+    () => (hasFixedOption(opts.map((o) => (L.kana ? L.words[o].t : L.words[o].m))) ? [...opts].sort((x, y) => x - y) : opts),
+    [opts, L.kana, L.words],
+  );
   return (
     <>
       <TopBar {...chrome} />
@@ -496,7 +527,7 @@ function Dialogue({ L, nl, chrome, opts, ok, report, next, footer }: P & { opts:
         </View>
         <Text style={{ marginHorizontal: 18, marginTop: 8, marginBottom: 10, fontSize: 16, fontWeight: '600', color: C.text }}>{L.q ? L.q[nl] : tr('whatOrder', nl)}</Text>
         <View style={{ paddingHorizontal: 18 }}>
-          {opts.map((o, k) => (
+          {displayOpts.map((o, k) => (
             <Option key={o} n={k + 1}
               title={L.kana ? L.words[o].t : L.words[o].m[nl]}
               sub={picked === null ? undefined : L.kana ? L.words[o].m[nl] : (L.code === 'zh' || L.code === 'ja') && L.words[o].r ? `${L.words[o].t} · ${L.words[o].r}` : L.words[o].t}
@@ -514,6 +545,10 @@ function Dialogue({ L, nl, chrome, opts, ok, report, next, footer }: P & { opts:
 function ExamQuestion({ L, nl, chrome, e, opts, ok, report, next, footer }: P & { e: number; opts: number[] }) {
   const [picked, setPicked] = useState<number | null>(null);
   const q = L.exam![e], hide = q.kind === 'reading' && picked === null;
+  const displayOpts = useMemo(
+    () => (hasFixedOption(q.opts) ? q.opts.map((_, idx) => idx) : opts),
+    [q, opts],
+  );
   return (
     <>
       <Body>
@@ -525,7 +560,7 @@ function ExamQuestion({ L, nl, chrome, e, opts, ok, report, next, footer }: P & 
           {picked !== null ? <Text style={{ fontSize: 14, color: C.sub, marginTop: 6, textAlign: 'center' }}>{q.m[nl]}</Text> : null}
         </Card>
         <View style={{ paddingHorizontal: 18 }}>
-          {opts.map((o, k) => (
+          {displayOpts.map((o, k) => (
             <Option key={o} n={k + 1} title={q.opts[o].t} sub={q.opts[o].r} state={picked === null ? 'idle' : o === 0 ? 'correct' : picked === o ? 'wrong' : 'dim'}
               onPress={() => { if (picked !== null) return; setPicked(o); report(o === 0, q.opts[0].t); }} />
           ))}
@@ -706,6 +741,7 @@ function SpeakEx({ L, nl, chrome, sp, ok, report, next, footer }: P & { sp: numb
 /* ---------- Lesson complete ---------- */
 export function CompleteScreen({ xp, acc, step, mode }: { xp: number; acc: number; step: number; mode: Mode }) {
   const { s, set } = useStore();
+  const { sub, isAdmin, plan } = useSubscription();
   const nav = useNav();
   const ins = useSafeAreaInsets();
   const { height } = useScreenSize();
@@ -763,7 +799,11 @@ export function CompleteScreen({ xp, acc, step, mode }: { xp: number; acc: numbe
         ) : mode === 'lesson' ? (
           <>
             {nextUnit ? (
-              <CTA label={ko ? `다음 레슨 · ${nextUnit.title[nl]}` : `Next lesson · ${nextUnit.title[nl]}`} onPress={() => { set({ unit: { ...s.unit, [ck]: u + 1 } }); nav.reset({ name: 'lesson', step: 0 }); }} />
+              canAccessNode(sub, (u + 1) % 6, s.goal === 'exam' ? 'exam' : 'general', isAdmin) ? (
+                <CTA label={ko ? `다음 레슨 · ${nextUnit.title[nl]}` : `Next lesson · ${nextUnit.title[nl]}`} onPress={() => { set({ unit: { ...s.unit, [ck]: u + 1 } }); nav.reset({ name: 'lesson', step: 0 }); }} />
+              ) : (
+                <CTA label={ko ? '👑 업그레이드하고 다음 레슨 계속하기' : '👑 Upgrade to unlock next lesson'} icon="sparkles" onPress={() => nav.push({ name: 'pricing', reason: 'next_lesson', recommended: plan === 'free' ? 'pro' : 'plus' })} />
+              )
             ) : null}
             <CTA label={ko ? '홈으로' : 'Back to Home'} arrow={false} onPress={() => nav.reset({ name: 'tabs', tab: 'learn' })} />
           </>

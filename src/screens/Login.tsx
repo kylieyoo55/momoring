@@ -5,7 +5,7 @@ import { useScreenSize } from '../components/DeviceFrame';
 import { LinearGradient } from 'expo-linear-gradient';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import Svg, { Path } from 'react-native-svg';
-import { signInWithApple, signInWithEmail, signInWithGoogle, signUpWithEmail } from '../lib/auth';
+import { signInWithApple, signInWithEmail, signInWithGoogle, signUpWithEmail, useAuth } from '../lib/auth';
 import { C } from '../theme';
 import { CutePanda } from '../components/CutePanda';
 import { CTA, Card, Img, Screen } from '../ui';
@@ -22,11 +22,11 @@ function GoogleLogo({ size = 20 }: { size?: number }) {
   );
 }
 
-function SocialButton({ label, onPress, dark, icon }: { label: string; onPress: () => void; dark?: boolean; icon: React.ReactNode }) {
+function SocialButton({ label, onPress, dark, disabled, icon }: { label: string; onPress: () => void; dark?: boolean; disabled?: boolean; icon: React.ReactNode }) {
   return (
-    <Pressable onPress={onPress} style={({ pressed }) => ({
+    <Pressable disabled={disabled} onPress={onPress} style={({ pressed }) => ({
       flexDirection: 'row', alignItems: 'center', justifyContent: 'center', height: 52, borderRadius: 14, marginBottom: 12,
-      backgroundColor: dark ? '#000' : '#fff', borderWidth: dark ? 0 : 1, borderColor: '#DADCE0', opacity: pressed ? 0.8 : 1,
+      backgroundColor: dark ? '#000' : '#fff', borderWidth: dark ? 0 : 1, borderColor: '#DADCE0', opacity: disabled ? 0.55 : pressed ? 0.8 : 1,
     })}>
       {icon}
       <Text style={{ marginLeft: 10, fontSize: 16, fontWeight: '600', color: dark ? '#fff' : '#3C4043' }}>{label}</Text>
@@ -35,6 +35,7 @@ function SocialButton({ label, onPress, dark, icon }: { label: string; onPress: 
 }
 
 export function LoginScreen() {
+  const { authError, clearAuthError } = useAuth();
   const [mode, setMode] = useState<'in' | 'up'>('in');
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
@@ -46,8 +47,8 @@ export function LoginScreen() {
   const heroH = Math.round(Math.max(340, Math.min(height * 0.56, 620)));
 
   const run = async (fn: () => Promise<unknown>) => {
-    setBusy(true); setMsg(null);
-    try { await fn(); } catch (e) { setMsg({ text: (e as Error).message }); } finally { setBusy(false); }
+    setBusy(true); setMsg(null); clearAuthError();
+    try { await fn(); } catch (e) { console.error('[Login]', e); setMsg({ text: (e as Error).message }); } finally { setBusy(false); }
   };
   const submit = () => run(async () => {
     if (!email.includes('@') || password.length < 6) throw new Error('Enter your email and a password of at least 6 characters.');
@@ -75,8 +76,8 @@ export function LoginScreen() {
           </View>
           <Text style={{ fontSize: 15, color: C.sub, textAlign: 'center', marginTop: 4, marginBottom: 22 }}>Sign in to save your progress · 로그인하고 학습을 저장하세요</Text>
 
-          <SocialButton label="Continue with Google" icon={<GoogleLogo />} onPress={() => run(signInWithGoogle)} />
-          <SocialButton dark label="Continue with Apple" icon={<Ionicons name="logo-apple" size={22} color="#fff" />} onPress={() => run(signInWithApple)} />
+          <SocialButton disabled={busy} label="Continue with Google" icon={<GoogleLogo />} onPress={() => run(signInWithGoogle)} />
+          <SocialButton disabled={busy} dark label="Continue with Apple" icon={<Ionicons name="logo-apple" size={22} color="#fff" />} onPress={() => run(signInWithApple)} />
 
           <View style={{ flexDirection: 'row', alignItems: 'center', marginVertical: 14 }}>
             <View style={{ flex: 1, height: 1, backgroundColor: C.line }} />
@@ -95,6 +96,7 @@ export function LoginScreen() {
 
           {busy ? <ActivityIndicator color={C.coral} style={{ marginTop: 14 }} /> : null}
           {msg ? <Text style={{ marginTop: 14, textAlign: 'center', color: msg.ok ? C.green : C.coralText, fontSize: 14 }}>{msg.text}</Text> : null}
+          {!msg && authError ? <Text style={{ marginTop: 14, textAlign: 'center', color: C.coralText, fontSize: 14 }}>{authError}</Text> : null}
           </View>
         </ScrollView>
       </KeyboardAvoidingView>
