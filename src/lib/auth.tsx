@@ -107,8 +107,9 @@ function parseCallbackParams(url: string): Record<string, string> {
 }
 
 let lastHandledToken = '';
+let inFlightToken: { token: string; promise: Promise<boolean> } | null = null;
 
-/** Completes native mobile Google Sign-In from a `momoring://auth#id_token=...` callback URL. */
+/** Completes native mobile Google Sign-In from a `momoring://auth?id_token=...` (or `#id_token=...`) callback URL. */
 async function completeMobileGoogleUrl(url: string): Promise<boolean> {
   if (!url || (!url.startsWith('momoring://') && !url.startsWith('exp://'))) return false;
   const params = parseCallbackParams(url);
@@ -120,13 +121,23 @@ async function completeMobileGoogleUrl(url: string): Promise<boolean> {
   const idToken = params.id_token;
   if (!idToken) return false;
   if (idToken === lastHandledToken) return true;
-  lastHandledToken = idToken;
+  if (inFlightToken?.token === idToken) return inFlightToken.promise;
 
-  console.log('[Auth] Completing mobile Google sign-in with id_token...');
-  const cred = GoogleAuthProvider.credential(idToken);
-  const res = await signInWithCredential(needAuth(), cred);
-  console.log('[Auth] Google mobile sign-in success uid=' + res.user.uid);
-  return true;
+  const promise = (async () => {
+    console.log('[Auth] Completing mobile Google sign-in with id_token...');
+    const cred = GoogleAuthProvider.credential(idToken);
+    const res = await signInWithCredential(needAuth(), cred);
+    lastHandledToken = idToken;
+    console.log('[Auth] Google mobile sign-in success uid=' + res.user.uid);
+    return true;
+  })();
+
+  inFlightToken = { token: idToken, promise };
+  try {
+    return await promise;
+  } finally {
+    if (inFlightToken?.token === idToken) inFlightToken = null;
+  }
 }
 
 /** Google sign-in: Firebase popup/redirect on web, secure Vercel OAuth bridge -> credential on mobile APK. */
@@ -157,7 +168,8 @@ export async function signInWithGoogle() {
   }
 
   // Mobile (Android APK / iOS): open Vercel OAuth bridge in system browser and receive id_token via deep link.
-  const redirectUri = Linking.createURL('auth');
+  const rawRedirect = Linking.createURL('auth');
+  const redirectUri = rawRedirect.startsWith('exp://') ? rawRedirect : 'momoring://auth';
   const base = (process.env.EXPO_PUBLIC_MOBILE_AUTH_URL || DEFAULT_MOBILE_AUTH_URL).replace(/\/+$/, '');
   const authUrl = `${base}?redirect=${encodeURIComponent(redirectUri)}`;
   console.log('[Auth] Opening mobile Google OAuth:', base, '-> redirectUri:', redirectUri);
@@ -238,6 +250,7 @@ export async function signUpWithEmail(email: string, password: string) {
 
 export async function signOut() {
   lastHandledToken = '';
+  inFlightToken = null;
   if (firebaseAuth) await firebaseSignOut(firebaseAuth);
 }
 
@@ -246,6 +259,7 @@ type AuthCtx = {
   ready: boolean;
   isAdmin: boolean;
   enabled: boolean;
+  completingAuth: boolean;
   authError: string | null;
   clearAuthError: () => void;
   getIdToken: () => Promise<string | undefined>;
@@ -255,6 +269,7 @@ const Ctx = createContext<AuthCtx>({
   ready: false,
   isAdmin: false,
   enabled: false,
+  completingAuth: false,
   authError: null,
   clearAuthError: () => {},
   getIdToken: async () => undefined,
@@ -264,6 +279,7 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
   const [session, setSession] = useState<AppSession | null>(null);
   const [ready, setReady] = useState(!firebaseEnabled);
   const [adminOf, setAdminOf] = useState<string | null>(null);
+  const [completingAuth, setCompletingAuth] = useState(false);
   const [authError, setAuthError] = useState<string | null>(null);
 
   const clearAuthError = useCallback(() => setAuthError(null), []);
@@ -303,10 +319,15 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
   useEffect(() => {
     if (!firebaseAuth || Platform.OS === 'web') return;
     const handle = (url: string | null) => {
-      if (!url || !url.includes('auth')) return;
-      completeMobileGoogleUrl(url).catch((e) => {
-        setAuthError(formatAuthError(e, 'mobile-deeplink'));
-      });
+      if (!url || (!url.startsWith('momoring://') && !url.startsWith('exp://'))) return;
+      setCompletingAuth(true);
+      completeMobileGoogleUrl(url)
+        .catch((e) => {
+          setAuthError(formatAuthError(e, 'mobile-deeplink'));
+        })
+        .finally(() => {
+          setCompletingAuth(false);
+        });
     };
     Linking.getInitialURL().then(handle).catch(() => {});
     const sub = Linking.addEventListener('url', ({ url }) => handle(url));
@@ -335,7 +356,7 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
   };
 
   return (
-    <Ctx.Provider value={{ session, ready, isAdmin, enabled: firebaseEnabled, authError, clearAuthError, getIdToken }}>
+    <Ctx.Provider value={{ session, ready, isAdmin, enabled: firebaseEnabled, completingAuth, authError, clearAuthError, getIdToken }}>
       {children}
     </Ctx.Provider>
   );

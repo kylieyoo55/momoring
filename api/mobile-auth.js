@@ -1,6 +1,7 @@
 // Vercel Serverless OAuth bridge for Momoring native APK/mobile Google Sign-In.
-// 1. GET /api/mobile-auth?redirect=momoring://auth -> redirects to Google OAuth (response_type=id_token).
-// 2. Google redirects back to /api/mobile-auth#id_token=...&state=momoring://auth -> bounces straight into the app.
+// 1. GET /api/mobile-auth?redirect=momoring://auth -> redirects to Google OAuth (response_type=id_token, response_mode=form_post).
+// 2. Google POSTs id_token & state back to /api/mobile-auth -> server returns HTTP 302 Location: momoring://auth?id_token=...
+//    (Server 302 avoids Android Chrome Custom Tabs blocking JS redirects to custom schemes.)
 import crypto from 'crypto';
 
 const DEFAULT_CLIENT_ID =
@@ -12,13 +13,55 @@ function isAllowedRedirect(url) {
   return typeof url === 'string' && ALLOWED_SCHEMES.some((s) => url.startsWith(s));
 }
 
-export default function handler(req, res) {
+async function readBodyParams(req) {
+  if (req.body && typeof req.body === 'object' && !Buffer.isBuffer(req.body)) {
+    const p = new URLSearchParams();
+    for (const [k, v] of Object.entries(req.body)) {
+      if (v !== undefined && v !== null) p.set(k, String(v));
+    }
+    return p;
+  }
+  if (typeof req.body === 'string') return new URLSearchParams(req.body);
+  if (Buffer.isBuffer(req.body)) return new URLSearchParams(req.body.toString('utf8'));
+  const chunks = [];
+  for await (const chunk of req) {
+    chunks.push(typeof chunk === 'string' ? Buffer.from(chunk) : chunk);
+  }
+  return new URLSearchParams(Buffer.concat(chunks).toString('utf8'));
+}
+
+export default async function handler(req, res) {
   res.setHeader('Cache-Control', 'no-store');
 
   const host = req.headers['x-forwarded-host'] || req.headers.host || 'momoring.vercel.app';
   const proto = String(req.headers['x-forwarded-proto'] || 'https').split(',')[0].trim();
   const selfUrl = `${proto}://${host}/api/mobile-auth`;
   const clientId = process.env.GOOGLE_OAUTH_CLIENT_ID || DEFAULT_CLIENT_ID;
+
+  // Handle Google OAuth form_post callback with a direct HTTP 302 redirect into the app.
+  if (req.method === 'POST') {
+    const body = await readBodyParams(req);
+    const state = body.get('state') || '';
+    const target = isAllowedRedirect(state) ? state : 'momoring://auth';
+
+    const out = new URLSearchParams();
+    const idToken = body.get('id_token') || '';
+    const accessToken = body.get('access_token') || '';
+    const error = body.get('error') || '';
+    const errorDesc = body.get('error_description') || '';
+
+    if (idToken) out.set('id_token', idToken);
+    if (accessToken) out.set('access_token', accessToken);
+    if (error) out.set('error', error);
+    if (errorDesc) out.set('error_description', errorDesc);
+    if (!idToken && !error) out.set('error', 'missing_id_token');
+
+    const sep = target.includes('?') ? '&' : '?';
+    const dest = `${target}${sep}${out.toString()}`;
+    res.writeHead(302, { Location: dest });
+    res.end();
+    return;
+  }
 
   const redirect = req.query?.redirect;
   if (typeof redirect === 'string' && redirect.length > 0) {
@@ -31,6 +74,7 @@ export default function handler(req, res) {
       client_id: clientId,
       redirect_uri: selfUrl,
       response_type: 'id_token',
+      response_mode: 'form_post',
       scope: 'openid email profile',
       nonce,
       prompt: 'select_account',
@@ -132,8 +176,14 @@ export default function handler(req, res) {
         descEl.className = 'err';
       }
 
-      var dest = target + '#' + out.toString();
-      backEl.href = dest;
+      var sep = target.indexOf('?') >= 0 ? '&' : '?';
+      var dest = target + sep + out.toString();
+      var isAndroid = /Android/i.test(navigator.userAgent || '');
+      if (isAndroid && target.indexOf('momoring://') === 0) {
+        backEl.href = 'intent://auth?' + out.toString() + '#Intent;scheme=momoring;package=com.momoring.app;end';
+      } else {
+        backEl.href = dest;
+      }
       window.location.replace(dest);
     })();
   </script>

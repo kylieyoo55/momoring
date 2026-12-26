@@ -35,11 +35,12 @@ function SocialButton({ label, onPress, dark, disabled, icon }: { label: string;
 }
 
 export function LoginScreen() {
-  const { authError, clearAuthError } = useAuth();
+  const { authError, clearAuthError, completingAuth } = useAuth();
   const [mode, setMode] = useState<'in' | 'up'>('in');
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
   const [busy, setBusy] = useState(false);
+  const loading = busy || completingAuth;
   const [msg, setMsg] = useState<{ text: string; ok?: boolean } | null>(null);
   const [heroW, setHeroW] = useState(0);
   const { height } = useScreenSize();
@@ -76,8 +77,8 @@ export function LoginScreen() {
           </View>
           <Text style={{ fontSize: 15, color: C.sub, textAlign: 'center', marginTop: 4, marginBottom: 22 }}>Sign in to save your progress · 로그인하고 학습을 저장하세요</Text>
 
-          <SocialButton disabled={busy} label="Continue with Google" icon={<GoogleLogo />} onPress={() => run(signInWithGoogle)} />
-          <SocialButton disabled={busy} dark label="Continue with Apple" icon={<Ionicons name="logo-apple" size={22} color="#fff" />} onPress={() => run(signInWithApple)} />
+          <SocialButton disabled={loading} label="Continue with Google" icon={<GoogleLogo />} onPress={() => run(signInWithGoogle)} />
+          <SocialButton disabled={loading} dark label="Continue with Apple" icon={<Ionicons name="logo-apple" size={22} color="#fff" />} onPress={() => run(signInWithApple)} />
 
           <View style={{ flexDirection: 'row', alignItems: 'center', marginVertical: 14 }}>
             <View style={{ flex: 1, height: 1, backgroundColor: C.line }} />
@@ -88,13 +89,13 @@ export function LoginScreen() {
           <Card style={{ padding: 16 }}>
             <TextInput style={input} placeholder="Email" placeholderTextColor={C.muted} autoCapitalize="none" autoComplete="email" keyboardType="email-address" value={email} onChangeText={setEmail} />
             <TextInput style={input} placeholder="Password" placeholderTextColor={C.muted} secureTextEntry autoComplete={mode === 'in' ? 'current-password' : 'new-password'} value={password} onChangeText={setPassword} onSubmitEditing={submit} />
-            <CTA label={mode === 'in' ? 'Sign in' : 'Create account'} arrow={false} disabled={busy} onPress={submit} style={{ marginTop: 4 }} />
+            <CTA label={mode === 'in' ? 'Sign in' : 'Create account'} arrow={false} disabled={loading} onPress={submit} style={{ marginTop: 4 }} />
             <Pressable onPress={() => { setMode(mode === 'in' ? 'up' : 'in'); setMsg(null); }} style={{ marginTop: 12, alignItems: 'center' }}>
               <Text style={{ color: C.coralText, fontSize: 14, fontWeight: '600' }}>{mode === 'in' ? 'New here? Create an account' : 'Already have an account? Sign in'}</Text>
             </Pressable>
           </Card>
 
-          {busy ? <ActivityIndicator color={C.coral} style={{ marginTop: 14 }} /> : null}
+          {loading ? <ActivityIndicator color={C.coral} style={{ marginTop: 14 }} /> : null}
           {msg ? <Text style={{ marginTop: 14, textAlign: 'center', color: msg.ok ? C.green : C.coralText, fontSize: 14 }}>{msg.text}</Text> : null}
           {!msg && authError ? <Text style={{ marginTop: 14, textAlign: 'center', color: C.coralText, fontSize: 14 }}>{authError}</Text> : null}
           </View>
