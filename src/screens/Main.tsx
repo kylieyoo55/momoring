@@ -76,7 +76,7 @@ const Avatar = ({ name }: { name: string }) => (
 /* ---------- Learn tab: home dashboard ---------- */
 export function HomeScreen() {
   const displayName = useDisplayName();
-  const { sub, isAdmin, plan, trialActive, trialDaysLeft } = useSubscription();
+  const { sub, isAdmin, plan, trialActive, trialDaysLeft, bypassAdmin } = useSubscription();
   const [heroW, setHeroW] = useState(0);
   const [levelOpen, setLevelOpen] = useState(false);
   const { s, set } = useStore();
@@ -202,7 +202,7 @@ export function HomeScreen() {
             </View>
             <CTA label={done ? 'Continue Learning' : 'Start Learning'} icon="play" onPress={() => nav.push({ name: 'lesson', step: done >= 6 ? 0 : done })} />
           </Card>
-          {nextUnit && (isAdmin || !units || isOpen(units, u + 1, ck, s, false)) ? (
+          {nextUnit && (bypassAdmin || !units || isOpen(units, u + 1, ck, s, false)) ? (
             <Card style={{ width: 300, padding: 18 }}>
               <Text style={{ fontSize: 14, fontWeight: '600', color: C.coralText }}>Next • {lessonLabel(nextUnit)}</Text>
               <Text style={{ fontSize: 24, fontWeight: '800', color: C.text, marginTop: 8 }}>{nextUnit.chapterTitle}</Text>
@@ -246,7 +246,7 @@ export function HomeScreen() {
           const trFirst = trAlphaFirst(s);
           const enFirst = enAlphaFirst(s);
           const introFirst = kanaFirst || alphaFirst || trFirst || enFirst;
-          const cs = courseState(pk, cp.dayDone, cp.startWeek, cp.skipTo, cp.testsPassed, isAdmin);
+          const cs = courseState(pk, cp.dayDone, cp.startWeek, cp.skipTo, cp.testsPassed, bypassAdmin);
           const nx = cs.next;
           const wd = nx ? daysOfWeek(pk, nx.week).filter((d) => cs.doneSet.has(d.id)).length : 6;
           return (
@@ -288,7 +288,7 @@ export function HomeScreen() {
                   ) : (
                     <CTA label={ko ? '오늘 공부 시작' : "Start today's study"} icon="play" onPress={() => {
                       const curTrack: CurriculumTrack = track === 'exam' ? 'exam' : 'general';
-                      if (nx && !canAccessNode(sub, Math.max(0, nx.day - 1), curTrack, isAdmin, Math.max(0, nx.week - 1))) {
+                      if (nx && !canAccessNode(sub, Math.max(0, nx.day - 1), curTrack, isAdmin, Math.max(0, nx.week - 1), Math.max(0, (cp.startWeek ?? 1) - 1))) {
                         nav.push({ name: 'pricing', reason: 'next_lesson', recommended: plan === 'free' ? 'pro' : 'plus' });
                         return;
                       }
@@ -758,7 +758,7 @@ export function ProfileScreen() {
   const [langPickerOpen, setLangPickerOpen] = useState(false);
   const saveName = () => { if (editName?.trim()) set({ name: editName.trim() }); setEditName(null); };
   const { s, set, reset } = useStore();
-  const { sub, setSub, isAdmin, plan, trialActive, trialDaysLeft } = useSubscription();
+  const { sub, setSub, isAdmin, plan, trialActive, trialDaysLeft, bypassAdmin } = useSubscription();
   const { cp } = useCourseProgress();
   const nav = useNav();
   const nl = s.nl ?? 'en';
@@ -861,14 +861,14 @@ export function ProfileScreen() {
           ) : null}
           <Row
             label={nl === 'ko' ? '📊 주간 부모님 학습 리포트' : '📊 Weekly Parent Report'}
-            value={reportOk ? (nl === 'ko' ? '열기' : 'Open') : 'PRO'}
-            onPress={() => (reportOk ? nav.push({ name: 'parentReport' }) : nav.push({ name: 'pricing', reason: 'report', recommended: 'pro' }))}
+            value={reportOk ? (nl === 'ko' ? '열기' : 'Open') : (nl === 'ko' ? '미리보기' : 'Preview')}
+            onPress={() => nav.push({ name: 'parentReport' })}
           />
           <Row label={nl === 'ko' ? '효과음' : 'Sound effects'} value={s.sound ? (nl === 'ko' ? '켜짐' : 'On') : (nl === 'ko' ? '꺼짐' : 'Off')} onPress={() => { const on = !s.sound; set({ sound: on }); playSfx('correct', on); }} />
           <Row label={nl === 'ko' ? '🏆 내 수료증' : '🏆 My Certificates'} value={`${(s.certificates ?? []).length}${nl === 'ko' ? '개' : ''}`} onPress={() => nav.push({ name: 'certificates' })} />
           <Row label="Goal" value={s.goal === 'exam' ? `Exam Prep · ${s.exam ?? L.exams[0].label}` : 'Speak with Locals'} onPress={() => {
             if (plan === 'pro' && sub.activeTrack === 'exam' && L.exams.length > 1) nav.push({ name: 'exam' });
-            else if (plan === 'plus' || isAdmin) nav.push({ name: 'goal' });
+            else if (plan === 'plus' || bypassAdmin) nav.push({ name: 'goal' });
             else nav.push({ name: 'pricing', reason: 'track', recommended: 'plus' });
           }} />
           <Row label={nl === 'ko' ? '내 레벨 변경 (올리기 / 내리기)' : 'Change level (Up / Down)'} value={cp.placementLabel ?? (nl === 'ko' ? '설정' : 'Set')} onPress={() => setLevelOpen(true)} />

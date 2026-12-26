@@ -874,7 +874,7 @@ function Shadowing({ p, ids, redo, nl, onDone }: { p: Pack; ids: string[]; redo:
 
 export function DailyDayScreen({ id }: { id: string }) {
   const { isAdmin } = useAuth(); // admins can open everything
-  const { sub, plan, trialActive } = useSubscription();
+  const { sub, plan, trialActive, bypassAdmin } = useSubscription();
   const { s, set } = useStore();
   const { cp, setCp, tl } = useCourseProgress();
   const nav = useNav();
@@ -931,7 +931,7 @@ export function DailyDayScreen({ id }: { id: string }) {
     // The next day in order, if it is already open for this learner.
     const ordered = [...p.days].sort((a, b) => a.week - b.week || a.day - b.day);
     const cand = ordered[ordered.findIndex((x) => x.id === d.id) + 1];
-    const after = courseState(p, cp.dayDone, cp.startWeek, cp.skipTo, cp.testsPassed, isAdmin);
+    const after = courseState(p, cp.dayDone, cp.startWeek, cp.skipTo, cp.testsPassed, bypassAdmin);
     const nextDay = cand && after.isOpen(cand) ? cand : null;
     const curWeek = d.week;
   return (
@@ -982,9 +982,10 @@ export function DailyDayScreen({ id }: { id: string }) {
         <View style={{ paddingHorizontal: 18, paddingBottom: Math.max(ins.bottom, 14), paddingTop: 8, gap: 10 }}>
           {(() => {
             const curTrack = track === 'exam' ? 'exam' : 'general';
-            const nextPlanOk = nextDay ? canAccessNode(sub, Math.max(0, nextDay.day - 1), curTrack, isAdmin, Math.max(0, nextDay.week - 1)) : true;
-            const gatePlanOk = after.gate ? canAccessNode(sub, 5, curTrack, isAdmin, Math.max(0, d.week - 1)) : true;
-            const showCelebrationOffer = !isAdmin && sub.planType === 'free' && (reward.weekDone || (s.streak >= 3 && (plan === 'free' || trialActive)));
+            const startCh = Math.max(0, (cp.startWeek ?? 1) - 1);
+            const nextPlanOk = nextDay ? canAccessNode(sub, Math.max(0, nextDay.day - 1), curTrack, isAdmin, Math.max(0, nextDay.week - 1), startCh) : true;
+            const gatePlanOk = after.gate ? canAccessNode(sub, 5, curTrack, isAdmin, Math.max(0, d.week - 1), startCh) : true;
+            const showCelebrationOffer = !bypassAdmin && (sub.planType === 'free' || (isAdmin && sub.simPlan === 'free')) && (reward.weekDone || (s.streak >= 3 && (plan === 'free' || trialActive)));
             return (
               <>
                 {showCelebrationOffer ? (
@@ -1320,7 +1321,7 @@ function HskChapterPath({ ch, cur, open, onToggle, nl }: { ch: HskChapter; cur: 
   const { units, ck } = trackOf(s);
   const doneN = idxs.filter((i) => lessonDone(s, i)).length;
   const current = cur >= ch.from && cur < ch.to;
-  const chapterOpen = isAdmin || current || isOpen(units, ch.from, ck, s, false);
+  const chapterOpen = bypassAdmin || current || isOpen(units, ch.from, ck, s, false);
   const H = CP_TOP + idxs.length * CP_ROW + 10;
   const pos = (k: number) => ({ x: w * (k % 2 ? (w > 600 ? 0.66 : 0.7) : (w > 600 ? 0.34 : 0.3)), y: CP_TOP + k * CP_ROW + 38 });
   if (!chapterOpen) {
@@ -1509,15 +1510,17 @@ function HskCourse({ nl, cur, passed, kanaFirst }: { nl: NL; cur: number; passed
 function ChapterPath({ p, st, wk, nl, current, open, onToggle }: { p: Pack; st: ReturnType<typeof courseState>; wk: number; nl: NL; current: boolean; open: boolean; onToggle: () => void }) {
   const { isAdmin } = useAuth();
   const { sub, plan, bypassAdmin } = useSubscription();
+  const { cp } = useCourseProgress();
   const { s } = useStore();
   const nav = useNav();
   const curTrack = s.goal === 'exam' ? 'exam' : 'general';
+  const startCh = Math.max(0, (cp.startWeek ?? 1) - 1);
   const [w, setW] = useState(0);
   const days = daysOfWeek(p, wk);
   const content = days.length > 0;
   const doneN = days.filter((x) => st.doneSet.has(x.id)).length;
   const weekOpen = wk < st.openThrough || days.some((x) => st.isOpen(x));
-  const chapterOpen = isAdmin || current || weekOpen;
+  const chapterOpen = bypassAdmin || current || weekOpen;
   const locked = !content || !weekOpen;
   const H = CP_TOP + days.length * CP_ROW + 10;
   const pos = (i: number) => ({ x: w * (i % 2 ? (w > 600 ? 0.66 : 0.7) : (w > 600 ? 0.34 : 0.3)), y: CP_TOP + i * CP_ROW + 38 });
@@ -1571,7 +1574,7 @@ function ChapterPath({ p, st, wk, nl, current, open, onToggle }: { p: Pack; st: 
           ) : null}
           {w ? days.map((x, i) => {
             const pt = pos(i);
-            const planOk = canAccessNode(sub, i, curTrack, isAdmin, Math.max(0, wk - 1));
+            const planOk = canAccessNode(sub, i, curTrack, isAdmin, Math.max(0, wk - 1), startCh);
             const done = st.doneSet.has(x.id), dayOpen = planOk && st.isOpen(x), isNext = st.next?.id === x.id, isTest = i === days.length - 1;
             const label = !planOk ? (ko(nl) ? `👑 ${plan === 'free' ? 'Pro' : 'Plus'} 전용` : `👑 ${plan === 'free' ? 'Pro' : 'Plus'}`) : !dayOpen && !bypassAdmin ? (ko(nl) ? '🔒 잠김' : '🔒 Locked') : isTest ? (ko(nl) ? '정리 시험' : 'Review test') : dayTitle(x, nl);
   return (
@@ -1631,12 +1634,14 @@ function WeekDays({ p, st, w, nl }: { p: Pack; st: ReturnType<typeof courseState
   const nav = useNav();
   const { s } = useStore();
   const { sub, isAdmin, plan } = useSubscription();
+  const { cp } = useCourseProgress();
   const curTrack = s.goal === 'exam' ? 'exam' : 'general';
+  const startCh = Math.max(0, (cp.startWeek ?? 1) - 1);
   const lessonLabels = hasExamMap(s.tl);
   return (
     <View style={{ flexDirection: 'row', justifyContent: 'space-between', marginTop: 12 }}>
       {daysOfWeek(p, w).map((x, _i, all) => {
-        const planOk = canAccessNode(sub, _i, curTrack, isAdmin, Math.max(0, w - 1));
+        const planOk = canAccessNode(sub, _i, curTrack, isAdmin, Math.max(0, w - 1), startCh);
         const done = st.doneSet.has(x.id), open = planOk && st.isOpen(x), isNext = st.next?.id === x.id;
   return (
           <Pressable key={x.id} disabled={planOk && !open} onPress={!planOk ? () => nav.push({ name: 'pricing', reason: 'node', recommended: plan === 'free' ? 'pro' : 'plus' }) : () => nav.push({ name: 'day', id: x.id })} style={{ alignItems: 'center' }}>
@@ -1848,7 +1853,7 @@ function CourseMap({ p, st, nl, home, kanaFirst }: { p: Pack; st: ReturnType<typ
 const hskCur = (s: { unit?: Record<string, number>; tl: TL | null; exam?: string | null }) => Math.min(s.unit?.[trackOf(s).ck] ?? 0, Math.max(0, trackOf(s).units.length - 1));
 
 export function DailyCourseScreen() {
-  const { isAdmin } = useAuth(); // admins can open everything
+  const { bypassAdmin } = useSubscription();
   const { s } = useStore();
   const { cp, tl } = useCourseProgress();
   const nav = useNav();
@@ -1856,7 +1861,7 @@ export function DailyCourseScreen() {
   const nl: NL = s.nl ?? 'en';
   const L = LANGS[tl];
   const p = packOf(tl);
-  const st = p ? courseState(p, cp.dayDone, cp.startWeek, cp.skipTo, cp.testsPassed, isAdmin) : null;
+  const st = p ? courseState(p, cp.dayDone, cp.startWeek, cp.skipTo, cp.testsPassed, bypassAdmin) : null;
   const doneCount = cp.dayDone.length;
   // Exam goal on Chinese or Japanese: the exam lesson track is the source, not the 104-week daily plan.
   const examZh = s.goal === 'exam' && hasExamMap(tl);

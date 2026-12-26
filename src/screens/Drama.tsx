@@ -38,7 +38,7 @@ function SceneRow({ i }: { i: number }) {
   const tl = dramaTl(s.tl), sc = DRAMA[tl].scenes[i];
   const inSit = i % GROUP;
   const planOk = canAccessDramaScenario(sub, i, inSit, isAdmin);
-  const seqOpen = (plan === 'pro' && inSit === 0) || dramaOpen(tl, i, s.drama, bypassAdmin);
+  const seqOpen = inSit === 0 || dramaOpen(tl, i, s.drama, bypassAdmin);
   const passed = s.drama.includes(sc.id), open = planOk && seqOpen;
   const onPress = !planOk
     ? () => nav.push({ name: 'pricing', reason: 'drama', recommended: plan === 'free' ? 'pro' : 'plus' })
@@ -76,7 +76,7 @@ function SceneRow({ i }: { i: number }) {
 }
 
 export function DramaScreen() {
-  const { sub, isAdmin, plan, bypassAdmin } = useSubscription();
+  const { sub, isAdmin, plan } = useSubscription();
   const { s } = useStore();
   const nav = useNav();
   const nl = s.nl ?? 'en', ko = nl === 'ko';
@@ -123,7 +123,7 @@ export function DramaScreen() {
               const ids = scenes.slice(g * GROUP, (g + 1) * GROUP).map((x) => x.id);
               const done = ids.filter((x) => s.drama.includes(x)).length;
               const groupPlanOk = canAccessDramaScenario(sub, g * GROUP, 0, isAdmin);
-              const open = groupPlanOk && (plan === 'pro' || dramaOpen(tl, g * GROUP, s.drama, bypassAdmin));
+              const open = groupPlanOk;
               const full = done === ids.length;
               const now = next >= g * GROUP && next < (g + 1) * GROUP;
               return (

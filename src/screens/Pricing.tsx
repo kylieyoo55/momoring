@@ -133,9 +133,11 @@ export function PricingScreen({ reason, recommended }: { reason?: PaywallReason;
   const ctaText =
     selected === 'free'
       ? ko ? '무료로 계속하기' : 'Continue Free'
-      : selected === currentPlan && !isAdmin
+      : !trialActive && selected === currentPlan && !isAdmin
         ? ko ? '현재 이용 중인 플랜' : 'Current Plan'
-        : ko ? (selected === 'plus' ? 'Plus로 시작하기' : 'Pro로 시작하기') : 'Start Learning';
+        : trialActive && selected === 'pro'
+          ? ko ? 'Pro 구독 시작하기' : 'Subscribe to Pro'
+          : ko ? (selected === 'plus' ? 'Plus로 시작하기' : 'Pro로 시작하기') : 'Start Learning';
 
   return (
     <View style={{ flex: 1, backgroundColor: BG }}>
@@ -265,7 +267,7 @@ export function PricingScreen({ reason, recommended }: { reason?: PaywallReason;
               <View style={{ backgroundColor: '#F3E9E8', borderRadius: 999, paddingHorizontal: 10, paddingVertical: 3 }}>
                 <Text style={{ fontSize: 10.5, fontWeight: '800', color: '#8A7876', letterSpacing: 0.6 }}>BASIC</Text>
               </View>
-              {currentPlan === 'free' ? (
+              {!trialActive && currentPlan === 'free' ? (
                 <Text style={{ fontSize: 11.5, fontWeight: '700', color: SUB }}>{ko ? '현재 플랜' : 'Current'}</Text>
               ) : null}
             </View>
@@ -283,7 +285,18 @@ export function PricingScreen({ reason, recommended }: { reason?: PaywallReason;
           {/* 2. Pro Card */}
           <Pressable onPress={() => setSelected('pro')} style={cardStyle('pro')}>
             <View style={{ flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' }}>
-              <Text style={{ fontSize: 21, fontWeight: '800', color: TEXT }}>Pro</Text>
+              <View style={{ flexDirection: 'row', alignItems: 'center', gap: 8 }}>
+                <Text style={{ fontSize: 21, fontWeight: '800', color: TEXT }}>Pro</Text>
+                {trialActive ? (
+                  <View style={{ backgroundColor: '#FFE8EB', borderRadius: 999, paddingHorizontal: 8, paddingVertical: 3 }}>
+                    <Text style={{ fontSize: 10.5, fontWeight: '800', color: CORAL_DARK }}>{ko ? '체험 중' : 'In Trial'}</Text>
+                  </View>
+                ) : !isAdmin && currentPlan === 'pro' ? (
+                  <View style={{ backgroundColor: '#F3E9E8', borderRadius: 999, paddingHorizontal: 8, paddingVertical: 3 }}>
+                    <Text style={{ fontSize: 10.5, fontWeight: '700', color: SUB }}>{ko ? '현재 플랜' : 'Current'}</Text>
+                  </View>
+                ) : null}
+              </View>
               <LinearGradient
                 colors={['#FF7484', '#FF9299']}
                 start={{ x: 0, y: 0 }}

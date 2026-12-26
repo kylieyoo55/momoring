@@ -145,19 +145,20 @@ export function canAccessTrack(sub: SubscriptionState, track: CurriculumTrack, i
   return !sub.activeTrack || sub.activeTrack === track;
 }
 
-/** ② Chapter node rule: Free (post-trial) = full Chapter 1 (chapterIndex 0); Trial/Pro = selected track; Plus = all. */
+/** ② Chapter node rule: Free (post-trial) = full Chapter 1 (or placed starting chapter); Trial/Pro = selected track; Plus = all. */
 export function canAccessNode(
   sub: SubscriptionState,
   _nodeIndex: number,
   track: CurriculumTrack,
   isAdmin = false,
   chapterIndex = 0,
+  startChapterIndex = 0,
 ): boolean {
   if (isUnrestrictedAdmin(sub, isAdmin)) return true;
   const plan = effectivePlan(sub, isAdmin);
   if (plan === 'plus') return true;
   if (plan === 'pro') return canAccessTrack(sub, track, isAdmin);
-  return chapterIndex === 0 && canAccessTrack(sub, track, isAdmin);
+  return (chapterIndex === 0 || chapterIndex === startChapterIndex) && canAccessTrack(sub, track, isAdmin);
 }
 
 /** ③ Drama rule: Free (post-trial) = Episode #1 of EVERY situation/genre; Trial/Pro = first 5 per situation; Plus = 100% open. */
