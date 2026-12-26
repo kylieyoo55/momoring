@@ -874,7 +874,7 @@ function Shadowing({ p, ids, redo, nl, onDone }: { p: Pack; ids: string[]; redo:
 
 export function DailyDayScreen({ id }: { id: string }) {
   const { isAdmin } = useAuth(); // admins can open everything
-  const { sub, plan } = useSubscription();
+  const { sub, plan, trialActive } = useSubscription();
   const { s, set } = useStore();
   const { cp, setCp, tl } = useCourseProgress();
   const nav = useNav();
@@ -982,10 +982,23 @@ export function DailyDayScreen({ id }: { id: string }) {
         <View style={{ paddingHorizontal: 18, paddingBottom: Math.max(ins.bottom, 14), paddingTop: 8, gap: 10 }}>
           {(() => {
             const curTrack = track === 'exam' ? 'exam' : 'general';
-            const nextPlanOk = nextDay ? canAccessNode(sub, Math.max(0, nextDay.day - 1), curTrack, isAdmin) : true;
-            const gatePlanOk = after.gate ? canAccessNode(sub, 5, curTrack, isAdmin) : true;
+            const nextPlanOk = nextDay ? canAccessNode(sub, Math.max(0, nextDay.day - 1), curTrack, isAdmin, Math.max(0, nextDay.week - 1)) : true;
+            const gatePlanOk = after.gate ? canAccessNode(sub, 5, curTrack, isAdmin, Math.max(0, d.week - 1)) : true;
+            const showCelebrationOffer = !isAdmin && sub.planType === 'free' && (reward.weekDone || (s.streak >= 3 && (plan === 'free' || trialActive)));
             return (
               <>
+                {showCelebrationOffer ? (
+                  <Pressable onPress={() => nav.push({ name: 'pricing', reason: 'next_lesson', recommended: 'pro' })}>
+                    <View style={{ backgroundColor: '#FFE8EB', borderWidth: 1, borderColor: '#FFC4CB', borderRadius: 14, paddingHorizontal: 14, paddingVertical: 11, flexDirection: 'row', alignItems: 'center' }}>
+                      <Text style={{ flex: 1, fontSize: 13, fontWeight: '700', color: '#E24A63', lineHeight: 18 }}>
+                        {ko(nl)
+                          ? '🎉 완주를 축하해요! 지금 흐름을 이어 다음 챕터와 드라마까지 열어볼까요?'
+                          : '🎉 Awesome finish! Keep the momentum and unlock the next chapter & dramas.'}
+                      </Text>
+                      <Ionicons name="chevron-forward" size={18} color="#E24A63" />
+                    </View>
+                  </Pressable>
+                ) : null}
                 {!nextDay && after.gate ? (
                   gatePlanOk ? (
                     <CTA label={ko(nl) ? `시험 보러 가기 · ${testTitle(after.gate, tl, nl, s.goal === 'exam' ? 'exam' : 'conversation')}` : `Take the test · ${testTitle(after.gate, tl, nl, s.goal === 'exam' ? 'exam' : 'conversation')}`} onPress={() => nav.reset({ name: 'dailyTest', id: after.gate!.id })} />
@@ -1360,7 +1373,7 @@ function HskChapterPath({ ch, cur, open, onToggle, nl }: { ch: HskChapter; cur: 
           ) : null}
           {w ? idxs.map((i, k) => {
             const pt = pos(k);
-            const planOk = canAccessNode(sub, k, 'exam', isAdmin);
+            const planOk = canAccessNode(sub, k, 'exam', isAdmin, Math.floor(ch.from / 6));
             const done = lessonDone(s, i), lessonOpen = planOk && isOpen(units, i, ck, s, bypassAdmin), isNext = i === cur;
             const dStep = s.progress[`${ck}.${units[i].id}`] ?? 0;
   return (
@@ -1558,7 +1571,7 @@ function ChapterPath({ p, st, wk, nl, current, open, onToggle }: { p: Pack; st: 
           ) : null}
           {w ? days.map((x, i) => {
             const pt = pos(i);
-            const planOk = canAccessNode(sub, i, curTrack, isAdmin);
+            const planOk = canAccessNode(sub, i, curTrack, isAdmin, Math.max(0, wk - 1));
             const done = st.doneSet.has(x.id), dayOpen = planOk && st.isOpen(x), isNext = st.next?.id === x.id, isTest = i === days.length - 1;
             const label = !planOk ? (ko(nl) ? `👑 ${plan === 'free' ? 'Pro' : 'Plus'} 전용` : `👑 ${plan === 'free' ? 'Pro' : 'Plus'}`) : !dayOpen && !bypassAdmin ? (ko(nl) ? '🔒 잠김' : '🔒 Locked') : isTest ? (ko(nl) ? '정리 시험' : 'Review test') : dayTitle(x, nl);
   return (
@@ -1623,7 +1636,7 @@ function WeekDays({ p, st, w, nl }: { p: Pack; st: ReturnType<typeof courseState
   return (
     <View style={{ flexDirection: 'row', justifyContent: 'space-between', marginTop: 12 }}>
       {daysOfWeek(p, w).map((x, _i, all) => {
-        const planOk = canAccessNode(sub, _i, curTrack, isAdmin);
+        const planOk = canAccessNode(sub, _i, curTrack, isAdmin, Math.max(0, w - 1));
         const done = st.doneSet.has(x.id), open = planOk && st.isOpen(x), isNext = st.next?.id === x.id;
   return (
           <Pressable key={x.id} disabled={planOk && !open} onPress={!planOk ? () => nav.push({ name: 'pricing', reason: 'node', recommended: plan === 'free' ? 'pro' : 'plus' }) : () => nav.push({ name: 'day', id: x.id })} style={{ alignItems: 'center' }}>

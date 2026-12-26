@@ -60,7 +60,16 @@ function SceneRow({ i }: { i: number }) {
           <View style={{ backgroundColor: '#FF6B7B', borderRadius: 999, paddingHorizontal: 9, paddingVertical: 4 }}>
             <Text style={{ fontSize: 10.5, fontWeight: '800', color: '#fff' }}>{plan === 'free' ? 'PRO' : 'PLUS'}</Text>
           </View>
-        ) : open ? <Ionicons name="chevron-forward" size={20} color={C.muted} /> : null}
+        ) : open ? (
+          <View style={{ flexDirection: 'row', alignItems: 'center', gap: 6 }}>
+            {plan === 'free' && inSit === 0 && !passed ? (
+              <View style={{ backgroundColor: C.greenBg, borderWidth: 1, borderColor: C.greenLine, borderRadius: 999, paddingHorizontal: 8, paddingVertical: 3 }}>
+                <Text style={{ fontSize: 10, fontWeight: '800', color: C.green }}>FREE</Text>
+              </View>
+            ) : null}
+            <Ionicons name="chevron-forward" size={20} color={C.muted} />
+          </View>
+        ) : null}
       </View>
     </Tap>
   );
@@ -363,7 +372,8 @@ function DramaQuiz({ sc, onReview }: { sc: DramaScene; onReview: () => void }) {
   const nl = s.nl ?? 'en', ko = nl === 'ko';
   const tl = dramaTlOf(sc.id);
   const curIdx = DRAMA[tl].scenes.findIndex((x) => x.id === sc.id);
-  const nextBlocked = curIdx >= 0 && curIdx + 1 < DRAMA[tl].scenes.length && !canAccessDramaScenario(sub, curIdx + 1, (curIdx + 1) % GROUP, isAdmin);
+  const nextSc = curIdx >= 0 && curIdx + 1 < DRAMA[tl].scenes.length ? DRAMA[tl].scenes[curIdx + 1] : null;
+  const nextBlocked = !!nextSc && !canAccessDramaScenario(sub, curIdx + 1, (curIdx + 1) % GROUP, isAdmin);
   const [quiz, setQuiz] = useState(() => dramaQuiz(sc));
   const [tries, setTries] = useState(0);
   const [i, setI] = useState(0);
@@ -399,11 +409,29 @@ function DramaQuiz({ sc, onReview }: { sc: DramaScene; onReview: () => void }) {
           </Text>
         </View>
         <View style={{ flex: 1 }} />
-        <View style={{ padding: 22, gap: 10 }}>
+        {ok && nextBlocked && nextSc ? (
+          <Card style={{ marginHorizontal: 22, marginBottom: 12, padding: 16, borderWidth: 1.5, borderColor: '#FFC4CB', backgroundColor: '#FFF9FA' }}>
+            <Text style={{ fontSize: 11.5, fontWeight: '800', color: '#E24A63', letterSpacing: 0.3 }}>
+              {ko ? `🎬 다음 화 예고 · ${nextSc.sub.ko}` : `🎬 Next Episode Teaser · ${nextSc.sub.en}`}
+            </Text>
+            <Text style={{ fontSize: 18, fontWeight: '800', color: C.text, marginTop: 4 }}>{nextSc.title}</Text>
+            {nextSc.lines[0] ? (
+              <View style={{ marginTop: 10, backgroundColor: '#fff', borderRadius: 12, paddingHorizontal: 12, paddingVertical: 10, borderWidth: 1, borderColor: C.lineSoft }}>
+                <Text style={{ fontSize: 14.5, fontWeight: '700', color: C.text }}>
+                  “{nextSc.lines[0].tokens.map((t) => t.t).join(tl === 'zh' || tl === 'ja' ? '' : ' ').replace(/ ([.,?!])/g, '$1')}”
+                </Text>
+                <Text style={{ fontSize: 12.5, color: C.sub, marginTop: 3 }}>
+                  {nextSc.lines[0].meaning[nl]}
+                </Text>
+              </View>
+            ) : null}
+          </Card>
+        ) : null}
+        <View style={{ padding: 22, paddingTop: ok && nextBlocked && nextSc ? 4 : 22, gap: 10 }}>
           {ok ? (
             <>
               {nextBlocked ? (
-                <CTA label={ko ? '👑 업그레이드하고 다음 드라마 열기' : '👑 Upgrade to unlock next scene'} icon="sparkles" onPress={() => nav.push({ name: 'pricing', reason: 'drama', recommended: plan === 'free' ? 'pro' : 'plus' })} />
+                <CTA label={ko ? '✨ 이 흐름 이어서 다음 화 열기' : '✨ Unlock Next Episode'} icon="sparkles" onPress={() => nav.push({ name: 'pricing', reason: 'drama', recommended: plan === 'free' ? 'pro' : 'plus' })} />
               ) : null}
               <CTA label="Continue" onPress={toList} />
             </>

@@ -10,6 +10,8 @@ export type BillingCycle = 'monthly' | 'yearly';
 export type CurriculumTrack = 'general' | 'exam';
 export type PaywallReason = 'node' | 'track' | 'drama' | 'report' | 'language' | 'next_lesson' | 'mock' | 'upgrade';
 
+export const TRIAL_DAYS = 7;
+
 export type SubscriptionState = {
   planType: PlanType;
   pricingTier: PricingTier;
@@ -18,6 +20,8 @@ export type SubscriptionState = {
   activeLanguage: TL | null;
   activeTrack: CurriculumTrack | null;
   lastLanguageChangedAt: string | null;
+  trialStartedAt?: string | null;
+  trialEndsAt?: string | null;
   stripeCustomerId: string | null;
   subscriptionStatus: string;
   /** Admin-only preview override to live-test Free / Pro / Plus paywalls without changing real billing. */
@@ -73,24 +77,43 @@ export function detectPricingTier(): PricingTier {
 }
 
 export function defaultSubscription(): SubscriptionState {
+  const now = Date.now();
   return {
     planType: 'free',
     pricingTier: detectPricingTier(),
     pricingTierManual: false,
-    billingCycle: 'monthly',
+    billingCycle: 'yearly',
     activeLanguage: null,
     activeTrack: null,
     lastLanguageChangedAt: null,
+    trialStartedAt: new Date(now).toISOString(),
+    trialEndsAt: new Date(now + TRIAL_DAYS * DAY_MS).toISOString(),
     stripeCustomerId: null,
     subscriptionStatus: 'inactive',
     simPlan: null,
   };
 }
 
-/** Active plan used for UI gating (admins can preview Free/Pro/Plus via `simPlan`). */
+/** True when a free-plan learner is currently inside their 7-day no-card Reverse Trial (disabled when admin previews a tier). */
+export function isTrialActive(sub: SubscriptionState, isAdmin = false): boolean {
+  if (isAdmin && sub.simPlan) return false;
+  if (sub.planType !== 'free') return false;
+  if (!sub.trialEndsAt) return false;
+  const ends = Date.parse(sub.trialEndsAt);
+  return Number.isFinite(ends) && ends > Date.now();
+}
+
+export function trialDaysLeft(sub: SubscriptionState, isAdmin = false): number {
+  if (!isTrialActive(sub, isAdmin) || !sub.trialEndsAt) return 0;
+  return Math.max(1, Math.ceil((Date.parse(sub.trialEndsAt) - Date.now()) / DAY_MS));
+}
+
+/** Active plan used for UI gating (admins can preview Free/Pro/Plus via `simPlan`; active Reverse Trial grants Pro). */
 export function effectivePlan(sub: SubscriptionState, isAdmin = false): PlanType {
   if (isAdmin && sub.simPlan) return sub.simPlan;
-  return sub.planType;
+  if (sub.planType !== 'free') return sub.planType;
+  if (isTrialActive(sub, isAdmin)) return 'pro';
+  return 'free';
 }
 
 /** True only when the user is a real admin NOT previewing a lower tier. */
@@ -122,19 +145,25 @@ export function canAccessTrack(sub: SubscriptionState, track: CurriculumTrack, i
   return !sub.activeTrack || sub.activeTrack === track;
 }
 
-/** ② Chapter node rule: Free = first 2 nodes per chapter (`nodeIndex < 2`); Pro = selected track; Plus = all. */
-export function canAccessNode(sub: SubscriptionState, nodeIndex: number, track: CurriculumTrack, isAdmin = false): boolean {
+/** ② Chapter node rule: Free (post-trial) = full Chapter 1 (chapterIndex 0); Trial/Pro = selected track; Plus = all. */
+export function canAccessNode(
+  sub: SubscriptionState,
+  _nodeIndex: number,
+  track: CurriculumTrack,
+  isAdmin = false,
+  chapterIndex = 0,
+): boolean {
   if (isUnrestrictedAdmin(sub, isAdmin)) return true;
   const plan = effectivePlan(sub, isAdmin);
   if (plan === 'plus') return true;
   if (plan === 'pro') return canAccessTrack(sub, track, isAdmin);
-  return nodeIndex < 2 && canAccessTrack(sub, track, isAdmin);
+  return chapterIndex === 0 && canAccessTrack(sub, track, isAdmin);
 }
 
-/** ③ Drama rule: Free = first 2 overall; Pro = first 5 per situation; Plus = 100% open. */
+/** ③ Drama rule: Free (post-trial) = Episode #1 of EVERY situation/genre; Trial/Pro = first 5 per situation; Plus = 100% open. */
 export function canAccessDramaScenario(
   sub: SubscriptionState,
-  scenarioIndex: number,
+  _scenarioIndex: number,
   scenarioIndexInSituation: number,
   isAdmin = false,
 ): boolean {
@@ -142,7 +171,7 @@ export function canAccessDramaScenario(
   const plan = effectivePlan(sub, isAdmin);
   if (plan === 'plus') return true;
   if (plan === 'pro') return scenarioIndexInSituation < 5;
-  return scenarioIndex < 2;
+  return scenarioIndexInSituation === 0;
 }
 
 /** ④ Weekly Parent Report rule: Free = locked; Pro/Plus = unlocked. */
@@ -173,7 +202,7 @@ export function paywallMessage(reason: PaywallReason | undefined, sub: Subscript
     case 'node':
     case 'next_lesson':
       return plan === 'free'
-        ? (ko ? '무료 플랜은 각 챕터의 첫 2개 노드만 열려 있어요. 계속 공부하려면 Pro 이상으로 업그레이드해 주세요!' : 'Free includes the first 2 nodes per chapter. Upgrade to Pro to keep learning!')
+        ? (ko ? '첫 챕터는 100% 무료로 완주할 수 있어요! 다음 챕터부터는 Pro에서 트랙 전체가 열립니다.' : 'Chapter 1 is 100% free! Upgrade to Pro to unlock your full track.')
         : (ko ? '선택하지 않은 트랙의 레슨이에요. Plus로 업그레이드하면 일상회화+시험반을 모두 열 수 있어요!' : 'This lesson belongs to the other track. Upgrade to Plus for both General & Exam tracks!');
     case 'track':
       return ko
@@ -181,19 +210,19 @@ export function paywallMessage(reason: PaywallReason | undefined, sub: Subscript
         : 'Pro includes 1 track (General OR Exam). Upgrade to Plus to unlock both tracks!';
     case 'drama':
       return plan === 'free'
-        ? (ko ? '무료 플랜은 드라마 첫 2개 시나리오만 열려 있어요. Pro는 상황별 5개, Plus는 전체 100% 오픈!' : 'Free includes the first 2 drama scenarios. Pro unlocks 5 per situation; Plus unlocks all 100%!')
-        : (ko ? 'Pro는 상황별 5개 시나리오까지 열려 있어요. Plus로 업그레이드하면 모든 드라마를 100% 볼 수 있어요!' : 'Pro includes 5 scenarios per situation. Upgrade to Plus for 100% full access!');
+        ? (ko ? '모든 장르의 1화는 무료예요! Pro는 상황별 5화(50%), Plus는 전체 100%가 열려요.' : 'Episode #1 of every genre is free! Pro unlocks 5 per situation; Plus unlocks all 100%!')
+        : (ko ? 'Pro는 상황별 5화까지 열려 있어요. Plus로 업그레이드하면 모든 드라마를 100% 볼 수 있어요!' : 'Pro includes 5 scenarios per situation. Upgrade to Plus for 100% full access!');
     case 'report':
       return ko
-        ? '주간 부모님 학습 리포트는 Pro · Plus 플랜에서 제공됩니다!'
-        : 'Weekly Parent Reports are included with Pro and Plus plans!';
+        ? '상세 주간 학습 분석 · 배운 표현 TOP 3 · 복습 추천은 Pro · Plus(7일 무료 체험 포함)에서 모두 열려요!'
+        : 'Full weekly analysis, top expressions & review insights are included in Pro & Plus (and your 7-day free trial)!';
     case 'language':
       return plan === 'free'
         ? (ko ? '무료 플랜은 초기 선택 언어만 학습할 수 있어요. Pro 이상이면 월 1회 언어를 바꿀 수 있어요!' : 'Free is locked to your initial language. Upgrade to Pro or Plus to switch once a month!')
         : (ko ? '학습 언어는 월 1회(30일마다) 변경할 수 있어요.' : 'You can switch your learning language once every 30 days.');
     case 'mock':
       return plan === 'free'
-        ? (ko ? '무료 플랜은 모의고사 1회만 체험할 수 있어요. Pro 이상으로 업그레이드해 전체 모의고사를 열어 보세요!' : 'Free includes Mock Test #1 only. Upgrade to Pro or Plus to unlock all mock exams!')
+        ? (ko ? '무료 플랜은 레벨별 모의고사 1회 체험이 가능해요. Pro는 시험반 전체, Plus는 전 레벨 50회 무제한!' : 'Free includes Mock Test #1 per level. Pro unlocks Exam track; Plus unlocks all 50 sets unlimited!')
         : (ko ? '선택하지 않은 시험반 모의고사예요. Plus로 업그레이드하면 모든 레벨·모의고사 50회가 무제한 열려요!' : 'Upgrade to Plus to unlock all 50 mock tests across every track and level!');
     default:
       return ko

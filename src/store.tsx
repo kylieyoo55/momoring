@@ -8,7 +8,7 @@ import { emptyEnAlpha } from './enAlpha';
 import { AlphaProgress, emptyIdAlpha } from './idAlpha';
 import { emptyTrAlpha } from './trAlpha';
 import { KanaProgress, emptyKana } from './kana';
-import { defaultSubscription, detectPricingTier, effectivePlan, isUnrestrictedAdmin, type BillingCycle, type CurriculumTrack, type PlanType, type PricingTier, type SubscriptionState } from './lib/accessControl';
+import { TRIAL_DAYS, defaultSubscription, detectPricingTier, effectivePlan, isTrialActive, isUnrestrictedAdmin, trialDaysLeft, type BillingCycle, type CurriculumTrack, type PlanType, type PricingTier, type SubscriptionState } from './lib/accessControl';
 import { doc, getDoc, setDoc } from 'firebase/firestore';
 import { useAuth } from './lib/auth';
 import { firestoreDb } from './lib/firebase';
@@ -96,7 +96,13 @@ function normalize(raw: Record<string, unknown>): State {
   };
   const state = { ...initial, ...(raw as Partial<State>) } as State & Record<string, unknown>;
   state.course = { ...((raw.course as Record<string, CourseProgress> | undefined) ?? {}) };
-  const mergedSub: SubscriptionState = { ...defaultSubscription(), ...((raw.sub as Partial<SubscriptionState> | undefined) ?? {}) };
+  const rawSub = (raw.sub as Partial<SubscriptionState> | undefined) ?? {};
+  const mergedSub: SubscriptionState = { ...defaultSubscription(), ...rawSub };
+  if (rawSub.trialStartedAt === undefined && rawSub.trialEndsAt === undefined && mergedSub.planType === 'free') {
+    const now = Date.now();
+    mergedSub.trialStartedAt = new Date(now).toISOString();
+    mergedSub.trialEndsAt = new Date(now + TRIAL_DAYS * 24 * 60 * 60 * 1000).toISOString();
+  }
   if (!mergedSub.pricingTierManual) mergedSub.pricingTier = detectPricingTier();
   if (state.tl && !mergedSub.activeLanguage) mergedSub.activeLanguage = state.tl;
   if (state.goal && !mergedSub.activeTrack) mergedSub.activeTrack = state.goal === 'exam' ? 'exam' : 'general';
@@ -166,6 +172,8 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
               activeLanguage?: TL | null;
               activeTrack?: CurriculumTrack | null;
               lastLanguageChangedAt?: string | null;
+              trialStartedAt?: string | null;
+              trialEndsAt?: string | null;
               stripeCustomerId?: string | null;
               subscriptionStatus?: string;
             };
@@ -179,6 +187,8 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
                 activeLanguage: p.activeLanguage ?? base.sub.activeLanguage,
                 activeTrack: p.activeTrack ?? base.sub.activeTrack,
                 lastLanguageChangedAt: p.lastLanguageChangedAt ?? base.sub.lastLanguageChangedAt,
+                trialStartedAt: p.trialStartedAt ?? base.sub.trialStartedAt,
+                trialEndsAt: p.trialEndsAt ?? base.sub.trialEndsAt,
                 stripeCustomerId: p.stripeCustomerId ?? base.sub.stripeCustomerId,
                 subscriptionStatus: p.subscriptionStatus ?? base.sub.subscriptionStatus,
               },
@@ -269,6 +279,8 @@ export function useSubscription() {
     isAdmin,
     bypassAdmin: isUnrestrictedAdmin(sub, isAdmin),
     plan: effectivePlan(sub, isAdmin),
+    trialActive: isTrialActive(sub, isAdmin),
+    trialDaysLeft: trialDaysLeft(sub, isAdmin),
     pricingTier: sub.pricingTier as PricingTier,
     billingCycle: sub.billingCycle as BillingCycle,
   };

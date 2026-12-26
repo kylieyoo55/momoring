@@ -37,7 +37,7 @@ function CheckRow({ text, muted = false }: { text: string; muted?: boolean }) {
 
 export function PricingScreen({ reason, recommended }: { reason?: PaywallReason; recommended?: 'pro' | 'plus' }) {
   const { s } = useStore();
-  const { sub, setSub, isAdmin, plan: currentPlan } = useSubscription();
+  const { sub, setSub, isAdmin, plan: currentPlan, trialActive, trialDaysLeft } = useSubscription();
   const { session, getIdToken } = useAuth();
   const nav = useNav();
   const ins = useSafeAreaInsets();
@@ -46,7 +46,7 @@ export function PricingScreen({ reason, recommended }: { reason?: PaywallReason;
 
   const defaultRec = recommended ?? recommendedPlanFor(sub, reason, isAdmin);
   const [selected, setSelected] = useState<PlanType>(defaultRec);
-  const [cycle, setCycle] = useState<BillingCycle>(sub.billingCycle ?? 'monthly');
+  const [cycle, setCycle] = useState<BillingCycle>(sub.billingCycle ?? 'yearly');
   const [tierView, setTierView] = useState<PricingTier>(sub.pricingTier);
   const [busy, setBusy] = useState(false);
 
@@ -186,6 +186,13 @@ export function PricingScreen({ reason, recommended }: { reason?: PaywallReason;
           <Text style={{ fontSize: 14.5, fontWeight: '600', color: 'rgba(255,255,255,0.95)', marginTop: 4, maxWidth: '64%' }}>
             {ko ? '나에게 딱 맞는 플랜을 골라 보세요' : 'Choose the best plan for your journey'}
           </Text>
+          {trialActive ? (
+            <View style={{ alignSelf: 'flex-start', backgroundColor: 'rgba(255,255,255,0.28)', borderRadius: 999, paddingHorizontal: 11, paddingVertical: 5, marginTop: 10 }}>
+              <Text style={{ fontSize: 12, fontWeight: '800', color: '#fff' }}>
+                {ko ? `🎁 Pro 무료 체험 D-${trialDaysLeft} · 자동 결제 없음` : `🎁 Pro Free Trial D-${trialDaysLeft} · No card charged`}
+              </Text>
+            </View>
+          ) : null}
         </LinearGradient>
 
         <View style={{ paddingHorizontal: 18, paddingTop: 14 }}>
@@ -267,9 +274,10 @@ export function PricingScreen({ reason, recommended }: { reason?: PaywallReason;
               <Text style={{ fontSize: 28, fontWeight: '900', color: TEXT }}>{pricing.freeLabel}</Text>
               <Text style={{ fontSize: 13.5, color: SUB, marginLeft: 8, fontWeight: '500' }}>{ko ? '평생 무료' : 'Always free'}</Text>
             </View>
-            <CheckRow muted text={ko ? '1개 언어 선택 (변경 불가)' : '1 language (fixed after signup)'} />
-            <CheckRow muted text={ko ? '각 챕터 첫 2개 노드만 오픈' : 'First 2 nodes per chapter'} />
-            <CheckRow muted text={ko ? '드라마 첫 2개 시나리오만 오픈' : 'First 2 drama scenarios'} />
+            <CheckRow muted text={ko ? '가입 후 7일 Pro 전체 무료 체험 (카드 불필요)' : '7-day Pro free trial on signup (no card needed)'} />
+            <CheckRow muted text={ko ? '1개 언어 기초 문자·발음 + 첫 챕터 100% 완주' : '1 language foundation + full Chapter 1 free'} />
+            <CheckRow muted text={ko ? '드라마 모든 장르(상황)별 1화 무료 체험' : 'Episode #1 free in every drama genre'} />
+            <CheckRow muted text={ko ? '모의고사 1회 체험 + 내 학습 리포트 미리보기' : 'Mock Test #1 + Report data preview'} />
           </Pressable>
 
           {/* 2. Pro Card */}
@@ -298,8 +306,8 @@ export function PricingScreen({ reason, recommended }: { reason?: PaywallReason;
             <View style={{ marginTop: 6 }}>
               <CheckRow text={ko ? '1개 언어 집중 (월 1회 변경 가능)' : '1 language (change 1x/month)'} />
               <CheckRow text={proTrackLine} />
-              <CheckRow text={ko ? '드라마 상황별 5개 시나리오 오픈 (약 50%)' : '5 drama scenarios per situation'} />
-              <CheckRow text={ko ? '주간 부모님 학습 리포트 제공' : 'Weekly Parent Report'} />
+              <CheckRow text={ko ? '드라마 상황별 5화 오픈 (총 50편 · 50%)' : '5 drama episodes per situation (50%)'} />
+              <CheckRow text={ko ? '주간 부모님 학습 리포트 전체 분석 + 공유/인쇄' : 'Full Weekly Parent Report + print/share'} />
             </View>
           </Pressable>
 
@@ -334,8 +342,8 @@ export function PricingScreen({ reason, recommended }: { reason?: PaywallReason;
             <View style={{ marginTop: 4 }}>
               <CheckRow text={ko ? '일상회화 + 시험반 2개 트랙 100% 전체 오픈' : 'Both tracks unlocked: General + Exam (100%)'} />
               <CheckRow text={ko ? '드라마 전체 100개 시나리오 100% 무제한 오픈' : 'All 100 drama scenarios (100% Full Access)'} />
-              <CheckRow text={ko ? '레벨별 실전 모의고사 50회 전체 무제한' : 'All 50 mock exams per level across every track'} />
-              <CheckRow text={ko ? '전 단계 공식 CEFR 수료증(Pre-A1~C2) PDF·이메일 발급' : 'Unlimited official CEFR certificates (PDF & Email)'} />
+              <CheckRow text={ko ? '전 레벨 실전 모의고사 50회 무제한' : 'All 50 mock exams per level across every track'} />
+              <CheckRow text={ko ? '공식 CEFR 수료증(Pre-A1~C2) PDF·이메일 발급' : 'Official CEFR certificates (PDF & Email)'} />
             </View>
           </Pressable>
         </View>

@@ -76,7 +76,7 @@ const Avatar = ({ name }: { name: string }) => (
 /* ---------- Learn tab: home dashboard ---------- */
 export function HomeScreen() {
   const displayName = useDisplayName();
-  const { sub, isAdmin, plan } = useSubscription();
+  const { sub, isAdmin, plan, trialActive, trialDaysLeft } = useSubscription();
   const [heroW, setHeroW] = useState(0);
   const [levelOpen, setLevelOpen] = useState(false);
   const { s, set } = useStore();
@@ -96,7 +96,7 @@ export function HomeScreen() {
   const hskHome = isExam && hasExamMap(s.tl) && !!unit;
   const startHsk = () => {
     const targetIdx = done >= 6 && nextUnit ? u + 1 : u;
-    if (!canAccessNode(sub, targetIdx % 6, 'exam', isAdmin)) {
+    if (!canAccessNode(sub, targetIdx % 6, 'exam', isAdmin, Math.floor(targetIdx / 6))) {
       nav.push({ name: 'pricing', reason: 'next_lesson', recommended: plan === 'free' ? 'pro' : 'plus' });
       return;
     }
@@ -161,6 +161,25 @@ export function HomeScreen() {
             </Card>
           </View>
         </View>
+
+        {/* 7-day Reverse Trial badge banner (no credit card required) */}
+        {trialActive ? (
+          <Pressable onPress={() => nav.push({ name: 'pricing', reason: 'upgrade', recommended: 'pro' })} style={{ marginHorizontal: 16, marginTop: 12 }}>
+            <View style={{ backgroundColor: trialDaysLeft <= 2 ? '#FFE0E5' : '#FFF0F2', borderWidth: 1, borderColor: trialDaysLeft <= 2 ? '#FF9AA6' : '#FFD1D7', borderRadius: 16, paddingHorizontal: 14, paddingVertical: 10, flexDirection: 'row', alignItems: 'center' }}>
+              <Text style={{ fontSize: 16, marginRight: 8 }}>🎁</Text>
+              <Text style={{ flex: 1, fontSize: 12.5, fontWeight: '800', color: '#E24A63', lineHeight: 17 }}>
+                {nl === 'ko'
+                  ? trialDaysLeft <= 2
+                    ? `무료 체험 종료 임박 (D-${trialDaysLeft}) · 지금 플랜을 선택해 흐름을 이어가세요`
+                    : `Pro 무료 체험 D-${trialDaysLeft} · 카드 등록 없이 전체 체험 중`
+                  : trialDaysLeft <= 2
+                    ? `Trial ending soon (D-${trialDaysLeft}) · Choose a plan to keep your momentum`
+                    : `Pro Free Trial D-${trialDaysLeft} · Full access, no card required`}
+              </Text>
+              <Ionicons name="chevron-forward" size={16} color="#E24A63" />
+            </View>
+          </Pressable>
+        ) : null}
 
         {/* today's lesson: the older single course, only for languages without the daily course */}
         {!hasDaily ? <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={{ paddingHorizontal: 16, paddingVertical: 16 }}>
@@ -269,7 +288,7 @@ export function HomeScreen() {
                   ) : (
                     <CTA label={ko ? '오늘 공부 시작' : "Start today's study"} icon="play" onPress={() => {
                       const curTrack: CurriculumTrack = track === 'exam' ? 'exam' : 'general';
-                      if (nx && !canAccessNode(sub, Math.max(0, nx.day - 1), curTrack, isAdmin)) {
+                      if (nx && !canAccessNode(sub, Math.max(0, nx.day - 1), curTrack, isAdmin, Math.max(0, nx.week - 1))) {
                         nav.push({ name: 'pricing', reason: 'next_lesson', recommended: plan === 'free' ? 'pro' : 'plus' });
                         return;
                       }
@@ -739,7 +758,7 @@ export function ProfileScreen() {
   const [langPickerOpen, setLangPickerOpen] = useState(false);
   const saveName = () => { if (editName?.trim()) set({ name: editName.trim() }); setEditName(null); };
   const { s, set, reset } = useStore();
-  const { sub, setSub, isAdmin, plan } = useSubscription();
+  const { sub, setSub, isAdmin, plan, trialActive, trialDaysLeft } = useSubscription();
   const { cp } = useCourseProgress();
   const nav = useNav();
   const nl = s.nl ?? 'en';
@@ -789,7 +808,9 @@ export function ProfileScreen() {
                 {nl === 'ko' ? '현재 멤버십 플랜' : 'Current Plan'}
               </Text>
               <Text style={{ fontSize: 18, fontWeight: '900', color: '#fff', marginTop: 1 }}>
-                Momoring {planLabel(plan)}
+                {trialActive
+                  ? (nl === 'ko' ? `Pro 무료 체험 (D-${trialDaysLeft})` : `Pro Trial (D-${trialDaysLeft})`)
+                  : `Momoring ${planLabel(plan)}`}
               </Text>
             </View>
             <View style={{ backgroundColor: '#fff', borderRadius: 999, paddingHorizontal: 13, paddingVertical: 7 }}>

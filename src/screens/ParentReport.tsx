@@ -16,44 +16,13 @@ const DAY_LABELS_EN = ['M', 'T', 'W', 'T', 'F', 'S', 'S'];
 export function ParentReportScreen() {
   const { s } = useStore();
   const { cp, tl } = useCourseProgress();
-  const { sub, isAdmin } = useSubscription();
+  const { sub, isAdmin, trialActive, trialDaysLeft } = useSubscription();
   const displayName = useDisplayName();
   const nav = useNav();
   const nl = s.nl ?? 'en';
   const ko = nl === 'ko';
   const L = LANGS[tl];
-
-  if (!canAccessParentReport(sub, isAdmin)) {
-    return (
-      <Screen>
-        <View style={{ flexDirection: 'row', alignItems: 'center', paddingHorizontal: 18, paddingTop: 12, paddingBottom: 8 }}>
-          <RoundIcon name="chevron-back" size={34} onPress={nav.back} />
-          <Text style={{ fontSize: 19, fontWeight: '800', color: C.text, marginLeft: 12 }}>
-            {ko ? '주간 부모님 학습 리포트' : 'Weekly Parent Report'}
-          </Text>
-        </View>
-        <View style={{ flex: 1, justifyContent: 'center', padding: 24 }}>
-          <Card style={{ padding: 24, alignItems: 'center' }}>
-            <Ionicons name="lock-closed" size={40} color={C.coral} />
-            <Text style={{ fontSize: 20, fontWeight: '800', color: C.text, marginTop: 12, textAlign: 'center' }}>
-              {ko ? 'Pro · Plus 전용 리포트예요' : 'Pro & Plus Feature'}
-            </Text>
-            <Text style={{ fontSize: 14, color: C.sub, marginTop: 8, textAlign: 'center', lineHeight: 21 }}>
-              {ko
-                ? '주간 학습 일수, 영역별 성취도, 배운 표현 TOP 3와 복습 필요 표현을 매주 한눈에 확인해 보세요.'
-                : 'Track weekly study days, skill mastery, top learned expressions, and words to review.'}
-            </Text>
-            <CTA
-              label={ko ? '플랜 업그레이드하기' : 'Upgrade Plan'}
-              icon="sparkles"
-              style={{ alignSelf: 'stretch', marginTop: 18 }}
-              onPress={() => nav.push({ name: 'pricing', reason: 'report', recommended: 'pro' })}
-            />
-          </Card>
-        </View>
-      </Screen>
-    );
-  }
+  const reportUnlocked = canAccessParentReport(sub, isAdmin);
 
   const weekXp = s.weekXp ?? [0, 0, 0, 0, 0, 0, 0];
   const studyDays = weekXp.filter((x) => x > 0).length;
@@ -83,6 +52,10 @@ export function ParentReportScreen() {
     : `[Momoring Weekly Report] ${displayName} (${L.country})\n- Study days: ${studyDays}/7\n- Est. study time: ${estMinutes} min\n- Weekly XP: ${totalWeekXp} XP · Streak: ${s.streak}d\n- Lessons done: ${cp.dayDone.length} · Drama scenes: ${s.drama.length}`;
 
   const onShare = async () => {
+    if (!reportUnlocked) {
+      nav.push({ name: 'pricing', reason: 'report', recommended: 'pro' });
+      return;
+    }
     if (Platform.OS === 'web' && typeof window !== 'undefined') {
       window.print();
     } else {
@@ -103,12 +76,22 @@ export function ParentReportScreen() {
           </Text>
         </View>
         <Pressable onPress={onShare} style={{ backgroundColor: '#FFE8EB', borderRadius: 12, paddingHorizontal: 11, paddingVertical: 7 }}>
-          <Ionicons name={Platform.OS === 'web' ? 'print-outline' : 'share-outline'} size={18} color="#E24A63" />
+          <Ionicons name={reportUnlocked ? (Platform.OS === 'web' ? 'print-outline' : 'share-outline') : 'lock-closed-outline'} size={18} color="#E24A63" />
         </Pressable>
       </View>
 
       <ScrollView contentContainerStyle={{ padding: 18, paddingBottom: 36, gap: 14 }}>
-        {/* Summary KPI row */}
+        {trialActive ? (
+          <View style={{ flexDirection: 'row', alignItems: 'center', backgroundColor: '#FFE8EB', borderWidth: 1, borderColor: '#FFC4CB', borderRadius: 14, paddingHorizontal: 14, paddingVertical: 10 }}>
+            <Text style={{ flex: 1, fontSize: 13, fontWeight: '700', color: '#E24A63' }}>
+              {ko
+                ? `🎁 7일 무료 체험 중 (D-${trialDaysLeft}) · 모든 분석을 자유롭게 확인해 보세요`
+                : `🎁 7-day free trial (D-${trialDaysLeft}) · Full report unlocked`}
+            </Text>
+          </View>
+        ) : null}
+
+        {/* Summary KPI row (always visible — real learner data preview) */}
         <View style={{ flexDirection: 'row', gap: 8 }}>
           {[
             { label: ko ? '학습 일수' : 'Study Days', value: `${studyDays}/7`, sub: ko ? '이번 주' : 'this week', icon: 'calendar-outline' as const },
@@ -124,7 +107,7 @@ export function ParentReportScreen() {
           ))}
         </View>
 
-        {/* Mon-Sun bar chart */}
+        {/* Mon-Sun bar chart (always visible) */}
         <Card style={{ padding: 16 }}>
           <Text style={{ fontSize: 15, fontWeight: '800', color: C.text, marginBottom: 14 }}>
             {ko ? '요일별 학습량 (XP)' : 'Daily Activity (XP)'}
@@ -147,66 +130,106 @@ export function ParentReportScreen() {
           </View>
         </Card>
 
-        {/* Area progress */}
-        <Card style={{ padding: 16 }}>
-          <Text style={{ fontSize: 15, fontWeight: '800', color: C.text, marginBottom: 10 }}>
-            {ko ? '영역별 성취도' : 'Progress Breakdown'}
-          </Text>
-          {[
-            { label: ko ? '정규 레슨 완료' : 'Lessons completed', value: `${cp.dayDone.length}` },
-            { label: ko ? '드라마 시나리오 통과' : 'Drama scenes passed', value: `${s.drama.length}` },
-            { label: ko ? '모의고사 응시 완료' : 'Mock tests completed', value: `${Object.keys(s.mockDone ?? {}).length}` },
-            { label: ko ? '발급된 수료증' : 'Certificates earned', value: `${(s.certificates ?? []).length}` },
-          ].map((row) => (
-            <View key={row.label} style={{ flexDirection: 'row', justifyContent: 'space-between', paddingVertical: 8, borderBottomWidth: 1, borderBottomColor: C.lineSoft }}>
-              <Text style={{ fontSize: 14, color: C.text, fontWeight: '600' }}>{row.label}</Text>
-              <Text style={{ fontSize: 14.5, color: '#E24A63', fontWeight: '800' }}>{row.value}</Text>
+        {/* Deep analysis cards — blurred real-data preview for post-trial Free users */}
+        <View style={{ position: 'relative' }}>
+          <View
+            pointerEvents={reportUnlocked ? 'auto' : 'none'}
+            style={[
+              { gap: 14 },
+              !reportUnlocked
+                ? ({
+                    opacity: 0.24,
+                    ...(Platform.OS === 'web' ? { filter: 'blur(5px)' } : null),
+                  } as object)
+                : null,
+            ]}
+          >
+            {/* Area progress */}
+            <Card style={{ padding: 16 }}>
+              <Text style={{ fontSize: 15, fontWeight: '800', color: C.text, marginBottom: 10 }}>
+                {ko ? '영역별 성취도' : 'Progress Breakdown'}
+              </Text>
+              {[
+                { label: ko ? '정규 레슨 완료' : 'Lessons completed', value: `${cp.dayDone.length}` },
+                { label: ko ? '드라마 시나리오 통과' : 'Drama scenes passed', value: `${s.drama.length}` },
+                { label: ko ? '모의고사 응시 완료' : 'Mock tests completed', value: `${Object.keys(s.mockDone ?? {}).length}` },
+                { label: ko ? '발급된 수료증' : 'Certificates earned', value: `${(s.certificates ?? []).length}` },
+              ].map((row) => (
+                <View key={row.label} style={{ flexDirection: 'row', justifyContent: 'space-between', paddingVertical: 8, borderBottomWidth: 1, borderBottomColor: C.lineSoft }}>
+                  <Text style={{ fontSize: 14, color: C.text, fontWeight: '600' }}>{row.label}</Text>
+                  <Text style={{ fontSize: 14.5, color: '#E24A63', fontWeight: '800' }}>{row.value}</Text>
+                </View>
+              ))}
+            </Card>
+
+            {/* Top 3 learned expressions */}
+            <Card style={{ padding: 16 }}>
+              <Text style={{ fontSize: 15, fontWeight: '800', color: C.text, marginBottom: 8 }}>
+                🌟 {ko ? '최근 배운 핵심 표현 TOP 3' : 'Top 3 Learned Expressions'}
+              </Text>
+              {topWords.length === 0 ? (
+                <Text style={{ fontSize: 13.5, color: C.sub }}>
+                  {ko ? '첫 레슨을 완료하면 이곳에 배운 표현이 자동으로 모여요!' : 'Finish your first lesson to see top learned expressions here!'}
+                </Text>
+              ) : (
+                topWords.map((w, i) => (
+                  <View key={w.id} style={{ flexDirection: 'row', alignItems: 'center', paddingVertical: 8, borderBottomWidth: i < topWords.length - 1 ? 1 : 0, borderBottomColor: C.lineSoft }}>
+                    <View style={{ width: 24, height: 24, borderRadius: 12, backgroundColor: '#FFE8EB', alignItems: 'center', justifyContent: 'center', marginRight: 10 }}>
+                      <Text style={{ fontSize: 12, fontWeight: '800', color: '#E24A63' }}>{i + 1}</Text>
+                    </View>
+                    <View style={{ flex: 1 }}>
+                      <Text style={{ fontSize: 15.5, fontWeight: '800', color: C.text }}>{w.hanzi}</Text>
+                      <Text style={{ fontSize: 12.5, color: C.sub }}>{w.pinyin ? `${w.pinyin} · ` : ''}{w.meaning[nl]}</Text>
+                    </View>
+                  </View>
+                ))
+              )}
+            </Card>
+
+            {/* Words to review */}
+            <Card style={{ padding: 16 }}>
+              <Text style={{ fontSize: 15, fontWeight: '800', color: C.text, marginBottom: 8 }}>
+                🔁 {ko ? '복습이 필요한 표현' : 'Needs Review'}
+              </Text>
+              {reviewWords.length === 0 ? (
+                <Text style={{ fontSize: 13.5, color: C.green, fontWeight: '600' }}>
+                  {ko ? '잘하고 있어요! 현재 밀린 복습 단어가 없습니다.' : 'Great job! No missed expressions waiting for review.'}
+                </Text>
+              ) : (
+                reviewWords.map((w) => (
+                  <View key={w.id} style={{ paddingVertical: 6 }}>
+                    <Text style={{ fontSize: 14.5, fontWeight: '700', color: C.text }}>{w.hanzi}</Text>
+                    <Text style={{ fontSize: 12.5, color: C.sub }}>{w.meaning[nl]}</Text>
+                  </View>
+                ))
+              )}
+            </Card>
+          </View>
+
+          {!reportUnlocked ? (
+            <View style={{ position: 'absolute', left: 0, right: 0, top: 24, alignItems: 'center', paddingHorizontal: 10 }}>
+              <Card style={{ width: '100%', padding: 22, alignItems: 'center', borderWidth: 1.5, borderColor: '#FFC4CB' }}>
+                <View style={{ width: 48, height: 48, borderRadius: 24, backgroundColor: '#FFE8EB', alignItems: 'center', justifyContent: 'center' }}>
+                  <Ionicons name="lock-closed" size={24} color="#E24A63" />
+                </View>
+                <Text style={{ fontSize: 18, fontWeight: '900', color: C.text, marginTop: 12, textAlign: 'center' }}>
+                  {ko ? '내 상세 학습 분석 & 복습 표현 확인하기' : 'Unlock Your Full Learning Analysis'}
+                </Text>
+                <Text style={{ fontSize: 13.5, color: C.sub, marginTop: 6, textAlign: 'center', lineHeight: 20 }}>
+                  {ko
+                    ? `이번 주 학습 기록(레슨 ${cp.dayDone.length}개 · 복습 단어 ${cp.wordsMissed.length}개)이 준비됐어요. 영역별 성취도와 배운 표현 TOP 3를 바로 열어 보세요.`
+                    : `Your weekly breakdown (${cp.dayDone.length} lessons · ${cp.wordsMissed.length} review words) is ready. Upgrade to reveal full insights.`}
+                </Text>
+                <CTA
+                  label={ko ? '내 분석 확인하기 (Pro)' : 'Reveal My Report (Pro)'}
+                  icon="sparkles"
+                  style={{ alignSelf: 'stretch', marginTop: 16 }}
+                  onPress={() => nav.push({ name: 'pricing', reason: 'report', recommended: 'pro' })}
+                />
+              </Card>
             </View>
-          ))}
-        </Card>
-
-        {/* Top 3 learned expressions */}
-        <Card style={{ padding: 16 }}>
-          <Text style={{ fontSize: 15, fontWeight: '800', color: C.text, marginBottom: 8 }}>
-            🌟 {ko ? '최근 배운 핵심 표현 TOP 3' : 'Top 3 Learned Expressions'}
-          </Text>
-          {topWords.length === 0 ? (
-            <Text style={{ fontSize: 13.5, color: C.sub }}>
-              {ko ? '첫 레슨을 완료하면 이곳에 배운 표현이 자동으로 모여요!' : 'Finish your first lesson to see top learned expressions here!'}
-            </Text>
-          ) : (
-            topWords.map((w, i) => (
-              <View key={w.id} style={{ flexDirection: 'row', alignItems: 'center', paddingVertical: 8, borderBottomWidth: i < topWords.length - 1 ? 1 : 0, borderBottomColor: C.lineSoft }}>
-                <View style={{ width: 24, height: 24, borderRadius: 12, backgroundColor: '#FFE8EB', alignItems: 'center', justifyContent: 'center', marginRight: 10 }}>
-                  <Text style={{ fontSize: 12, fontWeight: '800', color: '#E24A63' }}>{i + 1}</Text>
-                </View>
-                <View style={{ flex: 1 }}>
-                  <Text style={{ fontSize: 15.5, fontWeight: '800', color: C.text }}>{w.hanzi}</Text>
-                  <Text style={{ fontSize: 12.5, color: C.sub }}>{w.pinyin ? `${w.pinyin} · ` : ''}{w.meaning[nl]}</Text>
-                </View>
-              </View>
-            ))
-          )}
-        </Card>
-
-        {/* Words to review */}
-        <Card style={{ padding: 16 }}>
-          <Text style={{ fontSize: 15, fontWeight: '800', color: C.text, marginBottom: 8 }}>
-            🔁 {ko ? '복습이 필요한 표현' : 'Needs Review'}
-          </Text>
-          {reviewWords.length === 0 ? (
-            <Text style={{ fontSize: 13.5, color: C.green, fontWeight: '600' }}>
-              {ko ? '잘하고 있어요! 현재 밀린 복습 단어가 없습니다.' : 'Great job! No missed expressions waiting for review.'}
-            </Text>
-          ) : (
-            reviewWords.map((w) => (
-              <View key={w.id} style={{ paddingVertical: 6 }}>
-                <Text style={{ fontSize: 14.5, fontWeight: '700', color: C.text }}>{w.hanzi}</Text>
-                <Text style={{ fontSize: 12.5, color: C.sub }}>{w.meaning[nl]}</Text>
-              </View>
-            ))
-          )}
-        </Card>
+          ) : null}
+        </View>
       </ScrollView>
     </Screen>
   );

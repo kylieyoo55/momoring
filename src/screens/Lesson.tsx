@@ -799,7 +799,7 @@ export function CompleteScreen({ xp, acc, step, mode }: { xp: number; acc: numbe
         ) : mode === 'lesson' ? (
           <>
             {nextUnit ? (
-              canAccessNode(sub, (u + 1) % 6, s.goal === 'exam' ? 'exam' : 'general', isAdmin) ? (
+              canAccessNode(sub, (u + 1) % 6, s.goal === 'exam' ? 'exam' : 'general', isAdmin, Math.floor((u + 1) / 6)) ? (
                 <CTA label={ko ? `다음 레슨 · ${nextUnit.title[nl]}` : `Next lesson · ${nextUnit.title[nl]}`} onPress={() => { set({ unit: { ...s.unit, [ck]: u + 1 } }); nav.reset({ name: 'lesson', step: 0 }); }} />
               ) : (
                 <CTA label={ko ? '👑 업그레이드하고 다음 레슨 계속하기' : '👑 Upgrade to unlock next lesson'} icon="sparkles" onPress={() => nav.push({ name: 'pricing', reason: 'next_lesson', recommended: plan === 'free' ? 'pro' : 'plus' })} />
