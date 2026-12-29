@@ -1,7 +1,7 @@
 import { Ionicons } from '@expo/vector-icons';
 import { LinearGradient } from 'expo-linear-gradient';
 import React, { useEffect, useMemo, useState } from 'react';
-import { Pressable, ScrollView, Text, View } from 'react-native';
+import { Animated, Pressable, ScrollView, Text, View } from 'react-native';
 import { useScreenSize } from '../components/DeviceFrame';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { lessonBuilds } from '../builds';
@@ -20,6 +20,7 @@ import { courseKey, emptyCourse, useStore, useSubscription } from '../store';
 import { C, shadow } from '../theme';
 import { BigRound, Block, CTA, Card, FullMascot, Hearts, Img, Mascot, Option, Progress, RoundIcon, SpeakerBtn, Wave, say } from '../ui';
 import { hasFixedOption, shuffle } from '../lib/shuffle';
+import { useMatchPairs } from '../lib/useMatchPairs';
 import { pickOthers } from './Onboarding';
 
 /** What stands under a word or block: pinyin for Chinese, romaji for Japanese. */
@@ -371,32 +372,22 @@ function WordQuiz({ L, nl, chrome, w, opts, ok, report, next, footer }: P & { w:
   );
 }
 
-/* match the meanings (your language) with the Chinese words (hanzi + pinyin) */
+/* match the meanings (your language) with the target-language words */
 function MatchLesson({ L, nl, chrome, ok, report, next, footer }: P) {
+  const { s } = useStore();
   const n = Math.min(6, L.words.length);
   const [left] = useState(() => shuffle(Array.from({ length: n }, (_, i) => i)));
   const [right] = useState(() => shuffle(Array.from({ length: n }, (_, i) => i)));
-  const [sel, setSel] = useState<number | null>(null);
-  const [matched, setMatched] = useState<number[]>([]);
-  const [miss, setMiss] = useState(0);
-  const [bad, setBad] = useState<number | null>(null);
-  const pickRight = (w: number) => {
-    if (sel === null || ok !== null || matched.includes(w)) return;
-    if (w === sel) {
-      const m = [...matched, w];
-      setMatched(m);
-      setSel(null);
-      if (m.length === n) report(miss <= 1, L.words.slice(0, n).map((x) => x.t).join(' '));
-    } else {
-      setMiss(miss + 1);
-      setBad(w);
-      setSel(null);
-      setTimeout(() => setBad(null), 500);
-    }
-  };
+  const { leftSel, rightSel, matched, shakeX, pickLeft, pickRight, isLeftBad, isRightBad } = useMatchPairs({
+    total: n,
+    locked: ok !== null,
+    onCorrect: () => playSfx('correct', s.sound),
+    onWrong: () => playSfx('wrong', s.sound),
+    onAllMatched: (mistakes) => report(mistakes <= 1, L.words.slice(0, n).map((x) => x.t).join(' ')),
+  });
   const cell = (done: boolean, on: boolean, wrong: boolean) => ({
     borderRadius: 14, borderWidth: 1.5, padding: 10, marginBottom: 10, minHeight: 66, justifyContent: 'center' as const,
-    borderColor: done ? C.greenLine : wrong ? '#F6AFA3' : on ? '#F6AFA3' : C.line,
+    borderColor: done ? C.greenLine : wrong ? '#DC2626' : on ? '#F6AFA3' : C.line,
     backgroundColor: done ? C.greenBg : wrong ? '#FFF1EF' : on ? '#FCDCD5' : '#fff',
     opacity: done ? 0.6 : 1,
   });
@@ -413,21 +404,27 @@ function MatchLesson({ L, nl, chrome, ok, report, next, footer }: P) {
           <View style={{ flex: 1, marginRight: 6 }}>
             {left.map((w) => {
               const done = matched.includes(w);
+              const bad = isLeftBad(w);
               return (
-                <Pressable key={`m${w}`} disabled={done || ok !== null} onPress={() => setSel(w)} style={cell(done, sel === w, false)}>
-                  <Text style={{ fontSize: 15, fontWeight: '600', color: C.text, textAlign: 'center' }}>{L.words[w].m[nl]}</Text>
-                </Pressable>
+                <Animated.View key={`m${w}`} style={{ transform: [{ translateX: bad ? shakeX : 0 }] }}>
+                  <Pressable disabled={done || ok !== null} onPress={() => pickLeft(w)} style={cell(done, leftSel === w, bad)}>
+                    <Text style={{ fontSize: 15, fontWeight: '600', color: C.text, textAlign: 'center' }}>{L.words[w].m[nl]}</Text>
+                  </Pressable>
+                </Animated.View>
               );
             })}
           </View>
           <View style={{ flex: 1, marginLeft: 6 }}>
             {right.map((w) => {
               const done = matched.includes(w);
+              const bad = isRightBad(w);
               return (
-                <Pressable key={`c${w}`} disabled={done || ok !== null} onPress={() => pickRight(w)} style={cell(done, false, bad === w)}>
-                  <Text style={{ fontSize: 20, fontWeight: '800', color: C.text, textAlign: 'center' }}>{L.words[w].t}</Text>
-                  <Text style={{ fontSize: 12, color: C.sub, textAlign: 'center', marginTop: 2 }}>{L.words[w].r}</Text>
-                </Pressable>
+                <Animated.View key={`c${w}`} style={{ transform: [{ translateX: bad ? shakeX : 0 }] }}>
+                  <Pressable disabled={done || ok !== null} onPress={() => { if (!done && ok === null) say(wordSpeech(L.code, L.words[w].t, L.words[w].r), L.tts); pickRight(w); }} style={cell(done, rightSel === w, bad)}>
+                    <Text style={{ fontSize: 20, fontWeight: '800', color: C.text, textAlign: 'center' }}>{L.words[w].t}</Text>
+                    <Text style={{ fontSize: 12, color: C.sub, textAlign: 'center', marginTop: 2 }}>{L.words[w].r}</Text>
+                  </Pressable>
+                </Animated.View>
               );
             })}
           </View>

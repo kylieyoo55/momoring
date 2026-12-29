@@ -277,9 +277,9 @@ export function PricingScreen({ reason, recommended }: { reason?: PaywallReason;
               <Text style={{ fontSize: 13.5, color: SUB, marginLeft: 8, fontWeight: '500' }}>{ko ? '평생 무료' : 'Always free'}</Text>
             </View>
             <CheckRow muted text={ko ? '가입 후 7일 Pro 전체 무료 체험 (카드 불필요)' : '7-day Pro free trial on signup (no card needed)'} />
-            <CheckRow muted text={ko ? '1개 언어 기초 문자·발음 + 첫 챕터 100% 완주' : '1 language foundation + full Chapter 1 free'} />
-            <CheckRow muted text={ko ? '드라마 모든 장르(상황)별 1화 무료 체험' : 'Episode #1 free in every drama genre'} />
-            <CheckRow muted text={ko ? '모의고사 1회 체험 + 내 학습 리포트 미리보기' : 'Mock Test #1 + Report data preview'} />
+            <CheckRow muted text={ko ? '언어 1개 · 6노드 중 앞 2노드(개념 A + 드릴 A) 무료 개방' : '1 language · First 2 of 6 nodes (Learn A + Drill A) free'} />
+            <CheckRow muted text={ko ? '드라마 초반 2편 무료 + 캐싱된 원어민 MP3 재생' : 'First 2 drama episodes free + cached native MP3 audio'} />
+            <CheckRow muted text={ko ? 'Half 실전 모의고사 1회 체험' : '1 Half Mock Test trial'} />
           </Pressable>
 
           {/* 2. Pro Card */}
@@ -354,8 +354,8 @@ export function PricingScreen({ reason, recommended }: { reason?: PaywallReason;
             </View>
             <View style={{ marginTop: 4 }}>
               <CheckRow text={ko ? '일상회화 + 시험반 2개 트랙 100% 전체 오픈' : 'Both tracks unlocked: General + Exam (100%)'} />
-              <CheckRow text={ko ? '드라마 전체 100개 시나리오 100% 무제한 오픈' : 'All 100 drama scenarios (100% Full Access)'} />
-              <CheckRow text={ko ? '전 레벨 실전 모의고사 50회 무제한' : 'All 50 mock exams per level across every track'} />
+              <CheckRow text={ko ? '드라마 전체 시나리오 100% 무제한 오픈' : 'All drama scenarios (100% Unlimited)'} />
+              <CheckRow text={ko ? '5대 시험 Full & Half 실전 모의고사 무제한' : 'Unlimited Full & Half real Mock Tests (all 5 exams)'} />
               <CheckRow text={ko ? '공식 CEFR 수료증(Pre-A1~C2) PDF·이메일 발급' : 'Official CEFR certificates (PDF & Email)'} />
             </View>
           </Pressable>

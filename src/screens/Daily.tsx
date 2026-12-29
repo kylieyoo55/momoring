@@ -12,6 +12,9 @@ import { cefrByBand, cefrForExamLabel } from '../certificates';
 import { G, LANGS, NL, TL } from '../content';
 import { Checkpoint, checkpointById, MissionChoice, MissionLine, PDay, PMission, Pack, Quiz, Tok, tokSpeech, wordSpeech, bandOfWeek, bandWeeksOf, chapterOf, checkpointsFor, courseState, daysOfWeek, dayTitle, examItems, examMap, ExamTL, examTrackOf, hasExamMap, HskChapter, itemsForWeeks, packOf, totalWeeksOf, weekTheme } from '../daily';
 import { LevelAdjustModal } from '../components/LevelAdjustModal';
+import { UnifiedNodeMap, nodeKindForIndex, type UnifiedMapNode } from '../components/UnifiedNodeMap';
+import { CHAPTER_NODES, chapterCompletedNodeCount, chestProgressKey, isNodeCompleted, nodeProgressKey } from '../lib/nodeRoadmap';
+import { courseKey } from '../store';
 import { Person } from '../components/Person';
 import { isOpen } from '../course';
 import { LOOK_VOICE, type DramaTL, type Look } from '../drama';
@@ -24,6 +27,7 @@ import { playSfx } from '../sfx';
 import { C, shadow } from '../theme';
 import { BigRound, CTA, Card, FullMascot, Img, Mascot, Option, Progress, RoundIcon, Screen, SpeakerBtn, Tap, Wave, say, stopAllSpeech } from '../ui';
 import { shuffle, shuffleOptions, shuffleOrder } from '../lib/shuffle';
+import { useMatchPairs } from '../lib/useMatchPairs';
 import { SYL_AUDIO } from '../packs/sylAudio';
 import { createAudioPlayer } from 'expo-audio';
 import type { Voice } from '../googleTts';
@@ -184,42 +188,48 @@ const MIN_CARD = 92;
 function MatchPairs({ q, p, nl, locked, onAnswer }: QProps) {
   const pairs = q.pairs as { word: string; hanzi: string; pinyin: string; meaning: G }[];
   const [right] = useState(() => shuffle(pairs.map((_, i) => i)));
-  const [sel, setSel] = useState<number | null>(null);
-  const [matched, setMatched] = useState<number[]>([]);
-  const [miss, setMiss] = useState(0);
-  const [bad, setBad] = useState<number | null>(null);
   const [area, setArea] = useState(0);
   const sfx = useSfx();
-  const pickRight = (i: number) => {
-    if (sel === null || locked) return;
-    if (i === sel) {
-      const m = [...matched, i];
-      setMatched(m); setSel(null);
-      if (m.length === pairs.length) onAnswer(miss <= 1, '');
-    } else { sfx('wrong'); setMiss(miss + 1); setBad(i); setTimeout(() => setBad(null), 500); }
-  };
+  const { leftSel, rightSel, matched, shakeX, pickLeft, pickRight, isLeftBad, isRightBad } = useMatchPairs({
+    total: pairs.length,
+    locked,
+    resetKey: q.id,
+    onCorrect: () => sfx('correct'),
+    onWrong: () => sfx('wrong'),
+    onAllMatched: (mistakes) => onAnswer(mistakes <= 1, ''),
+  });
   // The cards share the whole free height of the screen, so every card is as large as it can be.
   const n = pairs.length;
   const h = Math.max(MIN_CARD, Math.floor(area / n) - 10);
-  const cell = (on: boolean, done: boolean, wrong: boolean): object => ({ backgroundColor: done ? C.greenBg : wrong ? '#FFF1EF' : on ? '#FCDCD5' : '#fff', borderWidth: 1.5, borderColor: done ? C.greenLine : on ? '#F6AFA3' : C.line, borderRadius: 18, paddingHorizontal: 10, marginBottom: 10, height: h, alignItems: 'center', justifyContent: 'center', overflow: 'hidden', opacity: done ? 0.6 : 1 });
+  const cell = (on: boolean, done: boolean, wrong: boolean): object => ({ backgroundColor: done ? C.greenBg : wrong ? '#FFF1EF' : on ? '#FCDCD5' : '#fff', borderWidth: 1.5, borderColor: done ? C.greenLine : wrong ? '#DC2626' : on ? '#F6AFA3' : C.line, borderRadius: 18, paddingHorizontal: 10, marginBottom: 10, height: h, alignItems: 'center', justifyContent: 'center', overflow: 'hidden', opacity: done ? 0.6 : 1 });
   return (
     <View style={{ flex: 1 }}>
       <Text style={{ fontSize: 15, color: C.text, marginBottom: 12, textAlign: 'center' }}>{ko(nl) ? '짝을 맞춰 보세요' : 'Match the pairs'}</Text>
       <View style={{ flex: 1, minHeight: n * (MIN_CARD + 10) }} onLayout={(e) => setArea(e.nativeEvent.layout.height)}>
         <View style={{ position: 'absolute', top: 0, left: 0, right: 0, flexDirection: 'row' }}>
           <View style={{ flex: 1, marginRight: 6 }}>
-            {pairs.map((x, i) => (
-              <Tap key={i} onPress={matched.includes(i) ? undefined : () => setSel(i)}>
-                <View style={cell(sel === i, matched.includes(i), false)}><Text style={{ textAlign: 'center', fontSize: 19, lineHeight: 26, color: C.text, fontWeight: '600' }}>{x.meaning[nl]}</Text></View>
-              </Tap>
-            ))}
+            {pairs.map((x, i) => {
+              const bad = isLeftBad(i);
+              return (
+                <Animated.View key={i} style={{ transform: [{ translateX: bad ? shakeX : 0 }] }}>
+                  <Tap onPress={matched.includes(i) ? undefined : () => pickLeft(i)}>
+                    <View style={cell(leftSel === i, matched.includes(i), bad)}><Text style={{ textAlign: 'center', fontSize: 19, lineHeight: 26, color: C.text, fontWeight: '600' }}>{x.meaning[nl]}</Text></View>
+                  </Tap>
+                </Animated.View>
+              );
+            })}
           </View>
           <View style={{ flex: 1, marginLeft: 6 }}>
-            {right.map((i) => (
-              <Tap key={i} onPress={matched.includes(i) ? undefined : () => { pickRight(i); say(wordSpeech(p.lang, pairs[i].hanzi, pairs[i].pinyin), TTS(p)); }}>
-                <View style={cell(false, matched.includes(i), bad === i)}><Han text={pairs[i].hanzi} py={pairs[i].pinyin} size={pairs[i].hanzi.length > 5 ? 19 : pairs[i].hanzi.length > 3 ? 24 : 30} /></View>
-              </Tap>
-            ))}
+            {right.map((i) => {
+              const bad = isRightBad(i);
+              return (
+                <Animated.View key={i} style={{ transform: [{ translateX: bad ? shakeX : 0 }] }}>
+                  <Tap onPress={matched.includes(i) ? undefined : () => { say(wordSpeech(p.lang, pairs[i].hanzi, pairs[i].pinyin), TTS(p)); pickRight(i); }}>
+                    <View style={cell(rightSel === i, matched.includes(i), bad)}><Han text={pairs[i].hanzi} py={pairs[i].pinyin} size={pairs[i].hanzi.length > 5 ? 19 : pairs[i].hanzi.length > 3 ? 24 : 30} /></View>
+                  </Tap>
+                </Animated.View>
+              );
+            })}
           </View>
         </View>
       </View>
@@ -1155,8 +1165,6 @@ export function DailyReviewScreen() {
 }
 
 /* ---------- the 104-week map ---------- */
-/* ---------- winding week map: each week is a node on a zigzag road ---------- */
-export const WM_NODE = 104; // width of a node picture
 const WM_SOON = 3; // placeholder weeks shown after the last one with content
 
 /** The day to open for a week: the first open day not yet done, else the first open day to review. */
@@ -1208,59 +1216,7 @@ function Burst() {
   );
 }
 
-/** Gently breathes while `on` is true, like the current step on the lesson path. */
-export function WeekPulse({ on, children }: { on: boolean; children: React.ReactNode }) {
-  const [v] = useState(() => new Animated.Value(0));
-  useEffect(() => {
-    if (!on) return;
-    const l = Animated.loop(Animated.sequence([
-      Animated.timing(v, { toValue: 1, duration: 800, useNativeDriver: true }),
-      Animated.timing(v, { toValue: 0, duration: 800, useNativeDriver: true }),
-    ]));
-    l.start();
-  return () => l.stop();
-  }, [on, v]);
-  return <Animated.View style={{ transform: [{ scale: v.interpolate({ inputRange: [0, 1], outputRange: [1, 1.1] }) }] }}>{children}</Animated.View>;
-}
-
-const CP_ROW = 128; // vertical distance between the six day nodes of one chapter
-const CP_TOP = 64; // room above the first node for the panda
-// macaron nodes in path order: five lessons, then the crowned test
-const MACS = {
-  zh: ['mac_1', 'mac_2', 'mac_3', 'mac_4', 'mac_5', 'mac_6'],
-  ja: ['ja_mac_1', 'ja_mac_2', 'ja_mac_3', 'ja_mac_4', 'ja_mac_5', 'ja_mac_6'],
-  id: ['id_mac_1', 'id_mac_2', 'id_mac_3', 'id_mac_4', 'id_mac_5', 'id_mac_6'],
-  tr: ['tr_mac_1', 'tr_mac_2', 'tr_mac_3', 'tr_mac_4', 'tr_mac_5', 'tr_mac_6'],
-  en: ['en_mac_1', 'en_mac_2', 'en_mac_3', 'en_mac_4', 'en_mac_5', 'en_mac_6'],
-} as const;
-/** The macaron of the i-th node: bamboo (zh), cherry blossom (ja), frangipani (id), tulip (tr), eucalyptus (en). */
-export const macImg = (tl: TL | null, i: number) =>
-  MACS[tl === 'ja' ? 'ja' : tl === 'id' ? 'id' : tl === 'tr' ? 'tr' : tl === 'en' ? 'en' : 'zh'][i % 6];
-export const PANDA_W = 58;
-
-/** The cheering mascot (panda, or Shiba for Japanese) that stands on your current node, hopping gently. */
-export function PandaHop() {
-  const { s } = useStore();
-  const [v] = useState(() => new Animated.Value(0));
-  const [pop] = useState(() => new Animated.Value(0));
-  useEffect(() => {
-    Animated.spring(pop, { toValue: 1, friction: 4, tension: 120, useNativeDriver: true }).start();
-    const l = Animated.loop(Animated.sequence([
-      Animated.timing(v, { toValue: 1, duration: 420, easing: Easing.out(Easing.quad), useNativeDriver: true }),
-      Animated.timing(v, { toValue: 0, duration: 420, easing: Easing.in(Easing.quad), useNativeDriver: true }),
-      Animated.delay(700),
-    ]));
-    l.start();
-  return () => l.stop();
-  }, [v, pop]);
-  return (
-    <Animated.View pointerEvents="none" style={{ transform: [{ scale: pop }, { translateY: v.interpolate({ inputRange: [0, 1], outputRange: [0, -10] }) }] }}>
-      <Img k={s.tl === 'ja' ? 'ja_shiba_hop' : s.tl === 'id' ? 'id_dragon_hop' : s.tl === 'tr' ? 'tr_flamingo_hop' : s.tl === 'en' ? 'en_quokka_hop' : 'panda_cheer'} width={PANDA_W} />
-    </Animated.View>
-  );
-}
-
-/** Name of a checkpoint test: "복습 시험 · 챕터 1–3" or "회화 1단계 총정리 시험". */
+/** Name of a checkpoint test: "유닛 체크포인트 보스전" or "총정리 보스전". */
 export function testTitle(c: Checkpoint, tl: Parameters<typeof bandLabel>[0], nl: NL, goal: 'exam' | 'conversation'): string {
   if (c.title) return c.title[nl];
   if (c.kind === 'mini') {
@@ -1312,18 +1268,27 @@ const trackOf = (s: { tl: TL | null; exam?: string | null }) => examTrackOf(exam
 const lessonDone = (s: { progress: Record<string, number>; tl: TL | null; exam?: string | null }, i: number) => (s.progress[`${trackOf(s).ck}.${trackOf(s).units[i].id}`] ?? 0) >= 6;
 
 function HskChapterPath({ ch, cur, open, onToggle, nl }: { ch: HskChapter; cur: number; open: boolean; onToggle: () => void; nl: NL }) {
-  const { isAdmin } = useAuth(); // admins can open everything
+  const { isAdmin } = useAuth();
   const { sub, plan, bypassAdmin } = useSubscription();
   const nav = useNav();
   const { s, set } = useStore();
-  const [w, setW] = useState(0);
   const idxs = Array.from({ length: ch.to - ch.from }, (_, k) => ch.from + k);
   const { units, ck } = trackOf(s);
   const doneN = idxs.filter((i) => lessonDone(s, i)).length;
   const current = cur >= ch.from && cur < ch.to;
   const chapterOpen = bypassAdmin || current || isOpen(units, ch.from, ck, s, false);
-  const H = CP_TOP + idxs.length * CP_ROW + 10;
-  const pos = (k: number) => ({ x: w * (k % 2 ? (w > 600 ? 0.66 : 0.7) : (w > 600 ? 0.34 : 0.3)), y: CP_TOP + k * CP_ROW + 38 });
+  const chestKey = chestProgressKey(ck, ch.n);
+  const chestClaimed = !!s.chestsClaimed?.[chestKey];
+  const allDone = doneN >= idxs.length;
+
+  const claimChest = () => {
+    if (!allDone || chestClaimed) return;
+    playSfx('perfect', s.sound);
+    const weekXp = [...s.weekXp];
+    weekXp[(new Date().getDay() + 6) % 7] += 50;
+    set({ xp: s.xp + 50, weekXp, chestsClaimed: { ...(s.chestsClaimed ?? {}), [chestKey]: true } });
+  };
+
   if (!chapterOpen) {
     return (
       <View style={{ marginTop: 10 }}>
@@ -1352,50 +1317,59 @@ function HskChapterPath({ ch, cur, open, onToggle, nl }: { ch: HskChapter; cur: 
       </View>
     );
   }
+
+  const mapNodes: UnifiedMapNode[] = idxs.map((i, k) => {
+    const planOk = canAccessNode(sub, k, 'exam', isAdmin, Math.floor(ch.from / 6));
+    const done = lessonDone(s, i);
+    const lessonOpen = planOk && isOpen(units, i, ck, s, bypassAdmin);
+    const isNext = i === cur;
+    const dStep = s.progress[`${ck}.${units[i].id}`] ?? 0;
+    const spec = CHAPTER_NODES[k % CHAPTER_NODES.length];
+    return {
+      id: units[i].id,
+      index: k,
+      kind: nodeKindForIndex(k),
+      icon: spec.icon,
+      title: !planOk
+        ? ko(nl) ? `${k + 1}. ${spec.titleKo}` : `${k + 1}. ${spec.titleEn}`
+        : !lessonOpen && !bypassAdmin
+          ? ko(nl) ? '🔒 잠김' : '🔒 Locked'
+          : isNext
+            ? `${ko(nl) ? '오늘' : 'Today'} · ${units[i].title[nl]}`
+            : units[i].title[nl],
+      subtitle: ko(nl) ? spec.subKo : spec.subEn,
+      completedSegments: done ? 6 : dStep,
+      totalSegments: 6,
+      isCurrent: isNext,
+      isDone: done,
+      isLocked: !lessonOpen,
+      planLocked: !planOk,
+      planBadge: plan === 'free' ? 'PRO' : 'PLUS',
+      onPress: !planOk
+        ? () => nav.push({ name: 'pricing', reason: 'node', recommended: plan === 'free' ? 'pro' : 'plus' })
+        : lessonOpen
+          ? () => { set({ unit: { ...s.unit, [ck]: i } }); nav.push({ name: 'lesson', step: dStep >= 6 ? 0 : dStep }); }
+          : () => nav.push({ name: 'lesson', step: 5, mode: 'skip', target: i }),
+    };
+  });
+
   return (
     <View style={{ marginTop: 10 }}>
       <Pressable onPress={onToggle} style={{ flexDirection: 'row', alignItems: 'center', backgroundColor: current ? '#fff' : 'transparent', borderRadius: 14, paddingHorizontal: 12, paddingVertical: 10 }}>
         <View style={{ flex: 1 }}>
           <Text style={{ fontSize: 15, fontWeight: current ? '800' : '700', color: current ? C.coralText : C.text }}>{units[ch.from]?.title[nl] ?? (ko(nl) ? `주제 ${ch.n}` : `Topic ${ch.n}`)}</Text>
-          <Text style={{ fontSize: 12, color: C.sub, marginTop: 2 }}>{ko(nl) ? `${doneN} / ${idxs.length} 완료` : `${doneN} / ${idxs.length} done`}</Text>
+          <Text style={{ fontSize: 12, color: C.sub, marginTop: 2 }}>{ko(nl) ? `${doneN} / ${idxs.length} 노드 완료` : `${doneN} / ${idxs.length} nodes done`}</Text>
         </View>
         {current ? <Text style={{ fontSize: 12, fontWeight: '800', color: C.coralText, marginRight: 8 }}>{ko(nl) ? '지금 여기' : 'You are here'}</Text> : null}
         <Ionicons name={open ? 'chevron-up' : 'chevron-down'} size={16} color={C.sub} />
       </Pressable>
       {open ? (
-        <View onLayout={(e) => setW(e.nativeEvent.layout.width)} style={{ marginHorizontal: 12, height: H }}>
-          {w ? (
-            <Svg width={w} height={H} style={{ position: 'absolute', left: 0, top: 0 }}>
-              {idxs.slice(0, -1).map((i, k) => {
-                const a = pos(k), b = pos(k + 1), mx = (a.x + b.x) / 2;
-                return <Path key={i} d={`M${a.x} ${a.y} C${mx} ${a.y} ${mx} ${b.y} ${b.x} ${b.y}`} stroke={lessonDone(s, i) ? '#F3A497' : '#EDCDBB'} strokeWidth={5} strokeLinecap="round" fill="none" />;
-              })}
-            </Svg>
-          ) : null}
-          {w ? idxs.map((i, k) => {
-            const pt = pos(k);
-            const planOk = canAccessNode(sub, k, 'exam', isAdmin, Math.floor(ch.from / 6));
-            const done = lessonDone(s, i), lessonOpen = planOk && isOpen(units, i, ck, s, bypassAdmin), isNext = i === cur;
-            const dStep = s.progress[`${ck}.${units[i].id}`] ?? 0;
-  return (
-              <Tap key={units[i].id} onPress={!planOk ? () => nav.push({ name: 'pricing', reason: 'node', recommended: plan === 'free' ? 'pro' : 'plus' }) : lessonOpen ? () => { set({ unit: { ...s.unit, [ck]: i } }); nav.push({ name: 'lesson', step: dStep >= 6 ? 0 : dStep }); } : () => nav.push({ name: 'lesson', step: 5, mode: 'skip', target: i })} style={{ position: 'absolute', top: pt.y - 42, left: pt.x - 75, width: 150, alignItems: 'center' }}>
-                <WeekPulse on={isNext}>
-                  <View style={{ opacity: lessonOpen ? 1 : 0.55 }}>
-                    <Img k={macImg(s.tl, k)} width={WM_NODE} />
-                    {done ? <Ionicons name="checkmark-circle" size={26} color={C.green} style={{ position: 'absolute', right: -4, bottom: 0, backgroundColor: '#fff', borderRadius: 13 }} /> : null}
-                    {!planOk ? (
-                      <View style={{ position: 'absolute', right: -6, bottom: -2, backgroundColor: '#FF6B7B', borderRadius: 9, paddingHorizontal: 5, paddingVertical: 2 }}>
-                        <Text style={{ fontSize: 9, fontWeight: '800', color: '#fff' }}>{plan === 'free' ? 'PRO' : 'PLUS'}</Text>
-                      </View>
-                    ) : !lessonOpen ? <Ionicons name="lock-closed" size={18} color="#9C918D" style={{ position: 'absolute', right: 0, bottom: 2 }} /> : null}
-                  </View>
-                </WeekPulse>
-                {isNext ? <View pointerEvents="none" style={{ position: 'absolute', top: -30, left: (150 - PANDA_W) / 2 }}><PandaHop /></View> : null}
-                <Text numberOfLines={2} style={{ fontSize: 13, fontWeight: isNext ? '800' : '600', color: isNext ? C.coralText : lessonOpen ? C.text : C.sub, textAlign: 'center', marginTop: 2 }}>{!planOk ? (ko(nl) ? `👑 ${plan === 'free' ? 'Pro' : 'Plus'} 전용` : `👑 ${plan === 'free' ? 'Pro' : 'Plus'}`) : !lessonOpen && !bypassAdmin ? (ko(nl) ? '🔒 잠김' : '🔒 Locked') : isNext ? `${ko(nl) ? '오늘' : 'Today'} · ${units[i].title[nl]}` : units[i].title[nl]}</Text>
-              </Tap>
-            );
-          }) : null}
-        </View>
+        <UnifiedNodeMap
+          tl={s.tl}
+          nodes={mapNodes}
+          nl={nl}
+          rewardChest={{ unlocked: allDone, claimed: chestClaimed, onClaim: claimChest }}
+        />
       ) : null}
     </View>
   );
@@ -1511,19 +1485,36 @@ function ChapterPath({ p, st, wk, nl, current, open, onToggle }: { p: Pack; st: 
   const { isAdmin } = useAuth();
   const { sub, plan, bypassAdmin } = useSubscription();
   const { cp } = useCourseProgress();
-  const { s } = useStore();
+  const { s, set } = useStore();
   const nav = useNav();
   const curTrack = s.goal === 'exam' ? 'exam' : 'general';
+  const ck = courseKey(p.lang, s.goal, s.exam);
   const startCh = Math.max(0, (cp.startWeek ?? 1) - 1);
-  const [w, setW] = useState(0);
   const days = daysOfWeek(p, wk);
   const content = days.length > 0;
-  const doneN = days.filter((x) => st.doneSet.has(x.id)).length;
+  const completedNodes = chapterCompletedNodeCount(s.nodeSessions, ck, wk);
   const weekOpen = wk < st.openThrough || days.some((x) => st.isOpen(x));
   const chapterOpen = bypassAdmin || current || weekOpen;
   const locked = !content || !weekOpen;
-  const H = CP_TOP + days.length * CP_ROW + 10;
-  const pos = (i: number) => ({ x: w * (i % 2 ? (w > 600 ? 0.66 : 0.7) : (w > 600 ? 0.34 : 0.3)), y: CP_TOP + i * CP_ROW + 38 });
+  const chestKey = chestProgressKey(ck, wk);
+  const chestClaimed = !!s.chestsClaimed?.[chestKey];
+  const allSixDone = completedNodes >= CHAPTER_NODES.length;
+
+  const firstIncompleteIdx = CHAPTER_NODES.findIndex((spec) => !isNodeCompleted(s.nodeSessions, ck, wk, spec.index));
+  const currentNodeIdx = firstIncompleteIdx >= 0 ? firstIncompleteIdx : CHAPTER_NODES.length - 1;
+
+  const claimChest = () => {
+    if (!allSixDone || chestClaimed) return;
+    playSfx('perfect', s.sound);
+    const weekXp = [...s.weekXp];
+    weekXp[(new Date().getDay() + 6) % 7] += 50;
+    set({
+      xp: s.xp + 50,
+      weekXp,
+      chestsClaimed: { ...(s.chestsClaimed ?? {}), [chestKey]: true },
+    });
+  };
+
   if (content && !chapterOpen) {
     return (
       <View style={{ marginTop: 10 }}>
@@ -1552,50 +1543,60 @@ function ChapterPath({ p, st, wk, nl, current, open, onToggle }: { p: Pack; st: 
       </View>
     );
   }
+
+  const mapNodes: UnifiedMapNode[] = CHAPTER_NODES.map((spec, i) => {
+    const planOk = canAccessNode(sub, i, curTrack, isAdmin, Math.max(0, wk - 1), startCh);
+    const nodeProg = s.nodeSessions?.[nodeProgressKey(ck, wk, i)];
+    const completedSessions = nodeProg?.completedSessions ?? 0;
+    const isNext = current && i === currentNodeIdx;
+    const done = completedSessions >= spec.sessions;
+    const seqUnlocked = bypassAdmin || i === 0 || isNodeCompleted(s.nodeSessions, ck, wk, i - 1) || completedSessions > 0;
+    const isLocked = !seqUnlocked;
+    return {
+      id: `${wk}-${spec.kind}`,
+      index: i,
+      kind: spec.kind,
+      icon: spec.icon,
+      title: `${i + 1}. ${ko(nl) ? spec.titleKo : spec.titleEn}`,
+      subtitle: ko(nl) ? spec.subKo : spec.subEn,
+      completedSegments: completedSessions,
+      totalSegments: spec.sessions,
+      isCurrent: isNext,
+      isDone: done,
+      isLocked,
+      planLocked: !planOk,
+      planBadge: plan === 'free' ? 'PRO' : 'PLUS',
+      onPress: () => {
+        if (!planOk) {
+          nav.push({ name: 'pricing', reason: 'node', recommended: plan === 'free' ? 'pro' : 'plus' });
+          return;
+        }
+        if (isLocked) {
+          nav.push({ name: 'dailySkip', week: wk });
+          return;
+        }
+        nav.push({ name: 'nodeSession', week: wk, nodeIndex: i });
+      },
+    };
+  });
+
   return (
     <View style={{ marginTop: 10 }}>
       <Pressable onPress={content ? onToggle : undefined} style={{ flexDirection: 'row', alignItems: 'center', backgroundColor: current ? '#fff' : 'transparent', borderRadius: 14, paddingHorizontal: 12, paddingVertical: 10 }}>
         <View style={{ flex: 1 }}>
           <Text style={{ fontSize: 15, fontWeight: current ? '800' : '700', color: current ? C.coralText : locked ? C.sub : C.text }}>{content ? weekTheme(p, wk)?.[nl] ?? '' : ko(nl) ? '준비 중' : 'Coming soon'}</Text>
-          {content ? <Text style={{ fontSize: 12, color: C.sub, marginTop: 2 }}>{ko(nl) ? `${doneN} / ${days.length} 완료` : `${doneN} / ${days.length} done`}</Text> : null}
+          {content ? <Text style={{ fontSize: 12, color: C.sub, marginTop: 2 }}>{ko(nl) ? `${completedNodes} / 6 노드 완료` : `${completedNodes} / 6 nodes done`}</Text> : null}
         </View>
         {current ? <Text style={{ fontSize: 12, fontWeight: '800', color: C.coralText, marginRight: 8 }}>{ko(nl) ? '지금 여기' : 'You are here'}</Text> : null}
         {content ? <Ionicons name={open ? 'chevron-up' : 'chevron-down'} size={16} color={C.sub} /> : <Ionicons name="time-outline" size={16} color={C.muted} />}
       </Pressable>
       {open && content ? (
-        <View onLayout={(e) => setW(e.nativeEvent.layout.width)} style={{ marginHorizontal: 12, height: H }}>
-          {w ? (
-            <Svg width={w} height={H} style={{ position: 'absolute', left: 0, top: 0 }}>
-              {days.slice(0, -1).map((x, i) => {
-                const a = pos(i), b = pos(i + 1), mx = (a.x + b.x) / 2;
-                return <Path key={x.id} d={`M${a.x} ${a.y} C${mx} ${a.y} ${mx} ${b.y} ${b.x} ${b.y}`} stroke={st.doneSet.has(x.id) ? '#F3A497' : '#EDCDBB'} strokeWidth={5} strokeLinecap="round" fill="none" />;
-              })}
-            </Svg>
-          ) : null}
-          {w ? days.map((x, i) => {
-            const pt = pos(i);
-            const planOk = canAccessNode(sub, i, curTrack, isAdmin, Math.max(0, wk - 1), startCh);
-            const done = st.doneSet.has(x.id), dayOpen = planOk && st.isOpen(x), isNext = st.next?.id === x.id, isTest = i === days.length - 1;
-            const label = !planOk ? (ko(nl) ? `👑 ${plan === 'free' ? 'Pro' : 'Plus'} 전용` : `👑 ${plan === 'free' ? 'Pro' : 'Plus'}`) : !dayOpen && !bypassAdmin ? (ko(nl) ? '🔒 잠김' : '🔒 Locked') : isTest ? (ko(nl) ? '정리 시험' : 'Review test') : dayTitle(x, nl);
-  return (
-              <Tap key={x.id} onPress={!planOk ? () => nav.push({ name: 'pricing', reason: 'node', recommended: plan === 'free' ? 'pro' : 'plus' }) : dayOpen ? () => nav.push({ name: 'day', id: x.id }) : () => nav.push({ name: 'dailySkip', week: wk })} style={{ position: 'absolute', top: pt.y - 42, left: pt.x - 75, width: 150, alignItems: 'center' }}>
-                <WeekPulse on={isNext}>
-                  <View style={{ opacity: dayOpen ? 1 : 0.55 }}>
-                    <Img k={macImg(p.lang, i)} width={WM_NODE} />
-                    {done ? <Ionicons name="checkmark-circle" size={26} color={C.green} style={{ position: 'absolute', right: -4, bottom: 0, backgroundColor: '#fff', borderRadius: 13 }} /> : null}
-                    {!planOk ? (
-                      <View style={{ position: 'absolute', right: -6, bottom: -2, backgroundColor: '#FF6B7B', borderRadius: 9, paddingHorizontal: 5, paddingVertical: 2 }}>
-                        <Text style={{ fontSize: 9, fontWeight: '800', color: '#fff' }}>{plan === 'free' ? 'PRO' : 'PLUS'}</Text>
-                      </View>
-                    ) : !dayOpen ? <Ionicons name="lock-closed" size={18} color="#9C918D" style={{ position: 'absolute', right: 0, bottom: 2 }} /> : null}
-                  </View>
-                </WeekPulse>
-                {isNext ? <View pointerEvents="none" style={{ position: 'absolute', top: -30, left: (150 - PANDA_W) / 2 }}><PandaHop /></View> : null}
-                <Text numberOfLines={2} style={{ fontSize: 13, fontWeight: isNext ? '800' : '600', color: isNext ? C.coralText : dayOpen ? C.text : C.sub, textAlign: 'center', marginTop: 2 }}>{isNext ? `${ko(nl) ? '오늘' : 'Today'} · ${label}` : label}</Text>
-              </Tap>
-            );
-          }) : null}
-        </View>
+        <UnifiedNodeMap
+          tl={p.lang}
+          nodes={mapNodes}
+          nl={nl}
+          rewardChest={{ unlocked: allSixDone, claimed: chestClaimed, onClaim: claimChest }}
+        />
       ) : null}
     </View>
   );
@@ -1853,7 +1854,7 @@ function CourseMap({ p, st, nl, home, kanaFirst }: { p: Pack; st: ReturnType<typ
 const hskCur = (s: { unit?: Record<string, number>; tl: TL | null; exam?: string | null }) => Math.min(s.unit?.[trackOf(s).ck] ?? 0, Math.max(0, trackOf(s).units.length - 1));
 
 export function DailyCourseScreen() {
-  const { bypassAdmin } = useSubscription();
+  const { isAdmin, bypassAdmin } = useSubscription();
   const { s } = useStore();
   const { cp, tl } = useCourseProgress();
   const nav = useNav();

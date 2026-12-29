@@ -24,10 +24,8 @@ const titleReading = (sc: DramaScene) => sc.reading ?? (dramaTlOf(sc.id) === 'id
 /** The drama of the language being learned. */
 const dramaTl = (tl: TL | null): DramaTL => (tl === 'ja' ? 'ja' : tl === 'id' ? 'id' : tl === 'tr' ? 'tr' : tl === 'en' ? 'en' : 'zh');
 const PASS_XP = 30;
-/** Smallest height of a set's tile on the C-Drama tab. */
-const MIN_TILE = 74;
 
-/** The scenes come in sets of ten, so the tab fits on one screen. */
+/** The scenes come in sets of ten, so the tab fits cleanly on screen. */
 const GROUP = 10;
 
 function SceneRow({ i }: { i: number }) {
@@ -82,17 +80,18 @@ export function DramaScreen() {
   const nl = s.nl ?? 'en', ko = nl === 'ko';
   const tl = dramaTl(s.tl), L = LANGS[tl], { name, scenes } = DRAMA[tl];
   const { width } = useScreenSize();
-  const cols = width >= 600 ? 3 : 2;
-  const tileW = cols === 3 ? '31.5%' : '48.5%';
+  // Responsive grid matching grid-cols-1 sm:grid-cols-2 lg:grid-cols-3
+  const cols = width >= 960 ? 3 : width >= 340 ? 2 : 1;
   const GROUPS = Math.ceil(scenes.length / GROUP), passedN = scenes.filter((x) => s.drama.includes(x.id)).length;
-  const [area, setArea] = useState(0);
   const next = scenes.findIndex((x) => !s.drama.includes(x.id));
   const nextPlanOk = next >= 0 ? canAccessDramaScenario(sub, next, next % GROUP, isAdmin) : true;
-  const rows = Math.ceil(GROUPS / cols);
-  const h = Math.max(MIN_TILE, Math.floor(area / rows) - 10);
+  const groupIndices = Array.from({ length: GROUPS }, (_, g) => g);
+  const rows: number[][] = [];
+  for (let i = 0; i < groupIndices.length; i += cols) rows.push(groupIndices.slice(i, i + cols));
+
   return (
     <Screen>
-      <ScrollView contentContainerStyle={{ flexGrow: 1, paddingHorizontal: 18, paddingTop: 14, paddingBottom: 4 }}>
+      <ScrollView contentContainerStyle={{ flexGrow: 1, paddingHorizontal: 18, paddingTop: 14, paddingBottom: 20 }}>
         <Text style={[st.h1, { textAlign: 'left' }]}>{name}</Text>
         <Text style={[st.h1sub, { textAlign: 'left' }]}>{ko ? `드라마 속 현지인 대화 · ${passedN}/${scenes.length} 통과` : `How locals talk in dramas · ${passedN}/${scenes.length} passed`}</Text>
         {next >= 0 ? (
@@ -100,7 +99,7 @@ export function DramaScreen() {
             <View style={{ alignItems: 'center', marginTop: 10, marginBottom: -9, zIndex: 3 }}>
               <Mascot k={L.img.peek} width={96 * IMG[L.img.peek].ar} />
             </View>
-            <Tap onPress={() => (nextPlanOk ? nav.push({ name: 'drama', id: scenes[next].id }) : nav.push({ name: 'pricing', reason: 'drama', recommended: plan === 'free' ? 'pro' : 'plus' }))} style={{ marginBottom: 12 }}>
+            <Tap onPress={() => (nextPlanOk ? nav.push({ name: 'drama', id: scenes[next].id }) : nav.push({ name: 'pricing', reason: 'drama', recommended: plan === 'free' ? 'pro' : 'plus' }))} style={{ marginBottom: 14 }}>
               <View style={[st.card, { paddingVertical: 12, paddingHorizontal: 16, flexDirection: 'row', alignItems: 'center', backgroundColor: C.coral }]}>
                 <Ionicons name={nextPlanOk ? 'play-circle' : 'lock-open'} size={34} color="#fff" style={{ marginRight: 12 }} />
                 <View style={{ flex: 1 }}>
@@ -117,34 +116,97 @@ export function DramaScreen() {
           </>
         ) : null}
         {/* a single set needs no tiles: show its scenes */}
-        {GROUPS === 1 ? scenes.map((sc, i) => <SceneRow key={sc.id} i={i} />) : <View style={{ flex: 1, minHeight: rows * (MIN_TILE + 10) }} onLayout={(e) => setArea(e.nativeEvent.layout.height)}>
-          <View style={{ position: 'absolute', top: 0, left: 0, right: 0, flexDirection: 'row', flexWrap: 'wrap', justifyContent: 'space-between' }}>
-            {Array.from({ length: GROUPS }, (_, g) => {
-              const ids = scenes.slice(g * GROUP, (g + 1) * GROUP).map((x) => x.id);
-              const done = ids.filter((x) => s.drama.includes(x)).length;
-              const groupPlanOk = canAccessDramaScenario(sub, g * GROUP, 0, isAdmin);
-              const open = groupPlanOk;
-              const full = done === ids.length;
-              const now = next >= g * GROUP && next < (g + 1) * GROUP;
-              return (
-                <Tap key={g} onPress={!groupPlanOk ? () => nav.push({ name: 'pricing', reason: 'drama', recommended: plan === 'free' ? 'pro' : 'plus' }) : open ? () => nav.push({ name: 'dramaGroup', group: g }) : undefined} style={{ width: tileW, marginBottom: 10 }}>
-                  <View style={[st.card, { height: h, padding: 12, justifyContent: 'center', alignItems: 'center', borderWidth: 2, borderColor: now ? C.coral : 'transparent', opacity: open ? 1 : 0.6 }]}>
-                    <View style={{ flexDirection: 'row', alignItems: 'center', justifyContent: 'center' }}>
-                      <Ionicons name={full ? 'checkmark-circle' : !groupPlanOk ? 'lock-closed' : open ? 'film' : 'lock-closed'} size={17} color={full ? C.green : !groupPlanOk ? '#E24A63' : C.coral} style={{ marginRight: 6 }} />
-                      <Text numberOfLines={2} style={{ fontSize: 15, fontWeight: '800', color: C.text, textAlign: 'center', flexShrink: 1 }}>{dramaGroupTitle(tl, g, nl)}</Text>
-                    </View>
-                    <Text style={{ fontSize: 12.5, color: !groupPlanOk ? '#E24A63' : C.sub, fontWeight: !groupPlanOk ? '700' : '400', marginTop: 4 }}>
-                      {!groupPlanOk ? (ko ? `👑 ${plan === 'free' ? 'PRO' : 'PLUS'} 전용` : `👑 ${plan === 'free' ? 'PRO' : 'PLUS'}`) : (ko ? `${done}/${ids.length} 통과` : `${done}/${ids.length} passed`)}
-                    </Text>
-                    <View style={{ width: '80%', height: 6, borderRadius: 3, backgroundColor: C.coralSoft, marginTop: 6, overflow: 'hidden' }}>
-                      <View style={{ width: `${(done / ids.length) * 100}%`, height: 6, backgroundColor: C.green }} />
-                    </View>
-                  </View>
-                </Tap>
-              );
-            })}
+        {GROUPS === 1 ? scenes.map((sc, i) => <SceneRow key={sc.id} i={i} />) : (
+          <View>
+            {rows.map((row, rowIdx) => (
+              <View key={rowIdx} style={{ flexDirection: 'row', gap: 14, marginBottom: 14, alignItems: 'stretch' }}>
+                {row.map((g) => {
+                  const ids = scenes.slice(g * GROUP, (g + 1) * GROUP).map((x) => x.id);
+                  const done = ids.filter((x) => s.drama.includes(x)).length;
+                  const groupPlanOk = canAccessDramaScenario(sub, g * GROUP, 0, isAdmin);
+                  const open = groupPlanOk;
+                  const full = done === ids.length;
+                  const now = next >= g * GROUP && next < (g + 1) * GROUP;
+                  return (
+                    <Tap
+                      key={g}
+                      onPress={!groupPlanOk ? () => nav.push({ name: 'pricing', reason: 'drama', recommended: plan === 'free' ? 'pro' : 'plus' }) : open ? () => nav.push({ name: 'dramaGroup', group: g }) : undefined}
+                      style={{ flex: 1 }}
+                    >
+                      <View
+                        style={[
+                          st.card,
+                          {
+                            flex: 1,
+                            height: 156,
+                            minHeight: 156,
+                            padding: 18,
+                            borderRadius: 24,
+                            justifyContent: 'space-between',
+                            alignItems: 'center',
+                            borderWidth: 2,
+                            borderColor: now ? C.coral : '#F7DFE2',
+                            opacity: open ? 1 : 0.65,
+                          },
+                        ]}
+                      >
+                        {/* Top icon badge */}
+                        <View
+                          style={{
+                            width: 34,
+                            height: 34,
+                            borderRadius: 17,
+                            backgroundColor: full ? C.greenBg : !groupPlanOk ? '#FFE8EB' : C.coralSoft,
+                            alignItems: 'center',
+                            justifyContent: 'center',
+                          }}
+                        >
+                          <Ionicons
+                            name={full ? 'checkmark-circle' : !groupPlanOk ? 'lock-closed' : open ? 'film' : 'lock-closed'}
+                            size={18}
+                            color={full ? C.green : !groupPlanOk ? '#E24A63' : C.coral}
+                          />
+                        </View>
+
+                        {/* Fixed-height title area (unifies 1-line & 2-line titles) */}
+                        <View style={{ minHeight: 48, width: '100%', alignItems: 'center', justifyContent: 'center' }}>
+                          <Text
+                            numberOfLines={2}
+                            ellipsizeMode="tail"
+                            style={{ fontSize: 15, lineHeight: 21, fontWeight: '800', color: C.text, textAlign: 'center' }}
+                          >
+                            {dramaGroupTitle(tl, g, nl)}
+                          </Text>
+                        </View>
+
+                        {/* Bottom progress bar pinned strictly to the same baseline */}
+                        <View style={{ marginTop: 'auto', paddingTop: 10, width: '100%', alignItems: 'center' }}>
+                          <Text
+                            style={{
+                              fontSize: 12.5,
+                              color: !groupPlanOk ? '#E24A63' : C.sub,
+                              fontWeight: !groupPlanOk ? '700' : '600',
+                            }}
+                          >
+                            {!groupPlanOk
+                              ? (ko ? `👑 ${plan === 'free' ? 'PRO' : 'PLUS'} 전용` : `👑 ${plan === 'free' ? 'PRO' : 'PLUS'}`)
+                              : (ko ? `${done}/${ids.length} 통과` : `${done}/${ids.length} passed`)}
+                          </Text>
+                          <View style={{ width: '100%', height: 7, borderRadius: 4, backgroundColor: '#FFE4E8', marginTop: 6, overflow: 'hidden' }}>
+                            <View style={{ width: `${(done / ids.length) * 100}%`, height: '100%', backgroundColor: full ? C.green : C.coral, borderRadius: 4 }} />
+                          </View>
+                        </View>
+                      </View>
+                    </Tap>
+                  );
+                })}
+                {Array.from({ length: Math.max(0, cols - row.length) }, (_, p) => (
+                  <View key={`pad-${p}`} style={{ flex: 1 }} />
+                ))}
+              </View>
+            ))}
           </View>
-        </View>}
+        )}
       </ScrollView>
       <TabBar tab="drama" />
     </Screen>

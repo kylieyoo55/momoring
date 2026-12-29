@@ -4,6 +4,7 @@ import { FirebaseApp, getApp, getApps, initializeApp } from 'firebase/app';
 import * as FirebaseAuth from 'firebase/auth';
 import type { Auth, Persistence } from 'firebase/auth';
 import { Firestore, getFirestore } from 'firebase/firestore';
+import { FirebaseStorage, getStorage } from 'firebase/storage';
 import { Platform } from 'react-native';
 
 // On production web (Vercel), use the same-origin /__/auth/* proxy so OAuth redirects avoid third-party storage partitioning.
@@ -50,3 +51,5 @@ function createAuth(app: FirebaseApp): Auth {
 
 export const firebaseAuth: Auth | null = firebaseApp ? createAuth(firebaseApp) : null;
 export const firestoreDb: Firestore | null = firebaseApp ? getFirestore(firebaseApp) : null;
+export const firebaseStorage: FirebaseStorage | null =
+  firebaseApp && firebaseConfig.storageBucket ? getStorage(firebaseApp) : null;

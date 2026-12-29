@@ -55,8 +55,10 @@ export const bandOfWeek = (week: number, tl?: TL | null) => { let b = 0; bandWee
 
 /** Where the learner is: weeks before `openThrough` are free to open; after it, days unlock in order. */
 /**
- * Checkpoint tests. Inside each level (band) the chapters go in threes, and a 20-question test follows each three.
- * The last chapters of a level are covered by the 40-question level test that follows the level instead.
+ * Unit Checkpoint (Boss Battle):
+ * Removed the old forced test every 3 chapters that broke learning flow.
+ * Now places a light Unit Checkpoint Boss every 5–6 chapters (optional boss battle),
+ * while full real exams live strictly in the dedicated Mock Test (Tryout) tab.
  */
 export type Checkpoint = { id: string; kind: 'mini' | 'band'; band: number; lo: number; hi: number; size: number; maxWrong: number; title?: G };
 const checkpointCache: Partial<Record<TL, Checkpoint[]>> = {};
@@ -66,8 +68,20 @@ export function checkpointsFor(tl?: TL | null): Checkpoint[] {
     const bw = bandWeeksOf(key);
     const hi = (bw[band + 1] ?? totalWeeksOf(key) + 1) - 1;
     const out: Checkpoint[] = [];
-    for (let s = lo; s + 2 < hi; s += 3) out.push({ id: `mini-${s + 2}`, kind: 'mini', band, lo: s, hi: s + 2, size: 20, maxWrong: 4 });
-    out.push({ id: `band-${band}`, kind: 'band', band, lo, hi, size: 40, maxWrong: 7 });
+    // Light Unit Checkpoint Boss every 5–6 chapters (never every 3 chapters)
+    for (let s = lo; s + 5 < hi; s += 6) {
+      out.push({
+        id: `boss-${s + 5}`,
+        kind: 'mini',
+        band,
+        lo: s,
+        hi: s + 5,
+        size: 12,
+        maxWrong: 3,
+        title: { ko: `유닛 체크포인트 보스전 · 챕터 ${s}–${s + 5}`, en: `Unit Checkpoint Boss · Ch ${s}–${s + 5}` },
+      });
+    }
+    out.push({ id: `band-${band}`, kind: 'band', band, lo, hi, size: 25, maxWrong: 6 });
     return out;
   }));
 }
@@ -117,13 +131,14 @@ export function examMap(tl: ExamTL, exam?: string | null): HskLevel[] {
     for (let a = lv.from, n = 1; a <= lv.to; a += HSK_CH, n++) chapters.push({ n, from: a, to: Math.min(a + HSK_CH, lv.to + 1) });
     const en = lv.label.replace('급', '');
     const tests: Checkpoint[] = [];
-    for (let k = 0; k + 2 < chapters.length - 1; k += 3) {
-      const lo = chapters[k].from, hi = chapters[k + 2].to - 1;
+    // Light Unit Checkpoint Boss every 5-6 chapters instead of forced 3-chapter exams
+    for (let k = 0; k + 5 < chapters.length - 1; k += 6) {
+      const lo = chapters[k].from, hi = chapters[k + 5].to - 1;
       const firstKo = units[lo]?.title.ko ?? lv.label;
       const firstEn = units[lo]?.title.en ?? en;
-      tests.push({ id: `${prefix}-mini-${lo}`, kind: 'mini', band: li, lo, hi, size: 20, maxWrong: 4, title: { ko: `복습 시험 · ${firstKo}`, en: `Review test · ${firstEn}` } });
+      tests.push({ id: `${prefix}-boss-${lo}`, kind: 'mini', band: li, lo, hi, size: 12, maxWrong: 3, title: { ko: `유닛 체크포인트 보스전 · ${firstKo}`, en: `Unit Boss Checkpoint · ${firstEn}` } });
     }
-    tests.push({ id: `${prefix}-band-${li}`, kind: 'band', band: li, lo: lv.from, hi: lv.to, size: 40, maxWrong: 7, title: { ko: `${lv.label} 총정리 시험`, en: `${en} level test` } });
+    tests.push({ id: `${prefix}-band-${li}`, kind: 'band', band: li, lo: lv.from, hi: lv.to, size: 25, maxWrong: 6, title: { ko: `${lv.label} 유닛 보스 완료전`, en: `${en} Unit Boss Finale` } });
     return { label: lv.label, from: lv.from, to: lv.to, chapters, tests };
   }));
 }
@@ -152,10 +167,10 @@ export function courseState(p: Pack, done: string[], startWeek: number, skipTo: 
   const placeStart = Math.max(startWeek, skipTo);
   const weekDone = (w: number) => { const ds = daysOfWeek(p, w); return ds.length > 0 && ds.every((d) => doneSet.has(d.id)); };
   const required = (c: Checkpoint) => c.hi >= placeStart && c.lo <= lastWeek;
-  // The first required test not passed yet whose chapters are all done: everything after it waits until it is passed.
-  const gate = checkpointsFor(p.lang).find((c) => required(c) && !passed.includes(c.id) && weekDone(c.hi)) ?? null;
+  // Removed forced 3-chapter blocking gate so learners keep smooth flow; Boss checkpoints remain playable anytime when ready.
+  const gate = null as Checkpoint | null;
   const baseOpen = (d: PDay) => d.week < openThrough || doneSet.has(d.id) || d.id === next?.id;
-  const isOpen = (d: PDay) => all || baseOpen(d) && (doneSet.has(d.id) || !gate || d.week <= gate.hi);
+  const isOpen = (d: PDay) => all || baseOpen(d);
   /** passed, ready (take it now), locked (chapters not finished) or optional (before your placement, practice only). */
   const testStatus = (c: Checkpoint): 'passed' | 'ready' | 'locked' | 'optional' =>
     passed.includes(c.id) ? 'passed' : !required(c) ? 'optional' : weekDone(c.hi) ? 'ready' : all ? 'optional' : 'locked';

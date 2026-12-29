@@ -145,23 +145,27 @@ export function canAccessTrack(sub: SubscriptionState, track: CurriculumTrack, i
   return !sub.activeTrack || sub.activeTrack === track;
 }
 
-/** ② Chapter node rule: Free (post-trial) = full Chapter 1 (or placed starting chapter); Trial/Pro = selected track; Plus = all. */
+/** ② Chapter node rule:
+ * - Free (post-trial): 1 language, front 2 of 6 nodes (`nodeIndex < 2`: 1번 개념 A + 2번 드릴 A) free!
+ * - Trial / Pro: selected track (all 6 nodes).
+ * - Plus: both General & Exam tracks unlimited.
+ */
 export function canAccessNode(
   sub: SubscriptionState,
-  _nodeIndex: number,
+  nodeIndex: number,
   track: CurriculumTrack,
   isAdmin = false,
-  chapterIndex = 0,
-  startChapterIndex = 0,
+  _chapterIndex = 0,
+  _startChapterIndex = 0,
 ): boolean {
   if (isUnrestrictedAdmin(sub, isAdmin)) return true;
   const plan = effectivePlan(sub, isAdmin);
   if (plan === 'plus') return true;
   if (plan === 'pro') return canAccessTrack(sub, track, isAdmin);
-  return (chapterIndex === 0 || chapterIndex === startChapterIndex) && canAccessTrack(sub, track, isAdmin);
+  return nodeIndex < 2 && canAccessTrack(sub, track, isAdmin);
 }
 
-/** ③ Drama rule: Free (post-trial) = Episode #1 of EVERY situation/genre; Trial/Pro = first 5 per situation; Plus = 100% open. */
+/** ③ Drama rule: Free = first 2 episodes per situation; Trial/Pro = first 5 per situation; Plus = 100% unlimited. */
 export function canAccessDramaScenario(
   sub: SubscriptionState,
   _scenarioIndex: number,
@@ -172,7 +176,7 @@ export function canAccessDramaScenario(
   const plan = effectivePlan(sub, isAdmin);
   if (plan === 'plus') return true;
   if (plan === 'pro') return scenarioIndexInSituation < 5;
-  return scenarioIndexInSituation === 0;
+  return scenarioIndexInSituation < 2;
 }
 
 /** ④ Weekly Parent Report rule: Free = locked; Pro/Plus = unlocked. */
@@ -182,13 +186,29 @@ export function canAccessParentReport(sub: SubscriptionState, isAdmin = false): 
   return plan === 'pro' || plan === 'plus';
 }
 
-/** ⑤ Mock test rule: Free = #1 only; Pro = all when Exam track is active (else #1); Plus = all 50 sets unlimited. */
-export function canAccessMockTest(sub: SubscriptionState, setNum: number, isAdmin = false): boolean {
+/** ⑤ Mock test rule:
+ * - Free: Half mock test #1 trial only.
+ * - Pro: Exam track Full & Half mock tests (or Half #1 if on General track).
+ * - Plus: All 5 exams Full & Half real Mock Tests unlimited!
+ */
+export function canAccessMockTest(
+  sub: SubscriptionState,
+  setNum: number,
+  isAdmin = false,
+  mode: 'full' | 'half' = 'half',
+): boolean {
   if (isUnrestrictedAdmin(sub, isAdmin)) return true;
   const plan = effectivePlan(sub, isAdmin);
   if (plan === 'plus') return true;
-  if (plan === 'pro') return setNum === 1 || canAccessTrack(sub, 'exam', isAdmin);
-  return setNum === 1;
+  if (plan === 'pro') return canAccessTrack(sub, 'exam', isAdmin) || (mode === 'half' && setNum === 1);
+  return mode === 'half' && setNum === 1;
+}
+
+/** ⑥ Paid Voice / AI API guardrail: Free plays cached MP3s only; Pro/Plus/Admin can invoke paid TTS/AI APIs. */
+export function canUsePaidAudioApi(sub: SubscriptionState, isAdmin = false): boolean {
+  if (isUnrestrictedAdmin(sub, isAdmin)) return true;
+  const plan = effectivePlan(sub, isAdmin);
+  return plan === 'pro' || plan === 'plus';
 }
 
 export function recommendedPlanFor(sub: SubscriptionState, reason?: PaywallReason, isAdmin = false): 'pro' | 'plus' {
@@ -203,7 +223,7 @@ export function paywallMessage(reason: PaywallReason | undefined, sub: Subscript
     case 'node':
     case 'next_lesson':
       return plan === 'free'
-        ? (ko ? '첫 챕터는 100% 무료로 완주할 수 있어요! 다음 챕터부터는 Pro에서 트랙 전체가 열립니다.' : 'Chapter 1 is 100% free! Upgrade to Pro to unlock your full track.')
+        ? (ko ? 'Free 플랜은 6노드 중 앞 2노드(개념 A + 드릴 A)가 무료 개방됩니다! 나머지 노드와 챕터 전체는 Pro에서 열려요.' : 'Free unlocks the first 2 of 6 nodes (Learn A + Drill A)! Upgrade to Pro to unlock all 6 nodes.')
         : (ko ? '선택하지 않은 트랙의 레슨이에요. Plus로 업그레이드하면 일상회화+시험반을 모두 열 수 있어요!' : 'This lesson belongs to the other track. Upgrade to Plus for both General & Exam tracks!');
     case 'track':
       return ko
@@ -211,8 +231,8 @@ export function paywallMessage(reason: PaywallReason | undefined, sub: Subscript
         : 'Pro includes 1 track (General OR Exam). Upgrade to Plus to unlock both tracks!';
     case 'drama':
       return plan === 'free'
-        ? (ko ? '모든 장르의 1화는 무료예요! Pro는 상황별 5화(50%), Plus는 전체 100%가 열려요.' : 'Episode #1 of every genre is free! Pro unlocks 5 per situation; Plus unlocks all 100%!')
-        : (ko ? 'Pro는 상황별 5화까지 열려 있어요. Plus로 업그레이드하면 모든 드라마를 100% 볼 수 있어요!' : 'Pro includes 5 scenarios per situation. Upgrade to Plus for 100% full access!');
+        ? (ko ? 'Free 플랜은 드라마 초반 2편이 무료예요! Pro는 상황별 5편, Plus는 전체 드라마 무제한!' : 'Free includes the first 2 drama episodes! Pro unlocks 5 per situation; Plus unlocks all unlimited!')
+        : (ko ? 'Pro는 상황별 5편까지 열려 있어요. Plus로 업그레이드하면 모든 드라마를 무제한 볼 수 있어요!' : 'Pro includes 5 scenarios per situation. Upgrade to Plus for unlimited full access!');
     case 'report':
       return ko
         ? '상세 주간 학습 분석 · 배운 표현 TOP 3 · 복습 추천은 Pro · Plus(7일 무료 체험 포함)에서 모두 열려요!'
@@ -223,8 +243,8 @@ export function paywallMessage(reason: PaywallReason | undefined, sub: Subscript
         : (ko ? '학습 언어는 월 1회(30일마다) 변경할 수 있어요.' : 'You can switch your learning language once every 30 days.');
     case 'mock':
       return plan === 'free'
-        ? (ko ? '무료 플랜은 레벨별 모의고사 1회 체험이 가능해요. Pro는 시험반 전체, Plus는 전 레벨 50회 무제한!' : 'Free includes Mock Test #1 per level. Pro unlocks Exam track; Plus unlocks all 50 sets unlimited!')
-        : (ko ? '선택하지 않은 시험반 모의고사예요. Plus로 업그레이드하면 모든 레벨·모의고사 50회가 무제한 열려요!' : 'Upgrade to Plus to unlock all 50 mock tests across every track and level!');
+        ? (ko ? '무료 플랜은 Half 모의고사 1회 체험이 가능해요. Pro는 시험반 선택 시 실전 모의고사, Plus는 5대 시험 Full & Half 무제한!' : 'Free includes 1 Half Mock Test trial. Pro unlocks Exam track mocks; Plus unlocks all 5 exams Full & Half unlimited!')
+        : (ko ? 'Plus로 업그레이드하면 5대 시험 Full & Half 실전 모의고사를 무제한으로 풀 수 있어요!' : 'Upgrade to Plus for unlimited Full & Half real Mock Tests across all 5 exams!');
     default:
       return ko
         ? '내 학습 목표에 맞는 플랜을 선택하고 모든 콘텐츠를 자유롭게 열어 보세요!'

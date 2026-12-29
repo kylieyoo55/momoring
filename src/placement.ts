@@ -272,61 +272,83 @@ export const startWeekFor = (tl: TL | null | undefined, band: number) => (tl ===
 export const maxBand = (tl: TL, goal: 'exam' | 'conversation') => (goal === 'exam' ? BAND_LABEL[tl].length - 1 : 5);
 
 /**
- * Calibrated sequential-mastery + weighted-accuracy placement engine.
- * Starts at band 1 (never skips basics) and requires sequential mastery of every band below the final level:
- * - Bands 1-4 require >= 3 correct with <= 1 wrong (75%+).
- * - Bands 5+ require >= 4 correct with <= 1 wrong (80%+).
- * - Overall weighted score & accuracy ceilings prevent inflated placement from guessing.
+ * Adaptive Placement Test Engine (Phase 0):
+ * - Starts at Tier 1 (band 1) and increases difficulty on consecutive correct answers (2 in a row).
+ * - Supports explicit `skipped: true` ("모르겠어요 / Skip") to prevent guessing.
+ * - Early stop: immediately terminates once cumulative (wrong + skipped) reaches 4.
+ * - Max 12–15 questions (`maxQ = 15`).
+ * - Returns both the raw reached band and a half-step conservative starting week/chapter + unlocks earlier chapters.
  */
-export type Answer = { band: number; idx: number; ok: boolean };
-export function nextStep(history: Answer[], maxQ = 20, sizes = [0, 4, 4, 4, 4, 4, 4, 4, 4, 4], top = 5): { done: true; band: number } | { done: false; band: number; idx: number } {
-  const right = Array<number>(top + 1).fill(0);
-  const wrong = Array<number>(top + 1).fill(0);
-  history.forEach((h) => {
-    if (h.band >= 1 && h.band <= top) {
-      if (h.ok) right[h.band]++;
-      else wrong[h.band]++;
+export type Answer = { band: number; idx: number; ok: boolean; skipped?: boolean };
+
+export function conservativeStartWeek(tl: TL | null | undefined, rawBand: number): number {
+  if (rawBand <= 0) return 1;
+  const prevW = startWeekFor(tl, rawBand - 1);
+  const currW = startWeekFor(tl, rawBand);
+  // Half-step conservative placement: midpoint between previous tier start and reached tier start.
+  return Math.max(1, Math.floor((prevW + currW) / 2));
+}
+
+export function nextStep(
+  history: Answer[],
+  maxQ = 15,
+  sizes = [0, 4, 4, 4, 4, 4, 4, 4, 4, 4],
+  top = 5,
+): { done: true; band: number; conservativeBand: number; wrongOrSkip: number } | { done: false; band: number; idx: number; wrongOrSkip: number } {
+  const wrongOrSkip = history.filter((h) => !h.ok || h.skipped).length;
+
+  // Compute current adaptive tier & highest mastered tier
+  let curBand = 1;
+  let consecutiveInBand = 0;
+  let highestPassed = 0;
+
+  for (const h of history) {
+    if (h.ok && !h.skipped) {
+      consecutiveInBand++;
+      if (consecutiveInBand >= 2) {
+        highestPassed = Math.max(highestPassed, h.band);
+        if (curBand < top) {
+          curBand++;
+          consecutiveInBand = 0;
+        }
+      }
+    } else {
+      consecutiveInBand = 0;
+      if (curBand > 1 && h.band === curBand) {
+        // Step back slightly if struggling on a higher tier
+        curBand = Math.max(1, curBand - 1);
+      }
     }
-  });
-  const reqRight = (b: number) => (b >= 5 ? 4 : 3);
-  const passed = (b: number) => right[b] >= reqRight(b) && wrong[b] <= 1;
-  const failed = (b: number) => wrong[b] >= 2;
-  const result = () => {
-    let seq = 0;
-    for (let b = 1; b <= top; b++) {
-      if (!passed(b)) break;
-      seq = b;
-    }
+  }
+
+  const computeResult = () => {
     const total = history.length;
-    const totalRight = history.filter((h) => h.ok).length;
+    const totalRight = history.filter((h) => h.ok && !h.skipped).length;
     const acc = total ? totalRight / total : 0;
-    const weighted = history.reduce((sum, h) => sum + (h.ok ? h.band : -0.5 * h.band), 0);
-    let accCap = top;
-    if (weighted <= 0 || acc < 0.55) accCap = 0;
-    else if (acc < 0.65) accCap = 1;
-    else if (acc < 0.72) accCap = 2;
-    else if (acc < 0.78) accCap = 3;
-    else if (acc < 0.84) accCap = 4;
-    return Math.min(seq, accCap);
+    let band = highestPassed;
+    if (acc < 0.45) band = Math.min(band, 0);
+    else if (acc < 0.6) band = Math.min(band, 1);
+    const conservativeBand = band > 0 ? Math.max(1, band) : 0;
+    return { done: true as const, band, conservativeBand, wrongOrSkip };
   };
 
-  // Stop immediately on any failed band (ceiling reached), full pass, or maxQ.
-  for (let b = 1; b <= top; b++) {
-    if (failed(b)) return { done: true, band: result() };
-  }
-  if (history.length >= maxQ) return { done: true, band: result() };
+  // Early termination: cumulative wrong + skip >= 4
+  if (wrongOrSkip >= 4) return computeResult();
+  // Max questions cap (12-15 questions)
+  if (history.length >= maxQ) return computeResult();
+  // Completed top tier with 2 consecutive correct
+  if (highestPassed >= top && history.length >= Math.min(12, maxQ)) return computeResult();
 
-  // Find lowest band in 1..top that is not yet passed.
-  let band = 0;
-  for (let b = 1; b <= top; b++) {
-    if (!passed(b)) { band = b; break; }
+  const used = new Set(history.filter((h) => h.band === curBand).map((h) => h.idx));
+  let pickBand = curBand;
+  let free = [...Array(sizes[pickBand] ?? 0).keys()].filter((i) => !used.has(i));
+  if (!free.length && pickBand < top) {
+    pickBand++;
+    const usedNext = new Set(history.filter((h) => h.band === pickBand).map((h) => h.idx));
+    free = [...Array(sizes[pickBand] ?? 0).keys()].filter((i) => !usedNext.has(i));
   }
-  if (band === 0) return { done: true, band: result() };
-
-  const used = new Set(history.filter((h) => h.band === band).map((h) => h.idx));
-  const free = [...Array(sizes[band] ?? 0).keys()].filter((i) => !used.has(i));
-  if (!free.length) return { done: true, band: result() };
-  return { done: false, band, idx: free[0] };
+  if (!free.length) return computeResult();
+  return { done: false, band: pickBand, idx: free[0], wrongOrSkip };
 }
 
 /**

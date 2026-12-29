@@ -2,7 +2,7 @@
 // Mirrors Kana.tsx: step-by-step sound cards + tips + match mini-game + real-word rewards + Pre-A1 Certificate!
 import { Ionicons } from '@expo/vector-icons';
 import React, { useEffect, useLayoutEffect, useRef, useState } from 'react';
-import { Pressable, ScrollView, Text, View } from 'react-native';
+import { Animated, Pressable, ScrollView, Text, View } from 'react-native';
 import Svg, { Path } from 'react-native-svg';
 import { CEFR_LEVELS } from '../certificates';
 import { useScreenSize } from '../components/DeviceFrame';
@@ -23,12 +23,14 @@ import {
 } from '../idAlpha';
 import { IMG } from '../images';
 import { useAuth } from '../lib/auth';
+import { useMatchPairs } from '../lib/useMatchPairs';
 import { useNav } from '../nav';
 import { playSfx } from '../sfx';
 import { State, nextStreak, todayIdx, todayStr, useStore } from '../store';
 import { C } from '../theme';
 import { CTA, Card, FullMascot, Img, Mascot, Option, Progress, RoundIcon, Screen, SpeakerBtn, Tap, say, stopAllSpeech } from '../ui';
-import { Feedback, PANDA_W, PandaHop, WM_NODE, WeekPulse, macImg } from './Daily';
+import { Feedback } from './Daily';
+import { UnifiedNodeMap, nodeKindForIndex, type UnifiedMapNode } from '../components/UnifiedNodeMap';
 
 const LANG = 'id-ID';
 const alphaOf = (s: State): AlphaProgress => s.idAlpha ?? emptyIdAlpha;
@@ -89,17 +91,31 @@ export function IdAlphaCard() {
   );
 }
 
-const ROW = 128, TOP = 64;
 function IdAlphaRoad({ open, onToggle }: { open: boolean; onToggle: () => void }) {
   const { s } = useStore();
   const nav = useNav();
   const nl: NL = s.nl ?? 'en', ko = nl === 'ko';
   const { p, next, isOpen } = useIdAlpha();
-  const [w, setW] = useState(0);
   const nodes = ID_ALPHA_NODES;
-  const H = TOP + nodes.length * ROW + 10;
   const doneN = nodes.filter((n) => p.done.includes(n.id)).length;
-  const pos = (i: number) => ({ x: w * (i % 2 ? (w > 600 ? 0.66 : 0.7) : (w > 600 ? 0.34 : 0.3)), y: TOP + i * ROW + 38 });
+  const mapNodes: UnifiedMapNode[] = nodes.map((n, i) => {
+    const done = p.done.includes(n.id);
+    const canOpen = isOpen(n);
+    const isNext = next?.id === n.id;
+    return {
+      id: n.id,
+      index: i,
+      kind: n.kind === 'test' ? 'story' : nodeKindForIndex(i),
+      icon: n.kind === 'test' ? 'trophy' : undefined,
+      title: isNext ? `${ko ? '오늘' : 'Today'} · ${n.title[nl]}` : n.title[nl],
+      completedSegments: done ? 1 : 0,
+      totalSegments: 1,
+      isCurrent: isNext,
+      isDone: done,
+      isLocked: !canOpen,
+      onPress: canOpen ? () => nav.push({ name: 'idAlphaLesson', id: n.id }) : undefined,
+    };
+  });
   return (
     <View style={{ marginTop: 10 }}>
       <Pressable onPress={onToggle} style={{ flexDirection: 'row', alignItems: 'center', backgroundColor: '#fff', borderRadius: 14, paddingHorizontal: 12, paddingVertical: 10 }}>
@@ -110,36 +126,7 @@ function IdAlphaRoad({ open, onToggle }: { open: boolean; onToggle: () => void }
         {next ? <Text style={{ fontSize: 12, fontWeight: '800', color: C.coralText, marginRight: 8 }}>{ko ? '지금 여기' : 'You are here'}</Text> : null}
         <Ionicons name={open ? 'chevron-up' : 'chevron-down'} size={16} color={C.sub} />
       </Pressable>
-      {open ? (
-        <View onLayout={(e) => setW(e.nativeEvent.layout.width)} style={{ marginHorizontal: 12, height: H }}>
-          {w ? (
-            <Svg width={w} height={H} style={{ position: 'absolute', left: 0, top: 0 }}>
-              {nodes.slice(0, -1).map((n, i) => {
-                const a = pos(i), b = pos(i + 1), mx = (a.x + b.x) / 2;
-                return <Path key={n.id} d={`M${a.x} ${a.y} C${mx} ${a.y} ${mx} ${b.y} ${b.x} ${b.y}`} stroke={p.done.includes(n.id) ? '#F3A497' : '#EDCDBB'} strokeWidth={5} strokeLinecap="round" fill="none" />;
-              })}
-            </Svg>
-          ) : null}
-          {w ? nodes.map((n, i) => {
-            const pt = pos(i), done = p.done.includes(n.id), canOpen = isOpen(n), isNext = next?.id === n.id;
-            return (
-              <Tap key={n.id} onPress={canOpen ? () => nav.push({ name: 'idAlphaLesson', id: n.id }) : undefined} style={{ position: 'absolute', top: pt.y - 42, left: pt.x - 75, width: 150, alignItems: 'center' }}>
-                <WeekPulse on={isNext}>
-                  <View style={{ opacity: canOpen ? 1 : 0.55 }}>
-                    <Img k={macImg('id', n.kind === 'test' ? 5 : i % 5)} width={WM_NODE} />
-                    {done ? <Ionicons name="checkmark-circle" size={26} color={C.green} style={{ position: 'absolute', right: -4, bottom: 0, backgroundColor: '#fff', borderRadius: 13 }} /> : null}
-                    {!canOpen ? <Ionicons name="lock-closed" size={18} color="#9C918D" style={{ position: 'absolute', right: 0, bottom: 2 }} /> : null}
-                  </View>
-                </WeekPulse>
-                {isNext ? <View pointerEvents="none" style={{ position: 'absolute', top: -30, left: (150 - PANDA_W) / 2 }}><PandaHop /></View> : null}
-                <Text numberOfLines={2} style={{ fontSize: 13, fontWeight: isNext ? '800' : '600', color: isNext ? C.coralText : canOpen ? C.text : C.sub, textAlign: 'center', marginTop: 2 }}>
-                  {isNext ? `${ko ? '오늘' : 'Today'} · ${n.title[nl]}` : n.title[nl]}
-                </Text>
-              </Tap>
-            );
-          }) : null}
-        </View>
-      ) : null}
+      {open ? <UnifiedNodeMap tl="id" nodes={mapNodes} nl={nl} /> : null}
     </View>
   );
 }
@@ -241,26 +228,14 @@ function AlphaMatch({ cards, locked, onAnswer, nl }: { cards: AlphaCard[]; locke
     for (let i = idx.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [idx[i], idx[j]] = [idx[j], idx[i]]; }
     return idx;
   });
-  const [selL, setSelL] = useState<number | null>(null);
-  const [matched, setMatched] = useState<number[]>([]);
-  const [wrongR, setWrongR] = useState<number | null>(null);
   const [area, setArea] = useState(0);
-  const pickLeft = (i: number) => {
-    if (locked || matched.includes(i)) return;
-    setSelL(i); setWrongR(null); say(cards[i].speak, LANG);
-  };
-  const pickRight = (origIdx: number) => {
-    if (locked || selL === null || matched.includes(origIdx)) return;
-    if (selL === origIdx) {
-      playSfx('correct', s.sound);
-      const next = [...matched, origIdx];
-      setMatched(next); setSelL(null); setWrongR(null);
-      if (next.length === cards.length) onAnswer(true);
-    } else {
-      playSfx('wrong', s.sound);
-      setWrongR(origIdx);
-    }
-  };
+  const { leftSel, rightSel, matched, shakeX, pickLeft, pickRight, isLeftBad, isRightBad } = useMatchPairs({
+    total: cards.length,
+    locked,
+    onCorrect: () => playSfx('correct', s.sound),
+    onWrong: () => playSfx('wrong', s.sound),
+    onAllMatched: () => onAnswer(true),
+  });
   const n = cards.length;
   const MIN_CARD = 88;
   const gap = 10;
@@ -274,25 +249,29 @@ function AlphaMatch({ cards, locked, onAnswer, nl }: { cards: AlphaCard[]; locke
         <View style={{ position: 'absolute', top: 0, left: 0, right: 0, flexDirection: 'row', gap: 12 }}>
           <View style={{ flex: 1, gap }}>
             {cards.map((c, i) => {
-              const done = matched.includes(i), active = selL === i;
+              const done = matched.includes(i), active = leftSel === i, bad = isLeftBad(i);
               return (
-                <Tap key={c.letter} onPress={() => pickLeft(i)}>
-                  <View style={{ height: h, borderRadius: 18, borderWidth: 2, paddingHorizontal: 12, alignItems: 'center', justifyContent: 'center', backgroundColor: done ? C.greenBg : active ? C.coralSoft : '#fff', borderColor: done ? C.greenLine : active ? C.coral : C.line, opacity: done ? 0.55 : 1 }}>
-                    <Text style={{ fontSize: c.letter.length > 4 ? 22 : 30, fontWeight: '800', color: done ? C.green : C.text }}>{c.letter}</Text>
-                  </View>
-                </Tap>
+                <Animated.View key={c.letter} style={{ transform: [{ translateX: bad ? shakeX : 0 }] }}>
+                  <Tap onPress={() => { if (!locked && !done) say(cards[i].speak, LANG); pickLeft(i); }}>
+                    <View style={{ height: h, borderRadius: 18, borderWidth: 2, paddingHorizontal: 12, alignItems: 'center', justifyContent: 'center', backgroundColor: done ? C.greenBg : bad ? '#FFF1EF' : active ? C.coralSoft : '#fff', borderColor: done ? C.greenLine : bad ? '#DC2626' : active ? C.coral : C.line, opacity: done ? 0.55 : 1 }}>
+                      <Text style={{ fontSize: c.letter.length > 4 ? 22 : 30, fontWeight: '800', color: done ? C.green : C.text }}>{c.letter}</Text>
+                    </View>
+                  </Tap>
+                </Animated.View>
               );
             })}
           </View>
           <View style={{ flex: 1, gap }}>
             {rightOrder.map((origIdx) => {
-              const c = cards[origIdx], done = matched.includes(origIdx), bad = wrongR === origIdx;
+              const c = cards[origIdx], done = matched.includes(origIdx), active = rightSel === origIdx, bad = isRightBad(origIdx);
               return (
-                <Tap key={c.letter} onPress={() => pickRight(origIdx)}>
-                  <View style={{ height: h, borderRadius: 18, borderWidth: 2, paddingHorizontal: 12, alignItems: 'center', justifyContent: 'center', backgroundColor: done ? C.greenBg : bad ? '#FFF1EF' : '#fff', borderColor: done ? C.greenLine : bad ? '#F3A9A0' : C.line, opacity: done ? 0.55 : 1 }}>
-                    <Text numberOfLines={2} style={{ fontSize: 18, lineHeight: 24, fontWeight: '700', color: done ? C.green : C.text, textAlign: 'center' }}>{ko ? c.soundKo : c.soundEn}</Text>
-                  </View>
-                </Tap>
+                <Animated.View key={c.letter} style={{ transform: [{ translateX: bad ? shakeX : 0 }] }}>
+                  <Tap onPress={() => pickRight(origIdx)}>
+                    <View style={{ height: h, borderRadius: 18, borderWidth: 2, paddingHorizontal: 12, alignItems: 'center', justifyContent: 'center', backgroundColor: done ? C.greenBg : bad ? '#FFF1EF' : active ? C.coralSoft : '#fff', borderColor: done ? C.greenLine : bad ? '#DC2626' : active ? C.coral : C.line, opacity: done ? 0.55 : 1 }}>
+                      <Text numberOfLines={2} style={{ fontSize: 18, lineHeight: 24, fontWeight: '700', color: done ? C.green : C.text, textAlign: 'center' }}>{ko ? c.soundKo : c.soundEn}</Text>
+                    </View>
+                  </Tap>
+                </Animated.View>
               );
             })}
           </View>

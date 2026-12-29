@@ -117,10 +117,10 @@ function sayNative(text: string, lang: string, rate = 0.85, pitch = 1, onDone?: 
   else Speech.getAvailableVoicesAsync().then((vs) => { nativeVoices = vs; }).catch(() => { nativeVoices = []; }).finally(start);
 }
 
-/** `rate` below the normal 0.85 is the "slower" button: it always uses the phone voice, recorded clips have one speed. */
+/** Plays cached/bundled MP3 (with 0.7x playbackRate for slow mode) before falling back to device speech. */
 const sayDevice = (text: string, lang: string, rate: number, pitch = 1, onDone?: () => void) => {
-  // Indonesian has recorded clips (see src/idAudio.ts); anything without one uses the phone voice.
-  if (pitch === 1 && rate === 0.85 && playClip(lang, text, () => Platform.OS === 'web' ? sayWeb(text, lang, rate, pitch, onDone) : sayNative(text, lang, rate, pitch, onDone), onDone)) return;
+  const clipRate = rate <= 0.75 ? 0.7 : 1;
+  if (pitch === 1 && playClip(lang, text, () => Platform.OS === 'web' ? sayWeb(text, lang, rate, pitch, onDone) : sayNative(text, lang, rate, pitch, onDone), onDone, clipRate)) return;
   if (Platform.OS === 'web') sayWeb(text, lang, rate, pitch, onDone);
   else sayNative(text, lang, rate, pitch, onDone);
 };
@@ -128,12 +128,12 @@ const sayDevice = (text: string, lang: string, rate: number, pitch = 1, onDone?:
 /** The phone has one voice per language: a different pitch stands in for each speaker. */
 const PITCH: Record<Voice, number> = { f1: 1.05, f2: 1.22, f3: 1.12, f4: 0.94, m1: 0.78, m2: 0.68, m3: 0.56 };
 
-/** Google Text-to-Speech when EXPO_PUBLIC_GOOGLE_TTS_API_KEY is set; otherwise (or if Google fails) recorded clips, then the phone voice. */
-export const say = (text: string, lang: string, rate = 0.85, who: Voice | boolean = false, onDone?: () => void) => {
+/** Cached MP3 / Google TTS (reusing 1.0x MP3 with playbackRate = 0.7 for slow mode); falls back to recorded clips & device voice. */
+export const say = (text: string, lang: string, rate = 0.85, who: Voice | boolean = false, onDone?: () => void, audioStoragePath?: string) => {
   if (!text.trim()) { onDone?.(); return; }
   const voice = who === true ? 'm1' : who || undefined; // true = the learner's own lines in chats
   const pitch = voice ? PITCH[voice] : 1;
-  if (googleTtsOn) { stopAllSpeech(); speakGoogle(text, lang, rate, () => sayDevice(text, lang, rate, pitch, onDone), voice, onDone); return; }
+  if (googleTtsOn) { stopAllSpeech(); speakGoogle(text, lang, rate, () => sayDevice(text, lang, rate, pitch, onDone), voice, onDone, audioStoragePath); return; }
   sayDevice(text, lang, rate, pitch, onDone);
 };
 

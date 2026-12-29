@@ -77,7 +77,8 @@ export function playUri(uri: string, onDone?: () => void, playbackRate = 1): boo
   }
 }
 
-export function playClip(lang: string, text: string, onFail: () => void, onDone?: () => void): boolean {
+/** Plays a recorded clip (supports 0.7x slow playbackRate without extra API calls). */
+export function playClip(lang: string, text: string, onFail: () => void, onDone?: () => void, playbackRate = 1): boolean {
   const mod = LOOKUP[lang]?.get(norm(text));
   if (mod === undefined) return false;
   initAudio();
@@ -87,7 +88,7 @@ export function playClip(lang: string, text: string, onFail: () => void, onDone?
     webEl.onerror = null;
     webEl.pause();
     webEl.src = Asset.fromModule(mod).uri;
-    webEl.playbackRate = 1;
+    webEl.playbackRate = playbackRate;
     webEl.currentTime = 0;
     webEl.onended = () => { if (webEl) webEl.onended = null; onDone?.(); };
     webEl.play().catch(() => { if (webEl) webEl.onended = null; onFail(); });
@@ -100,6 +101,7 @@ export function playClip(lang: string, text: string, onFail: () => void, onDone?
       players.set(mod, p);
     }
     p.seekTo(0).catch(() => {});
+    try { p.setPlaybackRate(playbackRate); } catch { /* ignore */ }
     p.play();
     return true;
   } catch {

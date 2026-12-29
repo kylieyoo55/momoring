@@ -34,7 +34,7 @@ function SocialButton({ label, onPress, dark, disabled, icon }: { label: string;
   );
 }
 
-export function LoginScreen() {
+export function LoginScreen({ promptReason, onClose }: { promptReason?: 'post_lesson' | 'post_placement' | 'profile'; onClose?: () => void } = {}) {
   const { authError, clearAuthError, completingAuth } = useAuth();
   const [mode, setMode] = useState<'in' | 'up'>('in');
   const [email, setEmail] = useState('');
@@ -69,13 +69,35 @@ export function LoginScreen() {
             <View style={{ position: 'absolute', left: 0, right: 0, bottom: 0, height: heroH - 10 }}>
               {heroW > 0 ? <CutePanda k="wave_zh" w={heroW} h={heroH - 10} /> : null}
             </View>
+            {onClose ? (
+              <Pressable
+                onPress={onClose}
+                style={{
+                  position: 'absolute',
+                  left: 16,
+                  top: Math.max(ins.top, 12) + 8,
+                  width: 38,
+                  height: 38,
+                  borderRadius: 19,
+                  backgroundColor: 'rgba(255,255,255,0.88)',
+                  alignItems: 'center',
+                  justifyContent: 'center',
+                }}
+              >
+                <Ionicons name="chevron-back" size={22} color={C.coral} />
+              </Pressable>
+            ) : null}
           </View>
           <View style={{ marginTop: -34, borderTopLeftRadius: 32, borderTopRightRadius: 32, backgroundColor: C.bg, paddingHorizontal: 22, paddingTop: 18 }}>
           <View style={{ flexDirection: 'row', alignItems: 'center', justifyContent: 'center' }}>
             <Img k="logo_mark" width={44} style={{ marginRight: 10 }} />
             <Text style={{ fontSize: 30, fontWeight: '800', color: C.text }}>Momoring</Text>
           </View>
-          <Text style={{ fontSize: 15, color: C.sub, textAlign: 'center', marginTop: 4, marginBottom: 22 }}>Sign in to save your progress · 로그인하고 학습을 저장하세요</Text>
+          <Text style={{ fontSize: 15, color: C.sub, textAlign: 'center', marginTop: 4, marginBottom: 22 }}>
+            {promptReason === 'post_lesson' || promptReason === 'post_placement'
+              ? '방금 쌓은 학습 기록을 Firebase에 안전하게 저장하세요 · Save your progress'
+              : 'Sign in to save your progress · 로그인하고 학습을 저장하세요'}
+          </Text>
 
           <SocialButton disabled={loading} label="Continue with Google" icon={<GoogleLogo />} onPress={() => run(signInWithGoogle)} />
           <SocialButton disabled={loading} dark label="Continue with Apple" icon={<Ionicons name="logo-apple" size={22} color="#fff" />} onPress={() => run(signInWithApple)} />

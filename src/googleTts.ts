@@ -1,11 +1,21 @@
-// Speech from Google Cloud Text-to-Speech. Used by say() in ui.tsx whenever EXPO_PUBLIC_GOOGLE_TTS_API_KEY is set;
-// without a key, or when a request fails, say() falls back to the recorded clips and the phone voice.
+// Speech from Google Cloud Text-to-Speech with multi-layer caching:
+// 1) In-memory cache -> 2) Browser Cache API / Native cache -> 3) Firebase Storage (`tts_cache/...`)
+// -> 4) Google TTS API (only when allowed by subscription tier; Free plan plays cached MP3s only).
+// Slow playback (0.7x) NEVER re-calls Google TTS — it reuses the cached 1.0x MP3 with audio.playbackRate = 0.7.
 import { File, Paths } from 'expo-file-system';
+import { getDownloadURL, ref, uploadBytes } from 'firebase/storage';
 import { Platform } from 'react-native';
 import { playUri } from './idAudio';
+import { firebaseAuth, firebaseStorage } from './lib/firebase';
 
 const KEY = process.env.EXPO_PUBLIC_GOOGLE_TTS_API_KEY;
-export const googleTtsOn = !!KEY;
+export const googleTtsOn = !!KEY || !!firebaseStorage;
+
+/** Paid Google TTS API calls are blocked for Free-tier users (cached MP3s still play freely). */
+let allowPaidTtsApi = true;
+export function setAllowPaidTtsApi(allow: boolean) {
+  allowPaidTtsApi = allow;
+}
 
 /** Google's language code when it differs from the one the app uses. */
 const CODE: Record<string, string> = { 'zh-CN': 'cmn-CN' };
@@ -34,46 +44,145 @@ const VOICES: Record<string, Record<Voice, string>> = {
   },
 };
 
-const cache = new Map<string, Promise<string>>(); // one request per line of text, then the audio is reused
+const WEB_CACHE_NAME = 'momoring-tts-mp3-v1';
+// Standard TTS synthesis rate — slow playback always reuses this exact cached MP3 via playbackRate = 0.7.
+const BASE_TTS_RATE = 0.88;
+
+const memCache = new Map<string, Promise<string>>();
 let seq = 0; // a newer line, or a screen change, cancels a line that is still downloading
 export const cancelGoogleTts = () => { seq++; };
 
 const bytes = (b64: string) => Uint8Array.from(atob(b64), (c) => c.charCodeAt(0));
-const hash = (s: string) => { let h = 5381; for (let i = 0; i < s.length; i++) h = ((h * 33) ^ s.charCodeAt(i)) >>> 0; return h.toString(16); };
+const hash = (s: string) => {
+  let h = 5381;
+  for (let i = 0; i < s.length; i++) h = ((h * 33) ^ s.charCodeAt(i)) >>> 0;
+  return h.toString(16);
+};
 
-/** Calibrates app rate to relaxed, natural Chirp3-HD pacing (Chirp3-HD clamps very low rates around 0.72). */
-function chirpRate(rate: number): { ttsRate: number; playRate: number } {
-  const ttsRate = rate <= 0.65 ? 0.72 : Math.max(0.72, Math.min(0.82, +(rate * 0.88).toFixed(2)));
-  const playRate = rate <= 0.65 ? 0.84 : 1;
-  return { ttsRate, playRate };
+export function ttsStoragePath(lang: string, voice: Voice | undefined, text: string): string {
+  const v = voice ?? 'f1';
+  return `tts_cache/${lang}/${v}/${hash(`${lang}|${v}|${text}`)}.mp3`;
 }
 
-async function fetchAudio(text: string, lang: string, ttsRate: number, voice?: Voice): Promise<string> {
-  const name = VOICES[lang]?.[voice ?? 'f1'];
+async function readWebCache(cacheKey: string): Promise<string | null> {
+  if (Platform.OS !== 'web' || typeof window === 'undefined' || !('caches' in window)) return null;
+  try {
+    const cache = await window.caches.open(WEB_CACHE_NAME);
+    const res = await cache.match(cacheKey);
+    if (!res) return null;
+    const blob = await res.blob();
+    return URL.createObjectURL(blob);
+  } catch {
+    return null;
+  }
+}
+
+async function writeWebCache(cacheKey: string, data: Uint8Array): Promise<void> {
+  if (Platform.OS !== 'web' || typeof window === 'undefined' || !('caches' in window)) return;
+  try {
+    const cache = await window.caches.open(WEB_CACHE_NAME);
+    const ab = new ArrayBuffer(data.byteLength);
+    new Uint8Array(ab).set(data);
+    await cache.put(cacheKey, new Response(new Blob([ab], { type: 'audio/mpeg' }), { headers: { 'Content-Type': 'audio/mpeg' } }));
+  } catch {
+    /* ignore quota/security errors */
+  }
+}
+
+async function resolveCachedOrSynthesize(
+  text: string,
+  lang: string,
+  voice?: Voice,
+  explicitStoragePath?: string,
+): Promise<string> {
+  const v: Voice = voice ?? 'f1';
+  const name = VOICES[lang]?.[v];
+  const storagePath = explicitStoragePath || ttsStoragePath(lang, v, text);
+  const webCacheKey = `https://momoring.local/${storagePath}`;
+
+  // 1) Native local cache check
+  if (Platform.OS !== 'web') {
+    const file = new File(Paths.cache, `gtts-${hash(storagePath)}.mp3`);
+    if (file.exists) return file.uri;
+  } else {
+    // 1) Browser Cache API check
+    const cachedUrl = await readWebCache(webCacheKey);
+    if (cachedUrl) return cachedUrl;
+  }
+
+  // 2) Firebase Storage cache lookup (allowed for ALL tiers including Free!)
+  if (firebaseStorage) {
+    try {
+      const url = await getDownloadURL(ref(firebaseStorage, storagePath));
+      return url;
+    } catch {
+      /* cache miss in Firebase Storage */
+    }
+  }
+
+  // 3) Free-plan guardrail: block paid Google TTS API calls when not in cache
+  if (!allowPaidTtsApi || !KEY) {
+    throw new Error('Cached MP3 unavailable and paid TTS API blocked/unconfigured');
+  }
+
+  // 4) Call Google Cloud TTS once at base speaking rate, then persist to cache + Firebase Storage
   const res = await fetch(`https://texttospeech.googleapis.com/v1/text:synthesize?key=${KEY}`, {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify({ input: { text }, voice: { languageCode: CODE[lang] ?? lang, ...(name ? { name } : {}) }, audioConfig: { audioEncoding: 'MP3', speakingRate: ttsRate } }),
+    body: JSON.stringify({
+      input: { text },
+      voice: { languageCode: CODE[lang] ?? lang, ...(name ? { name } : {}) },
+      audioConfig: { audioEncoding: 'MP3', speakingRate: BASE_TTS_RATE },
+    }),
   });
   if (!res.ok) throw new Error(`Google TTS ${res.status}`);
   const { audioContent } = (await res.json()) as { audioContent: string };
   const data = bytes(audioContent);
-  if (Platform.OS === 'web') return URL.createObjectURL(new Blob([data], { type: 'audio/mpeg' }));
-  const file = new File(Paths.cache, `gtts-${hash(`${lang}|${ttsRate}|${name ?? ''}|${text}`)}.mp3`);
-  if (!file.exists) { file.create(); await file.write(data); }
+
+  // Best-effort upload to Firebase Storage for cross-device/all-user reuse (only when signed in)
+  if (firebaseStorage && firebaseAuth?.currentUser) {
+    uploadBytes(ref(firebaseStorage, storagePath), data, { contentType: 'audio/mpeg' }).catch(() => {});
+  }
+
+  if (Platform.OS === 'web') {
+    await writeWebCache(webCacheKey, data);
+    const ab = new ArrayBuffer(data.byteLength);
+    new Uint8Array(ab).set(data);
+    return URL.createObjectURL(new Blob([ab], { type: 'audio/mpeg' }));
+  }
+  const file = new File(Paths.cache, `gtts-${hash(storagePath)}.mp3`);
+  if (!file.exists) {
+    file.create();
+    await file.write(data);
+  }
   return file.uri;
 }
 
-/** Reads `text` aloud in `lang` at a relaxed local pace. Calls onFail when Google's voice can't be used. */
-export function speakGoogle(text: string, lang: string, rate: number, onFail: () => void, voice?: Voice, onDone?: () => void) {
+/**
+ * Reads `text` aloud in `lang`.
+ * Slow mode (`rate <= 0.75`) NEVER re-calls Google TTS: it reuses the exact cached MP3 with `playbackRate = 0.7`.
+ */
+export function speakGoogle(
+  text: string,
+  lang: string,
+  rate: number,
+  onFail: () => void,
+  voice?: Voice,
+  onDone?: () => void,
+  audioStoragePath?: string,
+) {
   const mine = ++seq;
-  const { ttsRate, playRate } = chirpRate(rate);
-  const k = `${lang}|${ttsRate}|${voice ?? ''}|${text}`;
-  let p = cache.get(k);
+  const playRate = rate <= 0.75 ? 0.7 : 1;
+  const k = `${lang}|${voice ?? 'f1'}|${audioStoragePath ?? ''}|${text}`;
+  let p = memCache.get(k);
   if (!p) {
-    p = fetchAudio(text, lang, ttsRate, voice);
-    cache.set(k, p);
-    p.catch(() => cache.delete(k));
+    p = resolveCachedOrSynthesize(text, lang, voice, audioStoragePath);
+    memCache.set(k, p);
+    p.catch(() => memCache.delete(k));
   }
-  p.then((uri) => { if (mine === seq && !playUri(uri, () => { if (mine === seq) onDone?.(); }, playRate)) onFail(); }).catch(() => { if (mine === seq) onFail(); });
+  p.then((uri) => {
+    if (mine === seq && !playUri(uri, () => { if (mine === seq) onDone?.(); }, playRate)) onFail();
+  }).catch(() => {
+    if (mine === seq) onFail();
+  });
 }

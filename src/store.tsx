@@ -8,7 +8,9 @@ import { emptyEnAlpha } from './enAlpha';
 import { AlphaProgress, emptyIdAlpha } from './idAlpha';
 import { emptyTrAlpha } from './trAlpha';
 import { KanaProgress, emptyKana } from './kana';
-import { TRIAL_DAYS, defaultSubscription, detectPricingTier, effectivePlan, isTrialActive, isUnrestrictedAdmin, trialDaysLeft, type BillingCycle, type CurriculumTrack, type PlanType, type PricingTier, type SubscriptionState } from './lib/accessControl';
+import { TRIAL_DAYS, canUsePaidAudioApi, defaultSubscription, detectPricingTier, effectivePlan, isTrialActive, isUnrestrictedAdmin, trialDaysLeft, type BillingCycle, type CurriculumTrack, type PlanType, type PricingTier, type SubscriptionState } from './lib/accessControl';
+import { setAllowPaidTtsApi } from './googleTts';
+import type { NodeSessionProgress } from './lib/upgradeTypes';
 import { doc, getDoc, setDoc } from 'firebase/firestore';
 import { useAuth } from './lib/auth';
 import { firestoreDb } from './lib/firebase';
@@ -44,6 +46,21 @@ export type State = {
   certificates: Certificate[]; // official level completion certificates issued to this learner
   sub: SubscriptionState; // subscription tier, PPP pricing region, track lock & admin preview state
   course: Record<string, CourseProgress>; // placement, progress and skip tests per "zh.exam" / "zh.speak"
+  dailyMinutes?: 5 | 10 | 15 | 20; // onboarding daily goal preference
+  showHintsDefault?: boolean; // pronunciation hint toggle default (pinyin/furigana/affixes)
+  signupPromptSeen?: boolean; // soft post-lesson Firebase signup prompt state
+  nodeSessions?: Record<string, NodeSessionProgress>; // 6-node multi-session progress + usedInNode signatures
+  chestsClaimed?: Record<string, boolean>; // chapter reward chests claimed
+  mockInProgress?: {
+    storageKey: string;
+    sectionIdx: number;
+    qIdx: number;
+    answers: Record<string, number>;
+    flagged: string[];
+    playCounts: Record<string, number>;
+    secondsLeft: number;
+    updatedAt: string;
+  } | null;
 };
 
 /** Progress of one course (one language and one track). */
@@ -75,6 +92,7 @@ const initial: State = {
   nl: null, name: '', tl: null, goal: null, exam: null, level: null, onboarded: false,
   xp: 0, weekXp: [0, 0, 0, 0, 0, 0, 0], streak: 0, lastStudy: null, progress: {}, missed: {}, unit: {}, unlocked: {}, sound: true, resume: null,
   drama: [], kana: emptyKana, idAlpha: emptyIdAlpha, trAlpha: emptyTrAlpha, enAlpha: emptyEnAlpha, mockDone: {}, certificates: [], sub: defaultSubscription(), course: {},
+  dailyMinutes: 10, showHintsDefault: true, signupPromptSeen: false, nodeSessions: {}, chestsClaimed: {}, mockInProgress: null,
 };
 
 const ymd = (d: Date) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
@@ -132,8 +150,13 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
 
   const userId = useRef<string | null>(null);
   const local = useRef<State | null>(null);
-  const { session } = useAuth();
+  const { session, isAdmin } = useAuth();
   const uid = session?.user.id ?? null;
+
+  // Enforce Free-tier paid TTS API guardrail (Free plays cached MP3s only)
+  useEffect(() => {
+    setAllowPaidTtsApi(canUsePaidAudioApi(s.sub, isAdmin));
+  }, [s.sub, isAdmin]);
 
   useEffect(() => {
     AsyncStorage.getItem(KEY)

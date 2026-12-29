@@ -8,7 +8,8 @@ import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { LANGS, Lang, Note, STEP_NAMES, Unit, targetsFor } from '../content';
 import { isOpen, useCourse } from '../course';
 import { chapterOf, courseState, dayTitle, daysOfWeek, examTrackOf, hasExamMap, packOf } from '../daily';
-import { HomeRoad, PANDA_W, PandaHop, WM_NODE, WeekPulse, macImg, testTitle } from './Daily';
+import { HomeRoad, testTitle } from './Daily';
+import { UnifiedNodeMap, nodeKindForIndex } from '../components/UnifiedNodeMap';
 import { EnAlphaCard, enAlphaFirst } from './EnAlpha';
 import { IdAlphaCard, idAlphaFirst } from './IdAlpha';
 import { TrAlphaCard, trAlphaFirst } from './TrAlpha';
@@ -16,6 +17,10 @@ import { KanaCard, lettersFirst } from './Kana';
 import { bandLabel, maxBand, startWeekFor } from '../placement';
 import { buildChapters, chapterIndexOf } from '../hskChapters';
 import { canAccessMockTest, canAccessNode, canAccessParentReport, canAccessTrack, canChangeLanguage, planLabel, type CurriculumTrack, type PlanType, type PricingTier } from '../lib/accessControl';
+import { EXAM_RULE_CONFIGS, examCodeForLang } from '../lib/examEngine';
+import { CHAPTER_NODES, isNodeCompleted } from '../lib/nodeRoadmap';
+import type { ExamMode } from '../lib/upgradeTypes';
+import { courseKey } from '../store';
 import { collection, getCountFromServer } from 'firebase/firestore';
 import { signOut, useAuth } from '../lib/auth';
 import { firestoreDb } from '../lib/firebase';
@@ -288,11 +293,15 @@ export function HomeScreen() {
                   ) : (
                     <CTA label={ko ? '오늘 공부 시작' : "Start today's study"} icon="play" onPress={() => {
                       const curTrack: CurriculumTrack = track === 'exam' ? 'exam' : 'general';
-                      if (nx && !canAccessNode(sub, Math.max(0, nx.day - 1), curTrack, isAdmin, Math.max(0, nx.week - 1), Math.max(0, (cp.startWeek ?? 1) - 1))) {
+                      const targetWeek = nx?.week ?? cp.startWeek ?? 1;
+                      const ckNow = courseKey(L.code, s.goal, s.exam);
+                      const firstOpenNode = CHAPTER_NODES.findIndex((spec) => !isNodeCompleted(s.nodeSessions, ckNow, targetWeek, spec.index));
+                      const targetNode = firstOpenNode >= 0 ? firstOpenNode : 0;
+                      if (!canAccessNode(sub, targetNode, curTrack, isAdmin, Math.max(0, targetWeek - 1), Math.max(0, (cp.startWeek ?? 1) - 1))) {
                         nav.push({ name: 'pricing', reason: 'next_lesson', recommended: plan === 'free' ? 'pro' : 'plus' });
                         return;
                       }
-                      nav.push(nx ? { name: 'day', id: nx.id } : { name: 'daily' });
+                      nav.push({ name: 'nodeSession', week: targetWeek, nodeIndex: targetNode });
                     }} />
                   )}
                 </Card>
@@ -403,43 +412,34 @@ export function PathScreen() {
   );
 }
 
-/* ---------- winding learning path: the same macaron map as the daily course ---------- */
-const ROW_H = 128; // vertical distance between nodes, as in the daily course map
-const MAP_TOP = 64; // room above the first node for the panda
+/* ---------- winding learning path: unified 6-node map ---------- */
 function PathMap({ done, sub, onOpen }: { done: number; sub: string[] | null; onOpen: (i: number) => void }) {
-  const { isAdmin } = useAuth(); // admins can open everything
-  const [w, setW] = useState(0);
-  const H = MAP_TOP + STEP_NAMES.length * ROW_H + 10;
+  const { isAdmin } = useAuth();
   const { s } = useStore();
-  const pts = STEP_NAMES.map((_, i) => ({ x: w * (i % 2 ? 0.7 : 0.3), y: MAP_TOP + i * ROW_H + 38 }));
+  const nl = s.nl ?? 'en';
+  const nodes = STEP_NAMES.map((name, i) => {
+    const isDone = i < done;
+    const current = i === done;
+    const locked = i > done && !isAdmin;
+    const spec = CHAPTER_NODES[i % CHAPTER_NODES.length];
+    return {
+      id: `path-${i}`,
+      index: i,
+      kind: nodeKindForIndex(i),
+      icon: spec.icon,
+      title: name,
+      subtitle: sub?.[i],
+      completedSegments: isDone ? spec.sessions : 0,
+      totalSegments: spec.sessions,
+      isCurrent: current,
+      isDone,
+      isLocked: locked,
+      onPress: locked ? undefined : () => onOpen(i),
+    };
+  });
   return (
-    <View onLayout={(e) => setW(e.nativeEvent.layout.width)} style={{ marginTop: 22, marginHorizontal: 12, height: H }}>
-      {w ? (
-        <Svg width={w} height={H} style={{ position: 'absolute', left: 0, top: 0 }}>
-          {pts.slice(0, -1).map((p, i) => {
-            const q = pts[i + 1];
-            const mx = (p.x + q.x) / 2;
-            return <Path key={i} d={`M${p.x} ${p.y} C${mx} ${p.y} ${mx} ${q.y} ${q.x} ${q.y}`} stroke={i < done ? '#F3A497' : '#EDCDBB'} strokeWidth={5} strokeLinecap="round" fill="none" />;
-          })}
-        </Svg>
-      ) : null}
-      {w ? STEP_NAMES.map((name, i) => {
-        const isDone = i < done, current = i === done, locked = i > done && !isAdmin;
-        return (
-          <Tap key={i} onPress={locked ? undefined : () => onOpen(i)} style={{ position: 'absolute', top: pts[i].y - 42, left: pts[i].x - 75, width: 150, alignItems: 'center' }}>
-            <WeekPulse on={current}>
-              <View style={{ opacity: locked ? 0.55 : 1 }}>
-                <Img k={macImg(s.tl, i)} width={WM_NODE} />
-                {isDone ? <Ionicons name="checkmark-circle" size={26} color={C.green} style={{ position: 'absolute', right: -4, bottom: 0, backgroundColor: '#fff', borderRadius: 13 }} /> : null}
-                {locked ? <Ionicons name="lock-closed" size={18} color="#9C918D" style={{ position: 'absolute', right: 0, bottom: 2 }} /> : null}
-              </View>
-            </WeekPulse>
-            {current ? <View pointerEvents="none" style={{ position: 'absolute', top: -30, left: (150 - PANDA_W) / 2 }}><PandaHop /></View> : null}
-            <Text numberOfLines={2} style={{ fontSize: 13, fontWeight: current ? '800' : '600', color: current ? C.coralText : locked ? C.sub : C.text, textAlign: 'center', marginTop: 2 }}>{name}</Text>
-            {sub ? <Text style={{ fontSize: 12, color: C.sub }}>({sub[i]})</Text> : null}
-          </Tap>
-        );
-      }) : null}
+    <View style={{ marginTop: 18 }}>
+      <UnifiedNodeMap tl={s.tl} nodes={nodes} nl={nl} />
     </View>
   );
 }
@@ -638,7 +638,7 @@ function WordRow({ L, w }: { L: Lang; w: number }) {
   );
 }
 
-/* ---------- Tryout tab (mock exams: 50 sets per level) ---------- */
+/* ---------- Tryout tab (Real 5-Exam Mock Test Engine: Full & Half + Exam-Hall Mode) ---------- */
 export function TryoutScreen() {
   const { s, set } = useStore();
   const { sub, isAdmin, plan } = useSubscription();
@@ -647,47 +647,98 @@ export function TryoutScreen() {
   const nl = s.nl ?? 'en', ko = nl === 'ko';
   const { L, units } = useCourse();
   const activeExam = s.exam ?? L.exams[0]?.label ?? null;
+  const examCode = examCodeForLang(s.tl, activeExam);
+  const examRule = EXAM_RULE_CONFIGS[examCode];
   const { levels } = useMemo(() => mockLevelsFor(s.tl, units, activeExam), [s.tl, units, activeExam]);
   const defaultIdx = Math.max(0, Math.min((cp.placementBand ?? 1) - 1, Math.max(0, levels.length - 1)));
   const [selLevel, setSelLevel] = useState(defaultIdx);
+  const [mockMode, setMockMode] = useState<ExamMode>('half');
   const safeLevel = Math.max(0, Math.min(selLevel, Math.max(0, levels.length - 1)));
   const activeLv = levels[safeLevel];
   const mockDone = s.mockDone ?? {};
   const sets = useMemo(() => Array.from({ length: MOCK_TESTS_PER_LEVEL }, (_, k) => k + 1), []);
-  const doneCount = sets.filter((n) => mockDone[mockTestKey(s.tl, safeLevel, n, activeExam)] !== undefined).length;
-  const desc = s.tl === 'ja'
-    ? (ko ? `${MOCK_TEST_SIZE}문항 · 듣기, 어휘, 문법, 한자, 문장` : `${MOCK_TEST_SIZE} questions · Listening, vocab, grammar, kanji`)
-    : s.tl === 'id' || s.tl === 'tr' || s.tl === 'en'
-      ? (ko ? `${MOCK_TEST_SIZE}문항 · 듣기, 어휘, 문법, 빈칸, 문장` : `${MOCK_TEST_SIZE} questions · Listening, vocab, grammar, fill-in, sentences`)
-      : (ko ? `${MOCK_TEST_SIZE}문항 · 듣기, 어휘, 빈칸, 문장` : `${MOCK_TEST_SIZE} questions · Listening, vocab, fill-in, sentences`);
+  const doneCount = sets.filter((n) => mockDone[`${mockTestKey(s.tl, safeLevel, n, activeExam)}:${mockMode}`] !== undefined || mockDone[mockTestKey(s.tl, safeLevel, n, activeExam)] !== undefined).length;
+  const totalQ = examRule.sections.reduce((acc, sec) => acc + (mockMode === 'full' ? sec.questionCountFull : sec.questionCountHalf), 0);
+  const totalMin = Math.round(examRule.sections.reduce((acc, sec) => acc + (mockMode === 'full' ? sec.durationSecFull : sec.durationSecHalf), 0) / 60);
 
   return (
     <Screen>
       <ScrollView contentContainerStyle={{ padding: 20, paddingBottom: 30 }}>
-        <Text style={[st.h1, { textAlign: 'left' }]}>Tryout</Text>
-        <Text style={[st.h1sub, { textAlign: 'left' }]}>{tr('tryoutSub', nl)}</Text>
-        <Card style={{ marginTop: 62 }}>
-          <ExamArt L={L} />
-          <View style={{ padding: 14 }}>
-            <Text style={{ fontSize: 18, fontWeight: '600', color: C.text }}>Exam Prep{tr('examPrep', nl)}</Text>
-            <View style={{ flexDirection: 'row', flexWrap: 'wrap' }}>
-              {L.exams.map((e) => (
-                <Pressable key={e.label} onPress={() => { set({ exam: e.label }); setSelLevel(0); }}>
-                  <ExamChip label={e.label} color={e.color} active={activeExam === e.label} />
-                </Pressable>
-              ))}
+        <Text style={[st.h1, { textAlign: 'left' }]}>Mock Test</Text>
+        <Text style={[st.h1sub, { textAlign: 'left' }]}>
+          {ko ? '실전 시험장 모드 (화이트/네이비 시험지 · OMR · 영역별 타이머)' : 'Real Exam-Hall Mode (White/Navy Sheet · OMR · Section Timers)'}
+        </Text>
+
+        {/* Official Exam Rule Summary Card (Deep Navy Accent) */}
+        <View style={{ backgroundColor: '#0F2140', borderRadius: 20, padding: 18, marginTop: 14 }}>
+          <View style={{ flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' }}>
+            <View style={{ backgroundColor: '#1E3A63', borderRadius: 8, paddingHorizontal: 10, paddingVertical: 4 }}>
+              <Text style={{ color: '#93C5FD', fontSize: 11.5, fontWeight: '800' }}>{examCode} OFFICIAL SPEC</Text>
             </View>
+            <Text style={{ color: '#CBD5E1', fontSize: 12, fontWeight: '700' }}>
+              {totalQ}{ko ? '문항' : ' Qs'} · ~{totalMin}{ko ? '분' : ' min'}
+            </Text>
           </View>
-        </Card>
+          <Text style={{ color: '#fff', fontSize: 18, fontWeight: '900', marginTop: 10 }}>
+            {ko ? examRule.titleKo : examRule.titleEn}
+          </Text>
+          <Text style={{ color: '#CBD5E1', fontSize: 12.5, lineHeight: 19, marginTop: 5 }}>
+            {ko ? examRule.badgeNoteKo : examRule.badgeNoteEn}
+          </Text>
+          <View style={{ flexDirection: 'row', flexWrap: 'wrap', marginTop: 10, gap: 6 }}>
+            {L.exams.map((e) => (
+              <Pressable key={e.label} onPress={() => { set({ exam: e.label }); setSelLevel(0); }}>
+                <ExamChip label={e.label} color={e.color} active={activeExam === e.label} />
+              </Pressable>
+            ))}
+          </View>
+        </View>
+
+        {/* Full vs Half (20~30min mini) Mode Selector */}
+        <View style={{ flexDirection: 'row', backgroundColor: '#EFE6E3', borderRadius: 14, padding: 4, marginTop: 14 }}>
+          {(['half', 'full'] as ExamMode[]).map((m) => {
+            const on = mockMode === m;
+            return (
+              <Pressable
+                key={m}
+                onPress={() => setMockMode(m)}
+                style={{ flex: 1, paddingVertical: 10, borderRadius: 11, alignItems: 'center', backgroundColor: on ? '#0F2140' : 'transparent' }}
+              >
+                <Text style={{ fontSize: 13.5, fontWeight: '800', color: on ? '#fff' : C.sub }}>
+                  {m === 'half' ? (ko ? '⚡ Half 모의고사 (20~30분)' : '⚡ Half Mock (20–30m)') : (ko ? '🏛️ Full 실전 모의고사' : '🏛️ Full Real Exam')}
+                </Text>
+              </Pressable>
+            );
+          })}
+        </View>
+
+        {/* Resume in-progress exam saved in Firestore */}
+        {s.mockInProgress ? (
+          <Pressable
+            onPress={() => nav.push({ name: 'mockExam', levelIndex: safeLevel, setNum: 1, mode: mockMode })}
+            style={{ marginTop: 12, backgroundColor: '#EFF6FF', borderWidth: 1.5, borderColor: '#93C5FD', borderRadius: 14, padding: 13, flexDirection: 'row', alignItems: 'center' }}
+          >
+            <Ionicons name="cloud-done-outline" size={20} color="#1D4ED8" style={{ marginRight: 10 }} />
+            <View style={{ flex: 1 }}>
+              <Text style={{ fontSize: 13.5, fontWeight: '800', color: '#0F2140' }}>
+                {ko ? '임시 저장된 모의고사 이어풀기' : 'Resume saved mock exam'}
+              </Text>
+              <Text style={{ fontSize: 11.5, color: '#475569', marginTop: 2 }}>
+                {ko ? `답안 ${Object.keys(s.mockInProgress.answers).length}개 저장됨 (Firestore 동기화)` : `${Object.keys(s.mockInProgress.answers).length} answers saved in Firestore`}
+              </Text>
+            </View>
+            <Ionicons name="chevron-forward" size={18} color="#1D4ED8" />
+          </Pressable>
+        ) : null}
 
         {/* Level selector pills */}
-        <ScrollView horizontal showsHorizontalScrollIndicator={false} style={{ marginTop: 16 }} contentContainerStyle={{ gap: 8, paddingVertical: 2 }}>
+        <ScrollView horizontal showsHorizontalScrollIndicator={false} style={{ marginTop: 14 }} contentContainerStyle={{ gap: 8, paddingVertical: 2 }}>
           {levels.map((lv, idx) => {
             const on = idx === safeLevel;
-            const lvDone = sets.filter((n) => mockDone[mockTestKey(s.tl, idx, n, activeExam)] !== undefined).length;
+            const lvDone = sets.filter((n) => mockDone[`${mockTestKey(s.tl, idx, n, activeExam)}:${mockMode}`] !== undefined).length;
             return (
               <Pressable key={lv.label} onPress={() => setSelLevel(idx)}
-                style={{ paddingHorizontal: 14, paddingVertical: 9, borderRadius: 20, backgroundColor: on ? C.coral : '#fff', borderWidth: 1.5, borderColor: on ? C.coral : C.line }}>
+                style={{ paddingHorizontal: 14, paddingVertical: 9, borderRadius: 20, backgroundColor: on ? '#0F2140' : '#fff', borderWidth: 1.5, borderColor: on ? '#0F2140' : C.line }}>
                 <Text style={{ fontSize: 13.5, fontWeight: '700', color: on ? '#fff' : C.text }}>
                   {lv.label}{lvDone > 0 ? ` (${lvDone}/${MOCK_TESTS_PER_LEVEL})` : ''}
                 </Text>
@@ -698,37 +749,46 @@ export function TryoutScreen() {
 
         <View style={{ flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', marginTop: 14, marginBottom: 4, paddingHorizontal: 2 }}>
           <Text style={{ fontSize: 15, fontWeight: '800', color: C.text }}>
-            {activeLv?.label ?? 'Level 1'} · {ko ? `모의고사 ${MOCK_TESTS_PER_LEVEL}회` : `${MOCK_TESTS_PER_LEVEL} Mock Tests`}
+            {activeLv?.label ?? 'Level 1'} · {mockMode === 'full' ? 'Full' : 'Half'} ({MOCK_TESTS_PER_LEVEL}{ko ? '회' : ' sets'})
           </Text>
-          <Text style={{ fontSize: 12.5, fontWeight: '700', color: C.coralText }}>
+          <Text style={{ fontSize: 12.5, fontWeight: '700', color: '#0F2140' }}>
             {doneCount}/{MOCK_TESTS_PER_LEVEL} {ko ? '완료' : 'done'}
           </Text>
         </View>
 
         {sets.map((num) => {
-          const mockOk = canAccessMockTest(sub, num, isAdmin);
-          const score = mockDone[mockTestKey(s.tl, safeLevel, num, activeExam)];
-          const passed = score !== undefined && score >= 70;
+          const mockOk = canAccessMockTest(sub, num, isAdmin, mockMode);
+          const score = mockDone[`${mockTestKey(s.tl, safeLevel, num, activeExam)}:${mockMode}`] ?? mockDone[mockTestKey(s.tl, safeLevel, num, activeExam)];
+          const passed = score !== undefined && score >= examRule.passScorePct;
           return (
-            <Pressable key={num} onPress={() => (mockOk ? nav.push({ name: 'lesson', step: 5, mode: 'mock', mockLevel: safeLevel, mockSet: num }) : nav.push({ name: 'pricing', reason: 'mock', recommended: plan === 'pro' ? 'plus' : 'pro' }))}>
+            <Pressable
+              key={num}
+              onPress={() =>
+                mockOk
+                  ? nav.push({ name: 'mockExam', levelIndex: safeLevel, setNum: num, mode: mockMode })
+                  : nav.push({ name: 'pricing', reason: 'mock', recommended: plan === 'pro' ? 'plus' : 'pro' })
+              }
+            >
               <Card style={{ marginTop: 10, padding: 14, flexDirection: 'row', alignItems: 'center', opacity: mockOk ? 1 : 0.72 }}>
-                <View style={{ width: 44, height: 44, borderRadius: 12, backgroundColor: !mockOk ? '#FFE8EB' : passed ? C.greenBg : C.coralSoft, alignItems: 'center', justifyContent: 'center', marginRight: 12 }}>
-                  {!mockOk ? <Ionicons name="lock-closed" size={20} color="#E24A63" /> : passed ? <Ionicons name="checkmark-circle" size={22} color={C.green} /> : <Text style={{ fontSize: 15, fontWeight: '800', color: C.coralText }}>{num}</Text>}
+                <View style={{ width: 44, height: 44, borderRadius: 12, backgroundColor: !mockOk ? '#FFE8EB' : passed ? C.greenBg : '#E8EEF7', alignItems: 'center', justifyContent: 'center', marginRight: 12 }}>
+                  {!mockOk ? <Ionicons name="lock-closed" size={20} color="#E24A63" /> : passed ? <Ionicons name="checkmark-circle" size={22} color={C.green} /> : <Text style={{ fontSize: 15, fontWeight: '900', color: '#0F2140' }}>{num}</Text>}
                 </View>
                 <View style={{ flex: 1 }}>
                   <Text style={{ fontSize: 15.5, fontWeight: '700', color: C.text }}>
-                    {activeLv?.label ?? 'Level 1'} · {ko ? `모의고사 ${num}회` : `Mock Test #${num}`}
+                    {activeLv?.label ?? 'Level 1'} · {mockMode === 'full' ? 'Full' : 'Half'} {ko ? `실전 모의고사 ${num}회` : `Mock #${num}`}
                   </Text>
                   <Text style={{ fontSize: 12.5, color: C.sub, marginTop: 2 }}>
-                    {score !== undefined ? `${ko ? '최고 점수' : 'Best'}: ${score}% · ${desc}` : desc}
+                    {score !== undefined
+                      ? `${ko ? '최고 점수' : 'Best'}: ${score}% · ${totalQ}${ko ? '문항' : ' Qs'}`
+                      : `${totalQ}${ko ? '문항' : ' Qs'} · ~${totalMin}${ko ? '분' : ' min'} · OMR + ${ko ? '성적표' : 'Report'}`}
                   </Text>
                 </View>
                 {!mockOk ? (
                   <View style={{ backgroundColor: '#FF6B7B', borderRadius: 999, paddingHorizontal: 10, paddingVertical: 5 }}>
-                    <Text style={{ fontSize: 11, fontWeight: '800', color: '#fff' }}>{plan === 'free' ? 'PRO' : 'PLUS'}</Text>
+                    <Text style={{ fontSize: 11, fontWeight: '800', color: '#fff' }}>{plan === 'free' && mockMode === 'half' ? 'PRO' : 'PLUS'}</Text>
                   </View>
                 ) : (
-                  <Ionicons name="play-circle" size={34} color={C.coral} />
+                  <Ionicons name="play-circle" size={34} color="#0F2140" />
                 )}
               </Card>
             </Pressable>
@@ -865,6 +925,20 @@ export function ProfileScreen() {
             onPress={() => nav.push({ name: 'parentReport' })}
           />
           <Row label={nl === 'ko' ? '효과음' : 'Sound effects'} value={s.sound ? (nl === 'ko' ? '켜짐' : 'On') : (nl === 'ko' ? '꺼짐' : 'Off')} onPress={() => { const on = !s.sound; set({ sound: on }); playSfx('correct', on); }} />
+          <Row
+            label={nl === 'ko' ? '하루 목표 시간' : 'Daily study goal'}
+            value={`${s.dailyMinutes ?? 10}${nl === 'ko' ? '분' : ' min'}`}
+            onPress={() => {
+              const order: (5 | 10 | 15 | 20)[] = [5, 10, 15, 20];
+              const cur = s.dailyMinutes ?? 10;
+              set({ dailyMinutes: order[(order.indexOf(cur) + 1) % order.length] });
+            }}
+          />
+          <Row
+            label={nl === 'ko' ? '발음 힌트 기본 표시' : 'Default pronunciation hints'}
+            value={s.showHintsDefault !== false ? (nl === 'ko' ? '켜짐' : 'On') : (nl === 'ko' ? '꺼짐' : 'Off')}
+            onPress={() => set({ showHintsDefault: !(s.showHintsDefault !== false) })}
+          />
           <Row label={nl === 'ko' ? '🏆 내 수료증' : '🏆 My Certificates'} value={`${(s.certificates ?? []).length}${nl === 'ko' ? '개' : ''}`} onPress={() => nav.push({ name: 'certificates' })} />
           <Row label="Goal" value={s.goal === 'exam' ? `Exam Prep · ${s.exam ?? L.exams[0].label}` : 'Speak with Locals'} onPress={() => {
             if (plan === 'pro' && sub.activeTrack === 'exam' && L.exams.length > 1) nav.push({ name: 'exam' });
@@ -933,6 +1007,16 @@ export function ProfileScreen() {
             {auth.isAdmin ? <Row label="🛡️ Admin" value={learners === null ? '…' : `${learners} ${nl === 'ko' ? '명 학습자' : 'learners'}`} /> : null}
             {auth.isAdmin ? <Row label={nl === 'ko' ? '🛡️ 관리자 · 수료증 관리 / 다운로드' : '🛡️ Admin · Certificates & Downloads'} value={nl === 'ko' ? '열기' : 'Open'} onPress={() => nav.push({ name: 'certificates', admin: true })} /> : null}
             <Row label={nl === 'ko' ? '로그아웃' : 'Sign out'} value="" onPress={() => { signOut(); nav.reset({ name: 'tabs', tab: 'learn' }); }} />
+          </Card>
+        ) : auth.enabled ? (
+          <Card style={{ marginTop: 16, padding: 16 }}>
+            <Text style={{ fontSize: 15, fontWeight: '800', color: C.text }}>
+              {nl === 'ko' ? '☁️ Firebase에 학습 기록 저장하기' : '☁️ Sync progress to Firebase'}
+            </Text>
+            <Text style={{ fontSize: 13, color: C.sub, marginTop: 4, lineHeight: 19 }}>
+              {nl === 'ko' ? '로그인하면 XP, 6노드 진행률, 모의고사 성적이 기기 간 자동 동기화돼요.' : 'Sign in to back up your XP, 6-node progress, and mock exam scores.'}
+            </Text>
+            <CTA label={nl === 'ko' ? '로그인 / 회원가입' : 'Sign in / Create account'} style={{ marginTop: 12 }} onPress={() => nav.push({ name: 'login', promptReason: 'profile' })} />
           </Card>
         ) : null}
         {auth.isAdmin ? (
