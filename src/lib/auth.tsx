@@ -345,9 +345,16 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
     return () => { alive = false; };
   }, [uid]);
 
+  // Explicit production admin email allowlist (paired with Firestore security rules).
+  const ADMIN_EMAILS = new Set(['kylieyoo55@gmail.com']);
+  const emailLower = session?.user.email?.trim().toLowerCase();
   // Development servers only: the account named in .env.local is an admin for testing.
-  const devEmail = __DEV__ ? process.env.EXPO_PUBLIC_DEV_ADMIN_EMAIL : undefined;
-  const isAdmin = !!uid && (adminOf === uid || (!!devEmail && session?.user.email === devEmail));
+  const devEmail = __DEV__ ? process.env.EXPO_PUBLIC_DEV_ADMIN_EMAIL?.trim().toLowerCase() : undefined;
+  const isAdmin = !!uid && (
+    adminOf === uid ||
+    (!!emailLower && ADMIN_EMAILS.has(emailLower)) ||
+    (!!devEmail && emailLower === devEmail)
+  );
 
   const getIdToken = async () => {
     const u = firebaseAuth?.currentUser;

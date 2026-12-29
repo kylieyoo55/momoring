@@ -1,5 +1,6 @@
 // Shared funny animal/mascot meme template library reused across all 5 languages.
 // Strict 1:1 semantic binding rule: NEVER render meme_sentence unless an item explicitly has a memeTemplateId.
+import type { NL } from '../content';
 import type { LangCode, MemeOverlaySymbol, MemeTemplateId, SentenceItem } from './upgradeTypes';
 
 export interface MemeTemplate {
@@ -519,6 +520,40 @@ export const MEME_SENTENCES: Record<LangCode, SentenceItem[]> = {
     },
   ],
 };
+
+/**
+ * Animal mascot name per language for meme scene captions matching each generated illustration.
+ */
+const MEME_ANIMAL_NAME: Record<LangCode, { ko: string; en: string }> = {
+  zh: { ko: '판다', en: 'panda' },
+  ja: { ko: '시바견', en: 'Shiba Inu' },
+  en: { ko: '웜뱃', en: 'wombat' },
+  tr: { ko: '플라밍고', en: 'flamingo' },
+  id: { ko: '아기 코모도 드래곤', en: 'baby Komodo dragon' },
+};
+
+/** Returns a localized scene caption tailored to the language's own mascot animal. */
+export function memeSceneCaption(id: MemeTemplateId, lang: LangCode, nl: NL): string {
+  const a = MEME_ANIMAL_NAME[lang];
+  if (nl === 'ko') {
+    switch (id) {
+      case 'meme_same': return `똑같이 생긴 ${a.ko} 두 마리가 서로 손가락질하며 깜짝 놀람`;
+      case 'meme_diff': return `엄청 큰 ${a.ko} 옆에 똑같은 후드티를 입은 초미니 ${a.ko}`;
+      case 'meme_bigger': return `작은 밥그릇보다 3배 큰 밥그릇을 노려보는 ${a.ko}`;
+      case 'meme_spicy': return `매운 음식 먹고 입에서 불 뿜으며 눈물 뚝뚝 흘리는 ${a.ko}`;
+      case 'meme_refuse': return `산책 끝나고 집에 안 들어가겠다고 바닥에 드러누운 ${a.ko}`;
+      case 'meme_sleepy': return `노트북 키보드 위에 얼굴 박고 그대로 기절한 ${a.ko}`;
+    }
+  }
+  switch (id) {
+    case 'meme_same': return `Two identical ${a.en}s pointing at each other in total shock`;
+    case 'meme_diff': return `A giant ${a.en} beside a tiny baby ${a.en} in the same hoodie`;
+    case 'meme_bigger': return `A ${a.en} eyeing a food bowl 3x bigger than the tiny bowl`;
+    case 'meme_spicy': return `A blushing ${a.en} crying tears and breathing fire after spicy food`;
+    case 'meme_refuse': return `A stubborn ${a.en} lying flat on the sidewalk refusing to go home`;
+    case 'meme_sleepy': return `A sleepy ${a.en} passed out face-down on a laptop keyboard`;
+  }
+}
 
 /**
  * Guardrail: returns true ONLY when a sentence item carries a valid memeTemplateId.

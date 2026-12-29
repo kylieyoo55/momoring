@@ -11,6 +11,8 @@ export type CurriculumTrack = 'general' | 'exam';
 export type PaywallReason = 'node' | 'track' | 'drama' | 'report' | 'language' | 'next_lesson' | 'mock' | 'upgrade';
 
 export const TRIAL_DAYS = 7;
+export const LANGUAGE_CHANGES_PER_MONTH = 1;
+export const LANGUAGE_CHANGE_COOLDOWN_DAYS = 30;
 
 export type SubscriptionState = {
   planType: PlanType;
@@ -134,8 +136,8 @@ export function canChangeLanguage(
   }
   if (!sub.lastLanguageChangedAt) return { allowed: true, daysLeft: 0 };
   const elapsed = (Date.now() - new Date(sub.lastLanguageChangedAt).getTime()) / DAY_MS;
-  if (elapsed >= 30) return { allowed: true, daysLeft: 0 };
-  return { allowed: false, reason: 'cooldown', daysLeft: Math.max(1, Math.ceil(30 - elapsed)) };
+  if (elapsed >= LANGUAGE_CHANGE_COOLDOWN_DAYS) return { allowed: true, daysLeft: 0 };
+  return { allowed: false, reason: 'cooldown', daysLeft: Math.max(1, Math.ceil(LANGUAGE_CHANGE_COOLDOWN_DAYS - elapsed)) };
 }
 
 /** ② Track rule: Plus = both General & Exam; Free/Pro = single selected track (Exam includes all exam variants). */

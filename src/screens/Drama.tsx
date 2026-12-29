@@ -15,7 +15,7 @@ import { canAccessDramaScenario } from '../lib/accessControl';
 import { shuffleOptions } from '../lib/shuffle';
 import { todayIdx, useStore, useSubscription } from '../store';
 import { C, shadow } from '../theme';
-import { CTA, Card, FullMascot, Mascot, Option, Progress, RoundIcon, Screen, SpeakerBtn, Tap, say, st, stopAllSpeech } from '../ui';
+import { CTA, Card, FullMascot, Mascot, Option, Progress, RoundIcon, Screen, SpeakerBtn, Tap, ZhAnnotatedText, say, st, stopAllSpeech } from '../ui';
 import { Feedback, Han, QuizView } from './Daily';
 import { TabBar } from './Main';
 
@@ -263,12 +263,13 @@ const joined = (tokens: Tok[]) => tokens.reduce<Tok[]>((a, t) => (!t.p && /^[\p{
 function LineHelp({ sc, line }: { sc: DramaScene; line: DramaLine }) {
   const { s } = useStore();
   const nl = s.nl ?? 'en', ko = nl === 'ko';
+  const showPy = dramaTlOf(sc.id) === 'zh' && s.showHintsDefault !== false;
   const { note, words } = line, grammar = line.grammar.map((k) => DRAMA[dramaTlOf(sc.id)].grammar[k]);
   const head = { fontSize: 12.5, fontWeight: '800', color: C.coralText, marginTop: 14, marginBottom: 6 } as const;
   return (
     <View style={{ marginTop: 10, borderTopWidth: 1, borderTopColor: C.line }}>
       <Text style={[head, { marginTop: 10 }]}>{ko ? '설명' : 'What it means'}</Text>
-      <Text style={{ fontSize: 14, color: C.text, lineHeight: 21 }}>{note[nl]}</Text>
+      <ZhAnnotatedText text={note[nl]} showPinyin={showPy} style={{ fontSize: 14, color: C.text, lineHeight: 21 }} pinyinStyle={{ fontSize: 12.5 }} />
       {words.length ? <Text style={head}>{ko ? '단어' : 'Words'}</Text> : null}
       {words.map((w) => (
         <Pressable key={w.t} onPress={() => say(wordSpeech(dramaTlOf(sc.id), w.t, w.r), TTS(sc), 0.85, LOOK_VOICE[sc.cast[line.who].look])} style={{ flexDirection: 'row', alignItems: 'center', paddingVertical: 5 }}>
@@ -283,8 +284,8 @@ function LineHelp({ sc, line }: { sc: DramaScene; line: DramaLine }) {
       <Text style={head}>{ko ? '문법' : 'Grammar'}</Text>
       {grammar.map((g) => (
         <View key={g.title.en} style={{ marginBottom: 8 }}>
-          <Text style={{ fontSize: 14.5, fontWeight: '800', color: C.text }}>{g.title[nl]}</Text>
-          <Text style={{ fontSize: 13.5, color: C.sub, lineHeight: 20, marginTop: 1 }}>{g.text[nl]}</Text>
+          <ZhAnnotatedText text={g.title[nl]} showPinyin={showPy} style={{ fontSize: 14.5, fontWeight: '800', color: C.text }} pinyinStyle={{ fontSize: 13 }} />
+          <ZhAnnotatedText text={g.text[nl]} showPinyin={showPy} style={{ fontSize: 13.5, color: C.sub, lineHeight: 20, marginTop: 1 }} pinyinStyle={{ fontSize: 12 }} />
         </View>
       ))}
     </View>
@@ -364,6 +365,7 @@ function Talk({ sc, onNext }: { sc: DramaScene; onNext: () => void }) {
 function Words({ sc, onNext }: { sc: DramaScene; onNext: () => void }) {
   const { s } = useStore();
   const nl = s.nl ?? 'en', ko = nl === 'ko';
+  const showPy = dramaTlOf(sc.id) === 'zh' && s.showHintsDefault !== false;
   return (
     <>
       <ScrollView contentContainerStyle={{ paddingHorizontal: 18, paddingBottom: 16 }}>
@@ -372,7 +374,7 @@ function Words({ sc, onNext }: { sc: DramaScene; onNext: () => void }) {
             <View style={{ flex: 1 }}>
               <Text style={{ fontSize: 22, fontWeight: '800', color: C.text }}>{w.t} <Text style={{ fontSize: 14, fontWeight: '400', color: C.sub }}>{w.r}</Text></Text>
               <Text style={{ fontSize: 15.5, fontWeight: '700', color: C.coralText, marginTop: 3 }}>{w.m[nl]}</Text>
-              <Text style={{ fontSize: 13.5, color: C.sub, marginTop: 5, lineHeight: 20 }}>{w.note[nl]}</Text>
+              <ZhAnnotatedText text={w.note[nl]} showPinyin={showPy} style={{ fontSize: 13.5, color: C.sub, marginTop: 5, lineHeight: 20 }} pinyinStyle={{ fontSize: 12 }} />
             </View>
             <SpeakerBtn onPress={() => say(wordSpeech(dramaTlOf(sc.id), w.t, w.r), TTS(sc))} />
           </Card>
@@ -380,8 +382,8 @@ function Words({ sc, onNext }: { sc: DramaScene; onNext: () => void }) {
         <Text style={{ fontSize: 16, fontWeight: '800', color: C.text, marginTop: 10, marginBottom: 10 }}>{ko ? '중요 문법' : 'Key grammar'}</Text>
         {sc.grammar.map(({ key, line }) => ({ ...DRAMA[dramaTlOf(sc.id)].grammar[key], example: sc.lines[line].tokens, meaning: sc.lines[line].meaning })).map((g) => (
           <Card key={g.title.en} style={{ padding: 16, marginBottom: 10 }}>
-            <Text style={{ fontSize: 19, fontWeight: '800', color: C.text }}>{g.title[nl]}</Text>
-            <Text style={{ fontSize: 13.5, color: C.sub, marginTop: 5, marginBottom: 10, lineHeight: 20 }}>{g.text[nl]}</Text>
+            <ZhAnnotatedText text={g.title[nl]} showPinyin={showPy} style={{ fontSize: 19, fontWeight: '800', color: C.text }} pinyinStyle={{ fontSize: 14.5 }} />
+            <ZhAnnotatedText text={g.text[nl]} showPinyin={showPy} style={{ fontSize: 13.5, color: C.sub, marginTop: 5, marginBottom: 10, lineHeight: 20 }} pinyinStyle={{ fontSize: 12 }} />
             <Tap onPress={() => say(tokSpeech(dramaTlOf(sc.id), g.example), TTS(sc))}>
               <View style={{ backgroundColor: C.coralSoft, borderRadius: 14, padding: 12 }}>
                 <Han tokens={joined(g.example)} size={18} center={false} />

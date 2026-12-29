@@ -8,7 +8,6 @@ import { Animated, Easing, Text, View } from 'react-native';
 import Svg, { Circle, Path } from 'react-native-svg';
 import type { NL, TL } from '../content';
 import type { ImgKey } from '../images';
-import { NODE_KIND_COLORS } from '../lib/nodeRoadmap';
 import type { LangCode, NodeKind } from '../lib/upgradeTypes';
 import { C, shadow } from '../theme';
 import { Img, Tap } from '../ui';
@@ -36,38 +35,30 @@ export interface UnifiedRewardChest {
   onClaim: () => void;
 }
 
-/** Pure data-driven mascot & light-pink accent config for all 5 languages. */
+/** Pure data-driven mascot & pastel macaron node config for all 5 languages. */
 export const MASCOT_BY_LANG: Record<
   LangCode,
-  { hopImg: ImgKey; nameKo: string; nameEn: string; pathActive: string; pathIdle: string; ringAccent: string }
+  { hopImg: ImgKey; macs: [ImgKey, ImgKey, ImgKey, ImgKey, ImgKey, ImgKey]; nameKo: string; nameEn: string; pathActive: string; pathIdle: string; ringAccent: string }
 > = {
-  zh: { hopImg: 'panda_cheer', nameKo: '판다', nameEn: 'Panda', pathActive: '#FF7D8B', pathIdle: '#F4D5D8', ringAccent: '#FF6B7B' },
-  ja: { hopImg: 'ja_shiba_hop', nameKo: '시바', nameEn: 'Shiba', pathActive: '#FF7D8B', pathIdle: '#F4D5D8', ringAccent: '#FF6B7B' },
-  en: { hopImg: 'en_quokka_hop', nameKo: '웜뱃', nameEn: 'Wombat', pathActive: '#FF7D8B', pathIdle: '#F4D5D8', ringAccent: '#FF6B7B' },
-  tr: { hopImg: 'tr_flamingo_hop', nameKo: '플라밍고', nameEn: 'Flamingo', pathActive: '#FF7D8B', pathIdle: '#F4D5D8', ringAccent: '#FF6B7B' },
-  id: { hopImg: 'id_dragon_hop', nameKo: '코모도', nameEn: 'Komodo', pathActive: '#FF7D8B', pathIdle: '#F4D5D8', ringAccent: '#FF6B7B' },
+  zh: { hopImg: 'panda_cheer', macs: ['mac_1', 'mac_2', 'mac_3', 'mac_4', 'mac_5', 'mac_6'], nameKo: '판다', nameEn: 'Panda', pathActive: '#FF7D8B', pathIdle: '#F4D5D8', ringAccent: '#FF6B7B' },
+  ja: { hopImg: 'ja_shiba_hop', macs: ['ja_mac_1', 'ja_mac_2', 'ja_mac_3', 'ja_mac_4', 'ja_mac_5', 'ja_mac_6'], nameKo: '시바', nameEn: 'Shiba', pathActive: '#FF7D8B', pathIdle: '#F4D5D8', ringAccent: '#FF6B7B' },
+  en: { hopImg: 'en_quokka_hop', macs: ['en_mac_1', 'en_mac_2', 'en_mac_3', 'en_mac_4', 'en_mac_5', 'en_mac_6'], nameKo: '웜뱃', nameEn: 'Wombat', pathActive: '#FF7D8B', pathIdle: '#F4D5D8', ringAccent: '#FF6B7B' },
+  tr: { hopImg: 'tr_flamingo_hop', macs: ['tr_mac_1', 'tr_mac_2', 'tr_mac_3', 'tr_mac_4', 'tr_mac_5', 'tr_mac_6'], nameKo: '플라밍고', nameEn: 'Flamingo', pathActive: '#FF7D8B', pathIdle: '#F4D5D8', ringAccent: '#FF6B7B' },
+  id: { hopImg: 'id_dragon_hop', macs: ['id_mac_1', 'id_mac_2', 'id_mac_3', 'id_mac_4', 'id_mac_5', 'id_mac_6'], nameKo: '코모도', nameEn: 'Komodo', pathActive: '#FF7D8B', pathIdle: '#F4D5D8', ringAccent: '#FF6B7B' },
 };
 
 const NODE_KINDS: NodeKind[] = ['learn_a', 'practice_a', 'learn_b', 'practice_b', 'review', 'story'];
-const DEFAULT_ICONS: Record<NodeKind, 'school' | 'barbell' | 'shuffle' | 'film'> = {
-  learn_a: 'school',
-  practice_a: 'barbell',
-  learn_b: 'school',
-  practice_b: 'barbell',
-  review: 'shuffle',
-  story: 'film',
-};
 
 export function nodeKindForIndex(index: number): NodeKind {
   return NODE_KINDS[index % NODE_KINDS.length];
 }
 
-const MASCOT_W = 56;
-const RING_SIZE = 88;
-const STROKE = 6.5;
+const MASCOT_W = 66;
+const RING_SIZE = 114;
+const STROKE = 5.5;
 const RADIUS = (RING_SIZE - STROKE) / 2;
-const ROW_H = 134;
-const MAP_TOP = 66;
+const ROW_H = 156;
+const MAP_TOP = 82;
 
 /** Hopping language mascot standing on the learner's current node. */
 function HoppingMascot({ lang }: { lang: LangCode }) {
@@ -188,15 +179,15 @@ function UnifiedNodeBadge({
   node: UnifiedMapNode;
   lang: LangCode;
 }) {
-  const palette = NODE_KIND_COLORS[node.kind];
   const langCfg = MASCOT_BY_LANG[lang];
-  const iconName = node.icon ?? DEFAULT_ICONS[node.kind];
+  const macKey = langCfg.macs[node.index % 6];
+  const macWidth = node.index % 6 === 5 ? 96 : 90;
   const clampedDone = Math.min(node.totalSegments, Math.max(0, node.completedSegments));
   const activeRing = node.isDone ? C.green : node.planLocked ? '#FF8F9A' : node.isLocked ? '#DDD0CC' : langCfg.ringAccent;
   const trackRing = node.isLocked || node.planLocked ? '#F2E4E4' : '#FCE0E3';
 
   return (
-    <Tap onPress={node.onPress} style={{ alignItems: 'center', width: 156 }}>
+    <Tap onPress={node.onPress} style={{ alignItems: 'center', width: 168 }}>
       <View style={{ width: RING_SIZE, height: RING_SIZE, alignItems: 'center', justifyContent: 'center' }}>
         <SegmentedRing
           total={node.totalSegments}
@@ -205,41 +196,42 @@ function UnifiedNodeBadge({
           trackColor={trackRing}
         />
 
-        {/* Light-pink themed inner node circle */}
-        <View
-          style={{
-            width: RING_SIZE - 18,
-            height: RING_SIZE - 18,
-            borderRadius: (RING_SIZE - 18) / 2,
-            backgroundColor: node.isDone
-              ? '#EEF8F1'
-              : node.planLocked
-                ? '#FFE8EC'
-                : node.isLocked
-                  ? '#F6EFEF'
-                  : palette.bg,
-            borderWidth: node.isCurrent ? 2.5 : 1.5,
-            borderColor: node.isDone ? C.greenLine : node.isCurrent ? C.coral : '#fff',
-            alignItems: 'center',
-            justifyContent: 'center',
-            opacity: node.isLocked && !node.planLocked ? 0.65 : 1,
-            ...shadow,
-          }}
-        >
-          <Ionicons
-            name={node.isDone ? 'checkmark-done' : node.planLocked ? 'lock-closed' : iconName}
-            size={28}
-            color={
-              node.isDone
-                ? C.green
-                : node.planLocked
-                  ? '#E24A63'
-                  : node.isLocked
-                    ? '#A39492'
-                    : palette.icon
-            }
-          />
+        {/* Jalan Korea pastel macaron node logo */}
+        <View style={{ opacity: node.isLocked && !node.planLocked ? 0.56 : 1, alignItems: 'center', justifyContent: 'center' }}>
+          <Img k={macKey} width={macWidth} fit="contain" />
         </View>
+
+        {node.isDone ? (
+          <Ionicons
+            name="checkmark-circle"
+            size={26}
+            color={C.green}
+            style={{ position: 'absolute', right: 4, top: 4, backgroundColor: '#fff', borderRadius: 13 }}
+          />
+        ) : null}
+
+        {node.isLocked || node.planLocked ? (
+          <View
+            style={{
+              position: 'absolute',
+              right: 4,
+              top: 4,
+              width: 26,
+              height: 26,
+              borderRadius: 13,
+              backgroundColor: '#fff',
+              alignItems: 'center',
+              justifyContent: 'center',
+              ...shadow,
+            }}
+          >
+            <Ionicons
+              name="lock-closed"
+              size={14}
+              color={node.planLocked ? '#E24A63' : '#A39492'}
+            />
+          </View>
+        ) : null}
 
         {/* Bottom segmented progress pill (e.g. 1/2, 2/2, PRO) */}
         <View
@@ -350,10 +342,10 @@ export function UnifiedNodeMap({
               return (
                 <View
                   key={n.id}
-                  style={{ position: 'absolute', top: pt.y - 46, left: pt.x - 78, width: 156, alignItems: 'center' }}
+                  style={{ position: 'absolute', top: pt.y - 58, left: pt.x - 84, width: 168, alignItems: 'center' }}
                 >
                   {n.isCurrent ? (
-                    <View pointerEvents="none" style={{ position: 'absolute', top: -46, left: (156 - MASCOT_W) / 2, zIndex: 5 }}>
+                    <View pointerEvents="none" style={{ position: 'absolute', top: -50, left: (168 - MASCOT_W) / 2, zIndex: 5 }}>
                       <HoppingMascot lang={lang} />
                     </View>
                   ) : null}

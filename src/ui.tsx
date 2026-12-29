@@ -2,12 +2,13 @@ import { Ionicons } from '@expo/vector-icons';
 import * as Speech from 'expo-speech';
 import { LinearGradient } from 'expo-linear-gradient';
 import React, { useEffect, useState } from 'react';
-import { Animated, Easing, Image, ImageStyle, Platform, Pressable, StyleProp, StyleSheet, Text, View, ViewStyle } from 'react-native';
+import { Animated, Easing, Image, ImageStyle, Platform, Pressable, StyleProp, StyleSheet, Text, TextStyle, View, ViewStyle } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { IMG, ImgKey } from './images';
+import { annotateZhRuns } from './readings';
 import { initAudio, playSfx } from './sfx';
 import { cancelGoogleTts, googleTtsOn, speakGoogle, type Voice } from './googleTts';
-import { playClip, stopIdClip } from './idAudio';
+import { hasClip, playClip, stopIdClip } from './idAudio';
 import { useStore } from './store';
 import { C, R, examChip, shadow } from './theme';
 
@@ -19,12 +20,14 @@ export const showToast: Toast = (msg) => { toastFn(msg); };
 const LANG_NAME: Record<string, string> = { zh: 'Chinese', ja: 'Japanese', tr: 'Turkish', id: 'Indonesian', en: 'English' };
 const warned: Record<string, boolean> = {};
 
-function webVoice(lang: string): SpeechSynthesisVoice | null {
+function webVoice(lang: string, localOnly = false): SpeechSynthesisVoice | null {
   const ss = typeof window !== 'undefined' ? window.speechSynthesis : undefined;
   if (!ss) return null;
   const want = lang.toLowerCase();
   const base = want.slice(0, 2);
-  const vs = ss.getVoices().filter((v) => v.lang.toLowerCase().replace('_', '-').startsWith(base));
+  const vs = ss.getVoices().filter((v) =>
+    v.lang.toLowerCase().replace('_', '-').startsWith(base) && (!localOnly || v.localService),
+  );
   if (!vs.length) return null;
   const score = (v: SpeechSynthesisVoice) =>
     (v.lang.toLowerCase().replace('_', '-') === want ? 4 : 0) + (/natural|online|neural|google/i.test(v.name) ? 2 : 0) + (v.localService ? 0 : 1);
@@ -45,6 +48,7 @@ const warnMissing = (lang: string) => {
 
 /* web: phones (iOS Safari, Android Chrome) are much stricter than desktop browsers */
 let webUtter: SpeechSynthesisUtterance | null = null; // keep a reference: Chrome drops speech whose utterance was garbage-collected
+let webSpeechSeq = 0;
 if (Platform.OS === 'web' && typeof window !== 'undefined' && window.speechSynthesis) {
   const ss = window.speechSynthesis;
   ss.getVoices(); // starts loading the voice list early, so it's ready by the first word
@@ -52,28 +56,36 @@ if (Platform.OS === 'web' && typeof window !== 'undefined' && window.speechSynth
   // iOS Safari only allows speech that starts inside a tap. Speaking an empty line on the first tap
   // unlocks it, so later words (like the one read out when a flashcard opens) play too.
   const unlock = () => {
-    window.removeEventListener('pointerdown', unlock, true);
+    window.removeEventListener('click', unlock, true);
     window.removeEventListener('touchend', unlock, true);
     try { const u = new SpeechSynthesisUtterance(' '); u.volume = 0; ss.speak(u); } catch { /* ignore */ }
   };
-  window.addEventListener('pointerdown', unlock, true);
+  window.addEventListener('click', unlock, true);
   window.addEventListener('touchend', unlock, true);
 }
 
-function sayWeb(text: string, lang: string, rate = 0.85, pitch = 1, onDone?: () => void) {
+function sayWeb(text: string, lang: string, rate = 0.85, pitch = 1, onDone?: () => void, retryLocal = false) {
   const ss = window.speechSynthesis;
   if (!ss) { onDone?.(); return; }
+  const seq = ++webSpeechSeq;
   // Speak right away, without waiting for the voice list: waiting moves the call out of the tap,
   // which phones then block. With no voice picked, the browser chooses one by u.lang.
-  const v = ss.getVoices().length ? webVoice(lang) : null;
-  if (ss.getVoices().length && !v) warnMissing(lang);
+  const allVoices = ss.getVoices();
+  const v = allVoices.length ? webVoice(lang, retryLocal) : null;
+  if (!retryLocal && allVoices.length && !v) warnMissing(lang);
   const u = new SpeechSynthesisUtterance(text);
   u.lang = v?.lang ?? lang;
   if (v) u.voice = v;
   u.rate = rate;
   u.pitch = pitch;
-  u.onend = () => onDone?.();
+  u.onend = () => { if (seq === webSpeechSeq) onDone?.(); };
   u.onerror = (e) => {
+    if (seq !== webSpeechSeq) return;
+    if (e.error === 'canceled' || e.error === 'interrupted') return;
+    if (!retryLocal && v) {
+      sayWeb(text, lang, rate, pitch, onDone, true);
+      return;
+    }
     if (e.error === 'language-unavailable' || e.error === 'voice-unavailable' || e.error === 'synthesis-unavailable') warnMissing(lang);
     onDone?.();
   };
@@ -82,7 +94,7 @@ function sayWeb(text: string, lang: string, rate = 0.85, pitch = 1, onDone?: () 
   if (ss.speaking || ss.pending) {
     // Android Chrome drops a line spoken in the same moment as cancel(): give it a beat.
     ss.cancel();
-    setTimeout(() => { if (webUtter === u) ss.speak(u); }, 80);
+    setTimeout(() => { if (webUtter === u && seq === webSpeechSeq) ss.speak(u); }, 80);
   } else {
     ss.speak(u);
   }
@@ -117,33 +129,81 @@ function sayNative(text: string, lang: string, rate = 0.85, pitch = 1, onDone?: 
   else Speech.getAvailableVoicesAsync().then((vs) => { nativeVoices = vs; }).catch(() => { nativeVoices = []; }).finally(start);
 }
 
-/** Plays cached/bundled MP3 (with 0.7x playbackRate for slow mode) before falling back to device speech. */
+/** Falls back to bundled clip (if any) or device speech synthesis. */
 const sayDevice = (text: string, lang: string, rate: number, pitch = 1, onDone?: () => void) => {
   const clipRate = rate <= 0.75 ? 0.7 : 1;
-  if (pitch === 1 && playClip(lang, text, () => Platform.OS === 'web' ? sayWeb(text, lang, rate, pitch, onDone) : sayNative(text, lang, rate, pitch, onDone), onDone, clipRate)) return;
-  if (Platform.OS === 'web') sayWeb(text, lang, rate, pitch, onDone);
-  else sayNative(text, lang, rate, pitch, onDone);
+  const fallbackSpeech = () => (Platform.OS === 'web' ? sayWeb(text, lang, rate, pitch, onDone) : sayNative(text, lang, rate, pitch, onDone));
+  if (pitch === 1 && playClip(lang, text, fallbackSpeech, onDone, clipRate)) return;
+  fallbackSpeech();
 };
 
 /** The phone has one voice per language: a different pitch stands in for each speaker. */
 const PITCH: Record<Voice, number> = { f1: 1.05, f2: 1.22, f3: 1.12, f4: 0.94, m1: 0.78, m2: 0.68, m3: 0.56 };
 
-/** Cached MP3 / Google TTS (reusing 1.0x MP3 with playbackRate = 0.7 for slow mode); falls back to recorded clips & device voice. */
+/** Bundled clips play synchronously first (instant inside tap gestures); otherwise Google TTS -> device speech. */
 export const say = (text: string, lang: string, rate = 0.85, who: Voice | boolean = false, onDone?: () => void, audioStoragePath?: string) => {
   if (!text.trim()) { onDone?.(); return; }
+  stopAllSpeech();
   const voice = who === true ? 'm1' : who || undefined; // true = the learner's own lines in chats
   const pitch = voice ? PITCH[voice] : 1;
-  if (googleTtsOn) { stopAllSpeech(); speakGoogle(text, lang, rate, () => sayDevice(text, lang, rate, pitch, onDone), voice, onDone, audioStoragePath); return; }
+  const fallbackSpeech = () => (Platform.OS === 'web' ? sayWeb(text, lang, rate, pitch, onDone) : sayNative(text, lang, rate, pitch, onDone));
+  if (!audioStoragePath && pitch === 1 && hasClip(lang, text)) {
+    const clipRate = rate <= 0.75 ? 0.7 : 1;
+    const onClipFail = () => {
+      if (googleTtsOn) speakGoogle(text, lang, rate, fallbackSpeech, voice, onDone, audioStoragePath);
+      else fallbackSpeech();
+    };
+    if (playClip(lang, text, onClipFail, onDone, clipRate)) return;
+  }
+  if (googleTtsOn) {
+    speakGoogle(text, lang, rate, () => sayDevice(text, lang, rate, pitch, onDone), voice, onDone, audioStoragePath);
+    return;
+  }
   sayDevice(text, lang, rate, pitch, onDone);
 };
 
 /** Stops any speech or recorded clip still playing, e.g. when the screen changes. */
 export function stopAllSpeech() {
   nativeSeq++; // cancel a native speech that is waiting to start
+  webSpeechSeq++;
   cancelGoogleTts();
   stopIdClip();
-  if (Platform.OS === 'web') window.speechSynthesis?.cancel();
-  else Speech.stop().catch(() => {});
+  if (Platform.OS === 'web') {
+    const ss = typeof window !== 'undefined' ? window.speechSynthesis : undefined;
+    if (ss && (ss.speaking || ss.pending)) ss.cancel();
+  } else {
+    Speech.stop().catch(() => {});
+  }
+}
+
+/** Renders mixed explanation text with inline pinyin right next to any Chinese characters when `showPinyin` is on. */
+export function ZhAnnotatedText({
+  text,
+  showPinyin,
+  style,
+  pinyinStyle,
+}: {
+  text: string;
+  showPinyin: boolean;
+  style?: StyleProp<TextStyle>;
+  pinyinStyle?: StyleProp<TextStyle>;
+}) {
+  if (!showPinyin) return <Text style={style}>{text}</Text>;
+  const segs = annotateZhRuns(text);
+  return (
+    <Text style={style}>
+      {segs.map((seg, i) =>
+        seg.pinyin ? (
+          <React.Fragment key={i}>
+            {seg.text}
+            <Text style={[{ color: C.coralText, fontWeight: '600' }, pinyinStyle]}> ({seg.pinyin})</Text>
+          </React.Fragment>
+        ) : (
+          <React.Fragment key={i}>{seg.text}</React.Fragment>
+        ),
+      )}
+    </Text>
+  );
 }
 
 /** Small banner for one-off notices (e.g. a missing voice). */
@@ -388,13 +448,14 @@ export function Wave({ active, flip }: { active?: boolean; flip?: boolean }) {
 export function BigRound({ icon, onPress, active, size = 74 }: { icon: keyof typeof Ionicons.glyphMap; onPress: () => void; active?: boolean; size?: number }) {
   const [ring] = useState(() => new Animated.Value(0));
   const click = useClick(onPress);
+  const silentIcon = icon === 'volume-high' || icon === 'play' || icon === 'mic';
   useEffect(() => {
     const l = Animated.loop(Animated.timing(ring, { toValue: 1, duration: active ? 900 : 1800, useNativeDriver: true }));
     l.start();
     return () => l.stop();
   }, [active, ring]);
   return (
-    <Pressable onPress={click} style={{ width: size + 24, height: size + 24, alignItems: 'center', justifyContent: 'center' }}>
+    <Pressable onPress={silentIcon ? onPress : click} style={{ width: size + 24, height: size + 24, alignItems: 'center', justifyContent: 'center' }}>
       <Animated.View style={{ position: 'absolute', width: size, height: size, borderRadius: size, backgroundColor: '#F7867D',
         opacity: ring.interpolate({ inputRange: [0, 1], outputRange: [0.35, 0] }), transform: [{ scale: ring.interpolate({ inputRange: [0, 1], outputRange: [1, 1.45] }) }] }} />
       <LinearGradient colors={['#FF9C7A', '#F0535A']} style={[{ width: size, height: size, borderRadius: size, alignItems: 'center', justifyContent: 'center' }, shadow, { shadowOpacity: 0.3 }]}>

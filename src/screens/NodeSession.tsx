@@ -26,7 +26,7 @@ import { useNav } from '../nav';
 import { playSfx, preloadSfx } from '../sfx';
 import { courseKey, nextStreak, todayStr, useCourseProgress, useStore } from '../store';
 import { C, shadow } from '../theme';
-import { BigRound, CTA, Card, FullMascot, Mascot, Option, Progress, RoundIcon, Screen, SpeakerBtn, Tap, say, stopAllSpeech } from '../ui';
+import { BigRound, CTA, Card, FullMascot, Mascot, Option, Progress, RoundIcon, Screen, SpeakerBtn, Tap, ZhAnnotatedText, say, stopAllSpeech } from '../ui';
 
 const HINT_LABEL: Record<LangCode, { ko: string; en: string }> = {
   zh: { ko: '병음 힌트', en: 'Pinyin' },
@@ -58,32 +58,41 @@ function accTag(acc: number, ko: boolean): string {
 
 function GrammarMiniView({
   card,
+  lang,
   tts,
   nl,
   showHint,
   onStart,
 }: {
   card: GrammarMiniCard;
+  lang: LangCode;
   tts: string;
   nl: NL;
   showHint: boolean;
   onStart: () => void;
 }) {
   const ko = nl === 'ko';
+  const inlinePy = showHint && lang === 'zh';
   return (
     <View style={{ flex: 1 }}>
       <ScrollView contentContainerStyle={{ padding: 20, paddingBottom: 16 }}>
         <Card style={{ padding: 22 }}>
           <View style={{ flexDirection: 'row', alignItems: 'center', marginBottom: 10 }}>
             <View style={{ backgroundColor: C.coralSoft, borderRadius: 999, paddingHorizontal: 11, paddingVertical: 4 }}>
-              <Text style={{ fontSize: 11.5, fontWeight: '800', color: C.coralText }}>
-                📖 {ko ? card.titleKo : card.titleEn}
-              </Text>
+              <ZhAnnotatedText
+                text={`📖 ${ko ? card.titleKo : card.titleEn}`}
+                showPinyin={inlinePy}
+                style={{ fontSize: 11.5, fontWeight: '800', color: C.coralText }}
+                pinyinStyle={{ fontSize: 10.5, color: C.coralText }}
+              />
             </View>
           </View>
-          <Text style={{ fontSize: 17.5, fontWeight: '700', color: C.text, lineHeight: 27 }}>
-            {ko ? card.bodyKo : card.bodyEn}
-          </Text>
+          <ZhAnnotatedText
+            text={ko ? card.bodyKo : card.bodyEn}
+            showPinyin={inlinePy}
+            style={{ fontSize: 17.5, fontWeight: '700', color: C.text, lineHeight: 27 }}
+            pinyinStyle={{ fontSize: 14.5, color: C.coralText, fontWeight: '600' }}
+          />
           <View style={{ marginTop: 18, gap: 10 }}>
             {card.examples.map((ex, idx) => (
               <Tap key={idx} onPress={() => say(ex.target, tts)}>
@@ -677,6 +686,7 @@ export function NodeSessionScreen({
       {showGrammar && built.grammarCard ? (
         <GrammarMiniView
           card={built.grammarCard}
+          lang={lang}
           tts={L.tts}
           nl={nl}
           showHint={showHint}
@@ -708,7 +718,7 @@ export function NodeSessionScreen({
               <Text style={{ fontSize: 15.5, fontWeight: '800', color: C.coralText, textAlign: 'center', marginBottom: 10 }}>
                 🐾 {ko ? '이 웃긴 상황에 딱 맞는 문장은?' : 'Which sentence matches this meme?'}
               </Text>
-              <MemeCard templateId={current.item.memeTemplateId} overlaySymbol={current.item.memeOverlaySymbol} nl={nl} />
+              <MemeCard lang={lang} templateId={current.item.memeTemplateId} overlaySymbol={current.item.memeOverlaySymbol} nl={nl} />
               <Text style={{ fontSize: 15, fontWeight: '700', color: C.text, textAlign: 'center', marginVertical: 12 }}>
                 “{ko ? current.item.translationKo : current.item.translationEn}”
               </Text>

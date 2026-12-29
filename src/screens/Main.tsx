@@ -2,10 +2,10 @@ import { Ionicons } from '@expo/vector-icons';
 import { LinearGradient } from 'expo-linear-gradient';
 import React, { useEffect, useMemo, useRef, useState } from 'react';
 import Svg, { Path } from 'react-native-svg';
-import { Linking, Platform, Pressable, ScrollView, Text, TextInput, View } from 'react-native';
+import { Linking, Modal, Platform, Pressable, ScrollView, Text, TextInput, View } from 'react-native';
 import { useLayoutMode } from '../components/DeviceFrame';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
-import { LANGS, Lang, Note, STEP_NAMES, Unit, targetsFor } from '../content';
+import { LANGS, Lang, Note, STEP_NAMES, Unit, targetsFor, type TL } from '../content';
 import { isOpen, useCourse } from '../course';
 import { chapterOf, courseState, dayTitle, daysOfWeek, examTrackOf, hasExamMap, packOf } from '../daily';
 import { HomeRoad, testTitle } from './Daily';
@@ -16,7 +16,7 @@ import { TrAlphaCard, trAlphaFirst } from './TrAlpha';
 import { KanaCard, lettersFirst } from './Kana';
 import { bandLabel, maxBand, startWeekFor } from '../placement';
 import { buildChapters, chapterIndexOf } from '../hskChapters';
-import { canAccessMockTest, canAccessNode, canAccessParentReport, canAccessTrack, canChangeLanguage, planLabel, type CurriculumTrack, type PlanType, type PricingTier } from '../lib/accessControl';
+import { LANGUAGE_CHANGES_PER_MONTH, LANGUAGE_CHANGE_COOLDOWN_DAYS, canAccessMockTest, canAccessNode, canAccessParentReport, canAccessTrack, canChangeLanguage, planLabel, type CurriculumTrack, type PlanType, type PricingTier } from '../lib/accessControl';
 import { EXAM_RULE_CONFIGS, examCodeForLang } from '../lib/examEngine';
 import { CHAPTER_NODES, isNodeCompleted } from '../lib/nodeRoadmap';
 import type { ExamMode } from '../lib/upgradeTypes';
@@ -36,7 +36,7 @@ import { ExamArt, Flag, Stage } from '../art';
 import { HomePanda, hasWaving } from '../components/HomePanda';
 import { LevelAdjustModal } from '../components/LevelAdjustModal';
 import { IMG } from '../images';
-import { CTA, Card, ExamChip, Img, Mascot, Progress, RoundIcon, Screen, SpeakerBtn, Tap, say, st } from '../ui';
+import { CTA, Card, ExamChip, Img, Mascot, Progress, RoundIcon, Screen, SpeakerBtn, Tap, ZhAnnotatedText, say, st } from '../ui';
 
 /* ---------- bottom tabs ---------- */
 export function TabBar({ tab }: { tab: Tab }) {
@@ -567,16 +567,17 @@ function LessonPicker({ units, u, ck }: { units: Unit[]; u: number; ck: string }
 function Notes({ notes }: { notes: Note[] }) {
   const { s } = useStore();
   const nl = s.nl ?? 'en';
+  const showPy = s.tl === 'zh' && s.showHintsDefault !== false;
   return (
     <Card style={{ marginHorizontal: 16, marginTop: 8, padding: 16 }}>
       <Text style={{ fontSize: 16, fontWeight: '700', color: C.text }}>📒 {tr('lessonNotes', nl)}</Text>
       {notes.map((n, k) => (
         <View key={k} style={{ marginTop: 12 }}>
-          <Text style={{ fontSize: 13, fontWeight: '700', color: C.coralText, marginBottom: 4 }}>{n.h[nl]}</Text>
+          <ZhAnnotatedText text={n.h[nl]} showPinyin={showPy} style={{ fontSize: 13, fontWeight: '700', color: C.coralText, marginBottom: 4 }} pinyinStyle={{ fontSize: 11.5 }} />
           {n.items.map((it, j) => (
             <View key={j} style={{ paddingVertical: 5, borderTopWidth: j ? 1 : 0, borderTopColor: C.lineSoft }}>
-              <Text style={{ fontSize: 15.5, fontWeight: '600', color: C.text }}>{it.t}</Text>
-              <Text style={{ fontSize: 12.5, color: C.sub, marginTop: 1 }}>{it.m[nl]}</Text>
+              <ZhAnnotatedText text={it.t} showPinyin={showPy} style={{ fontSize: 15.5, fontWeight: '600', color: C.text }} pinyinStyle={{ fontSize: 13 }} />
+              <ZhAnnotatedText text={it.m[nl]} showPinyin={showPy} style={{ fontSize: 12.5, color: C.sub, marginTop: 1 }} pinyinStyle={{ fontSize: 11.5 }} />
             </View>
           ))}
         </View>
@@ -816,6 +817,7 @@ export function ProfileScreen() {
   const [editName, setEditName] = useState<string | null>(null); // the name being typed
   const [levelOpen, setLevelOpen] = useState(false);
   const [langPickerOpen, setLangPickerOpen] = useState(false);
+  const [pendingLang, setPendingLang] = useState<TL | null>(null);
   const saveName = () => { if (editName?.trim()) set({ name: editName.trim() }); setEditName(null); };
   const { s, set, reset } = useStore();
   const { sub, setSub, isAdmin, plan, trialActive, trialDaysLeft, bypassAdmin } = useSubscription();
@@ -890,9 +892,9 @@ export function ProfileScreen() {
           )}
           <Row label={tr('iSpeak', nl)} value={nl === 'ko' ? '한국어' : 'English'} onPress={() => set({ nl: nl === 'ko' ? 'en' : 'ko', tl: auth.isAdmin && nl === 'ko' && s.tl === 'en' ? 'zh' : s.tl })} />
           <Row label={tr('learning', nl)} value={L.country} />
-          {!auth.isAdmin ? (
+          {!bypassAdmin ? (
             <Row
-              label={nl === 'ko' ? '학습 언어 변경 (월 1회)' : 'Change language (1x/mo)'}
+              label={nl === 'ko' ? `학습 언어 변경 (월 ${LANGUAGE_CHANGES_PER_MONTH}회)` : `Change language (${LANGUAGE_CHANGES_PER_MONTH}x/mo)`}
               value={langCheck.allowed ? (nl === 'ko' ? '변경 가능' : 'Available') : langCheck.reason === 'cooldown' ? (nl === 'ko' ? `${langCheck.daysLeft}일 후 가능` : `In ${langCheck.daysLeft}d`) : 'PRO'}
               onPress={() => {
                 if (langCheck.allowed) setLangPickerOpen(!langPickerOpen);
@@ -900,17 +902,12 @@ export function ProfileScreen() {
               }}
             />
           ) : null}
-          {!auth.isAdmin && langPickerOpen && langCheck.allowed ? (
+          {!bypassAdmin && langPickerOpen && langCheck.allowed ? (
             <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 6, paddingVertical: 10, borderBottomWidth: 1, borderBottomColor: C.lineSoft }}>
               {targetsFor(nl).filter((c) => c !== s.tl).map((c) => (
                 <Pressable
                   key={c}
-                  onPress={() => {
-                    const nowIso = new Date().toISOString();
-                    set({ tl: c, exam: null, sub: { ...sub, activeLanguage: c, lastLanguageChangedAt: nowIso } });
-                    setLangPickerOpen(false);
-                    if (!isPlaced(s, c)) nav.push({ name: 'goal' });
-                  }}
+                  onPress={() => setPendingLang(c)}
                   style={{ flexDirection: 'row', alignItems: 'center', backgroundColor: '#FFF0F1', borderRadius: 12, paddingHorizontal: 10, paddingVertical: 7 }}
                 >
                   <Flag k={LANGS[c].img.flag} h={12} />
@@ -986,7 +983,7 @@ export function ProfileScreen() {
             </View>
           </Card>
         ) : null}
-        {auth.isAdmin ? (
+        {bypassAdmin ? (
           <>
             <Text style={{ fontSize: 16, fontWeight: '700', color: C.text, marginTop: 20, marginBottom: 10 }}>{tr('switchLang', nl)}</Text>
             <View style={{ flexDirection: 'row', flexWrap: 'wrap', justifyContent: 'space-between' }}>
@@ -1040,6 +1037,73 @@ export function ProfileScreen() {
         ) : null}
       </ScrollView>
       <LevelAdjustModal visible={levelOpen} onClose={() => setLevelOpen(false)} />
+      <Modal visible={pendingLang !== null} transparent animationType="fade" onRequestClose={() => setPendingLang(null)}>
+        <Pressable
+          onPress={() => setPendingLang(null)}
+          style={{ flex: 1, backgroundColor: 'rgba(30,20,20,0.48)', alignItems: 'center', justifyContent: 'center', padding: 24 }}
+        >
+          <Pressable
+            onPress={() => {}}
+            style={[st.card, { width: '100%', maxWidth: 360, padding: 22 }]}
+          >
+            <View style={{ alignItems: 'center', marginBottom: 12 }}>
+              <View style={{ width: 50, height: 50, borderRadius: 25, backgroundColor: '#FFF0EE', alignItems: 'center', justifyContent: 'center' }}>
+                <Ionicons name="warning-outline" size={26} color={C.coral} />
+              </View>
+            </View>
+            <Text style={{ fontSize: 19, fontWeight: '800', color: C.text, textAlign: 'center' }}>
+              {nl === 'ko' ? '정말 학습 언어를 바꿀까요?' : 'Change your learning language?'}
+            </Text>
+            {pendingLang ? (
+              <View style={{ flexDirection: 'row', alignItems: 'center', justifyContent: 'center', marginTop: 12, gap: 10 }}>
+                <View style={{ flexDirection: 'row', alignItems: 'center', backgroundColor: '#F7F1EE', borderRadius: 12, paddingHorizontal: 10, paddingVertical: 6 }}>
+                  <Flag k={LANGS[s.tl ?? 'zh'].img.flag} h={13} />
+                  <Text style={{ fontSize: 13.5, fontWeight: '700', color: C.text, marginLeft: 6 }}>{LANGS[s.tl ?? 'zh'].country}</Text>
+                </View>
+                <Ionicons name="arrow-forward" size={16} color={C.coral} />
+                <View style={{ flexDirection: 'row', alignItems: 'center', backgroundColor: C.coralSoft, borderRadius: 12, paddingHorizontal: 10, paddingVertical: 6, borderWidth: 1, borderColor: '#F6AFA3' }}>
+                  <Flag k={LANGS[pendingLang].img.flag} h={13} />
+                  <Text style={{ fontSize: 13.5, fontWeight: '800', color: C.coralText, marginLeft: 6 }}>{LANGS[pendingLang].country}</Text>
+                </View>
+              </View>
+            ) : null}
+            <View style={{ backgroundColor: '#FFF3F0', borderWidth: 1, borderColor: '#F6C2BA', borderRadius: 14, padding: 12, marginTop: 14 }}>
+              <Text style={{ fontSize: 13.5, fontWeight: '700', color: C.coralText, lineHeight: 20, textAlign: 'center' }}>
+                {nl === 'ko'
+                  ? `학습 언어 변경은 월에 ${LANGUAGE_CHANGES_PER_MONTH}번(${LANGUAGE_CHANGE_COOLDOWN_DAYS}일마다 1회)만 기회가 있어요.\n지금 변경하면 앞으로 ${LANGUAGE_CHANGE_COOLDOWN_DAYS}일 동안은 다시 바꿀 수 없어요.`
+                  : `You only get ${LANGUAGE_CHANGES_PER_MONTH} language change per month (once every ${LANGUAGE_CHANGE_COOLDOWN_DAYS} days).\nIf you switch now, you won't be able to change again for ${LANGUAGE_CHANGE_COOLDOWN_DAYS} days.`}
+              </Text>
+            </View>
+            <Text style={{ fontSize: 12.5, color: C.sub, textAlign: 'center', marginTop: 10, lineHeight: 18 }}>
+              {nl === 'ko' ? '기존 언어의 학습 기록은 그대로 보관돼요.' : 'Your progress in your current language stays saved.'}
+            </Text>
+            <View style={{ flexDirection: 'row', gap: 10, marginTop: 16 }}>
+              <Pressable
+                onPress={() => setPendingLang(null)}
+                style={{ flex: 1, alignItems: 'center', justifyContent: 'center', paddingVertical: 14, borderRadius: 14, backgroundColor: '#F5EFEC', borderWidth: 1, borderColor: C.line }}
+              >
+                <Text style={{ fontSize: 14.5, fontWeight: '700', color: C.text }}>{nl === 'ko' ? '취소' : 'Cancel'}</Text>
+              </Pressable>
+              <Pressable
+                onPress={() => {
+                  if (!pendingLang) return;
+                  const target = pendingLang;
+                  const nowIso = new Date().toISOString();
+                  set({ tl: target, exam: null, sub: { ...sub, activeLanguage: target, lastLanguageChangedAt: nowIso } });
+                  setPendingLang(null);
+                  setLangPickerOpen(false);
+                  if (!isPlaced(s, target)) nav.push({ name: 'goal' });
+                }}
+                style={{ flex: 1.45, alignItems: 'center', justifyContent: 'center', paddingVertical: 14, paddingHorizontal: 10, borderRadius: 14, backgroundColor: C.coral }}
+              >
+                <Text style={{ fontSize: 13.5, fontWeight: '800', color: '#fff', textAlign: 'center' }}>
+                  {nl === 'ko' ? `네, 변경할게요 (월 ${LANGUAGE_CHANGES_PER_MONTH}회 기회 사용)` : `Yes, switch (uses ${LANGUAGE_CHANGES_PER_MONTH}/mo)`}
+                </Text>
+              </Pressable>
+            </View>
+          </Pressable>
+        </Pressable>
+      </Modal>
       <TabBar tab="profile" />
     </Screen>
   );

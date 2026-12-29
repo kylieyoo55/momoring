@@ -49,6 +49,8 @@ const WEB_CACHE_NAME = 'momoring-tts-mp3-v1';
 const BASE_TTS_RATE = 0.88;
 
 const memCache = new Map<string, Promise<string>>();
+let storageDenied = false;
+let storageUid: string | null = null;
 let seq = 0; // a newer line, or a screen change, cancels a line that is still downloading
 export const cancelGoogleTts = () => { seq++; };
 
@@ -111,11 +113,20 @@ async function resolveCachedOrSynthesize(
   }
 
   // 2) Firebase Storage cache lookup (allowed for ALL tiers including Free!)
-  if (firebaseStorage) {
+  const curUid = firebaseAuth?.currentUser?.uid ?? null;
+  if (curUid !== storageUid) {
+    storageUid = curUid;
+    storageDenied = false;
+  }
+  if (firebaseStorage && !storageDenied) {
     try {
       const url = await getDownloadURL(ref(firebaseStorage, storagePath));
       return url;
-    } catch {
+    } catch (e) {
+      const code = (e as { code?: string })?.code;
+      if (code === 'storage/unauthorized' || code === 'storage/unauthenticated') {
+        storageDenied = true;
+      }
       /* cache miss in Firebase Storage */
     }
   }
@@ -126,7 +137,8 @@ async function resolveCachedOrSynthesize(
   }
 
   // 4) Call Google Cloud TTS once at base speaking rate, then persist to cache + Firebase Storage
-  const res = await fetch(`https://texttospeech.googleapis.com/v1/text:synthesize?key=${KEY}`, {
+  const ttsEndpoint = `https://texttospeech.googleapis.com/v1/text:synthesize?key=${KEY}`;
+  let res = await fetch(ttsEndpoint, {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
     body: JSON.stringify({
@@ -135,6 +147,18 @@ async function resolveCachedOrSynthesize(
       audioConfig: { audioEncoding: 'MP3', speakingRate: BASE_TTS_RATE },
     }),
   });
+  if (res.status === 400 && name) {
+    // Retry once with the default voice and no custom speakingRate if Chirp3-HD rejects the request.
+    res = await fetch(ttsEndpoint, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        input: { text },
+        voice: { languageCode: CODE[lang] ?? lang },
+        audioConfig: { audioEncoding: 'MP3' },
+      }),
+    });
+  }
   if (!res.ok) throw new Error(`Google TTS ${res.status}`);
   const { audioContent } = (await res.json()) as { audioContent: string };
   const data = bytes(audioContent);
@@ -181,7 +205,7 @@ export function speakGoogle(
     p.catch(() => memCache.delete(k));
   }
   p.then((uri) => {
-    if (mine === seq && !playUri(uri, () => { if (mine === seq) onDone?.(); }, playRate)) onFail();
+    if (mine === seq && !playUri(uri, () => { if (mine === seq) onDone?.(); }, playRate, () => { if (mine === seq) onFail(); })) onFail();
   }).catch(() => {
     if (mine === seq) onFail();
   });

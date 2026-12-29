@@ -25,7 +25,7 @@ import { canAccessNode } from '../lib/accessControl';
 import { nextStreak, todayStr, useCourseProgress, useStore, useSubscription } from '../store';
 import { playSfx } from '../sfx';
 import { C, shadow } from '../theme';
-import { BigRound, CTA, Card, FullMascot, Img, Mascot, Option, Progress, RoundIcon, Screen, SpeakerBtn, Tap, Wave, say, stopAllSpeech } from '../ui';
+import { BigRound, CTA, Card, FullMascot, Img, Mascot, Option, Progress, RoundIcon, Screen, SpeakerBtn, Tap, Wave, ZhAnnotatedText, say, stopAllSpeech } from '../ui';
 import { shuffle, shuffleOptions, shuffleOrder } from '../lib/shuffle';
 import { useMatchPairs } from '../lib/useMatchPairs';
 import { SYL_AUDIO } from '../packs/sylAudio';
@@ -467,13 +467,19 @@ function WordCard({ p, id, nl }: { p: Pack; id: string; nl: NL }) {
 }
 
 function GrammarCard({ p, id, nl, block }: { p: Pack; id: string; nl: NL; block?: string }) {
+  const { s } = useStore();
   const g = p.grammar[id];
   const isPron = block === 'tones' || block === 'pinyin' || g.kind === 'pronunciation';
   return (
     <Card style={{ flex: 1, minHeight: 380, padding: 26, justifyContent: 'space-between' }}>
       <View>
         <Text style={{ fontSize: 14, color: C.coralText, fontWeight: '700' }}>{isPron ? (ko(nl) ? '오늘의 발음' : 'PRONUNCIATION') : (ko(nl) ? '오늘의 문법' : 'GRAMMAR')}</Text>
-        <Text style={{ fontSize: 19, color: C.text, marginTop: 12, lineHeight: 29, fontWeight: '600' }}>{g.text[nl]}</Text>
+        <ZhAnnotatedText
+          text={g.text[nl]}
+          showPinyin={p.lang === 'zh' && s.showHintsDefault !== false}
+          style={{ fontSize: 19, color: C.text, marginTop: 12, lineHeight: 29, fontWeight: '600' }}
+          pinyinStyle={{ fontSize: 15, color: C.coralText, fontWeight: '600' }}
+        />
       </View>
       <View style={{ marginTop: 16 }}>
         {g.examples.map((e) => p.sentences[e] && (

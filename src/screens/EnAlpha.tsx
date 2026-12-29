@@ -414,6 +414,7 @@ export function EnAlphaLessonScreen({ id }: { id: string }) {
   const [page, setPage] = useState(0);
   const [queue, setQueue] = useState(() => buildEnAlphaQuiz(node));
   const [i, setI] = useState(0);
+  const [tries, setTries] = useState(0);
   const [ok, setOk] = useState<boolean | null>(null);
   const [wrong, setWrong] = useState(0);
   const scroll = useRef<React.ComponentRef<typeof ScrollView>>(null);
@@ -451,7 +452,7 @@ export function EnAlphaLessonScreen({ id }: { id: string }) {
       lastStudy: today,
     });
   };
-  const retry = () => { setQueue(buildEnAlphaQuiz(node)); setI(0); setWrong(0); setOk(null); };
+  const retry = () => { setQueue(buildEnAlphaQuiz(node)); setTries((t) => t + 1); setI(0); setWrong(0); setOk(null); };
 
   if (page < pages.length) {
     const p0 = pages[page];
@@ -538,7 +539,7 @@ export function EnAlphaLessonScreen({ id }: { id: string }) {
         <Text style={{ marginLeft: 10, color: passed ? C.sub : C.coralText, fontWeight: '700', fontSize: 13 }}>{isTest ? `✕ ${wrong}/${node.maxWrong}` : `${i + 1}/${queue.length}`}</Text>
       </View>
       <ScrollView ref={scroll} contentContainerStyle={{ flexGrow: 1, padding: 18, paddingTop: 16, paddingBottom: 8 }}>
-        <AlphaQuestion key={i} q={q} locked={ok !== null} onAnswer={answer} nl={nl} />
+        <AlphaQuestion key={`${tries}-${i}`} q={q} locked={ok !== null} onAnswer={answer} nl={nl} />
       </ScrollView>
       {ok !== null ? (
         <View style={{ paddingHorizontal: 22, paddingBottom: 18, paddingTop: 6 }}>

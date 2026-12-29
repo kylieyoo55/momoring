@@ -15,6 +15,21 @@ export function pinyinOf(text: string): string | undefined {
   return runs?.map((r) => KNOWN.get(r) ?? pinyin(r)).join(' · ');
 }
 
+const HAN_RUN = /([\u3400-\u9fff]+)/g;
+const ALREADY_PINYIN = /^\s*\([a-zA-Zāáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜü\s·,'-]+\)/;
+
+/** Splits mixed Korean/English/Chinese text and attaches pinyin to Hanzi runs that lack inline pinyin. */
+export function annotateZhRuns(text: string): { text: string; pinyin?: string }[] {
+  const parts = text.split(HAN_RUN).filter((s) => s.length > 0);
+  return parts.map((seg, i) => {
+    if (!/^[\u3400-\u9fff]+$/.test(seg)) return { text: seg };
+    const next = parts[i + 1] ?? '';
+    if (ALREADY_PINYIN.test(next)) return { text: seg };
+    const py = KNOWN.get(seg) ?? pinyin(seg);
+    return py ? { text: seg, pinyin: py } : { text: seg };
+  });
+}
+
 /** Japanese lesson titles with kanji whose reading is not among the lesson words. */
 const TITLES: Record<string, string> = {
   形容詞: 'けいようし', 数え方: 'かぞえかた', 意見: 'いけん', 医療: 'いりょう', 抽象: 'ちゅうしょう', 経済: 'けいざい', 文学: 'ぶんがく', 改まった表現: 'あらたまった ひょうげん', 慣用句: 'かんようく', 社説: 'しゃせつ',
