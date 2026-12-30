@@ -3,7 +3,7 @@ import React from 'react';
 import { Modal, Pressable, ScrollView, Text, View } from 'react-native';
 import { CEFR_LEVELS, cefrByBand, cefrForExamLabel } from '../certificates';
 import { NL } from '../content';
-import { bandOfWeek, bandWeeksOf, courseState, examMap, examTrackOf, hasExamMap, packOf } from '../daily';
+import { bandOfWeek, bandWeeksOf, courseState, examMap, examTrackOf, hasExamMap, packOf, totalWeeksOf } from '../daily';
 import { useAuth } from '../lib/auth';
 import { useNav } from '../nav';
 import { BAND_LABEL, bandLabel, startWeekFor } from '../placement';
@@ -34,6 +34,7 @@ export function LevelAdjustModal({ visible, onClose }: { visible: boolean; onClo
 
     return levels.map((lv, li) => {
       const cefr = cefrForExamLabel(lv.label);
+      const chCount = lv.chapters.length;
       const isCur = li === curLevel;
       const canInstant = li < curLevel || isAdmin;
       const labelAction = isCur
@@ -96,9 +97,18 @@ export function LevelAdjustModal({ visible, onClose }: { visible: boolean; onClo
             <Text style={{ fontSize: 11, fontWeight: '800', color: cefr.color }}>{cefr.cefr}</Text>
           </View>
           <View style={{ flex: 1, marginRight: 8 }}>
-            <Text style={{ fontSize: 14, fontWeight: '800', color: C.text }}>
-              {lv.label} · {ko ? cefr.ko : cefr.en}
-            </Text>
+            <View style={{ flexDirection: 'row', alignItems: 'center', flexWrap: 'wrap', gap: 6 }}>
+              <Text style={{ fontSize: 14, fontWeight: '800', color: C.text }}>
+                {lv.label} · {ko ? cefr.ko : cefr.en}
+              </Text>
+              {isAdmin ? (
+                <View style={{ backgroundColor: '#FFF0EC', borderWidth: 1, borderColor: '#F6C2BA', borderRadius: 999, paddingHorizontal: 7, paddingVertical: 1.5 }}>
+                  <Text style={{ fontSize: 11, fontWeight: '800', color: C.coralText }}>
+                    {ko ? `${chCount}챕터` : `${chCount} ch`}
+                  </Text>
+                </View>
+              ) : null}
+            </View>
             <Text style={{ fontSize: 11.5, color: C.sub, marginTop: 2 }}>{cefr.summary[nl]}</Text>
           </View>
           <View
@@ -202,11 +212,14 @@ export function LevelAdjustModal({ visible, onClose }: { visible: boolean; onClo
   const renderGeneralRows = () => {
     const p = packOf(tl);
     const bw = bandWeeksOf(tl);
+    const tw = totalWeeksOf(tl);
     const cs = p ? courseState(p, cp.dayDone, cp.startWeek, cp.skipTo, cp.testsPassed, isAdmin) : null;
     const curBand = p ? bandOfWeek(cs?.next?.week ?? cp.startWeek ?? 1, tl) : Math.max(0, Math.min(cp.placementBand ?? 0, 6));
 
     return CEFR_LEVELS.map((lv) => {
       const b = lv.band;
+      const lo = bw[b];
+      const chCount = lo !== undefined ? (bw[b + 1] ?? tw + 1) - lo : 0;
       const isCur = b === curBand;
       const canInstant = b < curBand || isAdmin;
       const labelAction = isCur
@@ -265,9 +278,18 @@ export function LevelAdjustModal({ visible, onClose }: { visible: boolean; onClo
             <Text style={{ fontSize: 11, fontWeight: '800', color: lv.color }}>{lv.cefr}</Text>
           </View>
           <View style={{ flex: 1, marginRight: 8 }}>
-            <Text style={{ fontSize: 14, fontWeight: '800', color: C.text }}>
-              {ko ? `${lv.ko} · ${lv.en.split(' / ')[0]}` : lv.en}
-            </Text>
+            <View style={{ flexDirection: 'row', alignItems: 'center', flexWrap: 'wrap', gap: 6 }}>
+              <Text style={{ fontSize: 14, fontWeight: '800', color: C.text }}>
+                {ko ? `${lv.ko} · ${lv.en.split(' / ')[0]}` : lv.en}
+              </Text>
+              {isAdmin && chCount > 0 ? (
+                <View style={{ backgroundColor: '#FFF0EC', borderWidth: 1, borderColor: '#F6C2BA', borderRadius: 999, paddingHorizontal: 7, paddingVertical: 1.5 }}>
+                  <Text style={{ fontSize: 11, fontWeight: '800', color: C.coralText }}>
+                    {ko ? `${chCount}챕터` : `${chCount} ch`}
+                  </Text>
+                </View>
+              ) : null}
+            </View>
             <Text style={{ fontSize: 11.5, color: C.sub, marginTop: 2 }}>{lv.summary[nl]}</Text>
           </View>
           <View

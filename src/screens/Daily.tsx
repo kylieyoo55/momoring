@@ -1420,7 +1420,16 @@ function HskCourse({ nl, cur, passed, kanaFirst }: { nl: NL; cur: number; passed
                 <Text style={{ fontSize: 11, fontWeight: '800', color: cefr.color }}>{cefr.cefr}</Text>
               </View>
               <View style={{ flex: 1 }}>
-                <Text style={{ fontSize: 14, fontWeight: '800', color: levelUnlocked ? C.text : C.sub }}>{lv.label} · {ko(nl) ? cefr.ko : cefr.en}{isAdmin ? ` (${ko(nl) ? `${chCount}챕터` : `${chCount} ch`})` : ''}</Text>
+                <View style={{ flexDirection: 'row', alignItems: 'center', flexWrap: 'wrap', gap: 6 }}>
+                  <Text style={{ fontSize: 14, fontWeight: '800', color: levelUnlocked ? C.text : C.sub }}>{lv.label} · {ko(nl) ? cefr.ko : cefr.en}</Text>
+                  {isAdmin ? (
+                    <View style={{ backgroundColor: '#FFF0EC', borderWidth: 1, borderColor: '#F6C2BA', borderRadius: 999, paddingHorizontal: 7, paddingVertical: 1.5 }}>
+                      <Text style={{ fontSize: 11, fontWeight: '800', color: C.coralText }}>
+                        {ko(nl) ? `${chCount}챕터` : `${chCount} ch`}
+                      </Text>
+                    </View>
+                  ) : null}
+                </View>
                 <Text style={{ fontSize: 11.5, color: C.sub, marginTop: 2 }}>{cefr.summary[nl]}</Text>
               </View>
               {levelPassed || isAdmin ? (
@@ -1766,9 +1775,18 @@ function CourseMap({ p, st, nl, home, kanaFirst }: { p: Pack; st: ReturnType<typ
                 <Text style={{ fontSize: 11, fontWeight: '800', color: lv.color }}>{lv.cefr}</Text>
               </View>
               <View style={{ flex: 1 }}>
-                <Text style={{ fontSize: 14, fontWeight: '800', color: levelUnlocked ? C.text : C.sub }}>
-                  {ko(nl) ? `${lv.ko} · ${lv.en.split(' / ')[0]}` : lv.en}{isAdmin ? ` (${ko(nl) ? `${chCount}챕터` : `${chCount} ch`})` : ''}
-                </Text>
+                <View style={{ flexDirection: 'row', alignItems: 'center', flexWrap: 'wrap', gap: 6 }}>
+                  <Text style={{ fontSize: 14, fontWeight: '800', color: levelUnlocked ? C.text : C.sub }}>
+                    {ko(nl) ? `${lv.ko} · ${lv.en.split(' / ')[0]}` : lv.en}
+                  </Text>
+                  {isAdmin ? (
+                    <View style={{ backgroundColor: '#FFF0EC', borderWidth: 1, borderColor: '#F6C2BA', borderRadius: 999, paddingHorizontal: 7, paddingVertical: 1.5 }}>
+                      <Text style={{ fontSize: 11, fontWeight: '800', color: C.coralText }}>
+                        {ko(nl) ? `${chCount}챕터` : `${chCount} ch`}
+                      </Text>
+                    </View>
+                  ) : null}
+                </View>
                 <Text style={{ fontSize: 11.5, color: C.sub, marginTop: 2 }}>{lv.summary[nl]}</Text>
               </View>
               {levelPassed || isAdmin ? (
