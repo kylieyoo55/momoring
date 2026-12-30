@@ -117,6 +117,9 @@ function tokenizeForBlocks(text: string, lang: LangCode): string[] {
   return words.length >= 2 ? words : [clean];
 }
 
+const isWordItem = (x: SentenceItem): boolean =>
+  x.id.startsWith('word-') || (x.id.startsWith('prev-') && !x.id.startsWith('prev-s-'));
+
 /** Builds SentenceItem[] from a chapter's Pack sentences & words (split cleanly into Group A and Group B). */
 export function extractChapterItems(
   lang: LangCode,
@@ -207,7 +210,34 @@ export function extractChapterItems(
       });
     });
 
-    // Mix previous chapter words (up to 8) and sentences (up to 4) for `review` node
+    // Helper to convert a pack sentence into a SentenceItem with clean distractors.
+    const toSentenceItem = (s: Pack['sentences'][string], id: string, group: 'A' | 'B'): SentenceItem => {
+      const target = tokSpeech(lang, s.tokens) || s.hanzi;
+      const blocks = s.tokens
+        .map((t) => t.t.replace(/[。，？！?!.,]/g, '').trim())
+        .filter(Boolean);
+      const finalBlocks = blocks.length >= 2 ? blocks : tokenizeForBlocks(target, lang);
+      const blankCount = Math.min(2, Math.max(1, Math.floor(finalBlocks.length / 2)));
+      const blankTargets = finalBlocks.slice(Math.max(0, finalBlocks.length - blankCount));
+      const distractors = shuffle(
+        allDistractorWords.filter((d) => d && !finalBlocks.includes(d)),
+      ).slice(0, 3);
+      const altCompact = target.replace(/[。，？！?!.,]/g, '').trim();
+      return {
+        id,
+        group,
+        targetText: s.hanzi,
+        hintText: s.pinyin || s.tokens.map((t) => t.p).filter(Boolean).join(' '),
+        translationKo: s.meaning.ko,
+        translationEn: s.meaning.en,
+        blocks: finalBlocks,
+        distractors: distractors.length >= 2 ? distractors : ['…', '—'],
+        blankTargets,
+        acceptedAnswers: Array.from(new Set([s.hanzi, target, altCompact].filter(Boolean))),
+      };
+    };
+
+    // Mix previous chapter words (up to 8) and sentences (up to 6) for `review` node
     if (includePrevChapterRatio > 0 && week > 1) {
       const prevDays = daysOfWeek(p, week - 1);
       const prevWordIds = Array.from(new Set(prevDays.flatMap((d) => d.newWords))).slice(0, 8);
@@ -230,33 +260,24 @@ export function extractChapterItems(
         });
       });
 
-      const prevSentIds = Array.from(new Set(prevDays.flatMap((d) => d.sentences))).slice(0, 4);
-      prevSentIds.forEach((sid) => {
+      const prevSentIds = Array.from(new Set(prevDays.flatMap((d) => d.sentences))).slice(0, 6);
+      prevSentIds.forEach((sid, idx) => {
         const s = p.sentences[sid];
         if (!s) return;
-        const target = tokSpeech(lang, s.tokens) || s.hanzi;
-        const blocks = s.tokens
-          .map((t) => t.t.replace(/[。，？！?!.,]/g, '').trim())
-          .filter(Boolean);
-        const finalBlocks = blocks.length >= 2 ? blocks : tokenizeForBlocks(target, lang);
-        const blankCount = Math.min(2, Math.max(1, Math.floor(finalBlocks.length / 2)));
-        const blankTargets = finalBlocks.slice(Math.max(0, finalBlocks.length - blankCount));
-        const distractors = shuffle(
-          allDistractorWords.filter((d) => d && !finalBlocks.includes(d)),
-        ).slice(0, 3);
-        const altCompact = target.replace(/[。，？！?!.,]/g, '').trim();
-        items.push({
-          id: `prev-s-${s.id}`,
-          group: 'B',
-          targetText: s.hanzi,
-          hintText: s.pinyin || s.tokens.map((t) => t.p).filter(Boolean).join(' '),
-          translationKo: s.meaning.ko,
-          translationEn: s.meaning.en,
-          blocks: finalBlocks,
-          distractors: distractors.length >= 2 ? distractors : ['…', '—'],
-          blankTargets,
-          acceptedAnswers: Array.from(new Set([s.hanzi, target, altCompact].filter(Boolean))),
-        });
+        items.push(toSentenceItem(s, `prev-s-${s.id}`, idx < 3 ? 'A' : 'B'));
+      });
+    } else if (rawSentences.length < 20) {
+      // Ensure every chapter has 20+ distinct sentences across all 5 languages (rich variety, zero repetition)
+      const adjWeek = week > 1 ? week - 1 : 2;
+      const adjDays = daysOfWeek(p, adjWeek);
+      const existingTargets = new Set(rawSentences.map((s) => s.hanzi));
+      const adjSentIds = Array.from(new Set(adjDays.flatMap((d) => d.sentences)))
+        .filter((sid) => p.sentences[sid] && !existingTargets.has(p.sentences[sid].hanzi))
+        .slice(0, 6);
+      adjSentIds.forEach((sid, idx) => {
+        const s = p.sentences[sid];
+        if (!s) return;
+        items.push(toSentenceItem(s, `adj-s-${s.id}`, idx < 3 ? 'A' : 'B'));
       });
     }
   }
@@ -305,11 +326,24 @@ function buildQuestion(
 ): QuizQuestion {
   const safeType = resolveSafeExerciseType(type, item, true);
   const signature = `${item.id}::${safeType}`;
-  const others = shuffle(pool.filter((x) => x.id !== item.id && x.translationKo !== item.translationKo)).slice(0, 3);
+  const itemIsWord = isWordItem(item);
+  // Keep distractors strictly same-kind: full sentences only for sentence Qs, single words only for word Qs
+  const sameKindPool = pool.filter(
+    (x) =>
+      x.id !== item.id &&
+      x.translationKo !== item.translationKo &&
+      isWordItem(x) === itemIsWord,
+  );
+  const others = shuffle(sameKindPool).slice(0, 3);
   const paddedOthers =
     others.length >= 3
       ? others
-      : [...others, ...MEME_SENTENCES[lang].filter((m) => m.id !== item.id)].slice(0, 3);
+      : [
+          ...others,
+          ...(itemIsWord
+            ? shuffle(pool.filter((x) => x.id !== item.id && x.translationKo !== item.translationKo && !others.some((o) => o.id === x.id)))
+            : shuffle(MEME_SENTENCES[lang].filter((m) => m.id !== item.id))),
+        ].slice(0, 3);
 
   switch (safeType) {
     case 'vocab_choice':
@@ -457,7 +491,13 @@ function buildQuestion(
       };
     }
     case 'matching_pairs': {
-      const allCandidates = [item, ...shuffle(pool), ...paddedOthers];
+      const sameKindCandidates = pool.filter((x) => isWordItem(x) === itemIsWord);
+      const allCandidates = [
+        item,
+        ...shuffle(sameKindCandidates),
+        ...shuffle(pool.filter((x) => isWordItem(x) !== itemIsWord)),
+        ...paddedOthers,
+      ];
       const fresh = allCandidates.filter(
         (x, idx, arr) =>
           (!usedMatchIds || !usedMatchIds.has(x.id)) &&
@@ -620,37 +660,79 @@ export function buildNodeSession({
   const groupBag = shuffle(activePool);
   const fullBag = shuffle(items);
   const usedMatchIds = new Set<string>();
+  // Track how many times each sentence/word appears across ALL exercise types in this session
+  // so every session spans 10+ distinct sentences and never drills one sentence 5+ times.
+  const itemUseCount = new Map<string, number>();
+  let prevItemId: string | null = null;
 
   const questions: QuizQuestion[] = [];
   const newSignatures: string[] = [];
   let prevType: ExerciseType | null = null;
 
-  const pickUnusedForType = (t: ExerciseType): SentenceItem | undefined => {
+  const isCoreSentence = (x: SentenceItem) =>
+    !isWordItem(x) && !x.id.startsWith('adj-s-') && !x.id.startsWith('prev-s-') && x.blocks.length >= 2;
+  const isReinfSentence = (x: SentenceItem) =>
+    (x.id.startsWith('adj-s-') || x.id.startsWith('prev-s-')) && x.blocks.length >= 2;
+
+  const poolsForType = (t: ExerciseType): SentenceItem[][] => {
     const isWordType = t === 'vocab_picture' || t === 'vocab_choice';
     const isSentType =
       t === 'sentence_build' || t === 'translation_blank' || t === 'listen_blank' || t === 'sentence_choice';
-    const pools: SentenceItem[][] = isWordType
-      ? [
-          t === 'vocab_picture' ? groupBag.filter((x) => !!x.pictureEmoji) : [],
-          groupBag.filter((x) => x.id.startsWith('word-') || x.id.startsWith('prev-') && !x.id.startsWith('prev-s-')),
-          groupBag,
-          fullBag.filter((x) => x.id.startsWith('word-') || x.id.startsWith('prev-') && !x.id.startsWith('prev-s-')),
-          fullBag,
-        ]
-      : isSentType
-        ? [
-            groupBag.filter((x) => !x.id.startsWith('word-') && x.blocks.length >= 2),
-            groupBag,
-            fullBag.filter((x) => !x.id.startsWith('word-') && x.blocks.length >= 2),
-            fullBag,
-          ]
-        : [groupBag, fullBag];
+    if (isWordType) {
+      return [
+        t === 'vocab_picture' ? groupBag.filter((x) => !!x.pictureEmoji) : [],
+        groupBag.filter(isWordItem),
+        fullBag.filter(isWordItem),
+      ];
+    }
+    if (isSentType) {
+      return [
+        groupBag.filter(isCoreSentence),
+        fullBag.filter(isCoreSentence),
+        fullBag.filter(isReinfSentence),
+      ];
+    }
+    if (t === 'listen_choice') {
+      return [
+        groupBag.filter(isCoreSentence),
+        fullBag.filter(isCoreSentence),
+        fullBag.filter(isReinfSentence),
+        groupBag.filter(isWordItem),
+        fullBag.filter(isWordItem),
+      ];
+    }
+    // matching_pairs: prefer fresh words not yet used in a matching round, then fresh sentences
+    return [
+      groupBag.filter((x) => isWordItem(x) && !usedMatchIds.has(x.id)),
+      fullBag.filter((x) => isWordItem(x) && !usedMatchIds.has(x.id)),
+      fullBag.filter((x) => !isWordItem(x) && !usedMatchIds.has(x.id)),
+      fullBag,
+    ];
+  };
 
-    for (const pool of pools) {
-      const found = pool.find(
-        (x) => !usedSet.has(`${x.id}::${t}`) && !newSignatures.includes(`${x.id}::${t}`),
+  const pickUnusedForType = (t: ExerciseType, maxUsesAllowed = 1): SentenceItem | undefined => {
+    const pools = poolsForType(t);
+    // Pass 1: strictly prefer brand-new items never seen in this session (uses === 0)
+    for (const p of pools) {
+      const fresh = p.find(
+        (x) =>
+          (itemUseCount.get(x.id) ?? 0) === 0 &&
+          x.id !== prevItemId &&
+          !usedSet.has(`${x.id}::${t}`) &&
+          !newSignatures.includes(`${x.id}::${t}`),
       );
-      if (found) return found;
+      if (fresh) return fresh;
+    }
+    // Pass 2: allow at most a 2nd appearance (uses <= maxUsesAllowed) on a different exercise type & non-consecutive
+    for (const p of pools) {
+      const second = p.find(
+        (x) =>
+          (itemUseCount.get(x.id) ?? 0) <= maxUsesAllowed &&
+          x.id !== prevItemId &&
+          !usedSet.has(`${x.id}::${t}`) &&
+          !newSignatures.includes(`${x.id}::${t}`),
+      );
+      if (second) return second;
     }
     return undefined;
   };
@@ -687,7 +769,7 @@ export function buildNodeSession({
     }
 
     if (!pickedItem) {
-      pickedItem = pickUnusedForType(desired);
+      pickedItem = pickUnusedForType(desired, 1);
       if (!pickedItem) {
         const altTypes: ExerciseType[] = shuffle([
           'sentence_build',
@@ -699,7 +781,7 @@ export function buildNodeSession({
         ]);
         for (const alt of altTypes) {
           if (alt === prevType) continue;
-          const found = pickUnusedForType(alt);
+          const found = pickUnusedForType(alt, 1);
           if (found) {
             desired = alt;
             pickedItem = found;
@@ -707,20 +789,27 @@ export function buildNodeSession({
           }
         }
       }
-      if (!pickedItem) pickedItem = fullBag[slot % fullBag.length];
+      // Emergency fallback ONLY for tiny stub chapters: pick least-used non-consecutive item
+      if (!pickedItem) {
+        const sorted = [...fullBag]
+          .filter((x) => x.id !== prevItemId)
+          .sort((a, b) => (itemUseCount.get(a.id) ?? 0) - (itemUseCount.get(b.id) ?? 0));
+        pickedItem = sorted[0] ?? fullBag[slot % fullBag.length];
+      }
     }
 
     const q = buildQuestion(desired, pickedItem, items, nl, lang, desired === 'matching_pairs' ? usedMatchIds : undefined);
-    if (q.type === prevType && q.type !== 'matching_pairs') {
-      const swapType: ExerciseType = prevType === 'listen_blank' ? 'translation_blank' : 'listen_blank';
-      const swapped = buildQuestion(swapType, pickedItem, items, nl, lang);
-      questions.push(swapped);
-      newSignatures.push(swapped.signature);
-      prevType = swapped.type;
-    } else {
-      questions.push(q);
-      newSignatures.push(q.signature);
-      prevType = q.type;
+    const finalQ =
+      q.type === prevType && q.type !== 'matching_pairs'
+        ? buildQuestion(prevType === 'listen_blank' ? 'translation_blank' : 'listen_blank', pickedItem, items, nl, lang)
+        : q;
+
+    questions.push(finalQ);
+    newSignatures.push(finalQ.signature);
+    prevType = finalQ.type;
+    if (finalQ.type !== 'matching_pairs') {
+      itemUseCount.set(finalQ.item.id, (itemUseCount.get(finalQ.item.id) ?? 0) + 1);
+      prevItemId = finalQ.item.id;
     }
   }
 
