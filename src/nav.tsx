@@ -16,7 +16,7 @@ export type Route =
   | { name: 'tabs'; tab?: Tab }
   | { name: 'daily' }
   | { name: 'day'; id: string }
-  | { name: 'nodeSession'; week: number; nodeIndex: number; isFirstOnboardingLesson?: boolean }
+  | { name: 'nodeSession'; week: number; nodeIndex: number; isFirstOnboardingLesson?: boolean; nonce?: number }
   | { name: 'mockExam'; levelIndex: number; setNum: number; mode: ExamMode }
   | { name: 'dailySkip'; week: number }
   | { name: 'dailyTest'; id: string }

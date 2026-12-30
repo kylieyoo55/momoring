@@ -1,5 +1,5 @@
 // Unified 6-Node / 15-Session Roadmap shared across ALL 5 languages & BOTH General and Exam tracks.
-// Total per chapter: 3 + 3 + 3 + 3 + 2 + 1 = 15 sessions (~130–140 Qs + 2 Grammar Mini-Cards + 1 Real Dialogue ≈ 50–60 min).
+// Total per chapter: 3 + 3 + 3 + 3 + 2 + 1 = 15 sessions (244 Qs + 2 Grammar Mini-Cards + 1 Real Dialogue ≈ 60–65 min, ~4 min/session).
 import type { NodeKind, NodeSessionProgress, NodeSpec } from './upgradeTypes';
 
 export const CHAPTER_NODES: NodeSpec[] = [
@@ -8,7 +8,7 @@ export const CHAPTER_NODES: NodeSpec[] = [
     kind: 'learn_a',
     icon: 'book',
     sessions: 3,
-    questionsPerSession: 9,
+    questionsPerSession: 16,
     titleKo: '개념 A',
     titleEn: 'Learn A',
     subKo: '문법 카드 · S1 단어 → S2 듣기 → S3 빈칸 (3세션)',
@@ -19,7 +19,7 @@ export const CHAPTER_NODES: NodeSpec[] = [
     kind: 'practice_a',
     icon: 'extension-puzzle',
     sessions: 3,
-    questionsPerSession: 9,
+    questionsPerSession: 16,
     titleKo: '드릴 A',
     titleEn: 'Practice A',
     subKo: 'S1 듣기빈칸 → S2 조립 → S3 실전+짝맞추기 (3세션)',
@@ -30,7 +30,7 @@ export const CHAPTER_NODES: NodeSpec[] = [
     kind: 'learn_b',
     icon: 'chatbubble-ellipses',
     sessions: 3,
-    questionsPerSession: 9,
+    questionsPerSession: 16,
     titleKo: '개념 B',
     titleEn: 'Learn B',
     subKo: '문법 카드 · S1 단어 → S2 듣기 → S3 빈칸 (3세션)',
@@ -41,7 +41,7 @@ export const CHAPTER_NODES: NodeSpec[] = [
     kind: 'practice_b',
     icon: 'flash',
     sessions: 3,
-    questionsPerSession: 9,
+    questionsPerSession: 16,
     titleKo: '드릴 B',
     titleEn: 'Practice B',
     subKo: 'S1 듣기빈칸 → S2 조립 → S3 실전+짝맞추기 (3세션)',
@@ -52,7 +52,7 @@ export const CHAPTER_NODES: NodeSpec[] = [
     kind: 'review',
     icon: 'compass',
     sessions: 2,
-    questionsPerSession: 11,
+    questionsPerSession: 18,
     titleKo: '믹스 복습',
     titleEn: 'Mix Review',
     subKo: '챕터 전체 + 이전 챕터 25% 믹스 (2세션)',
@@ -63,7 +63,7 @@ export const CHAPTER_NODES: NodeSpec[] = [
     kind: 'story',
     icon: 'film',
     sessions: 1,
-    questionsPerSession: 10,
+    questionsPerSession: 16,
     titleKo: '실전 대화',
     titleEn: 'Real Dialogue',
     subKo: '상황 드라마 자동재생 + 역할극 완성 (1편)',

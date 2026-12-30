@@ -642,14 +642,79 @@ function buildQuestion(
     }
     case 'translation_blank': {
       const trans = nl === 'ko' ? item.translationKo : item.translationEn;
-      const words = trans.replace(/[.,?!]/g, '').split(/\s+/).filter(Boolean);
+      // Preserve '?' and '!' so questions keep their meaning (e.g. "지내요?" vs "지내요").
+      const words = trans.replace(/[.,。，]/g, '').split(/\s+/).filter(Boolean);
       const blankCount = words.length >= 4 ? 2 : 1;
       const blankAnswers = words.slice(Math.max(0, words.length - blankCount));
       const keptPrefix = words.slice(0, Math.max(0, words.length - blankCount)).join(' ');
-      const distractorTranslations = paddedOthers
-        .map((x) => (nl === 'ko' ? x.translationKo : x.translationEn).replace(/[.,?!]/g, '').split(/\s+/).slice(-1)[0])
-        .filter((w) => w && !blankAnswers.includes(w));
-      const blankPool = shuffle([...blankAnswers, ...distractorTranslations.slice(0, 3)]);
+      const baseWord = (w: string) => w.replace(/[.,?!。，？！]/g, '').trim().toLowerCase();
+      const synonymClusters: string[][] = [
+        ['고마', '고맙', '감사'],
+        ['미안', '죄송'],
+        ['괜찮', '천만'],
+        ['지내', '잘'],
+        ['안녕', '반가'],
+        ['먹', '드세', '드시'],
+        ['마시', '마셔'],
+        ['자요', '자세', '주무'],
+        ['일하', '일해'],
+        ['바빠', '바쁘'],
+        ['thank', 'thanks'],
+        ['sorry', 'apolog'],
+        ['fine', 'well', 'good', 'okay'],
+      ];
+      const matchesStem = (bw: string, stem: string) => {
+        if (/[가-힣]/.test(stem)) return bw.startsWith(stem);
+        return (
+          bw === stem ||
+          bw === `${stem}s` ||
+          bw === `${stem}ed` ||
+          bw === `${stem}ing` ||
+          (stem.length >= 5 && bw.startsWith(stem))
+        );
+      };
+      const isSimilarMeaningWord = (a: string, b: string) => {
+        const ba = baseWord(a);
+        const bb = baseWord(b);
+        if (!ba || !bb) return false;
+        if (ba === bb) return true;
+        if (ba.length >= 2 && bb.length >= 2 && ba.slice(0, 2) === bb.slice(0, 2)) return true;
+        for (const cluster of synonymClusters) {
+          if (cluster.some((s) => matchesStem(ba, s)) && cluster.some((s) => matchesStem(bb, s))) {
+            return true;
+          }
+        }
+        return false;
+      };
+      const itemTargets = new Set(item.blankTargets.map((t) => normalizeCompact(t)).filter(Boolean));
+      const hasTargetOverlap = (x: SentenceItem) =>
+        itemTargets.size > 0 && x.blankTargets.some((t) => itemTargets.has(normalizeCompact(t)));
+      const shuffledPool = shuffle(pool.filter((x) => x.id !== item.id));
+      // Prioritize sentences that don't share blankTargets (e.g. skip other 谢谢* when quizzing 谢谢你们!).
+      const candidateSources = [
+        ...paddedOthers.filter((x) => !hasTargetOverlap(x)),
+        ...shuffledPool.filter((x) => !hasTargetOverlap(x)),
+        ...paddedOthers.filter((x) => hasTargetOverlap(x)),
+        ...shuffledPool.filter((x) => hasTargetOverlap(x)),
+      ];
+      const existingWords: string[] = [...blankAnswers];
+      const distractorTranslations: string[] = [];
+      for (const x of candidateSources) {
+        const toks = (nl === 'ko' ? x.translationKo : x.translationEn)
+          .replace(/[.,。，]/g, '')
+          .split(/\s+/)
+          .filter(Boolean);
+        for (const w of toks.slice(-2).reverse()) {
+          const bw = baseWord(w);
+          if (!bw) continue;
+          if (existingWords.some((ex) => isSimilarMeaningWord(w, ex))) continue;
+          existingWords.push(w);
+          distractorTranslations.push(w);
+          break;
+        }
+        if (distractorTranslations.length >= 3) break;
+      }
+      const blankPool = shuffle([...blankAnswers, ...distractorTranslations]);
       return {
         signature,
         type: 'translation_blank',
@@ -880,37 +945,82 @@ export function buildNodeSession({
     sessionNumber === 3
   );
 
-  // Progressive 15-session exercise patterns (zero consecutive identical types)
+  // Progressive 15-session exercise patterns (16–18 Qs/session = 244 Qs/chapter, zero consecutive identical types)
   const patternFor = (kind: NodeKind, sNum: number): ExerciseType[] => {
     if (kind === 'learn_a' || kind === 'learn_b') {
       if (sNum === 1) {
-        return ['vocab_picture', 'vocab_choice', 'listen_choice', 'vocab_picture', 'sentence_choice', 'vocab_choice', 'listen_choice', 'vocab_picture', 'matching_pairs'];
+        return [
+          'vocab_picture', 'vocab_choice', 'listen_choice', 'vocab_picture',
+          'sentence_choice', 'vocab_choice', 'listen_choice', 'sentence_choice',
+          'vocab_picture', 'listen_choice', 'vocab_choice', 'sentence_choice',
+          'listen_choice', 'vocab_choice', 'sentence_choice', 'matching_pairs',
+        ];
       }
       if (sNum === 2) {
-        return ['listen_choice', 'vocab_choice', 'listen_blank', 'listen_choice', 'sentence_choice', 'listen_blank', 'listen_choice', 'translation_blank', 'listen_choice'];
+        return [
+          'listen_choice', 'vocab_choice', 'listen_blank', 'sentence_choice',
+          'listen_choice', 'listen_blank', 'translation_blank', 'listen_choice',
+          'sentence_choice', 'listen_blank', 'vocab_choice', 'listen_choice',
+          'translation_blank', 'listen_blank', 'sentence_choice', 'listen_choice',
+        ];
       }
-      return ['translation_blank', 'sentence_choice', 'translation_blank', 'listen_blank', 'sentence_build', 'translation_blank', 'listen_choice', 'translation_blank', 'matching_pairs'];
+      return [
+        'translation_blank', 'sentence_choice', 'listen_blank', 'sentence_build',
+        'translation_blank', 'listen_choice', 'sentence_build', 'translation_blank',
+        'listen_blank', 'sentence_choice', 'translation_blank', 'sentence_build',
+        'listen_choice', 'translation_blank', 'sentence_build', 'matching_pairs',
+      ];
     }
     if (kind === 'practice_a' || kind === 'practice_b') {
       if (sNum === 1) {
-        return kind === 'practice_a'
-          ? ['listen_blank', 'listen_choice', 'listen_blank', 'meme_sentence', 'listen_blank', 'translation_blank', 'listen_choice', 'listen_blank', 'translation_blank']
-          : ['listen_blank', 'listen_choice', 'listen_blank', 'meme_blank', 'listen_blank', 'translation_blank', 'listen_choice', 'listen_blank', 'translation_blank'];
+        return [
+          'listen_blank', 'listen_choice', 'translation_blank', kind === 'practice_a' ? 'meme_sentence' : 'meme_blank',
+          'listen_blank', 'sentence_choice', 'listen_choice', 'listen_blank',
+          'translation_blank', 'sentence_build', 'listen_choice', 'listen_blank',
+          'translation_blank', 'sentence_choice', 'listen_blank', 'translation_blank',
+        ];
       }
       if (sNum === 2) {
-        return ['sentence_build', 'translation_blank', 'sentence_build', 'listen_blank', 'sentence_build', 'sentence_choice', 'sentence_build', 'listen_choice', 'sentence_build'];
+        return [
+          'sentence_build', 'translation_blank', 'sentence_build', 'listen_blank',
+          'sentence_choice', 'sentence_build', 'listen_choice', 'sentence_build',
+          'translation_blank', 'listen_blank', 'sentence_build', 'sentence_choice',
+          'translation_blank', 'sentence_build', 'listen_blank', 'sentence_build',
+        ];
       }
       // S3: Hint OFF real-mode sentence build + 5-pair matching finale
-      return ['sentence_build', 'listen_blank', 'translation_blank', 'sentence_build', 'listen_choice', 'sentence_build', 'translation_blank', 'listen_blank', 'matching_pairs'];
+      return [
+        'sentence_build', 'listen_blank', 'translation_blank', 'sentence_build',
+        'listen_choice', 'sentence_build', 'translation_blank', 'listen_blank',
+        'sentence_build', 'sentence_choice', 'listen_blank', 'sentence_build',
+        'translation_blank', 'listen_blank', 'sentence_build', 'matching_pairs',
+      ];
     }
     if (kind === 'review') {
       if (sNum === 1) {
-        return ['translation_blank', 'sentence_build', 'listen_choice', 'meme_build', 'vocab_choice', 'listen_blank', 'sentence_choice', 'sentence_build', 'translation_blank', 'listen_choice', 'matching_pairs'];
+        return [
+          'translation_blank', 'sentence_build', 'listen_choice', 'meme_build',
+          'vocab_choice', 'listen_blank', 'sentence_choice', 'sentence_build',
+          'translation_blank', 'listen_choice', 'listen_blank', 'sentence_build',
+          'vocab_choice', 'sentence_choice', 'translation_blank', 'listen_choice',
+          'sentence_build', 'matching_pairs',
+        ];
       }
-      return ['sentence_build', 'listen_blank', 'sentence_choice', 'translation_blank', 'listen_choice', 'sentence_build', 'listen_blank', 'vocab_choice', 'translation_blank', 'listen_choice', 'matching_pairs'];
+      return [
+        'sentence_build', 'listen_blank', 'sentence_choice', 'translation_blank',
+        'listen_choice', 'sentence_build', 'listen_blank', 'vocab_choice',
+        'translation_blank', 'sentence_build', 'listen_choice', 'listen_blank',
+        'sentence_choice', 'translation_blank', 'sentence_build', 'listen_blank',
+        'translation_blank', 'matching_pairs',
+      ];
     }
     // story (Node 6: real dialogue roleplay drills)
-    return ['listen_choice', 'sentence_build', 'listen_blank', 'translation_blank', 'sentence_choice', 'listen_choice', 'sentence_build', 'listen_blank', 'translation_blank', 'matching_pairs'];
+    return [
+      'listen_choice', 'sentence_build', 'listen_blank', 'translation_blank',
+      'sentence_choice', 'listen_choice', 'sentence_build', 'listen_blank',
+      'translation_blank', 'sentence_choice', 'sentence_build', 'listen_blank',
+      'listen_choice', 'translation_blank', 'sentence_build', 'matching_pairs',
+    ];
   };
 
   const targetCount = spec.questionsPerSession;
@@ -1051,7 +1161,7 @@ export function buildNodeSession({
         );
       }
       if (!pickedItem) {
-        pickedItem = pickUnusedForType(desired, 1);
+        pickedItem = pickUnusedForType(desired, 2);
       }
       if (!pickedItem) {
         const altTypes: ExerciseType[] = shuffle([
@@ -1064,7 +1174,7 @@ export function buildNodeSession({
         ]);
         for (const alt of altTypes) {
           if (alt === prevType) continue;
-          const found = pickUnusedForType(alt, 1);
+          const found = pickUnusedForType(alt, 2);
           if (found) {
             desired = alt;
             pickedItem = found;

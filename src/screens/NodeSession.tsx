@@ -416,23 +416,67 @@ function GrammarMiniView({
           </LinearGradient>
 
           <View style={{ paddingHorizontal: 18, paddingBottom: 20 }}>
-            {/* Cozy Speech-Bubble Explanation Body */}
-            <View
-              style={{
-                backgroundColor: '#FFFBF8',
-                borderRadius: 18,
-                borderWidth: 1.5,
-                borderColor: '#F7E3DA',
-                padding: 15,
-              }}
-            >
-              <ZhAnnotatedText
-                text={ko ? card.bodyKo : card.bodyEn}
-                showPinyin={inlinePy}
-                style={{ fontSize: 16, fontWeight: '700', color: C.text, lineHeight: 25 }}
-                pinyinStyle={{ fontSize: 13.5, color: C.coralText, fontWeight: '600' }}
-              />
-            </View>
+            {/* Prominent Grammar Explanation Box (bold lead rule + divider + aligned detail bullets) */}
+            {(() => {
+              const rawLines = (ko ? card.bodyKo : card.bodyEn)
+                .trim()
+                .split('\n')
+                .map((l) => l.trim())
+                .filter(Boolean);
+              const leadLine = rawLines[0] ?? '';
+              const detailLines = rawLines.slice(1);
+              return (
+                <View
+                  style={{
+                    backgroundColor: '#FFF6F1',
+                    borderRadius: 18,
+                    borderWidth: 1.5,
+                    borderColor: '#FAD3C6',
+                    borderLeftWidth: 5,
+                    borderLeftColor: C.coral,
+                    padding: 16,
+                  }}
+                >
+                  <ZhAnnotatedText
+                    text={leadLine}
+                    showPinyin={inlinePy}
+                    style={{ fontSize: 16, fontWeight: '800', color: C.text, lineHeight: 25 }}
+                    pinyinStyle={{ fontSize: 13.5, color: C.coralText, fontWeight: '600' }}
+                  />
+                  {detailLines.length > 0 ? (
+                    <>
+                      <View style={{ height: 1, backgroundColor: '#F5DCD2', marginVertical: 11 }} />
+                      <View style={{ gap: 7 }}>
+                        {detailLines.map((line, i) => {
+                          const cleanLine = line.replace(/^[•·\-]\s*/, '');
+                          return (
+                            <View key={i} style={{ flexDirection: 'row', alignItems: 'flex-start', gap: 8 }}>
+                              <View
+                                style={{
+                                  width: 6,
+                                  height: 6,
+                                  borderRadius: 3,
+                                  backgroundColor: C.coral,
+                                  marginTop: 8,
+                                }}
+                              />
+                              <View style={{ flex: 1 }}>
+                                <ZhAnnotatedText
+                                  text={cleanLine}
+                                  showPinyin={inlinePy}
+                                  style={{ fontSize: 14, fontWeight: '600', color: '#5A4A46', lineHeight: 22 }}
+                                  pinyinStyle={{ fontSize: 12.5, color: C.coralText, fontWeight: '600' }}
+                                />
+                              </View>
+                            </View>
+                          );
+                        })}
+                      </View>
+                    </>
+                  ) : null}
+                </View>
+              );
+            })()}
 
             {/* Unified Soft Peach-Coral Example Sentence Cards */}
             <View style={{ marginTop: 15, gap: 11 }}>
@@ -633,11 +677,11 @@ function FivePairMatcher({
                       paddingVertical: 12,
                       justifyContent: 'center',
                       alignItems: 'center',
-                      backgroundColor: leftDone ? '#E8FAEF' : leftBad ? '#FFF0F0' : leftActive ? '#FFE0D8' : '#FFFBF9',
+                      backgroundColor: leftDone ? '#E8FAEF' : leftBad ? '#FFF0F0' : leftActive ? '#E0F2FE' : '#FFFBF9',
                       borderWidth: 2,
                       borderBottomWidth: 4.5,
-                      borderColor: leftDone ? '#58C984' : leftBad ? '#F79D96' : leftActive ? C.coral : '#F2CFC2',
-                      borderBottomColor: leftDone ? '#35A663' : leftBad ? '#E56B62' : leftActive ? '#DC5850' : '#E7B4A2',
+                      borderColor: leftDone ? '#58C984' : leftBad ? '#F79D96' : leftActive ? '#38BDF8' : '#F2CFC2',
+                      borderBottomColor: leftDone ? '#35A663' : leftBad ? '#E56B62' : leftActive ? '#0284C7' : '#E7B4A2',
                       opacity: leftDone ? 0.6 : 1,
                     }}
                   >
@@ -664,11 +708,11 @@ function FivePairMatcher({
                       paddingVertical: 12,
                       justifyContent: 'center',
                       alignItems: 'center',
-                      backgroundColor: rightDone ? '#E8FAEF' : rightBad ? '#FFF0F0' : rightActive ? '#FFE0D8' : '#FFFFFF',
+                      backgroundColor: rightDone ? '#E8FAEF' : rightBad ? '#FFF0F0' : rightActive ? '#E0F2FE' : '#FFFFFF',
                       borderWidth: 2,
                       borderBottomWidth: 4.5,
-                      borderColor: rightDone ? '#58C984' : rightBad ? '#F79D96' : rightActive ? C.coral : '#F2CFC2',
-                      borderBottomColor: rightDone ? '#35A663' : rightBad ? '#E56B62' : rightActive ? '#DC5850' : '#E7B4A2',
+                      borderColor: rightDone ? '#58C984' : rightBad ? '#F79D96' : rightActive ? '#38BDF8' : '#F2CFC2',
+                      borderBottomColor: rightDone ? '#35A663' : rightBad ? '#E56B62' : rightActive ? '#0284C7' : '#E7B4A2',
                       opacity: rightDone ? 0.6 : 1,
                     }}
                   >
@@ -828,18 +872,18 @@ function BlankBlockQuiz({
                 setChosen(chosen.filter((_, k) => k !== slotIdx));
               }}
               style={{
-                backgroundColor: pickedIdx !== undefined ? '#FFE0D8' : '#FFF7F2',
+                backgroundColor: pickedIdx !== undefined ? '#E0F2FE' : '#FFF7F2',
                 borderWidth: 2,
                 borderBottomWidth: pickedIdx !== undefined ? 3.5 : 2,
                 borderStyle: pickedIdx !== undefined ? 'solid' : 'dashed',
-                borderColor: pickedIdx !== undefined ? C.coral : '#E0C0B5',
-                borderBottomColor: pickedIdx !== undefined ? '#E56D60' : '#E0C0B5',
+                borderColor: pickedIdx !== undefined ? '#38BDF8' : '#E0C0B5',
+                borderBottomColor: pickedIdx !== undefined ? '#0284C7' : '#E0C0B5',
                 borderRadius: 13,
                 paddingHorizontal: 13,
                 paddingVertical: 7,
               }}
             >
-              <Text style={{ fontSize: 16, fontWeight: '800', color: pickedIdx !== undefined ? C.coralText : C.muted }}>
+              <Text style={{ fontSize: 16, fontWeight: '800', color: pickedIdx !== undefined ? '#0369A1' : C.muted }}>
                 {text}
               </Text>
             </Pressable>
@@ -1011,18 +1055,18 @@ function MemeBlankQuiz({
                 setChosen((prev) => prev.map((v, k) => (k === seg.slotIndex ? null : v)));
               }}
               style={{
-                backgroundColor: pickedIdx !== null ? '#FFE0D8' : '#FFF7F2',
+                backgroundColor: pickedIdx !== null ? '#E0F2FE' : '#FFF7F2',
                 borderWidth: 2,
                 borderBottomWidth: pickedIdx !== null ? 3.5 : 2,
                 borderStyle: pickedIdx !== null ? 'solid' : 'dashed',
-                borderColor: pickedIdx !== null ? C.coral : '#E0C0B5',
-                borderBottomColor: pickedIdx !== null ? '#E56D60' : '#E0C0B5',
+                borderColor: pickedIdx !== null ? '#38BDF8' : '#E0C0B5',
+                borderBottomColor: pickedIdx !== null ? '#0284C7' : '#E0C0B5',
                 borderRadius: 13,
                 paddingHorizontal: 13,
                 paddingVertical: 7,
               }}
             >
-              <Text style={{ fontSize: 16.5, fontWeight: '800', color: pickedIdx !== null ? C.coralText : C.muted }}>
+              <Text style={{ fontSize: 16.5, fontWeight: '800', color: pickedIdx !== null ? '#0369A1' : C.muted }}>
                 {text}
               </Text>
             </Pressable>
@@ -1170,17 +1214,17 @@ function MemeBuildQuiz({
                 setChosen((prev) => prev.filter((_, k) => k !== orderIdx));
               }}
               style={{
-                backgroundColor: '#FFE0D8',
+                backgroundColor: '#E0F2FE',
                 borderWidth: 2,
-                borderColor: C.coral,
+                borderColor: '#38BDF8',
                 borderBottomWidth: 3.5,
-                borderBottomColor: '#E56D60',
+                borderBottomColor: '#0284C7',
                 borderRadius: 14,
                 paddingHorizontal: 13,
                 paddingVertical: 8,
               }}
             >
-              <Text style={{ fontSize: 16, fontWeight: '800', color: C.coralText }}>{pool[pIdx]}</Text>
+              <Text style={{ fontSize: 16, fontWeight: '800', color: '#0369A1' }}>{pool[pIdx]}</Text>
             </Pressable>
           ))
         )}
@@ -1327,17 +1371,17 @@ function SentenceBuildQuiz({
                 setChosen((prev) => prev.filter((_, k) => k !== orderIdx));
               }}
               style={{
-                backgroundColor: '#FFE0D8',
+                backgroundColor: '#E0F2FE',
                 borderWidth: 2,
-                borderColor: C.coral,
+                borderColor: '#38BDF8',
                 borderBottomWidth: 3.5,
-                borderBottomColor: '#E56D60',
+                borderBottomColor: '#0284C7',
                 borderRadius: 14,
                 paddingHorizontal: 13,
                 paddingVertical: 8,
               }}
             >
-              <Text style={{ fontSize: 16, fontWeight: '800', color: C.coralText }}>{pool[pIdx]}</Text>
+              <Text style={{ fontSize: 16, fontWeight: '800', color: '#0369A1' }}>{pool[pIdx]}</Text>
             </Pressable>
           ))
         )}
@@ -1519,7 +1563,8 @@ export function NodeSessionScreen({
   /* ---------- Completion Summary Screen ---------- */
   if (completed) {
     const nextNodeIdx = nodeIndex + 1 < CHAPTER_NODES.length ? nodeIndex + 1 : null;
-    const moreSessionsInNode = prevProg.completedSessions + 1 < spec.sessions;
+    const doneCount = Math.min(spec.sessions, Math.max(1, prevProg.completedSessions));
+    const moreSessionsInNode = doneCount < spec.sessions;
 
     return (
       <View style={{ flex: 1, backgroundColor: C.bg }}>
@@ -1529,8 +1574,8 @@ export function NodeSessionScreen({
         </Text>
         <Text style={{ fontSize: 14.5, color: C.sub, textAlign: 'center', marginTop: 4, marginBottom: 16 }}>
           {ko
-            ? `챕터 ${week} · ${nodeIndex + 1}번 ${spec.titleKo} (${Math.min(spec.sessions, prevProg.completedSessions + 1)}/${spec.sessions})`
-            : `Chapter ${week} · Node ${nodeIndex + 1} ${spec.titleEn} (${Math.min(spec.sessions, prevProg.completedSessions + 1)}/${spec.sessions})`}
+            ? `챕터 ${week} · ${nodeIndex + 1}번 ${spec.titleKo} (${doneCount}/${spec.sessions})`
+            : `Chapter ${week} · Node ${nodeIndex + 1} ${spec.titleEn} (${doneCount}/${spec.sessions})`}
         </Text>
 
         {/* 4 Cute Spec Summary Cards: Total XP · Time · Accuracy · Max Combo */}
@@ -1588,14 +1633,15 @@ export function NodeSessionScreen({
         <View style={{ paddingHorizontal: 18, paddingBottom: Math.max(ins.bottom, 16), gap: 10 }}>
           {moreSessionsInNode ? (
             <CTA
-              label={ko ? `같은 레슨 다음 파트 (${prevProg.completedSessions + 2}/${spec.sessions})` : `Next part of this lesson (${prevProg.completedSessions + 2}/${spec.sessions})`}
-              onPress={() => nav.reset({ name: 'nodeSession', week, nodeIndex })}
+              label={ko ? `같은 레슨 다음 파트 (${doneCount + 1}/${spec.sessions})` : `Next part (${doneCount + 1}/${spec.sessions})`}
+              arrow={false}
+              onPress={() => nav.reset({ name: 'nodeSession', week, nodeIndex, nonce: Date.now() })}
             />
           ) : nextNodeIdx !== null ? (
             <CTA
               label={ko ? '다음 레슨으로' : 'Next lesson'}
               arrow={false}
-              onPress={() => nav.reset({ name: 'nodeSession', week, nodeIndex: nextNodeIdx })}
+              onPress={() => nav.reset({ name: 'nodeSession', week, nodeIndex: nextNodeIdx, nonce: Date.now() })}
             />
           ) : null}
           <CTA label={ko ? '로드맵으로 돌아가기' : 'Back to Roadmap'} arrow={false} onPress={() => nav.reset({ name: 'tabs', tab: 'learn' })} />

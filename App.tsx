@@ -101,7 +101,7 @@ function Router() {
     case 'path': screen = <DailyCourseScreen />; break;
     case 'daily': screen = <DailyCourseScreen />; break;
     case 'day': screen = <NodeSessionScreen week={1} nodeIndex={0} />; break;
-    case 'nodeSession': screen = <NodeSessionScreen key={`${r.week}-${r.nodeIndex}`} week={r.week} nodeIndex={r.nodeIndex} isFirstOnboardingLesson={r.isFirstOnboardingLesson} />; break;
+    case 'nodeSession': screen = <NodeSessionScreen key={`${r.week}-${r.nodeIndex}-${r.nonce ?? 0}`} week={r.week} nodeIndex={r.nodeIndex} isFirstOnboardingLesson={r.isFirstOnboardingLesson} />; break;
     case 'mockExam': screen = <MockExamScreen key={`${r.levelIndex}-${r.setNum}-${r.mode}`} levelIndex={r.levelIndex} setNum={r.setNum} mode={r.mode} />; break;
     case 'dailySkip': screen = <DailySkipScreen key={r.week} week={r.week} />; break;
     case 'dailyTest': screen = <DailyTestScreen key={r.id} id={r.id} />; break;
