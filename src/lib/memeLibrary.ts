@@ -2,10 +2,11 @@
 // Strict 1:1 semantic binding rule: NEVER render meme_sentence unless an item explicitly has BOTH `memeImageUrl` AND `memeTag`.
 import type { NL } from '../content';
 import { memeImageFor } from '../memeImages';
-import type { LangCode, MemeOverlaySymbol, MemeTemplateId, SentenceItem } from './upgradeTypes';
+import { CAT_DOG_MEMES } from './catDogMemes';
+import type { CatDogMemeId, LangCode, LegacyMemeTemplateId, MemeOverlaySymbol, MemeTemplateId, SentenceItem } from './upgradeTypes';
 
 export interface MemeTemplate {
-  id: MemeTemplateId;
+  id: LegacyMemeTemplateId;
   overlaySymbol: MemeOverlaySymbol;
   accentBg: string;
   accentBorder: string;
@@ -16,7 +17,7 @@ export interface MemeTemplate {
   sceneEn: string;
 }
 
-export const MEME_TEMPLATES: Record<MemeTemplateId, MemeTemplate> = {
+export const MEME_TEMPLATES: Record<LegacyMemeTemplateId, MemeTemplate> = {
   meme_same: {
     id: 'meme_same',
     overlaySymbol: '=',
@@ -1019,8 +1020,12 @@ const MEME_ANIMAL_NAME: Record<LangCode, { ko: string; en: string }> = {
   id: { ko: '아기 코모도 드래곤', en: 'baby Komodo dragon' },
 };
 
-/** Returns a localized scene caption tailored to the language's own mascot animal. */
+/** Returns a localized scene caption tailored to the cat/dog meme or language mascot meme. */
 export function memeSceneCaption(id: MemeTemplateId, lang: LangCode, nl: NL): string {
+  if (id in CAT_DOG_MEMES) {
+    const cd = CAT_DOG_MEMES[id as CatDogMemeId];
+    return nl === 'ko' ? cd.captionKo : cd.captionEn;
+  }
   const a = MEME_ANIMAL_NAME[lang];
   if (nl === 'ko') {
     switch (id) {
@@ -1052,6 +1057,11 @@ export function memeSceneCaption(id: MemeTemplateId, lang: LangCode, nl: NL): st
     case 'meme_rain': return `A soaked ${a.en} sitting stunned under a raincloud without an umbrella`;
     case 'meme_delicious': return `A starry-eyed ${a.en} amazed by how delicious the food is`;
   }
+  return '';
+}
+
+export function isValidMemeTag(tag: string | undefined): tag is MemeTemplateId {
+  return !!tag && (tag in MEME_TEMPLATES || tag in CAT_DOG_MEMES);
 }
 
 /**
@@ -1064,7 +1074,7 @@ export function curatedMemeForChapter(lang: LangCode, week: number): SentenceIte
   if (!Number.isInteger(week) || week < 1 || week > list.length) return null;
   const base = list[week - 1];
   const tplId = base?.memeTemplateId;
-  if (!tplId || !(tplId in MEME_TEMPLATES)) return null;
+  if (!isValidMemeTag(tplId)) return null;
   const { src } = memeImageFor(lang, tplId);
   if (src == null) return null;
   return {
@@ -1082,5 +1092,5 @@ export function canRenderAsMeme(
   item: SentenceItem,
 ): item is SentenceItem & { memeTemplateId: MemeTemplateId; memeTag: MemeTemplateId; memeImageUrl: string | number } {
   const tag = item.memeTag;
-  return item.memeImageUrl != null && !!tag && tag in MEME_TEMPLATES && item.memeTemplateId === tag;
+  return item.memeImageUrl != null && isValidMemeTag(tag) && item.memeTemplateId === tag;
 }

@@ -955,13 +955,19 @@ function MemeBlankQuiz({
       <Text style={{ fontSize: 15.5, fontWeight: '800', color: C.coralText, textAlign: 'center', marginBottom: 10 }}>
         🐾 {ko ? '그림을 보고 중간 빈칸에 단어 블럭을 채우세요!' : 'Fill the blank with the right word block!'}
       </Text>
-      <MemeCard lang={lang} templateId={q.item.memeTemplateId} imageSource={q.item.memeImageUrl} overlaySymbol={q.item.memeOverlaySymbol} nl={nl} />
-      <View style={{ flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: 10, marginVertical: 12 }}>
-        <Text style={{ fontSize: 15, fontWeight: '700', color: C.text, textAlign: 'center', flexShrink: 1 }}>
-          “{ko ? q.item.translationKo : q.item.translationEn}”
-        </Text>
-        <SpeakerBtn onPress={() => say(q.item.targetText, tts, 0.85, false, undefined, q.item.audioStoragePath)} size={34} />
-      </View>
+      <MemeCard
+        lang={lang}
+        templateId={q.item.memeTemplateId}
+        imageSource={q.item.memeImageUrl}
+        overlaySymbol={q.item.memeOverlaySymbol}
+        captionOverride={ko ? q.item.memeCaptionKo : q.item.memeCaptionEn}
+        onPlay={() => say(q.item.targetText, tts, 0.85, false, undefined, q.item.audioStoragePath)}
+        onPlaySlow={() => say(q.item.targetText, tts, 0.7, false, undefined, q.item.audioStoragePath)}
+        nl={nl}
+      />
+      <Text style={{ fontSize: 15, fontWeight: '700', color: C.text, textAlign: 'center', marginVertical: 12 }}>
+        “{ko ? q.item.translationKo : q.item.translationEn}”
+      </Text>
       {showHint && safeItemHint ? (
         <Text style={{ fontSize: 13, color: C.coralText, textAlign: 'center', marginBottom: 10, fontWeight: '600' }}>
           💡 {safeItemHint}
@@ -1112,7 +1118,16 @@ function MemeBuildQuiz({
       <Text style={{ fontSize: 15.5, fontWeight: '800', color: C.coralText, textAlign: 'center', marginBottom: 10 }}>
         🐾 {ko ? '그림에 맞는 문장을 단어 블럭으로 만드세요!' : 'Build the sentence that matches this meme!'}
       </Text>
-      <MemeCard lang={lang} templateId={q.item.memeTemplateId} imageSource={q.item.memeImageUrl} overlaySymbol={q.item.memeOverlaySymbol} nl={nl} />
+      <MemeCard
+        lang={lang}
+        templateId={q.item.memeTemplateId}
+        imageSource={q.item.memeImageUrl}
+        overlaySymbol={q.item.memeOverlaySymbol}
+        captionOverride={ko ? q.item.memeCaptionKo : q.item.memeCaptionEn}
+        onPlay={() => say(q.item.targetText, tts, 0.85, false, undefined, q.item.audioStoragePath)}
+        onPlaySlow={() => say(q.item.targetText, tts, 0.7, false, undefined, q.item.audioStoragePath)}
+        nl={nl}
+      />
       <Text style={{ fontSize: 15.5, fontWeight: '700', color: C.text, textAlign: 'center', marginTop: 12, marginBottom: showHint && safeItemHint ? 4 : 12 }}>
         “{ko ? q.item.translationKo : q.item.translationEn}”
       </Text>
@@ -1390,7 +1405,7 @@ export function NodeSessionScreen({
 
   const globalUsedMemes = useMemo(() => {
     const fromNodes = Object.values(s.nodeSessions ?? {}).flatMap((p) =>
-      (p.usedSignatures ?? []).filter((sig) => sig.startsWith('meme-')),
+      (p.usedSignatures ?? []).filter((sig) => sig.startsWith('meme-') || sig.includes('::meme_')),
     );
     return Array.from(new Set([...(s.usedMemeSignatures ?? []), ...fromNodes]));
   }, [s.usedMemeSignatures, s.nodeSessions]);
@@ -1414,6 +1429,7 @@ export function NodeSessionScreen({
   const [exitModalOpen, setExitModalOpen] = useState(false);
   const [saveModalOpen, setSaveModalOpen] = useState(false);
   const [completed, setCompleted] = useState<QuizSessionSummary | null>(null);
+  const [showLiteral, setShowLiteral] = useState(false);
 
   const session = useQuizSession({
     built,
@@ -1467,7 +1483,7 @@ export function NodeSessionScreen({
     const weekXp = [...s.weekXp];
     weekXp[(new Date().getDay() + 6) % 7] += summary.xp;
 
-    const newMemeSigs = built.newSignatures.filter((sig) => sig.startsWith('meme-'));
+    const newMemeSigs = built.newSignatures.filter((sig) => sig.startsWith('meme-') || sig.includes('::meme_'));
     const mergedMemes = Array.from(new Set([...globalUsedMemes, ...newMemeSigs]));
 
     set({
@@ -1794,7 +1810,16 @@ export function NodeSessionScreen({
               <Text style={{ fontSize: 15.5, fontWeight: '800', color: C.coralText, textAlign: 'center', marginBottom: 10 }}>
                 🐾 {ko ? '이 웃긴 상황에 딱 맞는 문장은?' : 'Which sentence matches this meme?'}
               </Text>
-              <MemeCard lang={lang} templateId={current.item.memeTemplateId} imageSource={current.item.memeImageUrl} overlaySymbol={current.item.memeOverlaySymbol} nl={nl} />
+              <MemeCard
+                lang={lang}
+                templateId={current.item.memeTemplateId}
+                imageSource={current.item.memeImageUrl}
+                overlaySymbol={current.item.memeOverlaySymbol}
+                captionOverride={ko ? current.item.memeCaptionKo : current.item.memeCaptionEn}
+                onPlay={() => say(current.item.targetText, L.tts, 0.85, false, undefined, current.item.audioStoragePath)}
+                onPlaySlow={() => say(current.item.targetText, L.tts, 0.7, false, undefined, current.item.audioStoragePath)}
+                nl={nl}
+              />
               <Text style={{ fontSize: 15, fontWeight: '700', color: C.text, textAlign: 'center', marginVertical: 12 }}>
                 “{ko ? current.item.translationKo : current.item.translationEn}”
               </Text>
@@ -1880,7 +1905,7 @@ export function NodeSessionScreen({
                 <Option
                   key={o.id}
                   n={k + 1}
-                  title={o.emoji ? `${o.emoji}  ${o.text}` : o.text}
+                  title={o.emoji && !current.item.pictureEmoji ? `${o.emoji}  ${o.text}` : o.text}
                   state={!result ? 'idle' : o.correct ? 'correct' : picked === k ? 'wrong' : 'dim'}
                   onPress={result ? undefined : () => {
                     setPicked(k);
@@ -1909,6 +1934,22 @@ export function NodeSessionScreen({
                   {`Another possible answer: ${result.alternate}`}
                 </Text>
               ) : null}
+              {current?.item.literalKo || current?.item.literalEn ? (
+                <View style={{ alignItems: 'center', marginTop: 6 }}>
+                  <Pressable onPress={() => setShowLiteral((v) => !v)}>
+                    <Text style={{ color: '#0F766E', fontSize: 12.5, fontWeight: '800' }}>
+                      {showLiteral
+                        ? (ko ? '▴ 직역 숨기기' : '▴ Hide literal translation')
+                        : (ko ? '▾ 직역 보기' : '▾ View literal translation')}
+                    </Text>
+                  </Pressable>
+                  {showLiteral ? (
+                    <Text style={{ color: '#115E59', fontSize: 12.5, fontWeight: '700', textAlign: 'center', marginTop: 3 }}>
+                      {ko ? current.item.literalKo : current.item.literalEn}
+                    </Text>
+                  ) : null}
+                </View>
+              ) : null}
             </View>
           ) : (
             <View style={{ backgroundColor: '#FFF0F0', borderWidth: 2, borderColor: '#F79D96', borderBottomWidth: 4, borderBottomColor: '#E56B62', borderRadius: 18, paddingVertical: 11, paddingHorizontal: 14, marginBottom: 10 }}>
@@ -1918,9 +1959,25 @@ export function NodeSessionScreen({
               <Text style={{ color: '#B91C1C', fontSize: 12, fontWeight: '700', textAlign: 'center', marginTop: 3 }}>
                 {ko ? '세션 마지막에 PREVIOUS MISTAKE로 다시 복습해요!' : 'Queued for PREVIOUS MISTAKE review at the end!'}
               </Text>
+              {current?.item.literalKo || current?.item.literalEn ? (
+                <View style={{ alignItems: 'center', marginTop: 5 }}>
+                  <Pressable onPress={() => setShowLiteral((v) => !v)}>
+                    <Text style={{ color: '#991B1B', fontSize: 12, fontWeight: '800' }}>
+                      {showLiteral
+                        ? (ko ? '▴ 직역 숨기기' : '▴ Hide literal translation')
+                        : (ko ? '▾ 직역 보기' : '▾ View literal translation')}
+                    </Text>
+                  </Pressable>
+                  {showLiteral ? (
+                    <Text style={{ color: '#7F1D1D', fontSize: 12, fontWeight: '700', textAlign: 'center', marginTop: 2 }}>
+                      {ko ? current.item.literalKo : current.item.literalEn}
+                    </Text>
+                  ) : null}
+                </View>
+              ) : null}
             </View>
           )}
-          <CTA label={ko ? '계속하기' : 'Continue'} arrow={false} onPress={advance} />
+          <CTA label={ko ? '계속하기' : 'Continue'} arrow={false} onPress={() => { setShowLiteral(false); advance(); }} />
         </View>
       ) : null}
 

@@ -1,0 +1,167 @@
+// Registry of 15 brand-new funny Cat & Dog meme illustrations (768x432 JPEG, zero text).
+// Usable across ALL 5 languages as strict 1:1 semantically matched meme cards.
+import type { CatDogMemeId } from './upgradeTypes';
+
+export interface CatDogMemeMeta {
+  id: CatDogMemeId;
+  src: number;
+  overlaySymbol: string;
+  accentBg: string;
+  accentBorder: string;
+  badgeColor: string;
+  captionKo: string;
+  captionEn: string;
+}
+
+export const CAT_DOG_MEMES: Record<CatDogMemeId, CatDogMemeMeta> = {
+  cd_cat_morning: {
+    id: 'cd_cat_morning',
+    src: require('../../assets/img/memes/cd_cat_morning.jpg'),
+    overlaySymbol: '👋',
+    accentBg: '#FFF4E6',
+    accentBorder: '#F7C98B',
+    badgeColor: '#EA580C',
+    captionKo: '이불 돌돌 말고 눈도 못 뜬 채 아침 인사하는 고양이',
+    captionEn: 'Half-asleep cat burrito waving a tiny paw good morning',
+  },
+  cd_dog_sorry: {
+    id: 'cd_dog_sorry',
+    src: require('../../assets/img/memes/cd_dog_sorry.jpg'),
+    overlaySymbol: '🥺',
+    accentBg: '#FEF2F2',
+    accentBorder: '#FCA5A5',
+    badgeColor: '#E11D48',
+    captionKo: '슬리퍼 다 물어뜯어 놓고 세상 억울하게 사과하는 강아지',
+    captionEn: 'Guilty puppy apologizing with huge watery eyes next to a chewed slipper',
+  },
+  cd_cat_thanks: {
+    id: 'cd_cat_thanks',
+    src: require('../../assets/img/memes/cd_cat_thanks.jpg'),
+    overlaySymbol: '🙏',
+    accentBg: '#ECFDF5',
+    accentBorder: '#86EFAC',
+    badgeColor: '#059669',
+    captionKo: '왕생선 선물 받고 두 손 모아 폭풍 감사 인사하는 고양이',
+    captionEn: 'Tuxedo cat bowing politely with sparkling eyes over a giant fish snack',
+  },
+  cd_cat_nametag: {
+    id: 'cd_cat_nametag',
+    src: require('../../assets/img/memes/cd_cat_nametag.jpg'),
+    overlaySymbol: '🪪',
+    accentBg: '#F5F3FF',
+    accentBorder: '#C4B5FD',
+    badgeColor: '#7C3AED',
+    captionKo: '삐뚤어진 넥타이에 반짝이는 명찰 달고 당당하게 포즈 잡는 고양이',
+    captionEn: 'Smug white cat posing dramatically with a crooked tie and shiny name badge',
+  },
+  cd_dog_cat_students: {
+    id: 'cd_dog_cat_students',
+    src: require('../../assets/img/memes/cd_dog_cat_students.jpg'),
+    overlaySymbol: '🎒',
+    accentBg: '#FEFCE8',
+    accentBorder: '#FDE047',
+    badgeColor: '#CA8A04',
+    captionKo: '왕안경 쓰고 노란 책가방 멘 채 등교하는 강아지와 고양이 학생',
+    captionEn: 'Puppy and kitten classmates marching to school in yellow backpacks',
+  },
+  cd_cat_languages: {
+    id: 'cd_cat_languages',
+    src: require('../../assets/img/memes/cd_cat_languages.jpg'),
+    overlaySymbol: '🎧',
+    accentBg: '#EFF6FF',
+    accentBorder: '#93C5FD',
+    badgeColor: '#2563EB',
+    captionKo: '헤드셋 끼고 신나게 외국어 수다 떠는 천재 고양이',
+    captionEn: 'Clever cat in pastel headphones chatting happily in multiple languages',
+  },
+  cd_cat_iced_coffee: {
+    id: 'cd_cat_iced_coffee',
+    src: require('../../assets/img/memes/cd_cat_iced_coffee.jpg'),
+    overlaySymbol: '🧊',
+    accentBg: '#F0F9FF',
+    accentBorder: '#7DD3FC',
+    badgeColor: '#0284C7',
+    captionKo: '대왕 아이스 커피 안고 얼어붙어 덜덜 떠는 고양이',
+    captionEn: 'Dramatic grey cat shivering while hugging a giant iced coffee',
+  },
+  cd_dog_hot_tea: {
+    id: 'cd_dog_hot_tea',
+    src: require('../../assets/img/memes/cd_dog_hot_tea.jpg'),
+    overlaySymbol: '☕',
+    accentBg: '#FFF7ED',
+    accentBorder: '#FDBA74',
+    badgeColor: '#D97706',
+    captionKo: '뜨거운 차를 볼 빵빵하게 호호 불어 마시는 시바견',
+    captionEn: 'Cozy Shiba Inu puffing cheeks to blow on a steaming cup of tea',
+  },
+  cd_cat_bread_milk: {
+    id: 'cd_cat_bread_milk',
+    src: require('../../assets/img/memes/cd_cat_bread_milk.jpg'),
+    overlaySymbol: '🥐',
+    accentBg: '#FFFBEB',
+    accentBorder: '#FCD34D',
+    badgeColor: '#B45309',
+    captionKo: '빵 부스러기 묻히고 크루아상과 우유를 노리는 고양이',
+    captionEn: 'Sneaky cat with crumbs on its cheeks reaching for croissant and milk',
+  },
+  cd_cat_boss_chair: {
+    id: 'cd_cat_boss_chair',
+    src: require('../../assets/img/memes/cd_cat_boss_chair.jpg'),
+    overlaySymbol: '💼',
+    accentBg: '#EEF2FF',
+    accentBorder: '#A5B4FC',
+    badgeColor: '#4338CA',
+    captionKo: '정장 입고 커다란 사장님 의자에 앉아 근엄한 고양이 사장님',
+    captionEn: 'Grumpy cat boss in a tiny suit ruling from a giant executive chair',
+  },
+  cd_dog_phone_who: {
+    id: 'cd_dog_phone_who',
+    src: require('../../assets/img/memes/cd_dog_phone_who.jpg'),
+    overlaySymbol: '📱',
+    accentBg: '#FDF2F8',
+    accentBorder: '#F9A8D4',
+    badgeColor: '#DB2777',
+    captionKo: '울리는 휴대폰을 고개 갸웃거리며 의심스럽게 쳐다보는 웰시코기',
+    captionEn: 'Confused corgi tilting its head at a ringing smartphone',
+  },
+  cd_cat_big_house: {
+    id: 'cd_cat_big_house',
+    src: require('../../assets/img/memes/cd_cat_big_house.jpg'),
+    overlaySymbol: '🏠',
+    accentBg: '#FFF1F2',
+    accentBorder: '#FDA4AF',
+    badgeColor: '#E11D48',
+    captionKo: '초대형 박스 성 안에서 왕관 쓰고 뻐기는 아기 고양이',
+    captionEn: 'Proud tiny kitten in a paper crown lounging inside a huge cardboard castle',
+  },
+  cd_cat_alarm_7am: {
+    id: 'cd_cat_alarm_7am',
+    src: require('../../assets/img/memes/cd_cat_alarm_7am.jpg'),
+    overlaySymbol: '⏰',
+    accentBg: '#FEF2F2',
+    accentBorder: '#F87171',
+    badgeColor: '#DC2626',
+    captionKo: '아침 7시 알람 시계를 앞발로 철썩 때리는 잠꾸러기 고양이',
+    captionEn: 'Sleepy white cat slapping a screaming 7 AM alarm clock',
+  },
+  cd_dog_busy_desk: {
+    id: 'cd_dog_busy_desk',
+    src: require('../../assets/img/memes/cd_dog_busy_desk.jpg'),
+    overlaySymbol: '📚',
+    accentBg: '#ECFDF5',
+    accentBorder: '#6EE7B7',
+    badgeColor: '#047857',
+    captionKo: '서류 산더미에 파묻혀 폭풍 타자 치는 초바쁨 포메라니안',
+    captionEn: 'Overwhelmed Pomeranian buried under towering notes typing furiously',
+  },
+  cd_cat_sleep_10pm: {
+    id: 'cd_cat_sleep_10pm',
+    src: require('../../assets/img/memes/cd_cat_sleep_10pm.jpg'),
+    overlaySymbol: '🌙',
+    accentBg: '#F3EEFF',
+    accentBorder: '#C4B5FD',
+    badgeColor: '#6D28D9',
+    captionKo: '밤 10시 땡 하자마자 분홍 이불 덮고 꿀잠 자는 고양이',
+    captionEn: 'Blissful tabby cat fast asleep at 10 PM in a cozy cloud blanket',
+  },
+};

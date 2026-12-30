@@ -8,6 +8,7 @@ import { daysOfWeek, packOf, tokSpeech, wordSpeech, type PWord, type Pack } from
 import { DRAMA, type DramaScene } from '../drama';
 import { canRenderAsMeme, curatedMemeForChapter } from './memeLibrary';
 import { nodeSpecAt } from './nodeRoadmap';
+import { getRichChapter, richChapterToData } from './richChapters';
 import { shuffle } from './shuffle';
 import type { ExerciseType, LangCode, NodeKind, SentenceItem } from './upgradeTypes';
 
@@ -154,14 +155,81 @@ function tokenizeForBlocks(text: string, lang: LangCode): string[] {
 }
 
 const isWordItem = (x: SentenceItem): boolean =>
-  x.id.startsWith('word-') || (x.id.startsWith('prev-') && !x.id.startsWith('prev-s-'));
+  x.id.startsWith('word-') ||
+  (x.id.startsWith('prev-') && !x.id.startsWith('prev-s-')) ||
+  /^[a-z]{2}\d+-w\d+$/.test(x.id);
 
-/** Builds SentenceItem[] from a chapter's Pack sentences & words (split cleanly into Group A and Group B). */
+/** Token-overlap similarity score so smart distractors share 1–2 tokens with the target (HelloChinese-style). */
+function overlapScore(a: SentenceItem, b: SentenceItem): number {
+  if (a.id === b.id || a.targetText === b.targetText) return -1;
+  const setA = new Set(a.blocks.length ? a.blocks : [...a.targetText]);
+  const tokensB = b.blocks.length ? b.blocks : [...b.targetText];
+  let shared = 0;
+  for (const t of tokensB) {
+    if (setA.has(t)) shared += 1;
+  }
+  // Prefer partial similarity (1–3 shared tokens) over exact clones or zero overlap
+  if (shared === 0) return 0;
+  if (shared >= setA.size && tokensB.length === setA.size) return -1;
+  return 10 - Math.abs(shared - 2);
+}
+
+/** Ranks distractor candidates: explicit confusableIds -> same POS -> partial token overlap. */
+function rankSmartDistractors(item: SentenceItem, candidates: SentenceItem[]): SentenceItem[] {
+  const confusableSet = new Set(item.confusableIds ?? []);
+  const isWord = isWordItem(item);
+  return candidates
+    .map((c) => {
+      let score = 0;
+      if (confusableSet.has(c.id)) score += 100;
+      if (isWord && item.pos && c.pos === item.pos) score += 40;
+      if (!isWord) score += overlapScore(item, c) * 5;
+      // Tiny deterministic jitter so identical scores still diversify
+      return { c, score: score + Math.random() * 4 };
+    })
+    .sort((a, b) => b.score - a.score)
+    .map((e) => e.c);
+}
+
+/** Builds SentenceItem[] from RichChapterSpec (if piloted) or a chapter's Pack sentences, words & missions. */
 export function extractChapterItems(
   lang: LangCode,
   week: number,
   includePrevChapterRatio = 0,
-): { items: SentenceItem[]; words: PWord[]; grammarCards: GrammarMiniCard[] } {
+): {
+  items: SentenceItem[];
+  words: PWord[];
+  grammarCards: GrammarMiniCard[];
+  chapterMemes: SentenceItem[];
+  dialogueScene: DramaScene | null;
+} {
+  const rich = getRichChapter(lang, week);
+  if (rich) {
+    const data = richChapterToData(rich);
+    const items = [...data.items];
+    if (includePrevChapterRatio > 0 && week > 1) {
+      const prevRich = getRichChapter(lang, week - 1);
+      if (prevRich) {
+        const prevData = richChapterToData(prevRich);
+        const prevSents = prevData.items
+          .filter((x) => !isWordItem(x) && !x.memeTag)
+          .slice(0, Math.max(6, Math.round(rich.sentences.length * includePrevChapterRatio)));
+        prevSents.forEach((s) => items.push({ ...s, id: `prev-s-${s.id}` }));
+        const prevWords = prevData.items
+          .filter(isWordItem)
+          .slice(0, Math.max(4, Math.round(rich.words.length * includePrevChapterRatio)));
+        prevWords.forEach((w) => items.push({ ...w, id: `prev-${w.id}` }));
+      }
+    }
+    return {
+      items,
+      words: [],
+      grammarCards: data.grammarCards,
+      chapterMemes: data.chapterMemes,
+      dialogueScene: data.dialogueScene,
+    };
+  }
+
   const p: Pack | undefined = packOf(lang);
   const items: SentenceItem[] = [];
   const words: PWord[] = [];
@@ -221,8 +289,51 @@ export function extractChapterItems(
         blankTargets: blocks.slice(0, 1),
         acceptedAnswers: [w.hanzi, wordSpeech(lang, w.hanzi, w.pinyin)].filter(Boolean),
         pictureEmoji: w.image || undefined,
+        pos: w.pos || undefined,
       });
     });
+
+    // Pull unused pack.missions dialogue lines for this week across ALL 5 languages (~12–18 extra unique sentences/chapter!)
+    const seenMissionTargets = new Set(items.map((x) => x.targetText));
+    const missionIds = new Set<string>();
+    for (const d of days) {
+      const blocks = [
+        ...(d.tracks?.conversation?.blocks ?? []),
+        ...(d.tracks?.exam?.blocks ?? []),
+      ];
+      for (const b of blocks) {
+        if (b.mission && p.missions[b.mission]) missionIds.add(b.mission);
+      }
+    }
+    let mIdx = 0;
+    for (const mid of missionIds) {
+      const mission = p.missions[mid];
+      if (!mission) continue;
+      for (const step of mission.steps) {
+        if ('choose' in step || !step.hanzi) continue;
+        if (seenMissionTargets.has(step.hanzi)) continue;
+        seenMissionTargets.add(step.hanzi);
+        const target = tokSpeech(lang, step.tokens) || step.hanzi;
+        const blocks = step.tokens
+          .map((t) => t.t.replace(/[。，？！?!.,]/g, '').trim())
+          .filter(Boolean);
+        const finalBlocks = blocks.length >= 2 ? blocks : tokenizeForBlocks(target, lang);
+        const blankCount = Math.min(2, Math.max(1, Math.floor(finalBlocks.length / 2)));
+        items.push({
+          id: `msn-${mid}-${mIdx}`,
+          group: mIdx % 2 === 0 ? 'A' : 'B',
+          targetText: step.hanzi,
+          hintText: step.pinyin || step.tokens.map((t) => t.p).filter(Boolean).join(' '),
+          translationKo: step.meaning.ko,
+          translationEn: step.meaning.en,
+          blocks: finalBlocks,
+          distractors: shuffle(allDistractorWords.filter((d) => d && !finalBlocks.includes(d))).slice(0, 3),
+          blankTargets: finalBlocks.slice(Math.max(0, finalBlocks.length - blankCount)),
+          acceptedAnswers: Array.from(new Set([step.hanzi, target, target.replace(/[。，？！?!.,]/g, '').trim()].filter(Boolean))),
+        });
+        mIdx += 1;
+      }
+    }
 
     // Grammar cards for learn_a and learn_b
     const gKeys = Object.keys(p.grammar).filter((k) => p.grammar[k]?.week === week);
@@ -340,7 +451,8 @@ export function extractChapterItems(
     });
   }
 
-  return { items, words, grammarCards };
+  const fallbackMeme = curatedMemeForChapter(lang, week);
+  return { items, words, grammarCards, chapterMemes: fallbackMeme ? [fallbackMeme] : [], dialogueScene: null };
 }
 
 /**
@@ -370,9 +482,11 @@ function buildQuestion(
     (x) =>
       x.id !== item.id &&
       x.translationKo !== item.translationKo &&
+      x.targetText !== item.targetText &&
       isWordItem(x) === itemIsWord,
   );
-  const others = shuffle(sameKindPool).slice(0, 3);
+  // HelloChinese-style smart distractors: confusableIds -> same POS -> partial token overlap
+  const others = rankSmartDistractors(item, sameKindPool).slice(0, 3);
   const paddedOthers =
     others.length >= 3
       ? others
@@ -426,22 +540,55 @@ function buildQuestion(
       };
     }
     case 'sentence_choice': {
-      const options = shuffle([item, ...paddedOthers.slice(0, 3)]).map((x) => ({
-        id: x.id,
-        text: x.targetText,
-        sub: x.hintText || undefined,
-        correct: x.id === item.id,
-      }));
+      const explicit = (item.confusableTexts ?? [])
+        .filter((c) => c.target && c.target !== item.targetText)
+        .slice(0, 3)
+        .map((c, i) => ({
+          id: `${item.id}-conf-${i}`,
+          text: c.target,
+          sub: c.hint || undefined,
+          correct: false,
+        }));
+      const fillers = paddedOthers
+        .filter((x) => !explicit.some((e) => e.text === x.targetText))
+        .slice(0, Math.max(0, 3 - explicit.length))
+        .map((x) => ({
+          id: x.id,
+          text: x.targetText,
+          sub: x.hintText || undefined,
+          correct: false,
+        }));
+      const options = shuffle([
+        { id: item.id, text: item.targetText, sub: item.hintText || undefined, correct: true },
+        ...explicit,
+        ...fillers,
+      ]);
       return { signature, type: 'sentence_choice', item, xp: 15, options };
     }
     case 'meme_sentence': {
-      // Distractors strictly come from this chapter's pool (never recycled global meme sentences)
-      const memeChoices = shuffle([item, ...paddedOthers.slice(0, 3)]).map((x) => ({
-        id: x.id,
-        text: x.targetText,
-        sub: x.hintText || undefined,
-        correct: x.id === item.id,
-      }));
+      const explicit = (item.confusableTexts ?? [])
+        .filter((c) => c.target && c.target !== item.targetText)
+        .slice(0, 3)
+        .map((c, i) => ({
+          id: `${item.id}-mconf-${i}`,
+          text: c.target,
+          sub: c.hint || undefined,
+          correct: false,
+        }));
+      const fillers = paddedOthers
+        .filter((x) => !explicit.some((e) => e.text === x.targetText))
+        .slice(0, Math.max(0, 3 - explicit.length))
+        .map((x) => ({
+          id: x.id,
+          text: x.targetText,
+          sub: x.hintText || undefined,
+          correct: false,
+        }));
+      const memeChoices = shuffle([
+        { id: item.id, text: item.targetText, sub: item.hintText || undefined, correct: true },
+        ...explicit,
+        ...fillers,
+      ]);
       return { signature, type: 'meme_sentence', item, xp: 15, options: memeChoices };
     }
     case 'meme_blank': {
@@ -612,19 +759,35 @@ export function buildNodeSession({
   const spec = nodeSpecAt(nodeIndex);
   const sessionNumber = Math.min(spec.sessions, completedSessions + 1);
   const usedSet = new Set(usedInNode);
+  const { items, grammarCards, chapterMemes, dialogueScene: richDialogue } = extractChapterItems(
+    lang,
+    week,
+    spec.kind === 'review' ? 0.25 : 0,
+  );
+  // Node-level prior item usage counts so S1 -> S2 -> S3 always serve fresh items first!
+  const nodeItemUseCount = new Map<string, number>();
+  for (const sig of usedInNode) {
+    const id = sig.split('::')[0];
+    if (id) nodeItemUseCount.set(id, (nodeItemUseCount.get(id) ?? 0) + 1);
+  }
   const usedMemeIdsGlobal = new Set(
     [...usedInNode, ...usedMemeSignatures]
-      .filter((sig) => sig.startsWith('meme-'))
+      .filter((sig) => sig.startsWith('meme-') || sig.includes('::meme_'))
       .map((sig) => sig.split('::')[0]),
   );
-  const { items, grammarCards } = extractChapterItems(lang, week, spec.kind === 'review' ? 0.25 : 0);
 
-  // Node 6 (`story` — 실전 대화): attach chapter dialogue scene & include its lines as roleplay drill items
+  // Node 6 (`story` — 실전 대화): prefer chapter-native rich dialogue, else fall back to DRAMA scene
   let dialogueScene: DramaScene | null = null;
   if (spec.kind === 'story') {
-    const scenes = DRAMA[lang].scenes;
-    if (scenes.length > 0) {
-      dialogueScene = scenes[(Math.max(1, week) - 1) % scenes.length];
+    if (richDialogue) {
+      dialogueScene = richDialogue;
+    } else {
+      const scenes = DRAMA[lang].scenes;
+      if (scenes.length > 0) {
+        dialogueScene = scenes[(Math.max(1, week) - 1) % scenes.length];
+      }
+    }
+    if (dialogueScene) {
       dialogueScene.lines.forEach((line, li) => {
         const lineText = tokSpeech(lang, line.tokens);
         const blocks = line.tokens
@@ -657,13 +820,22 @@ export function buildNodeSession({
 
   const activePool = groupItems.length >= 4 ? groupItems : items;
 
-  // Strict 1:1 chapter meme (at most ONE curated meme per chapter 1..12, never recycled across chapters)
-  const chapterMeme = curatedMemeForChapter(lang, week);
-  const canUseChapterMeme =
-    !!chapterMeme &&
-    canRenderAsMeme(chapterMeme) &&
-    !usedMemeIdsGlobal.has(chapterMeme.id) &&
+  // Strict zero-repeat meme scheduling: each meme image appears AT MOST ONCE per chapter.
+  // With rich chapters (3 unique Cat & Dog memes): Practice A S1 -> meme_sentence, Practice B S1 -> meme_blank, Review S1 -> meme_build.
+  const eligibleMemes = chapterMemes.filter(
+    (m) => canRenderAsMeme(m) && !usedMemeIdsGlobal.has(m.id),
+  );
+  const memeSlotActive =
+    eligibleMemes.length > 0 &&
+    sessionNumber === 1 &&
     (spec.kind === 'practice_a' || spec.kind === 'practice_b' || spec.kind === 'review');
+  const preferredMeme = memeSlotActive
+    ? (spec.kind === 'practice_a'
+        ? eligibleMemes.find((m) => m.group === 'A') ?? eligibleMemes[0]
+        : spec.kind === 'practice_b'
+          ? eligibleMemes.find((m) => m.group === 'B') ?? eligibleMemes[0]
+          : eligibleMemes[0])
+    : null;
   let usedChapterMemeInSession = false;
 
   // Grammar mini card + 8-word warm-up ONLY on Session 1 of learn_a / learn_b
@@ -721,7 +893,9 @@ export function buildNodeSession({
     }
     if (kind === 'practice_a' || kind === 'practice_b') {
       if (sNum === 1) {
-        return ['listen_blank', 'listen_choice', 'listen_blank', 'meme_sentence', 'listen_blank', 'translation_blank', 'listen_choice', 'listen_blank', 'translation_blank'];
+        return kind === 'practice_a'
+          ? ['listen_blank', 'listen_choice', 'listen_blank', 'meme_sentence', 'listen_blank', 'translation_blank', 'listen_choice', 'listen_blank', 'translation_blank']
+          : ['listen_blank', 'listen_choice', 'listen_blank', 'meme_blank', 'listen_blank', 'translation_blank', 'listen_choice', 'listen_blank', 'translation_blank'];
       }
       if (sNum === 2) {
         return ['sentence_build', 'translation_blank', 'sentence_build', 'listen_blank', 'sentence_build', 'sentence_choice', 'sentence_build', 'listen_choice', 'sentence_build'];
@@ -731,7 +905,7 @@ export function buildNodeSession({
     }
     if (kind === 'review') {
       if (sNum === 1) {
-        return ['translation_blank', 'sentence_build', 'listen_choice', 'vocab_choice', 'listen_blank', 'sentence_choice', 'sentence_build', 'translation_blank', 'listen_choice', 'vocab_picture', 'matching_pairs'];
+        return ['translation_blank', 'sentence_build', 'listen_choice', 'meme_build', 'vocab_choice', 'listen_blank', 'sentence_choice', 'sentence_build', 'translation_blank', 'listen_choice', 'matching_pairs'];
       }
       return ['sentence_build', 'listen_blank', 'sentence_choice', 'translation_blank', 'listen_choice', 'sentence_build', 'listen_blank', 'vocab_choice', 'translation_blank', 'listen_choice', 'matching_pairs'];
     }
@@ -796,18 +970,32 @@ export function buildNodeSession({
 
   const pickUnusedForType = (t: ExerciseType, maxUsesAllowed = 1): SentenceItem | undefined => {
     const pools = poolsForType(t);
-    // Pass 1: strictly prefer brand-new items never seen in this session (uses === 0)
+    // Pass 1: strictly prefer items NEVER seen in this session OR earlier sessions of this node!
     for (const p of pools) {
-      const fresh = p.find(
+      const brandNew = p.find(
         (x) =>
           (itemUseCount.get(x.id) ?? 0) === 0 &&
+          (nodeItemUseCount.get(x.id) ?? 0) === 0 &&
           x.id !== prevItemId &&
           !usedSet.has(`${x.id}::${t}`) &&
           !newSignatures.includes(`${x.id}::${t}`),
       );
-      if (fresh) return fresh;
+      if (brandNew) return brandNew;
     }
-    // Pass 2: allow at most a 2nd appearance (uses <= maxUsesAllowed) on a different exercise type & non-consecutive
+    // Pass 2: prefer items never seen in THIS session (lowest prior node usage first)
+    for (const p of pools) {
+      const freshInSession = p
+        .filter(
+          (x) =>
+            (itemUseCount.get(x.id) ?? 0) === 0 &&
+            x.id !== prevItemId &&
+            !usedSet.has(`${x.id}::${t}`) &&
+            !newSignatures.includes(`${x.id}::${t}`),
+        )
+        .sort((a, b) => (nodeItemUseCount.get(a.id) ?? 0) - (nodeItemUseCount.get(b.id) ?? 0))[0];
+      if (freshInSession) return freshInSession;
+    }
+    // Pass 3: allow at most a 2nd appearance (uses <= maxUsesAllowed) on a different exercise type & non-consecutive
     for (const p of pools) {
       const second = p.find(
         (x) =>
@@ -832,10 +1020,10 @@ export function buildNodeSession({
 
     let pickedItem: SentenceItem | undefined;
     if (isMemeExerciseType(desired)) {
-      if (canUseChapterMeme && chapterMeme && !usedChapterMemeInSession) {
-        const sig = `${chapterMeme.id}::${desired}`;
+      if (preferredMeme && !usedChapterMemeInSession) {
+        const sig = `${preferredMeme.id}::${desired}`;
         if (!usedSet.has(sig) && !newSignatures.includes(sig)) {
-          pickedItem = chapterMeme;
+          pickedItem = preferredMeme;
           usedChapterMemeInSession = true;
         }
       }

@@ -1,7 +1,8 @@
-// Language-specific cute animal meme illustrations (60/60 generated across all 5 languages: 12 scenes × 5 mascots).
-import type { LangCode, MemeTemplateId } from './lib/upgradeTypes';
+// Language-specific cute animal meme illustrations (60 legacy mascot scenes + 15 shared cat & dog memes = 75 total).
+import { CAT_DOG_MEMES } from './lib/catDogMemes';
+import type { CatDogMemeId, LangCode, LegacyMemeTemplateId, MemeTemplateId } from './lib/upgradeTypes';
 
-const MEME_IMAGES: Record<LangCode, Record<MemeTemplateId, number>> = {
+const MEME_IMAGES: Record<LangCode, Record<LegacyMemeTemplateId, number>> = {
   zh: {
     meme_same: require('../assets/img/memes/zh_meme_same.jpg'),
     meme_diff: require('../assets/img/memes/zh_meme_diff.jpg'),
@@ -75,5 +76,8 @@ const MEME_IMAGES: Record<LangCode, Record<MemeTemplateId, number>> = {
 };
 
 export function memeImageFor(lang: LangCode, id: MemeTemplateId): { src: number; animalLang: LangCode } {
-  return { src: MEME_IMAGES[lang][id], animalLang: lang };
+  if (id in CAT_DOG_MEMES) {
+    return { src: CAT_DOG_MEMES[id as CatDogMemeId].src, animalLang: lang };
+  }
+  return { src: MEME_IMAGES[lang][id as LegacyMemeTemplateId], animalLang: lang };
 }

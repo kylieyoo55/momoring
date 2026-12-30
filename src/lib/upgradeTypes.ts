@@ -1,7 +1,7 @@
 // Core TypeScript schemas for the Momoring integrated upgrade (Firebase-backed).
 export type LangCode = 'zh' | 'ja' | 'en' | 'tr' | 'id';
 
-export type MemeTemplateId =
+export type LegacyMemeTemplateId =
   | 'meme_same'
   | 'meme_diff'
   | 'meme_bigger'
@@ -15,19 +15,26 @@ export type MemeTemplateId =
   | 'meme_rain'
   | 'meme_delicious';
 
-export type MemeOverlaySymbol =
-  | '='
-  | '≠'
-  | '>'
-  | '🔥'
-  | '❌'
-  | '💤'
-  | '🍜'
-  | '💸'
-  | '🗺️'
-  | '⏰'
-  | '☔'
-  | '✨';
+export type CatDogMemeId =
+  | 'cd_cat_morning'
+  | 'cd_dog_sorry'
+  | 'cd_cat_thanks'
+  | 'cd_cat_nametag'
+  | 'cd_dog_cat_students'
+  | 'cd_cat_languages'
+  | 'cd_cat_iced_coffee'
+  | 'cd_dog_hot_tea'
+  | 'cd_cat_bread_milk'
+  | 'cd_cat_boss_chair'
+  | 'cd_dog_phone_who'
+  | 'cd_cat_big_house'
+  | 'cd_cat_alarm_7am'
+  | 'cd_dog_busy_desk'
+  | 'cd_cat_sleep_10pm';
+
+export type MemeTemplateId = LegacyMemeTemplateId | CatDogMemeId;
+
+export type MemeOverlaySymbol = string;
 
 export interface SentenceItem {
   id: string;
@@ -49,6 +56,18 @@ export interface SentenceItem {
   memeTag?: MemeTemplateId;
   /** Optional vocab emoji/icon for vocab_picture questions */
   pictureEmoji?: string;
+  /** Optional part-of-speech tag for smart same-POS distractors */
+  pos?: string;
+  /** Optional IDs of confusable words/sentences (ranked first as distractors) */
+  confusableIds?: string[];
+  /** Optional explicit HelloChinese-style near-miss sentence distractors */
+  confusableTexts?: { target: string; hint?: string; translationKo: string; translationEn: string }[];
+  /** Optional literal word-by-word translation shown via toggle in feedback banner */
+  literalKo?: string;
+  literalEn?: string;
+  /** Optional explicit caption override for meme cards */
+  memeCaptionKo?: string;
+  memeCaptionEn?: string;
 }
 
 export type NodeKind =
