@@ -58,7 +58,7 @@ const MASCOT_W = 66;
 const RING_SIZE = 114;
 const STROKE = 5.5;
 const RADIUS = (RING_SIZE - STROKE) / 2;
-const ROW_H = 156;
+const ROW_H = 132;
 const MAP_TOP = 82;
 
 /** Hopping language mascot standing on the learner's current node. */
@@ -188,7 +188,7 @@ function UnifiedNodeBadge({
   const trackRing = node.isLocked || node.planLocked ? '#F2E4E4' : '#FCE0E3';
 
   return (
-    <Tap onPress={node.onPress} style={{ alignItems: 'center', width: 168 }}>
+    <Tap onPress={node.onPress} style={{ alignItems: 'center', width: 136 }}>
       <View style={{ width: RING_SIZE, height: RING_SIZE, alignItems: 'center', justifyContent: 'center' }}>
         <SegmentedRing
           total={node.totalSegments}
@@ -296,24 +296,6 @@ function UnifiedNodeBadge({
           </Text>
         </View>
       </View>
-
-      <Text
-        numberOfLines={2}
-        style={{
-          fontSize: 13.5,
-          fontWeight: node.isCurrent ? '800' : '700',
-          color: node.isCurrent ? C.coralText : node.isLocked || node.planLocked ? C.sub : C.text,
-          textAlign: 'center',
-          marginTop: 8,
-        }}
-      >
-        {node.title}
-      </Text>
-      {node.subtitle ? (
-        <Text numberOfLines={1} style={{ fontSize: 11, color: C.sub, textAlign: 'center', marginTop: 1 }}>
-          {node.subtitle}
-        </Text>
-      ) : null}
     </Tap>
   );
 }
@@ -369,10 +351,10 @@ export function UnifiedNodeMap({
               return (
                 <View
                   key={n.id}
-                  style={{ position: 'absolute', top: pt.y - 58, left: pt.x - 84, width: 168, alignItems: 'center' }}
+                  style={{ position: 'absolute', top: pt.y - 58, left: pt.x - 68, width: 136, alignItems: 'center' }}
                 >
                   {n.isCurrent ? (
-                    <View pointerEvents="none" style={{ position: 'absolute', top: -50, left: (168 - MASCOT_W) / 2, zIndex: 5 }}>
+                    <View pointerEvents="none" style={{ position: 'absolute', top: -50, left: (136 - MASCOT_W) / 2, zIndex: 5 }}>
                       <HoppingMascot lang={lang} />
                     </View>
                   ) : null}

@@ -26,20 +26,32 @@ if (Platform.OS === 'web' && typeof document !== 'undefined') {
     const style = document.createElement('style');
     style.id = 'momoring-cjk-fonts';
     style.textContent = `
-      html, body, button, input, textarea, [dir="auto"], [class*="css-text-"] {
+      html, body, button, input, textarea,
+      [dir="auto"]:not([style*="font-family"]),
+      [class*="css-text-"]:not([style*="font-family"]) {
         font-family: 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans KR', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif !important;
         -webkit-font-smoothing: antialiased;
         font-synthesis-weight: none;
       }
-      html[data-lang="zh"], html[data-lang="zh"] body, html[data-lang="zh"] button, html[data-lang="zh"] input, html[data-lang="zh"] textarea, html[data-lang="zh"] [dir="auto"], html[data-lang="zh"] [class*="css-text-"] {
+      html[data-lang="zh"], html[data-lang="zh"] body, html[data-lang="zh"] button, html[data-lang="zh"] input, html[data-lang="zh"] textarea,
+      html[data-lang="zh"] [dir="auto"]:not([style*="font-family"]),
+      html[data-lang="zh"] [class*="css-text-"]:not([style*="font-family"]) {
         font-family: 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans KR', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif !important;
       }
-      html[data-lang="ja"], html[data-lang="ja"] body, html[data-lang="ja"] button, html[data-lang="ja"] input, html[data-lang="ja"] textarea, html[data-lang="ja"] [dir="auto"], html[data-lang="ja"] [class*="css-text-"] {
+      html[data-lang="ja"], html[data-lang="ja"] body, html[data-lang="ja"] button, html[data-lang="ja"] input, html[data-lang="ja"] textarea,
+      html[data-lang="ja"] [dir="auto"]:not([style*="font-family"]),
+      html[data-lang="ja"] [class*="css-text-"]:not([style*="font-family"]) {
         font-family: 'Noto Sans JP', 'Hiragino Sans', 'Yu Gothic', 'Noto Sans KR', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif !important;
       }
-      html[data-lang="en"], html[data-lang="en"] body, html[data-lang="en"] button, html[data-lang="en"] input, html[data-lang="en"] textarea, html[data-lang="en"] [dir="auto"], html[data-lang="en"] [class*="css-text-"],
-      html[data-lang="tr"], html[data-lang="tr"] body, html[data-lang="tr"] button, html[data-lang="tr"] input, html[data-lang="tr"] textarea, html[data-lang="tr"] [dir="auto"], html[data-lang="tr"] [class*="css-text-"],
-      html[data-lang="id"], html[data-lang="id"] body, html[data-lang="id"] button, html[data-lang="id"] input, html[data-lang="id"] textarea, html[data-lang="id"] [dir="auto"], html[data-lang="id"] [class*="css-text-"] {
+      html[data-lang="en"], html[data-lang="en"] body, html[data-lang="en"] button, html[data-lang="en"] input, html[data-lang="en"] textarea,
+      html[data-lang="en"] [dir="auto"]:not([style*="font-family"]),
+      html[data-lang="en"] [class*="css-text-"]:not([style*="font-family"]),
+      html[data-lang="tr"], html[data-lang="tr"] body, html[data-lang="tr"] button, html[data-lang="tr"] input, html[data-lang="tr"] textarea,
+      html[data-lang="tr"] [dir="auto"]:not([style*="font-family"]),
+      html[data-lang="tr"] [class*="css-text-"]:not([style*="font-family"]),
+      html[data-lang="id"], html[data-lang="id"] body, html[data-lang="id"] button, html[data-lang="id"] input, html[data-lang="id"] textarea,
+      html[data-lang="id"] [dir="auto"]:not([style*="font-family"]),
+      html[data-lang="id"] [class*="css-text-"]:not([style*="font-family"]) {
         font-family: 'Noto Sans KR', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif !important;
       }
     `;
