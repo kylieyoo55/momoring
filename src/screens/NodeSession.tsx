@@ -609,16 +609,15 @@ function BlankBlockQuiz({
       <View style={{ flexDirection: 'row', flexWrap: 'wrap', justifyContent: 'center', gap: 9 }}>
         {pool.map((word, idx) => {
           const used = chosen.includes(idx);
-          const c = CANDY[idx % CANDY.length];
           return (
             <Tap key={`${word}-${idx}`} onPress={used || locked ? undefined : () => togglePick(idx)}>
               <View
                 style={{
                   backgroundColor: used ? '#F3ECE9' : '#fff',
                   borderWidth: 2,
-                  borderColor: used ? '#E7DDD9' : c.border,
+                  borderColor: used ? '#E7DDD9' : '#FFC9B5',
                   borderBottomWidth: used ? 2 : 4,
-                  borderBottomColor: used ? '#E7DDD9' : c.lip,
+                  borderBottomColor: used ? '#E7DDD9' : '#F5A58A',
                   borderRadius: 15,
                   paddingHorizontal: 15,
                   paddingVertical: 10,
@@ -786,16 +785,15 @@ function MemeBlankQuiz({
       <View style={{ flexDirection: 'row', flexWrap: 'wrap', justifyContent: 'center', gap: 9 }}>
         {pool.map((word, idx) => {
           const used = chosen.includes(idx);
-          const c = CANDY[idx % CANDY.length];
           return (
             <Tap key={`${word}-${idx}`} onPress={used || locked ? undefined : () => togglePick(idx)}>
               <View
                 style={{
                   backgroundColor: used ? '#F3ECE9' : '#fff',
                   borderWidth: 2,
-                  borderColor: used ? '#E7DDD9' : c.border,
+                  borderColor: used ? '#E7DDD9' : '#FFC9B5',
                   borderBottomWidth: used ? 2 : 4,
-                  borderBottomColor: used ? '#E7DDD9' : c.lip,
+                  borderBottomColor: used ? '#E7DDD9' : '#F5A58A',
                   borderRadius: 15,
                   paddingHorizontal: 15,
                   paddingVertical: 10,
@@ -934,16 +932,15 @@ function MemeBuildQuiz({
       <View style={{ flexDirection: 'row', flexWrap: 'wrap', justifyContent: 'center', gap: 9 }}>
         {pool.map((word, idx) => {
           const used = chosen.includes(idx);
-          const c = CANDY[idx % CANDY.length];
           return (
             <Tap key={`${word}-${idx}`} onPress={used || locked ? undefined : () => togglePick(idx)}>
               <View
                 style={{
                   backgroundColor: used ? '#F3ECE9' : '#fff',
                   borderWidth: 2,
-                  borderColor: used ? '#E7DDD9' : c.border,
+                  borderColor: used ? '#E7DDD9' : '#FFC9B5',
                   borderBottomWidth: used ? 2 : 4,
-                  borderBottomColor: used ? '#E7DDD9' : c.lip,
+                  borderBottomColor: used ? '#E7DDD9' : '#F5A58A',
                   borderRadius: 15,
                   paddingHorizontal: 15,
                   paddingVertical: 10,
@@ -1092,16 +1089,15 @@ function SentenceBuildQuiz({
       <View style={{ flexDirection: 'row', flexWrap: 'wrap', justifyContent: 'center', gap: 9 }}>
         {pool.map((word, idx) => {
           const used = chosen.includes(idx);
-          const c = CANDY[idx % CANDY.length];
           return (
             <Tap key={`sb-${word}-${idx}`} onPress={used || locked ? undefined : () => togglePick(idx)}>
               <View
                 style={{
                   backgroundColor: used ? '#F3ECE9' : '#fff',
                   borderWidth: 2,
-                  borderColor: used ? '#E7DDD9' : c.border,
+                  borderColor: used ? '#E7DDD9' : '#FFC9B5',
                   borderBottomWidth: used ? 2 : 4,
-                  borderBottomColor: used ? '#E7DDD9' : c.lip,
+                  borderBottomColor: used ? '#E7DDD9' : '#F5A58A',
                   borderRadius: 15,
                   paddingHorizontal: 15,
                   paddingVertical: 10,

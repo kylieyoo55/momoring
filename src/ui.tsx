@@ -395,7 +395,7 @@ export function Hearts({ n, label }: { n: number; label?: string }) {
 export function Option({ n, title, sub, state = 'idle', onPress, right, tag }: { n: number; title: string; sub?: string; state?: 'idle' | 'correct' | 'wrong' | 'dim'; onPress?: () => void; right?: React.ReactNode; tag?: string }) {
   const correct = state === 'correct';
   const wrong = state === 'wrong';
-  const badge = CANDY[(Math.max(1, n) - 1) % CANDY.length];
+  const badge = CANDY[0];
   return (
     <Tap onPress={onPress} style={{ marginBottom: 10 }}>
       <View style={[
