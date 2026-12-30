@@ -12,8 +12,10 @@ import { cefrByBand, cefrForExamLabel } from '../certificates';
 import { G, LANGS, NL, TL } from '../content';
 import { Checkpoint, checkpointById, MissionChoice, MissionLine, PDay, PMission, Pack, Quiz, Tok, tokSpeech, wordSpeech, bandOfWeek, bandWeeksOf, chapterOf, checkpointsFor, courseState, daysOfWeek, dayTitle, examItems, examMap, ExamTL, examTrackOf, hasExamMap, HskChapter, itemsForWeeks, packOf, totalWeeksOf, weekTheme } from '../daily';
 import { LevelAdjustModal } from '../components/LevelAdjustModal';
-import { UnifiedNodeMap, nodeKindForIndex, type UnifiedMapNode } from '../components/UnifiedNodeMap';
+import { UnifiedNodeMap, type UnifiedMapNode } from '../components/UnifiedNodeMap';
 import { CHAPTER_NODES, chapterCompletedNodeCount, chestProgressKey, isNodeCompleted, nodeProgressKey } from '../lib/nodeRoadmap';
+import type { NodeSessionProgress } from '../lib/upgradeTypes';
+import type { CurriculumTrack, PlanType, SubscriptionState } from '../lib/accessControl';
 import { courseKey } from '../store';
 import { Person } from '../components/Person';
 import { isOpen } from '../course';
@@ -34,10 +36,10 @@ import { createAudioPlayer } from 'expo-audio';
 import type { Voice } from '../googleTts';
 import { toRomaji } from '../romaji';
 import { registerPlayer } from '../idAudio';
-import { EnAlphaCourseSection, EnAlphaCurrentRoad, enAlphaFirst } from './EnAlpha';
-import { IdAlphaCourseSection, IdAlphaCurrentRoad, idAlphaFirst } from './IdAlpha';
-import { TrAlphaCourseSection, TrAlphaCurrentRoad, trAlphaFirst } from './TrAlpha';
-import { KanaCourseSection, KanaCurrentRoad, lettersFirst } from './Kana';
+import { EnAlphaCourseSection, enAlphaFirst } from './EnAlpha';
+import { IdAlphaCourseSection, idAlphaFirst } from './IdAlpha';
+import { TrAlphaCourseSection, trAlphaFirst } from './TrAlpha';
+import { KanaCourseSection, lettersFirst } from './Kana';
 
 /** A bare syllable: the recorded file when we have it, otherwise the device voice reading a character. */
 export function playSyl(p: Pack, pinyin: string, rate?: number) {
@@ -1275,19 +1277,111 @@ const examTl = (s: { tl: TL | null }): ExamTL => (s.tl === 'ja' ? 'ja' : s.tl ==
 const trackOf = (s: { tl: TL | null; exam?: string | null }) => examTrackOf(examTl(s), s.exam);
 const lessonDone = (s: { progress: Record<string, number>; tl: TL | null; exam?: string | null }, i: number) => (s.progress[`${trackOf(s).ck}.${trackOf(s).units[i].id}`] ?? 0) >= 6;
 
+/**
+ * SINGLE shared 6-node builder & lock policy used across ALL 5 languages and BOTH General & Exam tracks.
+ * - Admin (`bypassAdmin`): all chapters & all 6 nodes 100% open.
+ * - Future chapter (`!chapterOpen`): ONLY node 0 (`nodeIndex === 0`) is open; nodes 1–5 locked (tap -> jump test).
+ * - Current / earlier chapter (`chapterOpen`): sequential unlock (preserving Free tier front-2-nodes rule).
+ */
+function buildUnifiedChapterNodes({
+  ck,
+  week,
+  track,
+  chapterOpen,
+  isCurrentChapter,
+  nodeSessions,
+  sub,
+  plan,
+  isAdmin,
+  bypassAdmin,
+  startCh,
+  nl,
+  onOpenNode,
+  onOpenSkip,
+  onOpenPricing,
+  extraDoneCheck,
+}: {
+  ck: string;
+  week: number;
+  track: CurriculumTrack;
+  chapterOpen: boolean;
+  isCurrentChapter: boolean;
+  nodeSessions: Record<string, NodeSessionProgress> | undefined;
+  sub: SubscriptionState;
+  plan: PlanType;
+  isAdmin: boolean;
+  bypassAdmin: boolean;
+  startCh: number;
+  nl: NL;
+  onOpenNode: (nodeIndex: number) => void;
+  onOpenSkip: () => void;
+  onOpenPricing: () => void;
+  extraDoneCheck?: (nodeIndex: number) => boolean;
+}): UnifiedMapNode[] {
+  const firstIncompleteIdx = CHAPTER_NODES.findIndex(
+    (spec) => !isNodeCompleted(nodeSessions, ck, week, spec.index) && !extraDoneCheck?.(spec.index),
+  );
+  const currentNodeIdx = firstIncompleteIdx >= 0 ? firstIncompleteIdx : CHAPTER_NODES.length - 1;
+
+  return CHAPTER_NODES.map((spec, i) => {
+    const planOk = canAccessNode(sub, i, track, isAdmin, Math.max(0, week - 1), startCh);
+    const nodeProg = nodeSessions?.[nodeProgressKey(ck, week, i)];
+    const completedSessions = Math.min(spec.sessions, nodeProg?.completedSessions ?? 0);
+    const extraDone = !!extraDoneCheck?.(i);
+    const done = completedSessions >= spec.sessions || extraDone;
+    const prevDone = i === 0 || isNodeCompleted(nodeSessions, ck, week, i - 1) || !!extraDoneCheck?.(i - 1);
+    const seqUnlocked = bypassAdmin
+      ? true
+      : !chapterOpen
+        ? i === 0
+        : i === 0 || prevDone || completedSessions > 0;
+    const isLocked = !seqUnlocked;
+    const isNext = isCurrentChapter && i === currentNodeIdx;
+    return {
+      id: `${ck}-w${week}-${spec.kind}`,
+      index: i,
+      kind: spec.kind,
+      icon: spec.icon,
+      title: `${i + 1}. ${ko(nl) ? spec.titleKo : spec.titleEn}`,
+      subtitle: ko(nl) ? spec.subKo : spec.subEn,
+      completedSegments: done ? spec.sessions : completedSessions,
+      totalSegments: spec.sessions,
+      isCurrent: isNext,
+      isDone: done,
+      isLocked,
+      planLocked: !planOk,
+      planBadge: plan === 'free' ? 'PRO' : 'PLUS',
+      onPress: () => {
+        if (!planOk) {
+          onOpenPricing();
+          return;
+        }
+        if (isLocked) {
+          onOpenSkip();
+          return;
+        }
+        onOpenNode(i);
+      },
+    };
+  });
+}
+
 function HskChapterPath({ ch, cur, open, onToggle, nl }: { ch: HskChapter; cur: number; open: boolean; onToggle: () => void; nl: NL }) {
   const { isAdmin } = useAuth();
   const { sub, plan, bypassAdmin } = useSubscription();
+  const { cp } = useCourseProgress();
   const nav = useNav();
   const { s, set } = useStore();
   const idxs = Array.from({ length: ch.to - ch.from }, (_, k) => ch.from + k);
   const { units, ck } = trackOf(s);
-  const doneN = idxs.filter((i) => lessonDone(s, i)).length;
+  const tl = examTl(s);
+  const mappedWeek = Math.max(1, Math.min(totalWeeksOf(tl), ch.n || Math.floor(ch.from / 6) + 1));
+  const completedNodes = chapterCompletedNodeCount(s.nodeSessions, ck, mappedWeek);
   const current = cur >= ch.from && cur < ch.to;
   const chapterOpen = bypassAdmin || current || isOpen(units, ch.from, ck, s, false);
-  const chestKey = chestProgressKey(ck, ch.n);
+  const chestKey = chestProgressKey(ck, mappedWeek);
   const chestClaimed = !!s.chestsClaimed?.[chestKey];
-  const allDone = doneN >= idxs.length;
+  const allDone = completedNodes >= CHAPTER_NODES.length;
 
   const claimChest = () => {
     if (!allDone || chestClaimed) return;
@@ -1297,87 +1391,66 @@ function HskChapterPath({ ch, cur, open, onToggle, nl }: { ch: HskChapter; cur: 
     set({ xp: s.xp + 50, weekXp, chestsClaimed: { ...(s.chestsClaimed ?? {}), [chestKey]: true } });
   };
 
-  if (!chapterOpen) {
-    return (
-      <View style={{ marginTop: 10 }}>
-        <Pressable onPress={onToggle} style={{ flexDirection: 'row', alignItems: 'center', backgroundColor: '#F6EFEC', borderRadius: 14, paddingHorizontal: 12, paddingVertical: 11 }}>
-          <View style={{ flex: 1 }}>
-            <Text style={{ fontSize: 15, fontWeight: '700', color: C.sub }}>{ko(nl) ? '🔒 잠긴 챕터' : '🔒 Locked chapter'}</Text>
-            <Text style={{ fontSize: 12, color: C.muted, marginTop: 2 }}>{ko(nl) ? '점프 시험을 통과하면 제목과 러닝맵이 열려요' : 'Pass a jump test to unlock title & map'}</Text>
-          </View>
-          <Ionicons name="lock-closed" size={16} color={C.muted} />
-        </Pressable>
-        {open ? (
-          <View style={{ marginTop: 6, backgroundColor: '#FFF8F6', borderRadius: 14, padding: 14, borderWidth: 1, borderColor: C.lineSoft }}>
-            <Text style={{ fontSize: 13, color: C.sub, lineHeight: 19 }}>
-              {ko(nl) ? '🔒 아직 공부하지 않은 챕터예요. 바로 건너뛰고 싶다면 점프 시험을 보세요.' : '🔒 You have not reached this chapter yet. Pass the jump test to unlock it.'}
-            </Text>
-            <Pressable
-              onPress={() => nav.push({ name: 'lesson', step: 5, mode: 'skip', target: ch.from })}
-              style={{ marginTop: 10, backgroundColor: C.coral, borderRadius: 12, paddingVertical: 10, alignItems: 'center' }}
-            >
-              <Text style={{ color: '#fff', fontWeight: '800', fontSize: 13.5 }}>
-                {ko(nl) ? '⚡ 점프 시험 보고 이 챕터 열기' : '⚡ Take jump test to unlock'}
-              </Text>
-            </Pressable>
-          </View>
-        ) : null}
-      </View>
-    );
-  }
-
-  const mapNodes: UnifiedMapNode[] = idxs.map((i, k) => {
-    const planOk = canAccessNode(sub, k, 'exam', isAdmin, Math.floor(ch.from / 6));
-    const done = lessonDone(s, i);
-    const lessonOpen = planOk && isOpen(units, i, ck, s, bypassAdmin);
-    const isNext = i === cur;
-    const dStep = s.progress[`${ck}.${units[i].id}`] ?? 0;
-    const spec = CHAPTER_NODES[k % CHAPTER_NODES.length];
-    return {
-      id: units[i].id,
-      index: k,
-      kind: nodeKindForIndex(k),
-      icon: spec.icon,
-      title: !planOk
-        ? ko(nl) ? `${k + 1}. ${spec.titleKo}` : `${k + 1}. ${spec.titleEn}`
-        : !lessonOpen && !bypassAdmin
-          ? ko(nl) ? '🔒 잠김' : '🔒 Locked'
-          : isNext
-            ? `${ko(nl) ? '오늘' : 'Today'} · ${units[i].title[nl]}`
-            : units[i].title[nl],
-      subtitle: ko(nl) ? spec.subKo : spec.subEn,
-      completedSegments: done ? 6 : dStep,
-      totalSegments: 6,
-      isCurrent: isNext,
-      isDone: done,
-      isLocked: !lessonOpen,
-      planLocked: !planOk,
-      planBadge: plan === 'free' ? 'PRO' : 'PLUS',
-      onPress: !planOk
-        ? () => nav.push({ name: 'pricing', reason: 'node', recommended: plan === 'free' ? 'pro' : 'plus' })
-        : lessonOpen
-          ? () => { set({ unit: { ...s.unit, [ck]: i } }); nav.push({ name: 'lesson', step: dStep >= 6 ? 0 : dStep }); }
-          : () => nav.push({ name: 'lesson', step: 5, mode: 'skip', target: i }),
-    };
+  const mapNodes = buildUnifiedChapterNodes({
+    ck,
+    week: mappedWeek,
+    track: 'exam',
+    chapterOpen,
+    isCurrentChapter: current,
+    nodeSessions: s.nodeSessions,
+    sub,
+    plan,
+    isAdmin,
+    bypassAdmin,
+    startCh: Math.max(0, (cp.startWeek ?? 1) - 1),
+    nl,
+    onOpenNode: (i) => nav.push({ name: 'nodeSession', week: mappedWeek, nodeIndex: i }),
+    onOpenSkip: () => nav.push({ name: 'lesson', step: 5, mode: 'skip', target: ch.from }),
+    onOpenPricing: () => nav.push({ name: 'pricing', reason: 'node', recommended: plan === 'free' ? 'pro' : 'plus' }),
+    extraDoneCheck: (i) => (idxs[i] !== undefined ? lessonDone(s, idxs[i]) : false),
   });
 
   return (
     <View style={{ marginTop: 10 }}>
-      <Pressable onPress={onToggle} style={{ flexDirection: 'row', alignItems: 'center', backgroundColor: current ? '#fff' : 'transparent', borderRadius: 14, paddingHorizontal: 12, paddingVertical: 10 }}>
+      <Pressable onPress={onToggle} style={{ flexDirection: 'row', alignItems: 'center', backgroundColor: current ? '#fff' : chapterOpen ? 'transparent' : '#F8F2F0', borderRadius: 16, paddingHorizontal: 12, paddingVertical: 11, borderWidth: chapterOpen ? 0 : 1, borderColor: C.lineSoft }}>
         <View style={{ flex: 1 }}>
-          <Text style={{ fontSize: 15, fontWeight: current ? '800' : '700', color: current ? C.coralText : C.text }}>{units[ch.from]?.title[nl] ?? (ko(nl) ? `주제 ${ch.n}` : `Topic ${ch.n}`)}</Text>
-          <Text style={{ fontSize: 12, color: C.sub, marginTop: 2 }}>{ko(nl) ? `${doneN} / ${idxs.length} 레슨 완료` : `${doneN} / ${idxs.length} lessons done`}</Text>
+          <Text style={{ fontSize: 15, fontWeight: current ? '800' : '700', color: current ? C.coralText : chapterOpen ? C.text : C.sub }}>
+            {units[ch.from]?.title[nl] ?? (ko(nl) ? `주제 ${ch.n}` : `Topic ${ch.n}`)}
+          </Text>
+          <Text style={{ fontSize: 12, color: C.sub, marginTop: 2 }}>
+            {!chapterOpen
+              ? (ko(nl) ? '1번 레슨 체험 가능 · 2~6번 점프 시험으로 해금' : 'Lesson 1 preview open · Jump test unlocks 2–6')
+              : (ko(nl) ? `${completedNodes} / 6 레슨 완료` : `${completedNodes} / 6 lessons done`)}
+          </Text>
         </View>
         {current ? <Text style={{ fontSize: 12, fontWeight: '800', color: C.coralText, marginRight: 8 }}>{ko(nl) ? '지금 여기' : 'You are here'}</Text> : null}
+        {!chapterOpen ? <Ionicons name="lock-open-outline" size={15} color={C.coral} style={{ marginRight: 6 }} /> : null}
         <Ionicons name={open ? 'chevron-up' : 'chevron-down'} size={16} color={C.sub} />
       </Pressable>
       {open ? (
-        <UnifiedNodeMap
-          tl={s.tl}
-          nodes={mapNodes}
-          nl={nl}
-          rewardChest={{ unlocked: allDone, claimed: chestClaimed, onClaim: claimChest }}
-        />
+        <View>
+          {!chapterOpen ? (
+            <View style={{ marginTop: 6, marginBottom: 4, backgroundColor: '#FFF8F6', borderRadius: 14, padding: 12, borderWidth: 1, borderColor: C.lineSoft, flexDirection: 'row', alignItems: 'center', gap: 10 }}>
+              <Text style={{ flex: 1, fontSize: 12.5, color: C.sub, lineHeight: 18 }}>
+                {ko(nl) ? '첫 번째 레슨(개념 A)만 열려 있어요. 전체 챕터를 열려면 점프 시험을 보세요.' : 'Only Lesson 1 (Learn A) is open. Pass the jump test to unlock the rest.'}
+              </Text>
+              <Pressable
+                onPress={() => nav.push({ name: 'lesson', step: 5, mode: 'skip', target: ch.from })}
+                style={{ backgroundColor: C.coral, borderRadius: 10, paddingHorizontal: 10, paddingVertical: 8 }}
+              >
+                <Text style={{ color: '#fff', fontWeight: '800', fontSize: 12 }}>
+                  {ko(nl) ? '⚡ 점프 시험' : '⚡ Jump test'}
+                </Text>
+              </Pressable>
+            </View>
+          ) : null}
+          <UnifiedNodeMap
+            tl={s.tl}
+            nodes={mapNodes}
+            nl={nl}
+            rewardChest={{ unlocked: allDone, claimed: chestClaimed, onClaim: claimChest }}
+          />
+        </View>
       ) : null}
     </View>
   );
@@ -1517,9 +1590,6 @@ function ChapterPath({ p, st, wk, nl, current, open, onToggle }: { p: Pack; st: 
   const chestClaimed = !!s.chestsClaimed?.[chestKey];
   const allSixDone = completedNodes >= CHAPTER_NODES.length;
 
-  const firstIncompleteIdx = CHAPTER_NODES.findIndex((spec) => !isNodeCompleted(s.nodeSessions, ck, wk, spec.index));
-  const currentNodeIdx = firstIncompleteIdx >= 0 ? firstIncompleteIdx : CHAPTER_NODES.length - 1;
-
   const claimChest = () => {
     if (!allSixDone || chestClaimed) return;
     playSfx('perfect', s.sound);
@@ -1532,94 +1602,71 @@ function ChapterPath({ p, st, wk, nl, current, open, onToggle }: { p: Pack; st: 
     });
   };
 
-  if (content && !chapterOpen) {
-    return (
-      <View style={{ marginTop: 10 }}>
-        <Pressable onPress={onToggle} style={{ flexDirection: 'row', alignItems: 'center', backgroundColor: '#F6EFEC', borderRadius: 14, paddingHorizontal: 12, paddingVertical: 11 }}>
-          <View style={{ flex: 1 }}>
-            <Text style={{ fontSize: 15, fontWeight: '700', color: C.sub }}>{ko(nl) ? '🔒 잠긴 챕터' : '🔒 Locked chapter'}</Text>
-            <Text style={{ fontSize: 12, color: C.muted, marginTop: 2 }}>{ko(nl) ? '점프 시험을 통과하면 제목과 러닝맵이 열려요' : 'Pass a jump test to unlock title & map'}</Text>
-          </View>
-          <Ionicons name="lock-closed" size={16} color={C.muted} />
-        </Pressable>
-        {open ? (
-          <View style={{ marginTop: 6, backgroundColor: '#FFF8F6', borderRadius: 14, padding: 14, borderWidth: 1, borderColor: C.lineSoft }}>
-            <Text style={{ fontSize: 13, color: C.sub, lineHeight: 19 }}>
-              {ko(nl) ? '🔒 아직 공부하지 않은 챕터예요. 바로 건너뛰고 싶다면 점프 시험을 보세요.' : '🔒 You have not reached this chapter yet. Pass the jump test to unlock it.'}
-            </Text>
-            <Pressable
-              onPress={() => nav.push({ name: 'dailySkip', week: wk })}
-              style={{ marginTop: 10, backgroundColor: C.coral, borderRadius: 12, paddingVertical: 10, alignItems: 'center' }}
-            >
-              <Text style={{ color: '#fff', fontWeight: '800', fontSize: 13.5 }}>
-                {ko(nl) ? '⚡ 점프 시험 보고 이 챕터 열기' : '⚡ Take jump test to unlock'}
-              </Text>
-            </Pressable>
-          </View>
-        ) : null}
-      </View>
-    );
-  }
-
-  const mapNodes: UnifiedMapNode[] = CHAPTER_NODES.map((spec, i) => {
-    const planOk = canAccessNode(sub, i, curTrack, isAdmin, Math.max(0, wk - 1), startCh);
-    const nodeProg = s.nodeSessions?.[nodeProgressKey(ck, wk, i)];
-    const completedSessions = nodeProg?.completedSessions ?? 0;
-    const isNext = current && i === currentNodeIdx;
-    const done = completedSessions >= spec.sessions;
-    const seqUnlocked = bypassAdmin || i === 0 || isNodeCompleted(s.nodeSessions, ck, wk, i - 1) || completedSessions > 0;
-    const isLocked = !seqUnlocked;
-    return {
-      id: `${wk}-${spec.kind}`,
-      index: i,
-      kind: spec.kind,
-      icon: spec.icon,
-      title: `${i + 1}. ${ko(nl) ? spec.titleKo : spec.titleEn}`,
-      subtitle: ko(nl) ? spec.subKo : spec.subEn,
-      completedSegments: completedSessions,
-      totalSegments: spec.sessions,
-      isCurrent: isNext,
-      isDone: done,
-      isLocked,
-      planLocked: !planOk,
-      planBadge: plan === 'free' ? 'PRO' : 'PLUS',
-      onPress: () => {
-        if (!planOk) {
-          nav.push({ name: 'pricing', reason: 'node', recommended: plan === 'free' ? 'pro' : 'plus' });
-          return;
-        }
-        if (isLocked) {
-          nav.push({ name: 'dailySkip', week: wk });
-          return;
-        }
-        nav.push({ name: 'nodeSession', week: wk, nodeIndex: i });
-      },
-    };
+  const mapNodes = buildUnifiedChapterNodes({
+    ck,
+    week: wk,
+    track: curTrack,
+    chapterOpen,
+    isCurrentChapter: current,
+    nodeSessions: s.nodeSessions,
+    sub,
+    plan,
+    isAdmin,
+    bypassAdmin,
+    startCh,
+    nl,
+    onOpenNode: (i) => nav.push({ name: 'nodeSession', week: wk, nodeIndex: i }),
+    onOpenSkip: () => nav.push({ name: 'dailySkip', week: wk }),
+    onOpenPricing: () => nav.push({ name: 'pricing', reason: 'node', recommended: plan === 'free' ? 'pro' : 'plus' }),
   });
 
   return (
     <View style={{ marginTop: 10 }}>
-      <Pressable onPress={content ? onToggle : undefined} style={{ flexDirection: 'row', alignItems: 'center', backgroundColor: current ? '#fff' : 'transparent', borderRadius: 14, paddingHorizontal: 12, paddingVertical: 10 }}>
+      <Pressable onPress={content ? onToggle : undefined} style={{ flexDirection: 'row', alignItems: 'center', backgroundColor: current ? '#fff' : chapterOpen ? 'transparent' : '#F8F2F0', borderRadius: 16, paddingHorizontal: 12, paddingVertical: 11, borderWidth: chapterOpen ? 0 : 1, borderColor: C.lineSoft }}>
         <View style={{ flex: 1 }}>
           <Text style={{ fontSize: 15, fontWeight: current ? '800' : '700', color: current ? C.coralText : locked ? C.sub : C.text }}>{content ? weekTheme(p, wk)?.[nl] ?? '' : ko(nl) ? '준비 중' : 'Coming soon'}</Text>
-          {content ? <Text style={{ fontSize: 12, color: C.sub, marginTop: 2 }}>{ko(nl) ? `${completedNodes} / 6 레슨 완료` : `${completedNodes} / 6 lessons done`}</Text> : null}
+          {content ? (
+            <Text style={{ fontSize: 12, color: C.sub, marginTop: 2 }}>
+              {!chapterOpen
+                ? (ko(nl) ? '1번 레슨 체험 가능 · 2~6번 점프 시험으로 해금' : 'Lesson 1 preview open · Jump test unlocks 2–6')
+                : (ko(nl) ? `${completedNodes} / 6 레슨 완료` : `${completedNodes} / 6 lessons done`)}
+            </Text>
+          ) : null}
         </View>
         {current ? <Text style={{ fontSize: 12, fontWeight: '800', color: C.coralText, marginRight: 8 }}>{ko(nl) ? '지금 여기' : 'You are here'}</Text> : null}
+        {content && !chapterOpen ? <Ionicons name="lock-open-outline" size={15} color={C.coral} style={{ marginRight: 6 }} /> : null}
         {content ? <Ionicons name={open ? 'chevron-up' : 'chevron-down'} size={16} color={C.sub} /> : <Ionicons name="time-outline" size={16} color={C.muted} />}
       </Pressable>
       {open && content ? (
-        <UnifiedNodeMap
-          tl={p.lang}
-          nodes={mapNodes}
-          nl={nl}
-          rewardChest={{ unlocked: allSixDone, claimed: chestClaimed, onClaim: claimChest }}
-        />
+        <View>
+          {!chapterOpen ? (
+            <View style={{ marginTop: 6, marginBottom: 4, backgroundColor: '#FFF8F6', borderRadius: 14, padding: 12, borderWidth: 1, borderColor: C.lineSoft, flexDirection: 'row', alignItems: 'center', gap: 10 }}>
+              <Text style={{ flex: 1, fontSize: 12.5, color: C.sub, lineHeight: 18 }}>
+                {ko(nl) ? '첫 번째 레슨(개념 A)만 열려 있어요. 전체 챕터를 열려면 점프 시험을 보세요.' : 'Only Lesson 1 (Learn A) is open. Pass the jump test to unlock the rest.'}
+              </Text>
+              <Pressable
+                onPress={() => nav.push({ name: 'dailySkip', week: wk })}
+                style={{ backgroundColor: C.coral, borderRadius: 10, paddingHorizontal: 10, paddingVertical: 8 }}
+              >
+                <Text style={{ color: '#fff', fontWeight: '800', fontSize: 12 }}>
+                  {ko(nl) ? '⚡ 점프 시험' : '⚡ Jump test'}
+                </Text>
+              </Pressable>
+            </View>
+          ) : null}
+          <UnifiedNodeMap
+            tl={p.lang}
+            nodes={mapNodes}
+            nl={nl}
+            rewardChest={{ unlocked: allSixDone, claimed: chestClaimed, onClaim: claimChest }}
+          />
+        </View>
       ) : null}
     </View>
   );
 }
 
-/** Home: the path of the chapter being studied. The button unfolds the whole course in place and folds it again. */
+/** Home: ALWAYS renders the unified 6-node chapter roadmap across all 5 languages (General & Exam). */
 export function HomeRoad({ p, st, nl, kanaFirst }: { p: Pack; st: ReturnType<typeof courseState>; nl: NL; kanaFirst?: boolean }) {
   const { s } = useStore();
   const [all, setAll] = useState(false);
@@ -1641,35 +1688,8 @@ export function HomeRoad({ p, st, nl, kanaFirst }: { p: Pack; st: ReturnType<typ
           <CourseMap key={`${s.tl}-${s.goal}-${s.exam ?? ''}`} p={p} st={st} nl={nl} home kanaFirst={kanaFirst} />
           {toggle}
         </>
-      ) : kanaFirst ? (s.tl === 'id' ? <IdAlphaCurrentRoad /> : s.tl === 'tr' ? <TrAlphaCurrentRoad /> : s.tl === 'en' ? <EnAlphaCurrentRoad /> : <KanaCurrentRoad />)
-        : hsk ? <HskChapterPath ch={hsk} cur={cur} nl={nl} open={open} onToggle={() => setOpen(!open)} />
+      ) : hsk ? <HskChapterPath ch={hsk} cur={cur} nl={nl} open={open} onToggle={() => setOpen(!open)} />
         : <ChapterPath p={p} st={st} wk={st.next?.week ?? 1} nl={nl} current open={open} onToggle={() => setOpen(!open)} />}
-    </View>
-  );
-}
-
-function WeekDays({ p, st, w, nl }: { p: Pack; st: ReturnType<typeof courseState>; w: number; nl: NL }) {
-  const nav = useNav();
-  const { s } = useStore();
-  const { sub, isAdmin, plan } = useSubscription();
-  const { cp } = useCourseProgress();
-  const curTrack = s.goal === 'exam' ? 'exam' : 'general';
-  const startCh = Math.max(0, (cp.startWeek ?? 1) - 1);
-  const lessonLabels = hasExamMap(s.tl);
-  return (
-    <View style={{ flexDirection: 'row', justifyContent: 'space-between', marginTop: 12 }}>
-      {daysOfWeek(p, w).map((x, _i, all) => {
-        const planOk = canAccessNode(sub, _i, curTrack, isAdmin, Math.max(0, w - 1), startCh);
-        const done = st.doneSet.has(x.id), open = planOk && st.isOpen(x), isNext = st.next?.id === x.id;
-  return (
-          <Pressable key={x.id} disabled={planOk && !open} onPress={!planOk ? () => nav.push({ name: 'pricing', reason: 'node', recommended: plan === 'free' ? 'pro' : 'plus' }) : () => nav.push({ name: 'day', id: x.id })} style={{ alignItems: 'center' }}>
-            <View style={{ width: 38, height: 38, borderRadius: 19, alignItems: 'center', justifyContent: 'center', backgroundColor: done ? C.coral : !planOk ? '#FFE8EB' : isNext ? '#fff' : open ? '#FFF6F3' : '#F1EBE9', borderWidth: isNext ? 3 : 1.5, borderColor: done ? C.coral : !planOk ? '#FF8F9A' : open ? C.coral : '#E6DDDA' }}>
-              {done ? <Ionicons name="checkmark" size={20} color="#fff" /> : !planOk ? <Ionicons name="lock-closed" size={14} color="#E24A63" /> : open ? <Text style={{ fontWeight: '800', color: C.coralText }}>{x.day === all[all.length - 1].day ? '★' : lessonLabels ? `L${x.day}` : x.day}</Text> : <Ionicons name="lock-closed" size={14} color={C.muted} />}
-            </View>
-            <Text style={{ fontSize: 10.5, color: !planOk ? '#E24A63' : isNext ? C.coralText : C.sub, marginTop: 3, fontWeight: isNext || !planOk ? '700' : '400' }}>{!planOk ? (plan === 'free' ? 'PRO' : 'PLUS') : isNext ? (ko(nl) ? '오늘' : 'Today') : x.day === all[all.length - 1].day ? (ko(nl) ? '모의' : 'Mock') : lessonLabels ? `L${x.day}` : `D${x.day}`}</Text>
-          </Pressable>
-        );
-      })}
     </View>
   );
 }
@@ -1686,11 +1706,11 @@ const FACES = {
 const SHIBAS = [{ k: 'study_ja', w: 54, l: -4, t: 0 }, { k: 'listen_ja', w: 84, l: -15, t: -15 }, { k: 'mic_ja', w: 76, l: -11, t: -8 }] as const;
 const KOMODOS = [{ k: 'study_id', w: 54, l: -4, t: 0 }, { k: 'listen_id', w: 76, l: -11, t: -8 }, { k: 'mic_id', w: 76, l: -11, t: -8 }] as const;
 const FLAMINGOS = [{ k: 'study_tr', w: 54, l: -4, t: 0 }, { k: 'listen_tr', w: 76, l: -11, t: -8 }, { k: 'mic_tr', w: 76, l: -11, t: -8 }] as const;
-const WOMBATS = [{ k: 'study_en', w: 54, l: -4, t: 0 }, { k: 'listen_en', w: 76, l: -11, t: -8 }, { k: 'mic_en', w: 76, l: -11, t: -8 }] as const;
+const QUOKKAS = [{ k: 'study_en', w: 54, l: -4, t: 0 }, { k: 'listen_en', w: 76, l: -11, t: -8 }, { k: 'mic_en', w: 76, l: -11, t: -8 }] as const;
 export function SpeakerAvatar({ name, me = false, slot = 0, look, side }: { name: string; me?: boolean; slot?: number; look?: Look; side?: 'left' | 'right' }) {
   const tl = useStore().s.tl;
   const dramaTl: DramaTL = tl === 'ja' ? 'ja' : tl === 'id' ? 'id' : tl === 'tr' ? 'tr' : tl === 'en' ? 'en' : 'zh';
-  const mascot = tl === 'ja' ? SHIBAS[0] : tl === 'id' ? KOMODOS[0] : tl === 'tr' ? FLAMINGOS[0] : tl === 'en' ? WOMBATS[0] : FACES.study;
+  const mascot = tl === 'ja' ? SHIBAS[0] : tl === 'id' ? KOMODOS[0] : tl === 'tr' ? FLAMINGOS[0] : tl === 'en' ? QUOKKAS[0] : FACES.study;
   // Two distinct characters per conversation: slot 0 = language mascot; slot 1+ & learner = local drama portraits (zh keeps its tiger cub for "me").
   const usePerson = me ? tl !== 'zh' : slot >= 1;
   const personLook: Look = look ?? (me ? 'shortHair' : slot === 1 ? 'bob' : 'glasses');
@@ -1854,11 +1874,15 @@ function CourseMap({ p, st, nl, home, kanaFirst }: { p: Pack; st: ReturnType<typ
                   </View>
                 )}
                 {inBand && !home ? (
-                  <Card style={{ padding: 16, marginTop: 6 }}>
-                    <Text style={{ fontSize: 12.5, color: C.sub }}>{ko(nl) ? '지금 공부하는 중' : 'Studying now'}</Text>
-                    <Text style={{ fontSize: 16, fontWeight: '700', color: C.text, marginTop: 2 }}>{weekTheme(p, cw)?.[nl]}</Text>
-                    <WeekDays p={p} st={st} w={cw} nl={nl} />
-                  </Card>
+                  <Pressable onPress={() => setChSel(cw)}>
+                    <Card style={{ padding: 14, marginTop: 6, flexDirection: 'row', alignItems: 'center' }}>
+                      <View style={{ flex: 1 }}>
+                        <Text style={{ fontSize: 12, color: C.coralText, fontWeight: '800' }}>{ko(nl) ? '지금 공부하는 챕터' : 'Studying now'}</Text>
+                        <Text style={{ fontSize: 15.5, fontWeight: '800', color: C.text, marginTop: 2 }}>{weekTheme(p, cw)?.[nl]}</Text>
+                      </View>
+                      <Ionicons name="arrow-up-circle" size={24} color={C.coral} />
+                    </Card>
+                  </Pressable>
                 ) : null}
                 {canSkipNext ? (
                   <Pressable onPress={() => nav.push({ name: 'dailySkip', week: nextW })} style={{ marginTop: 10, backgroundColor: C.coralSoft, borderRadius: 14, paddingHorizontal: 14, paddingVertical: 12 }}>

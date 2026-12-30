@@ -1,4 +1,4 @@
-// Generated from assets/audio/id (ElevenLabs, voice Abyasa, speed 0.88, language id). Keys are raw Indonesian text.
+// Pre-generated offline audio clips for assets/audio/id (speed 0.88, language id). Keys are raw Indonesian text.
 export const ID_CLIPS: Record<string, number> = {
   "aku": require('../assets/audio/id/001.mp3'),
   "ibu": require('../assets/audio/id/002.mp3'),

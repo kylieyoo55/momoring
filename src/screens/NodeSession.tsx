@@ -9,22 +9,26 @@
 // - Completion card: Total XP, Time spent ("04:03 Fast!"), Accuracy ("86% Well done!") + Firebase Save Prompt
 import { Ionicons } from '@expo/vector-icons';
 import { LinearGradient } from 'expo-linear-gradient';
-import React, { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
+import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { Animated, Modal, Pressable, ScrollView, Text, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { useScreenSize } from '../components/DeviceFrame';
 import { MemeCard } from '../components/MemeCard';
+import { Person } from '../components/Person';
 import { SaveToFirebaseModal } from '../components/SaveToFirebaseModal';
 import { LANGS, type NL } from '../content';
+import { tokSpeech } from '../daily';
+import { LOOK_VOICE, type DramaScene } from '../drama';
 import { canRenderAsMeme } from '../lib/memeLibrary';
 import { CHAPTER_NODES, emptyNodeProgress, nodeProgressKey, nodeSpecAt } from '../lib/nodeRoadmap';
 import { buildNodeSession, evaluateAcceptedAnswer, safeQuizHint, type GrammarMiniCard, type QuizQuestion } from '../lib/quizEngine';
 import { shuffle } from '../lib/shuffle';
 import { useMatchPairs } from '../lib/useMatchPairs';
+import { useQuizSession, type QuizSessionSummary } from '../lib/useQuizSession';
 import type { LangCode } from '../lib/upgradeTypes';
 import { useAuth } from '../lib/auth';
 import { useNav } from '../nav';
-import { playSfx, preloadSfx } from '../sfx';
+import { playSfx } from '../sfx';
 import { courseKey, nextStreak, todayStr, useCourseProgress, useStore } from '../store';
 import { C, CANDY, shadow } from '../theme';
 import { BigRound, CTA, Card, FullMascot, Mascot, Option, Progress, RoundIcon, Screen, SpeakerBtn, Tap, ZhAnnotatedText, say, stopAllSpeech } from '../ui';
@@ -45,8 +49,8 @@ function formatMMSS(totalSec: number): string {
 }
 
 function paceTag(totalSec: number, ko: boolean): string {
-  if (totalSec <= 600) return ko ? 'Fast!' : 'Fast!';
-  if (totalSec <= 960) return ko ? 'Steady!' : 'Great pace!';
+  if (totalSec <= 240) return ko ? 'Speedy!' : 'Speedy!';
+  if (totalSec <= 420) return ko ? 'Great!' : 'Great pace!';
   return ko ? 'Thorough!' : 'Careful!';
 }
 
@@ -57,26 +61,47 @@ function accTag(acc: number, ko: boolean): string {
   return ko ? 'Keep going!' : 'Keep going!';
 }
 
-/** Cute circular language mascot + bouncy speech-bubble prompt header. */
-function MascotPrompt({ lang, text, accent }: { lang: LangCode; text: string; accent?: string }) {
+/** Cute circular language mascot + bouncy speech-bubble prompt header with mood reaction. */
+function MascotPrompt({ lang, text, accent, mood }: { lang: LangCode; text: string; accent?: string; mood?: string }) {
   const L = LANGS[lang];
   return (
     <View style={{ flexDirection: 'row', alignItems: 'center', marginBottom: 14, gap: 10 }}>
-      <View
-        style={{
-          width: 48,
-          height: 48,
-          borderRadius: 24,
-          backgroundColor: L.tint,
-          borderWidth: 2.5,
-          borderColor: '#fff',
-          alignItems: 'center',
-          justifyContent: 'flex-end',
-          overflow: 'hidden',
-          ...shadow,
-        }}
-      >
-        <Mascot k={L.img.peek} width={46} style={{ marginBottom: -3 }} />
+      <View style={{ position: 'relative' }}>
+        <View
+          style={{
+            width: 50,
+            height: 50,
+            borderRadius: 25,
+            backgroundColor: L.tint,
+            borderWidth: 2.5,
+            borderColor: '#fff',
+            alignItems: 'center',
+            justifyContent: 'flex-end',
+            overflow: 'hidden',
+            ...shadow,
+          }}
+        >
+          <Mascot k={L.img.peek} width={48} style={{ marginBottom: -3 }} />
+        </View>
+        {mood ? (
+          <View
+            style={{
+              position: 'absolute',
+              right: -4,
+              bottom: -2,
+              width: 22,
+              height: 22,
+              borderRadius: 11,
+              backgroundColor: '#fff',
+              borderWidth: 1.5,
+              borderColor: '#F3DFD6',
+              alignItems: 'center',
+              justifyContent: 'center',
+            }}
+          >
+            <Text style={{ fontSize: 12 }}>{mood}</Text>
+          </View>
+        ) : null}
       </View>
       <View
         style={{
@@ -95,6 +120,221 @@ function MascotPrompt({ lang, text, accent }: { lang: LangCode; text: string; ac
         <Text style={{ fontSize: 14.5, fontWeight: '800', color: accent ?? C.text, lineHeight: 20 }}>
           {text}
         </Text>
+      </View>
+    </View>
+  );
+}
+
+/** Auto-playing Real Dialogue Stage for Node 6 (`story` — 실전 대화). */
+function StoryDialogueStage({
+  scene,
+  lang,
+  tts,
+  nl,
+  onStartQuiz,
+}: {
+  scene: DramaScene;
+  lang: LangCode;
+  tts: string;
+  nl: NL;
+  onStartQuiz: () => void;
+}) {
+  const ko = nl === 'ko';
+  const [n, setN] = useState(0);
+  const [autoPlay, setAutoPlay] = useState(true);
+  const [speakingIdx, setSpeakingIdx] = useState<number | null>(null);
+  const [showMeaning, setShowMeaning] = useState(true);
+  const runIdRef = useRef(0);
+  const timerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
+  const safetyRef = useRef<ReturnType<typeof setTimeout> | null>(null);
+  const scrollRef = useRef<React.ComponentRef<typeof ScrollView>>(null);
+  const end = n >= scene.lines.length;
+
+  const clearTimers = useCallback(() => {
+    if (timerRef.current !== null) { clearTimeout(timerRef.current); timerRef.current = null; }
+    if (safetyRef.current !== null) { clearTimeout(safetyRef.current); safetyRef.current = null; }
+  }, []);
+
+  const stopAuto = useCallback(() => {
+    runIdRef.current += 1;
+    clearTimers();
+    setAutoPlay(false);
+    setSpeakingIdx(null);
+    stopAllSpeech();
+  }, [clearTimers]);
+
+  const runAutoFrom = useCallback((startIdx: number, id: number) => {
+    const step = (idx: number) => {
+      if (id !== runIdRef.current) return;
+      if (idx >= scene.lines.length) {
+        setSpeakingIdx(null);
+        setAutoPlay(false);
+        return;
+      }
+      setN((prev) => Math.max(prev, idx + 1));
+      setSpeakingIdx(idx);
+      const line = scene.lines[idx];
+      const text = tokSpeech(lang, line.tokens);
+      const voice = LOOK_VOICE[scene.cast[line.who].look];
+
+      let done = false;
+      const advanceOnce = () => {
+        if (done || id !== runIdRef.current) return;
+        done = true;
+        if (safetyRef.current !== null) { clearTimeout(safetyRef.current); safetyRef.current = null; }
+        setSpeakingIdx((cur) => (cur === idx ? null : cur));
+        timerRef.current = setTimeout(() => step(idx + 1), 650);
+      };
+
+      const safetyMs = Math.max(5000, Math.min(12000, text.length * 140 + 2500));
+      safetyRef.current = setTimeout(advanceOnce, safetyMs);
+      say(text, tts, 0.85, voice, advanceOnce);
+    };
+    step(startIdx);
+  }, [scene, lang, tts]);
+
+  const startAutoFrom = useCallback((startIdx: number, resetVisible = false) => {
+    clearTimers();
+    stopAllSpeech();
+    const id = ++runIdRef.current;
+    if (resetVisible) setN(0);
+    setAutoPlay(true);
+    timerRef.current = setTimeout(() => runAutoFrom(startIdx, id), startIdx === 0 ? 450 : 120);
+  }, [clearTimers, runAutoFrom]);
+
+  useEffect(() => {
+    clearTimers();
+    stopAllSpeech();
+    const id = ++runIdRef.current;
+    timerRef.current = setTimeout(() => runAutoFrom(0, id), 450);
+    return () => {
+      runIdRef.current += 1;
+      clearTimers();
+      stopAllSpeech();
+    };
+  }, [scene.id, clearTimers, runAutoFrom]);
+
+  const speakSingle = (i: number) => {
+    runIdRef.current += 1;
+    clearTimers();
+    setAutoPlay(false);
+    setSpeakingIdx(i);
+    const id = runIdRef.current;
+    const line = scene.lines[i];
+    say(tokSpeech(lang, line.tokens), tts, 0.85, LOOK_VOICE[scene.cast[line.who].look], () => {
+      if (runIdRef.current === id) setSpeakingIdx((cur) => (cur === i ? null : cur));
+    });
+  };
+
+  return (
+    <View style={{ flex: 1 }}>
+      <ScrollView
+        ref={scrollRef}
+        onContentSizeChange={() => scrollRef.current?.scrollToEnd({ animated: true })}
+        contentContainerStyle={{ padding: 18, paddingBottom: 16 }}
+      >
+        <Card style={{ padding: 16, marginBottom: 14, flexDirection: 'row', alignItems: 'center', gap: 10 }}>
+          <View style={{ flex: 1 }}>
+            <Text style={{ fontSize: 11.5, fontWeight: '900', color: C.coralText }}>
+              🎬 {ko ? '실전 상황 드라마 · 자동 재생' : 'Real Situation Dialogue · Auto-play'}
+            </Text>
+            <Text style={{ fontSize: 17, fontWeight: '900', color: C.text, marginTop: 2 }}>{scene.title}</Text>
+            <Text style={{ fontSize: 12.5, color: C.sub, marginTop: 1 }}>{scene.sub[nl]}</Text>
+          </View>
+          <Pressable
+            onPress={() => setShowMeaning((v) => !v)}
+            style={{ backgroundColor: '#FFF2EC', borderWidth: 1.5, borderColor: '#FFC9B5', borderRadius: 12, paddingHorizontal: 10, paddingVertical: 6 }}
+          >
+            <Text style={{ fontSize: 11.5, fontWeight: '800', color: C.coralText }}>
+              {showMeaning ? (ko ? '뜻 숨기기' : 'Hide') : (ko ? '뜻 보기' : 'Show')}
+            </Text>
+          </Pressable>
+        </Card>
+
+        {n === 0 ? (
+          <View style={{ flexDirection: 'row', justifyContent: 'center', gap: 26, marginTop: 26 }}>
+            {(['A', 'B'] as const).map((k) => (
+              <View key={k} style={{ alignItems: 'center' }}>
+                <Person look={scene.cast[k].look} tl={lang} size={112} ring={k === 'B' ? C.coral : '#fff'} />
+                <Text style={{ fontSize: 15.5, fontWeight: '800', color: C.text, marginTop: 10 }}>{scene.cast[k].name}</Text>
+              </View>
+            ))}
+          </View>
+        ) : null}
+
+        {scene.lines.slice(0, n).map((line, i) => {
+          const isB = line.who === 'B';
+          const active = speakingIdx === i;
+          const lineText = tokSpeech(lang, line.tokens);
+          const face = (
+            <View style={{ marginLeft: isB ? 8 : 0, marginRight: isB ? 0 : 8 }}>
+              <Person look={scene.cast[line.who].look} tl={lang} size={52} ring={active || isB ? C.coral : '#fff'} />
+            </View>
+          );
+          return (
+            <View key={i} style={{ flexDirection: 'row', alignItems: 'flex-start', alignSelf: isB ? 'flex-end' : 'flex-start', maxWidth: '94%', marginBottom: 12 }}>
+              {!isB ? face : null}
+              <View style={{ flexShrink: 1, alignItems: isB ? 'flex-end' : 'flex-start' }}>
+                <Text style={{ fontSize: 11.5, fontWeight: active ? '800' : '600', color: active ? C.coralText : C.sub, marginBottom: 3 }}>
+                  {scene.cast[line.who].name}{active ? ' 🔊' : ''}
+                </Text>
+                <Tap onPress={() => speakSingle(i)}>
+                  <View
+                    style={{
+                      backgroundColor: isB ? '#FFE4DD' : '#fff',
+                      borderRadius: 18,
+                      borderWidth: 2,
+                      borderBottomWidth: 4,
+                      borderColor: active ? C.coral : isB ? '#FFC9B5' : '#F3DFD6',
+                      borderBottomColor: active ? '#DC5850' : isB ? '#F5A58A' : '#E8CFC4',
+                      paddingHorizontal: 14,
+                      paddingVertical: 11,
+                    }}
+                  >
+                    <Text style={{ fontSize: 17, fontWeight: '800', color: C.text }}>{lineText}</Text>
+                    {showMeaning ? <Text style={{ fontSize: 13, fontWeight: '600', color: C.sub, marginTop: 3 }}>{line.meaning[nl]}</Text> : null}
+                  </View>
+                </Tap>
+              </View>
+              {isB ? face : null}
+            </View>
+          );
+        })}
+      </ScrollView>
+
+      <View style={{ paddingHorizontal: 18, paddingBottom: 18, gap: 8 }}>
+        {!end && autoPlay ? (
+          <Pressable
+            onPress={stopAuto}
+            style={{ alignItems: 'center', paddingVertical: 9, borderRadius: 14, backgroundColor: '#FFF5F1', borderWidth: 1.5, borderColor: '#FFC9B5', borderBottomWidth: 3, borderBottomColor: '#F5A58A' }}
+          >
+            <Text style={{ fontSize: 13.5, fontWeight: '800', color: C.coralText }}>
+              {ko ? `⏸ 일시정지 · 자동 재생 중 (${n}/${scene.lines.length})` : `⏸ Pause auto-play (${n}/${scene.lines.length})`}
+            </Text>
+          </Pressable>
+        ) : end ? (
+          <Pressable
+            onPress={() => startAutoFrom(0, true)}
+            style={{ alignItems: 'center', paddingVertical: 9, borderRadius: 14, backgroundColor: '#FFF5F1', borderWidth: 1.5, borderColor: '#FFC9B5', borderBottomWidth: 3, borderBottomColor: '#F5A58A' }}
+          >
+            <Text style={{ fontSize: 13.5, fontWeight: '800', color: C.coralText }}>
+              {ko ? '🔁 처음부터 다시 듣기' : '🔁 Replay dialogue'}
+            </Text>
+          </Pressable>
+        ) : (
+          <Pressable
+            onPress={() => startAutoFrom(n)}
+            style={{ alignItems: 'center', paddingVertical: 9, borderRadius: 14, backgroundColor: '#FFF5F1', borderWidth: 1.5, borderColor: '#FFC9B5', borderBottomWidth: 3, borderBottomColor: '#F5A58A' }}
+          >
+            <Text style={{ fontSize: 13.5, fontWeight: '800', color: C.coralText }}>
+              {ko ? `▶ 자동 재생 이어하기 (${n}/${scene.lines.length})` : `▶ Resume auto-play (${n}/${scene.lines.length})`}
+            </Text>
+          </Pressable>
+        )}
+        <CTA
+          label={ko ? '🎬 역할극 퀴즈 시작' : '🎬 Start Roleplay Quiz'}
+          onPress={() => { stopAuto(); onStartQuiz(); }}
+        />
       </View>
     </View>
   );
@@ -715,7 +955,7 @@ function MemeBlankQuiz({
       <Text style={{ fontSize: 15.5, fontWeight: '800', color: C.coralText, textAlign: 'center', marginBottom: 10 }}>
         🐾 {ko ? '그림을 보고 중간 빈칸에 단어 블럭을 채우세요!' : 'Fill the blank with the right word block!'}
       </Text>
-      <MemeCard lang={lang} templateId={q.item.memeTemplateId} overlaySymbol={q.item.memeOverlaySymbol} nl={nl} />
+      <MemeCard lang={lang} templateId={q.item.memeTemplateId} imageSource={q.item.memeImageUrl} overlaySymbol={q.item.memeOverlaySymbol} nl={nl} />
       <View style={{ flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: 10, marginVertical: 12 }}>
         <Text style={{ fontSize: 15, fontWeight: '700', color: C.text, textAlign: 'center', flexShrink: 1 }}>
           “{ko ? q.item.translationKo : q.item.translationEn}”
@@ -872,7 +1112,7 @@ function MemeBuildQuiz({
       <Text style={{ fontSize: 15.5, fontWeight: '800', color: C.coralText, textAlign: 'center', marginBottom: 10 }}>
         🐾 {ko ? '그림에 맞는 문장을 단어 블럭으로 만드세요!' : 'Build the sentence that matches this meme!'}
       </Text>
-      <MemeCard lang={lang} templateId={q.item.memeTemplateId} overlaySymbol={q.item.memeOverlaySymbol} nl={nl} />
+      <MemeCard lang={lang} templateId={q.item.memeTemplateId} imageSource={q.item.memeImageUrl} overlaySymbol={q.item.memeOverlaySymbol} nl={nl} />
       <Text style={{ fontSize: 15.5, fontWeight: '700', color: C.text, textAlign: 'center', marginTop: 12, marginBottom: showHint && safeItemHint ? 4 : 12 }}>
         “{ko ? q.item.translationKo : q.item.translationEn}”
       </Text>
@@ -1170,65 +1410,48 @@ export function NodeSessionScreen({
   );
 
   const [showGrammar, setShowGrammar] = useState(!!built.grammarCard);
-  const [queue, setQueue] = useState<QuizQuestion[]>(built.questions);
-  const [idx, setIdx] = useState(0);
-  const [picked, setPicked] = useState<number | null>(null);
-  const [result, setResult] = useState<{ ok: boolean; answer: string; alternate?: string } | null>(null);
-  const [combo, setCombo] = useState(0);
-  const [showHint, setShowHint] = useState(s.showHintsDefault ?? true);
+  const [showDialogue, setShowDialogue] = useState(!!built.dialogueScene);
   const [exitModalOpen, setExitModalOpen] = useState(false);
   const [saveModalOpen, setSaveModalOpen] = useState(false);
-  const [completed, setCompleted] = useState<{ xp: number; acc: number; durationSec: number } | null>(null);
+  const [completed, setCompleted] = useState<QuizSessionSummary | null>(null);
 
-  // First-attempt tracking: final accuracy (%) is strictly based on initial attempts!
-  const initialCount = built.questions.length;
-  const firstAttemptSeen = useRef<Set<string>>(new Set());
-  const firstAttemptRight = useRef(0);
-  const xpEarned = useRef(0);
-  const startedAt = useRef(0);
-  useEffect(() => { startedAt.current = Date.now(); }, []);
+  const session = useQuizSession({
+    built,
+    soundOn: s.sound,
+    defaultHintsSetting: s.showHintsDefault ?? true,
+    ko,
+    skipInitialStages: showGrammar || showDialogue || !!completed,
+  });
+  const {
+    queue,
+    idx,
+    current,
+    picked,
+    setPicked,
+    result,
+    combo,
+    feverActive,
+    xpBonusToast,
+    showHint,
+    setShowHint,
+    handleAnswer,
+  } = session;
 
-  const current = queue[idx];
-
-  useEffect(() => { if (s.sound) preloadSfx(); }, [s.sound]);
-  useLayoutEffect(() => { stopAllSpeech(); }, [idx, showGrammar, completed]);
+  const moodIcon = result?.ok ? '🎉' : current?.isPreviousMistake ? '💪' : feverActive ? '🔥' : '✨';
 
   useEffect(() => {
     if (
       !showGrammar &&
+      !showDialogue &&
       !completed &&
       current &&
       (current.type === 'vocab_choice' || current.type === 'vocab_picture' || current.type === 'listen_choice')
     ) {
       say(current.item.targetText, L.tts, 0.85, false, undefined, current.item.audioStoragePath);
     }
-  }, [idx, showGrammar, completed]); // eslint-disable-line react-hooks/exhaustive-deps
+  }, [idx, showGrammar, showDialogue, completed]); // eslint-disable-line react-hooks/exhaustive-deps
 
-  const handleAnswer = (ok: boolean, answerText: string, matchedAlternate?: string) => {
-    if (!current || result) return;
-    playSfx(ok ? 'correct' : 'wrong', s.sound);
-
-    if (!firstAttemptSeen.current.has(current.signature)) {
-      firstAttemptSeen.current.add(current.signature);
-      if (ok) firstAttemptRight.current += 1;
-    }
-
-    if (ok) {
-      xpEarned.current += current.isPreviousMistake ? Math.ceil(current.xp / 2) : current.xp;
-      setCombo((c) => c + 1);
-    } else {
-      setCombo(0);
-      // Force re-queue at the end of the session with red PREVIOUS MISTAKE badge
-      setQueue((prev) => [...prev, { ...current, isPreviousMistake: true }]);
-    }
-    setResult({ ok, answer: answerText, alternate: matchedAlternate });
-  };
-
-  const finishSession = () => {
-    const durationSec = Math.max(5, Math.round(startedAt.current ? (Date.now() - startedAt.current) / 1000 : 10));
-    const acc = initialCount ? Math.round((firstAttemptRight.current / initialCount) * 100) : 100;
-    const totalXp = xpEarned.current + (acc === 100 ? 15 : 0);
-
+  const finishSession = (summary: QuizSessionSummary) => {
     const nextCompletedSessions = Math.min(spec.sessions, prevProg.completedSessions + 1);
     const mergedSigs = Array.from(new Set([...prevProg.usedSignatures, ...built.newSignatures]));
     const nextNodeSessions = {
@@ -1242,13 +1465,13 @@ export function NodeSessionScreen({
 
     const today = todayStr();
     const weekXp = [...s.weekXp];
-    weekXp[(new Date().getDay() + 6) % 7] += totalXp;
+    weekXp[(new Date().getDay() + 6) % 7] += summary.xp;
 
     const newMemeSigs = built.newSignatures.filter((sig) => sig.startsWith('meme-'));
     const mergedMemes = Array.from(new Set([...globalUsedMemes, ...newMemeSigs]));
 
     set({
-      xp: s.xp + totalXp,
+      xp: s.xp + summary.xp,
       weekXp,
       streak: nextStreak(s.streak, s.lastStudy, today),
       lastStudy: today,
@@ -1264,8 +1487,8 @@ export function NodeSessionScreen({
       }
     }
 
-    playSfx(acc >= 95 ? 'perfect' : 'complete', s.sound);
-    setCompleted({ xp: totalXp, acc, durationSec });
+    playSfx(summary.acc >= 95 ? 'perfect' : 'complete', s.sound);
+    setCompleted(summary);
 
     // Trigger soft Firebase signup prompt after first lesson if not signed in yet
     if (auth.enabled && !auth.session && (!s.signupPromptSeen || isFirstOnboardingLesson)) {
@@ -1273,15 +1496,7 @@ export function NodeSessionScreen({
     }
   };
 
-  const advance = () => {
-    setResult(null);
-    setPicked(null);
-    if (idx + 1 < queue.length) {
-      setIdx(idx + 1);
-    } else {
-      finishSession();
-    }
-  };
+  const advance = () => session.advance(finishSession);
 
   /* ---------- Completion Summary Screen ---------- */
   if (completed) {
@@ -1292,7 +1507,7 @@ export function NodeSessionScreen({
       <View style={{ flex: 1, backgroundColor: C.bg }}>
         <FullMascot k={L.img.done} maxH={height * 0.34} />
         <Text style={{ fontSize: 26, fontWeight: '900', color: C.coralText, textAlign: 'center', marginTop: -20 }}>
-          {ko ? '세션 완료!' : 'Lesson Complete!'} {L.done}
+          {ko ? '세션 완료! 최고예요!' : 'Lesson Complete!'} {L.done}
         </Text>
         <Text style={{ fontSize: 14.5, color: C.sub, textAlign: 'center', marginTop: 4, marginBottom: 16 }}>
           {ko
@@ -1300,28 +1515,33 @@ export function NodeSessionScreen({
             : `Chapter ${week} · Node ${nodeIndex + 1} ${spec.titleEn} (${Math.min(spec.sessions, prevProg.completedSessions + 1)}/${spec.sessions})`}
         </Text>
 
-        {/* 3 Spec Summary Cards: Total XP · Time (04:03 Fast!) · Accuracy (86% Well done!) */}
-        <View style={{ flexDirection: 'row', paddingHorizontal: 16, gap: 8 }}>
-          <Card style={{ flex: 1, paddingVertical: 14, paddingHorizontal: 10, alignItems: 'center' }}>
-            <Ionicons name="flash" size={20} color="#F59E0B" />
-            <Text style={{ fontSize: 21, fontWeight: '900', color: C.text, marginTop: 4 }}>+{completed.xp}</Text>
-            <Text style={{ fontSize: 11.5, fontWeight: '700', color: C.sub, marginTop: 2 }}>Total XP</Text>
+        {/* 4 Cute Spec Summary Cards: Total XP · Time · Accuracy · Max Combo */}
+        <View style={{ flexDirection: 'row', paddingHorizontal: 14, gap: 7 }}>
+          <Card style={{ flex: 1, paddingVertical: 13, paddingHorizontal: 6, alignItems: 'center' }}>
+            <Text style={{ fontSize: 18 }}>⚡</Text>
+            <Text style={{ fontSize: 18, fontWeight: '900', color: C.text, marginTop: 3 }}>+{completed.xp}</Text>
+            <Text style={{ fontSize: 10.5, fontWeight: '800', color: C.sub, marginTop: 2 }}>XP</Text>
           </Card>
-          <Card style={{ flex: 1, paddingVertical: 14, paddingHorizontal: 10, alignItems: 'center' }}>
-            <Ionicons name="time" size={20} color="#3B82F6" />
-            <Text style={{ fontSize: 19, fontWeight: '900', color: C.text, marginTop: 4 }}>
+          <Card style={{ flex: 1, paddingVertical: 13, paddingHorizontal: 6, alignItems: 'center' }}>
+            <Text style={{ fontSize: 18 }}>⏱️</Text>
+            <Text style={{ fontSize: 16.5, fontWeight: '900', color: C.text, marginTop: 4 }}>
               {formatMMSS(completed.durationSec)}
             </Text>
-            <Text style={{ fontSize: 11.5, fontWeight: '800', color: '#2563EB', marginTop: 2 }}>
+            <Text style={{ fontSize: 10.5, fontWeight: '800', color: '#2563EB', marginTop: 2 }}>
               {paceTag(completed.durationSec, ko)}
             </Text>
           </Card>
-          <Card style={{ flex: 1, paddingVertical: 14, paddingHorizontal: 10, alignItems: 'center' }}>
-            <Ionicons name="checkmark-circle" size={20} color={C.green} />
-            <Text style={{ fontSize: 21, fontWeight: '900', color: C.text, marginTop: 4 }}>{completed.acc}%</Text>
-            <Text style={{ fontSize: 11.5, fontWeight: '800', color: C.green, marginTop: 2 }}>
+          <Card style={{ flex: 1, paddingVertical: 13, paddingHorizontal: 6, alignItems: 'center' }}>
+            <Text style={{ fontSize: 18 }}>🎯</Text>
+            <Text style={{ fontSize: 18, fontWeight: '900', color: C.text, marginTop: 3 }}>{completed.acc}%</Text>
+            <Text style={{ fontSize: 10.5, fontWeight: '800', color: C.green, marginTop: 2 }}>
               {accTag(completed.acc, ko)}
             </Text>
+          </Card>
+          <Card style={{ flex: 1, paddingVertical: 13, paddingHorizontal: 6, alignItems: 'center' }}>
+            <Text style={{ fontSize: 18 }}>🔥</Text>
+            <Text style={{ fontSize: 18, fontWeight: '900', color: '#D97706', marginTop: 3 }}>x{completed.maxCombo}</Text>
+            <Text style={{ fontSize: 10.5, fontWeight: '800', color: '#B45309', marginTop: 2 }}>Max Combo</Text>
           </Card>
         </View>
 
@@ -1374,7 +1594,7 @@ export function NodeSessionScreen({
         <View style={{ flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' }}>
           <RoundIcon name="close" size={34} onPress={() => setExitModalOpen(true)} />
           <View style={{ flex: 1, marginHorizontal: 10 }}>
-            <Progress value={showGrammar ? 0.06 : (idx + (result ? 1 : 0)) / Math.max(1, queue.length)} />
+            <Progress value={showGrammar || showDialogue ? 0.06 : (idx + (result ? 1 : 0)) / Math.max(1, queue.length)} />
           </View>
           <Pressable
             onPress={() => setShowHint((h) => !h)}
@@ -1404,23 +1624,38 @@ export function NodeSessionScreen({
             {ko ? `챕터 ${week} · ${nodeIndex + 1}. ${spec.titleKo} (${built.sessionNumber}/${built.totalSessions})` : `Ch ${week} · ${spec.titleEn} (${built.sessionNumber}/${built.totalSessions})`}
           </Text>
           <View style={{ flexDirection: 'row', alignItems: 'center', gap: 7 }}>
-            {!showGrammar ? (
+            {!showGrammar && !showDialogue ? (
               <View style={{ backgroundColor: '#FFF3EC', borderRadius: 999, borderWidth: 1.5, borderColor: '#F3DFD6', paddingHorizontal: 9, paddingVertical: 2.5 }}>
                 <Text style={{ fontSize: 11.5, color: C.coralText, fontWeight: '800' }}>
                   {Math.min(idx + 1, queue.length)} / {queue.length}
                 </Text>
               </View>
             ) : null}
+            {!built.defaultShowHint && !showGrammar && !showDialogue ? (
+              <View style={{ backgroundColor: '#F3EEFF', borderWidth: 1.5, borderColor: '#D7C2FF', borderRadius: 999, paddingHorizontal: 8, paddingVertical: 2.5 }}>
+                <Text style={{ fontSize: 10.5, fontWeight: '900', color: '#6E44C9' }}>
+                  {ko ? '⚡ 실전 OFF' : '⚡ No Hint'}
+                </Text>
+              </View>
+            ) : null}
             {combo >= 2 ? (
-              <View style={{ backgroundColor: '#FFF3CC', borderWidth: 1.5, borderColor: '#F5C451', borderBottomWidth: 3, borderBottomColor: '#E6A82E', borderRadius: 999, paddingHorizontal: 10, paddingVertical: 2.5 }}>
-                <Text style={{ fontSize: 12, fontWeight: '900', color: '#A15C07' }}>🔥 Combo x{combo}!</Text>
+              <View style={{ backgroundColor: feverActive ? '#FFE8A3' : '#FFF3CC', borderWidth: 1.5, borderColor: feverActive ? '#FF9A68' : '#F5C451', borderBottomWidth: 3, borderBottomColor: feverActive ? '#E65E4D' : '#E6A82E', borderRadius: 999, paddingHorizontal: 10, paddingVertical: 2.5 }}>
+                <Text style={{ fontSize: 12, fontWeight: '900', color: feverActive ? '#C2382D' : '#A15C07' }}>
+                  {feverActive ? `🔥 FEVER x${combo}! (+5)` : `🔥 Combo x${combo}!`}
+                </Text>
               </View>
             ) : null}
           </View>
         </View>
 
+        {xpBonusToast && !showGrammar && !showDialogue ? (
+          <View style={{ alignSelf: 'center', marginTop: 8, backgroundColor: '#FFF3CC', borderWidth: 1.5, borderColor: '#F5C451', borderBottomWidth: 3, borderBottomColor: '#E6A82E', borderRadius: 999, paddingHorizontal: 14, paddingVertical: 4 }}>
+            <Text style={{ fontSize: 12.5, fontWeight: '900', color: '#9A4E06' }}>{xpBonusToast}</Text>
+          </View>
+        ) : null}
+
         {/* Red PREVIOUS MISTAKE badge */}
-        {!showGrammar && current?.isPreviousMistake ? (
+        {!showGrammar && !showDialogue && current?.isPreviousMistake ? (
           <View style={{ alignSelf: 'flex-start', flexDirection: 'row', alignItems: 'center', backgroundColor: '#FEE2E2', borderWidth: 1, borderColor: '#FCA5A5', borderRadius: 999, paddingHorizontal: 11, paddingVertical: 4, marginTop: 8 }}>
             <Ionicons name="refresh-circle" size={15} color="#DC2626" style={{ marginRight: 5 }} />
             <Text style={{ fontSize: 11.5, fontWeight: '900', color: '#DC2626', letterSpacing: 0.4 }}>
@@ -1439,6 +1674,14 @@ export function NodeSessionScreen({
           nl={nl}
           showHint={showHint}
           onStart={() => setShowGrammar(false)}
+        />
+      ) : showDialogue && built.dialogueScene ? (
+        <StoryDialogueStage
+          scene={built.dialogueScene}
+          lang={lang}
+          tts={L.tts}
+          nl={nl}
+          onStartQuiz={() => setShowDialogue(false)}
         />
       ) : current ? (
         <ScrollView contentContainerStyle={{ flexGrow: 1, padding: 20, paddingBottom: 12 }} key={`${idx}-${current.signature}`}>
@@ -1476,6 +1719,7 @@ export function NodeSessionScreen({
             <>
               <MascotPrompt
                 lang={lang}
+                mood={moodIcon}
                 text={ko ? '원어 음성을 듣고 알맞은 뜻을 골라봐요!' : 'Listen carefully and choose the right meaning!'}
               />
               <Card style={{ padding: 22, marginBottom: 16, alignItems: 'center' }}>
@@ -1550,7 +1794,7 @@ export function NodeSessionScreen({
               <Text style={{ fontSize: 15.5, fontWeight: '800', color: C.coralText, textAlign: 'center', marginBottom: 10 }}>
                 🐾 {ko ? '이 웃긴 상황에 딱 맞는 문장은?' : 'Which sentence matches this meme?'}
               </Text>
-              <MemeCard lang={lang} templateId={current.item.memeTemplateId} overlaySymbol={current.item.memeOverlaySymbol} nl={nl} />
+              <MemeCard lang={lang} templateId={current.item.memeTemplateId} imageSource={current.item.memeImageUrl} overlaySymbol={current.item.memeOverlaySymbol} nl={nl} />
               <Text style={{ fontSize: 15, fontWeight: '700', color: C.text, textAlign: 'center', marginVertical: 12 }}>
                 “{ko ? current.item.translationKo : current.item.translationEn}”
               </Text>
@@ -1573,6 +1817,7 @@ export function NodeSessionScreen({
             <>
               <MascotPrompt
                 lang={lang}
+                mood={moodIcon}
                 text={ko ? '번역문에 딱 맞는 원어 문장을 찾아볼까요?' : 'Pick the sentence that matches best!'}
               />
               <Card style={{ padding: 22, marginBottom: 16, alignItems: 'center' }}>
@@ -1600,6 +1845,7 @@ export function NodeSessionScreen({
             <>
               <MascotPrompt
                 lang={lang}
+                mood={moodIcon}
                 text={
                   current.type === 'vocab_picture'
                     ? ko ? '그림과 소리를 듣고 알맞은 뜻을 골라요!' : 'Listen and pick the matching meaning!'
@@ -1648,7 +1894,7 @@ export function NodeSessionScreen({
       ) : null}
 
       {/* Bottom Answer Feedback + Continue */}
-      {!showGrammar && result ? (
+      {!showGrammar && !showDialogue && result ? (
         <View style={{ paddingHorizontal: 18, paddingBottom: Math.max(ins.bottom, 14), paddingTop: 6 }}>
           {result.ok ? (
             <View style={{ backgroundColor: '#E8FAEF', borderWidth: 2, borderColor: '#58C984', borderBottomWidth: 4, borderBottomColor: '#35A663', borderRadius: 18, paddingVertical: 11, paddingHorizontal: 14, marginBottom: 10 }}>

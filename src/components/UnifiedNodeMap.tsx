@@ -8,6 +8,7 @@ import { Animated, Easing, Text, View } from 'react-native';
 import Svg, { Circle, Path } from 'react-native-svg';
 import type { NL, TL } from '../content';
 import type { ImgKey } from '../images';
+import { NODE_KIND_COLORS } from '../lib/nodeRoadmap';
 import type { LangCode, NodeKind } from '../lib/upgradeTypes';
 import { C, shadow } from '../theme';
 import { Img, Tap } from '../ui';
@@ -16,7 +17,7 @@ export interface UnifiedMapNode {
   id: string;
   index: number;
   kind: NodeKind;
-  icon?: 'school' | 'barbell' | 'shuffle' | 'film' | 'trophy';
+  icon?: 'book' | 'extension-puzzle' | 'chatbubble-ellipses' | 'flash' | 'compass' | 'film' | 'school' | 'barbell' | 'shuffle' | 'trophy';
   title: string;
   subtitle?: string;
   completedSegments: number;
@@ -42,7 +43,7 @@ export const MASCOT_BY_LANG: Record<
 > = {
   zh: { hopImg: 'panda_cheer', macs: ['mac_1', 'mac_2', 'mac_3', 'mac_4', 'mac_5', 'mac_6'], nameKo: '판다', nameEn: 'Panda', pathActive: '#FF7D8B', pathIdle: '#F4D5D8', ringAccent: '#FF6B7B' },
   ja: { hopImg: 'ja_shiba_hop', macs: ['ja_mac_1', 'ja_mac_2', 'ja_mac_3', 'ja_mac_4', 'ja_mac_5', 'ja_mac_6'], nameKo: '시바', nameEn: 'Shiba', pathActive: '#FF7D8B', pathIdle: '#F4D5D8', ringAccent: '#FF6B7B' },
-  en: { hopImg: 'en_quokka_hop', macs: ['en_mac_1', 'en_mac_2', 'en_mac_3', 'en_mac_4', 'en_mac_5', 'en_mac_6'], nameKo: '웜뱃', nameEn: 'Wombat', pathActive: '#FF7D8B', pathIdle: '#F4D5D8', ringAccent: '#FF6B7B' },
+  en: { hopImg: 'en_quokka_hop', macs: ['en_mac_1', 'en_mac_2', 'en_mac_3', 'en_mac_4', 'en_mac_5', 'en_mac_6'], nameKo: '쿼카', nameEn: 'Quokka', pathActive: '#FF7D8B', pathIdle: '#F4D5D8', ringAccent: '#FF6B7B' },
   tr: { hopImg: 'tr_flamingo_hop', macs: ['tr_mac_1', 'tr_mac_2', 'tr_mac_3', 'tr_mac_4', 'tr_mac_5', 'tr_mac_6'], nameKo: '플라밍고', nameEn: 'Flamingo', pathActive: '#FF7D8B', pathIdle: '#F4D5D8', ringAccent: '#FF6B7B' },
   id: { hopImg: 'id_dragon_hop', macs: ['id_mac_1', 'id_mac_2', 'id_mac_3', 'id_mac_4', 'id_mac_5', 'id_mac_6'], nameKo: '코모도', nameEn: 'Komodo', pathActive: '#FF7D8B', pathIdle: '#F4D5D8', ringAccent: '#FF6B7B' },
 };
@@ -200,6 +201,32 @@ function UnifiedNodeBadge({
         <View style={{ opacity: node.isLocked && !node.planLocked ? 0.56 : 1, alignItems: 'center', justifyContent: 'center' }}>
           <Img k={macKey} width={macWidth} fit="contain" />
         </View>
+
+        {/* Cute floating node role chip (top-left) */}
+        {node.icon ? (
+          <View
+            style={{
+              position: 'absolute',
+              left: 4,
+              top: 4,
+              width: 26,
+              height: 26,
+              borderRadius: 13,
+              backgroundColor: NODE_KIND_COLORS[node.kind].bg,
+              borderWidth: 1.5,
+              borderColor: node.isDone ? C.greenLine : NODE_KIND_COLORS[node.kind].ring,
+              alignItems: 'center',
+              justifyContent: 'center',
+              ...shadow,
+            }}
+          >
+            <Ionicons
+              name={node.icon}
+              size={13}
+              color={node.isDone ? C.green : NODE_KIND_COLORS[node.kind].icon}
+            />
+          </View>
+        ) : null}
 
         {node.isDone ? (
           <Ionicons

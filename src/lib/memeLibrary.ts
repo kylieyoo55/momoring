@@ -1,6 +1,7 @@
 // Shared funny animal/mascot meme template library reused across all 5 languages.
-// Strict 1:1 semantic binding rule: NEVER render meme_sentence unless an item explicitly has a memeTemplateId.
+// Strict 1:1 semantic binding rule: NEVER render meme_sentence unless an item explicitly has BOTH `memeImageUrl` AND `memeTag`.
 import type { NL } from '../content';
+import { memeImageFor } from '../memeImages';
 import type { LangCode, MemeOverlaySymbol, MemeTemplateId, SentenceItem } from './upgradeTypes';
 
 export interface MemeTemplate {
@@ -1054,9 +1055,32 @@ export function memeSceneCaption(id: MemeTemplateId, lang: LangCode, nl: NL): st
 }
 
 /**
- * Guardrail: returns true ONLY when a sentence item carries a valid memeTemplateId.
- * General sentences without memeTemplateId MUST NEVER be rendered as meme_sentence.
+ * Strict 1:1 chapter meme lookup: returns AT MOST ONE explicitly mapped meme item for chapters 1..12.
+ * Never recycles the same meme across multiple chapters; chapters without a curated 1:1 meme return null
+ * so `quizEngine` automatically uses `listen_blank` / `translation_blank` instead.
  */
-export function canRenderAsMeme(item: SentenceItem): item is SentenceItem & { memeTemplateId: MemeTemplateId } {
-  return !!item.memeTemplateId && item.memeTemplateId in MEME_TEMPLATES;
+export function curatedMemeForChapter(lang: LangCode, week: number): SentenceItem | null {
+  const list = MEME_SENTENCES[lang];
+  if (!Number.isInteger(week) || week < 1 || week > list.length) return null;
+  const base = list[week - 1];
+  const tplId = base?.memeTemplateId;
+  if (!tplId || !(tplId in MEME_TEMPLATES)) return null;
+  const { src } = memeImageFor(lang, tplId);
+  if (src == null) return null;
+  return {
+    ...base,
+    memeImageUrl: src,
+    memeTag: tplId,
+  };
+}
+
+/**
+ * Guardrail: returns true ONLY when a sentence item explicitly carries BOTH `memeImageUrl` AND a valid `memeTag`.
+ * General sentences without 1:1 verified meme bindings MUST NEVER be rendered as meme quizzes.
+ */
+export function canRenderAsMeme(
+  item: SentenceItem,
+): item is SentenceItem & { memeTemplateId: MemeTemplateId; memeTag: MemeTemplateId; memeImageUrl: string | number } {
+  const tag = item.memeTag;
+  return item.memeImageUrl != null && !!tag && tag in MEME_TEMPLATES && item.memeTemplateId === tag;
 }

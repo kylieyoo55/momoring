@@ -1,21 +1,19 @@
 import { Ionicons } from '@expo/vector-icons';
 import { LinearGradient } from 'expo-linear-gradient';
-import React, { useEffect, useMemo, useRef, useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import Svg, { Path } from 'react-native-svg';
-import { Linking, Modal, Platform, Pressable, ScrollView, Text, TextInput, View } from 'react-native';
+import { Linking, Modal, Pressable, ScrollView, Text, TextInput, View } from 'react-native';
 import { useLayoutMode } from '../components/DeviceFrame';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
-import { LANGS, Lang, Note, STEP_NAMES, Unit, targetsFor, type TL } from '../content';
-import { isOpen, useCourse } from '../course';
+import { LANGS, targetsFor, type TL } from '../content';
+import { useCourse } from '../course';
 import { chapterOf, courseState, dayTitle, daysOfWeek, examTrackOf, hasExamMap, packOf } from '../daily';
 import { HomeRoad, testTitle } from './Daily';
-import { UnifiedNodeMap, nodeKindForIndex } from '../components/UnifiedNodeMap';
 import { EnAlphaCard, enAlphaFirst } from './EnAlpha';
 import { IdAlphaCard, idAlphaFirst } from './IdAlpha';
 import { TrAlphaCard, trAlphaFirst } from './TrAlpha';
 import { KanaCard, lettersFirst } from './Kana';
 import { bandLabel, maxBand, startWeekFor } from '../placement';
-import { buildChapters, chapterIndexOf } from '../hskChapters';
 import { LANGUAGE_CHANGES_PER_MONTH, LANGUAGE_CHANGE_COOLDOWN_DAYS, canAccessMockTest, canAccessNode, canAccessParentReport, canAccessTrack, canChangeLanguage, planLabel, type CurriculumTrack, type PlanType, type PricingTier } from '../lib/accessControl';
 import { EXAM_RULE_CONFIGS, examCodeForLang } from '../lib/examEngine';
 import { CHAPTER_NODES, isNodeCompleted } from '../lib/nodeRoadmap';
@@ -25,7 +23,6 @@ import { collection, getCountFromServer } from 'firebase/firestore';
 import { signOut, useAuth } from '../lib/auth';
 import { firestoreDb } from '../lib/firebase';
 import { tr } from '../i18n';
-import { readingOf } from '../readings';
 import { DRAMA, hasDrama } from '../drama';
 import { MOCK_TESTS_PER_LEVEL, MOCK_TEST_SIZE, mockLevelsFor, mockTestKey } from '../mockTests';
 import { Tab, useNav } from '../nav';
@@ -36,7 +33,7 @@ import { ExamArt, Flag, Stage } from '../art';
 import { HomePanda, hasWaving } from '../components/HomePanda';
 import { LevelAdjustModal } from '../components/LevelAdjustModal';
 import { IMG } from '../images';
-import { CTA, Card, ExamChip, Img, Mascot, Progress, RoundIcon, Screen, SpeakerBtn, Tap, ZhAnnotatedText, say, st } from '../ui';
+import { CTA, Card, ExamChip, Img, Mascot, Progress, Screen, SpeakerBtn, Tap, say, st } from '../ui';
 
 /* ---------- bottom tabs ---------- */
 export function TabBar({ tab }: { tab: Tab }) {
@@ -90,28 +87,12 @@ export function HomeScreen() {
   const ins = useSafeAreaInsets();
   const { width: winW, isTablet } = useLayoutMode();
   const nl = s.nl ?? 'en';
-  const { L, units, unit, u, ck, done } = useCourse();
-  const nextUnit = units && u + 1 < units.length ? units[u + 1] : null;
+  const { L, unit, u, done } = useCourse();
   const t = todayIdx();
   const isExam = s.goal === 'exam';
   const exam = s.exam ?? L.exams[0].label;
-  // Languages with a daily course show only that course card and its map.
-  const hasDaily = !!packOf(s.tl);
-  // The HSK and JLPT exam course is its own lesson track: jump straight into the lesson step, bypassing PathScreen.
+  // All 5 languages and both General & Exam tracks share ONE unified 6-node / 15-session Home flow (`nodeSession`).
   const hskHome = isExam && hasExamMap(s.tl) && !!unit;
-  const startHsk = () => {
-    const targetIdx = done >= 6 && nextUnit ? u + 1 : u;
-    if (!canAccessNode(sub, targetIdx % 6, 'exam', isAdmin, Math.floor(targetIdx / 6))) {
-      nav.push({ name: 'pricing', reason: 'next_lesson', recommended: plan === 'free' ? 'pro' : 'plus' });
-      return;
-    }
-    if (done >= 6 && nextUnit) {
-      set({ unit: { ...s.unit, [ck]: u + 1 } });
-      nav.push({ name: 'lesson', step: 0 });
-    } else {
-      nav.push({ name: 'lesson', step: done >= 6 ? 0 : done });
-    }
-  };
   const week = s.weekXp;
   return (
     <View style={{ flex: 1, backgroundColor: C.bg }}>
@@ -186,43 +167,7 @@ export function HomeScreen() {
           </Pressable>
         ) : null}
 
-        {/* today's lesson: the older single course, only for languages without the daily course */}
-        {!hasDaily ? <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={{ paddingHorizontal: 16, paddingVertical: 16 }}>
-          <Card style={{ width: 300, padding: 18, marginRight: 12 }}>
-            <Text style={{ fontSize: 14, fontWeight: '600', color: C.text }}>Today&apos;s Lesson • {lessonLabel(unit)}</Text>
-            <View style={{ flexDirection: 'row', alignItems: 'center', flexWrap: 'wrap', gap: 6, marginTop: 6 }}>
-              <View style={{ backgroundColor: isExam ? '#EDE5FB' : C.coralSoft, borderRadius: 8, paddingHorizontal: 8, paddingVertical: 3 }}>
-                <Text style={{ fontSize: 12, fontWeight: '700', color: isExam ? '#7A55D4' : C.coralText }}>{isExam ? `Exam Prep · ${exam}` : 'Speak with Locals'}</Text>
-              </View>
-              <Pressable onPress={() => setLevelOpen(true)} style={{ flexDirection: 'row', alignItems: 'center', backgroundColor: C.coralSoft, borderRadius: 8, paddingHorizontal: 8, paddingVertical: 3 }}>
-                <Text style={{ fontSize: 12, fontWeight: '700', color: C.coralText, marginRight: 3 }}>{cp.placementLabel ?? (nl === 'ko' ? '레벨 변경' : 'Level')}</Text>
-                <Ionicons name="swap-horizontal" size={12} color={C.coralText} />
-              </Pressable>
-            </View>
-            <Text style={{ fontSize: 28, fontWeight: '800', color: C.text, marginTop: 8 }}>{L.chapterTitle}</Text>
-            <Text style={{ fontSize: 19, fontWeight: '600', color: C.text, marginTop: 2 }}>{unit ? unit.title[nl] : nl === 'ko' ? '카페에서 주문하기' : 'At the Café'}</Text>
-            <View style={{ flexDirection: 'row', alignItems: 'center', marginTop: 10, marginBottom: 14 }}>
-              <Progress value={done / 6} style={{ flex: 1 }} />
-              <Text style={{ marginLeft: 8, color: C.sub, fontSize: 12.5 }}>{done}/6</Text>
-            </View>
-            <CTA label={done ? 'Continue Learning' : 'Start Learning'} icon="play" onPress={() => nav.push({ name: 'lesson', step: done >= 6 ? 0 : done })} />
-          </Card>
-          {nextUnit && (bypassAdmin || !units || isOpen(units, u + 1, ck, s, false)) ? (
-            <Card style={{ width: 300, padding: 18 }}>
-              <Text style={{ fontSize: 14, fontWeight: '600', color: C.coralText }}>Next • {lessonLabel(nextUnit)}</Text>
-              <Text style={{ fontSize: 24, fontWeight: '800', color: C.text, marginTop: 8 }}>{nextUnit.chapterTitle}</Text>
-              <Text style={{ fontSize: 15, color: C.sub, marginTop: 6 }}>{nextUnit.title[nl]}</Text>
-            </Card>
-          ) : (
-            <Card style={{ width: 300, padding: 18, opacity: 0.75 }}>
-              <Text style={{ fontSize: 14, fontWeight: '600', color: C.coralText }}>Next • {nl === 'ko' ? '다음 챕터' : 'Next chapter'}</Text>
-              <Text style={{ fontSize: 24, fontWeight: '800', color: C.text, marginTop: 8 }}>🔒</Text>
-              <Text style={{ fontSize: 15, color: C.sub, marginTop: 6 }}>{nl === 'ko' ? '이전 챕터를 마치면 열려요' : 'Unlocks after finishing the previous chapter'}</Text>
-            </Card>
-          )}
-        </ScrollView> : null}
-
-        {/* daily course (104 weeks, src/daily.ts) + 3-day placement check */}
+        {/* Unified 6-node / 15-session course card + roadmap across ALL 5 languages */}
         {(() => {
           const pk = packOf(s.tl);
           const ko = nl === 'ko';
@@ -257,55 +202,44 @@ export function HomeScreen() {
           return (
             <>
               {check}
-              {kanaFirst ? (
-                <KanaCard />
-              ) : alphaFirst ? (
-                <IdAlphaCard />
-              ) : trFirst ? (
-                <TrAlphaCard />
-              ) : enFirst ? (
-                <EnAlphaCard />
-              ) : (
-                <Card style={{ marginHorizontal: 16, marginTop: 14, padding: 14 }}>
-                  <View style={{ flexDirection: 'row', alignItems: 'center' }}>
-                    <View style={{ flex: 1 }}>
-                      <Text style={{ fontSize: 19, fontWeight: '800', color: C.text }} numberOfLines={1}>{ko ? (track === 'exam' ? `${hasExamMap(s.tl) ? examTrackOf(s.tl, s.exam).name : exam} 준비 코스` : '일상회화 코스') : (track === 'exam' ? `${hasExamMap(s.tl) ? examTrackOf(s.tl, s.exam).name : exam} prep course` : 'Conversation course')}</Text>
-                      <Text style={{ fontSize: 14, color: C.sub, marginTop: 2 }} numberOfLines={1}>{hskHome ? `${lessonLabel(unit)} · ${unit!.title[nl]}` : nx ? (() => { const ch = chapterOf(pk, nx.id, nl), dt = dayTitle(nx, nl); return ch && ch !== dt ? `${ch} · ${dt}` : dt || ch; })() : ko ? '열린 단원을 복습해요' : 'Review the units you have opened'}</Text>
-                    </View>
-                    <Pressable onPress={() => setLevelOpen(true)} style={{ flexDirection: 'row', alignItems: 'center', backgroundColor: C.coralSoft, borderRadius: 10, paddingHorizontal: 9, paddingVertical: 4, marginLeft: 8 }}>
-                      <Text style={{ color: C.coralText, fontWeight: '700', fontSize: 12, marginRight: 3 }}>{cp.placementLabel ?? (ko ? '레벨 변경' : 'Level')}</Text>
-                      <Ionicons name="swap-horizontal" size={12} color={C.coralText} />
-                    </Pressable>
+              {kanaFirst ? <KanaCard /> : alphaFirst ? <IdAlphaCard /> : trFirst ? <TrAlphaCard /> : enFirst ? <EnAlphaCard /> : null}
+              <Card style={{ marginHorizontal: 16, marginTop: 14, padding: 14 }}>
+                <View style={{ flexDirection: 'row', alignItems: 'center' }}>
+                  <View style={{ flex: 1 }}>
+                    <Text style={{ fontSize: 19, fontWeight: '800', color: C.text }} numberOfLines={1}>{ko ? (track === 'exam' ? `${hasExamMap(s.tl) ? examTrackOf(s.tl, s.exam).name : exam} 준비 코스` : '일상회화 코스') : (track === 'exam' ? `${hasExamMap(s.tl) ? examTrackOf(s.tl, s.exam).name : exam} prep course` : 'Conversation course')}</Text>
+                    <Text style={{ fontSize: 14, color: C.sub, marginTop: 2 }} numberOfLines={1}>{hskHome ? `${unit?.label ?? 'Chapter 1'} · ${unit!.title[nl]}` : nx ? (() => { const ch = chapterOf(pk, nx.id, nl), dt = dayTitle(nx, nl); return ch && ch !== dt ? `${ch} · ${dt}` : dt || ch; })() : ko ? '열린 단원을 복습해요' : 'Review the units you have opened'}</Text>
                   </View>
-                  <View style={{ flexDirection: 'row', alignItems: 'center', marginTop: 8, marginBottom: 10 }}>
-                    <Progress value={hskHome ? done / 6 : wd / 6} style={{ flex: 1 }} />
-                    <Text style={{ marginLeft: 8, color: C.sub, fontSize: 12.5 }}>{hskHome ? `${done}/6` : `${wd}/6`}</Text>
-                  </View>
-                  {cp.placementBand === null ? (
-                    <Pressable onPress={() => nav.push({ name: isExam ? 'levelTest' : 'level' })} style={{ alignItems: 'center', marginBottom: 10 }}>
-                      <Text style={{ color: C.text, fontWeight: '600', fontSize: 13.5 }}>{ko ? '이 코스 레벨을 아직 안 정했어요 · 레벨 정하기 →' : 'Level not set for this course yet · Set level →'}</Text>
-                    </Pressable>
-                  ) : null}
-                  {hskHome ? (
-                    <CTA label={ko ? '오늘 공부 시작' : "Start today's study"} icon="play" onPress={startHsk} />
-                  ) : cs.gate ? (
-                    <CTA label={ko ? `시험 보기 · ${testTitle(cs.gate, s.tl!, nl, track === 'exam' ? 'exam' : 'conversation')}` : `Take the test · ${testTitle(cs.gate, s.tl!, nl, track === 'exam' ? 'exam' : 'conversation')}`} icon="school" onPress={() => nav.push({ name: 'dailyTest', id: cs.gate!.id })} />
-                  ) : (
-                    <CTA label={ko ? '오늘 공부 시작' : "Start today's study"} icon="play" onPress={() => {
-                      const curTrack: CurriculumTrack = track === 'exam' ? 'exam' : 'general';
-                      const targetWeek = nx?.week ?? cp.startWeek ?? 1;
-                      const ckNow = courseKey(L.code, s.goal, s.exam);
-                      const firstOpenNode = CHAPTER_NODES.findIndex((spec) => !isNodeCompleted(s.nodeSessions, ckNow, targetWeek, spec.index));
-                      const targetNode = firstOpenNode >= 0 ? firstOpenNode : 0;
-                      if (!canAccessNode(sub, targetNode, curTrack, isAdmin, Math.max(0, targetWeek - 1), Math.max(0, (cp.startWeek ?? 1) - 1))) {
-                        nav.push({ name: 'pricing', reason: 'next_lesson', recommended: plan === 'free' ? 'pro' : 'plus' });
-                        return;
-                      }
-                      nav.push({ name: 'nodeSession', week: targetWeek, nodeIndex: targetNode });
-                    }} />
-                  )}
-                </Card>
-              )}
+                  <Pressable onPress={() => setLevelOpen(true)} style={{ flexDirection: 'row', alignItems: 'center', backgroundColor: C.coralSoft, borderRadius: 10, paddingHorizontal: 9, paddingVertical: 4, marginLeft: 8 }}>
+                    <Text style={{ color: C.coralText, fontWeight: '700', fontSize: 12, marginRight: 3 }}>{cp.placementLabel ?? (ko ? '레벨 변경' : 'Level')}</Text>
+                    <Ionicons name="swap-horizontal" size={12} color={C.coralText} />
+                  </Pressable>
+                </View>
+                <View style={{ flexDirection: 'row', alignItems: 'center', marginTop: 8, marginBottom: 10 }}>
+                  <Progress value={hskHome ? done / 6 : wd / 6} style={{ flex: 1 }} />
+                  <Text style={{ marginLeft: 8, color: C.sub, fontSize: 12.5 }}>{hskHome ? `${done}/6` : `${wd}/6`}</Text>
+                </View>
+                {cp.placementBand === null ? (
+                  <Pressable onPress={() => nav.push({ name: isExam ? 'levelTest' : 'level' })} style={{ alignItems: 'center', marginBottom: 10 }}>
+                    <Text style={{ color: C.text, fontWeight: '600', fontSize: 13.5 }}>{ko ? '이 코스 레벨을 아직 안 정했어요 · 레벨 정하기 →' : 'Level not set for this course yet · Set level →'}</Text>
+                  </Pressable>
+                ) : null}
+                {cs.gate && !hskHome ? (
+                  <CTA label={ko ? `시험 보기 · ${testTitle(cs.gate, s.tl!, nl, track === 'exam' ? 'exam' : 'conversation')}` : `Take the test · ${testTitle(cs.gate, s.tl!, nl, track === 'exam' ? 'exam' : 'conversation')}`} icon="school" onPress={() => nav.push({ name: 'dailyTest', id: cs.gate!.id })} />
+                ) : (
+                  <CTA label={ko ? '오늘 공부 시작' : "Start today's study"} icon="play" onPress={() => {
+                    const curTrack: CurriculumTrack = track === 'exam' ? 'exam' : 'general';
+                    const targetWeek = hskHome ? Math.max(1, Math.floor(u / 6) + 1) : (nx?.week ?? cp.startWeek ?? 1);
+                    const ckNow = courseKey(L.code, s.goal, s.exam);
+                    const firstOpenNode = CHAPTER_NODES.findIndex((spec) => !isNodeCompleted(s.nodeSessions, ckNow, targetWeek, spec.index));
+                    const targetNode = firstOpenNode >= 0 ? firstOpenNode : 0;
+                    if (!canAccessNode(sub, targetNode, curTrack, isAdmin, Math.max(0, targetWeek - 1), Math.max(0, (cp.startWeek ?? 1) - 1))) {
+                      nav.push({ name: 'pricing', reason: 'next_lesson', recommended: plan === 'free' ? 'pro' : 'plus' });
+                      return;
+                    }
+                    nav.push({ name: 'nodeSession', week: targetWeek, nodeIndex: targetNode });
+                  }} />
+                )}
+              </Card>
               <View style={{ marginTop: 4 }}>
                 <HomeRoad p={pk} st={cs} nl={nl} kanaFirst={introFirst} />
               </View>
@@ -355,236 +289,7 @@ export function HomeScreen() {
   );
 }
 
-/* ---------- Chapter learning path ---------- */
-export function PathScreen() {
-  const displayName = useDisplayName();
-  const { s } = useStore();
-  const nav = useNav();
-  const ins = useSafeAreaInsets();
-  const nl = s.nl ?? 'en';
-  const { L, units, unit, u, ck, done } = useCourse();
-  return (
-    <View style={{ flex: 1, backgroundColor: C.bg }}>
-      <ScrollView contentContainerStyle={{ paddingBottom: 30 }} showsVerticalScrollIndicator={false}>
-        <LinearGradient colors={[C.headerFrom, C.headerTo]} style={{ paddingTop: ins.top + 8, height: ins.top + 120, paddingHorizontal: 16 }}>
-          <View style={{ flexDirection: 'row', alignItems: 'center' }}>
-            <RoundIcon name="chevron-back" size={36} color={C.coral} onPress={nav.back} />
-            <View style={{ flex: 1 }} />
-            <View style={{ flexDirection: 'row', alignItems: 'center', backgroundColor: '#fff', borderRadius: 18, paddingHorizontal: 12, paddingVertical: 6, marginRight: 10 }}>
-              <Ionicons name="flame" size={15} color={C.orange} />
-              <Text style={{ marginLeft: 4, color: '#9A5A2B', fontWeight: '500' }}>{s.streak}-day streak</Text>
-            </View>
-            <Avatar name={displayName} />
-          </View>
-        </LinearGradient>
-        <Card style={{ marginHorizontal: 16, marginTop: -40, flexDirection: 'row', alignItems: 'flex-end', paddingBottom: 14 }}>
-          <View style={{ width: 120, height: 92, marginRight: 4 }}>
-            <Mascot k={L.img.wave} width={L.code === 'ja' ? 106 : 128} style={{ position: 'absolute', left: -2, bottom: -14 }} />
-          </View>
-          <View style={{ flex: 1, paddingRight: 14, paddingTop: 14 }}>
-            <Text style={{ color: C.coralText, fontSize: 14.5 }}>{unit ? unit.title[nl] : lessonLabel(unit)}</Text>
-            <Text style={{ fontSize: 20, fontWeight: '700', color: C.text, marginTop: 2 }}>{L.chapterTitle}</Text>
-            {readingOf(L.code, L.chapterTitle) ? <Text style={{ fontSize: 13, color: C.sub }}>{readingOf(L.code, L.chapterTitle)}</Text> : null}
-            {unit ? <Text style={{ fontSize: 13, color: C.sub }}>{unit.title[nl]}</Text> : L.code !== 'en' ? <Text style={{ fontSize: 13, color: C.sub }}>{nl === 'ko' ? '카페에서 주문하기' : 'Ordering at a Café!'}</Text> : null}
-            <View style={{ flexDirection: 'row', alignItems: 'center', marginTop: 8 }}>
-              <Progress value={done / 6} style={{ flex: 1 }} />
-              <Text style={{ marginLeft: 8, color: C.sub, fontSize: 12.5 }}>{done}/6</Text>
-            </View>
-          </View>
-        </Card>
-
-        {units ? <LessonPicker units={units} u={u} ck={ck} /> : null}
-        {unit?.soon ? (
-          <Card style={{ marginHorizontal: 16, marginTop: 14, padding: 22, alignItems: 'center' }}>
-            <Ionicons name="construct-outline" size={30} color={C.coral} />
-            <Text style={{ fontSize: 17, fontWeight: '700', color: C.text, marginTop: 8 }}>{nl === 'ko' ? '준비 중인 레슨이에요' : 'This lesson is coming soon'}</Text>
-            <Text style={{ fontSize: 13.5, color: C.sub, marginTop: 4, textAlign: 'center' }}>{unit.title[nl]}</Text>
-          </Card>
-        ) : (
-          <>
-            <PathMap key={u} done={done} sub={L.stepSub} onOpen={(i) => nav.push({ name: 'lesson', step: i })} />
-            {L.notes?.length ? <Notes notes={L.notes} /> : null}
-          </>
-        )}
-      </ScrollView>
-      <TabBar tab="learn" />
-    </View>
-  );
-}
-
-/* ---------- winding learning path: unified 6-node map ---------- */
-function PathMap({ done, sub, onOpen }: { done: number; sub: string[] | null; onOpen: (i: number) => void }) {
-  const { isAdmin } = useAuth();
-  const { s } = useStore();
-  const nl = s.nl ?? 'en';
-  const nodes = STEP_NAMES.map((name, i) => {
-    const isDone = i < done;
-    const current = i === done;
-    const locked = i > done && !isAdmin;
-    const spec = CHAPTER_NODES[i % CHAPTER_NODES.length];
-    return {
-      id: `path-${i}`,
-      index: i,
-      kind: nodeKindForIndex(i),
-      icon: spec.icon,
-      title: name,
-      subtitle: sub?.[i],
-      completedSegments: isDone ? spec.sessions : 0,
-      totalSegments: spec.sessions,
-      isCurrent: current,
-      isDone,
-      isLocked: locked,
-      onPress: locked ? undefined : () => onOpen(i),
-    };
-  });
-  return (
-    <View style={{ marginTop: 18 }}>
-      <UnifiedNodeMap tl={s.tl} nodes={nodes} nl={nl} />
-    </View>
-  );
-}
-
-/* ---------- course lessons (e.g. Chinese General / HSK 1) ---------- */
-const lessonLabel = (unit: Unit | null) => (unit ? unit.label : 'Chapter 1');
-
-const CARD = 158; // lesson card width + its side margins
-
-/* Exam track roadmap: chapters of 10 lessons per HSK level. Tap a chapter to jump to its first lesson. */
-function ChapterStrip({ units, u, ck }: { units: Unit[]; u: number; ck: string }) {
-  const { isAdmin } = useAuth(); // admins can open everything
-  const { s, set } = useStore();
-  const chapters = useMemo(() => buildChapters(units), [units]);
-  const cur = chapterIndexOf(chapters, u);
-  return (
-    <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={{ paddingHorizontal: 14, gap: 8 }} style={{ marginTop: 12 }}>
-      {chapters.map((c, ci) => {
-        let done = 0;
-        for (let i = c.start; i < c.end; i++) if ((s.progress[`${ck}.${units[i].id}`] ?? 0) >= 6) done++;
-        const open = isOpen(units, c.start, ck, s, isAdmin);
-        const on = ci === cur;
-        return (
-          <Tap key={c.key} onPress={() => { if (open) set({ unit: { ...s.unit, [ck]: c.start } }); }}>
-            <View style={{ paddingHorizontal: 12, paddingVertical: 8, borderRadius: 14, backgroundColor: on ? C.coral : '#fff', borderWidth: 1, borderColor: on ? C.coral : C.line, opacity: open ? 1 : 0.5, ...shadow }}>
-              <Text style={{ fontSize: 13, fontWeight: '700', color: on ? '#fff' : C.text }}>{!open && !isAdmin ? '🔒 잠긴 챕터' : c.title}</Text>
-              <Text style={{ fontSize: 11, color: on ? '#FFEDE8' : C.sub, marginTop: 2 }}>{done}/{c.end - c.start}{open ? '' : ' 🔒'}</Text>
-            </View>
-          </Tap>
-        );
-      })}
-    </ScrollView>
-  );
-}
-
-function LessonPicker({ units, u, ck }: { units: Unit[]; u: number; ck: string }) {
-  const { isAdmin } = useAuth(); // admins can open everything
-  const { s, set } = useStore();
-  const nav = useNav();
-  const nl = s.nl ?? 'en';
-  const prefix = ck + '.';
-  const [ask, setAsk] = useState<number | null>(null); // locked lesson waiting for a skip test
-  // Scrolling: swipe on phones; on a computer also the mouse wheel and the ◀ ▶ buttons.
-  const ref = useRef<React.ComponentRef<typeof ScrollView>>(null);
-  const [scrollX, setScrollX] = useState(0);
-  const [view, setView] = useState(0);
-  const [content, setContent] = useState(0);
-  const scrollTo = (to: number) => ref.current?.scrollTo({ x: Math.max(0, Math.min(to, content - view)), animated: true });
-  useEffect(() => { // show the current lesson when the list opens
-    if (view) ref.current?.scrollTo({ x: Math.max(0, u * CARD - view / 2 + CARD / 2), animated: false });
-  }, [view, u]);
-  useEffect(() => {
-    if (Platform.OS !== 'web') return;
-    const node = (ref.current as unknown as { getScrollableNode?: () => HTMLElement } | null)?.getScrollableNode?.();
-    if (!node) return;
-    const onWheel = (e: WheelEvent) => {
-      if (Math.abs(e.deltaY) <= Math.abs(e.deltaX)) return; // already a sideways scroll (trackpad)
-      const max = node.scrollWidth - node.clientWidth;
-      if ((e.deltaY < 0 && node.scrollLeft <= 0) || (e.deltaY > 0 && node.scrollLeft >= max)) return; // at an end: let the page scroll
-      node.scrollLeft += e.deltaY;
-      e.preventDefault();
-    };
-    node.addEventListener('wheel', onWheel, { passive: false });
-    return () => node.removeEventListener('wheel', onWheel);
-  }, []);
-  const arrow = (dir: -1 | 1) => (
-    <Pressable onPress={() => scrollTo(scrollX + dir * view * 0.8)} style={{ position: 'absolute', top: 0, bottom: 0, [dir < 0 ? 'left' : 'right']: 2, justifyContent: 'center' }}>
-      <View style={{ width: 30, height: 30, borderRadius: 15, backgroundColor: '#fff', alignItems: 'center', justifyContent: 'center', ...shadow }}>
-        <Ionicons name={dir < 0 ? 'chevron-back' : 'chevron-forward'} size={18} color={C.coralText} />
-      </View>
-    </Pressable>
-  );
-  return (
-    <View style={{ marginTop: 16 }}>
-      <Text style={{ marginHorizontal: 18, fontSize: 15, fontWeight: '700', color: C.text }}>{tr('lessons', nl)}{isAdmin ? <Text style={{ fontWeight: '400', color: C.sub }}> · {units.length}</Text> : null}</Text>
-      {ck === 'zh.exam' ? <ChapterStrip units={units} u={u} ck={ck} /> : null}
-      <View>
-      <ScrollView
-        ref={ref}
-        horizontal
-        showsHorizontalScrollIndicator={false}
-        scrollEventThrottle={32}
-        onScroll={(e) => setScrollX(e.nativeEvent.contentOffset.x)}
-        onLayout={(e) => setView(e.nativeEvent.layout.width)}
-        onContentSizeChange={(w) => setContent(w)}
-        contentContainerStyle={{ paddingHorizontal: 14, paddingVertical: 10 }}
-      >
-        {units.map((x, i) => {
-          const on = i === u;
-          const finished = (s.progress[prefix + x.id] ?? 0) >= 6;
-          const locked = !isOpen(units, i, ck, s, isAdmin);
-          return (
-            <Tap key={i} onPress={() => (locked ? setAsk(i) : (setAsk(null), set({ unit: { ...s.unit, [ck]: i } })))} style={{ marginHorizontal: 4 }}>
-              <View style={{ width: 150, padding: 12, borderRadius: 16, backgroundColor: on ? C.coral : '#fff', borderWidth: 1, borderColor: on ? C.coral : ask === i ? C.coralText : C.line, opacity: (x.soon || locked) && !on ? 0.6 : 1, ...shadow }}>
-                <View style={{ flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' }}>
-                  <Text style={{ fontSize: 12, fontWeight: '700', color: on ? '#fff' : C.coralText }}>{lessonLabel(x)}</Text>
-                  {finished ? <Ionicons name="checkmark-circle" size={16} color={on ? '#fff' : C.green} /> : null}
-                  {locked ? <Ionicons name="lock-closed" size={14} color={C.muted} /> : x.soon ? <Ionicons name="time-outline" size={15} color={on ? '#fff' : C.muted} /> : null}
-                </View>
-                <Text numberOfLines={1} style={{ fontSize: 17, fontWeight: '800', color: on ? '#fff' : locked && !isAdmin ? C.sub : C.text, marginTop: 4 }}>{locked && !isAdmin ? (nl === 'ko' ? '🔒 잠긴 레슨' : '🔒 Locked') : x.chapterTitle}</Text>
-                {!(locked && !isAdmin) && /^(zh|ja)/.test(ck) ? <Text numberOfLines={1} style={{ fontSize: 11.5, color: on ? '#FFEDE8' : C.sub }}>{readingOf(s.tl, x.chapterTitle)}</Text> : null}
-                <Text numberOfLines={2} style={{ fontSize: 12, color: on ? '#FFEDE8' : C.sub, marginTop: 2 }}>{locked && !isAdmin ? (nl === 'ko' ? '점프 시험으로 열기' : 'Pass jump test') : x.title[nl]}</Text>
-              </View>
-            </Tap>
-          );
-        })}
-      </ScrollView>
-      {scrollX > 4 ? arrow(-1) : null}
-      {scrollX < content - view - 4 ? arrow(1) : null}
-      </View>
-      {ask !== null ? (
-        <Card style={{ marginHorizontal: 16, padding: 16 }}>
-          <View style={{ flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' }}>
-            <Text style={{ fontSize: 16, fontWeight: '700', color: C.text }}>🔒 {tr('skipTitle', nl)} · {lessonLabel(units[ask])}</Text>
-            <RoundIcon name="close" size={28} onPress={() => setAsk(null)} />
-          </View>
-          <Text style={{ fontSize: 14, color: C.sub, marginTop: 6, lineHeight: 20 }}>{tr('skipBody', nl)}</Text>
-          <CTA label={tr('skipStart', nl)} style={{ marginTop: 12 }} onPress={() => { const t = ask; setAsk(null); nav.push({ name: 'lesson', step: 5, mode: 'skip', target: t }); }} />
-        </Card>
-      ) : null}
-    </View>
-  );
-}
-
-function Notes({ notes }: { notes: Note[] }) {
-  const { s } = useStore();
-  const nl = s.nl ?? 'en';
-  const showPy = s.tl === 'zh' && s.showHintsDefault !== false;
-  return (
-    <Card style={{ marginHorizontal: 16, marginTop: 8, padding: 16 }}>
-      <Text style={{ fontSize: 16, fontWeight: '700', color: C.text }}>📒 {tr('lessonNotes', nl)}</Text>
-      {notes.map((n, k) => (
-        <View key={k} style={{ marginTop: 12 }}>
-          <ZhAnnotatedText text={n.h[nl]} showPinyin={showPy} style={{ fontSize: 13, fontWeight: '700', color: C.coralText, marginBottom: 4 }} pinyinStyle={{ fontSize: 11.5 }} />
-          {n.items.map((it, j) => (
-            <View key={j} style={{ paddingVertical: 5, borderTopWidth: j ? 1 : 0, borderTopColor: C.lineSoft }}>
-              <ZhAnnotatedText text={it.t} showPinyin={showPy} style={{ fontSize: 15.5, fontWeight: '600', color: C.text }} pinyinStyle={{ fontSize: 13 }} />
-              <ZhAnnotatedText text={it.m[nl]} showPinyin={showPy} style={{ fontSize: 12.5, color: C.sub, marginTop: 1 }} pinyinStyle={{ fontSize: 11.5 }} />
-            </View>
-          ))}
-        </View>
-      ))}
-    </Card>
-  );
-}
+const lessonLabel = (unit: { label: string } | null) => (unit ? unit.label : 'Chapter 1');
 
 /* ---------- Review tab (spaced repetition queue) ---------- */
 export function ReviewScreen() {

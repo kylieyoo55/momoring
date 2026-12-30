@@ -1,4 +1,4 @@
-// Generated from assets/audio/ja (ElevenLabs, voice Otani, speed 0.88, language ja). Keys are raw Japanese text.
+// Pre-generated offline audio clips for assets/audio/ja (speed 0.88, language ja). Keys are raw Japanese text.
 export const JA_CLIPS: Record<string, number> = {
   "あ": require('../assets/audio/ja/001.mp3'),
   "い": require('../assets/audio/ja/002.mp3'),

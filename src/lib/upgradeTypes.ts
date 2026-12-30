@@ -43,6 +43,10 @@ export interface SentenceItem {
   acceptedAnswers?: string[]; // 복수 정답 허용
   memeTemplateId?: MemeTemplateId; // 값이 있을 때만 meme_sentence 출제
   memeOverlaySymbol?: MemeOverlaySymbol;
+  /** Explicit 1:1 verified meme image asset (required together with `memeTag` for meme quizzes). */
+  memeImageUrl?: string | number;
+  /** Explicit 1:1 verified meme semantic tag (required together with `memeImageUrl` for meme quizzes). */
+  memeTag?: MemeTemplateId;
   /** Optional vocab emoji/icon for vocab_picture questions */
   pictureEmoji?: string;
 }
@@ -71,7 +75,7 @@ export type ExerciseType =
 export interface NodeSpec {
   index: number;
   kind: NodeKind;
-  icon: 'school' | 'barbell' | 'shuffle' | 'film';
+  icon: 'book' | 'extension-puzzle' | 'chatbubble-ellipses' | 'flash' | 'compass' | 'film';
   sessions: number;
   questionsPerSession: number;
   titleKo: string;

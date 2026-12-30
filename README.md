@@ -33,7 +33,7 @@ Headings stay in English, as in the mockups. The helper line under each heading,
 ## Notes / next steps
 
 - **Mascot art** in `assets/img` is cut from the mockup sheets. Replace it with the 1024px transparent PNG / Lottie exports from the PRD; `src/images.ts` lists every file.
-- **Audio** uses on-device TTS (`expo-speech`) — PRD Phase 2. ElevenLabs voices are Phase 3.
+- **Audio** uses Google Cloud TTS (Chirp3-HD) with Firebase Storage & browser caching, plus on-device TTS fallback (`expo-speech`).
 - **Pronunciation scoring is a demo** (it shows a random 86–98% score). Real scoring needs a speech-recognition module (for example `expo-speech-recognition`) in a development build, because Expo Go can't load it.
 - Only Chapter 1 is included, with smaller exercise counts than the PRD (for example 12 items in step 1 instead of 30).
-- No login, Supabase or paywall yet (Phase 4).
+- Auth, learning progress, and subscriptions run on Firebase (Auth, Cloud Firestore, Cloud Functions).

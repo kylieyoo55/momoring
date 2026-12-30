@@ -1,5 +1,5 @@
-// Illustrated funny animal/mascot meme cards for 1:1 sentence-matched meme quizzes.
-// Each template renders its language-specific animal illustration (falling back to zh panda) + bold overlay symbol (=, ≠, >, 🔥, ❌, 💤).
+// Illustrated funny animal/mascot meme cards for strictly 1:1 sentence-matched meme quizzes.
+// Only rendered when an item carries an explicit `memeImageUrl` and `memeTag` (no random or cross-language fallback).
 import React from 'react';
 import { Image, Text, View } from 'react-native';
 import type { NL } from '../content';
@@ -11,24 +11,31 @@ import { C, shadow } from '../theme';
 export function MemeCard({
   lang = 'zh',
   templateId,
+  imageSource,
   overlaySymbol,
   nl,
 }: {
   lang?: LangCode;
   templateId: MemeTemplateId;
+  imageSource?: string | number;
   overlaySymbol?: MemeOverlaySymbol;
   nl: NL;
 }) {
   const tpl = MEME_TEMPLATES[templateId];
+  if (!tpl) return null;
   const sym = overlaySymbol ?? tpl.overlaySymbol;
-  const { src, animalLang } = memeImageFor(lang, templateId);
+  const resolved = imageSource ?? memeImageFor(lang, templateId).src;
+  if (resolved == null) return null;
+  const source = typeof resolved === 'string' ? { uri: resolved } : resolved;
   return (
     <View
       style={{
         backgroundColor: tpl.accentBg,
         borderWidth: 2,
         borderColor: tpl.accentBorder,
-        borderRadius: 20,
+        borderBottomWidth: 4.5,
+        borderBottomColor: tpl.accentBorder,
+        borderRadius: 22,
         padding: 12,
         alignItems: 'center',
         width: '100%',
@@ -37,8 +44,8 @@ export function MemeCard({
     >
       <View style={{ width: '100%', maxWidth: 360, position: 'relative' }}>
         <Image
-          source={src}
-          style={{ width: '100%', aspectRatio: 16 / 9, borderRadius: 14 }}
+          source={source}
+          style={{ width: '100%', aspectRatio: 16 / 9, borderRadius: 15 }}
           resizeMode="cover"
         />
         <View
@@ -53,15 +60,15 @@ export function MemeCard({
             alignItems: 'center',
             justifyContent: 'center',
             paddingHorizontal: 8,
-            borderWidth: 2,
+            borderWidth: 2.5,
             borderColor: '#fff',
           }}
         >
           <Text style={{ color: '#fff', fontSize: 18, fontWeight: '900' }}>{sym}</Text>
         </View>
       </View>
-      <Text style={{ marginTop: 8, fontSize: 12.5, fontWeight: '700', color: C.text, textAlign: 'center' }}>
-        {memeSceneCaption(templateId, animalLang, nl)}
+      <Text style={{ marginTop: 8, fontSize: 12.5, fontWeight: '800', color: C.text, textAlign: 'center' }}>
+        {memeSceneCaption(templateId, lang, nl)}
       </Text>
     </View>
   );

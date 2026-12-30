@@ -52,7 +52,7 @@
 
 ## 4. Firestore Data Model
 
-Momoring은 **Firebase Auth + Cloud Firestore + Firebase Cloud Functions(Stripe)**로 운영됩니다(Supabase 미사용).
+Momoring은 **Firebase Auth + Cloud Firestore + Firebase Cloud Functions(Stripe)**로 운영됩니다.
 
 ### `momoring_profiles/{uid}` & `momoring_progress/{uid}.state.sub`
 ```ts
