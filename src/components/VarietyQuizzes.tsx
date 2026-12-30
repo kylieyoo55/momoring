@@ -127,8 +127,8 @@ export function TrueFalseQuiz({
     const pickedThis = choice === val;
     if (!locked) {
       return val
-        ? { bg: '#E8FAEF', border: '#6BD495', lip: '#38A967', fg: '#167943' }
-        : { bg: '#FFF0F0', border: '#F79D96', lip: '#DC6158', fg: '#C2382D' };
+        ? { bg: '#F0FAF4', border: '#97D6B0', lip: '#58B37F', fg: '#256F48' }
+        : { bg: '#FFF4F2', border: '#F2B9B2', lip: '#DC887E', fg: '#B5453E' };
     }
     if (isCorrectBtn) return { bg: '#D1FAE5', border: '#10B981', lip: '#059669', fg: '#065F46' };
     if (pickedThis) return { bg: '#FEE2E2', border: '#EF4444', lip: '#DC2626', fg: '#991B1B' };
@@ -174,18 +174,18 @@ export function TrueFalseQuiz({
           <SpeakerBtn onPress={() => say(q.item.targetText, tts, 0.85, false, undefined, q.item.audioStoragePath)} size={42} />
           <Pressable
             onPress={() => say(q.item.targetText, tts, 0.7, false, undefined, q.item.audioStoragePath)}
-            style={{ backgroundColor: '#EFFBF4', borderWidth: 2, borderColor: '#BDE8CE', borderBottomWidth: 3.5, borderBottomColor: '#86D1A5', borderRadius: 14, paddingHorizontal: 12, paddingVertical: 7 }}
+            style={{ backgroundColor: '#FFF8F4', borderWidth: 2, borderColor: '#F2CFC2', borderBottomWidth: 3.5, borderBottomColor: '#E7B4A2', borderRadius: 14, paddingHorizontal: 12, paddingVertical: 7 }}
           >
-            <Text style={{ fontSize: 13, fontWeight: '900', color: '#1E8E57' }}>🐢 0.7x</Text>
+            <Text style={{ fontSize: 13, fontWeight: '900', color: C.sub }}>🐢 0.7x</Text>
           </Pressable>
         </View>
 
         <View
           style={{
             width: '100%',
-            backgroundColor: '#F0F9FF',
+            backgroundColor: '#FFF8F4',
             borderWidth: 2,
-            borderColor: '#BAE6FD',
+            borderColor: '#F2D8CE',
             borderRadius: 18,
             paddingVertical: 14,
             paddingHorizontal: 16,
@@ -193,10 +193,10 @@ export function TrueFalseQuiz({
             alignItems: 'center',
           }}
         >
-          <Text style={{ fontSize: 11.5, fontWeight: '800', color: '#0369A1', marginBottom: 4 }}>
+          <Text style={{ fontSize: 11.5, fontWeight: '800', color: C.sub, marginBottom: 4 }}>
             {ko ? '이 뜻이 맞나요?' : 'Does this mean:'}
           </Text>
-          <Text style={{ fontSize: 19, fontWeight: '800', color: '#0C4A6E', textAlign: 'center' }}>
+          <Text style={{ fontSize: 19, fontWeight: '800', color: C.text, textAlign: 'center' }}>
             “{shownMeaning}”
           </Text>
         </View>
@@ -313,11 +313,11 @@ export function AudioMatchQuiz({
                       justifyContent: 'center',
                       alignItems: 'center',
                       gap: 8,
-                      backgroundColor: leftDone ? '#E8FAEF' : leftBad ? '#FFF0F0' : leftActive ? '#E0F2FE' : '#FFF4EE',
+                      backgroundColor: leftDone ? '#E8FAEF' : leftBad ? '#FFF0F0' : leftActive ? '#F1F5FA' : '#FFF4EE',
                       borderWidth: 2,
                       borderBottomWidth: 5,
-                      borderColor: leftDone ? '#58C984' : leftBad ? '#F79D96' : leftActive ? '#38BDF8' : '#FFC9B5',
-                      borderBottomColor: leftDone ? '#35A663' : leftBad ? '#E56B62' : leftActive ? '#0284C7' : '#F5A58A',
+                      borderColor: leftDone ? '#58C984' : leftBad ? '#F79D96' : leftActive ? '#9DB8D6' : '#FFC9B5',
+                      borderBottomColor: leftDone ? '#35A663' : leftBad ? '#E56B62' : leftActive ? '#7899BE' : '#F5A58A',
                       opacity: leftDone ? 0.72 : 1,
                     }}
                   >
@@ -326,16 +326,11 @@ export function AudioMatchQuiz({
                         {p.target}
                       </Text>
                     ) : (
-                      <>
-                        <Ionicons
-                          name="volume-high"
-                          size={26}
-                          color={leftBad ? '#DC2626' : leftActive ? '#0284C7' : C.coralText}
-                        />
-                        <Text style={{ fontSize: 13.5, fontWeight: '800', color: leftBad ? '#DC2626' : leftActive ? '#0369A1' : C.coralText }}>
-                          {ko ? '듣기' : 'Play'} {rowIdx + 1}
-                        </Text>
-                      </>
+                      <Ionicons
+                        name="volume-high"
+                        size={30}
+                        color={leftBad ? '#C2413B' : leftActive ? '#365578' : C.coralText}
+                      />
                     )}
                   </View>
                 </Tap>
@@ -351,11 +346,11 @@ export function AudioMatchQuiz({
                       paddingHorizontal: 14,
                       justifyContent: 'center',
                       alignItems: 'center',
-                      backgroundColor: rightDone ? '#E8FAEF' : rightBad ? '#FFF0F0' : rightActive ? '#E0F2FE' : '#FFFFFF',
+                      backgroundColor: rightDone ? '#E8FAEF' : rightBad ? '#FFF0F0' : rightActive ? '#F1F5FA' : '#FFFFFF',
                       borderWidth: 2,
                       borderBottomWidth: 5,
-                      borderColor: rightDone ? '#58C984' : rightBad ? '#F79D96' : rightActive ? '#38BDF8' : '#F2CFC2',
-                      borderBottomColor: rightDone ? '#35A663' : rightBad ? '#E56B62' : rightActive ? '#0284C7' : '#E7B4A2',
+                      borderColor: rightDone ? '#58C984' : rightBad ? '#F79D96' : rightActive ? '#9DB8D6' : '#F2CFC2',
+                      borderBottomColor: rightDone ? '#35A663' : rightBad ? '#E56B62' : rightActive ? '#7899BE' : '#E7B4A2',
                       opacity: rightDone ? 0.72 : 1,
                     }}
                   >
@@ -465,28 +460,28 @@ export function DialogueReplyQuiz({
           <View
             style={{
               backgroundColor: !pickedOpt
-                ? '#F0F9FF'
+                ? '#FFF8F4'
                 : locked && pickedOpt.correct
                   ? '#E8FAEF'
                   : locked
                     ? '#FFF0F0'
-                    : '#E0F2FE',
+                    : '#F1F5FA',
               borderRadius: 18,
               borderTopRightRadius: 6,
               borderWidth: 2,
               borderStyle: pickedOpt ? 'solid' : 'dashed',
               borderColor: !pickedOpt
-                ? '#7DD3FC'
+                ? '#E5BFB2'
                 : locked && pickedOpt.correct
                   ? '#58C984'
                   : locked
                     ? '#F79D96'
-                    : '#38BDF8',
+                    : '#9DB8D6',
               paddingHorizontal: 15,
               paddingVertical: 11,
             }}
           >
-            <Text style={{ fontSize: 16, fontWeight: '800', color: !pickedOpt ? '#0284C7' : C.text }}>
+            <Text style={{ fontSize: 16, fontWeight: '800', color: !pickedOpt ? C.sub : C.text }}>
               {pickedOpt ? pickedOpt.text : (ko ? '답장 고르기...' : 'Choose a reply...')}
             </Text>
           </View>
@@ -498,8 +493,8 @@ export function DialogueReplyQuiz({
         {opts.map((o, k) => {
           const isPicked = pickedIdx === k;
           const bg = !locked ? '#fff' : o.correct ? '#E8FAEF' : isPicked ? '#FFF0F0' : '#F6F1EE';
-          const border = !locked ? '#BAE6FD' : o.correct ? '#58C984' : isPicked ? '#F79D96' : '#E5DCD7';
-          const lip = !locked ? '#38BDF8' : o.correct ? '#35A663' : isPicked ? '#E56B62' : '#D6C8C1';
+          const border = !locked ? '#F2CFC2' : o.correct ? '#58C984' : isPicked ? '#F79D96' : '#E5DCD7';
+          const lip = !locked ? '#E7B4A2' : o.correct ? '#35A663' : isPicked ? '#E56B62' : '#D6C8C1';
           const safeSub = showHint ? safeQuizHint(o.sub, lang, [turn.replyMeaning, o.text], false) : undefined;
           return (
             <Tap
@@ -526,7 +521,7 @@ export function DialogueReplyQuiz({
                   opacity: locked && !o.correct && !isPicked ? 0.52 : 1,
                 }}
               >
-                <Text style={{ fontSize: 15, color: !locked ? '#0284C7' : o.correct ? '#16A34A' : '#DC2626', fontWeight: '900' }}>
+                <Text style={{ fontSize: 15, color: !locked ? C.coralText : o.correct ? '#16A34A' : '#DC2626', fontWeight: '900' }}>
                   ➤
                 </Text>
                 <View style={{ flex: 1 }}>
@@ -584,7 +579,7 @@ export function ClozeInlineQuiz({
       <MascotPrompt
         lang={lang}
         mood={mood}
-        text={ko ? '빈칸 톡! 문장 속에 들어갈 딱 맞는 단어는?' : 'Tap the missing word to complete the sentence!'}
+        text={ko ? '문장 속 빈칸에 알맞은 블럭을 톡 넣어보세요!' : 'Tap the right block to fill the blank in the sentence!'}
       />
 
       <Card style={{ padding: 22, marginBottom: 18, alignItems: 'center' }}>
@@ -604,19 +599,19 @@ export function ClozeInlineQuiz({
                 key={`cb-${i}`}
                 style={{
                   minWidth: 74,
-                  backgroundColor: !filled ? '#FFF7F2' : ok ? '#E8FAEF' : '#FFF0F0',
+                  backgroundColor: !filled ? '#FFF7F3' : ok ? '#E8FAEF' : '#FFF0F0',
                   borderWidth: 2,
                   borderStyle: filled ? 'solid' : 'dashed',
-                  borderColor: !filled ? '#38BDF8' : ok ? '#58C984' : '#F79D96',
+                  borderColor: !filled ? '#E5A896' : ok ? '#58C984' : '#F79D96',
                   borderBottomWidth: filled ? 4 : 2,
-                  borderBottomColor: !filled ? '#38BDF8' : ok ? '#35A663' : '#E56B62',
+                  borderBottomColor: !filled ? '#E5A896' : ok ? '#35A663' : '#E56B62',
                   borderRadius: 14,
                   paddingHorizontal: 14,
                   paddingVertical: 6,
                   alignItems: 'center',
                 }}
               >
-                <Text style={{ fontSize: 20, fontWeight: '900', color: !filled ? '#0284C7' : ok ? '#166534' : '#B91C1C' }}>
+                <Text style={{ fontSize: 20, fontWeight: '900', color: !filled ? C.coralText : ok ? '#166534' : '#B91C1C' }}>
                   {pickedWord ?? ' ? '}
                 </Text>
               </View>
@@ -637,9 +632,9 @@ export function ClozeInlineQuiz({
           <SpeakerBtn onPress={() => say(q.item.targetText, tts, 0.85, false, undefined, q.item.audioStoragePath)} size={38} />
           <Pressable
             onPress={() => say(q.item.targetText, tts, 0.7, false, undefined, q.item.audioStoragePath)}
-            style={{ backgroundColor: '#EFFBF4', borderWidth: 2, borderColor: '#BDE8CE', borderBottomWidth: 3.5, borderBottomColor: '#86D1A5', borderRadius: 14, paddingHorizontal: 12, paddingVertical: 6 }}
+            style={{ backgroundColor: '#FFF8F4', borderWidth: 2, borderColor: '#F2CFC2', borderBottomWidth: 3.5, borderBottomColor: '#E7B4A2', borderRadius: 14, paddingHorizontal: 12, paddingVertical: 6 }}
           >
-            <Text style={{ fontSize: 12.5, fontWeight: '900', color: '#1E8E57' }}>🐢 0.7x</Text>
+            <Text style={{ fontSize: 12.5, fontWeight: '900', color: C.sub }}>🐢 0.7x</Text>
           </Pressable>
         </View>
       </Card>
@@ -774,21 +769,21 @@ export function SpotMistakeQuiz({
           const displayWord = pickedFix !== null && isBug ? pickedFix : word;
           const bg = fixedShow
             ? pickedFix === null
-              ? '#E0F2FE'
+              ? '#F1F5FA'
               : pickedFix === data.correctWord
                 ? '#E8FAEF'
                 : '#FFF0F0'
             : '#FFF9F6';
           const border = fixedShow
             ? pickedFix === null
-              ? '#38BDF8'
+              ? '#9DB8D6'
               : pickedFix === data.correctWord
                 ? '#58C984'
                 : '#F79D96'
             : '#FFC9B5';
           const lip = fixedShow
             ? pickedFix === null
-              ? '#0284C7'
+              ? '#7899BE'
               : pickedFix === data.correctWord
                 ? '#35A663'
                 : '#E56B62'
@@ -813,7 +808,7 @@ export function SpotMistakeQuiz({
                   }}
                 >
                   {fixedShow && pickedFix === null ? <Text style={{ fontSize: 13 }}>🔧</Text> : null}
-                  <Text style={{ fontSize: lang === 'zh' || lang === 'ja' ? 21 : 17.5, fontWeight: '800', color: fixedShow && pickedFix === null ? '#0369A1' : C.text }}>
+                  <Text style={{ fontSize: lang === 'zh' || lang === 'ja' ? 21 : 17.5, fontWeight: '800', color: fixedShow && pickedFix === null ? '#365578' : C.text }}>
                     {displayWord}
                   </Text>
                 </View>
@@ -831,7 +826,7 @@ export function SpotMistakeQuiz({
 
       {foundBug ? (
         <View style={{ marginTop: 14 }}>
-          <Text style={{ fontSize: 13.5, fontWeight: '800', color: '#0369A1', textAlign: 'center', marginBottom: 10 }}>
+          <Text style={{ fontSize: 13.5, fontWeight: '800', color: C.coralText, textAlign: 'center', marginBottom: 10 }}>
             {ko ? '대신 들어갈 올바른 단어를 고르세요' : 'Choose the correct replacement'}
           </Text>
           <View style={{ flexDirection: 'row', flexWrap: 'wrap', justifyContent: 'center', gap: 10 }}>
@@ -839,8 +834,8 @@ export function SpotMistakeQuiz({
               const isPicked = pickedFix === ch;
               const isCorrect = ch === data.correctWord;
               const bg = !locked ? '#fff' : isCorrect ? '#E8FAEF' : isPicked ? '#FFF0F0' : '#F4EFEC';
-              const border = !locked ? '#BAE6FD' : isCorrect ? '#58C984' : isPicked ? '#F79D96' : '#E5DCD7';
-              const lip = !locked ? '#38BDF8' : isCorrect ? '#35A663' : isPicked ? '#E56B62' : '#D6C8C1';
+              const border = !locked ? '#F2CFC2' : isCorrect ? '#58C984' : isPicked ? '#F79D96' : '#E5DCD7';
+              const lip = !locked ? '#E7B4A2' : isCorrect ? '#35A663' : isPicked ? '#E56B62' : '#D6C8C1';
               return (
                 <Tap key={`fix-${ch}-${idx}`} onPress={locked ? undefined : () => pickFix(ch)}>
                   <View

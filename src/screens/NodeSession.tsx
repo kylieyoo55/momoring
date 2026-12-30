@@ -27,7 +27,7 @@ import {
 } from '../components/VarietyQuizzes';
 import { LANGS, type NL } from '../content';
 import { tokSpeech } from '../daily';
-import { LOOK_VOICE, type DramaScene } from '../drama';
+import { LOOK_VOICE, type DramaScene, type Look } from '../drama';
 import { canRenderAsMeme } from '../lib/memeLibrary';
 import { CHAPTER_NODES, emptyNodeProgress, nodeProgressKey, nodeSpecAt } from '../lib/nodeRoadmap';
 import { buildNodeSession, evaluateAcceptedAnswer, safeQuizHint, type GrammarMiniCard, type QuizQuestion } from '../lib/quizEngine';
@@ -94,6 +94,19 @@ function StoryDialogueStage({
   const safetyRef = useRef<ReturnType<typeof setTimeout> | null>(null);
   const scrollRef = useRef<React.ComponentRef<typeof ScrollView>>(null);
   const end = n >= scene.lines.length;
+  const titleText =
+    typeof scene.title === 'string'
+      ? scene.title
+      : ((scene.title as unknown as Record<string, string>)?.[nl] ?? scene.sub?.[nl] ?? '');
+  const subText = scene.sub?.[nl] ?? '';
+  const castOf = useCallback(
+    (who: 'A' | 'B') =>
+      scene.cast?.[who] ?? {
+        name: who === 'A' ? (ko ? '친구 A' : 'Friend A') : (ko ? '친구 B' : 'Friend B'),
+        look: (who === 'A' ? 'bob' : 'shortHair') as Look,
+      },
+    [scene.cast, ko],
+  );
 
   const clearTimers = useCallback(() => {
     if (timerRef.current !== null) { clearTimeout(timerRef.current); timerRef.current = null; }
@@ -120,7 +133,7 @@ function StoryDialogueStage({
       setSpeakingIdx(idx);
       const line = scene.lines[idx];
       const text = tokSpeech(lang, line.tokens);
-      const voice = LOOK_VOICE[scene.cast[line.who].look];
+      const voice = LOOK_VOICE[castOf(line.who).look];
 
       let done = false;
       const advanceOnce = () => {
@@ -136,7 +149,7 @@ function StoryDialogueStage({
       say(text, tts, 0.85, voice, advanceOnce);
     };
     step(startIdx);
-  }, [scene, lang, tts]);
+  }, [scene, lang, tts, castOf]);
 
   const startAutoFrom = useCallback((startIdx: number, resetVisible = false) => {
     clearTimers();
@@ -166,7 +179,7 @@ function StoryDialogueStage({
     setSpeakingIdx(i);
     const id = runIdRef.current;
     const line = scene.lines[i];
-    say(tokSpeech(lang, line.tokens), tts, 0.85, LOOK_VOICE[scene.cast[line.who].look], () => {
+    say(tokSpeech(lang, line.tokens), tts, 0.85, LOOK_VOICE[castOf(line.who).look], () => {
       if (runIdRef.current === id) setSpeakingIdx((cur) => (cur === i ? null : cur));
     });
   };
@@ -183,8 +196,10 @@ function StoryDialogueStage({
             <Text style={{ fontSize: 11.5, fontWeight: '900', color: C.coralText }}>
               🎬 {ko ? '실전 상황 드라마 · 자동 재생' : 'Real Situation Dialogue · Auto-play'}
             </Text>
-            <Text style={{ fontSize: 17, fontWeight: '900', color: C.text, marginTop: 2 }}>{scene.title}</Text>
-            <Text style={{ fontSize: 12.5, color: C.sub, marginTop: 1 }}>{scene.sub[nl]}</Text>
+            <Text style={{ fontSize: 17, fontWeight: '900', color: C.text, marginTop: 2 }}>{titleText}</Text>
+            {subText && subText !== titleText ? (
+              <Text style={{ fontSize: 12.5, color: C.sub, marginTop: 1 }}>{subText}</Text>
+            ) : null}
           </View>
           <Pressable
             onPress={() => setShowMeaning((v) => !v)}
@@ -200,8 +215,8 @@ function StoryDialogueStage({
           <View style={{ flexDirection: 'row', justifyContent: 'center', gap: 26, marginTop: 26 }}>
             {(['A', 'B'] as const).map((k) => (
               <View key={k} style={{ alignItems: 'center' }}>
-                <Person look={scene.cast[k].look} tl={lang} size={112} ring={k === 'B' ? C.coral : '#fff'} />
-                <Text style={{ fontSize: 15.5, fontWeight: '800', color: C.text, marginTop: 10 }}>{scene.cast[k].name}</Text>
+                <Person look={castOf(k).look} tl={lang} size={112} ring={k === 'B' ? C.coral : '#fff'} />
+                <Text style={{ fontSize: 15.5, fontWeight: '800', color: C.text, marginTop: 10 }}>{castOf(k).name}</Text>
               </View>
             ))}
           </View>
@@ -213,7 +228,7 @@ function StoryDialogueStage({
           const lineText = tokSpeech(lang, line.tokens);
           const face = (
             <View style={{ marginLeft: isB ? 8 : 0, marginRight: isB ? 0 : 8 }}>
-              <Person look={scene.cast[line.who].look} tl={lang} size={52} ring={active || isB ? C.coral : '#fff'} />
+              <Person look={castOf(line.who).look} tl={lang} size={52} ring={active || isB ? C.coral : '#fff'} />
             </View>
           );
           return (
@@ -221,7 +236,7 @@ function StoryDialogueStage({
               {!isB ? face : null}
               <View style={{ flexShrink: 1, alignItems: isB ? 'flex-end' : 'flex-start' }}>
                 <Text style={{ fontSize: 11.5, fontWeight: active ? '800' : '600', color: active ? C.coralText : C.sub, marginBottom: 3 }}>
-                  {scene.cast[line.who].name}{active ? ' 🔊' : ''}
+                  {castOf(line.who).name}{active ? ' 🔊' : ''}
                 </Text>
                 <Tap onPress={() => speakSingle(i)}>
                   <View
@@ -622,11 +637,11 @@ function FivePairMatcher({
                       paddingVertical: 12,
                       justifyContent: 'center',
                       alignItems: 'center',
-                      backgroundColor: leftDone ? '#E8FAEF' : leftBad ? '#FFF0F0' : leftActive ? '#E0F2FE' : '#FFFBF9',
+                      backgroundColor: leftDone ? '#E8FAEF' : leftBad ? '#FFF0F0' : leftActive ? '#F1F5FA' : '#FFFBF9',
                       borderWidth: 2,
                       borderBottomWidth: 4.5,
-                      borderColor: leftDone ? '#58C984' : leftBad ? '#F79D96' : leftActive ? '#38BDF8' : '#F2CFC2',
-                      borderBottomColor: leftDone ? '#35A663' : leftBad ? '#E56B62' : leftActive ? '#0284C7' : '#E7B4A2',
+                      borderColor: leftDone ? '#58C984' : leftBad ? '#F79D96' : leftActive ? '#9DB8D6' : '#F2CFC2',
+                      borderBottomColor: leftDone ? '#35A663' : leftBad ? '#E56B62' : leftActive ? '#7899BE' : '#E7B4A2',
                       opacity: leftDone ? 0.6 : 1,
                     }}
                   >
@@ -653,11 +668,11 @@ function FivePairMatcher({
                       paddingVertical: 12,
                       justifyContent: 'center',
                       alignItems: 'center',
-                      backgroundColor: rightDone ? '#E8FAEF' : rightBad ? '#FFF0F0' : rightActive ? '#E0F2FE' : '#FFFFFF',
+                      backgroundColor: rightDone ? '#E8FAEF' : rightBad ? '#FFF0F0' : rightActive ? '#F1F5FA' : '#FFFFFF',
                       borderWidth: 2,
                       borderBottomWidth: 4.5,
-                      borderColor: rightDone ? '#58C984' : rightBad ? '#F79D96' : rightActive ? '#38BDF8' : '#F2CFC2',
-                      borderBottomColor: rightDone ? '#35A663' : rightBad ? '#E56B62' : rightActive ? '#0284C7' : '#E7B4A2',
+                      borderColor: rightDone ? '#58C984' : rightBad ? '#F79D96' : rightActive ? '#9DB8D6' : '#F2CFC2',
+                      borderBottomColor: rightDone ? '#35A663' : rightBad ? '#E56B62' : rightActive ? '#7899BE' : '#E7B4A2',
                       opacity: rightDone ? 0.6 : 1,
                     }}
                   >
@@ -756,10 +771,10 @@ function BlankBlockQuiz({
           {/* 0.7x slow playback reuses cached MP3 via audio.playbackRate = 0.7 */}
           <Pressable
             onPress={() => say(q.item.targetText, tts, 0.7, false, undefined, q.item.audioStoragePath)}
-            style={{ backgroundColor: '#EFFBF4', borderWidth: 2, borderColor: '#BDE8CE', borderBottomWidth: 3.5, borderBottomColor: '#86D1A5', borderRadius: 16, paddingHorizontal: 14, paddingVertical: 10, flexDirection: 'row', alignItems: 'center', gap: 6 }}
+            style={{ backgroundColor: '#FFF8F4', borderWidth: 2, borderColor: '#F2CFC2', borderBottomWidth: 3.5, borderBottomColor: '#E7B4A2', borderRadius: 16, paddingHorizontal: 14, paddingVertical: 10, flexDirection: 'row', alignItems: 'center', gap: 6 }}
           >
             <Text style={{ fontSize: 15 }}>🐢</Text>
-            <Text style={{ fontSize: 13.5, fontWeight: '900', color: '#1E8E57' }}>0.7x</Text>
+            <Text style={{ fontSize: 13.5, fontWeight: '900', color: C.sub }}>0.7x</Text>
           </Pressable>
         </View>
 
@@ -817,18 +832,18 @@ function BlankBlockQuiz({
                 setChosen(chosen.filter((_, k) => k !== slotIdx));
               }}
               style={{
-                backgroundColor: pickedIdx !== undefined ? '#E0F2FE' : '#FFF7F2',
+                backgroundColor: pickedIdx !== undefined ? '#F1F5FA' : '#FFF7F2',
                 borderWidth: 2,
                 borderBottomWidth: pickedIdx !== undefined ? 3.5 : 2,
                 borderStyle: pickedIdx !== undefined ? 'solid' : 'dashed',
-                borderColor: pickedIdx !== undefined ? '#38BDF8' : '#E0C0B5',
-                borderBottomColor: pickedIdx !== undefined ? '#0284C7' : '#E0C0B5',
+                borderColor: pickedIdx !== undefined ? '#9DB8D6' : '#E0C0B5',
+                borderBottomColor: pickedIdx !== undefined ? '#7899BE' : '#E0C0B5',
                 borderRadius: 13,
                 paddingHorizontal: 13,
                 paddingVertical: 7,
               }}
             >
-              <Text style={{ fontSize: 16, fontWeight: '800', color: pickedIdx !== undefined ? '#0369A1' : C.muted }}>
+              <Text style={{ fontSize: 16, fontWeight: '800', color: pickedIdx !== undefined ? '#365578' : C.muted }}>
                 {text}
               </Text>
             </Pressable>
@@ -1000,18 +1015,18 @@ function MemeBlankQuiz({
                 setChosen((prev) => prev.map((v, k) => (k === seg.slotIndex ? null : v)));
               }}
               style={{
-                backgroundColor: pickedIdx !== null ? '#E0F2FE' : '#FFF7F2',
+                backgroundColor: pickedIdx !== null ? '#F1F5FA' : '#FFF7F2',
                 borderWidth: 2,
                 borderBottomWidth: pickedIdx !== null ? 3.5 : 2,
                 borderStyle: pickedIdx !== null ? 'solid' : 'dashed',
-                borderColor: pickedIdx !== null ? '#38BDF8' : '#E0C0B5',
-                borderBottomColor: pickedIdx !== null ? '#0284C7' : '#E0C0B5',
+                borderColor: pickedIdx !== null ? '#9DB8D6' : '#E0C0B5',
+                borderBottomColor: pickedIdx !== null ? '#7899BE' : '#E0C0B5',
                 borderRadius: 13,
                 paddingHorizontal: 13,
                 paddingVertical: 7,
               }}
             >
-              <Text style={{ fontSize: 16.5, fontWeight: '800', color: pickedIdx !== null ? '#0369A1' : C.muted }}>
+              <Text style={{ fontSize: 16.5, fontWeight: '800', color: pickedIdx !== null ? '#365578' : C.muted }}>
                 {text}
               </Text>
             </Pressable>
@@ -1159,17 +1174,17 @@ function MemeBuildQuiz({
                 setChosen((prev) => prev.filter((_, k) => k !== orderIdx));
               }}
               style={{
-                backgroundColor: '#E0F2FE',
+                backgroundColor: '#F1F5FA',
                 borderWidth: 2,
-                borderColor: '#38BDF8',
+                borderColor: '#9DB8D6',
                 borderBottomWidth: 3.5,
-                borderBottomColor: '#0284C7',
+                borderBottomColor: '#7899BE',
                 borderRadius: 14,
                 paddingHorizontal: 13,
                 paddingVertical: 8,
               }}
             >
-              <Text style={{ fontSize: 16, fontWeight: '800', color: '#0369A1' }}>{pool[pIdx]}</Text>
+              <Text style={{ fontSize: 16, fontWeight: '800', color: '#365578' }}>{pool[pIdx]}</Text>
             </Pressable>
           ))
         )}
@@ -1278,9 +1293,9 @@ function SentenceBuildQuiz({
           <SpeakerBtn onPress={() => say(q.item.targetText, tts, 0.85, false, undefined, q.item.audioStoragePath)} size={38} />
           <Pressable
             onPress={() => say(q.item.targetText, tts, 0.7, false, undefined, q.item.audioStoragePath)}
-            style={{ backgroundColor: '#EFFBF4', borderWidth: 2, borderColor: '#BDE8CE', borderBottomWidth: 3.5, borderBottomColor: '#86D1A5', borderRadius: 14, paddingHorizontal: 11, paddingVertical: 6 }}
+            style={{ backgroundColor: '#FFF8F4', borderWidth: 2, borderColor: '#F2CFC2', borderBottomWidth: 3.5, borderBottomColor: '#E7B4A2', borderRadius: 14, paddingHorizontal: 11, paddingVertical: 6 }}
           >
-            <Text style={{ fontSize: 12.5, fontWeight: '900', color: '#1E8E57' }}>🐢 0.7x</Text>
+            <Text style={{ fontSize: 12.5, fontWeight: '900', color: C.sub }}>🐢 0.7x</Text>
           </Pressable>
         </View>
       </Card>
@@ -1316,17 +1331,17 @@ function SentenceBuildQuiz({
                 setChosen((prev) => prev.filter((_, k) => k !== orderIdx));
               }}
               style={{
-                backgroundColor: '#E0F2FE',
+                backgroundColor: '#F1F5FA',
                 borderWidth: 2,
-                borderColor: '#38BDF8',
+                borderColor: '#9DB8D6',
                 borderBottomWidth: 3.5,
-                borderBottomColor: '#0284C7',
+                borderBottomColor: '#7899BE',
                 borderRadius: 14,
                 paddingHorizontal: 13,
                 paddingVertical: 8,
               }}
             >
-              <Text style={{ fontSize: 16, fontWeight: '800', color: '#0369A1' }}>{pool[pIdx]}</Text>
+              <Text style={{ fontSize: 16, fontWeight: '800', color: '#365578' }}>{pool[pIdx]}</Text>
             </Pressable>
           ))
         )}
@@ -1419,8 +1434,9 @@ export function NodeSessionScreen({
   const [showDialogue, setShowDialogue] = useState(!!built.dialogueScene);
   const [exitModalOpen, setExitModalOpen] = useState(false);
   const [saveModalOpen, setSaveModalOpen] = useState(false);
-  const [completed, setCompleted] = useState<QuizSessionSummary | null>(null);
+  const [completed, setCompleted] = useState<(QuizSessionSummary & { doneCount: number }) | null>(null);
   const [showLiteral, setShowLiteral] = useState(false);
+  const completedRef = useRef(false);
 
   const session = useQuizSession({
     built,
@@ -1459,6 +1475,8 @@ export function NodeSessionScreen({
   }, [idx, showGrammar, showDialogue, completed]); // eslint-disable-line react-hooks/exhaustive-deps
 
   const finishSession = (summary: QuizSessionSummary) => {
+    if (completedRef.current) return;
+    completedRef.current = true;
     const nextCompletedSessions = Math.min(spec.sessions, prevProg.completedSessions + 1);
     const mergedSigs = Array.from(new Set([...prevProg.usedSignatures, ...built.newSignatures]));
     const nextNodeSessions = {
@@ -1495,7 +1513,7 @@ export function NodeSessionScreen({
     }
 
     playSfx(summary.acc >= 95 ? 'perfect' : 'complete', s.sound);
-    setCompleted(summary);
+    setCompleted({ ...summary, doneCount: nextCompletedSessions });
 
     // Trigger soft Firebase signup prompt after first lesson if not signed in yet
     if (auth.enabled && !auth.session && (!s.signupPromptSeen || isFirstOnboardingLesson)) {
@@ -1508,7 +1526,7 @@ export function NodeSessionScreen({
   /* ---------- Completion Summary Screen ---------- */
   if (completed) {
     const nextNodeIdx = nodeIndex + 1 < CHAPTER_NODES.length ? nodeIndex + 1 : null;
-    const doneCount = Math.min(spec.sessions, Math.max(1, prevProg.completedSessions));
+    const doneCount = completed.doneCount;
     const moreSessionsInNode = doneCount < spec.sessions;
 
     return (
@@ -1535,7 +1553,7 @@ export function NodeSessionScreen({
             <Text style={{ fontSize: 16.5, fontWeight: '900', color: C.text, marginTop: 4 }}>
               {formatMMSS(completed.durationSec)}
             </Text>
-            <Text style={{ fontSize: 10.5, fontWeight: '800', color: '#2563EB', marginTop: 2 }}>
+            <Text style={{ fontSize: 10.5, fontWeight: '800', color: C.coralText, marginTop: 2 }}>
               {paceTag(completed.durationSec, ko)}
             </Text>
           </Card>
@@ -1588,7 +1606,13 @@ export function NodeSessionScreen({
               arrow={false}
               onPress={() => nav.reset({ name: 'nodeSession', week, nodeIndex: nextNodeIdx, nonce: Date.now() })}
             />
-          ) : null}
+          ) : (
+            <CTA
+              label={ko ? '다음 챕터로' : 'Next chapter'}
+              arrow={false}
+              onPress={() => nav.reset({ name: 'nodeSession', week: week + 1, nodeIndex: 0, nonce: Date.now() })}
+            />
+          )}
           <CTA label={ko ? '로드맵으로 돌아가기' : 'Back to Roadmap'} arrow={false} onPress={() => nav.reset({ name: 'tabs', tab: 'learn' })} />
         </View>
 
@@ -1649,8 +1673,8 @@ export function NodeSessionScreen({
               </View>
             ) : null}
             {combo >= 2 ? (
-              <View style={{ backgroundColor: feverActive ? '#FFE8A3' : '#FFF3CC', borderWidth: 1.5, borderColor: feverActive ? '#FF9A68' : '#F5C451', borderBottomWidth: 3, borderBottomColor: feverActive ? '#E65E4D' : '#E6A82E', borderRadius: 999, paddingHorizontal: 10, paddingVertical: 2.5 }}>
-                <Text style={{ fontSize: 12, fontWeight: '900', color: feverActive ? '#C2382D' : '#A15C07' }}>
+              <View style={{ backgroundColor: '#FFF4E6', borderWidth: 1.5, borderColor: '#F0C99A', borderBottomWidth: 3, borderBottomColor: '#D9A46B', borderRadius: 999, paddingHorizontal: 10, paddingVertical: 2.5 }}>
+                <Text style={{ fontSize: 12, fontWeight: '900', color: '#9A5A1A' }}>
                   {feverActive ? `🔥 FEVER x${combo}! (+5)` : `🔥 Combo x${combo}!`}
                 </Text>
               </View>
@@ -1659,8 +1683,8 @@ export function NodeSessionScreen({
         </View>
 
         {xpBonusToast && !showGrammar && !showDialogue ? (
-          <View style={{ alignSelf: 'center', marginTop: 8, backgroundColor: '#FFF3CC', borderWidth: 1.5, borderColor: '#F5C451', borderBottomWidth: 3, borderBottomColor: '#E6A82E', borderRadius: 999, paddingHorizontal: 14, paddingVertical: 4 }}>
-            <Text style={{ fontSize: 12.5, fontWeight: '900', color: '#9A4E06' }}>{xpBonusToast}</Text>
+          <View style={{ alignSelf: 'center', marginTop: 8, backgroundColor: '#FFF4E6', borderWidth: 1.5, borderColor: '#F0C99A', borderBottomWidth: 3, borderBottomColor: '#D9A46B', borderRadius: 999, paddingHorizontal: 14, paddingVertical: 4 }}>
+            <Text style={{ fontSize: 12.5, fontWeight: '900', color: '#9A5A1A' }}>{xpBonusToast}</Text>
           </View>
         ) : null}
 
@@ -1791,10 +1815,10 @@ export function NodeSessionScreen({
                   />
                   <Pressable
                     onPress={() => say(current.item.targetText, L.tts, 0.7, false, undefined, current.item.audioStoragePath)}
-                    style={{ backgroundColor: '#EFFBF4', borderWidth: 2, borderColor: '#BDE8CE', borderBottomWidth: 3.5, borderBottomColor: '#86D1A5', borderRadius: 16, paddingHorizontal: 14, paddingVertical: 10, flexDirection: 'row', alignItems: 'center', gap: 6 }}
+                    style={{ backgroundColor: '#FFF8F4', borderWidth: 2, borderColor: '#F2CFC2', borderBottomWidth: 3.5, borderBottomColor: '#E7B4A2', borderRadius: 16, paddingHorizontal: 14, paddingVertical: 10, flexDirection: 'row', alignItems: 'center', gap: 6 }}
                   >
                     <Text style={{ fontSize: 15 }}>🐢</Text>
-                    <Text style={{ fontSize: 13.5, fontWeight: '900', color: '#1E8E57' }}>0.7x</Text>
+                    <Text style={{ fontSize: 13.5, fontWeight: '900', color: C.sub }}>0.7x</Text>
                   </Pressable>
                 </View>
                 {result ? (
@@ -1950,9 +1974,9 @@ export function NodeSessionScreen({
                   <SpeakerBtn onPress={() => say(current.item.targetText, L.tts, 0.85, false, undefined, current.item.audioStoragePath)} size={42} />
                   <Pressable
                     onPress={() => say(current.item.targetText, L.tts, 0.7, false, undefined, current.item.audioStoragePath)}
-                    style={{ backgroundColor: '#EFFBF4', borderWidth: 2, borderColor: '#BDE8CE', borderBottomWidth: 3.5, borderBottomColor: '#86D1A5', borderRadius: 14, paddingHorizontal: 12, paddingVertical: 7 }}
+                    style={{ backgroundColor: '#FFF8F4', borderWidth: 2, borderColor: '#F2CFC2', borderBottomWidth: 3.5, borderBottomColor: '#E7B4A2', borderRadius: 14, paddingHorizontal: 12, paddingVertical: 7 }}
                   >
-                    <Text style={{ fontSize: 13, fontWeight: '900', color: '#1E8E57' }}>🐢 0.7x</Text>
+                    <Text style={{ fontSize: 13, fontWeight: '900', color: C.sub }}>🐢 0.7x</Text>
                   </Pressable>
                 </View>
               </Card>

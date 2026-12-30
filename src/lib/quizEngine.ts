@@ -532,6 +532,220 @@ function isSimilarMeaningWord(a: string, b: string): boolean {
 }
 
 type SceneReplyLine = { id: string; text: string; hint?: string; meaningKo: string; meaningEn: string };
+type RawMissionChoice = {
+  tokens?: { t: string; p: string }[];
+  hanzi?: string;
+  pinyin?: string;
+  meaning?: { ko: string; en: string };
+  correct?: boolean;
+};
+type RawMissionStep = {
+  speaker?: string;
+  tokens?: { t: string; p: string }[];
+  hanzi?: string;
+  pinyin?: string;
+  meaning?: { ko: string; en: string };
+  choose?: RawMissionChoice[];
+};
+type RawMission = {
+  id?: string;
+  title?: { ko: string; en: string };
+  steps?: RawMissionStep[];
+};
+
+const MISSION_CAST_BY_LANG: Record<LangCode, Record<'A' | 'B', { name: string; look: Look }>> = {
+  zh: { A: { name: '小美', look: 'bob' }, B: { name: '我', look: 'shortHair' } },
+  ja: { A: { name: 'ゆい', look: 'bob' }, B: { name: 'わたし', look: 'shortHair' } },
+  en: { A: { name: 'Mina', look: 'ponytail' }, B: { name: 'Me', look: 'shortHair' } },
+  tr: { A: { name: 'Elif', look: 'longHair' }, B: { name: 'Ben', look: 'shortHair' } },
+  id: { A: { name: 'Sari', look: 'bob' }, B: { name: 'Saya', look: 'glasses' } },
+};
+
+function missionStepText(lang: LangCode, step: { tokens?: { t: string; p: string }[]; hanzi?: string }): string {
+  if (step.tokens && step.tokens.length > 0) return tokSpeech(lang, step.tokens);
+  return step.hanzi?.trim() ?? '';
+}
+
+function missionStepHint(step: { tokens?: { t: string; p: string }[]; pinyin?: string }): string {
+  if (step.pinyin?.trim()) return step.pinyin.trim();
+  return (step.tokens ?? []).map((t) => t.p).filter(Boolean).join(' ');
+}
+
+function extractWeekMissionTurns(
+  lang: LangCode,
+  week: number,
+  nl: NL,
+): {
+  turnItems: SentenceItem[];
+  turnMap: Map<string, NonNullable<QuizQuestion['dialogueTurn']>>;
+  distractorsMap: Map<string, { id: string; text: string; sub?: string; correct: boolean }[]>;
+  replyLines: SceneReplyLine[];
+  dialogueScene: DramaScene | null;
+} {
+  const turnItems: SentenceItem[] = [];
+  const turnMap = new Map<string, NonNullable<QuizQuestion['dialogueTurn']>>();
+  const distractorsMap = new Map<string, { id: string; text: string; sub?: string; correct: boolean }[]>();
+  const replyLines: SceneReplyLine[] = [];
+  const pack = packOf(lang) as (Pack & { missions?: Record<string, RawMission> }) | null;
+  const missionsObj = pack?.missions;
+  if (!missionsObj) {
+    return { turnItems, turnMap, distractorsMap, replyLines, dialogueScene: null };
+  }
+
+  const keysForWeek = (w: number) =>
+    Object.keys(missionsObj)
+      .filter((k) => k.startsWith(`${lang}-d${w}d`))
+      .sort();
+
+  let mKeys = keysForWeek(week);
+  if (mKeys.length === 0 && week > 1) mKeys = keysForWeek(week - 1);
+  if (mKeys.length === 0) mKeys = keysForWeek(1);
+
+  const fallbackLooks: Look[] = ['bob', 'shortHair', 'longHair', 'glasses'];
+  let dialogueScene: DramaScene | null = null;
+
+  for (const mk of mKeys) {
+    const m = missionsObj[mk];
+    const steps = m?.steps ?? [];
+    if (steps.length < 2) continue;
+
+    const sceneLines: DramaScene['lines'] = [];
+    let firstSpeakerName = MISSION_CAST_BY_LANG[lang].A.name;
+
+    for (let si = 0; si < steps.length; si++) {
+      const step = steps[si];
+      const next = steps[si + 1];
+
+      if (step.speaker) {
+        const pText = missionStepText(lang, step);
+        const pHint = missionStepHint(step);
+        const pKo = step.meaning?.ko ?? '';
+        const pEn = step.meaning?.en ?? '';
+        if (pText) {
+          if (sceneLines.length === 0) firstSpeakerName = step.speaker;
+          const toks = step.tokens && step.tokens.length > 0 ? step.tokens : [{ t: pText, p: pHint }];
+          sceneLines.push({
+            who: 'A',
+            tokens: toks,
+            meaning: { ko: pKo || pEn, en: pEn || pKo },
+            note: { ko: '', en: '' },
+            words: [],
+            grammar: [],
+          });
+          replyLines.push({ id: `mrl-${mk}-${si}`, text: pText, hint: pHint || undefined, meaningKo: pKo, meaningEn: pEn });
+        }
+
+        if (next && Array.isArray(next.choose) && next.choose.length >= 2) {
+          const correctOpt = next.choose.find((o) => o.correct) ?? next.choose[0];
+          const wrongOpts = next.choose.filter((o) => o !== correctOpt && !o.correct);
+          const rText = missionStepText(lang, correctOpt);
+          const rHint = missionStepHint(correctOpt);
+          const rKo = correctOpt.meaning?.ko ?? '';
+          const rEn = correctOpt.meaning?.en ?? '';
+          if (pText && rText) {
+            const toks = correctOpt.tokens && correctOpt.tokens.length > 0 ? correctOpt.tokens : [{ t: rText, p: rHint }];
+            sceneLines.push({
+              who: 'B',
+              tokens: toks,
+              meaning: { ko: rKo || rEn, en: rEn || rKo },
+              note: { ko: '', en: '' },
+              words: [],
+              grammar: [],
+            });
+            replyLines.push({ id: `mrl-${mk}-${si}-c`, text: rText, hint: rHint || undefined, meaningKo: rKo, meaningEn: rEn });
+
+            const blocks = toks.map((t) => t.t.replace(/[。，？！?!.,]/g, '').trim()).filter(Boolean);
+            const finalBlocks = blocks.length >= 2 ? blocks : tokenizeForBlocks(rText, lang);
+            const turnId = `mturn-${mk}-${si}`;
+            turnItems.push({
+              id: turnId,
+              group: turnItems.length % 2 === 0 ? 'A' : 'B',
+              targetText: rText,
+              hintText: rHint,
+              translationKo: rKo || rEn,
+              translationEn: rEn || rKo,
+              blocks: finalBlocks,
+              distractors: finalBlocks.slice(0, 2),
+              blankTargets: finalBlocks.slice(-1),
+              acceptedAnswers: [rText, rText.replace(/[。，？！?!.,]/g, '').trim()].filter(Boolean),
+            });
+            turnMap.set(turnId, {
+              speakerName: step.speaker,
+              speakerLook: fallbackLooks[turnItems.length % fallbackLooks.length],
+              promptText: pText,
+              promptHint: pHint || undefined,
+              promptMeaning: nl === 'ko' ? (pKo || pEn) : (pEn || pKo),
+              replyTarget: rText,
+              replyHint: rHint || undefined,
+              replyMeaning: nl === 'ko' ? (rKo || rEn) : (rEn || rKo),
+            });
+            const preDistractors = wrongOpts
+              .map((wo, wi) => {
+                const wt = missionStepText(lang, wo);
+                const wh = missionStepHint(wo);
+                return { id: `${turnId}-mw-${wi}`, text: wt, sub: wh || undefined, correct: false };
+              })
+              .filter((d) => d.text && normalizeCompact(d.text) !== normalizeCompact(rText));
+            if (preDistractors.length > 0) distractorsMap.set(turnId, preDistractors);
+          }
+        } else if (next && next.speaker && next.speaker !== step.speaker) {
+          const rText = missionStepText(lang, next);
+          const rHint = missionStepHint(next);
+          const rKo = next.meaning?.ko ?? '';
+          const rEn = next.meaning?.en ?? '';
+          if (pText && rText) {
+            const toks = next.tokens && next.tokens.length > 0 ? next.tokens : [{ t: rText, p: rHint }];
+            const blocks = toks.map((t) => t.t.replace(/[。，？！?!.,]/g, '').trim()).filter(Boolean);
+            const finalBlocks = blocks.length >= 2 ? blocks : tokenizeForBlocks(rText, lang);
+            const turnId = `mturn-${mk}-${si}`;
+            turnItems.push({
+              id: turnId,
+              group: turnItems.length % 2 === 0 ? 'A' : 'B',
+              targetText: rText,
+              hintText: rHint,
+              translationKo: rKo || rEn,
+              translationEn: rEn || rKo,
+              blocks: finalBlocks,
+              distractors: finalBlocks.slice(0, 2),
+              blankTargets: finalBlocks.slice(-1),
+              acceptedAnswers: [rText, rText.replace(/[。，？！?!.,]/g, '').trim()].filter(Boolean),
+            });
+            turnMap.set(turnId, {
+              speakerName: step.speaker,
+              speakerLook: fallbackLooks[turnItems.length % fallbackLooks.length],
+              promptText: pText,
+              promptHint: pHint || undefined,
+              promptMeaning: nl === 'ko' ? (pKo || pEn) : (pEn || pKo),
+              replyTarget: rText,
+              replyHint: rHint || undefined,
+              replyMeaning: nl === 'ko' ? (rKo || rEn) : (rEn || rKo),
+            });
+          }
+        }
+      }
+    }
+
+    if (!dialogueScene && sceneLines.length >= 2) {
+      dialogueScene = {
+        id: `mission-${mk}`,
+        title: m.title?.ko ?? `Chapter ${week}`,
+        sub: { ko: m.title?.ko ?? `챕터 ${week} 대화`, en: m.title?.en ?? `Chapter ${week} dialogue` },
+        cast: {
+          A: { name: firstSpeakerName, look: MISSION_CAST_BY_LANG[lang].A.look },
+          B: MISSION_CAST_BY_LANG[lang].B,
+        },
+        lines: sceneLines,
+        words: [],
+        grammar: [],
+        orders: [],
+        story: [],
+        situations: [],
+      };
+    }
+  }
+
+  return { turnItems, turnMap, distractorsMap, replyLines, dialogueScene };
+}
 
 function buildQuestion(
   type: ExerciseType,
@@ -542,6 +756,7 @@ function buildQuestion(
   usedMatchIds?: Set<string>,
   dialogueTurnMap?: Map<string, NonNullable<QuizQuestion['dialogueTurn']>>,
   sceneReplyLines?: SceneReplyLine[],
+  missionDistractorsMap?: Map<string, { id: string; text: string; sub?: string; correct: boolean }[]>,
 ): QuizQuestion {
   const safeType = resolveSafeExerciseType(type, item, true);
   const signature = `${item.id}::${safeType}`;
@@ -951,14 +1166,23 @@ function buildQuestion(
       const seenText = new Set<string>([replyNorm, promptNorm]);
       const seenMeaning = new Set<string>([normalizeCompact(turn.replyMeaning)]);
       const distractors: { id: string; text: string; sub?: string; correct: boolean }[] = [];
-      for (const cand of shuffle(sceneReplyLines ?? [])) {
-        const tn = normalizeCompact(cand.text);
-        const mn = normalizeCompact(nl === 'ko' ? cand.meaningKo : cand.meaningEn);
-        if (!tn || seenText.has(tn) || (mn && seenMeaning.has(mn))) continue;
+      for (const pre of missionDistractorsMap?.get(item.id) ?? []) {
+        const tn = normalizeCompact(pre.text);
+        if (!tn || seenText.has(tn)) continue;
         seenText.add(tn);
-        if (mn) seenMeaning.add(mn);
-        distractors.push({ id: `${item.id}-dr-${distractors.length}`, text: cand.text, sub: cand.hint || undefined, correct: false });
+        distractors.push(pre);
         if (distractors.length >= 2) break;
+      }
+      if (distractors.length < 2) {
+        for (const cand of shuffle(sceneReplyLines ?? [])) {
+          const tn = normalizeCompact(cand.text);
+          const mn = normalizeCompact(nl === 'ko' ? cand.meaningKo : cand.meaningEn);
+          if (!tn || seenText.has(tn) || (mn && seenMeaning.has(mn))) continue;
+          seenText.add(tn);
+          if (mn) seenMeaning.add(mn);
+          distractors.push({ id: `${item.id}-dr-${distractors.length}`, text: cand.text, sub: cand.hint || undefined, correct: false });
+          if (distractors.length >= 2) break;
+        }
       }
       if (distractors.length < 2) {
         for (const x of [...paddedOthers, ...shuffle(pool.filter((p) => !isWordItem(p)))]) {
@@ -1099,14 +1323,15 @@ export function buildNodeSession({
       .map((sig) => sig.split('::')[0]),
   );
 
-  // Node 6 (`story` — 실전 대화): prefer chapter-native rich dialogue, else fall back to DRAMA scene
+  // Chapter-matched dialogue source ONLY (never pull intermediate slang DRAMA scenes into beginner chapters).
+  // Rich chapters use `richDialogue`; standard chapters use the week's own `pack.missions`.
+  const missionData = richDialogue ? null : extractWeekMissionTurns(lang, week, nl);
   const dramaScenes = DRAMA[lang].scenes;
-  const primaryDrama =
-    richDialogue ??
-    (dramaScenes.length > 0 ? dramaScenes[(Math.max(1, week) - 1) % dramaScenes.length] : null);
+  const fallbackDrama =
+    dramaScenes.length > 0 ? dramaScenes[(Math.max(1, week) - 1) % dramaScenes.length] : null;
   let dialogueScene: DramaScene | null = null;
   if (spec.kind === 'story') {
-    dialogueScene = primaryDrama;
+    dialogueScene = richDialogue ?? missionData?.dialogueScene ?? fallbackDrama;
     if (dialogueScene) {
       dialogueScene.lines.forEach((line, li) => {
         const lineText = tokSpeech(lang, line.tokens);
@@ -1131,72 +1356,68 @@ export function buildNodeSession({
     }
   }
 
-  // Extract interactive messenger dialogue turns for `dialogue_reply` across ALL 6 nodes
-  const dialogueTurnItems: SentenceItem[] = [];
-  const dialogueTurnMap = new Map<string, NonNullable<QuizQuestion['dialogueTurn']>>();
-  const sceneReplyLines: SceneReplyLine[] = [];
-  const turnScenes: DramaScene[] = [];
-  if (primaryDrama) turnScenes.push(primaryDrama);
-  for (let offset = 0; offset < dramaScenes.length && offset < 3; offset++) {
-    const sc = dramaScenes[(Math.max(1, week) - 1 + offset) % dramaScenes.length];
-    if (sc && !turnScenes.some((s) => s.id === sc.id)) turnScenes.push(sc);
-  }
-  for (const sc of turnScenes) {
-    sc.lines.forEach((line, li) => {
+  // Extract interactive messenger dialogue turns for `dialogue_reply` strictly from chapter-level dialogue / missions
+  let dialogueTurnItems: SentenceItem[] = [];
+  let dialogueTurnMap = new Map<string, NonNullable<QuizQuestion['dialogueTurn']>>();
+  let sceneReplyLines: SceneReplyLine[] = [];
+  let missionDistractorsMap = new Map<string, { id: string; text: string; sub?: string; correct: boolean }[]>();
+
+  if (richDialogue) {
+    richDialogue.lines.forEach((line, li) => {
       const lineText = tokSpeech(lang, line.tokens);
       const lineHint = line.tokens.map((t) => t.p).filter(Boolean).join(' ');
       sceneReplyLines.push({
-        id: `srl-${sc.id}-${li}`,
+        id: `srl-${richDialogue.id}-${li}`,
         text: lineText,
         hint: lineHint || undefined,
         meaningKo: line.meaning.ko,
         meaningEn: line.meaning.en,
       });
     });
-    if (dialogueTurnItems.length < 10) {
-      for (let li = 0; li < sc.lines.length - 1; li++) {
-        const prompt = sc.lines[li];
-        const reply = sc.lines[li + 1];
-        if (prompt.who === reply.who) continue;
-        const promptText = tokSpeech(lang, prompt.tokens);
-        const promptHint = prompt.tokens.map((t) => t.p).filter(Boolean).join(' ');
-        const replyText = tokSpeech(lang, reply.tokens);
-        const replyHint = reply.tokens.map((t) => t.p).filter(Boolean).join(' ');
-        const blocks = reply.tokens
-          .map((t) => t.t.replace(/[。，？！?!.,]/g, '').trim())
-          .filter(Boolean);
-        const finalBlocks = blocks.length >= 2 ? blocks : tokenizeForBlocks(replyText, lang);
-        const turnId = `dlgturn-${sc.id}-${li}`;
-        const turnItem: SentenceItem = {
-          id: turnId,
-          group: li % 2 === 0 ? 'A' : 'B',
-          targetText: replyText,
-          hintText: replyHint,
-          translationKo: reply.meaning.ko,
-          translationEn: reply.meaning.en,
-          blocks: finalBlocks,
-          distractors: finalBlocks.slice(0, 2),
-          blankTargets: finalBlocks.slice(-1),
-          acceptedAnswers: [replyText, replyText.replace(/[。，？！?!.,]/g, '').trim()].filter(Boolean),
-        };
-        const castMap = sc.cast as unknown as Record<string, { name?: string; look?: Look } | undefined>;
-        const castEntry = castMap?.[prompt.who];
-        const fallbackLooks: Look[] = ['bob', 'shortHair', 'longHair', 'glasses'];
-        const speakerName = castEntry?.name || String(prompt.who || 'Friend');
-        const speakerLook: Look = castEntry?.look || fallbackLooks[li % fallbackLooks.length];
-        dialogueTurnItems.push(turnItem);
-        dialogueTurnMap.set(turnId, {
-          speakerName,
-          speakerLook,
-          promptText,
-          promptHint: promptHint || undefined,
-          promptMeaning: nl === 'ko' ? prompt.meaning.ko : prompt.meaning.en,
-          replyTarget: replyText,
-          replyHint: replyHint || undefined,
-          replyMeaning: nl === 'ko' ? reply.meaning.ko : reply.meaning.en,
-        });
-      }
+    for (let li = 0; li < richDialogue.lines.length - 1; li++) {
+      const prompt = richDialogue.lines[li];
+      const reply = richDialogue.lines[li + 1];
+      if (prompt.who === reply.who) continue;
+      const promptText = tokSpeech(lang, prompt.tokens);
+      const promptHint = prompt.tokens.map((t) => t.p).filter(Boolean).join(' ');
+      const replyText = tokSpeech(lang, reply.tokens);
+      const replyHint = reply.tokens.map((t) => t.p).filter(Boolean).join(' ');
+      const blocks = reply.tokens
+        .map((t) => t.t.replace(/[。，？！?!.,]/g, '').trim())
+        .filter(Boolean);
+      const finalBlocks = blocks.length >= 2 ? blocks : tokenizeForBlocks(replyText, lang);
+      const turnId = `dlgturn-${richDialogue.id}-${li}`;
+      const turnItem: SentenceItem = {
+        id: turnId,
+        group: li % 2 === 0 ? 'A' : 'B',
+        targetText: replyText,
+        hintText: replyHint,
+        translationKo: reply.meaning.ko,
+        translationEn: reply.meaning.en,
+        blocks: finalBlocks,
+        distractors: finalBlocks.slice(0, 2),
+        blankTargets: finalBlocks.slice(-1),
+        acceptedAnswers: [replyText, replyText.replace(/[。，？！?!.,]/g, '').trim()].filter(Boolean),
+      };
+      const castEntry = richDialogue.cast?.[prompt.who];
+      const fallbackLooks: Look[] = ['bob', 'shortHair', 'longHair', 'glasses'];
+      dialogueTurnItems.push(turnItem);
+      dialogueTurnMap.set(turnId, {
+        speakerName: castEntry?.name || (prompt.who === 'B' ? '老师' : '小美'),
+        speakerLook: castEntry?.look || fallbackLooks[li % fallbackLooks.length],
+        promptText,
+        promptHint: promptHint || undefined,
+        promptMeaning: nl === 'ko' ? prompt.meaning.ko : prompt.meaning.en,
+        replyTarget: replyText,
+        replyHint: replyHint || undefined,
+        replyMeaning: nl === 'ko' ? reply.meaning.ko : reply.meaning.en,
+      });
     }
+  } else if (missionData && missionData.turnItems.length > 0) {
+    dialogueTurnItems = missionData.turnItems;
+    dialogueTurnMap = missionData.turnMap;
+    sceneReplyLines = missionData.replyLines;
+    missionDistractorsMap = missionData.distractorsMap;
   }
 
   const groupItems =
@@ -1271,81 +1492,82 @@ export function buildNodeSession({
     sessionNumber === 3
   );
 
-  // Progressive 15-session exercise patterns (16–18 Qs/session = 244 Qs/chapter, 7–8+ distinct mini-games per session!)
+  // Progressive 15-session exercise patterns (16–18 Qs/session = 244 Qs/chapter)
+  // Beginner-friendly curve: inline blank block-filling leads Nodes 1–3; `spot_mistake` held back until Practice S2+ (max 1/session).
   const patternFor = (kind: NodeKind, sNum: number): ExerciseType[] => {
     if (kind === 'learn_a' || kind === 'learn_b') {
       if (sNum === 1) {
         return [
-          'vocab_picture', 'true_false', 'listen_choice', 'cloze_inline',
-          'audio_match', 'vocab_picture', 'dialogue_reply', 'true_false',
-          'vocab_choice', 'spot_mistake', 'listen_choice', 'cloze_inline',
-          'dialogue_reply', 'true_false', 'sentence_choice', 'matching_pairs',
+          'vocab_picture', 'true_false', 'cloze_inline', 'listen_choice',
+          'audio_match', 'vocab_picture', 'cloze_inline', 'true_false',
+          'vocab_choice', 'listen_blank', 'cloze_inline', 'listen_choice',
+          'true_false', 'translation_blank', 'sentence_choice', 'matching_pairs',
         ];
       }
       if (sNum === 2) {
         return [
-          'listen_choice', 'true_false', 'cloze_inline', kind === 'learn_a' ? 'meme_sentence' : 'dialogue_reply',
-          'audio_match', 'listen_blank', 'spot_mistake', 'vocab_picture',
+          'listen_choice', 'cloze_inline', 'true_false', kind === 'learn_a' ? 'meme_sentence' : 'translation_blank',
+          'audio_match', 'listen_blank', 'cloze_inline', 'vocab_picture',
           'translation_blank', 'true_false', 'dialogue_reply', 'listen_blank',
-          'cloze_inline', 'spot_mistake', 'sentence_choice', 'matching_pairs',
+          'cloze_inline', 'vocab_choice', 'sentence_choice', 'matching_pairs',
         ];
       }
       return [
-        'cloze_inline', 'dialogue_reply', 'sentence_build', 'true_false',
-        'spot_mistake', 'listen_blank', 'audio_match', 'translation_blank',
-        'sentence_build', 'true_false', 'cloze_inline', 'dialogue_reply',
-        'spot_mistake', 'translation_blank', 'sentence_build', 'matching_pairs',
+        'cloze_inline', 'true_false', 'listen_blank', 'dialogue_reply',
+        'translation_blank', 'audio_match', 'cloze_inline', 'sentence_build',
+        'true_false', 'listen_blank', 'vocab_picture', 'translation_blank',
+        'cloze_inline', 'dialogue_reply', 'sentence_build', 'matching_pairs',
       ];
     }
     if (kind === 'practice_a' || kind === 'practice_b') {
       if (sNum === 1) {
         return [
-          'listen_blank', 'true_false', 'cloze_inline', kind === 'practice_a' ? 'meme_blank' : 'meme_build',
-          'audio_match', 'spot_mistake', 'dialogue_reply', 'translation_blank',
-          'sentence_build', 'true_false', 'listen_choice', 'cloze_inline',
-          'spot_mistake', 'dialogue_reply', 'listen_blank', 'matching_pairs',
+          'cloze_inline', 'true_false', 'listen_blank', kind === 'practice_a' ? 'meme_blank' : 'meme_build',
+          'audio_match', 'translation_blank', 'dialogue_reply', 'cloze_inline',
+          'sentence_build', 'true_false', 'listen_blank', 'cloze_inline',
+          'translation_blank', 'dialogue_reply', 'sentence_build', 'matching_pairs',
         ];
       }
       if (sNum === 2) {
         return [
-          'sentence_build', 'true_false', 'spot_mistake', 'dialogue_reply',
-          'audio_match', 'cloze_inline', 'sentence_build', 'listen_blank',
-          'true_false', 'translation_blank', 'spot_mistake', 'dialogue_reply',
-          'sentence_build', 'cloze_inline', 'listen_blank', 'matching_pairs',
+          'cloze_inline', 'true_false', 'sentence_build', 'dialogue_reply',
+          'audio_match', 'listen_blank', 'translation_blank', 'cloze_inline',
+          'true_false', 'spot_mistake', 'sentence_build', 'dialogue_reply',
+          'cloze_inline', 'listen_blank', 'translation_blank', 'matching_pairs',
         ];
       }
-      // S3: Hint OFF real-mode sentence build + spot mistake + dialogue + 5-pair matching finale
+      // S3: Hint OFF real-mode blank-fill + sentence build + 1 spot mistake + 5-pair matching finale
       return [
-        'cloze_inline', 'spot_mistake', 'sentence_build', 'true_false',
-        'audio_match', 'dialogue_reply', 'listen_blank', 'translation_blank',
-        'sentence_build', 'spot_mistake', 'true_false', 'cloze_inline',
-        'dialogue_reply', 'listen_blank', 'sentence_build', 'matching_pairs',
+        'cloze_inline', 'listen_blank', 'sentence_build', 'true_false',
+        'audio_match', 'dialogue_reply', 'translation_blank', 'cloze_inline',
+        'sentence_build', 'spot_mistake', 'true_false', 'listen_blank',
+        'dialogue_reply', 'cloze_inline', 'sentence_build', 'matching_pairs',
       ];
     }
     if (kind === 'review') {
       if (sNum === 1) {
         return [
-          'true_false', 'cloze_inline', 'sentence_build', 'meme_build',
-          'audio_match', 'spot_mistake', 'dialogue_reply', 'translation_blank',
-          'vocab_picture', 'listen_blank', 'true_false', 'sentence_build',
-          'cloze_inline', 'spot_mistake', 'dialogue_reply', 'listen_choice',
-          'translation_blank', 'matching_pairs',
+          'true_false', 'cloze_inline', 'listen_blank', 'meme_build',
+          'audio_match', 'translation_blank', 'dialogue_reply', 'sentence_build',
+          'vocab_picture', 'cloze_inline', 'true_false', 'listen_blank',
+          'spot_mistake', 'dialogue_reply', 'translation_blank', 'listen_choice',
+          'sentence_build', 'matching_pairs',
         ];
       }
       return [
-        'spot_mistake', 'dialogue_reply', 'sentence_build', 'true_false',
-        'audio_match', 'cloze_inline', 'listen_blank', 'vocab_picture',
-        'translation_blank', 'spot_mistake', 'sentence_build', 'dialogue_reply',
-        'true_false', 'cloze_inline', 'listen_blank', 'sentence_choice',
+        'cloze_inline', 'dialogue_reply', 'true_false', 'listen_blank',
+        'audio_match', 'translation_blank', 'sentence_build', 'vocab_picture',
+        'cloze_inline', 'spot_mistake', 'dialogue_reply', 'true_false',
+        'listen_blank', 'cloze_inline', 'sentence_build', 'sentence_choice',
         'translation_blank', 'matching_pairs',
       ];
     }
-    // story (Node 6: real dialogue roleplay drills)
+    // story (Node 6: real dialogue + inline blank-fill roleplay)
     return [
-      'dialogue_reply', 'true_false', 'cloze_inline', 'sentence_build',
-      'audio_match', 'spot_mistake', 'listen_blank', 'dialogue_reply',
-      'translation_blank', 'true_false', 'sentence_build', 'cloze_inline',
-      'spot_mistake', 'dialogue_reply', 'listen_blank', 'matching_pairs',
+      'dialogue_reply', 'cloze_inline', 'true_false', 'listen_blank',
+      'audio_match', 'translation_blank', 'dialogue_reply', 'cloze_inline',
+      'sentence_build', 'true_false', 'listen_blank', 'spot_mistake',
+      'dialogue_reply', 'cloze_inline', 'sentence_build', 'matching_pairs',
     ];
   };
 
@@ -1556,6 +1778,7 @@ export function buildNodeSession({
       matchSetForQ,
       dialogueTurnMap,
       sceneReplyLines,
+      missionDistractorsMap,
     );
     // Guard against duplicate signatures or consecutive types caused by internal fallback delegation
     if (
@@ -1578,7 +1801,7 @@ export function buildNodeSession({
         if (rt === prevType) continue;
         const candItem = pickUnusedForType(rt, 2);
         if (!candItem) continue;
-        const candQ = buildQuestion(rt, candItem, items, nl, lang, undefined, dialogueTurnMap, sceneReplyLines);
+        const candQ = buildQuestion(rt, candItem, items, nl, lang, undefined, dialogueTurnMap, sceneReplyLines, missionDistractorsMap);
         if (!usedSet.has(candQ.signature) && !newSignatures.includes(candQ.signature) && candQ.type !== prevType) {
           finalQ = candQ;
           break;

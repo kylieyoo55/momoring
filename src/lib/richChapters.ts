@@ -1,6 +1,6 @@
 // Language-agnostic Rich Chapter blueprint shared by Momoring's HelloChinese-style curriculum.
 // Pilot: Chinese Chapters 1–5 (richChaptersZh.ts). Copy this exact schema for ja / en / tr / id next.
-import type { DramaScene } from '../drama';
+import type { DramaScene, Look } from '../drama';
 import { CAT_DOG_MEMES } from './catDogMemes';
 import type { GrammarMiniCard } from './quizEngine';
 import { getRichChapterZh } from './richChaptersZh';
@@ -160,22 +160,32 @@ export function richChapterToData(ch: RichChapterSpec): {
       })),
   }));
 
+  const castByLang: Record<LangCode, Record<'A' | 'B', { name: string; look: Look }>> = {
+    zh: { A: { name: '小美', look: 'bob' }, B: { name: '老师', look: 'glasses' } },
+    ja: { A: { name: 'ゆい', look: 'bob' }, B: { name: 'はると', look: 'shortHair' } },
+    en: { A: { name: 'Emma', look: 'ponytail' }, B: { name: 'Liam', look: 'shortHair' } },
+    tr: { A: { name: 'Elif', look: 'longHair' }, B: { name: 'Mert', look: 'shortHair' } },
+    id: { A: { name: 'Sari', look: 'bob' }, B: { name: 'Budi', look: 'glasses' } },
+  };
+
   const dialogueScene: DramaScene = {
     id: `rich-${ch.lang}-ch${ch.week}`,
-    show: ch.lang === 'zh' ? 'Momo Story' : 'Momo Story',
-    ep: `CH ${ch.week}`,
-    level: 'HSK 1',
-    setting: { ko: ch.dialogueTitleKo, en: ch.dialogueTitleEn },
-    title: { ko: ch.dialogueTitleKo, en: ch.dialogueTitleEn },
-    cast: [],
-    lines: ch.dialogue.map((l) => ({
-      who: l.who,
+    title: ch.dialogueTitleKo,
+    sub: { ko: ch.dialogueTitleKo, en: ch.dialogueTitleEn },
+    cast: castByLang[ch.lang],
+    lines: ch.dialogue.map((l, idx) => ({
+      who: l.who === 'B' ? 'B' : l.who === 'A' ? 'A' : (idx % 2 === 0 ? 'A' : 'B'),
       tokens: [{ t: l.target, p: l.hint }],
       meaning: { ko: l.ko, en: l.en },
+      note: { ko: '', en: '' },
+      words: [],
+      grammar: [],
     })),
-    q: { ko: ch.dialogueTitleKo, en: ch.dialogueTitleEn },
-    opts: [],
-    answer: 0,
+    words: [],
+    grammar: [],
+    orders: [],
+    story: [],
+    situations: [],
   };
 
   return { items, grammarCards, chapterMemes, dialogueScene };

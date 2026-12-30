@@ -1,6 +1,6 @@
 import { StatusBar } from 'expo-status-bar';
 import React, { useEffect, useLayoutEffect, useMemo, useState } from 'react';
-import { ActivityIndicator, BackHandler, Platform, View } from 'react-native';
+import { ActivityIndicator, BackHandler, Platform, Pressable, Text, View } from 'react-native';
 import { SafeAreaProvider } from 'react-native-safe-area-context';
 import { DeviceFrame } from './src/components/DeviceFrame';
 import { AuthProvider, useAuth } from './src/lib/auth';
@@ -118,16 +118,65 @@ function Router() {
   return <NavCtx.Provider value={nav}><View style={{ flex: 1 }}>{screen}<ToastHost /></View></NavCtx.Provider>;
 }
 
+class AppErrorBoundary extends React.Component<
+  { children: React.ReactNode },
+  { hasError: boolean; message: string }
+> {
+  constructor(props: { children: React.ReactNode }) {
+    super(props);
+    this.state = { hasError: false, message: '' };
+  }
+  static getDerivedStateFromError(error: Error) {
+    return { hasError: true, message: error?.message ?? '' };
+  }
+  componentDidCatch(error: Error) {
+    console.warn('[AppErrorBoundary]', error?.message);
+  }
+  render() {
+    if (this.state.hasError) {
+      return (
+        <View style={{ flex: 1, backgroundColor: C.bg, alignItems: 'center', justifyContent: 'center', padding: 28 }}>
+          <Text style={{ fontSize: 38, marginBottom: 10 }}>🍑</Text>
+          <Text style={{ fontSize: 20, fontWeight: '900', color: C.text, textAlign: 'center' }}>
+            잠깐 화면에 문제가 생겼어요
+          </Text>
+          <Text style={{ fontSize: 13.5, color: C.sub, textAlign: 'center', marginTop: 8, lineHeight: 20 }}>
+            아래 버튼을 눌러 홈으로 돌아가시면 안전하게 이어서 공부할 수 있어요.
+          </Text>
+          <Pressable
+            onPress={() => {
+              this.setState({ hasError: false, message: '' });
+              if (Platform.OS === 'web' && typeof window !== 'undefined') window.location.href = '/';
+            }}
+            style={{
+              marginTop: 20,
+              backgroundColor: C.coral,
+              borderRadius: 16,
+              paddingHorizontal: 22,
+              paddingVertical: 13,
+            }}
+          >
+            <Text style={{ color: '#fff', fontSize: 15, fontWeight: '800' }}>홈으로 돌아가기</Text>
+          </Pressable>
+        </View>
+      );
+    }
+    return this.props.children;
+  }
+}
+
 export default function App() {
   return (
     <SafeAreaProvider>
       <DeviceFrame>
-        <AuthProvider>
-          <StoreProvider>
-            <StatusBar style="dark" />
-            <Router />
-          </StoreProvider>
-        </AuthProvider>
+        <AppErrorBoundary>
+          <AuthProvider>
+            <StoreProvider>
+              <StatusBar style="dark" />
+              <Router />
+            </StoreProvider>
+          </AuthProvider>
+        </AppErrorBoundary>
       </DeviceFrame>
     </SafeAreaProvider>
   );

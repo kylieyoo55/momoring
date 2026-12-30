@@ -28,7 +28,7 @@ import { safeQuizHint } from '../lib/quizEngine';
 import { nextStreak, todayStr, useCourseProgress, useStore, useSubscription } from '../store';
 import { playSfx } from '../sfx';
 import { C, shadow } from '../theme';
-import { BigRound, CTA, Card, FullMascot, Img, Mascot, Option, Progress, RoundIcon, Screen, SpeakerBtn, Tap, Wave, ZhAnnotatedText, say, stopAllSpeech } from '../ui';
+import { BigRound, CTA, Card, FullMascot, Img, Mascot, Option, Progress, RoundIcon, Screen, SpeakerBtn, Tap, Wave, ZhAnnotatedText, say, showToast, stopAllSpeech } from '../ui';
 import { shuffle, shuffleOptions, shuffleOrder } from '../lib/shuffle';
 import { useMatchPairs } from '../lib/useMatchPairs';
 import { SYL_AUDIO } from '../packs/sylAudio';
@@ -1330,11 +1330,7 @@ function buildUnifiedChapterNodes({
     const extraDone = !!extraDoneCheck?.(i);
     const done = completedSessions >= spec.sessions || extraDone;
     const prevDone = i === 0 || isNodeCompleted(nodeSessions, ck, week, i - 1) || !!extraDoneCheck?.(i - 1);
-    const seqUnlocked = bypassAdmin
-      ? true
-      : !chapterOpen
-        ? i === 0
-        : i === 0 || prevDone || completedSessions > 0;
+    const seqUnlocked = !chapterOpen ? i === 0 : (i === 0 || prevDone);
     const isLocked = !seqUnlocked;
     const isNext = isCurrentChapter && i === currentNodeIdx;
     return {
@@ -1357,7 +1353,11 @@ function buildUnifiedChapterNodes({
           return;
         }
         if (isLocked) {
-          onOpenSkip();
+          if (!chapterOpen) {
+            onOpenSkip();
+          } else {
+            showToast(ko(nl) ? '이전 레슨을 완료하면 다음 레슨이 열려요! 🍑' : 'Finish the previous lesson to unlock this one! 🍑');
+          }
           return;
         }
         onOpenNode(i);

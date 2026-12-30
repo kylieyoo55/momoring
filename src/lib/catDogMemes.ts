@@ -164,4 +164,14 @@ export const CAT_DOG_MEMES: Record<CatDogMemeId, CatDogMemeMeta> = {
     captionKo: '밤 10시 땡 하자마자 분홍 이불 덮고 꿀잠 자는 고양이',
     captionEn: 'Blissful tabby cat fast asleep at 10 PM in a cozy cloud blanket',
   },
+  cd_cat_shopping_expensive: {
+    id: 'cd_cat_shopping_expensive',
+    src: require('../../assets/img/memes/zh_meme_expensive.jpg'),
+    overlaySymbol: '💸',
+    accentBg: '#FFF1F2',
+    accentBorder: '#FDA4AF',
+    badgeColor: '#E11D48',
+    captionKo: '긴 영수증 들고 날아가는 지폐 보며 울먹이는 판다',
+    captionEn: 'Shocked panda holding a huge receipt as winged bills fly out of its wallet',
+  },
 };
