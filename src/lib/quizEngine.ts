@@ -1486,11 +1486,11 @@ export function buildNodeSession({
     };
   }
 
-  // Drill S3 defaults hints OFF for authentic real-world recall!
-  const defaultShowHint = !(
-    (spec.kind === 'practice_a' || spec.kind === 'practice_b') &&
-    sessionNumber === 3
-  );
+  // Chinese always keeps Pinyin ON; other languages turn hints OFF in Drill S3 for real-world recall.
+  const defaultShowHint =
+    lang === 'zh'
+      ? true
+      : !((spec.kind === 'practice_a' || spec.kind === 'practice_b') && sessionNumber === 3);
 
   // Progressive 15-session exercise patterns (16–18 Qs/session = 244 Qs/chapter)
   // Beginner-friendly curve: inline blank block-filling leads Nodes 1–3; `spot_mistake` held back until Practice S2+ (max 1/session).

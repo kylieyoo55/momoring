@@ -480,7 +480,7 @@ function GrammarCard({ p, id, nl, block }: { p: Pack; id: string; nl: NL; block?
         <Text style={{ fontSize: 14, color: C.coralText, fontWeight: '700' }}>{isPron ? (ko(nl) ? '오늘의 발음' : 'PRONUNCIATION') : (ko(nl) ? '오늘의 문법' : 'GRAMMAR')}</Text>
         <ZhAnnotatedText
           text={g.text[nl]}
-          showPinyin={p.lang === 'zh' && s.showHintsDefault !== false}
+          showPinyin={p.lang === 'zh'}
           style={{ fontSize: 19, color: C.text, marginTop: 12, lineHeight: 29, fontWeight: '600' }}
           pinyinStyle={{ fontSize: 15, color: C.coralText, fontWeight: '600' }}
         />

@@ -263,7 +263,7 @@ const joined = (tokens: Tok[]) => tokens.reduce<Tok[]>((a, t) => (!t.p && /^[\p{
 function LineHelp({ sc, line }: { sc: DramaScene; line: DramaLine }) {
   const { s } = useStore();
   const nl = s.nl ?? 'en', ko = nl === 'ko';
-  const showPy = dramaTlOf(sc.id) === 'zh' && s.showHintsDefault !== false;
+  const showPy = dramaTlOf(sc.id) === 'zh';
   const { note, words } = line, grammar = line.grammar.map((k) => DRAMA[dramaTlOf(sc.id)].grammar[k]);
   const head = { fontSize: 12.5, fontWeight: '800', color: C.coralText, marginTop: 14, marginBottom: 6 } as const;
   return (
@@ -532,7 +532,7 @@ function Talk({ sc, onNext }: { sc: DramaScene; onNext: () => void }) {
 function Words({ sc, onNext }: { sc: DramaScene; onNext: () => void }) {
   const { s } = useStore();
   const nl = s.nl ?? 'en', ko = nl === 'ko';
-  const showPy = dramaTlOf(sc.id) === 'zh' && s.showHintsDefault !== false;
+  const showPy = dramaTlOf(sc.id) === 'zh';
   return (
     <>
       <ScrollView contentContainerStyle={{ paddingHorizontal: 18, paddingBottom: 16 }}>

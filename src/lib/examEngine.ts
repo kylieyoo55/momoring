@@ -65,12 +65,11 @@ export const EXAM_RULE_CONFIGS: Record<ExamCode, ExamRuleConfig> = {
     titleKo: 'HSK 실전 모의고사',
     titleEn: 'HSK Real Mock Exam',
     listeningMaxPlays: (lvIdx) => (lvIdx <= 2 ? 2 : 1), // 1~3급 2회, 4~6급+ 1회
-    forceHideHintFromLevel: 2, // 3급+ (index >= 2) 병음 강제 OFF
     strictSectionOrder: true,
     hasSectionPassFloor: false,
     passScorePct: 60,
-    badgeNoteKo: '1~3급 듣기 2회 · 4~6급 1회 · 3급+ 병음 강제 OFF · 사진 O·X & 어순 배열',
-    badgeNoteEn: 'Lvl 1–3: 2 plays, Lvl 4–6: 1 play · Pinyin forced OFF from Lvl 3+ · Photo T/F & Word Order',
+    badgeNoteKo: '1~3급 듣기 2회 · 4~6급 1회 · 전 급수 병음 표시 · 사진 O·X & 어순 배열',
+    badgeNoteEn: 'Lvl 1–3: 2 plays, Lvl 4–6: 1 play · Pinyin always shown · Photo T/F & Word Order',
     sections: [
       { id: 'hsk_lc', nameKo: '듣기 (听力)', nameEn: 'Listening (听力)', skill: 'listening', durationSecFull: 1500, durationSecHalf: 720, questionCountFull: 8, questionCountHalf: 5 },
       { id: 'hsk_rc', nameKo: '독해·어순 (阅读·书写)', nameEn: 'Reading & Order (阅读·书写)', skill: 'reading', durationSecFull: 1800, durationSecHalf: 900, questionCountFull: 8, questionCountHalf: 5 },

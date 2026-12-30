@@ -40,6 +40,7 @@ import { useNav } from '../nav';
 import { playSfx } from '../sfx';
 import { courseKey, nextStreak, todayStr, useCourseProgress, useStore } from '../store';
 import { C, CANDY, shadow } from '../theme';
+import { zhPinyinFor } from '../readings';
 import { BigRound, CTA, Card, FullMascot, Mascot, Option, Progress, RoundIcon, Screen, SpeakerBtn, Tap, ZhAnnotatedText, say, stopAllSpeech } from '../ui';
 
 const HINT_LABEL: Record<LangCode, { ko: string; en: string }> = {
@@ -252,6 +253,11 @@ function StoryDialogueStage({
                     }}
                   >
                     <Text style={{ fontSize: 17, fontWeight: '800', color: C.text }}>{lineText}</Text>
+                    {lang === 'zh' && zhPinyinFor('zh', lineText, line.tokens.map((t) => t.p).filter(Boolean).join(' ')) ? (
+                      <Text style={{ fontSize: 13, fontWeight: '600', color: C.coralText, marginTop: 2 }}>
+                        {zhPinyinFor('zh', lineText, line.tokens.map((t) => t.p).filter(Boolean).join(' '))}
+                      </Text>
+                    ) : null}
                     {showMeaning ? <Text style={{ fontSize: 13, fontWeight: '600', color: C.sub, marginTop: 3 }}>{line.meaning[nl]}</Text> : null}
                   </View>
                 </Tap>
@@ -317,7 +323,7 @@ function GrammarMiniView({
 }) {
   const ko = nl === 'ko';
   const L = LANGS[lang];
-  const inlinePy = showHint && lang === 'zh';
+  const inlinePy = lang === 'zh';
   const rawTitle = ko ? card.titleKo : card.titleEn;
   const friendlyTitle = rawTitle.replace(/^Group\s+[AB]\s*/i, '').trim() || rawTitle;
   return (
@@ -474,8 +480,10 @@ function GrammarMiniView({
                       </View>
                       <View style={{ flex: 1 }}>
                         <Text style={{ fontSize: 20, fontWeight: '700', color: C.text }}>{ex.target}</Text>
-                        {showHint && ex.hint ? (
-                          <Text style={{ fontSize: 13.5, fontWeight: '600', color: c.fg, marginTop: 3 }}>{ex.hint}</Text>
+                        {(lang === 'zh' ? zhPinyinFor('zh', ex.target, ex.hint) : (showHint ? ex.hint : undefined)) ? (
+                          <Text style={{ fontSize: 13.5, fontWeight: '600', color: c.fg, marginTop: 3 }}>
+                            {lang === 'zh' ? zhPinyinFor('zh', ex.target, ex.hint) : ex.hint}
+                          </Text>
                         ) : null}
                         <Text style={{ fontSize: 14, fontWeight: '600', color: C.sub, marginTop: 3 }}>
                           {ko ? ex.meaningKo : ex.meaningEn}
@@ -546,8 +554,10 @@ function GrammarMiniView({
                           <Ionicons name="volume-high" size={14} color={c.fg} />
                         </View>
                       </View>
-                      {showHint && w.hint ? (
-                        <Text style={{ fontSize: 13, fontWeight: '600', color: c.fg, marginTop: 4 }}>{w.hint}</Text>
+                      {(lang === 'zh' ? zhPinyinFor('zh', w.target, w.hint) : (showHint ? w.hint : undefined)) ? (
+                        <Text style={{ fontSize: 13, fontWeight: '600', color: c.fg, marginTop: 4 }}>
+                          {lang === 'zh' ? zhPinyinFor('zh', w.target, w.hint) : w.hint}
+                        </Text>
                       ) : null}
                       <Text style={{ fontSize: 13.5, fontWeight: '600', color: C.sub, marginTop: 4 }}>
                         {ko ? w.meaningKo : w.meaningEn}
@@ -648,9 +658,9 @@ function FivePairMatcher({
                     <Text selectable={false} numberOfLines={3} style={{ fontSize: lang === 'zh' || lang === 'ja' ? 22 : 18, fontWeight: '700', color: C.text, textAlign: 'center' }}>
                       {p.target}
                     </Text>
-                    {showHint && safeHint ? (
+                    {(lang === 'zh' ? zhPinyinFor('zh', p.target, safeHint) : (showHint ? safeHint : undefined)) ? (
                       <Text selectable={false} numberOfLines={1} style={{ fontSize: 13.5, fontWeight: '600', color: C.coralText, marginTop: 4, textAlign: 'center' }}>
-                        {safeHint}
+                        {lang === 'zh' ? zhPinyinFor('zh', p.target, safeHint) : safeHint}
                       </Text>
                     ) : null}
                   </View>
@@ -783,15 +793,15 @@ function BlankBlockQuiz({
             <Text style={{ fontSize: 22, fontWeight: '800', color: C.text, textAlign: 'center', marginTop: 12 }}>
               {q.item.targetText}
             </Text>
-            {showHint && safeItemHint ? (
+            {(lang === 'zh' ? zhPinyinFor('zh', q.item.targetText, safeItemHint) : (showHint ? safeItemHint : undefined)) ? (
               <Text style={{ fontSize: 13.5, color: C.coralText, marginTop: 4, textAlign: 'center' }}>
-                {safeItemHint}
+                {lang === 'zh' ? zhPinyinFor('zh', q.item.targetText, safeItemHint) : safeItemHint}
               </Text>
             ) : null}
           </>
         ) : (
           <>
-            {showHint && safeItemHint ? (
+            {lang !== 'zh' && showHint && safeItemHint ? (
               <Text style={{ fontSize: 13.5, color: C.coralText, marginTop: 10, textAlign: 'center', fontWeight: '600' }}>
                 💡 {safeItemHint}
               </Text>
@@ -820,10 +830,20 @@ function BlankBlockQuiz({
           gap: 8,
         }}
       >
-        {prefix ? <Text style={{ fontSize: 17, fontWeight: '800', color: C.text }}>{prefix}</Text> : null}
+        {prefix ? (
+          <View style={{ alignItems: 'center' }}>
+            <Text style={{ fontSize: 17, fontWeight: '800', color: C.text }}>{prefix}</Text>
+            {lang === 'zh' && zhPinyinFor('zh', prefix) ? (
+              <Text style={{ fontSize: 11.5, fontWeight: '600', color: C.coralText, marginTop: 1 }}>
+                {zhPinyinFor('zh', prefix)}
+              </Text>
+            ) : null}
+          </View>
+        ) : null}
         {targets.map((_, slotIdx) => {
           const pickedIdx = chosen[slotIdx];
           const text = pickedIdx !== undefined ? pool[pickedIdx] : '______';
+          const slotPy = pickedIdx !== undefined && lang === 'zh' ? zhPinyinFor('zh', text) : undefined;
           return (
             <Pressable
               key={slotIdx}
@@ -841,11 +861,15 @@ function BlankBlockQuiz({
                 borderRadius: 13,
                 paddingHorizontal: 13,
                 paddingVertical: 7,
+                alignItems: 'center',
               }}
             >
               <Text style={{ fontSize: 16, fontWeight: '800', color: pickedIdx !== undefined ? '#365578' : C.muted }}>
                 {text}
               </Text>
+              {slotPy ? (
+                <Text style={{ fontSize: 11.5, fontWeight: '600', color: '#365578', marginTop: 1 }}>{slotPy}</Text>
+              ) : null}
             </Pressable>
           );
         })}
@@ -855,6 +879,7 @@ function BlankBlockQuiz({
       <View style={{ flexDirection: 'row', flexWrap: 'wrap', justifyContent: 'center', gap: 9 }}>
         {pool.map((word, idx) => {
           const used = chosen.includes(idx);
+          const wordPy = lang === 'zh' ? zhPinyinFor('zh', word) : undefined;
           return (
             <Tap key={`${word}-${idx}`} onPress={used || locked ? undefined : () => togglePick(idx)}>
               <View
@@ -868,9 +893,13 @@ function BlankBlockQuiz({
                   paddingHorizontal: 15,
                   paddingVertical: 10,
                   opacity: used ? 0.35 : 1,
+                  alignItems: 'center',
                 }}
               >
                 <Text style={{ fontSize: 16, fontWeight: '800', color: used ? C.muted : C.text }}>{word}</Text>
+                {wordPy ? (
+                  <Text style={{ fontSize: 11.5, fontWeight: '600', color: used ? C.muted : C.coralText, marginTop: 1 }}>{wordPy}</Text>
+                ) : null}
               </View>
             </Tap>
           );
@@ -974,7 +1003,7 @@ function MemeBlankQuiz({
       <Text style={{ fontSize: 15, fontWeight: '700', color: C.text, textAlign: 'center', marginVertical: 12 }}>
         “{ko ? q.item.translationKo : q.item.translationEn}”
       </Text>
-      {showHint && safeItemHint ? (
+      {lang !== 'zh' && showHint && safeItemHint ? (
         <Text style={{ fontSize: 13, color: C.coralText, textAlign: 'center', marginBottom: 10, fontWeight: '600' }}>
           💡 {safeItemHint}
         </Text>
@@ -999,14 +1028,21 @@ function MemeBlankQuiz({
       >
         {segments.map((seg, i) => {
           if (seg.kind === 'text') {
+            const segPy = lang === 'zh' ? zhPinyinFor('zh', seg.text) : undefined;
             return (
-              <Text key={`t-${i}`} style={{ fontSize: 18, fontWeight: '800', color: C.text }}>
-                {seg.text}
-              </Text>
+              <View key={`t-${i}`} style={{ alignItems: 'center' }}>
+                <Text style={{ fontSize: 18, fontWeight: '800', color: C.text }}>
+                  {seg.text}
+                </Text>
+                {segPy ? (
+                  <Text style={{ fontSize: 11.5, fontWeight: '600', color: C.coralText, marginTop: 1 }}>{segPy}</Text>
+                ) : null}
+              </View>
             );
           }
           const pickedIdx = chosen[seg.slotIndex];
           const text = pickedIdx !== null ? pool[pickedIdx] : '______';
+          const slotPy = pickedIdx !== null && lang === 'zh' ? zhPinyinFor('zh', text) : undefined;
           return (
             <Pressable
               key={`b-${seg.slotIndex}`}
@@ -1024,11 +1060,15 @@ function MemeBlankQuiz({
                 borderRadius: 13,
                 paddingHorizontal: 13,
                 paddingVertical: 7,
+                alignItems: 'center',
               }}
             >
               <Text style={{ fontSize: 16.5, fontWeight: '800', color: pickedIdx !== null ? '#365578' : C.muted }}>
                 {text}
               </Text>
+              {slotPy ? (
+                <Text style={{ fontSize: 11.5, fontWeight: '600', color: '#365578', marginTop: 1 }}>{slotPy}</Text>
+              ) : null}
             </Pressable>
           );
         })}
@@ -1037,6 +1077,7 @@ function MemeBlankQuiz({
       <View style={{ flexDirection: 'row', flexWrap: 'wrap', justifyContent: 'center', gap: 9 }}>
         {pool.map((word, idx) => {
           const used = chosen.includes(idx);
+          const wordPy = lang === 'zh' ? zhPinyinFor('zh', word) : undefined;
           return (
             <Tap key={`${word}-${idx}`} onPress={used || locked ? undefined : () => togglePick(idx)}>
               <View
@@ -1050,9 +1091,13 @@ function MemeBlankQuiz({
                   paddingHorizontal: 15,
                   paddingVertical: 10,
                   opacity: used ? 0.35 : 1,
+                  alignItems: 'center',
                 }}
               >
                 <Text style={{ fontSize: 16, fontWeight: '800', color: used ? C.muted : C.text }}>{word}</Text>
+                {wordPy ? (
+                  <Text style={{ fontSize: 11.5, fontWeight: '600', color: used ? C.muted : C.coralText, marginTop: 1 }}>{wordPy}</Text>
+                ) : null}
               </View>
             </Tap>
           );
@@ -1182,9 +1227,13 @@ function MemeBuildQuiz({
                 borderRadius: 14,
                 paddingHorizontal: 13,
                 paddingVertical: 8,
+                alignItems: 'center',
               }}
             >
               <Text style={{ fontSize: 16, fontWeight: '800', color: '#365578' }}>{pool[pIdx]}</Text>
+              {lang === 'zh' && zhPinyinFor('zh', pool[pIdx]) ? (
+                <Text style={{ fontSize: 11.5, fontWeight: '600', color: '#365578', marginTop: 1 }}>{zhPinyinFor('zh', pool[pIdx])}</Text>
+              ) : null}
             </Pressable>
           ))
         )}
@@ -1193,6 +1242,7 @@ function MemeBuildQuiz({
       <View style={{ flexDirection: 'row', flexWrap: 'wrap', justifyContent: 'center', gap: 9 }}>
         {pool.map((word, idx) => {
           const used = chosen.includes(idx);
+          const wordPy = lang === 'zh' ? zhPinyinFor('zh', word) : undefined;
           return (
             <Tap key={`${word}-${idx}`} onPress={used || locked ? undefined : () => togglePick(idx)}>
               <View
@@ -1206,9 +1256,13 @@ function MemeBuildQuiz({
                   paddingHorizontal: 15,
                   paddingVertical: 10,
                   opacity: used ? 0.35 : 1,
+                  alignItems: 'center',
                 }}
               >
                 <Text style={{ fontSize: 16, fontWeight: '800', color: used ? C.muted : C.text }}>{word}</Text>
+                {wordPy ? (
+                  <Text style={{ fontSize: 11.5, fontWeight: '600', color: used ? C.muted : C.coralText, marginTop: 1 }}>{wordPy}</Text>
+                ) : null}
               </View>
             </Tap>
           );
@@ -1339,9 +1393,13 @@ function SentenceBuildQuiz({
                 borderRadius: 14,
                 paddingHorizontal: 13,
                 paddingVertical: 8,
+                alignItems: 'center',
               }}
             >
               <Text style={{ fontSize: 16, fontWeight: '800', color: '#365578' }}>{pool[pIdx]}</Text>
+              {lang === 'zh' && zhPinyinFor('zh', pool[pIdx]) ? (
+                <Text style={{ fontSize: 11.5, fontWeight: '600', color: '#365578', marginTop: 1 }}>{zhPinyinFor('zh', pool[pIdx])}</Text>
+              ) : null}
             </Pressable>
           ))
         )}
@@ -1350,6 +1408,7 @@ function SentenceBuildQuiz({
       <View style={{ flexDirection: 'row', flexWrap: 'wrap', justifyContent: 'center', gap: 9 }}>
         {pool.map((word, idx) => {
           const used = chosen.includes(idx);
+          const wordPy = lang === 'zh' ? zhPinyinFor('zh', word) : undefined;
           return (
             <Tap key={`sb-${word}-${idx}`} onPress={used || locked ? undefined : () => togglePick(idx)}>
               <View
@@ -1363,9 +1422,13 @@ function SentenceBuildQuiz({
                   paddingHorizontal: 15,
                   paddingVertical: 10,
                   opacity: used ? 0.35 : 1,
+                  alignItems: 'center',
                 }}
               >
                 <Text style={{ fontSize: 16, fontWeight: '800', color: used ? C.muted : C.text }}>{word}</Text>
+                {wordPy ? (
+                  <Text style={{ fontSize: 11.5, fontWeight: '600', color: used ? C.muted : C.coralText, marginTop: 1 }}>{wordPy}</Text>
+                ) : null}
               </View>
             </Tap>
           );
@@ -1461,6 +1524,7 @@ export function NodeSessionScreen({
   } = session;
 
   const moodIcon = result?.ok ? '🎉' : current?.isPreviousMistake ? '💪' : feverActive ? '🔥' : '✨';
+  const effectiveShowHint = lang === 'zh' ? true : showHint;
 
   useEffect(() => {
     if (
@@ -1630,27 +1694,50 @@ export function NodeSessionScreen({
           <View style={{ flex: 1, marginHorizontal: 10 }}>
             <Progress value={showGrammar || showDialogue ? 0.06 : (idx + (result ? 1 : 0)) / Math.max(1, queue.length)} />
           </View>
-          <Pressable
-            onPress={() => setShowHint((h) => !h)}
-            style={{
-              backgroundColor: showHint ? '#FFE6DF' : '#F6EFEC',
-              borderWidth: 1.5,
-              borderColor: showHint ? '#FFC2B3' : '#E8DBD6',
-              borderBottomWidth: 3,
-              borderBottomColor: showHint ? '#F29F8A' : '#D8C7C0',
-              borderRadius: 14,
-              paddingHorizontal: 10,
-              paddingVertical: 5,
-              flexDirection: 'row',
-              alignItems: 'center',
-              gap: 4,
-            }}
-          >
-            <Ionicons name={showHint ? 'eye' : 'eye-off'} size={13} color={showHint ? C.coralText : C.sub} />
-            <Text style={{ fontSize: 11.5, fontWeight: '900', color: showHint ? C.coralText : C.sub }}>
-              {HINT_LABEL[lang][nl]}
-            </Text>
-          </Pressable>
+          {lang === 'zh' ? (
+            <View
+              style={{
+                backgroundColor: '#FFE6DF',
+                borderWidth: 1.5,
+                borderColor: '#FFC2B3',
+                borderBottomWidth: 3,
+                borderBottomColor: '#F29F8A',
+                borderRadius: 14,
+                paddingHorizontal: 10,
+                paddingVertical: 5,
+                flexDirection: 'row',
+                alignItems: 'center',
+                gap: 4,
+              }}
+            >
+              <Ionicons name="eye" size={13} color={C.coralText} />
+              <Text style={{ fontSize: 11.5, fontWeight: '900', color: C.coralText }}>
+                {ko ? '병음 ON' : 'Pinyin ON'}
+              </Text>
+            </View>
+          ) : (
+            <Pressable
+              onPress={() => setShowHint((h) => !h)}
+              style={{
+                backgroundColor: showHint ? '#FFE6DF' : '#F6EFEC',
+                borderWidth: 1.5,
+                borderColor: showHint ? '#FFC2B3' : '#E8DBD6',
+                borderBottomWidth: 3,
+                borderBottomColor: showHint ? '#F29F8A' : '#D8C7C0',
+                borderRadius: 14,
+                paddingHorizontal: 10,
+                paddingVertical: 5,
+                flexDirection: 'row',
+                alignItems: 'center',
+                gap: 4,
+              }}
+            >
+              <Ionicons name={showHint ? 'eye' : 'eye-off'} size={13} color={showHint ? C.coralText : C.sub} />
+              <Text style={{ fontSize: 11.5, fontWeight: '900', color: showHint ? C.coralText : C.sub }}>
+                {HINT_LABEL[lang][nl]}
+              </Text>
+            </Pressable>
+          )}
         </View>
 
         <View style={{ flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', marginTop: 8 }}>
@@ -1665,7 +1752,7 @@ export function NodeSessionScreen({
                 </Text>
               </View>
             ) : null}
-            {!built.defaultShowHint && !showGrammar && !showDialogue ? (
+            {lang !== 'zh' && !built.defaultShowHint && !showGrammar && !showDialogue ? (
               <View style={{ backgroundColor: '#F3EEFF', borderWidth: 1.5, borderColor: '#D7C2FF', borderRadius: 999, paddingHorizontal: 8, paddingVertical: 2.5 }}>
                 <Text style={{ fontSize: 10.5, fontWeight: '900', color: '#6E44C9' }}>
                   {ko ? '⚡ 실전 OFF' : '⚡ No Hint'}
@@ -1706,7 +1793,7 @@ export function NodeSessionScreen({
           lang={lang}
           tts={L.tts}
           nl={nl}
-          showHint={showHint}
+          showHint={effectiveShowHint}
           onStart={() => setShowGrammar(false)}
         />
       ) : showDialogue && built.dialogueScene ? (
@@ -1725,7 +1812,7 @@ export function NodeSessionScreen({
               lang={lang}
               tts={L.tts}
               nl={nl}
-              showHint={showHint}
+              showHint={effectiveShowHint}
               locked={!!result}
               onSubmit={handleAnswer}
             />
@@ -1735,7 +1822,7 @@ export function NodeSessionScreen({
               lang={lang}
               tts={L.tts}
               nl={nl}
-              showHint={showHint}
+              showHint={effectiveShowHint}
               locked={!!result}
               mood={moodIcon}
               onSubmit={handleAnswer}
@@ -1755,7 +1842,7 @@ export function NodeSessionScreen({
               lang={lang}
               tts={L.tts}
               nl={nl}
-              showHint={showHint}
+              showHint={effectiveShowHint}
               locked={!!result}
               onSubmit={handleAnswer}
             />
@@ -1765,7 +1852,7 @@ export function NodeSessionScreen({
               lang={lang}
               tts={L.tts}
               nl={nl}
-              showHint={showHint}
+              showHint={effectiveShowHint}
               locked={!!result}
               mood={moodIcon}
               onSubmit={handleAnswer}
@@ -1785,7 +1872,7 @@ export function NodeSessionScreen({
               lang={lang}
               tts={L.tts}
               nl={nl}
-              showHint={showHint}
+              showHint={effectiveShowHint}
               locked={!!result}
               onComplete={handleAnswer}
             />
@@ -1795,7 +1882,7 @@ export function NodeSessionScreen({
               lang={lang}
               tts={L.tts}
               nl={nl}
-              showHint={showHint}
+              showHint={effectiveShowHint}
               locked={!!result}
               onSubmit={handleAnswer}
             />
@@ -1833,9 +1920,9 @@ export function NodeSessionScreen({
                     [ko ? current.item.translationKo : current.item.translationEn, ...(current.options ?? []).map((o) => o.text)],
                     current.item.id.startsWith('word-'),
                   );
-                  return showHint && safeListenHint ? (
+                  return (lang === 'zh' ? zhPinyinFor('zh', current.item.targetText, safeListenHint) : (effectiveShowHint ? safeListenHint : undefined)) ? (
                     <Text style={{ fontSize: 13.5, color: C.coralText, marginTop: 8, textAlign: 'center', fontWeight: '600' }}>
-                      💡 {safeListenHint}
+                      💡 {lang === 'zh' ? zhPinyinFor('zh', current.item.targetText, safeListenHint) : safeListenHint}
                     </Text>
                   ) : null;
                 })()}
@@ -1859,7 +1946,7 @@ export function NodeSessionScreen({
               lang={lang}
               tts={L.tts}
               nl={nl}
-              showHint={showHint}
+              showHint={effectiveShowHint}
               locked={!!result}
               onSubmit={handleAnswer}
             />
@@ -1869,7 +1956,7 @@ export function NodeSessionScreen({
               lang={lang}
               tts={L.tts}
               nl={nl}
-              showHint={showHint}
+              showHint={effectiveShowHint}
               locked={!!result}
               onSubmit={handleAnswer}
             />
@@ -1896,7 +1983,7 @@ export function NodeSessionScreen({
                   key={o.id}
                   n={k + 1}
                   title={o.text}
-                  sub={showHint ? safeQuizHint(o.sub, lang, [ko ? current.item.translationKo : current.item.translationEn, o.text], false) : undefined}
+                  sub={lang === 'zh' ? zhPinyinFor('zh', o.text, o.sub) : (effectiveShowHint ? safeQuizHint(o.sub, lang, [ko ? current.item.translationKo : current.item.translationEn, o.text], false) : undefined)}
                   state={!result ? 'idle' : o.correct ? 'correct' : picked === k ? 'wrong' : 'dim'}
                   onPress={result ? undefined : () => {
                     setPicked(k);
@@ -1923,7 +2010,7 @@ export function NodeSessionScreen({
                   key={o.id}
                   n={k + 1}
                   title={o.text}
-                  sub={showHint ? safeQuizHint(o.sub, lang, [ko ? current.item.translationKo : current.item.translationEn, o.text], false) : undefined}
+                  sub={lang === 'zh' ? zhPinyinFor('zh', o.text, o.sub) : (effectiveShowHint ? safeQuizHint(o.sub, lang, [ko ? current.item.translationKo : current.item.translationEn, o.text], false) : undefined)}
                   state={!result ? 'idle' : o.correct ? 'correct' : picked === k ? 'wrong' : 'dim'}
                   onPress={result ? undefined : () => {
                     setPicked(k);
@@ -1939,7 +2026,7 @@ export function NodeSessionScreen({
               lang={lang}
               tts={L.tts}
               nl={nl}
-              showHint={showHint}
+              showHint={effectiveShowHint}
               locked={!!result}
               picked={picked}
               mood={moodIcon}
@@ -1966,8 +2053,10 @@ export function NodeSessionScreen({
                     [ko ? current.item.translationKo : current.item.translationEn, ...(current.options ?? []).map((o) => o.text)],
                     true,
                   );
-                  return showHint && safeVocabHint ? (
-                    <Text style={{ fontSize: 14, color: C.coralText, marginTop: 4 }}>{safeVocabHint}</Text>
+                  return (lang === 'zh' ? zhPinyinFor('zh', current.item.targetText, safeVocabHint) : (effectiveShowHint ? safeVocabHint : undefined)) ? (
+                    <Text style={{ fontSize: 14, color: C.coralText, marginTop: 4 }}>
+                      {lang === 'zh' ? zhPinyinFor('zh', current.item.targetText, safeVocabHint) : safeVocabHint}
+                    </Text>
                   ) : null;
                 })()}
                 <View style={{ flexDirection: 'row', alignItems: 'center', gap: 12, marginTop: 14 }}>
@@ -2009,9 +2098,12 @@ export function NodeSessionScreen({
                 </Text>
               </View>
               {result.alternate ? (
-                <Text style={{ color: '#166534', fontSize: 12.5, fontWeight: '700', textAlign: 'center', marginTop: 4 }}>
-                  {`Another possible answer: ${result.alternate}`}
-                </Text>
+                <ZhAnnotatedText
+                  text={`Another possible answer: ${result.alternate}`}
+                  showPinyin={lang === 'zh'}
+                  style={{ color: '#166534', fontSize: 12.5, fontWeight: '700', textAlign: 'center', marginTop: 4 }}
+                  pinyinStyle={{ color: '#15803D', fontSize: 11.5 }}
+                />
               ) : null}
               {current?.item.literalKo || current?.item.literalEn ? (
                 <View style={{ alignItems: 'center', marginTop: 6 }}>
@@ -2032,9 +2124,12 @@ export function NodeSessionScreen({
             </View>
           ) : (
             <View style={{ backgroundColor: '#FFF0F0', borderWidth: 2, borderColor: '#F79D96', borderBottomWidth: 4, borderBottomColor: '#E56B62', borderRadius: 18, paddingVertical: 11, paddingHorizontal: 14, marginBottom: 10 }}>
-              <Text style={{ color: C.coralText, fontWeight: '900', fontSize: 14.5, textAlign: 'center' }}>
-                {ko ? `💪 아쉬워요! 정답: ${result.answer}` : `💪 Answer: ${result.answer}`}
-              </Text>
+              <ZhAnnotatedText
+                text={ko ? `💪 아쉬워요! 정답: ${result.answer}` : `💪 Answer: ${result.answer}`}
+                showPinyin={lang === 'zh'}
+                style={{ color: C.coralText, fontWeight: '900', fontSize: 14.5, textAlign: 'center' }}
+                pinyinStyle={{ color: '#B91C1C', fontSize: 12.5 }}
+              />
               <Text style={{ color: '#B91C1C', fontSize: 12, fontWeight: '700', textAlign: 'center', marginTop: 3 }}>
                 {ko ? '세션 마지막에 PREVIOUS MISTAKE로 다시 복습해요!' : 'Queued for PREVIOUS MISTAKE review at the end!'}
               </Text>

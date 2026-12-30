@@ -19,7 +19,8 @@ import type { ExamMode } from '../lib/upgradeTypes';
 import { useNav } from '../nav';
 import { playSfx } from '../sfx';
 import { useStore } from '../store';
-import { say, stopAllSpeech } from '../ui';
+import { zhPinyinFor } from '../readings';
+import { ZhAnnotatedText, say, stopAllSpeech } from '../ui';
 
 const NAVY = '#0F2140';
 const NAVY_SOFT = '#1E3A63';
@@ -260,12 +261,18 @@ export function MockExamScreen({
                 .filter((q) => report.wrongQuestionIds.includes(q.id))
                 .map((q, idx) => (
                   <View key={q.id} style={{ paddingVertical: 10, borderTopWidth: idx ? 1 : 0, borderTopColor: '#EEF2F7' }}>
-                    <Text style={{ fontSize: 13.5, fontWeight: '700', color: INK }}>
-                      {q.stemText || q.audioText || q.promptKo}
-                    </Text>
-                    <Text style={{ fontSize: 12.5, color: GREEN, fontWeight: '700', marginTop: 4 }}>
-                      ✓ {q.options[q.correctIndex]?.text}
-                    </Text>
+                    <ZhAnnotatedText
+                      text={q.stemText || q.audioText || q.promptKo}
+                      showPinyin={s.tl === 'zh'}
+                      style={{ fontSize: 13.5, fontWeight: '700', color: INK }}
+                      pinyinStyle={{ fontSize: 11.5, color: NAVY_SOFT }}
+                    />
+                    <ZhAnnotatedText
+                      text={`✓ ${q.options[q.correctIndex]?.text ?? ''}`}
+                      showPinyin={s.tl === 'zh'}
+                      style={{ fontSize: 12.5, color: GREEN, fontWeight: '700', marginTop: 4 }}
+                      pinyinStyle={{ fontSize: 11.5, color: GREEN }}
+                    />
                     <Text style={{ fontSize: 12, color: MUTED, marginTop: 2 }}>
                       {ko ? q.explanationKo : q.explanationEn}
                     </Text>
@@ -404,7 +411,9 @@ export function MockExamScreen({
         <View style={{ backgroundColor: CARD, borderWidth: 1, borderColor: BORDER, borderRadius: 12, padding: 16, marginBottom: 14 }}>
           <Text style={{ fontSize: 18, fontWeight: '800', color: INK, lineHeight: 26 }}>{curQ.stemText}</Text>
           {(() => {
-            const safeHint = safeQuizHint(curQ.hintText, s.tl, curQ.options.map((o) => o.text), false);
+            const safeHint = s.tl === 'zh'
+              ? zhPinyinFor('zh', curQ.stemText || curQ.audioText, curQ.hintText)
+              : safeQuizHint(curQ.hintText, s.tl, curQ.options.map((o) => o.text), false);
             return safeHint ? <Text style={{ fontSize: 13, color: MUTED, marginTop: 6 }}>{safeHint}</Text> : null;
           })()}
         </View>
@@ -441,7 +450,14 @@ export function MockExamScreen({
               >
                 <Text style={{ fontSize: 13, fontWeight: '800', color: picked ? '#fff' : NAVY }}>{o.label}</Text>
               </View>
-              <Text style={{ flex: 1, fontSize: 15, fontWeight: picked ? '800' : '600', color: INK }}>{o.text}</Text>
+              <View style={{ flex: 1 }}>
+                <Text style={{ fontSize: 15, fontWeight: picked ? '800' : '600', color: INK }}>{o.text}</Text>
+                {s.tl === 'zh' && zhPinyinFor('zh', o.text) ? (
+                  <Text style={{ fontSize: 12, fontWeight: '600', color: NAVY_SOFT, marginTop: 2 }}>
+                    {zhPinyinFor('zh', o.text)}
+                  </Text>
+                ) : null}
+              </View>
             </Pressable>
           );
         })}

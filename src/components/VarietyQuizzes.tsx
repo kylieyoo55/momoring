@@ -18,6 +18,7 @@ import type { LangCode } from '../lib/upgradeTypes';
 import { playSfx } from '../sfx';
 import { useStore } from '../store';
 import { C, shadow } from '../theme';
+import { zhPinyinFor } from '../readings';
 import { Card, Mascot, SpeakerBtn, Tap, say } from '../ui';
 import { Person } from './Person';
 
@@ -111,6 +112,7 @@ export function TrueFalseQuiz({
   const shownMeaning = q.tfShownMeaning ?? (ko ? q.item.translationKo : q.item.translationEn);
   const realMeaning = ko ? q.item.translationKo : q.item.translationEn;
   const safeHint = safeQuizHint(q.item.hintText, lang, [shownMeaning, realMeaning], q.item.id.startsWith('word-'));
+  const displayHint = lang === 'zh' ? zhPinyinFor('zh', q.item.targetText, safeHint) : (showHint ? safeHint : undefined);
 
   useEffect(() => {
     say(q.item.targetText, tts, 0.85, false, undefined, q.item.audioStoragePath);
@@ -165,9 +167,9 @@ export function TrueFalseQuiz({
         <Text style={{ fontSize: lang === 'zh' || lang === 'ja' ? 28 : 23, fontWeight: '800', color: C.text, textAlign: 'center' }}>
           {q.item.targetText}
         </Text>
-        {showHint && safeHint ? (
+        {displayHint ? (
           <Text style={{ fontSize: 13.5, fontWeight: '600', color: C.coralText, marginTop: 6, textAlign: 'center' }}>
-            {safeHint}
+            {displayHint}
           </Text>
         ) : null}
         <View style={{ flexDirection: 'row', alignItems: 'center', gap: 12, marginTop: 14 }}>
@@ -322,9 +324,16 @@ export function AudioMatchQuiz({
                     }}
                   >
                     {leftDone ? (
-                      <Text selectable={false} numberOfLines={2} style={{ fontSize: lang === 'zh' || lang === 'ja' ? 20 : 16.5, fontWeight: '800', color: '#166534', textAlign: 'center' }}>
-                        {p.target}
-                      </Text>
+                      <View style={{ alignItems: 'center' }}>
+                        <Text selectable={false} numberOfLines={2} style={{ fontSize: lang === 'zh' || lang === 'ja' ? 20 : 16.5, fontWeight: '800', color: '#166534', textAlign: 'center' }}>
+                          {p.target}
+                        </Text>
+                        {lang === 'zh' && zhPinyinFor('zh', p.target, p.hint) ? (
+                          <Text selectable={false} numberOfLines={1} style={{ fontSize: 12, fontWeight: '600', color: '#15803D', marginTop: 2, textAlign: 'center' }}>
+                            {zhPinyinFor('zh', p.target, p.hint)}
+                          </Text>
+                        ) : null}
+                      </View>
                     ) : (
                       <Ionicons
                         name="volume-high"
@@ -397,6 +406,7 @@ export function DialogueReplyQuiz({
   }, [q.signature, turn.promptText, tts, voice]);
 
   const safePromptHint = safeQuizHint(turn.promptHint, lang, [turn.promptMeaning, turn.promptText], false);
+  const promptPy = lang === 'zh' ? zhPinyinFor('zh', turn.promptText, safePromptHint) : (showHint ? safePromptHint : undefined);
   const pickedOpt = pickedIdx !== null ? opts[pickedIdx] : null;
 
   return (
@@ -442,9 +452,9 @@ export function DialogueReplyQuiz({
                   <Text style={{ flex: 1, fontSize: 18, fontWeight: '800', color: C.text }}>{turn.promptText}</Text>
                   <Ionicons name="volume-high" size={18} color={C.coralText} />
                 </View>
-                {showHint && safePromptHint ? (
+                {promptPy ? (
                   <Text style={{ fontSize: 12.5, fontWeight: '600', color: C.coralText, marginTop: 3 }}>
-                    {safePromptHint}
+                    {promptPy}
                   </Text>
                 ) : null}
                 <Text style={{ fontSize: 13, fontWeight: '600', color: C.sub, marginTop: 4 }}>
@@ -484,6 +494,11 @@ export function DialogueReplyQuiz({
             <Text style={{ fontSize: 16, fontWeight: '800', color: !pickedOpt ? C.sub : C.text }}>
               {pickedOpt ? pickedOpt.text : (ko ? '답장 고르기...' : 'Choose a reply...')}
             </Text>
+            {pickedOpt && lang === 'zh' && zhPinyinFor('zh', pickedOpt.text, pickedOpt.sub) ? (
+              <Text style={{ fontSize: 12, fontWeight: '600', color: C.coralText, marginTop: 2 }}>
+                {zhPinyinFor('zh', pickedOpt.text, pickedOpt.sub)}
+              </Text>
+            ) : null}
           </View>
         </View>
       </View>
@@ -495,7 +510,9 @@ export function DialogueReplyQuiz({
           const bg = !locked ? '#fff' : o.correct ? '#E8FAEF' : isPicked ? '#FFF0F0' : '#F6F1EE';
           const border = !locked ? '#F2CFC2' : o.correct ? '#58C984' : isPicked ? '#F79D96' : '#E5DCD7';
           const lip = !locked ? '#E7B4A2' : o.correct ? '#35A663' : isPicked ? '#E56B62' : '#D6C8C1';
-          const safeSub = showHint ? safeQuizHint(o.sub, lang, [turn.replyMeaning, o.text], false) : undefined;
+          const safeSub = lang === 'zh'
+            ? zhPinyinFor('zh', o.text, o.sub)
+            : (showHint ? safeQuizHint(o.sub, lang, [turn.replyMeaning, o.text], false) : undefined);
           return (
             <Tap
               key={o.id}
@@ -586,14 +603,23 @@ export function ClozeInlineQuiz({
         <View style={{ flexDirection: 'row', flexWrap: 'wrap', alignItems: 'center', justifyContent: 'center', gap: 6 }}>
           {segments.map((seg, i) => {
             if (seg.kind === 'text') {
+              const segPy = lang === 'zh' ? zhPinyinFor('zh', seg.text) : undefined;
               return (
-                <Text key={`ct-${i}`} style={{ fontSize: 22, fontWeight: '800', color: C.text }}>
-                  {seg.text}
-                </Text>
+                <View key={`ct-${i}`} style={{ alignItems: 'center' }}>
+                  <Text style={{ fontSize: 22, fontWeight: '800', color: C.text }}>
+                    {seg.text}
+                  </Text>
+                  {segPy ? (
+                    <Text style={{ fontSize: 12, fontWeight: '600', color: C.coralText, marginTop: 1 }}>
+                      {segPy}
+                    </Text>
+                  ) : null}
+                </View>
               );
             }
             const filled = pickedWord !== null;
             const ok = filled && pickedWord === answer;
+            const pickedPy = filled && lang === 'zh' ? zhPinyinFor('zh', pickedWord) : undefined;
             return (
               <View
                 key={`cb-${i}`}
@@ -614,12 +640,17 @@ export function ClozeInlineQuiz({
                 <Text style={{ fontSize: 20, fontWeight: '900', color: !filled ? C.coralText : ok ? '#166534' : '#B91C1C' }}>
                   {pickedWord ?? ' ? '}
                 </Text>
+                {pickedPy ? (
+                  <Text style={{ fontSize: 11.5, fontWeight: '600', color: ok ? '#15803D' : '#B91C1C', marginTop: 1 }}>
+                    {pickedPy}
+                  </Text>
+                ) : null}
               </View>
             );
           })}
         </View>
 
-        {showHint && safeHint ? (
+        {lang !== 'zh' && showHint && safeHint ? (
           <Text style={{ fontSize: 13, fontWeight: '600', color: C.coralText, marginTop: 10, textAlign: 'center' }}>
             💡 {safeHint}
           </Text>
@@ -668,6 +699,11 @@ export function ClozeInlineQuiz({
                 <Text style={{ fontSize: lang === 'zh' || lang === 'ja' ? 21 : 17.5, fontWeight: '800', color: C.text, textAlign: 'center' }}>
                   {word}
                 </Text>
+                {lang === 'zh' && zhPinyinFor('zh', word) ? (
+                  <Text style={{ fontSize: 12.5, fontWeight: '600', color: C.coralText, marginTop: 3, textAlign: 'center' }}>
+                    {zhPinyinFor('zh', word)}
+                  </Text>
+                ) : null}
               </View>
             </Tap>
           );
@@ -808,9 +844,16 @@ export function SpotMistakeQuiz({
                   }}
                 >
                   {fixedShow && pickedFix === null ? <Text style={{ fontSize: 13 }}>🔧</Text> : null}
-                  <Text style={{ fontSize: lang === 'zh' || lang === 'ja' ? 21 : 17.5, fontWeight: '800', color: fixedShow && pickedFix === null ? '#365578' : C.text }}>
-                    {displayWord}
-                  </Text>
+                  <View style={{ alignItems: 'center' }}>
+                    <Text style={{ fontSize: lang === 'zh' || lang === 'ja' ? 21 : 17.5, fontWeight: '800', color: fixedShow && pickedFix === null ? '#365578' : C.text }}>
+                      {displayWord}
+                    </Text>
+                    {lang === 'zh' && zhPinyinFor('zh', displayWord) ? (
+                      <Text style={{ fontSize: 12, fontWeight: '600', color: fixedShow && pickedFix === null ? '#365578' : C.coralText, marginTop: 2 }}>
+                        {zhPinyinFor('zh', displayWord)}
+                      </Text>
+                    ) : null}
+                  </View>
                 </View>
               </Tap>
             </Animated.View>
@@ -856,6 +899,11 @@ export function SpotMistakeQuiz({
                     <Text style={{ fontSize: lang === 'zh' || lang === 'ja' ? 20 : 17, fontWeight: '800', color: C.text }}>
                       {ch}
                     </Text>
+                    {lang === 'zh' && zhPinyinFor('zh', ch) ? (
+                      <Text style={{ fontSize: 12, fontWeight: '600', color: C.coralText, marginTop: 2 }}>
+                        {zhPinyinFor('zh', ch)}
+                      </Text>
+                    ) : null}
                   </View>
                 </Tap>
               );
@@ -898,6 +946,7 @@ export function VocabPictureGridQuiz({
     [realMeaning, ...opts.map((o) => o.text)],
     true,
   );
+  const displayVocabHint = lang === 'zh' ? zhPinyinFor('zh', q.item.targetText, safeVocabHint) : (showHint ? safeVocabHint : undefined);
 
   return (
     <View style={{ flex: 1 }}>
@@ -910,8 +959,8 @@ export function VocabPictureGridQuiz({
       <Card style={{ padding: 22, marginBottom: 18, alignItems: 'center' }}>
         {q.item.pictureEmoji ? <Text style={{ fontSize: 54, marginBottom: 6 }}>{q.item.pictureEmoji}</Text> : null}
         <Text style={{ fontSize: 28, fontWeight: '800', color: C.text, textAlign: 'center' }}>{q.item.targetText}</Text>
-        {showHint && safeVocabHint ? (
-          <Text style={{ fontSize: 14, color: C.coralText, marginTop: 4 }}>{safeVocabHint}</Text>
+        {displayVocabHint ? (
+          <Text style={{ fontSize: 14, color: C.coralText, marginTop: 4 }}>{displayVocabHint}</Text>
         ) : null}
         <View style={{ flexDirection: 'row', alignItems: 'center', gap: 12, marginTop: 14 }}>
           <SpeakerBtn onPress={() => say(q.item.targetText, tts, 0.85, false, undefined, q.item.audioStoragePath)} size={42} />

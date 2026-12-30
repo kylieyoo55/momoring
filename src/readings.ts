@@ -50,3 +50,16 @@ export function romajiOf(text: string): string | undefined {
 }
 
 export const readingOf = (tl: TL | null | undefined, text: string) => (tl === 'zh' ? pinyinOf(text) : tl === 'ja' ? romajiOf(text) : undefined);
+
+/** Always returns Pinyin for Chinese text (prefers explicit curated hint, falls back to pinyin-pro `pinyinOf`). */
+export function zhPinyinFor(
+  lang: string | null | undefined,
+  text: string | undefined | null,
+  explicitHint?: string | null,
+): string | undefined {
+  if (lang !== 'zh') return explicitHint?.trim() || undefined;
+  const h = explicitHint?.trim();
+  if (h && !/[가-힣]/.test(h)) return h;
+  if (!text || !/[\u3400-\u9fff]/.test(text)) return undefined;
+  return pinyinOf(text);
+}
