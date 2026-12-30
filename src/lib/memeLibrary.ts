@@ -1013,7 +1013,7 @@ export const MEME_SENTENCES: Record<LangCode, SentenceItem[]> = {
 const MEME_ANIMAL_NAME: Record<LangCode, { ko: string; en: string }> = {
   zh: { ko: '판다', en: 'panda' },
   ja: { ko: '시바견', en: 'Shiba Inu' },
-  en: { ko: '웜뱃', en: 'wombat' },
+  en: { ko: '쿼카', en: 'quokka' },
   tr: { ko: '플라밍고', en: 'flamingo' },
   id: { ko: '아기 코모도 드래곤', en: 'baby Komodo dragon' },
 };
