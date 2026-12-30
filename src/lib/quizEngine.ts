@@ -10,6 +10,16 @@ import { nodeSpecAt } from './nodeRoadmap';
 import { shuffle } from './shuffle';
 import type { ExerciseType, LangCode, NodeKind, SentenceItem } from './upgradeTypes';
 
+export const MEME_EXERCISE_TYPES = ['meme_sentence', 'meme_blank', 'meme_build'] as const;
+
+export function isMemeExerciseType(t: ExerciseType): boolean {
+  return t === 'meme_sentence' || t === 'meme_blank' || t === 'meme_build';
+}
+
+export type MemeBlankSegment =
+  | { kind: 'text'; text: string }
+  | { kind: 'blank'; slotIndex: number; answer: string };
+
 export interface QuizQuestion {
   signature: string; // `${itemId}::${exerciseType}`
   type: ExerciseType;
@@ -17,10 +27,15 @@ export interface QuizQuestion {
   xp: number;
   /** Multiple-choice options for vocab_choice, vocab_picture, sentence_choice, meme_sentence */
   options?: { id: string; text: string; sub?: string; emoji?: string; correct: boolean }[];
-  /** Blank-fill data for translation_blank & listen_blank */
+  /** Blank-fill data for translation_blank, listen_blank & meme_blank */
   blankPromptParts?: string[]; // text chunks split around blanks
   blankAnswers?: string[]; // target answers for each blank slot
   blankPool?: string[]; // shuffled blocks (targets + distractors)
+  /** Inline middle-blank segments for meme_blank */
+  memeBlankSegments?: MemeBlankSegment[];
+  /** Ordered target blocks & shuffled pool for meme_build */
+  buildBlocks?: string[];
+  buildPool?: string[];
   /** 5 pairs for matching_pairs */
   matchPairs?: { id: string; target: string; hint: string; meaningKo: string; meaningEn: string }[];
   /** True when re-queued at the end of a session as PREVIOUS MISTAKE */
@@ -244,7 +259,7 @@ export function extractChapterItems(
  * NEVER render as `meme_sentence`, automatically falling back to `listen_blank` or `translation_blank`.
  */
 export function resolveSafeExerciseType(wanted: ExerciseType, item: SentenceItem, preferListen = true): ExerciseType {
-  if (wanted === 'meme_sentence' && !canRenderAsMeme(item)) {
+  if (isMemeExerciseType(wanted) && !canRenderAsMeme(item)) {
     return preferListen ? 'listen_blank' : 'translation_blank';
   }
   return wanted;
@@ -295,6 +310,55 @@ function buildQuestion(
         correct: x.id === item.id,
       }));
       return { signature, type: 'meme_sentence', item, xp: 15, options: memeChoices };
+    }
+    case 'meme_blank': {
+      const blocks = item.blocks.length >= 2 ? item.blocks : tokenizeForBlocks(item.targetText, lang);
+      const targetSet = new Set(item.blankTargets.filter((t) => blocks.includes(t)));
+      if (targetSet.size === 0) {
+        targetSet.add(blocks[Math.floor(blocks.length / 2)]);
+      }
+      const memeBlankSegments: MemeBlankSegment[] = [];
+      const blankAnswers: string[] = [];
+      const usedTarget = new Set<string>();
+      for (const block of blocks) {
+        if (targetSet.has(block) && !usedTarget.has(block)) {
+          usedTarget.add(block);
+          memeBlankSegments.push({ kind: 'blank', slotIndex: blankAnswers.length, answer: block });
+          blankAnswers.push(block);
+        } else {
+          memeBlankSegments.push({ kind: 'text', text: block });
+        }
+      }
+      const extraDistractors = [
+        ...item.distractors,
+        ...shuffle(MEME_SENTENCES[lang].filter((m) => m.id !== item.id).flatMap((m) => m.blocks)),
+      ].filter((d) => d && !blankAnswers.includes(d));
+      const uniqueDistractors = Array.from(new Set(extraDistractors)).slice(0, 3);
+      return {
+        signature,
+        type: 'meme_blank',
+        item,
+        xp: 15,
+        memeBlankSegments,
+        blankAnswers,
+        blankPool: shuffle([...blankAnswers, ...uniqueDistractors]),
+      };
+    }
+    case 'meme_build': {
+      const buildBlocks = item.blocks.length >= 2 ? item.blocks : tokenizeForBlocks(item.targetText, lang);
+      const extraDistractors = [
+        ...item.distractors,
+        ...shuffle(MEME_SENTENCES[lang].filter((m) => m.id !== item.id).flatMap((m) => m.blocks)),
+      ].filter((d) => d && !buildBlocks.includes(d));
+      const uniqueDistractors = Array.from(new Set(extraDistractors)).slice(0, 2);
+      return {
+        signature,
+        type: 'meme_build',
+        item,
+        xp: 15,
+        buildBlocks,
+        buildPool: shuffle([...buildBlocks, ...uniqueDistractors]),
+      };
     }
     case 'translation_blank': {
       const trans = nl === 'ko' ? item.translationKo : item.translationEn;
@@ -360,8 +424,9 @@ function buildQuestion(
 /**
  * Generates a Zero-Duplication session for any of the 6 roadmap nodes.
  * - Filters out signatures already in `usedInNode`.
+ * - Enforces global zero-duplication for meme quizzes across all chapters/nodes via `usedMemeSignatures`.
+ * - Reuses each meme image up to 3 distinct formats (MCQ `meme_sentence`, middle-blank `meme_blank`, sentence builder `meme_build`).
  * - Enforces NO two consecutive questions of the same ExerciseType.
- * - Injects 1–2 matched `meme_sentence` questions in practice_a / practice_b / review.
  * - Ends practice_b / review with a 5-pair `matching_pairs` consolidation card.
  */
 export function buildNodeSession({
@@ -370,6 +435,7 @@ export function buildNodeSession({
   nodeIndex,
   completedSessions,
   usedInNode,
+  usedMemeSignatures = [],
   nl,
 }: {
   lang: LangCode;
@@ -377,11 +443,14 @@ export function buildNodeSession({
   nodeIndex: number;
   completedSessions: number;
   usedInNode: string[];
+  usedMemeSignatures?: string[];
   nl: NL;
 }): BuiltNodeSession {
   const spec = nodeSpecAt(nodeIndex);
   const sessionNumber = Math.min(spec.sessions, completedSessions + 1);
   const usedSet = new Set(usedInNode);
+  const globalMemeUsed = new Set([...usedInNode, ...usedMemeSignatures]);
+  const usedMemeIdsInSession = new Set<string>();
   const { items, grammarCards } = extractChapterItems(lang, week, spec.kind === 'review' ? 0.2 : 0);
 
   const groupItems =
@@ -394,7 +463,9 @@ export function buildNodeSession({
   const activePool = groupItems.length >= 4 ? groupItems : items;
   const memeGroup: 'A' | 'B' | 'ALL' =
     spec.kind === 'practice_a' ? 'A' : spec.kind === 'practice_b' ? 'B' : 'ALL';
-  const memeItems = MEME_SENTENCES[lang].filter((m) => memeGroup === 'ALL' || m.group === memeGroup);
+  const primaryMemes = shuffle(MEME_SENTENCES[lang].filter((m) => memeGroup === 'ALL' || m.group === memeGroup));
+  const secondaryMemes = shuffle(MEME_SENTENCES[lang].filter((m) => memeGroup !== 'ALL' && m.group !== memeGroup));
+  const allMemes = [...primaryMemes, ...secondaryMemes];
 
   // Pick 1 grammar mini card for learn_a / learn_b
   let grammarCard: GrammarMiniCard | null = null;
@@ -427,7 +498,6 @@ export function buildNodeSession({
   const targetCount = spec.questionsPerSession;
   const pattern = typePatternByKind[spec.kind];
   const bag = shuffle(activePool);
-  const memeBag = shuffle(memeItems);
 
   const questions: QuizQuestion[] = [];
   const newSignatures: string[] = [];
@@ -443,10 +513,23 @@ export function buildNodeSession({
     }
 
     let pickedItem: SentenceItem | undefined;
-    if (desired === 'meme_sentence') {
-      pickedItem = memeBag.find((m) => !usedSet.has(`${m.id}::meme_sentence`) && !newSignatures.includes(`${m.id}::meme_sentence`));
+    if (isMemeExerciseType(desired)) {
+      const fmtOrder = [0, 1, 2].map((o) => MEME_EXERCISE_TYPES[(week + nodeIndex + slot + o) % 3]);
+      outer: for (const fmt of fmtOrder) {
+        if (fmt === prevType) continue;
+        for (const m of allMemes) {
+          if (usedMemeIdsInSession.has(m.id)) continue;
+          const sig = `${m.id}::${fmt}`;
+          if (!globalMemeUsed.has(sig) && !newSignatures.includes(sig)) {
+            desired = fmt;
+            pickedItem = m;
+            usedMemeIdsInSession.add(m.id);
+            break outer;
+          }
+        }
+      }
       if (!pickedItem) {
-        // Guardrail: never force meme_sentence without an unused matched meme item -> fall back cleanly
+        // Guardrail: never repeat a meme quiz once exhausted -> fall back cleanly to chapter drill
         desired = prevType === 'listen_blank' ? 'translation_blank' : 'listen_blank';
       }
     }

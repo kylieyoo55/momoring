@@ -50,6 +50,7 @@ export type State = {
   showHintsDefault?: boolean; // pronunciation hint toggle default (pinyin/furigana/affixes)
   signupPromptSeen?: boolean; // soft post-lesson Firebase signup prompt state
   nodeSessions?: Record<string, NodeSessionProgress>; // 6-node multi-session progress + usedInNode signatures
+  usedMemeSignatures?: string[]; // global `${memeItemId}::${memeFormat}` signatures across all chapters/nodes
   chestsClaimed?: Record<string, boolean>; // chapter reward chests claimed
   mockInProgress?: {
     storageKey: string;
@@ -92,7 +93,7 @@ const initial: State = {
   nl: null, name: '', tl: null, goal: null, exam: null, level: null, onboarded: false,
   xp: 0, weekXp: [0, 0, 0, 0, 0, 0, 0], streak: 0, lastStudy: null, progress: {}, missed: {}, unit: {}, unlocked: {}, sound: true, resume: null,
   drama: [], kana: emptyKana, idAlpha: emptyIdAlpha, trAlpha: emptyTrAlpha, enAlpha: emptyEnAlpha, mockDone: {}, certificates: [], sub: defaultSubscription(), course: {},
-  dailyMinutes: 10, showHintsDefault: true, signupPromptSeen: false, nodeSessions: {}, chestsClaimed: {}, mockInProgress: null,
+  dailyMinutes: 10, showHintsDefault: true, signupPromptSeen: false, nodeSessions: {}, usedMemeSignatures: [], chestsClaimed: {}, mockInProgress: null,
 };
 
 const ymd = (d: Date) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
@@ -116,6 +117,7 @@ function normalize(raw: Record<string, unknown>): State {
   state.course = { ...((raw.course as Record<string, CourseProgress> | undefined) ?? {}) };
   const rawSub = (raw.sub as Partial<SubscriptionState> | undefined) ?? {};
   const mergedSub: SubscriptionState = { ...defaultSubscription(), ...rawSub };
+  mergedSub.simPlan = null;
   if (rawSub.trialStartedAt === undefined && rawSub.trialEndsAt === undefined && mergedSub.planType === 'free') {
     const now = Date.now();
     mergedSub.trialStartedAt = new Date(now).toISOString();

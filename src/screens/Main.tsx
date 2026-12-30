@@ -867,17 +867,25 @@ export function ProfileScreen() {
             </View>
             <View style={{ flex: 1 }}>
               <Text style={{ fontSize: 12, fontWeight: '700', color: 'rgba(255,255,255,0.9)' }}>
-                {nl === 'ko' ? '현재 멤버십 플랜' : 'Current Plan'}
+                {bypassAdmin
+                  ? (nl === 'ko' ? '관리자 계정 · 전체 권한' : 'Admin Account · Full Access')
+                  : (nl === 'ko' ? '현재 멤버십 플랜' : 'Current Plan')}
               </Text>
               <Text style={{ fontSize: 18, fontWeight: '900', color: '#fff', marginTop: 1 }}>
-                {trialActive
-                  ? (nl === 'ko' ? `Pro 무료 체험 (D-${trialDaysLeft})` : `Pro Trial (D-${trialDaysLeft})`)
-                  : `Momoring ${planLabel(plan)}`}
+                {bypassAdmin
+                  ? (nl === 'ko' ? '🛡️ Admin · Plus 무제한' : '🛡️ Admin · Full Access')
+                  : trialActive
+                    ? (nl === 'ko' ? `Pro 무료 체험 (D-${trialDaysLeft})` : `Pro Trial (D-${trialDaysLeft})`)
+                    : `Momoring ${planLabel(plan)}`}
               </Text>
             </View>
             <View style={{ backgroundColor: '#fff', borderRadius: 999, paddingHorizontal: 13, paddingVertical: 7 }}>
               <Text style={{ fontSize: 12.5, fontWeight: '800', color: '#E24A63' }}>
-                {plan === 'plus' ? (nl === 'ko' ? '플랜 보기' : 'View') : (nl === 'ko' ? '업그레이드' : 'Upgrade')}
+                {bypassAdmin
+                  ? (nl === 'ko' ? '전체 개방' : 'Full Access')
+                  : plan === 'plus'
+                    ? (nl === 'ko' ? '플랜 보기' : 'View')
+                    : (nl === 'ko' ? '업그레이드' : 'Upgrade')}
               </Text>
             </View>
           </LinearGradient>
@@ -938,8 +946,8 @@ export function ProfileScreen() {
           />
           <Row label={nl === 'ko' ? '🏆 내 수료증' : '🏆 My Certificates'} value={`${(s.certificates ?? []).length}${nl === 'ko' ? '개' : ''}`} onPress={() => nav.push({ name: 'certificates' })} />
           <Row label="Goal" value={s.goal === 'exam' ? `Exam Prep · ${s.exam ?? L.exams[0].label}` : 'Speak with Locals'} onPress={() => {
-            if (plan === 'pro' && sub.activeTrack === 'exam' && L.exams.length > 1) nav.push({ name: 'exam' });
-            else if (plan === 'plus' || bypassAdmin) nav.push({ name: 'goal' });
+            if (bypassAdmin || plan === 'plus') nav.push({ name: 'goal' });
+            else if (plan === 'pro' && sub.activeTrack === 'exam' && L.exams.length > 1) nav.push({ name: 'exam' });
             else nav.push({ name: 'pricing', reason: 'track', recommended: 'plus' });
           }} />
           <Row label={nl === 'ko' ? '내 레벨 변경 (올리기 / 내리기)' : 'Change level (Up / Down)'} value={cp.placementLabel ?? (nl === 'ko' ? '설정' : 'Set')} onPress={() => setLevelOpen(true)} />

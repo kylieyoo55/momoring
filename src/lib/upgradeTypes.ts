@@ -7,9 +7,27 @@ export type MemeTemplateId =
   | 'meme_bigger'
   | 'meme_spicy'
   | 'meme_refuse'
-  | 'meme_sleepy';
+  | 'meme_sleepy'
+  | 'meme_hungry'
+  | 'meme_expensive'
+  | 'meme_lost'
+  | 'meme_late'
+  | 'meme_rain'
+  | 'meme_delicious';
 
-export type MemeOverlaySymbol = '=' | '≠' | '>' | '🔥' | '❌' | '💤';
+export type MemeOverlaySymbol =
+  | '='
+  | '≠'
+  | '>'
+  | '🔥'
+  | '❌'
+  | '💤'
+  | '🍜'
+  | '💸'
+  | '🗺️'
+  | '⏰'
+  | '☔'
+  | '✨';
 
 export interface SentenceItem {
   id: string;
@@ -44,7 +62,9 @@ export type ExerciseType =
   | 'listen_blank'
   | 'sentence_choice'
   | 'matching_pairs'
-  | 'meme_sentence';
+  | 'meme_sentence'
+  | 'meme_blank'
+  | 'meme_build';
 
 export interface NodeSpec {
   index: number;

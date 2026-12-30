@@ -90,7 +90,7 @@ export function PricingScreen({ reason, recommended }: { reason?: PaywallReason;
             billingCycle: cycle,
             pricingTier: tier,
             subscriptionStatus: 'active',
-            simPlan: isAdmin ? selected : null,
+            simPlan: null,
           });
           showToast(
             ko

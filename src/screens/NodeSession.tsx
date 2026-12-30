@@ -1,7 +1,7 @@
 // Retention Quiz Runner for Momoring's 6-Node Roadmap:
 // - Grammar Mini Card (learn_a / learn_b)
-// - 6 Exercise Types (translation_blank, vocab_choice/picture, listen_blank with 0.7x slow & hint toggle,
-//   sentence_choice, 5-pair matching_pairs, 1:1 matched meme_sentence)
+// - 6+ Exercise Types (translation_blank, vocab_choice/picture, listen_blank with 0.7x slow & hint toggle,
+//   sentence_choice, 5-pair matching_pairs, 3-format zero-duplication meme quizzes: MCQ, blank, build)
 // - Combo x2!, Combo x3! banner starting at 2 streak
 // - PREVIOUS MISTAKE forced review queue (first-attempt accuracy!)
 // - Another possible answer feedback for acceptedAnswers
@@ -406,6 +406,307 @@ function BlankBlockQuiz({
   );
 }
 
+/** Meme Format 2: Middle word-block fill (`meme_blank`) */
+function MemeBlankQuiz({
+  q,
+  lang,
+  tts,
+  nl,
+  showHint,
+  locked,
+  onSubmit,
+}: {
+  q: QuizQuestion;
+  lang: LangCode;
+  tts: string;
+  nl: NL;
+  showHint: boolean;
+  locked: boolean;
+  onSubmit: (ok: boolean, answer: string, matchedAlternate?: string) => void;
+}) {
+  const ko = nl === 'ko';
+  const segments = q.memeBlankSegments ?? [];
+  const targets = q.blankAnswers ?? [];
+  const pool = q.blankPool ?? [];
+  const [chosen, setChosen] = useState<(number | null)[]>(() => targets.map(() => null));
+  const joiner = lang === 'zh' || lang === 'ja' ? '' : ' ';
+
+  const filledCount = chosen.filter((x) => x !== null).length;
+
+  const togglePick = (poolIdx: number) => {
+    if (locked) return;
+    const existingSlot = chosen.indexOf(poolIdx);
+    if (existingSlot !== -1) {
+      setChosen((prev) => prev.map((v, k) => (k === existingSlot ? null : v)));
+      return;
+    }
+    const emptySlot = chosen.indexOf(null);
+    if (emptySlot === -1) return;
+    setChosen((prev) => prev.map((v, k) => (k === emptySlot ? poolIdx : v)));
+  };
+
+  const check = () => {
+    const pickedWords = chosen.map((pIdx) => (pIdx !== null ? pool[pIdx] : ''));
+    const userBlanks = pickedWords.join(joiner);
+    const expectedBlanks = targets.join(joiner);
+    const userFull = segments
+      .map((seg) => (seg.kind === 'text' ? seg.text : pickedWords[seg.slotIndex] ?? ''))
+      .filter(Boolean)
+      .join(joiner);
+
+    say(q.item.targetText, tts);
+    const direct = evaluateAcceptedAnswer(userBlanks, expectedBlanks);
+    if (direct.ok) {
+      onSubmit(true, q.item.targetText);
+      return;
+    }
+    const fullCheck = evaluateAcceptedAnswer(userFull, q.item.targetText, q.item.acceptedAnswers);
+    onSubmit(fullCheck.ok, q.item.targetText, fullCheck.matchedAlternate);
+  };
+
+  if (!canRenderAsMeme(q.item)) return null;
+
+  return (
+    <View style={{ flex: 1 }}>
+      <Text style={{ fontSize: 15.5, fontWeight: '800', color: C.coralText, textAlign: 'center', marginBottom: 10 }}>
+        🐾 {ko ? '그림을 보고 중간 빈칸에 단어 블럭을 채우세요!' : 'Fill the blank with the right word block!'}
+      </Text>
+      <MemeCard lang={lang} templateId={q.item.memeTemplateId} overlaySymbol={q.item.memeOverlaySymbol} nl={nl} />
+      <View style={{ flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: 10, marginVertical: 12 }}>
+        <Text style={{ fontSize: 15, fontWeight: '700', color: C.text, textAlign: 'center', flexShrink: 1 }}>
+          “{ko ? q.item.translationKo : q.item.translationEn}”
+        </Text>
+        <SpeakerBtn onPress={() => say(q.item.targetText, tts, 0.85, false, undefined, q.item.audioStoragePath)} size={34} />
+      </View>
+      {showHint && q.item.hintText ? (
+        <Text style={{ fontSize: 13, color: C.coralText, textAlign: 'center', marginBottom: 10, fontWeight: '600' }}>
+          💡 {q.item.hintText}
+        </Text>
+      ) : null}
+
+      <View
+        style={{
+          backgroundColor: '#fff',
+          borderWidth: 1.5,
+          borderColor: C.line,
+          borderRadius: 16,
+          padding: 16,
+          marginBottom: 16,
+          flexDirection: 'row',
+          flexWrap: 'wrap',
+          alignItems: 'center',
+          justifyContent: 'center',
+          gap: 8,
+        }}
+      >
+        {segments.map((seg, i) => {
+          if (seg.kind === 'text') {
+            return (
+              <Text key={`t-${i}`} style={{ fontSize: 18, fontWeight: '800', color: C.text }}>
+                {seg.text}
+              </Text>
+            );
+          }
+          const pickedIdx = chosen[seg.slotIndex];
+          const text = pickedIdx !== null ? pool[pickedIdx] : '______';
+          return (
+            <Pressable
+              key={`b-${seg.slotIndex}`}
+              onPress={() => {
+                if (locked || pickedIdx === null) return;
+                setChosen((prev) => prev.map((v, k) => (k === seg.slotIndex ? null : v)));
+              }}
+              style={{
+                backgroundColor: pickedIdx !== null ? '#FCDCD5' : '#F8F2F0',
+                borderWidth: 1.5,
+                borderStyle: pickedIdx !== null ? 'solid' : 'dashed',
+                borderColor: pickedIdx !== null ? C.coral : '#D6C4BE',
+                borderRadius: 11,
+                paddingHorizontal: 12,
+                paddingVertical: 7,
+              }}
+            >
+              <Text style={{ fontSize: 16.5, fontWeight: '800', color: pickedIdx !== null ? C.coralText : C.muted }}>
+                {text}
+              </Text>
+            </Pressable>
+          );
+        })}
+      </View>
+
+      <View style={{ flexDirection: 'row', flexWrap: 'wrap', justifyContent: 'center', gap: 9 }}>
+        {pool.map((word, idx) => {
+          const used = chosen.includes(idx);
+          return (
+            <Tap key={`${word}-${idx}`} onPress={used || locked ? undefined : () => togglePick(idx)}>
+              <View
+                style={{
+                  backgroundColor: used ? '#F3ECE9' : '#fff',
+                  borderWidth: 1.5,
+                  borderColor: used ? '#E7DDD9' : C.line,
+                  borderRadius: 13,
+                  paddingHorizontal: 14,
+                  paddingVertical: 10,
+                  opacity: used ? 0.35 : 1,
+                  ...shadow,
+                }}
+              >
+                <Text style={{ fontSize: 16, fontWeight: '700', color: C.text }}>{word}</Text>
+              </View>
+            </Tap>
+          );
+        })}
+      </View>
+
+      <View style={{ flex: 1, minHeight: 14 }} />
+      {!locked ? (
+        <CTA
+          label={ko ? '정답 확인' : 'Check'}
+          arrow={false}
+          disabled={filledCount !== targets.length}
+          onPress={check}
+        />
+      ) : null}
+    </View>
+  );
+}
+
+/** Meme Format 3: Full sentence builder (`meme_build`) */
+function MemeBuildQuiz({
+  q,
+  lang,
+  tts,
+  nl,
+  showHint,
+  locked,
+  onSubmit,
+}: {
+  q: QuizQuestion;
+  lang: LangCode;
+  tts: string;
+  nl: NL;
+  showHint: boolean;
+  locked: boolean;
+  onSubmit: (ok: boolean, answer: string, matchedAlternate?: string) => void;
+}) {
+  const ko = nl === 'ko';
+  const pool = q.buildPool ?? [];
+  const [chosen, setChosen] = useState<number[]>([]);
+  const joiner = lang === 'zh' || lang === 'ja' ? '' : ' ';
+
+  const togglePick = (poolIdx: number) => {
+    if (locked) return;
+    if (chosen.includes(poolIdx)) {
+      setChosen((prev) => prev.filter((x) => x !== poolIdx));
+    } else {
+      setChosen((prev) => [...prev, poolIdx]);
+    }
+  };
+
+  const check = () => {
+    const assembled = chosen.map((pIdx) => pool[pIdx]).join(joiner);
+    say(q.item.targetText, tts);
+    const res = evaluateAcceptedAnswer(assembled, q.item.targetText, q.item.acceptedAnswers);
+    onSubmit(res.ok, q.item.targetText, res.matchedAlternate);
+  };
+
+  if (!canRenderAsMeme(q.item)) return null;
+
+  return (
+    <View style={{ flex: 1 }}>
+      <Text style={{ fontSize: 15.5, fontWeight: '800', color: C.coralText, textAlign: 'center', marginBottom: 10 }}>
+        🐾 {ko ? '그림에 맞는 문장을 단어 블럭으로 만드세요!' : 'Build the sentence that matches this meme!'}
+      </Text>
+      <MemeCard lang={lang} templateId={q.item.memeTemplateId} overlaySymbol={q.item.memeOverlaySymbol} nl={nl} />
+      <Text style={{ fontSize: 15.5, fontWeight: '700', color: C.text, textAlign: 'center', marginTop: 12, marginBottom: showHint && q.item.hintText ? 4 : 12 }}>
+        “{ko ? q.item.translationKo : q.item.translationEn}”
+      </Text>
+      {showHint && q.item.hintText ? (
+        <Text style={{ fontSize: 13, color: C.coralText, textAlign: 'center', marginBottom: 12, fontWeight: '600' }}>
+          💡 {q.item.hintText}
+        </Text>
+      ) : null}
+
+      <View
+        style={{
+          minHeight: 62,
+          backgroundColor: '#fff',
+          borderWidth: 1.5,
+          borderColor: chosen.length ? C.coral : C.line,
+          borderRadius: 16,
+          padding: 12,
+          marginBottom: 16,
+          flexDirection: 'row',
+          flexWrap: 'wrap',
+          alignItems: 'center',
+          justifyContent: chosen.length ? 'flex-start' : 'center',
+          gap: 8,
+        }}
+      >
+        {chosen.length === 0 ? (
+          <Text style={{ fontSize: 13.5, color: C.muted, fontWeight: '600' }}>
+            {ko ? '아래 단어 블럭을 순서대로 눌러 문장을 만드세요' : 'Tap word blocks in order to build the sentence'}
+          </Text>
+        ) : (
+          chosen.map((pIdx, orderIdx) => (
+            <Pressable
+              key={`tray-${pIdx}-${orderIdx}`}
+              onPress={() => {
+                if (locked) return;
+                setChosen((prev) => prev.filter((_, k) => k !== orderIdx));
+              }}
+              style={{
+                backgroundColor: '#FCDCD5',
+                borderWidth: 1.5,
+                borderColor: C.coral,
+                borderRadius: 12,
+                paddingHorizontal: 13,
+                paddingVertical: 8,
+              }}
+            >
+              <Text style={{ fontSize: 16, fontWeight: '800', color: C.coralText }}>{pool[pIdx]}</Text>
+            </Pressable>
+          ))
+        )}
+      </View>
+
+      <View style={{ flexDirection: 'row', flexWrap: 'wrap', justifyContent: 'center', gap: 9 }}>
+        {pool.map((word, idx) => {
+          const used = chosen.includes(idx);
+          return (
+            <Tap key={`${word}-${idx}`} onPress={used || locked ? undefined : () => togglePick(idx)}>
+              <View
+                style={{
+                  backgroundColor: used ? '#F3ECE9' : '#fff',
+                  borderWidth: 1.5,
+                  borderColor: used ? '#E7DDD9' : C.line,
+                  borderRadius: 13,
+                  paddingHorizontal: 14,
+                  paddingVertical: 10,
+                  opacity: used ? 0.35 : 1,
+                  ...shadow,
+                }}
+              >
+                <Text style={{ fontSize: 16, fontWeight: '700', color: C.text }}>{word}</Text>
+              </View>
+            </Tap>
+          );
+        })}
+      </View>
+
+      <View style={{ flex: 1, minHeight: 14 }} />
+      {!locked ? (
+        <CTA
+          label={ko ? '정답 확인' : 'Check'}
+          arrow={false}
+          disabled={chosen.length === 0}
+          onPress={check}
+        />
+      ) : null}
+    </View>
+  );
+}
+
 export function NodeSessionScreen({
   week,
   nodeIndex,
@@ -430,6 +731,13 @@ export function NodeSessionScreen({
   const pKey = nodeProgressKey(ck, week, nodeIndex);
   const prevProg = s.nodeSessions?.[pKey] ?? emptyNodeProgress;
 
+  const globalUsedMemes = useMemo(() => {
+    const fromNodes = Object.values(s.nodeSessions ?? {}).flatMap((p) =>
+      (p.usedSignatures ?? []).filter((sig) => sig.startsWith('meme-')),
+    );
+    return Array.from(new Set([...(s.usedMemeSignatures ?? []), ...fromNodes]));
+  }, [s.usedMemeSignatures, s.nodeSessions]);
+
   const built = useMemo(
     () =>
       buildNodeSession({
@@ -438,6 +746,7 @@ export function NodeSessionScreen({
         nodeIndex,
         completedSessions: prevProg.completedSessions,
         usedInNode: prevProg.usedSignatures,
+        usedMemeSignatures: globalUsedMemes,
         nl,
       }),
     [lang, week, nodeIndex], // eslint-disable-line react-hooks/exhaustive-deps
@@ -513,12 +822,16 @@ export function NodeSessionScreen({
     const weekXp = [...s.weekXp];
     weekXp[(new Date().getDay() + 6) % 7] += totalXp;
 
+    const newMemeSigs = built.newSignatures.filter((sig) => sig.startsWith('meme-'));
+    const mergedMemes = Array.from(new Set([...globalUsedMemes, ...newMemeSigs]));
+
     set({
       xp: s.xp + totalXp,
       weekXp,
       streak: nextStreak(s.streak, s.lastStudy, today),
       lastStudy: today,
       nodeSessions: nextNodeSessions,
+      usedMemeSignatures: mergedMemes,
     });
 
     // Also mark corresponding daily pack day done when all sessions of this node complete
@@ -620,7 +933,7 @@ export function NodeSessionScreen({
             />
           ) : nextNodeIdx !== null ? (
             <CTA
-              label={ko ? `다음 노드로 · ${nextNodeIdx + 1}. ${CHAPTER_NODES[nextNodeIdx].titleKo}` : `Next node · ${CHAPTER_NODES[nextNodeIdx].titleEn}`}
+              label={ko ? `다음 레슨으로 · ${nextNodeIdx + 1}. ${CHAPTER_NODES[nextNodeIdx].titleKo}` : `Next lesson · ${CHAPTER_NODES[nextNodeIdx].titleEn}`}
               onPress={() => nav.reset({ name: 'nodeSession', week, nodeIndex: nextNodeIdx })}
             />
           ) : null}
@@ -712,6 +1025,26 @@ export function NodeSessionScreen({
               showHint={showHint}
               locked={!!result}
               onComplete={handleAnswer}
+            />
+          ) : current.type === 'meme_blank' && canRenderAsMeme(current.item) ? (
+            <MemeBlankQuiz
+              q={current}
+              lang={lang}
+              tts={L.tts}
+              nl={nl}
+              showHint={showHint}
+              locked={!!result}
+              onSubmit={handleAnswer}
+            />
+          ) : current.type === 'meme_build' && canRenderAsMeme(current.item) ? (
+            <MemeBuildQuiz
+              q={current}
+              lang={lang}
+              tts={L.tts}
+              nl={nl}
+              showHint={showHint}
+              locked={!!result}
+              onSubmit={handleAnswer}
             />
           ) : current.type === 'meme_sentence' && canRenderAsMeme(current.item) ? (
             <>

@@ -96,9 +96,9 @@ export function defaultSubscription(): SubscriptionState {
   };
 }
 
-/** True when a free-plan learner is currently inside their 7-day no-card Reverse Trial (disabled when admin previews a tier). */
+/** True when a free-plan learner is currently inside their 7-day no-card Reverse Trial (disabled for admins). */
 export function isTrialActive(sub: SubscriptionState, isAdmin = false): boolean {
-  if (isAdmin && sub.simPlan) return false;
+  if (isAdmin) return false;
   if (sub.planType !== 'free') return false;
   if (!sub.trialEndsAt) return false;
   const ends = Date.parse(sub.trialEndsAt);
@@ -110,9 +110,10 @@ export function trialDaysLeft(sub: SubscriptionState, isAdmin = false): number {
   return Math.max(1, Math.ceil((Date.parse(sub.trialEndsAt) - Date.now()) / DAY_MS));
 }
 
-/** Active plan used for UI gating (admins can preview Free/Pro/Plus via `simPlan`; active Reverse Trial grants Pro). */
+/** Active plan used for UI gating (admins can preview Free/Pro/Plus via `simPlan`; unrestricted admins get full `'plus'`). */
 export function effectivePlan(sub: SubscriptionState, isAdmin = false): PlanType {
   if (isAdmin && sub.simPlan) return sub.simPlan;
+  if (isAdmin) return 'plus';
   if (sub.planType !== 'free') return sub.planType;
   if (isTrialActive(sub, isAdmin)) return 'pro';
   return 'free';

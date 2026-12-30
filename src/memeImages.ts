@@ -1,4 +1,4 @@
-// Language-specific cute animal meme illustrations (15/30 generated; missing slots fall back to zh panda).
+// Language-specific cute animal meme illustrations (21/60 generated; missing slots fall back to zh panda).
 import type { LangCode, MemeTemplateId } from './lib/upgradeTypes';
 
 const ZH_MEMES: Record<MemeTemplateId, number> = {
@@ -8,6 +8,12 @@ const ZH_MEMES: Record<MemeTemplateId, number> = {
   meme_spicy: require('../assets/img/memes/zh_meme_spicy.jpg'),
   meme_refuse: require('../assets/img/memes/zh_meme_refuse.jpg'),
   meme_sleepy: require('../assets/img/memes/zh_meme_sleepy.jpg'),
+  meme_hungry: require('../assets/img/memes/zh_meme_hungry.jpg'),
+  meme_expensive: require('../assets/img/memes/zh_meme_expensive.jpg'),
+  meme_lost: require('../assets/img/memes/zh_meme_lost.jpg'),
+  meme_late: require('../assets/img/memes/zh_meme_late.jpg'),
+  meme_rain: require('../assets/img/memes/zh_meme_rain.jpg'),
+  meme_delicious: require('../assets/img/memes/zh_meme_delicious.jpg'),
 };
 
 const MEME_IMAGES: Record<LangCode, Partial<Record<MemeTemplateId, number>>> = {
