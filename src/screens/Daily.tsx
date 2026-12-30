@@ -1029,7 +1029,7 @@ export function DailyDayScreen({ id }: { id: string }) {
                 ) : null}
                 {nextDay ? (
                   nextPlanOk ? (
-                    <CTA label={ko(nl) ? (nextDay.week !== curWeek ? `다음 주제 바로 하기 · ${weekTheme(p, nextDay.week)?.[nl] ?? ''}` : `다음 레슨 바로 하기 · ${dayTitle(nextDay, nl)}`) : (nextDay.week !== curWeek ? `Next topic · ${weekTheme(p, nextDay.week)?.en ?? ''}` : `Next lesson · ${dayTitle(nextDay, nl)}`)} arrow={false} onPress={() => nav.reset({ name: 'day', id: nextDay.id })} />
+                    <CTA label={ko(nl) ? '다음 레슨으로' : 'Next lesson'} arrow={false} onPress={() => nav.reset({ name: 'day', id: nextDay.id })} />
                   ) : (
                     <CTA label={ko(nl) ? '👑 업그레이드하고 다음 레슨 계속하기' : '👑 Upgrade to continue to next lesson'} icon="sparkles" onPress={() => nav.push({ name: 'pricing', reason: 'next_lesson', recommended: plan === 'free' ? 'pro' : 'plus' })} />
                   )

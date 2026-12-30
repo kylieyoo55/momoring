@@ -1,6 +1,6 @@
 import { StatusBar } from 'expo-status-bar';
 import React, { useEffect, useLayoutEffect, useMemo, useState } from 'react';
-import { ActivityIndicator, BackHandler, View } from 'react-native';
+import { ActivityIndicator, BackHandler, Platform, View } from 'react-native';
 import { SafeAreaProvider } from 'react-native-safe-area-context';
 import { DeviceFrame } from './src/components/DeviceFrame';
 import { AuthProvider, useAuth } from './src/lib/auth';
@@ -71,6 +71,11 @@ function Router() {
 
   const r = nav.route;
   useLayoutEffect(() => { stopAllSpeech(); }, [r]);
+  useEffect(() => {
+    if (Platform.OS === 'web' && typeof document !== 'undefined') {
+      document.documentElement.dataset.lang = s.tl ?? 'zh';
+    }
+  }, [s.tl]);
   if (!ready || !auth.ready || !r) return <View style={{ flex: 1, backgroundColor: C.bg, alignItems: 'center', justifyContent: 'center' }}><ActivityIndicator color={C.coral} /></View>;
 
   let screen: React.ReactNode = null;

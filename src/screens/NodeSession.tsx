@@ -469,11 +469,11 @@ function GrammarMiniView({
                         <Text style={{ fontSize: 13, fontWeight: '900', color: c.fg }}>{idx + 1}</Text>
                       </View>
                       <View style={{ flex: 1 }}>
-                        <Text style={{ fontSize: 18, fontWeight: '800', color: C.text }}>{ex.target}</Text>
+                        <Text style={{ fontSize: 20, fontWeight: '700', color: C.text }}>{ex.target}</Text>
                         {showHint && ex.hint ? (
-                          <Text style={{ fontSize: 13, fontWeight: '700', color: c.fg, marginTop: 2 }}>{ex.hint}</Text>
+                          <Text style={{ fontSize: 13.5, fontWeight: '600', color: c.fg, marginTop: 3 }}>{ex.hint}</Text>
                         ) : null}
-                        <Text style={{ fontSize: 13.5, fontWeight: '600', color: C.sub, marginTop: 3 }}>
+                        <Text style={{ fontSize: 14, fontWeight: '600', color: C.sub, marginTop: 3 }}>
                           {ko ? ex.meaningKo : ex.meaningEn}
                         </Text>
                       </View>
@@ -519,17 +519,19 @@ function GrammarMiniView({
                         borderColor: c.border,
                         borderBottomWidth: 4,
                         borderBottomColor: c.lip,
-                        borderRadius: 18,
-                        padding: 12,
+                        borderRadius: 20,
+                        padding: 16,
+                        minHeight: 96,
+                        justifyContent: 'center',
                       }}
                     >
                       <View style={{ flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', gap: 6 }}>
-                        <Text style={{ fontSize: 16, fontWeight: '900', color: C.text, flexShrink: 1 }}>{w.target}</Text>
+                        <Text style={{ fontSize: lang === 'zh' || lang === 'ja' ? 21 : 17.5, fontWeight: '700', color: C.text, flexShrink: 1 }}>{w.target}</Text>
                         <View
                           style={{
-                            width: 26,
-                            height: 26,
-                            borderRadius: 13,
+                            width: 28,
+                            height: 28,
+                            borderRadius: 14,
                             backgroundColor: '#fff',
                             borderWidth: 1.5,
                             borderColor: c.border,
@@ -541,9 +543,9 @@ function GrammarMiniView({
                         </View>
                       </View>
                       {showHint && w.hint ? (
-                        <Text style={{ fontSize: 11.5, fontWeight: '700', color: c.fg, marginTop: 3 }}>{w.hint}</Text>
+                        <Text style={{ fontSize: 13, fontWeight: '600', color: c.fg, marginTop: 4 }}>{w.hint}</Text>
                       ) : null}
-                      <Text style={{ fontSize: 12.5, fontWeight: '600', color: C.sub, marginTop: 3 }}>
+                      <Text style={{ fontSize: 13.5, fontWeight: '600', color: C.sub, marginTop: 4 }}>
                         {ko ? w.meaningKo : w.meaningEn}
                       </Text>
                     </View>
@@ -594,7 +596,7 @@ function FivePairMatcher({
     0,
     ...pairs.map((p) => Math.max(p.target.length, (ko ? p.meaningKo : p.meaningEn).length)),
   );
-  const cardHeight = maxLen > 32 ? 104 : maxLen > 18 ? 84 : 76;
+  const cardHeight = maxLen > 32 ? 120 : maxLen > 18 ? 102 : 96;
 
   const pairMeanings = pairs.map((x) => (ko ? x.meaningKo : x.meaningEn));
 
@@ -604,7 +606,7 @@ function FivePairMatcher({
         lang={lang}
         text={ko ? '5쌍 짝맞추기 · 왼쪽 원어와 오른쪽 뜻을 톡톡 연결해요!' : 'Match all 5 pairs · Tap left and right in any order!'}
       />
-      <View style={{ gap: 10 }}>
+      <View style={{ gap: 12 }}>
         {pairs.map((p, rowIdx) => {
           const rightIdx = rightOrder[rowIdx];
           const rp = pairs[rightIdx];
@@ -616,7 +618,7 @@ function FivePairMatcher({
           const rightBad = isRightBad(rightIdx);
           const safeHint = safeQuizHint(p.hint, lang, pairMeanings, true);
           return (
-            <View key={`row-${p.id}`} style={{ flexDirection: 'row', gap: 10 }}>
+            <View key={`row-${p.id}`} style={{ flexDirection: 'row', gap: 12 }}>
               {/* Left: target + hint */}
               <Animated.View style={{ flex: 1, transform: [{ translateX: leftBad ? shakeX : 0 }] }}>
                 <Tap
@@ -626,9 +628,9 @@ function FivePairMatcher({
                     style={{
                       height: cardHeight,
                       overflow: 'hidden',
-                      borderRadius: 18,
-                      paddingHorizontal: 12,
-                      paddingVertical: 8,
+                      borderRadius: 20,
+                      paddingHorizontal: 16,
+                      paddingVertical: 12,
                       justifyContent: 'center',
                       alignItems: 'center',
                       backgroundColor: leftDone ? '#E8FAEF' : leftBad ? '#FFF0F0' : leftActive ? '#FFE0D8' : '#FFFBF9',
@@ -639,11 +641,11 @@ function FivePairMatcher({
                       opacity: leftDone ? 0.6 : 1,
                     }}
                   >
-                    <Text selectable={false} numberOfLines={3} style={{ fontSize: 15.5, fontWeight: '800', color: C.text, textAlign: 'center' }}>
+                    <Text selectable={false} numberOfLines={3} style={{ fontSize: lang === 'zh' || lang === 'ja' ? 22 : 18, fontWeight: '700', color: C.text, textAlign: 'center' }}>
                       {p.target}
                     </Text>
                     {showHint && safeHint ? (
-                      <Text selectable={false} numberOfLines={1} style={{ fontSize: 11, fontWeight: '600', color: C.sub, marginTop: 2, textAlign: 'center' }}>
+                      <Text selectable={false} numberOfLines={1} style={{ fontSize: 13.5, fontWeight: '600', color: C.coralText, marginTop: 4, textAlign: 'center' }}>
                         {safeHint}
                       </Text>
                     ) : null}
@@ -657,20 +659,20 @@ function FivePairMatcher({
                     style={{
                       height: cardHeight,
                       overflow: 'hidden',
-                      borderRadius: 18,
-                      paddingHorizontal: 12,
-                      paddingVertical: 8,
+                      borderRadius: 20,
+                      paddingHorizontal: 16,
+                      paddingVertical: 12,
                       justifyContent: 'center',
                       alignItems: 'center',
-                      backgroundColor: rightDone ? '#E8FAEF' : rightBad ? '#FFF0F0' : rightActive ? '#FFE0D8' : '#F9FCFF',
+                      backgroundColor: rightDone ? '#E8FAEF' : rightBad ? '#FFF0F0' : rightActive ? '#FFE0D8' : '#FFFFFF',
                       borderWidth: 2,
                       borderBottomWidth: 4.5,
-                      borderColor: rightDone ? '#58C984' : rightBad ? '#F79D96' : rightActive ? C.coral : '#C5E1FA',
-                      borderBottomColor: rightDone ? '#35A663' : rightBad ? '#E56B62' : rightActive ? '#DC5850' : '#96C7F5',
+                      borderColor: rightDone ? '#58C984' : rightBad ? '#F79D96' : rightActive ? C.coral : '#F2CFC2',
+                      borderBottomColor: rightDone ? '#35A663' : rightBad ? '#E56B62' : rightActive ? '#DC5850' : '#E7B4A2',
                       opacity: rightDone ? 0.6 : 1,
                     }}
                   >
-                    <Text selectable={false} numberOfLines={3} style={{ fontSize: 14, fontWeight: '800', color: C.text, textAlign: 'center' }}>
+                    <Text selectable={false} numberOfLines={3} style={{ fontSize: 16.5, fontWeight: '700', color: C.text, textAlign: 'center' }}>
                       {ko ? rp.meaningKo : rp.meaningEn}
                     </Text>
                   </View>
@@ -1591,7 +1593,8 @@ export function NodeSessionScreen({
             />
           ) : nextNodeIdx !== null ? (
             <CTA
-              label={ko ? `다음 레슨으로 · ${nextNodeIdx + 1}. ${CHAPTER_NODES[nextNodeIdx].titleKo}` : `Next lesson · ${CHAPTER_NODES[nextNodeIdx].titleEn}`}
+              label={ko ? '다음 레슨으로' : 'Next lesson'}
+              arrow={false}
               onPress={() => nav.reset({ name: 'nodeSession', week, nodeIndex: nextNodeIdx })}
             />
           ) : null}
