@@ -44,7 +44,25 @@ const VOICES: Record<string, Record<Voice, string>> = {
   },
 };
 
-const WEB_CACHE_NAME = 'momoring-tts-mp3-v1';
+const WAVENET_VOICES: Record<string, { f: string; m: string }> = {
+  'zh-CN': { f: 'cmn-CN-Wavenet-A', m: 'cmn-CN-Wavenet-B' },
+  'ja-JP': { f: 'ja-JP-Wavenet-B', m: 'ja-JP-Wavenet-C' },
+  'en-US': { f: 'en-US-Wavenet-F', m: 'en-US-Wavenet-D' },
+  'tr-TR': { f: 'tr-TR-Wavenet-A', m: 'tr-TR-Wavenet-B' },
+  'id-ID': { f: 'id-ID-Wavenet-A', m: 'id-ID-Wavenet-B' },
+};
+
+export function isShortIsolatedWord(text: string, lang: string): boolean {
+  const clean = text.replace(/[\s.,?!。，？！、;:'"“”‘’()（）\-~…]+/g, '').trim();
+  if (!clean) return false;
+  if (lang === 'zh-CN' || lang === 'ja-JP') {
+    return [...clean].length <= 3;
+  }
+  const trimmed = text.replace(/[.,?!;:'"“”‘’()]+/g, '').trim();
+  return !/\s/.test(trimmed) && [...clean].length <= 5;
+}
+
+const WEB_CACHE_NAME = 'momoring-tts-mp3-v2';
 // Standard TTS synthesis rate — slow playback always reuses this exact cached MP3 via playbackRate = 0.7.
 const BASE_TTS_RATE = 0.88;
 
@@ -63,6 +81,9 @@ const hash = (s: string) => {
 
 export function ttsStoragePath(lang: string, voice: Voice | undefined, text: string): string {
   const v = voice ?? 'f1';
+  if (isShortIsolatedWord(text, lang)) {
+    return `tts_cache_v2/${lang}/wavenet_${v}/${hash(`${lang}|wavenet|${v}|${text}`)}.mp3`;
+  }
   return `tts_cache/${lang}/${v}/${hash(`${lang}|${v}|${text}`)}.mp3`;
 }
 
@@ -98,8 +119,15 @@ async function resolveCachedOrSynthesize(
   explicitStoragePath?: string,
 ): Promise<string> {
   const v: Voice = voice ?? 'f1';
-  const name = VOICES[lang]?.[v];
-  const storagePath = explicitStoragePath || ttsStoragePath(lang, v, text);
+  const useWavenet = isShortIsolatedWord(text, lang);
+  const gender: 'f' | 'm' = v.startsWith('m') ? 'm' : 'f';
+  const name = useWavenet
+    ? (WAVENET_VOICES[lang]?.[gender] ?? VOICES[lang]?.[v])
+    : VOICES[lang]?.[v];
+  const storagePath =
+    useWavenet && (!explicitStoragePath || !explicitStoragePath.startsWith('tts_cache_v2/'))
+      ? ttsStoragePath(lang, v, text)
+      : (explicitStoragePath || ttsStoragePath(lang, v, text));
   const webCacheKey = `https://momoring.local/${storagePath}`;
 
   // 1) Native local cache check

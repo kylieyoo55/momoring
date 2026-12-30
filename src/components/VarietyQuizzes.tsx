@@ -19,7 +19,7 @@ import { playSfx } from '../sfx';
 import { useStore } from '../store';
 import { C, shadow } from '../theme';
 import { zhPinyinFor } from '../readings';
-import { Card, Mascot, SpeakerBtn, Tap, say } from '../ui';
+import { Card, Mascot, SpeakerBtn, Tap, ZhAnnotatedText, say } from '../ui';
 import { Person } from './Person';
 
 /** Cute circular language mascot + bouncy speech-bubble prompt header with mood reaction. */
@@ -204,11 +204,12 @@ export function TrueFalseQuiz({
         </View>
       </Card>
 
-      <View style={{ flexDirection: 'row', gap: 14, marginTop: 4 }}>
+      <View style={{ flex: 1, flexDirection: 'row', gap: 14, marginTop: 4 }}>
         <Tap onPress={locked ? undefined : () => pick(true)} style={{ flex: 1 }}>
           <View
             style={{
-              height: 112,
+              flex: 1,
+              minHeight: 140,
               borderRadius: 24,
               backgroundColor: oStyle.bg,
               borderWidth: 2.5,
@@ -217,12 +218,12 @@ export function TrueFalseQuiz({
               borderBottomColor: oStyle.lip,
               alignItems: 'center',
               justifyContent: 'center',
-              gap: 4,
+              gap: 6,
               opacity: locked && choice !== true && !isTrue ? 0.5 : 1,
             }}
           >
-            <Text style={{ fontSize: 36, fontWeight: '900', color: oStyle.fg }}>O</Text>
-            <Text style={{ fontSize: 16, fontWeight: '900', color: oStyle.fg }}>
+            <Text style={{ fontSize: 44, fontWeight: '900', color: oStyle.fg }}>O</Text>
+            <Text style={{ fontSize: 17, fontWeight: '900', color: oStyle.fg }}>
               {ko ? '맞아요' : 'True'}
             </Text>
           </View>
@@ -231,7 +232,8 @@ export function TrueFalseQuiz({
         <Tap onPress={locked ? undefined : () => pick(false)} style={{ flex: 1 }}>
           <View
             style={{
-              height: 112,
+              flex: 1,
+              minHeight: 140,
               borderRadius: 24,
               backgroundColor: xStyle.bg,
               borderWidth: 2.5,
@@ -240,12 +242,12 @@ export function TrueFalseQuiz({
               borderBottomColor: xStyle.lip,
               alignItems: 'center',
               justifyContent: 'center',
-              gap: 4,
+              gap: 6,
               opacity: locked && choice !== false && isTrue ? 0.5 : 1,
             }}
           >
-            <Text style={{ fontSize: 36, fontWeight: '900', color: xStyle.fg }}>X</Text>
-            <Text style={{ fontSize: 16, fontWeight: '900', color: xStyle.fg }}>
+            <Text style={{ fontSize: 44, fontWeight: '900', color: xStyle.fg }}>X</Text>
+            <Text style={{ fontSize: 17, fontWeight: '900', color: xStyle.fg }}>
               {ko ? '틀려요' : 'False'}
             </Text>
           </View>
@@ -288,7 +290,7 @@ export function AudioMatchQuiz({
         lang={lang}
         text={ko ? '🎧 소리 짝맞추기 · 스피커를 눌러 소리와 뜻을 연결해요!' : '🎧 Audio Match · Tap a speaker bubble and match its meaning!'}
       />
-      <View style={{ gap: 12 }}>
+      <View style={{ flex: 1, gap: 12 }}>
         {pairs.map((p, rowIdx) => {
           const rightIdx = rightOrder[rowIdx];
           const rp = pairs[rightIdx];
@@ -300,15 +302,17 @@ export function AudioMatchQuiz({
           const rightBad = isRightBad(rightIdx);
 
           return (
-            <View key={`am-${p.id}`} style={{ flexDirection: 'row', gap: 12 }}>
+            <View key={`am-${p.id}`} style={{ flex: 1, flexDirection: 'row', gap: 12 }}>
               {/* Left: tactile sound bubble (no text until matched!) */}
               <Animated.View style={{ flex: 1, transform: [{ translateX: leftBad ? shakeX : 0 }] }}>
                 <Tap
+                  style={{ flex: 1 }}
                   onPress={leftDone || locked ? undefined : () => { say(p.target, tts); pickLeft(rowIdx); }}
                 >
                   <View
                     style={{
-                      height: 84,
+                      flex: 1,
+                      minHeight: 108,
                       borderRadius: 22,
                       paddingHorizontal: 14,
                       flexDirection: 'row',
@@ -337,7 +341,7 @@ export function AudioMatchQuiz({
                     ) : (
                       <Ionicons
                         name="volume-high"
-                        size={30}
+                        size={32}
                         color={leftBad ? '#C2413B' : leftActive ? '#365578' : C.coralText}
                       />
                     )}
@@ -347,10 +351,11 @@ export function AudioMatchQuiz({
 
               {/* Right: meaning card */}
               <Animated.View style={{ flex: 1, transform: [{ translateX: rightBad ? shakeX : 0 }] }}>
-                <Tap onPress={rightDone || locked ? undefined : () => pickRight(rightIdx)}>
+                <Tap style={{ flex: 1 }} onPress={rightDone || locked ? undefined : () => pickRight(rightIdx)}>
                   <View
                     style={{
-                      height: 84,
+                      flex: 1,
+                      minHeight: 108,
                       borderRadius: 22,
                       paddingHorizontal: 14,
                       justifyContent: 'center',
@@ -363,7 +368,7 @@ export function AudioMatchQuiz({
                       opacity: rightDone ? 0.72 : 1,
                     }}
                   >
-                    <Text selectable={false} numberOfLines={3} style={{ fontSize: 16, fontWeight: '700', color: C.text, textAlign: 'center' }}>
+                    <Text selectable={false} numberOfLines={3} style={{ fontSize: 16.5, fontWeight: '700', color: C.text, textAlign: 'center' }}>
                       {ko ? rp.meaningKo : rp.meaningEn}
                     </Text>
                   </View>
@@ -432,9 +437,12 @@ export function DialogueReplyQuiz({
         <View style={{ flexDirection: 'row', alignItems: 'flex-start', gap: 10 }}>
           <Person look={turn.speakerLook} tl={lang} size={50} ring={C.coral} />
           <View style={{ flex: 1 }}>
-            <Text style={{ fontSize: 11.5, fontWeight: '800', color: C.sub, marginBottom: 4 }}>
-              {turn.speakerName}
-            </Text>
+            <ZhAnnotatedText
+              text={turn.speakerName}
+              showPinyin={lang === 'zh'}
+              style={{ fontSize: 12, fontWeight: '800', color: C.sub, marginBottom: 4 }}
+              pinyinStyle={{ fontSize: 10.5, color: C.coralText }}
+            />
             <Tap onPress={() => say(turn.promptText, tts, 0.85, voice)}>
               <View
                 style={{
@@ -504,7 +512,7 @@ export function DialogueReplyQuiz({
       </View>
 
       {/* 3 Quick-Reply Options */}
-      <View style={{ gap: 10 }}>
+      <View style={{ flex: 1, gap: 10 }}>
         {opts.map((o, k) => {
           const isPicked = pickedIdx === k;
           const bg = !locked ? '#fff' : o.correct ? '#E8FAEF' : isPicked ? '#FFF0F0' : '#F6F1EE';
@@ -516,6 +524,7 @@ export function DialogueReplyQuiz({
           return (
             <Tap
               key={o.id}
+              style={{ flex: 1 }}
               onPress={locked ? undefined : () => {
                 setPickedIdx(k);
                 say(o.text, tts);
@@ -524,6 +533,8 @@ export function DialogueReplyQuiz({
             >
               <View
                 style={{
+                  flex: 1,
+                  minHeight: 74,
                   backgroundColor: bg,
                   borderRadius: 18,
                   borderWidth: 2,
@@ -671,43 +682,49 @@ export function ClozeInlineQuiz({
       </Card>
 
       {/* 2x2 Pastel Grid */}
-      <View style={{ flexDirection: 'row', flexWrap: 'wrap', justifyContent: 'space-between', rowGap: 12 }}>
-        {pool.map((word, idx) => {
-          const isPicked = pickedWord === word;
-          const isCorrect = word === answer;
-          const bg = !locked ? '#FFFFFF' : isCorrect ? '#E8FAEF' : isPicked ? '#FFF0F0' : '#F4EFEC';
-          const border = !locked ? '#F2CFC2' : isCorrect ? '#58C984' : isPicked ? '#F79D96' : '#E5DCD7';
-          const lip = !locked ? '#E7B4A2' : isCorrect ? '#35A663' : isPicked ? '#E56B62' : '#D6C8C1';
-          return (
-            <Tap key={`${word}-${idx}`} onPress={locked ? undefined : () => pick(word)} style={{ width: '48.3%' }}>
-              <View
-                style={{
-                  minHeight: 74,
-                  borderRadius: 20,
-                  backgroundColor: bg,
-                  borderWidth: 2,
-                  borderBottomWidth: 5,
-                  borderColor: border,
-                  borderBottomColor: lip,
-                  justifyContent: 'center',
-                  alignItems: 'center',
-                  paddingHorizontal: 12,
-                  paddingVertical: 12,
-                  opacity: locked && !isCorrect && !isPicked ? 0.5 : 1,
-                }}
-              >
-                <Text style={{ fontSize: lang === 'zh' || lang === 'ja' ? 21 : 17.5, fontWeight: '800', color: C.text, textAlign: 'center' }}>
-                  {word}
-                </Text>
-                {lang === 'zh' && zhPinyinFor('zh', word) ? (
-                  <Text style={{ fontSize: 12.5, fontWeight: '600', color: C.coralText, marginTop: 3, textAlign: 'center' }}>
-                    {zhPinyinFor('zh', word)}
-                  </Text>
-                ) : null}
-              </View>
-            </Tap>
-          );
-        })}
+      <View style={{ flex: 1, gap: 12 }}>
+        {Array.from({ length: Math.ceil(pool.length / 2) }, (_, r) => pool.slice(r * 2, r * 2 + 2)).map((row, rowIdx) => (
+          <View key={`cloze-row-${rowIdx}`} style={{ flex: 1, flexDirection: 'row', gap: 12 }}>
+            {row.map((word, colIdx) => {
+              const idx = rowIdx * 2 + colIdx;
+              const isPicked = pickedWord === word;
+              const isCorrect = word === answer;
+              const bg = !locked ? '#FFFFFF' : isCorrect ? '#E8FAEF' : isPicked ? '#FFF0F0' : '#F4EFEC';
+              const border = !locked ? '#F2CFC2' : isCorrect ? '#58C984' : isPicked ? '#F79D96' : '#E5DCD7';
+              const lip = !locked ? '#E7B4A2' : isCorrect ? '#35A663' : isPicked ? '#E56B62' : '#D6C8C1';
+              return (
+                <Tap key={`${word}-${idx}`} onPress={locked ? undefined : () => pick(word)} style={{ flex: 1 }}>
+                  <View
+                    style={{
+                      flex: 1,
+                      minHeight: 94,
+                      borderRadius: 20,
+                      backgroundColor: bg,
+                      borderWidth: 2,
+                      borderBottomWidth: 5,
+                      borderColor: border,
+                      borderBottomColor: lip,
+                      justifyContent: 'center',
+                      alignItems: 'center',
+                      paddingHorizontal: 12,
+                      paddingVertical: 12,
+                      opacity: locked && !isCorrect && !isPicked ? 0.5 : 1,
+                    }}
+                  >
+                    <Text style={{ fontSize: lang === 'zh' || lang === 'ja' ? 22 : 18, fontWeight: '800', color: C.text, textAlign: 'center' }}>
+                      {word}
+                    </Text>
+                    {lang === 'zh' && zhPinyinFor('zh', word) ? (
+                      <Text style={{ fontSize: 13, fontWeight: '600', color: C.coralText, marginTop: 3, textAlign: 'center' }}>
+                        {zhPinyinFor('zh', word)}
+                      </Text>
+                    ) : null}
+                  </View>
+                </Tap>
+              );
+            })}
+          </View>
+        ))}
       </View>
     </View>
   );
@@ -974,42 +991,48 @@ export function VocabPictureGridQuiz({
       </Card>
 
       {/* 2x2 Tactile Square Card Grid */}
-      <View style={{ flexDirection: 'row', flexWrap: 'wrap', justifyContent: 'space-between', rowGap: 12 }}>
-        {opts.map((o, k) => {
-          const isPicked = picked === k;
-          const bg = !locked ? '#FFFFFF' : o.correct ? '#E8FAEF' : isPicked ? '#FFF0F0' : '#F4EFEC';
-          const border = !locked ? '#F2CFC2' : o.correct ? '#58C984' : isPicked ? '#F79D96' : '#E5DCD7';
-          const lip = !locked ? '#E7B4A2' : o.correct ? '#35A663' : isPicked ? '#E56B62' : '#D6C8C1';
-          const label = o.emoji && !q.item.pictureEmoji ? `${o.emoji} ${o.text}` : o.text;
-          return (
-            <Tap
-              key={o.id}
-              onPress={locked ? undefined : () => onPick(k, o.correct, realMeaning)}
-              style={{ width: '48.3%' }}
-            >
-              <View
-                style={{
-                  minHeight: 88,
-                  borderRadius: 22,
-                  backgroundColor: bg,
-                  borderWidth: 2,
-                  borderBottomWidth: 5,
-                  borderColor: border,
-                  borderBottomColor: lip,
-                  justifyContent: 'center',
-                  alignItems: 'center',
-                  paddingHorizontal: 12,
-                  paddingVertical: 14,
-                  opacity: locked && !o.correct && !isPicked ? 0.5 : 1,
-                }}
-              >
-                <Text style={{ fontSize: 16.5, fontWeight: '800', color: C.text, textAlign: 'center', lineHeight: 22 }}>
-                  {label}
-                </Text>
-              </View>
-            </Tap>
-          );
-        })}
+      <View style={{ flex: 1, gap: 12 }}>
+        {Array.from({ length: Math.ceil(opts.length / 2) }, (_, r) => opts.slice(r * 2, r * 2 + 2)).map((row, rowIdx) => (
+          <View key={`vp-row-${rowIdx}`} style={{ flex: 1, flexDirection: 'row', gap: 12 }}>
+            {row.map((o, colIdx) => {
+              const k = rowIdx * 2 + colIdx;
+              const isPicked = picked === k;
+              const bg = !locked ? '#FFFFFF' : o.correct ? '#E8FAEF' : isPicked ? '#FFF0F0' : '#F4EFEC';
+              const border = !locked ? '#F2CFC2' : o.correct ? '#58C984' : isPicked ? '#F79D96' : '#E5DCD7';
+              const lip = !locked ? '#E7B4A2' : o.correct ? '#35A663' : isPicked ? '#E56B62' : '#D6C8C1';
+              const label = o.emoji && !q.item.pictureEmoji ? `${o.emoji} ${o.text}` : o.text;
+              return (
+                <Tap
+                  key={o.id}
+                  onPress={locked ? undefined : () => onPick(k, o.correct, realMeaning)}
+                  style={{ flex: 1 }}
+                >
+                  <View
+                    style={{
+                      flex: 1,
+                      minHeight: 104,
+                      borderRadius: 22,
+                      backgroundColor: bg,
+                      borderWidth: 2,
+                      borderBottomWidth: 5,
+                      borderColor: border,
+                      borderBottomColor: lip,
+                      justifyContent: 'center',
+                      alignItems: 'center',
+                      paddingHorizontal: 12,
+                      paddingVertical: 14,
+                      opacity: locked && !o.correct && !isPicked ? 0.5 : 1,
+                    }}
+                  >
+                    <Text style={{ fontSize: 17.5, fontWeight: '800', color: C.text, textAlign: 'center', lineHeight: 23 }}>
+                      {label}
+                    </Text>
+                  </View>
+                </Tap>
+              );
+            })}
+          </View>
+        ))}
       </View>
     </View>
   );

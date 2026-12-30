@@ -120,6 +120,74 @@ export const ZH_RICH_CH3: RichChapterSpec = {
     { who: 'A', target: '面包很小，不贵！', hint: 'Miànbāo hěn xiǎo, bú guì!', ko: '빵이 작아서 안 비싸요!', en: 'The bread is small, not expensive!' },
     { who: 'B', target: '谢谢你！再见！', hint: 'Xièxie nǐ! Zàijiàn!', ko: '감사합니다! 또 봐요!', en: 'Thank you! Goodbye!' },
   ],
+  chatPairs: [
+    {
+      id: 'c1', speaker: 'B',
+      prompt: '你想喝什么？', promptHint: 'Nǐ xiǎng hē shénme?',
+      promptKo: '뭐 마시고 싶어요?', promptEn: 'What would you like to drink?',
+      reply: '我想喝一杯冰咖啡。', replyHint: 'Wǒ xiǎng hē yì bēi bīng kāfēi.',
+      replyKo: '아이스 커피 한 잔 마시고 싶어요.', replyEn: 'I would like an iced coffee.',
+      wrongReplies: [
+        { text: '我要一个苹果。', hint: 'Wǒ yào yí gè píngguǒ.' },
+        { text: '面包多少钱？', hint: 'Miànbāo duōshao qián?' },
+      ],
+    },
+    {
+      id: 'c2', speaker: 'B',
+      prompt: '你要热茶吗？', promptHint: 'Nǐ yào rè chá ma?',
+      promptKo: '따뜻한 차도 드릴까요?', promptEn: 'Do you want hot tea?',
+      reply: '不要茶，给我一杯水。', replyHint: 'Bú yào chá, gěi wǒ yì bēi shuǐ.',
+      replyKo: '차는 괜찮아요, 물 한 잔 주세요.', replyEn: 'No tea, give me a glass of water.',
+      wrongReplies: [
+        { text: '我吃面包。', hint: 'Wǒ chī miànbāo.' },
+        { text: '一杯咖啡多少钱？', hint: 'Yì bēi kāfēi duōshao qián?' },
+      ],
+    },
+    {
+      id: 'c3', speaker: 'B',
+      prompt: '你想吃什么？', promptHint: 'Nǐ xiǎng chī shénme?',
+      promptKo: '뭐 먹고 싶어요?', promptEn: 'What do you want to eat?',
+      reply: '我想吃面包。', replyHint: 'Wǒ xiǎng chī miànbāo.',
+      replyKo: '빵을 먹고 싶어요.', replyEn: 'I want to eat bread.',
+      wrongReplies: [
+        { text: '我要冰水。', hint: 'Wǒ yào bīng shuǐ.' },
+        { text: '他喝热咖啡。', hint: 'Tā hē rè kāfēi.' },
+      ],
+    },
+    {
+      id: 'c4', speaker: 'A',
+      prompt: '一杯咖啡多少钱？', promptHint: 'Yì bēi kāfēi duōshao qián?',
+      promptKo: '커피 한 잔에 얼마예요?', promptEn: 'How much is a cup of coffee?',
+      reply: '不贵，二十块！', replyHint: 'Bú guì, èrshí kuài!',
+      replyKo: '안 비싸요, 20위안이에요!', replyEn: 'Not expensive, 20 yuan!',
+      wrongReplies: [
+        { text: '我要热的牛奶。', hint: 'Wǒ yào rè de niúnǎi.' },
+        { text: '谢谢你，再见！', hint: 'Xièxie nǐ, zàijiàn!' },
+      ],
+    },
+    {
+      id: 'c5', speaker: 'B',
+      prompt: '你要大杯还是小杯？', promptHint: 'Nǐ yào dà bēi háishi xiǎo bēi?',
+      promptKo: '큰 컵으로 드릴까요 작은 컵으로 드릴까요?', promptEn: 'Large or small cup?',
+      reply: '小杯的，谢谢！', replyHint: 'Xiǎo bēi de, xièxie!',
+      replyKo: '작은 컵으로 주세요, 감사합니다!', replyEn: 'Small cup, thanks!',
+      wrongReplies: [
+        { text: '我不吃苹果。', hint: 'Wǒ bù chī píngguǒ.' },
+        { text: '面包很大。', hint: 'Miànbāo hěn dà.' },
+      ],
+    },
+    {
+      id: 'c6', speaker: 'A',
+      prompt: '给我一杯水，谢谢！', promptHint: 'Gěi wǒ yì bēi shuǐ, xièxie!',
+      promptKo: '물 한 잔 주세요, 감사합니다!', promptEn: 'Give me a glass of water, thanks!',
+      reply: '好的，不客气！', replyHint: 'Hǎo de, bú kèqi!',
+      replyKo: '네, 천만에요!', replyEn: "Okay, you're welcome!",
+      wrongReplies: [
+        { text: '你要冰的吗？', hint: 'Nǐ yào bīng de ma?' },
+        { text: '这个苹果很小。', hint: 'Zhège píngguǒ hěn xiǎo.' },
+      ],
+    },
+  ],
 };
 
 export const ZH_RICH_CH4: RichChapterSpec = {
@@ -239,6 +307,74 @@ export const ZH_RICH_CH4: RichChapterSpec = {
     { who: 'A', target: '那是我的手机！谢谢你！', hint: 'Nà shì wǒ de shǒujī! Xièxie nǐ!', ko: '저건 제 휴대폰이에요! 고마워요!', en: 'That is my phone! Thank you!' },
     { who: 'B', target: '不客气！再见！', hint: 'Bú kèqi! Zàijiàn!', ko: '천만에요! 안녕히 가세요!', en: "You're welcome! Goodbye!" },
   ],
+  chatPairs: [
+    {
+      id: 'c1', speaker: 'A',
+      prompt: '这是谁的手机？', promptHint: 'Zhè shì shéi de shǒujī?',
+      promptKo: '이것은 누구 휴대폰이에요?', promptEn: 'Whose phone is this?',
+      reply: '那是我的手机！', replyHint: 'Nà shì wǒ de shǒujī!',
+      replyKo: '저건 제 휴대폰이에요!', replyEn: 'That is my phone!',
+      wrongReplies: [
+        { text: '我在公司工作。', hint: 'Wǒ zài gōngsī gōngzuò.' },
+        { text: '我住在首尔。', hint: 'Wǒ zhù zài Shǒu’ěr.' },
+      ],
+    },
+    {
+      id: 'c2', speaker: 'A',
+      prompt: '那是谁？', promptHint: 'Nà shì shéi?',
+      promptKo: '저분은 누구세요?', promptEn: 'Who is that?',
+      reply: '他是我的老板。', replyHint: 'Tā shì wǒ de lǎobǎn.',
+      replyKo: '그는 제 사장님이에요.', replyEn: 'He is my boss.',
+      wrongReplies: [
+        { text: '这是我的书。', hint: 'Zhè shì wǒ de shū.' },
+        { text: '我家很大。', hint: 'Wǒ jiā hěn dà.' },
+      ],
+    },
+    {
+      id: 'c3', speaker: 'B',
+      prompt: '你住哪儿？', promptHint: 'Nǐ zhù nǎr?',
+      promptKo: '어디에 사세요?', promptEn: 'Where do you live?',
+      reply: '我住在首尔。', replyHint: 'Wǒ zhù zài Shǒu’ěr.',
+      replyKo: '저는 서울에 살아요.', replyEn: 'I live in Seoul.',
+      wrongReplies: [
+        { text: '我是公司职员。', hint: 'Wǒ shì gōngsī zhíyuán.' },
+        { text: '那不是老师的书。', hint: 'Nà bú shì lǎoshī de shū.' },
+      ],
+    },
+    {
+      id: 'c4', speaker: 'B',
+      prompt: '你在家吗？', promptHint: 'Nǐ zài jiā ma?',
+      promptKo: '집에 있어요?', promptEn: 'Are you at home?',
+      reply: '我不在家，我在公司。', replyHint: 'Wǒ bú zài jiā, wǒ zài gōngsī.',
+      replyKo: '집에 없어요, 회사에 있어요.', replyEn: 'I am not at home, I am at the office.',
+      wrongReplies: [
+        { text: '这是我的名片。', hint: 'Zhè shì wǒ de míngpiàn.' },
+        { text: '谁是你的老师？', hint: 'Shéi shì nǐ de lǎoshī?' },
+      ],
+    },
+    {
+      id: 'c5', speaker: 'B',
+      prompt: '这是你的名片吗？', promptHint: 'Zhè shì nǐ de míngpiàn ma?',
+      promptKo: '이게 당신 명함인가요?', promptEn: 'Is this your business card?',
+      reply: '是，这是我的新名片。', replyHint: 'Shì, zhè shì wǒ de xīn míngpiàn.',
+      replyKo: '네, 이게 제 새 명함이에요.', replyEn: 'Yes, this is my new business card.',
+      wrongReplies: [
+        { text: '老板在公司。', hint: 'Lǎobǎn zài gōngsī.' },
+        { text: '我住在北京。', hint: 'Wǒ zhù zài Běijīng.' },
+      ],
+    },
+    {
+      id: 'c6', speaker: 'B',
+      prompt: '你在哪儿工作？', promptHint: 'Nǐ zài nǎr gōngzuò?',
+      promptKo: '어디에서 일하세요?', promptEn: 'Where do you work?',
+      reply: '我在公司工作。', replyHint: 'Wǒ zài gōngsī gōngzuò.',
+      replyKo: '저는 회사에서 일해요.', replyEn: 'I work at a company.',
+      wrongReplies: [
+        { text: '这是谁的书？', hint: 'Zhè shì shéi de shū?' },
+        { text: '那是我爸爸。', hint: 'Nà shì wǒ bàba.' },
+      ],
+    },
+  ],
 };
 
 export const ZH_RICH_CH5: RichChapterSpec = {
@@ -313,7 +449,7 @@ export const ZH_RICH_CH5: RichChapterSpec = {
     { id: 'zh5-a23', group: 'A', target: '老板下午在公司。', hint: 'Lǎobǎn xiàwǔ zài gōngsī.', ko: '사장님은 오후에 회사에 계세요.', en: 'The boss is in the office this afternoon.', literalKo: '사장님 오후 있다 회사.', literalEn: 'Boss PM at company.', blocks: ['老板', '下午', '在公司'], blankTargets: ['下午'], distractors: ['上午', '晚上', '天气'] },
     { id: 'zh5-a24', group: 'A', target: '你几点喝咖啡？', hint: 'Nǐ jǐ diǎn hē kāfēi?', ko: '몇 시에 커피 마셔요?', en: 'What time do you drink coffee?', literalKo: '너 몇 시 마시다 커피?', literalEn: 'You what-time drink coffee?', blocks: ['你', '几点', '喝咖啡'], blankTargets: ['几点'], distractors: ['现在', '天气', '明天'] },
     { id: 'zh5-a25', group: 'A', target: '北京今天天气好。', hint: 'Běijīng jīntiān tiānqì hǎo.', ko: '베이징은 오늘 날씨가 좋아요.', en: 'Beijing has nice weather today.', literalKo: '베이징 오늘 날씨 좋다.', literalEn: 'Beijing today weather good.', blocks: ['北京', '今天', '天气好'], blankTargets: ['天气好'], distractors: ['很忙', '几点', '晚上'] },
-    { id: 'zh5-a26', group: 'A', target: '昨天我很累，不忙。', hint: 'Zuótiān wǒ hěn lèi, bù máng.', ko: '어제 피곤했지만 안 바빴어요.', en: 'I was tired yesterday, not busy.', literalKo: '어제 나 매우 피곤, 아니다 바쁨.', literalEn: 'Yesterday I tired, not busy.', blocks: ['昨天', '我很累', '不忙'], blankTargets: ['不忙'], distractors: ['很忙', '几点', '天气'] },
+    { id: 'zh5-a26', group: 'A', target: '昨天我很累，不忙。', hint: 'Zuótiān wǒ hěn lèi, bù máng.', ko: '어제 피곤했지만 안 바빴어요.', en: 'I was tired yesterday, not busy.', literalKo: '어제 나 매우 피곤, 아니다 바쁨.', literalEn: 'Yesterday I tired, not busy.', blocks: ['昨天', '我很累', '不忙'], blankTargets: ['不忙'], distractors: ['很忙', '几点', '天气'], memeId: 'cd_panda_sleepy' },
     { id: 'zh5-a27', group: 'A', target: '首尔明天天气好吗？', hint: 'Shǒu’ěr míngtiān tiānqì hǎo ma?', ko: '서울 내일 날씨는 좋을까요?', en: 'Is the weather good in Seoul tomorrow?', literalKo: '서울 내일 날씨 좋다 吗?', literalEn: 'Seoul tomorrow weather good [Q]?', blocks: ['首尔', '明天', '天气好吗'], blankTargets: ['明天'], distractors: ['昨天', '现在', '几点'] },
     // Group B (27 unique)
     { id: 'zh5-b01', group: 'B', target: '我七点起床。', hint: 'Wǒ qī diǎn qǐchuáng.', ko: '저는 7시에 일어나요.', en: 'I wake up at seven o’clock.', literalKo: '나 일곱 시 일어나다.', literalEn: 'I seven o-clock wake-up.', blocks: ['我', '七点', '起床'], blankTargets: ['起床'], distractors: ['睡觉', '回家', '学习'], acceptedAnswers: ['我七点起床', '七点我起床'], memeId: 'cd_cat_alarm_7am' },
@@ -357,5 +493,73 @@ export const ZH_RICH_CH5: RichChapterSpec = {
     { who: 'B', target: '我下午六点回家，晚上学习汉语。', hint: 'Wǒ xiàwǔ liù diǎn huíjiā, wǎnshang xuéxí Hànyǔ.', ko: '오후 6시에 집에 가고 저녁엔 중국어 공부해.', en: 'I go home at 6 PM and study Chinese at night.' },
     { who: 'A', target: '那你几点睡觉？', hint: 'Nà nǐ jǐ diǎn shuìjiào?', ko: '그럼 몇 시에 자?', en: 'Then what time do you sleep?' },
     { who: 'B', target: '我晚上十点睡觉！明天见！', hint: 'Wǒ wǎnshang shí diǎn shuìjiào! Míngtiān jiàn!', ko: '난 밤 10시에 자! 내일 봐!', en: 'I sleep at 10 PM! See you tomorrow!' },
+  ],
+  chatPairs: [
+    {
+      id: 'c1', speaker: 'A',
+      prompt: '现在几点？', promptHint: 'Xiànzài jǐ diǎn?',
+      promptKo: '지금 몇 시예요?', promptEn: 'What time is it now?',
+      reply: '现在上午十点。', replyHint: 'Xiànzài shàngwǔ shí diǎn.',
+      replyKo: '지금 오전 10시예요.', replyEn: 'It is 10 AM now.',
+      wrongReplies: [
+        { text: '今天天气很好。', hint: 'Jīntiān tiānqì hěn hǎo.' },
+        { text: '我七点起床。', hint: 'Wǒ qī diǎn qǐchuáng.' },
+      ],
+    },
+    {
+      id: 'c2', speaker: 'A',
+      prompt: '你几点起床？', promptHint: 'Nǐ jǐ diǎn qǐchuáng?',
+      promptKo: '몇 시에 일어나요?', promptEn: 'What time do you wake up?',
+      reply: '我七点起床。', replyHint: 'Wǒ qī diǎn qǐchuáng.',
+      replyKo: '저는 7시에 일어나요.', replyEn: 'I wake up at 7.',
+      wrongReplies: [
+        { text: '我晚上十点睡觉。', hint: 'Wǒ wǎnshang shí diǎn shuìjiào.' },
+        { text: '明天天气好吗？', hint: 'Míngtiān tiānqì hǎo ma?' },
+      ],
+    },
+    {
+      id: 'c3', speaker: 'B',
+      prompt: '今天天气好吗？', promptHint: 'Jīntiān tiānqì hǎo ma?',
+      promptKo: '오늘 날씨는 좋아요?', promptEn: 'Is the weather nice today?',
+      reply: '今天天气很好。', replyHint: 'Jīntiān tiānqì hěn hǎo.',
+      replyKo: '오늘 날씨가 아주 좋아요.', replyEn: 'The weather is very nice today.',
+      wrongReplies: [
+        { text: '我下午六点回家。', hint: 'Wǒ xiàwǔ liù diǎn huíjiā.' },
+        { text: '现在十点。', hint: 'Xiànzài shí diǎn.' },
+      ],
+    },
+    {
+      id: 'c4', speaker: 'A',
+      prompt: '你明天忙吗？', promptHint: 'Nǐ míngtiān máng ma?',
+      promptKo: '내일 바쁘세요?', promptEn: 'Are you busy tomorrow?',
+      reply: '明天我很忙。', replyHint: 'Míngtiān wǒ hěn máng.',
+      replyKo: '내일 저는 아주 바빠요.', replyEn: 'I will be very busy tomorrow.',
+      wrongReplies: [
+        { text: '昨天天气不好。', hint: 'Zuótiān tiānqì bù hǎo.' },
+        { text: '我们中午吃饭。', hint: 'Wǒmen zhōngwǔ chīfàn.' },
+      ],
+    },
+    {
+      id: 'c5', speaker: 'A',
+      prompt: '你几点回家？', promptHint: 'Nǐ jǐ diǎn huíjiā?',
+      promptKo: '몇 시에 집에 가요?', promptEn: 'What time do you go home?',
+      reply: '我下午六点回家。', replyHint: 'Wǒ xiàwǔ liù diǎn huíjiā.',
+      replyKo: '저는 오후 6시에 집에 가요.', replyEn: 'I go home at 6 PM.',
+      wrongReplies: [
+        { text: '我上午学习汉语。', hint: 'Wǒ shàngwǔ xuéxí Hànyǔ.' },
+        { text: '今天我很忙。', hint: 'Jīntiān wǒ hěn máng.' },
+      ],
+    },
+    {
+      id: 'c6', speaker: 'A',
+      prompt: '你几点睡觉？', promptHint: 'Nǐ jǐ diǎn shuìjiào?',
+      promptKo: '몇 시에 자요?', promptEn: 'What time do you sleep?',
+      reply: '我晚上十点睡觉。', replyHint: 'Wǒ wǎnshang shí diǎn shuìjiào.',
+      replyKo: '저는 밤 10시에 자요.', replyEn: 'I sleep at 10 PM.',
+      wrongReplies: [
+        { text: '我七点起床。', hint: 'Wǒ qī diǎn qǐchuáng.' },
+        { text: '现在不忙，休息吧。', hint: 'Xiànzài bù máng, xiūxi ba.' },
+      ],
+    },
   ],
 };

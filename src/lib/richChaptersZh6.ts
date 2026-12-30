@@ -120,4 +120,72 @@ export const ZH_RICH_CH6: RichChapterSpec = {
     { who: 'A', target: '一百五十块，好吗？', hint: 'Yìbǎi wǔshí kuài, hǎo ma?', ko: '150위안, 괜찮으세요?', en: 'How about 150 yuan?' },
     { who: 'B', target: '太好了！我买！谢谢！', hint: 'Tài hǎo le! Wǒ mǎi! Xièxie!', ko: '너무 좋아요! 살게요! 감사합니다!', en: 'Great! I will buy it! Thank you!' },
   ],
+  chatPairs: [
+    {
+      id: 'c1', speaker: 'A',
+      prompt: '你好！你想买什么？', promptHint: 'Nǐ hǎo! Nǐ xiǎng mǎi shénme?',
+      promptKo: '안녕하세요! 무엇을 사고 싶으세요?', promptEn: 'Hello! What would you like to buy?',
+      reply: '我想买一件衣服。', replyHint: 'Wǒ xiǎng mǎi yí jiàn yīfu.',
+      replyKo: '옷 한 벌을 사고 싶어요.', replyEn: 'I want to buy a piece of clothing.',
+      wrongReplies: [
+        { text: '太贵了！', hint: 'Tài guì le!' },
+        { text: '我喜欢黑色。', hint: 'Wǒ xǐhuan hēisè.' },
+      ],
+    },
+    {
+      id: 'c2', speaker: 'A',
+      prompt: '你喜欢什么颜色？', promptHint: 'Nǐ xǐhuan shénme yánsè?',
+      promptKo: '무슨 색깔을 좋아하세요?', promptEn: 'What color do you like?',
+      reply: '我喜欢红色。', replyHint: 'Wǒ xǐhuan hóngsè.',
+      replyKo: '저는 빨간색을 좋아해요.', replyEn: 'I like red.',
+      wrongReplies: [
+        { text: '两百块。', hint: 'Liǎngbǎi kuài.' },
+        { text: '我要买一双鞋子。', hint: 'Wǒ yào mǎi yì shuāng xiézi.' },
+      ],
+    },
+    {
+      id: 'c3', speaker: 'B',
+      prompt: '我可以试一下吗？', promptHint: 'Wǒ kěyǐ shì yíxià ma?',
+      promptKo: '한번 입어 봐도 될까요?', promptEn: 'May I try it on?',
+      reply: '可以！你试一下吧！', replyHint: 'Kěyǐ! Nǐ shì yíxià ba!',
+      replyKo: '네! 한번 입어 보세요!', replyEn: 'Of course! Go ahead and try it on!',
+      wrongReplies: [
+        { text: '这双鞋子多少钱？', hint: 'Zhè shuāng xiézi duōshao qián?' },
+        { text: '这个商店很大。', hint: 'Zhège shāngdiàn hěn dà.' },
+      ],
+    },
+    {
+      id: 'c4', speaker: 'B',
+      prompt: '这件衣服多少钱？', promptHint: 'Zhè jiàn yīfu duōshao qián?',
+      promptKo: '이 옷 얼마예요?', promptEn: 'How much is this outfit?',
+      reply: '两百块。', replyHint: 'Liǎngbǎi kuài.',
+      replyKo: '200위안이에요.', replyEn: 'Two hundred yuan.',
+      wrongReplies: [
+        { text: '我喜欢白色。', hint: 'Wǒ xǐhuan báisè.' },
+        { text: '我想试这件衣服。', hint: 'Wǒ xiǎng shì zhè jiàn yīfu.' },
+      ],
+    },
+    {
+      id: 'c5', speaker: 'B',
+      prompt: '有没有黑色的？', promptHint: 'Yǒu méiyǒu hēisè de?',
+      promptKo: '검은색은 있어요?', promptEn: 'Do you have a black one?',
+      reply: '有！这件黑色的很好看。', replyHint: 'Yǒu! Zhè jiàn hēisè de hěn hǎokàn.',
+      replyKo: '네, 있어요! 이 검은색 옷이 정말 예뻐요.', replyEn: 'Yes! This black one looks great.',
+      wrongReplies: [
+        { text: '五十块很便宜。', hint: 'Wǔshí kuài hěn piányi.' },
+        { text: '爸爸买了新鞋子。', hint: 'Bàba mǎi le xīn xiézi.' },
+      ],
+    },
+    {
+      id: 'c6', speaker: 'A',
+      prompt: '一百五十块，好吗？', promptHint: 'Yìbǎi wǔshí kuài, hǎo ma?',
+      promptKo: '150위안, 괜찮으세요?', promptEn: 'How about 150 yuan?',
+      reply: '太好了！我买！', replyHint: 'Tài hǎo le! Wǒ mǎi!',
+      replyKo: '너무 좋아요! 살게요!', replyEn: 'Great! I will buy it!',
+      wrongReplies: [
+        { text: '这件衣服是什么颜色？', hint: 'Zhè jiàn yīfu shì shénme yánsè?' },
+        { text: '我想买鞋子。', hint: 'Wǒ xiǎng mǎi xiézi.' },
+      ],
+    },
+  ],
 };

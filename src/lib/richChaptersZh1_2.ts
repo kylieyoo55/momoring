@@ -72,7 +72,7 @@ export const ZH_RICH_CH1: RichChapterSpec = {
     { id: 'zh1-a20', group: 'A', target: '我们很好。', hint: 'Wǒmen hěn hǎo.', ko: '우리는 잘 지내요.', en: 'We are doing well.', literalKo: '우리들 매우 좋다.', literalEn: 'We very good.', blocks: ['我们', '很', '好'], blankTargets: ['我们'], distractors: ['你们', '他们', '老师'] },
     { id: 'zh1-a21', group: 'A', target: '你们好！', hint: 'Nǐmen hǎo!', ko: '여러분, 안녕하세요!', en: 'Hello, everyone!', literalKo: '너희들 좋다!', literalEn: 'You-all good!', blocks: ['你们', '好'], blankTargets: ['你们'], distractors: ['我们', '老师', '妈妈'] },
     { id: 'zh1-a22', group: 'A', target: '他们很好。', hint: 'Tāmen hěn hǎo.', ko: '그들은 잘 지내요.', en: 'They are doing well.', literalKo: '그들 매우 좋다.', literalEn: 'They very good.', blocks: ['他们', '很', '好'], blankTargets: ['他们'], distractors: ['我们', '你们', '爸爸'] },
-    { id: 'zh1-a23', group: 'A', target: '好大！', hint: 'Hǎo dà!', ko: '우와, 정말 크다!', en: 'So big!', literalKo: '아주 크다!', literalEn: 'Very big!', blocks: ['好', '大'], blankTargets: ['大'], distractors: ['好', '不', '吗'] },
+    { id: 'zh1-a23', group: 'A', target: '好大！', hint: 'Hǎo dà!', ko: '우와, 정말 크다!', en: 'So big!', literalKo: '아주 크다!', literalEn: 'Very big!', blocks: ['好', '大'], blankTargets: ['大'], distractors: ['好', '不', '吗'], memeId: 'cd_panda_big_bowl' },
     { id: 'zh1-a24', group: 'A', target: '很大！', hint: 'Hěn dà!', ko: '매우 커요!', en: 'Very big!', literalKo: '매우 크다!', literalEn: 'Very big!', blocks: ['很', '大'], blankTargets: ['很'], distractors: ['不', '吗', '你'] },
     { id: 'zh1-a25', group: 'A', target: '妈妈你好！', hint: 'Māma nǐ hǎo!', ko: '엄마, 안녕!', en: 'Hello, Mom!', literalKo: '엄마 너 좋다!', literalEn: 'Mom you good!', blocks: ['妈妈', '你好'], blankTargets: ['你好'], distractors: ['再见', '谢谢', '早上好'] },
     { id: 'zh1-a26', group: 'A', target: '老师，我很好。', hint: 'Lǎoshī, wǒ hěn hǎo.', ko: '선생님, 저는 잘 지내요.', en: 'Teacher, I am doing well.', literalKo: '선생님, 나 매우 좋다.', literalEn: 'Teacher, I very good.', blocks: ['老师', '我', '很', '好'], blankTargets: ['我', '很'], distractors: ['你', '不', '吗'] },
@@ -98,7 +98,7 @@ export const ZH_RICH_CH1: RichChapterSpec = {
     { id: 'zh1-b18', group: 'B', target: '谢谢爸爸！', hint: 'Xièxie bàba!', ko: '아빠, 고마워요!', en: 'Thank you, Dad!', literalKo: '감사하다 아빠!', literalEn: 'Thank dad!', blocks: ['谢谢', '爸爸'], blankTargets: ['爸爸'], distractors: ['妈妈', '老师', '你'] },
     { id: 'zh1-b19', group: 'B', target: '不客气！', hint: 'Bú kèqi!', ko: '천만에요!', en: "You're welcome!", literalKo: '예의 차리지 마요!', literalEn: 'No need to be polite!', blocks: ['不', '客气'], blankTargets: ['不', '客气'], distractors: ['没关系', '谢谢', '对不起'] },
     { id: 'zh1-b20', group: 'B', target: '谢谢你们！', hint: 'Xièxie nǐmen!', ko: '여러분 고맙습니다!', en: 'Thank you all!', literalKo: '감사하다 너희들!', literalEn: 'Thank you-all!', blocks: ['谢谢', '你们'], blankTargets: ['你们'], distractors: ['我们', '老师', '同学'] },
-    { id: 'zh1-b21', group: 'B', target: '对不起！', hint: 'Duìbuqǐ!', ko: '미안해요!', en: 'I am sorry!', literalKo: '마주할 수 없다!', literalEn: 'Sorry!', blocks: ['对不起'], blankTargets: ['对不起'], distractors: ['没关系', '不客气', '谢谢'], memeId: 'cd_dog_sorry' },
+    { id: 'zh1-b21', group: 'B', target: '对不起！', hint: 'Duìbuqǐ!', ko: '미안해요!', en: 'I am sorry!', literalKo: '마주할 수 없다!', literalEn: 'Sorry!', blocks: ['对', '不起'], blankTargets: ['不起'], distractors: ['没关系', '不客气', '谢谢'], memeId: 'cd_dog_sorry' },
     { id: 'zh1-b22', group: 'B', target: '对不起，老师。', hint: 'Duìbuqǐ, lǎoshī.', ko: '선생님, 죄송합니다.', en: 'I am sorry, teacher.', literalKo: '미안합니다, 선생님.', literalEn: 'Sorry, teacher.', blocks: ['对不起', '老师'], blankTargets: ['对不起'], distractors: ['谢谢', '早上好', '再见'] },
     { id: 'zh1-b23', group: 'B', target: '对不起，妈妈。', hint: 'Duìbuqǐ, māma.', ko: '엄마, 죄송해요.', en: 'Sorry, Mom.', literalKo: '미안해요, 엄마.', literalEn: 'Sorry, mom.', blocks: ['对不起', '妈妈'], blankTargets: ['妈妈'], distractors: ['爸爸', '同学', '老师'] },
     { id: 'zh1-b24', group: 'B', target: '没关系！', hint: 'Méi guānxi!', ko: '괜찮아요!', en: "It's okay!", literalKo: '관계 없다!', literalEn: 'No problem!', blocks: ['没', '关系'], blankTargets: ['没', '关系'], distractors: ['不客气', '对不起', '谢谢'], confusableTexts: [{ target: '不客气！', hint: 'Bú kèqi!', translationKo: '천만에요!', translationEn: "You're welcome!" }, { target: '对不起！', hint: 'Duìbuqǐ!', translationKo: '미안해요!', translationEn: 'I am sorry!' }, { target: '谢谢你！', hint: 'Xièxie nǐ!', translationKo: '고마워요!', translationEn: 'Thank you!' }] },
@@ -119,6 +119,74 @@ export const ZH_RICH_CH1: RichChapterSpec = {
     { who: 'B', target: '没关系！', hint: 'Méi guānxi!', ko: '괜찮아요!', en: "It's okay!" },
     { who: 'A', target: '谢谢老师！再见！', hint: 'Xièxie lǎoshī! Zàijiàn!', ko: '감사합니다 선생님! 안녕히 계세요!', en: 'Thank you, teacher! Goodbye!' },
     { who: 'B', target: '同学们再见！', hint: 'Tóngxuémen zàijiàn!', ko: '여러분, 안녕히 가세요!', en: 'Goodbye, everyone!' },
+  ],
+  chatPairs: [
+    {
+      id: 'c1', speaker: 'A',
+      prompt: '老师早上好！', promptHint: 'Lǎoshī zǎoshang hǎo!',
+      promptKo: '선생님, 좋은 아침이에요!', promptEn: 'Good morning, teacher!',
+      reply: '同学早上好！', replyHint: 'Tóngxué zǎoshang hǎo!',
+      replyKo: '학생, 좋은 아침이에요!', replyEn: 'Good morning, student!',
+      wrongReplies: [
+        { text: '对不起，老师！', hint: 'Duìbuqǐ, lǎoshī!' },
+        { text: '不客气！', hint: 'Bú kèqi!' },
+      ],
+    },
+    {
+      id: 'c2', speaker: 'B',
+      prompt: '你好吗？', promptHint: 'Nǐ hǎo ma?',
+      promptKo: '잘 지내요?', promptEn: 'How are you?',
+      reply: '我很好，谢谢！', replyHint: 'Wǒ hěn hǎo, xièxie!',
+      replyKo: '잘 지내요, 감사합니다!', replyEn: 'I am well, thank you!',
+      wrongReplies: [
+        { text: '没关系！', hint: 'Méi guānxi!' },
+        { text: '同学们再见！', hint: 'Tóngxuémen zàijiàn!' },
+      ],
+    },
+    {
+      id: 'c3', speaker: 'B',
+      prompt: '妈妈爸爸好吗？', promptHint: 'Māma bàba hǎo ma?',
+      promptKo: '엄마 아빠는 잘 지내셔?', promptEn: 'How are Mom and Dad?',
+      reply: '妈妈很好，爸爸很好。', replyHint: 'Māma hěn hǎo, bàba hěn hǎo.',
+      replyKo: '엄마도 잘 지내시고, 아빠도 잘 지내세요.', replyEn: 'Mom is well, and Dad is well.',
+      wrongReplies: [
+        { text: '对不起，妈妈。', hint: 'Duìbuqǐ, māma.' },
+        { text: '不客气！', hint: 'Bú kèqi!' },
+      ],
+    },
+    {
+      id: 'c4', speaker: 'A',
+      prompt: '谢谢老师！', promptHint: 'Xièxie lǎoshī!',
+      promptKo: '선생님, 감사합니다!', promptEn: 'Thank you, teacher!',
+      reply: '不客气！', replyHint: 'Bú kèqi!',
+      replyKo: '천만에요!', replyEn: "You're welcome!",
+      wrongReplies: [
+        { text: '对不起！', hint: 'Duìbuqǐ!' },
+        { text: '老师再见！', hint: 'Lǎoshī zàijiàn!' },
+      ],
+    },
+    {
+      id: 'c5', speaker: 'A',
+      prompt: '对不起，老师！', promptHint: 'Duìbuqǐ, lǎoshī!',
+      promptKo: '선생님, 죄송합니다!', promptEn: 'I am sorry, teacher!',
+      reply: '没关系！', replyHint: 'Méi guānxi!',
+      replyKo: '괜찮아요!', replyEn: "It's okay!",
+      wrongReplies: [
+        { text: '谢谢你！', hint: 'Xièxie nǐ!' },
+        { text: '早上好！', hint: 'Zǎoshang hǎo!' },
+      ],
+    },
+    {
+      id: 'c6', speaker: 'B',
+      prompt: '同学们再见！', promptHint: 'Tóngxuémen zàijiàn!',
+      promptKo: '여러분, 안녕히 가세요!', promptEn: 'Goodbye, everyone!',
+      reply: '老师再见！', replyHint: 'Lǎoshī zàijiàn!',
+      replyKo: '선생님, 안녕히 계세요!', replyEn: 'Goodbye, teacher!',
+      wrongReplies: [
+        { text: '同学好吗？', hint: 'Tóngxué hǎo ma?' },
+        { text: '没关系！', hint: 'Méi guānxi!' },
+      ],
+    },
   ],
 };
 
@@ -238,5 +306,73 @@ export const ZH_RICH_CH2: RichChapterSpec = {
     { who: 'B', target: '他也说英语吗？', hint: 'Tā yě shuō Yīngyǔ ma?', ko: '그도 영어를 하나요?', en: 'Does he speak English too?' },
     { who: 'A', target: '他是我朋友，他说英语！', hint: 'Tā shì wǒ péngyou, tā shuō Yīngyǔ!', ko: '그는 제 친구인데, 영어를 해요!', en: 'He is my friend, he speaks English!' },
     { who: 'B', target: '谢谢你！再见！', hint: 'Xièxie nǐ! Zàijiàn!', ko: '고마워요! 또 봐요!', en: 'Thank you! Goodbye!' },
+  ],
+  chatPairs: [
+    {
+      id: 'c1', speaker: 'B',
+      prompt: '你叫什么名字？', promptHint: 'Nǐ jiào shénme míngzi?',
+      promptKo: '이름이 무엇인가요?', promptEn: 'What is your name?',
+      reply: '我叫小美。', replyHint: 'Wǒ jiào Xiǎoměi.',
+      replyKo: '제 이름은 샤오메이예요.', replyEn: 'My name is Xiaomei.',
+      wrongReplies: [
+        { text: '我是韩国人。', hint: 'Wǒ shì Hánguórén.' },
+        { text: '我说汉语。', hint: 'Wǒ shuō Hànyǔ.' },
+      ],
+    },
+    {
+      id: 'c2', speaker: 'B',
+      prompt: '你是哪国人？', promptHint: 'Nǐ shì nǎ guó rén?',
+      promptKo: '어느 나라 사람이에요?', promptEn: 'Which country are you from?',
+      reply: '我是韩国人。', replyHint: 'Wǒ shì Hánguórén.',
+      replyKo: '저는 한국 사람이에요.', replyEn: 'I am Korean.',
+      wrongReplies: [
+        { text: '我叫大明。', hint: 'Wǒ jiào Dàmíng.' },
+        { text: '我也说英语。', hint: 'Wǒ yě shuō Yīngyǔ.' },
+      ],
+    },
+    {
+      id: 'c3', speaker: 'B',
+      prompt: '你是学生吗？', promptHint: 'Nǐ shì xuésheng ma?',
+      promptKo: '당신은 학생이에요?', promptEn: 'Are you a student?',
+      reply: '是，我是学生。', replyHint: 'Shì, wǒ shì xuésheng.',
+      replyKo: '네, 저는 학생이에요.', replyEn: 'Yes, I am a student.',
+      wrongReplies: [
+        { text: '他叫李明。', hint: 'Tā jiào Lǐ Míng.' },
+        { text: '中国很大。', hint: 'Zhōngguó hěn dà.' },
+      ],
+    },
+    {
+      id: 'c4', speaker: 'B',
+      prompt: '你说汉语吗？', promptHint: 'Nǐ shuō Hànyǔ ma?',
+      promptKo: '중국어를 말하세요?', promptEn: 'Do you speak Chinese?',
+      reply: '我说一点儿汉语。', replyHint: 'Wǒ shuō yìdiǎnr Hànyǔ.',
+      replyKo: '저는 중국어를 조금 해요.', replyEn: 'I speak a little Chinese.',
+      wrongReplies: [
+        { text: '她不是医生。', hint: 'Tā bú shì yīshēng.' },
+        { text: '他是我朋友。', hint: 'Tā shì wǒ péngyou.' },
+      ],
+    },
+    {
+      id: 'c5', speaker: 'A',
+      prompt: '他是医生吗？', promptHint: 'Tā shì yīshēng ma?',
+      promptKo: '그는 의사예요?', promptEn: 'Is he a doctor?',
+      reply: '他不是医生，他是老师。', replyHint: 'Tā bú shì yīshēng, tā shì lǎoshī.',
+      replyKo: '그는 의사가 아니라 선생님이에요.', replyEn: 'He is not a doctor, he is a teacher.',
+      wrongReplies: [
+        { text: '我说韩语。', hint: 'Wǒ shuō Hányǔ.' },
+        { text: '你叫什么名字？', hint: 'Nǐ jiào shénme míngzi?' },
+      ],
+    },
+    {
+      id: 'c6', speaker: 'A',
+      prompt: '你的朋友是哪国人？', promptHint: 'Nǐ de péngyou shì nǎ guó rén?',
+      promptKo: '당신 친구는 어느 나라 사람이에요?', promptEn: 'Which country is your friend from?',
+      reply: '他是中国人。', replyHint: 'Tā shì Zhōngguórén.',
+      replyKo: '그는 중국 사람이에요.', replyEn: 'He is Chinese.',
+      wrongReplies: [
+        { text: '她叫米娜。', hint: 'Tā jiào Mǐnà.' },
+        { text: '我也说英语。', hint: 'Wǒ yě shuō Yīngyǔ.' },
+      ],
+    },
   ],
 };

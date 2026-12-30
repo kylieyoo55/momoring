@@ -31,7 +31,9 @@ export type CatDogMemeId =
   | 'cd_cat_alarm_7am'
   | 'cd_dog_busy_desk'
   | 'cd_cat_sleep_10pm'
-  | 'cd_cat_shopping_expensive';
+  | 'cd_cat_shopping_expensive'
+  | 'cd_panda_big_bowl'
+  | 'cd_panda_sleepy';
 
 export type MemeTemplateId = LegacyMemeTemplateId | CatDogMemeId;
 

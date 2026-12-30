@@ -8,7 +8,7 @@ import { daysOfWeek, packOf, tokSpeech, wordSpeech, type PWord, type Pack } from
 import { DRAMA, type DramaScene, type Look } from '../drama';
 import { canRenderAsMeme, curatedMemeForChapter } from './memeLibrary';
 import { nodeSpecAt } from './nodeRoadmap';
-import { getRichChapter, richChapterToData } from './richChapters';
+import { getRichChapter, richChapterToData, type RichChatPair } from './richChapters';
 import { shuffle } from './shuffle';
 import type { ExerciseType, LangCode, NodeKind, SentenceItem } from './upgradeTypes';
 
@@ -224,6 +224,7 @@ export function extractChapterItems(
   grammarCards: GrammarMiniCard[];
   chapterMemes: SentenceItem[];
   dialogueScene: DramaScene | null;
+  chatPairs: RichChatPair[];
 } {
   const rich = getRichChapter(lang, week);
   if (rich) {
@@ -249,6 +250,7 @@ export function extractChapterItems(
       grammarCards: data.grammarCards,
       chapterMemes: data.chapterMemes,
       dialogueScene: data.dialogueScene,
+      chatPairs: data.chatPairs,
     };
   }
 
@@ -474,7 +476,7 @@ export function extractChapterItems(
   }
 
   const fallbackMeme = curatedMemeForChapter(lang, week);
-  return { items, words, grammarCards, chapterMemes: fallbackMeme ? [fallbackMeme] : [], dialogueScene: null };
+  return { items, words, grammarCards, chapterMemes: fallbackMeme ? [fallbackMeme] : [], dialogueScene: null, chatPairs: [] };
 }
 
 /**
@@ -687,39 +689,6 @@ function extractWeekMissionTurns(
               })
               .filter((d) => d.text && normalizeCompact(d.text) !== normalizeCompact(rText));
             if (preDistractors.length > 0) distractorsMap.set(turnId, preDistractors);
-          }
-        } else if (next && next.speaker && next.speaker !== step.speaker) {
-          const rText = missionStepText(lang, next);
-          const rHint = missionStepHint(next);
-          const rKo = next.meaning?.ko ?? '';
-          const rEn = next.meaning?.en ?? '';
-          if (pText && rText) {
-            const toks = next.tokens && next.tokens.length > 0 ? next.tokens : [{ t: rText, p: rHint }];
-            const blocks = toks.map((t) => t.t.replace(/[。，？！?!.,]/g, '').trim()).filter(Boolean);
-            const finalBlocks = blocks.length >= 2 ? blocks : tokenizeForBlocks(rText, lang);
-            const turnId = `mturn-${mk}-${si}`;
-            turnItems.push({
-              id: turnId,
-              group: turnItems.length % 2 === 0 ? 'A' : 'B',
-              targetText: rText,
-              hintText: rHint,
-              translationKo: rKo || rEn,
-              translationEn: rEn || rKo,
-              blocks: finalBlocks,
-              distractors: finalBlocks.slice(0, 2),
-              blankTargets: finalBlocks.slice(-1),
-              acceptedAnswers: [rText, rText.replace(/[。，？！?!.,]/g, '').trim()].filter(Boolean),
-            });
-            turnMap.set(turnId, {
-              speakerName: step.speaker,
-              speakerLook: fallbackLooks[turnItems.length % fallbackLooks.length],
-              promptText: pText,
-              promptHint: pHint || undefined,
-              promptMeaning: nl === 'ko' ? (pKo || pEn) : (pEn || pKo),
-              replyTarget: rText,
-              replyHint: rHint || undefined,
-              replyMeaning: nl === 'ko' ? (rKo || rEn) : (rEn || rKo),
-            });
           }
         }
       }
@@ -1306,7 +1275,7 @@ export function buildNodeSession({
   const spec = nodeSpecAt(nodeIndex);
   const sessionNumber = Math.min(spec.sessions, completedSessions + 1);
   const usedSet = new Set(usedInNode);
-  const { items, grammarCards, chapterMemes, dialogueScene: richDialogue } = extractChapterItems(
+  const { items, grammarCards, chapterMemes, dialogueScene: richDialogue, chatPairs: richChatPairs } = extractChapterItems(
     lang,
     week,
     spec.kind === 'review' ? 0.25 : 0,
@@ -1317,11 +1286,17 @@ export function buildNodeSession({
     const id = sig.split('::')[0];
     if (id) nodeItemUseCount.set(id, (nodeItemUseCount.get(id) ?? 0) + 1);
   }
+  // Strict ONE-TIME meme rule (재탕 금지): track both itemId AND memeTag so a meme image is NEVER shown twice.
   const usedMemeIdsGlobal = new Set(
     [...usedInNode, ...usedMemeSignatures]
       .filter((sig) => sig.startsWith('meme-') || sig.includes('::meme_'))
       .map((sig) => sig.split('::')[0]),
   );
+  const usedMemeTagsGlobal = new Set<string>();
+  for (const id of usedMemeIdsGlobal) {
+    const found = chapterMemes.find((m) => m.id === id);
+    if (found?.memeTag) usedMemeTagsGlobal.add(found.memeTag);
+  }
 
   // Chapter-matched dialogue source ONLY (never pull intermediate slang DRAMA scenes into beginner chapters).
   // Rich chapters use `richDialogue`; standard chapters use the week's own `pack.missions`.
@@ -1362,7 +1337,52 @@ export function buildNodeSession({
   let sceneReplyLines: SceneReplyLine[] = [];
   let missionDistractorsMap = new Map<string, { id: string; text: string; sub?: string; correct: boolean }[]>();
 
-  if (richDialogue) {
+  if (richChatPairs.length > 0) {
+    const fallbackLooks: Look[] = ['bob', 'shortHair', 'longHair', 'glasses'];
+    richChatPairs.forEach((cp, idx) => {
+      const turnId = `chatpair-${lang}-ch${week}-${cp.id}`;
+      const blocks = tokenizeForBlocks(cp.reply, lang);
+      const castEntry = richDialogue?.cast?.[cp.speaker];
+      dialogueTurnItems.push({
+        id: turnId,
+        group: idx % 2 === 0 ? 'A' : 'B',
+        targetText: cp.reply,
+        hintText: cp.replyHint,
+        translationKo: cp.replyKo,
+        translationEn: cp.replyEn,
+        blocks,
+        distractors: cp.wrongReplies.map((w) => w.text),
+        blankTargets: blocks.slice(-1),
+        acceptedAnswers: [cp.reply, cp.reply.replace(/[。，？！?!.,]/g, '').trim()].filter(Boolean),
+      });
+      dialogueTurnMap.set(turnId, {
+        speakerName: castEntry?.name || (cp.speaker === 'B' ? '老师' : '小美'),
+        speakerLook: castEntry?.look || fallbackLooks[idx % fallbackLooks.length],
+        promptText: cp.prompt,
+        promptHint: cp.promptHint || undefined,
+        promptMeaning: nl === 'ko' ? cp.promptKo : cp.promptEn,
+        replyTarget: cp.reply,
+        replyHint: cp.replyHint || undefined,
+        replyMeaning: nl === 'ko' ? cp.replyKo : cp.replyEn,
+      });
+      missionDistractorsMap.set(
+        turnId,
+        cp.wrongReplies.map((w, wi) => ({
+          id: `${turnId}-w${wi}`,
+          text: w.text,
+          sub: w.hint || undefined,
+          correct: false,
+        })),
+      );
+      sceneReplyLines.push({
+        id: `cprl-${cp.id}`,
+        text: cp.reply,
+        hint: cp.replyHint || undefined,
+        meaningKo: cp.replyKo,
+        meaningEn: cp.replyEn,
+      });
+    });
+  } else if (richDialogue) {
     richDialogue.lines.forEach((line, li) => {
       const lineText = tokSpeech(lang, line.tokens);
       const lineHint = line.tokens.map((t) => t.p).filter(Boolean).join(' ');
@@ -1421,33 +1441,17 @@ export function buildNodeSession({
   }
 
   const groupItems =
-    spec.kind === 'learn_a' || spec.kind === 'practice_a'
+    spec.kind === 'learn_a' || (spec.kind === 'practice_a' && sessionNumber === 1)
       ? items.filter((x) => x.group === 'A')
-      : spec.kind === 'learn_b' || spec.kind === 'practice_b'
+      : spec.kind === 'learn_b' || (spec.kind === 'practice_b' && sessionNumber === 1)
         ? items.filter((x) => x.group === 'B')
         : items;
 
   const activePool = groupItems.length >= 4 ? groupItems : items;
 
-  // Strict zero-repeat meme scheduling: each meme image appears AT MOST ONCE per chapter.
-  // First meme surfaces early in Learn A S2 so learners enjoy cute cat/dog memes right away!
-  // Rich chapters (3 unique memes): Learn A S2 -> meme_sentence, Practice A S1 -> meme_blank, Practice B S1 -> meme_build.
-  const eligibleMemes = chapterMemes.filter(
-    (m) => canRenderAsMeme(m) && !usedMemeIdsGlobal.has(m.id),
-  );
-  const memeSlotActive =
-    eligibleMemes.length > 0 &&
-    ((spec.kind === 'learn_a' && sessionNumber === 2) ||
-      (spec.kind === 'practice_a' && sessionNumber === 1) ||
-      (spec.kind === 'practice_b' && sessionNumber === 1) ||
-      (spec.kind === 'review' && sessionNumber === 1));
-  const preferredMeme = memeSlotActive
-    ? (spec.kind === 'learn_a' || spec.kind === 'practice_a'
-        ? eligibleMemes.find((m) => m.group === 'A') ?? eligibleMemes[0]
-        : spec.kind === 'practice_b'
-          ? eligibleMemes.find((m) => m.group === 'B') ?? eligibleMemes[0]
-          : eligibleMemes[0])
-    : null;
+  // Strict ONE-TIME meme rule (재탕 금지): each meme image appears AT MOST ONCE EVER.
+  // 5 meme slots across the chapter: Learn A S2, Practice A S1, Learn B S1, Practice B S1, Review S1.
+  // Ch.1 & Ch.5 (4 memes) show 4 distinct memes; Ch.2-4 (3 memes) show 3; Ch.6 & standard (1 meme) show 1.
   let usedChapterMemeInSession = false;
 
   // Grammar mini card + 8-word warm-up ONLY on Session 1 of learn_a / learn_b
@@ -1492,16 +1496,19 @@ export function buildNodeSession({
       ? true
       : !((spec.kind === 'practice_a' || spec.kind === 'practice_b') && sessionNumber === 3);
 
-  // Progressive 15-session exercise patterns (16–18 Qs/session = 244 Qs/chapter)
+  // Progressive 15-session exercise patterns (24–27 Qs/session = 366 Qs/chapter, 1.5x length)
   // Beginner-friendly curve: inline blank block-filling leads Nodes 1–3; `spot_mistake` held back until Practice S2+ (max 1/session).
+  // Strict one-time meme slots (no reuse): Learn A S2, Practice A S1, Learn B S1, Practice B S1, Review S1.
   const patternFor = (kind: NodeKind, sNum: number): ExerciseType[] => {
     if (kind === 'learn_a' || kind === 'learn_b') {
       if (sNum === 1) {
         return [
-          'vocab_picture', 'true_false', 'cloze_inline', 'listen_choice',
+          'vocab_picture', 'true_false', 'cloze_inline', kind === 'learn_b' ? 'meme_sentence' : 'listen_choice',
           'audio_match', 'vocab_picture', 'cloze_inline', 'true_false',
           'vocab_choice', 'listen_blank', 'cloze_inline', 'listen_choice',
-          'true_false', 'translation_blank', 'sentence_choice', 'matching_pairs',
+          'true_false', 'translation_blank', 'sentence_choice', 'vocab_picture',
+          'listen_blank', 'cloze_inline', 'true_false', 'sentence_build',
+          'listen_choice', 'translation_blank', 'sentence_choice', 'matching_pairs',
         ];
       }
       if (sNum === 2) {
@@ -1509,14 +1516,18 @@ export function buildNodeSession({
           'listen_choice', 'cloze_inline', 'true_false', kind === 'learn_a' ? 'meme_sentence' : 'translation_blank',
           'audio_match', 'listen_blank', 'cloze_inline', 'vocab_picture',
           'translation_blank', 'true_false', 'dialogue_reply', 'listen_blank',
-          'cloze_inline', 'vocab_choice', 'sentence_choice', 'matching_pairs',
+          'cloze_inline', 'vocab_choice', 'sentence_choice', 'true_false',
+          'sentence_build', 'listen_choice', 'cloze_inline', 'dialogue_reply',
+          'translation_blank', 'listen_blank', 'vocab_picture', 'matching_pairs',
         ];
       }
       return [
         'cloze_inline', 'true_false', 'listen_blank', 'dialogue_reply',
         'translation_blank', 'audio_match', 'cloze_inline', 'sentence_build',
         'true_false', 'listen_blank', 'vocab_picture', 'translation_blank',
-        'cloze_inline', 'dialogue_reply', 'sentence_build', 'matching_pairs',
+        'cloze_inline', 'dialogue_reply', 'sentence_build', 'listen_choice',
+        'true_false', 'vocab_choice', 'cloze_inline', 'listen_blank',
+        'translation_blank', 'sentence_choice', 'sentence_build', 'matching_pairs',
       ];
     }
     if (kind === 'practice_a' || kind === 'practice_b') {
@@ -1525,7 +1536,9 @@ export function buildNodeSession({
           'cloze_inline', 'true_false', 'listen_blank', kind === 'practice_a' ? 'meme_blank' : 'meme_build',
           'audio_match', 'translation_blank', 'dialogue_reply', 'cloze_inline',
           'sentence_build', 'true_false', 'listen_blank', 'cloze_inline',
-          'translation_blank', 'dialogue_reply', 'sentence_build', 'matching_pairs',
+          'translation_blank', 'dialogue_reply', 'sentence_build', 'vocab_picture',
+          'listen_choice', 'cloze_inline', 'true_false', 'listen_blank',
+          'translation_blank', 'sentence_choice', 'sentence_build', 'matching_pairs',
         ];
       }
       if (sNum === 2) {
@@ -1533,7 +1546,9 @@ export function buildNodeSession({
           'cloze_inline', 'true_false', 'sentence_build', 'dialogue_reply',
           'audio_match', 'listen_blank', 'translation_blank', 'cloze_inline',
           'true_false', 'spot_mistake', 'sentence_build', 'dialogue_reply',
-          'cloze_inline', 'listen_blank', 'translation_blank', 'matching_pairs',
+          'cloze_inline', 'listen_blank', 'translation_blank', 'vocab_picture',
+          'listen_choice', 'true_false', 'cloze_inline', 'sentence_build',
+          'listen_blank', 'sentence_choice', 'translation_blank', 'matching_pairs',
         ];
       }
       // S3: Hint OFF real-mode blank-fill + sentence build + 1 spot mistake + 5-pair matching finale
@@ -1541,17 +1556,21 @@ export function buildNodeSession({
         'cloze_inline', 'listen_blank', 'sentence_build', 'true_false',
         'audio_match', 'dialogue_reply', 'translation_blank', 'cloze_inline',
         'sentence_build', 'spot_mistake', 'true_false', 'listen_blank',
-        'dialogue_reply', 'cloze_inline', 'sentence_build', 'matching_pairs',
+        'dialogue_reply', 'cloze_inline', 'sentence_build', 'listen_choice',
+        'translation_blank', 'vocab_picture', 'true_false', 'cloze_inline',
+        'listen_blank', 'sentence_choice', 'sentence_build', 'matching_pairs',
       ];
     }
     if (kind === 'review') {
       if (sNum === 1) {
         return [
-          'true_false', 'cloze_inline', 'listen_blank', 'meme_build',
+          'true_false', 'cloze_inline', 'listen_blank', 'meme_sentence',
           'audio_match', 'translation_blank', 'dialogue_reply', 'sentence_build',
           'vocab_picture', 'cloze_inline', 'true_false', 'listen_blank',
           'spot_mistake', 'dialogue_reply', 'translation_blank', 'listen_choice',
-          'sentence_build', 'matching_pairs',
+          'sentence_build', 'vocab_choice', 'cloze_inline', 'true_false',
+          'listen_blank', 'translation_blank', 'sentence_choice', 'listen_choice',
+          'cloze_inline', 'sentence_build', 'matching_pairs',
         ];
       }
       return [
@@ -1559,7 +1578,9 @@ export function buildNodeSession({
         'audio_match', 'translation_blank', 'sentence_build', 'vocab_picture',
         'cloze_inline', 'spot_mistake', 'dialogue_reply', 'true_false',
         'listen_blank', 'cloze_inline', 'sentence_build', 'sentence_choice',
-        'translation_blank', 'matching_pairs',
+        'translation_blank', 'listen_choice', 'vocab_choice', 'true_false',
+        'cloze_inline', 'listen_blank', 'sentence_build', 'translation_blank',
+        'sentence_choice', 'listen_choice', 'matching_pairs',
       ];
     }
     // story (Node 6: real dialogue + inline blank-fill roleplay)
@@ -1567,7 +1588,9 @@ export function buildNodeSession({
       'dialogue_reply', 'cloze_inline', 'true_false', 'listen_blank',
       'audio_match', 'translation_blank', 'dialogue_reply', 'cloze_inline',
       'sentence_build', 'true_false', 'listen_blank', 'spot_mistake',
-      'dialogue_reply', 'cloze_inline', 'sentence_build', 'matching_pairs',
+      'dialogue_reply', 'cloze_inline', 'sentence_build', 'listen_choice',
+      'translation_blank', 'vocab_picture', 'true_false', 'cloze_inline',
+      'listen_blank', 'sentence_choice', 'sentence_build', 'matching_pairs',
     ];
   };
 
@@ -1673,7 +1696,7 @@ export function buildNodeSession({
         .sort((a, b) => (nodeItemUseCount.get(a.id) ?? 0) - (nodeItemUseCount.get(b.id) ?? 0))[0];
       if (freshInSession) return freshInSession;
     }
-    // Pass 3: allow at most a 2nd appearance (uses <= maxUsesAllowed) on a different exercise type & non-consecutive
+    // Pass 3: allow at most a 2nd/3rd appearance (uses <= maxUsesAllowed) on a different exercise type & non-consecutive
     for (const p of pools) {
       const second = p.find(
         (x) =>
@@ -1683,6 +1706,17 @@ export function buildNodeSession({
           !newSignatures.includes(`${x.id}::${t}`),
       );
       if (second) return second;
+    }
+    // Pass 4: for 24–27 Q sessions in small non-rich chapters, allow one more use on a unique signature
+    for (const p of pools) {
+      const extra = p.find(
+        (x) =>
+          (itemUseCount.get(x.id) ?? 0) <= maxUsesAllowed + 1 &&
+          x.id !== prevItemId &&
+          !usedSet.has(`${x.id}::${t}`) &&
+          !newSignatures.includes(`${x.id}::${t}`),
+      );
+      if (extra) return extra;
     }
     return undefined;
   };
@@ -1698,16 +1732,34 @@ export function buildNodeSession({
 
     let pickedItem: SentenceItem | undefined;
     if (isMemeExerciseType(desired)) {
-      if (preferredMeme && !usedChapterMemeInSession) {
-        const sig = `${preferredMeme.id}::${desired}`;
-        if (!usedSet.has(sig) && !newSignatures.includes(sig)) {
-          pickedItem = preferredMeme;
+      if (!usedChapterMemeInSession) {
+        const eligible = chapterMemes.filter(
+          (m) =>
+            canRenderAsMeme(m) &&
+            !usedMemeIdsGlobal.has(m.id) &&
+            (!m.memeTag || !usedMemeTagsGlobal.has(m.memeTag)) &&
+            !usedSet.has(`${m.id}::${desired}`) &&
+            !newSignatures.includes(`${m.id}::${desired}`),
+        );
+        const wantGroup =
+          spec.kind === 'learn_a' || spec.kind === 'practice_a'
+            ? 'A'
+            : spec.kind === 'learn_b' || spec.kind === 'practice_b'
+              ? 'B'
+              : null;
+        const candidate = wantGroup
+          ? (eligible.find((m) => m.group === wantGroup) ?? eligible[0])
+          : eligible[0];
+        if (candidate) {
+          pickedItem = candidate;
           usedChapterMemeInSession = true;
+          usedMemeIdsGlobal.add(candidate.id);
+          if (candidate.memeTag) usedMemeTagsGlobal.add(candidate.memeTag);
         }
       }
       if (!pickedItem) {
-        // Strict guardrail: never recycle global memes or show unmapped images -> fall back to listen_blank / translation_blank
-        desired = prevType === 'listen_blank' ? 'translation_blank' : 'listen_blank';
+        // Strict guardrail: never recycle global memes or show unmapped images -> fall back cleanly
+        desired = prevType === 'cloze_inline' ? 'listen_blank' : 'cloze_inline';
       }
     }
 

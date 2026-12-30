@@ -61,6 +61,20 @@ export interface RichDialogueLine {
   en: string;
 }
 
+export interface RichChatPair {
+  id: string;
+  speaker: 'A' | 'B';
+  prompt: string;
+  promptHint: string;
+  promptKo: string;
+  promptEn: string;
+  reply: string;
+  replyHint: string;
+  replyKo: string;
+  replyEn: string;
+  wrongReplies: { text: string; hint: string }[];
+}
+
 export interface RichChapterSpec {
   lang: LangCode;
   week: number;
@@ -72,6 +86,7 @@ export interface RichChapterSpec {
   dialogueTitleKo: string;
   dialogueTitleEn: string;
   dialogue: RichDialogueLine[];
+  chatPairs?: RichChatPair[];
 }
 
 export function getRichChapter(lang: LangCode, week: number): RichChapterSpec | null {
@@ -84,6 +99,7 @@ export function richChapterToData(ch: RichChapterSpec): {
   grammarCards: GrammarMiniCard[];
   chapterMemes: SentenceItem[];
   dialogueScene: DramaScene;
+  chatPairs: RichChatPair[];
 } {
   const sentById = new Map(ch.sentences.map((s) => [s.id, s]));
   const items: SentenceItem[] = [];
@@ -188,5 +204,5 @@ export function richChapterToData(ch: RichChapterSpec): {
     situations: [],
   };
 
-  return { items, grammarCards, chapterMemes, dialogueScene };
+  return { items, grammarCards, chapterMemes, dialogueScene, chatPairs: ch.chatPairs ?? [] };
 }

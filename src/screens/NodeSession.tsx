@@ -217,7 +217,12 @@ function StoryDialogueStage({
             {(['A', 'B'] as const).map((k) => (
               <View key={k} style={{ alignItems: 'center' }}>
                 <Person look={castOf(k).look} tl={lang} size={112} ring={k === 'B' ? C.coral : '#fff'} />
-                <Text style={{ fontSize: 15.5, fontWeight: '800', color: C.text, marginTop: 10 }}>{castOf(k).name}</Text>
+                <ZhAnnotatedText
+                  text={castOf(k).name}
+                  showPinyin={lang === 'zh'}
+                  style={{ fontSize: 15.5, fontWeight: '800', color: C.text, marginTop: 10, textAlign: 'center' }}
+                  pinyinStyle={{ fontSize: 11.5, color: C.coralText }}
+                />
               </View>
             ))}
           </View>
@@ -236,9 +241,15 @@ function StoryDialogueStage({
             <View key={i} style={{ flexDirection: 'row', alignItems: 'flex-start', alignSelf: isB ? 'flex-end' : 'flex-start', maxWidth: '94%', marginBottom: 12 }}>
               {!isB ? face : null}
               <View style={{ flexShrink: 1, alignItems: isB ? 'flex-end' : 'flex-start' }}>
-                <Text style={{ fontSize: 11.5, fontWeight: active ? '800' : '600', color: active ? C.coralText : C.sub, marginBottom: 3 }}>
-                  {castOf(line.who).name}{active ? ' 🔊' : ''}
-                </Text>
+                <View style={{ flexDirection: 'row', alignItems: 'center', marginBottom: 3, gap: 4 }}>
+                  <ZhAnnotatedText
+                    text={castOf(line.who).name}
+                    showPinyin={lang === 'zh'}
+                    style={{ fontSize: 12, fontWeight: active ? '800' : '600', color: active ? C.coralText : C.sub }}
+                    pinyinStyle={{ fontSize: 10.5, color: C.coralText }}
+                  />
+                  {active ? <Text style={{ fontSize: 12 }}>🔊</Text> : null}
+                </View>
                 <Tap onPress={() => speakSingle(i)}>
                   <View
                     style={{
@@ -610,7 +621,7 @@ function FivePairMatcher({
     0,
     ...pairs.map((p) => Math.max(p.target.length, (ko ? p.meaningKo : p.meaningEn).length)),
   );
-  const cardHeight = maxLen > 32 ? 120 : maxLen > 18 ? 102 : 96;
+  const cardHeight = maxLen > 32 ? 120 : maxLen > 18 ? 104 : 98;
 
   const pairMeanings = pairs.map((x) => (ko ? x.meaningKo : x.meaningEn));
 
@@ -620,7 +631,7 @@ function FivePairMatcher({
         lang={lang}
         text={ko ? '5쌍 짝맞추기 · 왼쪽 원어와 오른쪽 뜻을 톡톡 연결해요!' : 'Match all 5 pairs · Tap left and right in any order!'}
       />
-      <View style={{ gap: 12 }}>
+      <View style={{ flex: 1, gap: 12 }}>
         {pairs.map((p, rowIdx) => {
           const rightIdx = rightOrder[rowIdx];
           const rp = pairs[rightIdx];
@@ -632,15 +643,17 @@ function FivePairMatcher({
           const rightBad = isRightBad(rightIdx);
           const safeHint = safeQuizHint(p.hint, lang, pairMeanings, true);
           return (
-            <View key={`row-${p.id}`} style={{ flexDirection: 'row', gap: 12 }}>
+            <View key={`row-${p.id}`} style={{ flex: 1, flexDirection: 'row', gap: 12 }}>
               {/* Left: target + hint */}
               <Animated.View style={{ flex: 1, transform: [{ translateX: leftBad ? shakeX : 0 }] }}>
                 <Tap
+                  style={{ flex: 1 }}
                   onPress={leftDone || locked ? undefined : () => { say(p.target, tts); pickLeft(rowIdx); }}
                 >
                   <View
                     style={{
-                      height: cardHeight,
+                      flex: 1,
+                      minHeight: cardHeight,
                       overflow: 'hidden',
                       borderRadius: 20,
                       paddingHorizontal: 16,
@@ -668,10 +681,11 @@ function FivePairMatcher({
               </Animated.View>
               {/* Right: meaning */}
               <Animated.View style={{ flex: 1, transform: [{ translateX: rightBad ? shakeX : 0 }] }}>
-                <Tap onPress={rightDone || locked ? undefined : () => pickRight(rightIdx)}>
+                <Tap style={{ flex: 1 }} onPress={rightDone || locked ? undefined : () => pickRight(rightIdx)}>
                   <View
                     style={{
-                      height: cardHeight,
+                      flex: 1,
+                      minHeight: cardHeight,
                       overflow: 'hidden',
                       borderRadius: 20,
                       paddingHorizontal: 16,
