@@ -10,7 +10,7 @@ import { initAudio, playSfx } from './sfx';
 import { cancelGoogleTts, googleTtsOn, speakGoogle, type Voice } from './googleTts';
 import { hasClip, playClip, stopIdClip } from './idAudio';
 import { useStore } from './store';
-import { C, R, examChip, shadow } from './theme';
+import { C, CANDY, R, examChip, shadow } from './theme';
 
 /* ---------- voice: always pick a voice that really speaks the target language ---------- */
 type Toast = (msg: string) => void;
@@ -294,8 +294,8 @@ export function FullMascot({ k, maxH }: { k: ImgKey; maxH?: number }) {
 /* ---------- buttons ---------- */
 function usePress() {
   const [sc] = useState(() => new Animated.Value(1));
-  const to = (x: number) => Animated.spring(sc, { toValue: x, useNativeDriver: true, speed: 40, bounciness: 6 }).start();
-  return { sc, onPressIn: () => to(0.97), onPressOut: () => to(1) };
+  const to = (x: number) => Animated.spring(sc, { toValue: x, useNativeDriver: true, speed: 38, bounciness: 12 }).start();
+  return { sc, onPressIn: () => to(0.95), onPressOut: () => to(1) };
 }
 
 /** Wraps a button's handler with the click sound (follows the sound setting). */
@@ -310,10 +310,13 @@ export function CTA({ label, onPress, disabled, arrow = true, icon, style }: { l
   return (
     <Animated.View style={[{ transform: [{ scale: p.sc }], opacity: disabled ? 0.5 : 1 }, style]}>
       <Pressable onPress={disabled ? undefined : click} onPressIn={p.onPressIn} onPressOut={p.onPressOut}>
-        <LinearGradient colors={[C.ctaFrom, C.ctaTo]} start={{ x: 0, y: 0.5 }} end={{ x: 1, y: 0.5 }} style={st.cta}>
-          <Text style={st.ctaTxt}>{label}</Text>
-          {icon ? <Ionicons name={icon} size={18} color="#fff" style={{ marginLeft: 8 }} /> : arrow ? <Ionicons name="arrow-forward" size={19} color="#fff" style={{ marginLeft: 8 }} /> : null}
-        </LinearGradient>
+        <View style={[{ borderRadius: R.btn, backgroundColor: '#D44862', paddingBottom: 5 }, shadow]}>
+          <LinearGradient colors={['#FFA366', '#FF6B7F']} start={{ x: 0, y: 0.5 }} end={{ x: 1, y: 0.5 }} style={st.cta}>
+            <View pointerEvents="none" style={{ position: 'absolute', top: 4, left: 22, right: 22, height: 7, borderRadius: 99, backgroundColor: 'rgba(255,255,255,0.28)' }} />
+            <Text style={st.ctaTxt}>{label}</Text>
+            {icon ? <Ionicons name={icon} size={19} color="#fff" style={{ marginLeft: 8 }} /> : arrow ? <Ionicons name="arrow-forward" size={20} color="#fff" style={{ marginLeft: 8 }} /> : null}
+          </LinearGradient>
+        </View>
       </Pressable>
     </Animated.View>
   );
@@ -347,22 +350,24 @@ export function Tap({ children, onPress, style }: { children: React.ReactNode; o
 
 export function RoundIcon({ name, onPress, size = 40, color = C.text, bg = '#fff' }: { name: keyof typeof Ionicons.glyphMap; onPress?: () => void; size?: number; color?: string; bg?: string }) {
   return (
-    <Pressable onPress={onPress} style={[{ width: size, height: size, borderRadius: size / 2, backgroundColor: bg, alignItems: 'center', justifyContent: 'center' }, shadow]}>
+    <Pressable onPress={onPress} style={[{ width: size, height: size, borderRadius: size / 2, backgroundColor: bg, borderWidth: 1.5, borderColor: '#F2DFD7', borderBottomWidth: 3.5, borderBottomColor: '#E3C9BE', alignItems: 'center', justifyContent: 'center' }, shadow]}>
       <Ionicons name={name} size={size * 0.5} color={color} />
     </Pressable>
   );
 }
 
 /* ---------- small pieces ---------- */
-export function Progress({ value, height = 8, track = C.track, style }: { value: number; height?: number; track?: string; style?: StyleProp<ViewStyle> }) {
+export function Progress({ value, height = 12, track = C.track, style }: { value: number; height?: number; track?: string; style?: StyleProp<ViewStyle> }) {
   const [w] = useState(() => new Animated.Value(value));
   useEffect(() => {
     Animated.timing(w, { toValue: value, duration: 450, easing: Easing.out(Easing.cubic), useNativeDriver: false }).start();
   }, [value, w]);
   return (
-    <View style={[{ height, borderRadius: height, backgroundColor: track, overflow: 'hidden' }, style]}>
-      <Animated.View style={{ height, width: w.interpolate({ inputRange: [0, 1], outputRange: ['0%', '100%'] }) }}>
-        <LinearGradient colors={['#FF9A6E', '#F2645F']} start={{ x: 0, y: 0 }} end={{ x: 1, y: 0 }} style={{ flex: 1, borderRadius: height }} />
+    <View style={[{ height, borderRadius: height, backgroundColor: track, borderWidth: 1, borderColor: '#EADAD3', overflow: 'hidden' }, style]}>
+      <Animated.View style={{ height: '100%', width: w.interpolate({ inputRange: [0, 1], outputRange: ['0%', '100%'] }) }}>
+        <LinearGradient colors={['#FFB75E', '#FF786B', '#FF5C8D']} start={{ x: 0, y: 0 }} end={{ x: 1, y: 0 }} style={{ flex: 1, borderRadius: height }}>
+          <View pointerEvents="none" style={{ position: 'absolute', top: 2, left: 4, right: 4, height: 3.5, borderRadius: 99, backgroundColor: 'rgba(255,255,255,0.42)' }} />
+        </LinearGradient>
       </Animated.View>
     </View>
   );
@@ -390,18 +395,29 @@ export function Hearts({ n, label }: { n: number; label?: string }) {
 export function Option({ n, title, sub, state = 'idle', onPress, right, tag }: { n: number; title: string; sub?: string; state?: 'idle' | 'correct' | 'wrong' | 'dim'; onPress?: () => void; right?: React.ReactNode; tag?: string }) {
   const correct = state === 'correct';
   const wrong = state === 'wrong';
+  const badge = CANDY[(Math.max(1, n) - 1) % CANDY.length];
   return (
     <Tap onPress={onPress} style={{ marginBottom: 10 }}>
-      <View style={[st.opt, correct && { backgroundColor: C.greenBg, borderColor: C.greenLine }, wrong && { backgroundColor: '#FFF1EF', borderColor: '#F3A9A0' }, state === 'dim' && { opacity: 0.6 }]}>
-        <View style={[st.num, correct && { backgroundColor: C.green, borderColor: C.green }]}>
-          <Text style={{ color: correct ? '#fff' : C.sub, fontWeight: '600', fontSize: 13 }}>{n}</Text>
+      <View style={[
+        st.opt,
+        correct && { backgroundColor: '#E8FAEF', borderColor: '#58C984', borderBottomColor: '#35A663' },
+        wrong && { backgroundColor: '#FFF0F0', borderColor: '#F79D96', borderBottomColor: '#E56B62' },
+        state === 'dim' && { opacity: 0.58 },
+      ]}>
+        <View style={[
+          st.num,
+          !correct && !wrong && { backgroundColor: badge.bg, borderColor: badge.border },
+          correct && { backgroundColor: C.green, borderColor: C.green },
+          wrong && { backgroundColor: C.coral, borderColor: C.coral },
+        ]}>
+          <Text style={{ color: correct || wrong ? '#fff' : badge.fg, fontWeight: '800', fontSize: 13 }}>{n}</Text>
         </View>
         <View style={{ flex: 1 }}>
-          <Text style={{ fontSize: 17, fontWeight: '600', color: C.text }}>{title}</Text>
+          <Text style={{ fontSize: 17, fontWeight: '700', color: C.text }}>{title}</Text>
           {sub ? <Text style={{ fontSize: 12.5, color: C.sub, marginTop: 2 }}>{sub}</Text> : null}
         </View>
-        {tag && correct ? <Text style={{ color: C.green, fontWeight: '600', fontSize: 13.5, marginRight: 8 }}>{tag}</Text> : null}
-        {correct ? <Ionicons name="checkmark-circle" size={22} color={C.green} /> : wrong ? <Ionicons name="close-circle" size={22} color={C.coral} /> : right}
+        {tag && correct ? <Text style={{ color: C.green, fontWeight: '700', fontSize: 13.5, marginRight: 8 }}>{tag}</Text> : null}
+        {correct ? <Ionicons name="checkmark-circle" size={23} color={C.green} /> : wrong ? <Ionicons name="close-circle" size={23} color={C.coral} /> : right}
       </View>
     </Tap>
   );
@@ -412,9 +428,9 @@ export function Option({ n, title, sub, state = 'idle', onPress, right, tag }: {
 export function Block({ text, sub, onPress, used, filled, big }: { text: string; sub?: string; onPress?: () => void; used?: boolean; filled?: boolean; big?: boolean }) {
   return (
     <Tap onPress={used ? undefined : onPress} style={{ marginRight: 8, marginBottom: 8 }}>
-      <View style={[st.block, big && { minWidth: 44, paddingVertical: 9 }, filled && { backgroundColor: '#FCDCD5', borderColor: '#F6AFA3' }, used && { backgroundColor: '#F4EEEC', borderColor: '#F4EEEC' }]}>
+      <View style={[st.block, big && { minWidth: 44, paddingVertical: 9 }, filled && { backgroundColor: '#FCDCD5', borderColor: '#F6AFA3', borderBottomColor: '#E58A7D' }, used && { backgroundColor: '#F4EEEC', borderColor: '#F4EEEC', borderBottomColor: '#F4EEEC' }]}>
         {sub ? <Text style={{ fontSize: 11.5, color: used ? 'transparent' : C.sub, textAlign: 'center', marginBottom: 1 }}>{sub}</Text> : null}
-        <Text style={{ fontSize: big ? 20 : 17, color: used ? 'transparent' : filled ? C.coralText : C.text, fontWeight: '500', textAlign: 'center' }}>{text}</Text>
+        <Text style={{ fontSize: big ? 20 : 17, color: used ? 'transparent' : filled ? C.coralText : C.text, fontWeight: '700', textAlign: 'center' }}>{text}</Text>
       </View>
     </Tap>
   );
@@ -458,7 +474,8 @@ export function BigRound({ icon, onPress, active, size = 74 }: { icon: keyof typ
     <Pressable onPress={silentIcon ? onPress : click} style={{ width: size + 24, height: size + 24, alignItems: 'center', justifyContent: 'center' }}>
       <Animated.View style={{ position: 'absolute', width: size, height: size, borderRadius: size, backgroundColor: '#F7867D',
         opacity: ring.interpolate({ inputRange: [0, 1], outputRange: [0.35, 0] }), transform: [{ scale: ring.interpolate({ inputRange: [0, 1], outputRange: [1, 1.45] }) }] }} />
-      <LinearGradient colors={['#FF9C7A', '#F0535A']} style={[{ width: size, height: size, borderRadius: size, alignItems: 'center', justifyContent: 'center' }, shadow, { shadowOpacity: 0.3 }]}>
+      <LinearGradient colors={['#FF9C7A', '#F0535A']} style={[{ width: size, height: size, borderRadius: size, borderWidth: 3, borderColor: 'rgba(255,255,255,0.45)', alignItems: 'center', justifyContent: 'center', overflow: 'hidden' }, shadow, { shadowOpacity: 0.3 }]}>
+        <View pointerEvents="none" style={{ position: 'absolute', top: size * 0.14, left: size * 0.24, width: size * 0.28, height: size * 0.13, borderRadius: 99, backgroundColor: 'rgba(255,255,255,0.34)', transform: [{ rotate: '-22deg' }] }} />
         <Ionicons name={icon} size={size * 0.46} color="#fff" style={icon === 'play' ? { marginLeft: 4 } : undefined} />
       </LinearGradient>
     </Pressable>
@@ -467,20 +484,20 @@ export function BigRound({ icon, onPress, active, size = 74 }: { icon: keyof typ
 
 export function SpeakerBtn({ onPress, size = 30 }: { onPress: () => void; size?: number }) {
   return (
-    <Pressable onPress={onPress} hitSlop={8} style={{ width: size, height: size, borderRadius: size, backgroundColor: '#FFEBDD', alignItems: 'center', justifyContent: 'center' }}>
-      <Ionicons name="volume-high" size={size * 0.55} color={C.orange} />
+    <Pressable onPress={onPress} hitSlop={8} style={{ width: size, height: size, borderRadius: size, backgroundColor: '#FFF0E4', borderWidth: 1.5, borderColor: '#FFD1B3', borderBottomWidth: 3.5, borderBottomColor: '#F2A875', alignItems: 'center', justifyContent: 'center' }}>
+      <Ionicons name="volume-high" size={size * 0.54} color={C.orange} />
     </Pressable>
   );
 }
 
 export const st = StyleSheet.create({
-  card: { backgroundColor: C.card, borderRadius: R.card, ...shadow },
-  cta: { height: 56, borderRadius: R.btn, flexDirection: 'row', alignItems: 'center', justifyContent: 'center' },
-  flat: { height: 54, borderRadius: 14, backgroundColor: C.salmon, flexDirection: 'row', alignItems: 'center', justifyContent: 'center' },
-  ctaTxt: { color: '#fff', fontSize: 18, fontWeight: '600' },
-  opt: { flexDirection: 'row', alignItems: 'center', backgroundColor: '#fff', borderRadius: 14, borderWidth: 1.5, borderColor: C.line, paddingVertical: 12, paddingHorizontal: 14 },
-  num: { width: 26, height: 26, borderRadius: 13, borderWidth: 1, borderColor: C.line, backgroundColor: '#F7F2F0', alignItems: 'center', justifyContent: 'center', marginRight: 12 },
-  block: { backgroundColor: '#fff', borderWidth: 1.5, borderColor: '#E8DDD9', borderRadius: 10, paddingHorizontal: 12, paddingVertical: 7, alignItems: 'center',
+  card: { backgroundColor: C.card, borderRadius: R.card, borderWidth: 1.5, borderColor: '#F3DFD6', borderBottomWidth: 4, borderBottomColor: '#EAD0C4', ...shadow },
+  cta: { height: 54, borderRadius: R.btn, flexDirection: 'row', alignItems: 'center', justifyContent: 'center', overflow: 'hidden' },
+  flat: { height: 54, borderRadius: 22, backgroundColor: C.salmon, borderBottomWidth: 5, borderBottomColor: '#D45A52', flexDirection: 'row', alignItems: 'center', justifyContent: 'center' },
+  ctaTxt: { color: '#fff', fontSize: 18, fontWeight: '800' },
+  opt: { flexDirection: 'row', alignItems: 'center', backgroundColor: '#fff', borderRadius: 20, borderWidth: 2, borderColor: '#F2DFD7', borderBottomWidth: 4.5, borderBottomColor: '#E6CCC0', paddingVertical: 13, paddingHorizontal: 14 },
+  num: { width: 30, height: 30, borderRadius: 15, borderWidth: 1.5, borderColor: C.line, backgroundColor: '#F7F2F0', alignItems: 'center', justifyContent: 'center', marginRight: 12 },
+  block: { backgroundColor: '#fff', borderWidth: 2, borderColor: '#EAD9D1', borderBottomWidth: 4, borderBottomColor: '#DBC3B8', borderRadius: 15, paddingHorizontal: 12, paddingVertical: 7, alignItems: 'center',
     shadowColor: '#000', shadowOpacity: 0.05, shadowRadius: 3, shadowOffset: { width: 0, height: 2 }, elevation: 1 },
   h1: { fontSize: 26, fontWeight: '800', color: C.text, textAlign: 'center' },
   h1sub: { fontSize: 15, color: C.sub, textAlign: 'center', marginTop: 6 },

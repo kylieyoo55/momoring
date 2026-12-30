@@ -1415,9 +1415,9 @@ function HskCourse({ nl, cur, passed, kanaFirst }: { nl: NL; cur: number; passed
         const issued = (s.certificates ?? []).some((x) => x.levelKey === levelKey);
   return (
           <View key={lv.label} style={{ marginTop: 18 }}>
-            <Pressable onPress={() => { setOpenLevel(isOpen ? null : li); setChSel(null); }} style={{ flexDirection: 'row', alignItems: 'center', backgroundColor: levelUnlocked ? '#fff' : '#F8F2F0', borderRadius: 14, paddingHorizontal: 12, paddingVertical: 11, borderWidth: 1, borderColor: C.lineSoft }}>
-              <View style={{ paddingHorizontal: 8, paddingVertical: 4, borderRadius: 8, backgroundColor: cefr.bg, borderWidth: 1, borderColor: cefr.color, marginRight: 9, opacity: levelUnlocked ? 1 : 0.7 }}>
-                <Text style={{ fontSize: 11, fontWeight: '800', color: cefr.color }}>{cefr.cefr}</Text>
+            <Pressable onPress={() => { setOpenLevel(isOpen ? null : li); setChSel(null); }} style={{ flexDirection: 'row', alignItems: 'center', backgroundColor: levelUnlocked ? '#fff' : '#F8F2F0', borderRadius: 20, paddingHorizontal: 13, paddingVertical: 12, borderWidth: 1.8, borderColor: levelUnlocked ? '#F3DDD4' : '#ECE0DA', borderBottomWidth: 4, borderBottomColor: levelUnlocked ? '#E5C6BA' : '#DFCFC8' }}>
+              <View style={{ paddingHorizontal: 9, paddingVertical: 4.5, borderRadius: 11, backgroundColor: cefr.bg, borderWidth: 1.5, borderColor: cefr.color, borderBottomWidth: 2.5, marginRight: 10, opacity: levelUnlocked ? 1 : 0.72 }}>
+                <Text style={{ fontSize: 11.5, fontWeight: '900', color: cefr.color }}>{cefr.cefr}</Text>
               </View>
               <View style={{ flex: 1 }}>
                 <View style={{ flexDirection: 'row', alignItems: 'center', flexWrap: 'wrap', gap: 6 }}>
@@ -1770,9 +1770,9 @@ function CourseMap({ p, st, nl, home, kanaFirst }: { p: Pack; st: ReturnType<typ
         const issued = (s.certificates ?? []).some((x) => x.levelKey === levelKey);
   return (
           <View key={b} style={{ marginTop: 18 }}>
-            <Pressable onPress={() => { setOpenLevel(isOpen ? null : b); setChSel(null); }} style={{ flexDirection: 'row', alignItems: 'center', backgroundColor: levelUnlocked ? '#fff' : '#F8F2F0', borderRadius: 14, paddingHorizontal: 12, paddingVertical: 11, borderWidth: 1, borderColor: C.lineSoft }}>
-              <View style={{ paddingHorizontal: 8, paddingVertical: 4, borderRadius: 8, backgroundColor: lv.bg, borderWidth: 1, borderColor: lv.color, marginRight: 9, opacity: levelUnlocked ? 1 : 0.7 }}>
-                <Text style={{ fontSize: 11, fontWeight: '800', color: lv.color }}>{lv.cefr}</Text>
+            <Pressable onPress={() => { setOpenLevel(isOpen ? null : b); setChSel(null); }} style={{ flexDirection: 'row', alignItems: 'center', backgroundColor: levelUnlocked ? '#fff' : '#F8F2F0', borderRadius: 20, paddingHorizontal: 13, paddingVertical: 12, borderWidth: 1.8, borderColor: levelUnlocked ? '#F3DDD4' : '#ECE0DA', borderBottomWidth: 4, borderBottomColor: levelUnlocked ? '#E5C6BA' : '#DFCFC8' }}>
+              <View style={{ paddingHorizontal: 9, paddingVertical: 4.5, borderRadius: 11, backgroundColor: lv.bg, borderWidth: 1.5, borderColor: lv.color, borderBottomWidth: 2.5, marginRight: 10, opacity: levelUnlocked ? 1 : 0.72 }}>
+                <Text style={{ fontSize: 11.5, fontWeight: '900', color: lv.color }}>{lv.cefr}</Text>
               </View>
               <View style={{ flex: 1 }}>
                 <View style={{ flexDirection: 'row', alignItems: 'center', flexWrap: 'wrap', gap: 6 }}>
