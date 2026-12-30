@@ -5,7 +5,7 @@
 // - Supports `acceptedAnswers` ("Another possible answer") checking.
 import { LANGS, type NL } from '../content';
 import { daysOfWeek, packOf, tokSpeech, wordSpeech, type PWord, type Pack } from '../daily';
-import { DRAMA, type DramaScene } from '../drama';
+import { DRAMA, type DramaScene, type Look } from '../drama';
 import { canRenderAsMeme, curatedMemeForChapter } from './memeLibrary';
 import { nodeSpecAt } from './nodeRoadmap';
 import { getRichChapter, richChapterToData } from './richChapters';
@@ -38,8 +38,30 @@ export interface QuizQuestion {
   /** Ordered target blocks & shuffled pool for meme_build */
   buildBlocks?: string[];
   buildPool?: string[];
-  /** 5 pairs for matching_pairs */
+  /** 5 pairs for matching_pairs (or 4 pairs for audio_match) */
   matchPairs?: { id: string; target: string; hint: string; meaningKo: string; meaningEn: string }[];
+  /** True / False meaning-check fields */
+  tfIsTrue?: boolean;
+  tfShownMeaning?: string;
+  /** Messenger chat quick-reply turn fields */
+  dialogueTurn?: {
+    speakerName: string;
+    speakerLook: Look;
+    promptText: string;
+    promptHint?: string;
+    promptMeaning: string;
+    replyTarget: string;
+    replyHint?: string;
+    replyMeaning: string;
+  };
+  /** Spot-the-mistake word-fix fields */
+  spotData?: {
+    blocks: string[];
+    bugIndex: number;
+    wrongWord: string;
+    correctWord: string;
+    choices: string[];
+  };
   /** True when re-queued at the end of a session as PREVIOUS MISTAKE */
   isPreviousMistake?: boolean;
 }
@@ -466,6 +488,51 @@ export function resolveSafeExerciseType(wanted: ExerciseType, item: SentenceItem
   return wanted;
 }
 
+const baseWordForSimilar = (w: string) => w.replace(/[.,?!。，？！]/g, '').trim().toLowerCase();
+
+const SYNONYM_CLUSTERS: string[][] = [
+  ['고마', '고맙', '감사'],
+  ['미안', '죄송'],
+  ['괜찮', '천만'],
+  ['지내', '잘'],
+  ['안녕', '반가'],
+  ['먹', '드세', '드시'],
+  ['마시', '마셔'],
+  ['자요', '자세', '주무'],
+  ['일하', '일해'],
+  ['바빠', '바쁘'],
+  ['thank', 'thanks'],
+  ['sorry', 'apolog'],
+  ['fine', 'well', 'good', 'okay'],
+];
+
+function matchesSimilarStem(bw: string, stem: string): boolean {
+  if (/[가-힣]/.test(stem)) return bw.startsWith(stem);
+  return (
+    bw === stem ||
+    bw === `${stem}s` ||
+    bw === `${stem}ed` ||
+    bw === `${stem}ing` ||
+    (stem.length >= 5 && bw.startsWith(stem))
+  );
+}
+
+function isSimilarMeaningWord(a: string, b: string): boolean {
+  const ba = baseWordForSimilar(a);
+  const bb = baseWordForSimilar(b);
+  if (!ba || !bb) return false;
+  if (ba === bb) return true;
+  if (ba.length >= 2 && bb.length >= 2 && ba.slice(0, 2) === bb.slice(0, 2)) return true;
+  for (const cluster of SYNONYM_CLUSTERS) {
+    if (cluster.some((s) => matchesSimilarStem(ba, s)) && cluster.some((s) => matchesSimilarStem(bb, s))) {
+      return true;
+    }
+  }
+  return false;
+}
+
+type SceneReplyLine = { id: string; text: string; hint?: string; meaningKo: string; meaningEn: string };
+
 function buildQuestion(
   type: ExerciseType,
   item: SentenceItem,
@@ -473,6 +540,8 @@ function buildQuestion(
   nl: NL,
   lang: LangCode,
   usedMatchIds?: Set<string>,
+  dialogueTurnMap?: Map<string, NonNullable<QuizQuestion['dialogueTurn']>>,
+  sceneReplyLines?: SceneReplyLine[],
 ): QuizQuestion {
   const safeType = resolveSafeExerciseType(type, item, true);
   const signature = `${item.id}::${safeType}`;
@@ -647,45 +716,6 @@ function buildQuestion(
       const blankCount = words.length >= 4 ? 2 : 1;
       const blankAnswers = words.slice(Math.max(0, words.length - blankCount));
       const keptPrefix = words.slice(0, Math.max(0, words.length - blankCount)).join(' ');
-      const baseWord = (w: string) => w.replace(/[.,?!。，？！]/g, '').trim().toLowerCase();
-      const synonymClusters: string[][] = [
-        ['고마', '고맙', '감사'],
-        ['미안', '죄송'],
-        ['괜찮', '천만'],
-        ['지내', '잘'],
-        ['안녕', '반가'],
-        ['먹', '드세', '드시'],
-        ['마시', '마셔'],
-        ['자요', '자세', '주무'],
-        ['일하', '일해'],
-        ['바빠', '바쁘'],
-        ['thank', 'thanks'],
-        ['sorry', 'apolog'],
-        ['fine', 'well', 'good', 'okay'],
-      ];
-      const matchesStem = (bw: string, stem: string) => {
-        if (/[가-힣]/.test(stem)) return bw.startsWith(stem);
-        return (
-          bw === stem ||
-          bw === `${stem}s` ||
-          bw === `${stem}ed` ||
-          bw === `${stem}ing` ||
-          (stem.length >= 5 && bw.startsWith(stem))
-        );
-      };
-      const isSimilarMeaningWord = (a: string, b: string) => {
-        const ba = baseWord(a);
-        const bb = baseWord(b);
-        if (!ba || !bb) return false;
-        if (ba === bb) return true;
-        if (ba.length >= 2 && bb.length >= 2 && ba.slice(0, 2) === bb.slice(0, 2)) return true;
-        for (const cluster of synonymClusters) {
-          if (cluster.some((s) => matchesStem(ba, s)) && cluster.some((s) => matchesStem(bb, s))) {
-            return true;
-          }
-        }
-        return false;
-      };
       const itemTargets = new Set(item.blankTargets.map((t) => normalizeCompact(t)).filter(Boolean));
       const hasTargetOverlap = (x: SentenceItem) =>
         itemTargets.size > 0 && x.blankTargets.some((t) => itemTargets.has(normalizeCompact(t)));
@@ -705,7 +735,7 @@ function buildQuestion(
           .split(/\s+/)
           .filter(Boolean);
         for (const w of toks.slice(-2).reverse()) {
-          const bw = baseWord(w);
+          const bw = baseWordForSimilar(w);
           if (!bw) continue;
           if (existingWords.some((ex) => isSimilarMeaningWord(w, ex))) continue;
           existingWords.push(w);
@@ -723,6 +753,234 @@ function buildQuestion(
         blankPromptParts: [keptPrefix],
         blankAnswers,
         blankPool,
+      };
+    }
+    case 'true_false': {
+      const myMeaning = nl === 'ko' ? item.translationKo : item.translationEn;
+      const itemTargets = new Set(item.blankTargets.map((t) => normalizeCompact(t)).filter(Boolean));
+      const hasOverlap = (x: SentenceItem) =>
+        itemTargets.size > 0 && x.blankTargets.some((t) => itemTargets.has(normalizeCompact(t)));
+      const wantTrue = Math.random() < 0.5;
+      let wrongItem: SentenceItem | undefined;
+      if (!wantTrue) {
+        const candidates = [...paddedOthers, ...shuffle(pool)];
+        wrongItem =
+          candidates.find((x) => {
+            const m = nl === 'ko' ? x.translationKo : x.translationEn;
+            return (
+              x.id !== item.id &&
+              x.translationKo !== item.translationKo &&
+              x.translationEn !== item.translationEn &&
+              !hasOverlap(x) &&
+              !isSimilarMeaningWord(m, myMeaning)
+            );
+          }) ??
+          candidates.find(
+            (x) =>
+              x.id !== item.id &&
+              x.translationKo !== item.translationKo &&
+              x.translationEn !== item.translationEn &&
+              !hasOverlap(x),
+          );
+      }
+      const tfIsTrue = wantTrue || !wrongItem;
+      const tfShownMeaning = tfIsTrue
+        ? myMeaning
+        : nl === 'ko'
+          ? wrongItem!.translationKo
+          : wrongItem!.translationEn;
+      return {
+        signature,
+        type: 'true_false',
+        item,
+        xp: 10,
+        tfIsTrue,
+        tfShownMeaning,
+      };
+    }
+    case 'audio_match': {
+      const wordPool = pool.filter(isWordItem);
+      const uniqueByTargetAndMeaning = (arr: SentenceItem[]) => {
+        const seenT = new Set<string>();
+        const seenM = new Set<string>();
+        const out: SentenceItem[] = [];
+        for (const x of arr) {
+          const tk = normalizeCompact(x.targetText);
+          const mk = normalizeCompact(nl === 'ko' ? x.translationKo : x.translationEn);
+          if (!tk || !mk || seenT.has(tk) || seenM.has(mk)) continue;
+          seenT.add(tk);
+          seenM.add(mk);
+          out.push(x);
+        }
+        return out;
+      };
+      const baseList = wordPool.length >= 4
+        ? (isWordItem(item) ? [item, ...shuffle(wordPool)] : shuffle(wordPool))
+        : [item, ...shuffle(pool.filter((x) => isWordItem(x) === itemIsWord)), ...shuffle(pool)];
+      const fresh = uniqueByTargetAndMeaning(baseList.filter((x) => !usedMatchIds || !usedMatchIds.has(x.id)));
+      const all = uniqueByTargetAndMeaning(baseList);
+      const chosen = (
+        fresh.length >= 4
+          ? fresh
+          : [...fresh, ...all.filter((x) => !fresh.some((y) => y.id === x.id))]
+      ).slice(0, 4);
+      if (chosen.length < 4) {
+        return buildQuestion('listen_choice', item, pool, nl, lang);
+      }
+      if (usedMatchIds) chosen.forEach((x) => usedMatchIds.add(x.id));
+      return {
+        signature,
+        type: 'audio_match',
+        item,
+        xp: 20,
+        matchPairs: chosen.map((x) => ({
+          id: x.id,
+          target: x.targetText,
+          hint: x.hintText,
+          meaningKo: x.translationKo,
+          meaningEn: x.translationEn,
+        })),
+      };
+    }
+    case 'cloze_inline': {
+      const blocks = item.blocks.length >= 2 ? item.blocks : tokenizeForBlocks(item.targetText, lang);
+      if (blocks.length < 2) {
+        return buildQuestion('sentence_choice', item, pool, nl, lang);
+      }
+      let blankIdx = blocks.findIndex((b) => item.blankTargets.includes(b));
+      if (blankIdx < 0) blankIdx = Math.floor(blocks.length / 2);
+      const answer = blocks[blankIdx];
+      const answerNorm = normalizeCompact(answer);
+      const memeBlankSegments: MemeBlankSegment[] = blocks.map((b, i) =>
+        i === blankIdx ? { kind: 'blank', slotIndex: 0, answer } : { kind: 'text', text: b },
+      );
+      const seenNorm = new Set<string>([answerNorm]);
+      const distractors: string[] = [];
+      const candBlocks = [
+        ...item.distractors,
+        ...paddedOthers.flatMap((x) => x.blocks),
+        ...shuffle(pool).flatMap((x) => x.blocks),
+      ];
+      for (const d of candBlocks) {
+        const clean = d?.trim();
+        const dn = clean ? normalizeCompact(clean) : '';
+        if (!clean || !dn || seenNorm.has(dn)) continue;
+        seenNorm.add(dn);
+        distractors.push(clean);
+        if (distractors.length >= 3) break;
+      }
+      return {
+        signature,
+        type: 'cloze_inline',
+        item,
+        xp: 15,
+        memeBlankSegments,
+        blankAnswers: [answer],
+        blankPool: shuffle([answer, ...distractors]),
+      };
+    }
+    case 'spot_mistake': {
+      const blocks = item.blocks.length >= 2 ? item.blocks : tokenizeForBlocks(item.targetText, lang);
+      if (blocks.length < 2) {
+        return buildQuestion('cloze_inline', item, pool, nl, lang, usedMatchIds);
+      }
+      let bugIndex = blocks.findIndex((b) => item.blankTargets.includes(b) && normalizeCompact(b).length > 0);
+      if (bugIndex < 0) bugIndex = blocks.length >= 3 ? Math.floor(blocks.length / 2) : blocks.length - 1;
+      const correctWord = blocks[bugIndex];
+      const correctNorm = normalizeCompact(correctWord);
+      const blockNorms = new Set(blocks.map((b) => normalizeCompact(b)));
+      const itemTargets = new Set(item.blankTargets.map((t) => normalizeCompact(t)).filter(Boolean));
+      const hasOverlap = (x: SentenceItem) =>
+        itemTargets.size > 0 && x.blankTargets.some((t) => itemTargets.has(normalizeCompact(t)));
+      const otherItems = shuffle(pool.filter((x) => x.id !== item.id));
+      const wordCandidates = [
+        ...otherItems.filter((x) => !hasOverlap(x)).flatMap((x) => x.blocks),
+        ...item.distractors,
+        ...otherItems.filter((x) => hasOverlap(x)).flatMap((x) => x.blocks),
+      ];
+      const pickValidWrong = (cands: string[], skipNorms: Set<string>, checkSim: boolean) => {
+        for (const raw of cands) {
+          const w = raw?.trim();
+          const wn = w ? normalizeCompact(w) : '';
+          if (!w || !wn || wn === correctNorm || skipNorms.has(wn) || blockNorms.has(wn)) continue;
+          if (checkSim && isSimilarMeaningWord(w, correctWord)) continue;
+          return w;
+        }
+        return undefined;
+      };
+      const wrongWord =
+        pickValidWrong(wordCandidates, new Set(), true) ??
+        pickValidWrong(wordCandidates, new Set(), false);
+      if (!wrongWord) {
+        return buildQuestion('cloze_inline', item, pool, nl, lang, usedMatchIds);
+      }
+      const replSeen = new Set<string>([correctNorm, normalizeCompact(wrongWord)]);
+      const replDistractors: string[] = [];
+      for (const raw of wordCandidates) {
+        const w = raw?.trim();
+        const wn = w ? normalizeCompact(w) : '';
+        if (!w || !wn || replSeen.has(wn)) continue;
+        replSeen.add(wn);
+        replDistractors.push(w);
+        if (replDistractors.length >= 2) break;
+      }
+      if (replDistractors.length < 2) {
+        return buildQuestion('cloze_inline', item, pool, nl, lang, usedMatchIds);
+      }
+      return {
+        signature,
+        type: 'spot_mistake',
+        item,
+        xp: 15,
+        spotData: {
+          blocks: blocks.map((b, i) => (i === bugIndex ? wrongWord : b)),
+          bugIndex,
+          wrongWord,
+          correctWord,
+          choices: shuffle([correctWord, ...replDistractors]),
+        },
+      };
+    }
+    case 'dialogue_reply': {
+      const turn = dialogueTurnMap?.get(item.id);
+      if (!turn) {
+        return buildQuestion('sentence_choice', item, pool, nl, lang, usedMatchIds);
+      }
+      const replyNorm = normalizeCompact(turn.replyTarget);
+      const promptNorm = normalizeCompact(turn.promptText);
+      const seenText = new Set<string>([replyNorm, promptNorm]);
+      const seenMeaning = new Set<string>([normalizeCompact(turn.replyMeaning)]);
+      const distractors: { id: string; text: string; sub?: string; correct: boolean }[] = [];
+      for (const cand of shuffle(sceneReplyLines ?? [])) {
+        const tn = normalizeCompact(cand.text);
+        const mn = normalizeCompact(nl === 'ko' ? cand.meaningKo : cand.meaningEn);
+        if (!tn || seenText.has(tn) || (mn && seenMeaning.has(mn))) continue;
+        seenText.add(tn);
+        if (mn) seenMeaning.add(mn);
+        distractors.push({ id: `${item.id}-dr-${distractors.length}`, text: cand.text, sub: cand.hint || undefined, correct: false });
+        if (distractors.length >= 2) break;
+      }
+      if (distractors.length < 2) {
+        for (const x of [...paddedOthers, ...shuffle(pool.filter((p) => !isWordItem(p)))]) {
+          const tn = normalizeCompact(x.targetText);
+          const mn = normalizeCompact(nl === 'ko' ? x.translationKo : x.translationEn);
+          if (!tn || seenText.has(tn) || (mn && seenMeaning.has(mn))) continue;
+          seenText.add(tn);
+          if (mn) seenMeaning.add(mn);
+          distractors.push({ id: `${item.id}-df-${x.id}`, text: x.targetText, sub: x.hintText || undefined, correct: false });
+          if (distractors.length >= 2) break;
+        }
+      }
+      return {
+        signature,
+        type: 'dialogue_reply',
+        item,
+        xp: 15,
+        dialogueTurn: turn,
+        options: shuffle([
+          { id: item.id, text: turn.replyTarget, sub: turn.replyHint || undefined, correct: true },
+          ...distractors.slice(0, 2),
+        ]),
       };
     }
     case 'listen_blank': {
@@ -842,16 +1100,13 @@ export function buildNodeSession({
   );
 
   // Node 6 (`story` — 실전 대화): prefer chapter-native rich dialogue, else fall back to DRAMA scene
+  const dramaScenes = DRAMA[lang].scenes;
+  const primaryDrama =
+    richDialogue ??
+    (dramaScenes.length > 0 ? dramaScenes[(Math.max(1, week) - 1) % dramaScenes.length] : null);
   let dialogueScene: DramaScene | null = null;
   if (spec.kind === 'story') {
-    if (richDialogue) {
-      dialogueScene = richDialogue;
-    } else {
-      const scenes = DRAMA[lang].scenes;
-      if (scenes.length > 0) {
-        dialogueScene = scenes[(Math.max(1, week) - 1) % scenes.length];
-      }
-    }
+    dialogueScene = primaryDrama;
     if (dialogueScene) {
       dialogueScene.lines.forEach((line, li) => {
         const lineText = tokSpeech(lang, line.tokens);
@@ -876,6 +1131,74 @@ export function buildNodeSession({
     }
   }
 
+  // Extract interactive messenger dialogue turns for `dialogue_reply` across ALL 6 nodes
+  const dialogueTurnItems: SentenceItem[] = [];
+  const dialogueTurnMap = new Map<string, NonNullable<QuizQuestion['dialogueTurn']>>();
+  const sceneReplyLines: SceneReplyLine[] = [];
+  const turnScenes: DramaScene[] = [];
+  if (primaryDrama) turnScenes.push(primaryDrama);
+  for (let offset = 0; offset < dramaScenes.length && offset < 3; offset++) {
+    const sc = dramaScenes[(Math.max(1, week) - 1 + offset) % dramaScenes.length];
+    if (sc && !turnScenes.some((s) => s.id === sc.id)) turnScenes.push(sc);
+  }
+  for (const sc of turnScenes) {
+    sc.lines.forEach((line, li) => {
+      const lineText = tokSpeech(lang, line.tokens);
+      const lineHint = line.tokens.map((t) => t.p).filter(Boolean).join(' ');
+      sceneReplyLines.push({
+        id: `srl-${sc.id}-${li}`,
+        text: lineText,
+        hint: lineHint || undefined,
+        meaningKo: line.meaning.ko,
+        meaningEn: line.meaning.en,
+      });
+    });
+    if (dialogueTurnItems.length < 10) {
+      for (let li = 0; li < sc.lines.length - 1; li++) {
+        const prompt = sc.lines[li];
+        const reply = sc.lines[li + 1];
+        if (prompt.who === reply.who) continue;
+        const promptText = tokSpeech(lang, prompt.tokens);
+        const promptHint = prompt.tokens.map((t) => t.p).filter(Boolean).join(' ');
+        const replyText = tokSpeech(lang, reply.tokens);
+        const replyHint = reply.tokens.map((t) => t.p).filter(Boolean).join(' ');
+        const blocks = reply.tokens
+          .map((t) => t.t.replace(/[。，？！?!.,]/g, '').trim())
+          .filter(Boolean);
+        const finalBlocks = blocks.length >= 2 ? blocks : tokenizeForBlocks(replyText, lang);
+        const turnId = `dlgturn-${sc.id}-${li}`;
+        const turnItem: SentenceItem = {
+          id: turnId,
+          group: li % 2 === 0 ? 'A' : 'B',
+          targetText: replyText,
+          hintText: replyHint,
+          translationKo: reply.meaning.ko,
+          translationEn: reply.meaning.en,
+          blocks: finalBlocks,
+          distractors: finalBlocks.slice(0, 2),
+          blankTargets: finalBlocks.slice(-1),
+          acceptedAnswers: [replyText, replyText.replace(/[。，？！?!.,]/g, '').trim()].filter(Boolean),
+        };
+        const castMap = sc.cast as unknown as Record<string, { name?: string; look?: Look } | undefined>;
+        const castEntry = castMap?.[prompt.who];
+        const fallbackLooks: Look[] = ['bob', 'shortHair', 'longHair', 'glasses'];
+        const speakerName = castEntry?.name || String(prompt.who || 'Friend');
+        const speakerLook: Look = castEntry?.look || fallbackLooks[li % fallbackLooks.length];
+        dialogueTurnItems.push(turnItem);
+        dialogueTurnMap.set(turnId, {
+          speakerName,
+          speakerLook,
+          promptText,
+          promptHint: promptHint || undefined,
+          promptMeaning: nl === 'ko' ? prompt.meaning.ko : prompt.meaning.en,
+          replyTarget: replyText,
+          replyHint: replyHint || undefined,
+          replyMeaning: nl === 'ko' ? reply.meaning.ko : reply.meaning.en,
+        });
+      }
+    }
+  }
+
   const groupItems =
     spec.kind === 'learn_a' || spec.kind === 'practice_a'
       ? items.filter((x) => x.group === 'A')
@@ -886,16 +1209,19 @@ export function buildNodeSession({
   const activePool = groupItems.length >= 4 ? groupItems : items;
 
   // Strict zero-repeat meme scheduling: each meme image appears AT MOST ONCE per chapter.
-  // With rich chapters (3 unique Cat & Dog memes): Practice A S1 -> meme_sentence, Practice B S1 -> meme_blank, Review S1 -> meme_build.
+  // First meme surfaces early in Learn A S2 so learners enjoy cute cat/dog memes right away!
+  // Rich chapters (3 unique memes): Learn A S2 -> meme_sentence, Practice A S1 -> meme_blank, Practice B S1 -> meme_build.
   const eligibleMemes = chapterMemes.filter(
     (m) => canRenderAsMeme(m) && !usedMemeIdsGlobal.has(m.id),
   );
   const memeSlotActive =
     eligibleMemes.length > 0 &&
-    sessionNumber === 1 &&
-    (spec.kind === 'practice_a' || spec.kind === 'practice_b' || spec.kind === 'review');
+    ((spec.kind === 'learn_a' && sessionNumber === 2) ||
+      (spec.kind === 'practice_a' && sessionNumber === 1) ||
+      (spec.kind === 'practice_b' && sessionNumber === 1) ||
+      (spec.kind === 'review' && sessionNumber === 1));
   const preferredMeme = memeSlotActive
-    ? (spec.kind === 'practice_a'
+    ? (spec.kind === 'learn_a' || spec.kind === 'practice_a'
         ? eligibleMemes.find((m) => m.group === 'A') ?? eligibleMemes[0]
         : spec.kind === 'practice_b'
           ? eligibleMemes.find((m) => m.group === 'B') ?? eligibleMemes[0]
@@ -945,81 +1271,81 @@ export function buildNodeSession({
     sessionNumber === 3
   );
 
-  // Progressive 15-session exercise patterns (16–18 Qs/session = 244 Qs/chapter, zero consecutive identical types)
+  // Progressive 15-session exercise patterns (16–18 Qs/session = 244 Qs/chapter, 7–8+ distinct mini-games per session!)
   const patternFor = (kind: NodeKind, sNum: number): ExerciseType[] => {
     if (kind === 'learn_a' || kind === 'learn_b') {
       if (sNum === 1) {
         return [
-          'vocab_picture', 'vocab_choice', 'listen_choice', 'vocab_picture',
-          'sentence_choice', 'vocab_choice', 'listen_choice', 'sentence_choice',
-          'vocab_picture', 'listen_choice', 'vocab_choice', 'sentence_choice',
-          'listen_choice', 'vocab_choice', 'sentence_choice', 'matching_pairs',
+          'vocab_picture', 'true_false', 'listen_choice', 'cloze_inline',
+          'audio_match', 'vocab_picture', 'dialogue_reply', 'true_false',
+          'vocab_choice', 'spot_mistake', 'listen_choice', 'cloze_inline',
+          'dialogue_reply', 'true_false', 'sentence_choice', 'matching_pairs',
         ];
       }
       if (sNum === 2) {
         return [
-          'listen_choice', 'vocab_choice', 'listen_blank', 'sentence_choice',
-          'listen_choice', 'listen_blank', 'translation_blank', 'listen_choice',
-          'sentence_choice', 'listen_blank', 'vocab_choice', 'listen_choice',
-          'translation_blank', 'listen_blank', 'sentence_choice', 'listen_choice',
+          'listen_choice', 'true_false', 'cloze_inline', kind === 'learn_a' ? 'meme_sentence' : 'dialogue_reply',
+          'audio_match', 'listen_blank', 'spot_mistake', 'vocab_picture',
+          'translation_blank', 'true_false', 'dialogue_reply', 'listen_blank',
+          'cloze_inline', 'spot_mistake', 'sentence_choice', 'matching_pairs',
         ];
       }
       return [
-        'translation_blank', 'sentence_choice', 'listen_blank', 'sentence_build',
-        'translation_blank', 'listen_choice', 'sentence_build', 'translation_blank',
-        'listen_blank', 'sentence_choice', 'translation_blank', 'sentence_build',
-        'listen_choice', 'translation_blank', 'sentence_build', 'matching_pairs',
+        'cloze_inline', 'dialogue_reply', 'sentence_build', 'true_false',
+        'spot_mistake', 'listen_blank', 'audio_match', 'translation_blank',
+        'sentence_build', 'true_false', 'cloze_inline', 'dialogue_reply',
+        'spot_mistake', 'translation_blank', 'sentence_build', 'matching_pairs',
       ];
     }
     if (kind === 'practice_a' || kind === 'practice_b') {
       if (sNum === 1) {
         return [
-          'listen_blank', 'listen_choice', 'translation_blank', kind === 'practice_a' ? 'meme_sentence' : 'meme_blank',
-          'listen_blank', 'sentence_choice', 'listen_choice', 'listen_blank',
-          'translation_blank', 'sentence_build', 'listen_choice', 'listen_blank',
-          'translation_blank', 'sentence_choice', 'listen_blank', 'translation_blank',
+          'listen_blank', 'true_false', 'cloze_inline', kind === 'practice_a' ? 'meme_blank' : 'meme_build',
+          'audio_match', 'spot_mistake', 'dialogue_reply', 'translation_blank',
+          'sentence_build', 'true_false', 'listen_choice', 'cloze_inline',
+          'spot_mistake', 'dialogue_reply', 'listen_blank', 'matching_pairs',
         ];
       }
       if (sNum === 2) {
         return [
-          'sentence_build', 'translation_blank', 'sentence_build', 'listen_blank',
-          'sentence_choice', 'sentence_build', 'listen_choice', 'sentence_build',
-          'translation_blank', 'listen_blank', 'sentence_build', 'sentence_choice',
-          'translation_blank', 'sentence_build', 'listen_blank', 'sentence_build',
+          'sentence_build', 'true_false', 'spot_mistake', 'dialogue_reply',
+          'audio_match', 'cloze_inline', 'sentence_build', 'listen_blank',
+          'true_false', 'translation_blank', 'spot_mistake', 'dialogue_reply',
+          'sentence_build', 'cloze_inline', 'listen_blank', 'matching_pairs',
         ];
       }
-      // S3: Hint OFF real-mode sentence build + 5-pair matching finale
+      // S3: Hint OFF real-mode sentence build + spot mistake + dialogue + 5-pair matching finale
       return [
-        'sentence_build', 'listen_blank', 'translation_blank', 'sentence_build',
-        'listen_choice', 'sentence_build', 'translation_blank', 'listen_blank',
-        'sentence_build', 'sentence_choice', 'listen_blank', 'sentence_build',
-        'translation_blank', 'listen_blank', 'sentence_build', 'matching_pairs',
+        'cloze_inline', 'spot_mistake', 'sentence_build', 'true_false',
+        'audio_match', 'dialogue_reply', 'listen_blank', 'translation_blank',
+        'sentence_build', 'spot_mistake', 'true_false', 'cloze_inline',
+        'dialogue_reply', 'listen_blank', 'sentence_build', 'matching_pairs',
       ];
     }
     if (kind === 'review') {
       if (sNum === 1) {
         return [
-          'translation_blank', 'sentence_build', 'listen_choice', 'meme_build',
-          'vocab_choice', 'listen_blank', 'sentence_choice', 'sentence_build',
-          'translation_blank', 'listen_choice', 'listen_blank', 'sentence_build',
-          'vocab_choice', 'sentence_choice', 'translation_blank', 'listen_choice',
-          'sentence_build', 'matching_pairs',
+          'true_false', 'cloze_inline', 'sentence_build', 'meme_build',
+          'audio_match', 'spot_mistake', 'dialogue_reply', 'translation_blank',
+          'vocab_picture', 'listen_blank', 'true_false', 'sentence_build',
+          'cloze_inline', 'spot_mistake', 'dialogue_reply', 'listen_choice',
+          'translation_blank', 'matching_pairs',
         ];
       }
       return [
-        'sentence_build', 'listen_blank', 'sentence_choice', 'translation_blank',
-        'listen_choice', 'sentence_build', 'listen_blank', 'vocab_choice',
-        'translation_blank', 'sentence_build', 'listen_choice', 'listen_blank',
-        'sentence_choice', 'translation_blank', 'sentence_build', 'listen_blank',
+        'spot_mistake', 'dialogue_reply', 'sentence_build', 'true_false',
+        'audio_match', 'cloze_inline', 'listen_blank', 'vocab_picture',
+        'translation_blank', 'spot_mistake', 'sentence_build', 'dialogue_reply',
+        'true_false', 'cloze_inline', 'listen_blank', 'sentence_choice',
         'translation_blank', 'matching_pairs',
       ];
     }
     // story (Node 6: real dialogue roleplay drills)
     return [
-      'listen_choice', 'sentence_build', 'listen_blank', 'translation_blank',
-      'sentence_choice', 'listen_choice', 'sentence_build', 'listen_blank',
-      'translation_blank', 'sentence_choice', 'sentence_build', 'listen_blank',
-      'listen_choice', 'translation_blank', 'sentence_build', 'matching_pairs',
+      'dialogue_reply', 'true_false', 'cloze_inline', 'sentence_build',
+      'audio_match', 'spot_mistake', 'listen_blank', 'dialogue_reply',
+      'translation_blank', 'true_false', 'sentence_build', 'cloze_inline',
+      'spot_mistake', 'dialogue_reply', 'listen_blank', 'matching_pairs',
     ];
   };
 
@@ -1043,9 +1369,29 @@ export function buildNodeSession({
     (x.id.startsWith('adj-s-') || x.id.startsWith('prev-s-')) && x.blocks.length >= 2;
 
   const poolsForType = (t: ExerciseType): SentenceItem[][] => {
+    if (t === 'dialogue_reply') {
+      return [shuffle(dialogueTurnItems)];
+    }
+    if (t === 'spot_mistake') {
+      return [
+        groupBag.filter((x) => isCoreSentence(x) && x.blocks.length >= 3),
+        fullBag.filter((x) => isCoreSentence(x) && x.blocks.length >= 3),
+        groupBag.filter(isCoreSentence),
+        fullBag.filter(isCoreSentence),
+        fullBag.filter(isReinfSentence),
+      ];
+    }
+    if (t === 'true_false') {
+      return [
+        groupBag.filter(isCoreSentence),
+        groupBag.filter(isWordItem),
+        fullBag.filter(isCoreSentence),
+        fullBag.filter(isWordItem),
+      ];
+    }
     const isWordType = t === 'vocab_picture' || t === 'vocab_choice';
     const isSentType =
-      t === 'sentence_build' || t === 'translation_blank' || t === 'listen_blank' || t === 'sentence_choice';
+      t === 'sentence_build' || t === 'translation_blank' || t === 'listen_blank' || t === 'sentence_choice' || t === 'cloze_inline';
     if (isWordType) {
       return [
         t === 'vocab_picture' ? groupBag.filter((x) => !!x.pictureEmoji) : [],
@@ -1069,7 +1415,7 @@ export function buildNodeSession({
         fullBag.filter(isWordItem),
       ];
     }
-    // matching_pairs: prefer fresh words not yet used in a matching round, then fresh sentences
+    // matching_pairs & audio_match: prefer fresh words not yet used in a matching round, then fresh sentences
     return [
       groupBag.filter((x) => isWordItem(x) && !usedMatchIds.has(x.id)),
       fullBag.filter((x) => isWordItem(x) && !usedMatchIds.has(x.id)),
@@ -1144,8 +1490,14 @@ export function buildNodeSession({
     }
 
     if (!pickedItem) {
+      if (desired === 'dialogue_reply') {
+        pickedItem = pickUnusedForType('dialogue_reply', 1);
+        if (!pickedItem) {
+          desired = prevType === 'cloze_inline' ? 'true_false' : 'cloze_inline';
+        }
+      }
       // Node 5 (`review`): actively schedule ~25% previous-chapter items (every 4th slot) when week > 1
-      if (spec.kind === 'review' && week > 1 && slot % 4 === 0 && desired !== 'matching_pairs') {
+      if (!pickedItem && spec.kind === 'review' && week > 1 && slot % 4 === 0 && desired !== 'matching_pairs' && desired !== 'audio_match' && desired !== 'dialogue_reply') {
         const isWordSlot = desired === 'vocab_choice' || desired === 'vocab_picture';
         const prevPool = fullBag.filter((x) =>
           isWordSlot
@@ -1165,6 +1517,9 @@ export function buildNodeSession({
       }
       if (!pickedItem) {
         const altTypes: ExerciseType[] = shuffle([
+          'true_false',
+          'cloze_inline',
+          'spot_mistake',
           'sentence_build',
           'listen_choice',
           'translation_blank',
@@ -1191,16 +1546,50 @@ export function buildNodeSession({
       }
     }
 
-    const q = buildQuestion(desired, pickedItem, items, nl, lang, desired === 'matching_pairs' ? usedMatchIds : undefined);
-    const finalQ =
-      q.type === prevType && q.type !== 'matching_pairs'
-        ? buildQuestion(prevType === 'listen_blank' ? 'translation_blank' : 'listen_blank', pickedItem, items, nl, lang)
-        : q;
+    const matchSetForQ = desired === 'matching_pairs' || desired === 'audio_match' ? usedMatchIds : undefined;
+    let finalQ = buildQuestion(
+      desired,
+      pickedItem,
+      items,
+      nl,
+      lang,
+      matchSetForQ,
+      dialogueTurnMap,
+      sceneReplyLines,
+    );
+    // Guard against duplicate signatures or consecutive types caused by internal fallback delegation
+    if (
+      usedSet.has(finalQ.signature) ||
+      newSignatures.includes(finalQ.signature) ||
+      (finalQ.type === prevType && finalQ.type !== 'matching_pairs' && finalQ.type !== 'audio_match')
+    ) {
+      const retryTypes: ExerciseType[] = shuffle([
+        'true_false',
+        'cloze_inline',
+        'spot_mistake',
+        'sentence_build',
+        'listen_choice',
+        'translation_blank',
+        'listen_blank',
+        'sentence_choice',
+        'vocab_choice',
+      ]);
+      for (const rt of retryTypes) {
+        if (rt === prevType) continue;
+        const candItem = pickUnusedForType(rt, 2);
+        if (!candItem) continue;
+        const candQ = buildQuestion(rt, candItem, items, nl, lang, undefined, dialogueTurnMap, sceneReplyLines);
+        if (!usedSet.has(candQ.signature) && !newSignatures.includes(candQ.signature) && candQ.type !== prevType) {
+          finalQ = candQ;
+          break;
+        }
+      }
+    }
 
     questions.push(finalQ);
     newSignatures.push(finalQ.signature);
     prevType = finalQ.type;
-    if (finalQ.type !== 'matching_pairs') {
+    if (finalQ.type !== 'matching_pairs' && finalQ.type !== 'audio_match') {
       itemUseCount.set(finalQ.item.id, (itemUseCount.get(finalQ.item.id) ?? 0) + 1);
       prevItemId = finalQ.item.id;
     }

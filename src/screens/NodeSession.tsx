@@ -16,6 +16,15 @@ import { useScreenSize } from '../components/DeviceFrame';
 import { MemeCard } from '../components/MemeCard';
 import { Person } from '../components/Person';
 import { SaveToFirebaseModal } from '../components/SaveToFirebaseModal';
+import {
+  AudioMatchQuiz,
+  ClozeInlineQuiz,
+  DialogueReplyQuiz,
+  MascotPrompt,
+  SpotMistakeQuiz,
+  TrueFalseQuiz,
+  VocabPictureGridQuiz,
+} from '../components/VarietyQuizzes';
 import { LANGS, type NL } from '../content';
 import { tokSpeech } from '../daily';
 import { LOOK_VOICE, type DramaScene } from '../drama';
@@ -59,70 +68,6 @@ function accTag(acc: number, ko: boolean): string {
   if (acc >= 80) return ko ? 'Well done!' : 'Well done!';
   if (acc >= 60) return ko ? 'Good job!' : 'Good job!';
   return ko ? 'Keep going!' : 'Keep going!';
-}
-
-/** Cute circular language mascot + bouncy speech-bubble prompt header with mood reaction. */
-function MascotPrompt({ lang, text, accent, mood }: { lang: LangCode; text: string; accent?: string; mood?: string }) {
-  const L = LANGS[lang];
-  return (
-    <View style={{ flexDirection: 'row', alignItems: 'center', marginBottom: 14, gap: 10 }}>
-      <View style={{ position: 'relative' }}>
-        <View
-          style={{
-            width: 50,
-            height: 50,
-            borderRadius: 25,
-            backgroundColor: L.tint,
-            borderWidth: 2.5,
-            borderColor: '#fff',
-            alignItems: 'center',
-            justifyContent: 'flex-end',
-            overflow: 'hidden',
-            ...shadow,
-          }}
-        >
-          <Mascot k={L.img.peek} width={48} style={{ marginBottom: -3 }} />
-        </View>
-        {mood ? (
-          <View
-            style={{
-              position: 'absolute',
-              right: -4,
-              bottom: -2,
-              width: 22,
-              height: 22,
-              borderRadius: 11,
-              backgroundColor: '#fff',
-              borderWidth: 1.5,
-              borderColor: '#F3DFD6',
-              alignItems: 'center',
-              justifyContent: 'center',
-            }}
-          >
-            <Text style={{ fontSize: 12 }}>{mood}</Text>
-          </View>
-        ) : null}
-      </View>
-      <View
-        style={{
-          flex: 1,
-          backgroundColor: '#fff',
-          borderRadius: 18,
-          borderTopLeftRadius: 6,
-          borderWidth: 2,
-          borderColor: '#F3DFD6',
-          borderBottomWidth: 3.5,
-          borderBottomColor: '#E8CFC4',
-          paddingHorizontal: 14,
-          paddingVertical: 10,
-        }}
-      >
-        <Text style={{ fontSize: 14.5, fontWeight: '800', color: accent ?? C.text, lineHeight: 20 }}>
-          {text}
-        </Text>
-      </View>
-    </View>
-  );
 }
 
 /** Auto-playing Real Dialogue Stage for Node 6 (`story` — 실전 대화). */
@@ -1760,6 +1705,56 @@ export function NodeSessionScreen({
               locked={!!result}
               onSubmit={handleAnswer}
             />
+          ) : current.type === 'true_false' ? (
+            <TrueFalseQuiz
+              q={current}
+              lang={lang}
+              tts={L.tts}
+              nl={nl}
+              showHint={showHint}
+              locked={!!result}
+              mood={moodIcon}
+              onSubmit={handleAnswer}
+            />
+          ) : current.type === 'audio_match' && current.matchPairs ? (
+            <AudioMatchQuiz
+              pairs={current.matchPairs}
+              lang={lang}
+              tts={L.tts}
+              nl={nl}
+              locked={!!result}
+              onComplete={handleAnswer}
+            />
+          ) : current.type === 'dialogue_reply' && current.dialogueTurn ? (
+            <DialogueReplyQuiz
+              q={current}
+              lang={lang}
+              tts={L.tts}
+              nl={nl}
+              showHint={showHint}
+              locked={!!result}
+              onSubmit={handleAnswer}
+            />
+          ) : current.type === 'cloze_inline' ? (
+            <ClozeInlineQuiz
+              q={current}
+              lang={lang}
+              tts={L.tts}
+              nl={nl}
+              showHint={showHint}
+              locked={!!result}
+              mood={moodIcon}
+              onSubmit={handleAnswer}
+            />
+          ) : current.type === 'spot_mistake' && current.spotData ? (
+            <SpotMistakeQuiz
+              q={current}
+              lang={lang}
+              tts={L.tts}
+              nl={nl}
+              locked={!!result}
+              onSubmit={handleAnswer}
+            />
           ) : current.type === 'matching_pairs' && current.matchPairs ? (
             <FivePairMatcher
               pairs={current.matchPairs}
@@ -1914,17 +1909,28 @@ export function NodeSessionScreen({
                 />
               ))}
             </>
+          ) : current.type === 'vocab_picture' ? (
+            <VocabPictureGridQuiz
+              q={current}
+              lang={lang}
+              tts={L.tts}
+              nl={nl}
+              showHint={showHint}
+              locked={!!result}
+              picked={picked}
+              mood={moodIcon}
+              onPick={(k, ok, ans) => {
+                setPicked(k);
+                handleAnswer(ok, ans);
+              }}
+            />
           ) : (
-            /* vocab_choice & vocab_picture */
+            /* vocab_choice */
             <>
               <MascotPrompt
                 lang={lang}
                 mood={moodIcon}
-                text={
-                  current.type === 'vocab_picture'
-                    ? ko ? '그림과 소리를 듣고 알맞은 뜻을 골라요!' : 'Listen and pick the matching meaning!'
-                    : ko ? '단어를 듣고 알맞은 뜻을 톡 눌러봐요!' : 'Choose the correct meaning!'
-                }
+                text={ko ? '단어를 듣고 알맞은 뜻을 톡 눌러봐요!' : 'Choose the correct meaning!'}
               />
               <Card style={{ padding: 22, marginBottom: 16, alignItems: 'center' }}>
                 {current.item.pictureEmoji ? <Text style={{ fontSize: 52, marginBottom: 6 }}>{current.item.pictureEmoji}</Text> : null}

@@ -87,6 +87,11 @@ export type ExerciseType =
   | 'sentence_choice'
   | 'sentence_build'
   | 'matching_pairs'
+  | 'true_false'
+  | 'audio_match'
+  | 'dialogue_reply'
+  | 'cloze_inline'
+  | 'spot_mistake'
   | 'meme_sentence'
   | 'meme_blank'
   | 'meme_build';
