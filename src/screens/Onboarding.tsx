@@ -11,6 +11,7 @@ import { tr } from '../i18n';
 import { IMG, ImgKey } from '../images';
 import { useNav } from '../nav';
 import { canAccessTrack } from '../lib/accessControl';
+import { safeQuizHint } from '../lib/quizEngine';
 import { useAuth } from '../lib/auth';
 import { shuffle, shuffleOrder } from '../lib/shuffle';
 import { Level, State, useCourseProgress, useStore, useSubscription } from '../store';
@@ -708,6 +709,7 @@ export function LevelTestScreen() {
     setHist([...hist, { band: step.band, idx: step.idx, ok, skipped }]);
   };
   const roman = (L.code === 'zh' || L.code === 'ja') && step.band <= 2;
+  const safeR = roman && item ? safeQuizHint(item.r, L.code, opts.map((o) => o.g[nl]), !!item.wid) : undefined;
 
   return (
     <Screen>
@@ -749,7 +751,7 @@ export function LevelTestScreen() {
               {showText ? (
                 <>
                   <Text style={{ fontSize: 22, fontWeight: '700', color: C.text, textAlign: 'center', marginTop: 8 }}>{item!.t}</Text>
-                  {roman ? <Text style={{ color: C.sub, marginTop: 4, textAlign: 'center' }}>{item!.r}</Text> : null}
+                  {safeR ? <Text style={{ color: C.sub, marginTop: 4, textAlign: 'center' }}>{safeR}</Text> : null}
                 </>
               ) : (
                 <Pressable onPress={() => setShowText(true)} style={{ marginTop: 8 }}>
@@ -760,7 +762,7 @@ export function LevelTestScreen() {
           ) : (
             <>
               <Text style={{ fontSize: 24, fontWeight: '700', color: C.text, textAlign: 'center' }} onPress={() => say(item!.t, L.tts)}>{item!.t}</Text>
-              {roman ? <Text style={{ color: C.sub, marginTop: 6, textAlign: 'center' }}>{item!.r}</Text> : null}
+              {safeR ? <Text style={{ color: C.sub, marginTop: 6, textAlign: 'center' }}>{safeR}</Text> : null}
             </>
           )}
         </Card>

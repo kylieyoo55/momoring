@@ -17,7 +17,7 @@ import { SaveToFirebaseModal } from '../components/SaveToFirebaseModal';
 import { LANGS, type NL } from '../content';
 import { canRenderAsMeme } from '../lib/memeLibrary';
 import { CHAPTER_NODES, emptyNodeProgress, nodeProgressKey, nodeSpecAt } from '../lib/nodeRoadmap';
-import { buildNodeSession, evaluateAcceptedAnswer, type GrammarMiniCard, type QuizQuestion } from '../lib/quizEngine';
+import { buildNodeSession, evaluateAcceptedAnswer, safeQuizHint, type GrammarMiniCard, type QuizQuestion } from '../lib/quizEngine';
 import { shuffle } from '../lib/shuffle';
 import { useMatchPairs } from '../lib/useMatchPairs';
 import type { LangCode } from '../lib/upgradeTypes';
@@ -146,6 +146,7 @@ function GrammarMiniView({
 /** 5-Pair Matching Widget */
 function FivePairMatcher({
   pairs,
+  lang,
   tts,
   nl,
   showHint,
@@ -153,6 +154,7 @@ function FivePairMatcher({
   onComplete,
 }: {
   pairs: NonNullable<QuizQuestion['matchPairs']>;
+  lang: LangCode;
   tts: string;
   nl: NL;
   showHint: boolean;
@@ -176,6 +178,8 @@ function FivePairMatcher({
   );
   const cardHeight = maxLen > 32 ? 104 : maxLen > 18 ? 84 : 76;
 
+  const pairMeanings = pairs.map((x) => (ko ? x.meaningKo : x.meaningEn));
+
   return (
     <View style={{ flex: 1 }}>
       <Text style={{ fontSize: 15.5, fontWeight: '700', color: C.text, textAlign: 'center', marginBottom: 12 }}>
@@ -191,6 +195,7 @@ function FivePairMatcher({
           const rightDone = matched.includes(rightIdx);
           const rightActive = rightSel === rightIdx;
           const rightBad = isRightBad(rightIdx);
+          const safeHint = safeQuizHint(p.hint, lang, pairMeanings, true);
           return (
             <View key={`row-${p.id}`} style={{ flexDirection: 'row', gap: 10 }}>
               {/* Left: target + hint */}
@@ -216,9 +221,9 @@ function FivePairMatcher({
                     <Text selectable={false} numberOfLines={3} style={{ fontSize: 15.5, fontWeight: '800', color: C.text, textAlign: 'center' }}>
                       {p.target}
                     </Text>
-                    {showHint && p.hint ? (
+                    {showHint && safeHint ? (
                       <Text selectable={false} numberOfLines={1} style={{ fontSize: 11, color: C.sub, marginTop: 2, textAlign: 'center' }}>
-                        {p.hint}
+                        {safeHint}
                       </Text>
                     ) : null}
                   </View>
@@ -280,6 +285,12 @@ function BlankBlockQuiz({
   const [chosen, setChosen] = useState<number[]>([]);
   const isListen = q.type === 'listen_blank';
   const prefix = q.blankPromptParts?.[0] ?? '';
+  const safeItemHint = safeQuizHint(
+    q.item.hintText,
+    lang,
+    [ko ? q.item.translationKo : q.item.translationEn, ...(q.blankAnswers ?? [])],
+    q.item.id.startsWith('word-'),
+  );
 
   useEffect(() => {
     say(q.item.targetText, tts, 0.85, false, undefined, q.item.audioStoragePath);
@@ -340,17 +351,17 @@ function BlankBlockQuiz({
             <Text style={{ fontSize: 22, fontWeight: '800', color: C.text, textAlign: 'center', marginTop: 12 }}>
               {q.item.targetText}
             </Text>
-            {showHint && q.item.hintText ? (
+            {showHint && safeItemHint ? (
               <Text style={{ fontSize: 13.5, color: C.coralText, marginTop: 4, textAlign: 'center' }}>
-                {q.item.hintText}
+                {safeItemHint}
               </Text>
             ) : null}
           </>
         ) : (
           <>
-            {showHint && q.item.hintText ? (
+            {showHint && safeItemHint ? (
               <Text style={{ fontSize: 13.5, color: C.coralText, marginTop: 10, textAlign: 'center', fontWeight: '600' }}>
-                💡 {q.item.hintText}
+                💡 {safeItemHint}
               </Text>
             ) : null}
             <Text style={{ fontSize: 14, color: C.sub, marginTop: 8, textAlign: 'center' }}>
@@ -501,6 +512,12 @@ function MemeBlankQuiz({
   };
 
   if (!canRenderAsMeme(q.item)) return null;
+  const safeItemHint = safeQuizHint(
+    q.item.hintText,
+    lang,
+    [ko ? q.item.translationKo : q.item.translationEn, ...(q.blankAnswers ?? [])],
+    false,
+  );
 
   return (
     <View style={{ flex: 1 }}>
@@ -514,9 +531,9 @@ function MemeBlankQuiz({
         </Text>
         <SpeakerBtn onPress={() => say(q.item.targetText, tts, 0.85, false, undefined, q.item.audioStoragePath)} size={34} />
       </View>
-      {showHint && q.item.hintText ? (
+      {showHint && safeItemHint ? (
         <Text style={{ fontSize: 13, color: C.coralText, textAlign: 'center', marginBottom: 10, fontWeight: '600' }}>
-          💡 {q.item.hintText}
+          💡 {safeItemHint}
         </Text>
       ) : null}
 
@@ -647,6 +664,12 @@ function MemeBuildQuiz({
   };
 
   if (!canRenderAsMeme(q.item)) return null;
+  const safeItemHint = safeQuizHint(
+    q.item.hintText,
+    lang,
+    [ko ? q.item.translationKo : q.item.translationEn, q.item.targetText],
+    false,
+  );
 
   return (
     <View style={{ flex: 1 }}>
@@ -654,12 +677,12 @@ function MemeBuildQuiz({
         🐾 {ko ? '그림에 맞는 문장을 단어 블럭으로 만드세요!' : 'Build the sentence that matches this meme!'}
       </Text>
       <MemeCard lang={lang} templateId={q.item.memeTemplateId} overlaySymbol={q.item.memeOverlaySymbol} nl={nl} />
-      <Text style={{ fontSize: 15.5, fontWeight: '700', color: C.text, textAlign: 'center', marginTop: 12, marginBottom: showHint && q.item.hintText ? 4 : 12 }}>
+      <Text style={{ fontSize: 15.5, fontWeight: '700', color: C.text, textAlign: 'center', marginTop: 12, marginBottom: showHint && safeItemHint ? 4 : 12 }}>
         “{ko ? q.item.translationKo : q.item.translationEn}”
       </Text>
-      {showHint && q.item.hintText ? (
+      {showHint && safeItemHint ? (
         <Text style={{ fontSize: 13, color: C.coralText, textAlign: 'center', marginBottom: 12, fontWeight: '600' }}>
-          💡 {q.item.hintText}
+          💡 {safeItemHint}
         </Text>
       ) : null}
 
@@ -782,6 +805,13 @@ function SentenceBuildQuiz({
     onSubmit(res.ok, q.item.targetText, res.matchedAlternate);
   };
 
+  const safeItemHint = safeQuizHint(
+    q.item.hintText,
+    lang,
+    [ko ? q.item.translationKo : q.item.translationEn, q.item.targetText],
+    false,
+  );
+
   return (
     <View style={{ flex: 1 }}>
       <Text style={{ fontSize: 15.5, fontWeight: '700', color: C.text, textAlign: 'center', marginBottom: 12 }}>
@@ -791,9 +821,9 @@ function SentenceBuildQuiz({
         <Text style={{ fontSize: 19, fontWeight: '800', color: C.text, textAlign: 'center' }}>
           “{ko ? q.item.translationKo : q.item.translationEn}”
         </Text>
-        {showHint && q.item.hintText ? (
+        {showHint && safeItemHint ? (
           <Text style={{ fontSize: 13, color: C.coralText, marginTop: 6, textAlign: 'center', fontWeight: '600' }}>
-            💡 {q.item.hintText}
+            💡 {safeItemHint}
           </Text>
         ) : null}
         <View style={{ flexDirection: 'row', alignItems: 'center', gap: 10, marginTop: 10 }}>
@@ -1209,6 +1239,7 @@ export function NodeSessionScreen({
           ) : current.type === 'matching_pairs' && current.matchPairs ? (
             <FivePairMatcher
               pairs={current.matchPairs}
+              lang={lang}
               tts={L.tts}
               nl={nl}
               showHint={showHint}
@@ -1250,11 +1281,19 @@ export function NodeSessionScreen({
                     {current.item.targetText}
                   </Text>
                 ) : null}
-                {showHint && current.item.hintText ? (
-                  <Text style={{ fontSize: 13.5, color: C.coralText, marginTop: 8, textAlign: 'center', fontWeight: '600' }}>
-                    💡 {current.item.hintText}
-                  </Text>
-                ) : null}
+                {(() => {
+                  const safeListenHint = safeQuizHint(
+                    current.item.hintText,
+                    lang,
+                    [ko ? current.item.translationKo : current.item.translationEn, ...(current.options ?? []).map((o) => o.text)],
+                    current.item.id.startsWith('word-'),
+                  );
+                  return showHint && safeListenHint ? (
+                    <Text style={{ fontSize: 13.5, color: C.coralText, marginTop: 8, textAlign: 'center', fontWeight: '600' }}>
+                      💡 {safeListenHint}
+                    </Text>
+                  ) : null;
+                })()}
               </Card>
               {(current.options ?? []).map((o, k) => (
                 <Option
@@ -1303,7 +1342,7 @@ export function NodeSessionScreen({
                   key={o.id}
                   n={k + 1}
                   title={o.text}
-                  sub={showHint ? o.sub : undefined}
+                  sub={showHint ? safeQuizHint(o.sub, lang, [ko ? current.item.translationKo : current.item.translationEn, o.text], false) : undefined}
                   state={!result ? 'idle' : o.correct ? 'correct' : picked === k ? 'wrong' : 'dim'}
                   onPress={result ? undefined : () => {
                     setPicked(k);
@@ -1328,7 +1367,7 @@ export function NodeSessionScreen({
                   key={o.id}
                   n={k + 1}
                   title={o.text}
-                  sub={showHint ? o.sub : undefined}
+                  sub={showHint ? safeQuizHint(o.sub, lang, [ko ? current.item.translationKo : current.item.translationEn, o.text], false) : undefined}
                   state={!result ? 'idle' : o.correct ? 'correct' : picked === k ? 'wrong' : 'dim'}
                   onPress={result ? undefined : () => {
                     setPicked(k);
@@ -1349,9 +1388,17 @@ export function NodeSessionScreen({
               <Card style={{ padding: 22, marginBottom: 16, alignItems: 'center' }}>
                 {current.item.pictureEmoji ? <Text style={{ fontSize: 52, marginBottom: 6 }}>{current.item.pictureEmoji}</Text> : null}
                 <Text style={{ fontSize: 28, fontWeight: '800', color: C.text, textAlign: 'center' }}>{current.item.targetText}</Text>
-                {showHint && current.item.hintText ? (
-                  <Text style={{ fontSize: 14, color: C.coralText, marginTop: 4 }}>{current.item.hintText}</Text>
-                ) : null}
+                {(() => {
+                  const safeVocabHint = safeQuizHint(
+                    current.item.hintText,
+                    lang,
+                    [ko ? current.item.translationKo : current.item.translationEn, ...(current.options ?? []).map((o) => o.text)],
+                    true,
+                  );
+                  return showHint && safeVocabHint ? (
+                    <Text style={{ fontSize: 14, color: C.coralText, marginTop: 4 }}>{safeVocabHint}</Text>
+                  ) : null;
+                })()}
                 <View style={{ flexDirection: 'row', alignItems: 'center', gap: 12, marginTop: 12 }}>
                   <SpeakerBtn onPress={() => say(current.item.targetText, L.tts, 0.85, false, undefined, current.item.audioStoragePath)} size={40} />
                   <Pressable onPress={() => say(current.item.targetText, L.tts, 0.7, false, undefined, current.item.audioStoragePath)}>

@@ -14,6 +14,7 @@ import { useScreenSize } from '../components/DeviceFrame';
 import { LANGS, type NL } from '../content';
 import { useCourse } from '../course';
 import { buildRealMockExam, evaluateRealMockExam, type MockQuestion } from '../lib/examEngine';
+import { safeQuizHint } from '../lib/quizEngine';
 import type { ExamMode } from '../lib/upgradeTypes';
 import { useNav } from '../nav';
 import { playSfx } from '../sfx';
@@ -402,7 +403,10 @@ export function MockExamScreen({
       {curQ.stemText ? (
         <View style={{ backgroundColor: CARD, borderWidth: 1, borderColor: BORDER, borderRadius: 12, padding: 16, marginBottom: 14 }}>
           <Text style={{ fontSize: 18, fontWeight: '800', color: INK, lineHeight: 26 }}>{curQ.stemText}</Text>
-          {curQ.hintText ? <Text style={{ fontSize: 13, color: MUTED, marginTop: 6 }}>{curQ.hintText}</Text> : null}
+          {(() => {
+            const safeHint = safeQuizHint(curQ.hintText, s.tl, curQ.options.map((o) => o.text), false);
+            return safeHint ? <Text style={{ fontSize: 13, color: MUTED, marginTop: 6 }}>{safeHint}</Text> : null;
+          })()}
         </View>
       ) : null}
 

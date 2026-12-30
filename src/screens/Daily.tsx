@@ -22,6 +22,7 @@ import { useAuth } from '../lib/auth';
 import { useNav } from '../nav';
 import { bandLabel } from '../placement';
 import { canAccessNode } from '../lib/accessControl';
+import { safeQuizHint } from '../lib/quizEngine';
 import { nextStreak, todayStr, useCourseProgress, useStore, useSubscription } from '../store';
 import { playSfx } from '../sfx';
 import { C, shadow } from '../theme';
@@ -225,7 +226,7 @@ function MatchPairs({ q, p, nl, locked, onAnswer }: QProps) {
               return (
                 <Animated.View key={i} style={{ transform: [{ translateX: bad ? shakeX : 0 }] }}>
                   <Tap onPress={matched.includes(i) ? undefined : () => { say(wordSpeech(p.lang, pairs[i].hanzi, pairs[i].pinyin), TTS(p)); pickRight(i); }}>
-                    <View style={cell(rightSel === i, matched.includes(i), bad)}><Han text={pairs[i].hanzi} py={pairs[i].pinyin} size={pairs[i].hanzi.length > 5 ? 19 : pairs[i].hanzi.length > 3 ? 24 : 30} /></View>
+                    <View style={cell(rightSel === i, matched.includes(i), bad)}><Han text={pairs[i].hanzi} py={safeQuizHint(pairs[i].pinyin, p.lang, pairs.map((x) => x.meaning[nl]), true)} size={pairs[i].hanzi.length > 5 ? 19 : pairs[i].hanzi.length > 3 ? 24 : 30} /></View>
                   </Tap>
                 </Animated.View>
               );
@@ -270,10 +271,11 @@ export function QuizView(props: QProps) {
   switch (q.type) {
     case 'choose_meaning': {
       const w = p.words[(q.prompt as { word: string }).word];
+      const safePy = safeQuizHint(w.pinyin, p.lang, opts.map((o) => o.meaning?.[nl]), true);
   return (
         <>
           <Prompt label={ko(nl) ? '뜻을 고르세요' : 'Choose the meaning'}>
-            <Han text={w.hanzi} py={w.pinyin} size={34} />
+            <Han text={w.hanzi} py={safePy} size={34} />
             <View style={{ marginTop: 8 }}><SpeakerBtn onPress={() => play()} /></View>
           </Prompt>
           <Choices opts={opts.map((o) => ({ title: o.meaning![nl] }))} answer={ans} locked={locked} picked={picked} onPick={(i) => pick(i, ans, opts[ans].meaning![nl])} />
@@ -285,7 +287,7 @@ export function QuizView(props: QProps) {
   return (
         <>
           <Prompt label={ko(nl) ? '알맞은 단어를 고르세요' : 'Choose the word'}><Text style={{ fontSize: 22, fontWeight: '700', color: C.text }}>{m[nl]}</Text></Prompt>
-          <Choices opts={opts.map((o) => ({ title: o.hanzi!, sub: o.pinyin }))} answer={ans} locked={locked} picked={picked} onPick={(i) => { say(wordSpeech(p.lang, opts[i].hanzi, opts[i].pinyin), TTS(p)); pick(i, ans, `${opts[ans].hanzi} ${opts[ans].pinyin}`); }} />
+          <Choices opts={opts.map((o) => ({ title: o.hanzi!, sub: safeQuizHint(o.pinyin, p.lang, [m[nl]], true) }))} answer={ans} locked={locked} picked={picked} onPick={(i) => { say(wordSpeech(p.lang, opts[i].hanzi, opts[i].pinyin), TTS(p)); pick(i, ans, `${opts[ans].hanzi} ${opts[ans].pinyin}`); }} />
         </>
       );
     }
@@ -2034,6 +2036,7 @@ export function DailySkipScreen({ week }: { week: number }) {
       </View>
     );
   }
+  const safeSkipR = safeQuizHint(it.r, tl, opts.map((o) => o.g[nl]), !!it.wid);
   return (
     <Screen>
       <View style={{ paddingHorizontal: 22, paddingTop: 10 }}>
@@ -2047,8 +2050,8 @@ export function DailySkipScreen({ week }: { week: number }) {
         <Text style={{ fontSize: 15, color: C.text, marginBottom: 10, textAlign: 'center' }}>{it.listen ? (ko(nl) ? '듣고 뜻을 고르세요' : 'Listen and choose the meaning') : ko(nl) ? '뜻을 고르세요' : 'Choose the meaning'}</Text>
         <Card style={{ flex: 1, minHeight: 220, padding: 24, marginBottom: 18, alignItems: 'center', justifyContent: 'center' }}>
           {it.listen ? <BigRound icon="volume-high" onPress={() => say(it.t, L.tts)} size={60} /> : null}
-          {it.listen && picked === null && it.r ? <Text style={{ marginTop: 10, fontSize: 16, color: C.sub, letterSpacing: 0.5 }}>{it.r}</Text> : null}
-          {!it.listen || picked !== null ? <View style={{ marginTop: it.listen ? 8 : 0 }}><Han text={it.t} py={it.r} size={it.t.length > 6 ? 22 : 30} /></View> : null}
+          {it.listen && picked === null && safeSkipR ? <Text style={{ marginTop: 10, fontSize: 16, color: C.sub, letterSpacing: 0.5 }}>{safeSkipR}</Text> : null}
+          {!it.listen || picked !== null ? <View style={{ marginTop: it.listen ? 8 : 0 }}><Han text={it.t} py={safeSkipR} size={it.t.length > 6 ? 22 : 30} /></View> : null}
         </Card>
         {opts.map((o, k) => (
           <Option key={`${i}-${k}`} n={k + 1} title={o.g[nl]} onPress={picked !== null ? undefined : () => { setPicked(k); playSfx(o.ok ? 'correct' : 'wrong', s.sound); if (o.ok) setRight(right + 1); }}
@@ -2159,6 +2162,7 @@ export function DailyTestScreen({ id }: { id: string }) {
       </View>
     );
   }
+  const safeTestR = safeQuizHint(it.r, tl, opts.map((o) => o.g[nl]), !!it.wid);
   return (
     <Screen>
       <View style={{ paddingHorizontal: 22, paddingTop: 10 }}>
@@ -2173,8 +2177,8 @@ export function DailyTestScreen({ id }: { id: string }) {
         <Text style={{ fontSize: 15, color: C.text, marginBottom: 10, textAlign: 'center' }}>{it.ask ? it.ask[nl] : it.listen ? (ko(nl) ? '듣고 뜻을 고르세요' : 'Listen and choose the meaning') : ko(nl) ? '뜻을 고르세요' : 'Choose the meaning'}</Text>
         <Card style={{ flex: 1, minHeight: 220, padding: 24, marginBottom: 18, alignItems: 'center', justifyContent: 'center' }}>
           {it.listen ? <BigRound icon="volume-high" onPress={() => say(it.t, L.tts)} size={60} /> : null}
-          {it.listen && picked === null && it.r ? <Text style={{ marginTop: 10, fontSize: 16, color: C.sub, letterSpacing: 0.5 }}>{it.r}</Text> : null}
-          {!it.listen || picked !== null ? <View style={{ marginTop: it.listen ? 8 : 0 }}><Han text={it.t} py={it.hide && picked === null ? undefined : it.r} size={it.t.length > 6 ? 22 : 30} /></View> : null}
+          {it.listen && picked === null && safeTestR ? <Text style={{ marginTop: 10, fontSize: 16, color: C.sub, letterSpacing: 0.5 }}>{safeTestR}</Text> : null}
+          {!it.listen || picked !== null ? <View style={{ marginTop: it.listen ? 8 : 0 }}><Han text={it.t} py={it.hide && picked === null ? undefined : safeTestR} size={it.t.length > 6 ? 22 : 30} /></View> : null}
           {it.m && picked !== null ? <Text style={{ marginTop: 8, fontSize: 14, color: C.sub, textAlign: 'center' }}>{it.m[nl]}</Text> : null}
         </Card>
         {opts.map((o, k) => (

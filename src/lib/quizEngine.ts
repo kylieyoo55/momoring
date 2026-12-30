@@ -74,6 +74,39 @@ export function normalizeCompact(text: string): string {
   return normalizeAnswer(text).replace(/\s+/g, '');
 }
 
+/**
+ * Sanitizes pronunciation/reading hints shown during quizzes and tests.
+ * - Never shows Korean Hangul transliterations (e.g. `케밥`, `커피`, `소파`) during quizzes.
+ * - Never shows hints for en/tr/id word quizzes (they spoil loanwords & cognates).
+ * - Never shows hints that match or substantially overlap any answer/option text.
+ */
+export function safeQuizHint(
+  hint: string | undefined | null,
+  lang: string,
+  answerTexts: (string | undefined | null)[] = [],
+  isWordQuiz = false,
+): string | undefined {
+  const h = hint?.trim();
+  if (!h) return undefined;
+  if (isWordQuiz && (lang === 'en' || lang === 'tr' || lang === 'id')) return undefined;
+  if (/[가-힣]/.test(h)) return undefined;
+  const hNorm = normalizeCompact(h);
+  if (!hNorm) return undefined;
+  for (const ans of answerTexts) {
+    if (!ans) continue;
+    const aNorm = normalizeCompact(ans);
+    if (!aNorm) continue;
+    if (
+      hNorm === aNorm ||
+      (hNorm.length >= 2 && aNorm.includes(hNorm)) ||
+      (aNorm.length >= 2 && hNorm.includes(aNorm))
+    ) {
+      return undefined;
+    }
+  }
+  return h;
+}
+
 /** Checks primary answer + `acceptedAnswers[]` and flags when an alternative accepted answer matched. */
 export function evaluateAcceptedAnswer(
   userInput: string,

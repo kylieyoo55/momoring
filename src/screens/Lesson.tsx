@@ -16,6 +16,7 @@ import { IMG, ImgKey } from '../images';
 import { Mode, useNav } from '../nav';
 import { playSfx, preloadSfx } from '../sfx';
 import { canAccessNode } from '../lib/accessControl';
+import { safeQuizHint } from '../lib/quizEngine';
 import { courseKey, emptyCourse, useStore, useSubscription } from '../store';
 import { C, shadow } from '../theme';
 import { BigRound, Block, CTA, Card, FullMascot, Hearts, Img, Mascot, Option, Progress, RoundIcon, SpeakerBtn, Wave, say } from '../ui';
@@ -347,7 +348,8 @@ function WordQuiz({ L, nl, chrome, w, opts, ok, report, next, footer }: P & { w:
     [opts, L.words],
   );
   // In a letters lesson the reading is the answer, so it shows only once the learner has picked.
-  const showR = !!W.r && (!L.kana || ok !== null);
+  const safeR = safeQuizHint(W.r, L.code, opts.map((o) => L.words[o].m[nl]), true);
+  const showR = !!safeR && (!L.kana || ok !== null);
   return (
     <>
       <TopBar {...chrome} />
@@ -356,10 +358,10 @@ function WordQuiz({ L, nl, chrome, w, opts, ok, report, next, footer }: P & { w:
         <Card style={{ marginHorizontal: 18, marginTop: -6, padding: 18 }}>
           <View style={{ flexDirection: 'row', justifyContent: 'space-between' }}><Tag text={L.kana ? 'READ THE LETTER' : 'TRANSLATE THE WORD'} /><Tag soft text={L.stepSub ? `${L.stepSub[0]}` : `0${w + 1}`} /></View>
           <View style={{ flexDirection: 'row', alignItems: 'center', marginTop: 10 }}>
-            <Text style={{ fontSize: L.kana ? 52 : 36, fontWeight: '800', color: C.text, flexShrink: 1 }}>{W.t}{showR && !L.kana && L.code !== 'en' && L.code !== 'tr' && L.code !== 'id' ? ` (${W.r})` : ''}</Text>
+            <Text style={{ fontSize: L.kana ? 52 : 36, fontWeight: '800', color: C.text, flexShrink: 1 }}>{W.t}{showR && !L.kana ? ` (${safeR})` : ''}</Text>
             {L.kana && ok === null ? null : <Pressable onPress={() => say(wordSpeech(L.code, W.t, W.r), L.tts)} style={{ marginLeft: 10 }}><Ionicons name="volume-medium" size={26} color={C.sub} /></Pressable>}
           </View>
-          <Text style={{ fontSize: 15, color: C.sub, marginTop: 4 }}>{showR ? `/${W.r}/` : ''}{ok !== null ? ` · ${W.m[nl]} (${W.pos[nl]})` : ''}</Text>
+          <Text style={{ fontSize: 15, color: C.sub, marginTop: 4 }}>{showR ? `/${safeR}/` : ''}{ok !== null ? ` · ${W.m[nl]} (${W.pos[nl]})` : ''}</Text>
         </Card>
         <View style={{ paddingHorizontal: 18, marginTop: 16 }}>
           {displayOpts.map((o, k) => (
@@ -420,11 +422,12 @@ function MatchLesson({ L, nl, chrome, ok, report, next, footer }: P) {
             {right.map((w) => {
               const done = matched.includes(w);
               const bad = isRightBad(w);
+              const wr = safeQuizHint(L.words[w].r, L.code, L.words.slice(0, n).map((x) => x.m[nl]), true);
               return (
                 <Animated.View key={`c${w}`} style={{ transform: [{ translateX: bad ? shakeX : 0 }] }}>
                   <Pressable disabled={done || ok !== null} onPress={() => { if (!done && ok === null) say(wordSpeech(L.code, L.words[w].t, L.words[w].r), L.tts); pickRight(w); }} style={cell(done, rightSel === w, bad)}>
                     <Text selectable={false} numberOfLines={2} style={{ fontSize: 20, fontWeight: '800', color: C.text, textAlign: 'center' }}>{L.words[w].t}</Text>
-                    <Text selectable={false} numberOfLines={1} style={{ fontSize: 12, color: C.sub, textAlign: 'center', marginTop: 2 }}>{L.words[w].r}</Text>
+                    {wr ? <Text selectable={false} numberOfLines={1} style={{ fontSize: 12, color: C.sub, textAlign: 'center', marginTop: 2 }}>{wr}</Text> : null}
                   </Pressable>
                 </Animated.View>
               );
