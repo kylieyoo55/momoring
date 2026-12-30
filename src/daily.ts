@@ -230,27 +230,46 @@ function wordItems(units: Unit[]): AutoItem[] {
   return out;
 }
 
-/** "What does it mean?" items of weeks [lo, hi). Exam: words and sentences. Conversation: sentences only. */
+/** "What does it mean?" items of weeks [lo, hi). Exam: words and sentences. Conversation: sentences (falls back to words if too few). */
 export function itemsForWeeks(tl: TL, lo: number, hi: number, track: CourseTrack = 'exam'): AutoItem[] {
   const p = PACKS[tl];
   if (!p) return [];
   const inBand = (w: number) => w >= lo && w < hi;
-  const sents = Object.values(p.sentences).filter((s) => inBand(s.week) && s.tokens.filter((t) => t.p).length >= 3);
-  const words = track === 'exam' ? Object.values(p.words).filter((w) => inBand(w.week)) : [];
+  const isPunctOnly = (t: string) => /^[.,?!。，？！;:'"“”‘’()（）—–-]+$/.test(t.trim());
+  const isValidSent = (s: PSentence) => {
+    if (tl === 'zh' || tl === 'ja') {
+      return (s.tokens || []).filter((t) => t.p).length >= 2;
+    }
+    const wordTokens = (s.tokens || []).filter((t) => t.t && !isPunctOnly(t.t));
+    return wordTokens.length >= 2 || s.hanzi.trim().split(/\s+/).filter(Boolean).length >= 2;
+  };
+  const allSents = Object.values(p.sentences).filter(isValidSent);
+  const allWords = Object.values(p.words);
+  const sents = allSents.filter((s) => inBand(s.week));
+  const includeWords = track === 'exam' || sents.length < 4;
+  const words = includeWords ? allWords.filter((w) => inBand(w.week)) : [];
   const out: AutoItem[] = [];
-  const pick = (pool: G[], ans: G) => {
-    const others = shuffle(pool.filter((g) => !same(g, ans)));
+  const pick = (pool: G[], ans: G, fallbackPool?: G[]) => {
     const uniq: G[] = [];
-    for (const g of others) if (!uniq.some((u) => same(u, g))) uniq.push(g);
+    const addFrom = (src: G[]) => {
+      for (const g of shuffle(src.filter((x) => !same(x, ans)))) {
+        if (uniq.length >= 3) break;
+        if (!uniq.some((u) => same(u, g))) uniq.push(g);
+      }
+    };
+    addFrom(pool);
+    if (uniq.length < 3 && fallbackPool) addFrom(fallbackPool);
     return uniq.length >= 3 ? [ans, ...uniq.slice(0, 3)] : null;
   };
+  const allSentMeanings = allSents.map((x) => x.meaning);
+  const allWordMeanings = allWords.map((x) => x.meaning);
   sents.forEach((s, i) => {
-    const opts = pick(sents.map((x) => x.meaning), s.meaning);
+    const opts = pick(sents.map((x) => x.meaning), s.meaning, allSentMeanings);
     if (opts) out.push({ t: s.hanzi, r: s.pinyin, opts, listen: i % 2 === 0 });
   });
   words.forEach((w) => {
     const samePos = words.filter((x) => x.pos === w.pos).map((x) => x.meaning);
-    const opts = pick(samePos.length >= 4 ? samePos : words.map((x) => x.meaning), w.meaning);
+    const opts = pick(samePos.length >= 4 ? samePos : words.map((x) => x.meaning), w.meaning, allWordMeanings);
     if (opts) out.push({ t: w.hanzi, r: w.pinyin, opts, wid: w.id });
   });
   return out;

@@ -49,7 +49,9 @@ export const SKIP_LIVES = 5; // the 5th wrong answer fails the skip test
 /** The skip test: SKIP_QUESTIONS random questions from every written lesson before `target`. */
 function skipItems(units: Unit[], target: number): Ex[] {
   const pool: Ex[] = [];
-  units.slice(0, target).forEach((x, u) => {
+  const slice = units.slice(0, target);
+  const source = slice.some((x) => !x.soon) ? slice : units.slice(0, Math.min(3, units.length));
+  source.forEach((x, u) => {
     if (x.soon) return;
     x.words.forEach((_, w) => pool.push({ ...wordQ(w), u }));
     x.listen.forEach((_, a) => pool.push({ k: 'listen', a, opts: shuffle([0, 1, 2, 3]), u }));

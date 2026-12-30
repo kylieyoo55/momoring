@@ -1951,10 +1951,12 @@ export function DailySkipScreen({ week }: { week: number }) {
   const p = packOf(tl)!;
   const from = Math.max(1, week - 15);
   const items = useMemo(() => {
-    const primary = shuffle(itemsForWeeks(tl, Math.min(from, week - 1), week, track));
+    const primary = shuffle(itemsForWeeks(tl, Math.min(from, Math.max(1, week - 1)), week, track));
     if (primary.length >= 10) return primary.slice(0, 10);
-    return shuffle(itemsForWeeks(tl, 1, Math.max(2, week), track)).slice(0, 10);
-  }, [week]); // eslint-disable-line react-hooks/exhaustive-deps
+    const wider = shuffle(itemsForWeeks(tl, 1, Math.max(2, week + 1), track));
+    if (wider.length >= 10) return wider.slice(0, 10);
+    return shuffle(itemsForWeeks(tl, 1, totalWeeksOf(tl) + 1, 'exam')).slice(0, 10);
+  }, [week, tl, track]); // eslint-disable-line react-hooks/exhaustive-deps
   const skipTargetLabel = (() => {
     if (isAdmin) return weekTheme(p, week)?.[nl] ?? (ko(nl) ? '다음 챕터 점프 시험' : 'Jump test');
     const bw = bandWeeksOf(tl);
@@ -1974,10 +1976,10 @@ export function DailySkipScreen({ week }: { week: number }) {
   const PASS = Math.ceil(items.length * 0.8);
   useLayoutEffect(() => { stopAllSpeech(); }, [i]);
 
-  useEffect(() => { if (!it) playSfx(right >= PASS ? 'perfect' : 'fail', s.sound); }, [it]); // eslint-disable-line react-hooks/exhaustive-deps
+  useEffect(() => { if (!it) playSfx(items.length > 0 && right >= PASS ? 'perfect' : 'fail', s.sound); }, [it]); // eslint-disable-line react-hooks/exhaustive-deps
 
   if (!it) {
-    const ok = right >= PASS;
+    const ok = items.length > 0 && right >= PASS;
     const pick = (g: G) => (ko(nl) ? g.ko : g.en);
     const pct = items.length ? Math.round((right / items.length) * 100) : 0;
     const stats: { icon: keyof typeof Ionicons.glyphMap; c: string; v: string; l: string }[] = [
@@ -2008,7 +2010,7 @@ export function DailySkipScreen({ week }: { week: number }) {
               <View key={k} style={{ flexDirection: 'row', alignItems: 'center', paddingVertical: 6 }}>
                 <View style={{ flex: 1 }}>
                   <Text style={{ fontSize: 18, fontWeight: '700', color: C.text }}>{x.t}</Text>
-                  <Text style={{ fontSize: 13, color: C.sub }}>{x.r}{x.opts[0] ? ` · ${pick(x.opts[0])}` : ''}</Text>
+                  <Text style={{ fontSize: 13, color: C.sub }}>{[x.r, x.opts[0] ? pick(x.opts[0]) : ''].filter(Boolean).join(' · ')}</Text>
                 </View>
                 <SpeakerBtn onPress={() => say(x.t, L.tts)} size={32} />
               </View>
@@ -2089,7 +2091,7 @@ export function DailyTestScreen({ id }: { id: string }) {
   const opts = useMemo(() => (it ? shuffleOrder(it.opts).map((k) => ({ g: it.opts[k], sub: it.subs?.[k], ok: k === 0 })) : []), [i, attempt]); // eslint-disable-line react-hooks/exhaustive-deps
   useEffect(() => { if (it?.listen) say(it.t, L.tts); }, [i, attempt]); // eslint-disable-line react-hooks/exhaustive-deps
   useLayoutEffect(() => { stopAllSpeech(); }, [i]);
-  const ok = wrong <= c.maxWrong;
+  const ok = items.length > 0 && wrong <= c.maxWrong;
   // save the result once, when the last question is answered
   useEffect(() => {
     if (it || !items.length) return;
