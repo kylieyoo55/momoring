@@ -1019,7 +1019,7 @@ export function ProfileScreen() {
               {nl === 'ko' ? '☁️ Firebase에 학습 기록 저장하기' : '☁️ Sync progress to Firebase'}
             </Text>
             <Text style={{ fontSize: 13, color: C.sub, marginTop: 4, lineHeight: 19 }}>
-              {nl === 'ko' ? '로그인하면 XP, 6노드 진행률, 모의고사 성적이 기기 간 자동 동기화돼요.' : 'Sign in to back up your XP, 6-node progress, and mock exam scores.'}
+              {nl === 'ko' ? '로그인하면 XP, 레슨 진행률, 모의고사 성적이 기기 간 자동 동기화돼요.' : 'Sign in to back up your XP, lesson progress, and mock exam scores.'}
             </Text>
             <CTA label={nl === 'ko' ? '로그인 / 회원가입' : 'Sign in / Create account'} style={{ marginTop: 12 }} onPress={() => nav.push({ name: 'login', promptReason: 'profile' })} />
           </Card>

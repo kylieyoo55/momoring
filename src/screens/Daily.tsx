@@ -1364,7 +1364,7 @@ function HskChapterPath({ ch, cur, open, onToggle, nl }: { ch: HskChapter; cur: 
       <Pressable onPress={onToggle} style={{ flexDirection: 'row', alignItems: 'center', backgroundColor: current ? '#fff' : 'transparent', borderRadius: 14, paddingHorizontal: 12, paddingVertical: 10 }}>
         <View style={{ flex: 1 }}>
           <Text style={{ fontSize: 15, fontWeight: current ? '800' : '700', color: current ? C.coralText : C.text }}>{units[ch.from]?.title[nl] ?? (ko(nl) ? `주제 ${ch.n}` : `Topic ${ch.n}`)}</Text>
-          <Text style={{ fontSize: 12, color: C.sub, marginTop: 2 }}>{ko(nl) ? `${doneN} / ${idxs.length} 노드 완료` : `${doneN} / ${idxs.length} nodes done`}</Text>
+          <Text style={{ fontSize: 12, color: C.sub, marginTop: 2 }}>{ko(nl) ? `${doneN} / ${idxs.length} 레슨 완료` : `${doneN} / ${idxs.length} lessons done`}</Text>
         </View>
         {current ? <Text style={{ fontSize: 12, fontWeight: '800', color: C.coralText, marginRight: 8 }}>{ko(nl) ? '지금 여기' : 'You are here'}</Text> : null}
         <Ionicons name={open ? 'chevron-up' : 'chevron-down'} size={16} color={C.sub} />
@@ -1591,7 +1591,7 @@ function ChapterPath({ p, st, wk, nl, current, open, onToggle }: { p: Pack; st: 
       <Pressable onPress={content ? onToggle : undefined} style={{ flexDirection: 'row', alignItems: 'center', backgroundColor: current ? '#fff' : 'transparent', borderRadius: 14, paddingHorizontal: 12, paddingVertical: 10 }}>
         <View style={{ flex: 1 }}>
           <Text style={{ fontSize: 15, fontWeight: current ? '800' : '700', color: current ? C.coralText : locked ? C.sub : C.text }}>{content ? weekTheme(p, wk)?.[nl] ?? '' : ko(nl) ? '준비 중' : 'Coming soon'}</Text>
-          {content ? <Text style={{ fontSize: 12, color: C.sub, marginTop: 2 }}>{ko(nl) ? `${completedNodes} / 6 노드 완료` : `${completedNodes} / 6 nodes done`}</Text> : null}
+          {content ? <Text style={{ fontSize: 12, color: C.sub, marginTop: 2 }}>{ko(nl) ? `${completedNodes} / 6 레슨 완료` : `${completedNodes} / 6 lessons done`}</Text> : null}
         </View>
         {current ? <Text style={{ fontSize: 12, fontWeight: '800', color: C.coralText, marginRight: 8 }}>{ko(nl) ? '지금 여기' : 'You are here'}</Text> : null}
         {content ? <Ionicons name={open ? 'chevron-up' : 'chevron-down'} size={16} color={C.sub} /> : <Ionicons name="time-outline" size={16} color={C.muted} />}

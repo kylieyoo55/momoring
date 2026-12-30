@@ -392,7 +392,7 @@ export function UnifiedNodeMap({
                 ? ko ? '보상 상자 수령 완료!' : 'Reward claimed!'
                 : rewardChest.unlocked
                   ? ko ? '🎁 보상 상자 열기 (+50 XP)' : '🎁 Open reward chest (+50 XP)'
-                  : ko ? '최종 보상 상자 (6노드 완료 시)' : 'Chapter Chest (finish 6 nodes)'}
+                  : ko ? '최종 보상 상자 (6레슨 완료 시)' : 'Chapter Chest (finish 6 lessons)'}
             </Text>
           </Tap>
         </View>

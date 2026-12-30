@@ -277,7 +277,7 @@ export function PricingScreen({ reason, recommended }: { reason?: PaywallReason;
               <Text style={{ fontSize: 13.5, color: SUB, marginLeft: 8, fontWeight: '500' }}>{ko ? '평생 무료' : 'Always free'}</Text>
             </View>
             <CheckRow muted text={ko ? '가입 후 7일 Pro 전체 무료 체험 (카드 불필요)' : '7-day Pro free trial on signup (no card needed)'} />
-            <CheckRow muted text={ko ? '언어 1개 · 6노드 중 앞 2노드(개념 A + 드릴 A) 무료 개방' : '1 language · First 2 of 6 nodes (Learn A + Drill A) free'} />
+            <CheckRow muted text={ko ? '언어 1개 · 6레슨 중 앞 2레슨(개념 A + 드릴 A) 무료 개방' : '1 language · First 2 of 6 lessons (Learn A + Drill A) free'} />
             <CheckRow muted text={ko ? '드라마 초반 2편 무료 + 캐싱된 원어민 MP3 재생' : 'First 2 drama episodes free + cached native MP3 audio'} />
             <CheckRow muted text={ko ? 'Half 실전 모의고사 1회 체험' : '1 Half Mock Test trial'} />
           </Pressable>

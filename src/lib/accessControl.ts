@@ -226,7 +226,7 @@ export function paywallMessage(reason: PaywallReason | undefined, sub: Subscript
     case 'node':
     case 'next_lesson':
       return plan === 'free'
-        ? (ko ? 'Free 플랜은 6노드 중 앞 2노드(개념 A + 드릴 A)가 무료 개방됩니다! 나머지 노드와 챕터 전체는 Pro에서 열려요.' : 'Free unlocks the first 2 of 6 nodes (Learn A + Drill A)! Upgrade to Pro to unlock all 6 nodes.')
+        ? (ko ? 'Free 플랜은 6레슨 중 앞 2레슨(개념 A + 드릴 A)이 무료 개방됩니다! 나머지 레슨과 챕터 전체는 Pro에서 열려요.' : 'Free unlocks the first 2 of 6 lessons (Learn A + Drill A)! Upgrade to Pro to unlock all 6 lessons.')
         : (ko ? '선택하지 않은 트랙의 레슨이에요. Plus로 업그레이드하면 일상회화+시험반을 모두 열 수 있어요!' : 'This lesson belongs to the other track. Upgrade to Plus for both General & Exam tracks!');
     case 'track':
       return ko

@@ -44,8 +44,8 @@ function formatMMSS(totalSec: number): string {
 }
 
 function paceTag(totalSec: number, ko: boolean): string {
-  if (totalSec <= 240) return ko ? 'Fast!' : 'Fast!';
-  if (totalSec <= 420) return ko ? 'Steady!' : 'Great pace!';
+  if (totalSec <= 600) return ko ? 'Fast!' : 'Fast!';
+  if (totalSec <= 960) return ko ? 'Steady!' : 'Great pace!';
   return ko ? 'Thorough!' : 'Careful!';
 }
 
@@ -108,6 +108,33 @@ function GrammarMiniView({
             ))}
           </View>
         </Card>
+        {card.vocabPreview && card.vocabPreview.length > 0 ? (
+          <Card style={{ padding: 18, marginTop: 14 }}>
+            <View style={{ flexDirection: 'row', alignItems: 'center', marginBottom: 12 }}>
+              <View style={{ backgroundColor: '#FFF4E6', borderRadius: 999, paddingHorizontal: 11, paddingVertical: 4 }}>
+                <Text style={{ fontSize: 11.5, fontWeight: '800', color: '#C2410C' }}>
+                  🎧 {ko ? '핵심 단어 미리 듣기' : 'Key Vocabulary Warm-up'} ({card.vocabPreview.length})
+                </Text>
+              </View>
+            </View>
+            <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 8 }}>
+              {card.vocabPreview.map((w, idx) => (
+                <Tap key={`${w.target}-${idx}`} onPress={() => say(w.target, tts)} style={{ width: '48.5%' }}>
+                  <View style={{ backgroundColor: '#FFF9F6', borderWidth: 1, borderColor: C.lineSoft, borderRadius: 14, padding: 11 }}>
+                    <View style={{ flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', gap: 4 }}>
+                      <Text style={{ fontSize: 15.5, fontWeight: '800', color: C.text, flexShrink: 1 }}>{w.target}</Text>
+                      <Ionicons name="volume-medium" size={16} color={C.coral} />
+                    </View>
+                    {showHint && w.hint ? (
+                      <Text style={{ fontSize: 11.5, color: C.coralText, marginTop: 2 }}>{w.hint}</Text>
+                    ) : null}
+                    <Text style={{ fontSize: 12, color: C.sub, marginTop: 3 }}>{ko ? w.meaningKo : w.meaningEn}</Text>
+                  </View>
+                </Tap>
+              ))}
+            </View>
+          </Card>
+        ) : null}
       </ScrollView>
       <View style={{ paddingHorizontal: 20, paddingBottom: 18 }}>
         <CTA label={ko ? '이해했어요 · 퀴즈 시작' : 'Got it · Start quiz'} onPress={onStart} />
@@ -707,6 +734,147 @@ function MemeBuildQuiz({
   );
 }
 
+/** Sentence Builder for regular chapter sentences (`sentence_build`) */
+function SentenceBuildQuiz({
+  q,
+  lang,
+  tts,
+  nl,
+  showHint,
+  locked,
+  onSubmit,
+}: {
+  q: QuizQuestion;
+  lang: LangCode;
+  tts: string;
+  nl: NL;
+  showHint: boolean;
+  locked: boolean;
+  onSubmit: (ok: boolean, answer: string, matchedAlternate?: string) => void;
+}) {
+  const ko = nl === 'ko';
+  const pool = q.buildPool ?? [];
+  const [chosen, setChosen] = useState<number[]>([]);
+  const joiner = lang === 'zh' || lang === 'ja' ? '' : ' ';
+
+  const togglePick = (poolIdx: number) => {
+    if (locked) return;
+    if (chosen.includes(poolIdx)) {
+      setChosen((prev) => prev.filter((x) => x !== poolIdx));
+    } else {
+      setChosen((prev) => [...prev, poolIdx]);
+    }
+  };
+
+  const check = () => {
+    const assembled = chosen.map((pIdx) => pool[pIdx]).join(joiner);
+    say(q.item.targetText, tts);
+    const res = evaluateAcceptedAnswer(assembled, q.item.targetText, q.item.acceptedAnswers);
+    onSubmit(res.ok, q.item.targetText, res.matchedAlternate);
+  };
+
+  return (
+    <View style={{ flex: 1 }}>
+      <Text style={{ fontSize: 15.5, fontWeight: '700', color: C.text, textAlign: 'center', marginBottom: 12 }}>
+        {ko ? '단어 블럭을 순서대로 눌러 문장을 완성하세요' : 'Arrange the word blocks to build the sentence'}
+      </Text>
+      <Card style={{ padding: 20, marginBottom: 16, alignItems: 'center' }}>
+        <Text style={{ fontSize: 19, fontWeight: '800', color: C.text, textAlign: 'center' }}>
+          “{ko ? q.item.translationKo : q.item.translationEn}”
+        </Text>
+        {showHint && q.item.hintText ? (
+          <Text style={{ fontSize: 13, color: C.coralText, marginTop: 6, textAlign: 'center', fontWeight: '600' }}>
+            💡 {q.item.hintText}
+          </Text>
+        ) : null}
+        <View style={{ flexDirection: 'row', alignItems: 'center', gap: 10, marginTop: 10 }}>
+          <SpeakerBtn onPress={() => say(q.item.targetText, tts, 0.85, false, undefined, q.item.audioStoragePath)} size={36} />
+          <Pressable onPress={() => say(q.item.targetText, tts, 0.7, false, undefined, q.item.audioStoragePath)}>
+            <Text style={{ fontSize: 12.5, fontWeight: '700', color: C.sub }}>🐢 0.7x</Text>
+          </Pressable>
+        </View>
+      </Card>
+
+      <View
+        style={{
+          minHeight: 62,
+          backgroundColor: '#fff',
+          borderWidth: 1.5,
+          borderColor: chosen.length ? C.coral : C.line,
+          borderRadius: 16,
+          padding: 12,
+          marginBottom: 16,
+          flexDirection: 'row',
+          flexWrap: 'wrap',
+          alignItems: 'center',
+          justifyContent: chosen.length ? 'flex-start' : 'center',
+          gap: 8,
+        }}
+      >
+        {chosen.length === 0 ? (
+          <Text style={{ fontSize: 13.5, color: C.muted, fontWeight: '600' }}>
+            {ko ? '아래 단어 블럭을 순서대로 눌러 문장을 만드세요' : 'Tap word blocks in order to build the sentence'}
+          </Text>
+        ) : (
+          chosen.map((pIdx, orderIdx) => (
+            <Pressable
+              key={`sb-tray-${pIdx}-${orderIdx}`}
+              onPress={() => {
+                if (locked) return;
+                setChosen((prev) => prev.filter((_, k) => k !== orderIdx));
+              }}
+              style={{
+                backgroundColor: '#FCDCD5',
+                borderWidth: 1.5,
+                borderColor: C.coral,
+                borderRadius: 12,
+                paddingHorizontal: 13,
+                paddingVertical: 8,
+              }}
+            >
+              <Text style={{ fontSize: 16, fontWeight: '800', color: C.coralText }}>{pool[pIdx]}</Text>
+            </Pressable>
+          ))
+        )}
+      </View>
+
+      <View style={{ flexDirection: 'row', flexWrap: 'wrap', justifyContent: 'center', gap: 9 }}>
+        {pool.map((word, idx) => {
+          const used = chosen.includes(idx);
+          return (
+            <Tap key={`sb-${word}-${idx}`} onPress={used || locked ? undefined : () => togglePick(idx)}>
+              <View
+                style={{
+                  backgroundColor: used ? '#F3ECE9' : '#fff',
+                  borderWidth: 1.5,
+                  borderColor: used ? '#E7DDD9' : C.line,
+                  borderRadius: 13,
+                  paddingHorizontal: 14,
+                  paddingVertical: 10,
+                  opacity: used ? 0.35 : 1,
+                  ...shadow,
+                }}
+              >
+                <Text style={{ fontSize: 16, fontWeight: '700', color: C.text }}>{word}</Text>
+              </View>
+            </Tap>
+          );
+        })}
+      </View>
+
+      <View style={{ flex: 1, minHeight: 14 }} />
+      {!locked ? (
+        <CTA
+          label={ko ? '정답 확인' : 'Check'}
+          arrow={false}
+          disabled={chosen.length === 0}
+          onPress={check}
+        />
+      ) : null}
+    </View>
+  );
+}
+
 export function NodeSessionScreen({
   week,
   nodeIndex,
@@ -777,7 +945,12 @@ export function NodeSessionScreen({
   useLayoutEffect(() => { stopAllSpeech(); }, [idx, showGrammar, completed]);
 
   useEffect(() => {
-    if (!showGrammar && !completed && current && (current.type === 'vocab_choice' || current.type === 'vocab_picture')) {
+    if (
+      !showGrammar &&
+      !completed &&
+      current &&
+      (current.type === 'vocab_choice' || current.type === 'vocab_picture' || current.type === 'listen_choice')
+    ) {
       say(current.item.targetText, L.tts, 0.85, false, undefined, current.item.audioStoragePath);
     }
   }, [idx, showGrammar, completed]); // eslint-disable-line react-hooks/exhaustive-deps
@@ -928,7 +1101,7 @@ export function NodeSessionScreen({
         <View style={{ paddingHorizontal: 18, paddingBottom: Math.max(ins.bottom, 16), gap: 10 }}>
           {moreSessionsInNode ? (
             <CTA
-              label={ko ? `같은 노드 다음 세션 (${prevProg.completedSessions + 2}/${spec.sessions})` : `Next session in node (${prevProg.completedSessions + 2}/${spec.sessions})`}
+              label={ko ? `같은 레슨 다음 파트 (${prevProg.completedSessions + 2}/${spec.sessions})` : `Next part of this lesson (${prevProg.completedSessions + 2}/${spec.sessions})`}
               onPress={() => nav.reset({ name: 'nodeSession', week, nodeIndex })}
             />
           ) : nextNodeIdx !== null ? (
@@ -977,11 +1150,18 @@ export function NodeSessionScreen({
           <Text style={{ fontSize: 12.5, color: C.sub, fontWeight: '600' }}>
             {ko ? `챕터 ${week} · ${nodeIndex + 1}. ${spec.titleKo} (${built.sessionNumber}/${built.totalSessions})` : `Ch ${week} · ${spec.titleEn} (${built.sessionNumber}/${built.totalSessions})`}
           </Text>
-          {combo >= 2 ? (
-            <View style={{ backgroundColor: '#FFF3D6', borderWidth: 1, borderColor: '#F5C451', borderRadius: 999, paddingHorizontal: 10, paddingVertical: 2.5 }}>
-              <Text style={{ fontSize: 12, fontWeight: '900', color: '#B45309' }}>🔥 Combo x{combo}!</Text>
-            </View>
-          ) : null}
+          <View style={{ flexDirection: 'row', alignItems: 'center', gap: 8 }}>
+            {!showGrammar ? (
+              <Text style={{ fontSize: 12, color: C.muted, fontWeight: '700' }}>
+                {Math.min(idx + 1, queue.length)} / {queue.length}
+              </Text>
+            ) : null}
+            {combo >= 2 ? (
+              <View style={{ backgroundColor: '#FFF3D6', borderWidth: 1, borderColor: '#F5C451', borderRadius: 999, paddingHorizontal: 10, paddingVertical: 2.5 }}>
+                <Text style={{ fontSize: 12, fontWeight: '900', color: '#B45309' }}>🔥 Combo x{combo}!</Text>
+              </View>
+            ) : null}
+          </View>
         </View>
 
         {/* Red PREVIOUS MISTAKE badge */}
@@ -1026,6 +1206,60 @@ export function NodeSessionScreen({
               locked={!!result}
               onComplete={handleAnswer}
             />
+          ) : current.type === 'sentence_build' ? (
+            <SentenceBuildQuiz
+              q={current}
+              lang={lang}
+              tts={L.tts}
+              nl={nl}
+              showHint={showHint}
+              locked={!!result}
+              onSubmit={handleAnswer}
+            />
+          ) : current.type === 'listen_choice' ? (
+            <>
+              <Text style={{ fontSize: 15.5, fontWeight: '700', color: C.text, textAlign: 'center', marginBottom: 12 }}>
+                {ko ? '원어 음성을 듣고 알맞은 뜻을 고르세요' : 'Listen carefully and choose the right meaning'}
+              </Text>
+              <Card style={{ padding: 22, marginBottom: 16, alignItems: 'center' }}>
+                <View style={{ flexDirection: 'row', alignItems: 'center', gap: 14 }}>
+                  <BigRound
+                    icon="volume-high"
+                    size={62}
+                    onPress={() => say(current.item.targetText, L.tts, 0.85, false, undefined, current.item.audioStoragePath)}
+                  />
+                  <Pressable
+                    onPress={() => say(current.item.targetText, L.tts, 0.7, false, undefined, current.item.audioStoragePath)}
+                    style={{ backgroundColor: '#FFF4EE', borderWidth: 1.5, borderColor: '#F2D5C8', borderRadius: 14, paddingHorizontal: 14, paddingVertical: 10, flexDirection: 'row', alignItems: 'center', gap: 6 }}
+                  >
+                    <Text style={{ fontSize: 15 }}>🐢</Text>
+                    <Text style={{ fontSize: 13.5, fontWeight: '800', color: C.coralText }}>0.7x</Text>
+                  </Pressable>
+                </View>
+                {result ? (
+                  <Text style={{ fontSize: 21, fontWeight: '800', color: C.text, textAlign: 'center', marginTop: 14 }}>
+                    {current.item.targetText}
+                  </Text>
+                ) : null}
+                {showHint && current.item.hintText ? (
+                  <Text style={{ fontSize: 13.5, color: C.coralText, marginTop: 8, textAlign: 'center', fontWeight: '600' }}>
+                    💡 {current.item.hintText}
+                  </Text>
+                ) : null}
+              </Card>
+              {(current.options ?? []).map((o, k) => (
+                <Option
+                  key={o.id}
+                  n={k + 1}
+                  title={o.text}
+                  state={!result ? 'idle' : o.correct ? 'correct' : picked === k ? 'wrong' : 'dim'}
+                  onPress={result ? undefined : () => {
+                    setPicked(k);
+                    handleAnswer(o.correct, ko ? current.item.translationKo : current.item.translationEn);
+                  }}
+                />
+              ))}
+            </>
           ) : current.type === 'meme_blank' && canRenderAsMeme(current.item) ? (
             <MemeBlankQuiz
               q={current}

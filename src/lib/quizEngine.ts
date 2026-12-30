@@ -48,6 +48,7 @@ export interface GrammarMiniCard {
   bodyKo: string;
   bodyEn: string;
   examples: { target: string; hint: string; meaningKo: string; meaningEn: string }[];
+  vocabPreview?: { target: string; hint: string; meaningKo: string; meaningEn: string }[];
 }
 
 export interface BuiltNodeSession {
@@ -206,10 +207,10 @@ export function extractChapterItems(
       });
     });
 
-    // Mix 20% previous chapter words/sentences for `review` node
+    // Mix previous chapter words (up to 8) and sentences (up to 4) for `review` node
     if (includePrevChapterRatio > 0 && week > 1) {
       const prevDays = daysOfWeek(p, week - 1);
-      const prevWordIds = Array.from(new Set(prevDays.flatMap((d) => d.newWords))).slice(0, 6);
+      const prevWordIds = Array.from(new Set(prevDays.flatMap((d) => d.newWords))).slice(0, 8);
       prevWordIds.forEach((wid) => {
         const w = p.words[wid];
         if (!w) return;
@@ -226,6 +227,35 @@ export function extractChapterItems(
           blankTargets: blocks.slice(0, 1),
           acceptedAnswers: [w.hanzi],
           pictureEmoji: w.image || undefined,
+        });
+      });
+
+      const prevSentIds = Array.from(new Set(prevDays.flatMap((d) => d.sentences))).slice(0, 4);
+      prevSentIds.forEach((sid) => {
+        const s = p.sentences[sid];
+        if (!s) return;
+        const target = tokSpeech(lang, s.tokens) || s.hanzi;
+        const blocks = s.tokens
+          .map((t) => t.t.replace(/[。，？！?!.,]/g, '').trim())
+          .filter(Boolean);
+        const finalBlocks = blocks.length >= 2 ? blocks : tokenizeForBlocks(target, lang);
+        const blankCount = Math.min(2, Math.max(1, Math.floor(finalBlocks.length / 2)));
+        const blankTargets = finalBlocks.slice(Math.max(0, finalBlocks.length - blankCount));
+        const distractors = shuffle(
+          allDistractorWords.filter((d) => d && !finalBlocks.includes(d)),
+        ).slice(0, 3);
+        const altCompact = target.replace(/[。，？！?!.,]/g, '').trim();
+        items.push({
+          id: `prev-s-${s.id}`,
+          group: 'B',
+          targetText: s.hanzi,
+          hintText: s.pinyin || s.tokens.map((t) => t.p).filter(Boolean).join(' '),
+          translationKo: s.meaning.ko,
+          translationEn: s.meaning.en,
+          blocks: finalBlocks,
+          distractors: distractors.length >= 2 ? distractors : ['…', '—'],
+          blankTargets,
+          acceptedAnswers: Array.from(new Set([s.hanzi, target, altCompact].filter(Boolean))),
         });
       });
     }
@@ -271,6 +301,7 @@ function buildQuestion(
   pool: SentenceItem[],
   nl: NL,
   lang: LangCode,
+  usedMatchIds?: Set<string>,
 ): QuizQuestion {
   const safeType = resolveSafeExerciseType(type, item, true);
   const signature = `${item.id}::${safeType}`;
@@ -291,6 +322,31 @@ function buildQuestion(
         correct: x.id === item.id,
       }));
       return { signature, type: safeType, item, xp: 10, options };
+    }
+    case 'listen_choice': {
+      const options = shuffle([item, ...paddedOthers.slice(0, 3)]).map((x) => ({
+        id: x.id,
+        text: nl === 'ko' ? x.translationKo : x.translationEn,
+        sub: undefined,
+        correct: x.id === item.id,
+      }));
+      return { signature, type: 'listen_choice', item, xp: 15, options };
+    }
+    case 'sentence_build': {
+      const buildBlocks = item.blocks.length >= 2 ? item.blocks : tokenizeForBlocks(item.targetText, lang);
+      const extraDistractors = [
+        ...item.distractors,
+        ...paddedOthers.flatMap((x) => x.blocks.slice(0, 1)),
+      ].filter((d) => d && !buildBlocks.includes(d));
+      const uniqueDistractors = Array.from(new Set(extraDistractors)).slice(0, 2);
+      return {
+        signature,
+        type: 'sentence_build',
+        item,
+        xp: 15,
+        buildBlocks,
+        buildPool: shuffle([...buildBlocks, ...uniqueDistractors]),
+      };
     }
     case 'sentence_choice': {
       const options = shuffle([item, ...paddedOthers.slice(0, 3)]).map((x) => ({
@@ -401,9 +457,19 @@ function buildQuestion(
       };
     }
     case 'matching_pairs': {
-      const chosen = [item, ...paddedOthers, ...pool]
-        .filter((x, idx, arr) => arr.findIndex((y) => y.targetText === x.targetText) === idx)
-        .slice(0, 5);
+      const allCandidates = [item, ...shuffle(pool), ...paddedOthers];
+      const fresh = allCandidates.filter(
+        (x, idx, arr) =>
+          (!usedMatchIds || !usedMatchIds.has(x.id)) &&
+          arr.findIndex((y) => y.targetText === x.targetText) === idx,
+      );
+      const fallback = allCandidates.filter(
+        (x, idx, arr) => arr.findIndex((y) => y.targetText === x.targetText) === idx,
+      );
+      const chosen = (fresh.length >= 5 ? fresh : [...fresh, ...fallback.filter((x) => !fresh.some((y) => y.id === x.id))]).slice(0, 5);
+      if (usedMatchIds) {
+        chosen.forEach((x) => usedMatchIds.add(x.id));
+      }
       return {
         signature,
         type: 'matching_pairs',
@@ -467,11 +533,11 @@ export function buildNodeSession({
   const secondaryMemes = shuffle(MEME_SENTENCES[lang].filter((m) => memeGroup !== 'ALL' && m.group !== memeGroup));
   const allMemes = [...primaryMemes, ...secondaryMemes];
 
-  // Pick 1 grammar mini card for learn_a / learn_b
+  // Pick 1 grammar mini card + key vocabulary warm-up (6-8 words) for learn_a / learn_b
   let grammarCard: GrammarMiniCard | null = null;
   if (spec.kind === 'learn_a' || spec.kind === 'learn_b') {
     const gIdx = spec.kind === 'learn_a' ? 0 : Math.min(1, grammarCards.length - 1);
-    grammarCard = grammarCards[gIdx] ?? {
+    const baseCard = grammarCards[gIdx] ?? {
       titleKo: spec.kind === 'learn_a' ? '핵심 문법 미니 카드 · Group A' : '핵심 문법 미니 카드 · Group B',
       titleEn: spec.kind === 'learn_a' ? 'Grammar Mini-Card · Group A' : 'Grammar Mini-Card · Group B',
       bodyKo: '오늘 배울 핵심 어순과 표현 패턴을 먼저 익히고 바로 퀴즈로 연습해요.',
@@ -483,32 +549,118 @@ export function buildNodeSession({
         meaningEn: x.translationEn,
       })),
     };
+    const previewWords = activePool
+      .filter((x) => x.id.startsWith('word-') || x.blocks.length <= 1)
+      .slice(0, 8)
+      .map((w) => ({
+        target: w.targetText,
+        hint: w.hintText,
+        meaningKo: w.translationKo,
+        meaningEn: w.translationEn,
+      }));
+    grammarCard = {
+      ...baseCard,
+      vocabPreview: previewWords.length > 0 ? previewWords : activePool.slice(0, 6).map((w) => ({
+        target: w.targetText,
+        hint: w.hintText,
+        meaningKo: w.translationKo,
+        meaningEn: w.translationEn,
+      })),
+    };
   }
 
-  // Exercise mix tailored to each node kind
+  // Rich 24–28 slot exercise patterns (~10–15 min active study per session)
+  // - Zero consecutive identical exercise types
+  // - 2 non-overlapping 5-pair matching rounds (mid-session & finale)
+  // - 2 zero-duplication meme slots (auto-rotated across MCQ / blank / build) in practice_a, practice_b, review, story
   const typePatternByKind: Record<NodeKind, ExerciseType[]> = {
-    learn_a: ['vocab_picture', 'translation_blank', 'vocab_choice', 'listen_blank', 'sentence_choice', 'translation_blank', 'vocab_choice'],
-    practice_a: ['listen_blank', 'translation_blank', 'meme_sentence', 'sentence_choice', 'listen_blank', 'vocab_choice', 'meme_sentence', 'translation_blank'],
-    learn_b: ['vocab_choice', 'translation_blank', 'listen_blank', 'vocab_picture', 'sentence_choice', 'translation_blank', 'listen_blank'],
-    practice_b: ['listen_blank', 'sentence_choice', 'meme_sentence', 'translation_blank', 'listen_blank', 'vocab_choice', 'translation_blank', 'matching_pairs'],
-    review: ['translation_blank', 'listen_blank', 'meme_sentence', 'sentence_choice', 'vocab_choice', 'listen_blank', 'translation_blank', 'sentence_choice', 'matching_pairs'],
-    story: ['listen_blank', 'translation_blank', 'sentence_choice', 'meme_sentence', 'listen_blank', 'translation_blank'],
+    learn_a: [
+      'vocab_picture', 'vocab_choice', 'listen_choice', 'translation_blank', 'sentence_choice', 'listen_blank',
+      'vocab_choice', 'sentence_build', 'listen_choice', 'translation_blank', 'sentence_choice', 'matching_pairs',
+      'vocab_picture', 'listen_blank', 'sentence_build', 'vocab_choice', 'listen_choice', 'translation_blank',
+      'sentence_choice', 'sentence_build', 'listen_blank', 'vocab_choice', 'translation_blank', 'matching_pairs',
+    ],
+    practice_a: [
+      'listen_blank', 'sentence_build', 'translation_blank', 'listen_choice', 'meme_sentence', 'sentence_choice',
+      'vocab_choice', 'sentence_build', 'listen_blank', 'translation_blank', 'listen_choice', 'sentence_choice',
+      'matching_pairs', 'listen_blank', 'sentence_build', 'translation_blank', 'meme_sentence', 'vocab_choice',
+      'listen_choice', 'sentence_build', 'sentence_choice', 'listen_blank', 'translation_blank', 'listen_choice',
+      'sentence_build', 'matching_pairs',
+    ],
+    learn_b: [
+      'vocab_choice', 'vocab_picture', 'listen_choice', 'translation_blank', 'listen_blank', 'sentence_choice',
+      'vocab_choice', 'sentence_build', 'listen_choice', 'translation_blank', 'sentence_choice', 'matching_pairs',
+      'vocab_picture', 'sentence_build', 'listen_blank', 'vocab_choice', 'listen_choice', 'translation_blank',
+      'sentence_choice', 'listen_blank', 'sentence_build', 'vocab_choice', 'translation_blank', 'matching_pairs',
+    ],
+    practice_b: [
+      'sentence_build', 'listen_blank', 'listen_choice', 'translation_blank', 'meme_sentence', 'sentence_choice',
+      'sentence_build', 'vocab_choice', 'listen_blank', 'translation_blank', 'listen_choice', 'sentence_build',
+      'matching_pairs', 'translation_blank', 'listen_blank', 'sentence_choice', 'meme_sentence', 'sentence_build',
+      'listen_choice', 'vocab_choice', 'translation_blank', 'sentence_build', 'listen_blank', 'sentence_choice',
+      'listen_choice', 'matching_pairs',
+    ],
+    review: [
+      'translation_blank', 'sentence_build', 'listen_choice', 'vocab_choice', 'listen_blank', 'meme_sentence',
+      'sentence_choice', 'sentence_build', 'translation_blank', 'listen_choice', 'vocab_picture', 'listen_blank',
+      'sentence_build', 'matching_pairs', 'listen_choice', 'translation_blank', 'sentence_choice', 'listen_blank',
+      'meme_sentence', 'sentence_build', 'vocab_choice', 'translation_blank', 'listen_choice', 'sentence_choice',
+      'listen_blank', 'sentence_build', 'translation_blank', 'matching_pairs',
+    ],
+    story: [
+      'listen_choice', 'sentence_build', 'listen_blank', 'translation_blank', 'meme_sentence', 'sentence_choice',
+      'listen_choice', 'sentence_build', 'vocab_choice', 'listen_blank', 'translation_blank', 'matching_pairs',
+      'sentence_choice', 'listen_choice', 'sentence_build', 'meme_sentence', 'listen_blank', 'translation_blank',
+      'sentence_choice', 'listen_choice', 'sentence_build', 'listen_blank', 'translation_blank', 'matching_pairs',
+    ],
   };
 
   const targetCount = spec.questionsPerSession;
   const pattern = typePatternByKind[spec.kind];
-  const bag = shuffle(activePool);
+  const groupBag = shuffle(activePool);
+  const fullBag = shuffle(items);
+  const usedMatchIds = new Set<string>();
 
   const questions: QuizQuestion[] = [];
   const newSignatures: string[] = [];
   let prevType: ExerciseType | null = null;
+
+  const pickUnusedForType = (t: ExerciseType): SentenceItem | undefined => {
+    const isWordType = t === 'vocab_picture' || t === 'vocab_choice';
+    const isSentType =
+      t === 'sentence_build' || t === 'translation_blank' || t === 'listen_blank' || t === 'sentence_choice';
+    const pools: SentenceItem[][] = isWordType
+      ? [
+          t === 'vocab_picture' ? groupBag.filter((x) => !!x.pictureEmoji) : [],
+          groupBag.filter((x) => x.id.startsWith('word-') || x.id.startsWith('prev-') && !x.id.startsWith('prev-s-')),
+          groupBag,
+          fullBag.filter((x) => x.id.startsWith('word-') || x.id.startsWith('prev-') && !x.id.startsWith('prev-s-')),
+          fullBag,
+        ]
+      : isSentType
+        ? [
+            groupBag.filter((x) => !x.id.startsWith('word-') && x.blocks.length >= 2),
+            groupBag,
+            fullBag.filter((x) => !x.id.startsWith('word-') && x.blocks.length >= 2),
+            fullBag,
+          ]
+        : [groupBag, fullBag];
+
+    for (const pool of pools) {
+      const found = pool.find(
+        (x) => !usedSet.has(`${x.id}::${t}`) && !newSignatures.includes(`${x.id}::${t}`),
+      );
+      if (found) return found;
+    }
+    return undefined;
+  };
 
   for (let slot = 0; slot < targetCount; slot++) {
     let desired = pattern[slot % pattern.length];
 
     // Enforce no consecutive identical exercise type
     if (desired === prevType) {
-      const alts: ExerciseType[] = ['translation_blank', 'listen_blank', 'sentence_choice', 'vocab_choice'];
+      const alts: ExerciseType[] = ['sentence_build', 'listen_choice', 'translation_blank', 'listen_blank', 'sentence_choice', 'vocab_choice'];
       desired = alts.find((t) => t !== prevType) ?? 'translation_blank';
     }
 
@@ -535,17 +687,19 @@ export function buildNodeSession({
     }
 
     if (!pickedItem) {
-      const candidatePool = desired === 'vocab_picture'
-        ? [...bag.filter((x) => !!x.pictureEmoji), ...bag]
-        : bag;
-      // Shuffle-bag Zero-Duplication lookup: pick first item whose `${itemId}::${desired}` is unused in this node
-      pickedItem = candidatePool.find((x) => !usedSet.has(`${x.id}::${desired}`) && !newSignatures.includes(`${x.id}::${desired}`));
-      // If all items used for that type, rotate to another non-consecutive exercise type
+      pickedItem = pickUnusedForType(desired);
       if (!pickedItem) {
-        const altTypes: ExerciseType[] = shuffle(['translation_blank', 'listen_blank', 'sentence_choice', 'vocab_choice']);
+        const altTypes: ExerciseType[] = shuffle([
+          'sentence_build',
+          'listen_choice',
+          'translation_blank',
+          'listen_blank',
+          'sentence_choice',
+          'vocab_choice',
+        ]);
         for (const alt of altTypes) {
           if (alt === prevType) continue;
-          const found = candidatePool.find((x) => !usedSet.has(`${x.id}::${alt}`) && !newSignatures.includes(`${x.id}::${alt}`));
+          const found = pickUnusedForType(alt);
           if (found) {
             desired = alt;
             pickedItem = found;
@@ -553,12 +707,10 @@ export function buildNodeSession({
           }
         }
       }
-      // Final fallback if node was already replayed many times
-      if (!pickedItem) pickedItem = candidatePool[slot % candidatePool.length];
+      if (!pickedItem) pickedItem = fullBag[slot % fullBag.length];
     }
 
-    const q = buildQuestion(desired, pickedItem, items, nl, lang);
-    // Double-check consecutive type safety after meme fallback resolution
+    const q = buildQuestion(desired, pickedItem, items, nl, lang, desired === 'matching_pairs' ? usedMatchIds : undefined);
     if (q.type === prevType && q.type !== 'matching_pairs') {
       const swapType: ExerciseType = prevType === 'listen_blank' ? 'translation_blank' : 'listen_blank';
       const swapped = buildQuestion(swapType, pickedItem, items, nl, lang);
