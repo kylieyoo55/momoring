@@ -1,6 +1,6 @@
 // C-Drama (Chinese) and J-Drama (Japanese) tab: the scene list, and one scene = dialogue → expressions → 15-question quiz.
 import { Ionicons } from '@expo/vector-icons';
-import React, { useLayoutEffect, useMemo, useRef, useState } from 'react';
+import React, { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import { Pressable, ScrollView, Text, View } from 'react-native';
 import { useScreenSize } from '../components/DeviceFrame';
 import { Person } from '../components/Person';
@@ -251,7 +251,7 @@ export function DramaSceneScreen({ id }: { id: string }) {
           <Text style={{ fontSize: 12.5, color: C.sub }}>{titleReading(sc)}</Text>
         </View>
       </View>
-      {stage === 'talk' ? <Talk sc={sc} onNext={() => go('words')} /> : <Words sc={sc} onNext={() => go('quiz')} />}
+      {stage === 'talk' ? <Talk key={sc.id} sc={sc} onNext={() => go('words')} /> : <Words sc={sc} onNext={() => go('quiz')} />}
     </Screen>
   );
 }
@@ -292,21 +292,122 @@ function LineHelp({ sc, line }: { sc: DramaScene; line: DramaLine }) {
   );
 }
 
-/** The dialogue as a chat: each tap brings the next line and reads it aloud; tap a bubble to hear it again. */
+/** The dialogue as a chat: auto-plays line by line with TTS audio, with pause/resume, manual step, and replay controls. */
 function Talk({ sc, onNext }: { sc: DramaScene; onNext: () => void }) {
   const { s } = useStore();
   const nl = s.nl ?? 'en', ko = nl === 'ko';
   const [n, setN] = useState(0);
+  const [autoPlay, setAutoPlay] = useState(true);
+  const [speakingIdx, setSpeakingIdx] = useState<number | null>(null);
   const [meaning, setMeaning] = useState(true);
   const [open, setOpen] = useState<number[]>([]); // lines whose explanation is open
   const follow = useRef(false); // go down for a new line, but stay put when an explanation above opens
   const scroll = useRef<React.ComponentRef<typeof ScrollView>>(null);
+  const runIdRef = useRef(0);
+  const timerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
+  const safetyRef = useRef<ReturnType<typeof setTimeout> | null>(null);
   const end = n >= sc.lines.length;
-  const speak = (i: number) => {
+
+  const clearTimers = useCallback(() => {
+    if (timerRef.current !== null) {
+      clearTimeout(timerRef.current);
+      timerRef.current = null;
+    }
+    if (safetyRef.current !== null) {
+      clearTimeout(safetyRef.current);
+      safetyRef.current = null;
+    }
+  }, []);
+
+  const stopAuto = useCallback(() => {
+    runIdRef.current += 1;
+    clearTimers();
+    setAutoPlay(false);
+    setSpeakingIdx(null);
+    stopAllSpeech();
+  }, [clearTimers]);
+
+  const runAutoFrom = useCallback((startIdx: number, id: number) => {
+    const step = (idx: number) => {
+      if (id !== runIdRef.current) return;
+      if (idx >= sc.lines.length) {
+        setSpeakingIdx(null);
+        setAutoPlay(false);
+        return;
+      }
+      follow.current = true;
+      setN((prev) => Math.max(prev, idx + 1));
+      setSpeakingIdx(idx);
+
+      const line = sc.lines[idx];
+      const speechText = tokSpeech(dramaTlOf(sc.id), line.tokens);
+      const voice = LOOK_VOICE[sc.cast[line.who].look];
+
+      let done = false;
+      const advanceOnce = () => {
+        if (done || id !== runIdRef.current) return;
+        done = true;
+        if (safetyRef.current !== null) {
+          clearTimeout(safetyRef.current);
+          safetyRef.current = null;
+        }
+        setSpeakingIdx((cur) => (cur === idx ? null : cur));
+        timerRef.current = setTimeout(() => {
+          step(idx + 1);
+        }, 650);
+      };
+
+      const safetyMs = Math.max(5000, Math.min(12000, speechText.length * 140 + 2500));
+      safetyRef.current = setTimeout(advanceOnce, safetyMs);
+      say(speechText, TTS(sc), 0.85, voice, advanceOnce);
+    };
+    step(startIdx);
+  }, [sc]);
+
+  const startAutoFrom = useCallback((startIdx: number, resetVisible = false) => {
+    clearTimers();
+    stopAllSpeech();
+    const id = ++runIdRef.current;
+    if (resetVisible) setN(0);
+    setAutoPlay(true);
+    timerRef.current = setTimeout(() => {
+      runAutoFrom(startIdx, id);
+    }, startIdx === 0 ? 450 : 120);
+  }, [clearTimers, runAutoFrom]);
+
+  useEffect(() => {
+    clearTimers();
+    stopAllSpeech();
+    const id = ++runIdRef.current;
+    timerRef.current = setTimeout(() => {
+      runAutoFrom(0, id);
+    }, 450);
+    return () => {
+      runIdRef.current += 1;
+      clearTimers();
+      stopAllSpeech();
+    };
+  }, [sc.id, clearTimers, runAutoFrom]);
+
+  const speakSingle = (i: number) => {
+    runIdRef.current += 1;
+    clearTimers();
+    setAutoPlay(false);
+    setSpeakingIdx(i);
     const l = sc.lines[i];
-    say(tokSpeech(dramaTlOf(sc.id), l.tokens), TTS(sc), 0.85, LOOK_VOICE[sc.cast[l.who].look]);
+    const id = runIdRef.current;
+    say(tokSpeech(dramaTlOf(sc.id), l.tokens), TTS(sc), 0.85, LOOK_VOICE[sc.cast[l.who].look], () => {
+      if (runIdRef.current === id) setSpeakingIdx((cur) => (cur === i ? null : cur));
+    });
   };
-  const toggle = (i: number) => { follow.current = i === n - 1; setOpen(open.includes(i) ? open.filter((x) => x !== i) : [...open, i]); };
+
+  const toggle = (i: number) => {
+    const opening = !open.includes(i);
+    if (opening) stopAuto();
+    follow.current = false;
+    setOpen(opening ? [...open, i] : open.filter((x) => x !== i));
+  };
+
   return (
     <>
       <ScrollView ref={scroll} onContentSizeChange={() => { if (follow.current) scroll.current?.scrollToEnd({ animated: true }); }} contentContainerStyle={{ paddingHorizontal: 18, paddingBottom: 16 }}>
@@ -328,15 +429,17 @@ function Talk({ sc, onNext }: { sc: DramaScene; onNext: () => void }) {
           </View>
         ) : null}
         {sc.lines.slice(0, n).map((l, i) => {
-          const b = l.who === 'B', shown = open.includes(i);
-          const face = <View style={{ marginLeft: b ? 8 : 0, marginRight: b ? 0 : 8 }}><Person look={sc.cast[l.who].look} tl={dramaTlOf(sc.id)} size={58} ring={b ? C.coral : '#fff'} /></View>;
+          const b = l.who === 'B', shown = open.includes(i), active = speakingIdx === i;
+          const face = <View style={{ marginLeft: b ? 8 : 0, marginRight: b ? 0 : 8 }}><Person look={sc.cast[l.who].look} tl={dramaTlOf(sc.id)} size={58} ring={active || b ? C.coral : '#fff'} /></View>;
           return (
             <View key={i} style={{ flexDirection: 'row', alignItems: 'flex-start', alignSelf: b ? 'flex-end' : 'flex-start', maxWidth: '94%', marginBottom: 12 }}>
               {!b ? face : null}
               <View style={{ flexShrink: 1, alignItems: b ? 'flex-end' : 'flex-start' }}>
-                <Text style={{ fontSize: 12, color: C.sub, marginBottom: 3 }}>{l.who} · {sc.cast[l.who].name}</Text>
-                <View style={{ backgroundColor: b ? '#FCDCD5' : '#fff', borderRadius: 16, padding: 12, ...shadow }}>
-                  <Tap onPress={() => speak(i)}>
+                <Text style={{ fontSize: 12, color: active ? C.coralText : C.sub, fontWeight: active ? '800' : '400', marginBottom: 3 }}>
+                  {l.who} · {sc.cast[l.who].name}{active ? ' 🔊' : ''}
+                </Text>
+                <View style={{ backgroundColor: b ? '#FCDCD5' : '#fff', borderRadius: 16, borderWidth: active ? 2 : 0, borderColor: active ? C.coral : 'transparent', padding: 12, ...shadow }}>
+                  <Tap onPress={() => speakSingle(i)}>
                     <Han tokens={joined(l.tokens)} size={19} center={false} />
                     {meaning ? <Text style={{ fontSize: 13, color: C.sub, marginTop: 2 }}>{l.meaning[nl]}</Text> : null}
                   </Tap>
@@ -354,9 +457,73 @@ function Talk({ sc, onNext }: { sc: DramaScene; onNext: () => void }) {
           );
         })}
       </ScrollView>
-      <View style={{ paddingHorizontal: 22, paddingTop: 8, paddingBottom: 18 }}>
-        <CTA label={end ? (ko ? '핵심 표현 보기' : 'Key expressions') : n === 0 ? (ko ? '대화 시작' : 'Start the dialogue') : `${ko ? '다음 대사' : 'Next line'} ${n}/${sc.lines.length}`}
-          onPress={end ? onNext : () => { follow.current = true; setN(n + 1); speak(n); }} />
+      <View style={{ paddingHorizontal: 22, paddingTop: 8, paddingBottom: 18, gap: 8 }}>
+        {end ? (
+          <>
+            <Pressable
+              onPress={() => startAutoFrom(0, true)}
+              style={{
+                alignItems: 'center',
+                justifyContent: 'center',
+                paddingVertical: 10,
+                borderRadius: 16,
+                backgroundColor: '#FFF5F1',
+                borderWidth: 1.5,
+                borderColor: '#FFC9B5',
+                borderBottomWidth: 3.5,
+                borderBottomColor: '#F5A58A',
+              }}
+            >
+              <Text style={{ fontSize: 14, fontWeight: '800', color: C.coralText }}>
+                {ko ? '🔁 처음부터 자동 재생' : '🔁 Auto-replay from start'}
+              </Text>
+            </Pressable>
+            <CTA label={ko ? '핵심 표현 보기' : 'Key expressions'} onPress={onNext} />
+          </>
+        ) : autoPlay ? (
+          <>
+            <CTA
+              label={ko ? `⏸ 일시정지 · 자동 재생 중 (${n}/${sc.lines.length})` : `⏸ Pause auto-play (${n}/${sc.lines.length})`}
+              arrow={false}
+              onPress={stopAuto}
+            />
+            <Pressable onPress={() => { stopAuto(); onNext(); }} style={{ alignItems: 'center', paddingVertical: 6 }}>
+              <Text style={{ fontSize: 13.5, fontWeight: '700', color: C.sub }}>
+                {ko ? '핵심 표현으로 바로 가기 →' : 'Skip to key expressions →'}
+              </Text>
+            </Pressable>
+          </>
+        ) : (
+          <>
+            <CTA
+              label={ko ? `▶ 자동 재생 이어하기 (${n}/${sc.lines.length})` : `▶ Resume auto-play (${n}/${sc.lines.length})`}
+              arrow={false}
+              onPress={() => startAutoFrom(n)}
+            />
+            <Pressable
+              onPress={() => {
+                follow.current = true;
+                setN(n + 1);
+                speakSingle(n);
+              }}
+              style={{
+                alignItems: 'center',
+                justifyContent: 'center',
+                paddingVertical: 10,
+                borderRadius: 16,
+                backgroundColor: '#FFF5F1',
+                borderWidth: 1.5,
+                borderColor: '#FFC9B5',
+                borderBottomWidth: 3.5,
+                borderBottomColor: '#F5A58A',
+              }}
+            >
+              <Text style={{ fontSize: 14, fontWeight: '800', color: C.coralText }}>
+                {ko ? '다음 대사 1줄만 보기' : 'Show 1 next line'}
+              </Text>
+            </Pressable>
+          </>
+        )}
       </View>
     </>
   );
