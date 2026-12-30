@@ -97,19 +97,25 @@ export const momoringCheckout = onRequest({ region: REGION }, async (req, res) =
     billingCycle?: 'monthly' | 'yearly';
     returnUrl?: string;
   };
-  const returnUrl = (body.returnUrl || 'https://momoring.app').replace(/\/+$/, '');
+  const returnUrl = (body.returnUrl || 'https://momoring.vercel.app').replace(/\/+$/, '');
 
   const profRef = db.collection('momoring_profiles').doc(uid);
   const profSnap = await profRef.get();
   const prof = profSnap.exists ? (profSnap.data() as Record<string, unknown>) : {};
   const customerId = typeof prof.stripeCustomerId === 'string' ? prof.stripeCustomerId : undefined;
   const active = prof.subscriptionStatus === 'active' || prof.subscriptionStatus === 'trialing';
+  const tier = (typeof prof.pricingTier === 'string' ? prof.pricingTier : body.pricingTier) ?? 'tier1';
+  const portalConfigId =
+    tier === 'tier2'
+      ? process.env.STRIPE_PORTAL_CONFIGURATION_ID_TIER2 || process.env.STRIPE_PORTAL_CONFIGURATION_ID
+      : process.env.STRIPE_PORTAL_CONFIGURATION_ID;
 
   try {
     if (customerId && (body.mode === 'portal' || active)) {
       const portal = await stripePost('/billing_portal/sessions', stripeKey, {
         customer: customerId,
         return_url: `${returnUrl}?portal=done`,
+        ...(portalConfigId ? { configuration: portalConfigId } : {}),
       });
       res.json({ url: portal.url, via: 'portal' });
       return;
@@ -125,6 +131,7 @@ export const momoringCheckout = onRequest({ region: REGION }, async (req, res) =
       const customer = await stripePost('/customers', stripeKey, {
         ...(email ? { email } : {}),
         'metadata[user_id]': uid,
+        'metadata[app]': 'momoring',
       });
       ensuredCustomerId = customer.id as string;
       await profRef.set(
@@ -148,13 +155,16 @@ export const momoringCheckout = onRequest({ region: REGION }, async (req, res) =
       success_url: `${returnUrl}?checkout=success`,
       cancel_url: `${returnUrl}?checkout=cancel`,
       allow_promotion_codes: 'true',
+      'metadata[app]': 'momoring',
       'metadata[user_id]': uid,
       'metadata[plan]': body.plan,
       'metadata[pricing_tier]': body.pricingTier ?? 'tier1',
       'metadata[billing_cycle]': body.billingCycle ?? 'monthly',
+      'subscription_data[metadata][app]': 'momoring',
       'subscription_data[metadata][user_id]': uid,
       'subscription_data[metadata][plan]': body.plan,
       'subscription_data[metadata][pricing_tier]': body.pricingTier ?? 'tier1',
+      'subscription_data[metadata][billing_cycle]': body.billingCycle ?? 'monthly',
     });
 
     res.json({ url: session.url, via: 'checkout' });
@@ -192,8 +202,13 @@ export const momoringWebhook = onRequest({ region: REGION }, async (req, res) =>
         customer?: string;
         metadata?: Record<string, string>;
       };
+      if (s.metadata?.app !== 'momoring') {
+        res.json({ received: true, ignored: true });
+        return;
+      }
       const uid = s.metadata?.user_id || s.client_reference_id;
       const plan = s.metadata?.plan === 'plus' ? 'plus' : 'pro';
+      const billingCycle = s.metadata?.billing_cycle === 'yearly' ? 'yearly' : s.metadata?.billing_cycle === 'monthly' ? 'monthly' : undefined;
       if (uid) {
         await db
           .collection('momoring_profiles')
@@ -202,6 +217,7 @@ export const momoringWebhook = onRequest({ region: REGION }, async (req, res) =>
             {
               planType: plan,
               pricingTier: s.metadata?.pricing_tier || 'tier1',
+              ...(billingCycle ? { billingCycle } : {}),
               stripeCustomerId: s.customer ?? null,
               subscriptionStatus: 'active',
               updatedAt: new Date().toISOString(),
@@ -209,17 +225,34 @@ export const momoringWebhook = onRequest({ region: REGION }, async (req, res) =>
             { merge: true },
           );
       }
-    } else if (event.type === 'customer.subscription.updated' || event.type === 'customer.subscription.deleted') {
+    } else if (
+      event.type === 'customer.subscription.created' ||
+      event.type === 'customer.subscription.updated' ||
+      event.type === 'customer.subscription.deleted'
+    ) {
       const sub = event.data.object as {
         customer?: string;
         status?: string;
         metadata?: Record<string, string>;
-        items?: { data?: { price?: { id?: string } }[] };
+        items?: { data?: { price?: { id?: string; recurring?: { interval?: string } } }[] };
       };
+      const priceId = sub.items?.data?.[0]?.price?.id;
+      const isMomoring =
+        sub.metadata?.app === 'momoring' || Boolean(priceId && (plusIds.has(priceId) || proIds.has(priceId)));
+      if (!isMomoring) {
+        res.json({ received: true, ignored: true });
+        return;
+      }
       const isDeleted = event.type === 'customer.subscription.deleted';
       const status = isDeleted ? 'canceled' : (sub.status ?? 'inactive');
-      const priceId = sub.items?.data?.[0]?.price?.id;
       const active = !isDeleted && (status === 'active' || status === 'trialing');
+      const interval = sub.items?.data?.[0]?.price?.recurring?.interval;
+      const billingCycle =
+        sub.metadata?.billing_cycle === 'yearly' || interval === 'year'
+          ? 'yearly'
+          : sub.metadata?.billing_cycle === 'monthly' || interval === 'month'
+            ? 'monthly'
+            : undefined;
 
       let planType: 'free' | 'pro' | 'plus' | undefined;
       if (!active && (status === 'canceled' || status === 'unpaid')) planType = 'free';
@@ -232,6 +265,7 @@ export const momoringWebhook = onRequest({ region: REGION }, async (req, res) =>
         updatedAt: new Date().toISOString(),
       };
       if (planType) patch.planType = planType;
+      if (billingCycle) patch.billingCycle = billingCycle;
 
       if (sub.metadata?.user_id) {
         await db.collection('momoring_profiles').doc(sub.metadata.user_id).set(patch, { merge: true });

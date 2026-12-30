@@ -11,7 +11,7 @@ import { KanaProgress, emptyKana } from './kana';
 import { TRIAL_DAYS, canUsePaidAudioApi, defaultSubscription, detectPricingTier, effectivePlan, isTrialActive, isUnrestrictedAdmin, trialDaysLeft, type BillingCycle, type CurriculumTrack, type PlanType, type PricingTier, type SubscriptionState } from './lib/accessControl';
 import { setAllowPaidTtsApi } from './googleTts';
 import type { NodeSessionProgress } from './lib/upgradeTypes';
-import { doc, getDoc, setDoc } from 'firebase/firestore';
+import { doc, getDoc, onSnapshot, setDoc } from 'firebase/firestore';
 import { useAuth } from './lib/auth';
 import { firestoreDb } from './lib/firebase';
 
@@ -227,6 +227,63 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
       }
     })();
   }, [uid, ready]);
+
+  // Live-sync billing status from Firestore `momoring_profiles/{uid}` so Stripe webhook updates reflect immediately.
+  useEffect(() => {
+    if (!ready || !uid || !firestoreDb) return;
+    const unsub = onSnapshot(
+      doc(firestoreDb, 'momoring_profiles', uid),
+      (profSnap) => {
+        if (!profSnap.exists()) return;
+        const p = profSnap.data() as {
+          planType?: PlanType;
+          pricingTier?: PricingTier;
+          billingCycle?: BillingCycle;
+          stripeCustomerId?: string | null;
+          subscriptionStatus?: string;
+        };
+        setS((prev) => {
+          const cur = prev.sub;
+          const nextPlan = p.planType ?? cur.planType;
+          const nextTier = p.pricingTier ?? cur.pricingTier;
+          const nextCycle = p.billingCycle ?? cur.billingCycle;
+          const nextCustomer = p.stripeCustomerId ?? cur.stripeCustomerId;
+          const nextStatus = p.subscriptionStatus ?? cur.subscriptionStatus;
+          if (
+            nextPlan === cur.planType &&
+            nextTier === cur.pricingTier &&
+            nextCycle === cur.billingCycle &&
+            nextCustomer === cur.stripeCustomerId &&
+            nextStatus === cur.subscriptionStatus
+          ) {
+            return prev;
+          }
+          return {
+            ...prev,
+            sub: {
+              ...cur,
+              planType: nextPlan,
+              pricingTier: nextTier,
+              billingCycle: nextCycle,
+              stripeCustomerId: nextCustomer,
+              subscriptionStatus: nextStatus,
+            },
+          };
+        });
+      },
+      () => { /* ignore if rules restrict read */ },
+    );
+    return unsub;
+  }, [uid, ready]);
+
+  // Clean Stripe return query params (?checkout=success / ?portal=done) on web so refreshes do not replay them.
+  useEffect(() => {
+    if (Platform.OS !== 'web' || typeof window === 'undefined') return;
+    const params = new URLSearchParams(window.location.search);
+    if (params.has('checkout') || params.has('portal')) {
+      window.history.replaceState({}, '', window.location.pathname);
+    }
+  }, []);
 
   // Progress waiting to be saved to Firestore. Flushed right away when the app leaves the screen,
   // so the last answer is not lost if the app is closed within the 1-second save delay.
