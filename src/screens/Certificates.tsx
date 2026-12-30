@@ -1,5 +1,5 @@
 // Official Momoring Certificate claim (printing name prompt), viewer, PDF/HTML download,
-// email delivery, and Admin Certificate Management & Download dashboard.
+// and Admin Certificate Management & Download dashboard.
 import { Ionicons } from '@expo/vector-icons';
 import React, { useEffect, useMemo, useState } from 'react';
 import { ActivityIndicator, Pressable, ScrollView, Text, TextInput, View } from 'react-native';
@@ -11,7 +11,6 @@ import {
   downloadCertificate,
   makeCertificateId,
   printCertificate,
-  sendCertificateEmail,
 } from '../certificates';
 import { useScreenSize } from '../components/DeviceFrame';
 import { LANGS, type NL, type TL } from '../content';
@@ -83,12 +82,9 @@ function CertificateCard({ cert, nl }: { cert: Certificate; nl: NL }) {
   );
 }
 
-/* ---------- Action bar (Print PDF, Download file, Send email) ---------- */
-function CertificateActions({ cert, nl, defaultEmail }: { cert: Certificate; nl: NL; defaultEmail: string }) {
+/* ---------- Action bar (Print PDF, Download file) ---------- */
+function CertificateActions({ cert, nl }: { cert: Certificate; nl: NL }) {
   const ko = nl === 'ko';
-  const [emailInput, setEmailInput] = useState(cert.email || defaultEmail);
-  const [showEmail, setShowEmail] = useState(false);
-  const [sending, setSending] = useState(false);
   const [notice, setNotice] = useState('');
 
   const onPrint = async () => {
@@ -98,24 +94,6 @@ function CertificateActions({ cert, nl, defaultEmail }: { cert: Certificate; nl:
   const onDownload = async () => {
     await downloadCertificate(cert);
     setNotice(ko ? '수료증 파일(.html)을 다운로드했습니다. 브라우저에서 열어 PDF로 인쇄할 수 있어요.' : 'Downloaded certificate file (.html). Open in browser to print or save as PDF.');
-  };
-  const onSendEmail = async () => {
-    const to = emailInput.trim();
-    if (!to || !to.includes('@')) {
-      setNotice(ko ? '올바른 이메일 주소를 입력해 주세요.' : 'Please enter a valid email address.');
-      return;
-    }
-    setSending(true);
-    try {
-      const res = await sendCertificateEmail(cert, to);
-      setNotice(
-        res.via === 'api'
-          ? (ko ? `${to}로 수료증 이메일을 발송했습니다!` : `Certificate emailed to ${to}!`)
-          : (ko ? `${to}로 보내는 이메일 작성 창을 열었습니다. (수료증 파일도 함께 다운로드해 첨부하실 수 있어요)` : `Opened your email app addressed to ${to}.`),
-      );
-    } finally {
-      setSending(false);
-    }
   };
 
   return (
@@ -130,28 +108,6 @@ function CertificateActions({ cert, nl, defaultEmail }: { cert: Certificate; nl:
           <Text style={{ color: C.coralText, fontWeight: '700', fontSize: 14, marginLeft: 6 }}>{ko ? '다운로드' : 'Download'}</Text>
         </Pressable>
       </View>
-
-      <Pressable onPress={() => setShowEmail(!showEmail)} style={{ flexDirection: 'row', alignItems: 'center', justifyContent: 'center', backgroundColor: '#FFF5F1', borderWidth: 1, borderColor: '#F3C7BC', borderRadius: 14, paddingVertical: 12 }}>
-        <Ionicons name="mail-outline" size={18} color={C.coralText} />
-        <Text style={{ color: C.coralText, fontWeight: '700', fontSize: 14, marginLeft: 6 }}>{ko ? '이메일로 보내기' : 'Send by email'}</Text>
-      </Pressable>
-
-      {showEmail ? (
-        <Card style={{ padding: 14 }}>
-          <Text style={{ fontSize: 13, fontWeight: '700', color: C.text, marginBottom: 6 }}>{ko ? '받을 이메일 주소' : 'Recipient email'}</Text>
-          <TextInput
-            value={emailInput}
-            onChangeText={setEmailInput}
-            placeholder="name@example.com"
-            keyboardType="email-address"
-            autoCapitalize="none"
-            style={{ backgroundColor: '#FAF5F2', borderWidth: 1, borderColor: C.line, borderRadius: 12, paddingHorizontal: 12, paddingVertical: 10, fontSize: 14.5, color: C.text }}
-          />
-          <Pressable disabled={sending} onPress={onSendEmail} style={{ marginTop: 10, backgroundColor: C.text, borderRadius: 12, paddingVertical: 11, alignItems: 'center', opacity: sending ? 0.6 : 1 }}>
-            <Text style={{ color: '#fff', fontWeight: '700', fontSize: 14 }}>{sending ? (ko ? '발송 중...' : 'Sending...') : ko ? '이메일 발송' : 'Send email'}</Text>
-          </Pressable>
-        </Card>
-      ) : null}
 
       {notice ? (
         <View style={{ backgroundColor: C.greenBg, borderWidth: 1, borderColor: '#BFE8CD', borderRadius: 12, padding: 11 }}>
@@ -286,8 +242,8 @@ export function CertificatesScreen({ admin = false, claim }: { admin?: boolean; 
             </View>
             <Text style={{ flex: 1, fontSize: 14.5, color: C.text, lineHeight: 22, fontWeight: '600' }}>
               {ko
-                ? "🏆 수료증이 발급 가능해졌어요!\n수료증은 [프로필 / 관리자] 메뉴 안의 '내 수료증'에서 언제든 원하는 이름으로 발급·다운로드·이메일 발송할 수 있어요."
-                : "🏆 Your certificate is now unlocked!\nYou can issue, download, or email it anytime from 'My Certificates' inside the Profile / Admin menu."}
+                ? "🏆 수료증이 발급 가능해졌어요!\n수료증은 [프로필 / 관리자] 메뉴 안의 '내 수료증'에서 언제든 원하는 이름으로 발급·인쇄·다운로드할 수 있어요."
+                : "🏆 Your certificate is now unlocked!\nYou can issue, print, or download it anytime from 'My Certificates' inside the Profile / Admin menu."}
             </Text>
           </Card>
           <View style={{ flex: 1, minHeight: 20 }} />
@@ -372,7 +328,7 @@ export function CertificatesScreen({ admin = false, claim }: { admin?: boolean; 
     );
   }
 
-  // 2. Single certificate viewer (with Print PDF, Download, Email, Edit Name)
+  // 2. Single certificate viewer (with Print PDF, Download, Edit Name)
   if (selected) {
     return (
       <Screen>
@@ -384,7 +340,7 @@ export function CertificatesScreen({ admin = false, claim }: { admin?: boolean; 
         </View>
         <ScrollView contentContainerStyle={{ padding: 18, paddingBottom: 40 }}>
           <CertificateCard cert={selected} nl={nl} />
-          <CertificateActions cert={selected} nl={nl} defaultEmail={defaultEmail} />
+          <CertificateActions cert={selected} nl={nl} />
           {!isAdminView ? (
             <Pressable
               onPress={() => {
@@ -441,7 +397,7 @@ export function CertificatesScreen({ admin = false, claim }: { admin?: boolean; 
               🛡️ {ko ? '관리자 · 수료증 관리' : 'Admin · Certificates'}
             </Text>
             <Text style={{ fontSize: 12.5, color: C.sub }}>
-              {ko ? '학습자 수료증 조회 · 다운로드 · 이메일 발송' : 'Inspect, download & email learner certificates'}
+              {ko ? '학습자 수료증 조회 · PDF 인쇄 · 다운로드' : 'Inspect, print & download learner certificates'}
             </Text>
           </View>
         </View>
