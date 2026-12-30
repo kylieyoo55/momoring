@@ -434,15 +434,15 @@ function GrammarMiniView({
               />
             </View>
 
-            {/* Candy-Pop Tactile Example Sentence Cards */}
+            {/* Unified Soft Peach-Coral Example Sentence Cards */}
             <View style={{ marginTop: 15, gap: 11 }}>
               {card.examples.map((ex, idx) => {
-                const c = CANDY[idx % CANDY.length];
+                const c = CANDY[0];
                 return (
                   <Tap key={idx} onPress={() => say(ex.target, tts)}>
                     <View
                       style={{
-                        backgroundColor: c.bg,
+                        backgroundColor: '#FFF9F6',
                         borderWidth: 2,
                         borderColor: c.border,
                         borderBottomWidth: 4.5,
@@ -492,29 +492,29 @@ function GrammarMiniView({
             <View style={{ flexDirection: 'row', alignItems: 'center', marginBottom: 13 }}>
               <View
                 style={{
-                  backgroundColor: '#FFF4E0',
+                  backgroundColor: CANDY[0].bg,
                   borderWidth: 1.5,
-                  borderColor: '#FFD699',
+                  borderColor: CANDY[0].border,
                   borderBottomWidth: 3,
-                  borderBottomColor: '#F3B45C',
+                  borderBottomColor: CANDY[0].lip,
                   borderRadius: 999,
                   paddingHorizontal: 12,
                   paddingVertical: 5,
                 }}
               >
-                <Text style={{ fontSize: 12, fontWeight: '900', color: '#B86209' }}>
+                <Text style={{ fontSize: 12, fontWeight: '900', color: CANDY[0].fg }}>
                   🎧 {ko ? '핵심 단어 미리 듣기 · 톡 눌러 들어봐요!' : 'Key Vocab Warm-up · Tap to listen!'} ({card.vocabPreview.length})
                 </Text>
               </View>
             </View>
             <View style={{ flexDirection: 'row', flexWrap: 'wrap', justifyContent: 'space-between', rowGap: 10 }}>
               {card.vocabPreview.map((w, idx) => {
-                const c = CANDY[idx % CANDY.length];
+                const c = CANDY[0];
                 return (
                   <Tap key={`${w.target}-${idx}`} onPress={() => say(w.target, tts)} style={{ width: '48.3%' }}>
                     <View
                       style={{
-                        backgroundColor: c.bg,
+                        backgroundColor: '#FFF9F6',
                         borderWidth: 2,
                         borderColor: c.border,
                         borderBottomWidth: 4,
