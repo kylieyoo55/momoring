@@ -386,7 +386,7 @@ function MatchLesson({ L, nl, chrome, ok, report, next, footer }: P) {
     onAllMatched: (mistakes) => report(mistakes <= 1, L.words.slice(0, n).map((x) => x.t).join(' ')),
   });
   const cell = (done: boolean, on: boolean, wrong: boolean) => ({
-    borderRadius: 14, borderWidth: 1.5, padding: 10, marginBottom: 10, minHeight: 66, justifyContent: 'center' as const,
+    borderRadius: 14, borderWidth: 1.5, paddingHorizontal: 10, paddingVertical: 8, marginBottom: 10, height: 76, overflow: 'hidden' as const, justifyContent: 'center' as const,
     borderColor: done ? C.greenLine : wrong ? '#DC2626' : on ? '#F6AFA3' : C.line,
     backgroundColor: done ? C.greenBg : wrong ? '#FFF1EF' : on ? '#FCDCD5' : '#fff',
     opacity: done ? 0.6 : 1,
@@ -408,7 +408,7 @@ function MatchLesson({ L, nl, chrome, ok, report, next, footer }: P) {
               return (
                 <Animated.View key={`m${w}`} style={{ transform: [{ translateX: bad ? shakeX : 0 }] }}>
                   <Pressable disabled={done || ok !== null} onPress={() => pickLeft(w)} style={cell(done, leftSel === w, bad)}>
-                    <Text style={{ fontSize: 15, fontWeight: '600', color: C.text, textAlign: 'center' }}>{L.words[w].m[nl]}</Text>
+                    <Text selectable={false} numberOfLines={2} style={{ fontSize: 15, fontWeight: '600', color: C.text, textAlign: 'center' }}>{L.words[w].m[nl]}</Text>
                   </Pressable>
                 </Animated.View>
               );
@@ -421,8 +421,8 @@ function MatchLesson({ L, nl, chrome, ok, report, next, footer }: P) {
               return (
                 <Animated.View key={`c${w}`} style={{ transform: [{ translateX: bad ? shakeX : 0 }] }}>
                   <Pressable disabled={done || ok !== null} onPress={() => { if (!done && ok === null) say(wordSpeech(L.code, L.words[w].t, L.words[w].r), L.tts); pickRight(w); }} style={cell(done, rightSel === w, bad)}>
-                    <Text style={{ fontSize: 20, fontWeight: '800', color: C.text, textAlign: 'center' }}>{L.words[w].t}</Text>
-                    <Text style={{ fontSize: 12, color: C.sub, textAlign: 'center', marginTop: 2 }}>{L.words[w].r}</Text>
+                    <Text selectable={false} numberOfLines={2} style={{ fontSize: 20, fontWeight: '800', color: C.text, textAlign: 'center' }}>{L.words[w].t}</Text>
+                    <Text selectable={false} numberOfLines={1} style={{ fontSize: 12, color: C.sub, textAlign: 'center', marginTop: 2 }}>{L.words[w].r}</Text>
                   </Pressable>
                 </Animated.View>
               );

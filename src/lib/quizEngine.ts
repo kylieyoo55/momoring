@@ -491,22 +491,36 @@ function buildQuestion(
       };
     }
     case 'matching_pairs': {
-      const sameKindCandidates = pool.filter((x) => isWordItem(x) === itemIsWord);
-      const allCandidates = [
-        item,
-        ...shuffle(sameKindCandidates),
-        ...shuffle(pool.filter((x) => isWordItem(x) !== itemIsWord)),
-        ...paddedOthers,
-      ];
-      const fresh = allCandidates.filter(
-        (x, idx, arr) =>
-          (!usedMatchIds || !usedMatchIds.has(x.id)) &&
-          arr.findIndex((y) => y.targetText === x.targetText) === idx,
-      );
-      const fallback = allCandidates.filter(
-        (x, idx, arr) => arr.findIndex((y) => y.targetText === x.targetText) === idx,
-      );
-      const chosen = (fresh.length >= 5 ? fresh : [...fresh, ...fallback.filter((x) => !fresh.some((y) => y.id === x.id))]).slice(0, 5);
+      // Strictly keep 5-pair matching rounds vocabulary-only when >= 5 words exist
+      // so every card has crisp, uniform length (never mixing 1-word cards with 3-line sentences).
+      const wordPool = pool.filter(isWordItem);
+      const uniqueByTarget = (arr: SentenceItem[]) =>
+        arr.filter((x, idx, list) => list.findIndex((y) => y.targetText === x.targetText) === idx);
+      let chosen: SentenceItem[];
+      if (wordPool.length >= 5) {
+        const baseWords = isWordItem(item) ? [item, ...shuffle(wordPool)] : shuffle(wordPool);
+        const freshWords = uniqueByTarget(baseWords.filter((x) => !usedMatchIds || !usedMatchIds.has(x.id)));
+        const allWords = uniqueByTarget(baseWords);
+        chosen = (
+          freshWords.length >= 5
+            ? freshWords
+            : [...freshWords, ...allWords.filter((x) => !freshWords.some((y) => y.id === x.id))]
+        ).slice(0, 5);
+      } else {
+        const sameKindCandidates = pool.filter((x) => isWordItem(x) === itemIsWord);
+        const allCandidates = uniqueByTarget([
+          item,
+          ...shuffle(sameKindCandidates),
+          ...shuffle(pool.filter((x) => isWordItem(x) !== itemIsWord)),
+          ...paddedOthers,
+        ]);
+        const fresh = allCandidates.filter((x) => !usedMatchIds || !usedMatchIds.has(x.id));
+        chosen = (
+          fresh.length >= 5
+            ? fresh
+            : [...fresh, ...allCandidates.filter((x) => !fresh.some((y) => y.id === x.id))]
+        ).slice(0, 5);
+      }
       if (usedMatchIds) {
         chosen.forEach((x) => usedMatchIds.add(x.id));
       }

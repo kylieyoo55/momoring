@@ -170,78 +170,87 @@ function FivePairMatcher({
     onAllMatched: (mistakes) => onComplete(mistakes <= 1, ko ? '5쌍 짝맞추기 완료!' : 'All 5 pairs matched!'),
   });
 
+  const maxLen = Math.max(
+    0,
+    ...pairs.map((p) => Math.max(p.target.length, (ko ? p.meaningKo : p.meaningEn).length)),
+  );
+  const cardHeight = maxLen > 32 ? 104 : maxLen > 18 ? 84 : 76;
+
   return (
     <View style={{ flex: 1 }}>
       <Text style={{ fontSize: 15.5, fontWeight: '700', color: C.text, textAlign: 'center', marginBottom: 12 }}>
         {ko ? '5쌍 짝맞추기 · 왼쪽 원어와 오른쪽 뜻을 연결하세요' : 'Match all 5 pairs · Tap in any order'}
       </Text>
-      <View style={{ flexDirection: 'row', gap: 10 }}>
-        {/* Left: target + hint */}
-        <View style={{ flex: 1, gap: 9 }}>
-          {pairs.map((p, idx) => {
-            const done = matched.includes(idx);
-            const active = leftSel === idx;
-            const bad = isLeftBad(idx);
-            return (
-              <Animated.View key={p.id} style={{ transform: [{ translateX: bad ? shakeX : 0 }] }}>
+      <View style={{ gap: 9 }}>
+        {pairs.map((p, rowIdx) => {
+          const rightIdx = rightOrder[rowIdx];
+          const rp = pairs[rightIdx];
+          const leftDone = matched.includes(rowIdx);
+          const leftActive = leftSel === rowIdx;
+          const leftBad = isLeftBad(rowIdx);
+          const rightDone = matched.includes(rightIdx);
+          const rightActive = rightSel === rightIdx;
+          const rightBad = isRightBad(rightIdx);
+          return (
+            <View key={`row-${p.id}`} style={{ flexDirection: 'row', gap: 10 }}>
+              {/* Left: target + hint */}
+              <Animated.View style={{ flex: 1, transform: [{ translateX: leftBad ? shakeX : 0 }] }}>
                 <Tap
-                  onPress={done || locked ? undefined : () => { say(p.target, tts); pickLeft(idx); }}
+                  onPress={leftDone || locked ? undefined : () => { say(p.target, tts); pickLeft(rowIdx); }}
                 >
                   <View
                     style={{
-                      minHeight: 68,
+                      height: cardHeight,
+                      overflow: 'hidden',
                       borderRadius: 15,
-                      paddingHorizontal: 10,
-                      paddingVertical: 10,
+                      paddingHorizontal: 12,
+                      paddingVertical: 8,
                       justifyContent: 'center',
                       alignItems: 'center',
-                      backgroundColor: done ? C.greenBg : bad ? '#FFF0EE' : active ? '#FCDCD5' : '#fff',
+                      backgroundColor: leftDone ? C.greenBg : leftBad ? '#FFF0EE' : leftActive ? '#FCDCD5' : '#fff',
                       borderWidth: 1.5,
-                      borderColor: done ? C.greenLine : bad ? '#DC2626' : active ? C.coral : C.line,
-                      opacity: done ? 0.55 : 1,
+                      borderColor: leftDone ? C.greenLine : leftBad ? '#DC2626' : leftActive ? C.coral : C.line,
+                      opacity: leftDone ? 0.55 : 1,
                     }}
                   >
-                    <Text style={{ fontSize: 15.5, fontWeight: '800', color: C.text, textAlign: 'center' }}>{p.target}</Text>
-                    {showHint && p.hint ? <Text style={{ fontSize: 11, color: C.sub, marginTop: 2, textAlign: 'center' }}>{p.hint}</Text> : null}
+                    <Text selectable={false} numberOfLines={3} style={{ fontSize: 15.5, fontWeight: '800', color: C.text, textAlign: 'center' }}>
+                      {p.target}
+                    </Text>
+                    {showHint && p.hint ? (
+                      <Text selectable={false} numberOfLines={1} style={{ fontSize: 11, color: C.sub, marginTop: 2, textAlign: 'center' }}>
+                        {p.hint}
+                      </Text>
+                    ) : null}
                   </View>
                 </Tap>
               </Animated.View>
-            );
-          })}
-        </View>
-        {/* Right: meaning */}
-        <View style={{ flex: 1, gap: 9 }}>
-          {rightOrder.map((idx) => {
-            const p = pairs[idx];
-            const done = matched.includes(idx);
-            const active = rightSel === idx;
-            const bad = isRightBad(idx);
-            return (
-              <Animated.View key={p.id} style={{ transform: [{ translateX: bad ? shakeX : 0 }] }}>
-                <Tap onPress={done || locked ? undefined : () => pickRight(idx)}>
+              {/* Right: meaning */}
+              <Animated.View style={{ flex: 1, transform: [{ translateX: rightBad ? shakeX : 0 }] }}>
+                <Tap onPress={rightDone || locked ? undefined : () => pickRight(rightIdx)}>
                   <View
                     style={{
-                      minHeight: 68,
+                      height: cardHeight,
+                      overflow: 'hidden',
                       borderRadius: 15,
-                      paddingHorizontal: 10,
-                      paddingVertical: 10,
+                      paddingHorizontal: 12,
+                      paddingVertical: 8,
                       justifyContent: 'center',
                       alignItems: 'center',
-                      backgroundColor: done ? C.greenBg : bad ? '#FFF0EE' : active ? '#FCDCD5' : '#fff',
+                      backgroundColor: rightDone ? C.greenBg : rightBad ? '#FFF0EE' : rightActive ? '#FCDCD5' : '#fff',
                       borderWidth: 1.5,
-                      borderColor: done ? C.greenLine : bad ? '#DC2626' : active ? C.coral : C.line,
-                      opacity: done ? 0.55 : 1,
+                      borderColor: rightDone ? C.greenLine : rightBad ? '#DC2626' : rightActive ? C.coral : C.line,
+                      opacity: rightDone ? 0.55 : 1,
                     }}
                   >
-                    <Text style={{ fontSize: 14, fontWeight: '700', color: C.text, textAlign: 'center' }}>
-                      {ko ? p.meaningKo : p.meaningEn}
+                    <Text selectable={false} numberOfLines={3} style={{ fontSize: 14, fontWeight: '700', color: C.text, textAlign: 'center' }}>
+                      {ko ? rp.meaningKo : rp.meaningEn}
                     </Text>
                   </View>
                 </Tap>
               </Animated.View>
-            );
-          })}
-        </View>
+            </View>
+          );
+        })}
       </View>
     </View>
   );
